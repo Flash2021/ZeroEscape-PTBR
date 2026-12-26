@@ -124,7 +124,7 @@
 514|Hum? ^Não é esta a chave?
 515|Então... ^não será do armário do lado?
 516|Parece que a chave não serve. ^Bem do lado tem outro armário trancado...
-517|Droga... ^Tá bem trancado.
+517|Merda... ^Tá bem trancado.
 518|Hummm... ^Hummm...
 519|O que você tá fazendo...?
 520|Usando a minha visão de raio X.
@@ -222,7 +222,7 @@
 625|Vai, tenta mais uma vez!
 626|Se não me engano, era só ligar vermelho com laranja, amarelo com verde e branco com preto, né?
 627|Beleza, vou tentar mais uma vez!
-628|Droga... ^O mundo lá fora tá bem na nossa frente...
+628|Merda... ^O mundo lá fora tá bem na nossa frente...
 629|Desista.
 630|Mesmo que conseguisse abrir isto, o Chefe Zero deve ter preparado mais duas ou três trancas.
 631|Ele quer que o jogo continue até o fim, custe o que custar.
@@ -243,7 +243,7 @@
 646|Pensem bem. ^O Chefe Zero jamais nos deixaria sair assim, tão facilmente.
 647|Se deixasse, nem o Jogo Nonary nem o Jogo AB teriam mais sentido.
 648|Mas...!
-651|Droga...!
+651|Merda...!
 652|Aaah... ^Fiquei cheia de esperança à toa.
 653|Que decepção, viu...
 654|Ei! ^Aonde você vai, Clover?!

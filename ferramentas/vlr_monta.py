@@ -5,6 +5,8 @@ import vlr_pack as vp,lua51
 from vlr_insere import zip_troca
 from vlr_cartaz import *
 J='C:/Program Files (x86)/Steam/steamapps/common/Zero Escape The Nonary Games/';SV=RAIZ+'/saida/vlr/img/'
+import os as _os
+EN_ORIG=RAIZ+'/original/ze2_data_en_us.bin' if _os.path.exists(RAIZ+'/original/ze2_data_en_us.bin') else J+'ze2_data_en_us.bin'   # pacote inglês SEM a tradução
 def poe(p,i,d,ext):
     os.makedirs(SV,exist_ok=True);open(f'{SV}{i:05d}_{p.ent[i]["id"]:08x}.{ext}','wb').write(d)
 def monitor():
@@ -14,7 +16,7 @@ def monitor():
         m=mede(I,F,c,en,('C:/Windows/Fonts/arial.ttf',None),engs=(0,1,2,3));B=B.copy();B[y0:y1,x0:x1]=F[y0:y1,x0:x1];B=escreve(B,m,pt,x=m.cx[0],al='e',mx=294);print(pt,m.er,m.sai[3])
     Image.fromarray((B[...,:3]*255).astype('uint8')).save(RAIZ+'/saida/vlr_f/z5.png');grava(o,np.rot90(B,-1).copy(),SAI+'00895/monitor_03_on.dds');return open(SAI+'00895/monitor_03_on.dds','rb').read()
 def main():
-    pe=Pacote(J+'ze2_data_en_us.bin');pj=Pacote(J+'ze2_data_jp.bin');le=lambda i:pe.le(pe.ent[i])
+    pe=Pacote(EN_ORIG);pj=Pacote(J+'ze2_data_jp.bin');le=lambda i:pe.le(pe.ent[i])
     # zips
     for z in sorted(os.listdir(SAI)):
         if not z.isdigit() or z=='00895':continue
@@ -43,7 +45,7 @@ def idioma(pe):
 def scripts():
     """Cooperar é mais largo que Ally: puxa o ponto de partida para a esquerda copiando a conta já usada em Trair"""
     from vlr_textos import instr
-    pe=Pacote(J+'ze2_data_en_us.bin')
+    pe=Pacote(EN_ORIG)
     def troca(d,l0,a,b,ma,mb):
         x=lua51.le(d);f=[f for f in lua51.todas(x) if f.l0==l0];f=[g for g in f if any(v==b'coop_01' or v==b'minigame/ABGAME/coop_01.etc' for t,v in g.k)][0]
         I=list(instr(f.cod));assert (I[a][0],I[a][1])==ma and (I[b][0],I[b][1])==mb,(I[a],I[b]);c=bytearray(f.cod);c[a*4:a*4+4]=c[b*4:b*4+4];f.cod=type(f.cod)(c);r=lua51.grava(x);assert len(r)==len(d) and sum(p!=q for p,q in zip(r,d))<=4;return r

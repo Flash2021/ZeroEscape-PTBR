@@ -16,10 +16,10 @@
 95|Uma cama...?
 96|Um beliche de três andares. ^Pelo jeito, ele tinha caído do mais alto.
 97|Eu caí lá de cima...?
-98|Droga... Que dor.
+98|Merda... Que dor.
 99|Ombro, joelho, quadril... O corpo inteiro latejava.
 100|A cabeça, que tinha batido no teto, também.
-101|Droga, está tudo girando... Será que bati a cabeça de mau jeito?
+101|Merda, está tudo girando... Será que bati a cabeça de mau jeito?
 102|Não, espera. Não é isso...
 103|O tremor vinha direto do chão. ^Ele percebeu que o quarto inteiro estava balançando.
 104|Um terremoto...? Mas o tremor é miudinho demais pra isso.
@@ -77,7 +77,7 @@
 156|Será que é só apertar estas coisas aqui do lado...?
 157|Apertou de qualquer jeito, mas nada aconteceu.
 158|Ao contrário dos pinos de um relógio, aqueles não giravam nem podiam ser puxados.
-159|Droga, nada... O jeito é arrancar do braço à força.
+159|Merda, nada... O jeito é arrancar do braço à força.
 160|Junpei puxou a pulseira com toda a força que tinha.
 161|Mas...
 162|Grrrrrr!
@@ -108,7 +108,7 @@
 187|Mas o que é isto...?!
 188|O vidro da janela estourou em pedaços.
 189|No mesmo instante, uma enorme massa de água invadiu o quarto com fúria.
-190|QUE MERDA É ESSA?! DROGA!!!
+190|QUE MERDA É ESSA?! PORRA!!!
 191|Junpei gritou e girou o corpo.
 192|Então se atirou com tudo contra a porta de ferro.
 193|Ei!! Alguém!! Tem alguém aí?!

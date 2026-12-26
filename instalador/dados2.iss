@@ -11,7 +11,7 @@ end;
 
 function TXT_PTBR(K: Integer): String;
 begin
-  if K = 1 then Result := '2676828920' else Result := '2832289318';
+  if K = 1 then Result := '2676829096' else Result := '2832289798';
 end;
 
 function TAB_TAM(K: Integer): Integer;
@@ -26,17 +26,17 @@ end;
 
 function SHA_TAB_PTBR(K: Integer): String;
 begin
-  if K = 1 then Result := '2e65c3dd4635c42db1df8fe143ee1c8f89980790' else Result := 'af598caef487778c96979831149ecf43f7f81024';
+  if K = 1 then Result := '03ffdc5d0eab28e03a3f49e1c8cbb3b23fa6527d' else Result := 'fa347fe330b272ea96966974f96e9fe37980af5f';
 end;
 
 function SHA_BIN(K: Integer): String;
 begin
-  if K = 1 then Result := '246e587f2e94136e6544a430ac61bafccac8b75e' else Result := '2d48cb2e2e66e610648ec076be3c405a195eb338';
+  if K = 1 then Result := 'ef1237f8e4a4b6c8c98eb235324b065997ae789d' else Result := '9ba85d2d6da719a2800cb6cdcb9c7e9eda7c8abe';
 end;
 
 function SHA_LISTA(K: Integer): String;
 begin
-  if K = 1 then Result := '973b20313875e99fcdefc4fc9f9a0f176f17b058' else Result := '43407674779bf858cd92c2455351de66874fe533';
+  if K = 1 then Result := '595b87bbd9990af5b6aea02fea2a7ad0b22e7f1a' else Result := 'ef611217be685034b1c4243cd673435b9730dbe7';
 end;
 
 const

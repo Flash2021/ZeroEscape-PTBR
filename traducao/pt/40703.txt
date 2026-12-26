@@ -106,7 +106,7 @@
 548|Tem canos atrás da cama. ^Em cima dela, não tem nada.▼
 536|Tem canos atrás da cama.▼
 338|Por mais que eu olhe, em cima da cama só tem um travesseiro.▼
-282|Droga! ^Não tem nada mais útil aqui?!▼
+282|Merda! ^Não tem nada mais útil aqui?!▼
 327|É a cama do meio. ^Não tem nada útil.▼
 340|Não dá mais pra ver o pé da escada!▼
 454|A água já está chegando na cama de baixo!▼
@@ -202,7 +202,7 @@
 463|Por exemplo, com (823)...▼
 118|(8 + 2 + 3) = 13. Aí, somando 1 e 3, a raiz digital é [4].▼
 491|Então, pra raiz digital dar [5]...▼
-284|Droga...!! ^Errei de novo!!▼
+284|Merda...!! ^Errei de novo!!▼
 633|Que 3 cartões dão [raiz digital] [5]?!▼
 574|A raiz digital de (763) é...▼
 138|7 + 6 + 3 = 16 → 1 + 6 = [7]▼
@@ -210,7 +210,7 @@
 137|7 + 6 + 2 = 15 → 1 + 5 = [6]▼
 492|Então, pra raiz digital dar [5]...▼
 458|Parece que, com a raiz digital em [5], é só puxar a alavanca no fim...▼
-285|Droga!! ^Erro de novo!!▼
+285|Merda!! ^Erro de novo!!▼
 537|Não parece ter mais cartões na sala...▼
 421|Outra pista que eu tenho é...▼
 453|É mesmo! ^Aquele arquivo!▼
@@ -234,7 +234,7 @@
 571|Os cartões com números... ^Com certeza é aqui que se usa.▼
 258|Certo, vou passar os cartões na fenda do aparelho.▼
 237|E então...▼
-335|Hã...? ^Erro? ^Por quê?! ^Droga!▼
+335|Hã...? ^Erro? ^Por quê?! ^Merda!▼
 448|Não... ainda não. ^Ainda tem cartões que eu não passei!!▼
 291|Será que precisa de outros cartões?!▼
 485|Então preciso achar logo, ⑳f2.agora⑳f0.!▼
@@ -246,7 +246,7 @@
 437|Será que, se eu puxar isto...!▼
 127|Puxei a alavanca com tudo, mas só fez um barulho estranho.▼
 516|A luz continua vermelha, e nada mudou no visor.▼
-287|Droga!! ^Por que é que não abre?!▼
+287|Merda!! ^Por que é que não abre?!▼
 513|A fenda na lateral do aparelho... ^Parece ser pra passar cartões.▼
 436|Se eu achar um cartão que sirva aqui, talvez destrave.▼
 397|Um aparelho com uma alavanca. ^Na lateral, tem algo parecido com um leitor de cartão...▼
@@ -297,7 +297,7 @@
 599|Toque no disco para avançar um número.▼
 309|Forme os 4 números e depois toque na chave.▼
 638|Isso! ^Destravou!▼
-283|Droga! ^Não abre!▼
+283|Merda! ^Não abre!▼
 372|Será que não tenho nenhuma pista entre as minhas coisas?▼
 369|Acho que abre se eu puser os números certos e girar a chave...▼
 124|Não abre...! ^O que eu faço...?!▼
@@ -317,7 +317,7 @@
 364|Preciso de uma pista. No chute, não vou a lugar nenhum.▼
 255|Acertei os números, girei a chave, e ouvi o clique da trava se abrindo.▼
 637|Isso! ^Vou abrir!▼
-286|Droga!! ^Abre logo, seu troço!!▼
+286|Merda!! ^Abre logo, seu troço!!▼
 348|Quase atirei a maleta na parede.▼
 449|Mas... fazer isso não ia adiantar nada.▼
 249|Calma. ^Vou procurar uma pista com a cabeça fria.▼

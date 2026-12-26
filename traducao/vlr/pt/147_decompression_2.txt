@@ -88,7 +88,7 @@
 849|Foi graças a você, Clover.
 850|Você salvou a gente, Clover. Obrigado.
 851|He, he, he, he... ^Não precisa agradecer.
-852|Droga...! ^É mais difícil do que parece...
+852|Merda...! ^É mais difícil do que parece...
 853|Concentre-se, Sigma!
 854|A minha vista está fraca, eu não consigo mexer nisso.
 855|Você é a nossa única esperança!
@@ -116,7 +116,7 @@
 877|Mexa no painel, igual a quando entramos!
 878|Tá bom! Vou tentar!
 879|Descompressão... em andamento. ¶Não é possível... abrir... esta porta.
-880|Droga...!
+880|Merda...!
 881|Que problema... ^Parece que, primeiro, temos que fazer a pressão da sala voltar ao normal.
 882|A porta tem um painel redondo, mas agora ele não funciona. Primeiro eu tenho que fazer a pressão da sala voltar ao normal...
 884|Sigma, aonde você pensa que vai?

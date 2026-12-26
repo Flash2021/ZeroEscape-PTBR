@@ -4,7 +4,7 @@
 3|Foi arrastado, caiu e bateu a cabeça na parede.
 4|Uuugh...! A minha cabeça... vai rachar...!
 5|Hã...? E-Eu... me salvei...?
-6|Ainda bem... ^Mas parece que me deram descarga na privada... Droga.
+6|Ainda bem... ^Mas parece que me deram descarga na privada... Merda.
 7|Lutando contra a correnteza, ele conseguiu se levantar.
 8|Bom, é bem melhor do que morrer afogado... Opa...
 9|Isto aqui é... um corredor?
@@ -13,7 +13,7 @@
 12|Era uma escada curta, de uns cinco degraus.
 13|E, logo acima dela...
 14|Uma porta! Tem uma porta!
-15|Droga, essa água... está ⑳f2.atrapalhando⑳f0.!
+15|Merda, essa água... está ⑳f2.atrapalhando⑳f0.!
 16|Chutando a água debaixo dos pés, Junpei correu direto para a porta.
 17|I-Isso! Abriu...!
 18|Ele escancarou a porta do fundo.
@@ -168,7 +168,7 @@
 169|GRAAAAAAAH!!!
 170|Ugh...!
 171|Como era de se esperar, o resultado foi o mesmo da porta ao lado.
-172|Droga!⑳n
+172|Merda!⑳n
 173|Junpei deu um soco na porta.
 174|Não tem outra... Será que não tem outra porta?
 175|Pensando bem, quando ele tinha passado pelo Convés C, teve a impressão de ter visto...

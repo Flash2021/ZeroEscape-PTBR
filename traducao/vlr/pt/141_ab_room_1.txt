@@ -193,7 +193,7 @@
 616|Bom, isso não importa.
 617|Pegue logo o que tem aí...
 618|É. Vamos sair daqui de uma vez!
-619|Droga... ^Não deu.
+619|Merda... ^Não deu.
 620|É claro que não.
 621|Não vai adiantar nada digitar qualquer coisa.
 622|Precisamos achar uma pista...
@@ -223,7 +223,7 @@
 646|Hã?
 647|Saiu alguma coisa de dentro da caixa.
 648|É mesmo... ^Isto é... um cartão de memória?
-649|Droga, não dá... ^Não consigo.
+649|Merda, não dá... ^Não consigo.
 650|Como você é lerdo... ^Até uma criança de oito anos resolve isso.
 651|Que saco! Então faz você!
 652|Posso... mesmo?

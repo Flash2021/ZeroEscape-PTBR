@@ -108,7 +108,7 @@
 482|Ué? ^Trancou de novo.
 483|E a luz do aparelho também apagou, nem vi quando...
 484|Por que será...?
-485|Droga... ^Tá trancado.
+485|Merda... ^Tá trancado.
 486|Tem um aparelho pra digitar um código, mas eu aperto os botões e não acontece nada.
 487|E isso aí em cima do aparelho... é um buraco de fechadura?
 488|Hum... Não tô entendendo direito, mas, por enquanto, vou procurar a chave que serve aqui e...
@@ -247,7 +247,7 @@
 627|Precisamos achar alguma pista...
 628|Hum... Pista. Uma pista...
 629|Acho que não vou destrancar a porta apertando os botões de qualquer jeito. ^Primeiro tenho que procurar uma pista.
-630|Droga...! ^Não sei!
+630|Merda...! ^Não sei!
 631|O que você está fazendo, Sigma? ^Acorde.
 632|Hum, que problema... Quais botões eu tenho que apertar, e em que ordem?
 633|Ei, Sigma, o código deste aparelho nós já sabemos, não é?
@@ -307,13 +307,13 @@
 694|Poxa...
 695|O lendário pôster sensual na parede. ^Eu queria raspar a parte prateada, mas com o estilete vou acabar estragando.
 696|Já sei...! ^E se eu usar este objeto de metal que tô segurando...?!
-698|Droga... ^Fica escorregando, não dá certo.
+698|Merda... ^Fica escorregando, não dá certo.
 699|Pra raspar a parte prateada, só com uma moeda mesmo...
 700|O lendário pôster sensual na parede. ^Parece que, sem uma moeda, não dá pra raspar a parte prateada.
 701|O lendário pôster sensual na parede. ^Com alguma coisa tipo uma moeda, acho que dá pra raspar a parte prateada.
 702|Será que não dá pra raspar esta parte prateada com a unha...?
 703|Rec, rec... Rec, rec...
-704|Droga... ^Não dá mesmo...
+704|Merda... ^Não dá mesmo...
 705|Ei, o que você está fazendo aí, escondido?!
 706|N-Não, ^é que, ^isto, ^bem, ^a-a-a-a-a...
 707|Que nervosismo é esse...?

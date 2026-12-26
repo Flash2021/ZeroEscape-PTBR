@@ -185,7 +185,7 @@
 372|Ei, vocês não ouviram um barulho agora?▼
 829|Sim, eu também ouvi.▼
 345|Da mesa... embaixo, à esquerda...▼
-314|Droga, não dá, não entendo nada...▼
+314|Merda, não dá, não entendo nada...▼
 669|As regras aparecem no monitor.▼
 536|Talvez seja bom ler tudo de novo.▼
 265|Aah... ^Não dá... ^Desisto... ^Não tem jeito...▼
@@ -200,14 +200,14 @@
 606|Não dá... ^Não entendo...▼
 629|Mandou bem, Junpei!▼
 726|Só faltam dois! ^Vamos com tudo!▼
-315|Droga, não entendo...▼
+315|Merda, não entendo...▼
 577|Está certo assim... né?▼
 298|Mas... não aconteceu nada.▼
 696|Ainda faltam três encaixes.▼
 415|Deve acontecer alguma coisa quando todos estiverem preenchidos.▼
 240|Tem um teclado. ^Aperto as teclas e não acontece nada.▼
 405|Provavelmente, se eu puser o 4º emblema no encaixe da mesa...▼
-312|Droga, agora vai!!▼
+312|Merda, agora vai!!▼
 404|Provavelmente, se eu puser o 3º emblema no encaixe da mesa...▼
 403|Provavelmente, se eu puser o 2º emblema no encaixe da mesa...▼
 660|Tem um teclado. ^Bati numas teclas ao acaso. ^Mas...▼

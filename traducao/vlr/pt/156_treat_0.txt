@@ -247,7 +247,7 @@
 267|Beleza, destrancou!
 268|Agora a tampa deve abrir...
 269|Tem um buraco de fechadura no meio da tampa.
-270|Droga, não dá... ^Será que não é esta chave?
+270|Merda, não dá... ^Será que não é esta chave?
 271|A tampa do aquário, com um buraco de fechadura no meio. ^Parece que a chave que eu tô segurando não serve.
 272|Ei, Sigma, tenta enfiar neste buraco de fechadura aquilo que a gente pegou agora há pouco.
 273|Quem sabe serve direitinho...

@@ -181,7 +181,7 @@
 200|Ah, é...?
 201|Ei, o que você está fazendo, Sigma?!
 202|A saída é do outro lado! Vamos!
-204|Droga... ^Tem uma algema aqui.
+204|Merda... ^Tem uma algema aqui.
 205|Assim não dá pra girar a maçaneta.
 206|Hum? ^Espera...
 207|Esta chave que eu tô segurando...

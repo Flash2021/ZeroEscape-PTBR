@@ -1,6 +1,6 @@
 # preenche frases identicas (quem+EN+JP) ja traduzidas de UM so jeito; mostra as que faltam. uso: memoria.py [-i] lote...
 import sys,glob,re,os,collections
-R='C:/ZeroEscape_PTBR/traducao/'
+import os; R=os.path.dirname(os.path.dirname(os.path.abspath(__file__))).replace(chr(92),'/')+'/traducao/'
 def lote(p):
     for l in open(p,encoding='utf8').read().split('\n'):
         c=l.split('|',3)

@@ -175,7 +175,7 @@
 524|Um portal de pedra maciço se ergue à minha frente.▼
 478|Está destrancado. ^Não devo precisar mais mexer aqui.▼
 189|Certo!! ^Vamos!!▼
-228|Droga...! ^Não abre mesmo...▼
+228|Merda...! ^Não abre mesmo...▼
 353|Está trancada, não é?▼
 327|E buraco de chave...?▼
 319|Não tem nenhum...▼
@@ -296,7 +296,7 @@
 211|A chave vai ser útil depois, então vou guardar bem no fundo do bolso.▼
 208|E a outra coisa, a carta...▼
 465|É a entrada de moedas. ^Não devo precisar mais colocar moedas.▼
-230|Droga...! ^Mais uma vez...!▼
+230|Merda...! ^Mais uma vez...!▼
 105|Os rolos pararam em ⑳f1.777⑳f0.. ▼
 183|Ao mesmo tempo, ouvi alguma coisa se soltar dentro da máquina...▼
 323|Você é mesmo incrível, Junpei-kun. ^Parece que destrancou.▼

@@ -525,7 +525,7 @@
 360|Tsc! ^Errei de novo!▼
 644|Talvez exista, em algum lugar, um modelo mostrando como ele fica pronto.▼
 507|Se existir, é só montar o quadro igual a ele, e com certeza...▼
-389|Droga! ^Não dá!▼
+389|Merda! ^Não dá!▼
 394|Caramba, Junpei, o que você tá fazendo?▼
 514|É tão difícil assim...?▼
 633|Hmm... ^Que difícil...▼
@@ -572,7 +572,7 @@
 815|É a porta de vidro da cristaleira. ^Está trancada, não abre.▼
 306|Uma chave... ^Uma chave, é...?▼
 675|Falando nisso...▼
-716|Droga! ^Não abre...▼
+716|Merda! ^Não abre...▼
 347|E se a gente jogar aquela mesa e arrebentar isso?!▼
 468|Acho que não vai dar. ^Esse vidro parece ser temperado.▼
 470|Jogar uma mesa não deve ser o bastante para quebrar.▼

@@ -167,7 +167,7 @@
 605|Beleza, deu certo!
 606|Conseguiu, Sigma! Que incrível!
 607|Vamos, abra a parte de cima. O cubo que caiu agora deve estar aí dentro.
-608|Droga... ^Não dá certo.
+608|Merda... ^Não dá certo.
 609|Força, Sigma.
 610|Hum... ^O que é que eu faço...?
 611|Ei, Sigma, parece que cada cubo congela depois de um número diferente de movimentos.

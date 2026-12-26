@@ -201,7 +201,7 @@
 238|Provavelmente.
 239|Mas qual é o número da cápsula, qual é o do pó e qual é o do líquido?
 240|Vá saber. Isso eu já não sei.
-241|Droga... ^O que é que eu faço, afinal?
+241|Merda... ^O que é que eu faço, afinal?
 242|Parece que cada símbolo de remédio tem um número, de 1 a 3.
 243|E parece que é só passar o scanner nas casas, na ordem desses números...
 244|Não dá... ^Não faço ideia de qual é o número de cada remédio.

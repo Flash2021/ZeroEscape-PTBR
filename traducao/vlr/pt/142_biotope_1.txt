@@ -307,7 +307,7 @@
 734|Ora, abriu de novo.
 735|O que será que tem dentro?
 736|A porta do cofre tá bem trancada.
-737|Droga, não dá... ^Não sei.
+737|Merda, não dá... ^Não sei.
 738|Hum...
 740|Não adianta digitar qualquer coisa. ^Vamos procurar uma pista.
 741|Tem várias coisas aqui dentro.

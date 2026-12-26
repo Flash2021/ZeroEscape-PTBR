@@ -1,5 +1,5 @@
 import sys,os,glob
-os.chdir('C:/ZeroEscape_PTBR');sys.path.insert(0,'ferramentas')
+os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));sys.path.insert(0,'ferramentas')
 from ver import abre;from PIL import Image,ImageDraw,ImageFont
 F=sorted(glob.glob('fontes_livres/*.ttf'));F+=['C:/Windows/Fonts/'+f for f in('segoepr.ttf','Inkfree.ttf','comic.ttf','timesbi.ttf')]
 o=Image.new('RGB',(1560,2300),(225,225,225));d=ImageDraw.Draw(o)
