@@ -1,0 +1,51 @@
+802|Sig|First...|まずこれは……。
+803|K|A map.|マップのようですね。
+805|Sig|The one I found in the lounge said "FLOOR A."|ラウンジで手に入れたマップには【FLOOR-A】――/【Ａ階】と記されていた。
+806|Ali|Then that must mean floor A is the top floor.|ってことは、上の階のほうが【Ａ階】で、下の階のほうが【Ｂ階】ってことになるわね。
+807|Ali|We rode the elevator _down_ to get to this floor, after all.|私たちはエレベータに乗って、このフロアに下りてきたわけで……。
+808|Sig|Yeah, makes sense.|ああ、そうなるな。
+809|Sig|Okay, moving on...|さて、次だ。
+810|Sig|Next we've got... ^Uh...|次の戦利品は……えーと……。
+811|Sig|Some key cards.|【カードキー】だな……。
+812|K|They have an image of the moon on them.|月のマークが描いてありますね。
+813|K|That must mean these are what the announcer was talking about.|ということは……。
+814|Sig|The moon keys...|例のアナウンスで言ってた――【月のカードキー】ってやつか。
+815|Ali|We've got two of them, just like with the sun keys.|太陽のときと同じで、カードは２枚あるわね。
+816|Sig|All right K, you take one.|Ｋ……１枚持っていけ。
+817|K|Why?|なぜですか……？
+818|Sig|You're a solo. ^Alice and I will take the other one.|おまえはソロバンだからだよ。俺とアリスで１枚持っておくから、おまえはもう１枚を……。
+819|K|Ah, yes, of course. ^Thank you.|ふむ、わかりました。では遠慮なく……。
+820|Sig|And the last prize...|というわけで最後だ。
+821|Sig|Let's see here...|最後に残ったのは……。
+822|Ali|A key.|【鍵】ね。
+823|K|This must be for the exit.|これはおそらく出口の【鍵】でしょう。
+824|K|Now we can leave.|これを使えば、あの扉を開くことが……。
+825|Ali|What're we waiting for, then?!|さあ、行きましょう！
+826|Sig|Nothing happens when I push the button...|ボタンを押しても反応しないな……。
+827|K|Why don't you hit it? ^A little damage might make it more flexible.|叩いてみてはどうでしょう？打ちどころが悪ければ動くかもしれません。
+828|Sig|What the hell kind of logic is that?|打ちどころが悪ければって、どんな理屈だよ。
+829|K|If being locked means it's working correctly, then if it's not working correctly it won't be locked!|ロックが正しく動作してるのなら、ロックが正しく動かないようにすればいいのです！
+830|Sig|Nope. ^If we break it completely then we're boned.|却下だ。完全に壊れたら先に進めなくなるかもしれないだろ。
+831|K|What an astute observation.|シグマさん、なかなか鋭いですね。
+832||Nothing happens when I push the button...|ボタンを押しても反応しない。
+833|Ali|Are you really going to give the pool cue to that suit of armor?|シグマ、鎧にキューを持たせるつもり？
+834|Ali|I just don't see the point.|意味ないんじゃない？そんなことしても。
+835||I guess there's no point to giving the suit of armor a pool cue.|キューを鎧に持たせても意味はなさそうだ。
+836|Ali|I know that thing's heavy and all, but...|シグマ、あなたがいま手に持ってる武器が重くて邪魔なのはわかるけど……。
+837|Ali|That one's got its hands full too. Maybe try another suit of armor?|鎧の手だって埋まってるわよ……？他の鎧にでも持たせたらどう？
+838|Sig|Well, I was thinking I'd just swap them...|いや、だからこの鎧の武器と交換しようかと……。
+839|Ali|You really think that's a good idea?|もうそんなことする必要はないんじゃない？
+840||I was thinking about swaping weapons with this suit of armor, but maybe not...|鎧が持っている武器と、俺が今握りしめている武器……両者を交換する必要はなさそうだ。
+841|K|Were you planning to give this suit of armor the pool cue?|シグマさん、もしかして、今握りしめているキュー、この鎧に持たせるつもりですか？
+842|K|I don't think that would be...appropriate.|しかし鎧にキューとは似つかわしくありません。
+843|K|That cue stick is meant for more important things.|おそらくキューには、なにか重要な意味が込められているはずです。
+844|K|Perhaps you should hold onto it for now.|所持しておいたほうがよいのでは？
+845||K's right. This pool cue is _mine_. ^If that suit of armor wants it, he'll have to pry it from my cold, dead fingers.|俺は今キューを握りしめている。このキューを鎧に持たせるのはやめておこう。
+846|Sig|I guess I'll just take the weapon it's holding, then.|じゃあ鎧が持ってる武器だけいただくとするか。
+847||I don't think the weapon I'm holding is the one I need...|だが鎧が持っている武器のほうは……。
+848||Nothing comes out when I push the buttons.|ボタンを押してもディスクは出て来ない。
+849||There's a gold record sitting in the jukebox.|ジュークボックスにゴールドディスクが設置された。
+850||There's a black record sitting in the jukebox.|ジュークボックスに黒いレコードが設置された。
+851||Nothing to see here. Move along.|特に変わったところはなさそうだ。
+852||Don't need to press those buttons anymore—I already have that record.|このボタン入力によって出現したディスクはすでに手に入れた。
+853||Pressing the same buttons doesn't appear to summon any more records.|同じ入力ではもうディスクは出て来ないようだ。

@@ -1,0 +1,15 @@
+Lion=Velho leão
+Prince=Príncipe
+Silver=Prateado
+Pink hair=Cabelo rosa
+Mountain=Montanha
+Dancer=Dançarina
+Kanny=Akane
+Speaker=Alto-falante
+9th Man=9º homem
+Man=Homem
+Alarm=Alarme
+Student=Estudante
+Children=Crianças
+Girl=Menina
+Boy=Menino

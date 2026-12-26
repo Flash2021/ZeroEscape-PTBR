@@ -1,0 +1,151 @@
+0|淳平|I want to go through...door [6].|俺の希望は……[６]の扉だ。
+1||Junpei flipped open the piece of paper.|開いた紙切れをくるりと引っくり返し、全員のほうに向ける。
+2||It read "Junpei -- Door [6]".|そこには確かに『淳平――[６]の扉を希望』と書かれていた。
+3||Of course it did. He'd written it, after all.|当然だ。^自分でそう書いたのだから……。
+4|紫|That's a problem...|困りましたね……。
+5||June spoke barely above a whisper, but they all knew what she'd said.|紫がつぶやく。
+6|紫|None of these teams will be able to go through the doors they want.|このままじゃ３チームとも希望の扉に入れないことになります。
+7|一宮|Clover and I chose door [1].|私と四葉は[１]の扉を選んだ。
+8|セブン|Lotus and I chose door [2].|俺と八代は[２]の扉だ。
+9|一宮|That's not enough people to open a numbered door, however.|だが２人だけではナンバリングドアを開くことはできない。
+10|セブン|The digital roots don't match up either.|だいいち数字根も合ってねえしな。
+11|サンタ|We've got similar problems.|俺たちのチームも同じだ。
+12|サンタ|June, Junpei and I want to go through door [6].|俺、紫、淳平の３人は[６]の扉に入ることを希望してる。
+13|サンタ|But our digital root is （5）. If we're gonna open that door, we need a (1).|だが３人の数字根は（５）だ。扉を開くには（１）足りねえ。
+14|八代|Damn... What are we going to do now?|弱ったわね……。どうする……？　
+15|淳平|What are we going to do...|どうするか……。
+16||Junpei crossed his arms, and did his best to put his thoughts in order. ^The others followed suit, but with little result.|淳平は腕を組んで考えた。^他の者たちも眉間にしわを寄せてうなっている。
+17|紫|...|…………。
+18|セブン|...|…………。
+19|サンタ|...|…………。
+20||Eventually Clover broke the silence.|沈黙が続いた。^それを断ち切ったのは四葉だった。
+21|四葉|Why don't Seven and Lotus go through door [1]...? With me.|セブンと八代が[１]の扉に来たらどう……？　私と一緒に……。
+22||Her face was cold and flat, as was her voice, but her logic was sound.|四葉は死人のような顔をして淡々と言った。
+23|セブン|...|…………。
+24|八代|...|…………。
+25||Seven and Lotus looked at each other.|指名されたセブンと八代……顔を見あわせる。
+26||7 + 8 + 4 = 19|７＋８＋４＝１９
+27||→　1 + 9 = 10 → 1 + 0 = 1|→　１＋９＝１０　→　１＋０＝１
+28||The first problem resolved, Ace spoke up.|そこに一宮の声が響いた。
+29|一宮|What about...me?|私は……どうすればいいのかな……？　
+30|四葉|Isn't that obvious?|決まってるでしょ……？　
+31|四葉|Wasn't one of the teams just complaining that they didn't have a (1)?|さっき（１）足りないって嘆いてたチームがあったじゃない……。
+32|一宮|You mean... I should join Santa's team?|つまり……サンタのチームに入れと……？　
+33|四葉|...Yes.|……そう。
+34||Clover nodded, her face still cold and emotionless.|四葉は温もりの失せた顔を縦に下ろした。
+35||Her attitude and posture could not have been more different than the energetic girl of only a few hours before.|そのたたずまいには有無を言わさぬ威圧感があった。
+36||No one seemed ready to contradict her.|今の彼女には誰も刃向かうことができない。
+37||Her response was understandable, given the horrible situation in which she had found herself, but even so...|彼女の不憫な境遇を思えば、それは当然のことだった。
+38|一宮|...|…………。
+39|一宮|I understand... I'll go through door [6], then.|わかったよ……。それじゃあ私は[６]の扉に移ろう。
+40|一宮|If we do as Clover has suggested, we can all pass through a numbered door and no one will be left behind.|四葉が言ったとおりにすれば、誰もあぶれることなくナンバリングドアの先に進むことができるわけだし……。
+41|一宮|This seems to be the most reasonable solution.|反論の余地が見当たらないからね。
+42||3 + 6 + 5 + 1 = 15　→　1 + 5 = 6|３＋６＋５＋１＝１５　→　１＋５＝６
+43|淳平|Seven? Lotus? What do you guys think?|セブンと八代はどうなんだ？　
+44|セブン|I don't have a problem with it.|俺は別にかまわないぜ。
+45|八代|Me either...|私も……。
+46|淳平|All right then, we're good to go.|それじゃあ、これで決まりだな。
+47|四葉|See ya later...|じゃあ、行くから……。
+48|セブン|W-Wait Clover! Don't move on your own!|あ、おい四葉！　ひとりで動くな！　
+49|八代|I'll be going too then.|私も行くわね。
+50|淳平|Yeah. Be careful.|おう。気をつけてな。
+51|一宮|We should get going as well.|では我々も行こうか。
+52||...|……………………。
+53||...|…………。
+54||At last, Junpei and the other 6 had managed to separate themselves into 2 teams.|かくして、淳平たち７人は２つのチームに分かれて行動することになった。
+55||Clover, Seven, and Lotus headed to [A Deck], where door [1] was, near the main staircase.|『四葉・セブン・八代』の３人は[１]の扉がある大階段エリアの[Ａデッキ]へと向かった。
+56||Junpei, June, Ace, and Santa, however, took the elevator to [E Deck]...|一方『淳平・一宮・サンタ・紫』の４人は、エレベータに乗り込み[Ｅデッキ]へ……。
+57||The ride to [E Deck] was a silent one.|それを降りると……
+58|一宮|This is E Deck...|ここがＥデッキか……。
+59|紫|There should be a door at the end of the hall.|この廊下の奥に扉があるはずです。
+60|サンタ|All right, let's go.|よし、行こう。
+61||Santa's words jolted them to action, and they stepped out of the elevator, into a long, straight hallway.|サンタの掛け声とともに、長い直線通路へと踏み込んでいった。
+62||Before long, they arrived in front of door [6].|ほどなく[６]の扉の前に到着――。
+63|サンタ|There it is. You guys ready?|あれか。３人ともいるな？　
+64|淳平|Yeah...|ああ。
+65|サンタ|...Then let's get to it.|……やるぞ。
+66||One by one, they put their palms over the RED.|わきに取り付けられたＲＥ"に手の平をのせ、淳平たちは次々と認証をすませていった。
+67||With a soft electronic noise, it authenticated each of them.|そして……。
+68||The door opened...|扉が開く……。
+69||And all at once, the 4 of them leapt through it.|と同時に、４人はもつれあうようにその奥へとなだれ込んでいった。
+70|淳平|Hey, I found it! It's right there!|あったぞ！　すぐそこだ！！　
+71||Fortunately, the DEAD was located easily enough.|ありがたいことに"ＥＡ"はすぐに見つかった。
+72||This one had been placed quite close to the door they'd entered through.|入ってきた扉の近くに設置されていたのだ。
+73||They gathered around it quickly, and hurriedly placed their palms on it for authentication one by one.|淳平たち４人――ひと塊となってそこに群がる。
+75|淳平|...|…………。
+76|紫|...|…………。
+77|一宮|...|…………。
+78|サンタ|...|…………。
+79|淳平|It stopped...|止まった……。
+80|紫|Yes... It stopped...|ええ……。止まりましたね……。
+81||The countdown had ceased, but Junpei's heart was still pounding in his chest, like a frantic, thunderous drum.|それでも心臓はなおも踊るように脈打っていた。
+82||It felt as though it might shake itself up and out of his throat.|今にも喉から飛び出してしまいそうだった。
+83|一宮|Phew... I don't believe I'll ever get used to that.|ふぅ……。いつまで経っても慣れないな、この感覚は。
+84|淳平|I'm not sure it's something I'd want to get used to.|俺は慣れたくなんてないな。
+85|淳平|We should finish this game before imminent death becomes a normal thing.|こんなバカげたゲーム、慣れる前にとっとと脱け出してしまいたいよ。
+86|サンタ|You got that right. Once I'm out of this hellhole, I'm taking a nice long vacation.|右に同じだな。さっさと終わらせて、バカンスにでも行って忘れるのが一番だろ。
+87|一宮|Haha... I agree.|ふっ……。たしかに、そのとおりだな。
+88||With that, the doom and gloom from before was done and the mood turned somewhat lighter.|一息ついたことで、緊迫した雰囲気がほんの少しだけ和らいだようだった。
+89|淳平|All right, let's go!|さあ、行こう！　
+90||With that attempt at good humor, Junpei took a deep breath, and began to walk.|そう告げて歩き出す。
+91||He jogged down the stairs at the end of the hallway, and found himself staring at a large door.|突き当たりの階段を素早く駆け下りていくと、そこには１枚の扉があった。
+92|紫|This door looks heavy...|頑丈そうな扉ですね……。
+93|淳平|But it's not locked. I'm opening it.|……お、動くみたいだ。開けるぞ。
+94||He took hold of the bar that served as its doorknob, and shoved it down.|棒状のハンドルを９０度ひねり、淳平は押しのけるようにそれを開いた。
+95||The room beyond stopped him in his tracks.|すると目に飛び込んできたのは――――
+96||It was gargantuan, and made entirely of metal--none of the accents of wood or tile he'd seen in the rest of the ship. This room was purely functional, but utterly tremendous.|果てしなく広大な空間にたたずむ巨大な鋼鉄の建造物だった。
+97|サンタ|Whoa, what the hell is this...|おいおい、なんだよ、こいつは……。
+98||Santa got out a few words, before awe stole the rest of them.|サンタが愕然とした声をもらす。
+99||The rest were too stunned to offer anything more than gasps.|他の者たちは異様な光景を前に絶句している様子だった。
+100|淳平|This has to be the biggest room so far... The ceiling is pretty high too.|とてつもなく広いな……天井もやたら高いし。
+101|サンタ|Huh. Could be 2 stories? Maybe even more.|２フロア分はぶち抜いてそうだよな。それに、横幅もすげえ。
+102|一宮|This space could be utilizing the entire length of the ship.|もしかしたら船の幅いっぱいに使った空間なのかもしれないな。
+103|紫|What's that huge, kamaboko-looking building in the middle...?|あの、巨大なカマボコみたいな建物はなんでしょう……？　
+104||June pointed to the massive building in the center.|その空間の中央にどっしりと鎮座している巨大な建造物をみて、紫はつぶやいた。
+105|淳平|Kamaboko... Well I guess that's as good of a description of it as any.|カマボコって……いや、まあ、この上なくわかりやすいけどさ。
+106||Junpei and the others were standing on scaffolding that criss-crossed the whole area. ^The proper term was "catwalk" Junpei thought although that didn't seem particularly important. ^|今、淳平たちは、空間の周囲に張りめぐらされた足場の上にいる。^キャットウォークとでも言うのだろうか……。^薄い鉄板を敷いただけの、なんとも心もとない足場だった。
+107|淳平|I see stairs, so we may as well head over to them.|階段はあるようだし、とにかく下りてみようか。
+108|サンタ|Yeah. But this section's barely wide enough to fit one person...|そうだな。この足場、せまくて落ち着かねえし……。
+109|紫|You're right...|ですね……。
+110||Nearby was a long iron staircase that made its way, eventually, to the floor beneath them.|すぐ近くにあった長い鉄製の下り階段。^淳平たちはそこをおりて、下のフロアへと向かった。
+111|サンタ|Whoa, you can't even tell the shape when you're this close.|近くで見るとカマボコかどうかわかんねーくらいでかいな。
+112|紫|Let's check out the other side too.|反対側も見に行きましょうか。
+113||They moved around toward the opposite side of the massive building, following the catwalk.|カマボコの側面をまわり込むようにして反対側へ……。
+114||They hadn't said much as they walked, but as they approached the building, Ace suddenly spoke up.|そこに来たとき、ふいに一宮が言った。
+115|一宮|This looks to be the steam engine room.|どうやらここは蒸気機関室のようだね。
+116|淳平|The steam engine room...?|蒸気機関室……？　
+117|一宮|Yes. The thing that looks like a cross-section of a mushroom is the boiler.|このマッシュルームを輪切りにしたような形の物体は……ボイラーだよ。
+118|一宮|Do you see the 3 round doors near the bottom?|下のところに３つの丸い扉が付いてるだろう？　
+119|一宮|Coal is put into those, and burned, which heats the water, producing steam.|そこに石炭をくべて燃焼させ、水を沸騰させる仕組みだ。
+120|一宮|The same thing that drives a steam engine. This one is simply somewhat...larger.|'Ｌ――蒸気機関車と同じだよ。それの特大版といったところか。
+121|淳平|I see...|なるほど……。
+122|一宮|It doesn't appear to be running right now.|まあ、今は稼働していないようだがね。
+123||The entire room was as silent as the grave.|ボイラーは、まるで眠るように沈黙していた。
+124|淳平|All right, let's split up--|それじゃあ、手分けして調べ――
+125||Then all of a sudden, Junpei heard a noise behind him.|突如、物音が響いた。
+126||He turned, just in time to see June collapse to her knees.|振り返るとそこには、床の上にひざまずいた紫の姿があった。
+127|淳平|Hey! What's wrong?! Are you all right?|おい、どうしたんだ！　大丈夫か！　
+128||He dashed toward her, and wrapped his arm around her shoulders to steady her.|淳平は彼女のもとへと駆け寄り、その体に手をかけた。
+129|淳平|Hey! June!|おい、紫っ！！　
+130||It was then that he noticed...|瞬間――たちまち異変に気がついた。
+131|紫|Jumpy...|淳平、くん……。
+132|淳平|You... You're really warm!|おまえ……。すごい熱じゃないか……！　
+133|淳平|Is your fever coming back?!|またぶり返したのか……！？　
+134|紫|Yes... Yes, it...probably is...|ええ……。そうみたいです……。
+135|紫|But... I'm fine... Please, don't...worry about me.|でも……。大丈夫ですから……。心配しないでください……。
+136|紫|I just need to rest... And I'll be fine...|ちょっと休めば……よくなると思います……。
+137||Her voice was weak, and forced, and it said a great deal more than her words did.|紫は声を絞り出すようにして、弱々しく答えた。
+138|淳平|...Okay. Here, sit down. Careful.|…………わかった。ほら、ひとまずここに座ってろ。
+139||Junpei carried her to the nearest wall, and propped her up against it.|淳平は彼女を抱きかかえて、広いフロアの片隅に座らせた。
+140||She let her head fall back against the wall, as if she no longer had the strength to support it, and drew a ragged breath.|紫は力なくうなだれたまま、苦しそうに熱い吐息をもらしている。
+141|紫|Thank...you...|あ……りがと、う……ございます……。
+142||Her eyes were empty, as if she was having trouble focusing them, and even speaking seemed difficult for her.|ぼんやりと虚ろなまなざし……。^話すのもつらそうだ。
+143||Junpei felt his hand ball itself into a fist, and clench tight, his knuckles whitening. ^He ⑳f2.had⑳f0. to find a way out, and quickly!|とにかく、一刻も早くここから脱出する方法を見つけなければ――！　
+144||He turned, and looked at Ace and Santa in turn.|淳平は一宮のほうを見た。^続けてサンタのほうに目を向ける。
+145|淳平|Ace, Santa!|一宮、サンタ！　
+146|一宮|Yes.|うむ。
+147|サンタ|Right.|ああ。
+148||They might not have shared the depth of his emotion, but they certainly shared his concern.|ふたりとも緊張した顔つきをしながら、ゆっくりと深くうなずいた。
+149|淳平|All right, let's get started.|よし、それじゃあ行動開始だ。
+150|淳平|Hang in there, June... I'm gonna get you out of here real soon.|待ってろ、紫……。すぐ助けてやるからな。
+151||She managed a small nod before leaning back to rest her head on the wall.|紫は壁に背中をあずけたまま、こくりと小さくうなずいた。

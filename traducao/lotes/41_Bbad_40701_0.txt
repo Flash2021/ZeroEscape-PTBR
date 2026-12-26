@@ -1,0 +1,103 @@
+0||Junpei and June ran into the central hospital room and looked around.|淳平は紫とともに大病室へと駆け込んだ。
+2|淳平|She's not here...|いないな……。
+3|紫|No, she isn't...|ええ、いませんね……。
+4||They searched a little longer, but with no luck.|しばらく探してみたが無駄だった。
+5||They couldn't find Clover.|四葉の姿はどこにもない。
+6|淳平|There's no sign of her... Let's go.|ここはもういい、出よう。
+7||Finally, they gave up, and left the central hospital room.|あきらめて大病室を出た。
+8||Slowly, they made their way back to the hallway.|通路を戻る。
+9||At last, they reached the stairs, and Junpei spoke.|階段の前に差しかかったとき、淳平は言った。
+10|淳平|All right. I'm thinking we should probably split up.|よし、ここでふた手に分かれよう。
+11|淳平|I'll head back to the stairs, and take the elevator down to E Deck.|俺は大階段に戻ってエレベータに乗り、Ｅデッキのほうを調べてみる。
+12|淳平|June, you can take the stairs up to B Deck.|だから紫、おまえはこの階段をのぼって、Ｂデッキのほうを頼む。
+13|紫|All right. That sounds good.|はい。わかりました。
+14|紫|But...um...|わかりました……けど……。
+15|淳平|...What?|なんだ……？　
+16|紫|Could you stop calling me by that code name when we're alone...?|ふたりきりのときぐらい、その呼び方、やめませんか？　
+17|淳平|Huh? Oh...s-sure, right... I'll, um, I'll do that.|ん？　あ、ああ……そうだな……。気をつけるよ。
+18||There was a reason Junpei persisted in calling her "June" even when they were alone.|淳平がふたりきりのときにも『紫』と呼び続けているのには、実はわけがあった。
+19||...Although, perhaps not the best reason.|まあ『実は』と前置きするほどの理由でもないのだが……。
+20|淳平|...|…………。
+21||He was embarrassed to call her by the nickname he'd used when they were children... ^⑳f1.Kanny⑳f0....|なんとなく、照れくさかったのだ。^彼女を『茜』と下の名前で呼ぶのが……。
+22||9 years ago, it came naturally--after all, they were children.|９年前には当たり前のように呼んでいたその名前……。
+23||But now that they were adults, it felt...strange.|しかし成人した今となっては、なんだか少し気恥ずかしい感じがする。
+24||Regardless of what he might hope for, to call a woman he wasn't dating by such a childish nickname felt...odd to him.|別に付き合ってるわけでもなんでもないのに下の名前って……。^と、そう思った。
+25||Of course, to call her "Ms. Kurashiki" would be even more awkward and simply "Kurashiki" would seem a little brusque.|だが、だからといって『倉式さん』と呼ぶのもどうかと思った。^呼び捨てで『倉式』というのもぞんざいに過ぎる。
+26||And although he couldn't put his finger on why, it felt somewhat ⑳f2.forward⑳f0. to call her "Akane" when they hadn't seen one another for so long.|じゃあ『茜ちゃん』は？　^……うぅぅっ、ダメだ。^考えただけでも寒気がする。
+27||In short, it was simply easier for him to call her "June" and leave it at that.|とまあ、そういうわけで、ある種照れ隠しのために、淳平は彼女のことを『紫』と呼んでいるのだった。
+28|紫|...Jumpy?|……淳平くん？　
+29|淳平|Oh, ah... No, it's nothing...|あ、ああ……いや、なんでもない。なんでもないんだ。
+30|紫|All right, I'm going then.|それじゃあ私、行きますね。
+31|淳平|Yeah. Be careful... Kanny.|ああ。気をつけろよ。――茜。
+32||June--or perhaps more appropriately Kanny--blushed and smiled.|淳平がそう告げると、紫は、いや、茜は、その名のとおり、顔を鮮やかなアカネ色に染め、はにかんだ笑みを浮かべて見せた。
+33|茜|You be careful too, Jumpy.|淳平くんも、気をつけてくださいね。
+34|淳平|Yeah. Got it. ...Take care.|ああ。わかった。……それじゃあな。
+35||Junpei looked after her for a moment as she ran up the stairs, then turned around and took off for the hallway.|彼女は階段を駆けのぼっていった。
+37||Tragedy always strikes when one least expects it.|『悲劇とは常になんの前触れもなく訪れるものだ』――^よくそんなことを言う。
+38||But to wait for a man to stand before striking him down seems almost crueler than dealing the fatal blow while he lies on the ground.|だがあまりにも……。^あまりにもそれは唐突に過ぎた。
+40||A light in a dark place, June's smile had given him hope--both for escape, and possibly...for something else.|直前に目にした紫の笑み……。^はにかんだ表情……。^そのせいもあっただろう。
+41||It was that hope that raised his spirits just enough that they might soon be fully dashed.|それと、いま目の前に広がっている光景――。^あまりのギャップに淳平の心は張り裂けてしまいそうだった。
+42||He opened the elevator door, and there she was.|その光景が視界の中に飛び込んできたのは、エレベータの扉が開いた直後のことだった。
+43||A woman sat, slouched against the wall. ^Lotus.|正面の壁に、背中をあずけて座っている者があった。^――八代だった。
+44||Junpei felt his blood turn to ice.|ひとめ見た瞬間、戦慄がつらぬくように駆け抜けていった。
+46||Her body was limp, and her skin, smooth and pale as always...|なぜか……？　^それは彼女の体が――。^露出した白い柔肌が――――
+47||...Was covered in bright red blood.|真っ赤な鮮血にまみれていたからだった。
+48||Junpei felt his chest constrict. ^He couldn't breathe, and his legs began to shake.|息ができない。^足がガクガクと震えた。
+49||A slow, cold drop of sweat trickled down his back.|体中が冷気に包まれて、今にも凍えてしまいそうだった。
+50||He felt his stomach somersault.|だがその一方で、全身を駆けめぐる血潮は沸き立つように熱かった。
+51||Junpei's mind went blank--all his thoughts replaced with endless, hissing white.|たちまち頭の中が白く染まっていく……。
+53||Driven by little more than instinct, he began to walk toward Lotus, slowly.|ただ本能のおもむくままに、一歩、また一歩と八代に向かって近づいていった。
+54||Each slow movement of his stiff limbs brought him closer to her corpse.|錆びた関節をきしませながら、ぎこちない足取りで距離を詰めていく。
+55||Finally, he stood next to her. ^Robotically, he bent down, and put his hand against her neck.|そのかたわらに立った。^ゆっくりと身を屈め、首筋に手を添えてみた。
+56||There was no pulse. ^No rise and fall of breathing.|脈はない。^当然息もしていなかった。
+57||She was slightly warm. ^Something, somewhere in Junpei's shaken mind, told him that meant she had been killed recently.|ただほのかな温もりだけを感じた。^殺されてから、まだ間もないようだ。
+58||Yes, Junpei thought, his mind slowly returning, she had been killed. ^Someone had killed her.|そう、殺された……。^彼女は殺されたのだ、何者かによって……。
+59||There was a deep cut on the left side of her chest.|左胸の下のあたりがパックリと切り裂かれていた。
+60||Blood still oozed from it, although clearly her heart had stopped beating some time ago.|そこからとろとろと、とろとろと、真っ赤な血液がしたたり落ちている。
+61||The weapon had been a knife, then? ^Perhaps she had been stabbed in the heart, once. ^She would have died immediately.|凶器はナイフか……？　^おそらく心臓をひとつき――。^即死だったものと思われる。
+62||He took little comfort from knowing she must have suffered very little.|苦しまずに亡くなったらしいことが、せめてもの救いだった。
+63||Only then did Junpei notice...|そのときふと、淳平は気づいた。
+64||Lotus's [bracelet] was gone.|彼女の左手首から[バングル]が抜き取られていることに……。
+65|ゼロ|"Lastly let us discuss [how to remove the bracelets]. There are only 2 ways to do so."|『最後に[バングルをはずす方法]について教えよう。それはふたつしかない』
+66|ゼロ|"One: You escape from this ship."|『ひとつは――この船から脱出すること』
+67|ゼロ|"Two: Your heart rate reaches zero."|『もうひとつは――心拍数がゼロになること』
+68|ゼロ|"In other words once the bracelet is taken outside the confines of the ship or detects that its wearer's heartbeat has fallen to zero it will shut down automatically."|『外に出るか、嵌めている人間の心臓が停止すれば、バングルは自動的にはずれるようになっている』
+69||Was that why the killer had ended Lotus's life?|もしかして、犯人はそのために八代を殺したのか……？　
+70||So that they might have the number (8) bracelet ?|彼女からバングルを――。^（８）番のバングルを奪うために……。
+71||If that was true, then the killer was whoever wanted the number (8) bracelet. ^Or perhaps more accurately, ⑳f1.the person who would gain the most by obtaining bracelet number (8)⑳f0..|だとすると犯人は、当然のことながら（８）番のバングルを欲していた人物ということになる。^つまり『（８）を手に入れることによって有利になる人間』ということだ。
+72||Who is that...? ^Who would benefit the most from the number (8) bracelet?|それは誰か……？　^（８）を加えることによって、都合よくゲームを展開させることができる人物とは一体…………。
+73||The thought had only just entered Junpei's mind when--|と――そのとき！　
+74||He heard a noise. ^A sound like a sharp knife cutting through wet meat.|音がした。^肉の切り裂かれる音が……。
+75||It struck him as strange that the noise came from inside his own body.|不思議なことにその音は、淳平の体の内側から聞こえてきた。
+77||A moment later, the pain hit him.|直後――猛烈な痛みに襲われる。
+78||It wasn't merely pain--there was heat, extreme heat, as well. ^He felt as though molten iron had been splashed against the side of his body.|と同時に激しい熱さも覚えた。^まるで溶鉱炉の中の赤熱した流動体を注ぎ込まれているようだった。
+79||Finally, his brain made the connection--he had been stabbed. ^But where...?|刺されたのか……？　^どこを……？　
+80||His body was quickly going numb. He couldn't tell where the knife had met his flesh.|体中の神経がビリビリと痺れていて、どこを刺されたのかまるでわからなかった。
+81||Given the circumstances, however, he had most likely been stabbed in the back.|だが、状況から考えれば、間違いなく背中だろう。
+82||Whoever had killed Lotus had now done the same to Junpei as well.|犯人は淳平の背後へと忍び寄り、そこに刃物を衝き立てたのだ。
+83|淳平|Uuughhh...|ぁぁぁっ……。ぅぅぅっ……。
+84||His voice was little more than a weak groan.|小さなうめき声をもらす。
+85||With what little strength he had left, Junpei turned his body, trying to catch a glimpse of his attacker--|犯人の姿を確かめるべく、振り向こうとした。
+87||But as he did, the knife dug itself in deeper, twisting viciously.|犯人はさらに深く、えぐるように、刃物を淳平の背中へとねじ込んできた。
+88|淳平|Eeeyaagh! *Pant* Ugghh....|はぅっ……。はぁぁあっ……。うぅぅっ……。
+89||He collapsed to the floor--a puppet with its strings cut.|倒れた。^糸の切れた操り人形のように、床の上にぐしゃりと……。
+90||His arms and legs lay where they fell, oddly twisted and awkwardly positioned.|手足をだらしなく放り出して、無様な姿態をさらす。
+91||Junpei's body was entirely numb. He could feel the blood leaking out of him, but nothing would move.|全身の感覚が麻痺していて、指先ひとつ動かすことができなかった。
+92||Nothing, save his eyes.|ただ眼球だけがギョロリと動いた。
+93||As he lay on the floor, his life ebbing away, Junpei finally saw his attacker. ^2 tiny images of the killer, reflected in his eyes.|その瞳は犯人の姿をしっかりととらえていた。
+94||With that recognition came...nothing. ^He felt no emotions--not anger, not sadness, not regret.|ところが奇妙なことに……淳平の中にはなんの感情もわきあがってはこなかった。
+95||The paralysis that had claimed his body had reached his mind.|麻痺は頭の中にまで及んでいて、もはや正常な思考活動は機能していなかったのだ。
+96||His killer glanced down at his body...|やがて…………。
+97||Then, without a word, climbed into the elevator and was gone.|犯人は何も告げずにエレベータに乗り込み、その姿を消した。
+98||His eyesight began to fade. The world grew blurry, and began to dissolve into an empty, white fog.|視界がぼやけていく……。^白いかすみの中へと溶けていく……。
+99||The fog crept into the edges of his mind and worked inexorably inward.|頭の中も白く白く染まっていき…………。
+100||...|……………………。
+101||Soon, it swallowed up the last that remained of Junpei's mind, and his consciousness left him.|ほどなく……淳平の意識はぷつりと途絶えた。
+102||There was nothing more.|その先にはもうなにもなかった。
+103||Into utter emptiness, he fell--^Into Zero. ^Whatever Junpei had been was gone.|完全なる虚無の中へと――^ゼロの中へと――^淳平の意識は呑み込まれていった。
+104|主観|⑳C4You have reached one ending.|⑳C4ひとつめのエンディングを迎えました。
+105|主観|This game has multiple endings.|このゲームには複数のエンディングがあります。
+107|主観|In order to experience all the endings, you need to play through the game multiple times.|
+108|主観|Make sure to save your progess now to retain all information you've acquired.|
+111|主観|⑳C4Memory of Escape has been added to the title screen.|⑳C4タイトル画面に脱出の記憶が追加されました。
+112|主観|Memory of Escape enables you to replay the escape rooms you have completed.⑳C0|脱出の記憶では、これまでに通過したステージをプレイすることができます。⑳C0

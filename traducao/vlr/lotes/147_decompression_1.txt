@@ -1,0 +1,320 @@
+383|Clo|Cyan, green, black, blue, yellow and cyan, green, black, purple, yellow...|【水・緑・黒・青・黄】と【水・緑・黒・紫・黄】……。
+384|Clo|What do you get if you use the segments that correspond to those colors?|７つのセグメントの中から、これらの色が表示される部分をなぞっていったらどんな数字が現われる？
+385|Sig|2 and...3, I think?|【２】と……【３】かな？
+386|Clo|Then hurry up and put them in!|わかってんじゃん！だったらさっさと入力しなさいよ！
+388||Huh? ^That's weird...|あれ？おかしいな……。
+389||I was sure the answer was 6, 2, 3...|答えは【６・２・３】だったと思ったが……。
+390|Clo|Hey, it says something... ^I'll read it.|ねえ、なんかメッセージが表示されてるみたいだよ？読んでみるね。
+391|Clo|"Inspecting the protective suit"|『ウイルス対策用防護服の検査を行ないます』
+392|Clo|"System is still operating in diagnostic mode. Full range of scan is not possible, so small suits must be used for calibration.|『現在はテストモードで作動しているため、検査対象となるのは【小型の防護服】のみとなっています』
+393|Clo|"Please place the child-size protective suit in a standing position in the designated location."|『所定の位置に【小型の防護服】を【直立させた状態】でセットしてください』
+394|Clo|"Touch the screen to begin inspection."|『セット完了後、このモニターに触れると、防護服の検査を開始します』……だってさ。
+396||There's a message on the tablet.|モニターにメッセージが表示されている。
+397||"Please place the child-size protective suit in a standing position in the designated location."|『所定の位置に【小型の防護服】を【直立させた状態】でセットしてください』
+398||"Touch the screen to begin inspection."|『セット完了後、このモニターに触れると、防護服の検査を開始します』
+399|Clo|You think the "designated location" is this stool?|所定の位置って、隣にある椅子のことかな？
+400|Sig|Maybe.|ああ、そうかもしれないな。
+401||Looks like we have to stand a child-sized suit of protective clothing on the chair.|どうやら隣にある椅子の上に【小型の防護服】を【直立させた状態】で設置しなければならないらしい。
+402||After that we can use the tablet to start the "inspection."|その後もう一度このモニターに触れると、検査とやらが始まるみたいだ。
+403|Sig|Hey Clover, do you think there's anything on here we can use?|なあ四葉、リフトに使えそうなものはないか？
+404|Clo|Hmm... ^Nope, don't think so.|うーん……特になにも。
+405||There's nothing useful in here.|リフトには、役立ちそうなものはなさそうだ。
+406||The elevator.|リフト――昇降機だ。
+408||The elevator gate.|リフトの柵だ。
+410||The control panel for the elevator.|昇降ボタンが設置された台だ。
+411||The control panel for the elevator. ^There's a glass panel and some kind of input device near the bottom.|昇降ボタンが設置された台だ。下のほうには小さなガラス窓と入力装置がついている。
+412|Sig|Everybody on?|みんな乗ったか？
+413|Ten|Yeah.|ああ。
+414|Clo|I'm good.|大丈夫だよ。
+415|Sig|Okay, here we go...|よし。それじゃあ上の階へ……。
+416|Sig|Back down it is, then...|さてと……。下の階に戻るか。
+417|Clo|I wonder what these five cylinders are about...|円柱が５つ並んでるね。なんだろう、これ？
+419|Sig|Right! Let's do this!|よし、やってみよう！
+420|Clo|Good job.|お、やるじゃん、シグマ！
+421|Ten|Looks like you were right.|どうやら正解だったようじゃな。
+422|Clo|Hey, look!|ねえ見て！上のガラス窓が……！
+424||What am I supposed to do with these five symbols?|５つの絵柄か……。うーむ……。
+425|Clo|You can change them by pressing the triangle buttons, right?|ねえシグマ、円柱の上下にある三角ボタンを押すと、マークが変わるよね？
+426|Clo|Haven't we seen those symbols somewhere else?|そのときに表示されるマーク、どこかで見たことない？
+427|Ten|I don't think we've got enough information for this one. ^We should look around some more.|シグマ、手がかりが足りないのではないか？もう少しいろいろと調べてみたほうがいいと思うがのぉ。
+429||Looks like we don't have enough information. ^We should look around some more.|これを解くには手がかりが足りないようだ。もう少しいろいろなところを調べてみよう。
+430|Ten|Ha! I know where I saw those symbols before.|シグマ、思い出したぞい。
+431|Ten|You remember that bench?|ここに表示されるマークは、あのベンチに記されていたものと同じなんじゃ。
+432|Ten|Trapezoid, beak-lookin' thing, arrow, star...^and a cylinder and an hourglass...|【台形・クチバシ・矢印・星】……。/それから【円柱】と【砂時計】……。
+433|Sig|Wait..."beak-looking thing"?|待て……。【クチバシ】と【砂時計】っていうのは？
+434|Ten|Yeah. It had two trinagles with their long sides together. ^Guess you could say it kinda looks like a diamond, too.|２つの正三角形の辺を重ねたものが【クチバシ】……。/頂点をくっつけたものが【砂時計】じゃ。
+435|Sig|They why didn't you say _that_? ^...Anyway, you're right. ^I think I remember that bench too.|ふむ、なるほど……。そう言えば確かにあったな。ベンチに同じような６つのマークが……。
+436|Ten|There was another bench just like that in the decompression chamber, wasn't there?|ところで、そのベンチについてじゃが、減圧室にも同じものがあったじゃろう？
+437|Sig|Yeah, it had the same tear on the corner and everything. ^I think that one had numbers on it, though...|ああ、隅っこの破れ具合までそっくりだったな。確かあっちのほうには数字が書いてあったと思ったが……。
+438|Ten|Right.|そうじゃ。
+439|Sig|And...?|……で？
+440|Ten|What, you haven't figured it out? ^They're like a key.|わからんのか？両者の座面を重ねればいいんじゃよ。
+441|Ten|You line 'em up, and you can figure out which symbol corresponds to which number.|すると６つのマークのそれぞれが、１から６までのどの数字に対応しているかわかるじゃろう。
+442|Ten|After that, the rest's easy.|それさえわかれば、あとはたやすいことじゃ。
+443|Ten|Now give it another shot.|さあ、もう一度やってみてくれ。
+444|Ten|How many times I gotta tell you? ^You have to match 'em up in your head.|なあシグマ、わかっておるか？頭の中で、２つのベンチの座面を重ねるんじゃぞ？
+445|Ten|Tell me which number corresponds to which symbol.|するとどうなる？
+446|Sig|Well, the star is 1, the cylinder is 2, the diamond is 3, the arrow is 4, the hourglass is 5, and the trapezoid is 6...|【１と星】【２と円柱】【３とクチバシ】/【４と矢印】【５と砂時計】【６と台形】が……
+447|Sig|That's it, right?|それぞれ重なることになるな。
+448|Ten|What the hell? ^Why am I explaining this to you if you already get it!?|なんじゃ。きちんと理解しておるではないか。
+449|Ten|Whatever. ^Look, the rest's easy. What's the number on the control panel?|ならばあとは簡単じゃろう？上のガラス窓にはなんと記されておる？
+450|Sig|25113...|【25113】と……。
+451|Ten|So what symbol corresponds to 2?|【２】に対応するマークはなんじゃ？
+452|Sig|The cylinder...|【円柱】……。
+453|Ten|And 5?|【５】に対応するマークは……？
+454|Sig|The hourglass...|【砂時計】……。
+455|Ten|See? Easy. ^You don't need me to walk you through the rest, do you?|あとは……言わなくてもわかるな？
+456|Ten|Now get it done!|さあ、もう一度じゃ！
+457||It says 25113 next to the input panel.|上のガラス窓には【25113】と記されている。
+458||If I match the five numbers up with their symbols...^¶It should be cylinder, hourglass, star, star, diamond.|これら５つの数字に対応する図形を当てはめていくと……/【円柱・砂時計・星・星・クチバシ】になる。
+459||Okay! Let's do this!|よし、もう一度やってみよう！
+460||I've already unlocked the glass panel. ^I can leave it alone now.|ガラス窓のロックはすでに解除されている。もうこいつに触る必要はないだろう。
+461|Clo|Huh? ^Is there something in there...?|ん？もしかして……中になにかある？
+462|Ten|Looks a like a key.|鍵じゃな。小さな鍵じゃ。
+463|Clo|I feel like this glass panel is supposed to open...|このガラス窓、なんか開きそうな気がするけど……。
+464|Clo|...And of course it's locked.|やっぱりダメか……。ロックがかかってて開かないや。
+465|Sig|So we can't get to the key, huh?|鍵は取れないってわけだな。
+466|Ten|That would be too easy.|そういうことになるのぉ……。
+467|Clo|I wonder what this number is. ^Do you think maybe it's a hint to help us unlock the panel?|この５桁の数字はなにかなぁ？ひょっとして、ロックを解除するためのヒント？
+468|Sig|Hm... ^25113, huh...|ふむ……。【25113】か……。
+469||A glass panel with 25113 on it. ^It looks like there's a key behind it, but the panel's locked.|【25113】と書かれたガラス窓。奥に【鍵】があるのが見えるが、ロックがかかっていて開かない。
+470|Sig|A red spinning light.|赤い回転灯だな。
+471|Clo|It looks like a police car light...|警告用のランプだね。
+472||A red spinning light.|赤い回転灯だ。
+473||A cardboard box. ^It's empty.|ダンボールだ。
+474|Sig|Clover! Is there anything in that box?!|四葉、そのダンボールの中になにか入ってないか！
+475|Clo|Uh... ^No, it's empty.|うーん……なにも入ってないみたい。空っぽだよ。
+476||There's nothing in the cardboard box.|ダンボールの中にはなにも入っていないようだ。
+477||A cardboard box. ^It's empty.|ダンボールだ。なにも入っていない。
+478||A machine with some kind of gauge.|メーターのついた装置だ。
+479|Sig|What's the gauge say?!|なあ、その装置はどうなってる！
+480|Clo|It hasn't changed.|特に変化はないよ。
+481|Clo|It's showing the pressure on this side...1.5 atmospheres.|メーターの針はこっち側の気圧――1.5気圧を示してるみたい。
+482|Ten|Hey, Sigma.|なあシグマ？
+483|Sig|What?|ん……？
+484|Ten|Doesn't it look like there's something under that machine?|あの装置の下のところ、なにかあるように見えんか？
+485|Sig|Huh...?|装置の……下のところ？
+486||There's something underneath that machine...|装置の下のところになにかある。
+488|Clo|Is that a barometer?|これって気圧計かな？
+489|Clo|The needle's in the middle... ^It says it's 1.5 atmospheres.|メーターの針はちょうど真ん中――1.5気圧のところを指してるよ。
+490|Clo|That must be the normal pressure for this building.|これが、この建物の中の平常時の気圧なんだね。
+491|Clo|Remember? It said something in the manual about the pressure in here being higher than the pressure outside.|ほら、例のマニュアルに書いてあったでしょ？『この施設内の気圧は外部よりも高めに設定されてる』って。
+492||A barometer. ^It says the pressure in here is 1.5 atmospheres.|気圧計のようだ。針は1.5気圧のところを指している。
+493|Sig|Hey! Clover! ^Look under that machine!|おい四葉！その装置の下のところ！
+494|Clo|Here...?|ここ……？
+495|Sig|Yeah! ^Do you see it? ^It looks like a binder!|ああ、そうだ！そこになにかあるだろう！？バインダーみたいなものが……！
+496|Clo|Y-Yeah...I see it.|う、うん……。
+497|Sig|Pick it up! ^Is there anything in it?!|そいつを拾ってくれ！中になにか挟んでないか、調べてもらいたいんだ！
+498|Clo|O-Okay, hold on!|わ、わかった！ちょっと待ってて！
+499|Clo|This is...|これは……。
+500|Ten|Hey! ^What is it?!|どうしたんじゃ！なにがあった！
+501|Clo|There's a piece of paper in here.|バインダーの中に……１枚の紙きれが……。
+502|Sig|A piece of paper?|紙きれ……？
+503|Clo|It's just like the one I found in the manual.|あのマニュアルに挟んであったやつと同じだよ。
+504|Clo|...Oh, no, wait, it's a little different...|ああ、同じって言っても、そっくりそのまま同じってわけじゃないけど……。
+505|Clo|The picture's similar, but I guess it's not the same...|ただ描いてある図みたいなものが似てるだけで……。
+506|Sig|What's it of?!|どんな図だ！
+507|Clo|Um... ^Uh... ^How do I explain this?^¶There are these color circles... ¶And they're connected to other circles...|えーと……うんと……なんて言えばいいんだろう？/色のついた丸が……別の丸とつないであって……。
+508|Ten|Arg! You're not making any sense!|えーい、言葉で説明されてもわからん！
+509|Ten|Just bring it over here and shove it up against the glass!|こっちに持って来て、ガラス越しに見せてくれ！
+510|Clo|Right!|うん、わかった！
+511|Ten|Ha! This is perfect!|こいつはありがたい！
+512|Ten|If we can just connect the dots like this...|おそらく図のとおりにラインを結べば……。
+513|Sig|Good. ^It opened.|ＯＫだ。鍵があいたぞ。
+514|Sig|Huh? ^Is this the wrong key?|ん？この鍵じゃないのか？
+515|Clo|Well... ^What about the locker next to it?|だったら……隣じゃない？
+516||The key doesn't fit. ^Maybe the other locker...|鍵が合わないようだ。すぐ隣にも鍵のかかったロッカーがあるが……。
+517|Sig|Shit... ^It's locked up tight.|くそっ……。ガッチリと施錠されてるぜ。
+518|Clo|Hm... ^Hm...|うーん……。うーん……。
+519|Sig|What are you trying to do?|なにやってるんだ……？
+520|Clo|Use X-ray vision.|透視。
+521||A locker door. ^Fittingly, it appears to be locked.|ロッカーの扉。鍵がかかっていて開かない。
+522|Ten|Good. ^Looks like you got it open.|ふむ。解錠成功のようじゃな。
+523|Sig|Huh? ^The key doesn't fit...|あれ？鍵が入らないな……。
+524|Ten|Why don't you try the locker next to that one?|ならば、隣のロッカーではないか？
+526|Sig|It won't open...|ダメだ……。開かない。
+527|Ten|Is it locked?|鍵がかかっておるのか？
+530||A locker.|ロッカーだ。
+531||There's a couple lockers on the wall.|壁際にロッカーが設置されている。
+533|Clo|Uh...um...|えーと……うんと……
+534|Clo|Locker? I don't even know 'er!|あのトゲトゲのついた革ジャンとか着てる人のこと！？
+536|Sig|That's pretty bad, Clover...|苦しいぞ、四葉……。
+538|Ten|Clover! Can you look inside that locker?!|四葉、ロッカーの中を調べてくれんか！
+539|Clo|Sorry... ^I already took a look at it. There's nothing there that can help us...|ごめん……。さっき調べてみたけど、役に立ちそうなものは特になにも……。
+540|Ten|I see...|そうか……。
+541||There's nothing useful in the locker.|ロッカーの中に役に立ちそうなものはないようだ。
+543|Clo|Um... ^Well, I would, but this one's locked...|うーん……調べるって言っても、ひとつは鍵がかかってて開かないし……。
+544|Sig|What about the other two?!|残りの２つは……！？
+545|Clo|Sorry... ^I already checked them. There's nothing useful in there...|ごめん……。さっき調べてみたけど、役に立ちそうなものは特になにも……。
+547||This locker opens, but there's nothing useful in it.|開くことのできるロッカーには、役に立ちそうなものはないようだ。
+548||The others are locked.|残りのひとつは施錠されているため調べようがない。
+550|Clo|Um... ^Well, I would, but this one's locked...|うーん……調べるって言っても、右の２つは鍵がかかってて開かないし……。
+551|Sig|What about the one on the left?!|左のロッカーはどうだ！
+554||There's nothing useful in the left locker.|左側のロッカーには、役に立ちそうなものはないようだ。
+555||The other two are locked.|残りの２つは施錠されているため調べようがない。
+556|Sig|There's something in here...|中になにかあるな……。
+557|Sig|Huh... ^Is this a journal?|本？手帳か……？
+558|Ten|Looks like it's blank. ^Not much—|特になにも書いておらんのぉ。すべて白紙じゃ。
+559|Ten|Wait... ^There's a slip of paper in here.|いや、待て……。紙が１枚挟んであるぞ。
+560|Ten|This is...|これは……。
+561|Sig|Is this a protective suit?|これは……防護服か？
+562|Clo|Maybe but it's so small and cute... ^Maybe it's for a kid?|子ども用かなぁ？ちっちゃくてかわいいね。
+563|Sig|Hey, it's a cardboard box.|おい、ダンボールがあるぞ。
+564|Ten|This's all junk. ^Nothing useful in here.|ふむ……。ガラクタしか入っておらんな。役に立ちそうなものはなさそうじゃ。
+565||A cardboard box filled with junk. ^As is usually the case with junk, none of it looks useful.|ダンボールの中にガラクタが詰まっている。役に立ちそうなものは見当たらない。
+566|Sig|There are pieces of Zero Jr. everywhere...|ゼロ兎の残骸が飛び散ってるな。
+567|Clo|Aw... That's kinda sad...|なんかちょっとかわいそうだね……。
+568|Ten|Sad?! ^He trapped us in here!|かわいそう？奴はわしらを閉じ込めた犯人なんじゃぞ？
+569|Clo|But... ^Zero Jr.'s just following orders, right? ^He's just a computer, after all.|犯人の……手下でしょ？ただのＡＩなんだし。
+570|Clo|Zero Sr.'s the one who's really in charge...|本当のゼロ――ゼロボスに、あの子は操られてるだけなんだよ。
+571|Ten|I see... ^So you're on their side?|ほぅ……奴の肩を持つのか？
+572|Clo|No, that's not what I'm saying...|そういうわけじゃないけど……。
+573||Zero Jr.'s remains are scattered across the floor on the other side of the window.|窓ガラスの向こうに、ゼロ兎の残骸が飛び散っている。
+574||There's a model of Zero Jr. on the other side of the window.|窓ガラスの向こうにゼロ兎の置き物がある。
+576|Clo|H-Hey, look! ^It's Zero Jr.!|ちょ、ちょっと見て！窓ガラスの向こうにゼロ兎が！
+577|Ten|It's only a model.|なにをうろたえておる。ただの人形ではないか。
+578|Clo|A model...?|人形……？
+579|Ten|Yeah. A fake. A replica. Not the real thing.|もっとも、人の形をしているわけではないから『人形』と呼ぶのは、いささか不自然かもしれんが……。
+580|Sig|Why would they put a model of Zero Jr. in there?|なんであんなところに、奴の人形が……。
+581|Ten|He's just screwing with us.|からかっておるのじゃろう。
+582|Ten|Bastard...|ふんっ……。ふざけた真似をしおって……。
+583||There's a model of Zero Jr. on the other side of the window.|窓の向こうにゼロ兎の人形……置き物がある。
+584|Sig|Hey, did you see this panel on the door?|ん？扉に円形のパネルがついてるな。
+585|Clo|Do you know what it does?|触ってみたら……？
+586|Ten|Go ahead and touch it. I doubt it'll do anything.|無駄じゃと思うがな……。
+587|Sig|What? ^Why?|無駄？どうして？
+588|Ann|Before entering the decompression chamber, please put on your viral protection suit.|減圧室ヘ…入ル際ニハ…必ズ…/【ウイルス対策用ノ…防護服】ヲ…ゴ着用…クダサイ。
+589|Ann|Failure to do so will prevent you from entering the decompression chamber.|コノ防護服ノ…着用ガ…認メラレナイ方ハ…/減圧室ニ…入ルコトハ…デキマセン。
+592|Ten|See?|ほらな。
+593||A decompression chamber. ^We need to have protective suits on if we want to get in.|減圧室の扉がある。防護服を着ないと、中には入れないようだ。
+594|Clo|Now that we've got these things on, we can go inside, right?|防護服はちゃんと着たし、これで中に入れるね。
+595|Clo|What the hell?! ^The handle still won't move!|ってダメじゃん！このハンドル、びくともしないよ！
+596|Ten|Maybe that touch screen on the door unlocks it.|おそらく、そこについておる円形の入力パネルを操作しなければならんのじゃろう。
+597|Clo|What? That's a pain! Why would they do that?|なんでそんなめんどくさいことを……。
+598|Ten|Security, maybe?|セキュリティの関係ではないか？
+599|Clo|Hm...|うーん……セキュリティ、ねえ……。
+601|Clo|Good job! ^You did it!|やったね、シグマ！クリアできたみたいだよ！
+602|Ten|Nice work.|ふむ。上出来じゃ。
+603|Ten|We should be able to get this thing open now...|これで扉は開くようになったはずじゃが……。
+604|Sig|Huh... ^What should I do...|うーん……どうしたもんか……。
+605||What am I going to do?|くっ……。弱ったな……。
+606|Clo|You can do it, Sigma!|シグマ！がんばって！
+607|Sig|R-Right...|あ、ああ……。
+608|Sig|Damn... ^I have no idea.|ダメだ……。わからん。
+609|Sig|Which colors connect to each other?|一体何色と何色を線で結べばいいんだ？
+610|Ten|Well, if we don't know that we probably don't have enough information.|それがわからんということは、手がかりが足りんということじゃろう。
+611|Clo|Oh...|あっ……。
+613|Clo|I think there was something on the bench upstairs...|そう言えば、上の階のベンチに……。
+614|Sig|The bench?|ベンチ……？
+615||It looks like we don't have enough information.^¶Clover says there might be something on the bench upstairs.|どうやら手がかりが足りないようだ。/四葉は『上の階のベンチに……』と言っていたが……。
+616|Clo|Remember the picture from the manual upstairs?|ねえシグマ、上の階のマニュアルに挟んであったあの図。
+617|Clo|The one with all the connected colored circles.|えーと、色のついた丸と丸が、線でつないであったやつ。
+618|Clo|Do you think that has something to do with this?|あれさぁ、ここの仕掛けと、なにか関係があるんじゃないかなぁ？
+619|Clo|Were you even listening to me?|シグマ、さっきの私の話、聞いてた？
+620|Clo|Look at the picture from the manual one more time.|上の階でゲットしたあの図、もう一度よく見てよ。
+621|Clo|See? Red goes with orange. Yellow goes with green. White goes with black.|【赤い丸とオレンジの丸】【黄色い丸と緑の丸】/【白い丸と黒い丸】が、線でつないであったでしょ？
+622|Clo|I think those are the dots you need to connect.|あれがきっと、結ぶべき色の組み合わせなんだよ。
+623|Clo|Make sense?|要するに【赤とオレンジ】【黄色と緑】【白と黒】を、それぞれつないでやればいいってこと。
+624|Clo|Of course, you have to make sure your lines don't cross.|もちろんラインが交差しないように気をつけながらね。
+625|Clo|Now see if you can figure it out!|さあ、もう一度やってみて！
+626||So I need to connect red to orange, yellow to green, and white to black.|確か【赤とオレンジ】【黄色と緑】【白と黒】を、それぞれ線で結んでやればいいんだったよな。
+627||Seems easy enough. Let's do this!|よし、もう一度やってみよう！
+628|Sig|Man... ^The rest of the world is on the other side of this door.|くそっ……。外の世界はすぐ目の前だって言うのに……。
+629|Ten|Forget about it.|あきらめろ。
+630|Ten|Let's say it wasn't welded shut. This is Zero Sr. we're talking about here: He's probably got it locked three different ways, with another ten doors on the other side.|仮にここを開くことができても、ゼロボスのことじゃ、二重三重のロックを用意しておるじゃろう。
+631|Ten|He wants us to finish his damn game.|奴はあくまでも、ゲームを最後まで続けさせるつもりなんじゃよ。
+632|Sig|You're right...|チッ……。
+633||The door is welded shut. ^I'd need a missile to get through it.|扉はガッチリと溶接されている。ミサイルでも打ち込まない限り開きそうもない。
+634||The door is welded shut. ^I'd need a bazooka to get through it.|扉はガッチリと溶接されている。バズーカでもない限り開きそうもない。
+635||The door is welded shut. ^I'd need a bomb to get through it.|扉はガッチリと溶接されている。爆破でもしない限り開きそうもない。
+636|Sig|Hey, this door is welded shut.|おい、この扉、溶接されてるぞ！
+637|Ten|Looks like it.|そのようじゃな……。
+638|Sig|How are you so nonchalant?|『そのようじゃな』って……。
+639|Sig|That door and the one we came through that let us in here are the only ways out of this room.|見たところ、ここにある出入口は、この溶接された扉と、反対側にある入って来た扉だけみたいだ。
+640|Sig|See?|つまり……。
+641|Clo|So even if we did decompress this room, we still couldn't go outside?|仮に減圧しても、これ以上先には進めないってこと？
+642|Ten|That's right.|ああ、そうなるな。
+643|Ten|This is a dead end.|要するに……行き止まりということじゃよ。
+644|Clo|No...|そんな……。
+645|Ten|That's what I was trying to tell you. ^Didn't I say it wasn't going to be easy before we got here?|だからわしは言ったんじゃ。探索を始める前に『そう簡単にいくかのぉ』とな。
+646|Ten|Think about it. ^There's no way in hell Zero Sr. would let us out that easy.|考えてもみろ。ゼロボスがこんなにもたやすく外に出してくれるはずがあるまい。
+647|Ten|Otherwise what's the point of all of this?|それではノナリーゲームの意味も、ＡＢゲームの意味もなくなってしまうじゃろうが。
+648|Clo|But—!|だけど……！
+651|Sig|Damnit...|くそっ……！
+652|Clo|*Sigh* ^And I was getting all hopeful...|はぁーあ……。期待して損しちゃった。
+653|Clo|This sucks...|ガッカリだよ、もう……。
+654|Sig|Hey! ^Clover, where are you going?!|おい！どこに行くんだ、四葉！
+655|Clo|I'm going upstairs and taking this stupid thing off.|上の階に行って、防護服を脱いでくるの。
+656|Clo|It's not like I need it, right? ^It's hot and it's uncomfortable...|これ……もう用済みってことでしょ？暑苦しくてたまんないから……。
+657|Clo|I'm outta here.|それじゃあね。
+658|Sig|Well, there she goes...|チッ……。行っちまったな……。
+659|Ten|Hn.|ああ……。
+662|Sig|Wh-What the hell was that noise?|な――なんだ、今の音は……！
+663|Ten|I don't know...|わからん……。
+664|Ten|But I've got a bad feeling about this.|わからんが……嫌な予感がするな。
+665|Sig|_I've_ got a bad feeling about _that_...|嫌な予感って……まさか……。
+666|Ann|Preparation complete.|減圧準備ガ…完了…シマシタ。
+667|Ann|Now beginning decompression.|コレヨリ…減圧ヲ…開始シマス。
+668|Ann|Three...^Two...^One...|３……。２……。１……。
+669|Sig|What the fuck!|おいおいおいおい、こいつは一体どういうことだ！
+670|Sig|Why did that happen!?|なんで勝手に減圧が――！
+671|Ten|Hell if I know! ^Why are you asking me?!|知らん！わしに聞くな！
+672|Ten|We need to get out of here, _now_!|とにかく一刻も早くここを出るんじゃ！
+673|Ten|Come on!|さあ！行くぞ、シグマ！
+675||There are numbers written on the bench.|ベンチに数字が書いてある。
+678|Clo|Ker-pow!|グゥーッ！
+679|Sig|That's a punch.|それはパンチだ。
+680|Clo|Moo...|♪ドレミファソラシミ～！
+681|Sig|That's a ranch.|音痴だ……。
+682||There are mysterious numbers on the bench.|ベンチに謎の数字が書いてある。
+683|Sig|Hey, do you think we could break that window with the bench?!|なあ、このベンチで窓をたたき割れないかな！？
+684|Ten|Are you insane?! ^That windows has to stand up to ridiculous pressure differences! ^We're not going to break it with a _bench_!|無駄じゃ！減圧室の窓なんじゃぞ！？強化ガラスに決まっておるじゃろうが！
+685||There are mysterious numbers on the bench. ^I'd like to know what they mean, but I've got more pressing concerns at the moment.|ベンチには謎の数字が書いてある……。気にならないこともないが、今はそれどころじゃない！
+686|Clo|There's some numbers on the bench.|このベンチ、座面のところに数字が書いてあるね。
+687|Clo|I wonder if they mean something...|なにかのヒントかなぁ……？
+691|Sig|The corner here is ripped...|シートの隅っこのところが破れてるな。
+692|Clo|I wish I was ripped.|私はまだやぶれてないよ。
+693|Sig|Wh-What...?|な……なんの話だ？
+694|Clo|I keep working out, but...nothing.|このゲームにまだ敗れてないってこと。
+698||That's not important right now!|今はそんなことよりも……！
+703|Sig|A model of Zero Jr...|ゼロ兎の置き物、か……。
+704|Sig|It looks like it's actually plastic.|これ、よく見たらビニール素材で出来てるんだな。
+705|Ten|Yeah, it's inflatable, like a beach ball.|ああ、ビーチボールと同じじゃな。空気でふくらますタイプのものじゃ。
+706|Sig|Well it's damn creepy, that's for sure...|それにしても気味が悪いな……。
+707|Ten|You got that right.|ああ、確かに……。
+708||A plastic, inflatable version of Zero Jr.|ビニール素材で出来たゼロ兎の置き物。中に空気が詰まっている。
+709|Sig|Gah! It got big!|うっ……！巨大化してるぞ、こいつ！
+710|Ten|Must be the difference in pressure.|おそらく気圧の関係で膨張したのじゃろう。
+711|Ten|You ever taken an unopened bag of chips to the top of a mountain or something and it gets all puffed up likes it's gonna pop?|ほら、標高の高いところに菓子を持って行くと、袋がパンパンになるじゃろう？
+712|Ten|Same sorta thing.|あれと同じことじゃよ。
+713|Sig|I guess, but this is just...|にしたって……ふくらみ過ぎだろ、こいつは……。
+714|Ten|Looks like it might be about to pop.|ふむ。今にもはち切れんばかりじゃな。
+715|Sig|I wonder if...|ちょっと……触ってみるか……。
+717|Sig|*Poke*|ぴとっ……。
+720|Sig|It popped!|お、おい！割れちまったぞ！
+721|Ten|Don't worry. ^I think that was the point.|うろたえるな。おそらく最初からそのように作られておったんじゃ。
+722|Ten|See? ^There was something inside.|見ろ。中からなにかが……。
+723|Clo|These are the bits of the first Zero Jr., right?|これ、最初にあったゼロ兎の破片でしょ？
+724|Clo|I saw it pop when you guys were in there.|破裂するところ、私もガラス越しに見てたんだ。
+725|Clo|It kinda freaked me out.|ほんと、びっくりしたよ、あれには……。
+726||There are pieces of Zero Jr. all over the floor.|ビニール素材のゼロ兎の破片。床一面に飛び散っている。
+727||There are pieces of Zero Jr. scattered all over the floor. ^It's almost sad...|床の上にゼロ兎の破片が飛び散っている。見るも無残なありさまだ。
+728||There are pieces of Zero Jr. scattered all over the floor. ^The bigger they are...|床の上にゼロ兎の破片が飛び散っている。見るも無残なありさまだ。
+729||There are pieces of Zero Jr. scattered all over the floor. ^Well, he _did_ have an inflated self-image...|床の上にゼロ兎の破片が飛び散っている。見るも無残なありさまだ。
+730||There are pieces of Zero Jr. scattered all over the floor. ^I always knew he was just full of hot air...|床の上にゼロ兎の破片が飛び散っている。見るも無残なありさまだ。
+731|Ten|All that's left of Zero Jr...|ゼロ兎の残骸じゃな……。
+732|Sig|He gave his life for... ^...For...something...|見るも無残なありさまだな……。
+733|Ten|When he exploded I think he bent this metal plate over here.|ところでシグマ、こいつが破裂したときの衝撃で、壁に貼りつけられた鉄板がゆがんだようじゃぞ。
+734|Ten|Wanna take a look?|調べてみんか？
+735||There are pieces of Zero Jr. scattered all over the floor.|床の上にゼロ兎の破片が飛び散っている。
+736||The shock of his explosion seems to have bent a metal plate on the wall.|これが破裂したときの衝撃で、壁に貼りつけられた【鉄板】がゆがんだみたいだが……。
+737|Sig|Is this a...doll?|これは……ヌイグルミか？
+738|Ten|Apparently it was inside the other Zero Jr.|ビニール素材のゼロ兎の中に入っておったんじゃな。
+739|Sig|There was a Zero Jr. inside of Zero Jr...?|ゼロ兎の中に、もう１羽のゼロ兎が……？
+740|Sig|There's a key up here...|装置の上に、鍵があるな……。
+741||The pressure control panel.|圧力制御装置だ。
+743||I think this adjusts the pressure in here.|おそらく気圧を調節できる装置と思われるが……。
+744||There's a machine on the side of the room with a couple gauges and buttons on it.|部屋の片隅に、ボタンやメーターのついた機械が設置されている。
+745||I'm guessing it controls the pressure in the room.|おそらくこの部屋の気圧を調節するための装置だろう。
+746||Looks like this controls the pressure|圧力制御装置のようだ。
+747||The barometer. ^The needle is indicating a pressure of 1.5 atmospheres.|気圧計だ。針は1.5気圧のところを指している。

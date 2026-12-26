@@ -1,0 +1,320 @@
+0||A chevron-shaped block.|くの字のような形をしたブロックだ。
+1||It looks like these blocks can be attached to one another...|ブロック同士をくっつけることができるみたいだが……。
+8|Ali|What is this...?|なにかしら……？
+9|Lun|It looks kind of like a hexagon, if you flipped one of the corners in. ^I mean, technically it is still a hexagon, but...|六角形のブロックですね。普通の六角形じゃなくて、頂点のうちのひとつはへこんでますけど……。
+11|Ali|It looks just like the other one we found.|さっきのブロックと同じね。
+12|Sig|Why would there be two of the same thing?|どうして同じものが……。
+13|Lun|Maybe we're supposed to attach them to each other?|もしかして、くっつけるんじゃないでしょうか？
+14|Sig|Really?|くっつける……？
+15|Lun|Yes. ^I think there are magnets inside it...|はい。側面に磁石が入ってるみたいなので……。
+16|Ali|Our third block.|３個目のブロックね。
+17|Sig|It's the same shape as the other two.|他の２つと同じ形だな。
+18|Sig|...And it fits perfectly.|見事にくっついたな。
+19|Ali|So there _were_ magnets in there.|中に磁石が入ってたのね。
+21||I made this by sticking two blocks together. ^There appear to be magnets inside each block.|２つのブロックを合体させたもの。中に磁石が入っているようだ。
+22|Lun|So they make a star when you put them all together...|３つのブロックがくっついて星型になりましたね。
+23||A star-shaped block.|星型のブロックだ。
+24|Ali|Do you remember seeing anything else like this?|ねえシグマ、これと同じ形をしたもの、どこかで見かけなかった？
+25||A star-shaped block.|【星型】のブロックだ。
+26||Hmm... ^Something shaped like a star...|うーん……【星型】か……。
+27|Lun|Is this...^a handle?|えーと、これは……ハンドルでしょうか？
+28|Ali|Look at the end of this shaft. ^It's the same shape as that block we made.|お尻のところを見て？これもさっきのブロックと同じように星型になってるわ。
+29|Lun|Then maybe it fits into a star-shaped hole.|ということは、星型の窪みみたいなところに嵌めるのかもしれませんね。
+30|Lun|Have you seen anything that this might fit into, Sigma?|シグマさん、どこかで見かけませんでしたか？このお尻のところと同じ形をした窪み……。
+31||A wheel mounted on a shaft, with a star-shaped thing on the other end. ^It looks like it's meant to be turned, so if I can just find something the star fits into...|末端の部分が星型になったハンドル。どこかに設置すれば、まわすことができそうだが……。
+32|Ali|Wasn't there something on the wall near the door...?|そう言えば、入って来た扉の近くの壁に……。
+33|Sig|Huh?|え……？
+34|Ali|It's nothing. Never mind. ^I'm just talking to myself.|ううん、なんでもない。ただのひとり言よ。
+36|Lun|Harold...|H・a・r・o・l・d――ハロルド……。
+37|Lun|This name tag must belong to a Mr. Harold.|これはハロルドさんの名札みたいですね。
+38|Lun|There's also something written on the back of it...|あと、裏側にもなにか書いてあるみたいですけど……。
+39||A name tag that belongs to someone named Harold. ^Something's written on the back of it.|ハロルド氏の名札らしい。裏側にもなにかが……。
+40|Ali|Looks like a name tag for someone named Harold.|ハロルドって人の名札みたいね。
+41|Ali|It says "ID 11010" on the back.|裏側には【ID 11010】って書いてあるわ。
+42|Ali|You think that's an ID number?|ID番号かしら……？
+43||A name tag that belongs to someone named Harold.^¶It says "ID 11010" on the back.|ハロルドという人物の名札らしい。/裏側には【ID 11010】と記されている。
+44|Lun|It's got an antenna... ^Do you think it could be a radio?|アンテナがついてますね。ラジオでしょうか？
+45|Lun|Why don't you try turning it on?|シグマさん、スイッチを入れてみてください。
+46|Sig|Yeah, well, I tried that. Nothing happens.|いや、それが、スイッチを入れても反応がなくてな。
+47|Sig|Maybe the batteries are dead?|電池が切れてるのかもしれん。
+48|Lun|Hm...|あ……。
+50|Lun|I don't think it runs on batteries.|これ、電池式じゃないみたいですよ。
+51|Lun|There's an electrical socket on the side here...|側面に、電源の挿し込み口がついてますから……。
+52|Sig|So you're saying it needs a power cable.|つまり電源ケーブルを接続しないとダメってことか。
+53||A radio. ^It has an electrical socket on the side.|ラジオだ。電源の挿し込み口がついている。
+54||A radio with an electrical socket.|【電源の挿し込み口】がついたラジオ。
+55||I can probably turn it on if I can find a power cable around here somewhere...|どこかに【電源ケーブル】があれば、スイッチを入れることができそうだが……。
+58|Ali|What's with this key? ^It's completely rusted.|なによ、この鍵……。思いっきり錆びついてるじゃない。
+59|Ali|No wonder it won't turn.|どうりで鍵穴に挿してもまわらないはずよね。
+60||The key we found in the toolbox's keyhole. ^It seems to be too rusty to unlock the toolbox.|工具箱の鍵穴に刺さっていた鍵。錆びがひどいので、このままでは工具箱を開けそうもない。
+61|Sig|Hm... ^There's gotta be some way we can get it to work...|うーん……この錆びた鍵、なんとかして使えるようにならないものか……。
+62|Lun|What if you lubricate it?|シグマさん、ぬるぬるにしてみてはどうでしょう？
+64|Lun|I said lube it up!|だから、ぬるぬるにするんですよ、その錆びた鍵を！
+65|Lun|I'm just saying it might be worth a shot...|そうすればきっと……。
+66||A rusty key. ^If I can lubricate it somehow, maybe I can open the toolbox.|錆びた鍵だ。オイルのようなものでぬるぬるにすれば、工具箱を開くことができるかもしれない。
+67||The key we found in the toolbox's keyhole. ^I put it in the oil, and now it's all...oily.|工具箱の鍵穴に刺さっていた鍵。オイルに浸したので、ぬるぬるしている。
+69|Lun|Okay, it's nice and lubricated now.|うん、ぬるぬるになりましたね。
+70|Lun|All slick and slippery.|ぬるぬるのギットギトです。
+71|Lun|Just slide it right in there, okay? Maybe now it'll open...|たぶんそれだけぬるぬるになれば、あの箱を……。
+72||The key to the toolbox. ^It's very well lubricated now.|ぬるぬるになった工具箱の鍵だ。これならきっと……。
+73|Lun|A silver key.|銀色の鍵ですね。
+74|Lun|We can probably open a lock with this.|鍵のかかったところを開くことができそうです。
+75|Sig|You think?|うむ……。
+76||A silver key. ^What have I seen that's locked...|銀色の鍵だ。どこかに鍵のかかったところはなかっただろうか？
+77|Ali|Isn't that the key to the drawer?|ねえ、それって、あの引き出しの鍵じゃない？
+78|Sig|What drawer...?|引き出しの鍵……？
+79||A silver key. ^Alice seems to think it's for a drawer...|銀色の鍵だ。アリスは『引き出しの鍵ではないか？』と言っていたが……。
+80|Ali|A bottle of detergent. ^I think I saw a commerical for this the other day.|洗剤のボトルね。これのCM、テレビで前に見たことがあるわ。
+81|Ali|It's supposed to "eradicate grease and oil stains."|『頑固な油汚れもこれ１本でスッキリ！』ってやつよ。
+82||A green bottle of detergent. ^Apparently it's pretty tough on stains.|緑色をした洗剤のボトル。頑固な油汚れを落とすことができるみたいだ。
+83||A green bottle of detergent. ^Looks like it "eradicates grease and oil stains."|緑色をした洗剤のボトル。頑固な【油汚れ】を落とすことができるみたいだ。
+85|Lun|Boxers. ^You should try them on, Sigma.|トランクスですね。シグマさん、はいてみてください。
+86|Sig|Wh-What?! Why?!|な、なんで俺が……！
+87|Lun|I thought they might suit you.|たぶん似合うと思うので。
+88|Sig|Why would you think that?!|似合うわけないだろ！
+89|Lun|Well what do we need them for if we're not supposed to wear them?|じゃあ、はかないんだったらそのトランクス、なにに使えばいいんでしょう？
+90|Sig|Hm...|うーん……。
+91|Lun|Maybe we're supposed to use them to...wipe something?|どこかを……拭いてみるとか？
+92|Sig|Uh...|拭く？
+93|Lun|Not to wear, but to wipe. ^Yes, I think that's it.|そうです。はくんじゃなくて、拭くんですよ。
+94||Underwear. ^I can use them to wipe things...I guess...|トランクスだ。どこかを拭くのに使えそうだが……。
+96||Of course! ^I can use these to wipe up the oil!|そうか！こいつを使えば、あのこぼれた【オイル】を拭き取ることが……！
+97||I have a feeling I'm going to need more than just this to get the oil off, though...|とはいえ、ただ単にこすったぐらいでは、あの汚れは落ちなさそうだしな……。
+98||Maybe if I soaked it in some kind of detergent...|なにか【洗剤】みたいなものを染み込ませないと……。
+99||A pair of boxers. ^If I only had some detergent to soak them in...|トランクスだ。なにか【洗剤】のようなものを染み込ませることができれば……。
+100|Ali|Ah, so you soaked them in detergent. ^You shouldn't have any problems with that oil now.|トランクスに洗剤を染み込ませたのね。それを使えば、頑固な油汚れも一発で落とせそうだわ。
+101||Underwear soaked with detergent. ^My next step is clear...|洗剤を染み込ませたトランクス。後はこれを使って……。
+102||Underwear soaked with detergent. ^This should get those tough oil stains out!|洗剤を染み込ませたトランクス。これを使えば、頑固な【油汚れ】も一発できれいに……。
+104|Lun|That's a screwdriver. ^You could probably use it to unscrew...screws.|ドライバーですね。言うまでもなく、ネジをはずすための道具です。
+105||A screwdriver. ^I can remove screws with it.|ドライバーだ。これを使えば、ネジをはずすことができそうだ。
+106||A screwdriver. ^I can remove screws with it.|ドライバーだ。これを使えば【ネジ】をはずすことができそうだ。
+108|Ali|That's a battery. ^Thin ones like that are usually used for notebooks.|これ、バッテリーじゃない。ノートPCとかで使われてる薄型のものね。
+109||A blue, flat battery. ^I wonder if it goes into some kind of flat electronic device?|平べったい形をした青いバッテリーだ。薄型の電子機器に入れるのだろうか？
+110||A blue, flat battery. ^I wonder if it goes into some kind of flat electronic device?|平べったい形をした青い【バッテリー】だ。薄型の電子機器に入れるのだろうか？
+112|Lun|Don't you know what that is?|シグマさん、それがなんだかわからないんですか？
+113|Sig|Of course I do. ^It says right here.|表面に書いてあるから、さすがにわかる。
+114|Sig|It's a battery, right?|バッテリーだろ？薄型の……。
+115|Lun|Maybe it goes in some sort of thin electronic device.|なにか厚みのない電子機器に入れるのかもしれませんね。
+116||A red, flat battery. ^I wonder if it goes into some kind of flat electronic device?|平べったい形をした赤いバッテリーだ。薄型の電子機器に入れるのだろうか？
+117|Lun|Maybe it's a threat of violence.|しめ鯖の押し寿司ですね。
+118|Sig|No, that's "assault."|それはバッテラ。
+119|Lun|Or maybe...it's describing an undercooked pancake?!|もしや――サバ子をさばいたもの！？
+120|Sig|What is wrong with you?!|まだ言うか……。
+121||A red, flat battery. ^I wonder if it goes into some kind of flat electronic device?|平べったい形をした赤い【バッテリー】だ。薄型の電子機器に入れるのだろうか？
+122|Sig|Huh... ^No response from this tablet. Is it broken?|ハンディモニター、か……。画面に触れても、なんの反応もないな。
+123|Ali|Part of the back seems to be held on by screws. ^I'd bet that's where the batteries go.|裏側の一部がネジでとめられてるわよ？たぶんバッテリーを入れるところだと思うけど……。
+124||A tablet. ^There's a slab on the back that appears to be held in place by screws.|ハンディモニターだ。裏側の一部にカバーがついていて、それがネジでとめられている。
+125||A tablet. ^There's a slab on the back that appears to be held in place by screws.|ハンディモニターだ。裏側の一部にカバーがついていて、それが【ネジ】でとめられている。
+127|Lun|You already removed the rear cover with the screwdriver, right?|ハンディモニター……。裏側のネジどめされたところ、ドライバーではずしたんですね？
+128|Sig|Yeah. ^It was empty.|ああ。中はご覧の通り、空っぽだったけどな。
+129|Lun|Then do you think that's where the batteries go?|そこって、バッテリーを入れるところですよね？
+130|Sig|Yeah.|だと思う。
+131|Lun|So if we can put some batteries in there...|ってことは、バッテリーさえ入れれば……。
+132|Sig|Yep. We should be able to get it running.|起動させることができるかもな。
+133||A tablet. ^I removed the rear cover to discover it didn't have any batteries.|ハンディモニターだ。裏側のカバーを開けたところ、バッテリーが入っていないことがわかった。
+134||A tablet. ^I removed the rear cover to discover it didn't have any batteries.|ハンディモニターだ。【バッテリー】を入れれば、起動できるかもしれない。
+136|Ali|So you put a battery in there, huh.|モニターにバッテリーを嵌めたのね。
+137|Sig|Yeah. ^Still doesn't do anything.|ああ。だけどまだ、うんともすんとも言わない。
+138|Ali|Maybe you don't have enough.|足りないんじゃない？
+139|Sig|Enough of what?|なにが？
+140|Ali|Do I have to spell it out? ^Batteries.|決まってるでしょう？バッテリーよ。
+141|Ali|Look at the indentation there. I'm pretty sure it can hold more than one.|嵌めるところ、隣にもうひとつあるみたいだから……。
+142||A tablet. ^There's a single blue battery inserted into the indentation on the back.|ハンディモニターだ。裏側のカバーを開けたところに、青いバッテリーがひとつだけ嵌っている。
+143||The tablet's still dead. ^I think it needs another battery.|沈黙を続けるハンディモニター。起動させるにはもうひとつ【バッテリー】を入れないと……。
+145|Lun|You put the battery in there, right?|モニターにバッテリーを嵌めたんですね。
+146|Sig|Yeah. ^Still not doing anything, though.|ああ。だけどまだ、うんともすんとも言わない。
+147|Lun|Do you think maybe you don't have enough batteries?|バッテリーが足りないんじゃないでしょうか？
+148|Lun|See? There's a lot of space here. You could probably fit another battery in.|ほら、隣にもうひとつあるでしょう？バッテリーを嵌めるところ。
+149||A tablet. ^There's a single red battery inserted into the indentation on the back.|ハンディモニターだ。裏側のカバーを開けたところに、赤いバッテリーがひとつだけ嵌っている。
+152|Ali|Hm... ^Is this...|ん？これって……。
+153|Lun|The password for the safe!|金庫のパスワード――！
+154||It's showing a password, but I've already got this one.|パスワードが表示されているが、さっき見たのと同じだ。
+155|Ali|Huh...? ^This looks different.|あれ？さっきとは表示が変わってるわね。
+156|Ali|The symbols have changed, and they're in different places.|違う記号、違う配列になってるみたい……。
+158|Sig|Oh, hey, the power's on.|お、電源が入ったぞ。
+159|Lun|It's showing something...|なにか表示されてますね……。
+160|Ali|An authentication screen, maybe?|認証画面かしら……？
+161|Ali|It probably has some sort of security lock.|きっとセキュリティロックがかかってるんだわ。
+162|Lun|You did it, Sigma!|やりましたね、シグマさん！
+163|Lun|You got through the login!|認証をクリアできたみたいです！
+164|Ali|"Beacon of hope." ^How optimistic.|BEACON OF HOPE――希望の光って意味ね。
+165|Sig|Sure, sure. ^Look at the screen...|それよりも見ろ。モニターの表示が……。
+166|Sig|Heh. I suspected as much.|ふっ、やっぱりか……。
+167|Lun|Good work! I'm impressed!|すごいです、シグマさん！よくわかりましたね！
+168|Ali|What's our prize I wonder...|ご褒美はなにかしら……？
+169|Ali|The screen's changed.|モニターの表示、変わったみたいだけど……。
+170||Putting in the same password as before doesn't seem to do anything.|いちおうクリアはしたようだが、入力したのはさっきと同じ文字列だ。
+171||The screen's the same.|画面に変化はない。
+174|Lun|It looks like we need to put in twelve characters.|シグマさん、入力すべき文字数は12個みたいですよ？
+175|Lun|Is there twelve of anything else in here?|この部屋に12個存在するものってなんでしょう？
+176|Lun|If there is, maybe there's a connection...?|たぶん、それがヒントになってると思うんですが……。
+177||Huh... ^I don't get it.|うーん……わからん。
+178||What is Luna talking about? What else is there twelve of in here?|ルナは『この部屋に12個あるものがヒントになっているのでは？』と言っていたが……。
+179|Ali|Do you remember that poster you found?|シグマ、さっきポスターを手に入れたでしょう？
+180|Sig|The one with the big red eye in the middle?|あの、中央に真っ赤な目が描いてあったやつか？
+181|Ali|Yes. ^It had twelve circles on it, remember?|そう。確かあのポスターには【12個の円】が描いてあったわよね？
+182|Ali|And each circle had two letters...|で、それぞれの円には２つずつアルファベットが……。
+183|Sig|Hmm... ^Yeah, they might be connected somehow.|なるほど……。なにか関係がありそうだな。
+184|Lun|Do you think the circles on the poster could represent the robots?|シグマさん、あのポスターに描かれていた円は、ロボットのことを表わしてるんじゃないでしょうか？
+185|Lun|Look, there are six on the top, and six on the bottom.|ほら、円は上下に６つずつ描かれてたでしょう？
+186|Lun|And the robots are split into two groups of six too.|ロボットも同じように、６体ずつに分かれて設置されています。
+187|Sig|Then that would mean...|ってことは……。
+188|Ali|Have you checked their eyes yet?|ねえシグマ、ロボットの目って、もう確かめてみた？
+189|Ali|I was just having a look, and I thought I spotted a letter in the eye of one of these guys.|私、さっき調べてみたんだけど、光の点いた目の奥に、なにか文字が浮かんで見えたのよね。
+190|Ali|Maybe those letters could mean something?|もしかしたら、あの文字が……。
+191||Alice said she saw letters in the robots' eyes. ^I should probably check that out.|アリスは『ロボットの目の奥に文字が浮かんで見えた』と言っていた。調べてみるか……。
+192||Damn. No good.|うーん、ダメだ……。
+193||I should probably go look at the letters in all of the robots' eyes.|ロボットの目の奥の文字、ちゃんと全部調べたほうがよさそうだな。
+194||...Okay, so I only saw letters in the lit eyes...|光の点いたロボットの目……その奥には次のような文字が浮かんで見えた。
+195||"B, E, A, C, O, N, O, F, H, O, P, E"|【B・E・A・C・O・N・O・F・H・O・P・E】
+196||I started with the robots on the left—left if I'm facing the exit—and then worked my way down the line from left to right.|ちなみにこれは、入り口の扉に向かって左手に並んだロボットを、左から順番に……
+197||Then I moved to the robots on the other side of the room, and worked my way from right to left.|その対面に並んだロボットを、右から順番に見ていった場合の文字列だ。
+198||That gave me the string of letters. The poster seems to suggest that was the correct order.|この順番で間違いがないのは、ポスターとの関連から明らかだ。
+199||"Beacon of hope." ^That must be the password.|【BEACON OF HOPE】――おそらくこれがパスワードだと思うのだが……。
+200|Sig|No good... ^I can't figure it out.|ダメだ……。わからん。
+201|Ali|We need some sort of clue.|なにか手がかりが必要ね……。
+203||This is the key we found in the safe. ^It should open the exit...|金庫に入っていた鍵。たぶんこれを使えば出口の扉を開くことが……。
+207||A robot-y thing. ^It's just like all the others that just dropped down from the ceiling.|台の上にロボットと思しき物体が横たわっている。部屋の両側に下りて来たものと同じだ。
+208|Sig|What the heck is this guy...|おい、何なんだよ、こいつは……。
+209|Ali|Maybe it's an Egyptian mummy...|エジプトのミイラだったり……。
+210|Sig|What?! ^Any way you look at it, it's a robot!|バカな！どっからどう見ても金属製だぞ！
+211|Lun|Then maybe it's a robot...?|もしかして……ロボット？
+212|Sig|There's no maybe about it. ^I can't imagine it's anything else.|もしかしなくてもそうだ。それ以外に考えられん。
+213|Ali|You're kidding, right? ^That's insane.|冗談でしょ？ありえないわ……。
+214|Sig|Well what do _you_ think it is?|じゃあ、なんだって言うんだよ？
+215|Ali|Just a...^well-made...^mannequin...|これはただの……ただの……。/よくできた模型よ、きっと……。
+216|Lun|But...the eyes are glowing...|でも……目が光ってますよ？
+217|Sig|That's probably because we pressed that button next to the safe.|さっき金庫の上のボタンを押したからだな。
+218|Ali|So? You could make a mannequin with light-up eyes.|だからなんだって言うのよ？模型だって、目ぐらい光らせるのはわけないでしょ？
+219|Lun|Look! ^Its eyes!|見てください！ロボットの目が……！
+220|Ali|They're...glowing red.|赤く……光ってるわね。
+221|Sig|Does that mean it's...on?|電源が……入ったってことか？
+225||A robot-y thing. ^There's a puddle of oil near one of its shoulders.|台の上にロボットと思しき物体が横たわっている。右側の肩付近にオイルがこぼれている。
+226|Ali|Do you remember that blueprint thing we found?|ねえ、さっきPCの画面に、部屋の見取り図みたいなものが表示されたでしょう？
+227|Lun|Yeah, I do. There was a red "X" on it, wasn't there...?|あの【赤いバツ印】が書き込まれた図のことですね？
+228|Ali|Exactly. ^And don't you think the spot that X was indicating was right around here?|そう。その【バツ印】が示してた場所なんだけど、このへんだったような気がしない？
+230|Ali|What, you've forgotten already? ^C'mon, at least _try_ to remember.|ちょっと、忘れちゃったわけ？もう一度よく思い出してみてよ。
+231||A robot-y thing.|台の上にロボットと思しき物体が横たわっている。
+232||Alice seems to think the X on the map was indicating something in this area...|アリスは『PC上に表示された図の【バツ印】は、この付近を示しているのではないか？』と言っていたが……。
+233|Lun|Um...|えーと……。
+234|Lun|The spot with the X was...^¶Right around the robot's left shoulder... ^I think...|確かあの【バツ印】が記されていた場所は……。/ロボットの……左肩の付近だったような……。
+235|Lun|Well, I guess to us it would be the right shoulder, huh?|あ、私たちから見ると『右側の肩付近』ってことになりますけど……。
+237||The X was apparently indicating the right side of the table near the robot's shoulder.|例の図の【バツ印】が示していた場所は、彼の右側の肩付近のようだが……。
+238||A robot-y thing. ^It's been powered on, but hasn't done so much as twitch.|台の上にロボットと思しき物体が横たわっている。電源が入ったようだが、ぴくりともしない。
+239||Then again, it's not like I _want_ it to twitch...|いや、ぴくりとされても困る……。
+240||A robot-y thing. ^I feel like it could start moving at any minute...|台の上にロボットと思しき物体が横たわっている。今にも動き出しそうだ。
+241||A robot-y thing. ^I don't think it's just a crash-test dummy or something like that.|台の上にロボットと思しき物体が横たわっている。ただの模型には見えないが……。
+242||A cable.|ケーブルだ。
+243|Ali|What is this?|なにかしら？この茶色の液体……。
+244|Lun|It feels kind of greasy... ^Maybe it's oil?|なんだかぬるぬるしてますね。オイルじゃないでしょうか？
+245|Lun|Oh, are you going to put that in the oil?|あ、もしかしてシグマさん、今握りしめてるそれ、ここに浸してみるつもりですか？
+246|Lun|That's a great idea!|だとしたら、名案だと思います！
+247|Lun|Go on, do it!|さあ、どうぞ！
+248|Sig|Okay, here goes.|よし。それじゃあこいつを使ってみよう。
+249|Lun|You're going to wipe up the oil with the boxers, right?|洗剤を染み込ませたトランクスで、ここにこぼれたオイルを拭い取るんですね？
+251|Ali|Okay, go for it.|じゃあ、頼んだわ。
+252|Ali|Good. ^Looks like it's clean now.|うん。きれいになったわね。
+253|Lun|I wonder what this is...|なんでしょう、これ……？
+254|Lun|There's something written here that the oil was covering up...|汚れの下から、なにか文字が出て来ましたけど……。
+255|Lun|Oh...|なるほど……。
+256|Lun|Are you going to use that detergent to clean up the oil?|その洗剤を使って、オイルがこぼれたところをきれいにするつもりですね？
+257|Lun|That sounds like a good idea, but...|確かにそれはいいアイディアだと思いますが、でも……。
+258|Lun|I don't think the detergent by itself is going to be enough. ^You need something to wipe it up with.|単に洗剤をふりかけただけでは、汚れは落ちないと思いますよ？拭くものがないと……。
+259|Ali|Then how about putting the detergent on a rag or something? ^Seems like that would be easier.|だったら、洗剤と拭くものを一緒にしたらどう？そのほうが手っ取り早いし。
+260||There's a puddle of oil on this part of the table.|台の一部にオイルがこぼれている。
+261||Detergent and something to wipe with would solve this oil problem no sweat.|ここをきれいにするには、洗剤と拭くものを一緒にすると早そうだ。
+262|Ali|Are you thinking of wiping up the oil with those boxers?|もしかしてシグマ、そのトランクスを使ってオイルを拭くつもり？
+263|Ali|I don't know if that's going to work...|でもこの汚れ、かなり強力にこびりついちゃってる感じだから、
+264|Ali|That oil looks like it's on there pretty good.|ただ布でこすったぐらいじゃあ、とてもじゃないけど落ちないと思うわよ？
+265|Ali|You're probably not going to get it off without, I don't know, some kind of detergent or something.|洗剤でも染み込ませないと、歯が立たないんじゃない？
+266||There's a puddle of oil on this part of the table. ^I don't think I can just wipe it off with a piece of cloth...|台の一部にオイルがこぼれている。ただ布でこすったぐらいでは拭えそうもない。
+270|Sig|Maybe if I put this rusty key in the oil...|たぶん、このオイルに錆びた鍵を浸せば……。
+271||There's a puddle of oil on this part of the table. ^Maybe it's some kind of lubricant?|台の一部にオイルがこぼれている。潤滑油だろうか？
+273|Lun|You know, this oil might be just the thing we need...|シグマさん、さっき手に入れたアレ……ここに浸してみてはどうでしょう？
+274|Lun|I think it could use a little lubrication, you know?|そうしたら、滑りがよくなって……。
+276||Luna suggested I lubricate...something...here.|ルナは『さっき手に入れたアレをここに浸してみては？』と言っていたが……。
+277|Ali|Ah, here we go.|あ、ここね。
+278|Ali|Remember the blueprint we saw on the computer?|PC上に表示された見取り図――。
+279|Ali|I think the X must refer to this spot.|あそこに書き込まれてた【バツ印】は、きっとここのことを指してたんだと思うわ。
+280|Lun|So that means there's an important clue here, right?|【赤いバツ印】が書かれてたってことは、なにか重要な手がかりが隠されてるってことですよね？
+281|Ali|I would imagine so.|だと思うわ。
+282|Sig|It doesn't look very important.^¶All that's here is the puddle of oil.|だが見たところ重要なものなんてなにもなさそうだぞ？/ただオイルがこぼれてるだけで……。
+283|Lun|How about trying to wipe it off?|じゃあ、拭き取ってみてはどうでしょう？
+284|Ali|Wipe it off?|拭き取る？
+285|Lun|Yes. ^Maybe there's something under it.|ええ。そうすれば、なにかわかるかも……。
+286||There's a puddle of oil on this part of the table. ^How can I wipe it off?|台の一部にオイルがこぼれている。このオイルを拭き取るにはどうすればいいのだろう？
+287|Sig|Wipe it off, huh...|うーん……このオイルを拭き取る、か……。
+288|Sig|How are we going to do that?|どうすれば、きれいさっぱりと拭える……？
+289|Ali|I'll tell you right now you're not using my clothes. They're way too expensive.|言っとくけど、私の服、高いから。
+290|Sig|Nobody said anything about using your—|誰もおまえの服を使おうなんて―――
+291|Lun|Should we use my skirt, then?|あ、それじゃあ私のスカートで拭きましょうか？
+294|Ali|That would be great. ^I'm guessing it's just something cheap you picked up at an outlet store, right?|そうしてもらえると助かるわ。どうせホームセンターかどこかで買った安物なんでしょ？
+295|Lun|Yes. ^It was only 1,980 dollars.|はい。1980ドルでした。
+296|Ali|Hurk...|――――――。
+297|Sig|N-No!|ダ、ダメだ、ダメだ！
+298|Sig|There's no way we can get oil all over something that expensive!^¶We'd be cursed!|いくらなんでもそんな高価なもんを汚すわけにはいかん！/バチが当たる！
+299|Sig|Besides, I don't think we'll be able to clean this up by just rubbing it with some cloth.|そもそもこの汚れは、単に布でこすったぐらいじゃあ、とても落ちそうもないしな！
+300|Ali|What should we do then?|じゃあ、どうするのよ……？
+301|Lun|If only we had some soap or detergent or something...|せめて洗剤みたいなものがあるといいんですけど……。
+302|Sig|Detergent?|洗剤……？
+303|Lun|Yes.|ええ、洗剤です。
+305||Detergent, huh....|うーむ、洗剤か……。
+309|Lun|Someone spilled oil here. ^It's all slippery...|オイルがこぼれてますね。ぬるぬるしてます。
+310|Sig|Huh? ^What's that?|え？なんだって？
+311|Lun|I said it's all slippery.|だから、ぬるぬるしてるって言ってるんです。
+312|Sig|Slippery, huh?|そうか、ぬるぬるしてるのか……。
+313|Lun|Yes. ^Very slippery. ^Like some kind of lubricant.|はい。ぬるぬるしてます。とってもぬるぬるしてます。
+314|Lun|Why, is that important?|それが、どうかしましたか？
+315|Sig|N-No... ^Never mind...|い、いや……別に……。
+318|Lun|Well, if we ever need to lubricate something, we can dip it in here. That should lube it up real good.|とにかく、ここにぬるぬるさせたいものを浸すと、ぬるぬるさせることができそうです。
+319||There's a puddle of oil on this part of the table. ^If we needed to lubricate something, we could dip it in this...|台の一部にオイルがこぼれている。ぬるぬるさせたいものを浸すと、ぬるぬるさせることができそうだ。
+320|Lun|A...O...Z...I...?|Ａ・０・乙・ｌ……？
+321|Ali|No, you're reading it from the wrong angle.|違うわよ。台の向こう側から見るんでしょう？
+322|Sig|"120V"...|【120V】か……。
+323||"120V" has been engraved into this part of the table.|台の一部に文字が刻まれている。/【120V】と書いてある。
+324|Lun|Do you think the "V" stands for "volts"?|最後の【V】は【ボルト】のことでしょうか？
+325|Ali|Then this must be talking about voltage.|だとしたら、電圧を表わしてることになるわね。
+326|Lun|120 volts... ^Maybe this is a clue...|【120ボルト】……。なにかをこの数値に合わせるのかもしれませんね。
+327||"120V" is engraved into the table. ^Am I going to have to set something to 120 volts?|台の一部に【120V（ボルト）】と刻まれている。なにかの電圧をこの値に合わせるのか？
+328|Ali|There are a bunch of switches and buttons here. ^I have no idea what all this stuff on the screen means either.|スイッチやボタンの類がたくさんついてるわね。それからモニターには、わけのわからない表示が……。
+329|Sig|What do these buttons _do_...? ^Probably shouldn't press any of them, just to be safe.|どのボタンを押せばいいのか、あるいは押しちゃいけないのか、さっぱりわからんな。
+330||The upper part of the control console. ^It's covered in switches and buttons. I have no idea what any of them do.|制御卓――コンソールの上部だ。わけのわからないスイッチやボタンがたくさん並んでいる。
+331|Lun|It's all sparkly and pretty, isn't it?|なんだかぴかぴかしててきれいですねー。
+332|Lun|It looks like a parade...|エレキテレクチャル・パラダイスみたい。
+333|Sig|What kind of parade looks like _this_?|なんだ、そりゃ……？
+334|Lun|You've never heard of it? I thought everybody had...|知らないんですか？ドズラーニンディで夜間に行なわれるパレードのことですよ。
+335|Ali|Oh, right, I know the one you mean.|ああ、あの有名なテーマパークの……。
+336|Lun|I was thinking how nice it would be to get to see it even just once...|私、あのパレード、一度でいいから見てみたいなぁ～って思ってて。
+337|Sig|Then go see it.|見に行けばいいじゃないか。
+338|Lun|B-But...|で、でも……。
+339|Lun|I thought that was the sort of thing you only went to with a...a date...|ああいうのって、付き合ってる人がいないと、行っちゃいけないんじゃないんですか？
+340|Ali|That's not true. ^I'm sure girls go watch it with their friends all the time.|そんなことないわよ。女の子同士で見に行っても全然かまわないと思うわよ？
+341|Lun|Would you go see it with me then, Alice?|それじゃあアリスさん、私と一緒に行ってもらえますか？
+342|Lun|If...if we get out of here...|ここを無事に……脱出することができたら……。
+345|Ali|...Okay, fine. ^I'll go.|わかったわ。行きましょう。
+346|Lun|Hooray! ^You promise?|やったー！約束ですよ！
+347|Ali|Yeah, yeah.|はいはい。
+349||The lower part of the control console. ^There are switches and dials everywhere. They all make absolutely zero sense to me.|制御卓――コンソールの下部だ。わけのわからないスイッチや計器類がたくさん並んでいる。
+350||The lower part of the control console. ^There's a large red button in the center of it.|制御卓――コンソールの下部だ。中央に【赤いボタン】がついている。
+351||No reason for me to push the button now.|もうこのボタンを押す必要はなさそうだ。
+352|Sig|That announcement just now was about this button.|さっきのアナウンスで言ってたのは、このボタンだな。
+353|Sig|You guys ready? ^I'm gonna push it.|いいか？押すぞ？
+354|Lun|Yes. ^I'm ready.|はい。心の準備はできています。
+355|Ali|Same here. Go for it.|同じくよ。よろしく頼むわ。
+356|Sig|All right...|それじゃあいこう。
+357|Sig|And...^there!|せーの……ポチっとな！
+358|Sig|Did it work...?|上手く……いったのか？
+359|Lun|Aaaah! Look!|シグマさん、アリスさん、見てください！
+360|Lun|Their eyes—!|ロボットの目が――！
+361|Sig|Eyes...?|目……？
+362|Ali|Doesn't this button seem...suspicious?|やっぱりそのボタン、気になるわよね？
+363|Sig|Yeah. ^Most of the buttons are boring or just incomprehensible, but _this_ one speaks to me.|ああ。これだけ意味不明なボタンが並んでる中で、こいつだけは意味がわかりそうだからな。
+364|Ali|What does it say...?|どんな意味が……？
+365|Sig|Come on, a big red button on a plate with black and yellow stripes?|黄色と黒のシマ模様の中に、真っ赤なボタンがひとつ。
+366|Sig|It couldn't scream "don't press me" any louder if it said "don't press me" on it!|どう考えたって『押しちゃダメ！』ってボタンだろう。
+367|Ali|Is it a self-destruct button?|自爆ボタンだったり……？
+368|Sig|Maybe the moment we press it we'll hear a soft hiss and then the room'll start to fill up with poisonous gas...|あるいは押した瞬間に毒ガスがプシューッ……とかな。
+369|Ali|What if it launches a missile?|ミサイルの発射ボタンってことはないわよね？
+370|Sig|I dunno, that seems a little?|さすがにそれは―――
+371|Lun|Yah!|えいっ！
+372||There's a red button in the center of the console.|コンソールの中央に【赤いボタン】が設置されている。

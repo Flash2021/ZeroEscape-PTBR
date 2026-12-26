@@ -1,0 +1,330 @@
+0||The door opened, and they stumbled into the library.|扉を開き、書庫へと転がり込む。
+1|セブン|Huh. I think the shaking's stopped...|む……いつのまにか震動が止んでるな。
+2|ニルス２|It would seem so. But we are yet to be out of danger.|みたいだね。だからといってうかうかしてはいられないけど。
+3|淳平|You're right. Let's hurry.|そうだな。急ごう。
+4||They ran across the hallway...|クロスした通路をつらぬくように駆け抜けていく。
+5|セブン|This exit needs the ⑳f1.Uranus card⑳f0. too.|出口も『天王星のカードリーダー』だな。
+6||...Straight for the large metal door.|淳平たち４人はその巨大な鉄の扉に向かって飛びかかっていった。
+7||Next to the door was the ⑳f1.Uranus card reader⑳f0..|扉のわきには『天王星のカードリーダー』が設置されている。
+8|セブン|Hey Junpei.|おい、淳平。
+9|淳平|Yeah, I know.|ああ、わかってる。
+10||They slid the key card through, and the door rumbled open.|そのスリットにカードキーをすべらせると、扉はゴリゴリと重々しい音を奏でながらゆっくりと左右に開いていった。
+11|淳平|All right, it's open. Let's go!|よし、開いた。行くぞ！　
+12||Out of the library and into the hallway they ran.|書庫を出て、通路に飛び込む。
+13||At the end of the hallway was a door. ^Junpei reached into his pocket to pull out the key as he ran toward it.|突き当たりには１枚のドア――。^素早く駆け寄り、ポケットから鍵を取り出した。
+14|淳平|Okay [Neptune key], let's see if you work!|[海王星の鍵]……これで！　
+15||He turned it.|鍵穴にそれを挿し込んでひねる。
+16|淳平|Yes! I think it unlocked!|っしゃ、手応えあったぞ！　
+17||The lock clicked.|小気味のいい金属音とともに、開錠の手ごたえを覚えた。
+18||As one, they shoved the door open and poured through it.|すかさずノブをつかんで、ドアを思い切り開く。
+19||In front of them was another great metal door.|駆け込むと、そこには大きな鉄の扉が立ちはだかっていた。
+20||Above it was a metal plaque.|扉の上には１枚のプレートが……。
+21|淳平|It says "INCINERATOR".|[INCINERATOR]……
+22|淳平|So this is the [Incinerator]...|ここが……例の[焼却炉]か……。
+23|セブン|This's the first time I've seen it from this side, but yeah...I think so.|俺はこっち側にきたのは初めてだが、どうやらそうらしいな。
+24|ニルス２|Then there ought to be a lever near the door...|それじゃあ、扉の近くにレバーがついてると思うんだけど……。
+25|淳平|Yeah... Right here.|ああ。あれだな。
+26||Junpei ran up to it.|淳平はその前へと駆け寄った。
+27|ニルス２|Pull that, and the door should open.|それを操作すれば、扉は開くはずだ。
+28|淳平|Got it.|わかった。
+29||As he spoke, he pulled the lever.|手短に答えてレバーを下げる。
+30||The motor in the door groaned, as it slowly ground open.|扉がモーターの音を響かせて豪快に開いた。
+31||There was no time to waste.|ためらっている場合ではない。
+32|淳平|Let's go!|行くぞ！！　
+33||As soon as the door had opened far enough to admit them, all 4 dashed through.|開くと同時に、淳平たち４人はその奥に向かってなだれ込んでいった。
+34||Then suddenly, there before them, were the 4 who they'd parted from earlier.|瞬間――視界に飛び込んできたのは別れた４人の姿だった。
+35||Ace and Lotus stood in front of the number [9] door.|まず一宮と八代が[９]と書かれた扉の前にいた。
+37||Santa was curled into a ball against the wall of the Incinerator, holding his stomach.|サンタは焼却炉の片隅で、腹を抱えてうずくまっていた。
+38||And then there was June...|最後に目に映ったのは紫で……。
+39||She sat slumped against the wall, exhausted.|彼女は壁に背中をあずけて、ぐったりとうなだれていた。
+40|淳平|What the hell's going on...|一体なにが……。
+41||Junpei ran toward June.|わけがわからなかったが、とにかく淳平は、まず真っ先に紫のもとへと駆け寄った。
+42||He skidded to a stop in front of her and knelt down.|かたわらにひざまずいて声をかける。
+43|淳平|What's wrong?! Are you okay?!|どうしたんだ……！　大丈夫か……！？　
+44||Her face was pale, and her lips dry.|血の気の失せた白い顔……。
+45||When she spoke, he could barely hear her.|乾いたくちびるから、糸のように細々とした声がこぼれた。
+46|紫|Jumpy... Y-You came to get me...|淳平くん……。きて……くれたんですね。
+47|淳平|Of course I did. I made a promise.|ああ、当たり前だろ……？　おまえを見捨てるわけないじゃないか。
+48|紫|I'm so glad you're here... So glad...|よかった……。よかった……。
+49||She mumbled the same words over and over, weakly. Junpei could feel his heart breaking.|紫は同じ言葉を繰り返し、弱々しく微笑んだ。
+50|淳平|Hey... What happened to you?|なあ、一体なにがあったんだよ……？　平気なのか……？　
+51|紫|I'm...fine...|私なら……大丈夫です……。
+52|紫|I just fainted. I wasn't feeling very good...|突然、具合が悪くなって……倒れちゃって……。
+53|紫|I'm feeling...a lot better now, though...|でも、さっきよりは、だいぶ落ち着きましたから……。
+54|淳平|Are you sure?|本当か……？　
+55|紫|Yes. I just need to rest a little longer. I'm...sure I'll be fine.|ええ……。もう少し休んだら、きっとよくなると思います。
+56|紫|You shouldn't worry about me...|それよりも……。
+57||She was looking toward Santa. ^Junpei turned to look as well.|紫の視線がサンタのほうに向かう。^つられて淳平も彼のほうを向いた。
+58|淳平|...Santa.|……サンタ。
+59||Santa grimaced, his face contorted in pain.|サンタは相変わらず苦しそうにあえいでいた。
+60||Seven grabbed him by the collar and roared at him.|その体を乱暴にまさぐりながらセブンが言った。
+61|セブン|Hey! Where is it?! Where's the gun?! You hide it somewhere!?|おい、銃はどこだ！　どこに隠した！　
+62|サンタ|Hurg...!|うっ、うぅぅっ……。
+63||Despite himself, a grunt of pain escaped Santa's lips as Seven shook him.|うめき声をもらしながらサンタが答える。
+64|サンタ|I...don't have it...|俺は……持ってねえよ……。
+65|サンタ|I got sucker-punched, and... They took the gun.|いきなり……腹を殴られて……。奪われたんだ……。
+66|セブン|What?! Who took it!?|奪われた！？　誰に！？　
+67|サンタ|What, isn't that obvious?|決まってんだろ……？　
+68|一宮|I took the gun.|私だよ。
+69|淳平|Ace!|一宮……！！！　
+70||He did indeed have the revolver in his hand.|彼の手には確かにリボルバーが握りしめられていた。
+71||It was pressed against Lotus's temple.|その銃口は八代のコメカミにぴたりと突きつけられている。
+72|八代|...!|…………っ。
+73||Ace had her pinned to him with the other arm, and she was shaking visibly.|八代は一宮の腕の中でわなわなと震えていた。
+74||Her fiery attitude was gone, replaced by fear.|さすがにこの状況にあっては、得意の強がりも言えぬらしい。
+75||She didn't dare speak.|彼女はひとことも言葉を発しなかった。
+76||There was sweat on her forehead, and when her eyes weren't flicking up to the gun pressed against her, they seemed to desperately want to say something.|極度の緊張に顔をこわばらせながら、切々と訴えるようなまなざしを向けていた。
+77|セブン|Just what the hell do you think you're doin', Ace...|一体なんの真似だ、一宮……。
+78|セブン|Or maybe I oughta say [Gentarou Hongou], CEO of Cradle Pharmaceuticals?!|いや、クレイドル製薬ＣＥＯ――[本郷源太郎]と呼ぶべきか……。
+79||Seven's deep, baritone rumble shook the walls.|セブンが威圧的な低音を響かせて一宮を睨む。
+80||Ace sneered.|一宮は片側の頬を引きつらせて不満げに答えた。
+81|一宮|You have me at a disadvantage, and I don't like that.|気に入らんな。
+82|一宮|You know me, but I don't know you.|きみは私のことを知っているようだが、私はきみのことを知らない。
+83|一宮|Do you have any idea how much I've suffered? Can you even begin to understand my pain?|そういう状況に私がどれだけ苦しめられてきたか……きみにわかるかね？　
+84|淳平|The pain of prosopagnosia, right?|相貌失認症の苦しみか……。
+85||Junpei's voice was casual. ^Or at least it was trying to be.|何気なくつぶやく淳平……。
+86|一宮|Hmph. Another irritating insect.|ふんっ、もうひとり現れたか、私をいらだたせる男が……。
+87|一宮|And how do you know that, hm?|なぜ知っている……？　私が相貌失認症だと……。
+88|淳平|...Good question.|……さあな。
+89||Junpei couldn't say--he just ⑳f2.knew⑳f0.. Another unexplainable mystery.|なぜだろう……。^なぜか淳平は知っていた。^例の不可解な知覚だ。
+90|一宮|No matter. If you don't want to answer, it makes no difference to me.|まあいい。答えたくないなら、それでもかまわない。
+91|一宮|This is a waste of time anyway. It's time for me to go.|時間の無駄だ。私は行かせてもらうことにするよ。
+92||Behind Ace, Junpei could see the RED. It was placed in the small indentation on the wall.|一宮のすぐ後ろには、小さな窪みの中に収められたＲＥ"があった。
+93||Quickly, Ace placed his hand on the scanner.|彼はそこに向かって近づくと、素早くスキャナーパネルに手の平をのせた。
+94|一宮|First is...1.|まずは……１。
+95|一宮|Give me your hand!|ほら、手を出せ！　
+96|八代|Ah...!|ううっ……！　
+97||It beeped, and he forced Lotus's hand onto it as well.|続けて八代の左手をねじりあげるようにして、無理矢理そこに押しつける。
+98|一宮|8...|８……。
+99|一宮|And with this...|あとはこれで……。
+100||Then at last, he reached into the pocket of his jacket... ⑳n⑳N|そして最後――。^彼はコートの内ポケットから⑳n⑳N
+101||He pulled something out and pressed it against the panel.|なにかを取り出し、それをたたきつけるように円盤部分に押し当てた。
+102||The 3rd asterisk appeared on the RED.|ＲＥ"の表示板に３つめのアスタリスクが灯った。
+103|一宮|...9.|…………９。
+104||The thing he had used for the final verification was the bracelet with the number (9).|最後の認証に使ったもの……。^それは文字盤に（９）と表示されたバングルだった。
+105|淳平|The 9th man... Kubota's bracelet...!|鳥の巣頭の男――窪田が嵌めていたバングルか……！　
+106||1 + 8 + 9 = 18 → 1 + 8 = 9|１＋８＋９＝１８　→　１＋８＝９
+107|一宮|I believe I've won this game.|このゲーム……私の勝ちだな。
+108||His smirk made Junpei's blood boil.|一宮はニヤリと笑って続けた。
+109|一宮|I've had quite a time playing with you. I must thank Zero, I suppose.|きみたちと遊べて楽しかったよ。ゼロに感謝しなければなるまい。
+110|淳平|Wait... What?|ん……？　この言い方……。
+111|淳平|Ace doesn't know who Zero is...?|一宮はゼロの正体について、まだ気づいてないのか……？　
+112||Junpei's eyes flicked toward Santa.|淳平はサンタのほうにちらりと目を向けた。
+113|サンタ|U-Ugh...|う、ううっ……。
+114||He hadn't moved since they'd entered the room. Santa was still holding his stomach and groaning as if in immense pain.|サンタは依然、変わらぬ姿勢……。^腹を抱えて苦しみの表情を浮かべている。
+115||Junpei wasn't sure if it was real pain, but he wasn't sure it wasn't either.|本気なのか、演技なのか、わからない。
+116|淳平|What the hell are you planning Santa...|一体なにをたくらんでる？　サンタ……。
+117|一宮|At any rate, this game ends now.|とにかく、これでなにもかも終わりだ。
+118|一宮|I will escape, and the rest of you will have a slightly less pleasant ending.|私はこのゲームをクリアし、きみたちはバッドエンドを迎える。
+119|一宮|I suggest you enjoy your final moments. ^Goodbye.|まあ、せいぜい残された時間を楽しんでくれたまえ。^……それじゃあな。
+120|セブン|⑳f2.Wait--⑳f0.!|待て――！！　
+121||Ace, of course, paid no heed to Seven's request, and laid hold of the lever on the RED.|セブンが鋭く声を放つ。
+122||With a sickening sense of finality, he pulled it.|もちろん一宮は聞く耳を持たない。^後ろ手にＲＥ"のレバーを握りしめ、それを力強く下ろした。^ところが……。
+123||...|……………………。
+124||...|…………。
+125|一宮|What...? ⑳f2.WHAT⑳f0.?! Why isn't it opening?!|な……なぜだ……！！　なぜ開かない……！！　
+126|一宮|Guh...! One more time!|くっ……！　もう一度だ！！　
+127||Lotus tried to take advantage of Ace's confusion, and managed to twist herself out of his grasp, but--|一宮は激しく取り乱し、八代の胸元からするりと手をほどいた。
+128|八代|Ahh...!|あうっ……！　
+129||At the last second, he grabbed hold of her wrist and shoved it onto the RED.|代わりに彼女の手首をガッシリとつかむ。
+131|一宮|Now open!|これで！　どうだ！！！　
+132||He waved the number (9) bracelet over the RED and then his own bracelet as well.|さらに続けて（９）番のバングルをＲＥ"にかざし、一宮自身も認証を行なう。
+133||He pulled the lever a second time...|しかし……。
+134|一宮|No! What is this?! Why!?|そんなバカな……！　どうして……！　
+135|一宮|The digital root should be (9)! It ⑳f2.has⑳f0. to be (9)!|私と八代と窪田のバングル――数字根は間違いなく（９）になるはずだ！　
+136|一宮|Then why...why isn't it opening?!|なのに……なぜなんだ！　どうして開かない！　
+137||Ace's fury and confusion had overridden all other thoughts. ^He had set down the revolver.|よほどうろたえていたのか、一宮はリボルバーを手放していた。
+138||It was just below the RED.|それは今、ＲＥ"の下に置いてある。
+139|セブン|Now!|今だっ！！！　
+140||Seven chose that moment to act.|すかさずその隙をついたのはセブンだった。
+141||He moved far faster than a man of his bulk should have been able to, and he launched that bulk straight at Ace.|爆ぜるセブンの体――。^その巨体からは想像もつかぬほどの速度で、猛然と一宮に向かって飛びかかっていく。
+142|セブン|⑳f2.GrraaaaaaaaaaaaaaaaaAAAAAAAAAAAAHHHHH⑳f0.!⑳w45.⑳n|どぅりゃあああぁぁぁ――――っ！！！　⑳w45.⑳n
+143||...|……………………。
+144||...|…………。
+145||It was over before they knew it.|あまりの素早さに、なにが起こったのかさえわからぬほどだった。
+146|一宮|Ugh...|うっ……。
+147||In the blink of an eye, Ace was on the floor.|気がつくと、一宮は前のめりになって倒れていた。
+148||He rolled onto his side, groaning in pain.|硬い床の上にくずおれ、苦しそうにうめき声をもらしている。
+149|一宮|Uuuughh...|うぅぅぅっ……。
+150|八代|...!|……っ！！　
+151||Lotus ran, straight for Junpei.|それを見て、八代があわてふためくように走り出す。^こちらに向かって駆けてきた。
+152||She darted around behind him, and stuck her head out, making sure to keep Junpei between herself and Ace.|彼女は淳平の背中に隠れながら、こわごわと首だけをのぞかせて言った。
+153|八代|Phew... That was close. Too close. Thank you, Seven.|ふーっ……。助かったわ、セブン。ありがとう。
+154|セブン|Don't mention it.|なぁに。礼には及ばんよ。
+155||Seven stood over Ace, his breathing slow and heavy.|一宮のかたわらに立つセブン。^鼻息を荒げて彼は続けた。
+156|セブン|Just 1 punch ain't enough for this piece'a shit.|こいつには、殴っても殴っても殴り足りないぐらいの怨みがあるんでな。
+157|セブン|After what he did 9 years ago, I oughta rip 'im to pieces.|９年前のことを思えば、ズタズタに引き裂いてやりてえぐらいだ。
+158|セブン|But if a suspect can't talk, they ain't much good.|とはいえ……容疑者のくちが利けなくなっちまっちゃあ意味がねえ。
+159|セブン|Once he's locked up in a cell, we're gonna have a little chat.|この続きは、留置所にぶち込んでからたっぷりさせてもらうことにするぜ。
+160|一宮|9 years ago? Ah, then you must be--|９年前……？　するとおまえは……あのときの……。
+161|セブン|Yeah, you finally figured it out. Dumbass.|ふんっ、やっと思い出したか、うすのろめ。
+162|一宮|Ugh...|くぅ……。
+163||Ace planted his hands on the floor and shook his head.|一宮は床に両手をついたまま、力なく首を振った。
+164|淳平|...|…………。
+165||Junpei walked toward him.⑳w120.⑳n|淳平は彼のもとに向かって、つかつかと歩み寄っていった。⑳w120.⑳n
+166||He stopped, and looked down at Ace, with pity on his face.|ぴたり……その前で足を止める。
+168|淳平|Ace...|一宮……。
+169|淳平|You killed Kubota, Nijisaki, and Musashidou didn't you?|窪田、虹崎、武蔵堂の３人を殺したのはおまえだな？　
+170|一宮|Wait...Nijisaki?|待て……。虹崎だって……？　
+171||He peered at Junpei, geniunely confused.|一宮がかすかに首をあげる。^淳平は答えた。
+172|淳平|Oh, right... You don't know yet.|ああ、そうか……。おまえはまだ知らないのか。
+173|淳平|All right. We'll just go through 'em in order then.|まあいい。時系列に則って順番に説明していくことにしよう。
+174|淳平|Let's start off with Kubota.|まずは窪田についてだ。
+175|淳平|You talked to Kubota and managed to convince him to go into door [5] alone.|おまえは窪田を言葉巧みに誘導し[５]の扉の先にひとりで入るよう仕向けた。
+176|淳平|You killed him without making it look like you killed him.|そして難なく、自分の手を汚さずに殺害に成功した。
+177|淳平|The way I figure it, you had 4 motives.|動機は４つだ。
+178|淳平|――1――|――１――
+179|淳平|In the Nonary Game, the number (9) is dangerous.|このノナリーゲームにおいて（９）番の存在は、他の者たちにとって脅威以外の何ものでもない。
+180|淳平|Whoever had the (9) bracelet could join whatever team they wanted.|（９）番は、いかなる組み合わせのチームとも組むことができるからな。
+181|淳平|Adding (9) to any number doesn't change the digital root.|どんな数字に（９）を足しても、最初の数字根は変わらない。
+182||1 + 9 = 10　→　1 + 0 = 1|１＋９＝１０　→　１＋０＝１
+183||2 + 9 = 11　→　1 + 1 = 2|２＋９＝１１　→　１＋１＝２
+184||3 + 9 = 12　→　1 + 2 = 3|３＋９＝１２　→　１＋２＝３
+185||...|…………。
+186|淳平|...Which means that number (9) could do whatever they wanted.|……つまり、（９）番はオールマイティな存在だってことだ。
+187|淳平|You wanted to remove that threat as soon as possible.|そこでおまえは、いずれ脅威となるであろう（９）番の存在を、序盤の段階で排除しておくことにしたんだ。
+188|淳平|――2――|――２――
+189|淳平|You wanted the number (9) bracelet for yourself...|同時におまえは、そのオールマイティな存在である（９）番のバングルを手に入れることによって、
+190|淳平|...So that you could make use of its power.|このゲームを有利に展開しようとたくらんだ。
+191|淳平|In fact, you ⑳f2.did⑳f0. use it in the murder of Nijisaki.|そうして手に入れた（９）番のバングルは、虹崎殺害時に実際に利用されることになったってわけだ。
+192|淳平|――3――|――３――
+193|淳平|Even if his number hadn't been (9), Kubota was a problem.|さらに番号うんぬんを抜きにしても、おまえにとって窪田の存在は邪魔だった。
+194|淳平|He knew your past. He knew what had happened 9 years before.|窪田はおまえの過去を……９年前に犯したあやまちを知っていたからだ。
+195|淳平|You needed to silence him before he told anyone.|そのことを他の者たちに告げられる前に、早めに抹殺しておく必要があった。
+196|淳平|――4――|――４――
+197|淳平|But last, and perhaps the most disturbing...|最後の動機はテストのため……。
+198|淳平|You used Kubota as a test. You wanted to know how serious this Nonary Game was. Was it truly life or death, or simply a harmless prank.|このノナリーゲームが本気なのか、単なる悪ふざけなのか、おまえはそれを確かめたいと思った。
+199|淳平|You convinced him to break the rules so you could see what would happen.|そこで窪田がルール違反を犯すように仕向け、その結果を見ることにしたんだ。
+200|淳平|That was why you killed Kubota, but he was only the 1st.|以上が、窪田殺害の動機になる。
+201|淳平|Next was Nijisaki.|次は虹崎についてだ。
+202|淳平|While everyone was off looking for the missing parts for the REDs...|みんなで手分けして、抜き取られたＲＥ"の基盤を捜索していたとき……
+203|淳平|You ran into Nijisaki near the big hospital room.|おまえは大病室で虹崎に会った。
+204|淳平|However, because of your prosopagnosia, you didn't realize he was Nijisaki.|しかし相貌失認症を患っているおまえは、そいつが虹崎だとは気づかなかった。
+205|淳平|Chiefly because, when you met him, he was dressed like Snake.|彼はそのときニルスの服を着ていた。
+206|淳平|That was why you thought Nijisaki was Snake.|だからおまえは、虹崎のことをニルスだと勘違いしてしまったんだ。
+207|一宮|N-No... That's not... That was Nijisaki?|そ、そんな……。あいつが……虹崎だって……？　
+208|一宮|Why... How did...|なぜだ……。どうして……。
+209|淳平|I'll get to that.|わけはあとで説明してやるよ。
+210|淳平|Anyway, you thought he was Snake.|とにかくおまえは、彼のことをニルスだと思い込んでいた。
+211|淳平|Snake was one of the kids in your experiment 9 years ago.|ニルスは９年前の実験の被験者だ。
+212|淳平|You remembered him because he was the blind kid.|目が見えないという特徴から、おまえはそのことに感づいた。
+213|淳平|But his presence made you think...|おまえは思った。
+214|淳平|"Snake was one of my subjects 9 years ago. He probably hates me."|『ニルスは９年前の被験者だ。おそらく私のことを怨んでいるに違いない』
+215|淳平|"But if that's true...why isn't he saying anything?"|『なのに、なぜあいつはなにも言ってこない……？』
+216|淳平|"Is he keeping quiet because he can't see?"|『目が見えないから、私のことに気づいていないのだろうか』
+217|淳平|"Or perhaps he's working with Zero to get revenge on me..."|『あるいはニルスはゼロの仲間かなにかで、私のことをたばかろうとしているのだろうか』
+218|淳平|"Whatever the reason, anyone who knows my past is a threat."|『いずれにせよ、私の過去を知っている人間がいるのは脅威だ』
+219|淳平|"Before he tries anything I need to get rid of him..."|『向こうがなにか仕掛けてくる前に、処分しておいたほうが無難だろう』……と。
+220|淳平|That was when you decided you had to kill him.|おまえは、さっそくそれを実行に移すことにした。
+221|淳平|The murder weapon was Kubota's bracelet.|そのときに使われたのが、さっきおまえが持っていた窪田のバングルだ。
+222|淳平|You just waved it over the RED...|おまえはそれをＲＥ"にかざし……
+223|淳平|...Verified your own number, and then grabbed Nijisaki's arm and forced it over the scanner panel.|続けて自分自身の認証をすませてから、最後に虹崎の腕をつかんで、強引にスキャナーパネルに押し当てた。
+224|淳平|Then...|そして…………
+225|淳平|When the door opened, you kicked him in.|開け放たれた[３]の扉の奥へと虹崎を蹴り込んだんだ。
+226|淳平|9 seconds later, the door closed.|その９秒後……扉は自動的に閉鎖。
+227|淳平|And then 81 seconds passed...|さらに８１秒が経って……
+228|淳平|And poor Nijisaki was dead.|虹崎はあわれ……帰らぬ人となったというわけだ。
+229||...|……………………。
+230||...|…………。
+231|一宮|Then you mean to say Snake is still alive...?|ということは、ニルスはまだ生きているということか……。
+232|ニルス２|Sorry to disappoint you, but I'm as good as new.|ああ、悪いがまだぴんぴんしてるよ。
+233|一宮|...|…………。
+234|ニルス２|Thank you for killing the wrong man, but I can't say I like knowing that you wanted me dead.|人違いで助かったとはいえ、ぼくを殺そうとしていたなんて気分が悪いね。
+235|ニルス２|Although to be honest, even if you hadn't tried to kill me...I would still hate you very much.|いや、そんなことがなかったとしても、あんたには煮えたぎるほどの怨みつらみがたまってるんだが……。
+236|一宮|Heh. Well, I wouldn't blame you...|ふっ、そりゃあそうだろうな……。
+237||Ace's self-derision was frustrating.|一宮は顔を伏せたまま、自嘲気味に笑った。
+239||...But Junpei kept his emotions in check, and continued.|淳平は込み上げてくるものをこらえながら、さらに淡々と語り続けた。
+240|淳平|Last but not least, let's talk about Musashidou's death.|最後だ。武蔵堂殺害の件について話そう。
+241|淳平|When Clover and I were investigating the chart room you came over to talk to me.|おまえは俺と四葉が海図室を調べているときに、俺のところへとやってきたな。
+242|淳平|Do you remember what you said?|あのときおまえはこう言った。
+243|一宮|"Oh a pocket watch Might I take a look at it?"|『懐中時計か……。ちょっと見せてもらえるかね？』
+244|淳平|I handed it to you, and you left the room.|俺はおまえに懐中時計を手渡した。そしておまえは部屋を出て行った。
+245|淳平|You had been in charge of the Nonary Project.|一宮。おまえはノナリープロジェクトの首謀者だ。
+246|淳平|Of course you would've known the solution to every puzzle.|部屋に散りばめられた仕掛けは熟知してるだろう。
+247|淳平|Which would mean that you also knew how to get out of the wheelhouse.|当然、どうすれば操舵室を出られるのかも、わかってたはずだ。
+248|淳平|All you had to do was place the watch in the indentation on the door to unlock it.|おまえは懐中時計の時刻を合わせて、扉の窪みに埋め込んだ。
+249|淳平|With the door open, you could enter the captain's quarters.|そして扉を開き、船長室へ……。
+250|淳平|Musashidou was there.|そこには武蔵堂がいた。
+251|淳平|Conveniently placed next to him was an ax that practically begged you to kill him with it.|そのかたわらには、殺してくれと言わんばかりに一挺の斧が……。
+252|淳平|You picked up that ax and buried the blade deep in the other man's chest.|おまえはそれをつかみ取ると、武蔵堂の胸めがけてまっすぐ振り下ろした。
+253|淳平|One blow was all it took.|……そうして、武蔵堂はまもなく息を引き取ることになった。
+254|淳平|Then you returned to the chart room as if nothing had happened.|その後、おまえは何食わぬ顔をして、ふたたび海図室に戻ってきた。
+255|一宮|"There was something I wanted to speak with you about Junpei. Could you come with me for a moment?"|『いや、ちょっと淳平くんに話があってね。きてもらえるかい？』
+256|淳平|I had no reason to say no, so I followed you to the wheelhouse.|俺はおまえに誘い出される形で、操舵室に向かった。
+257|淳平|When we stepped inside, remember how you slipped your hand into my vest?|部屋に入ると、おまえはいきなり俺のベストのポケットに手を突っ込んできたよな？　
+258|淳平|You pulled out a piece of paper, the one I used to cheat during the vote.|取り出して見せたものは１枚の紙切れ。俺が投票のときの小細工に使ったものだ。
+259|淳平|But that wasn't really what you were after.|だがおまえの本当の狙いはそんなものじゃあなかった。
+260|淳平|Your true purpose had been to slip the watch into my pocket.|おまえは紙切れを取り出すふりをして、こっそりと俺のポケットに懐中時計を忍ばせたんだ。
+261|淳平|It wasn't a very good plan. It had way too many holes, and someone saying the wrong thing could've brought it all down around you.|トリックだなんて言えないほどの、稚拙で穴だらけのアリバイ工作……。
+262|淳平|You must've been desperate...|よほど切羽詰ってたんだろうが……。
+263|淳平|But what made you willing to risk it all to do it...?|そこまでしておまえを狂気に駆り立てたものは一体なんなんだ……？　
+264|淳平|Ace...|なあ、一宮。
+265||That was the only thing Junpei hadn't been able to figure out.|淳平は一宮に向かってたずねた。
+266|淳平|Musashidou's murder is the only one I don't understand. You obviously did it, but...why?|この武蔵堂殺害の件だけ、動機がわからない。なぜ殺したんだ……？　
+267|一宮|Because of this...|これだよ……。
+268||Slowly, Ace reached down and pulled something out of his pocket.|一宮はポケットからなにかを取り出した。
+269||It was a folded piece of paper.|折りたたまれた１枚の紙切れ……。
+270|淳平|What's with the paper?|なんだよ、その紙切れは。
+271|一宮|...Just read it.|……読めばわかるさ。
+272|淳平|...|…………。
+273||Junpei took it and opened it.|淳平はそれを受け取り広げてみた。
+274|淳平|Let's see...|これは……
+275||This was what it said:|そこにはこう書かれていた。
+276|淳平|"Number (1)."|『バングルナンバー（１）番の者――』
+277|淳平|"There are 2 ways you might survive this ordeal."|『おまえが助かる道は２つある。』
+278|淳平|"The 1st is to win the [Nonary Game]."|『ひとつは、これから行なわれるゲーム――[ノナリーゲーム]の勝者となること。』
+279|淳平|"The 2nd is for you to confess your sins of 9 years past."|『もうひとつは、９年前におまえが犯したあやまちについて告白することだ。』
+280|淳平|"I have prepared a camera in the captain's quarters."|『船長室に１台のカメラを設置しておいた。』
+281|淳平|"The images captured by that camera will be streamed through a satellite and distributed across the world."|『そのカメラで撮られた映像は、衛星回線を通じて、全世界にストリーミング配信されるようになっている。』
+282|淳平|"Simply look into the camera and repent."|『そこに向かって懺悔の言葉を吐くといい。』
+283|淳平|"Once you have confessed everything, I will release you from this ship."|『包み隠さずすべての真実を告げたなら、おまえをこの船から出してやろう。』
+284|淳平|"To make your confession more credible, I have left you a [witness] in the captain's quarters."|『告白に信憑性を与えるため、船長室にはひとりの[証人]も放り込んでおいた。』
+285|淳平|"Perhaps he will confess with you."|『彼にもあわせて証言をしてもらうといいだろう。』
+286|淳平|"The decision is yours. Do as you please."|『どちらの道を選ぶのも、おまえの自由だ。好きにしたまえ。』
+287|淳平|"――Zero――"|『――ゼロ――』
+288|淳平|...|………………。
+289|一宮|When I awoke in that room on D Deck...|"デッキの船室で目覚めたときに、気づいたのだ。
+290|一宮|I found that in my pocket.|その紙切れが、コートのポケットに入っていることに……。
+291|淳平|...|…………。
+292|一宮|That was why I chose door [1] when we voted.|だから私は、投票のときに[１]の扉を選んだんだよ。
+293|一宮|If I went through that door, I knew I could get to the captain's quarters.|その先に船長室があることはわかっていたからね。
+294|一宮|As you said, I knew how to enter the wheelhouse.|きみが言ったとおり、操舵室の扉の開き方も知っていた。
+295|一宮|My plan was to find the pocket watch before anyone else.|うまくいけば、誰よりも先に懐中時計を見つけることができるだろう……。
+296|一宮|If I could, then my alibi would be set. ^At least, that was the plan...|そうすれば、どうにかアリバイ工作も可能だ。^……そう思っていた。
+297|一宮|Unfortunately for me, you got to it first.|ところがきみに先を越されてしまった。
+298|一宮|That sleight of hand was the best I could manage on short notice.|あのすり替えは、苦肉の策だったんだよ。
+299|淳平|You meant to kill him from the beginning, then? Musashidou, I mean.|その言い方からすると、最初から殺すつもりだったんだな？　武蔵堂を……。
+300|一宮|I only knew Musashidou was the "witness" after I reached the captain's quarters.|あれが武蔵堂だとわかったのは、船長室に入ってからだ。
+301|一宮|I asked him...and he answered.|たずねたら……そう答えた。
+302|一宮|He seemed groggy. Perhaps he had only just awoken from sedation.|どうやら麻酔薬を打たれていたらしく、意識は朦朧としていたがね。
+303|一宮|I suppose Nijisaki was in much the same state. He seemed confused and disoriented when I encountered him.|虹崎のときもそうだった。奴も魂が抜けたようにぼんやりとしていて……。
+304|淳平|...|…………。
+305|一宮|But yes, you are correct. I intended to kill him from the beginning, even though I didn't know who he was.|まあ、だがとにかく『最初から殺すつもりだった』というのは正解だよ。
+306|一宮|I proceeded to the captain's quarters in order to remove this so-called [witness].|[証人]とやらを始末するために、私は船長室に赴いたんだ。
+307||Ace had confessed everything. ^What energy he had left him with the truth, and he sagged on his knees.|一宮は洗いざらいすべてを告白した。^まるで土下座でもするようにこうべを垂れて……。
+308||Although he had confessed, his sins were not forgiven.|だがもちろん、そんな態度を示したところで、彼の犯した数々の罪が許されるわけではなかった。
+309|淳平|...|………………。
+310||Junpei felt revulsion for the pathetic man on the floor near his feet.|淳平は足もとにひれ伏した卑屈な男に、激しい嫌悪感を覚えた。
+311||But in among the revulsion was a hint of pity.|しかし同時に、心の片隅には、ほんのわずかな憐憫の情も抱いていた。
+312||After all... Ace had not been the only person who murdered those 3 men.|なぜなら……本当の意味で３人を殺害したのは一宮ではないからだ。
+313||Junpei spoke quietly.|淳平は静かに言った。
+314|淳平|Ace... You've figured it out, haven't you?|一宮……。おまえはもう気づいてるんだろ？　
+315|淳平|You were being manipulated.|自分はただ、いいように操られてただけだってことに……。
+316|一宮|Yes. So it would seem.|ああ……。どうやらそのようだな。
+317|一宮|I was little more than a puppet, in many ways.|私はただの傀儡……クグツに過ぎなかったらしい。
+318|一宮|Everywhere I went, everything was already prepared.|私が現場に足を運んだときには、すべてのお膳立てが整っていた。
+319|一宮|The REDs in the large hospital room were dismantled. Nijisaki was dressed like Snake.|大病室のＲＥ"には基盤が挿し込まれ、虹崎にはニルスの服が着せられていた。
+320|一宮|There was an ax in the captain's quarters. Musashidou was delirious from the anesthetic, so he couldn't fight back.|船長室には殺せと言わんばかりに斧が放置されていて、そこにいた武蔵堂には、抵抗できぬよう麻酔薬が打たれていた。
+321|一宮|...Nijisaki as well. In retrospect, I can't understand how I could have fallen into such a simple trap.|……虹崎にもだ。今思えば、どうしてそんなわかりやすい罠に嵌まってしまったのかと自分でもあきれるほどだよ。
+322|一宮|But yes... Yes, this was a trap.|そう……。これは罠だったんだ。
+323|一宮|It was Zero's trap, and I fell for it, hook, line, and sinker. I did everything he wanted me to do.|私はまんまとゼロの術中にはまり、見事に踊らされてしまったんだ。
+324|淳平|Yeah.|ああ、そうらしいな。
+325|淳平|By manipulating you, Zero was able to kill 3 people and keep the blood off his own hands.|ゼロは一宮を操ることによって、自分の手をまったく汚さずに３つの殺人をやってのけた。
+326|淳平|All of this was revenge for what happened 9 years ago.|すべては９年前の復讐のために……。
+327|淳平|That's why this Nonary Game happened.|今回のこのノナリーゲームは、そのために仕組まれたものだったんだ。
+328|淳平|Am I right...^Santa?|なあ、そうだろ……？　^サンタ。
+329||Junpei looked over at Santa.|床にうずくまっていたサンタ……。
+330||As Junpei spoke, he stood up, his legs still shaky.|淳平が問いかけると、彼はよろよろと身を起こして言った。
+331|サンタ|Huh...? What the hell are you talkin' about? I don't know any--|あ……？　なんのことだ……？　知らねえな……。
+332|セブン|Ain't no point tryin' to play dumb anymore, Santa. ^Actually, I guess I should call you [Aoi Kurashiki], huh?|とぼけても無駄だ。サンタ――。^いや[倉式葵（アオイ）]
+333||Seven's face was sad as he spoke.|セブンが悲しげな表情を浮かべて続ける。

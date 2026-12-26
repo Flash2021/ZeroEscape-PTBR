@@ -1,0 +1,320 @@
+0||One hemisphere of this capsule is transparent. ^The protrusion can be used to retrieve DNA gel.|半分が透明になったカプセルだ。突起の先端からDNAの集合体を吸引することができる。
+2|Dio|The inside of this thing is probably a vacuum.|こいつの中はきっと真空になってるんだな。
+3|Dio|I'm guessing the tip is made out of some sort of memory alloy.|で、突起の先端部分には形状記憶合金かなにかが使われてるんだ。
+4|Dio|That's how it was able to just suck up that DNA gel from the beaker.|だからさっきこいつをビーカーの液体に挿し込んだだけで、DNAの集合体を吸い取ることができたんだと思う。
+5|Dio|The tip popped open when it sensed the difference in temperature, and the pressure differential sucked all of the gel into the capsule.|温度差で先端部分の吸入口がパカッと開いて、あとは気圧の関係でDNAたちが、
+8|Dio|Don't you think it's kind of weird that there's one capsule left over, though?|ところで、空のカプセルが１個余ってるって、なんかおかしいよな？
+9|Dio|Maybe there's some more DNA we can collect with it.|こいつにも……さっきと同じようにDNAを吸わせるんじゃないのか？
+10||One hemisphere of this capsule is transparent. ^Maybe I'm supposed to collect DNA with it.|半分が透明になったカプセルだ。この中にもDNAを入れるのだろうか？
+11|Sig|It looks like a ball.|球形のカプセルだな。
+12|Clo|There isn't anything in it.|中にはなにも入ってないね。
+13|Sig|Do you think we're supposed to stick this metal part into something?|金属製の突起がついてるが、どこかに挿し込むのか？
+14||One hemisphere of this capsule is transparent. ^It's empty.|半分が透明になったカプセル……。中にはなにも入っていない。
+15|Clo|It's empty, right?|このカプセル、なにも入ってないよね？
+16|Clo|Then don't you think maybe we're supposed to put something in it?|なにも入ってないってことは『この中になにかを入れろ』ってことなんじゃないかなぁ？
+17||An empty capsule. ^Am I supposed to fill it with something?|【空のカプセル】だ。この中になにかを入れるのか？
+18||A small capsule. Half of it is red. ^It has some sort of metal protrusion.|半分が赤く染まった球形のカプセル。一部に金属製の突起がついている。
+20|Dio|Hey, Sigma. How about putting that thing in here?|なあシグマ、このカプセルなんだが、あそこに挿してみたらどうだ？
+21|Dio|It looks like these holes are just the right size...|形も大きさも、あの穴にぴったりだと思うんだが……。
+22||A small capsule. Half of it is red.|半分が赤く染まった球形のカプセル。
+23||Dio thinks it would fit into those holes perfectly...|ディオは『あの穴にぴったりだと思う』と言っていたが。
+24||A small capsule. Half of it is blue. ^It has some sort of metal protrusion.|半分が青く染まった球形のカプセル。一部に金属製の突起がついている。
+26|Clo|This is what came out of Duke Hoppington's tummy...?|これ、ぴょん太郎のお腹から出て来たやつだよね……？
+27|Sig|Y-Yeah...|あ、ああ……。
+28|Clo|Then...could his soul be in here...?|ってことは、ぴょん太郎の魂が詰まってるかもしれないんだ……。
+29|Sig|O-Oh jeez... I didn't think of that...|そ、そうかな……？
+30|Clo|Uwaaaa... Duke Hoppington...|ううっ、ぴょん太郎……。
+31|Clo|You were taken too soon...|ぴょん太郎……。
+32|Clo|Baron Hoppingtoooooon!|ぴょん次郎ぉぉぉ――――っ！！！
+33|Sig|Oh, was there a regime change?|あ、名前変わった……。
+35||A small capsule. Half of it is green. ^It has some sort of metal protrusion.|半分が緑色に染まった球形のカプセル。一部に金属製の突起がついている。
+37|Clo|Why don't you try sticking that in over here?|ねえシグマ、このカプセル、あそこに挿してみたらどう？
+38|Clo|I mean, not _here_ here, okay?|あ、あそこって言っても、いわゆるアソコのことじゃないから誤解しないでね？
+39|Sig|I get it!|しねえよっ！
+40|Clo|Just put it in the hole!|私が言ったあそこっていうのはあの穴のこと！
+41|Sig|You're making it worse...|余計にあれな感じになったぞ……。
+42|Clo|Whatever. I'm pretty sure this is where it goes, though.|とにかくこれ、形的にも大きさ的にも、あの穴にぴったりだと思うんだよね。
+43||A small capsule. Half of it is green.|半分が緑色に染まった球形のカプセル。
+44||Clover seems pretty sure it goes here.|四葉は『あの穴にぴったりだと思う』と言っていたが。
+45||A small capsule. Half of it is yellow. ^It has some sort of metal protrusion.|半分が黄色に染まった球形のカプセル。一部に金属製の突起がついている。
+49||A cylinder full of seeds. ^They're round and striped.|ビン詰めにされた植物の種子だ。球形にシマ模様が入っている。
+51|Clo|Wow, this thing's full of nuts. ^They look yummy.|うわぁ～、ナッツがいっぱい入ってる。美味しそうだね。
+52|Sig|They're not nuts. ^They're seeds.|これはナッツじゃない。植物のタネだ。
+53|Clo|Nuts are seeds too, you know.|ナッツだって植物のタネじゃん。
+54|Sig|Uh, I guess...|確かにそうだが……。
+55|Clo|Why don't you try one?|シグマ、食べてみたら？
+56|Sig|No thanks. ^I don't want one of them to take root in my stomach.|悪いが遠慮しとく。ヘソから芽が生えてきたりしたらたまらないからな。
+58||A cylinder full of seeds. ^They're thin and have stripes.|ビン詰めにされた植物の種子だ。細長い形にシマ模様が入っている。
+62||A cylinder full of seeds. ^They're round and don't have any markings.|ビン詰めにされた植物の種子だ。球形で模様などはついていない。
+64|Clo|Demons begone!|鬼はぁ～外！福はぁ～内！
+65|Sig|Stop throwing them around like that! ^They're not roasted soy beans!|撒くな撒くな！こいつは炒った大豆じゃない！
+66|Sig|Besides, today's not Setsubun. ^Well, probably not.|ついでに言っておくと今日は節分でもない。たぶんな。
+67|Clo|You know about Japanese culture, huh?|シグマって、日本の文化にも詳しいんだね？
+68|Sig|One of my friends at school is a Japanese exchange student, so I've picked up a little bit.|大学に日本人の留学生がいてな、そいつからいろいろと教えてもらったんだよ。
+70||A cylinder full of seeds. ^They're thin and don't have any markings.|ビン詰めにされた植物の種子だ。細長い形で模様などはついていない。
+72|Clo|Oh wow!|あ、これは……！
+74|Clo|Thes are the same shape as the ships the Nibiru aliens fly!|ニビル星人が乗ってる葉巻型UFOと同じ形だ！
+75|Sig|That's some imagination you got there...|すごい発想力だな、おまえ……。
+77||A cylinder full of seeds. ^They're round. One half is colored and the other isn't.|ビン詰めにされた植物の種子だ。球形で色が半々に分かれている。
+79|Dio|Hmm... ^I wonder if these seeds have something to do with those colored liquids...|うーむ、植物のタネか……。あの色のついた液体となにか関係がありそうだが……。
+80|Sig|Huh? ^You say something?|え？なにか言ったか？
+81|Dio|Nope. ^Just talking to myself.|いや、なんでもない。ただのひとり言だ。
+82||A cylinder full of seeds. ^They're round. On half is colored and the other isn't.|ビン詰めにされた植物の種子だ。球形で色が半々に分かれている。
+83||Dio seemed to think they might have something to do with the colored liquids...|ディオは『色のついた液体となにか関係がありそうだ』とつぶやいていたようだが……。
+84|Sig|What the hell is this? ^A dead spider?|なんだ、こりゃ……？クモの死骸か……？
+85|Clo|Maybe it's a fake beard.|誰かの付けヒゲじゃない？
+86|Sig|Have you ever seen a person with a beard like this?|おまえはこんなヒゲを生やした奴を見たことがあるのか？
+87|Clo|Yeah, my grandpa had one.|うちのおじいちゃんはこんなヒゲだったよ？
+89|Dio|It looks like a root. ^It's probably some kind of preserved specimen.|こいつはたぶん植物の根っこだ。おそらくそれを標本にしたものだろう。
+90||A plant root.|植物の根っこだ。
+91|Dio|Why don't you stick this root in the mixer?|なあシグマ、この根っこ、あの装置の中に入れてみたらどうだ？
+92|Dio|Crush it all up and see what happens.|装置の中に入れて、ぐちゃぐちゃにしてみるんだよ。
+93|Dio|Maybe that'll get us somewhere.|そうしたらなにか進展があるかもしれないぞ？
+94||A root. ^Maybe I should try putting it in the mixer.|植物の根っこだ。ディオの言ったとおりぐちゃぐちゃにしてみるか……。
+95|Clo|*Sip* ^This is saline solution!|ペロッ……。これは食塩水！
+96|Sig|What the hell, Clover?! ^What if that had been poison or something?!|おまえ、無茶なことするなよ！もしも体に危険な物だったらどうするんだ！
+97|Clo|He he. You worry too much. ^I just pretended to drink it.|ふふふっ、大丈夫だよ。なめるふりしただけだから。
+98|Sig|Then how do you know it's saline solution?|だったらどうして食塩水だと……？
+99|Clo|It says on the underside of the lid, silly.|ふたの裏側に書いてあったの。食塩水って。
+100||Saline solution.|食塩水だ。
+101||Saline solution. ^Maybe I'm supposed to pour it into something...?|食塩水だ。どこかに注ぐのだろうか？
+103|Clo|It's a scalper.|オスだね。
+104|Sig|...What?|は……？
+105|Clo|Sorry. ^It's a scalpel.|間違えた。メスだ。
+107||A scalpel.|メスだ。
+108||A scalpel. ^As anyone with a brain knows, it's a tool used for surgery and dissection.|メスだ。言うまでもなく、手術や【解剖】などをするときに使う道具だ。
+110|Clo|Look, it's Lord Hoppington.|ぴょん太郎だよ。
+111|Sig|Don't give it a name.|勝手に名前をつけるな。
+112|Clo|Aww... It looks like he's dead...|かわいそうに、死んでるみたいだね……。
+113|Sig|Yeah, he's probably been preserved.|ああ、標本なんだろうな、たぶん。
+114|Clo|I think the liquid inside is ethanol.|中に入ってる液体って、エタノールかな？
+115|Sig|How do you know?|どうしてわかる？
+116|Clo|The smell.|匂いで。
+117|Sig|Really?|匂い？
+118|Clo|Yeah, it smells like disinfectant, right?|ほら、消毒薬と同じ匂いがするでしょう？
+119|Clo|And besides, scientists preserve stuff in ethanol all the time.|それに、標本をエタノール漬けにするのは珍しいことじゃないし……。
+120|Sig|A preserved frog, huh...|うーむ、エタノール漬けになったカエルの標本か。
+121|Dio|Hey, wasn't that thing you found called "Steps for dissecting a frog"?|そう言えば、さっき手に入れた資料のタイトル――【カエルの解剖手順】ってなってたよな？
+122|Dio|I'd say it's pretty clear what we're supposed to do next, wouldn't you?|このタイトルがそのまんま、次になすべきことを表わしてるような気がするが……。
+123||A frog preserved in ethanol. ^Chances are the "Steps for dissecting a frog" that I found are related to it somehow.|エタノール漬けになったカエルの標本。手に入れた資料【カエルの解剖手順】となにか関係がありそうだ。
+124|Sig|So what're we supposed to do with this frog?|んで、どうすりゃいいんだろうな、このカエル。
+125|Clo|You mean with Lord Hoppington.|ぴょん太郎だって。
+126|Sig|I don't care what you named it!|どっちでもいい！
+127|Clo|We probably need to find more clues.|なにか手がかりが必要みたいだね。
+128||I've got a dead frog, but I don't know what to do with it. ^Just like Easter 2020...|カエルの標本を手に入れたが、これをどうすればいいのかがわからない。
+129||Right now I should be looking for more clues.|とりあえず手がかりを探そう。
+130|Dio|A tank that collects liquid waste.|廃液タンクだ。
+131|Dio|Right now it's full of the ethanol that the frog was in.|中にはカエルの標本ビンに詰め込まれてた【エタノール】が入ってる。
+132|Sig|Hmm...|うーむ……【エタノール】の入った廃液タンクか。
+133|Dio|...Hey, remember those DNA extraction instructions? Didn't they say something about ethanol?|そう言えば、さっき手に入れた資料――【DNA抽出実験マニュアル】に、
+135||A tank full of ethanol.|【エタノール】の入った廃液タンク。
+136||The DNA extraction instructions we found might have mentioned ethanol...|手に入れた資料【DNA抽出実験マニュアル】となにか関係がありそうだ。
+137|Clo|It looks kind of like a box with a funeral urn on it.|なんだか骨壷の入った箱みたいだね。
+138|Sig|Whoa, that's...kinda dark.|縁起でもないこと言うな。
+139|Clo|Well, what's inside is eternal, right?|でも中に入ってるのは『永遠』でしょ？
+140|Sig|Heh. Okay, that's actually pretty good.|ふっ、なかなか上手いことを言うじゃないか。
+141|Sig|But it's "ethanol," not "eternal."|まあ、実際に入ってるのは『エターナル』じゃなくて『エタノール』だけどな。
+142|Clo|So what're you gonna do with it?|で、どうするつもりなの、これ……？
+144|Clo|Are you serious?!|ちょ、ちょっと待って！
+145|Clo|You picked up this huge thing just for...for...for fun?!|もしかして、目的もわからずにこんな巨大なものを手に入れたって言うの！？
+146|Sig|I thought it might come in handy somehow...|あ、ああ、なにか使い道があるんじゃないかと思って……。
+147||I took the tank filled with ethanol, but now I don't know what to do with it.|とりあえず【エタノール】の入った廃液タンクを手に入れてみたが、これをどうすればいいのかがわからない。
+148||Maybe I should look for some clues.|まずは手がかりを探そう。
+150||I think I can leave these alone now.|もうハンドルを操作する必要はなさそうだ。
+151|Sig|Man, look at all these pipes...|パイプが張りめぐらされてるな。
+152|Dio|I think they run down to the beakers underneath.|パイプの先端は、下にあるビーカーのところにつながってるみたいだな。
+153|Clo|There are handles where the pipes meet.|パイプの途中にはハンドルがついてるね。
+154|Clo|If you turn the handle right, the liquid goes right...|右にひねると、液体が右に……
+155|Clo|And if you turn it left, the liquid goes left.|左にひねると、液体が左に……
+156|Clo|So maybe if you put it in the middle, half goes to the left and half goes to the right?|真ん中にすると、液体が、左右半々に分かれて流れていくんじゃないかな？
+157|Sig|What is this liquid then?|その液体っていうのは？
+158|Clo|Ummm... ^Probably water.|えーと、うんと……たぶん水だと思う。パイプの先端のところに水滴がついてるから。
+159|Sig|What do the numbers mean?|上に表示されてる数字はなんだ？
+160|Dio|Are they supposed to indicate the amount of water that flows out of each pipe?|流れる水の量を表わしてるんじゃないか？
+161|Dio|There aren't any units, but it looks like 80 somethings of water come out of the center pipe...|単位は不明だが、中央のパイプからは【80】の水が、左と右のパイプからはそれぞれ【40】の水が、
+162|Dio|And then each pipe after the split gets 40.|流れるようになってるんだと思う。
+163|Sig|So we're supposed to regulate the flow of water with the handles so that each beaker gets the correct amount.|その流れをハンドルで調節して、ビーカーに定まった量の水を注げばいいってわけか。
+164|Dio|Yeah.|うむ。
+165|Sig|How do we get the water to come out in the first place, though?|ところで、そもそもその水はどうやって流し始めればいいんだろう？
+166|Clo|I think you probably just pull that lever over there on the right. ^Like this...|右側に取りつけられてるレバーみたいなやつを下げるんじゃない？こんなふうに……。
+167|Sig|Okay, let's give it a shot.|よし、やってみよう。
+168|Sig|We've poured the water into the beakers, and all the lights are green.|ビーカーに水が注がれて、ランプが緑色になったぞ。
+169|Clo|You did it!|大正解ってやつだね！
+170|Sig|Huh... ^I don't get this.|うーん、わからん……。
+171|Clo|Well, we don't know how much water's supposed to go into each beaker.|そもそも『どのビーカーにどれだけの量の水を注げばいいのか』がわからないよね。
+172|Dio|So you're saying we need to look for more clues?|手がかりが足りないってことじゃないか？
+173||It seems like we don't have enough clues to solve this yet. ^I should keep looking.|どうやら手がかりが足りないようだ。もう少し室内を調べてみよう。
+174|Sig|Damn, this is tough.|うーむ、難しい……。
+175||What the hell am I supposed to do here?|まいったな……。一体どうすりゃいいんだ？
+176|Dio|Did you take a look at that binder we found?|おまえ、見つけた資料には目を通したのか？
+177|Dio|The "Hydroponics Research: 1" one?|【植物培養液研究資料：１】ってやつだ。
+178|Dio|It had a part on preparation, I think.|その【準備１】のところには……
+179|Dio|"Prepare the five different hydroponic fluids. ^Dilute with water to a ratio of 1 part fluid, 10 parts water."|『５種類の培養液を用意する。すべての原液を【10倍の水で薄める】こと』
+180|Dio|"Note: Each fluid has a distinctive color." ^...Or something like that.|『※原液にはそれぞれ色がついている』って書いてあったはず。
+181|Dio|Anyway, the stuff in these beakers is obviously the undiluted liquid.|その原液ってやつが、下のところにあるビーカーに入った液体であることは間違いないだろう。
+182|Dio|I'm guessing the numbers on them represent the amount of liquid.|そしてビーカーの背後に表示されている１桁の数字が、その原液の量を表わしてるんだと思う。
+183|Dio|You get what I'm saying?|だとすると……？
+184|Sig|I need to pour ten times that amount of water into each one, right?|５種類のビーカーの液体に、その10倍の量の水をそれぞれ注いでやればいいのか。
+185|Sig|So the one with a 3 needs 30 units of water, the one with a 2 needs 20 units, and so on.|３と表示されているところには【30】の水を、２と表示されているところには【20】の水を……。
+186|Dio|Yeah, that's the idea.|まあ、そういうこった。
+187|Dio|Why don't you start with the one on the left?|なあシグマ、まずは一番左端のほうから考えていこうじゃないか。
+188|Dio|How much water do you need to add to the red liquid?|赤い原液が入ったビーカー、そこにはどれぐらいの量の水を注げばいい？
+189|Sig|30 units.|【30】だ。
+190|Dio|So which way do you turn the lever underneath the 40?|じゃあ一番左端の【40】――その真下にあるハンドルはどちらにひねればいいことになる？
+191|Sig|Well, left is no good. ^That would pour all 40 units into the red liquid.|左はダメだ。【40】が全部ダイレクトに赤い原液の中に注がれることになっちまうからな。
+192|Sig|You gonna turn it to the right, then?|すると右なのか？
+193|Sig|No, that's no good either. If I turned it to the right, the red liquid wouldn't get any water.|いや、右にひねっても、次のハンドル操作で赤い原液のほうに流せる水の量は……
+194|Sig|I guess my options are 40, 20, or nothing.|【40】か【20】か【０】のいずれかしかない。
+195|Sig|If that's the case, then putting the lever in the middle is the only way to do it.|よって最初のハンドル操作は、真ん中でほぼ決まりだろうと推測できることになる。
+196|Sig|Then the red liquid would get 20 units of water.|すると左端のパイプを通って赤い原液のところに流れてくる水の量は【40】の半分の【20】ということに……。
+197|Sig|...But then I'm still short by 10.|まだダメだ。【10】足りない。
+198|Sig|Although if I take half of the _other_ 20, then that would be ten...|そこでさっき右側に分かれて流れていった【20】の水を、さらに半分にして赤い原液のほうに注げば……。
+199|Dio|Mm-hm. ^That'd made 30.|ふむ。合計で【30】になるな。
+200|Dio|So what does that mean?|ということは……？
+201|Sig|Well, that the lever below the 40 and the one below and to the right of that one both need to be in the middle.|左上の【40】の直下、およびその右下にあるハンドルの向きは、両方とも【真ん中】で確定ってことになるな。
+202|Dio|All right, we know the two left-most levers need to be in the middle.|シグマ、左上のハンドルと、その右下にあるハンドルの向きが【真ん中】で確定ってことは、さっき判明したはず。
+203|Dio|If that's the case, how much of the 40 from the left source will be going to the yellow liquid?|すると黄色い原液が入ったビーカーには、左上の【40】を源とした水はどのぐらい流れ込んでくることになる？
+204|Sig|Half of half of 40 would be 10.|【40】の半分の半分で【10】だ。
+205|Dio|So how much more do you need?|足りないのは？
+206|Sig|20.|【20】……。
+207|Dio|So let's get that 20 from the 80 source.|じゃあ【80】のところから、足りない【20】を引っぱって来よう。
+208|Dio|How are we going to do that?|そうするにはどうすればいい？
+209|Sig|Well, we'll take half of 80...|【80】を半分の半分にすれば……。
+210|Dio|Yes. ^And...?|そうだな。ってことは？
+211|Sig|Both levels before the 80 will need to be in the middle.|【80】の真下にあるハンドルと、その左下にあるハンドルは、両方とも【真ん中】で確定ってことになるな。
+212|Sig|That means the green liquid will get 20, which is how much it needs.|こうすると、緑の原液に注がれる水の量も【20】になるから、規定の量と合うことに……。
+213|Dio|Okay, we know that both levers below the 80 source need to be in the middle.|シグマ……【80】の真下と、その左下にあるハンドルの向きが【真ん中】で確定ってことは、さっき判明したはず。
+214|Dio|If that's the case, how much water is the cyan beaker going to get?|すると水色の原液が入ったビーカーには【80】を源とした水はどのぐらい流れ込んでくることになる？
+215|Sig|Well, half of 80 is 40.|【80】の半分で【40】だ。
+216|Dio|How much more do you need?|足りないのは？
+217|Sig|10.|【10】……。
+218|Dio|Let's get that 10 from the 40 source.|じゃあ右上の【40】のところから、足りない【10】を引っぱって来よう。
+219|Dio|How should we go about doing that?|そうするにはどうすればいい？
+220|Sig|First we'd take half of 40...|【40】を半分の半分にすれば……。
+221|Dio|Right. ^And then...?|そうだな。ってことは？
+222|Sig|Both of the handles underneath the 40 source should be in the middle.|右上の【40】の直下、およびその左下にあるハンドルの向きは、両方とも【真ん中】で確定ってことになるな。
+223|Sig|That also means the blue liquid would get 30 units of water, which is what it needs.|こうすると、青の原液に注がれる水の量も【30】になるから、規定の量と合うことに……。
+224||I need to set all the levers to the middle, and then pull the large lever on the right.|すべてのハンドルを【真ん中：下向き】にして、右側に設置されているレバーを下げてみよう。
+225||That should do it...|そうすればきっと……。
+226||There's a large lever embedded in the wall.|壁にレバーが取りつけられている。
+227||The beakers. ^I don't need to mess with them anymore.|ビーカーが並んでいる。もう触らなくてもいいだろう。
+228|Clo|H-Hey, hold on.|ちょ、ちょっと待って、シグマ。
+229|Clo|Do you really think you've got enough seeds for that?|その植物の種子、ビーカーの中に入れようとしてるみたいだけど、まだ数が足りないんじゃない？
+230|Clo|I think that hydroponics research thing said something about needing five types of seeds...|【植物培養液研究資料：１】には『５種類のタネが必要』みたいなことが書いてあったよ？
+231||Five beakers full of hydroponic fluids diluted with water.|５つのビーカーに、水によって希釈された培養液らしきものが入っている。
+232||I need to gather five types of seeds before I can move to the next step.|資料によると、この先の手順へと進むためには『５種類のタネ』を集める必要があるみたいなのだが……。
+233|Dio|Are you trying to put those seeds into the beakers?|なあシグマ、もしかしてその植物の種子、ビーカーの中に入れようとしてるのか？
+234|Sig|Well, yeah...|あ、ああ、そうだが……。
+235|Dio|Why?|なぜ？どうして？
+236|Sig|Um...well...|それは……その……。
+237|Dio|Whoa, whoa, are you serious?|おいおい、理由もわからないままにそんな突飛な行動を取ろうとしてたのか、おまえは。
+238|Dio|What're you gonna do if you screw it up? ^You need to think things through, man.|勘弁してくれ。取り返しのつかないことになっちまったらどうするんだよ。
+239||These five beakers each have a liquid that's been diluted by water in them, but I don't know what to do next.|５つのビーカーに、水によって希釈された液体が入っているが、これからどうすればいいのかわからない。
+241|Clo|Hey... ^You remember that hydroponics thing you found?|ねえシグマ……【植物培養液研究資料：１】の【準備２】ってとこに、
+242|Clo|Didn't it say something about preparing five types of seeds?|『５種類の植物の種子を用意しろ』みたいなことが、書いてあったよね？
+243|Clo|You've got them all, right?|あれってもう、集め終わってるんじゃない？
+244|Sig|Yeah, I have two types of long seeds and three types of round seeds.|ああ、細長い種子２種・丸い種子３種、全部持ってるぞ。
+245|Clo|Then maybe you should put them in the beakers.|じゃあ、それをこのビーカーに使ってみたらどうかなぁ？
+246|Clo|If you just grab one of those seed containers you should be able to put them into one of the beakers.|どれでもいいから【タネの入ったビン】を握りしめた状態でビーカーのどれかに触ってみるの。
+248||Each beaker has hydroponic liquid in it that's been diluted with water.|５つのビーカーに水によって希釈された培養液らしきものが入っている。
+249||I should be able to put seeds into them...|【タネの入ったビン】を握りしめた状態で、このビーカーのうちのどれかに触れば……。
+250|Dio|What the hell are you doing? ^This isn't rocket science.|おい、シグマ、なにをしてやがる。さっさと次のステップに入ったらどうだ？
+251|Dio|Just follow the second step from the hydroponics research binder.|【植物培養液研究資料：１】の【準備２】に、次になすべきことが書いてあっただろうが。
+252||Each beaker has hydroponic liquid in it that's been diluted with water.|５つのビーカーの中に、水によって希釈された液体が入っている。
+253||Dio was saying something about the second step from the hydroponics research binder...|ディオは『植物培養液研究資料：１の準備２を読め』みたいなことを言っていたが……。
+254|Sig|I'm still not sure what any of this is, but it looks like I've got all these liquids diluted correctly.|なんだかよくわからんが、色のついた液体を薄めることができたぞ。
+255|Clo|So...what do we do now?|んで……これをどうすればいいんだろうね？
+258|Sig|I think we need more information.|なにか手がかりが必要だな。
+261|Clo|You know that hydroponics research thing we just found?|ねえシグマ、さっき見つけた【植物培養液研究資料：１】ってやつにさ、
+262|Clo|I think it said something about preparing different hydroponic fluids, and how they each had a different color.|『５種類の培養液を用意する。※原液にはそれぞれ色がついている』って書いてあったよね？
+263|Clo|Do you think it was talking about these?|ってことは、これがその【培養液の原液】ってやつなんじゃないかなぁ？
+264||The stuff in these five beakers appears to be undiluted hydroponic fluid.|５つのビーカーの中に【培養液の原液】らしきものが入っている。
+265||Apparently I need to dilute it with water...|資料によると、どうやらこれらを10倍の水で薄めなければならないようだが……。
+266|Clo|One, two... Five beakers!|ビーカーが５つあるね。
+267|Sig|And each liquid is a different color...|中には色のついた液体が入ってるな。
+268|Clo|They look tasty... Like syrup for snow cones!|カキ氷のシロップみたいで美味しそう。
+269|Clo|Why don't you taste one?|シグマ、飲んでみたら？
+270|Sig|Are you insane?! ^What if it's poison?!|アホ！毒物だったらどうするんだ！
+271|Clo|Then I'll give you CPR.|人工呼吸してあげる。
+272||On second thought, maybe I _will_ try one...|ちょっとだけ『飲んでみようかな』と俺は思った。
+273|Clo|Well, whatever they are we don't know what to do with them.|とにかく、これだけじゃどうすればいいのかさっぱりわからないね。
+274|Sig|So we need to look for more clues.|手がかりが足りないってことか。
+275||Five beakers with colored liquids in them. I have no idea what they're for.|５つのビーカーに色のついた液体が入っているが、これだけではどうすればいいのかわからない。
+276||I should be looking for more information.|とりあえず手がかりを探そう。
+277|Sig|I'm not sure what's going on, but here goes!|なんだかよくわからんが、とにかくやってみよう！
+278|Clo|You did it, Sigma! ^You've sown your seeds!|やったね、シグマ！タネ付け成功だよ！
+279|Sig|Don't...say that.|タネ付けって言うな。
+280|Clo|Huh? ^Why not?|え？どうして？
+281|Sig|Just...don't.|いや、なんとなく……。
+282|Dio|Quiet, you two. ^Look at this.|それよりも見ろ。右の穴のところ……なにかが転がり落ちてきたぞ。
+283|Clo|Oh...|赤い……
+284|Sig|A red capsule...?|カプセルか……？
+286|Sig|Huh. I don't get it.|うーん、わからん……。
+287|Sig|Which seed is supposed to go where?|どこにどのタネを入れればいいんだ？
+288|Clo|Are you sure you can just guess what you're supposed to do?|ねえシグマ、この仕掛けはこれ単体で解けるものなの？
+289|Clo|Maybe this puzzle has some rules or guidelines or something.|もしかして、なにかを参考にしながら解いていくものだったりとかしない？
+290||I don't know which seed is supposed to go in which beaker.|どのビーカーにどのタネを入れればいいのかわからない。
+291||Chances are I need some kind of instructions if I'm going to get anywhere.|やはり参考になる資料かなにかが必要なのだろうか？
+292|Clo|You know Sigma, I was thinking...|ねえシグマ、思ったんだけどさ、
+293|Clo|Maybe this all has something to do with that Hydroponics Research: 2 binder you found.|これってさっき手に入れた【植物培養液研究資料：２】ってやつと、なにか関係があるんじゃないかな？
+294||No good... ^I can't figure it out.|ダメだ……。わからん。
+295||Clover seems to think it has something to do with that Hydroponics Research: 2 thing...|四葉は『【植物培養液研究資料：２】と、なにか関係があるのではないか』と言っていたが……。
+296|Clo|Sigma... ^What did it say in the hyrdoponics thing?|シグマ……【植物培養液研究資料：２】には、なんて書いてあった？
+297|Sig|Uh...|えーと、まずは……
+298|Sig|"The long seeds failed to germinate in three of the fluids."|『細長い種子をすべての培養液に入れたところ、３つの培養液で発芽に失敗した』って書いてあったな。
+299|Sig|Then something like...|んで次は……
+300|Sig|"Round seeds in fluid B (yellow) and fluid D (cyan) also failed to germinate.|『球形の種子を培養液Ｂ【黄色】と培養液Ｄ【水色】に入れたが、いずれも発芽に失敗した』だったかな。
+301|Sig|After that—|さらにそのあとには―――
+302|Clo|Stop! ^I think that's enough for now.|ストップ！とりあえずそこまででいいや。
+303|Clo|Let's start with the round seeds. ^How many types are there?|まずは球形の種子について……。丸っこいタネって何種類あるんだっけ？
+304|Sig|Three. The unmarked ones, the ones that are half colored, and the ones with stripes on them.|無地のやつ、色が半々に分かれたやつ、シマ模様のやつ、/全部で３種類だ。
+305|Clo|So it sounds like when they put them into the yellow and cyan fluids they didn't grow, right?|その３種類のタネを【黄色】と【水色】の培養液に入れてみたけど、発芽に失敗したんだよね？
+306|Clo|What would that mean?|ってことは……？
+307|Sig|That they _should_ grow in the red, green, and blue fluids.|丸っこいタネは【赤・緑・青】のどれかで発芽するってことになるな。
+308|Clo|And what else?|逆に言うと……？
+309|Sig|That the two kinds of long seeds should grow in the yellow and cyan fluids.|２種類の細長いタネは【黄色】か【水色】の培養液で発芽することに……。
+310|Clo|Right. ^So why don't you give it another try?|うん。それじゃあもう一回やってみて？
+311|Clo|All right, let's think about this again. ^What was the third point in the research?|シグマ、さっきの続きね。例の資料の３つめにはなんて書いてあった？
+312|Sig|"None of the marked seeds germinated if put in fluid C (green)."|『模様のついた種子を培養液Ｃ【緑】に入れたところ、発芽に失敗した』
+313|Clo|Which seeds can sprout in the green fluid?|ところで、Ｃの【緑】の培養液で発芽する可能性があるタネは？
+314|Sig|The round ones, I think.|丸っこいタネのうちのどれかだったな。
+315|Clo|And how many of those were marked?|その中で模様がついてるのは何種類？
+316|Sig|Two of the types.|２種類だ。色が半々に分かれたやつと、シマ模様のやつ。
+317|Clo|So what does that mean?|ってことは……？
+318|Sig|That...the unmarked round seeds will germinate in the green fluid!|【緑】の培養液で発芽するのは――【無地の丸っこいタネ】か！
+319|Clo|Really? You still don't get it? ^All right, what was the fourth point in the research?|ちょ、ちょっとシグマ、まだわからないの？例の資料の４つめにはなんて書いてあった？
+320|Sig|"Unmarked seeds failed to germinate in fluid A (red) or fluid B (yellow)."|『無地の種子を培養液Ａ【赤】と培養液Ｂ【黄色】に入れたが、いずれも発芽に失敗した』
+321|Clo|How many types of unmarked seeds are there?|無地のタネは全部で何種類ある？
+322|Sig|Two. ^One each for the round and long seeds.|２種類だ。丸っこいのと、細長いの、それぞれにある。
+323|Clo|But we already know where to put the unmarked round seeds, right?|でも丸っこいほうの無地のタネは、もうどこに入れるか、決まっちゃってるよね？
+324|Sig|In the green fluid.|真ん中のＣ【緑】の培養液だったな。
+325|Clo|Right. So what about the long unmarked seeds?|じゃあ【細長いほうの無地のタネ】は？
+326|Sig|They can't go in A, B, D, or E, so...it would have to be D, the cyan one!|ＡＢＣＥはありえないから、Ｄ【水色】の培養液で決まりってわけか！
+327|Clo|Fig-ma! ^Get it together!|ヒグマ！いい加減にしてよ！
+328|Sig|It's Sigma. I'm not a fruit...|ヒグマじゃなくて、シグマなんだが……。
+329|Clo|Well you're about as smart as one!|でも知能は熊なみじゃん！
+330|Sig|Urgh...|むむっ……。
+331|Clo|What was the fifth point in the research binder?|例の資料の５つめにはなんて書いてあった？
+332|Sig|"When the striped seeds were put into fluid D (cyan) and fluid E (blue), only one failed to germinate."|『シマ模様の種子を培養液Ｄ【水色】と培養液Ｅ【青】に入れたところ、片方だけ発芽に失敗した』
+333|Clo|If it failed in one, that means it succeeded in the other, right?|片方だけ失敗したってことは、もう片方では成功したってことになるよね？
+334|Clo|But D already had long, unmarked seeds...|でもＤ【水色】のほうは、すでに【細長い無地のタネ】で埋まっちゃってるから……。
+335|Sig|So that means I need to put the round, striped seeds into E!|Ｅ【青】のほうに【丸っこいシマ模様のタネ】を入れればいいんだな！
+336|Clo|Hey, Newton, are you thinking this through _at all_?!|ねえツキノワグマ、ちゃんと考えてる？
+337|Sig|It's Sigma...|シグマだ……。
+338|Clo|You already know what goes in C, D, and E, so you've just got A and B left, right?|培養液ＣＤＥに入れるべきタネは、もう確定してるわけだから、残るはＡとＢだけってことになるでしょ？
+339|Clo|And—what a coincidence—you've only got two types of seeds left!|当然、残ってるタネの種類も２つだけ。
+340|Sig|The round seeds that are marked on one half, and the long seeds with stripes.|【色が半々になった丸っこいタネ】と【シマ模様の細長いタネ】だな。
+341|Clo|Yeah. ^This really shouldn't be hard.|うん。でもここで迷う必要なんてないよね？
+342|Clo|I mean, only the round seeds sprout in A, and only long seeds sprout in B...|だってＡでは丸っこいタネしか、Ｂでは細長いタネしか発芽しないわけだから……。
+343|Sig|Oh! I get it!|なるほど、そういうことか！
+344|Sig|I need to put the ones that are marked on one half into A, the red fluid...|するとＡ【赤】の培養液には【色が半々になった丸っこいタネ】を、
+345|Sig|And then put the striped ones into B, the yellow fluid!|Ｂ【黄色】の培養液には【シマ模様の細長いタネ】を、それぞれ入れればいいってわけだな！
+346||Clover and I finally figured it all out.|四葉とのやり取りから、次のことがわかった。
+347||The round seeds that are marked on one half go in the red fluid (A),¶the long, striped seeds go in the yellow fluid (B),|Ａ【赤】の培養液には【色が半々になった円形のタネ】を、/Ｂ【黄色】の培養液には【シマ模様の細長いタネ】を、
+348||the round, unmarked seeds go in the green fluid (C),¶the long, unmarked seeds go in the cyan fluid (D),|Ｃ【緑】の培養液には【無地の円形のタネ】を、/Ｄ【水色】の培養液には【無地の細長いタネ】を、
+349||and the round, striped seeds go in the blue fluid (E).|Ｅ【青】の培養液には【シマ模様の円形のタネ】を、/それぞれ入れればいいことになる。
+350||Okay, let's give it one more try!|さあ、もう一度やってみよう！
+351||A rectangular hole. ^It's empty now.|壁に四角い穴があいている。もうなにもない。
+352||There's a rectangular hole in the wall.|壁に四角い穴があいている。
+354|Clo|There's a hole in the wall. ^Are you gonna try and go in?|シグマ、壁に穴があいてるよ？入ってみたら？
+355|Sig|Of course not!|入れねえよ！

@@ -1,0 +1,102 @@
+407|HERO|It's not opening... ^Maybe those numbers on the back of the picture have something to do with this...▼|開かない・・。^写真の裏の数字と何か関係が・・？▼
+371|HERO|I wonder if I've got anything that might have a hint or something...▼|所持品の中に、何か手がかりになりそうなものはないだろうか。▼
+402|HERO|It's gonna be faster for me to look for clues. Plugging in random numbers is just gonna get me nowhere fast.▼|デタラメにやるより、何か手がかりを探そう。▼
+359|HERO|I just have to find the right number and turn the key. ^Then that briefcase should open.▼|番号を合わせて鍵をひねる。^そうすればトランクは開くだろう。▼
+353|HERO|I guess I'm probably gonna need a key for this lock before I can put in any numbers.▼|鍵穴に鍵を差し込まないと、数字は入力できないようになってるみたいだ。▼
+524|HERO|The number on the dial is [0101].▼|ダイヤルの数字は[０１０１]になっている。▼
+293|HERO|Does this one use the same trick as the blue briefcase?▼|青いトランクと同じ仕掛けなのか・・？▼
+351|HERO|I guess I'm going to need a key before I can put in any numbers.▼|鍵穴に鍵を差し込まないと、数字は入力できないようになってるみたいだ。▼
+575|HERO|This briefcase isn't opening. I've gotta figure out the right code first...▼|トランクは開かない。正しい暗証番号を入力しないと・・。▼
+252|HERO|All right, key acquired. Sure hope I can open that thing now...▼|鍵は見つけ出せたし、これで開けばいいのだが・・。▼
+642|HERO|Yup, this one's locked too, just like the blue briefcase.▼|青いトランクと同じく、これも鍵がかかっているようだ。▼
+229|HERO|A red briefcase. ^...Aaaand it's locked.▼|赤いトランクだ。^鍵がかかっていて開かない。▼
+346|HERO|I don't think I'm gonna be able to open this thing. ^I need to find a key first.▼|トランクはこじ開けられそうもない。^まずは鍵を探さないと。▼
+617|HERO|Well, it looks like random numbers won't open it. Surprise, surprise.▼|番号を合わせないと、トランクは開かないようになっているらしい。▼
+459|HERO|Once I've got the right number, all I've gotta do is turn the key and it'll pop right open.▼|正しい番号にしてから鍵をひねれば、トランクは開きそうだ。▼
+259|HERO|All right, let's stick that red key in there... ^It's not opening.▼|赤い鍵を差し込んでみる。^トランクは開かない。▼
+386|HERO|In fact... It's not doing anything at all.▼|が・・無反応というわけではなかった。▼
+126|HERO|...Well, all right, I take that back. I guess I can move the dial now.▼|隣のダイヤルが動くようになったらしい。▼
+493|HERO|So, it looks like I'm gonna have to put in the right numbers and then turn the key. I do that, this thing should pop right open.▼|暗証番号を合わせて、鍵をひねれば、トランクが開きそうだ。▼
+424|HERO|Let's give it a shot.▼|やってみよう。▼
+261|HERO|All right, this is the keyhole for the red briefcase. ^If I just stick the key in here...▼|赤いトランクの鍵穴だ。^ここに鍵を差し込めば、きっと・・。▼
+337|淳平|Huh? ^Hm, I guess this is the wrong key.▼|ん・・？　^この鍵じゃないのか。▼
+392|HERO|It looks like it's the right size, but I can't get it into the hole.▼|鍵の大きさは一致するが、穴に差し込むことができない。▼
+615|HERO|Well, if the blue key doesn't work...▼|青い鍵でダメなら・・。▼
+549|HERO|There's a small keyhole right next to the dial.▼|ダイヤルの横に小さな鍵穴が付いている。▼
+298|HERO|Doesn't look like there's anything else in the briefcase.▼|トランクの中にはもう何もない。▼
+395|HERO|It looks like there's something in this briefcase... ^Is this some kind of file?▼|トランクの中に何かが・・。^ファイルか・・？▼
+639|淳平|Yes! ^It opened!▼|うしっ！　^開いたぜ！▼
+430|HERO|Looks like there's something in here...▼|中に何か入っている。▼
+629|HERO|What is this...? ^A file...?▼|なんだろう・・？　^ファイルか・・？▼
+299|HERO|Doesn't matter what I do, this thing won't budge. ^Guess it's locked.▼|いくら開こうとしても開かない。^鍵がかかっている。▼
+388|HERO|Is this one just like the red briefcase?▼|さっきの赤いトランクと同じなのか？▼
+446|淳平|No dice... It's locked tight.▼|ダメだ・・。鍵がかかってて開かない。▼
+678|HERO|⑳C4[File screen]▼|⑳C4[file画面について]▼
+384|HERO|If you find any documents or notes during an escape, the information contained in them will be available on the file screen.▼|脱出パート中に資料を入手すると、file画面に情報が追加されます。▼
+469|HERO|Press ⑳TRIGHT@ to open the file screen.▼|file画面を開くには、⑳TRIGHT@を押してください。▼
+598|HERO|Touch [file] on the top right to open the file screen.▼|読んでみよう。▼
+257|HERO|All right, let's see what's in this file...▼|（　２ケタなら[十の位]と[一の位]の数を足す　）▼
+330|HERO|Hm... "[Digital root]"...▼|合計した値が１ケタになるまで、この計算を繰り返す。▼
+425|HERO|Let's see here...▼|最後に出た１ケタの値が[数字根]だ。▼
+278|HERO|Compute a [digital root] with the following steps:▼|～例～（６７８）の数字根は・・。▼
+316|HERO|First, add all the numbers in question to one another.▼|６＋７＋８＝２１　→　２＋１＝[３]▼
+383|HERO|If you end up with something greater than a single-digit number, add the digits to one another.▼|だから（６７８）の数字根は[３]になる。▼
+119|HERO|(For instance, if you have a double-digit number, add the number in the [tens place] to the number in the [ones place].)▼|～例～（１２３４）の数字根は・・。▼
+423|HERO|Keep adding digits in this manner until you have a single digit answer.▼|１＋２＋３＋４＝１０　→　１＋０＝[１]▼
+503|HERO|That final single digit is your [digital root].▼|だから（１２３４）の数字根は[１]になる。▼
+305|HERO|EX: The [digital root] of (678) would be...▼|
+135|HERO|6 + 7 + 8 = 21 → 2 + 1 = [3]▼|
+540|HERO|Therefore, the [digital root] of (678) is [3].▼|
+304|HERO|EX: The [digital root] of (1234) would be...▼|
+131|HERO|1 + 2 + 3 + 4 = 10 → 1 + 0 = [1]▼|
+539|HERO|Therefore, the [digital root] of (1234) is [1].▼|
+366|淳平|I see...▼|なるほど・・。▼
+488|淳平|So I just keep adding numbers until I get a single digit number.▼|最終的に１ケタになるまで、各ケタの数を足していけばいいわけか。▼
+125|HERO|...Oh. Looks like there's something on the back of this thing...▼|
+228|HERO|A notebook, a pen, a calculator...▼|
+121|HERO|...And a stack of [key cards]. Huh.▼|
+676|HERO|⑳C4[Calculator]▼|アイテムを手に持って怪しい所を調べると、反応に変化が現れます。▼
+467|HERO|Press ⑳TLEFT@ to open the calculator screen.▼|アイテムを次々と持ち替えて、気になる所を調べてみてください。▼
+509|HERO|The calculator can also calculate a [digital root], which will be important to the progression of the story.⑳C0▼|アイテムはアイコンをクリックするか、⑳TV@で簡単に切り替えることができます。⑳C0▼
+468|HERO|Press ⑳TLEFT@ to open the calculator screen.⑳C0▼|電卓画面は、⑳TLEFT@で呼び出すことができます。▼
+508|HERO|The calculator can also calculate a [digital root], which will be important to the progression of the story.▼|電卓画面は、⑳TLEFT@で呼び出すことができます。▼
+350|HERO|I guess I'm going to have to find the right 4 numbers...▼|４桁の暗証番号をそろえないと開かないらしい。▼
+254|淳平|All right, let's give this another try!▼|もう一度やってみるか！▼
+593|淳平|Time to give this another shot!▼|もう一度やってみよう！▼
+428|HERO|Looks like I've gotta put the key into the keyhole in order to enter a number.▼|鍵穴に鍵を差し込まないと、数字は入力できないようになってるみたいだ。▼
+523|HERO|The number on the dial is [0101]. ^This one's probably just like the red briefcase.▼|番号は[０１０１]になっている。^あの赤いトランクと同じだ。▼
+525|HERO|The number on the dial is [0101].^ I guess I need to put the key in the keyhole before I can enter any numbers on the dial.▼|番号は[０１０１]・・。^鍵を差し込まないと、ダイヤルはまわせないようだ。▼
+507|HERO|The briefcase won't open. I need to put in the right security code...▼|トランクは開かない。暗証番号を合わせないと・・。▼
+358|HERO|I hope this blue key works...▼|見つけた青い鍵が役に立つといいのだが・・。▼
+616|HERO|Well, it looks like it's the same as the red briefcase.▼|赤いトランクと同じ作りのようだが・・。▼
+220|HERO|A blue briefcase. ^It's locked. I can't get it open.▼|青いトランクだ。^鍵がかかっていて開かない。▼
+294|HERO|Doesn't look like I'm gonna be able to force it open. ^I should probably start looking for a key.▼|トランクはこじ開けられそうもない。^まずは鍵を探さないと。▼
+457|HERO|Okay, I've put the key in. ^Now I just need to enter the right numbers, and...▼|鍵はすでに差し込んである。^あとは番号を合わせれば、きっと・・。▼
+256|HERO|All right, let's see what happens if I put this blue key in the keyhole... ▼|青い鍵を鍵穴に差し込んでみた。^だがまわしても反応がない。▼
+120|HERO|...Aaaaand nothing.▼|どうやら隣の暗証番号をそろえないといけないらしい。▼
+352|HERO|I guess I'm gonna need some sort of code for the dial.▼|⑳C4[ミニゲームについて]▼
+543|HERO|There's a lock with a keyhole on the blue briefcase.▼|青いトランクの鍵穴だ。▼
+555|HERO|There's a [keyhole] on the [blue] briefcase.▼|[青い]トランクの[鍵穴]だ。▼
+394|HERO|It looks like the key is the right size, but I can't get it into the keyhole.▼|鍵の大きさは一致するが、穴に差し込むことはできない。▼
+325|HERO|Guess that means I need to find a different key, about this size...▼|ということは、同じ大きさの別の鍵が必要ってことか。▼
+381|HERO|If the red key doesn't work, then...▼|赤い鍵でダメということは・・。▼
+400|HERO|It's a small keyhole.▼|小さな鍵穴だ。▼
+377|HERO|If I want to open the briefcase, I need to fill it up with a key.▼|トランクを開くには、ここに鍵を差し込む必要がありそうだ。▼
+399|HERO|It's a pretty small keyhole. ^I need to find the key that goes to it.▼|小さな鍵穴だ。^ここに合う鍵を探そう。▼
+231|HERO|A screwdriverー, huh... ^Wonder why that's here...▼|左下に表示されているアイコンは、手に持っているアイテムを表します。▼
+579|HERO|This is the middle bunk of the bunk bed.▼|これはitem画面を閉じる時に選んでいたアイテムです。▼
+496|HERO|So, this is what a middle bunk looks like, huh...▼|アイテムを手に持って怪しい所を調べると、反応に変化が現れます。▼
+582|HERO|This is totally a stove. ^Nothing inside, though.▼|アイテムを次々と持ち替えて、気になる所を調べてみてください。▼
+622|HERO|Well, that solves the mystery of whether or not this stove has been used before...▼|アイテムはアイコンをクリックするか、⑳TV@で簡単に切り替えることができます。⑳C0▼
+631|HERO|What's this... It looks red...▼|アイテムは⑳TUP@で簡単に切り替えることができます。⑳C0▼
+401|HERO|It's an old stove.▼|item画面は⑳TY@で開くことができます。⑳C0▼
+577|HERO|This is the door to the stove.▼|アイテムは⑳TUP@で簡単に切り替えることができます。⑳C0▼
+618|HERO|Well, it opens easily enough. Sure wish the door to get out of here was that easy to open...▼|item画面は左上にある[item]にタッチすると開くことができます。▼
+450|HERO|Nothing in here.▼|アイテムはアイコンをタッチするか、⑳TUP@で簡単に切り替えることができます。⑳C0▼
+236|HERO|A...^key?▼|item画面は⑳TTRIANGLE@で開くことができます。⑳C0▼
+640|HERO|Yup, that's a key all right. A little blue one.▼|アイテムは⑳TUP@で簡単に切り替えることができます。⑳C0▼
+264|HERO|Anything in here...? ^ Well, looks like it's my lucky day.▼|
+416|HERO|I'm looking at a pot lid.▼|
+619|HERO|Well, let's see if there's anything in here... ^ Huh. Looks like there is...▼|
+636|HERO|Yeah, there's a little blue key in the bottom of this pot. Odd.▼|
+559|HERO|There's an old pot on top of the stove.▼|

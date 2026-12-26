@@ -1,0 +1,330 @@
+126|Um coquetel feito com a bebida SUN e o licor RED: ^um RED SUN.
+128|Um coquetel feito com a bebida MOON e o licor RED: ^um RED MOON.
+130|Um coquetel feito com a bebida ISLAND e o licor RED: ^um RED ISLAND.
+132|Um coquetel feito com a bebida OCEAN e o licor RED: ^um RED OCEAN.
+134|Um coquetel feito com a bebida PLANET e o licor RED: ^um RED PLANET.
+136|Um coquetel feito com a bebida SUN e o licor YELLOW: ^um YELLOW SUN.
+138|Um coquetel feito com a bebida MOON e o licor YELLOW: ^um YELLOW MOON.
+140|Um coquetel feito com a bebida ISLAND e o licor YELLOW: ^um YELLOW ISLAND.
+142|Um coquetel feito com a bebida OCEAN e o licor YELLOW: ^um YELLOW OCEAN.
+144|Um coquetel feito com a bebida PLANET e o licor YELLOW: ^um YELLOW PLANET.
+146|Um coquetel feito com a bebida SUN e o licor WHITE: ^um WHITE SUN.
+148|Um coquetel feito com a bebida MOON e o licor WHITE: ^um WHITE MOON.
+150|Um coquetel feito com a bebida ISLAND e o licor WHITE: ^um WHITE ISLAND.
+152|Um coquetel feito com a bebida OCEAN e o licor WHITE: ^um WHITE OCEAN.
+154|Um coquetel feito com a bebida PLANET e o licor WHITE: ^um WHITE PLANET.
+156|Um coquetel feito com a bebida SUN e o licor GREEN: ^um GREEN SUN.
+158|Um coquetel feito com a bebida MOON e o licor GREEN: ^um GREEN MOON.
+160|Um coquetel feito com a bebida ISLAND e o licor GREEN: ^um GREEN ISLAND.
+162|Um coquetel feito com a bebida OCEAN e o licor GREEN: ^um GREEN OCEAN.
+164|Um coquetel feito com a bebida PLANET e o licor GREEN: ^um GREEN PLANET.
+166|Um coquetel feito com a bebida SUN e o licor BLUE: ^um BLUE SUN.
+168|Um coquetel feito com a bebida MOON e o licor BLUE: ^um BLUE MOON.
+170|Um coquetel feito com a bebida ISLAND e o licor BLUE: ^um BLUE ISLAND.
+172|Um coquetel feito com a bebida OCEAN e o licor BLUE: ^um BLUE OCEAN.
+174|Um coquetel feito com a bebida PLANET e o licor BLUE: ^um BLUE PLANET.
+0|São umas placas de metal compridas e fininhas. A ponta é afiada.
+1|Será que são agulhas de alguma coisa? São duas...
+2|Parecem agulhas de alguma coisa. São duas.
+3|Isso não serão ponteiros de relógio?
+4|O curto é o das horas, e o comprido, o dos minutos...
+5|Entendi. ^Ponteiros de relógio, é...?
+6|Se isto forem ponteiros de relógio...
+7|A bebida do Sol... ^Talvez tenha tanto álcool que até pega fogo.
+8|Slurp... ^Parece uma delícia...
+9|Não vai beber!
+10|Uma garrafa de bebida. ^No rótulo tá escrito "SUN".
+13|A bebida da Lua. ^Lembra um pouco saquê...
+14|Slurp... ^Que água na boca...
+15|Não vai beber!
+16|Uma garrafa de bebida. ^No rótulo tá escrito "MOON".
+19|Hum, a bebida da ilha... ^Será a bebida típica de algum lugar?
+20|Slurp... ^Que interessante...
+21|Não vai beber!
+22|Uma garrafa de bebida. ^No rótulo tá escrito "ISLAND".
+25|Que gosto será que tem a bebida do oceano? ^Salgada ela não deve ser...
+26|Slurp... ^Quero provar...
+27|Não vai beber!
+28|Uma garrafa de bebida. ^No rótulo tá escrito "OCEAN".
+31|A bebida do planeta... ^Que nome diferente.
+32|Slurp... ^Vou acabar caindo em tentação...
+33|Não vai beber!
+34|Uma garrafa de bebida. ^No rótulo tá escrito "PLANET".
+37|É um licor vermelho.
+38|Que cor apaixonada. ^Talvez funcione na hora de conquistar uma garota...
+39|Luna, quer provar um pouco?
+40|Está na cara o que você quer!
+41|Uma garrafa de licor. ^No rótulo tá escrito "RED".
+44|Este é um licor amarelo.
+45|O amarelo é a cor que pede atenção, não é? Vamos continuar com cuidado.
+46|Uma garrafa de licor. ^No rótulo tá escrito "YELLOW".
+49|Será um licor branco?
+50|Branco lembra vestido de noiva. ^Eu também queria usar um...
+51|Então quer dizer que você é solteira, Luna?!
+52|S-Sigma-san, esse olhar dá medo...
+53|Uma garrafa de licor. ^No rótulo tá escrito "WHITE".
+56|Um licor verde...
+57|O verde é a cor de que eu mais gosto. ^Só de olhar, já me acalma.
+58|Uma garrafa de licor. ^No rótulo tá escrito "GREEN".
+61|Este é um licor azul.
+62|Combina com você, Sigma-san.
+63|Por quê?
+64|É que você está de roupa azul...
+65|Que motivo simples...
+66|Uma garrafa de licor. ^No rótulo tá escrito "BLUE".
+68|A propósito, "licor" é uma bebida destilada com açúcar, extrato de frutas, aroma, corante e coisas assim.
+70|Uma maquete da Terra? ^Tem a América do Norte desenhada.
+71|Parece a metade de uma metade norte da Terra.
+72|Vamos chamar de "meia-metade norte", para facilitar.
+73|A meia-metade norte. ^Tem a América do Norte desenhada.
+74|Será uma maquete da Terra? ^Tem a Eurásia desenhada.
+75|Parece que é o hemisfério norte cortado mais uma vez ao meio.
+76|Por enquanto, vamos chamar de "meia-metade norte".
+77|A meia-metade norte. ^Tem a Eurásia desenhada.
+78|Parece uma maquete da Terra. ^Tem a ponta sul da América do Sul desenhada.
+79|É o hemisfério sul dividido mais uma vez ao meio...
+80|Por enquanto, vamos dar o nome de "meia-metade sul".
+81|A meia-metade sul. Tem a ponta sul da América do Sul desenhada.
+82|Uma maquete da Terra. ^Tem o sul da África e a Austrália desenhados.
+83|É o hemisfério sul cortado mais uma vez ao meio...
+84|Vou dar o nome de "meia-metade sul".
+85|A meia-metade sul. ^Tem o sul da África e a Austrália desenhados.
+86|Que disco é este...? Um pião?
+87|A parte do meio tem a forma de um cone...
+88|Do lado tem um desenho que parece um relevo.
+89|Será que isto não é uma parte da Terra?
+90|Um disco misterioso. ^A Luna falou "será que não é uma parte da Terra?"...
+91|As duas meias-metades norte encaixadas... O hemisfério norte.
+92|Não. Para ser exata, falta a parte perto da linha do equador, então não dá para dizer que é um hemisfério completo...
+93|Uma coisa que, de modo geral, dá pra chamar de hemisfério norte.
+94|Como falta a parte perto da linha do equador, não é um hemisfério completo.
+95|É o hemisfério sul. ^São as duas meias-metades sul encaixadas.
+96|Se bem que, para ser exata, falta a parte perto da linha do equador, então não é um hemisfério completo...
+97|Uma coisa que, de modo geral, dá pra chamar de hemisfério sul.
+98|Como falta a parte perto da linha do equador, não é um hemisfério completo.
+99|Entendi. ^Você encaixou o disco no hemisfério norte, não foi?
+100|O quase hemisfério norte encaixado com o disco. Agora é só pôr o hemisfério sul...
+101|Hum... ^Você encaixou o disco no hemisfério sul?
+102|O quase hemisfério sul encaixado com o disco. Agora é só pôr o hemisfério norte...
+103|Não encaixa direito. ^Parece que não dá pra encaixar uma meia-metade norte com uma meia-metade sul.
+104|Não encaixa direito. ^Parece que só com uma meia-metade não dá pra encaixar o disco misterioso.
+105|Não encaixa direito. ^Parece que não dá pra encaixar o hemisfério norte direto no hemisfério sul.
+106|Muito bem. ^A maquete da Terra ficou pronta.
+107|Olhando bem, parece meio transparente...
+108|A maquete da Terra. ^Parece um pouquinho transparente.
+109|É a maquete da Terra, já pronta.
+110|Parece que tem umas letras bem apagadas perto da linha do equador...
+111|É? ^Eu não tô vendo.
+112|Parece que foram escritas com uma tinta especial.
+113|Talvez apareçam se bater uma luz...
+114|A maquete da Terra. ^Será que não tinha algum lugar pra encaixar ela?
+115|Conseguimos, Sigma! ^Com essa chave, com certeza...
+116|...a porta de saída vai abrir!
+117|A chave que tava dentro do cofre. ^Com ela, acho que dá pra abrir a porta de saída.
+118|Ei, o que está fazendo, Sigma?!
+119|Use essa chave e vamos sair logo daqui!
+121|Um copo... ^Será uma taça de coquetel?
+122|Não tem nada dentro.
+123|Uma taça vazia.
+124|Uma taça vazia. ^Deve ser uma taça de coquetel.
+176|Aliás, o que é que eu faço com este coquetel?
+177|Dê aqui. ^Eu bebo tudo.
+178|N-Não pode, Phi-san!
+179|Acho que esse coquetel é para pôr em algum lugar.
+180|Pôr... em algum lugar?
+181|Sim.
+183|A Luna falou "acho que é pra pôr em algum lugar".
+184|Tem uma placa de ferro que parece uma porta pregada na parede.
+188|Uma mesa redonda enferrujada.
+189|É mesmo. Parece que a mesa em si não esconde nada de suspeito...
+190|Ai, que susto!
+191|Achou alguma coisa?!
+192|É que uma mancha parecia o rosto de uma pessoa...
+193|É só uma mesa redonda.
+194|Uma banqueta.
+195|Uma banqueta.
+196|Uma banqueta...
+197|Banqueta é aquela cadeira sem encosto e sem braços, não é?
+198|Mas esta aqui tem encosto...
+199|Isto aí nem dá pra chamar de encosto.
+200|Se você se encostar aí, vai cair pra trás e bater a cabeça no chão, viu?
+201|Então para que serve esta parte que parece um encosto?
+202|É de enfeite.
+203|De enfeite...? Hum... Que difícil...
+204|Na banqueta, eu banco a quieta.
+205|...Hã?
+206|É só um enfeite.
+207|Isso não é enfeite, é trocadilho, né?
+208|E quem foi que fez um trocadilho tão sem brilho?!
+209|Foi você!
+210|Tem cinco banquetas em volta da mesa redonda.
+211|Uma luminária com uma cúpula. ^Não vejo nada de diferente nela.
+212|A lâmpada da sala.
+213|Um porta-taças. ^Tem taças de coquetel penduradas.
+215|Entendi. ^Então a maquete da Terra que você montou vai aí?
+216|É. ^Assim... ^e pronto.
+217|Beleza. Consegui.
+218|Uma coisa em forma de arco. ^Tem um raio de luz branca que passa por onde seria a corda do arco.
+220|Será que é pra encaixar alguma coisa neste arco?
+221|Se for, o raio de luz branca vai bater nessa coisa.
+222|Uma coisa em forma de arco. ^Se eu encaixar alguma coisa aqui, com certeza...
+223|O que será isto...?
+224|Parece aquele suporte de pendurar banana.
+225|Hã? ^Existe isso?
+226|Existe. ^Você não conhece?
+228|Mas acho que só o formato é parecido, deve ser outra coisa.
+229|No fim das contas, ninguém sabe o que é...
+230|Tem uma coisa em forma de arco aqui. Não sei bem o que é.
+231|Mas, sério, o que é que será isto...?
+232|Não será parte de uma maquete ou coisa assim?
+233|Se for, juntando as outras peças, com certeza dá para ver o que é...
+234|Que outras peças...?
+235|Por exemplo... uma esfera...
+236|Veja, não parece que uma coisa redonda caberia direitinho aqui?
+237|Uma esfera, é...?
+238|Uma coisa misteriosa em forma de arco. ^Tenho a impressão de que uma ESFERA caberia direitinho dentro do arco.
+239|Um globo terrestre.
+240|Um globo terrestre...
+241|Um globo terrestre meio transparente. ^Parece até que há umas letras bem apagadas perto da linha do equador...
+242|Um globo terrestre meio transparente. ^Tem umas letras bem apagadas perto da linha do equador...
+243|É... um globo terrestre.
+244|Olhem. Apareceram umas letras no globo.
+245|Parece que está escrito "BLUE PLANET".
+246|Será que é por causa do raio de luz? No globo apareceram as palavras "BLUE PLANET".
+251|A luz que sai do relógio atravessa a Terra e ilumina as letras da parede.
+252|A luz se divide em cinco...
+253|É... E só a do meio, a redonda, é vermelha.
+254|O que será que isso quer dizer...?
+255|Isso deve representar um eclipse lunar total.
+256|Um eclipse lunar... total?
+257|Isso.
+258|O eclipse lunar total é o fenômeno que se vê quando a Lua cheia fica toda coberta pela sombra da Terra...
+263|Quer dizer que aquela luz vermelha redonda é a Lua durante o eclipse lunar total?
+264|É o que eu estou dizendo.
+265|A luz, dividida em cinco, ilumina as letras da parede.
+266|Só a luz redonda do meio é vermelha. Segundo a Phi, ela representa o eclipse lunar total, quando a Lua fica avermelhada.
+268|Hum... ^Aquele círculo vermelho é a Lua, é...?
+269|Sei lá, isso não me convence...
+270|Está duvidando do que eu disse?
+271|Não é que eu esteja duvidando...
+272|De qualquer forma, não há dúvida de que fizeram isto pensando na Lua do eclipse total, ou seja, na Lua vermelha.
+273|Como é que você sabe?
+274|As letras da parede... ^Leia só as que estão iluminadas.
+275|"RLEDIMOONON"?
+276|Não, Sigma-san, não é isso.
+277|Acho que a Phi-san está dizendo para ler só as letras pretas.
+278|Só as letras... pretas?
+279|Sim.
+280|"REDMOON"...
+281|"RED MOON"... Lua vermelha!
+282|Parece que você finalmente entendeu.
+284|Ué? Mas espera aí.
+285|E as letras vermelhas que sobram?
+286|Lendo só as letras vermelhas, dá "LION".
+287|"LION"... Leão.
+288|Como assim, leão?
+289|Não conhece? ^O leão é um mamífero da ordem dos carnívoros, da família dos felídeos, do gênero Panthera, e...
+290|Isso eu sei!
+291|O que eu tô perguntando é por que apareceu a palavra "LION" aqui!
+292|Sei lá. Não adianta me perguntar uma coisa dessas...
+293|A Lua vermelha e o leão... ^Talvez exista alguma ligação entre os dois.
+294|Hum... ^A Lua vermelha... ^e o leão, é...?
+295|Das letras iluminadas, lendo só as vermelhas, dá "LION" e, lendo só as pretas, dá "RED MOON".
+296|"RED MOON", a Lua vermelha, é a Lua durante o eclipse lunar total...
+297|Segundo a Phi, nessa hora a Lua fica avermelhada.
+298|Tem umas letras do alfabeto escritas na parede. Umas pretas e outras vermelhas...
+299|"RLRLOEDIIMLIOONRONEN".
+300|Será um código...?
+301|Tem umas letras na parede que parecem um código. ^Umas são pretas, e outras, vermelhas.
+302|Sigma, já sei! ^Já sei o que está escrito na parede!
+303|O-O quê?!
+304|"Rel-rel-oe-di-im-li-on-ro-nen"...
+305|Quer levar um tapa...? ^Você só leu do jeito que tá escrito!
+306|Na parede tá escrito "RLRLOEDIIMLIOONRONEN". ^Umas letras são pretas, e outras, vermelhas.
+307|O BAr, o BAlcão e as CAdeiras. ^Abreviando...
+308|"Babaca"... Era isso que você ia dizer?
+309|Grr...
+310|Não tem um pingo de graça.
+311|O balcão.
+312|A prateleira de bebidas.
+314|A prateleira de bebidas.
+315|Pegamos todas as da esquerda, então agora ela está vazia.
+316|A prateleira de bebidas. Não tem mais nada na da esquerda.
+321|Tem uma taça em cima do porta-copos.
+322|Hum? ^O porta-copos brilhou.
+323|Parece que ele se acende quando se põe um coquetel em cima.
+324|Vamos pôr nos outros porta-copos também!
+325|Oh, nada mau, Sigma!
+326|O porta-copos se acendeu em verde!
+327|Verde quer dizer que tá certo, né?
+328|Parece que sim.
+329|Olhem. O monitor da direita também mudou...
+330|Hum? ^Agora foi o verde...
+331|É, o porta-copos se acendeu em verde...
+332|Olhem. O monitor também...
+333|Oh, nada mau, Sigma!
+334|O porta-copos se acendeu em azul!
+335|Azul quer dizer que tá certo, né?
+336|Acho que sim, mas...
+337|...Hum?
+338|Olhem, Sigma-san, Phi-san.
+339|O monitor da direita mudou...
+340|Hum? ^Agora foi o azul...
+341|É, o porta-copos se acendeu em azul...
+342|Olhem. O monitor também...
+343|O porta-copos... se acendeu em vermelho...
+344|E não aconteceu mais nada.
+345|Normalmente, o vermelho é cor de aviso, não é...?
+346|Será que não tem alguma coisa errada...?
+347|O porta-copos se acendeu em vermelho...
+348|Um porta-copos com uma máquina embutida. ^Parece que é ligado ao monitor da direita.
+352|Parece que tem uma máquina embutida no porta-copos. Ele reage quando eu ponho um coquetel em cima.
+356|Um porta-copos, é...?
+357|É. ^É pra pôr a bebida em cima.
+358|Pôr "o copo" com a bebida... não é?
+359|Tsc, que detalhista...
+360|Falando desse jeito, você não vai pegar ninguém, viu?
+361|É, de fato, isto não dá para pegar.
+362|...Hã?
+363|Estou falando deste porta-copos. ^Ele está bem preso na mesa.
+364|Quer dizer que tá colado e não sai?
+365|É.
+366|Por quê...?
+367|Vá saber. ^Não deve esconder alguma coisa?
+368|O porta-copos tá colado na mesa. ^Acho que ele esconde alguma coisa.
+369|Falando nisso, este porta-copos parece diferente dos normais.
+370|Ele é grosso, e parece que é de aço inoxidável...
+371|É verdade. ^Talvez tenha uma máquina embutida.
+372|Máquina? Que máquina...?
+373|Por exemplo... algum tipo de medidor.
+374|Será que ele não mede sozinho o que se põe em cima?
+375|Só não sei se o que ele mede é o peso, a cor ou alguma outra coisa...
+376|Enfim, é só pôr alguma coisa em cima deste porta-copos, né?
+377|Acho que sim.
+378|Parece um porta-copos com uma máquina embutida. ^Vou pôr alguma coisa em cima.
+379|A taça já tá no lugar.
+380|Uma máquina de coquetel. ^É só pôr as garrafas e a taça, apertar um botão, e o coquetel sai pronto. Uma maravilha.
+382|Hum, uma máquina de coquetel, é...?
+383|É só enfiar duas garrafas de bebida, não é?
+384|E também tem que pôr a taça embaixo.
+385|Aí, no fim, é só apertar um botão, e está pronto...
+386|Que simples! ^Mas e o preço? Quanto custa?
+387|Só hoje, com um jogo de taças incluso, por apenas 9.800 dólares! ^Isso mesmo, 9.800 dólares!
+388|E, ligando agora, você leva mais uma!
+389|Uau, eu não quero de jeito nenhum!
+391|Parece que dá pra enfiar garrafas de bebida nesta máquina.
+395|Parece uma máquina de fazer coquetel.
+396|Em cima tem dois lugares que parecem ser de encaixar garrafas de bebida.
+401|O que é isto? ^Um capacete?
+402|De que lado você está olhando para isto parecer um capacete?
+403|Então é o quê?
+404|Um aquecedor de água...
+405|...Hã?
+406|Parece alguma máquina...
+407|No meio há um botão azul.
+408|No botão tem uma marca em forma de Y...
+409|Que tal apertar?
+259|Só que, nessa hora, a Lua não some na escuridão.
+260|O normal é ela ficar com uma cor de cobre.
+261|Isso porque a luz do Sol que atravessa a atmosfera da Terra se reflete na superfície da Lua.
+262|Em poucas palavras, a luz do entardecer é projetada na Lua, e por isso ela parece vermelha.

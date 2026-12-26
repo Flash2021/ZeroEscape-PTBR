@@ -1,0 +1,320 @@
+356|Clo|Really? I'm pretty sure you could fig in there.|ちぇっ、つまんないの……。入ったら穴熊になれるのに。
+357|Sig|What have I done to deserve this treatment?!|『シグマだけにな』って意味わかんねえから！
+358||There's a rectangular hole in the wall. ^I wonder what it's for?|壁に四角い穴があいている。なんの穴だろう？
+359||There's a red capsule sitting in the hole.|穴の中に赤いカプセルが……。
+360||A mixer. ^I'm all done here. Goodbye mixer.|実験用のミキサーだ。もう触らなくてもいいだろう。
+361|Sig|What's this thing?|これはなんの機械だ？
+362|Sig|That thing on the top looks like some sort of industrial-strength lid.|上下に分かれてるみたいだが……。
+363|Clo|If you open it up it looks like a blender or something. ^I don't think you'd use it for cooking, though...|ふたを開くと、ミキサーみたいになってるね。料理に使うものとはだいぶ違うけど。
+364|Dio|Maybe it's for scientifice experimentation? We are in a lab...|なにか実験に使うミキサーなんじゃないのか？
+365|Sig|Hmm... ^Yeah, you could probably pulverize just about anything with something this heavy-duty.|なるほど……。こんだけゴツいと、なんでもすりつぶせそうだな。
+366|Sig|All right, I'm gonna dip the protrusion on this capsule into the stuff in the beaker.|それじゃあ、この【空のカプセル】の突起部分、ビーカーの中に突っ込んでみるぞ。
+367|Clo|Awesome, you got it all!|うん、きれいに吸い取れたね！
+368|Clo|It's just like last time. ^There's some sort of jelly stuff at the bottom of the beaker.|さっきと同じだね。ビーカーの底に、ぶよぶよとしたDNAの集合体らしきものが沈んでるよ。
+369|Sig|Well, then I'll just do what I did before.|じゃあ、やることもさっきと同じだな。
+370|Sig|This empty capsule should do the trick.|【空のカプセル】を使って、このぶよぶよとした塊を吸い取れば……。
+371||There's a gelatinous clump of material at the bottom of the beaker with DNA in it.|ビーカーの底にDNAの集合体らしきものが沈んでいる。
+372||I should try and collect it with this empty capsule.|【空のカプセル】を使って吸引しよう。
+373|Sig|Do you think this gel here has the DNA in it that we're supposed to collect?|えーと……ビーカーの下のほうに沈んでるぶよぶよとした物体……これがDNAなのか？
+374|Clo|Probably.|そうみたいだね。
+375|Sig|So what do we do with it?|んで、こいつをどうすればいい？
+376|Clo|Does the manual say anything?|例のマニュアル……。
+377|Sig|Oh yeah... ^I think there was a fourth step in there.|ああ、そっか……。マニュアルには確か４つめの手順が書いてあったな。
+379||The DNA Extraction Instructions should help me out here...|これを採取する方法は【DNA抽出実験マニュアル】に記されているはずだ。
+380|Sig|All right, step four says the following...|【DNA抽出実験マニュアル】の【４】のところには、こんなことが書いてあるな。
+381|Sig|"Gel containing DNA sample will collect on base of beaker. ^Use empty capsule to collect."|『すると底のほうにDNAの集合体が沈殿する。これを【空のカプセル】を用いて吸引する』
+382|Clo|Well, that seems pretty straightforward.|じゃあ【空のカプセル】を使ってみようよ。
+384||I guess I can collect it with an empty capsule.|【空のカプセル】を使えば、吸い取ることができそうだ。
+385||Apparently a mixer for use in scientific experimentation. ^I wonder what this binder next to it is about...|実験用のミキサーのようだ。隣に立てかけてあるバインダーが気になる。
+386|Sig|All right, next I need to pour the ethanol into the beaker.|次はミキサーの下、ろ液の入ったビーカーにエタノールを注ぐぞ。
+387||Then...|それからしばらくして……。
+388|Sig|Hmm. ^I guess this should do it.|ふむ。こんな感じか？
+389|Sig|What do I need to do next...?|えーと、次はどうすればいいんだっけ？
+390|Clo|Don't you remember? ^ Maybe you should take a look at the manual.|シグマ、覚えてないの？覚えてなかったら、例のマニュアルを見ればいいと思うよ。
+391||A mixer. ^The next step is in the DNA Extraction Instructions.|実験用のミキサーだ。次の手順は【DNA抽出実験マニュアル】に記されている。
+392|Sig|Yeah, I remember now.|ああ、思い出したぞ。
+393|Sig|I need to put in the ethanol.|確か次は【エタノール液】を入れればいいんだったな。
+394||A mixer for use in scientific experimentation. ^I need to put in the ethanol.|実験用のミキサー。次は【エタノール液】を入れよう。
+395||It should still be in the liquid waste tank...|【エタノール液】は【廃液タンク】にたまっている。
+396|Clo|What are we supposed to do next?|シグマ、次はどうするの？
+397|Clo|What does the manual say?|例のマニュアルにはなんて書いてある？
+398|Sig|Well, step number three says something like this...|【DNA抽出実験マニュアル】の【３】のところには、こんなことが書いてあるな。
+399|Sig|"The liquid will filter into the beaker. Add ethanol to the liquid."|『ろ過された液体がビーカーの中へ垂れてくるので、これに【エタノール液】を注ぐ』
+400|Clo|I guess you should pour in the ethanol, then.|じゃあ【エタノール液】を注いでみようよ。
+401||A mixer for use in scientific experimentation. ^I guess I need to put some ethanol in it.|実験用のミキサーだ。次は【エタノール液】を注げばいいみたいなのだが……。
+402|Clo|What're you just standing around for? ^Hurry up and put the ethanol in there!|ちょっとシグマ、なにボケッと突っ立ってんの？早く【エタノール液】を注いでよ。
+403|Clo|You've already got it, right?|もう持ってるでしょ？【エタノール液】……。
+404||It looks like I need to put in some ethanol next. ^Good thing I've already got some.|次は【エタノール液】を注げばいいみたいだ。その【エタノール液】を俺はすでに持っている。
+405|Dio|Okay, looks like we need ethanol.|なるほど、エタノールが必要なわけか。
+406|Dio|I think the binder about dissecting the frog mentioned something about it...|【DNA抽出実験マニュアル】とは別の資料――【カエルの解剖手順】には、確かこんなことが書いてあったな。
+407|Dio|"Remove specimen from ethanol."|『カエルの標本はエタノール液に浸った状態で保存されている』
+408|Dio|"Dispose of ethanol with drain in fume hood."|『保存に使われたエタノール液は、ヒュームフードに備えつけられている排水口から廃棄すること』
+409|Dio|"The drain will filter the ethanol and deposit it in the tank beneath the cupboard."|『廃棄されたエタノール液はろ過され、ヒュームフード下の廃液タンクにたまる』
+410||I need some ethanol for the next step.|次の手順へ進むには【エタノール液】が必要みたいだ。
+411||The instructions for dissecting the frog mention some...|ちなみに【カエルの解剖手順】には以下の内容が記されている。
+412||"Remove specimen from ethanol."|『カエルの標本はエタノール液に浸った状態で保存されている』
+413||"Dispose of ethanol with drain in fume hood."|『保存に使われたエタノール液は、ヒュームフードに備えつけられている排水口から廃棄すること』
+414||"The drain will filter the ethanol and deposit it in the tank beneath the cupboard."|『廃棄されたエタノール液はろ過され、ヒュームフード下の廃液タンクにたまる』
+415|Sig|Hm... ^Where are we going to get ethanol?|エタノールって……そんなもんどこにあるんだ？
+416|Clo|Well there's gotta be some around here somewhere. ^This is a laboratory after all.|どっかにはあるんじゃない？なにしろここはバイオラボなんだから。
+418|Clo|C'mon, it's not gonna find itself! ^Besides, we might find some other clues too.|とにかく探してみよっ？他にもなにか手がかりが見つかるかもしれないし。
+419||I need some ethanol for the next step. ^I should search the room.|次の手順へ進むには【エタノール液】が必要みたいだ。室内を探してみよう。
+421|Sig|All right... ^I'll just pour the saline solution in here...|さてと、それじゃあこの【食塩水】……ミキサーの中に注ぐぞ。
+422||There's a funnel above the beaker.|ミキサーの下のところには漏斗がついている。
+423||Filtered liquid comes out of it.|その先端から、ろ過された液体がポタポタとしたたり落ちて来て、ビーカーの中にたまっていった。
+424||...Eventually...|やがて……。
+425|Sig|Uh... What is it I need to do again?|えーと、次はどうすればいいんだっけ？
+428|Sig|Oh yeah, I remember now.|ああ、思い出したぞ。
+429|Sig|I need to put in the saline solution next.|確か次は【食塩水】を入れればいいんだったな。
+430||A mixer. ^I need to put in the saline solution next.|実験用のミキサー。次は【食塩水】を入れよう。
+431|Clo|Uh, what do we need to do next?|えーと、次はどうすればいいんだろう？
+432|Clo|Is there anything in the DNA Extraction Instructions?|【DNA抽出実験マニュアル】になにか書いてない？
+433||A mixer for use in scientific experimentation. ^I think the my next step might be in the DNA Extraction Instructions.|実験用のミキサーだ。次の手順は【DNA抽出実験マニュアル】に記されているような気がする。
+434|Sig|Hmm... ^Well, here's what it says for step two in the DNA Extraction Instructions.|ふむ……。【DNA抽出実験マニュアル】の【２】のところには、こんなことが書いてあるな。
+435|Sig|"Once the material has been broken down, add in saline solution."|『ゲル状になったところで【食塩水】をミキサーに注ぐ』
+436|Clo|Okay, let's do that then.|じゃあ【食塩水】を注いでみようよ。
+437|Sig|Hm...|【食塩水】か……。
+438||A mixer for use in scientific experimentation. ^Looks like I need to put in some saline solution.|実験用のミキサー。次は【食塩水】を注げばいいようだ。
+439|Sig|All right, I tried the mixer...|さてと、このミキサーを使ってみたわけだが……。
+440|Sig|What do I do now?|次はどうすればいいんだ？
+441|Dio|Well, there's a binder over there on the wall.|右側にバインダーみたいなものが立てかけてあるぞ。
+442|Dio|Maybe there's something interesting in it?|中に資料かなにかが挟まってるんじゃないか？
+443||A mixer that looks like it's probably for use in _science_. ^I wonder what the deal is with that binder.|実験用のミキサーのようだ。隣に立てかけてあるバインダーが気になる。
+444|Sig|Okay, time to throw this root in the mixer.|えーと、この根っこをミキサーにかけて、と。
+445|Clo|Are you going to use those seeds in the mixer?|ねえシグマ、もしかしてその手に持ってる植物の種子、ミキサーにかけるの？
+446|Sig|Yeah. You think I shouldn't?|ああ、ダメか？
+447|Clo|No, I just mean don't you think you should put all of them in?|ううん、ダメじゃないけど、だったらいっそのこと、全種類入れちゃったらどう？
+448|Sig|You mean all five different types of seeds?|全種類って……５種類全部のタネをってことか？
+450|Sig|Hm. Interesting. ^Why not.|面白い。やってみよう。
+451|Sig|All right, done.|よし、完了だ。
+453||I already ground up the plant seeds.|植物の種子は、すでにミキサーにかけてすりつぶしたことがある。
+454||I should try using the mixer for something else...|ミキサーにかけるなら別のなにかを……。
+455|Dio|Hey, are you planning on putting those seeds in there?|おいシグマ、そのタネをミキサーにかけるつもりか？
+456|Dio|I think maybe you oughta hold on a second. ^There are some other seeds over here.|だが待ってくれ。他にもタネはあるみたいだぞ？
+457|Dio|Don't you think we should check them out first?|全種類集めてから、どのタネをミキサーにかけるか吟味したほうがいいんじゃないか？
+458||It looks like there are some other seeds. ^Maybe I should wait on putting them in the mixer until I have all of them.|植物の種子は他にもあるみたいだ。ミキサーにかけるのは全部集めてからにしよう。
+459|Clo|So we used this thing to get DNA, right?|ねえシグマ、さっきこのミキサーを使ってDNAを抽出したよね？
+460|Clo|I wonder if we could use it on anything else...|それで……このミキサーはまだ使うのかな？
+461|Sig|Well, we will if we have to, I guess.|うーん、使う必要があれば使うんじゃないか？
+462|Clo|That's so vague! ^Why is every relationship always about what the guy wants, huh?|あいまいだね。必要なときにしか求められない関係って、男に都合良すぎると思わない？
+463|Clo|I've got needs too, you know!|私はいつでも必要としてくれる人と結ばれたいな。
+464|Clo|I mean, I'm the kind of girl who's totally devoted to her man, but that's a two-way street!|こう見えても、相手に尽くすタイプなんだから。
+465|Sig|Wh-What the hell are you talking about...?|な、なんの話をしてるんだ、おまえ……。
+466||A mixer. ^I get the feeling this won't be the last time we meet.|ミキサーだ。まだ使う機会がありそうな気もする。
+467|Clo|Um... ^Do you remember that binder we found? ^The "DNA Extraction Instructions"?|えーと、うんと……あの資料覚えてる？【DNA抽出実験マニュアル】ってやつ。
+468|Clo|Didn't it say something about using the mixer with roots and seeds?|あそこには確か……『植物の根や種子などをミキサーにかける』って書いてあったと思うんだけど……。
+469|Clo|We've put a root in there, so...|根っこのほうはもう済んだじゃん？だから次は……。
+470|Sig|You think I should put some seeds in?|【種子】をミキサーにかけてみろ、と？
+471|Clo|Yeah. ^Why not?|うん。やってみたら？
+474|Clo|We've put some seeds in there, so...|種子のほうはもう済んだじゃん？だから次は……。
+475|Sig|You think I should put a root in there?|【根っこ】をミキサーにかけてみろ、と？
+477||The mixer I used to extract DNA from a root.^¶It looks like I could probably do the same thing with some seeds...|植物の根っこからDNAを抽出するのに使ったミキサーだ。/【種子】でも同じ実験ができるようだが……。
+478||The mixer I used to extract DNA from some seeds.^¶It looks like I could probably do the same thing with a root...|植物の種子からDNAを抽出するのに使ったミキサーだ。/【根っこ】でも同じ実験ができるようだが……。
+479|Clo|Did you already look at the binder we found next to the mixer?|シグマ、このミキサーの隣に立てかけてあった資料、もう見た？
+480|Clo|I remember seeing something in there that said "DNA Extraction Instructions."|【DNA抽出実験マニュアル】ってやつ。
+481|Clo|I think there was a part about using the mixer for something...|あそこに確か『なにかをミキサーにかけろ』みたいなことが書いてあったような気がするんだけど……。
+482||A heavy-duty mixer.|重厚なたたずまいをしたミキサーがある。
+483||Maybe this is what the DNA Extraction Instructions are talking about.|さっき手に入れた【DNA抽出実験マニュアル】と、なにか関係があるのだろうか？
+484|Clo|What was step one in those DNA instructions?|ねえシグマ……【DNA抽出実験マニュアル】の【１】のところって、なんて書いてあったっけ？
+485|Sig|"Place plant material in indicated device and activate."|『植物の根や種子など、DNAを抽出したいものを専用のミキサーにかける』
+486|Sig|Seems...simple enough.|そう書いてあったな。
+487|Clo|Well, then, uh, maybe we should do that.|だったら、えーと……その通りにしてみればいいんじゃないかなぁ？
+489||I think I'm supposed to put plant...stuff...in here and turn it on.|資料には『植物の根や種子などを専用のミキサーにかける』と書いてあったが……。
+490||A heavy-duty mixer. ^Probably used for _science_.|かなり重厚な造りのミキサーだ。実験に使うのだろうか。
+491|Sig|So what are we supposed to do with this thing?|ところでこいつでなにをすればいいんだろうな？
+492|Clo|See that binder next to it? ^Maybe it's got instructions or something.|右側にバインダーみたいなやつがあるよ？なにか資料が挟まってるんじゃない？
+493||A mixer, probably for use in scientific experimentation. ^I should probably check out that binder, though.|実験用のミキサーのようだ。隣に立てかけてあるバインダーが気になる。
+494|Dio|Well, I think that's everything.|うむ。ひと通り手に入れたみたいだな。
+495|Dio|There doesn't seem to be anything else in here that we can use.|もう使えそうなものはなさそうだ。
+496||Some shelves. ^Don't think there's anything useful here.|棚だ。もう使えそうなものは見当たらない。
+497|Dio|I think there're still a few things here we might be able to use.|シグマ、まだ使えそうなものがあるみたいだぞ。
+498|Dio|The devil is in the details, you know.|そいつの回収も忘れるなよ？
+499||Some shelves. ^I guess there's still some useful stuff here.|棚だ。他にもまだ重要なものがありそうだ。
+500|Sig|Lots of stuff on these shelves. ^Lots of...good...stuff...|棚だな。いろいろなものが置いてあるが……。
+501|Dio|Maybe we should just take the things we think we might use.|使えそうなものだけ持って行ったらどうだ？
+503||Some shelves. ^I should only take stuff that I think I might use.|棚だ。使えそうなものだけ持って行こう。
+504|Clo|These look like something you might put specimens in.|標本を入れておくためのビンみたいだね。
+505|Sig|Maybe, but there's nothing in them right now.|中にはなにも入ってないな……。
+506||Empty containers.|空っぽのビンだ。
+507|Sig|Some beakers...|ビーカーか……。
+508|Clo|Looks like they're empty.|なにも入ってないね。
+509|Sig|We probably won't need them, then.|特に使い道はなさそうだな。
+510||Meep meep meep.|空っぽのビーカーだ。
+511||There's a steel plate bolted across this door. ^I can't open it.|扉に鉄板が打ちつけられている。開かない。
+512||A pipe. ^A hell of a pipe.|パイプだ。
+513||The frog is sitting on the workbench underneath the fume hood.|ヒュームフードの作業台にカエルが横たわっている。
+514|Dio|Wait! Hold on a second, Sigma!|ちょ、ちょっと待て、シグマ！
+515|Dio|Are you planning to take the frog out of there?|もしかしておまえ、握りしめてるビンの中からカエルを取り出そうとしてないか？
+516|Sig|Yeah. So?|してるが？
+517|Dio|You should probably pour that liquid into the drain first.|だったらその前に、中の液体を左側にある【排水口】に捨てるんだ。
+518|Dio|Might get dangerous if you don't.|そうしないと、いろいろと危険だからな。
+519||I should dump the liquid in the container into the drain before I take the frog out.|カエルを取り出す前に、ビンの中の液体を、左のほうにある【排水口】に捨てよう。
+520|Clo|Huh... ^What's this...?|あれ……？なんだろう……？
+521|Clo|There's a breeze... ^I can feel it... ^Right here...|風……。吹いてる……。確実に……。
+522|Sig|Is that a poem?|ポエムか？
+523|Clo|No! ^I'm saying there's wind blowing through here!|違うよ！この四角くへこんだ領域だけ、風が吹いてるって言ってるの！
+524|Dio|Ah! Let me explain. ^This is a fume hood, otherwise know as a fume cupboard.|解説しよう！こいつは【ヒュームフード】――別名ドラフトチャンバーと言って、
+525|Dio|It's used when handling especially volatile chemicals.|揮発性の高い薬品なんかを取り扱うときに使う作業台だ。
+526|Dio|There's a fan or pump in the ceiling that creates constant suction, drawing any poisonous fumes up and away.|作業者が有毒ガスを吸い込まないよう、常時排気口から空気を吸い込む仕掛けになっているのであーる。
+527|Sig|So that's why it feels like there's a breeze.|だから風が吹いてるように感じるのか。
+528|Dio|Precisely.|その通り。
+529|Clo|So if you fart or something it's not a big deal.|じゃあオナラとかしても平気だね。
+530|Dio|You bring new meaning to the concept of idiocy...|おまえ……ほんとにバカだろ？
+531||A special workbench called a fume hood. ^It has a drain on the left side.|【ヒュームフード】と呼ばれる特殊な排気装置の備わった作業台。左のほうには【排水口】もついている。
+532|Clo|So what do we use this fume thingie for anyway?|んで、このヒュームフードって、実際にはどんなときに使うわけ？
+533|Dio|Well, let me think... ^I suppose you might use it while dissecting something that had been preserved in ethanol.|そうだな……。たとえば、エタノール漬けになった標本なんかを解剖したりするときに……。
+534|Clo|Oh, so we can cut stuff up! ^Hey, we could cut onions, couldn't we?!|ああ、刃物を使ってもいいんだ！だったらここで玉ネギも切れるね！
+535|Dio|Yes, you could.|そうだな。
+536|Dio|Cutting up an onion in a fume hood would keep your eyes from getting all watery and—my _God_ you really are that stupid, aren't you?|ここで玉ネギを切り刻めば、目がしょぼしょぼしなくて済むもんなってほんとに天才的なバカだな、おまえは。
+538||I could use it to do something like, say, dissect a specimen that had been kept in ethanol.|【エタノール漬けになった標本】などを解剖するときに使うようだ。
+539||A drain.|排水口だ。
+540||What a drain.|排水口だ。
+541||The ethanol I poured in here should be in the liquid waste tank underneath the counter.|ここに捨てた【エタノール液】は、下のほうに設置された/【廃液タンク】にたまっているものと思われる。
+542|Clo|Huh? ^Why'd they put a speaker here?|あれ？なんでこんなところにスピーカーが……。
+543|Sig|That's a drain! What is wrong with you!?|どっからどう見ても排水口だろ！
+544|Dio|Oh, I see you've got the frog there. Planning to take it out, I assume?|ところでシグマ、おまえは今エタノール漬けになった【カエルの標本】を握りしめてるが、
+545|Dio|You should probably pour the ethanol down the drain first.|もしもそのカエルを取り出すつもりなら、中のエタノールはこの排水口に流しておいたほうがいいと思うぞ。
+546|Sig|Um, okay...|えーと、とりあえず……
+547|Sig|I'll just pour the froggy ethanol into the drain...|【カエルの標本】とともにビンに詰まった【エタノール液】/を、この排水口に捨てて、と……。
+548|Sig|And set the frog over here.|中の【カエル】は、隣の作業台の上に置いておくことにしよう。
+549|Clo|Uh, that stuff Lord Hoppington is in is ethanol, right?|ねえシグマ、さっき手に入れた【ぴょん太郎の標本】だけどさ、あれって【エタノール】漬けになってたよね？
+550|Clo|You might wanna dump it down the drain or something.|あの【エタノール】……この排水口に流しておいたほうがいいんじゃないかなぁ？
+551|Clo|If you're gonna take him out, I mean...|もしも中のぴょん太郎を取り出すなら……。
+552||This is so draining.|排水口だ。
+553||I should probably pour the ethanol from the frog's container down the drain.|【カエルの標本】とともにビンに詰まった【エタノール液】/ここに流しておいたほうがいいのかもしれない。
+554||A drain. ^There's a liquid waste tank underneath it.|排水口だ。下には【廃液タンク】が設置されている。
+555|Dio|This tank collects liquid waste. ^The ethanol I poured down the drain should be in here.|【廃液タンク】だ。さっき捨てた【エタノール液】がたまってるみたいだぞ。
+556|Sig|It's a little big, but I have a feeling we should take it.|ちょっとデカいが、持って行くか。
+557|Dio|This must be some kind of waste tank.|こいつはおそらく【廃液タンク】だろう。
+558|Clo|It looks like a thigh tank.|ああ、レギュラーガソリンよりも少し高めの……。
+559|Dio|Are you for real?|それは『ハイオクタン価』だな。
+560||A liquid waste tank. ^The drain empties into it.|【廃液タンク】だ。上の排水口とつながっている。
+561|Clo|Um... ^Sigma...what are you gonna do with the scalpel?|ねえシグマ……。シグマは今、メスを握りしめてるよね？
+562|Clo|Are you gonna cut Lord Hoppington open?|もしかして、ぴょん太郎のお腹を切るつもり？
+563|Sig|Well I don't really have a choice, do I?|仕方がないだろう……？
+564|Clo|But... Poor Lord Hoppington...|でも、かわいそうじゃん、ぴょん太郎。
+565|Dio|What are you freaking out about? ^It's dead.|大丈夫だ。こいつはすでに死んでる。
+566|Clo|That's not the point! ^It's still sad!|そういう問題じゃないよ！死んでても生きてても、お腹を切るなんてかわいそうって言ってるの！
+567|Sig|Yeah... ^It is kinda sad...|確かに……そうだな……。
+568|Dio|Oh for the love of... ^This frog is dead! ^It is an ex-frog!|おいおい、勘弁してくれ……。たかがカエルだぞ？両生類だぞ？しかも死んだ両生類だ。
+571|Dio|Ugh. Fine. ^I'll do it.|チッ、わかったよ。それじゃあ俺がやってやる。
+572||Hey—Well, I guess that saves me the trouble.|そう告げるなり、ディオは素早く俺の手もとからメスを奪い取り――そして――。
+573|Dio|Huh? ^Something came out of his stomach...|ん……？腹の中からなにか出て来たぞ。
+574|Dio|A blue capsule...?|青い……カプセルか？
+575|Dio|You know what to do with this frog, right?|シグマ、このカエルをどうすればいいのかは、もうわかってるよな？
+576|Dio|That scalpel oughta do the trick.|そうだ。さっき手に入れた【メス】を使って……。
+578||There's a frog lying on its back on the workbench.|作業台の上にカエルが仰臥している。
+579||Dio told me the the scalpel "oughta do the trick"...|ディオは『さっき手に入れた【メス】を使え』と言っていたが……。
+580|Dio|What're you waiting for?|おい、なにをボケッとしてるんだ、シグマ。
+581|Dio|Those instructions were pretty clear.|さっき手に入れた資料【カエルの解剖手順】の最後のところには……
+582|Dio|You're supposed to use the scalpel on the frog.|『トレイにある【メス】を使って解剖を開始』と記されていた。
+583|Dio|Slice the thing open, in other words.|要するに『こいつの腹をかっさばけ』ってことだよ。
+584|Dio|So hurry up and get it over with.|さあ、さっさと片付けちまってくれ。
+586||The last part of "Steps for dissecting a frog" said "Begin dissection using provided scalpel."|【カエルの解剖手順】の最後のところには『トレイにある【メス】を使って解剖を開始』と書いてあったが……。
+587|Dio|So what do we do with this frog?|それで、どうすんだよ、このカエル……？
+588|Dio|Actually, I guess we already know, huh?|って聞くまでもないか。
+589|Dio|The instructions in that binder didn't leave a lot to the imagination.|さっき手に入れた資料【カエルの解剖手順】の最後のところにはこうあった。
+590|Dio|"Begin dissection using provided scalpel."|『トレイにある【メス】を使って解剖を開始』
+591|Dio|Cut it open, basically.|要するに『こいつの腹をかっさばけ』ってことだ。
+592|Dio|...Man, that's kinda messed up. Zero Sr.'s got some issues, I think.|ったく、ゼロボスの奴、趣味が悪いにもほどがあるぜ。
+593|Dio|Whatever. ^Not like we've got a lot of choice here.|まあ仕方がない。とにかく指示に従うしかなかろう。
+594|Dio|Guess we'd better find a scalpel then, huh?|というわけで……【メス】を探すぞ。
+597|Sig|So what are we gonna do with this frog?|んで、このカエル、どうすりゃいいんだ？
+598|Dio|You wanna eat it?|食うか？
+599|Clo|No! ^That's horrible!|ダメだよ！かわいそうじゃん！
+600|Dio|Well, what's _your_ suggestion then?|じゃあどうするんだよ？
+601|Clo|How about we try reviving him?|蘇生してみない？
+603|Clo|Like with CPR.|人工呼吸とか、心臓マッサージとかして。
+604|Dio|Are...are you serious?|本気で言ってんのか、おまえ……？
+605||There's a frog lying on its back on the workbench, but I'm not sure what to do next. ^I should find some more information.|作業台の上にカエルが仰臥しているが、これからどうすればいいのかわからない。手がかりを探そう。
+606|Dio|Maybe we shouldn't write off artificial respiration so quickly...|ああ、だけどまあ、人工呼吸ってえのは悪くないアイディアかもしれんな。
+607|Dio|This frog could actually be a prince of some remote European country.|もしかしたらこのカエル、どこかの国の王子様かもしれないし……。
+608|Clo|...Huh?|……え？
+609|Dio|He probably pissed a witch off, and she cursed him to be a frog.|それが魔女の呪いにかけられて、哀れにもこんな姿に。
+610|Dio|The only thing that can change him back is the kiss of a woman...|だとしたら、女の子のキスで元の姿に戻るはずだが……。
+611|Clo|Oh oh oh! ^I'll do it! ^I'll kiss him!|はい！はいはいはい！私がちゅーします！
+612|Sig|Did you get dropped as a kid...?|ほんと、大丈夫か、おまえ……。
+614|Clo|*Sniff* ^Lord Hoppington...|ううっ……ぴょん太郎……。
+615|Clo|Why...|ぴょん太郎……。
+616|Clo|You left us too sooooooooon!|ぴょん太郎ぉぉぉ――――っ！！！
+617|Dio|Shut up!|やかましいっ！
+618||A frog. It's been cut open. ^I feel kind of bad for it...|腹を切り裂かれたカエル。なんだか哀れだ……。
+619|Sig|Pretty fancy tray.|トレイってやつか。表面になにか描いてあるな。
+620|Clo|Is that a cat playing with a ball of yarn?|猫が毛糸の玉とじゃれてるのかな？
+621|Sig|Are you even looking cat it? ^It's a lion! How are you not kitten that?|そんにゃわけにゃいだろう！こいつはどっからどう見てもライオンにゃ！
+622|Clo|Uh...what?|にゃ……？
+623|Sig|Sorry. ^It's a sort of tic I picked up when I was a kid.|ああ、すまん……。小さい頃からの癖なんだ。
+624|Sig|Whenever I talk about cats, I kind of... Well, you heard.|『猫』って単語を聞くと、ついつい猫語に……。
+625|Clo|Th-That's pretty weird...|か、かわった癖だね……。
+626|Dio|Weird, but pointless. ^This tray, though...|なあ、そんなことよりも見ろ。トレイの上に……なにかあるぞ。
+627||A tray. ^There's a image of a lion engraved on it.|トレイだ。ライオンの絵が描かれている。
+628||A tray with a lion engraved on it. ^Something's sitting on top of it.|ライオンの絵が描かれたトレイだ。上になにかある。
+629|Clo|A binder.|バインダーだね。
+630|Dio|Looks like there's...two pieces of paper in here.|紙が２枚挟まってるな。
+631|Clo|Yeah. ^Let's see here...|うん。頭のところには……えーと……。
+632|Clo|"Hydroponics Research: 1"...and 2.|【植物培養液研究資料：１】と【２】って書いてあるよ。
+633|Sig|A binder...|バインダーか……。
+634|Sig|There's some paper inside.|中には１枚の紙きれが……。
+635|Dio|Let's me see that.|どれ、見せてみろ。
+636|Dio|Hm...|ふむ……。
+637|Dio|Says "Steps for dissecting a frog."|【カエルの解剖手順】って書いてあるな。
+638|Dio|A binder.|バインダーだな。
+639|Clo|There's some paper inside it.|中に紙が１枚挟まってるよ。
+640|Clo|It says...^"DNA Extraction Instructions."|題名は……【DNA抽出実験マニュアル】だってさ。
+641||A tray. ^Nothing on it anymore.|トレイだ。もうなにもない。
+642||There's something on this tray.|トレイの上になにかある。
+643|Sig|What's this thing?|この機械はなんだ……？
+644|Dio|Who knows.|さあ～。
+645|Clo|Hm...|なんだろうね……。
+646||A strange machine. ^We don't know what it does so it's probably best to leave it alone for now.|正体不明の謎の装置だ。用途も使い方もわからないので、とりあえず放っておくしかないだろう。
+647||A microscope. ^I think I can leave it alone now.|顕微鏡だ。もう触る必要はないだろう。
+648|Clo|Don't you think we should look at the screen?|ねえシグマ、モニターを調べてみようよ。
+649|Clo|I'm curious why it's blue...|画面が青く光ってるの、気にならないの？
+650||The microscope is important, but I should check the screen first...|顕微鏡のことも大事だが、まずはモニターのほうを……。
+651|Dio|Hey, did you see this thing's turned green? ^I wonder why it did that...|なあシグマ、モニターの表示が緑色になってるぞ？気にならないのか？
+653|Sig|Is this... ^A microscope?|なんだこれは……。顕微鏡か？
+654|Dio|I tried looking into the eyepiece, but it's pitch black in there.|さっき接眼レンズの中をのぞいてみたが、中は真っ暗だったな。なにも映ってなかった。
+655|Clo|Well, there're these four holes on top of it. ^Maybe we need to stick something in 'em?|ねえ、上のほうに穴が４つあいてるよ？丸い穴。ここになにか挿すんじゃない？
+656|Dio|Wait... Sigma, I think you've already got what we need.|ってシグマ、おまえもう持ってるじゃないか、ここに挿し込めそうなものを……。
+657|Dio|...Are you waiting for something?|さあ、さっさとぶっ挿してみてくれ。
+658|Clo|Look! ^The screen changed!|あ、見て！隣のモニターが……！
+659|Sig|What's going on?|どういうことだ……？
+660|Clo|You put in the yellow capsule, right? ^I think it reacted to that.|今挿し込んだのって、黄色いカプセルだったよね？それに反応したんじゃない？
+661|Sig|Why?|どうして……？
+662|Clo|Dunno.|そんなの、私に聞かれてもわからないよ。
+663|Clo|But I was just thinking...|ただ……。
+664|Sig|Thinking what?|ただ……？
+665|Clo|Well, that thing we just put in had plant DNA in it, right?|あれって、植物のタネから抽出したDNAを閉じ込めたやつだったでしょ？
+666|Clo|Maybe that caused this...|もしかしたら、そのことと関係してるのかも……。
+668|Clo|Anyway, let's go have a look!|とにかくモニターをチェックしてみようよ！
+669|Dio|Sigma! ^Come here!|ん！？シグマ、ちょっと見てくれ！
+670|Sig|What's wrong?|どうしたんだ……？
+671|Dio|I can see something in here!|接眼レンズの奥に、なにか表示されてるんだ！
+672|Sig|What do you mean...something?|なにかって……なにが？
+673|Dio|Arg, just look! ^It's easier than explaining!|いいから早く！見ればわかる！
+674||A microscope. ^There's one hole left. Probably need a fourth capsule for it...|顕微鏡だ。穴がひとつだけ残ってしまったが、ここにもカプセルを挿すのだろうか……？
+675||A microscope, apparently. ^It has circular holes on the top that fit the capsules we found.|顕微鏡のようだ。上部の丸い穴にはカプセルを挿し込むことができる。
+676|Clo|...Yeah, I think these holes would be a good fit...|ねえシグマ、さっき手に入れたアレ……上の穴のところに挿せるんじゃない？
+677|Clo|Doesn't it look like the size and shape are just right?|形的にもサイズ的にもぴったりだと思うんだけど……。
+678||A machine that looks like a microscope of some sort. ^There are four circular holes on the top.|顕微鏡のようだ。上部に４つの【丸い穴】があいている。
+679||Clover seems to think I can insert something into the holes...|四葉は『さっき手に入れたアレが、穴のところに挿せるのではないか』と言っていたが……。
+681||I wonder if I'm supposed to put something in the holes...|この穴になにかを挿すのだろうか……？
+682|Sig|Wh-What the heck is this?|な、なんだ、こりゃ……。
+683|Dio|Probably a simplifed version of a DNA sequence.|おそらくDNAの塩基配列を簡略化したものだろう。
+684|Dio|A is adenine... ^G is guanine...^¶C is cytosine... ^T is thymine.|【Ａ】はアデニン……【Ｇ】はグアニン……/【Ｃ】はシトシン……【Ｔ】はチミンを表わしている。
+685|Sig|I think we can manipulate it...|これ、なんか操作できるみたいだな。
+686|Dio|Yeah... ^It looks like the puzzle has to do with pairing these bases.|ああ……。塩基の相補性を利用したパズルになってるようだな。
+687|Sig|Bases...?|塩基の……相補性？
+688|Dio|Yeah.|DNAはさっき言った……
+689|Dio|DNA is made out of four bases: adenine, guanine, cytosine, and thymine.|Ａ：アデニン・Ｇ：グアニン・Ｃ：シトシン・Ｔ：チミンの４つの塩基によって構成されている。
+690|Dio|However, you can only bind A and T, or G and C.|ただし【Ａ】は【Ｔ】と、【Ｇ】は【Ｃ】としか結合することはできない。
+691|Dio|Anything else just won't work.|もちろん逆もしかり。【Ｔ】は【Ａ】と、【Ｃ】は【Ｇ】としか組み合わさることはないんだ。
+692|Dio|These are called complementary base pairings.|この性質のことを塩基の相補性って言うんだよ。
+693|Sig|You sure know a lot about this stuff...|おまえ、やたらと詳しいな……。
+694|Dio|Eh, I guess so.|ふっ、まあな。
+695|Dio|Anyway, you should be able to solve the puzzle now.|とにかく、このパズルを解くには、今伝えた情報さえ知っていれば十分だ。
+696|Dio|Give it a shot.|さあ、やってみてくれ。
+697|Sig|Ha! ^Did it!|よっしゃー！解けたぜ！
+698|Clo|Good job, Sigma! ^ That was awesome!|やったね、シグマ！すごいすごい！
+699|Clo|You want a treat?|いい子いい子してあげよっか？
+700|Sig|I'm not hungry.|要らん！

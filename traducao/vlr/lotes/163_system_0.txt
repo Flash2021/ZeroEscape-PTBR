@@ -1,0 +1,60 @@
+590||Press the × button|Press the ○ button
+627||First, touch anything on the screen that catches your attention.|まずはスクリーン（タッチスクリーン）の/気になるところをタッチしてみて下さい。
+628||You can change the camera angle by quickly flicking your finger across the screen.|スクリーンを/【素早く左右にはじく（フリックする）】と/カメラの向きを変えることができます。
+630||To return to your normal view from zoom mode, press the Circle button, swipe downward, or press the cyan triangle at the bottom of the screen.|もとに戻るには×ボタンを押すか/スクリーンを【素早く下向きにはじく】。/もしくは、スクリーン下部にある/【水色の三角形】をタッチしてください。
+631||To exit zoom mode, just flick downward, or press the cyan triangle at the bottom of the screen.|【ZOOM状態】からもとに戻るには/スクリーンを【素早く下向きにはじく】か/またはスクリーン下部にある/【水色の三角形】をタッチします。
+632||If you need help with the controls, touch the "MENU" button at the bottom of the screen to make the menu bar appear, then touch the "ARCH," or "Archive" button on the left end.|操作方法がわからなくなったときは/まずスクリーン左下にある/【MENU】タブをタッチして/【MENUバー】を出現させ/次に左端にある【ARCH】ボタンを/タッチしてください。
+633||Then touch the yellow "HELP" tab to see a list of basic controls.|続けて/黄色い【HELP】タブをタッチすると/基本的な【操作説明】について/閲覧することができます。
+636||To access the item screen during an escape, touch the item icon, which you can find in the top left corner of the screen.|探索中に【アイテム画面】を開くには/スクリーン左上の【アイテムアイコン】に/タッチしてください。
+639||To combine items, start by navigating to the first item you want to combine. Then touch the "Combine" button.|アイテムを組み合わせるには/まずひとつのアイテムを/画面の最前面に来るように配置し、次に/【組み合せ】ボタンをタッチして下さい。
+640||Once you've done that, navigate to the second item, so that it appear to the right of the + symbol. Then touch the "Combine" button again.|続けて、組み合わせたいアイテムを/【＋】記号の右側に来るよう配置してから/【組み合わせる】ボタンをタッチします。
+643||In order to use an item, touch whatever you want to use it on while holding the item.|アイテムを使用する時は、そのアイテムを/【選択状態＝手に持っている状態】にして/目的の場所にタッチしてください。
+647||To look at and review them, just touch the Archive button in the menu, and then navigate to the tab called "FILE."|【FILE】を閲覧するには/まずスクリーン左下にある/【MENU】タブをタッチして/【MENUバー】を出現させ/次に左端にある【ARCH】ボタンを/タッチしてください。
+651||If you get stuck, you can switch the difficulty level to Easy by opening the menu and touching the difficulty button.|探索に行き詰まったら/【MENUバー】の右端にある/【難易度切替ボタン】をタッチして/難易度を【EASY】に設定してください。
+657||If you can't solve a minigame, just quit by touching the "BACK" button in the bottom right corner of the minigame screen.|どうしてもそのミニゲームが解けない時は/ミニゲーム画面の右下にある/【BACK】ボタンをタッチして/そのミニゲームを終了してみてください。
+669||To view the document you've acquired, visit the Archive and navigate to the green "FILE" tab.|入手した【FILE】を閲覧するには/【MENUバー】左端の【ARCH】ボタン/をタッチし、次に緑色の【FILE】タブ/をタッチしてください。
+673||To view it, visit the Archive and navigate to the blue "PASS" tab.|確認するには/【MENUバー】左端の【ARCH】ボタン/をタッチし、次に青色の【PASS】タブ/をタッチしてください。
+680||To see what's inside, visit the Archive and navigate to the red "Secret" tab.|中身を確認するには/【MENUバー】左端の【ARCH】ボタン/をタッチし、次に赤の【SECRET】タブ/をタッチしてください。
+685||To view it, visit the Archive and navigate to the blue "PASS" tab.|【金庫のパスワード】を確認するには/【MENUバー】左端の【ARCH】ボタン/をタッチし、次に青色の【PASS】タブ/をタッチしてください。
+695||You can move the green and red blocks up and down as well as sideways by tilting your "PlayStation Vita" or by using the directional buttons.|緑と赤のブロックは/"PlayStation Vita"本体を傾けるか/または方向キーを操作することによって/上下左右に移動します。
+698||If you can't solve this minigame, just quit by touching the "BACK" button in the bottom right corner of the minigame screen.|どうしてもこのミニゲームが解けない時は/ミニゲーム画面の右下にある/【BACK】ボタンをタッチして/このミニゲームを終了してみてください。
+705||Drag the coins to place them on the plate.|コインにタッチしたままドラッグすると/コインを皿の上にのせることができます。
+711||Touching the blue arrow will move you from the current area to an adjacent one.|スクリーン内の水色の矢印をタッチすると/今いるエリアから隣のエリアへと/移動することができます。
+720||To return to your nomal view from zoom mode, just flick downward, or press the cyan triangle at the bottom of the screen.|もとに戻るには/スクリーンを【素早く下向きにはじく】か/またはスクリーン下部にある/【水色の三角形】をタッチしてください。
+730||Once you've done that, navigate to the second item, so that it appears to the right of the + symbol. Then touch the "Select" button.|続けて、組み合わせたいアイテムを/【＋】記号の右側に来るよう配置してから/【組み合わせる】ボタンをタッチします。
+752||To look at and review them, just touch the Archive button, and then navigate to the tab called "FILE."|【FILE】を閲覧するには/●画面下部にある【ARCH】/をタッチし、次に緑色の【FILE】タブを/タッチしてください。
+754||If you get stuck, you can switch the difficulty level to Easy by opening the menu and touching the difficulty button.|探索に行き詰まったら、●画面右下にある/【難易度切替ボタン】をタッチして/難易度を【EASY】に設定してください。
+766||Search for hints on the poster.¶Touch and drag across areas of interest to "scratch" them.|画面に表示されるポスターをこすって/ヒントを見つけてください。/特定の箇所をタッチしてドラッグすると/その部分を『こする』ことができます。
+767||Touch the green triangle on the left to move your view up and down.|また左にある緑色の三角形にタッチすると/画面を上下移動させることができます。
+787||Pressing the rotate/move button will allow you to switch between move and rotate mode.|左下の【回転・移動】ボタンをタッチする/ごとに【回転モード】と【移動モード】が/切り替わります。
+799||By touching one business card and then another, you can swap their positions.|ある名刺にタッチしてから/別の名刺にタッチすると/両者の位置を入れ替えることができます。
+802||When you touch the yellow guide ring, other rings will appear at other points that you can draw lines to.|黄色いガイドリングにタッチすると/そこから線を引くことが可能な地点に/別のガイドリングが表示されます。
+803||Touch one of these other rings to draw a line connecting the two.|続けてこのリングをタッチすることで/最初の地点とその地点を/線で結ぶことができます。
+838||Enter the correct numbers to open the lock. Touch the dial once to advance it by one notch.|正しい番号に合わせて開錠してください。/ダイヤルにタッチすると/１目盛りずつ回転させることができます。
+840||You can place the dice by dragging them to where you want them.|サイコロと分銅はタッチしたままドラッグ/すると、皿の上にのせることができます。
+841||Pressing the "CHECK" button on the scale will compare their weight.|天秤についた【ＣＨＥＣＫ】ボタンを/タッチすると、皿にのせたもの同士で/重さを量ることができます。
+842||When the scale is activated, the "CHECK" buttons switches to the "RESET" button. Touch the reset button to move on to another measurement.|計量するたびに【ＣＨＥＣＫ】ボタンは/【ＲＥＳＥＴ】ボタンに切り替わります。/【ＲＥＳＥＴ】ボタンをタッチして/次の計量に移ってください。
+843||Once you are done weighing things, touch the "BACK" button to leave.|計量を終えたい場合は【ＢＡＣＫ】ボタン/をタッチします。
+846||Choose which die you would like to move by touching it.|各サイコロにタッチすると/移動するサイコロを選択できます。
+847||You can roll it vertically or horizontally using the directional buttons.|次に方向キーを操作することで/そのサイコロを/上下左右に転がすことができます。
+851||Opening the menu and touching the "MEMO" button will open the notepad, which will allow you to make notes while looking at the items in the Archive.|このとき、左下の【メモボタン】を押すと/資料を閲覧しながら/メモを取ることもできます。
+866||Touch it to scan the pattern, so the device can read the colors in the pattern.|ここにタッチすると/装置のスキャン機能によって/ヌイグルミの腹部にペイントされていた色/を読み取ることができます。
+887||You can direct Clover by touching objects on the other side of the glass.|ガラス越しに対象物をタッチすると/四葉に指示を出すことができます。
+904||Touching the bedsheet will activate the scanner so that you can read the hidden letters.|シーツにタッチするとスキャナの/機能によって、診療台に仕込まれている/【文字】を読み取ることができます
+917||You can move the three blocks up and down as well as sideways by tilting your¶"PlayStation Vita" or by using the directional buttons.|３つのブロックは/【PS Vita本体を傾ける】か/または方向キーを操作することによって/上下左右に移動します。
+926||Here is how to find the "winning" panels: When you touch a panel on the cube, it will display a number. Each surrounding panel will also display a number. This number indicates the number of winning panels that border each panel.|【当たり】の見つけ方は次の通りです。/キューブのパネルにタッチすると/パネルとその周囲に数字が表示されます。/この数字は『タッチしたそのパネル自身と/そのパネルに隣接する四方のパネルに/【当たり】がいくつ存在するか』/を表わしています。
+928||Note 1:¶The hint that appears on the cube is different for each side.|※補足１/キューブにタッチしたときに表示される/ヒントは【各側面】ごとに異なります。
+941||Touch the floor to view this message one more time. After that it will be gone forever.|なお、このメッセージは/あと【１回だけしか】表示されません。/もう一度確認する場合は、室内の【床】に/タッチしてください。
+948||Touch the floor to view this message one more time. After that it will be gone forever.|なお、このメッセージが表示されるのは/これで最後になります。/もう一度確認する場合は、室内の【床】に/タッチしてください。
+972||Change the colors to the correct ones by touching the hexagons and triangles.¶Remember that you only have five "moves" to complete this puzzle.|六角形や三角形の部分にタッチして/配色を所定のものに変更してください。/ただしタッチできる回数は５回までです。
+976||To throw a dart at a particular area, drag and then release the dart on the area where you'd like it to land.|ダーツの矢はタッチしたままドラッグし/目的のエリア上で放すと/そこに向かって投げることができます。
+981||First, move the pairs A and B to the blank areas on the left under "Pair." Next, move solos C, D, and E to the blank areas on the left over "Solo."You can move them by sliding the letter icons.|まずはペアバンである【Ａ】と【Ｂ】を/左側のPAIRの空欄に移動させて下さい。/次にソロバンである【Ｃ・Ｄ・Ｅ】を/左側のSOLOの空欄に移動させて下さい。/アルファベットの各アイコンを/タッチしたままドラッグすると/任意の空欄に移動させることができます。
+1001||You can begin anywhere on the left, and finish anywhere on the right. You can rotate a wire by touching its corresponding square.|始点は左端のどこでもよく/また終点は右端のどこでもかまいません。/正方形のマス目にタッチすると/その配線を回転させることができます。
+1013||By dragging a seed on top of another seed, you can switch them.|種子をタッチしたままドラッグし/別の種子の上で放すと/両者の位置を入れ替えることができます。
+1023||Move each row sideways until the letters match up.|動かしたい配列をタッチしたまま/横方向にドラッグすると、その配列を/左右へとスライドさせることができます。
+1042||Change the colors to the correct ones by touching the hexagons and triangles.¶Remember that you only have four "moves" to complete this puzzle.|六角形や三角形の部分にタッチして/配色を所定のものに変更してください。/ただしタッチできる回数は４回までです。
+1072||Drag each ball to the desired pocket and then release the ball to drop it.|ボールをタッチしたままドラッグし/目的のポケット上で放すと/ボールをそこに落とすことができます。
+1073||Touching the yellow triangle will allow you to switch which ball group is displayed—either 1-8 or 9-15.|またボールの右側にある【黄色い三角形】/にタッチすると【１番～８番のボール】と/【９番～15番のボール】を/入れ替えることができます。
+1084||You can slide the ice cubes by either tilting your "PlayStation Vita" or using the directional buttons.|PS Vita本体を傾けるか/または方向キーを操作することによって/氷のキューブを滑らせることができます。
+1103||By dragging a box over another one, you can swap them.|ボックスをタッチしたままドラッグし/別のボックス上で放すと/両者の配置を交換することができます。
+1117||You can move the three jellyfish by either tilting your "PlayStation Vita" or using the directional buttons.|PS Vita本体を傾けるか/または方向キーを操作することによって/３匹のクラゲを移動させる事ができます。

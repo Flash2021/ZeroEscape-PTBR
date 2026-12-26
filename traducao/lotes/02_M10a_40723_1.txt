@@ -1,0 +1,330 @@
+337|鳥の巣|Good... Good, you're done.|よし、それでいい……。
+338|鳥の巣|N-N-Next...|そ、そ、そ、それじゃあ次は……。
+339||His blood-shot eyes crept from person to person until finally...|男の血走ったまなこがギョロリと動く。
+340||They stopped on the lion--[Ace].|その視線は獅子翁――[一宮]の前で止まった。
+341|鳥の巣|You, right? You're the one with the number (1) bracelet, right?|確かおまえだったよな？　バングルナンバー（１）番のやつは……。
+342|一宮|Yes. I am. So?|ああ、そうだが……？　
+343|鳥の巣|Th-Then y-you're next...|だ、だ、だ、だったら次はおまえだ。
+344|鳥の巣|Just verify your number like this little b-brat did.|このガキと、同じように、認証を……。
+345|一宮|...|………………。
+346|鳥の巣|What are you doing?! D-Do it!|な、なにをしてる！！　ぐずぐずするな！！　
+347|鳥の巣|D-Don't you care what h-happens to her?!|こ、こ、こ、こいつがどうなってもいいのか！！　
+348|一宮|O-Okay, okay. Just calm down...|わ、わかったよ、落ち着け。
+349||Ace held up his hands, palms out.|一宮はなだめるように両腕を前にのばした。
+350||The 9th Man jerked his chin toward the device.|男があごをしゃくる。
+351|一宮|I'm coming over...|い、行くぞ……。
+352||Slowly, cautiously, Ace moved toward the device.|一宮が動き出す。
+354||After what seemed like an agonizing eternity, he reached it.|やがてその足が止まった。
+355|鳥の巣|Now... Verify.|さあ、認証を……。
+356|一宮|A-All right... This is what you wanted, right?|あ、ああ……こうだな。
+357||Ace nodded and placed his hand on the scanner panel.|一宮はうなずいて、装置のスキャナーパネルに手の平をのせた。
+358||The device beeped again, and a 2nd asterisk appeared.|甲高い電子音とともに、２つめのアスタリスクが灯った。
+359|淳平|...Now the device has both Clover and Ace's numbers. (4) and (1).|……これで装置には、四葉の（４）と一宮の（１）が入力されたことになる。
+360|淳平|4 + 1 = 5|４＋１＝５……。５か。
+361|淳平|It's the same as the number written on the door...|扉に書き殴られている数字と、同じ……。
+362|淳平|But it won't open yet...|だが、それだけでは扉は開かないはず……。
+363|淳平|"Only [3-5] people can pass through one numbered door."|ナンバリングドアを開くことができるのは[３人～５人]までだ。
+364|淳平|"Only [3-5] people can pass through one numbered door."|
+365|淳平|1 more person... ^If what Zero said is true, he needs 1 more person.|あと１人……。^ゼロの言っていたことが本当なら、あと少なくとも、１人必要なはずだ。
+366|淳平|Who? Who does he need...!|誰なんだ、その最後の１人ってのは……！　
+368|鳥の巣|G-G-G-Get back...|さ、さ、さ、下がれ……。
+369||His voice shook, but the knife he held to Clover's throat made his words a command.|鳥の巣男が告げる。
+370||Ace took 2, then 3, steps back.|一宮は２、３歩足を引いた。
+371|鳥の巣|No! Farther! More than that! Go all the way back!|も、もっとだ！　もっと下がれ！　もとの場所まで戻るんだ！　
+372|一宮|O-Okay...|わ、わかった……。
+373||Slowly, Ace did what he was told.|言われるがままに一宮はしりぞいた。
+374|鳥の巣|Heh...|ケケッ……。
+375||The 9th Man's lips curled into a cruel, twisted smile.|ニヤリ……男のくちもとがゆるむ。
+376|淳平|Wait...! Don't tell me!|なっ……まさか！　
+377||That was when Junpei understood his plan.|その笑みを見て、淳平はようやく気づいた。
+378|淳平|Clover's (4) and Ace's (1)... ^Added to the 9th Man's (9)...|四葉の（４）と一宮の（１）――^これに鳥の巣男の（９）を足すと……！　
+379|淳平|4 + 1 + 9 = 14|４＋１＋９＝１４
+380|淳平|And the digital root of 14... 1 + 4 = [5]|１４の数字根は……　１＋４＝[５]
+381|淳平|In other words...|つまり――
+382|鳥の巣|Hehe... Hehehe...|ケケッ……ケケッ……。
+383|鳥の巣|Ehehehehehehehehe!|ウケケケケケケケケッ……！！！　
+384|鳥の巣|Th-Th-Thank God you were all so c-cooperative!|き、き、き、聞き分けのいい連中ばかりで助かったよ！　
+385|鳥の巣|Now I can get out of this n-nightmare!|これでどうにか、命拾いすることができそうだ！　
+386||He pressed his own hand against the scanner panel.|男はそう言って、装置のスキャナーパネルを後ろ手に叩いた。
+387||A 3rd asterisk appeared on the screen.|表示板に３つめのアスタリスクが灯った。
+388||He dropped his hand to the lever on the side of the device and pulled.|続けて装置のレバーに手をかけると、男はそれをもぎ取るように押し下げた。
+389||The door opened with a heavy, metallic groan.|扉が開いた。^重々しい金属音を奏でながら……。
+390|鳥の巣|G-Good...! I-I-I don't n-need you anymore!|よ、よし……！　お、お、おまえも、もう、用済みだ！　
+391|四葉|Ah...!|あっ……。
+392||He let go of Clover.|男の腕が四葉の胸元からするりとほどける。
+393|淳平|Wait!|待て――！　
+394||Junpei leapt toward the 9th Man, but he wasn't fast enough.|ひと声放ち、走り出す淳平――。
+396|鳥の巣|H-Here, she's all yours!|ほ、ほら、こいつは返してやる……よっ！　
+397||The man shoved Clover...|男は四葉の背中を突き飛ばすと――
+398|四葉|Aaah!|キャッ！　
+399||...And hopped through the door.|開け放たれた扉の奥へと駆け込んでいった。
+400|鳥の巣|O-O-Okay, have a good one, guys.|そ、そ、そ、それじゃあ皆さんお達者で。
+401|鳥の巣|I'm going off ahead now. Well then...|ぼくはひと足お先に、失礼させてもらうことにするよ。
+402|鳥の巣|Good-bye...|では……。
+403||He raised his hand and waved, a twisted smirk on his face.|男が片手を挙げて薄ら笑いを浮かべる。
+404||Then he was gone.⑳n⑳N|直後――⑳n⑳N
+405||The door ground shut with a dull clang of metal on metal.|扉が吸い寄せられるようにバシャリと閉まった。
+406|ニルス|Clover! Are you all right!?|四葉！　大丈夫かい！？　
+407||Snake ran to Clover's side as she lay on the floor.|倒れ込んだ四葉のもとへとニルスが駆け寄る。
+408|四葉|Y-Yeah, I'm fine.|う、うん、大丈夫……。
+409||She climbed unsteadily to her feet, and once there, leaned heavily on Snake's shoulder for support.|四葉はニルスの肩を借りて、ふらふらと立ち上がった。
+410|淳平|Damnit...!|くそっ……！　
+411||Junpei ran to the door.|そんなふたりの様子を横目に見ながら、淳平は[５]の扉へと走った。
+412|サンタ|That bastard...!|あんにゃろ……！　
+413||The others followed him.|他の者たちもバタバタと駆け寄ってくる。
+414||Several pairs of hands grabbed hold of the handles and pulled.|淳平、一宮、サンタ、セブン……誰からともなく取っ手をつかみ、扉を開こうとした。
+415|一宮|UGH...!|ムン……っ！　
+416|セブン|Ugh...Agh...!|ぐっ、ぬぬぬぬぬぬ！！　
+417|淳平|Open damnit...!|ひらけっ、この……！！　
+418||They grunted and strained, but...⑳N|渾身の力を込めて手前に引き寄せてみる。⑳N
+420|淳平|Shit! It won't budge!|くそっ！　やっぱりダメだ、びくともしない！　
+421||That was when [Lotus], the dancer, spoke. Her voice was quiet.|そのときふと、踊り子が――[八代]が小さくつぶやいた。
+422|八代|Do you hear something...?|ねえ……なにか音が聞こえない？　
+423|淳平|Like...what?|音……？　
+424|八代|Like some sort of...beeping...|断続的な……電子音みたいな音が……。
+425||Junpei pressed his ear against the cold metal of the door.|淳平は扉にへばりついて耳を澄ませた。
+426||The others did the same.|他の者たちも、扉の表面に群がる。
+427|紫|You're right... I can hear it too.|確かに……聞こえますね……。
+428|サンタ|What is it?|なんの音だろう……？　
+429||Then they heard something else.|さらに続けて、扉の向こうから声が聞こえてきた。
+430||It was the 9th Man.|それは鳥の巣男の悲痛な叫び声だった。
+431|鳥の巣|Shit! Why isn't it stopping?! Goddamnit!|くそっ！！　なんでだ！！　なんで止まらないんだ！！　
+432|鳥の巣|Y-Y-You l-lied!|は、は、は、話が違うじゃないか！！　
+433|淳平|Lied...?|話が違う……？　
+434|鳥の巣|Th-Th-This wasn't supposed to happen!|こ、こ、こ、こんなはずじゃなかったのに！！　
+435|鳥の巣|This is wrong!|こんなはずじゃ！！　
+436|鳥の巣|⑳f2.This is wrong!⑳f0.|こんなはずじゃぁぁぁぁ――――っ！！　
+437||His voice shook with fear.|戦慄に満ちた声色が、扉からにじむように伝わってくる。
+438||Safe on the outside, they stepped back from the door and looked at one another.|淳平たちはそこからしりぞき、互いに顔を見あわせた。
+439|一宮|What is happening in there...?|一体……なにが起こってるっていうんだ……。
+440|鳥の巣|O-O-O-Open the door! Please! I'm begging you!|あ、あ、あ、あけてくれ！！　あけてくれ！！　頼む！！　
+441|鳥の巣|Help me! Please, get me out of here! Get me out of here!|助けてくれ！！　ここから出してくれ！！　出してくれぇぇぇ――っ！！　
+442|淳平|Goddamnit...!|ちっ……！　
+443||Junpei grabbed hold of the device.|淳平はとっさに認証装置に飛びついた。
+444||He slammed his hand on the scanner panel.|叩きつけるようにスキャナーパネルに手の平をのせる。
+445||Nothing happened.|しかし装置は何の反応も示さない。
+446|淳平|Why... Why won't it work?!|なぜだ……なぜ、反応しない！？　
+447|淳平|"ENGAGED"... Is it because it's occupied?!|[ＥＮＧＡＧＥ"]……使用中だと！？　
+448|鳥の巣|A-Ah... Oh my God, oh my God, there's no time left...!|あ、ああ……ダメだ、もうダメだ、時間がない……！！　
+449|鳥の巣|Listen! I was lied to! He lied to me! He put me in here!|聞いてくれ！！　ぼくはだまされたんだ！！　あいつに！！　
+450|鳥の巣|It was him! He killed me! It was him!|あいつに！！　あいつに！！　あいつにぃぃぃ――っ！！　
+451|鳥の巣|A...Aahh... Aaahhhh...|うっ……ううっ……うぁぁ…………
+452|鳥の巣|Gyaaaaaaaaaaaaaaght--!⑳n|うゎあああぁぁああぁああぁぁあああぁあぁぁぁああ――――――っ！！！！！！　⑳n
+453||...|……………………。
+454||...|…………。
+455||The explosion rocked the room.|突如とどろいた爆音――。
+456||Instinctively, they ducked, then stood up slowly when they realized there was no danger.|全員が身をすくめて、その場に立ち尽くしていた。
+457|一宮|...|……。
+458|八代|...|…………。
+459||No one spoke.|誰も、なにも、言わなかった。
+460||Silence filled the room.|静寂が降り積もるように満ちていく……。
+462|淳平|A beep...?|電子音……？　
+463||All eyes turned toward it.|全員がいっせいに音の聞こえてきたほうを向く。
+464|淳平|Did that thing just make that sound...?|今のは……認証装置の音か？　
+465|紫|The display changed from [ENGAGED] to [VACANT]...|表示板のサインが[ＥＮＧＡＧＥ"]から[ＶＡＣＡＮＴ]に……[使用中]から[空室]に、変わっています……。
+466|セブン|Let's see if we can open it...|あけてみよう……。
+467||[Seven]--the mountain--swallowed hard.|岩男――[セブン]がごくりと喉を鳴らして言った。
+468|淳平|Okay...|ああ……。
+469||Junpei nodded and placed his hand on the scanner panel.|淳平はうなずくと、装置のスキャナーパネルに左手をのばした。
+470||A red asterisk appeared on the LCD panel.|アスタリスクの赤い光が、黒い液晶パネルにくっきりと浮かんだ。
+471|淳平|Well, it registered my bracelet number...|これで装置には、俺のバングルナンバーである（５）が入力されたことになる……んだよな。
+472|淳平|But it won't open with 1 person. We need at least 2 more people.|だが、１人が認証しただけでは扉は開かない。少なくともあと２人は必要だ。
+473|主観|《What to do--?》|《さて、どうする――》
+474|*|Ace and Lotus (1 + 8)|一宮と八代（１＋８）
+475|淳平|Ace, Lotus... You think you could give me a hand here?|一宮、八代……ちょっと手を貸してくれないか？　
+476||The pun was a little too on-the-nose, but the mood was still grim.|『手を貸してほしい』という表現は、まさに文字通りの意味だった。
+477|一宮|...|……。
+478|八代|...|…………。
+479||Both Santa and June lifted their left hands silently.|２人はなにも言わずに左手をのばすと……
+480||He verified, and she followed suit.|順番に装置への認証をすませた。
+481|淳平|5 + 1 + 8 = 14|５＋１＋８＝１４
+482|淳平|The digital root of 14... 1 + 4 = [5]|１４の数字根は……　１＋４＝[５]　だ。
+483|*|Snake and Seven (2 + 7)|ニルスとセブン（２＋７）
+484|淳平|Snake, Seven... You think you could give me a hand here?|ニルス、セブン……ちょっと手を貸してくれないか？　
+485||The pun was a little too on-the-nose, but the mood was still grim.|『手を貸してほしい』という表現は、まさに文字通りの意味だった。
+486|ニルス|...|……。
+487|セブン|...|…………。
+488||Both Santa and June lifted their left hands silently.|２人はなにも言わずに左手をのばすと……
+489||He verified, and she followed suit.|順番に装置への認証をすませた。
+490|淳平|5 + 2 + 7 = 14|５＋２＋７＝１４
+491|淳平|The digital root of 14... 1 + 4 = [5]|１４の数字根は……　１＋４＝[５]　だ。
+492|*|Santa and June (3 + 6)|サンタと紫（３＋６）
+493|淳平|Santa and...uh...June... You think you could give me a hand here?|サンタ、それからえーと……紫。ちょっと手を貸してくれないか？　
+494||The pun was a little too on-the-nose, but the mood was still grim.|『手を貸してほしい』という表現は、まさに文字通りの意味だった。
+495|サンタ|...|……。
+496|紫|...|…………。
+497||Both Santa and June lifted their left hands silently.|２人はなにも言わずに左手をのばすと……
+498||He verified, and she followed suit.|順番に装置への認証をすませた。
+499|淳平|5 + 3 + 6 = 14|５＋３＋６＝１４
+500|淳平|The digital root of 14... 1 + 4 = [5]|１４の数字根は……　１＋４＝[５]　だ。
+501|淳平|This should do it...|これで条件は整ったはずだ……。
+502|淳平|Now we just need to pull the lever on the side...|あとはわきに取り付けられたレバーを下げれば、きっと……。
+503|淳平|Are you guys ready? I'm gonna open it.|いいか……？　開くぞ……？　
+504||Junpei grabbed the lever and looked back over his shoulder.|淳平はレバーを握りしめて振り返った。
+505||They stiffened and nodded.|７人が顔をこわばらせてうなずく。
+506||Junpei nodded back, and set his mouth in a grim line.|それを確かめてから……
+507||Then he slowly...|淳平は……
+508||lowered...|ゆっくりと……
+509||the lever...|レバーを下ろした……。
+510||There was a metallic groan, and the door slid open.|機械的な金属音を奏でて、両開きのドアが左右に開いた。
+511||A breath of air drifted out of it, carrying a stench that nearly made them gag.|そのとたん、むっと咽せ返るような臭気が扉の奥から押し寄せてきた。
+512||Junpei grimaced and put a hand over his mouth.|淳平は顔をしかめて、くちもとに手を添えた。
+513|八代|Oh my God...|そんな……。
+514|一宮|Good God...|なんてことだ……。
+515||Lotus and Ace shuddered.|八代と一宮が戦慄の声をもらす。
+516||Seven grunted.|続けてセブンがうめくように低音を響かせた。
+517|セブン|Whoa... That's...pretty bad...|ああ……ひどいな、こいつは……。
+518||Even Santa's voice shook.|次につぶやいたサンタの声も、恐怖のためか震えていた。
+519|サンタ|He...he blew up...|爆死か……。
+520||It appeared that Santa was right.|そう、おそらくその通りだろう……。
+521||The hallway on the other side of the door was splattered with chunks of torn flesh and dark, red blood.|開け放たれた扉の向こう――
+523|紫|Aaaaaiiiii!|キャァァァァァァァァァ――――――ッ！！！　
+524||The shriek echoed across the room.|切り裂くような悲鳴があたりにとどろく。
+525||It had come from June.|叫んだのは茜――[紫]だった。
+526||Then her strength left her and she dropped--|力を失い、よろめく紫……。
+527||As Junpei turned to catch her, the door groaned shut.|抱きとめようとした次の瞬間、扉がうなりをあげてバシャリと閉まった。
+528||She crumpled to the floor.|紫が床の上にくずおれる。
+529|淳平|June! Are you okay?!|おい！　大丈夫か！　
+530||Junpei dropped to his knees and put his arm around her shoulders.|淳平はかたわらに寄り添い、彼女の肩を抱き寄せた。
+531||That was when he noticed...|そのとき――淳平は気づいた。
+532||Her whole body was feverish. She was radiating intense heat...|彼女の体が焼けつくほどの高熱を放っていることに……。
+533|淳平|What the hell?! Where'd this fever come from?|おい、どうしたんだ、すごい熱じゃないか……！　
+534|紫|...|…………。
+535||June didn't answer.|紫は答えない。
+536||Her face looked like wax, and her whole body began to shake.|ロウで固められたような表情を浮かべて、全身をガタガタと震わせている。
+537|淳平|All right, let's just rest for a minute, okay? You think you can walk?|と、とにかく休もう……な？　歩けるか……？　
+538||She nodded weakly.|こくり……紫が小さくうなずく。
+539||Junpei lifted June to her feet, and guided her to a nearby chair.|淳平は彼女を抱き起こすと、近くにあった椅子へと導いた。
+540|淳平|Here we go...|さあ、ここに……。
+541||As gently as he could, he set her down in it.|紫を椅子に座らせる。
+542|淳平|How are you feeling? Are you all right?|大丈夫か……？　
+543||She nodded, and as she did, a single, huge tear rolled down the side of her face.|たずねると、ふたたび彼女の首がこくりと垂れた。
+545|紫|Why... Why did this happen...|どうして……。なんでこんなことに……。
+546||Her voice cracked, broken by misery and grief and choked by sobs.|むせび泣く声のはざまに、紫の悲痛な声が響いた。
+547|紫|Why did this happen...|なんでこんなことに……。
+548||Junpei spun around.|淳平はくるりと振り返り、叫んだ。
+549|淳平|Do any of you know what the fuck is going on here?!|なあ、なにか心当たりがある奴はいないのかよ！　
+550|淳平|Who's Zero?! What's this "Nonary Game"!? C'mon! Anybody? Anything?!|ゼロのこと、ノナリーゲームのこと、なんでもいい！　教えてくれ！　
+551|淳平|What the hell is going on?! What are we doing here?!|一体どうしてこんなことになったんだ！！　
+552||No one spoke.|その問いかけに答える者はなかった。
+553||Ace, Snake, Santa, Clover, Seven, and Lotus...|一宮もニルスも、サンタも四葉も、セブンも八代も……
+554||They simply stood there, 7 pairs of downcast eyes and 7 grim lines for mouths.|全員が固く口を閉ざしたまま、ただ沈鬱な表情を浮かべて、その場に立ち尽くすばかりだった。
+555|紫|...|……………………。
+556||June's body shook with silent sobs.|紫は声を殺して泣き続けた。
+557||They slowed, as the minutes ticked by, and eventually they stopped.|彼女が落ち着きを取り戻すまでには、それからしばらくの時間を要した。
+558||Then suddenly, in the cold, heavy silence that had enveloped them like a thick fog, a bell began to ring. ^The clock in the central hall.|ふと、踊り場の時計が音を奏でた。
+559||7...^8...^9...^10 times...|７……^８……^９……^１０回――。
+560||And then, on the 10th ring, it stopped. The sound of the bell faded away into silence.|１０回目の音を最後に、それは吸い込まれるように消えていった。
+561|一宮|It's 10 o'clock, then.|１０時か……。
+562||Ace said what each one of them had been thinking.|一宮がつぶやく。
+563|セブン|That means it's been an hour since Zero's little announcement.|ゼロのアナウンスがあってから１時間だな……。
+564||Seven's deep voice echoed across the room.|セブンの重々しい声が、あたりにずっしりと響いた。
+566|サンタ|Fuck! I've had enough of this crap!|あー！　もううんざりだ！　
+567||Santa leapt to his feet, his fists clenched.|サンタがいきり立って叫んだ。
+568|サンタ|How long are we gonna pussyfoot around like this?!|いつまでこんなふうにしてるつもりだ！　
+569|サンタ|We've only got 8 hours until this time limit Zero was going on about is up!|ゼロが言ってたタイムリミットまで、あと８時間しかないんだぞ！　
+570|サンタ|Let's get goin' already! Go! ⑳f2.Go⑳f0.!|いいかげん動こうぜ！　とっとと先に進もう！　
+571||Santa's outburst fell on deaf ears. No one seemed to agree with him.|サンタは強く力説したが、賛同する者は現れなかった。
+572||They stared back at him, their eyes blank and their faces tired.|全員、疲れ切った顔つきをして、どんよりと濁った瞳を虚空に向けていた。
+573||Finally, Lotus spoke.|そんな中、ふいに八代が言った。
+574|八代|No. I refuse. I'm not going to end up like him.|私は嫌よ。あの男みたいになるのはゴメンだもの。
+575|サンタ|...Him? You mean the 9th Man?|あの男……？　あの[９番の男]のことか。
+576|八代|Of course. Who else?|そうよ。他に誰がいるっていうの？　
+577|淳平|...|……っ。
+578||In his mind's eye, Junpei saw the corpse again.|瞬間――^男の変わり果てた姿が、淳平の脳裏に鮮やかに浮かび上がってきた。
+579|淳平|Blood... ^Blood and...pieces of flesh...|血……。^血と、肉の塊。
+580||The dark, reddish-black pool of blood... ^The scattered pieces of flesh...|どす黒い血だまり……。^飛び散った肉片……。
+581||Organs strewn across the floor like the blossoming of a grotesque flower...|壁にぶちまかれた臓物が大輪の花を咲かせていた。
+582||The explosion that had torn through his body had been powerful.|爆発の威力は、かなり凄まじいものがあったようだ。
+583|淳平|That's no way for a person to die...|あんなのは、人の死に方じゃない……。
+584||The 9th Man's neck had been twisted at an odd angle.|男の首はありえない方向へとねじ曲がっていた。
+585||Junpei suspected the detonation had thrown him against the wall.|おそらく爆風に弾かれて、壁かどこかに強打したのだろう。
+586||Half of his face was crushed, and the other half was covered in blood.|顔の半分はぐしゃりとつぶれ、残りの半分は血だまりの中に埋ずもれていた。
+587||Most of his abdomen had been emptied, either by the explosion, or by gravity.|腹部はごっそりとえぐられて空っぽになっていた。
+588||He had landed on his back, and stark white ribs jutted up out of his chest, like the legs of some sort of macabre crab.|仰向けだったにもかかわらず、真っ白い背骨がはっきりと見えた。
+590|淳平|Ugh...|うっ……。
+591||Junpei felt something flip in his stomach.|淳平は胃の奥から込み上げてくるものをぐっとこらえた。
+592|サンタ|I think he just...screwed up.|あいつは……なにかヘマをやらかしただけだろう。
+593||Eyebrows went up, and Santa continued.|サンタが続ける。
+594|サンタ|He probably set off some sorta trap, and that killed him.|ワイヤーかなにかのトラップに引っかかって自滅したのさ。
+595|サンタ|I'm not gonna screw up like that! I'm gettin' outta here alive!|俺ならそんなドジは踏まない！　必ず切り抜けてみせる！　
+596|ニルス|Hehe...hehe... Ahahahahahahaha!|ふふっ……ふふっ……ふはははははははははっ……！　
+597||Whatever Snake was laughing at, Santa did not find particularly humorous.|ふと、ニルスが大声をあげて笑い始めた。
+599|サンタ|What's so goddamn funny!?|なにがおかしい！　
+600|ニルス|Oh, my apologies... You were just... So very ⑳f2.confident⑳f0.! I couldn't help myself.|いや、あまりにも自信たっぷりに言うもんだから、ついね。
+601|サンタ|What the fuck!?|なんだと！　
+602|ニルス|I think you've mistaken the situation.|そういう問題じゃないんだよ。
+603|サンタ|Huh?|あ？　
+604|ニルス|The 9th Man's death. It had nothing to do with a trap. Or at least not the sort of trap you imagine it did.|９番の男が死んだ理由さ。トラップだのなんだの、そんなものは関係ないんだ。
+605|サンタ|Then...?|じゃあ……どうして……。
+606|ニルス|He broke one of Zero's rules. That was why he died. Quite simple if you ⑳f2.think⑳f0. about it.|あの男はゼロの定めたルールを破った。だから死んだ。ただそれだけのことだ。
+607|サンタ|...?|……？　
+608|ニルス|You still don't...? All right. How about you take a moment, and think back to what Zero said.|わからないか？　もう一度ゼロの言葉を思い出してくれ。
+609|ニルス|Specifically, what did he say about the number of people?|奴は『人数制限について』なんと言っていた……？　
+610|サンタ|He said "Only [3-5] people can pass through one numbered door." ...Right?|『ナンバリングドアを開くことができるのは[３人～５人]まで』……だろ？　
+611|ニルス|And after that...? You've forgotten the relevant part.|その後は……？　重要なのはその後なんだ。
+612|ニルス|What did Zero say?|ゼロは続けてなんと言っていたかな……？　
+613|サンタ|...?|……？　
+614||Santa furrowed his brow in thought.|首をかしげるサンタ……。
+615||Junpei thought back...|淳平は考えた。
+616|主観|《Zero said...》|《ゼロが言っていたのは、確か……》
+617|*|...that only 2 people can go through.|『先へ進めるのは２人だけだ』
+618|淳平|...That only 2 people could go through. Or something like that.|『先へ進めるのは２人だけだ』とかなんとか……。
+619|淳平|...|……………………。
+620|淳平|No... Wait, that's wrong.|いや、待てよ、ちょっと違う気がする……。
+621||It was on the tip of Junpei's tongue when Lotus beat him to the punch.|再び記憶の糸をたぐり寄せているあいだに、先手を打たれた。
+623|八代|"All those who enter must leave and all who enter must contribute." That's what the letter said.|『当然その先へと進めるのも同じ人数となる』――ゼロはそう言ってたわ。
+624|八代|In other words, no less than 3, and no more than 5.|つまり、中に入れるのも[３人～５人]までってことに……。
+625|ニルス|Exactly.|その通り。
+626||Snake inclined his head toward Lotus.|ニルスは八代のほうに耳を傾けた。
+627|*|...that everyone who verified had to go.|『先へ進めるのも同じ人数だ』
+628|淳平|"All those who enter must leave and all who enter must contribute." ...Right?|『当然その先へと進めるのも同じ人数となる』
+629|淳平|I think it was something like that...|ゼロは確かそんなことを……。
+630|淳平|Whatever it was, it means that groups of less than 3 or more than 5 can't go through.|つまり、中に入れるのも[３人～５人]までってことだ。
+632|ニルス|That is correct. A gold star for you, Junpei.|正解だ。
+633||Snake inclined his head toward Junpei.|ニルスは淳平のほうに耳を傾けた。
+634|*|...more than 6 people can go through.|『先へ進めるのは６人以上だ』
+635|淳平|It was something about how more than 6 people could pass through...|『先へ進めるのは６人以上だ』とかなんとか……。
+636|淳平|...|……………………。
+637|淳平|No... Wait, that's wrong.|いや、待てよ、ちょっと違う気がする……。
+638||It was on the tip of Junpei's tongue when Lotus beat him to the punch.|再び記憶の糸をたぐり寄せているあいだに、先手を打たれた。
+640|八代|"All those who enter must leave and all who enter must contribute." That's what the letter said.|『当然その先へと進めるのも同じ人数となる』――ゼロはそう言ってたわ。
+641|八代|In other words, no less than 3, and no more than 5.|つまり、中に入れるのも[３人～５人]までってことに……。
+642|ニルス|Exactly.|その通り。
+643||Snake inclined his head toward Lotus.|ニルスは八代のほうに耳を傾けた。
+644|ニルス|The 9th Man, however, broke that rule.|ところが、あの９番の男はそのルールを破った。
+645|ニルス|He tried to pass through a numbered door by himself.|たった１人でナンバリングドアの先へと進んだ。
+646|ニルス|That was why he was executed.|だから処刑されたんだ。
+647|セブン|Then Zero's watchin' us from somewhere...|すると、やはりゼロはどこかで、俺たちの行動を監視してるってことになるな。
+648|セブン|Makin' sure we don't break any rules...|ルール違反を犯さないかどうか、常に目を光らせてるってわけだ。
+649|ニルス|Oh, I'm not so sure of that.|うーん、それはどうだろう……？　必ずしもそうとは限らないんじゃないかな？　
+650|セブン|Why not?|なんでだ？　
+651|ニルス|Because this execution system is entirely automatic. You didn't notice?|処刑は自動的に行なわれるシステムになってるからだよ。
+652|ニルス|There's no need for him to monitor us.|常に監視してる必要はないんだ。
+653|セブン|Wadda you mean?|どういうことだ……？　
+654||Snake looked at Seven with what could only be described as pity and sighed.|セブンがたずねると、ニルスは深くため息をついて言った。
+655|ニルス|Very well. I see it must be me who tells you.|はぁ……。仕方がない……。ぼくの口から言うしかなさそうだね。
+656|ニルス|I've waited long enough, I suppose.|しばらく待っていれば、
+657|ニルス|I had hoped Zero might spare me the trouble, but...|もう一度ゼロからのアナウンスがあるんじゃないかと思って黙ってたんだが……
+658|ニルス|That seems increasingly unlikely.|どうもそういう兆しはなさそうだしな……。
+659||He couldn't see them, of course, but perhaps Snake sensed the confused eyes upon him.|全員――怪訝なまなざしをニルスのほうへと向ける。
+660||When Ace spoke, he gave words to everyone else's thoughts.|その想いを代弁するように一宮が野太い声を放った。
+661|一宮|Do you know something?!|きみは……なにか知ってるのか！？　
+662|ニルス|Well, I know a great many things, but... Yes.|ああ、知ってる。
+663|一宮|What is it you know?!|なにを……！？　
+664|ニルス|Here.|これだよ。
+665||Snake removed a card from the pocket of his jacket.|そう言って、ニルスはジャケットの内ポケットから１枚のカードを取り出した。
+666|一宮|A card...? What does it say?|カード……？　なにか書かれているのか？　
+667|ニルス|See for yourself.|……見てみなよ。
+668||With a flourish, he presented it to Ace, who took a close look at it and spoke.|それを一宮の前に差し出す。
+670|一宮|Come on, now. What's the point of giving me this?|おいおい、まいったな、こんなもの私に渡されたって……。
+671|サンタ|Gimme that.|貸せ。
+672||Santa snatched the card from Ace, but his expression of disgust quickly turned to one of confusion.|サンタが一宮からカードを奪う。
+673|サンタ|Huh? The hell is this...|あ？　なんだこりゃ……。
+674||Seven tugged it out of Santa's hands.|さらにそれを、わきからセブンが引ったくった。
+675|セブン|Heh. I see...|ふんっ、なるほどな……。
+676||The card went from Seven to Lotus, from Lotus to June, and finally to Junpei.|続けてセブンから八代、八代から紫を経由して、最終的に淳平のもとへ……。
+677||He looked at it, and understood.|淳平は手元のカードに視線を落とし、こうつぶやいた。
+678|淳平|This is braille.|点字じゃないか、これ……。
+679||Braille. The written language of the blind.|そう、点字……。^目の不自由な人のための文字……。
+680||The card was covered with small, embossed bumps.|そこにはびっしりと小さな凹凸が刻まれていたのだ。

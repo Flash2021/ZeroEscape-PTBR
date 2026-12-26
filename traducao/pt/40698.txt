@@ -1,0 +1,585 @@
+242|Uma placa de metal em forma de escudo.▼
+708|Na superfície, está gravada uma cruz.▼
+751|É o emblema com a cruz gravada.▼
+239|Um cartão-chave com um [0] escrito no meio.▼
+844|Zero... ^Zero, é...?▼
+350|Tive a sensação de que o [Zero] estava zombando de mim.▼
+676|É o cartão-chave do zero. ^Com ele, talvez...▼
+468|Na superfície, está gravado um desenho estranho, difícil de descrever.▼
+306|Pelo lugar onde estava, talvez represente algum código.▼
+740|É o emblema com um desenho que parece um código.▼
+467|Na superfície, está gravado um desenho quadriculado.▼
+675|Este quadriculado... é igual ao da tampa do caixão...▼
+752|É o emblema com o desenho do caixão.▼
+717|Na superfície, está gravado um timão.▼
+753|É o emblema com o timão gravado.▼
+481|É um monte de tralha. ^Não preciso mexer nisso.▼
+693|Tem tralha de uso desconhecido espalhada na mesa e em volta dela.▼
+533|Mas que bagunça, hein?▼
+486|Assim, a gente nem sabe por onde começar...▼
+614|Olhando bem, já vi algumas dessas peças antes.▼
+433|São das salas por onde a gente passou...▼
+455|Talvez aqui seja uma espécie de laboratório do Zero.▼
+747|Zero se trancava nesta sala...▼
+587|...e projetava os vários aparelhos de que precisava para o plano. Não acham?▼
+759|Hmm...▼
+482|É um monte de tralha. ^Não vejo nada que sirva pra alguma coisa.▼
+644|É a parte de trás da tela. ^Mas isso não importa agora...▼
+522|Junpei, olha, olha! ^Tem um Kabenuri aqui!▼
+260|Ooh, um Kabenuri... ^Que raro.▼
+641|É a parte de trás do aparelho grande. ^Até que parece um Kabenuri.▼
+640|É a parte de trás do aparelho grande. ^Até que parece um Kabenuri...▼
+642|É a parte de trás do aparelho grande.▼
+130|Aliás, que diabo é um Kabenuri?!▼
+595|É, tipo, tipo, um youkai que parece uma parede!▼
+809|Aaah, um youkai que parece uma parede...▼
+725|Não entendi nada...▼
+643|É a parte de trás do aparelho grande. ^Daqui não dá pra ver a frente.▼
+705|Tem uma mesa grande no fundo da sala.▼
+353|Que mesa grande e resistente.▼
+816|Parece uma mesa de escritório.▼
+429|Pelo que ouço, deve ser a mesa do dono desta sala.▼
+483|É um cano. ^Mas isso não importa agora...▼
+248|É um cano.▼
+690|Tem monitores em cima da mesa. ^Mas isso não importa agora...▼
+703|Tem uns monitores em cima da mesa.▼
+833|Monitor de tubo, hoje em dia? Coisa rara.▼
+689|Tem monitores em cima da mesa. ^Daqui não dá pra ver a tela.▼
+389|Dá pra ver um aparelho grande do outro lado da tralha.▼
+256|É um armário de aço com portas.▼
+237|É uma prancheta de desenho. ^Mas isso não importa agora...▼
+475|É uma cadeira.▼
+623|Posso sentar, mano?▼
+439|Não pode, mana.▼
+134|...▼
+235|É uma cadeira.▼
+761|São ventiladores de exaustão. ^Mas isso não importa agora...▼
+436|São ventiladores de exaustão.▼
+738|Devem servir pra renovar o ar daqui.▼
+762|São ventiladores de exaustão.▼
+323|Não preciso mais mexer no aparelho.▼
+394|Não preciso mais voltar pra frente da mesa.▼
+628|É um cano. ^Tem um armário embaixo.▼
+716|Tem um armário pequeno debaixo do cano.▼
+234|É um armário. ^Mas isso não importa agora...▼
+735|São ventiladores de exaustão. ^Atrás deles, tem um espaço cercado de paredes.▼
+692|Tem grades de ferro na frente dos ventiladores. ^Por aqui não dá pra sair.▼
+763|São ventiladores de exaustão. ^Com as grades de ferro, não dá pra sair por aqui.▼
+393|Não preciso mais mexer no aparelho.▼
+771|Não é hora de ficar examinando um lugar destes!!▼
+307|Que insistência, Junpei... ^Não precisa examinar até aí...▼
+419|Só pra garantir.▼
+651|É a mesa. ^Em cima, tem uns monitores quadradões.▼
+250|É um cano. ^Tá ligado a esse negócio embaixo, que parece um depósito...▼
+249|É um cano. Está ligado a algo que parece um depósito, embaixo.▼
+396|Não preciso mais examinar o caixão.▼
+251|É um cano...▼
+684|Três canos, lado a lado.▼
+347|Me dá um "C"!▼
+348|Me dá um "A"!▼
+349|Me dá um "N" e um "O"!▼
+800|O que é que deu?! ^Cano!!▼
+796|Mas o que é que a gente está fazendo...?▼
+258|É um armário de aço.▼
+257|É um armário de aço. ^Não tem mais nada dentro.▼
+247|É um monte de tralha.▼
+741|Como é que alguém consegue bagunçar tanto assim?▼
+458|Se for examinar tudo, um por um, vai virar o ano.▼
+786|Pelo jeito, vamos ouvir os fogos de Ano-Novo no fundo do mar.▼
+324|Ei, ei, me poupe disso, tá?!▼
+756|Enfim, isto fica pra depois. ^Vamos começar pelo que dá pra entender.▼
+246|É um monte de tralha. ^Não temos tempo pra ver tudo.▼
+673|É a lateral do aparelho. ^Está áspera de tanta ferrugem.▼
+734|São monitores.▼
+743|A porta da entrada. ^Não é essa que precisamos abrir.▼
+634|É a porta por onde a gente entrou. ^Tá trancada.▼
+395|Não tem nada ali que destrave. Tentar abrir aquela porta é perda de tempo.▼
+635|É a porta por onde entramos. ^Está trancada, não abre.▼
+523|Junpei, olha. ^Era disto que eu tava falando.▼
+305|Clover apontava pra uma prancheta de desenho.▼
+730|Em cima dela, tem mesmo algo parecido com uma carta náutica.▼
+518|Deixa eu ver...▼
+368|Ei, Junpei, isto não é uma carta náutica?▼
+812|É, falando nisso, acho que já vi uma destas antes...▼
+241|É a luminária da prancheta. ^Está presa por um braço fino.▼
+238|É uma prancheta de desenho. ^Parece bem usada.▼
+509|Em cima dela, tem mesmo algo parecido com uma carta náutica.▼
+252|É a régua presa à prancheta.▼
+556|As letras "ALL" brilham em verde na tela.▼
+297|Antes de tentar de novo, é melhor rever como funciona.▼
+440|Só dá pra apertar as 9 casas que não são "A", "L" e "L".▼
+803|Quando toco em uma casa, ela e as vizinhas mudam.▼
+611|É só usar bem essa regra pra deixar o "ALL" todo verde!▼
+575|Certo, vou tentar de novo!!▼
+748|Toquei na tela sem pensar muito.▼
+537|E então...▼
+732|A tela mudou.▼
+801|O que é isto...?▼
+681|São 15 casas com números e letras...▼
+513|Deixa eu ver.▼
+268|Parece que a casa que você toca e as vizinhas acendem ou apagam.▼
+610|É só usar isso pra deixar o "A", "L" e "L" da direita e de baixo...▼
+835|...todos verdes. Aí tá resolvido.▼
+362|Ei, Junpei, este papelzinho tava caído debaixo do aparelho.▼
+322|Será que não tem a ver com este quebra-cabeça?▼
+477|O papel que Clover me entregou...▼
+687|Nele, havia uma tabela com números e letras ligados por sinais de igual.▼
+510|Realmente, parece ter a ver com o quebra-cabeça da tela.▼
+622|Obrigado, Clover. ^Isso ajuda muito.▼
+359|Hehehehe...▼
+284|Certo, então vou tentar agora mesmo.▼
+291|Enfim, é só deixar as casas "A", "L" e "L" todas verdes, né?▼
+832|Você conseguiu, Junpei!! ^Que inteligente!!▼
+838|Pelo jeito, você resolveu o quebra-cabeça com maestria.▼
+511|Só podia ser você, Junpei-kun.▼
+355|A-Assim, com tanto elogio, eu fico sem graça...▼
+807|Ei, ei, não é hora de ficar todo bobo.▼
+521|Olha isso aqui. ^Na ponta direita do painel de controle.▼
+661|A tampa deslizou, e saiu alguma coisa.▼
+819|Ah, é mesmo...▼
+701|E mais uma coisa...▼
+413|Veio um barulho lá de trás daquela porta de enrolar.▼
+841|Pode ser que ela tenha destravado.▼
+765|O-O quê?!▼
+410|Ouvi um barulhinho vindo de algum lugar.▼
+473|Parecia um fecho se soltando de alguma coisa de madeira...▼
+318|Bom, talvez não seja nada de mais...▼
+321|Será que este problema...▼
+461|...é a evolução daquele ⑳f1.Quebra-Cabeça de 9 Casas ・ Ideia 1⑳f0.?▼
+758|Hmm, é mais difícil do que parece...▼
+779|Seguindo a tabela que a Clover me deu...▼
+418|...acho que é só trocar cada letra pelo número...▼
+649|O painel de controle do aparelho. ^Nenhum botão reage.▼
+731|Tem alguma coisa na ponta direita do painel...▼
+707|Encostei num dos botões sem pensar muito.▼
+808|E então...▼
+365|Ei, Junpei, este papelzinho tava caído debaixo do aparelho.▼
+778|Seguindo a tabela que a Clover me deu...▼
+655|É o encaixe onde estava o emblema.▼
+253|Uma tampa deslizante... ^Igual à de antes.▼
+443|Será que tem outra placa com emblema aqui dentro...?▼
+714|Tem uma tampa deslizante na ponta direita do painel de controle.▼
+727|Tem algo parecido com uma tampa na ponta direita do painel.▼
+718|É um armário cheio de gavetas.▼
+722|Não tem mais nada na gaveta.▼
+652|A gaveta da direita. ^Não tem nada dentro.▼
+688|Um monte de gavetas compridas, lado a lado.▼
+472|Parece aqueles armários de guardar ficha médica em hospital.▼
+680|São dez gavetas compridas. ^Não tem nada dentro.▼
+723|Não tem nada nas outras gavetas.▼
+713|Abri a gaveta e achei uma folha de papel.▼
+554|Olhando por cima, parece alguma pista...▼
+507|Junpei, a gente não precisa mais disto, né?▼
+551|É, parece que não...▼
+821|Pelo jeito, era o material de um quebra-cabeça que já resolvemos.▼
+793|Junpei-kun, o que havia aí dentro?▼
+524|Parece a impressão de alguma ideia.▼
+480|E tem anotações feitas à mão também...▼
+659|É o teclado. ^Não preciso mais mexer nele.▼
+658|É o teclado. ^Aperto as teclas e não acontece nada.▼
+488|O que me intriga é a gaveta embaixo dele...▼
+283|Certo, mais uma vez!!▼
+129|Quando pus a última resposta, ouvi um barulhinho debaixo do teclado...▼
+770|Que demais, Junpei!! ^Você resolveu todos!!▼
+309|É isso aí, Junpei!! ^Mandou bem!!▼
+372|Ei, vocês não ouviram um barulho agora?▼
+829|Sim, eu também ouvi.▼
+345|Da mesa... embaixo, à esquerda...▼
+314|Droga, não dá, não entendo nada...▼
+669|As regras aparecem no monitor.▼
+536|Talvez seja bom ler tudo de novo.▼
+265|Aah... ^Não dá... ^Desisto... ^Não tem jeito...▼
+366|Ei, Junpei, eu tava pensando...▼
+837|Nas regras que aparecem no monitor...▼
+737|..."é obrigatório pôr bolas nas duas áreas"...▼
+608|...isso não tá escrito em lugar nenhum, tá?▼
+826|Ah, entendi! ^Então é isso!▼
+633|Não está escrito que "é obrigatório pôr bolas nas duas áreas".▼
+331|Impressionante, Junpei-kun!▼
+843|Só falta um... A chegada está logo ali!▼
+606|Não dá... ^Não entendo...▼
+629|Mandou bem, Junpei!▼
+726|Só faltam dois! ^Vamos com tudo!▼
+315|Droga, não entendo...▼
+577|Está certo assim... né?▼
+298|Mas... não aconteceu nada.▼
+696|Ainda faltam três encaixes.▼
+415|Deve acontecer alguma coisa quando todos estiverem preenchidos.▼
+240|Tem um teclado. ^Aperto as teclas e não acontece nada.▼
+405|Provavelmente, se eu puser o 4º emblema no encaixe da mesa...▼
+312|Droga, agora vai!!▼
+404|Provavelmente, se eu puser o 3º emblema no encaixe da mesa...▼
+403|Provavelmente, se eu puser o 2º emblema no encaixe da mesa...▼
+660|Tem um teclado. ^Bati numas teclas ao acaso. ^Mas...▼
+311|Não acontece nada...▼
+244|É um mouse. ^Mexi nele, mas não acontece nada.▼
+525|É o mouse.▼
+618|Nhic, nhic.▼
+420|Eu sabia que você ia dizer isso...▼
+749|Já que isto parece um laboratório, seria um ratinho de laboratório?▼
+435|E daí?! ^Não tem nada a ver!!▼
+617|Mexi no mouse, nhic. ^Mas ele não reage, nhic.▼
+498|Junpei!! ^Para de palhaçada!!▼
+691|Uma fileira de monitores de tubo bem antigos.▼
+672|Na tela, aparecem um quebra-cabeça com bolas e as regras dele.▼
+861|・ Toque em uma área numerada para selecioná-la. Ela ficará azul.▼
+859|・ Com a área selecionada, toque em uma bola numerada para movê-la até lá.▼
+856|・ Porém, as bolas vermelhas não podem ser movidas.▼
+862|・ Cada área só pode receber de ⑳f1.3 a 5⑳f0. bolas.▼
+857|・ Depois de mover todas as bolas (menos as vermelhas), aperte o botão "Check".▼
+858|・ A raiz digital das bolas de uma área deve ser igual ao número da área.▼
+773|As regras são essas.▼
+860|・ Toque em uma área numerada para selecioná-la. Ela ficará azul.▼
+683|Três monitores, lado a lado.▼
+668|Estão ligados, mas não aparece nada nas telas.▼
+729|Tem alguma coisa na gaveta...▼
+719|Não tem mais nada dentro.▼
+316|Tsc, esta gaveta parece trancada. ^Nem se mexe.▼
+783|Já nem preciso pensar muito pra saber como se abre.▼
+653|A gaveta está trancada. ^Pra abrir, provavelmente...▼
+487|Que maquininha pequena. ^O que será?▼
+406|Vai saber...▼
+612|É uma maquininha.▼
+451|De cabeça pra baixo, parece um robô que levou um susto e ficou de olhos esbugalhados.▼
+254|Uma maquininha...▼
+421|Mexo pra lá e pra cá, mas ela não dá nem um pio.▼
+541|Piu.▼
+539|Piu, piu.▼
+834|Vocês, não...▼
+613|É uma maquininha. ^Não sei direito pra que serve...▼
+399|Tenho a sensação de que aconteceu alguma coisa aqui...▼
+300|Só não lembro o quê. ^Vou continuar a busca.▼
+374|Debaixo da foto, achei um cartão-chave.▼
+274|Todos os emblemas estão nos encaixes.▼
+632|Mas isso não importa agora!▼
+630|O que me intriga é a gaveta de baixo, à esquerda...▼
+452|Pra tentar o quebra-cabeça de novo, é só usar o teclado...▼
+516|Pus o emblema do caixão no encaixe. ^E então...▼
+742|É a quarta vez. ^De novo um quebra-cabeça parecido na tela...▼
+437|Mas acho que este é o último.▼
+582|Resolvendo este, com certeza alguma coisa vai...▼
+276|Certo!! ^É agora!!▼
+664|O único encaixe vazio tem um ⑳f1.quadriculado⑳f0. gravado.▼
+576|Os emblemas do ⑳f1.timão⑳f0., da ⑳f1.cruz⑳f0. e do ⑳f1.código⑳f0. estão nos encaixes.▼
+573|Pus o emblema do código no encaixe. ^E então...▼
+310|Tsc, de novo um quebra-cabeça parecido...▼
+526|E as regras... parecem as mesmas de antes.▼
+326|Junpei, não quer conferir?▼
+308|É a terceira vez, né? ^Não precisa.▼
+609|Enfim... é... é...▼
+459|Se não lhe ocorre nada, não precisa dizer nada, sabe?▼
+294|Aah, quieto!! ^Não me enche!! ^Vou tentar e pronto!!▼
+278|Pus o emblema no encaixe. ^Mas não aconteceu nada.▼
+502|Junpei, esse emblema não tá errado?▼
+602|Em cima de cada encaixe, tem um símbolo gravado, não tem?▼
+739|E tem números também...▼
+867|⑳f1.1. timão⑳f0., ⑳f1.2. cruz⑳f0., ⑳f1.3. círculo estranho⑳f0. e ⑳f1.4. quadriculado⑳f0..▼
+637|A ordem é essa.▼
+290|O ⑳f1.timão⑳f0. e a ⑳f1.cruz⑳f0. você já pôs, então o próximo é...▼
+774|Pus o emblema no encaixe. ^Mas não aconteceu nada.▼
+656|Em cima dos encaixes, junto com os números de 1 a 4...▼
+288|...estão gravados um ⑳f1.timão⑳f0., uma ⑳f1.cruz⑳f0., um ⑳f1.círculo estranho⑳f0. e um ⑳f1.quadriculado⑳f0..▼
+657|São os encaixes. ^Em cima deles, junto com os números de 1 a 4...▼
+697|...estão gravados um ⑳f1.timão⑳f0., uma ⑳f1.cruz⑳f0., um ⑳f1.círculo estranho⑳f0. e um ⑳f1.quadriculado⑳f0..▼
+494|Já pus o ⑳f1.timão⑳f0. e a ⑳f1.cruz⑳f0., então o próximo é...▼
+495|Os emblemas do ⑳f1.timão⑳f0. e da ⑳f1.cruz⑳f0. estão nos encaixes.▼
+572|Pus o emblema da cruz no encaixe. ^E então...▼
+369|Ei, Junpei, apareceu outra coisa na tela...▼
+746|É um quebra-cabeça parecido com o de antes...▼
+814|Mas tem mais bolas vermelhas, que não dá pra escolher.▼
+663|Os números das áreas também mudaram.▼
+471|As regras... parecem as mesmas de antes...▼
+840|Junpei, não quer conferir?▼
+552|Não, tudo bem. ^Se eu me perder, é só olhar pro monitor.▼
+293|Enfim, uma imagem vale mais que mil palavrões! ^Vou tentar!▼
+465|Isso não seria "mil ⑳f2.palavras⑳f0."?▼
+373|Aah, quieto!! ^Não me enche!! ^Vou tentar e pronto!!▼
+503|Junpei, não é esse o emblema certo, é?▼
+698|Olha, em cima de cada encaixe, tem um símbolo gravado, não tem?▼
+702|E tem números também...▼
+831|O ⑳f1.timão⑳f0. e a ⑳f1.cruz⑳f0. você já pôs, então o próximo é...▼
+777|O ⑳f1.timão⑳f0. eu já pus, então o próximo é...▼
+678|O emblema do ⑳f1.timão⑳f0. está no encaixe.▼
+514|Pus o emblema do timão no encaixe da mesa. ^E então...▼
+804|Com um zumbido, uma imagem surgiu nos monitores.▼
+766|O-O que é isso?!▼
+529|Parece ser algum quebra-cabeça...▼
+445|Será que na tela ao lado são as regras dele?▼
+361|Vou ler, tá?▼
+131|...é isso.▼
+757|Hmm... Só de ouvir, não entendi direito.▼
+798|Enfim, a prática leva à prefeitura! ^Vou tentar!▼
+325|Isso não seria "à ⑳f2.perfeição⑳f0."?▼
+363|Aah, quieto!! ^Não me enche!! ^Vou tentar e pronto!!▼
+280|Pus os emblemas nos quatro encaixes da mesa. ^Mas...▼
+381|Hm...? ^Não acontece nada...▼
+132|Então Snake passou o dedo em cima dos encaixes...▼
+400|Pelo jeito, há símbolos gravados acima destes encaixes.▼
+579|Em cima, à esquerda, um ⑳f1.timão⑳f0....▼
+580|Em cima, à direita, uma ⑳f1.cruz⑳f0....▼
+578|Embaixo, à esquerda, um ⑳f1.círculo estranho⑳f0....▼
+287|E, por último, embaixo, à direita, um ⑳f1.quadriculado⑳f0. inclinado.▼
+262|Além disso, cada símbolo tem um número.▼
+589|Talvez seja preciso pôr os emblemas nessa ordem.▼
+627|Nessa ordem, é...?▼
+686|Tem quatro encaixes em um canto da mesa.▼
+367|Ei, Junpei, o formato destes encaixes não lembra alguma coisa?▼
+625|O tamanho também parece certinho.▼
+818|Ou seja, é pra pôr aquilo aqui...▼
+685|Tem quatro encaixes em um canto da mesa. ^Já vi esse formato antes.▼
+671|Na tela, aparece "ICE" em código Morse.▼
+865|"ALL-ICE"... ^Dois aparelhos...▼
+457|Se a resposta de um é "ALL", a resposta do outro é...?▼
+352|Junpei-kun, tenha dó... ^Ainda não sabe a resposta?▼
+665|Um aparelho parecido com este. ^E a resposta ⑳f2.dele⑳f0. era "ALL".▼
+289|E, naquele caixão misterioso, estava escrito "ALL-ICE"...▼
+456|Se a resposta de um é "ALL", qual será a resposta do outro?▼
+402|Ah, entendi! ^Então é ⑳f2.isso⑳f0.!▼
+332|Bem, agora é com você.▼
+500|Junpei-kun, me ocorreu mais uma coisa. Quer ouvir?▼
+319|A placa que estava no caixão...▼
+466|Nela, estava gravado "ALL-ICE".▼
+864|"ALL-ICE"... ^O resto... não preciso dizer, preciso?▼
+508|Junpei-kun, você resolveu há pouco um aparelho parecido com este, não foi?▼
+824|Foi. ^Aquele foi moleza, mas este aqui...▼
+425|Hmm. ^A propósito, a resposta daquele...▼
+414|..."A", "L" e "L"... Não era "ALL"?▼
+817|Era. ^Pra resolver, tinha que deixar o "ALL" todo verde.▼
+789|O que tem isso...?▼
+775|Nada, é que me ocorreu que isso pode ser uma dica.▼
+674|A resposta daquele quebra-cabeça era "ALL".▼
+454|Então... qual é a resposta deste?▼
+358|Junpei-kun, já sabe o que deve digitar?▼
+378|Hmm... ^Parece que é uma palavra de 3 letras...▼
+479|Só dá pra pôr código pra 3 letras.▼
+428|Certo. ^Então essas 3 letras...▼
+781|...devem ser formadas por 2 sinais, 4 sinais e 1 sinal, respectivamente.▼
+263|Não foi o que você disse agora há pouco?▼
+583|Que havia uns pontos em sequência: 2, 4 e 1.▼
+427|Entendi... ^Então é só pôr pontos ou traços...▼
+133|...na ordem: 2, 4 e 1.▼
+830|Sim, provavelmente.▼
+282|Certo, vou tentar de novo.▼
+296|Mas, antes disso...▼
+517|Toquei na tela sem pensar muito. ^E então...▼
+805|Com um zumbido, uma imagem surgiu na tela.▼
+382|Hm...? ^O que é isto...?▼
+565|Ah, falando nisso...▼
+422|...quando resolvi o código Morse na sala de comunicação, tinha uns sinais assim...▼
+543|Código Morse...?▼
+825|É. ^Na tela, tem uns sinais que parecem os pontos do código Morse.▼
+704|Estão em sequência: 2, 4 e 1.▼
+269|Hmm, não entendo muito bem...▼
+785|Enfim, que tal tocar para ver o que acontece?▼
+279|É, vou tentar.▼
+534|Vou rever como funciona.▼
+449|Se eu apertar e soltar logo o botão, entra um ponto.▼
+448|Se eu segurar o botão por um tempo, entra um traço.▼
+581|Quando terminar, o aparelho diz sozinho se acertei ou não.▼
+386|E, nos três ícones da direita, posso ver os papéis que achei.▼
+281|Certo, lá vou eu!▼
+423|Hmm, parece que resolveu. ^Muito bem, Junpei-kun.▼
+639|No fim, a resposta era "ICE".▼
+380|Como você soube...?▼
+273|Ouvindo o som do código Morse, dá para saber.▼
+272|A propósito, Junpei-kun...▼
+385|Quando você terminou, ouvi um som vindo da ponta direita do aparelho...▼
+474|Parecia uma tampa deslizando.▼
+320|E então? ^Mudou alguma coisa aí?▼
+820|Ah, é mesmo...▼
+267|E mais uma coisa...▼
+412|Também veio um som de trás daquela porta de enrolar.▼
+588|Pode ser que ela tenha destravado.▼
+409|Ouvi um barulhinho vindo de trás deste aparelho.▼
+593|Como um fecho se soltando de alguma coisa de madeira...▼
+782|Bem, talvez não seja nada de mais...▼
+650|O painel de controle do aparelho. ^Nenhum botão reage.▼
+469|Nela, estava gravado "ALL-ICE".▼
+424|Hmm. ^A propósito, a resposta daquele...▼
+478|Uma tampa deslizante... ^Igual à de antes.▼
+384|Já resolvi este aparelho, não preciso mais me preocupar com a direção!▼
+490|Não sou mestre de feng shui, não preciso me preocupar com a direção.▼
+491|Não sou autoescola, não preciso me preocupar com a direção.▼
+446|Artista aqui é o Snake, com aquela túnica elegante. Eu dispenso a direção.▼
+648|É a bússola. Não preciso mais me preocupar com ela.▼
+787|Junpei, já temos a carta náutica, então vai ser moleza, né?▼
+823|É, deixa comigo!▼
+499|Junpei, acho que não adianta fazer de qualquer jeito...▼
+259|A-Ah, é mesmo...▼
+442|Se tivesse alguma pista do percurso certo...▼
+292|Bom, enfim, vou tentar de novo.▼
+744|Pelo jeito, funciona igual ao timão da casa do leme.▼
+450|Se eu tocar no lado pra onde quero girar, a bússola gira junto.▼
+679|Aí, quando chegar perto da direção certa... é só apertar "STOP".▼
+489|Se eu fizer o percurso certo, alguma coisa deve acontecer sozinha...▼
+535|Vou rever como funciona.▼
+810|Eeeba, você acertou, Junpei!!▼
+351|Que demais!! ^Quer um cafuné?!▼
+264|Aah, para com isso!! ^Que coisa!!▼
+375|Ei, ei, não é hora de brincadeira.▼
+302|Olha ali, do lado direito do monitor...▼
+470|A tampa deslizou, e saiu alguma coisa.▼
+566|Ah, é mesmo...▼
+411|E... teve um barulho também.▼
+836|Perto da saída, não tem um negócio que parece um depósito?▼
+434|Veio lá de perto daquela porta de enrolar.▼
+520|Tipo alguma coisa destravando...▼
+245|Da porta de enrolar...?▼
+504|Junpei, tem um negócio que parece uma bússola aqui.▼
+270|Ah, vendo isto, já sei direitinho o que fazer.▼
+792|Como assim...?▼
+407|Você não deve saber, Clover, mas tinha um enigma parecido na casa do leme.▼
+430|Acho que é só fazer a mesma coisa aqui.▼
+670|A mesma coisa...?▼
+654|A carta náutica que a gente achou agora há pouco.▼
+416|É só girar a bússola conforme a rota marcada nela.▼
+441|Na casa do leme, foi com o timão. Aqui, é com este volante do lado.▼
+567|Então mostra, vai.▼
+558|Pode deixar.▼
+417|É só girar a bússola conforme o percurso certo.▼
+790|E qual é esse ⑳f1.percurso certo⑳f0....?▼
+392|Não sei...▼
+797|Como assim, não sabe...?▼
+776|Enfim, vou tentar mesmo assim.▼
+453|Se não der, é só procurar uma pista.▼
+571|Bom, vou começar.▼
+754|O volante do aparelho. ^Giro e não acontece nada.▼
+501|Junpei, por acaso você tá indo no chute?▼
+544|N-Não, tudo bem... ^Agora vai...▼
+799|Bom, enfim, vou tentar de novo.▼
+506|Junpei, tem tipo um volante aqui...▼
+271|Ah, isso deve fazer as vezes do timão.▼
+620|Timão? ^O do Pumba?▼
+553|Esse é um suricato.▼
+619|Limão?▼
+626|Isso é uma fruta.▼
+564|Ah, é mesmo...▼
+842|Você estava na sala de cartas náuticas, então quase não viu.▼
+700|É que na casa do leme tinha um enigma parecido...▼
+388|Basta olhar pra bússola ao lado.▼
+401|Acho que é só usar este aparelho do mesmo jeito que aquele.▼
+666|Do mesmo jeito...?▼
+390|Não sei...▼
+616|É um aparelho grande, com uma bússola.▼
+615|É um aparelho grande, com uma bússola. ^Tem alguma coisa à direita do monitor...▼
+447|Que aparelho será este? ^Na frente, tem algo parecido com uma bússola...▼
+709|É o monitor do aparelho. ^Mostra um mapa-múndi meio apagado...▼
+243|É o monitor do aparelho. ^Tem alguma coisa do lado direito...▼
+387|Comparando com a carta náutica que achei agora há pouco...▼
+426|Hmm, hmm... ^Entendi...▼
+431|Pelo jeito, é só operar o aparelho conforme a rota traçada na carta náutica.▼
+548|Hmm... ^Olho e olho, e é só um mapa-múndi.▼
+370|Ei, Junpei...▼
+438|Falando nisso, não tinha um tipo de mapa perto da entrada também?▼
+538|Se comparar aquele mapa com o deste aparelho, vai ver...▼
+546|Perto da entrada... ^Vamos lá.▼
+304|Clover disse que viu um mapa parecido perto da entrada...▼
+745|É o monitor do aparelho...▼
+484|Está meio apagado, mas parece um mapa-múndi.▼
+636|É a porta da saída. ^Temos que destravar aquela porta o quanto antes!▼
+694|Tem monitores pendurados no teto.▼
+364|Clover, que tal você se pendurar naqueles monitores?▼
+549|Nem pensar! ^Por que eu faria uma coisa dessas?!▼
+584|Já entendi! Você quer é espiar a minha calcinha!!▼
+638|Espiar... ⑳f2.daqui⑳f0.? Acho que nem dá.▼
+788|Argh...! ^Seu tarado! ^Seu kappa sem-vergonha!▼
+806|Não! ^É um mal-entendido! ^Eu não sou nenhum kappa!▼
+839|É a parte do sem-vergonha que você tinha que negar!!▼
+715|Tem uma tampa deslizante à direita do monitor.▼
+712|Tem algo parecido com uma tampa à direita do monitor.▼
+662|Uma porta de enrolar, de ferro, bem resistente. ^Em volta, listras pretas e amarelas.▼
+286|Certo, vou abrir...▼
+561|No instante em que abriu... um calafrio percorreu a minha espinha.▼
+624|Um arrepio gelado foi subindo pelo meu corpo.▼
+706|O que havia ali era um caixão.▼
+236|Um caixão... ^Um caixão...▼
+563|Olhei pro Seven.▼
+815|O rosto dele também estava pálido, sem uma gota de sangue...▼
+376|...e as bochechas se contraíam, trêmulas.▼
+550|Não acredito... ^Isto é...▼
+493|O que foi que aconteceu...?▼
+476|É um caixão, um caixão.▼
+444|Será que tem um vampiro dentro...?▼
+596|Clover e Snake não sabem de nada...▼
+531|Diante daquela tranquilidade, eu não soube o que responder.▼
+780|Enfim... vamos examinar.▼
+496|Estou com... um mau pressentimento...▼
+398|Não acho que do outro lado disso tenha um jardim florido e ensolarado...▼
+559|Francamente, de que é que vocês têm tanto medo?▼
+512|Sai da frente. ^Deixa comigo.▼
+356|Um, dois e...!▼
+379|Hrrrrrrrgh!!!▼
+313|Tsc...! ^Não dá, nem se mexe!▼
+408|Mas isso me intriga... O que será que há do outro lado...?▼
+255|É uma porta de enrolar. ^Está trancada, não abre.▼
+721|Não tem mais nada no caixão.▼
+275|Certo!! ^Então eu vou abrir!!▼
+570|Respirei fundo várias vezes.▼
+560|Apertei os olhos, cerrei os dentes...▼
+574|...e abri de uma vez a tampa do caixão.▼
+360|E então...▼
+357|Haha, haha, hahahahaha...▼
+562|Ora, não tem ninguém aí...▼
+605|Que susto, francamente...▼
+791|Ninguém...? Você achou que tinha alguém?▼
+327|É uma longa história. ^Depois pergunta pro Junpei.▼
+176|???▼
+784|Como Seven disse, não havia ninguém no caixão.▼
+699|Mas isso não queria dizer que ⑳f2.nada⑳f0. havia ali.▼
+772|No fundo, estavam dois objetos.▼
+794|O que será...?▼
+720|Não tem mais nada no caixão.▼
+728|Tem alguma coisa no fundo...▼
+711|Havia uma placa de metal presa ao caixão.▼
+607|Snake passou o dedo sobre ela e disse:▼
+863|Está gravado... ^"ALL-ICE".▼
+128|Glup... ^Engoli em seco.▼
+532|As palmas das minhas mãos ficaram suadas.▼
+266|Enfim, vamos abrir. ^Clover, me ajude.▼
+568|Tá! ^Entendi!▼
+594|Vamos lá. ^Um, dois e... já!!▼
+760|Hnnnnnngh!!!▼
+547|Não adianta... ^Não dá sinal nenhum de abrir.▼
+813|Mas não parece pregado.▼
+828|É verdade. ^Parece estar trancado de algum jeito...▼
+371|Ei, ^não dá pra resolver com a força bruta do Seven?▼
+545|N-Não, eu...▼
+802|O que foi...?▼
+432|Desta vez, eu passo...▼
+795|Como assim...?▼
+764|Enfim, por ora, só nos resta desistir deste caixão.▼
+515|Vamos ver em outro lugar.▼
+866|"Abaixo do umbigo do Gigantic, na saleta além da floresta do saber, dorme Alice."▼
+462|Essas mesmas palavras giravam e giravam na minha cabeça.▼
+647|É o caixão. ^Está trancado, não abre.▼
+710|Na placa de metal, está gravado "ALL-ICE".▼
+682|Tem dois objetos no fundo do caixão.▼
+528|Um deles é uma placa com um emblema.▼
+677|Isto... é a [chave de Netuno]!!▼
+827|Eeeba!! ^Finalmente achamos!!▼
+557|Agora dá pra seguir por aquele corredor...!!▼
+631|Antes disso, precisamos sair desta sala, sabe?▼
+822|Eu sei... Eu sei, mas...▼
+569|Aah, chega!! ^Vamos sair logo desta sala!!▼
+391|Sou totalmente a favor.▼
+397|A [chave de Netuno] não deve servir pra nada nesta sala.▼
+485|É importante, então vou guardar bem no fundo do bolso...▼
+295|E o outro objeto é...▼
+733|Este papel vermelho... tem uns símbolos escritos.▼
+527|Não é só uma folha, são três...▼
+724|Parece que não tem mais nada no armário.▼
+695|Tem um papel vermelho na prateleira do meio.▼
+667|É um cano.▼
+344|As lâmpadas fluorescentes emitem uma luz branca.▼
+736|Monitores pendurados no teto. ^As telas mostram o interior do navio.▼
+646|É o leitor de cartão. ^Nele aparece "OPEN": aberto.▼
+285|O cartão-chave que aperto na mão direita...▼
+505|Junpei, olha!! ^Destravou!!▼
+811|Boa!! ^Agora dá pra voltar pra biblioteca!!▼
+383|Junpei-kun, não temos tempo!!▼
+519|⑳f2.Vamos⑳f0.!!▼
+497|Já achei o cartão deste leitor. ^Agora é só...▼
+645|É o leitor de cartão. ^Nele aparece "LOCK": travado.▼
+492|Enquanto eu não achar o cartão-chave deste leitor, a porta não vai abrir.▼
+277|Certo!! ^Vamos!!▼
+750|Uma porta grossa de aço barra o caminho. ^Está trancada, não abre.▼

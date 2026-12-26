@@ -1,0 +1,67 @@
+3|Sig|What the hell was that?|おい、なんだよ、今のアナウンス……。
+4|Phi|What, do you need a translator?|翻訳が必要か？
+5|Phi|If you don't vote fast enough, then it'll set your vote to "ally."|締め切り時刻までに投票を行なわなければ、選択は自動的に【協力】に設定される。
+6|Phi|Make sense? Or do I need to use smaller words?|そう言ったんだよ。
+7|Sig|So if you plan to pick "ally," then you don't even really need to go into the AB Room.|だったら【協力】を選ぶ場合は、ＡＢルームに入る必要なんてないじゃないか。
+8|Phi|I guess not.|そうなるな。
+9|Phi|We're already in here, though.|だが、我々はすでに部屋の中に入ってしまったんだ。
+10|Phi|So we might as well figure out what we're going to do.|ここまで来たからには、どちらかを選ぶべきだろう。
+11|Phi|What's it going to be, Sigma?|さあ、どうする、シグマ……。
+12|Phi|"Ally" or "betray"?|【協力】を選ぶか、【裏切り】を選ぶか……。
+13|Sig|Why are you even asking?|どうして聞くんだ……？
+14|Sig|You made it pretty clear that we should choose "betray."|おまえはさっき【裏切り】を選ぶべきだと言ったじゃないか。
+15|Phi|Well, I didn't say "should"...|『べきだ』とは言ってない。
+16|Phi|I just said we didn't really have a choice.|『選ばざるをえない』と言ったんだ。
+17|Sig|That's the same thing.|同じだろうが。
+18|Phi|It's completely different.|全然違う。
+19|Phi|The former is an active opinion. The latter is just passive information.|前者は能動的な主張であり、後者は受動的な報告だ。
+20|Sig|Whatever. You still want to betray, right?|どっちにしろ【裏切り】がおまえの意思なんだろう？
+22|Sig|Then why did you ask me?|だったら、なんで聞いた……？
+25|Sig|So we never really finished our conversation from earlier.|なあ、そういえばさっきの話……保留のままになってたよな？
+26|Sig|You said that we'd be screwed if our BP dropped to 1.|『ＢＰが【１】になったら、もう後がない』……おまえはそう言った。
+27|Sig|What did you mean by that?|どういうことなんだよ、後がないって……。
+28|Sig|Is something going to happen if our BP gets to 0 or something?|ＢＰが【０以下】になったら、どうなるっていうんだ？
+33|Phi|We die.|死ぬ。
+35|Phi|If our BP drops to 0, we die.|ＢＰが【０以下】になれば死ぬ。
+36|Phi|The needles in our bracelets activate...|バングルに仕込まれた注射装置が作動して……。
+37|Sig|Are you _sure_?|本当……か……？
+38|Phi|Yeah.|ああ……。
+39|Sig|Well how the hell do you know that?!|どうしておまえが知ってる！
+40|Sig|Zero never said anything about it!|そんなこと、ゼロはひとことも言ってなかったぞ！？
+41|Phi|I don't know...|わからない……。
+42|Phi|I swear, I don't, I just... I know, somehow.|わからないが……知ってるんだ……。
+43|Phi|There's just this feeling I've got, like that's what'll happen.|ただなんとなく、そんなような気がして……。
+44|Sig|Oh come on! That again?|おいおい、またそれかよ！
+45|Sig|You fed me the same line when I asked you why you knew my name!|俺の名前を言ったときと同じじゃないか！
+47|Sig|How can you know all these things when there's no way on Earth—|なんでおまえは、知りえないはずのことを知って―――
+48|Sig|Wait... Did you...see it?|まさか……予知……？
+49|Phi|What?|え……？
+50|Sig|Did you have some sort of, I don't know, premonition?|もしかしておまえも、予知みたいな現象を経験したんじゃないか？
+53|Phi|What...?|は……？
+54|Phi|What the hell are you talking about?|なにを言ってるんだ、おまえ……。
+55|Phi|You sounded like a crazy person the first time too.|さっきも同じように、わけのわからないことを言ってたよな？
+56|Sig|Then...you haven't...|ってことは、やっぱり違うのか……。
+57|Phi|Seriously Sigma, are you okay?|なあ、本当に大丈夫か、シグマ……？
+58|Phi|I think there's something wrong with you.|どうかしてるぞ、おまえ……。
+61|nov|This was wrong.|なんだか、とても妙な感じがした。
+62|nov|_Phi_ was supposed to be acting strange, not me.|そもそも知りえないはずのことを知っていたのはファイのほうで……。
+63|nov|Instead, here she was asking if I was okay.|にもかかわらず、どうして俺のほうが心配されなきゃならないんだ？
+65|nov|But...|いや……。
+66|nov|What if it wasn't just her?|違うのか……。
+67|nov|What if I was losing it too...|おかしくなってるのは俺も同じで……。
+68|nov|I groaned.|ああ――っ！
+70|nov|My head felt awful.|一体どうなっちまったんだ、俺の頭は！
+71|nov|It was like someone had thrown my brain in a food processor and hit "puree."|まるで見知らぬ誰かに脳みそを掻き混ぜられてるようで、気分が悪かった。
+73|Phi|Hey, it's almost time.|おい、いよいよタイムリミットが迫ってきたぞ、シグマ。
+74|Phi|What are you going to pick?|どうするんだよ？
+75|Phi|If you aren't going to do it, then I—|おまえがやらないならこの私が―――
+76|Sig|No, I'm fine.|いや、大丈夫だ。
+77|Sig|I'll do it.|俺に任せてくれ。
+78|Phi|You're gonna choose "betray," right?|ちゃんと【裏切り】を……選んでくれるんだろうな？
+80|Sig|Don't worry about it.|心配するな。
+83|Phi|All right.|わかった。
+84|Phi|Take it away...|それじゃあ頼む。
+86|nov|I stood in front of the selection screen and took a deep breath.|俺はモニターの前に立った。
+87|nov|This was it.|大きく息を吸い込んで、吐き出す。
+88|nov|I ran over my options one last time...|それを何度か繰り返しているうちに、ようやく俺の心は決まった。
+89|nov|There was only one possible choice.|そう、俺が選んだのはもちろん――。

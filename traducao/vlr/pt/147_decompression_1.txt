@@ -1,0 +1,331 @@
+383|"Azul-claro, verde, preto, azul e amarelo" e "azul-claro, verde, preto, roxo e amarelo"...
+384|Juntando, nos sete segmentos, as partes em que aparecem essas cores, que números dá?
+385|O 2 e... o 3, eu acho.
+386|Você sabe, sim! Então digita logo!
+388|Ué? ^Que estranho...
+389|Eu achava que a resposta era 6, 2, 3...
+390|Ei, parece que apareceu uma mensagem, olha. ^Vou ler.
+391|"Inspeção do traje de proteção contra vírus."
+392|"No momento, o sistema está em modo de teste. Por isso, só é possível inspecionar o traje de proteção pequeno."
+393|"Coloque o traje de proteção pequeno em pé, na posição indicada."
+394|"Depois, toque neste monitor para começar a inspeção"... É isso.
+396|Tem uma mensagem no monitor.
+397|"Coloque o traje de proteção pequeno em pé, na posição indicada."
+398|"Depois, toque neste monitor para começar a inspeção."
+399|Será que a "posição indicada" é esta cadeira do lado?
+400|É, pode ser.
+401|Parece que eu tenho que pôr o traje de proteção pequeno em pé, em cima da cadeira do lado.
+402|Depois, se eu tocar neste monitor de novo, parece que a tal inspeção começa.
+403|Ei, Clover, não tem nada de útil no elevador?
+404|Hum... ^Nada de especial.
+405|Parece que não tem nada de útil no elevador.
+406|O elevador. É daqueles de carga, só com a plataforma.
+408|A grade do elevador.
+410|O painel com os botões de subir e descer.
+411|O painel com os botões de subir e descer. ^Na parte de baixo tem uma janelinha de vidro e um aparelho pra digitar.
+412|Todo mundo subiu?
+413|Sim.
+414|Subiu, pode ir.
+415|Beleza. Então vamos pro andar de cima...
+416|Bom... Vamos voltar pro andar de baixo?
+417|Tem cinco cilindros, um do lado do outro. O que será isto?
+419|Beleza, vamos tentar!
+420|Opa, mandou bem, Sigma!
+421|Parece que estava certo.
+422|Ei, olhem! A janelinha de vidro lá em cima...!
+424|Cinco desenhos... Hum...
+425|Ei, Sigma, apertando os botões de triângulo em cima e embaixo dos cilindros, o símbolo muda, né?
+426|Esses símbolos que aparecem... você não viu em algum lugar?
+427|Sigma, não estão faltando pistas? ^Acho melhor examinarmos um pouco mais as coisas por aqui.
+429|Parece que faltam pistas pra resolver isto. ^Vou examinar um pouco mais outros lugares.
+430|Sigma, eu me lembrei.
+431|Os símbolos que aparecem aqui são os mesmos que havia naquele banco.
+432|O trapézio, o bico, a seta, a estrela... ^¶e também o cilindro e a ampulheta...
+433|Espera aí... Que "bico" e que "ampulheta" são esses?
+434|Dois triângulos equiláteros encostados pela base formam o bico... ^¶e, encostados pela ponta, formam a ampulheta.
+435|Hum, saquei... ^Falando nisso, tinha mesmo. ^No banco tinha seis símbolos assim...
+436|Aliás, sobre esse banco: na câmara de descompressão havia outro igual, não havia?
+437|É, era igualzinho, até o rasgado do canto. ^Se não me engano, naquele lá tinha uns números escritos...
+438|Isso.
+439|...E daí?
+440|Não entendeu? ^É só pôr um assento em cima do outro.
+441|Aí você descobre a que número, de 1 a 6, cada um dos seis símbolos corresponde.
+442|Sabendo isso, o resto é fácil.
+443|Vamos, tente mais uma vez.
+444|Ei, Sigma, entendeu bem? ^Você tem que pôr um assento em cima do outro de cabeça, ouviu?
+445|E aí, o que acontece?
+446|O 1 fica com a estrela, o 2 com o cilindro, o 3 com o bico, ¶o 4 com a seta, o 5 com a ampulheta e o 6 com o trapézio...
+447|É assim que eles se juntam, né?
+448|Ora, ^mas você entendeu tudo direitinho.
+449|Então o resto é fácil. ^O que está escrito na janelinha de vidro lá em cima?
+450|25113...
+451|Qual é o símbolo que corresponde ao 2?
+452|O cilindro...
+453|E o que corresponde ao 5...?
+454|A ampulheta...
+455|O resto... ^eu não preciso dizer, não é?
+456|Vamos, mais uma vez!
+457|Na janelinha de vidro de cima tá escrito "25113".
+458|Trocando esses cinco números pelos símbolos, fica: ^¶cilindro, ampulheta, estrela, estrela, bico.
+459|Beleza, vou tentar mais uma vez!
+460|A janelinha de vidro já tá destrancada. ^Acho que não preciso mais mexer nisto.
+461|Hum? ^Será que... ^tem alguma coisa aí dentro?
+462|É uma chave. Uma chave pequena.
+463|Eu tenho a impressão de que esta janelinha de vidro abre...
+464|É, não deu... Tá trancada, não abre.
+465|Então não dá pra pegar a chave, né?
+466|É o que parece...
+467|O que será este número de cinco algarismos? ^Vai ver é uma pista pra destrancar isto aqui?
+468|Hum... ^25113, é...?
+469|Uma janelinha de vidro com "25113" escrito. ^Dá pra ver uma chave lá no fundo, mas ela tá trancada e não abre.
+470|É uma luz giratória vermelha.
+471|É luz de alerta, né?
+472|Uma luz giratória vermelha.
+473|Uma caixa de papelão.
+474|Clover, não tem nada dentro dessa caixa de papelão?!
+475|Hum... ^Parece que não tem nada. ^Tá vazia.
+476|Parece que não tem nada dentro da caixa de papelão.
+477|Uma caixa de papelão. ^Não tem nada dentro.
+478|Um aparelho com um medidor.
+479|Ei, como é que tá esse aparelho aí?!
+480|Não mudou nada.
+481|Parece que o ponteiro tá mostrando a pressão deste lado, 1,5 atmosfera.
+482|Ei, Sigma.
+483|Hum...?
+484|Não parece que há alguma coisa embaixo daquele aparelho?
+485|Embaixo... do aparelho?
+486|Tem alguma coisa embaixo do aparelho.
+488|Será que isto é um barômetro?
+489|O ponteiro tá bem no meio, ^em 1,5 atmosfera.
+490|Então essa é a pressão normal dentro deste prédio, né?
+491|Lembram o que tava escrito naquele manual? "O ar deste local é mantido em alta pressão, acima da pressão externa."
+492|Parece um barômetro. ^O ponteiro tá em 1,5 atmosfera.
+493|Ei, Clover! ^Embaixo desse aparelho!
+494|Aqui...?
+495|É, isso! ^Tem alguma coisa aí, não tem?! ^Um negócio que parece um fichário...!
+496|T-Tem...
+497|Pega ele! ^Vê se tem alguma coisa presa dentro, por favor!
+498|T-Tá bom! Espera um pouquinho!
+499|Isto é...
+500|O que foi?! ^O que você achou?!
+501|No meio do fichário tem... um pedaço de papel...
+502|Um pedaço de papel...?
+503|É igual àquele que tava no meio do manual.
+504|Ah, igual é modo de falar, não é igualzinho, igualzinho...
+505|É só que a figura que tem nele é parecida...
+506|Que figura é?!
+507|Hum... ^Ai... ^Como é que eu explico? ^¶Tem umas bolinhas coloridas, ^ligadas a outras bolinhas...
+508|Ah, explicando assim não dá para entender!
+509|Traga isso para cá e mostre pelo vidro!
+510|Tá bom!
+511|Que grande ajuda!
+512|Provavelmente é só ligar as linhas como na figura...
+513|Pronto. ^Destrancou.
+514|Hum? ^Não é esta a chave?
+515|Então... ^não será do armário do lado?
+516|Parece que a chave não serve. ^Bem do lado tem outro armário trancado...
+517|Droga... ^Tá bem trancado.
+518|Hummm... ^Hummm...
+519|O que você tá fazendo...?
+520|Usando a minha visão de raio X.
+521|A porta de um armário. ^Tá trancada, não abre.
+522|Hum. ^Parece que destrancou.
+523|Ué? ^A chave não entra...
+524|Então não será do armário do lado?
+526|Não dá... Não abre.
+527|Está trancado?
+528|Tá, parece que sim.
+530|Um armário.
+531|Tem uns armários junto à parede.
+532|É um armário.
+533|Hum... Deixa eu ver...
+534|Aquele cara grandão e fortão, que mal passa na porta?!
+536|Essa foi forçada, Clover...
+538|Clover, veja o que há dentro dos armários!
+539|Desculpa... ^Eu já olhei agora há pouco, mas não tem nada de útil...
+540|É mesmo...?
+541|Parece que não tem nada de útil dentro dos armários.
+543|Hum... ^Só que um deles tá trancado e não abre...
+544|E os outros dois...?!
+545|Desculpa... ^Eu já olhei agora há pouco, mas não tem nada de útil...
+547|Parece que, nos armários que abrem, não tem nada de útil.
+548|O outro tá trancado, então não tem como examinar.
+550|Hum... ^Só que os dois da direita tão trancados e não abrem...
+551|E o armário da esquerda?!
+554|Parece que não tem nada de útil no armário da esquerda.
+555|Os outros dois tão trancados, então não tem como examinar.
+556|Tem alguma coisa aí dentro...
+557|Um livro? ^Uma agenda...?
+558|Não há nada escrito nela. ^Está toda em branco.
+559|Não, espere... ^Tem um papel no meio.
+560|Isto é...
+561|Isto é... um traje de proteção?
+562|Será que é de criança? ^Que pequenininho e fofo!
+563|Ei, tem uma caixa de papelão aqui.
+564|Hum... ^Só tem tralha. ^Não parece ter nada de útil.
+565|A caixa de papelão tá cheia de tralha. ^Não vejo nada de útil.
+566|Os restos do Coelho Zero tão espalhados por aí, né?
+567|Dá um pouco de pena dele...
+568|Pena? ^Foi ele que nos trancou aqui, é o culpado, ouviu?
+569|Ele é... ^capanga do culpado, né? ^Ele é só uma IA.
+570|Ele só é manipulado pelo Zero de verdade, o Chefe Zero.
+571|Ora... ^Está defendendo aquele sujeito?
+572|Não é bem isso, mas...
+573|Do outro lado do vidro, os restos do Coelho Zero tão espalhados pelo chão.
+574|Do outro lado do vidro tem um enfeite do Coelho Zero.
+576|E-Ei, olhem! ^O Coelho Zero tá do outro lado do vidro!
+577|Que susto é esse? Não passa de um boneco.
+578|Um boneco...?
+579|Bom, ele não tem a forma de gente, então talvez seja um pouco estranho chamar de "boneco"...
+580|Por que é que tem um boneco dele num lugar daqueles...?
+581|Devem estar zombando de nós.
+582|Hunf... Que brincadeira de mau gosto...
+583|Do outro lado do vidro tem um boneco do Coelho Zero... ou melhor, um enfeite.
+584|Hum? Tem um painel redondo na porta.
+585|Que tal tocar nele...?
+586|Acho que não adianta...
+587|Não adianta? ^Por quê?
+588|Ao entrar... na câmara de descompressão... vista sempre... ¶o traje de proteção... contra vírus.
+589|Quem não estiver... com o traje... não poderá entrar... ¶na câmara... de descompressão.
+592|Viu só?
+593|A porta da câmara de descompressão. ^Parece que, sem vestir o traje de proteção, não dá pra entrar.
+594|A gente vestiu o traje direitinho, então agora dá pra entrar.
+595|Ah, não dá, não! ^Esta alavanca nem se mexe!
+596|Provavelmente temos que mexer nesse painel redondo que há aí.
+597|Por que é que tem que ser tão complicado...?
+598|Não será por segurança?
+599|Hum... Segurança, sei...
+601|Conseguiu, Sigma! ^Parece que você passou!
+602|Hum. Muito bem-feito.
+603|Com isso, a porta já deve abrir...
+604|Hum... ^O que é que eu faço...?
+605|Argh... Que problema...
+606|Força, Sigma!
+607|T-Tá...
+608|Não dá... ^Não sei.
+609|Que cor eu tenho que ligar com que cor?
+610|Se você não sabe isso, quer dizer que faltam pistas.
+611|Ah...
+612|O que foi?
+613|Falando nisso, no banco do andar de cima...
+614|No banco...?
+615|Parece que faltam pistas. ^¶A Clover falou alguma coisa sobre o banco do andar de cima...
+616|Ei, Sigma, sabe aquela figura que tava no meio do manual, no andar de cima?
+617|É... aquela que tinha umas bolinhas coloridas ligadas por linhas.
+618|Será que ela não tem alguma coisa a ver com este mecanismo daqui?
+619|Sigma, você ouviu o que eu falei agora há pouco?
+620|Olha direito, mais uma vez, aquela figura que a gente pegou no andar de cima.
+621|A bolinha vermelha tava ligada com a laranja, a amarela, com a verde, ¶e a branca, com a preta, não tava?
+622|Aquilo com certeza é a combinação das cores que tem que ligar.
+623|Resumindo, é só ligar vermelho com laranja, amarelo com verde e branco com preto.
+624|É claro que tem que tomar cuidado pras linhas não se cruzarem, viu?
+625|Vai, tenta mais uma vez!
+626|Se não me engano, era só ligar vermelho com laranja, amarelo com verde e branco com preto, né?
+627|Beleza, vou tentar mais uma vez!
+628|Droga... ^O mundo lá fora tá bem na nossa frente...
+629|Desista.
+630|Mesmo que conseguisse abrir isto, o Chefe Zero deve ter preparado mais duas ou três trancas.
+631|Ele quer que o jogo continue até o fim, custe o que custar.
+632|Tsc...
+633|A porta tá toda soldada. ^Acho que não abre, a não ser que alguém atire um míssil nela.
+634|A porta tá toda soldada. ^Acho que não abre, a não ser com uma bazuca.
+635|A porta tá toda soldada. ^Acho que não abre, a não ser que alguém exploda ela.
+636|Ei, esta porta tá soldada!
+637|É o que parece...
+638|"É o que parece"...?
+639|Pelo que tô vendo, aqui só tem duas portas: esta, soldada, e a do outro lado, por onde a gente entrou.
+640|Ou seja...
+641|Mesmo que a gente baixe a pressão, não dá pra seguir em frente?
+642|É, é isso mesmo.
+643|Em resumo... é um beco sem saída.
+644|Não pode ser...
+645|Foi por isso que eu disse, ^antes de começarmos a explorar: "Não sei se vai ser tão simples."
+646|Pensem bem. ^O Chefe Zero jamais nos deixaria sair assim, tão facilmente.
+647|Se deixasse, nem o Jogo Nonary nem o Jogo AB teriam mais sentido.
+648|Mas...!
+651|Droga...!
+652|Aaah... ^Fiquei cheia de esperança à toa.
+653|Que decepção, viu...
+654|Ei! ^Aonde você vai, Clover?!
+655|Vou pro andar de cima tirar este traje.
+656|Ele... ^não serve pra mais nada, né? ^Tá quente demais, não aguento...
+657|Então tchau.
+658|Tsc... Ela foi embora...
+659|É...
+662|Q-Que barulho foi esse...?!
+663|Não sei...
+664|Não sei, mas... estou com um mau pressentimento.
+665|Mau pressentimento... Não me diga que...
+666|Preparação... para a descompressão... concluída.
+667|Iniciando... a descompressão.
+668|3... ^2... ^1...
+669|Ei, ei, ei, ei, o que é que tá acontecendo?!
+670|Por que a descompressão começou sozinha...?!
+671|Sei lá! ^Não pergunte para mim!
+672|Enfim, temos que sair daqui o quanto antes!
+673|Vamos! Depressa, Sigma!
+675|No banco tem uns números escritos.
+677|É um banco.
+678|Rooonc!
+679|Isso é ronco.
+680|*Dó, ré, mi, fá, sol, lá, si, MIII!*
+681|Isso é um pato rouco...
+682|No banco tem uns números misteriosos escritos.
+683|Ei, será que não dá pra quebrar o vidro com este banco?!
+684|Não adianta! ^É o vidro da câmara de descompressão! ^É claro que é reforçado!
+685|No banco tem uns números misteriosos escritos... ^Até que me deixam curioso, mas agora não é hora disso!
+686|Este banco tem uns números escritos no assento, né?
+687|Será que é pista de alguma coisa...?
+691|O canto do assento tá detonado, né?
+692|Eu ainda não fui detonada.
+693|D... Do que você tá falando?
+694|Deste jogo. Eu ainda não fui detonada nele.
+698|Agora, mais importante do que isso é...!
+703|Um enfeite do Coelho Zero, é...?
+704|Olhando bem, isto é feito de vinil, né?
+705|É, igual a uma bola de praia. É do tipo que se enche de ar.
+706|Mesmo assim, que coisa medonha...
+707|É, realmente...
+708|Um enfeite do Coelho Zero, feito de vinil. Tá cheio de ar.
+709|Ugh...! Ele ficou gigante!
+710|Deve ter inchado por causa da pressão do ar.
+711|Quando se leva um pacote de salgadinho para um lugar bem alto, ele fica estufado, não fica?
+712|É a mesma coisa.
+713|Mesmo assim... ele inchou demais, não?
+714|Hum. Parece que vai estourar a qualquer momento.
+715|Vou tentar... tocar nele, só um pouquinho...
+717|Tuc...
+720|E-Ei! Ele estourou!
+721|Não se assuste. ^Provavelmente ele foi feito para isso desde o começo.
+722|Olhe. ^Tem alguma coisa saindo lá de dentro...
+723|Isto são os pedaços daquele Coelho Zero que tava aqui no começo, né?
+724|Eu também vi pelo vidro a hora que ele estourou.
+725|Nossa, levei um susto com aquilo...
+726|Os pedaços do Coelho Zero de vinil. Tão espalhados pelo chão todo.
+727|Tem pedaços do Coelho Zero espalhados pelo chão. ^Que cena horrível.
+728|Tem pedaços do Coelho Zero espalhados pelo chão. ^Que cena horrível.
+729|Tem pedaços do Coelho Zero espalhados pelo chão. ^Que cena horrível.
+730|Tem pedaços do Coelho Zero espalhados pelo chão. ^Que cena horrível.
+731|São os restos do Coelho Zero...
+732|Que cena horrível...
+733|Aliás, Sigma, parece que o impacto da explosão entortou uma chapa de ferro presa na parede.
+734|Não quer examinar?
+735|Tem pedaços do Coelho Zero espalhados pelo chão.
+736|Parece que o impacto da explosão entortou uma chapa de ferro presa na parede...
+737|Isto é... um boneco?
+738|Estava dentro do Coelho Zero de vinil.
+739|Dentro do Coelho Zero tinha outro Coelho Zero...?
+740|Tem uma chave em cima do aparelho...
+741|O aparelho de controle da pressão.
+743|Acho que ele serve pra regular a pressão do ar...
+744|No canto da sala tem uma máquina com botões e medidores.
+745|Deve ser o aparelho que regula a pressão do ar desta sala.
+746|Parece ser o aparelho de controle da pressão.
+747|Um barômetro. ^O ponteiro tá em 1,5 atmosfera.
+395|Hum...
+418|Hum...
+423|Não dá... ^Não sei.
+428|Hum...
+546|É mesmo...?
+553|É mesmo...?
+600|Beleza, vamos tentar!

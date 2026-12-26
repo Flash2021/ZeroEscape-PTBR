@@ -1,0 +1,41 @@
+0|Clo|Huh?|あれ……？
+1|Clo|Is this a dead end?|行き止まり……？
+3|Sig|Yeah.|ああ、確かに……。
+4|Clo|There's some kinda device over here.|なんか装置みたいなのがあるね。
+5|Clo|I wonder what it is...|なんだろう、これ……。
+6|Lun|It looks like the thing next to the number nine door...|【９】の扉のわきにあったものと似てますが……。
+7|Sig|Clover, try pulling that lever.|レバーがついてるな。
+9|Clo|Why do I have to do it?|なんで私が―――
+10|Sig|It might be dangerous.|もしかしたら危険なものかもしれないだろう？
+12|Sig|I was hoping you could just wrap your hands around it and give it a good jerk.|『ぬちゃぬちゃっ！』とか、
+13|Sig|It is kinda big, but I'm sure you can handle it. Just...be gentle.|そういうことになるやもしれん。
+14|Clo|Uh... This doesn't seem like appropriate workplace behavior.|え、なんなのよ、それ……。
+15|Clo|You're kinda grossing me out.|とてつもなく怖いんですけど……。
+16|Sig|I know you probably still think of yourself as just a girl, but you have to become a woman some—|まあ、下げてみればわかる。
+17|Clo|You're not making it any better!|そんなこと言われたら、なおさら下げたくないってば！
+18|Clo|Why don't you do it?!|っていうか、こういうのは普通、男性がやるべきなんじゃないの！？
+19|Sig|If you can't take it, then maybe Luna can.|だそうよ、ルナ……。
+20|Sig|Have you done this before? You just start at the base and work your way up, then give it a good tug once you get to the top.|残念だったわね。
+21|Lun|...Wh-What?|……へ？
+22|Clo|What is _wrong_ with you?! If you're so desperate to give that lever a good time why don't you do it yourself!|ルナはどっからどう見ても女性だし、あんたはどっからどう見ても男性でしょーが！
+23|Clo|Just leave me and Luna out of your sick fantasies, you creep!|突然キモイ女言葉使わないでくれる？
+26|Sig|Hmph.|チッ……。
+27|Sig|Fine.|わかったよ。
+28|Sig|But I won't like it.|仕方がない。
+30|nov|I sighed heavily and flipped the switch with as much languid disdain as I could manage.|俺はため息まじりにそう言って装置のレバーを下ろした。
+31|Clo|Oh...|扉が……
+32|Lun|One of the doors opened.|開きましたね……。
+33|Clo|Yeah, just the one on the left.|開いたのは左の扉だけ、か……。
+34|Lun|Hmm, we might as well go through it.|とにかく、先へ進んでみましょう。
+36|Sig|Maybe we should try flipping it one more time, though...|『でろ～ん！』とか
+37|Sig|I think you could actually manage it with just one hand, Clover.|『ぬちゃぬちゃっ！』とか、
+38|Sig|Just do it real fast, it'll only take a second. Just up and down once...|なっちまう前に……。
+39|Clo|Ugh. You are disgusting.|だから何なのよ、それは……。
+40|Sig|Huh...|ここは……。
+41|Lun|So, this is the archives.|【資料室】……のようですね。
+42|Lun|That's what it said on the door, after all, but...|入ってきた扉に【REFERENCE ROOM】と書いてありましたから……。
+43|Clo|Yeah, I didn't really expect it to be so...archive-y. All these books and stuff _everywhere_...|その名のとおり、棚には資料らしきファイルや本がびっしりと詰まってるね。
+44|Sig|Maybe we can find some clues here.|なにか手がかりが見つかるかもしれんな。
+45|Lun|I agree.|ええ。
+48|Sig|All right, let's split up and have a look around.|とにかく、手分けして室内を調べてみよう。
+49|Sig|Allons-y!|さあ――捜索開始だ！

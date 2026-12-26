@@ -1,0 +1,195 @@
+0|淳平|Hey, wait!|――待ってくれ！　
+1||Junpei's cry echoed across the room.|淳平は遠ざかっていく４人の背中に向かって声を放った。
+2||The 4 people walking toward the door stopped... ^And turned back toward him.|立ち止まる４人……。^いっせいに振り返る。
+4|淳平|I want to go through door [5] too.|俺も[５]の扉に入らせてくれ。
+5||The words were scarcely out of his mouth when June spoke up.|すると、すかさず背中に声が届いた。
+6|紫|What!? What are you saying, Jumpy?!|えっ！？　ちょっと、なに言ってるんですか、淳平くん！　
+7|紫|If you're going through that door, then I'm going with you!|だったら私も一緒に行きます！　
+8||He turned around to look at her.|淳平は振り向いて言った。
+9|淳平|No, you can't. I can't take you with me.|ダメだ。おまえを連れて行くわけにはいかない。
+10|紫|Wh-Why...?|な、なんでですか……？　
+11|淳平|We're...well, you know what's in there, don't you? Are you sure you want to see that?|あの現場に踏み込むことになるんだぞ？　耐えられるのかよ？　
+12|紫|Well...|それは……。
+13||June opened her mouth, as if to say something...|紫はなにか言いかけて……けれど言葉を呑んだ。
+14||...But instead closed it again, and looked at the floor.|視線をうつむけて、じっと押し黙っている。
+15||Junpei felt an ache in his chest at her clear distress, but...|寂しげなその姿を見て、淳平の胸は小さく痛んだ。
+16||The choice was not his to make. ^There was nothing else he could do.|だが……仕方がない。^こうするより他ないのだ。
+17||Junpei turned away from June, doing his best to silence his turbulent emotions.|淳平は未練を断ち切るように振り返ると、ふたたび４人のほうに向きなおって言った。
+18|淳平|Please. Let me go into door [5].|頼む。――[５]の扉に入らせてくれ。
+19||Seven scratched his head and looked at the young man.|セブンがポリポリと頭を掻いて答える。
+20|セブン|Man... Now we're right back where we started, you know that?|まいったな……。振り出しに戻っちまったじゃねえか。
+21|ニルス|Junpei's bracelet is number (5), right?|淳平くんのバングルナンバーは（５）だったね？　
+22|ニルス|If we are going to add Junpei, then we must subtract (5) from the rest of us.|だとすると、淳平くんを加えるのであれば、ぼくら４人の中から（５）を引かなければならないことになる。
+23||Snake turned to Ace...|ニルスはそう言って一宮のほうへと体を向け……
+24|ニルス|Ace... Please, take good care of Clover.|一宮さん……四葉のこと、頼んだよ。
+25|一宮|Oh...all right. That's...that's fine.|あ、ああ……。私は……別にかまわないが……。
+26||1 + 4 = 5|１＋４＝５
+27|四葉|Don't go away!|お、お兄ちゃん！　
+28|ニルス|You need to listen to me, Clover.|いいからぼくの言ったとおりにするんだ。
+29|ニルス|Go to door [4] with the others.|おまえは他のみんなと一緒に[４]の扉へ――。
+30|四葉|No!|嫌だよ！　
+31|ニルス|Don't be so selfish!|わがままを言うんじゃない！　
+32||Snake's tone was harsh.|ニルスは強い口調で四葉を叱りつけた。
+33|四葉|Wh-Why...|そん、なの……っ。
+34||Tears welled up in Clover's eyes. ^She bit her lip, and did her best to fight them off.|みるみるうちに涙目になっていく四葉……。^くちびるをきゅっと噛みしめて、懸命にそれをこらえている。
+35||Snake's expression softened, and he put his arms around Clover.|そのときふと、ニルスの両手が動いた。
+36||He held her close, and whispered into her ear.|彼は四葉の体を抱き寄せると、その耳元であまい声音を奏でた。
+37|ニルス|You'll be fine... Just relax...|大丈夫だ……。安心しろ……。
+38|ニルス|...|……………………。
+39||It looked as though he whispered 2 or 3 more words, but whatever they were, Junpei didn't hear them.|さらに二言三言なにかをささやいたようだったが、淳平の耳には届かなかった。
+40|淳平|Huh...? What did he tell her...?|なんだ……？　ニルスのやつ、何を伝えたんだ？　
+41||He couldn't help but wonder what the other man had said.|一体なにを言ったのだろう……？　
+42||Snake pulled back from his sister, his eyes kind and inquiring.|やがて四葉はニルスの胸元から体を離し……
+43|四葉|Okay... I understand...|わかったよ……。
+44||Her voice was barely audible from where Junpei stood.|ひとことだけ、そうつぶやいた。
+45|淳平|...|……………………。
+46||Before long, new teams were assembled.|かくしてチームは再編成されることになった。
+47|淳平|Let's make sure we've got this straight.|最後にもう一度確認しよう。
+48|淳平|Those going to door [5] are...|[５]の扉に入るメンバーは――
+49|淳平|⑳f1.Me, Seven, and Snake.⑳f0.|『セブン・ニルス・俺』
+50|淳平|(7 + 2 + 5) equals (14).|（７＋２＋５）の合計は（１４）。
+51|淳平|And the digital root of (14) is (1 + 4). (5).|（１４）の数字根は、１＋４で（５）になる。
+52|淳平|And those going to door [4] are...|[４]の扉に入るメンバーは――
+53|淳平|⑳f1.Lotus, Santa, June, Ace, and Clover.⑳f0.|『八代・サンタ・紫・一宮・四葉』
+54|淳平|(8 + 3 + 6 + 1 + 4) is (22).|（８＋３＋６＋１＋４）の合計は（２２）だ。
+55|淳平|And the digital root of (22) is (2 + 2). (4).|（２２）の数字根は、２＋２で（４）になる。
+56|淳平|...We're okay with this?|……というわけだが、これでいいか？　
+57|セブン|No problems here.|異論はないぞ。
+58|ニルス|Yes. Let's do it.|うん。やろう。
+59|淳平|All right, then...|よし、それじゃあ……
+60||Seven, Snake, and Junpei scanned their numbered bracelets in quick succession.|セブン、ニルス、淳平の３人は次々と認証をすませていった。
+61||The screen of the RED showed 3 asterisks.|ＲＥ"の表示板に３つのアスタリスクが灯った。
+62|淳平|The lever's all that's left.|あとは、レバーを下げるだけか。
+63|淳平|...Okay.|………よし。
+64|淳平|All right then, let's go.|それじゃ、行ってくるよ。
+65||Junpei glanced around one last time, his hand resting on the lever of the RED.|淳平はＲＥ"のレバーを握りしめて言った。
+66|紫|Okay... Please be careful...|はい……。気をつけてくださいね……。
+67||Concern was written plainly across her face.|不安げな紫の表情……。
+68|淳平|We will.|……ああ。
+69||Junpei looked her in the eye and gave what he hoped was a reassuring nod.|それをまっすぐ見つめて、淳平は深くうなずいた。
+70||He pulled the lever.|そして――――
+71||With the sharp "clack" of a lock releasing the door swung open.|レバーを下げた直後、扉はぱっくりと大きなくちを開けた。
+72|淳平|And it's open...|開いた……。
+73||Ahead of them, in the small hallway, were the pitiful remains of the 9th Man.|その先には、無惨に砕け散った亡骸……。
+74|淳平|Ugh...|うっ……。
+75|セブン|That's messed up...|ひでぇ有様だな……。
+76|淳平|That...was the 9th Man...|これが、あの[９番の男]なのか……。
+77||For a moment, Junpei froze. ^Try as he might, his eyes would not leave the corpse, and his feet would not leave the floor.|さすがにためらいを覚えずにはいられなかった。^淳平はとっさに足を止めた。
+78||Seven, too, seemed paralyzed.|隣のセブンも顔をこわばらせて固まっている。
+79||Snake, on the other hand, seemed unconcerned. ^ He walked calmly down the bloody hallway, and only stopped when he realized his companions were not following.|けれど、目の見えないニルスにとってはどこ吹く風……。^彼は臆することなく平然と血だまりの中に踏み込んでいった。
+80|淳平|Ah...|あっ……。
+81|セブン|How can you...|血の中を平然と……。
+82|ニルス|Well...?|ねえ……。
+83|ニルス|Do you intend to kill me? I assume you haven't forgotten the door only remains open for 9 seconds, have you?|ぼくを殺すつもりなのかい？　扉が開いている時間は９秒しかないんだよ？　
+84||He hadn't even bothered to turn around--his head was, at most, slightly cocked toward one shoulder.|ニルスが背中を向けたままそう告げる。
+85|淳平|S-Sorry...|すっ……すまない。
+86|セブン|Let's go!|行くぞ！　
+87||Junpei and Seven looked at one another, nodded, and threw themselves through the door.|淳平とセブンは顔を見あわせ、うなずきあい、弾かれたようにゲートの中へと飛び込んでいった。
+88||As they did, a cold tone sounded from the left wrists of all 3 men.|と同時に、左の手首から冷たい電子音が――。
+89|淳平|Whoa...!|なっ……！？　
+90||Seven and Junpei looked down at their bracelets. On both of them, and on Snake's, a red skull had flickered to life.|見ると、バングルの中で真っ赤なドクロマークが踊っていた。
+91|淳平|Dammit, the countdown's started...!|カウントダウンが始まりやがった……！　
+92||They had scarcely processed this information when--|次の瞬間――
+93||With a metallic slam, the numbered door behind them swung shut.|ズンッと重い音を響かせて、背後のナンバリングドアが閉まった。
+94|セブン|Shit! The door...!|くそっ、扉が……！　
+95|ニルス|There's no turning back now...|退路は断たれた……ということか。
+96|ニルス|And if we don't manage to find the deactivation device...|あとは解除装置を見つけない限り…………。
+97|セブン|Hey! Where ⑳f2.is⑳f0. the DEAD!?|おい！　"ＥＡ"はどこだ！　
+98||The fear and urgency in Seven's face reflected what all 3 of them felt.|緊張の色を浮かべてセブンが吠える。
+99|淳平|How the hell should I know?!|どこって！　
+100|ニルス|Stay calm. Look around you.|落ち着いて、周りをよく見て。
+101|淳平|Okay okay, I get it!|ああ、わかってるよ！　
+102||Junpei spun around, searching desperately for the DEAD.|淳平は素早くあたりを見まわした。
+103|淳平|Ah...!|あっ……。
+104||He found it easily enough. ^It was on the wall, next to the closed door labeled [5].|それはすぐに見つかった。^閉ざされた[５]の扉の近くに設置されていたのだ。
+105|淳平|Found it! Right here!|あった！！　ここだ！！　
+106||As he yelled, he struck the scanner with his hand.|短く叫んでスキャナーパネルをたたく。
+107||The other 2 scrambled to follow suit.|続けて他の２人もバタバタと折り重なるように手の平をのせていき……
+108||As soon as they finished, Snake threw the lever down.|最後にニルスが、たたきつけるようにレバーを下ろした。
+109|淳平|...|…………。
+110|ニルス|...|………………。
+111|セブン|...|……………………。
+112|淳平|Phew... Well, it looks like it's stopped.|ふぅーっ……。止まったみたいだな……。
+113||As he spoke, Junpei wiped the sweat from his forehead with a trembling hand.|淳平はそう言って、ひたいに噴き出した汗を拭った。
+114|セブン|Goddamn thing's gonna give me a heart attack...|ったく、ひやひやさせてくれるぜ……。
+115||A muscle stood out in Seven's neck, and the corners of his mouth were twitching.|セブンは引きつった笑みを浮かべて首を振った。
+116|紫|Jumpy, are you all right?!|淳平くん、大丈夫ですか！？　
+117|四葉|Are you guys okay?!|お兄ちゃん！　平気！？　
+118||They could hear anxious voices, muffled but distinct, from the other side of the door.|扉の向こうから緊迫した声が響く。
+119|淳平|Yeah, we're fine!|ああ、大丈夫だ！　
+120|ニルス|The detonators have been deactivated!|起爆送信機は止まったよ！　
+121||They heard relieved sighs, and even through the door the 3 men could feel the tension disperse.|淳平とニルスがそう答えると、安堵の吐息のこぼれる音が、扉の表面からしみるように伝わってきた。
+122|セブン|All right, we're moving on! Be careful, okay?|それじゃあ、俺たちは先に行くぜ！　おまえらも気をつけろよ！　
+123|八代|Okay!|わかったわ！　
+124|サンタ|Sure thing!|了解だ！　
+125||...|……………………。
+126|淳平|And they're gone...|……行ったか。
+127||They heard footsteps moving away, and before long they were alone again.|やがて、扉の向こうから彼らの気配が消えた。
+128|淳平|Now...|さて、と……。
+129||Junpei looked around.|淳平はあらためて、あたりを見まわしてみた。
+130|淳平|Doesn't look like we can go any further this way.|この通路は……行き止まりか。
+131||The hallway ended roughly 20 or 30 feet from where they stood.|７、８ｍ先のところで、厚い鉄の壁が立ちはだかっていた。
+132|セブン|Maybe this wall can be moved...!|この壁、動いたりとかは……ふんっ！　
+133|セブン|...Or not. It's not budgin'.|……ダメだ、びくともしない。
+134|淳平|Hey, there's a door over there.|なあ、こっちに扉があるぞ。
+135||To the left, however, was a wooden door that looked positively inviting by comparison.|その代わり……なのかどうかはわからないが、まるで『こちらにどうぞ』とでも言わんばかりに、左手に木製のドアがついていた。
+136||In the middle of it was a plaque that read [1st Class].|金のプレートに[１ｓｔ　ｃｌａｓｓ]と記されている。
+137|セブン|A 1st class cabin, huh...|１等船室、か……。
+138|淳平|Well, it seems like it.|らしいな……。
+139|ニルス|Let's have a look then, shall we?|入ってみよう。
+140|ニルス|All right then, let's go.|それじゃ、行くよ。
+141|セブン|Yeah.|おう。
+142||Without hesitation, Snake opened the door and stepped inside.|ためらうことなくドアを開き、ニルスが中へと踏み込んでいく。
+143||Seven followed closely behind him.|セブンが彼の背中を追った。
+144||Junpei moved to follow them as well, but...|淳平もそのあとに続こうと……^思ったのだが……
+145|淳平|...|…………。
+146||He stopped, just short of the threshold, and looked back, not knowing why.|ドアをくぐる直前で足を止めた。
+148|淳平|I don't want to look, but...|見るまいとは思っていたけど……。
+149||Lying in the small hallway was a man's body--or at least, what was left of it.|するとそこには、内臓をえぐり取られた男の死体が……。
+150||He'd tried hard to avoid looking at the grisly scene, but it just wouldn't... ^leave... ^his mind.|これまでどうにかして目を背けてきたのだが、^無理だ、^どう頑張ったって意識しないわけにはいかなかった。
+151|淳平|It's so horrible... I can't even tell what's what.|酷すぎる……もう形もなにもあったもんじゃないな。
+152||What had once been a man's internal organs now looked like so much vomit... ^As though something had chewed up and spit out the better part of his torso. ^It was hideous, but worse still, it was cruel.|それはまるで巨大な怪物の吐瀉物のようだった。^バリバリと噛み砕かれてから、発作的に吐き出された残骸……。^むごいとしか言いようがなかった。
+153||It was hard to believe the thing on the floor had once been human... ^The black pool of thick blood... ^The lumps of glistening flesh spread across floor... ^The awkward, twisted tangle of shredded intestines... ^The head, wrenched to some grotesque, unnatural position...|ついさっきまで人の形をしていたのが嘘のように思える。^どす黒い血だまり……。^飛び散った肉片……。^だらしなくはみ出した臓物……。^ぐにゃりとひしゃげた頭……。
+154|淳平|He'd...been wearing these.|これは……あの男が身につけてた物か。
+155||The man's glasses lay next to his head. ^The lenses were cracked, and the frame bent and distorted.|その頭のかたわらには、男のメガネが転がっていた。^レンズの部分はひび割れ、フレームは不格好にゆがんでいる。
+156||And next to the glasses lay a bracelet, the number （9） still displayed on its face.|さらにそのわきには（９）と表示されたバングルが……。
+157|淳平|The bracelet's off.|バングルが外れてる……。
+158|淳平|Oh wait, Zero did say...|――そうか！　確かゼロの書き置きに……
+159|ゼロ|"Lastly let us discuss [how to remove the bracelets]. ^There are only 2 ways to do so."|最後に[バングルをはずす方法]について教えよう。^それはふたつしかない。
+160|ゼロ|"One: You escape from this ship."|ひとつは――この船から脱出すること。
+161|ゼロ|"Two: Your heart rate reaches zero."|もうひとつは――心拍数がゼロになること。
+162|ゼロ|"In other words once the bracelet is taken outside the confines of the ship or detects that its wearer's heartbeat has fallen to zero it will shut down automatically."|外に出るか、嵌めている人間の心臓が停止すれば、バングルは自動的にはずれるようになっている
+163|淳平|...The bracelet comes off when you're dead.|……死んだからバングルが外れたんだ。
+164|淳平|But what the hell's the point of getting it off when you end up like this...|でもここまでぐちゃぐちゃになるんじゃな……。
+165|淳平|Just imagining how it must've happened... ⑳f2.This⑳f0. was a human...|あれが元は人だったって言うんだから――
+166|淳平|Hrg!|うっ……！　
+167||Suddenly, Junpei felt his stomach convulse, and a knot of muscle gripped his throat.|突如、胃の奥から熱い塊が込み上げてきた。
+168|淳平|Oh god, I feel like I'm gonna puke... I gotta get out of here.|想像しただけで吐きそうだ……。もう行こう。
+169||He clapped his hands over his mouth, and ran to the 1st class cabin.|淳平はくちもとを手で押さえると、逃げるように１等船室の中へと飛び込んでいった。
+170|淳平|*Pant* *Pant* *Pant*...|はぁ……はぁ……はぁ……。
+171|淳平|...|…………。
+172||The atmosphere changed immediately. The room was gorgeous, and despite the apparent age of the ship, none the worse for wear.|１等船室というだけあって、室内は確かにきらびやかな雰囲気に包まれていた。
+173|淳平|Huh? Where did they...|あれ？　あいつらはどこに……。
+174||He looked around. ^Seven and Snake were nowhere to be seen.|あたりを見まわす。^セブンとニルスの姿が見当たらない。
+175||There were 2 doors on the right side of the room.|右を見ると、そこには２枚のドアがあった。
+176||He opened the one on his right, and went through.|とりあえず右側を開いてみる。
+177|淳平|Through here?|この先か？　
+178||On the other side of the door was a short hallway.|そこは短い通路になっていた。
+179||He jogged down the hallway, opened the door at the other end, and peeked through.|突き当たりのドアを開いて顔をのぞかせる。
+180||There they were, to his right, busy examining something.|するとようやく、右手にふたりの姿を見つけた。
+181|セブン|Huh...|ふむ……。
+182|ニルス|Hmm...|うーん……。
+183||He stepped through the door and walked toward them.|淳平は彼らのもとへと近づいていった。
+184|淳平|What's up...?|どうしたんだ……？　
+185|セブン|Check this out... We found this thing here on the door.|見ろよ、これ……。ドアにわけのわからねえ装置が付いてやがる。
+186|淳平|The red light's on... Does that mean it's locked?|赤いランプが点いてるな……。ロックがかかってるのか？　
+187|ニルス|So I would assume.|そうらしいね。
+188|淳平|Is there any other way out?|他に出口は……？　
+189|セブン|We looked around a little. Other than this door, we didn't find anything.|ざっと調べてみたが、なさそうだ。
+190|淳平|So you're telling me that unless we can open this door...|ってことは、このドアを開かない限り……
+191|ニルス|Yes. We won't be going anywhere.|ああ、先には進めないってことになるね。
+192||Junpei stepped away from the door, and looked around the room.|淳平はドアの前を離れた。^室内を見まわしてみる。
+193|淳平|This looks like a bedroom...|ここは……ベッドルームみたいだな。
+194|ニルス|Then the other room is probably a living room, or the closest you can get to one on a ship.|さっき、最初に入った部屋はリビングだろうね。
+195|セブン|All right, let's find a way to open this door.|とにかく、あのドアを開く方法を探そう。
+196|セブン|C'mon, guys!|さあ、行動開始だ！　

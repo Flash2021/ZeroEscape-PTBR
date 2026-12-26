@@ -1,0 +1,432 @@
+623|A chave de fenda tirou os parafusos fácil... E aqui está a foto.▼
+412|É mesmo a foto de um navio. ^Pelo jeito, um transatlântico antigo.▼
+133|1⑳K23., 2⑳K20., 3⑳K21., 4⑳K22., 5⑳K24. ▼
+136|6⑳K28., 7⑳K25., 8⑳K26., 9⑳K27., 0⑳K29. ▼
+490|Então alguém escreveu um monte de números e símbolos atrás da foto.▼
+533|Tem um monte de números e símbolos escritos atrás da foto...▼
+132|De 1 a 5, são vazados, e de 6 a 9, e também o 0, são pintados.▼
+441|Talvez isso tenha a ver com a relação entre os símbolos e os números.▼
+227|Uma [chave de fenda] comum.▼
+301|Não parece ter nada de especial.▼
+434|Com esta [chave de fenda], talvez dê pra tirar algum [parafuso].▼
+263|Um porta-retratos velho. ^Dentro, tem a foto de um navio.▼
+570|A parte de trás está presa com [parafusos].▼
+569|A parte de trás do porta-retratos está presa com [parafusos].▼
+585|Que chave pequena. ^De uma porta é que não é.▼
+630|Então de que será?▼
+584|É azul... ^Será que é pra abrir alguma coisa azul?▼
+232|Uma pequena [chave azul]. ^Talvez tenha a ver com alguma coisa azul.▼
+234|É uma pequena [chave vermelha].▼
+233|Uma pequena [chave vermelha]... ^Será que é pra abrir alguma coisa vermelha?▼
+429|Parecem [cartões-chave].▼
+545|Cada um tem um número escrito.▼
+117|(6), (7) e (8), é...?▼
+292|Será que isso quer dizer alguma coisa...?▼
+661|São [cartões-chave] com os números (6), (7) e (8).▼
+522|No bilhete, está escrito ⑳K9.⑳K0. em azul e ⑳K16.⑳K14. em vermelho.▼
+345|Não devo precisar mais disto.▼
+634|Por que será que as cores são diferentes?▼
+635|Por que não escreveram tudo numa cor só?▼
+531|Do ⑳f1.lado esquerdo⑳f0., ⑳K9.⑳K0. em azul, e ⑳K16.⑳K14. em vermelho do ⑳f1.lado direito⑳f0..▼
+683|⑳f1.Azul⑳f0. e ⑳f1.vermelho⑳f0.... ^Por que será que usaram duas cores?▼
+440|Se as cores se referem a coisas diferentes, então são duas dicas separadas?▼
+519|No bilhete, tem ⑳K9.⑳K0. do ⑳f1.lado esquerdo⑳f0., em azul, e ⑳K16.⑳K14. do ⑳f1.lado direito⑳f0., em vermelho.▼
+558|Uma seta atravessa o papel. É azul embaixo dos símbolos azuis e vermelha embaixo dos vermelhos.▼
+572|Parecem [cartões-chave].▼
+544|Cada um tem um número escrito...▼
+115|(1), (2) e (3)...▼
+660|São [cartões-chave] com os números (1), (2) e (3).▼
+588|No bilhete, está escrito ⑳K15.⑳K12. em vermelho e ⑳K8.⑳K1. em azul.▼
+347|Não devo precisar mais disto.▼
+333|Hm... Será que tem algum motivo pra estar dobrado feito uma montanha?▼
+404|Do ⑳f1.lado esquerdo⑳f0., ⑳K15.⑳K12. em vermelho e, do lado direito, ⑳K8.⑳K1. em azul.▼
+527|A seta é vermelha do ⑳f1.lado esquerdo⑳f0. da dobra e azul do lado direito.▼
+528|Os símbolos e a seta só são vermelhos do ⑳f1.lado esquerdo⑳f0.. Por que será?▼
+365|Preciso de ⑳f1.4 números⑳f0. pro código da maleta vermelha...▼
+268|Mas, neste bilhete, só tem ⑳f1.2⑳f0. símbolos vermelhos...▼
+375|Se eu tivesse algo com a parte ⑳f1.do outro lado⑳f0. em vermelho, daria 4 símbolos... Talvez a resposta seja essa.▼
+521|No bilhete, tem ⑳K15.⑳K12. em vermelho do ⑳f1.lado esquerdo⑳f0. e ⑳K8.⑳K1. em azul do ⑳f1.lado direito⑳f0..▼
+520|No bilhete, está escrito ⑳K15.⑳K12. em vermelho e ⑳K8.⑳K1. em azul.▼
+505|Tem uma mesa. ^A água cai nela feito uma cachoeira.▼
+344|Não tem nada útil.▼
+398|É um cano.▼
+360|Já sei! ^Vou fugir por dentro deste cano!▼
+129|...▼
+563|Não tem ninguém aqui pra rir da piada. ^Que vazio...▼
+504|É um cano fino. ^Eu não ia caber aí dentro de jeito nenhum.▼
+546|Tem duas cadeiras simples, uma de cada lado da mesa.▼
+530|A água já chegou até aqui...!▼
+506|É uma cadeira. ^Não é hora de ficar sentado!!▼
+297|A água não parece que vai parar.▼
+614|A água não para de entrar pela janela.▼
+405|Parece uma cachoeira.▼
+349|Não acho que enfiar alguma coisa na janela vá parar essa água.▼
+387|Ou seja, pra me salvar, só saindo desta sala.▼
+356|Preciso achar um jeito!!▼
+296|A água não parece que vai parar. ^Vou achar um jeito de sair daqui!!▼
+682|⑳C4[Sobre as fugas]▼
+302|Nas fugas, você fica preso em um lugar. O objetivo é explorar e descobrir como destravar a porta.▼
+534|Pela sala, há itens e dicas que vão ajudar na fuga.▼
+273|Clique nos pontos suspeitos para examinar a sala.▼
+609|Use ⑳TQ@ ou ⑳TE@ para se mover pela sala.⑳C0▼
+605|Use o cursor nos pontos suspeitos para examinar a sala.▼
+607|Use ⑳TLB@ ou ⑳TRB@ para se mover pela sala.⑳C0▼
+680|⑳C4[Controles do analógico esquerdo]▼
+445|Durante a fuga, mova o analógico esquerdo para usar o cursor.▼
+472|Segure ⑳TX@ para acelerar. Aperte ⑳TA@ para examinar o ponto indicado pelo cursor.⑳C0▼
+596|Toque nos pontos suspeitos para examinar a sala.▼
+606|Use ⑳TL@ ou ⑳TR@ para se mover pela sala.⑳C0▼
+470|Segure ⑳TSQUARE@ para acelerar. Aperte ⑳TCROSS@ para examinar o ponto indicado pelo cursor.⑳C0▼
+608|Use ⑳TLO@ ou ⑳TRO@ para se mover pela sala.⑳C0▼
+244|Olhando daqui de baixo, só dá pra ver o fundo da cama de cima.▼
+411|É bem alto lá em cima.▼
+495|É a cama de cima do beliche da direita.▼
+332|Hmm... Esta cama eu alcanço. ^Vou dar uma olhada.▼
+336|Hm...▼
+281|Tsc! ^Não tem nada...▼
+517|A cama do meio, à direita. ^Não tem nada útil.▼
+541|A escada do beliche vai do chão ao teto.▼
+625|No pior dos casos, fujo pra cama de cima! ^...Não, não deve adiantar.▼
+586|Tem uma escada pra subir na cama de cima.▼
+432|Mas que cama desumana.▼
+560|Fica tão perto do teto que nem deve dar pra virar de lado.▼
+413|Só de olhar, já se vê que era quarto de passageiro pobre ou de tripulante raso.▼
+419|Morrer afogado num lugar destes? Nem pensar!▼
+529|É a cama de cima do beliche da esquerda.▼
+418|Já sei! ^Se eu enfiar a coberta no buraco da janela, talvez a água pare!▼
+250|Pensei nisso e me virei para olhar, mas...▼
+487|Impossível... ^Com aquela força da água...▼
+447|Uma coberta não ia segurar aquilo de jeito nenhum.▼
+355|Só tem um jeito de sobreviver...▼
+122|Sair desta sala! ^É a única coisa que ⑳f2.posso⑳f0. fazer!▼
+328|É a cama do meio do beliche da esquerda.▼
+620|Tem uma luz na parede. ^Então ainda tem energia.▼
+561|Uma luz ilumina a sala. ^Parece que ainda tem energia.▼
+554|Tem uma [maleta azul] em cima da cama.▼
+548|Tem canos atrás da cama. ^Em cima dela, não tem nada.▼
+536|Tem canos atrás da cama.▼
+338|Por mais que eu olhe, em cima da cama só tem um travesseiro.▼
+282|Droga! ^Não tem nada mais útil aqui?!▼
+327|É a cama do meio. ^Não tem nada útil.▼
+340|Não dá mais pra ver o pé da escada!▼
+454|A água já está chegando na cama de baixo!▼
+420|Preciso correr!▼
+578|É a escada do beliche.▼
+494|A escada do beliche... ^Nos encontramos de novo.▼
+460|A escada do beliche, mais uma vez.▼
+665|"Por que a escada foi promovida? ^Porque ela subiu na vida!"▼
+444|Humor de alto nível.▼
+265|Olho para a escada, e a escada olha para mim.▼
+664|"Roubaram a escada da loja. Sabe o que o dono disse?"▼
+666|"Não, o quê?"▼
+663|"Que, sem ela, o negócio não vai pra cima!"▼
+123|É por isso que eu não tenho amigos.▼
+515|A escada me observa. E parece decepcionada.▼
+668|"Um amigo meu caiu de uma escada de 5 metros."▼
+672|"Nossa! E ele se machucou?"▼
+667|"Não, ele ainda estava no primeiro degrau."▼
+367|Eu devia anotar estas piadas... São ⑳f2.ouro⑳f0. puro!▼
+370|Acho que a escada está me seguindo.▼
+669|"A minha vida é igual a uma escada..."▼
+670|"Cheia de altos e baixos?"▼
+671|"Não. Todo mundo pisa em mim..."▼
+662|"...e ninguém respeita o meu degrau de instrução!"▼
+456|Melhor eu parar, antes que me machuque...▼
+266|Aliás, não é hora de ficar fazendo piada!▼
+363|Preciso sair daqui o quanto antes!▼
+225|É a escada do beliche.▼
+222|É um mural de cortiça. ^Não tem mais nada pregado nele.▼
+221|É um mural de cortiça. ^Tem algum bilhete pregado nele.▼
+552|Tem uma toalha pendurada ao lado da pia.▼
+675|⑳C4[Sobre os itens]▼
+461|Quando você obtém um item, a tela de itens fica disponível.▼
+276|Clique em [item], no canto superior esquerdo, para abrir a tela de itens.⑳C0▼
+475|Aperte ⑳TY@ para abrir a tela de itens.⑳C0▼
+600|Toque em [item], no canto superior esquerdo, para abrir a tela de itens.⑳C0▼
+474|Aperte ⑳TTRIANGLE@ para abrir a tela de itens.⑳C0▼
+679|⑳C4[Examinar usando um item]▼
+514|O ícone no canto inferior esquerdo mostra o item que está na sua mão.▼
+632|É o último item selecionado ao fechar a tela de itens.▼
+385|Examinar a sala com um item na mão pode causar reações diferentes.▼
+603|Vá trocando o item na mão e examine vários lugares.▼
+274|Clique no ícone do item ou aperte ⑳TV@ para trocar de item rapidamente.⑳C0▼
+471|Aperte ⑳TUP@ para trocar de item rapidamente.⑳C0▼
+597|Toque no ícone do item ou aperte ⑳TUP@ para trocar de item rapidamente.⑳C0▼
+677|⑳C4[Combinar itens]▼
+481|Selecione [Combinar] na tela de itens para combinar 2 itens.▼
+379|Se os 2 itens puderem ser combinados, você receberá um novo item.▼
+382|Se não puderem, nada acontecerá.▼
+602|Teste várias combinações com os itens que encontrar.⑳C0▼
+580|É a cama do meio.▼
+226|A cama do meio.▼
+583|É uma barra que faz parte da cama.▼
+590|É a barra da cama.▼
+300|Não parece ter nada escondido na pia.▼
+581|O único ralo desta sala...▼
+591|Esta pia está um lixo. ^Escoar a água por aqui, nem pensar.▼
+568|Não tem nada em cima da prateleira.▼
+556|Tem um [porta-retratos] em cima da prateleira.▼
+587|Destrancou.▼
+659|[5]... ^[5], é...?▼
+628|O que será que esse número quer dizer...?▼
+498|Na porta, está escrito [5], de qualquer jeito, em tinta bem vermelha.▼
+343|Não preciso mais mexer no aparelho! ^Tenho que sair logo daqui!▼
+373|Se eu usar 3 cartões e a [raiz digital] der [5], com certeza...▼
+362|Deixar a [raiz digital] em [5] e, no fim, puxar a alavanca.▼
+342|Aí deve destravar...▼
+673|⑳C4Como jogar:▼
+272|Clique em 3 cartões para selecioná-los.▼
+512|A raiz digital dos cartões selecionados será mostrada.▼
+277|Clique em "reiniciar" para cancelar a seleção.▼
+239|Depois de selecionar 3 cartões, clique no aparelho.⑳C0▼
+610|Use ⑳TSTICKL@ e ⑳TA@ para selecionar 3 cartões.▼
+482|Selecione "reiniciar" para cancelar a seleção.▼
+241|Depois de selecionar 3 cartões, use ⑳TSTICKL@ e ⑳TA@ no aparelho.⑳C0▼
+595|Toque em 3 cartões para selecioná-los.▼
+511|A raiz digital dos cartões selecionados será mostrada na tela.▼
+601|Toque em "reiniciar" para cancelar a seleção.▼
+240|Depois de selecionar 3 cartões, toque no aparelho.⑳C0▼
+611|Use ⑳TSTICKL@ e ⑳TCROSS@ para selecionar 3 cartões.▼
+242|Depois de selecionar 3 cartões, use ⑳TSTICKL@ e ⑳TCROSS@ no aparelho.⑳C0▼
+251|Puxei a alavanca com convicção, e um som diferente ecoou pela sala.▼
+334|Esse som...!! ^Será que destravou?!▼
+621|A luz, que era vermelha, ficou azul. ^Não tem dúvida.▼
+565|Não tem mais nada me prendendo aqui!! ^Tenho que fugir logo!!▼
+604|Tsc...! ^Não deu...▼
+262|É só escolher os cartões que deem [raiz digital] [5]...▼
+532|...e passar no aparelho. Aí deve destravar...▼
+452|Pra achar a raiz digital, se bem me lembro...▼
+357|...é só ir somando os algarismos até sobrar um só, né?▼
+489|Por exemplo, com (678)...▼
+116|(6 + 7 + 8) = 21. Aí, somando 2 e 1, a raiz digital é [3]. ▼
+463|Por exemplo, com (823)...▼
+118|(8 + 2 + 3) = 13. Aí, somando 1 e 3, a raiz digital é [4].▼
+491|Então, pra raiz digital dar [5]...▼
+284|Droga...!! ^Errei de novo!!▼
+633|Que 3 cartões dão [raiz digital] [5]?!▼
+574|A raiz digital de (763) é...▼
+138|7 + 6 + 3 = 16 → 1 + 6 = [7]▼
+573|A raiz digital de (762) é...▼
+137|7 + 6 + 2 = 15 → 1 + 5 = [6]▼
+492|Então, pra raiz digital dar [5]...▼
+458|Parece que, com a raiz digital em [5], é só puxar a alavanca no fim...▼
+285|Droga!! ^Erro de novo!!▼
+537|Não parece ter mais cartões na sala...▼
+421|Outra pista que eu tenho é...▼
+453|É mesmo! ^Aquele arquivo!▼
+502|Naquele arquivo, tinha um papel que falava da [raiz digital]...▼
+235|⑳f1.Raiz digital⑳f0.... ^⑳f1.Raiz digital⑳f0., é...?▼
+627|E foi nesse momento...▼
+553|...que o [5] escrito na porta me chamou a atenção.▼
+290|Será que é pra passar os cartões até a [raiz digital] dar [5]?▼
+417|Não sei se essa suposição está certa.▼
+243|Mas vale a pena tentar.▼
+427|Certo, vamos lá.▼
+414|Vou passar os cartões de um jeito que a [raiz digital] dê [5].▼
+280|Por mais que eu passe, só com os cartões azuis não acontece nada.▼
+378|Talvez precise de outros cartões-chave também.▼
+486|Por mais que eu passe, só com os cartões vermelhos não destrava.▼
+368|Talvez precise de outros cartões-chave também.▼
+393|Pelo jeito, só com os cartões de uma cor não adianta.▼
+438|Será que destrava com os cartões da outra cor?▼
+626|Por quê? ^Não dá com os cartões que eu tenho?▼
+295|Só com os cartões que eu tenho, parece que não destrava.▼
+571|Os cartões com números... ^Com certeza é aqui que se usa.▼
+258|Certo, vou passar os cartões na fenda do aparelho.▼
+237|E então...▼
+335|Hã...? ^Erro? ^Por quê?! ^Droga!▼
+448|Não... ainda não. ^Ainda tem cartões que eu não passei!!▼
+291|Será que precisa de outros cartões?!▼
+485|Então preciso achar logo, ⑳f2.agora⑳f0.!▼
+550|Na lateral do aparelho, tem uma fenda estreita.▼
+331|Os cartões que eu achei agora há pouco...▼
+433|Será que é pra passar aqui?▼
+435|Acho que dá pra usar aqui os cartões que eu achei...▼
+354|O aparelho tem uma alavanca.▼
+437|Será que, se eu puxar isto...!▼
+127|Puxei a alavanca com tudo, mas só fez um barulho estranho.▼
+516|A luz continua vermelha, e nada mudou no visor.▼
+287|Droga!! ^Por que é que não abre?!▼
+513|A fenda na lateral do aparelho... ^Parece ser pra passar cartões.▼
+436|Se eu achar um cartão que sirva aqui, talvez destrave.▼
+397|Um aparelho com uma alavanca. ^Na lateral, tem algo parecido com um leitor de cartão...▼
+526|Ao lado do aparelho, está a única porta desta sala.▼
+339|Nem por educação dá pra dizer que esta cama é macia.▼
+410|Que colchão mais fino...▼
+501|Uma cama com cara de desconfortável.▼
+403|Listras azul-claras e brancas. ^Parece a camisa da seleção argentina.▼
+576|É uma cama.▼
+564|Não tem mais nada debaixo do travesseiro.▼
+547|Tem um papel debaixo do travesseiro...▼
+518|É a cama do meio. O colchão é bem fino.▼
+589|É o cano que sustenta a cama.▼
+567|Não tem mais nada no espelho.▼
+391|Tenho a sensação de que aconteceu alguma coisa aqui...▼
+128|Só não lembro o quê. ^Vou continuar a busca.▼
+510|A cortina já está aberta.▼
+224|É um closet. ^Tem uma maleta vermelha dentro.▼
+396|É um closet.▼
+223|É um closet. Não tem nada de mais.▼
+535|Tem uns cabides pendurados.▼
+557|Tem uma [maleta vermelha] em cima da prateleira.▼
+566|Não tem mais nada na maleta.▼
+551|Tem um maço de [cartões-chave vermelhos] na maleta.▼
+409|Está abrindo...▼
+592|É igual à maleta azul.▼
+641|Esta também está trancada, não abre.▼
+542|A maleta está trancada. Nem se mexe.▼
+426|Vou olhar a fechadura...▼
+253|Certo, vou tentar de novo!▼
+260|Certo, vou tentar de novo!!▼
+681|⑳C4[Minijogos]▼
+303|Durante a fuga, examinar certos pontos pode iniciar um minijogo.▼
+245|Nos minijogos, tudo é feito com cliques na tela.▼
+497|Em alguns, é preciso operar algo para conferir a resposta,▼
+653|em outros, basta usar o objeto certo ou clicar no lugar certo.⑳C0▼
+247|Nos minijogos, tudo é feito com⑳U0⑳TSTICKL@e ⑳TA@.▼
+654|em outros, basta usar o objeto certo ou apertar no lugar certo.⑳C0▼
+246|Nos minijogos, tudo é feito com toques na tela.▼
+655|em outros, basta usar o objeto certo ou tocar no lugar certo.⑳C0▼
+248|Nos minijogos, tudo é feito com⑳U0⑳TSTICKL@e ⑳TCROSS@.▼
+674|⑳C4Como jogar:▼
+275|Clique no disco para avançar um número.▼
+307|Forme os 4 números e depois clique na chave.▼
+380|Se os números estiverem certos, a trava se abrirá.⑳C0▼
+473|Pressione o disco para avançar um número.▼
+308|Forme os 4 números e depois pressione a chave.▼
+599|Toque no disco para avançar um número.▼
+309|Forme os 4 números e depois toque na chave.▼
+638|Isso! ^Destravou!▼
+283|Droga! ^Não abre!▼
+372|Será que não tenho nenhuma pista entre as minhas coisas?▼
+369|Acho que abre se eu puser os números certos e girar a chave...▼
+124|Não abre...! ^O que eu faço...?!▼
+415|Enquanto isso, a água não para de subir.▼
+562|Talvez não adiante tentar às cegas.▼
+361|Preciso achar alguma pista!!▼
+422|Não adianta tentar às cegas. ^Preciso achar alguma pista!▼
+230|Uma maleta vermelha... ^Vermelho... ^Será que...▼
+613|Nesse instante, me lembrei do bilhete que achei no mural.▼
+538|Alguns dos ⑳f1.símbolos⑳f0. dele eram vermelhos...▼
+499|E aqueles símbolos estavam atrás da foto, junto com números.▼
+279|Será que eles têm a ver com o código desta maleta...?▼
+406|Não abre. ^Sinto que tem a ver com os números atrás da foto...▼
+376|Se eu puser os números certos e girar a chave, deve abrir.▼
+408|Não abre...▼
+289|Será que não tenho nada que sirva de pista?▼
+364|Preciso de uma pista. No chute, não vou a lugar nenhum.▼
+255|Acertei os números, girei a chave, e ouvi o clique da trava se abrindo.▼
+637|Isso! ^Vou abrir!▼
+286|Droga!! ^Abre logo, seu troço!!▼
+348|Quase atirei a maleta na parede.▼
+449|Mas... fazer isso não ia adiantar nada.▼
+249|Calma. ^Vou procurar uma pista com a cabeça fria.▼
+341|Procurar uma pista deve ser mais rápido do que tentar números ao acaso.▼
+374|É só acertar os números e girar a chave. ^Aí a maleta deve abrir.▼
+267|Uma maleta azul... ^Azul... ^Azul...▼
+326|Murmurei e olhei para as minhas coisas.▼
+624|Lá estava o bilhete com os símbolos vermelhos e azuis...▼
+439|Será que os símbolos azuis são alguma dica?▼
+455|Falando nisso, atrás da foto do navio também tinha alguma coisa escrita...▼
+407|Não abre... ^Será que tem a ver com os números atrás da foto...?▼
+371|Será que não tenho nenhuma pista entre as minhas coisas?▼
+402|Em vez de tentar ao acaso, vou procurar uma pista.▼
+359|É só acertar os números e girar a chave. ^Aí a maleta deve abrir.▼
+353|Pelo jeito, não dá pra pôr os números sem antes enfiar a chave na fechadura.▼
+524|Os discos marcam [0101].▼
+293|Será que funciona igual à maleta azul...?▼
+351|Pelo jeito, não dá pra pôr os números sem antes enfiar a chave na fechadura.▼
+575|A maleta não abre. Preciso do código certo...▼
+252|A chave eu já achei. Tomara que abra...▼
+642|Parece que esta também está trancada, igual à maleta azul.▼
+229|É uma maleta vermelha. ^Está trancada, não abre.▼
+346|Não parece que dá pra arrombar a maleta. ^Primeiro, preciso achar a chave.▼
+617|Pelo jeito, a maleta só abre com os números certos.▼
+459|Com os números certos, é só girar a chave que a maleta deve abrir.▼
+259|Enfio a chave vermelha. ^A maleta não abre.▼
+386|Mas... não é que não tenha acontecido nada.▼
+126|Parece que agora dá pra girar os discos ao lado.▼
+493|Se eu acertar o código e girar a chave, parece que a maleta abre.▼
+424|Vou tentar.▼
+261|É a fechadura da maleta vermelha. ^Se eu enfiar a chave aqui, com certeza...▼
+337|Hm...? ^Não é esta chave?▼
+392|O tamanho é o mesmo, mas ela não entra.▼
+615|Se não é a chave azul, então...▼
+549|Tem uma fechadura pequena ao lado dos discos.▼
+298|Não tem mais nada dentro da maleta.▼
+395|Tem alguma coisa na maleta... ^Um arquivo...?▼
+639|Isso! ^Abriu!▼
+430|Tem alguma coisa dentro.▼
+629|O que será...? ^Um arquivo...?▼
+299|Por mais que eu tente, não abre. ^Está trancada.▼
+388|Será que é igual à maleta vermelha?▼
+446|Não dá... Está trancada.▼
+678|⑳C4[Tela de arquivos]▼
+384|Os documentos encontrados durante a fuga ficam na tela de arquivos.▼
+469|Aperte ⑳TRIGHT@ para abrir a tela de arquivos.▼
+598|Toque em [file], no canto superior direito, para abrir a tela de arquivos.▼
+257|Vou ler este arquivo...▼
+330|Hm... "[Raiz digital]"...▼
+425|Vejamos...▼
+278|A [raiz digital] é calculada assim:▼
+316|Primeiro, some todos os algarismos do número.▼
+383|Se o resultado tiver mais de um algarismo, some os algarismos dele.▼
+119|(Por exemplo, se tiver dois, some o algarismo das [dezenas] com o das [unidades].)▼
+423|Repita a conta até o resultado ter um só algarismo.▼
+503|O último algarismo que sobrar é a [raiz digital].▼
+305|Ex.: a raiz digital de (678) é...▼
+135|6 + 7 + 8 = 21 → 2 + 1 = [3]▼
+540|Portanto, a raiz digital de (678) é [3].▼
+304|Ex.: a raiz digital de (1234) é...▼
+131|1 + 2 + 3 + 4 = 10 → 1 + 0 = [1]▼
+539|Portanto, a raiz digital de (1234) é [1].▼
+366|Entendi...▼
+488|Então é só ir somando os algarismos até sobrar um só.▼
+125|Hm? Tem alguma coisa atrás do arquivo...▼
+228|Um caderno, uma caneta, uma calculadora...▼
+121|E um maço de [cartões-chave].▼
+676|⑳C4[Calculadora]▼
+467|Aperte ⑳TLEFT@ para abrir a calculadora.▼
+509|Ela também calcula a [raiz digital], que será importante para avançar na história.⑳C0▼
+468|Aperte ⑳TLEFT@ para abrir a calculadora.⑳C0▼
+508|Ela também calcula a [raiz digital], que será importante para avançar na história.▼
+350|Parece que só abre com os 4 números certos.▼
+254|Vou tentar de novo!▼
+593|Vamos lá, mais uma vez!▼
+428|Pelo jeito, não dá pra pôr os números sem antes enfiar a chave na fechadura.▼
+523|Os discos marcam [0101]. ^Igual à maleta vermelha.▼
+525|Os discos marcam [0101]. ^Parece que não giram sem a chave.▼
+507|A maleta não abre. Preciso do código certo...▼
+358|Tomara que a chave azul que achei sirva pra alguma coisa...▼
+616|Parece feita igual à maleta vermelha...▼
+220|É uma maleta azul. ^Está trancada, não abre.▼
+294|Não parece que dá pra arrombar. ^Primeiro, preciso achar a chave.▼
+457|A chave já está na fechadura. ^Agora é só acertar os números, e com certeza...▼
+256|Enfiei a chave azul na fechadura. ^Mas giro e não acontece nada.▼
+120|Pelo jeito, preciso pôr o código ao lado.▼
+352|Preciso de algum código pra estes discos.▼
+543|É a fechadura da maleta azul.▼
+555|É a [fechadura] da maleta [azul].▼
+394|O tamanho é o mesmo, mas a chave não entra.▼
+325|Então preciso de outra chave, do mesmo tamanho?▼
+381|Se não é a chave vermelha, então...▼
+400|É uma fechadura pequena.▼
+377|Pra abrir a maleta, preciso enfiar uma chave aqui.▼
+399|É uma fechadura pequena. ^Vou procurar a chave que serve nela.▼
+231|Uma chave de fenda... ^Por que está aqui?▼
+579|É a cama do meio do beliche.▼
+496|A cama do meio...▼
+582|É um fogareiro. ^Não tem nada dentro.▼
+622|Dá pra ver que já foi usado...▼
+631|O que é isto...? É vermelho...▼
+401|É um fogareiro velho.▼
+577|É a portinha do fogareiro.▼
+618|Abriu fácil. Queria que a porta de saída fosse assim também...▼
+450|Não tem nada dentro.▼
+236|Uma... ^chave?▼
+640|É uma chave. Pequena e azul.▼
+264|Será que tem alguma coisa...? ^Opa, dei sorte.▼
+416|É a tampa da panela.▼
+619|Vejamos se tem alguma coisa aqui... ^Tem, sim...▼
+636|No fundo da panela, tem uma chavinha azul.▼
+559|Tem uma panela velha em cima do fogareiro.▼

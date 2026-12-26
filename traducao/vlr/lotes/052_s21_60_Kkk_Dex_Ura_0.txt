@@ -1,0 +1,320 @@
+2|Sig|So you picked "betray"...|Ｋの選択は……【裏切り】か……。
+3|K|Leading to a draw, it would seem.|勝負は引き分けでしたね。
+4|Sig|You don't feel bad about it or anything?|少しは悪いとか思わないのか？
+5|K|I could ask the same of you.|お互い様でしょう？
+8|Sig|Okay, yeah, I guess that's fair.|ま、それもそうだな。
+9|K|I had thought that you would choose "ally."|シグマさんは【協力】を選ぶと思っていました。
+10|Sig|If I had, then you'd have 9 BP right now, wouldn't you?|そうしたら、おまえのＢＰが【９】になっちまうだろう？
+11|Sig|Nice try, but I'm not gonna let you get out of here that easily.|そう簡単に勝ち逃げさせるわけにはいかないんだよ。
+12|K|As I told you before, even if I were to reach 9 BP, I would not necessarily leave immediately.|先ほども申し上げましたが、ＢＰが【９】になったからといって、ひとりで脱出するとは限りませんよ。
+13|K|I might choose to wait until everyone else had also reached 9 BP.|他のみなさんが【９点】になるまで待っていたかもしれません。
+14|Sig|Yeah, well... I considered that.|それは……俺も考えた。
+15|Sig|Didn't seem likely.|だが……。
+16|K|Then you do not trust me.|私はシグマさんに信用されていないということですね。
+18|K|No need to apologize.|いいんです。
+19|K|Trust must be earned in a game like this.|これは――そういうゲームですから。
+20|Sig|Says the guy who told me to trust him so he could betray me.|っていうか、おまえだって『お互いに【協力】を出そう』って言いながら【裏切り】出したじゃないか。
+22|K|Indeed. Clearly I don't deserve to be trusted.|確かに、信用には値しませんね。
+23|Sig|The honesty is refreshing but that's really not the brightest move...|自分で言うな。
+24|Dio|Guh... So you chose "betray" too, huh?|チッ、四葉も【裏切り】か。
+25|Dio|If you'd just picked "ally," I'd have 9 BP right now...|【協力】を選んでくれれば、俺は【９点】になったっていうのによ。
+26|Clo|Why on Earth would I have done that?|【協力】なんて選ぶわけないでしょ？
+27|Phi|There's no way Clover would have chosen "ally" when you had a chance to betray her and get to 9 BP.|ディオが【９】になるかもしれない状況で、四葉が【協力】を選ぶと考えるのが、まずおかしいな。
+28|Clo|Are you an idiot or something?|頭悪いんじゃない？
+29|Dio|Bunch of smartasses...|チッ、生意気なやつらだ。
+30|Sig|So you chose "betray"?|天明寺は【裏切り】を選んだのか。
+31|Ten|Of course.|当然じゃ。
+32|Ten|Luna... Luna's bracelet is already off.|ルナのバングルはもうはずれている。
+33|Ten|No risk of a penalty for her now.|仮にＢＰが減って【０以下】になったとしても、ペナルティが科せられることはないからな。
+34|K|That brings Quark's BP up to 9.|おかげで、クォークくんのＢＰが【９】ですね。
+35|Ten|Are you worried that he might try and get out?|クォークが脱出するのを警戒しとるのか？
+36|K|Well, if he were to do so, the rest of us would be trapped here.|まあ、彼が脱出してしまったら、私たちは出られなくなりますから。
+38|Ten|Bet you're all pretty happy he isn't here right now, aren't you?|この場にクォークがいなくて、さぞほっとしとるのじゃろう？
+39|Sig|Whoa, whoa, nobody's saying that.|おいおい、誰もそこまでは言ってないだろうが。
+40|Ten|Maybe you aren't saying it, but I know what you're thinking.|腹の中ではなにを考えているか、わかったものではないわい。
+42|Ann|Round three of the Ambidex Game will be the Star Round.|アンビデックスゲーム…第３ラウンドハ…【星ノ回】…/デス。
+46|Sig|As many times as we want, huh...|無限に開放できる？
+47|Sig|Then that means we can play the AB game over and over using these star keys, right?|【星のカードキー】を使えば、何回でもＡＢゲームができるってことか？
+48|K|So it would seem.|そういうことになりますね。
+49|Clo|All right, well...where do we find them?|その【星のカードキー】は……どこに？
+50|Phi|Beyond the next set of Chromatic Doors.|次のＣＤの先だろう。
+51|Ten|Oh?|次のＣＤ？
+52|Ten|You found them already?|もう見つかっておるのか？
+53|Sig|Yeah, that's right. I forgot to tell you guys.|ああ、そういえば、伝えるのを忘れてたな。
+54|Sig|Take a look at the map...|マップを見てくれ。
+55|Sig|There are three white doors in the floor B warehouse.|Ｂ階の倉庫に【白の扉】が３つあった。
+56|Ten|White doors, huh.|【白の扉】か……。
+57|Ten|Maybe that's where Quark went...|もしかしたら、クォークはその先に……。
+60|Ten|The warehouse on floor B, you said?|Ｂ階の倉庫じゃったな？
+61|Sig|Yeah, but you're not going to be able to get through them until they open.|だが、扉が開くまでは進めないぞ？
+62|Sig|We've still got more than 80 minutes until that happens.|あと【80分】以上ある。
+63|Ten|Damn...|そんなにあるのか……。
+64|K|We will need to form groups of colors that can make white.|次は【白】になるように、バングルの色を組み合わせるんですよね。
+65|Phi|Time we had a look at all our colors, then.|それぞれのバングルの色を確認しておいたほうがよさそうだな。
+67|Sig|Looks like they've been shuffled around again.|またシャッフルされてる。
+68|Sig|Looks like I'm a...|ちなみに俺は……。
+69|Sig|...Blue solo.|【青】の【ソロ】だ。
+70|Phi|I'm a magenta...pair.|私は【紫色】の【ペア】だ。
+71|K|As am I.|私も同じ【紫色】の【ペア】です。
+72|Phi|You and me, huh?|おまえと組むということか……。
+73|Phi|Better than Dio I guess...|まっ、ディオよりはマシだな。
+74|Dio|You say something?|なんか言ったか？
+75|Phi|What color are you?|ディオは何色なんだ？
+76|Dio|I'm a green solo.|俺は【緑】の【ソロ】だ。
+77|Phi|*Sigh*|はぁ……。
+78|Dio|What's with the sigh?!|おい、なんでため息つくんだよ！
+79|Phi|Forget about it.|気にするな……。
+80|Sig|What about you two?|天明寺と四葉はどうだったんだ？
+81|Ten|Cyan. Pair.|わしは【水色】の【ペア】じゃ。
+82|Clo|I'm a cyan pair too.|私も……【水色】の【ペア】……。
+83|K|Alice and Luna's bracelets have changed as well.|ちなみに、アリスさんとルナさんのバングルの色も変わっています。
+84|K|Both of them are yellow pairs.|ふたりとも【黄色】の【ペア】ですね。
+85|Sig|Then... What color is Quark?|となると……クォークは何色になるんだ？
+86|Phi|He's a red solo.|【赤】の【ソロ】だろう。
+87|Phi|In order to open the white doors you'd normally need, say, red, blue, and green.|【白の扉】を開けるには【赤・青・緑】の３色が必要だ。
+88|Sig|But solos can't group together, right?|だが、ソロバン同士は組めないだろう？
+89|Phi|That's why the pairs are magenta, yellow, and cyan.|だからペアバンが【紫色・黄色・水色】になってるんじゃないか。
+90|Phi|Magenta is a mix of red and blue. Yellow is a mix of red and green. Cyan is a mix of blue and green.|【紫色】は【赤と青】の合成色で【黄色】は【赤と緑】の、【水色】は【青と緑】の合成色だ。
+91|Phi|So if you combine magenta with green you get white, and so on.|したがって【紫色】と【緑】の組み合わせで【白の扉】に入ることが……。
+92|Sig|I see.|なるほどな……。
+95|Dio|Okay then.|さてと……。
+96|Dio|We just need to get to the floor B warehouse when the doors open, right?|時間になったらＢ階の倉庫に行けばいいんだろ？
+97|Dio|I'll be taking off, then.|あとは、好きにさせてもらうぜ。
+98|Sig|Where do you think you're going?|どこに行くつもりだ？
+99|Dio|Anywhere that isn't here.|ここじゃないどっかだよ。
+100|Dio|Hanging out with a murderer doesn't sound like a good time to me.|殺人犯と一緒にいるなんてごめんだからな。
+101|Phi|The guy who insists on splitting up is usually the first to bite it.|往々にして、そういう奴が次の犠牲者になるものだ。
+102|Dio|What?!|なんだと！？
+103|Ten|Then again, loners often turn out to be killers.|あるいは、そういう奴こそが殺人犯というパターンも。
+104|Dio|Just what are you getting at, old man? You think I killed them?!|俺が殺したとでも言うつもりか！？
+105|Ten|Maybe, maybe not, but you're pretty damn suspicious.|少なくとも一番疑わしく見えることだけは確かじゃな。
+106|Dio|You trying to start something, you wrinkled old piece of—!|ふざけんなよ、くそジジイ！
+107|Sig|Hey! Knock it off.|おい、やめろよ。
+108|Sig|We don't actually know one of us is the killer, do we?|犯人がこの中にいるとは限らないだろう？
+109|K|We have no evidence of that, no, but we _do_ know that Zero Sr. is one of us.|しかし本物のゼロ――ゼロボスは間違いなくこの中にいるはずです。
+110|K|And there is an excellent chance that Zero Sr. and the killer are one and the same.|そして今のところ、殺人犯とゼロボスがイコールである可能性は非常に高いと言わざるをえません。
+111|Sig|Then why did he kill Alice and Luna now?|だが、どうしてゼロボスが、アリスとルナをあのタイミングで殺したんだ？
+112|Sig|If Zero Sr. wanted any of us dead, he could have done it way before this.|ゼロボスならいつだって、それをすることができたはずじゃないか。
+113|Sig|While we were, I don't know, _unconscious_, for instance.|俺たちは気を失った状態でさらわれてきたんだからな。
+114|Sig|What's the point of setting up this whole game just to kill off two of your participants halfway through?|わざわざこんなゲームを用意して、アリスとルナを殺す理由がない。
+115|Ten|Then are you saying there's another person in here somewhere?|だとしたら、わしら以外のまったく別の殺人犯が、この施設の中にいると言うのか？
+116|Sig|It's possible.|その可能性はあるだろう。
+117|Sig|I think it might be a good idea for us to all look for the killer.|俺は一度、みんなで殺人犯を探してみるのがいいと思う。
+122|K|Well, we gain nothing by standing around here.|確かに、ここでじっとしていてもなにも始まりません。
+123|Ten|Yeah...|そうじゃな……。
+124|Ten|I've got to find Quark, and soon.|わしもクォークを……探さなければ……。
+125|Phi|If we're going to search, we should go in pairs this time.|探すなら、ふたり組になるのがいいだろう。
+126|Sig|How are we going to pair up, then?|どうやって組む？
+127|Dio|I'm not going with K.|俺はＫとは組まないぜ。
+128|Dio|If he decides he feels like snapping me in half there's not a whole hell of a lot I can do about it.|ふたりっきりになったとたんに、グサッとやられちまったらかなわんからな。
+129|Clo|I'll go with anyone besides Dio.|だったら、私だってディオだけはイヤ。
+130|Ten|I don't want to go with Dio either.|わしもディオはごめんじゃな。
+131|Phi|Fine. He's hardly my first choice, but I'll take Dio.|では非常に不本意ではあるが、私がディオを引き取ろう。
+132|Dio|What the hell?!|なんだ、その言い草は！
+133|Phi|Just figured that this way we don't have to make this into a huge argument.|一番もめないであろう人選だと思っただけだ。
+134|Phi|Besides, I'm going to be stuck with you once we go through the Chromatic Doors anyway.|それにどっちにしろ、次の探索では、どうしたってディオとチームを組まざるをえないわけだしな。
+135|Phi|No reason to put it off.|だったら、今組んだって同じだろう。
+136|K|I will go with Sigma.|でしたら、私はシグマさんと組みましょう。
+137|Sig|Oh yeah?|Ｋと……？
+138|K|Would you prefer someone else?|嫌ですか？
+139|Sig|No, I guess you're okay...|いや、別にかまわないが……。
+140|Ten|That leaves me and Clover as a pair then.|そうなると、わしは四葉と組むということじゃな。
+141|Clo|Yup.|そうみたいだね。
+142|Sig|Looks like we're all set.|じゃあ、これで決まりだな。
+143|Phi|We'll take the cyan door on floor A and the blue door on floor B.|では、私たちはＡ階の【水色の扉】からＢ階の【青の扉】の先を調べる。
+144|Ten|All right, Clover and I'll take the magenta door and the red door.|わしらは【紫色の扉】から【赤の扉】を調べよう。
+145|Sig|That leaves us with the yellow and green doors then.|すると俺たちは、残った【黄色の扉】から【緑の扉】の先ってことだな。
+146|Sig|Once we're all done, let's meet in the floor B warehouse, all right?|最終的にＢ階の倉庫に集まるってことでいいか？
+147|Phi|Got it.|わかった。
+148|Ten|See you later, then.|それでは、また後でな。
+149|Sig|There's no one in the infirmary...|医務室には……誰もいないな……。
+150|Sig|No Quark and no killer, at least as far as I can see.|クォークも、殺人犯と思しき人物も……。
+151|K|Well, there is _someone_ here.|いや、誰も、というわけではありませんよ。
+152|K|Technically, at least.|ここに例の――
+153|K|The old woman...|老婆がいます。
+154|Sig|Oh yeah...|ああ、そうだったな……。
+155|nov|She was lying silently on the bed furthest away from us.|老婆は一番奥の簡易ベッドに静かに横たわっていた。
+156|nov|If it weren't for the bloodstains on her chest and arm, her peaceful expression would have fooled most people into thinking she was just asleep.|胸や手の血痕さえなければ、眠っていると言われても信じてしまいそうなくらいおだやかな表情だ。
+157|nov|The blood had dried and darkened, and now looked like any other stain.|その血痕すら、今は完全に乾いて変色していて、ただの染みのようになっている。
+158|nov|That was when I noticed it.|そのときふと、俺はあることに気づいた。
+160|Sig|Wait a minute... Look at her wrist.|なんだか手首のところ……変じゃないか？
+161|K|It seems remarkably clean.|一部分だけ、やけにきれいですね。
+162|Sig|Yeah... For some reason there's no blood on this part.|ああ、ここだけなぜか、血で汚れてない。
+163|K|Maybe she had something on her wrist.|なにか手首につけていたのでしょうか？
+164|K|A watch, perhaps?|腕時計とか。
+165|Sig|A watch?|腕時計……？
+167|K|It was likely removed after she was killed.|それが、殺された後に奪われてしまった。
+168|K|That would account for the lack of blood splatter on her wrist.|だから腕時計をはめていた部分にだけ、血が付着していないのではないかと……。
+169|Sig|A watch, huh...|うーん、腕時計か……。
+170|Sig|I dunno, it just looks like it was kinda wide for a watch.|だがそれにしては、ちょっと幅が広すぎるような気がするんだよな。
+171|Sig|Aren't women's watches usually...thinner?|普通、女性用の腕時計って、もっと細身だろう？
+172|K|You raise a good point.|確かに……そうですね……。
+173|K|Perhaps it was some kind of jewelry?|だとしたら……腕輪でしょうか？
+174|Sig|Jewelry?|腕輪……。
+175|Sig|You mean like a bracelet or some—|腕輪…………。
+176|Sig|Of course!|そうか、そうだよ！
+177|Sig|Why didn't I see it sooner!?|なんですぐに気づかなかったんだ！
+178|Sig|This is the same size and shape as our bracelets!|これは間違いなく――バングルをはめていた跡だ！
+179|Sig|Look, look, it's exactly the same width!|ほら、見ろ、幅もぴったり同じだろ！
+180|K|Then, that would mean...|ということは……。
+181|Sig|She was wearing a bracelet when she was killed.|彼女はもともとバングルをはめていた。
+182|Sig|She was a participant, just like us.|ゲームの参加者だったってことだ。
+183|K|Are you sure?|この老婆が……参加者……？
+184|K|This old woman, a player in the Nonary Game...|ノナリーゲームの……プレイヤーだったと……？
+187|Sig|K?|Ｋ……？
+188|Sig|Is something wrong?|どうした……？
+189|K|Oh. No, nothing.|い、いえ……。
+190|K|If you're correct, then where did the thief hide the stolen bracelet?|ところで犯人は、奪ったバングルを、どこに隠したのでしょう……？
+191|K|We were quite thorough during our earlier search.|この施設の中は、抜け道を探すときにみんなで探索しています。
+192|K|But I know that I saw nothing, and none of the others reported finding a bracelet either.|しかし私はそれを見かけてはいませんし、他の方々からも見つけたという報告はありませんでした。
+193|Sig|Then that means they've been holding onto it this whole time. They've probably still got it.|すると犯人は、老婆のバングルを今でもずっと持ち続けてるってことか。
+194|K|That would seem likely.|その可能性が高いでしょうね。
+195|Sig|No, wait...|いや、待て……。
+196|Sig|If they'd been carrying it around, the sensors in the Chromatic Doors would have picked it up.|だが、もしもそうだとすると、ＣＤを通るときにセンサーに引っかかるはず。
+197|Sig|Without the right combination of bracelets, the secondary door would never have opened.|正式な組み合わせ以外のバングルを持っていたら、ＣＤの第２扉は開かないんじゃ……。
+198|K|So our suspect is not only a killer and a thief...|だとしたら、犯人は老婆のバングルを所持した上で、
+199|K|...But a skilled imposter as well.|正式な組み合わせとしても認証されたということになるでしょうね。
+200|Sig|What are you saying?|どういうことだ……？
+201|K|After killing the old woman, they put on her bracelet.|犯人は、奪ったバングルを手首にはめていた。
+202|K|In fact, it is entirely possible they are wearing it still.|そしておそらく、今でもそれをはめ続けている。
+203|K|Yes, that would make sense...|そういうことではないかと……。
+204|Sig|So the killer's running around with the old woman's bracelet...|この老婆の……バングルを？
+206|Sig|And you're telling me they're probably wearing it...?|自分の……手首に？
+207|K|Correct.|そうです。
+208|K|Do you remember what Zero Jr. told us?|『心臓が止まればバングルははずれるようになっている』
+209|K|Something about how the bracelet will come off if the wearer's heart stops, I don't recall the exact words.|確かゼロ兎はそのようなことを言っていたかと思います。
+210|K|But in any event, once the old woman had died, her bracelet would have detached, allowing the killer to easily collect it.|ですから犯人は、老婆を殺害後、自動的にはずれたそのバングルを拾い上げ、自らの手首に……。
+211|Sig|Why...?|どうしてそんなことを……。
+212|K|So that they could participate in the Nonary Game, I imagine.|ノナリーゲームに参加するため、ではないでしょうか。
+214|K|I suspect the killer was someone who was not originally intended to be a participant.|もともと犯人は、このゲームの参加者として予定されていた人物ではなかったのかもしれません。
+215|K|For whatever reason, however, they were willing to go to great lengths to insure that they _were_.|しかしその人物は、なんらかの理由から、どうしてもゲームに参加しなければならなかった。
+216|K|To that end they killed the old woman, who was one of the original participants, and took her place.|そこでプレイヤーのうちのひとりである老婆を殺害し、彼女に成り代わることにしたのかも……。
+217|Sig|But why would someone do that?|な、なんのために、そんなことを……。
+218|K|That...|それは……。
+223|K|I have no idea.|わかりません……。
+224|K|Certainly they must have a goal of some sort. You would have to be mad to _choose_ to come here.|なぜ犯人はゲームに参加する必要があったのか……。
+225|K|But as to what that goal is, and how the killer intends to achieve it...|そうすることによって、その人物はなにをしようとしているのか……。
+226|K|I'm afraid I do not have even speculation.|現段階ではなんとも……。
+229|Sig|Hmm...|あれ……？
+230|Sig|That's...interesting...|でも……なんでだ？
+231|K|Have you noticed something?|どうかしましたか？
+232|Sig|Well, there's blood all over the old lady's arm...except for right here.|老婆の手首には、血のついていない部分がある。
+233|Sig|Since that's where the bracelet was, then the bracelet the killer stole should have blood on it.|ということは、本来であればそこに付着するはずだった血液は、バングルのほうに残っていることになるはずだ。
+234|K|Right.|ですね。
+235|Sig|But none of us is wearing a bloody bracelet...|だが、血のついたバングルをはめてる奴なんて、俺たちの中にはひとりも……。
+236|K|Sigma, please tell me you're kidding...|シグマさん、そんなこと、言うまでもないではありませんか。
+237|K|The killer would have, of course, wiped the blood off.|犯人はもちろん、拭き取ったのですよ。
+238|K|Only a fool would walk around with a bracelet covered in blood.|バングルについた血を……。
+239|Sig|So you're saying they cleaned it?|拭き取った……？
+241|Sig|Hmm...|拭き取ったのか……？
+242|K|Have you discovered something?|なにか気になることでも……？
+247|Sig|K!|Ｋ！
+248|Sig|I know how we can identify the killer!|犯人を特定する方法がわかったぞ！
+249|K|Oh?|……？
+250|Sig|We just need some of that luminol!|【ルミノール試薬】を使うんだよ！
+251|Sig|It doesn't matter how well they cleaned it—there should be _some_ traces of blood left!|たとえ血を拭き取ったとしても、あれを使えば血液の痕跡を検知することが……！
+252|K|Ah ha! I see!|な、なるほど！
+253|K|That could very well work.|確かにその手がありましたね！
+254|K|We should have everyone gather in the rec room then.|では、さっそくですが、みなさんに【娯楽室】に集まっていただくことにしましょう。
+255|K|That is where the luminol was, I believe.|ルミノール試薬があったのは、あの部屋ですから……。
+256|Sig|Yeah.|ああ、そうだな。
+257|Sig|First we need to finish looking for Quark, though.|だがその前に、クォークも探さないと……。
+258|Sig|We've still got the infirmary and everything beyond the green door.|俺たちの担当箇所は、この医務室と【緑の扉】の先――。
+259|Sig|Once we're done with that, we can head back to floor B to meet up with everyone else.|いちおうそこを調べてから、待ち合わせ場所であるＢ階の倉庫に向かおう。
+260|K|Understood.|わかりました。
+261|K|Shall we go, then?|そうしましょう。
+262|Sig|There's three doors here too...|ここも……扉が３枚か……。
+263|K|The same as what we found on the other side of the blue door.|【青の扉】の先と同じですね。
+269|Sig|It looks like two of them are already unlocked.|２枚の扉のロックが解除されてる……。
+270|K|So it does.|確かに……。
+271|K|The center and rightmost doors both say "OPEN."|正面の扉と、右側の扉が【OPEN】になっていますね。
+272|K|Perhaps the layout here is different...|構造が違うのでしょうか……？
+277|Sig|Whatever.|まあいい。
+278|Sig|Let's take the door on the right first.|ひとまず右側の扉から調べてみよう。
+279|Sig|Huh...what's this room?|なんだ、この部屋……。
+280|K|That looks like a workbench of some sort...|作業台のようなものがありますが……。
+281|Sig|Maybe, but what sort of work?|なんに使うのかよくわからないな。
+284|Sig|Well, we're here to find Quark, not look at a workbench.|とにかくクォークを探そう。
+285|Sig|You go check out the far end, all right?|Ｋ、奥のほうを頼む。
+286|K|Very well.|わかりました。
+289|Sig|Nothing...|ダメだな……。
+290|Sig|He's not here either.|ここにもいないか……。
+291|Sig|Hey, K!|Ｋ！
+292|Sig|How's it going over there?|そっちはどうだ！？
+295|Sig|K!|おい、Ｋ！
+296|Sig|Can you hear me?!|聞こえないのか！？
+297|nov|K was bent over with his back to me, peering underneath the thing that looked like a workbench.|Ｋはこちらに背中を向けて屈み込んでいる。
+299|Sig|What the hell...|なにやってるんだ、あいつ……。
+300|nov|I walked toward him as I spoke.|俺はひと言つぶやいて、Ｋのもとへと向かった。
+301|Sig|Hey man, what's going on here?|おいＫ、どうしたんだよ……？
+302|K|Oh, nothing...|い、いえ……ちょっと……。
+303|nov|I bent down and saw he was staring at something that appeared to be a safe.|くちごもるＫ……。
+305|Sig|It's empty.|なにもないな……。
+306|K|Yes.|そう……ですね……。
+307|Sig|Was there something in there before?|もしかして、なにか入ってたのか……？
+308|K|No, it was empty when I found it.|いえ、最初から空っぽでしたよ……。
+309|Sig|Was it?|本当か……？
+310|K|Yes.|はい……。
+311|Sig|Then what are you doing staring into an empty safe?|だったら、空っぽの金庫なんかのぞき込んで、なにしてたっていうんだ？
+312|K|I was...thinking.|ちょっと、考え事を……。
+313|K|Specifically, I was thinking about who opened this safe.|一体誰がこの金庫を開いたのだろうと、そう思いまして。
+314|Sig|Wouldn't that have been the team that went through the green door?|【緑の扉】に進んだチームじゃないか……？
+315|Sig|I think that was Dio, Phi, and Clover...|ディオ、ファイ、それから四葉……。
+316|K|No, that's unlikely.|いえ、その可能性は低いでしょう。
+317|K|When we met up with Dio, he told us that he had been in the treatment center.|ディオさんは再会したときに【治療室】に入ったと言っていましたからね。
+318|K|The nameplate on this door says this is the GAULEM Bay, however.|一方ここは、表のプレートによると【ゴーレムルーム】という部屋のようですし……。
+319|Sig|So you're saying they didn't go here?|つまり、あの３人が入ったのはここではないと……？
+320|K|I believe that is the case.|だと思います。
+321|K|Which, as you can see, is why I was puzzled.|ですから、疑問に思ったのです。
+322|K|If Dio, Phi, and Clover did not open this safe...who did?|この金庫を開いたのは、果たして誰なのかと……。
+327|Sig|Well, there's no point thinking about it.|まあ、とにかく考えていても仕方がない。
+328|Sig|We should get back.|さっきの３枚の扉があった場所に戻ろう。
+329|K|Yes, there was another unlocked door, wasn't there.|もう１枚の【OPEN】のほうを調べてみるのですね？
+330|Sig|Yup.|ああ、そうだ。
+331|Sig|Let's get moving then.|行こう。
+332|Sig|So this is the treatment center, huh...|ここが【治療室】か……。
+333|K|This is the room that Dio visited.|ディオさんたちが訪れたのは、こちらの部屋ということになりますね。
+334|Sig|Don't you think that's kinda strange?|それにしても妙だな……。
+335|Sig|Until now, all the Chromatic Doors have led to a single room each.|今までＣＤの先には、部屋はひとつだけだっただろう？
+336|Sig|So why are there two rooms on the other side of the green door?|どうして【緑の扉】の先にだけ、入れる部屋がふたつもあるんだ？
+337|K|An excellent question.|さあ……なぜでしょう……。
+338|Sig|We can talk to the others later, I guess, and see if they know anything.|あとであいつらに確認してみるか。
+339|nov|K and I split up, and began to look for places where Quark might have hidden, or small holes he might have escaped through.|俺とＫはふた手に分かれると、どこかにクォークが隠れられるような場所や抜け道がないか、探し始めた。
+341|Sig|What are these?|……なんだこれ？
+342|K|They must be the treatment pods Dio mentioned.|ディオさんがおっしゃっていた【治療用ポッド】というやつではないでしょうか。
+343|Sig|The window's all covered with frost on the inside... I can't see in.|内側が霜に覆われててよく見えないな。
+344|K|Shall we open it?|開けてみましょうか。
+345|Sig|Yes, might as well.|ああ、そうだな。
+346|Sig|Have at it.|頼む。
+347|K|Wh-What?!|こ――これは……！
+348|Sig|Quark!|クォーク――！
+349|Sig|No...|そんな……。
+350|Sig|Oh no...|そんな……。
+352|Sig|His...his bracelet! It's... Oh God!|バングルが……はずれてるってことは……つまり……。
+353|K|Hold on, Sigma!|いえ、待ってください、シグマさん！
+354|K|Calm down.|落ち着いて！
+355|K|Look at his chest... Can you see it moving?|彼の胸……わずかに上下しているようです！
+356|Sig|Wh-What?!|な、なんだって――！？
+357|nov|I quickly pressed a finger to Quark's wrist.|俺はあわててクォークの手首をつかんだ。
+358|nov|It was faint, but his heartbeat was there.|脈を探ると、確かな振動が指先に伝わってきた。
+359|Sig|He's...he's alive...|い……生きてる……。
+360|Sig|He's alive!|クォークは――生きてるぞ！
+361|K|*Sigh*|ふぅ……。
+362|K|What a relief.|よかった……。
+363|K|I'm so glad to know he's safe.|本当に……無事でなによりでした……。
+364|nov|I laughed out loud and grabbed K in a bear hug, or at least as much of one as I could manage.|俺とＫは思わず抱き合った。
+365|nov|He patted me on the back and shared what I thought might have been a relieved chuckle.|互いに肩をたたいて、喜びを分かち合う。
+366|Sig|But if he's still alive...why is his bracelet off?|だが、どうしてバングルがはずれてるんだろう……？
+367|Sig|Zero Jr. said it would only come off when you died...|ゼロ兎の説明によると、死んだときにしかはずれないはずなのに……。
+368|K|Perhaps Zero Sr. took it off?|ゼロボスがはずしたのでは……？
+369|Sig|...What?|ゼロボスが？
+370|Sig|Why?|なんのために？
+371|K|I have no idea.|わかりませんが……。
+372|Sig|Then...maybe Zero Sr. brought Quark here, and put him in this pod thing too...|だとすると、クォークがこんなところにいるのも、ゼロボスの仕業なのか……？
+375|Sig|Well, even if he did, we don't have any way to know _why_...|でも、もしもそうだとしても、やっぱり理由はわからないよな。
+377|K|This pod is for medical treatment.|これは治療用のポッドです。
+378|K|Perhaps Quark has contracted some sort of illness.|もしかしたらクォークくんは、なにかの病気にかかっているのかも……。
+379|Sig|He's sick!?|病気！？
+380|Sig|What has he got?!|なんの病気だ！？
+381|K|How would I know that?|さあ……そこまでは……。
+382|K|In any event, we should return and let the rest of our companions know that we've found Quark.|とにかくクォークくんのこと、みんなに報告しに行きましょう。

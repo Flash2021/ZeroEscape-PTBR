@@ -1,0 +1,328 @@
+0|É uma chave branca. Será que é do tipo que chamam de tetra?
+1|É cheia de furinhos e bem grossa.
+2|Uma chave branca.
+3|Será que isto é daquele relógio...?
+4|Hã?
+5|Não, nada, não...
+6|Uma chave branca. ^É bem grossa.
+7|É uma chave prateada... normal.
+8|A gente não viu em algum lugar um buraco de fechadura em que ela parece caber?
+9|Uma chave prateada.
+10|Snif, snif... ^Snif, snif...
+11|Parece que isto tem cheiro de mar.
+12|Você é um cachorro, por acaso...?
+13|Au!
+14|Uma chave prateada. ^Parece que tem cheiro de mar.
+15|É a Viva-chan, uma misteriosa forma de vida inteligente, vinda dos confins do espaço.
+16|Não vai dando nome pra ela!
+17|Toma. ^Toma, toma.
+18|E-Ei, para com isso!
+19|E se ela grudar na minha cara e puser ovos em mim?!
+20|Hunf, fica tranquila. ^Isto não é forma de vida inteligente nenhuma.
+21|Aliás, não é nem forma de vida.
+22|É só uma imitação... uma água-viva artificial.
+23|Mas tem um pedaço de carne lá dentro, sendo digerido...
+24|Já falei que não é pedaço de carne!
+25|Então é o quê?
+26|Espera aí. ^Vou tirar agora.
+27|É um pedaço de carne de primata.
+28|Não é! ^É só um painel de cerâmica!
+29|Ah, olhando bem, só um lado é vermelho.
+30|Um painel circular, com um dos lados pintado de vermelho.
+31|Será que isto é parte de alguma coisa?
+32|A pintura da borda parece interrompida, de um jeito que não é natural.
+33|Talvez seja pra encaixar em algum lugar... Numa espécie de buraco redondo...
+34|Um painel circular, com um dos lados pintado de vermelho.
+35|A Clover falou que talvez seja pra encaixar numa espécie de buraco redondo...
+36|Um chip misterioso, com uma coisa que brilha em verde embutida nele.
+38|Mas o que será isto, afinal...?
+39|Na ponta tá escrito "ZO-"...
+40|É "NO1", número um. Só pode ser.
+41|Quer dizer que é o número um?
+42|Quer dizer que é o número um.
+43|Então talvez seja pra usar no número um.
+44|Um chip misterioso, com uma coisa que brilha em verde embutida nele. ^Tá escrito "NO1".
+45|Uma planta toda murcha.
+46|Tem um caco de plástico vermelho espetado no caule...
+47|...mas parece que ele tá preso em alguma coisa lá no fundo, e não dá pra tirar.
+48|Uma planta toda murcha. ^Tem um caco de plástico vermelho espetado no caule.
+49|Uma planta toda murcha. ^Se eu puser ela na cápsula 1, talvez...
+51|Uma planta viçosa.
+52|Tem um caco de plástico verde espetado no caule...
+53|...mas parece que ele tá preso em alguma coisa lá no fundo, e não dá pra tirar.
+54|Uma planta viçosa. ^Tem um caco de plástico verde espetado no caule.
+55|Sigma, o que é que você tá fazendo?! ^Faz logo o teste...!
+56|Uma planta viçosa. ^Parece que dá pra usar naquele tal teste.
+57|O que será isto...?
+58|Será um cartão de memória? Tem uma coisa que parece um contato de metal...
+59|Parece um cartão de memória. ^É vermelho.
+60|Parece um cartão de memória. ^É verde.
+61|Hum? ^Isto é...
+62|É a senha do cofre!
+63|Ué? ^Tá diferente de antes.
+64|Parece que os símbolos são outros, e a ordem também...
+65|É um monitor portátil.
+66|Tem uma mensagem na tela.
+67|"Primeira senha: quatro peões. ^Segunda senha: um peão."
+68|O que é isso...?
+69|Eu toco no monitor de novo, e a tela...
+70|Um monitor portátil. ^Na tela aparece a seguinte mensagem.
+72|Eu toco no monitor de novo, e a tela muda...
+73|Conseguiu, Sigma!
+74|Parece que a autenticação passou!
+75|Deixa isso pra lá e olha. O monitor mudou...
+76|Hunf, eu sabia...
+77|Que incrível, Sigma! Como você descobriu?!
+78|Pois é.
+79|Ah, espera. ^O monitor mudou...
+80|Parece que passei, mas as letras que eu digitei são as mesmas de antes.
+84|Parece que a primeira senha eu já resolvi, mas e a segunda...?
+85|Parece que a segunda senha eu já resolvi, mas a primeira eu não sei.
+86|Vou conferir mais uma vez aquela tela do jogo de tabuleiro.
+87|Ei, Sigma... ^será que esses peões não são peões de jogo de tabuleiro?
+88|Os peões?
+89|Antes da tela de digitar a senha, apareceu uma mensagem, lembra?
+90|"Primeira senha: ^quatro peões. Segunda senha: ^um peão."¶Esses peões.
+91|E... ^que jogo de tabuleiro é esse?
+92|Hã?! Você já esqueceu?!
+93|Não dá. ^Eu não sei a senha de quatro letras que tenho que digitar.
+94|A Clover falou "será que não tem a ver com o jogo de tabuleiro?"...
+95|Será que eu confiro mais uma vez aquela tela do jogo de tabuleiro...?
+96|Hum... ^Não entendo nada.
+97|A única coisa que deu pra entender é que eu tenho que digitar uma senha de quatro letras...
+98|Se não me engano, antes de aparecer essa tela, apareceu uma mensagem, né?
+99|"Primeira senha: quatro peões. Segunda senha: um peão"...¶Essa aí?
+100|É. ^Acho que aquilo é a pista da senha...
+101|Mas só com isso não dá...
+102|Parece que faltam pistas. ^Vou examinar mais um pouco a sala.
+103|A chave que tava no cofre. ^Com ela, deve dar pra abrir a porta de saída...
+104|Um sofá.
+106|Dó, ré, mi...?
+107|É um so-fá!
+108|Tem um sofá cinza no canto da sala.
+109|É só um relógio de parede, sem nada de estranho.
+110|Hããã? ^O que é que você tá falando? ^Por qualquer lado que se olhe, ele é cheio de coisa estranha!
+111|É? ^Pra mim, parece um relógio normal...
+112|Francamente...
+113|Coisa estranha número um! ^Este relógio não tem ponteiros.
+114|A-Ah, é mesmo... Agora que você falou...
+115|"Agora que você falou" nada! ^Isso dá pra perceber só de bater o olho!
+116|D-Desculpa...
+117|Próxima: ^coisa estranha número dois! ^No lugar do 6, tem um negócio esquisito que brilha em verde.
+118|Oh, é verdade... ^O que é isto, afinal?
+119|Sem pegar na mão, não dá pra saber direito...
+120|Mas o mostrador tá coberto por uma tampa.
+121|Não dá... ^Não abre.
+122|Pois é. ^Não ia ser tão fácil assim.
+123|Quer dizer que, pra pegar esse negócio verde que brilha, primeiro eu tenho que abrir esta tampa...
+124|É isso aí.
+125|E agora, a próxima: a coisa estranha número três é o buraco embaixo, à esquerda.
+126|Hum... ^O que será este buraco...?
+127|Acho que deve ser de fechadura...
+128|De fechadura, é...? ^Então...!
+129|Espera! ^Deixa pra pensar depois. ^Ainda faltam duas coisas estranhas.
+131|A número quatro! ^Agora presta atenção do outro lado. ^Embaixo do relógio, à direita.
+132|O que você acha que é isto?
+133|Duas fendas, uma vermelha e uma verde...
+134|São entradas de cartão?
+135|Parece que são.
+136|Bom, demorou, mas chegou a última.
+137|A coisa estranha número cinco é sobre o número quatro.
+138|...Hã?
+139|Olha, mais ou menos no meio do mostrador tá escrito "NO.4", né?
+140|Esse "NO.4" é a quinta coisa estranha.
+141|Entendi. De fato, não faz sentido nenhum.
+142|Quer dizer que é o relógio número quatro...?
+144|É isso. Este relógio tem cinco coisas suspeitas.
+145|Sigma, onde é que você tem os olhos, afinal?
+146|Que eu saiba, embaixo da sobrancelha...
+147|Ah, é? Então eles não tão quebrados, não?
+148|Ah... mas desculpa.
+149|Das cinco coisas estranhas que eu falei, acho que uma vai se resolver já, já.
+151|Não entendeu? ^Olha a sua mão.
+152|É só usar o que você tá segurando aí... viu?
+153|Beleza! ^Abriu!
+154|Um relógio sem ponteiros, coberto por uma tampa. ^Embaixo, à esquerda, tem uma coisa que parece um buraco de fechadura.
+155|Ué? ^Que estranho...
+156|O que foi?
+157|Parece que a chave não serve.
+158|Ah, é? ^Então essa chave não deve ser de outro lugar?
+159|De outro lugar...?
+160|Um relógio sem ponteiros, coberto por uma tampa. ^Embaixo, à esquerda, tem uma coisa que parece um buraco de fechadura, mas a chave que eu tô segurando não serve.
+162|Ei, Sigma, que tal usar aquilo que a gente pegou agora há pouco?
+163|Aquilo que a gente pegou agora há pouco...?
+165|A Clover falou "que tal usar aquilo que a gente pegou agora há pouco?"...
+166|Um relógio sem ponteiros.
+167|No meio do mostrador tá escrito "NO.4" e, logo embaixo, tem um negócio esquisito que brilha em verde.
+168|Como o mostrador tá coberto por uma tampa, não dá pra tirar ele.
+169|Além disso, embaixo do relógio, tem um buraco de fechadura à esquerda e umas espécies de entradas de cartão à direita.
+174|Aaah! ^É tanta informação que eu tô ficando confuso!
+175|E-Ei, calma, Sigma...
+176|Então que tal procurar a chave primeiro...? ^A que serve neste buraco de fechadura...
+177|Um relógio sem ponteiros, coberto por uma tampa. ^Primeiro, vou procurar a chave.
+178|Hum... ^Primeiro, este negócio misterioso...
+179|4 horas...
+180|...e 5 minutos...
+181|Os ponteiros do relógio marcam 4h05.
+182|O relógio com "NO.4" escrito. ^Os ponteiros marcam 4h05.
+183|O ponteiro das horas apareceu no mostrador. ^Ele marca 4 HORAS.
+184|O ponteiro dos minutos apareceu no mostrador. ^Ele marca 5 MINUTOS.
+185|Mas por que será que este relógio não tem ponteiros...?
+186|E o "NO.4" também continua um mistério.
+187|Será que tem alguma coisa a ver com as entradas de cartão ali embaixo, à direita?
+188|Será que, enfiando ali uma espécie de cartão de memória, a gente consegue alguma pista...?
+189|Não sei, mas... ^Ah, espera.
+190|Cartão de memória... Será que...?
+192|Um relógio de parede sem ponteiros. ^Embaixo, à direita, tem umas coisas que parecem entradas de cartão.
+193|Os cartões de memória vermelho e verde tão enfiados nas duas entradas.
+194|De novo! ^Apareceu mais um ponteiro!
+195|Agora é o das horas, é...? ^Ele marca 4 horas.
+196|Olha, Sigma! Um ponteiro no mostrador...!
+197|É o das horas...?
+198|Ele marca 4 horas...
+200|Agora é o dos minutos, é...? ^Ele marca 5 minutos.
+202|É o dos minutos...?
+203|Ele marca 5 minutos...
+204|O cartão de memória vermelho já tá enfiado. ^Agora, se eu enfiar o verde...
+205|O cartão de memória verde já tá enfiado. ^Agora, se eu enfiar o vermelho...
+206|Ei, Sigma, o que é que você tá fazendo?
+207|...Hã?
+208|Tô falando daquilo de agora há pouco. ^Não é pra usar aqui?
+209|Entradas de cartão, cada uma pintada de uma cor.
+210|A Clover falou "aquilo de agora há pouco não é pra usar aqui?"...
+211|Parecem entradas de cartão. ^Uma é vermelha, e a outra, verde.
+212|Isto são mesmo entradas de cartão, né?
+213|Tem uma vermelha e uma verde.
+214|Será que é pra enfiar um cartão vermelho na vermelha e um verde na verde?
+215|Entradas de cartão, cada uma pintada de uma cor. ^Deve ser pra enfiar um cartão vermelho na vermelha e um verde na verde.
+216|Duas águas-vivas flutuam dentro do aquário.
+217|I-Isto é...! ^Uma misteriosa forma de vida inteligente, vinda do espaço!
+218|Pra mim, é só uma água-viva...
+219|São três pessoas.
+220|Três águas-vivas. ^Duas amarelas e uma roxa.
+221|O que será aquilo dentro da roxa? ^Carne humana sendo digerida?
+222|N-Não fala uma coisa horrível dessas...
+223|Pra começar, aquele negócio rosa não tem jeito de carne.
+224|É mais duro... ^Parece um painel circular.
+225|Hum, um painel, é...?
+226|Será que não tem um jeito de tirar...?
+227|Dentro da água-viva roxa tem uma espécie de painel circular.
+228|Se eu abrir a TAMPA DO AQUÁRIO, talvez dê pra tirar.
+229|A tampa do aquário.
+230|Ei, ei, mas o que é isto...? ^Tem outra tampa em cima do aquário!
+231|Mas ela tem um buraco redondo no meio.
+232|Se você enfiar a mão aí, não dá pra pegar o pedaço de carne rosa?
+233|Já falei que é um painel circular!
+234|Ah, deixa pra lá. ^Vou tentar.
+235|Ai, tá queeeente!!
+236|Ei! Isto é água fervendo!
+237|É?
+238|É.
+239|Então essas bolhas que ficam subindo...
+240|Devem ser de vapor. Quer dizer que a água tá fervendo.
+241|Não pode ser... ^Existe água-viva que fica viva em água fervendo?!
+243|Então isto é mesmo uma misteriosa forma de vida vinda do...
+244|Enfim, vamos dar um jeito de fazer esta água-viva roxa subir até a superfície.
+245|Se eu levar ela até embaixo do buraco redondo da tampa, acho que dá pra agarrar.
+246|Beleza, vou tentar!
+247|Isso! Água-VIVAAA!
+248|O que é isso...?
+249|É "água-viva" com "viva!", ora: água-VIVA!
+251|Hum, é... ^É mais difícil do que parece...
+252|As águas-vivas amarelas atrapalham... ^O que é que eu faço...?
+253|Sigma, quem tem pressa come cru.
+254|...Hã?
+255|Tenta juntar as três águas-vivas embaixo, à direita, uma vez.
+256|Aí, com certeza...
+257|Será que eu faço como a Clover falou...? ^Era pra juntar as três águas-vivas embaixo, à direita, né?
+258|O aquário tem uma tampa...
+259|Não abre?
+260|Não, parece que tá trancada.
+261|Tem um buraco de fechadura no meio.
+262|Hum... Pra abrir isto, parece que primeiro eu tenho que destrancar.
+263|Aliás, Sigma...
+264|Hum...?
+265|O que é que você tem na mão direita?
+266|Ah, isto é... ^hum...
+267|Beleza, destrancou!
+268|Agora a tampa deve abrir...
+269|Tem um buraco de fechadura no meio da tampa.
+270|Droga, não dá... ^Será que não é esta chave?
+271|A tampa do aquário, com um buraco de fechadura no meio. ^Parece que a chave que eu tô segurando não serve.
+272|Ei, Sigma, tenta enfiar neste buraco de fechadura aquilo que a gente pegou agora há pouco.
+273|Quem sabe serve direitinho...
+274|A tampa do aquário, com um buraco de fechadura no meio. ^Com aquilo que a gente pegou agora há pouco...
+275|Tem um buraco de fechadura no meio da tampa. ^Primeiro, vou procurar a chave que serve aqui.
+276|O quadro do leão. ^Pelo visto, ele foi feito pra deslizar pra baixo.
+277|Um quadro de leão, é...?
+278|Que quadro mais real.
+279|La, la, la! O rei, o real, o realmente real le-ão!
+280|Não fica cantando baixinho!
+281|Aliás, parece que este leão tá vomitando uma bola de pelo...
+282|Ele não tá vomitando, tá querendo comer.
+283|A bola de pelo?
+284|Alguma coisa que não é uma bola de pelo.
+285|Que coisa?
+286|Isso... ^eu não sei... ^É que ficou um buraco no lugar.
+287|Quer dizer que é só encaixar alguma coisa neste buraco?
+288|Acho que sim.
+289|Ei, Sigma! ^Você já tem uma coisa que parece encaixar neste buraco!
+291|Isso. ^Encaixou direitinho.
+292|É. ^Mas eu encaixei, e não mudou nada...
+293|Espera! A moldura...!
+294|A moldura...?
+295|O-O que é isto...?
+296|Um raio... laser?
+299|Beleza, então vamos dar comida pra este leãozinho!
+300|Comida...?
+301|Tô falando do pedaço de carne de primata que a gente pegou agora há pouco.
+302|Já falei mil vezes que é só um painel...!
+303|Então que seja.
+304|Enfim, encaixa isso neste buraco!
+305|O quadro do leão. ^Tem um buraco redondo na boca dele.¶De fato, ^aquele painel parece encaixar direitinho nesse buraco...
+306|O quadro do leão. ^Tem um buraco redondo na boca dele.
+307|O quadro do leão. Tem um buraco redondo na boca dele.^¶Será que é pra encaixar alguma coisa aqui...?
+308|Mas quem diria que tinha um aparelho destes escondido atrás do quadro...
+309|Um aparelho que dispara laser, é...?
+310|Do aparelho no fundo do vão sai um raio laser vermelho.
+312|Ei, este raio laser passa bem em cima da cápsula 3, né?
+313|Então, se a gente abrir a tampa da cápsula 3...
+315|O raio passa bem em cima da cápsula 3.
+316|Aliás, até onde será que vai este laser?
+317|É só seguir com os olhos que dá pra ver. ^Até dentro da sala das cápsulas.
+318|Ele passa bem em cima da última cápsula da direita e bate na parede do fundo.
+319|Hum... ^Então quer dizer que...
+320|...talvez seja melhor examinar bem tudo ali em volta.
+322|O raio passa bem em cima da última cápsula da direita, na sala das cápsulas, e bate na parede do fundo.
+323|O botão de ligar o monitor. ^Acho que não preciso apertar.
+324|Acho que não preciso mais olhar esta tela.
+325|O que é isto...?
+326|Em cima, à esquerda, tá escrito "START". Não é uma espécie de jogo de tabuleiro, com o ponto de partida?
+327|Um jogo de tabuleiro... Um jogo de tabuleiro, é...?
+328|Na tela aparece uma figura que parece um jogo de tabuleiro.
+329|É óbvio que isto tem relação com a tela de autenticação do monitor portátil.
+330|Aliás... a PRIMEIRA SENHA eu já consegui decifrar.
+331|Mas a SEGUNDA SENHA continua desconhecida.
+332|A pista é a frase que apareceu no monitor portátil: "Segunda senha: um peão."
+333|Se é um peão só, quer dizer que...
+334|"Segunda senha: um peão"... Então quer dizer que...?
+335|Ei, Sigma, parece que por enquanto a autenticação do monitor portátil passou, mas...
+336|Com certeza aquela era a segunda senha.
+337|Na primeira senha, são quatro peões. Então tem que voltar tudo a cada vez e começar do ponto "START".
+338|A Clover falou assim: "na primeira senha, tem que voltar tudo a cada vez e começar do ponto START"...
+340|O que será que isso quer dizer...?
+341|Sigma... se você descobriu a segunda senha...
+342|...quer dizer que já sabe ler esta figura e que os quatro horários são a pista, né?
+343|Então acho que dava pra descobrir a primeira senha facinho também...
+344|Primeiro, a letra número 1 é a que fica oito casas depois do "START": P. ^Essa tá certa.
+345|Mas, na letra número 2, não é pra começar a contar dali.
+346|É pra voltar pro "START" e contar. ^Entendeu?
+347|Sigma, você lembra que horas marcava o relógio da cápsula 2?
+348|6h20.
+349|Então, pra achar a letra número 2...
+350|...é só andar 20 casas no sentido horário e voltar 6 nesta figura, né?
+351|Mas começando do "START"...
+352|Que letra tem lá?
+353|É o A.
+354|Isso, né?
+355|A 3 e a 4 é a mesma coisa: é só contar a partir do "START".

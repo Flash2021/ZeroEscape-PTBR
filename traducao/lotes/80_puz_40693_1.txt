@@ -1,0 +1,194 @@
+306|セブン|A sink.▼|洗面台だな。▼
+632|セブン|The doctors and nurses probably washed their hands here before an operation.▼|医者や看護師が、手術の前に手を洗う場所だろう。▼
+550|セブン|Nothing suspicious here.▼|怪しいもんは、特にないみたいだぜ？▼
+305|HERO|A sink. ^Doesn't look suspicious.▼|洗面台。^怪しいものは特にない。▼
+348|淳平|Damn! ^It's not opening.▼|くそっ！　^開かないな。▼
+473|淳平|It won't even budge.▼|ガッチリと施錠されてる。▼
+481|淳平|It's got this purple plate on it too...▼|上に紫色のプレートが付いてるが・・。▼
+289|HERO|A locker with a purple plate on it. ^It's locked.▼|紫色のプレートが付いたロッカー。^鍵がかかっていて開かない。▼
+416|四葉|Hmm... ^It won't open.▼|うーん・・ダメだ。^開かないよ。▼
+462|四葉|It looks like it's locked.▼|鍵がかかってるみたい。▼
+702|四葉|There's a red plate on it. Do you think that means something?▼|上に赤いプレートが付いてるけど、何か意味があるのかな？▼
+292|HERO|A locker with a red plate on it. ^It's locked and it won't open.▼|赤いプレートの付いたロッカー。^鍵がかかっていて開かない。▼
+350|セブン|Damn... ^It's not opening.▼|チッ・・ダメだ。^開かないぜ。▼
+514|セブン|Locked, of course.▼|例によって例のごとく、鍵がかかってやがる。▼
+626|セブン|The blue plate on here seems a little suspicious, though...▼|上に付いた青いプレートが気になるな・・。▼
+285|HERO|A locker with a blue plate on it. ^It's locked and it won't open.▼|青いプレートの付いたロッカー。^鍵がかかっていて開かない。▼
+294|HERO|A locker with a red plate on it. ^There's nothing left inside.▼|赤いプレートの付いたロッカー。^中にはもう何もない。▼
+295|HERO|A locker with a red plate on it. ^There's something inside.▼|赤いプレートの付いたロッカー。^中に何かある。▼
+286|HERO|A locker with a blue plate on it. ^It's locked.▼|青いプレートの付いたロッカー。^鍵がかかっていて開かない。▼
+293|HERO|A locker with a red plate on it. ^It's locked.▼|赤いプレートの付いたロッカー。^鍵がかかっていて開かない。▼
+287|HERO|A locker with a blue plate on it. ^There's nothing left inside.▼|青いプレートの付いたロッカー。^中にはもう何もない。▼
+288|HERO|A locker with a blue plate on it. ^There's something inside.▼|青いプレートの付いたロッカー。^中に何かある。▼
+290|HERO|A locker with a purple plate on it. ^There's nothing left inside.▼|紫色のプレートが付いたロッカー。^中にはもう何もない。▼
+291|HERO|A locker with a purple plate on it. ^There's something inside.▼|紫色のプレートが付いたロッカー。^中に何かある。▼
+429|四葉|I found a beaker.▼|ビーカーが置いてあるね。▼
+477|HERO|It's an empty beaker.▼|空っぽのビーカーが置いてある。▼
+671|HERO|There are 4 different lights, each one a different color: white, red, blue, and purple.▼|白、赤、青、紫・・４色のランプがある。▼
+361|HERO|Does this thing react to something, and then the lights light up?▼|何かに反応して光るのか・・？▼
+699|淳平|There's a ray of light going through the beaker...▼|光線がビーカーを突き抜けてるな。▼
+146|四葉|...And it's hitting the thing on the right.▼|で、右の装置に当たってると・・。▼
+700|HERO|There's a ray of white light passing through the beaker.▼|白い光線がビーカーをつらぬいている。▼
+667|四葉|The white light on the top is glowing.▼|一番上の白いランプが光ってるね。▼
+779|淳平|Yeah, but the red, blue, and purple ones still aren't lit.▼|だがその下にある赤、青、紫のランプは消えたままだな。▼
+565|HERO|Only the white light on the top is lit.▼|一番上の白いランプだけが点いている。▼
+657|HERO|The red, blue, and purple ones are still dark.▼|赤、青、紫のランプは消えたままだ。▼
+509|淳平|Let's put in the blue liquid next.▼|次は青い液体を入れてみよう。▼
+490|淳平|I'll put the red liquid back in the bottle...▼|とりあえず赤い液体はボトルに戻して、と・・。▼
+266|HERO|A beaker with red liquid in it. ^It makes the light that passes through it red.▼|赤い液体の入ったビーカーだ。^通り抜けた光が赤くなっている。▼
+655|HERO|The red light is on.▼|赤いランプが点灯している。▼
+656|四葉|The red light's on now.▼|今度は光が赤くなったね。▼
+435|セブン|I think I heard another noise...▼|また音が聞こえたみてえだが・・。▼
+395|四葉|Hey! It turned red!▼|あ、光が赤くなった！▼
+380|セブン|Forget about that... Didn't you hear that just now?▼|そんなことよりも今、何か音がしなかったか？▼
+267|HERO|A beaker with red liquid in it.▼|赤い液体の入ったビーカーだ。▼
+645|HERO|The lights on the device aren't moving.▼|装置のランプは沈黙している。▼
+510|淳平|Let's put in the red liquid next.▼|次は赤い液体を入れてみよう。▼
+610|淳平|That means the blue liquid is going back in the bottle for now...▼|ひとまず青い液体はボトルに戻して、と・・。▼
+263|HERO|A beaker with blue liquid in it. ^It makes the light that passes through it blue.▼|青い液体の入ったビーカーだ。^通り抜けた光が青く染まっている。▼
+625|HERO|The blue light is on.▼|青いランプが点灯している。▼
+479|四葉|It's blue now!▼|今度は光が青くなったね！▼
+406|セブン|Hey, the blue light turned on.▼|お、青いランプが点いたぞ。▼
+324|四葉|And I heard a noise. ^It sounded like something unlocking.▼|音も聞こえたね。^何かフックがはずれるような音が・・。▼
+262|HERO|A beaker with blue liquid in it. ▼|青い液体の入ったビーカーだ。▼
+264|HERO|A beaker with purple liquid in it. ^The light passing through it is making it shine.▼|紫色の液体が入ったビーカーだ。^通り抜けた光が紫色に染まっている。▼
+653|HERO|The purple light is on.▼|紫色のランプが点灯している。▼
+430|セブン|I get it...▼|なるほどな・・。▼
+791|セブン|You combined the red liquid and the blue liquid to make a purple one.▼|赤い液体と青い液体を足して、紫色にしたってわけか。▼
+384|四葉|Good job, Junpei!▼|やるじゃん、淳平！▼
+652|四葉|The purple light came on, and I heard it unlock!▼|紫色のランプも点いたし、フックがはずれるような音も聞こえた！▼
+494|四葉|I'm sure it's unlocked! ^The locker with the purple plate has gotta be unlocked!▼|きっと鍵が開いたんだよ！　^紫色のプレートが付いたロッカーの鍵が！▼
+317|淳平|All right, let's see what happened.▼|よし、さっそく調べてみよう。▼
+654|四葉|The purple light turned on.▼|装置の正面、紫色のランプが点いたね。▼
+576|四葉|Right when I did, I heard a noise. Wadda ya think it was?▼|と同時に、またまた音が聞こえてきたけど、一体なんの音なのかなぁ？▼
+611|セブン|That noise came from somewhere close by. ^Something in this room must've changed.▼|音は近かった。^この部屋のどこかに必ず変化があるはずだ。▼
+316|淳平|All right, let's go take a look.▼|調べてみよう。▼
+265|HERO|A beaker with purple liquid inside of it.▼|紫色の液体が入ったビーカーだ。▼
+347|淳平|Cool, it's unlocked.▼|よし、鍵があいたぞ。▼
+485|HERO|It's locked.▼|鍵がかかっている。▼
+482|HERO|It's locked. ^But...▼|鍵がかかっている。^が・・。▼
+746|四葉|We can probably find the key if we just look some more. ^Let's look somewhere else.▼|探せば鍵が見つかるかも。^他を見てみようよ。▼
+729|HERO|This door is locked tight. ^We aren't getting in without a key.▼|ガッチリと施錠された扉。^鍵がないと入れない。▼
+470|四葉|It says ⑳f1.preparation room⑳f0....▼|『手術準備室』だって・・。▼
+327|HERO|Apparently this is the ⑳f1.preparation room⑳f0..▼|この扉の先は『手術準備室』になっているらしい。▼
+637|HERO|The entrance to the operating room. ^It isn't locked, but there's no reason to go back.▼|手術室の入口。^鍵はかかっていないが、戻っても意味がない。▼
+647|HERO|The only thing back there is a numbered door.▼|この先にあるのは、閉ざされたナンバリングドアだけだ。▼
+634|HERO|The door we came in through. ^This isn't the door that needs to be opened...▼|入ってきた扉だ。^今開くべき扉はここではなく・・。▼
+504|四葉|Junpei, where are you going?▼|淳平、どこに行くの？▼
+623|セブン|That's the door we came through.▼|そいつは俺たちが入ってきた扉だぜ？▼
+648|四葉|The only thing out there is the numbered door...▼|その先に進んでも、ナンバリングドアの裏側が待ってるだけ・・。▼
+491|セブン|I'm pretty sure I don't need to tell you that the numbered door is a one-way deal. ^So...▼|言うまでもなく、ナンバリングドアは一方通行だ。^だから――▼
+804|淳平|You're saying... ^There's no point to going back there, huh.▼|戻っても意味がない。^そういうことだな？▼
+145|HERO|...Aaaand they're nodding. Awesome.▼|ふたりはうなずいた。▼
+434|HERO|I need to figure out how we're going to get out of here.▼|先に進む方法を考えよう。▼
+475|セブン|It's a ⑳f1.chemical closet⑳f0....▼|『薬品庫』・・だとさ。▼
+333|HERO|Beyond this door is a ⑳f1.chemical closet⑳f0..▼|この扉の先は『薬品庫』になっているようだ。▼
+331|淳平|Awesome! It's unlocked.▼|ＯＫ――開錠成功だ。▼
+519|セブン|Looks like it's locked.▼|どうやら鍵がかかってるみてえだな。▼
+387|淳平|Guess we're gonna need a key for this one.▼|ここを開くには鍵が必要ってことか。▼
+728|HERO|This door is locked tight. ^I wonder if there's a key around here somewhere...▼|ガッチリと施錠された扉。^どこかに鍵はないだろうか。▼
+300|HERO|A rectangular table. ^I wonder... Did people mix medicine on this thing?▼|長方形の台だ。^薬品の調合台だろうか？▼
+701|HERO|There's a rectangular table in the center of the room.▼|部屋の中央に長方形の台がある。▼
+428|HERO|I feel like something happened here...▼|ここで何かが起きたような気がする・・▼
+342|HERO|Can't remember what, though. ^Whatever. Back to searching...▼|ただ、何が起きたのかは思い出せない。^探索を続けよう。▼
+686|HERO|There's a canister of carbon dioxide on the shelf. ^The label says [CO2].▼|棚に二酸化炭素の詰められた缶が置いてある。^表面に[ＣＯ２]と記されている。▼
+444|HERO|If there's no purple liquid then I'll just have to make it.▼|紫の液体がなければ作ればいい。▼
+442|HERO|If I mix the red and blue liquids in a beaker, then...▼|ビーカーの中で、赤と青の液体を混ぜれば、きっと・・。▼
+392|四葉|Hey Junpei, I was thinkin'...▼|ねえ淳平、思ったんだけどさ・・。▼
+363|四葉|Don'tcha think you could just...like...⑳f2.make⑳f0. a purple liquid?▼|紫色の液体って、作れるんじゃないの？▼
+525|淳平|Make it?▼|作れる？▼
+786|四葉|Yeah, you know, you could mix 'em. ^The red and blue.▼|混ぜればいいんじゃないかと・・。^赤と青の液体を。▼
+506|四葉|Just...put 'em both in a bottle or something.▼|ビーカーの中に、両方とも入れてみたらどうかな？▼
+618|淳平|That's it!▼|それだ！！▼
+502|四葉|Junpei, there isn't any purple liquid anywhere.▼|淳平、紫色の液体なんて、どこにもないよ。▼
+544|淳平|Naw, we're just not looking hard enough. ^Let's keep looking, okay?▼|探せばきっとあるはずだ。^もう少し頑張ってくれ。▼
+501|四葉|Junpei, are you looking for the purple liquid?▼|淳平、もしかして、紫色の液体を探してる？▼
+751|淳平|Well, I found a red liquid and a blue liquid, so there's gotta be a purple one around here somewhere...▼|赤い液体と青い液体はあったんだ。^だから紫色の液体もどこかに・・。▼
+772|淳平|What's this...▼|なんだ、これは・・。▼
+517|セブン|Looks like a can with a spray nozzle.▼|スプレー式のノズルが付いた缶だな。▼
+466|セブン|It says [CO2].▼|表面に[ＣＯ２]ってプリントされてるぜ？▼
+597|淳平|So it's a can filled with carbon dioxide.▼|つまりこの缶には、二酸化炭素が詰め込まれてるってことか。▼
+830|セブン|[CO2]...▼|[ＣＯ２]か・・。▼
+339|セブン|C is for carbon, and O is oxygen.▼|Ｃは炭素、Ｏは酸素のことだな。▼
+596|四葉|So carbon dioxide is made up of...▼|つまり二酸化炭素は、▼
+153|四葉|1 carbon atom and 2 oxygen atoms.▼|１つの炭素原子と、２つの酸素原子によって構成された分子ってことだね。▼
+687|HERO|There's a canister of carbon dioxide on the shelf.▼|棚に二酸化炭素の詰められた缶が置いてある。▼
+624|HERO|The CO2 molecule is made up of ⑳f1.1 carbon atom⑳f0. and ⑳f1.2 oxygen atoms⑳f0..▼|ＣＯ２の分子は『１つの炭素原子』と『２つの酸素原子』によって構成されている。▼
+684|HERO|There's a bottle of water on the shelf. ^The label says [H20].▼|棚に水の入ったビンが置いてある。^ラベルに[Ｈ２Ｏ]と記されている。▼
+399|セブン|Hey, Junpei! ^There's dihydrogen monoxide on the shelf!▼|おい淳平！！　^棚に一酸化二水素のビンが置いてあるぞ！！▼
+775|淳平|Why don't you just say "water"...▼|普通に『水』って言えよ・・。▼
+833|セブン|[H20]...▼|[Ｈ２Ｏ]か・・。▼
+388|セブン|H must mean "hot", and O probably stands for "orphans"...▼|Ｈはヘンタイの略、Ｏはお母さんのことだな。▼
+601|セブン|So [H20] must be made of 2 hot orphans...▼|つまり[Ｈ２Ｏ]とは、変態で変態でどうしようもないお母さんのことだ。▼
+591|四葉|Seven...▼|セブン・・・・・。▼
+457|四葉|Is your head...okay?▼|頭・・大丈夫・・？▼
+685|HERO|There's a bottle of water on the shelf.▼|棚に水の入ったビンが置いてある。▼
+666|HERO|The water molecule is made up of ⑳f1.2 hydrogen atoms⑳f0. and ⑳f1.1 oxygen atom⑳f0..▼|水の分子は『２つの水素原子』と『１つの酸素原子』によって構成されている。▼
+682|HERO|There's a bottle of salt on the shelf. ^The label says [NaCl].▼|棚に塩の入ったビンが置いてある。^ラベルに[ＮａＣｌ]と記されている。▼
+401|四葉|Hey, Junpei. You think there are any slugs on this ship?▼|ねえ淳平、この船にナメクジっていないかな？▼
+419|淳平|Huh...?▼|は・・？▼
+754|四葉|Well, if there are, I was thinking we could put salt on them.▼|いたら、これを振りかけて、いびってやろうと思って。▼
+766|HERO|What's she pointing at...▼|四葉の指差した先には、透明なビンが置いてあった。▼
+643|HERO|The label states [NaCl]...▼|ラベルに[ＮａＣｌ]と書かれている。▼
+581|淳平|Salt, huh...▼|塩・・か。▼
+357|四葉|Do you think Seven will shrivel up if we put it on him?▼|セブンに振りかけたら、ちっちゃくなるかな？▼
+409|セブン|Hey. ^You say something?▼|あ？　^なんか言ったか？▼
+835|セブン|[NaCl]...▼|[ＮａＣｌ]か・・。▼
+542|セブン|Na is sodium and Cl is chloride.▼|Ｎａはナトリウム、Ｃｌは塩素のことだな。▼
+598|四葉|So salt is made up of...▼|つまり塩は、▼
+155|四葉|1 sodium atom and 1 chloride atom.▼|１つのナトリウム原子と、１つの塩素原子によって構成された分子ってことだね。▼
+683|HERO|There's a bottle of salt on the shelf.▼|棚に塩の入ったビンが置いてある。▼
+580|HERO|Salt is made up of ⑳f1.1 sodium atom⑳f0. and ⑳f1.1 chloride atom⑳f0..▼|塩は『１つのナトリウム原子』と『１つの塩素原子』によって構成されている。▼
+680|HERO|There's a bottle of iron powder on the shelf. ^It says [Fe] on the bottle.▼|棚に鉄粉の入ったビンがある。^ラベルに[Ｆｅ]と記されている。▼
+503|四葉|Junpei, there's a bottle of iron powder on the shelf.▼|淳平、棚に鉄粉の入ったビンが置いてあるよ。▼
+418|淳平|How do you know it's iron?▼|なんで中身が鉄粉だってわかんだよ？▼
+642|四葉|The label says [Fe].▼|だって、ラベルに[Ｆｅ]って書いてあるから。▼
+832|四葉|[Fe] stands for iron, right?▼|[Ｆｅ]って鉄のことでしょ？▼
+453|四葉|Iron is [Fe]... It's a molecule with only one atom.▼|鉄は[Ｆｅ]――原子１つだけで成り立ってる物質だね。▼
+681|HERO|There's a bottle of iron powder on the shelf.▼|棚に鉄粉の入ったビンがある。▼
+452|HERO|Iron is [Fe]... Even with only ⑳f1.1 atom⑳f0., it's still a molecule.▼|鉄は[Ｆｅ]――『原子１つ』だけでも分子として成立する。▼
+678|HERO|There's a bottle of ethanol on the shelf. ^The label says [C2H5OH].▼|棚にエタノールのビンが置いてある。^ラベルに[Ｃ２Ｈ５ＯＨ]と記されている。▼
+561|セブン|Ohhhh good stuff! ^Let's go for a drink.▼|おお、いいもんが置いてあるじゃねえか。^一杯ひっかけてくかな。▼
+760|淳平|What are you talking about...?▼|なんのことだ・・？▼
+495|セブン|I'm talking about that bottle.▼|この棚に置いてあるビンのことだよ。▼
+465|セブン|It says [C2H5OH], right?▼|[Ｃ２Ｈ５ＯＨ]――そう書いてあんだろ？▼
+480|淳平|It's ethanol...▼|エタノール、か・・。▼
+621|セブン|That's right. ^It's also known as ethyl alcohol. ^It's pretty much what booze is made of.▼|そう。^別名はエチルアルコール。^要するに酒の主成分だ。▼
+603|淳平|So... ^you're gonna drink it?▼|で・・^飲んでくのか？▼
+543|セブン|Nah. I won't.▼|いや、やめとこう。▼
+464|セブン|It might say that's what it is on the label, but there could be anything in there.▼|ラベルにはそう書いてあっても、実際は何が入ってるかわからねえからな。▼
+829|セブン|[C2H5OH]...▼|[Ｃ２Ｈ５ＯＨ]か・・。▼
+338|セブン|C is carbon, H is hydrogen and O is oxygen.▼|Ｃは炭素、Ｈは水素、Ｏは酸素のことだな。▼
+594|四葉|So basically, ethanol is made of 2 carbon atoms...▼|つまりエタノールは、２つの炭素原子と、▼
+157|四葉|6 hydrogen atoms, and 1 oxygen atom.▼|６つの水素原子と、１つの酸素原子によって構成された分子ってことだね。▼
+679|HERO|There's a bottle of ethanol on the shelf.▼|棚にエタノールのビンが置いてある。▼
+367|HERO|Ethanol is made of ⑳f1.2 Cs⑳f0., ⑳f1.6 Hs⑳f0....and ⑳f1.1 O⑳f0..▼|エタノールは『２つのＣ』と『６つのＨ』と・・『１つのＯ』によって構成されている。▼
+676|HERO|There's a bottle of ammonia on the shelf. ^It says [NH3] on the label.▼|棚にアンモニアのビンが置いてある。^ラベルに[ＮＨ３]と記されている。▼
+414|四葉|Hm? ^Something stinks...▼|ん・・。^なんか臭い。▼
+454|淳平|Is it coming from this bottle? ^It says [NH3].▼|このビンか？　^[ＮＨ３]って書いてあるな。▼
+757|セブン|Well, that of course stinks. ^It's ammonia.▼|アンモニアだな。^くせぇのは当たり前だ。▼
+834|セブン|[NH3]...▼|[ＮＨ３]か・・。▼
+540|セブン|N is nitrogen, and H is hydrogen.▼|Ｎは窒素、Ｈは水素のことだな。▼
+602|四葉|So, in other words, ammonia is made of...▼|つまりアンモニアは、▼
+154|四葉|1 nitrogen atom and 3 hydrogen atoms.▼|１つの窒素原子と、３つの水素原子によって構成された分子ってことだね。▼
+677|HERO|There's a bottle of ammonia on the shelf.▼|棚にアンモニアのビンが置いてある。▼
+318|HERO|Ammonia is composed of ⑳f1.1 nitrogen atom⑳f0. and ⑳f1.3 hydrogen atoms⑳f0..▼|アンモニアは『１つの窒素原子』と『３つの水素原子』によって構成されている。▼
+627|HERO|The box is locked.▼|箱にはロックがかかっている。▼
+521|HERO|Looks like you have to enter a passcode on the keypad to open it.▼|このテンキーで暗証番号を入力しないと開かないようだ。▼
+424|HERO|I can only enter 3 numbers.▼|打ち込める数字は３つまでか。▼
+831|HERO|[E] is for enter and [C] is clear.▼|[Ｅ]はエンター　[Ｃ]はクリア。▼
+564|HERO|Once you input the number, press [E]. If you mess up, press [C].▼|数字を入力したら[Ｅ]を、間違ったら[Ｃ]を押せばいいのだろう。▼
+697|HERO|There's a note on top of the table...▼|調合台の上にメモが放置されている。▼
+839|HERO|⑳f1.Iron=1 Salt=2 Water=3⑳f0. ^⑳f1.Carbon dioxide=? Ammonia=? Ethanol=?⑳f0.▼|『鉄＝１　塩＝２　水＝３』^　『二酸化炭素＝？　　アンモニア＝？　　エタノール＝？』▼
+761|四葉|What do you think this is a hint for?▼|これ・・何かのヒントかな？▼
+528|淳平|Maybe it's got something to do with this box...?▼|これ見よがしに置いてあるってことは、この箱と関係があるのかもしれないな。▼
+756|セブン|Well, look at the first line... Maybe ⑳f1.?⑳f0. represents a number.▼|前者の３つを考えると『？』に入るのも数字ってことになりそうだな。▼
+440|HERO|I wonder what numbers go after carbon dioxide, ammonia, and ethanol...?▼|二酸化炭素、アンモニア、エタノールの後に続く数字はなんだろう・・？▼
+734|セブン|This thing won't open... ^Is it locked?▼|この箱・・開かねえな。^ロックされてんのか？▼
+795|四葉|You probably need to put in a passcode.▼|たぶん暗証番号を入力しろってことでしょ。▼
+433|四葉|I mean geez. They've even got a keypad on there. How much more obvious can you get?▼|こんなテンキーが取り付けられてるんだから・・。▼
+284|HERO|A locked box. ^Looks like you have to punch in a passcode on the keypad if you want to open it.▼|ロックされた箱がある。^テンキーで暗証番号を入力しないと開かないようだ。▼
+298|HERO|A numeric input device. ^Don't need to use it any more.▼|数字の入力装置。^もう操作する必要はなさそうだ。▼
+297|HERO|A note with a hint on it. ^Don't need ⑳f2.you⑳f0. any more!▼|ヒントが書かれたメモだ。^もう見る必要はないだろう。▼
+319|HERO|An empty box. ^There's nothing left inside.▼|空の箱だ。^もう何も入っていない。▼
+714|HERO|There's something in the box...▼|箱の中に何か入っている・・。▼

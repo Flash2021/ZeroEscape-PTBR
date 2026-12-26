@@ -1,0 +1,15 @@
+1128||For each of the numbers that is¶a) The correct number¶b) But not in the correct place¶you will get one "BLOW."|入力した４つの数字のうちのいずれかが/暗証番号の中に含まれてはいるものの/その数字の場所（桁数）が/異なっている場合は、それが何個あるのか/【BLOW】の欄に表示されます。
+1129||You have ten guesses to figure out the password.¶If you guess wrong ten times, the code will reset and you must start over.|１つの暗証番号につき/推理できるのは10回までです。/10回推理に失敗すると/それまでの暗証番号はリセットされます。
+1137||A new destination has been added to the flowchart.|フローチャートに/新たなジャンプ先が追加されました。
+1140||The difficulty level has been changed to "Easy." To play on "Hard" difficulty,¶you will have to re-start this stage.|難易度を【EASY】に変更しました。//再度このステージに入り直すことで/難易度【HARD】へ挑戦できます。
+1141||The save data is corrupt. Please select "Delete data" from the title screen to delete it.|セーブデータが破損しています。/タイトル画面から『データを消す』を選び、セーブデータを削除してください。
+1142||The save data could not be loaded.¶Please turn your system's power off, then re-insert the game card.|セーブデータを読めませんでした。/電源を切って、/カードを差し込み直してください。
+1143||The save data is corrupt. Initializing save data...|セーブデータが破損しています。/セーブデータの初期化を開始します。
+1144||Quit the Game?|ゲームを終了しますか？
+1145||Artificial jellyfish|人工クラゲ
+1155||"NO1" chip|【NO1】と記されたチップ
+1156||Chip with "NO1" written on it|【NO1】と記されたチップ
+1159||Circular tile|円形のパネル
+1161||Withered plant|枯れた観葉植物
+1163||Healthy plant|みずみずしい観葉植物
+1165||White key|白い鍵

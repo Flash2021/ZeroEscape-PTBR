@@ -1,0 +1,263 @@
+393|四葉|I think whoever set this up wanted us to see the cover, not the spine.▼|背表紙じゃなくて、表紙を向けて置いてあるね。▼
+471|四葉|Let's look at it, okay?▼|ちょっと取ってみよっか。▼
+359|HERO|Huh... Looks like there's a whole lot of space behind these books...▼|本をどかすと、その奥にはポッカリと空いたスペースが・・。▼
+475|四葉|Look, Junpei! ^I think there's something hidden behind the books!▼|淳平、見て！　^本の裏側に何か隠されてたみたい！▼
+771|セブン|What's that one called?▼|その本は何て名前だ？▼
+736|淳平|Um...it says "Foundations of DNA and Genetic Engineering".▼|えーと・・『ＤＮＡ・遺伝子工学基礎』だ。▼
+653|HERO|This book is called "Foundations of DNA and Genetic Engineering".▼|『ＤＮＡ・遺伝子工学基礎』という題名の本がある。▼
+832|淳平|"Communication and Computer Science", huh...▼|『通信・情報科学』か。▼
+575|ニルス２|That's a pretty generic title.▼|なんとも大きいくくりのタイトルだね。▼
+725|ニルス２|To be honest, it's so vague, I don't really know what it might be about.▼|漠然としすぎていて、コメントのしようがないよ。▼
+652|HERO|This book is called "Communication and Computer Science".▼|『通信・情報科学』という本がある。▼
+831|淳平|"Automated Robotic Assembly Line Techniques"... Huh.▼|『ロボットアームによる量産技術』・・か。▼
+773|四葉|What's that? ^Some sort of comic book? ^Geez, I guess boys really like that stuff, huh?▼|なになに？　^アニメの本？　^男の子ってそういうの好きだよね。▼
+509|ニルス２|No, you're thinking of a different sort of robot.▼|違うよ。▼
+665|ニルス２|This book is talking about automated machinery that's used to build things like cars.▼|工場で自動車部品を組み立てたりする自動機械のことさ。▼
+651|HERO|This book is called "Automated Robotic Assembly Line Techniques".▼|『ロボットアームによる量産技術』という題名の本がある。▼
+861|四葉|"Quantum Gravity". ^Seven, do you have any idea what this is?▼|『量子重力理論入門』だって。^セブン、意味わかる？▼
+358|セブン|How 'bout you start by using real words. ^Then maybe we'll get somewhere.▼|人語で話せ。^まずはそれからだ。▼
+658|HERO|This book is called "Quantum Gravity".▼|『量子重力理論入門』という題名の本がある。▼
+872|淳平|"Theory of General Relativity", huh...▼|『一般相対性理論』か。▼
+516|四葉|Oh, I know this one! ^That's Einstein, right?!▼|アインシュタインだねっ！　^そのぐらいなら知ってるよ！▼
+611|HERO|There are some physics books here, like "Theory of General Relativity".▼|『一般相対性理論』など、物理関係の本が収められている。▼
+259|セブン|Are property values going up out in space too these days? ^Man, guess times are tough for aliens, too.▼|最近の宇宙は物価が高くなってんのか？　^宇宙人も大変だな。▼
+706|四葉|This one says "Cosmic Inflation".▼|『宇宙のインフレーション』って書いてあるね。▼
+679|HERO|This book's called "Cosmic Inflation".▼|『宇宙のインフレーション』という題名の本がある。▼
+867|淳平|"Supersymmetric String Theory and Ten-Dimensional Spacetime"... Uh...▼|『超弦理論』か・・。▼
+646|ニルス２|They're just talking about superstring theory.▼|超ひも理論とも言うね。▼
+436|ニルス２|It's a theory of reality where... Hmm. How to explain...▼|この世界に存在するすべての物質は、▼
+425|ニルス２|It says that all elements of the universe are governed by the vibrations and harmonics of tiny supersymmetric strings.▼|１次元の弦の振動によって表される・・という理論だ。▼
+687|HERO|This book's called "Supersymmetric String Theory and Ten-Dimensional Spacetime".▼|『超弦理論』という題名の本がある。▼
+776|淳平|What's this...? ^"An Overview of Conformal Field Theory"...▼|なになに。^『共形場理論概要』だと。▼
+239|ニルス２|Ah, well, it's a theory that posits an invariant quantum field where conformal transformation can take place...▼|それは共形変換に対して作用が不変な場の理論であって・・。▼
+468|セブン|Knock it off with this science voodoo stuff! ^You tryin' to put me to sleep?!▼|呪いの言葉を吐くのは止めろ！！　^俺を眠らせる気か！？▼
+716|HERO|This shelf has a bunch of difficult-looking books like "Conformal Field Theory".▼|『共形場理論概要』など、難しいタイトルの本が並んでいる。▼
+251|淳平|All that's here is "Faraday's Laws of Electrolysis".▼|ここにあるのは『ファラデーの電気分解の法則』だ。▼
+362|ニルス２|I believe that's going to be about eletrolysis in an electrolyte solution.▼|電解質溶液中の電気分解に関する法則だったかな？▼
+641|ニルス２|These particular laws were set down by Michael Faraday.▼|マイケル・ファラデーが発見した２つの法則だよ。▼
+682|HERO|This book's called "Faraday's Laws of Electrolysis".▼|『ファラデーの電気分解の法則』という題名の本がある。▼
+633|HERO|There's nothing in here any more.▼|中にはもう何もない。▼
+622|HERO|There's a lightbulb sitting on the shelf.▼|棚の中に電球が転がっている。▼
+421|HERO|It looks like sombody put these 4 books here on the shelf together.▼|本棚に４冊の本が並んでいる。▼
+531|HERO|One of these books is not like the others. One of these books doesn't belong.▼|本棚の中に、不思議なタイトルの本が４冊ある。▼
+605|HERO|There are a couple of books on this shelf.▼|びっしりと本が並んでいる。▼
+244|HERO|All right, I think I've got these set up right... And they say...▼|４冊の本のタイトルを１文字ずつ拾いながら横に読んでいくと・・▼
+514|HERO|OPEN HERE FIND BULB▼|ＯＰＥＮ　ＨＥＲＥ　ＦＩＮＤ　ＢＵＬＢ▼
+754|HERO|Well, that's straightforward enough. I open this thing up, I get a lightbulb.▼|ここを開いて電球見つけろ・・となる。▼
+775|淳平|What's the deal with these titles...?▼|なんだ、このタイトルは・・。▼
+645|セブン|They're all just jibberish...▼|どれも言葉になってねえな。▼
+344|四葉|Hey... What if we...like...switched them around?▼|ねえ、もしかしたらこれ・・入れ替えるんじゃないかな？▼
+572|セブン|Switched them around?▼|入れ替える？▼
+797|四葉|Yeah.▼|そう。▼
+400|四葉|If we move 'em around, maybe they'll spell something.▼|４冊の順番を入れ替えたら、何か言葉になるような気がするんだけど・・。▼
+521|淳平|Oh. I get it... ^Yeah. Heck, it's worth a shot.▼|なるほど。^やってみるか。▼
+357|淳平|How about ⑳f2.this⑳f0.!▼|これでどうだ・・！！▼
+481|HERO|Looks like putting those books in the right order opened this thing right up.▼|４冊の本を入れ替えると、棚の横の板がはずれた。▼
+331|淳平|Heh. That was a piece of cake.▼|ふっ、楽勝だぜ。▼
+355|四葉|Hooray! ^You did it, Junpei!▼|やったね！　^淳平！▼
+383|ニルス２|I guess that turned out well enough.▼|どうやら上手くいったようだね。▼
+558|四葉|So the letters from the titles spell out...▼|４冊の本のタイトル、１文字ずつ拾いながら横に読んでいくと・・▼
+778|四葉|What's..."Hellenism"...?▼|ここを　ひらいて　でんきゅう　みつけろ・・になるね。▼
+392|淳平|I think it's something like a fusion of Greek and Oriental culture...▼|ギリシアとオリエントの融合文化とか、なんかそんな感じのやつだろ。▼
+683|HERO|This book's called "Hellenism".▼|『ヘレニズム文化』という題名の本がある。▼
+339|淳平|Hey, look at this... This book's called "Greek Mythology".▼|『ギリシア神話』って直球なタイトルの本があるぞ。▼
+285|セブン|Damn, that thing's huge. ^Can't imagine anyone's actually read the whole thing...▼|おそろしく分厚いな。^こんなもん読破できる奴がいんのかね？▼
+540|セブン|Pretty sure it'd just put me to sleep.▼|俺には枕代わりにしかならなそうだぜ。▼
+530|HERO|One of the books on the shelf is called "Greek Mythology".▼|本棚には『ギリシア神話』についての書籍が並んでいる。▼
+859|セブン|"Permian Creatures"? ^Seems a little fancy for some kinda prehistoric critter.▼|『二畳紀の生物』？　^かわいそうな生き物もいるもんだな。▼
+510|セブン|Not to mention most of them were likely reptiles and amphibians. Without hair, I can't imagine they had much need of perms.▼|学生時代の俺の寮だって、四畳半はあったぞ。▼
+578|淳平|That's got nothing to do with this!▼|関係ねえだろっ！▼
+656|HERO|This book is called "Permian Creatures".▼|『二畳紀の生物』という題名の本がある。▼
+841|四葉|"History of the Medieval Period". ^Maybe it's about Sir Lancelot?▼|『中世西洋史』だって。^ランスロット卿とかそのあたりかな？▼
+414|淳平|Isn't he just a story? ^I don't think you're gonna find a guy who didn't really exist in a history book.▼|あれは伝説上の架空の人物だろ？　^歴史書には載ってないと思うが。▼
+684|HERO|This book's called "History of the Medieval Period".▼|『中世西洋史』という題名の本がある。▼
+856|四葉|"Oriental History"... Maybe this one's about China's four thousand years of history or something?▼|『東洋史』・・中国四千年の歴史とか、そんなやつかな？▼
+334|淳平|Hey, Chinese history and Oriental history aren't the same thing.▼|中国史と東洋史をごっちゃにするなよ。▼
+655|HERO|This book is called "Oriental History".▼|『東洋史』という題名の本がある。▼
+825|淳平|"A History of Buddhism"...▼|『仏法の歴史』か・・。▼
+347|セブン|Hm...▼|ふむ・・。▼
+704|HERO|This one has books about religion, like "A History of Buddhism".▼|『仏法の歴史』など、宗教関係の本が並んでいる。▼
+638|HERO|These books all seem to be about history.▼|この本棚には歴史関係の本が並んでいる。▼
+338|セブン|Hey, it's another one of those kid's picture books.▼|おい、また絵本があるぞ。▼
+419|セブン|It looks a lot like the other one we found.▼|さっきのやつと装丁が同じだ。▼
+233|淳平|A kid's book, here?▼|こんなところに絵本・・？▼
+420|淳平|It looks like it's a children's story about Native Americans...▼|ネイティブ・アメリカンが出てくる童話みたいだが。▼
+349|四葉|Hmm... Don't you think a random book like that is kinda suspicious?▼|１冊だけ場違いな本がまぎれてるなんて怪しいね。▼
+494|四葉|Maybe you oughta hold on to it.▼|持っていったら・・？▼
+711|淳平|This one's called "History of the Western World".▼|『西洋史』ってタイトルの本があるな。▼
+748|ニルス２|Well, I'd assume it's about European history.▼|内容を察するにヨーロッパの歴史を記した書物だろうね。▼
+729|淳平|U-Uh...yeah... ^ Just gonna leave it at that, Snake? Doesn't seem like you...▼|そ、そのまんまじゃないか・・。^ニルスにしては珍しいな。▼
+719|HERO|This shelf has history books, with titles like "History of the Western World".▼|『西洋史』など、歴史関係の本が収められている。▼
+476|四葉|Look, this one says "Cultural Heritage of Rome".▼|『ローマ文明の遺産』だって。▼
+265|セブン|Bet that's gonna be serious inheritance tax...▼|どんだけ相続税、持ってかれるんだろうな。▼
+681|HERO|This book's called "Cultural Heritage of Rome".▼|『ローマ文明の遺産』という題名の本がある。▼
+625|HERO|There's a scaffold made of wire netting that goes all the way to the edges of the cylinder.▼|金網の足場が円形の空間を縁取るようにのびている。▼
+374|HERO|I don't have time to be messing around with books! ^I need to get my ass to the top floor!▼|本を眺めてる場合じゃない！　^早く上のフロアへ！▼
+577|四葉|That's a weird book, Junpei.▼|淳平、なんかおかしな本があるよ。▼
+844|四葉|"Indian Mathematics". ^Hahaha. That's funny.▼|『インド式計算法』だってさ。^あははっ。▼
+761|HERO|Wh-Why's that funny...?▼|な・・なにが一体おかしいんだろう？▼
+626|HERO|There's a weird book here called "Indian Mathematics".▼|『インド式計算法』など、変わった数学書がある。▼
+372|HERO|I don't have time to be looking at books! ^I need to get to the top floor, now!▼|本を眺めてる場合じゃない！　^早く上のフロアへ！▼
+427|四葉|It says "Riemann Hypothesis". ^What is there to hypothesize about with a reamin'? Isn't it pretty straightforward?▼|『リーマン予想』だってさ。^サラリーマンが何を予想してるんだろ？▼
+330|ニルス２|Heavens no. There are many factors--length, girth, lubrication or lack of... ^It's an exciting and rapidly growing field.▼|例えば接待のシミュレーションとか、将来の出世街道を予想したり・・。▼
+781|四葉|Whoa.▼|ほえー。▼
+606|HERO|There are a number of other theory books along with the "Reimann Hypothesis".▼|『リーマン予想』の他に定理の本などがある。▼
+375|HERO|I don't have time to be reading books! ^I need to get to the top floor, now!▼|本を眺めてる場合じゃない！　^早く上のフロアへ！▼
+712|淳平|This one's "Goldbach's Conjecture".▼|『ゴールドバッハの予想』だとさ。▼
+278|セブン|Conjecture? What's it about, like magic or psychic stuff or something?▼|予想ってぐらいだから預言書の類か。▼
+545|セブン|Right, I bet it's about jewelry, isn't it?▼|案外、ギャンブルの手ほどき書だったりしてな。▼
+423|ニルス２|It may have an odd title, but it's actually a very respectable mathematics book.▼|タイトルに惑わされがちだけど、これも立派な数学書だよ。▼
+417|ニルス２|It deals with one of the unsolved problems of additive number theory...▼|加法的整数論の未解決問題のひとつなんだけど・・。▼
+732|セブン|Uh...sorry I said anything... ^Look, let's not get into this right now, okay?▼|すまん。^その話はヨソウ。▼
+604|HERO|There are a bunch of important-sounding books here, with titles like "Goldbach's Conjecture".▼|『ゴールドバッハの予想』など、難解な数学書が並んでいる。▼
+507|HERO|No! I don't have time for this! ^I need to get the top floor, now!▼|本を眺めてる場合じゃない！　^早く上のフロアへ！▼
+594|淳平|The "Pythagorean Theorem". ^This is a famous one.▼|『ピタゴラスの定理』か。^これは有名だな。▼
+567|ニルス２|Sounds like there are a number of math books in this section.▼|どうやらここには数学に関する書物が保管されているようだね。▼
+720|HERO|This shelf is full of math books, like the "Pythagorean Theorem".▼|『ピタゴラスの定理』など、有名な数学書が並んでいる。▼
+369|HERO|I don't have the time to be screwing around with books! ^I need to get to the top floor, now!▼|本を眺めてる場合じゃない！　^早く上のフロアへ！▼
+827|淳平|"Algebraic Number Theory"... Math, huh.▼|『代数的整数論』・・数学書か。▼
+630|セブン|There's another one like that over here...▼|近くに似たような本があるぜ。▼
+802|ニルス２|You mean something like "Primary Number Theory" or "Analytical Number Theory" or "Geometry"?▼|『初等整数論』『解析的整数論』『数論幾何学』じゃないかな？▼
+529|四葉|Omigosh, how did you know?! ^Nobody said anything about those!▼|わかるの、お兄ちゃん？　^まだ誰も何も言ってないのに。▼
+752|ニルス２|Well, number theory is usually split into 4 chief disciplines.▼|一般的に数論というのはこの４つに分かれているのさ。▼
+399|ニルス２|If there was a book named "Algebraic Number Theory", I took a wild guess that the other 3 would be there as well. Looks like I was right.▼|『代数的整数論』があるならとヤマをかけてみたんだけど、当たったようだね。▼
+677|HERO|This book's called "Algebraic Number Theory".▼|『代数的整数論』という題名の本がある。▼
+370|HERO|I don't have time for books right now! ^I need to get to the top floor!▼|本を眺めてる場合じゃない！　^早く上のフロアへ！▼
+350|淳平|Hmm... Let's see what we've got here...▼|えーと、ここの本はと・・。▼
+557|HERO|So many books here... I wonder what this one's--whoa! What's this? ...Warm...?▼|本棚の上の方に向かって腕をのばすと、手の甲に温かな指先が触れた。▼
+523|四葉|Oh...! ^S-Sorry!▼|あ・・！　^ご、ごめん・・！▼
+519|淳平|Oh, uh, no... I'm, uh, I'm sorry...▼|いや、こっちこそ・・。▼
+341|セブン|Hey, what's the deal with this sappy stuff...▼|なんだ、そのラブコメみてえな展開は・・。▼
+603|HERO|There are a bunch of books on folklore and myth here.▼|本棚には民俗学の本がずらりと並んでいる。▼
+700|HERO|This is the scaffold for the top floor.▼|上のフロアの足場だ。▼
+783|HERO|Why am I shaking this cupboard?! I don't have time for this! ^I need to get to the top floor, now!▼|戸棚をガタガタしてる場合じゃない！　^早く上のフロアへ！▼
+366|HERO|I can't be messing around with books right now! ^I need to get to the top floor!▼|本を眺めてる場合じゃない！　^早く上のフロアへ！▼
+607|HERO|There are books here in all sorts of languages. ^I can't read them...▼|世界各国の言語で書かれた本が詰め込まれている。^読めない。▼
+608|HERO|There are books here in all sorts of languages.▼|世界各国の言語で書かれた本が詰め込まれている。▼
+144|HERO|...But there's something suspicious about the [shelf on the left]...▼|それよりも[左側にある棚が]気になる・・。▼
+699|HERO|This is the scaffold for the top floor. ^It goes all the way to all 4 corners of the room.▼|上のフロアの足場だ。^四方にのびている。▼
+378|HERO|I don't have time to sit around rubbing an iron plate! ^I need to get to the top floor, pronto!▼|鉄板をナデナデしてる場合じゃない！　^早く上のフロアへ！▼
+694|HERO|This iron plate is bolted down.▼|鉄板が打ち付けられている。▼
+380|HERO|I don't think it's a door... I think it's just a wall.▼|ドアやゲートではなく、ただの壁のようだ。▼
+237|HERO|A wall with iron plates bolted to it.▼|鉄板が打ち付けられた壁だ。▼
+377|HERO|I don't have time to be staring at books!^I need to get to the top floor, fast!▼|本を眺めてる場合じゃない！　^早く上のフロアへ！▼
+834|淳平|"DADKIND"...What the hell is this?▼|『ＤＡＤＫＩＮＤ』・・って、誰だこりゃ？▼
+741|ニルス２|Wasn't that a German mathematician?▼|確かドイツの数学者じゃなかったかな。▼
+491|ニルス２|Maybe it's a compilation of his work.▼|ひょっとしたら彼の論文をまとめたものかもしれない。▼
+713|HERO|This red book says "DADKIND" on it.▼|『ＤＡＤＫＩＮＤ』と書かれた赤い本が並んでいる。▼
+376|HERO|I don't have time to be screwing around like this! ^To the top floor, double-time!▼|本を眺めてる場合じゃない！　^早く上のフロアへ！▼
+848|淳平|"LEIBERNIZ"....?▼|『ＬＥＩＢＥＲＮＩＺ』・・？▼
+662|四葉|This book is in German... ^It looks like it's the complete works of...something...▼|ドイツ語の本だね。^全集みたいだけど・・。▼
+462|ニルス２|I've never heard of it...▼|さすがにぼくも、その名前は聞いたことがないな・・。▼
+750|淳平|Well, if Snake doesn't know what it is, I don't think we'll ever know.▼|ニルスが知らないんじゃお手上げか。▼
+627|HERO|There's a yellow book with the word "LEIBERNIZ" written on it sitting on the bookshelf.▼|各巻に番号が振られていることから、全集みたいなものなのかもしれない。▼
+762|HERO|What am I doing?! I can't be wasting time like this! ^I need to get to the top floor!▼|本を眺めてる場合じゃない！　^早く上のフロアへ！▼
+855|淳平|"OWEN", huh...▼|『ＯＷＥＮ』ねえ。▼
+857|ニルス２|"Owen" isn't enough to go on.▼|オーウェンだけじゃ、わからないなあ。▼
+535|ニルス２|Perhaps it's about the English revolutionary...?▼|イギリスの社会改革家のことかな・・？▼
+668|HERO|This book says "OWEN" on it. It's light blue.▼|『ＯＷＥＮ』と書かれた水色の本が並んでいる。▼
+865|淳平|"SHELDRAKE". This is it! This is what the shadow picture was pointing to!▼|『ＳＨＩＥＬＤＬＡＫＥ』――これだ、影絵が示してたのは！▼
+267|四葉|But didn't it say "5" at the end of the shadow picture?"▼|影絵の最後には『５』って書いてあったよね。▼
+798|ニルス２|Yes... I think we need to find the 5th volume.▼|つまり・・５巻を抜き取れってことかな。▼
+147|HERO|...Well would you look at that. There's a big red button behind this book.▼|該当する本を棚から抜き取ると、隙間の奥に赤いスイッチが・・。▼
+386|淳平|I guess we should press this button.▼|どうやら、こいつを押せってことらしいな。▼
+620|HERO|There's a button hidden behind the books.▼|本の隙間に隠しスイッチがある。▼
+866|四葉|"SHELDRAKE"...?▼|『ＳＨＩＥＬＤＬＡＫＥ』・・？▼
+555|淳平|Sheldrake...▼|シールドレイク・・・・。▼
+413|淳平|Isn't Sheldrake...▼|シールドレイクって・・・・。▼
+178|四葉|?▼|？？？▼
+429|HERO|It says "SHELDRAKE" on the spine of this book.▼|背表紙には『ＳＨＩＥＬＤＬＡＫＥ』とある。▼
+441|HERO|It's got the volume number written on the lower part of the spine.▼|その下には何巻かを示す番号が振られている。▼
+767|四葉|What was that sound!?▼|なんだろう、今の音・・！！▼
+431|セブン|It sounded like something really big was moving!▼|何かとんでもなくデカイもんが動いた感じだったな！！▼
+416|四葉|It came from the top floor!▼|上のフロアから聞こえてきたよね！▼
+245|淳平|All right, let's go check it out!▼|よし、行ってみよう！▼
+461|HERO|I've already pressed that. I don't think I need to do it again...do I?▼|スイッチはすでに押されている。▼
+615|HERO|There isn't a picture book on this shelf any more.▼|本棚にはもう絵本はない。▼
+340|セブン|Hey, there's another one'a those picture books here...▼|ここにも絵本があるぜ。▼
+566|セブン|Somethin' about these things feels kinda nice, you know?▼|なんかこういうのを見るとホッとするな。▼
+266|セブン|Brings back good memories...▼|童心に返るっつーか・・。▼
+382|四葉|I guess even people like Seven were kids once.▼|セブンにも子どもの頃があったんだ？▼
+504|セブン|No shit, you little brat!▼|あるに決まってんだろーが！！▼
+332|淳平|Hey guys, cool it... ^All right, I think I'm gonna take this picture book with me.▼|まあまあ・・。^とにかくこの絵本は持ってくぞ。▼
+234|淳平|A picture book...here? ^Looks like it's an old folktale...▼|こんなところに絵本・・？　^昔話の本みたいだが。▼
+294|四葉|Don'tcha think it's a little weird that this book's the only picture book?▼|１冊だけ絵本がまぎれてるなんて怪しいね。▼
+371|HERO|I don't have time for books right now! ^I've gotta get to the top floor, quickly!▼|本を眺めてる場合じゃない！　^早く上のフロアへ！▼
+826|淳平|"Agriculture and Historical Organizations in Folklore"...▼|『農村の伝承・歴史体系について』か・・。▼
+650|HERO|This book is called "Agriculture and Historical Organizations in Folklore".▼|『農村の伝承・歴史体系について』という題名の本がある。▼
+373|HERO|I don't have time to be messing around with books! ^I gotta get to the top floor, now!▼|本を眺めてる場合じゃない！　^早く上のフロアへ！▼
+853|淳平|"Modern Japanese Literature", huh...▼|『日本近代文学史』か・・。▼
+710|HERO|This one's a book on Japanese culture called "Modern Japanese Literature".▼|『日本近代文学史』など、日本の文化について書かれた本がある。▼
+505|HERO|No time for books! ^I need to get to the top floor!▼|本を眺めてる場合じゃない！　^早く上のフロアへ！▼
+777|淳平|What's this..."Origin of Japanese Folklore"?▼|なになに・・『民間伝承の源流』？▼
+482|淳平|Looks like there are a bunch of books about Japanese culture here. ^Mostly ones about folklore, though...▼|日本の文化についての本が多いみたいだな。^特に民俗学系の本。▼
+749|ニルス２|Well, folklore can cover a wide range of subjects.▼|ひとくちに民俗学といっても、その言葉の持つ幅は広い。▼
+346|ニルス２|History, urban life, religious trends, environmental changes, oral traditions... ▼|歴史、都市、宗教、環境、伝承から都市伝説のような俗なものまで。▼
+838|ニルス２|"Folklore" can cover all those things, if you know where to look.▼|調査対象が違えど、これらはすべて民俗学と分類されているんだ。▼
+703|四葉|This looks pretty deep.▼|なんか奥が深そうだね。▼
+718|HERO|This shelf has books on Japanese folklore and oral traditions.▼|この棚には民俗学や日本の伝承といった本が並んでいる。▼
+671|セブン|This bookshelf has sort of a glass inlay.▼|ガラスの嵌め込まれた本棚だな。▼
+445|セブン|It's pretty big, but there're only 6 books on it. ^That seems kinda...weird...▼|こんだけデケェのに、本が６冊だけしか入ってねえ。^気になるな。▼
+343|四葉|Hey... It looks like there's something on the bottom.▼|ねえ・・下のほうに何か落ちてるみたいだよ？▼
+367|四葉|I can't really see it, though.. The glass is all foggy...▼|ガラスが曇っててよく見えないけど・・。▼
+264|HERO|Awesome. There's a lock on the glass door. ^Yup, won't budge.▼|ガラス戸には鍵がかかっている。^開かない。▼
+241|HERO|All 6 books seem to be pointing at the cylinder number lock.▼|この６冊の並びはシリンダー錠の番号を示していたようだ。▼
+618|HERO|There're a couple books on the glass shelf.▼|ガラス戸の中に本がある。▼
+312|HERO|From left to right, they say "Vol. 6", "Vol. 3", "Vol. 2", "Vol. 4", "Vol. 1", and "Vol. 5".▼|左から６巻、３巻、２巻、４巻、１巻、５巻の順に並んでいる。▼
+580|HERO|The books in the glass shelf are labeled "Vol. 6", "Vol. 3", "Vol. 2", "Vol. 4", "Vol. 1", and "Vol. 5".▼|ガラス戸の中に見える本は、左から順に６巻、３巻、２巻、４巻、１巻、５巻だ。▼
+408|HERO|In the middle of the glass door is a cylinder lock.▼|ガラス戸の中央にシリンダー錠がかけてある。▼
+801|HERO|You know... The kinda lock where you rotate the numbers around until you've got the right ones to open it.▼|数字の部分をまわして、番号を合わせるタイプの鍵だ。▼
+760|淳平|Wh-What the hell is this... ^It's like they just gave us the answer...▼|な、なんだ、これは・・。^もう答えが出てるようなもんじゃないか・・。▼
+321|淳平|Guess I might as well give it a shot.▼|とにかく、やってみるか・・。▼
+800|四葉|You did it, Junpei! ^Yay!▼|やったね、淳平！！　^すごいすごい！！▼
+379|HERO|I don't know why, but... I don't really feel particularly happy about being praised for that...▼|なんだか褒められても、あまり嬉しくないような・・。▼
+769|HERO|Whatever. ^At least the lock's open now.▼|まあいい。^とにかく鍵は開いたのだ。▼
+472|淳平|Let's see if we can get it open, all right?▼|開けてみよう。▼
+614|HERO|There isn't a lock there any more.▼|鍵はもうない。▼
+587|HERO|The glass door has a metal frame, and that's locked up tight.▼|ガラス戸の金具。^鍵がかかっている。▼
+591|HERO|The lights are really bright here.▼|電球がまばゆい光を投げている。▼
+247|HERO|All right, so there are 3 lights in here...▼|９角形の囲いの３ヶ所に、ライトが設置されている。▼
+457|淳平|I'm gonna change these bulbs.▼|よし、このライトの電球を交換してみよう。▼
+513|HERO|Now, they should...▼|すると・・・。▼
+263|四葉|Awesome! ^It worked!▼|やったぁー！　^うまくいったみたいだよ！▼
+742|セブン|Way to go, Junpei! ^Good job, buddy!▼|やるじゃねえか、淳平！　^でかしたぞ！▼
+635|四葉|There's something projecting on the bottom...▼|底のところに文字が投影されてるね。▼
+640|セブン|These letters... They seem familiar...▼|この文字、どこかで見たことがあるような・・。▼
+780|淳平|Whoa. ^Those lightbulbs really make a difference. ^It's pretty bright in here now...▼|おお。^結構変わるもんだな。^かなり明るくなったぞ。▼
+612|HERO|There are three lights in this thing.▼|９角形の囲いの３ヶ所に、ライトが設置されている。▼
+397|HERO|If I can replace the bulbs...▼|このライトのアレを交換すれば、きっと・・。▼
+602|HERO|There are 3 lights in this thing.▼|９角形の囲いの３ヶ所に、ライトが設置されている。▼
+643|HERO|They aren't very bright, though.▼|ライトは弱々しい光を放っている。▼
+342|セブン|Hey... Didn't we find some kinda really powerful lightbulb earlier?▼|なあ、そういやさっき、強力な電球を手に入れたよな？▼
+785|セブン|Why don't you put it into one of those lights?▼|あれを付け替えてみたらどうだ？▼
+795|四葉|Yeah... ^Well, it'll get a lot brighter, but...▼|ふむふむ・・。^そうすれば明かりは強くなりそうだけど・・。▼
+270|ニルス２|But...if there are 3 lights, that means 3 lightbulbs.▼|でも・・ライトは３つあると言っていたよね？▼
+616|ニルス２|There won't be much point unless we can replace all 3 bulbs.▼|電球はすべて取り替えないと、意味がないんじゃないかな？▼
+743|淳平|We need 3 lightbulbs, huh...▼|電球は３つ必要ってことか・・。▼
+398|HERO|If I could just change out those bulbs, then... ^Ah, what's the use wishing? I don't have any more lightbulbs.▼|このライトの電球を交換すれば、きっと・・。^だが電球の数がまだ足りない。▼
+428|HERO|It says "SHELDRAKE-5" on the bottom.▼|底面に『ＳＨＩＥＬＤＬＡＫＥ－５』の文字が投影されている。▼
+381|HERO|I feel like something happened here...▼|ここで何かが起きたような気がする・・▼
+388|HERO|I just can't remember WHAT. ^Whatever. Time to get back to our search.▼|ただ、何が起きたのかは思い出せない。^探索を続けよう。▼
+351|セブン|Hmm... You can sorta see the letters...▼|うーん・・薄っすらと文字が見えるが・・▼
+451|セブン|It's too dark in here to really tell, though.▼|照明が暗くて、はっきりとは判別できねえな・・。▼
+753|淳平|Well, that probably means our light isn't bright enough.▼|ライトの光が弱すぎるってことか・・。▼
+610|HERO|There are some kind of vague letters on here.▼|底面にぼんやりと文字が投影されている。▼
+787|四葉|Wow! It's so bright now! ^It's almost blinding!▼|すごく明るくなったね！　^照り返しがまぶしいくらいだよ！▼
+250|淳平|All right... That means we just have to do...this...▼|あとは・・この台の上に・・。▼
+447|HERO|It's really bright in here.▼|底面は強い光で照らされている。▼
+609|HERO|There are dim lights on the floor.▼|底面に薄っすらと明かりが照らされている。▼
+584|HERO|The dim lights are set at 3 points across the floor.▼|３ヶ所に取り付けられたライトが弱い光を放っているようだ。▼
+526|HERO|Okay, I put the pop-up books on top of the stands.▼|台の上に飛び出す絵本が置かれている。▼
+435|HERO|It's a small enclosure with 9 sides. There are three of these things that look kind of like music stands.▼|９角形の囲いの３ヶ所に、譜面台のようなものが設置されている。▼
+527|淳平|Okay, how about we try putting these picture books on the stands...▼|よし、この台の上に、絵本を開いてのせてみよう。▼
+601|HERO|Then...▼|すると・・・。▼
+262|四葉|Awesome! ^It looks like it worked!▼|やったぁー！　^うまくいったみたいだよ！▼
+324|四葉|H-Hm... ^This is a little weird...▼|う、うーん・・。^なんか・・微妙・・。▼
+490|HERO|Maybe if I put 'em on top of the stands...▼|この上に例のアレをのせれば、きっと・・。▼
+337|四葉|Hey, Junpei, you think maybe you're supposed to put those pop-up books on the stands?▼|ねえ、もしかしたらここにさっきの飛び出す絵本をのせるんじゃないかな？▼
+599|四葉|Then you could open them up...▼|ページを開いて・・。▼
+515|セブン|Oh yeah... ^If we do that, then they make a shadow on the bottom there...▼|なるほど・・。^そうすりゃあ底の部分に影が・・。▼
+727|ニルス２|True... But there are 3 stands, right? ^We don't have enough picture books.▼|だが・・台は３つあるんだろう？　^絵本の数が足りないよ。▼
+407|淳平|In other words, we need 3 picture books...▼|絵本は３冊必要ってことか・・。▼
+401|HERO|If we put the picture books on top of these stands, maybe... ^But we still don't have enough picture books.▼|この上に絵本をのせれば、きっと・・。^だが絵本の数がまだ足りない。▼
+252|HERO|Am I supposed to put something on those stands?▼|ここに何かをのせるのだろうか・・？▼

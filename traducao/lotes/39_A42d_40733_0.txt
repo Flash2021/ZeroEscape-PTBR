@@ -1,0 +1,330 @@
+0|淳平|A...picture?|写真……か？　
+1||In the drawer was a single picture.|引き出しの中に入っていた１枚の写真……。
+2||He picked it up.|手に取って眺めてみる。
+3||It was a photograph of 4 men.|そこには４人の男性の姿が写し出されていた。
+4|淳平|What the...!?|なっ……！？　
+5||Involuntarily, Junpei's eyebrows shot up.|見た瞬間――淳平はすぐに気づいた。
+6||He'd seen 3 of them before.|写っていた４人のうち３人に見覚えがあったのだ。
+7|淳平|What the hell is this...|なんだよ、これ……。
+8|淳平|This man with a moustache on the right...|一番右端のくちひげをたくわえた男……
+9|淳平|He's the same guy we found murdered in the captain's quarters...|こいつは船長室で殺されていた……
+10|淳平|He had the (0) bracelet on his left arm.|左の手首に（０）のバングルを嵌めていた、あの男じゃないか。
+11|淳平|And this 2nd man, with the glasses and a doctor's coat...|それに、左から２番目――メガネをかけた白衣姿の男は……
+12|淳平|He's the 9th Man... The one with bracelet number (9)...|間違いない、こいつは『鳥の巣頭の男』……バングルナンバー（９）番の男だ……
+13|淳平|He died after he went into door [5]...|[５]の扉の先へ１人で侵入し、無惨に砕け散った、あの……。
+14|淳平|But this guy... The one in the striped suit...|そしてなにより、この一番左端に写ってるストライプのスーツの男は……
+15|淳平|Oh man... That's Ace.|一宮だ……。
+16|セブン|Yeah, I guess it is...|らしいな……。
+17|四葉|No doubt about it.|間違いないね……。
+18||Seven and Clover had come to peer over Junpei's shoulders.|淳平の手元の写真、それをわきからのぞき込むようにして、セブンと四葉が言った。
+19|淳平|But...what does it mean? What is Ace doing in this picture?|どういうことなんだ……どうしてこんなところに一宮の写真が……？　
+20|淳平|Not only Ace. The 9th Man, and Cap too...|しかも一宮だけじゃない。９番の男や、船長も一緒に……。
+21||As Junpei looked closer, he noticed the expression on each man's face.|さらに気になったのは、彼らの表情だ。
+22||Their smiles suggested that they were close, at least to some degree.|くちもとに浮かんだ笑みを見れば、彼らが親しい間柄であることは明らかだった。
+23|淳平|And they look happy, like they knew each other well.|どうして、こいつらは仲良さそうに笑い合ってるんだ？　
+24|淳平|Why? How?|なぜだ……？　一体どうして……？　
+25|淳平|How in the world are these 4 men connected...?|ここに写っている４人は一体どんな関係なんだ……？　
+26||Snake's voice broke into Junpei's thoughts.|考え込んでいたそのさなか、やや遅れてニルスが問いかけてきた。
+27|ニルス２|You say Ace is in that picture?|写真には一宮が写っているのかい……？　
+28|淳平|Yeah. It doesn't look like it was taken recently, though.|ああ。だが最近撮ったものじゃなさそうだ。
+29|淳平|Ace, the 9th Man, and Cap all look about 10 years younger.|一宮も、９番の男も、船長も、十歳ぐらい若く見える。
+30|ニルス２|Ah, so the 9th Man and the man you found murdered in the captain's quarters are also in the picture?|９番の男と、船長室で殺されていた男も写ってるのか？　
+31|淳平|Yeah.|ああ、そうだ。
+32|ニルス２|Is there anyone else? Or are there only 3 people in the picture? I'm afraid I can't see it.|他には……？　写ってるのはその３人だけかな？　
+33|淳平|No, there's 1 more guy.|いや、もう１人いる。
+34|淳平|He's got kinda long hair. He looks smart, but a little cold.|知的で冷たい感じの目つきをした長髪の男だ。
+35|淳平|He's the only one I don't recognize...|こいつだけ、見覚えがないが……。
+36|ニルス２|Hmm...|ふむ……。
+37||Snake knit his eyebrows.|ニルスは小さくうなって続けた。
+38|ニルス２|What's the date of the photograph?|写真に日付は？　
+39|淳平|It doesn't have one.|ないな。
+40|ニルス２|Did you look on the back?|裏も確かめてみたかい？　
+41|淳平|The back...?|裏……？　
+42|ニルス２|Yes. The reverse. The other side.|そう、裏だ。
+43||Junpei flipped the picture over.|淳平はうながされるようにして、写真を裏返してみた。
+44|淳平|Ah...|あっ……。
+45||There it was.|当たりだ――。
+46||To be precise, it wasn't a date, but it was certainly significant.|日付は記されていなかったが、ほぼそれと同等の意味を持った文言が、そこには書き付けられていた。
+47||He read it out loud, so that Snake would not be left in the dark.|ニルスにもわかるよう、くちに出して読み上げる。
+48|淳平|"Praying for the success of the Nonary Project"|『Nonary Projectの成功を祈って』
+49|淳平|"with Nijisaki, Kubota, and Musashidou..."|『虹崎、窪田、武蔵堂とともに……』
+50||Nonary Project... ^Nijisaki... ^Kobuta... ^Musashidou...|ノナリープロジェクト……。^虹崎……。^窪田……。^武蔵堂……。
+51|淳平|...!|……っ！！　
+52||Junpei immediately flipped the picture back over.|淳平はあわてて写真を表に返した。
+53|淳平|Then the 4 men in this picture were the organizers of the Nonary Game 9 years ago...|ってことは、ここに写っている４人は９年前に計画をくわだてた主要人物たちということか……。
+54||Since Hongou wasn't mentioned, Junpei figured that could only mean he'd written the words on the back himself.|残る１人――本郷の名が記されていなかったのは、写真に裏書きをしたのが本郷自身だったからだろう。
+55|淳平|That means Ace, the 9th Man, and Cap were all responsible for making it happen...|つまり、ここに写っている一宮、９番の男、船長の３人は、ノナリープロジェクトの首謀者だったということに……
+56|淳平|But...|なるが…………。
+57||...|……………………。
+58|淳平|I feel like I should be more shocked about this...|なんでだろう。思ったよりも、驚きがないというか……
+59|淳平|It's almost as if that's just how things were always suppose to be...|まるで、それが当たり前みたいに……
+60||That their true identities did not come as a surprise was what Junpei found most surprising.|当たり前のように感じていた……^そのことがむしろ、淳平にとっては驚異であり脅威でもあった。
+61|淳平|Why...? Why am I not surprised...?|なぜだ……？　どうして驚かない……？　
+62|淳平|Ace was the one in charge of the Nonary Project. But...|一宮がノナリープロジェクトの首謀者だとわかったんだぞ？　
+63|淳平|Then why... Why am I so calm...?|なのに……なんでこんなふうに平然としていられる……？　
+64|淳平|It's like I already knew...|まるで最初から知ってたみたいじゃないか……。
+65|ニルス２|Ah... Of course. I understand now.|ああ、そうか、やっぱり、そういうことだったのか……。
+66||Junpei looked over at Snake. In his own confusion, he had missed the dark look on the other man's face.|困惑する淳平をよそに、ニルスが苦々しい表情を浮かべて続ける。
+67|ニルス２|Ace was the CEO of Cradle Pharmaceuticals...|一宮はクレイドル製薬のＣＥＯ――。
+68|ニルス２|He was the one who invented the game 9 years ago... He was [Gentarou Hongou].|９年前の実験を画策した主犯格の人物――[本郷源太郎]だったんだ。
+69|淳平|Ace is...Hongou?|一宮が……本郷？　
+70||Even as he asked, Junpei felt as though he'd already known.|たずねながらも淳平は、やはりそれを当然のように思っていた。
+71||Almost as if someone had whispered into his head that, yes, of course Ace was Hongou.|『一宮は本郷。^そうだ。^そのとおり。^当たり前のことじゃないか』^……誰かが頭の中でそうつぶやいた。
+72|ニルス２|I had my suspicions from the beginning.|いや、初めから薄々感づいてはいたんだけどね。
+73|ニルス２|Their voices were similar... Too similar to be a coincidence.|声がそっくりだったから……。一宮の声と、９年前の本郷の声……。
+74|ニルス２|I could never forget his voice. It was the voice of the devil.|忘れるわけがないさ。あの悪魔のような声を……。
+75|ニルス２|I couldn't be sure, though.|でも、ぼくは顔を確かめることができない。
+76|ニルス２|After all, I had no way to check. I certainly couldn't ask him.|だから１００％の確信は持てずにいたんだ。
+77|ニルス２|Even if I had known, however, I would never have told you.|もっとも確信を抱いていたとしても、きみたちには教えなかっただろうけれど。
+78|ニルス２|Zero made it quite clear what would have happened if I did.|例のゼロからの脅迫文があったからね。
+79|四葉|Oh my gosh, I had no idea!|お兄ちゃん！　
+80|ニルス２|...Huh?|……ん？　
+81|四葉|I didn't know that Ace was Hongou!|それって私も初耳だよ！　一宮が本郷だったなんて……！　
+82|ニルス２|Oh, yes, I suppose you wouldn't have.|ああ、そうか。
+83|ニルス２|9 years ago, you were in Building Q in Nevada.|四葉は９年前、ネバダの模擬実験棟――Ｑ棟のほうにいた。
+84|ニルス２|But Hongou was in the Gigantic with us.|一方本郷は、ぼくと同じくギガントの船内にいたから……。
+85|四葉|I know. That's why I didn't know what Hongou looked like.|そうだよ。だから私は本郷の顔は知らないんだ。
+86|四葉|But...why? Why didn't you tell me?|なのに……どうして？　なんで教えてくれなかったの？　
+87|四葉|I mean, I'm your sister, right? You coulda told me...|いくらなんでも実の妹にぐらい、打ち明けてくれたっていいじゃない。
+88|ニルス２|I'm sorry. I apologize for keeping this from you.|ごめん。悪かったよ。
+89|ニルス２|But if I'd told you, Clover, you would have told everyone else.|だけど四葉に話したら、すぐに他のみんなへと言い広めてしまうだろ？　
+90|ニルス２|And if you did, then I would have been forced to tell them about what happened 9 years ago.|そうなったらどうしたって９年前の出来事について触れざるをえなくなる。
+91|ニルス２|I had to prevent that.|それだけは絶対に避けたかったんだ。
+92|淳平|...|………………。
+93||Clover and Snake's conversation wasn't of particular interest to Junpei.|そんなふたりのやり取りも右から左……。
+94||He still couldn't make sense out of his strange feelings of knowledge...|淳平の意識は相変わらず、混乱のぬかるみから逃れることができずにいた。
+95||He was trying to organize his thoughts when he heard Seven's voice.|と……そのときだった。^ふいにセブンが言った。
+96|セブン|Hey, Junpei. You think I could borrow that picture for a sec?|なあ、淳平……。ちょっとその写真、貸してもらえないか……？　
+97|淳平|Sure.|……ああ。
+98||He had no reason to say no, so Junpei handed the picture over.|断る理由などどこにもない。^淳平は写真をセブンに手渡した。
+99|セブン|...|…………。
+100||Seven stared at the picture, and began to mutter the 4 names of the project's leaders over and over to himself.|セブンはそれを受け取ると、なにか念仏でも唱えるように４人の名前をつぶやき始めた。
+101|セブン|Hongou... Kubota... Nijisaki... Musashidou...|本郷……。窪田……。虹崎……。武蔵堂……。
+102||His brow was furrowed and his face was flushed.|眉間のしわを深くして、苦悶の表情を浮かべるセブン。
+103|セブン|Hongou... Kubota... Nijisaki... Musashidou...|本郷……。窪田……。虹崎……。武蔵堂……。
+104||He chanted their names to himself, pacing back and forth across the floor.|彼はうろうろとあたりをさまよいながら、ひたすらそれらの名前をつぶやき続けた。
+105|セブン|Hongou... Kubota... Nijisaki... Musashidou...|本郷……。窪田……。虹崎……。武蔵堂……。
+106||Seven shouldn't have known their names.|セブンは４人の名前を知らないはずだった。
+107||After all, he hadn't been there when Junpei and Snake had spoken of them in the library.|隣の書庫でニルスから話を聞いたとき、彼はその場にはいなかったからだ。
+108||But as Junpei watched him pace, it was clear that he ⑳f2.did⑳f0. know them...|にもかかわらず、このくちぶり……。^どうやらなにか、心当たりがある様子で……。
+109|淳平|Hey, Seven... Do you--|なあ、セブン……。おまえ、もしかして――
+110|セブン|Shut it! Just...just be quiet!|ああ、うるさい！　黙っててくれ！　
+111||His eyes were red, and Junpei could see sweat beginning to bead on his forehead.|セブンは目を血走らせて強く叫んだ。
+112|セブン|I'm ⑳f2.this close⑳f0. to remembering! ⑳n⑳N⑳w45.|もう少しで思い出しそうなんだ！　⑳n⑳N⑳w65.
+113|セブン|This close...!|もう少しで……！　もう少しで……！　
+114||He was sweating heavily now, but his lips were dry.|顔中にダラダラとあぶら汗を浮かべている。
+117|セブン|Hongou... Kubota... Nijisaki... Musashidou...|本郷……。窪田……。虹崎……。武蔵堂……。
+118|セブン|Cradle Pharmaceuticals... Nonary Project...|クレイドル製薬……。ノナリープロジェクト……。
+119|セブン|...|……………………。
+120||Then he stopped.|ふと……声がやんだ。
+121||Seven set down the picture and looked at the red light near his feet.|彼は写真をすっと下ろすと、足もとに浮かび上がった赤いライトに目を向けた。
+122||His eyes narrowed.|その目が糸のように細くなる。
+123||Then suddenly his eyes went wide, and he shot up straight.|かと思うと、それはみるみるうちに大きく見開かれていき……。
+125|セブン|Shit...|やべえ……。
+126|淳平|What?|なんだ……？　
+127|四葉|What's wrong?|どうしたの……？　
+128|セブン|Holy shit... This is nuts...|やべえぞ、おまえら……。大変なことになった……。
+129|淳平|Um... What's nuts?|だからなにが……？　
+130|セブン|I remember...|思い出したんだよ……。
+131|四葉|Remember what...?|なにを……？　
+132|セブン|Everything...|すべてをだ……。
+133|淳平|Everything...?|すべて……？　
+134|セブン|Yeah...yeah! ⑳w45.I remember all of it!|ああ、そうだ……。⑳w140.すべて……。⑳w110.なにもかも……！　
+135|セブン|My memory's back!|ここに拉致されてくる前の出来事を……！！　
+136|セブン|I remember what happened before I got snatched!|一切合切全部ひっくるめて、まるごとごっそり思い出したんだよ！！！　
+137||Seven's voice was filled with excitement.|途中から声を荒げて、セブンは高らかに吠えた。
+138|淳平|What...?!|なっ……。
+139||Shock and excitement had frozen Junpei in place, along with Snake and Clover.|淳平はその雄叫びに圧倒され、身動きができずにいた。
+140|四葉|...|…………。
+141|ニルス２|...|…………。
+143|セブン|Lemme tell you what happened.|教えてやろう。
+144||Seven hastily drew a shaking hand across his mouth, and began to speak.|セブンがくちの端を拭って告げる。
+145|セブン|Like Snake said, Ace is Hongou.|一宮が本郷だってえのは、さっきニルスが言ったとおりだ。
+146|セブン|From the right, the other 3 are Musashidou, Nijisaki, and Kubota.|残りの３人は右から順に、武蔵堂、虹崎、窪田になる。
+147|セブン|Musashidou was the man with the cash.|武蔵堂はノナリープロジェクトに出資していた投資家の男。
+148|セブン|Nijisaki was Hongou's right hand man, and Kubota developed the actual technical details of the experiments.|虹崎は本郷の右腕で、窪田は実験を指揮していた研究者だ。
+149||Realization began to dawn on Junpei, along with a pressing question.|淳平はゆっくりと顔をあげてたずねた。
+150|淳平|How do you know all this?|なんで知ってるんだよ……？　
+151|セブン|C'mon man, I told you. I finally got my memory back!|だから言っただろ？　なにもかも思い出したんだよ。
+152|淳平|No, that's not what I mean.|答えになってない。俺が聞きたいのは――
+153|淳平|I'm trying to ask you why you knew all this stuff in the first place, before you forgot it.|『取り戻した記憶の中に、どうして４人のことが刻まれてたのか』だ。
+154||Seven rubbed the scar on his chin.|セブンはあごのまわりの傷跡を撫でまわして言った。
+155|セブン|You really wanna know?|知りたいのか……？　
+156|淳平|Of course!|当たり前だろ！　
+157|四葉|Me too!|私も知りたい！　
+158||Snake was the only one who didn't voice any sort of agreement.|四葉がのってくる。
+159|ニルス２|...|……。
+160||It looked to Junpei as if he was simply waiting, to see where Seven's sudden recovery might take them.|だがニルスだけは、かたく口を閉ざしてなにも言わなかった。^まるで流れに身を任せているかのように……。
+161|セブン|This's gonna take a while. Hell, it'll probably take me a good 3 days to tell you everything...|長くなるぜ？　３日３晩かけたって語り尽くせるような内容じゃねえんだ。
+162|四葉|Well, we don't have 3 days.|それはダメだよ。時間がないの、わかってるでしょ？　
+163|淳平|Just give us the short version, all right?|できるだけ手短に頼む。
+164|セブン|Short version, huh...|手短に、ねえ……。
+165||The big man pulled off his hat and scratched his head.|セブンはニットキャップを脱いで髪を掻きむしった。
+166||He made a face and put his hat back on.|顔の半分をしかめて、うとましげに告げる。
+167|セブン|All right, fine. I'll give it a shot. No promises, though.|わかったよ……。なんとかやってみよう。
+168||Junpei and Clover nodded earnestly.|淳平と四葉は静かにうなずき、セブンの話に耳を傾けた。
+169||...|……………………。
+170||...|…………。
+171|セブン|I'm a detective.|俺は刑事だ。
+172|セブン|It's a little awkward to say this 'bout myself, but you could probably consider me a lone-wolf type.|自分で言うのもなんだが、俺は組織の規律よりもなによりも俺自身の信じるものを優先しちまうたちでな。
+173|セブン|I hold to my own code, as I think doin' what's right is more important than doin' what you're told.|いわゆるはぐれ者のデカってやつだった。
+174|セブン|That was why I followed my gut that night. A slim lead brought me to the wharf.|だからその日も、俺は俺の信念に基づいて行動し、１人で夜の埠頭へと向かっていた。
+175|セブン|It was 9 years ago. ^The wharf'd been cold as fuck and I could barely see squat.|今から９年前のことだ。^たどりついた港は真っ暗闇に包まれていた。
+176|セブン|I was investigating a mess of kidnappings, all of them children.|当時俺は『少年少女連続不明事件』について追っていた。
+177|セブン|They'd all had one thing in common... A history of visits to 1 particular hospital.|被害者の接点はただひとつ……同じ病院への通院歴があったこと。
+178|セブン|A hospital under the management of Cradle Pharmaceuticals.|その病院の経営母体はクレイドル製薬のグループ企業で、
+179|セブン|And my investigation had turned up evidence that Cradle had been involved in the kidnappings.|このつながりをたどっていくうちに、クレイドル製薬の上層部の人間が事件に関与していることを突き止めた。
+180|セブン|After a little sweet talkin' I managed to finally get a real lead from someone inside Cradle...|そして俺は、クレイドル製薬の内部の人間から情報を引き出すことにも成功した――。
+181|セブン|My source told me this...|その『情報提供者』は、こう言ったんだ……。
+182|男|"Tonight, a ship is set to take the children to a large passenger liner docked offshore."|『今夜、Ｘ埠頭から船が出る。子どもたちはその船に乗せられ、沖合いに停泊している大型客船へと連行されるらしい』
+183|セブン|...So I headed to the wharf.|……そうして俺はその埠頭へと辿り着いた。
+184|セブン|From the shadows I searched the harbor until I found the ship he was talking about.|物陰に身をひそめて様子を探ると、岸壁に一艘の不審船が横付けされているのがわかった。
+185|セブン|There was a bunch of movement near it.|その船上と周囲にちらほらと人影が見えてな。
+186|セブン|Men in black suits. Many of 'em were carrying large bags.|どうやら黒いスーツに身を包んだ男たちが大きな袋に詰め込まれたなにかを、船の中へと運び込んでるみてぇだった。
+187|セブン|The bags... There was something about the way they moved as they were carried...|その重量感、たわみ方を見て俺は悟った。
+188|セブン|No doubt about it: There were human beings in those bags.|間違いねぇ。奴らが運び込んでいるのは『人』だ、とな。
+189|セブン|I moved before I realized it.|気づいた時にはもう、俺の体は動いていた。
+190|セブン|I came out of hiding with my gun already in my hand.|物陰から飛び出し、銃をかまえた。
+191|男|"Don't move."|『動くな』
+192|セブン|I felt metal touch the back of my head.|だが次の瞬間、俺の後頭部には硬い金属が押し当てられていた。
+193|男|"Drop the gun."|『銃を捨てろ』
+194|男|"I could kill you right now. It'd be easy to get away with it too."|『ここできみを殺したところで、私はなにも困りはしない。』
+195|男|"Just tie an anchor to your feet and no one would find you for a week. ^That what you want? The fish here would love a meal..."|『足首に錨をつなげて海へと放り込めば１週間は上がってこないだろう。^どうする？　魚のエサになってみるかね？』
+196|セブン|He kept digging the cold metal thing into my skull.|撃鉄の下げられる音が、頭蓋骨に直接響いた。
+197|セブン|"Guh..."|『チッ……』
+198|セブン|There was nothing I could do. I did what he said and laid my gun on the ground.|悔しいが、どうしようもなかった。俺は声に従い、ゆっくりと足もとに銃を置いた。
+199|セブン|Then suddenly--|その直後――
+200|セブン|There was a sharp pain in my neck... A needle.|首筋に鋭い痛みを覚えた。なにか針のようなものを突き刺されたらしい。
+201|セブン|"A...drug...?"|『注射……か……？』
+202|セブン|That was my last thought.|俺はそのままうつ伏せになって倒れた。
+203|セブン|My face hit cold concrete. I was out like a light after that.|頬には冷たいコンクリートの感触があった。それを最後に、俺の意識は途切れた。
+204||...|……………………。
+205||...|…………。
+206|セブン|"Ugh..."|『う、うぅ……』
+207|セブン|I woke up on a hard floor.|硬い床の上で俺は目を覚ました。
+208|セブン|"...Dammit! Shit, my head hurts..."|『……くそっ、頭がガンガンするぜ』
+209|セブン|I did a quick once-over of the room.|首だけを軽く持ち上げて、あたりを見まわす。
+210|セブン|"Where am I..."|『どこだ、ここは……』
+211|セブン|A small, shabby bed. A dirty sink.|粗末なベッド……。薄汚れた洗面台……。
+212|セブン|A toilet with no privacy...|ドアの付いていない剥き出しのままの便器……。
+213|セブン|I'd seen it countless times as a cop.|どうやらそこは、刑事である俺のよく知ってる場所のようだった。
+214|セブン|"I'm in a cell huh."|『独房……か？』
+215|セブン|Facing the toilet was a door set into the wall.|便器の反対側の壁には１枚の扉があった。
+216|セブン|I was still pretty woozy but I made my way over to it.|俺はよろめきながら身を起こして、その前に近づいていった。
+217|セブン|I pushed and pulled on it. But...|扉に手の平をついて前後左右に圧力をかけてみた。だが……
+218|セブン|"It won't open..."|『開かねぇ……。』
+219|セブン|Not like I expected much else. Who'd be dumb enough to put me in a cell and leave it unlocked?|当然だ。独房にぶち込んでおいて、鍵をかけないわけがない。
+220|セブン|Threw myself against the door a few times, but it wouldn't budge.|何度か体当たりも喰らわしてみたが、無駄だった。
+221|セブン|"I knew it..."|『だよな……』
+222|セブン|I gave up and made my way back to the bed. And sat down.|俺はひとりつぶやいて、その場にどさっと腰を下ろした。
+224|セブン|...|……………………。
+225|セブン|...|…………。
+226|セブン|I sat there for a very, very long time... Who knows how long.|それからどれぐらいの時間が経ったか……。
+227|セブン|Then I heard a faint voice.|俺の耳に、ふと、かすかな声が届いた。
+228|？？？|"There...s! Over...! It's...9....!"|『…っ…ぞ！　…っ…だ！　きゅ…の……ら………に！』
+229|セブン|The voice was far away. I couldn't understand what it was sayin'.|声は遠かった。なんて言っているのか、聞き取ることはできなかった。
+230|セブン|But I ⑳f2.could⑳f0. hear one.|だが、それは確かに俺の鼓膜を震わせていた。
+231|セブン|It was pretty high--probably a little kid.|変声期を迎える前の甲高い声――。そう、子どもの声だ。
+232|セブン|"...!"|『……っ！』
+233|？？？|"Hur...! O...ere!" "...kay...ing!"|『…………く！　………だ！』^『わ…っ…！　………って！』
+234|セブン|No, it was several.|声は一つじゃなく、重なり合って響いていた。
+235|セブン|"Hmm, I hear 5 or 6, maybe more..."|『複数いるな。５人か、６人か、いや、もっとか……。』
+236|セブン|"Where? Where are they coming from?!"|『どこだ！　どこから聞こえてくる！？』
+237|セブン|I pressed my ear to the wall and tried to listen through it...|俺はきょろきょろとあたりを見まわし、壁に耳をつけてみた。
+238|セブン|"No! That's not it!"|『違う……！　こっちじゃねえ！』
+239|？？？|"What...go...ow?"|『…け……ど…………だよ』
+240|セブン|"Left...? It's comin' from under the bed...?"|『左か……？　左のベッドの下か……？』
+241|セブン|I hauled on the metal frame and flipped the thing over.|俺は鋼鉄のフレームをがっしりつかむと、力任せにベッドをひっくり返した。
+242|セブン|And there it was.|見つけた。すぐにわかった。
+243|セブン|The bed'd hidden an air vent under it. The hole in the wall was covered by a metal grate.|ベッドが置かれていた壁の下の方に――金網に覆われた通気孔があった。
+244|セブン|I dropped flat on the floor and peered through the grate. I couldn't see shit.|腹ばいになって奥をのぞき込んでみたが、暗くてなにも見えやしない。
+245|セブン|But I knew it in my gut--this was where those voices were coming from.|だが、その先から声が聞こえてくることは間違いなかった。
+246|セブン|"Hold up... Why are there kids here...?"|『どういうことだ……？　なんでこんなところに子どもたちが……。』
+247|セブン|But then what my inside man told me popped into my head...|思い出したのはクレイドル製薬の内通者の言葉だった。
+248|男|"Tonight, a ship is set to take the children to a large passenger liner docked offshore."|『今夜、Ｘ埠頭から船が出る。子どもたちはその船に乗せられ、沖合いに停泊している大型客船へと連行されるらしい』
+249|セブン|"Whoa whoa whoa... Am I ⑳f2.on⑳f0. that ship...?"|『おいおいおい、まさか、ここはその『大型客船』の中だってのか……？』
+250|セブン|...|……………………。
+251|セブン|It didn't matter. All I knew was I had to get to those kids.|とにかく、どうにかして子どもたちのところへたどりつけねぇもんかと、俺は考えた。
+252|セブン|I checked out the metal grate.|その時目に入ったのは、金網だった。
+253|セブン|"Hmm, could I fit...?"|『行けるか……？』
+254|セブン|I stuck my fingers in and grabbed it.|俺は指をカギヅメのように折り曲げて、網の目をガッシリとつかんだ。
+255|セブン|And then--|そして――――
+256|セブン|"Hhhhggh!"⑳N|『うぅぅ――っ！！　⑳N
+257|セブン|"Urrrrgghhh!"⑳N|ぐぅぅぅ―――っ！！！　⑳N
+258|セブン|"UuuuurrrrrrrRRRRGGGHHH!"⑳n⑳N|どわらぁぁぁああぁぁあぁぁあああああぁあぁぁぁぁああああああぁぁああああああぁぁぁぁぁあああぁぁぁああああぁぁあぁあぁあぁぁぁぁ――――――――――――――⑳n⑳N
+259|セブン|" Hrrrraah--!"⑳n|だぁしゃあああっ！！！』⑳n
+260|セブン|"*Pant* *Pant* *Pant*... Yeah! How'dya like that you son-of-a-bitch!"|『はぁはぁはぁ……。うっしゃあ！　ざまあみろぃ、こんちきしょうめ！』
+261|セブン|I finally got the damn thing off.|目の前には、ぽっかりと空いたダクトへの入り口。
+262|セブン|Sweat was drippin' down my face, so I wiped it off and crawled inside.|俺はひたいに噴き出した汗を拭って、さっそくその奥へと潜り込んでいった。
+263|セブン|The first bit or so was tight--I hadta wriggle on my belly.|幼虫みてぇに、もぞもぞと体を動かして、ひたすら前へ前へと進んだ。
+264|セブン|It widened up eventually, and there was space for me to crawl along on my hands and knees.|しばらく行くと、ダクトはひとまわり太くなって、この俺でさえよつんばいで進めるほどの広さになった。
+265|セブン|I went from crawlin' like a worm in dirt to skitterin' like a bug. Couldn't say it was much better, but I'd take what I could get.|まるで幼虫から成虫になった気分だったぜ。俺はゴキブリみてぇに手足をバタつかせて、さらに前進を続けた。
+266|セブン|And when I'd been in the thing long enough to start wondering where it'd take me--|と……そのとき……。
+267|セブン|A massive sound nearly scared the piss out of me. It was like a heavy metal door'd just been slammed shut.|ダクトの向こうから重々しい響きが届いた。なにか分厚い鉄の門が閉ざされるような音だった。
+268|セブン|Then there was a voice.|続けて聞こえてきたのは――――
+269|警報|"Warning."|『Emergency Alert.』
+270|警報|"Warning."|『Emergency Alert.』
+271|警報|"Emergency incineration command has been acknowledged."|『Emergency incineration command has been confirmed.』
+272|警報|"Automatic incineration will take place in...18 minutes."|『Automatic incineration will take action in...18 minutes.』
+273|警報|"Please evacuate the incinerator immediately."|『Please evacuate the incinerator immediately.』
+274|警報|"Repeat..."|『Repeat，』
+275|警報|"Emergency incineration command has been acknowledged."|『Emergency incineration command has been confirmed...』
+276|セブン|"Wh-What?!"|『な、なんだ……！？』
+277|セブン|I wasn't sure what it meant, but anything with "incinerator" is bad news.|英語でなにを言ってるかはわからなかったが、とにかくやべぇってことだけは理解できた。
+278|セブン|Then almost as if that was a cue, I heard a mess'a young sounding voices.|そして、それを裏付けるみてぇに、幼い悲鳴が響いてきた。
+279|？？？|"Nooooo!"|『いやぁぁぁ―――っ！！！』
+280|？？？|"⑳f2.Help me⑳f0.!"|『たすけてぇぇぇ―――っ！！！』
+281|セブン|A bunch of them were straight up screamin' in terror, and all the sounds together made a howl that made the hair on my neck stand straight up.|鬼気迫る絶叫だった。複数の声が混ざり合って、ぐちゃぐちゃだった。
+282|セブン|"Damnit! What the hell is going on here?!"|『くそっ！　一体なにが起こったっていうんだ！』
+283|セブン|I scrambled through the duct as fast as I could.|俺はよつんばいになったまま、走り出した。
+284|セブン|I made a giant racket, but I didn't care at that point.|狭いダクトの中を、獣のように駆け抜けていく。
+285|セブン|I soon found a metal door on the left side of the duct.|すると、湾曲したダクトの左手に１枚の鉄扉を見つけた。
+286|セブン|The kids were screaming on the other side.|子どもたちの悲鳴は、そのすぐ向こう側から聞こえてきていた。
+287|セブン|I'd found it! I yanked the handle and threw the door open. I almost ripped the metal off its hinges.|ここだ――！　俺は確信してコの字型の取っ手をつかむと、勢いよくそれを押し開けた。
+288|セブン|"What the... What the hell is this place...?!"|『おい……。何なんだ、ここは……』
+289|セブン|I couldn't believe what I saw.|思わず声がこぼれた。
+290|セブン|The room had a dome up top, and there had to be about 9 walls, all the same size.|そこは底面が九角形になったドーム型の広い空間だった。
+291|セブン|Up in the ceiling was an upside-down funnel.|ちょうど漏斗を逆さにしたような形で、天井は上に向かってすぼまっている。
+292|セブン|Almost like a...chimney.|煙突……のようにも見えた。
+293|セブン|I looked down...⑳N|その下には――⑳N
+294|セブン|There they were. The kids I'd been searching for.|探し求めていた子どもたちの姿があった。
+295|セブン|They all gawked up at me, suddenly silent--for the moment--from surprise and fear.|子どもたちは顔をこわばらせて、俺のことを見上げていた。
+296|セブン|Scared of the room or me, I couldn't tell. Prolly both actually.|いきなり現れた俺の姿に驚いている……というよりは怯えている様子だった。
+297|セブン|"Not that I can blame 'em running into a mug like this when they're already scared shitless..."|『無理もないか。この面構えじゃ…』
+298|セブン|I snorted at my own dig at myself, then turned to the kids.|自嘲気味に笑って、俺は真下の子どもたちに向かって言った。
+299|セブン|"Don't worry, kids! I'm not your enemy! I'm one'a the good guys!"|『安心しろ！　敵じゃねえ！』
+300|セブン|All of 'em stood there frozen.|それでも彼らの表情は晴れない。仮面を張りつけたように固まっていた。
+301|セブン|Well, 'cept one. ⑳N|そんな中、たったひとりだけ答えを返してくれたやつがいた。⑳N
+302|セブン|He was a boy, slightly older than the others, in a private school uniform.|学ランを着た少年だった。
+303|学ラン|"Who the hell are you?"|『あんた一体……誰なんだよ？』
+304|セブン|He stepped forward and glared at me suspiciously.|そいつは一歩前に出て、疑うようにこっちを見ながら言った。
+305|セブン|"I'm a detective. I'm here to rescue you."|『刑事だよ。おまえらを助けにきたんだ』
+306|セブン|It looked like they relaxed some the second I got the words out.|俺がそう告げたとたん、ほんの少しだけ子どもたちの表情がやわらいだ。
+307|学ラン|"How are you gonna help us?"|『助けるって……どうやって？』
+308|セブン|"Where's the exit...?"|『出口は……？』
+309|学ラン|"There isn't one. The doors we came in through won't open, and the door over there--"|『ダメなんだ。入ってきたほうの２枚の扉は両方とも開かないし、そこにある[９]の扉は――』
+310|セブン|He kinda cut himself off - I think he was considering somethin' - before he changed his mind.|そこで言葉を切ってから、学ランはこう続けた。
+311|学ラン|"Anyway there's no point! We can't all get out of here! If we don't get out of here we're gonna be burned to death!"|『とにかくダメなんだよ！　全員では出られないんだ！　このままだと俺たち、焼き殺されることに！』
+312|セブン|"Burned to death...?"|『焼き殺される……？』
+313|学ラン|"Can't you hear it? That voice said the incinerator's gonna start up soon!"|『ここは焼却炉の中なんだ！　いま鳴り響いてる警報は、焼却が始まることを告げていて……！』
+314|学ラン|"So...! SO...!"|『だから……！　だから……！』
+315|セブン|The voice spoke again.|そこに、ふたたびアナウンスの声が響き渡った。
+316|警報|"Incineration will begin in..."|『Incineration will start in...』
+317|警報|"...15 minutes."|『――１５ minutes.』
+318|セブン|They only had 15 minutes.|さすがの俺でも『１５ minutes』ぐらいは聞き取ることができた。どうやら残り１５分ということらしい。
+319|セブン|I looked back down at the kids.|俺はあらためて眼下の様子を確かめてみた。
+320|セブン|"Looks like a good 20 or 30 feet to the floor... "|『床までの距離は７、８ｍか……。』
+321|セブン|No way could I pull them up. Too big of a distance for any of us t'reach.|とてもじゃないが、腕をのばしたところで子どもたちの体を引き上げることはできそうもなかった。
+322|セブン|What the hell was I gonna do?! ^But then I got an idea.|それじゃあどうすればいいか……？　^瞬間――ひとつの考えがひらめいた。
+323|セブン|"Wait right there! I'm gonna be right back!"|『待ってろ！　すぐに戻って来る！』
+324||"What?!" ^"Wh-Where is he going!?" ^"Are you just going to leave us here?!"|『ええっ！？』^『どこ行っちゃうの！』^『ぼくたちを見捨てるつもり！？』
+325|セブン|They just got frightened again.|……子どもたちが動揺の色を浮かべてざわめく。
+326|セブン|I'm not the best at that kind of thing, but I tried to reassure them with a smile.|俺は、不器用だが精一杯の笑顔を浮かべ、言ってやった。
+327|セブン|"Don't worry all right? I'll be back I promise. So just stay calm and wait right there. Got it?"|『心配するな。必ず戻ってくる。だからおとなしく待ってるんだ。いいな？』
+328|セブン|I didn't wait to hear them respond. There wasn't time.|そのまま俺は急いでダクトへと引き返した。
+329|セブン|I had to hurry...!|走る――！　走る――！　走る――！　
+330|セブン|Well, as fast as a guy could on his hands and knees.|獣のように四足で、ダクトを駆け抜けていく。
+331|セブン|Didn't take me long to get back t'my cell.|やがてたどりついた場所は――そう、独房だった。
+332|セブン|Still no way outta there, but I had a plan. I needed somethin' from the room.|戻ってきたんだ。あるものを用意するために……。
+333|セブン|When I got it, I dove back into the hole, and took off toward the incinerator.|その準備を終えると、俺は急いでふたたびダクトの中へ飛び込んだ。
+334|セブン|Then--|そして――――。

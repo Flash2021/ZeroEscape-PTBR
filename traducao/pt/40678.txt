@@ -1,0 +1,912 @@
+0|Bom... Com isso, termina a minha confissão. Que tal irmos andando?
+1|...disse Ace, de repente.
+2|Santa, com as veias saltadas, berrou:
+3|Que merda é essa que você tá falando?!
+4|É óbvio que a gente vai te largar aqui, seu desgraçado!!
+5|Por quê? Porque eu matei a Clover? ^Que bobagem... Não consigo entender.
+6|Para que tanto alvoroço só porque eu matei uma pirralha de merda?
+7|Ela era só uma estranha. Vocês a conheceram há poucas horas... Não é?
+8|Ora, seu... ⑳f2.desgraçado⑳f0.!!
+9|Seven partiu para cima dele, aos berros.
+10|Mas... alguém se mexeu antes.
+11|...!
+12|Era Lotus.
+13|Ela marchou até ficar cara a cara com Ace e, sem aviso...
+14|...acertou em cheio o nariz dele com o punho direito.
+15|Um soco, assim, de repente... Heh, você tem coragem.
+16|Mas eu não desgosto, sabia? De mulheres de gênio forte, como você...
+17|...disse Ace, com os olhos lacrimejando.
+18|Então que tal eu te dar mais um?
+19|Não, antes disso...
+20|...talvez eu é que tenha que lhe dar um.
+21|...Hã?
+22|Foi no instante seguinte!
+23|Ace agarrou o braço de Lotus, puxou-a com força e se colou às costas dela.
+24|Em seguida, tirou algo do bolso do casaco.
+25|Era uma arma. ^Um revólver, de modelo antigo.
+26|Encostando o cano no rosto de Lotus, Ace disse:
+27|Escutem bem: se alguém mexer um dedo que seja, eu aperto o gatilho sem hesitar.
+28|Já matei duas... não, três pessoas. Não tenho por que hesitar.
+29|Três...? Como assim, três pessoas...?
+30|Heh... Muito bem. Já que estamos aqui, eu conto.
+31|Na verdade, quem matou o [9º homem]... também fui eu.
+32|Se bem que, para ser exato, eu só "fiz com que ele explodisse".
+33|...
+34|Quando estávamos examinando os arredores da escadaria, ele veio até mim, às escondidas, e me disse o seu nome.
+35|Era um nome que eu já tinha ouvido. Eu sabia quem ele era.
+36|Quando percebi isso, sussurrei no ouvido dele:
+37|"Parece que mudaram a configuração do DEAD."
+38|"Mesmo com a autenticação de uma só pessoa, ele para o detonador da pulseira."
+39|"Vá na frente e examine o outro lado da porta [5]. Nós nos encontramos depois."
+40|...Foi isso.
+41|E então...
+42|E-E-Então, p-passar bem, pessoal.
+43|Se me dão licença, eu vou na frente. Até mais...
+44|Merda!! Por quê?! Por que isto não para?!
+45|N-N-N-Não foi isso que me f-falaram!!
+46|A-A-A-Abram!! Abram a porta!! Por favor!!
+47|Socorro!! Me tirem daqui!! Me tirem daquiiii!!
+48|A-Ah... Já era, já era, não dá mais tempo...!!
+49|Escutem!! Eu fui enganado!! Por ele!!
+50|Por ele!! Por ele!! Por eleeeee!!
+51|AAAAAAAAAAAAAAAAAAH!!! ⑳n
+52|...
+53|...
+54|Tive 4 motivos para me livrar daquele homem.
+55|――1――
+56|Primeiro, como eu já disse, neste Jogo Nonário o (9) é um curinga.
+57|Se eu deixasse vivo alguém tão conveniente, ele logo viraria uma ameaça.
+58|Por isso, decidi eliminá-lo logo no começo.
+59|――2――
+60|Depois, como eu também já disse, eu queria a pulseira número 9.
+61|Com ela em mãos, eu poderia conduzir o jogo com vantagem.
+62|Para isso, era preciso que ele morresse.
+63|Esse é o segundo motivo.
+64|――3――
+65|Além disso, mesmo sem contar o número, para mim aquele homem era só um estorvo.
+66|Ele conhecia o meu passado... Sabia o que aconteceu há 9 anos.
+67|Eu precisava me livrar dele logo, antes que ele contasse aos outros.
+68|――4――
+69|O último motivo foi um teste.
+70|Este Jogo Nonário era sério ou só uma brincadeira de mau gosto...?
+71|Eu queria ter certeza.
+72|Então fiz com que ele quebrasse as regras, para ver o que aconteceria.
+73|Junpei o encarou com um olhar cortante e perguntou:
+74|Só não entendi direito o terceiro motivo.
+75|O que foi que aconteceu há 9 anos, afinal...?!
+76|Eu já disse, não disse? O Jogo Nonário.
+77|Fui eu que o planejei e o pus em prática.
+78|Por quê...?! Com que objetivo...?!
+79|Sei lá. Não tenho obrigação de contar tanto assim.
+80|Dizendo isso, Ace pôs a língua para fora.
+81|Como se quisesse provocá-los...
+82|Lotus, presa nos braços dele, estava tensa.
+83|Ela engoliu em seco e soltou uma voz rouca:
+84|E-Ei, o que é isso...? Essa arma...
+85|Quando foi que você... arranjou isso...?
+86|Santa, explique a ela.
+87|Rangendo os dentes, Santa respondeu:
+88|Depois da porta [6]... É a arma que tava no caixão do porão de carga, né?
+89|Ele deve ter pegado escondido, quando a gente se distraiu...
+90|Exatamente. Que descuido, hein?
+91|Se não tivessem inventado de deixá-la para trás...
+92|Segurando o riso, Ace balançou a cabeça e lhes lançou um olhar de pena.
+93|Bem, o tempo é curto. Com licença, eu já vou indo.
+94|A-Aonde você pensa que vai?!
+95|Não é óbvio? Vocês não entenderam?
+96|Eu tenho a pulseira número 9. E, agora, tenho também a Lotus.
+97|9 + 8 + 1 = 18　→　1 + 8 = 9
+98|Se não me engano, tinha uma porta [9] num lugar que parecia uma capela, né?
+99|É pra lá que você vai...?
+100|Ora, como você ⑳f2.sabe⑳f0. disso?
+101|Eu ouvi do Santa, agora há pouco, quando a gente procurava a Clover.
+102|Entendi.
+103|Enfim, é isso. Eu me despeço de vocês por aqui.
+104|Ah, e não se esqueçam do que eu disse, hein?
+105|Se alguém se mexer, um pouco que seja, eu aperto o gatilho. ...Entenderam?
+106|Com essas palavras, Ace começou a recuar...
+108|Droga...
+109|Assim ele vai fugir!
+110|Mas ele tá falando sério...
+111|Junpei, Santa, June e Seven ficaram paralisados, sem poder mover um dedo.
+112|Aquele rosto de Ace, tomado pela loucura...
+113|Não era só uma ameaça. ^Ele pretendia mesmo apertar o gatilho.
+114|Enquanto isso, as costas de Ace chegaram à porta da saída.
+115|Vamos, Lotus. Faça o favor de abrir a porta para mim.
+116|...Ugh.
+117|Ele a obrigou a abrir a porta...
+118|Até mais.
+119|Só disse isso e deslizou para fora, pela fresta da porta aberta.
+120|A porta se fechou.
+121|Num piscar de olhos, os dois sumiram de vista.
+122|Merda...!
+123|Junpei e os outros três... correram até a porta, para ir atrás de Ace.
+124|Porém, logo depois de Junpei agarrar a maçaneta...
+125|Ah...
+126|...ouviu-se um barulho atrás dele.
+127|Quando ele se virou...
+128|...June estava ali, de joelhos no chão.
+129|Ei! O que foi, June?! Aguenta firme!
+130|Santa correu até ela e a amparou.
+131|Que quente! Você tá ardendo em febre! Tudo bem?!
+132|De novo... ^Mais uma vez, aquela febre inexplicável...
+133|Os olhos caídos ardiam, úmidos, e a respiração que saía dos seus lábios era fraca e rouca.
+134|Eu estou bem... Não se preocupem... comigo...
+135|O mais importante agora... é a Lotus-san...
+136|Ofegante, com muito esforço, June conseguiu dizer aquilo.
+137|É, mas...!
+138|Junpei hesitou, desesperado. ^Não podia deixar June daquele jeito.
+139|Mas, enquanto isso, Ace levava Lotus para cada vez mais longe.
+140|O que ele fazia...?! ^O que ele devia fazer...?!
+141|Como se lesse os seus pensamentos, June disse:
+142|Junpei-kun... Não se preocupe... comigo...
+143|É só eu descansar um pouco... que eu melhoro... com certeza...
+144|Olha... agora há pouco... e antes também... foi assim, não foi?
+145|Então... por favor... Salva... a Lotus-san...
+146|É do Ace que a gente tá falando. Quando ela não servir mais, ele vai...
+147|Merda!
+148|Junpei! Seven! Vão na frente!
+149|Assim que a June melhorar, a gente vai atrás! Então... ⑳f2.vão⑳f0.!
+150|...
+151|Junpei olhou direto para June.
+152|...
+153|Ela fez que sim com a cabeça, de leve.
+154|Ao ver aquilo, Junpei disse, com firmeza:
+155|Tá, entendi! Vamos, Seven! Atrás do Ace!
+156|É pra já!
+157|Santa! Cuida bem da June! Conto com você!
+158|Certo...!
+159|Santa assentiu com firmeza.
+160|Junpei se virou, como quem corta de vez a hesitação, e correu até a porta.
+161|Seven foi atrás, com os seus passos pesados.
+162|Certo, vamos lá!
+163|Os dois acenaram um para o outro e se lançaram pelo longo corredor reto.
+164|...
+165|...
+166|Arf, arf, arf...
+167|Arf, arf, arf...
+168|Junpei e Seven chegaram à capela.
+169|Ofegantes, olharam ao redor.
+170|Cadê o Ace e a Lotus...?
+171|...Não estou vendo.
+172|Será que já passaram...?
+173|...perguntou Seven, enxugando o suor.
+174|Pode ser.
+175|Foi só o que Junpei respondeu, antes de se lançar para a porta [9] maior.
+176|Vou olhar o RED!
+177|Na tela, estava escrito [VACANT]...
+178|Ele deu meia-volta e correu para a porta [9] menor...
+179|Como antes, olhou para o RED. ^E então...
+180|[ENGAGED]... Ocupado...
+181|Quer dizer que o Ace e a Lotus entraram por esta porta.
+182|Parece que sim...
+183|Os dois se afastaram da porta.
+184|Pararam no centro da sala e trocaram algumas palavras.
+185|E agora, o que a gente faz...?
+186|O que a gente pode fazer...?
+187|Aquela porta [9] maior continua livre, sim. Mas...
+188|Em dois, não tem jeito.
+189|É. Pra começar, a nossa raiz digital nem dá (9)...
+190|E, no instante seguinte...!
+191|De repente... ouviu-se um som.
+192|Era como se alguém batesse numa tábua grossa de madeira...
+193|O q-- O que é isso? Que barulho é esse...?
+194|Junpei olhou para todos os lados.
+195|Seven também virava a cabeça, procurando de onde vinha o som.
+196|Tá vindo dali...
+197|Os olhares dos dois foram atraídos para a frente do altar...
+198|E o que havia ali era...
+199|O caixão...
+200|É...
+201|Vamos abrir!
+202|Como?!
+203|Na força!
+204|Impossível, não tem como...
+205|Só dá pra saber tentando, né?!
+206|"A única condição para o sucesso é ter a coragem de não temer 99 fracassos."
+207|Quem foi que disse isso...?
+208|Esqueci...
+209|...
+210|Enfim, vamos tentar!
+211|Os dois se atracaram com o caixão.
+212|Enfiaram os dedos numa saliência mínima e fizeram força.
+213|Hnnnnnngh!!
+214|Graaaaaaah!!
+215|Droga!
+216|Viu só? Não dá mesmo.
+217|Se abrisse fácil assim, não iam ter posto um troço desses aqui.
+218|Seven apontou para um [teclado numérico]...
+220|Se a gente não digitar o código aqui, não abre... É isso...
+221|O som continuava, sem parar.
+222|Parecia até mais forte do que antes.
+223|O que fazer...? ^O que fazer...? ^O que fazer...?
+224|Será que não tem alguma pista...?
+225|E, naquele momento...
+227|Ei, Junpei...
+228|Lá na cabine de primeira classe, na frente do banheiro, você ficou murmurando uns números esquisitos, né?
+229|Eles saíram daquele código que a Clover tinha na mão, não foi?
+230|"A verdade se foi..." e não sei mais o quê...
+231|Foi, sim... O que é que tem?
+232|Será que o código deste troço aqui não são esses mesmos números?
+233|Não, Seven, isso é impossível.
+234|Aqueles números eram pra abrir o cofre do closet.
+235|Mas quem arrumou aquele cofre e este caixão foi a mesma pessoa, o Zero. Né?
+236|É, provavelmente.
+237|Então ele pode ter usado o mesmo código nos dois, ué.
+238|Que bobagem...
+239|Por que você não testa, só por garantia?
+240|É perda de tempo. Não tem como ser igual.
+241|Como é que você pode ter certeza? Só dá pra saber tentando!
+242|"A única condição para o sucesso é ter a coragem de não temer 99 fracassos."
+243|...
+244|...
+245|Quem disse isso...?
+246|Você.
+247|Tsc... Já entendi.
+248|E Junpei se ajoelhou diante do teclado.
+249|Talvez por ter repetido tantas vezes aqueles oito números, ele se lembrava bem deles.
+250|"14383421"...
+251|E foi apertando as teclas.
+252|(1)⑳n⑳N
+253|(4)⑳n⑳N
+254|(3)⑳n⑳N
+255|(8)⑳n⑳N
+256|(3)⑳n⑳N
+257|(4)⑳n⑳N
+258|(2)⑳n⑳N
+259|(1)
+260|E... por fim, apertou o botão (E).
+261|E então...
+262|O quê...? Não acredito...
+263|Logo em seguida...
+264|...com um som pesado, a tampa do caixão caiu.
+265|E quem apareceu lá de dentro foi...
+266|Snake...!!
+267|Você... Como...?!
+268|Ah, essas vozes... Junpei-kun e Seven, não é?
+269|E os outros? Não estão aqui?
+270|Sem saber de nada, Snake perguntou aquilo com toda a naturalidade.
+271|...
+272|...
+273|Junpei e Seven se entreolharam e baixaram a cabeça, com o rosto sombrio.
+274|...
+275|...
+276|Depois disso... ^os três trocaram informações.
+277|Snake contou como tinha acabado preso no caixão. ^Já Junpei e Seven contaram o que tinha acontecido enquanto ele estava desacordado ^(ao que parecia, por ter respirado um gás anestésico).
+278|Hm... Entendo. Compreendi quase tudo.
+279|Não aconteceu mais nada de importante, não é?
+280|Não era verdade. Havia uma única coisa que eles não tinham contado.
+281|Era, é claro, sobre Clover. ^Não podiam dizer... ^Não havia como dizer...
+282|...que a irmã dele tinha sido morta por Ace...
+283|Se contassem, Snake era capaz de enlouquecer de verdade.
+284|Ah, tá...
+285|...
+286|Por isso, os dois trocaram um olhar e decidiram esconder aquele fato.
+287|Mas, mesmo sabendo como o Snake foi parar aí, ainda tem muita coisa sem explicação.
+288|É. Quem é o Zero e o que ele quer, a gente continua sem saber nada.
+289|Por que é que o Zero vestiu a roupa do Snake no cara dos chuveiros?
+290|Será que tem a ver com o tal Jogo Nonário de 9 anos atrás?
+291|Hmm... Ei, Snake, você não sabe de alguma coisa?
+292|Junpei resolveu perguntar a Snake.
+293|E a resposta foi...
+294|Não sei... Do que você está falando? Não faço ideia.
+295|Ele estava se fazendo de desentendido...
+296|Hã? Ah, conta logo. Já não faz mais diferença, né?
+297|Por mais que você insista, o que eu não sei, eu não sei.
+298|Por mais que o pressionassem, Snake só repetia que não sabia de nada.
+299|E, enquanto isso, o tempo ia passando.
+300|Isso não é bom... O prazo já deve estar acabando.
+301|E a gente precisa ir atrás do Ace o quanto antes...!
+302|Só que...
+303|No meio daquela capela, com o seu ar solene...
+304|...os três estavam parados, sem ter o que fazer.
+305|O que é que a gente faz...?
+306|Murmurando isso, ele olhou para o pulso esquerdo de Snake.
+307|Lá estava a pulseira, marcando (2).
+308|Com nós três, a raiz digital não dá (9).
+309|É... Dá (5).
+310|Ou seja, não podemos seguir em frente...
+312|Ah... Falando nisso...
+313|...murmurou Seven, de repente.
+314|O que é isso...?
+315|O que foi...?
+316|É que... eu me lembrei de uma coisa.
+317|Que coisa...?
+318|Isto aqui.
+319|E Seven tirou algo do bolso.
+320|Um objeto pesado, maciço...
+321|Era uma pulseira.
+322|No mostrador, brilhava um número suspeito.
+324|(0)...
+325|A pulseira... do [Zero]...
+326|O que você disse...?
+327|Está dizendo que o Seven tem a pulseira (0)?
+328|Ah, tá...
+329|Onde foi que você... arranjou isso...?
+330|...perguntou Snake.
+331|Seven desviou os olhos por um instante e respondeu:
+332|Quem me deu... foi a Clover...
+333|A Clover...?
+334|É.
+335|E como é que ela conseguiu...?
+336|Bom, esta pulseira...
+337|Parece que ela achou nos aposentos do capitão, depois da porta [1] do Convés A.
+338|Era grande demais pra ela carregar, aí ela me pediu pra guardar...
+339|É mentira. Isso que o Seven disse é uma mentira deslavada...
+340|Junpei sabia.
+341|Afinal, ele tinha dito...
+342|Ainda não li. Preservar a cena do crime é a regra número um da investigação.
+343|...Se bem que, pra falar a verdade, eu peguei uma coisinha emprestada.
+344|Ele deve ter mentido pro Snake não desconfiar do que houve com a Clover...
+345|...
+346|...
+347|Então é isso, Junpei... Toma conta da casa, viu?
+348|Hã...? ⑳f2.O quê⑳f0.?!
+349|7 + 2 + (0) = 9
+350|Brincadeira, brincadeira.
+351|...
+352|Mas quero ver se o RED reconhece esta pulseira (0).
+353|Snake, me dá uma mãozinha.
+354|Disse isso e saiu andando...
+355|Junpei e Snake o seguiram, em silêncio.
+356|Pararam diante da porta [9] maior...
+357|Seven e Snake puseram a palma da mão no RED, ao lado dela.
+358|Em seguida, Seven encostou no painel a pulseira (0) que tinha na mão.
+359|O terceiro asterisco se acendeu no visor.
+360|7 + 2 + (0) = 9
+361|Agora, era só baixar a alavanca para a porta se abrir...
+363|Ué...? Não abre...
+364|Hmm...
+365|O terceiro asterisco acendeu, então...
+366|...não é que ele não tenha reconhecido a pulseira (0)...
+367|Talvez ela não seja... a (0).
+368|...Hã?
+369|...O quê?
+370|Talvez o número dessa pulseira não seja o (0).
+371|É ⑳f2.isso⑳f0. o que eu estou dizendo.
+372|...
+373|...
+374|Que tal testar outras combinações?
+375|Assim, talvez possamos descobrir o verdadeiro número dela...
+376|Certo.
+377|Junpei assentiu e...
+378|《Decidiu testar a seguinte combinação:》
+379|Snake + Junpei + a pulseira
+380|Vamos testar o Snake, eu e a pulseira misteriosa.
+381|Snake + Junpei = 2 + 5 = 7
+382|Se a porta [9] abrir assim, é porque o número da pulseira misteriosa é (2).
+384|A porta não se abriu. ^Portanto, a pulseira misteriosa não era a (2).
+385|...Não abriu.
+386|Pelo jeito, essa pulseira não é a (2).
+387|Então...
+388|Junpei prosseguiu...
+389|《Decidiu testar a seguinte combinação:》
+390|Junpei + Seven + a pulseira
+391|Vamos testar eu, o Seven e a pulseira misteriosa.
+392|Junpei + Seven = 5 + 7 = 12　→　1 + 2 = 3
+393|Se a porta [9] abrir assim, é porque o número da pulseira misteriosa é (6).
+394|E... o que aconteceu...?
+395|Snake + Junpei + Seven + a pulseira
+396|Vamos testar o Snake, eu, o Seven e a pulseira misteriosa.
+397|Snake + Junpei + Seven = 2 + 5 + 7 = 14
+398|→　1 + 4 = 5
+399|Se a porta [9] abrir assim, é porque o número da pulseira misteriosa é (4).
+401|Não abriu...
+402|Então a pulseira misteriosa não é a (4).
+403|...Nesse caso...
+404|Junpei prosseguiu...
+405|《Decidiu testar a seguinte combinação:》
+406|A-Abriu...
+407|É, parece que sim.
+408|Talvez por não estar preparado para aquilo, Seven parecia um pouco atrapalhado.
+409|Já Snake continuava calmo como sempre.
+411|A porta se fechou, pesada.
+412|Franzindo a testa, Junpei disse:
+413|Ou seja, o número da pulseira misteriosa era o (6)...
+414|5 + 7 + (6) = 18　→　1 + 8 = 9
+415|Mas por que (6)...?
+416|O mostrador da pulseira marca (0)...
+417|...
+419|Ouviu-se o casco do navio ranger.
+421|E, de algum lugar distante, o som de água jorrando com força...
+422|Isso não é bom... Será que o tempo acabou...?
+423|Enfim, já sabemos que a porta abre. Vamos!
+424|Mas... e você, Snake? O que vai fazer?
+425|É... Só eu e o Junpei podemos passar, sabia?
+426|Não se preocupem. Eu tenho uma boa ideia. ^Vou usar... o meu último recurso.
+427|O último...
+428|...recurso...?
+429|...
+430|...
+431|...
+432|...
+433|Agora, Junpei, Seven e Snake andavam por um longo corredor reto.
+434|Seguiam sem parar, em direção à popa.
+435|De repente, Seven disse:
+436|Mas que surpresa, hein? Nunca pensei que tivesse esse jeito...
+437|Ei, Snake, por que você não fez isso desde o começo?
+438|Eu já disse, não disse? Era o último recurso...
+439|Se eu fizesse isso no início, seria o primeiro suspeito.
+440|"É ele o culpado! Ele só pode ser o Zero!"
+441|Todos iam se juntar contra mim e me acusar.
+442|Isso era mais do que óbvio.
+443|Por isso, só quando não houvesse mais nenhuma saída...
+444|...só quando eu estivesse mesmo encurralado...
+445|...é que eu pretendia tirar aquela [pulseira]...
+446|Sim... ^era exatamente isso.
+447|Agora, não havia mais pulseira no pulso esquerdo de Snake.
+448|"Por quê...?"
+449|Porque ele a tinha tirado.
+450|"Como...?"
+453|O braço esquerdo dele... não é como o das outras pessoas...
+454|É... artificial. Fizeram pra ele.
+455|A pulseira tinha ficado dentro do caixão, na capela.
+456|Que bom que a sua mão esquerda é postiça... Não sei se eu devia dizer isso, mas foi um alívio.
+457|Sem a pulseira, não tem mais do que ter medo.
+458|É, tem razão...
+459|Sem autenticação nenhuma, Snake tinha passado pela porta numerada, como se nada fosse...
+460|...e agora andava ao lado de Junpei e Seven.
+461|Eles continuaram andando por algum tempo...
+463|Pararam diante da escada e espiaram lá embaixo.
+464|Pelo jeito, esta escada vai dar no Convés Inferior.
+465|Parece que... não está alagado...
+466|Depois de confirmar isso, os três desceram a escada quase rolando.
+467|Num instante, chegaram ao Convés Inferior...
+468|Seguiram pelo corredor e, no fim dele, encontraram uma porta.
+469|Vamos por aquela porta!
+471|Junpei girou depressa a maçaneta e se lançou por ela.
+472|Lá dentro, erguia-se uma grande porta de ferro.
+473|Em cima dela, havia uma placa...
+474|Nela, estava escrito [⑳f1.INCINERATOR⑳f0.].
+475|Incinerator?
+476|Ah, provavelmente é o [incinerador].
+477|Não há uma alavanca perto da porta...?
+478|T-Tem... Tem, sim...
+479|Você... Como é que você sabe disso?
+480|Posso até contar. Mas se prepare, porque vai levar meio dia.
+481|...
+482|...
+483|Tsc...!
+484|Junpei estalou a língua e correu até a alavanca.
+485|É só acioná-la, e a porta deve se abrir.
+486|Certo.
+487|Foi tudo o que ele respondeu, e baixou a alavanca.
+488|Com o ronco de um motor, a porta se escancarou.
+489|Não havia nada a temer. ^Nem tempo para hesitar.
+490|Assim que ela se abriu, os três se atiraram lá para dentro, aos tropeços.
+491|...!
+492|Na mesma hora... ^surgiram diante deles Ace e Lotus.
+493|Ace ainda segurava o revólver.
+494|O cano continuava encostado na têmpora de Lotus.
+495|...
+496|...
+497|Lotus tremia nos braços dele.
+498|Com o rosto rígido de tensão, lançou a eles um olhar de súplica.
+499|E... atrás dos dois...
+500|――[9]――
+501|...erguia-se, enorme, mais uma porta [9].
+502|Não... Por quê...?
+503|Por que aqui também... tem uma porta [9]...?
+504|A cabeça de Junpei começou a girar a toda velocidade...
+505|Mas os seus pensamentos logo foram interrompidos.
+506|De repente, um alarme cortante desabou do teto.
+507|Alerta de emergência.
+508|Alerta de emergência.
+509|Comando de incineração de emergência...
+510|...confirmado.
+511|A incineração automática terá início em...
+512|...9 minutos.
+513|Evacuem o incinerador imediatamente.
+514|Hmm... Muito bom... A coisa está ficando animada.
+515|Uma bela encenação, Zero.
+516|Com um sorriso atrevido, Ace continuou:
+517|O que foi? Vocês não parecem ter entendido. Eu explico.
+518|Esse aviso significa que--
+519|Ele anuncia o início do sistema de incineração.
+520|Em 9 minutos, esta cúpula vai virar um mar de fogo. Foi isso que ele disse.
+521|Hm...? Quem é você...?
+522|Não me reconhece? Sou eu, o Snake.
+523|O Snake...?
+524|Ah, sim, é verdade, você estava vivo.
+525|Com essa roupa esquisita, eu não percebi.
+526|Que bom que está são e salvo... Fico muito feliz por você estar vivo.
+527|Ace disse aquilo com uma voz monótona, sem nenhuma emoção.
+528|...
+529|As têmporas de Snake tremeram.
+530|A propósito, como foi que vocês chegaram aqui?
+531|Snake, Junpei, Seven... Com vocês três, a porta [9] não deveria abrir...
+532|...
+533|Por acaso usaram a pulseira da Clover?
+534|O qu-- O quê?!
+535|2 + 5 + 7 + (4) = 18　→　1 + 8 = 9
+536|Hm. Pela sua reação, parece que não.
+537|Espere aí...!
+538|Por que você falou da pulseira da Clover, assim, de repente?!
+539|Droga... ^Junpei gelou.
+540|Não me diga que... ainda não lhe contaram?
+541|C-Contaram o quê...?
+542|Entendo. Por essa cara, você não sabe mesmo.
+543|Em outra situação, eu faria bastante suspense, só para torturar você, mas...
+544|...infelizmente, não há tempo. Vou direto ao ponto.
+545|A Clover--
+546|Para, Ace!! Não fala mais nada!!
+547|A Clover--
+548|Eu mandei ⑳f2.parar⑳f0.!!
+549|Snake!! Não escuta!! Não escuta ele!!
+550|Junpei gritou com todas as forças.
+553|A Clover... o que aconteceu com ela...?
+554|Ace respondeu, ^como se não fosse nada...
+555|A Clover morreu.
+556|O rosto de Snake foi empalidecendo.
+557|Como um boneco mecânico, ele balançou a cabeça, aos trancos, e murmurou:
+558|Não... Não pode ser...
+559|É mentira... Só pode ser mentira...
+560|Mentira nada. Fui eu que a matei. Tenho certeza absoluta.
+561|O qu-- ⑳f2.O quê⑳f0.?!
+562|Quer que eu repita?
+563|Quem a matou... ⑳f2.fui eu⑳f0..
+564|...
+565|O rosto de Snake se deformou.
+566|Com a expressão de um demônio furioso, os seus ombros tremiam.
+567|Na verdade, eu preferia que ela tivesse morrido sem sofrer tanto.
+568|Com esta arma, um tiro na cabeça...
+569|Mas, se eu fizesse isso, o disparo ecoaria por todo lado.
+570|Por isso, usei a faca. Aquela do 9º homem.
+571|...
+572|Foi bem embaixo da omoplata, eu acho.
+573|Ela escorregou direitinho por entre as costelas.
+574|Ah, e sabe de uma coisa? A carne dela era muito macia.
+575|A lâmina foi entrando, sem nenhuma resistência.
+576|Aquela sensação... Só de lembrar, eu me arrepio.
+577|Se pudesse, queria sentir de novo.
+578|A incineração terá início em...
+579|...7 minutos.
+580|Eu vou matar você...
+581|...murmurou Snake.
+582|Hã? O que foi que disse?
+583|Eu vou matar você... Eu vou matar você...
+584|Ah, você disse que vai me matar...
+585|Fique à vontade. Tente, se for capaz.
+586|Não! Snake!
+587|Não cai na provocação dele!
+588|Vamos. O que foi? Venha.
+589|Eu mando você para junto da sua irmã num instante.
+590|Não!! Snake!!
+591|Para!!
+592|Mas os gritos dos dois foram em vão...
+593|Uuh... Uuh... Uuh...
+594|Uaaa⑳f2.aaaaaaaaah⑳f0.!!!
+595|O corpo de Snake disparou.
+596|Com um urro enlouquecido, ele investiu com fúria contra Ace.
+597|Snake!!!
+598|Snake!!!
+600|...
+601|...
+602|...
+603|AAAAAAAAAH!!!
+604|Um grito cortante ecoou.
+605|Era Lotus.
+606|Com o rosto tomado pelo pânico, ela corria na direção deles.
+607|Lotus?!
+608|Rápido! Vem pra cá!
+609|Pelo jeito, ela tinha aproveitado a brecha, quando Ace apontou a arma, para escapar dele.
+610|Ela chegou correndo, aos tropeços...
+611|U-Uuh...
+612|A incineração terá início em...
+613|...5 minutos.
+614|Entreguem essa mulher.
+615|...disse Ace, apontando a arma.
+616|Sem ela, eu fico em apuros.
+617|Se eu não fizer a autenticação com ela e com a pulseira número 9...
+618|...não consigo escapar pela porta [9] que está aqui atrás de mim.
+619|1 + 8 + 9 = 18　→　1 + 8 = 9
+620|Portanto... andem logo. Não tenho tempo.
+621|No centro da sala, estava o corpo imóvel de Snake...
+622|Estava caído, encolhido, como um inseto dentro do casulo.
+623|Hm. Entendo. Não há outro jeito.
+624|Então vocês vão morrer aqui.
+625|Por sorte, ainda tenho 5 balas.
+626|Uma para o Junpei-kun, uma para a Lotus e três para aquele grandalhão ali.
+627|Depois, arrasto o corpo da Lotus e deixo esta sala.
+628|A incineração terá início em...
+629|...4 minutos.
+630|Bem, está na hora.
+631|Foi divertido brincar com vocês.
+632|Droga...
+633|Estava se mexendo... ^O dedo de Ace estava se mexendo...
+634|O indicador no gatilho...
+635|...ia se fechando, aos poucos...
+636|Até mais.
+637|E, no instante seguinte...!
+638|...matar você.
+639|O corpo de Snake se ergueu, cambaleante.
+640|O qu--! Não é possível--!
+641|Ace soltou uma voz abalada.
+642|Um passo de cada vez, Snake foi se aproximando dele.
+643|O seu andar parecia o de um fantasma...
+644|Eu vou matar você... Eu vou matar você...
+645|A voz que saía dos seus lábios também parecia o gemido de um morto.
+646|N-Não se aproxime! Se der mais um passo...!
+647|Desta vez...! Desta vez, eu vou mesmo...!
+648|Ace foi recuando, pouco a pouco...
+649|...
+650|Snake não parava.
+651|Lentamente, sem descanso, ele se aproximava de Ace.
+652|N-Não está ouvindo?! Eu mandei não se aproximar!
+653|Merda--! Morra de uma vez!
+654|Cinco tiros, um atrás do outro...
+655|O revólver na mão de Ace cuspiu fogo.
+656|Sangue voando... ^O corpo de Snake sacudido pelos tiros...
+657|O sangue virou névoa, flutuou no ar e desapareceu.
+658|E, logo depois...
+659|...!
+660|Finalmente sem forças, Snake caiu de joelhos e desabou no chão.
+661|A incineração terá início em...
+662|...3 minutos.
+663|Hmph, agora sim, ele mor--
+664|Não, ainda não. ^Ainda não tinha acabado.
+665|Eu vou... matar você...
+666|Snake ainda se mexia.
+667|Como um inseto sem patas, ele se arrastava até Ace...
+669|E se agarrou... ^à perna dele...
+670|Peguei... você...
+671|Com um braço, enlaçou a perna. Com a outra mão, agarrou a coxa.
+672|S-Seu... Você é um monstro?!
+673|Solte! Me solte! Merda!
+674|Ace deu um chute nas costelas de Snake.
+675|Tome! Tome!!
+676|Chutou o ombro, pisou no braço, socou o rosto dele de novo e de novo.
+677|Mesmo assim, Snake não soltava a sua perna.
+678|Como uma cobra que estrangula a presa, ele se enroscava com toda a força.
+679|Heh... Ace... É... o fim...
+680|Venha... queimar comigo... no fogo do inferno...
+681|O qu-- O quê?!
+682|A incineração terá início em...
+683|...2 minutos.
+684|Aaaah!!! Merda!!! ⑳f2.Merda⑳f0.!!!
+685|Solte!!! Me solte!!! Seu animal!!!
+686|Ah, está bem, está bem, então vamos fazer assim.
+687|Um dos hospitais da minha empresa... tem médicos excelentes.
+688|Um ferimento destes, eles devem curar com facilidade.
+689|Você não vai morrer. Vai ficar bem. Então... sim?
+690|Haha... Hahaha...
+691|Que patético... Implorar pela vida... a esta altura...
+692|Então Seven e Lotus abriram a boca.
+693|Os dois suplicaram, com a voz embargada:
+695|Snake...! Já chega...! Já foi o bastante...!
+696|Ele tem razão, Snake...! A gente já entendeu...!
+697|Vem, Snake...! Vamos sair daqui...!
+698|Vem com a gente...! Vamos escapar todos juntos...!
+699|Snake respondeu,
+700|cuspindo sangue, muito sangue, vermelho-vivo...
+701|Desculpem... mas isso... eu não posso.
+702|Não se importem... comigo... Fujam... depressa...
+703|Eu vou... levar este sujeito... comigo...
+704|Cale a boca!!! Fique quieto!!!
+705|A Clover... A minha irmã... Eu não consegui... protegê-la...
+706|Isto é... o mínimo... para pagar pelo meu erro...
+707|No outro mundo... quem sabe... ela me perdoe...
+708|Vamos!! Depressa!!
+709|Vão!! Vão embora!!
+710|A incineração terá início em...
+711|...1 minuto.
+712|Merda! Não dá! Não temos mais tempo!
+713|Vamos! Junpei! Lotus!
+714|...!
+715|Seven correu para a saída. ^Lotus foi atrás dele.
+716|Mas Junpei... ^Junpei... ^não conseguia... se mexer...
+717|...
+718|Diante dele, Snake, em farrapos... ^Aquilo era tão triste... ^tão triste... ^que era como se lhe arrancassem o coração... ^como se o seu peito fosse se rasgar...
+719|Junpei-kun...! O que está fazendo...?! Vá logo...!
+720|Uma massa em brasa lhe subiu pelo peito. ^Raiva, ódio, tristeza, vazio...
+721|Todos os sentimentos se misturavam e giravam no fundo do seu peito.
+722|Uma onda violenta avançava sobre ele.
+723|Ela virou uma torrente e explodiu, ofuscante, dentro da sua cabeça.
+724|Snake...!
+725|⑳f2.Snake⑳f0.!!!
+726|Já não restava em Junpei nenhuma razão.
+727|Por puro instinto, ele deu um impulso e tentou correr até Snake.
+728|Mas, no instante seguinte...!
+729|Espera! Não faz besteira!
+730|Alguém o agarrou pelas costas.
+731|Era Seven. ^Ele tinha imobilizado Junpei por trás, prendendo os seus braços.
+732|Não!! ⑳N
+733|Não!! Eu vou salvar o Snake!! ⑳N
+734|O Snake!! O Snake!!
+735|Me ⑳f2.solta⑳f0.!!! ⑳N
+736|ME SOLTA!!!
+737|A incineração terá início em...
+738|...10 segundos.
+739|Uaaaaaaaaaah!!!
+740|Graaaaaaaaaah!!!
+741|7... ⑳w60.6... ⑳w60.⑳n
+742|Merda! Não tem jeito! Não me leva a mal, hein?!
+743|Ugh... Uuugh...
+744|Aaah...
+745|5... ⑳w60.4... ⑳w60.⑳n
+746|3... ⑳w60.2... ⑳w60.⑳n
+747|Uraaaaaaah!!! ⑳w30.⑳n
+748|...?!
+749|1... ⑳w60.0... ⑳w90.⑳n
+750|Portões 2 e 3 trancados.
+751|Iniciando a incineração.
+752|Seven tinha acertado um soco na boca do estômago de Junpei.
+753|No último instante, ele foi jogado para fora.
+754|É claro que Seven também escapou do incinerador.
+755|Junpei se levantou, cambaleando. Ao seu lado, estava também Lotus.
+756|A porta do incinerador tinha se fechado.
+757|Haa... haa... E ele...
+759|Na porta, havia uma janela. ^Uma janela pequena.
+760|Espiando por ela, dava para ver o interior da cúpula.
+761|MERDAAAA!!! ⑳N
+762|MERDAAAA!!!
+763|POR QUÊÊÊ?!! ⑳N
+764|POR QUÊÊÊ?!!
+765|POR QUE EU?!! ⑳N
+766|⑳f2.EU NÃO⑳f0.
+767|⑳f2.MEREÇO⑳f0. ⑳N
+768|⑳f2.ISTO⑳f0.!!!
+769|RESPONDAAA!!! ⑳N
+770|ZEROOO!!!
+771|⑳f2.POR QUÊÊÊÊÊ⑳f0.?!!
+772|⑳f2.POR QUÊÊÊÊÊ⑳f0.?!!
+773|ZEROOO!!! ⑳N
+774|⑳f2.ZEROOO!!!⑳f0.
+775|⑳f2.ZEEEEEROOOOOOOOO!!!⑳f0. ⑳n
+776|...
+777|...
+778|...
+779|...
+780|Quanto tempo teria se passado depois daquilo...?
+781|Junpei continuava parado, atordoado, diante do incinerador.
+782|...
+783|...
+784|Lotus estava imóvel, com o rosto cor de chumbo, ^e Seven fitava um ponto do chão, com os olhos turvos.
+785|...
+786|Sem dizer nada, Junpei se virou, abriu a porta e entrou no corredor por onde tinham vindo.
+787|Ei! Espera, Junpei!
+788|Junpei-kun! Aonde você vai?!
+789|As duas vozes o alcançaram pelas costas... ^Junpei parou e respondeu:
+790|Esperem aqui. Vou buscar a June e o Santa.
+791|Buscar...
+792|...mas como...?
+793|Não importa. Vocês só fiquem quietos aí e esperem. ...Entenderam?
+794|...
+795|...
+796|Junpei voltou a andar.
+797|Olhando para trás, viu os dois ficando cada vez menores.
+798|Olhavam para ele, imóveis, como duas estátuas de sal.
+799|...
+800|Ele voltou a olhar para a frente e continuou andando.
+801|Já sabia aonde ir.
+802|O elevador que eu vi agora há pouco, no fim do corredor lateral...
+803|Se eu conseguir fazer ele funcionar, quem sabe...
+804|...
+805|Não demorou... e ele chegou lá.
+806|Ao lado da porta, havia um botão triangular.
+807|Funciona, por favor...
+808|Ele o apertou, e a porta se abriu para os dois lados, com um chiado hidráulico.
+809|...Isso.
+811|O elevador o levou até a enfermaria.
+812|June! Santa!
+813|Chamando por eles, Junpei foi até o centro da sala.
+815|Olhou em volta, mas os dois não estavam lá.
+816|Tsc... Merda...!
+817|Aonde é que eles foram...?!
+818|Junpei saiu da enfermaria.
+819|Não tinha jeito... ^O negócio era procurar os dois...
+820|No seu peito, ainda girava um sentimento sombrio.
+821|Sem conseguir se livrar dele...
+822|...Junpei deu mais um passo, como se arrastasse um bloco de chumbo.
+823|...
+824|...
+825|O lugar aonde ele acabou chegando... foi a capela.
+826|Assim que entrou, ele a viu.
+827|No centro, sobre o tapete carmesim...
+829|June!!
+830|Não, aquele apelido já não importava mais!!
+831|Akane... ^Akane... ^Akane...
+832|Akane!!!
+833|Junpei gritou com força e disparou.
+834|Rápido como uma bala, correu até Akane.
+835|A... Akane...
+836|Parou diante dela.
+837|Naquele instante... algo gelado lhe roçou o peito por dentro.
+838|A pior das possibilidades tinha lhe passado pela cabeça.
+839|Não me diga que... Não... Não pode ser...
+840|Com medo, foi se aproximando.
+841|Olhando para as costas dela, viu que os seus ombros subiam e desciam, bem de leve.
+842|Assim que confirmou isso, Junpei se mexeu.
+843|Akane!!
+844|Gritou o nome dela e a ergueu nos braços.
+845|Akane!! Akane!! Aguenta firme!!
+846|Junpei... kun...
+847|O rosto sem uma gota de sangue... ^Os lábios, ressecados...
+848|Os olhos vazios e turvos pareciam olhar para Junpei, mas não viam nada.
+849|Junpei passou o braço em volta das costas dela.
+850|...
+851|Estava fria... ^Akane estava gelada.
+853|Talvez fosse impressão, mas ela parecia estar desaparecendo...
+854|Uma angústia crescente agitava com violência o peito de Junpei.
+855|Ah... Akane... Akane...
+856|O que foi que aconteceu com você...?
+857|Por que você... está assim...?
+858|Junpei-kun... Me desculpa...
+859|A voz saiu fina como um fio.
+860|Eu acho... que não vou... conseguir...
+861|Do que você está falando?! Eu não vou deixar você morrer! Eu vou te salvar, juro!
+862|Obrigada... Junpei-kun...
+863|Obrigada... por tudo... de verdade...
+864|Eu fui... feliz...
+865|Por ter te encontrado... mais uma vez... Junpei-kun...
+866|Eu fiquei... muito... muito feliz...
+867|Sua boba! Que uma vez, o quê?! A gente vai se encontrar mais duas, três, quantas vezes você quiser!
+868|Então... por favor, aguenta firme, Akane!
+869|Junpei-kun... você sabia...?
+870|Eu... de você...
+871|Desde o primário... Sempre... Sempre, sempre...
+872|Os olhos dele arderam. ^Sem aguentar mais, Junpei deixou as lágrimas caírem.
+873|O peito também ardia. ^Parecia em chamas. ^Era como se uma brasa fosse consumi-lo por inteiro.
+874|E, naquele momento...
+875|Fim de jogo.
+876|De repente... uma voz desceu do alto.
+878|Zero!
+879|S-Seu desgraçado! Onde é que você está escondido?!
+880|Junpei berrou para o teto.
+881|Aqui. Estou aqui. Eu sempre estive ao seu lado.
+882|Para de falar coisa sem sentido!
+883|De todo modo... vou dizer mais uma vez.
+884|Fim de jogo. Este jogo acabou.
+885|Não, ainda não!! Eu não vou deixar acabar!!
+886|Eu vou levar a Akane e escapar daqui!!
+887|Não adianta. É impossível.
+888|Por quê...?!
+889|Porque você errou o caminho.
+890|O caminho...?
+891|Sim, o caminho.
+892|No entanto, esse era um caminho que não podia ser evitado. Desista.
+893|Onde há luz, há sombra. Onde não há sombra, não há luz. ...É isso.
+894|D-Do que é que você está falando esse tempo todo?!
+895|Seja como for, o perdedor já está decidido.
+896|Eu já disse, eu ainda não perdi--!
+897|Não. Não se engane.
+898|Quem perdeu não foi você.
+899|Fui... eu.
+900|O q-- O quê...?!
+901|E, logo depois...
+902|...atrás dele, ouviu-se uma porta se fechar.
+903|Ele se virou. ^Não havia ninguém.
+904|Será que... era o Zero?!
+905|Akane, espera aqui! Eu já volto!
+906|...
+907|De leve... ^Akane fez que sim.
+908|Junpei a deixou ali e correu para a porta.
+909|Abriu-a e saiu.
+910|Olhou ao redor. ^Não havia ninguém.
+911|Em nenhuma das direções do corredor, nada se mexia.
+912|Merda--! Aonde é que ele foi?!
+913|Então, por enquanto, a Akane...
+914|Ele desistiu e voltou para a capela.
+916|...
+917|...
+918|A... Akane...?
+919|Não estava... ^Akane não estava em lugar nenhum.
+920|Até um instante antes, ela estava deitada bem ali...
+921|E, de repente, tinha desaparecido.
+922|N-Não...
+923|Por quê...? Como...?
+924|Onde ela está...?
+925|Akane... ⑳N
+926|Akane... ⑳N
+927|Akane...
+928|AKANEEEEEEEE!!!
+929|Junpei soltou um rugido que parecia atravessar o céu.
+930|Gritou com fúria, como se a garganta fosse sangrar.
+931|Mas... ^não houve resposta...
+932|O grito que ele lançou ao alto foi engolido pelo silêncio frio e desapareceu.
+933|...?
+934|E então, um cheiro chegou ao seu nariz.
+935|Era um cheiro sinistro, que ele já tinha sentido antes.
+936|Isto... é...
+937|O cheiro... da fumaça... branca...
+939|A consciência de Junpei afundou num lodo profundo, muito profundo.

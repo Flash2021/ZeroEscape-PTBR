@@ -1,0 +1,320 @@
+4|Ten|Looks like you managed to trust me.|どうやら、わしを信用してくれたようじゃな。
+5|Sig|Well, it seems like I made the right choice.|あんたも、約束通り【協力】を選んでくれたんだな。
+6|Ten|Only did what I said I would.|わしは約束を破るようなことはせん。
+7|Sig|You really helped me out.|助かったよ。
+8|Sig|Thanks.|感謝する。
+9|Ten|I could say the same thing.|お互い様じゃ。
+10|Ten|No need for thanks.|礼など言うな。
+11|nov|The corner of his mouth twitched into a grin.|天明寺がニヤリとくちもとをゆるめる。
+12|nov|I felt myself smile a little in response.|それを見て、俺も釣られて頬をほころばせた。
+14|nov|Clover, on the other hand, looked less than pleased.|四葉だけは不満気な顔つきを見せていて……。
+15|Clo|That was a bad choice, Sigma.|シグマ、もったいないことしたね。
+16|Clo|And after I'd told you I'd listen to anything you said...|せっかく言うこと、聞いてあげようと思ったのに……。
+19|Clo|Ah well. Whatever.|まっ、いいけど。
+20|nov|She sighed heavily, shot me one last annoyed look, and stalked off.|深くため息をつく四葉……。
+22|nov|Across the room, Dio and Phi were already confronting one another over their own results.|一方、ファイとディオのところでは……。
+23|Phi|You tried to kill me and Luna.|なるほど、そういうことか……。
+24|Phi|Can't say I'm surprised.|ディオ、おまえは私とルナを殺そうとしたわけだ。
+25|Dio|Oh don't give me that.|バカ。
+26|Dio|You knew exactly what I was doing.|勘違いすんな。
+27|Dio|I knew you weren't stupid enough to pick "ally."|どうせおまえらは【裏切り】を選ぶだろうと思ったんだよ。
+28|Dio|You'd defend yourself with "betray," just like I would...|だから自衛のために、こっちも【裏切り】に……。
+29|Dio|Wait...|って、あれ？
+30|Dio|Where's Luna?|ルナはどこだ？
+31|Phi|In the infirmary, looking after Quark.|医務室でクォークのことを看ている。
+32|Dio|Is that where Alice went too?|じゃあ、アリスも……？
+33|Phi|Alice?|アリス？
+34|Phi|No, she went into one of the AB Rooms with K...|アリスなら、Ｋと一緒にＡＢルームに入ったはずだが……。
+35|K|Yes, we did indeed enter together.|ええ、確かに入りましたよ、一緒に。
+36|K|When the doors opened, however, she left—somewhat unsteadily—in the direction of the cyan door.|しかし部屋から出たとたん、アリスさんはふらふらと【水色の扉】のほうへと近づいて行って……。
+37|Phi|She left the warehouse?|倉庫を出て行ったのか？
+38|K|Indeed.|はい。
+39|Dio|Without even checking the results?|結果も確かめずに？
+41|K|There was little reason to check them.|もっとも我々に関しては、結果など見るまでもなかったのですが……。
+42|Phi|Yeah. It's not like Quark was going to betray you.|クォークの投票先は【協力】で確定していたからな。
+44|Dio|And you two still choose "ally"?|にもかかわらず、おまえとアリスは【協力】を選んだわけだ。
+45|Dio|Man...|ふっ……。
+46|Dio|What a pair of bleeding hearts.|お人好しもいいところだな。
+47|K|If you say so.|どうとでも言ってください。
+48|K|Being mocked for my compassion is a small price to pay for retaining my humanity.|人の道を踏みはずすぐらいなら、嘲笑されたほうが遥かにマシです。
+49|Clo|Where did Alice run off to...?|アリス……どこ行っちゃったんだろう……。
+50|K|While we were in the AB Room, she mentioned being quite tired.|ＡＢルームの中で、しきりに疲れたとおっしゃっていました。
+51|K|Perhaps she went to one of the cabins to rest?|おそらく、キャビンのどこかで休まれているのでは？
+52|Clo|Oh. Well, I guess that would make sense...|だと……いいんだけど……。
+53|nov|An ominous rumble filled the warehouse.|重々しい金属音が鳴り響いたのは、それからまもなくのことだった。
+59|Sig|We can open the gates as many times as we want?|ゲートを無限に開放できる。
+60|Sig|Hmm...|ということはつまり……。
+61|K|That means the star keys can be used to play the AB Game any number of times.|【星のカードキー】を使えば、何度でもＡＢゲームができる。
+62|K|If I understood that announcement correctly, that is.|おそらく、そういうことではないかと……。
+65|Dio|Hey, didn't Zero Jr. say something about this?|なあ、そういやゼロ兎がこんなことを言ってなかったか？
+68|Sig|Yeah, he did.|ああ、確かに言ってたな。
+69|Sig|Can you guys all show me your bracelets?|なあみんな、バングルを見せてくれないか？
+70|Sig|I want to see what all our colors and groups are this time.|色と種類を確かめておきたいんだ。
+71|nov|Within moments a series of wrists were extended for me to examine.|俺の言葉にしたがって、みんながバングルを突き出して見せる。
+74|Sig|It looks like all the colors are...weird.|今回は全員、色が違うのか？
+75|Sig|Clover's a cyan pair, and Phi's a magenta pair, but...Tenmyouji's a yellow pair.|四葉は【水色のペア】で、ファイは【紫色のペア】……天明寺は【黄色のペア】になってるな。
+76|Ten|The three solos are red, green, and blue.|ソロバンの３人は――【赤・青・緑】の３色で分かれておるな。
+77|Ten|K's red, Dio's green, and you're blue.|Ｋは【赤】……ディオは【緑】で、シグマは【青】になっておる。
+78|Sig|Then how are we supposed to group up for the Chromatic Doors?|すると、次回の組み合わせはどうなるんだ？
+79|Sig|I think they're gonna be white this time...|次に開かれるＣＤは【白の扉】だと思うんだが……。
+80|K|Ah yes, Dio told me about them.|ああ、それなら聞きました。
+81|K|Very interesting.|ディオさんから……。
+82|Dio|Yeah.|うむ。
+83|Dio|They're white, all of 'em.|確かに教えてやったぞ。
+84|Dio|I had a good look while I was waiting for Sigma to show up down in the warehouse.|この倉庫でシグマたちを待ってるあいだにな。
+85|Sig|You should have seen them then too, Phi.|ってことは、さっきディオと同じチームだったファイも。
+86|Phi|Yeah, I did.|ああ、見たよ。
+87|Phi|You're talking about the doors in the floor B warehouse, right?|Ｂ階の倉庫にあった、あの扉のことだろう？
+88|Sig|Yeah. So, lay it on us.|じゃあ教えてくれ。
+89|Sig|How are the groups going to shake out this time?|組み合わせはどうなる？
+90|nov|Phi nodded and began to explain.|ファイは軽くうなずくと、次の組み合わせについて教えてくれた。
+92|nov|Tenmyouji (yellow) and me (blue) would form one group.|【黄ペアの天明寺】と【青ソロの『俺』】が組んで/【白の扉】を開く。
+93|nov|Phi (magenta) and Dio (green) would form another group.|【紫ペアのファイ】と【緑ソロのディオ】が組んで/【白の扉】を開く。
+94|nov|Clover (cyan) and K (red) would form the third.|【水ペアの 四葉 】と【赤ソロのＫ】が組んで/【白の扉】を開く。
+95|Dio|...Huh?|あ？
+96|Dio|Wait, you mean there's only one option?|次は【パターンＡ】だけなのか？
+97|Phi|Yeah.|そうだ。
+98|Phi|There's no other way we can group up to make white.|【白の第２扉】を開くには、この組み合わせ以外はありえない。
+99|Phi|Alice, Luna, and Quark aren't here to show us their bracelets, so we don't know for sure what their colors are.|ちなみに、アリス、ルナ、クォークはこの場にはいないから、誰がどの色なのかは不明だ。
+100|Phi|But it's pretty clear they'll all be pairs, since none of the pairs here have a partner.|だが、現在判明しているペアバンの３名――そのいずれかのパートナーになることは間違いないだろう。
+101|Sig|So they'll be yellow, magenta, and cyan, right?|つまり【黄ペア】か【紫ペア】か【水ペア】のうちの、どれかになるってことだな？
+103|Dio|All right, what now?|で……これからどうするよ？
+104|Dio|We've got plenty of time until those white doors open.|【白の第１扉】が開放されるまでには、まだだいぶ時間があるぜ？
+105|Sig|Yeah, about an hour it looks like.|およそ１時間、か……。
+108|Clo|I'm gonna go find Alice!|私、アリスを探してくる！
+109|Phi|Of course.|そうか。
+110|Phi|I'll come with you, then.|では私も付き合おう。
+111|nov|Clover gave her a shrug, and the two of them headed out through the cyan door.|四葉とファイはそう言って【水色の扉】から倉庫を出ていった。
+112|Ten|Do I really need to say it?|わしは……言うまでもなかろう。
+113|Sig|The infirmary, right?|医務室に行くんだな？
+114|Sig|You're going to go check on Quark.|クォークの様子を見に……。
+115|Ten|Yeah.|うむ。
+116|nov|He gave me a nod, and trotted out through the yellow door.|天明寺はうなずいて【黄色の扉】へ……。
+117|nov|That left only three of us: Dio, K, and myself.|残るは俺を含めて３人……。
+118|Sig|What are you guys going to do?|ディオとＫはどうするんだ？
+119|Dio|Hmm... Yeah... I think I'm gonna head over to the lounge and have a drink.|俺は……そうだな……ラウンジにでも行って、一杯引っかけてくるかな。
+120|Dio|You wanna tag along, K?|Ｋ、おまえも行くか？
+121|K|Are you making fun of me?|からかっているのですか？
+122|K|I find it rather hard to drink with this mask on.|私はこの仮面を脱がない限り……。
+123|Dio|Oh, right, of course. My bad.|ああ、そうだったな、わりぃわりぃ。
+125|Dio|Well, I'm out. Later!|んじゃ、俺は失礼させてもらうぜ。
+126|nov|With a lazy wave of his hand, Dio slouched off toward the magenta door.|軽く片手をあげて、ディオが【紫色の扉】へと向かう。
+127|nov|It took me a moment to realize K was following him.|ところがなぜか、Ｋがすぐにその後を追い……。
+128|Dio|Hey, what is this? You following me?|おい、なんでついてくんだよ？
+129|K|No, you must be mistaken.|勘違いしないでください。
+130|K|I hope to investigate floor B further.|私はただＢ階を調べに行くだけです。
+131|K|There are still several rooms I haven't visited.|他のみなさんが入った部屋が気になるので……。
+132|Dio|Okay, okay, you don't have to tell me your life story.|ああ、わかったわかった。
+133|Dio|See ya.|勝手にしろ。
+134|nov|Their conversation ended as they reached the door and stepped through it.|そんなやり取りを交わしながら……ふたりも倉庫を出ていった。
+138|Sig|What should _I_ do?|俺はどうするかな……。
+140|Sig|...Of course!|そうだ……！
+141|Sig|I need to get the rest of that story out of Tenmyouji!|天明寺から話の続きを聞かないと！
+142|nov|The words were scarcely out of my mouth before I set off at a dead run down the hallway and toward the infirmary.|声を放つと同時にフロアを蹴った。
+144|sem|(Huh? There's nobody here...)|（ん？誰もいないのか……？）
+145|nov|The room was completely empty.|室内に人影はなかった。
+146|nov|I edged forward and peeked around the partition...|ついたての向こうをのぞき込んでみる。
+148|nov|There he was.|いた……。
+149|nov|Tenmyouji.|天明寺だ……。
+150|nov|He was standing next to Quark, apparently oblivious to my presence, looking down at something in his hand.|天明寺はクォークのかたわらにたたずみ、手もとのなにかに視線を落としていた。
+151|sem|(A...picture...?)|（【写真】……か？）
+152|nov|I must have made some small noise, because he suddenly looked up, saw me, and hastily shoved the photo back into his pocket.|と、そのとき、俺の気配にようやく気づいたのか、天明寺はハッと顔をあげて、あわてふためくように写真をポケットにねじ込んだ。
+153|Sig|What was that...?|なに見てたんだよ……？
+155|Sig|It was a photo of something, right?|写真だろ？
+156|Sig|Was it yours?|あんたのか？
+157|Ten|Forget it.|うるさい。
+158|Ten|It's got nothing to do with you.|おまえさんには関係のないことじゃ。
+159|Sig|But all of the stuff we had with us when we got grabbed was taken away...|所持品は根こそぎ奪われたって言ってたのに……。
+160|Sig|Why were you hiding it?|なんで隠してたんだよ？
+161|Ten|Why should I tell all of you about one measly photo?|写真１枚ごとき、わざわざ申告するまでもなかろう。
+166|Sig|Um, anyway, where's Luna?|ところで、ルナは……？
+167|Ten|I asked her to leave.|出て行ってもらった。
+168|Ten|I wanted to be alone with Quark for a bit.|しばらくクォークとふたりきりにさせてもらいたいと頼んでな。
+169|Ten|So. Why're you here?|で、おまえさんはなにしに来たんじゃ？
+170|Sig|I wanted to hear the rest.|話の続きを聞かせてもらおうと思ってな。
+171|Ten|The rest of what?|続き……？
+172|Ten|What the hell are you talking about?|なんのことじゃ？
+173|Sig|I'm talking about that simulated manned mission to Mars.|火星の有人探査を目的としたシミュレーション実験施設。
+174|Sig|We heard that recording about it.|そこで起こった事件についての話だよ。
+175|Ten|I don't have any idea what you're talking about.|知らんなぁ……。
+176|Ten|I'm getting old. Memory's not what it used to be.|記憶にない。
+177|Ten|I seem to be forgetting a lot of stuff lately...|最近、物忘れがひどくてのぉ……。
+178|Sig|Hey! Nice try pal, but you're not getting away with it this time!|おいおい、とぼけんなよ！
+179|Sig|You remember something, all right! You remember so much you told me it'd take way more than 10 minutes to tell it all!|10分足らずじゃ伝え切れない話があるって言ってただろうが！
+184|Ten|You really sure you want to know?|本当に……知りたいのか？
+186|Ten|Maybe I'll tell you, and then you'll regret it. Maybe you'll wish you'd kept your fool mouth shut.|もしかしたら、聞かなければよかったと思って、後悔することになるかもしれんぞ。
+187|Ten|Just think about all the hopes you've got for the future, and all the happy memories of your past.|おまえさんが夢見てきた将来の希望が、これまでに積み重ねてきた過去の想い出が、
+188|Ten|What if what I have to tell you makes everything you've ever believed ring hollow, and the whole world just crumbles around you?|すべてガラガラと音を立てて崩れ去っていくことになるかもしれん。
+189|Ten|You sure you want that?|それでもかまわんのか？
+190|Sig|H-Hey, c'mon, you don't need to threaten me...|お、おい、脅かすなよ……。
+191|Ten|This isn't a threat.|これは脅しではない。
+192|Ten|I'm being honest here.|本気で言っておるのじゃ。
+193|Ten|Are you really, truly prepared?|おまえさんに、その覚悟があるのかと聞いておる。
+194|Sig|W-Well, of course—|そ、それは……もちろん―――
+195|nov|I never got the chance to say "I am."|『ある！』
+197|nov|Before I could, Phi exploded into the room, her face a mixture of anxiety and fear.|ファイが血相を変えて、室内へと転がり込んできたのだ。
+198|Phi|Good!|よかった！
+199|Phi|There you are!|ここにいたんだな！
+200|Sig|D-Did something happen?|ど、どうかしたのか……？
+201|Phi|Alice...|アリスが……。
+202|Phi|Alice is...|アリスが…………。
+205|Phi|Look, just come with me, all right!?|とにかく、一緒に来てくれ！
+206|Phi|She's in the number 2 cabin!|キャビンの２号室だ！
+207|nov|Without waiting for a response, Phi spun around and ran back out of the room.|言い残して、ファイが部屋を飛び出していく。
+208|nov|Tenmyouji and I exchanged a quick, confused look, then leapt up and took off after her.|俺と天明寺は顔を見あわせてうなずき、すぐに彼女のあとを追い駆けた。
+209|Sig|A-Alice!|ア――アリス！！
+210|nov|The first thing I saw when I stepped through the door was the blossom of red on her chest.|扉を開くと同時に目に飛び込んできたのは、胸を真っ赤に染めたアリスの姿だった。
+211|nov|It felt as if I'd walked straight into a brick wall.|頭の中が凍りつく。
+212|nov|I stopped short, my body refusing to move.|首筋が固まり、脊髄が震え、両足の感覚を完全に失って、俺はその場でふらりとよろめいた。
+213|Sig|No...|なぜだ……。
+214|Sig|Why did this happen...?|どうして……こんなことに……。
+215|nov|I forced one shaking foot forward, then the next.|小さくつぶやいて、最初のひと足を踏み出す。
+216|nov|My legs began to buckle, and I put a hand against the wall to steady myself as my heart thundered in my chest.|よたよたとぎこちない足取りで前に進みながら、俺は胸に手を添えてゆっくりと呼吸を整えた。
+217|sem|(Calm down... Calm down...)|（落ち着け……落ち着け……）
+218|sem|(This looks pretty bad, but you don't actually _know_ anything yet...)|（まだ……そうと決まったわけじゃないだろ……？）
+219|sem|(Yeah, that's right...)|（そうだよ……そうだ……）
+220|sem|(Maybe it's not too late!)|（まだ……間に合うかも……）
+221|sem|(Maybe we can still save her!)|（助かるかもしれないじゃないか！）
+222|nov|Then at last I pressed my fingers to her neck, and those hopes were dashed.|しかしその期待は、たちまちにして裏切られることになった。
+226|nov|No pulse.|脈はなかった。
+227|nov|Clearly she wasn't breathing either.|当然のごとく息もしていない。
+228|nov|Her pupils had dilated hideously, making her face seem somehow inhuman.|瞳孔は丸くくり抜かれたように開き切っていて、とても人のものとは思えなかった。
+229|Sig|No...|嘘だ……。
+230|Sig|No, it's not true...|嘘だろ……。
+231|Sig|Why...?|どうして……。
+232|nov|Then I noticed it. All the blood must have distracted me, but now I saw that there was a scalpel buried in her chest.|彼女の胸にはメスが突き刺さっていた。
+233|nov|Judging by the position of its handle, she had been stabbed through the heart.|位置から考えて、心臓をひと突きされたものと思われる。
+234|nov|I felt a sympathetic twinge of pain in my own chest, and my stomach lurched.|胸の底がキリキリと痛んだ。
+235|nov|Bile and hopelessness rose up in my throat.|やる瀬ない想いが込み上げてきて、俺の喉元を熱く焦がした。
+236|nov|I stood, hands balled tightly into white-knuckled fists, and took a deep breath.|俺は拳を握りしめて立ち上がると、大きく息を吸い込んで振り向いた。
+237|nov|All around the room were the rest of the Nonary Game's participants, except, of course, for Quark.|おそらくファイが声をかけて集めたのだろう、室内にはすでにクォークを除く全員の姿があった。
+238|nov|I wanted to ask which one of them had killed her.|『誰が殺ったんだ？』
+239|nov|Even if it _had_ been one of them, though, there was no way they'd answer.|などと問いかけたところで、正直に名乗り出る者などいるはずもなく……。
+240|nov|All I could do was stare at each one of them in turn, asking myself, "Is this person a murderer?"|俺はただ集まった６人の顔を、順番に睨めつけることしかできなかった。
+241|nov|The looks they traded with one another suggested that I wasn't the only person wondering if they were standing next to a killer.|他の者たちも疑心暗鬼に陥っている様子。
+243|nov|An unsettling silence filled the room.|居心地の悪い沈黙が、降り積もるように満ちていく。
+244|nov|Clover was the first to speak.|そんな中、まず最初に口火を切ったのは四葉だった。
+245|Clo|Who...who did this...?|殺ったのは……誰……？
+252|Clo|Say something! Answer me!|なんで黙ってるのよ！答えなさいよ！
+253|Lun|P-Please Clover, calm down!|お、落ち着いてください、四葉さん……！
+254|Lun|We don't even know if she was killed...|まだ殺されたと決まったわけじゃ……。
+255|Clo|Then what happened?!|じゃあ、なんだって言うのよ！
+256|Clo|An accident!?|事故死！？
+257|Clo|You think a scalpel just dropped from the ceiling and stabbed her?!|天井からメスが降って来て突き刺さったとでも言うの！？
+258|Dio|Cool it, kid...|落ち着け、四葉……。
+259|Clo|You did it, didn't you!|ディオ、あんたが殺ったのね！
+260|Dio|Are you nuts?|バカなことを言うな……。
+261|Clo|Then who did it?! Who killed her!?|だったら、誰がアリスを殺したのよ！
+262|K|Clover, even if we assume that she was murdered, that doesn't necessarily mean the killer was one of us, does it?|四葉さん、仮に殺害されたのだとしても、私たちの中に犯人がいるとは限らないでしょう？
+263|Clo|Wait a minute... You went into the AB Room with Alice during the last round, didn't you?|Ｋ……そういえば、さっきのラウンドで、アリスと一緒にＡＢルームに入ったよね？
+264|Clo|Something happened in there, didn't it?|中でなにかあったんじゃないの？
+265|K|No, nothing happened...|なにもありませんよ……。
+267|Clo|There's no way Alice would just run off like that! She wouldn't leave me! Something _happened_!|なにもないのに、アリスが突然、私の前から姿を消すなんてありえないよ！
+268|Clo|If she was going to leave she'd _tell_ me!|倉庫を出て行くなら、私にひと声かけてから行くはず！
+269|Clo|She...she...|なのに……。
+272|Phi|Hey, Clover...|なあ、四葉……。
+273|Phi|Don't you think just assuming Alice was murdered is jumping the gun a little bit?|さっきルナも言っていたが、まだアリスが殺害されたと断定するのは早いのではないか？
+274|Clo|How can you look at her and say that?!|この死体の様子を見て、よくそんなことが言えるよね！？
+275|Clo|Scalpels don't just stab people all by themselves!|どう考えたって、殺されたに決まってるじゃない！
+278|Clo|Oh, I see...I see...|ああ、そっかそっか……。
+279|Clo|I get it now.|そういうことか。
+280|Clo|You're all in on it, aren't you?|みんな、グルになってるんでしょ？
+281|Clo|It wasn't just one killer...it was _six_!|６人全員でアリスを殺したんだ。
+282|Clo|No wonder you're so anxious to say this wasn't a murder!|だからそんなふうに、他殺じゃないとかなんとかって。
+283|Ten|Clover, please, just settle down.|四葉、いい加減にせんか。
+284|Clo|Hmph.|ふんっ。
+285|Clo|Fine.|わかったよ。
+286|Clo|Show me some proof, then.|だったら殺されたんじゃないっていう証拠、見せてもらえる？
+287|Clo|Prove to me in 10 seconds that you didn't murder my friend—|10秒以内に見せてくれなかったら、私はあんたたちを、
+288|Clo|Or I'm going to kill every last one of you bastards!|ここにいる全員を――皆殺しにしてやるから！
+289|Clo|You're all going to die just like she did!|アリスの胸に突き刺さってるメスを引き抜いてね！
+290|Sig|H-Hey, hold on a minute!|おい、ちょっと待てよ、四葉……！
+291|Clo|Nine! Eight! Seven!|９……８……７……。
+292|Lun|Clover!|四葉さん！
+293|Clo|Six! Five! Four!|６……５……４……。
+294|Phi|Clover!|四葉！
+295|Clo|Three! Two! One...!|３……２……１……。
+296|nov|"Those infected by Radical-6 eventually develop a powerful urge to commit suicide."|『ラジカル６は感染者の自殺衝動を喚起する』
+299|nov|Suddenly, Clover moved.|瞬間、四葉の体が動いた。
+300|nov|I leapt forward and clamped my hand around her wrist.|俺はとっさにその手首をつかんで引き止めた。
+301|Clo|What are you doing?!|なにすんのよ！
+302|Sig|Clover, listen to me!|四葉、聞いてくれ！
+303|Sig|Alice wasn't killed!|アリスは殺されたんじゃない！
+304|Sig|Nobody murdered her!|殺されたんじゃなくて、おそらく―――
+305|Sig|She...she took her own life.|自ら命を……絶ったんだ。
+306|Clo|Wh-What...? No...|な、なに言ってるの……？
+307|Clo|No, there's no way she'd do that!|アリスが自殺なんてするはずないじゃない！
+308|Sig|It's true!|本当なんだ！
+309|Sig|She stabbed herself in the heart with the scalpel!|アリスは自分で自分の心臓にメスを突き刺したんだよ！
+310|Clo|All right, where'd she get the scalpel then?!|メスなんて、いつ、どこで手に入れたって言うのよ！
+312|Lun|Um, I did hear someone come into the infirmary right after the AB Game ended...|そういえばＡＢゲームが終わったあと、誰かが医務室に。
+313|Ten|Was that before I showed up?|それは、わしが訪れる前のことか？
+315|Lun|I got up to see who it was, but they were already gone.|でも姿を確認する前に、その人はすぐに部屋を出て行ってしまって……。
+316|Lun|It could have been Alice...|いま思えば、あれがアリスさんだったのかも……。
+317|Sig|So she could have taken the scalpel then.|アリスはそのときにメスを入手したってわけだな？
+318|Lun|Yes, I think so.|可能性は高いと思います。
+319|Clo|You're lying!|嘘だよ！
+320|Clo|This is all a lie! It has to be!|嘘に決まってる！
+321|Sig|It's not.|嘘じゃない。
+322|Sig|It's the truth.|おそらく本当のことだ。
+323|Clo|Then why did she do it?|だったら動機はなに！？
+324|Clo|Why would Alice kill herself?!|どうしてアリスは自殺なんか！
+325|Sig|She...she probably didn't have a reason.|動機は……たぶん……ないんだ。
+326|Clo|Wh-What...?|な、なによ、それ……。
+327|Sig|She'd been infected with Radical-6.|すべてはラジカル６のせいなんだよ。
+328|Sig|That's what killed her.|アリスはあのウイルスの感染者だったんだ。
+329|Clo|But you just said she killed herself!|ウイルスと自殺になんの関係があるのよ！
+330|Clo|Just tell me the truth!|デタラメ言わないで！
+331|Sig|I am!|デタラメなんかじゃない！
+332|Clo|Then prove it!|だったら証拠を早く見せてよ……！さっきから言ってるでしょ！
+333|Clo|Your ten seconds ran out a long time ago, so if you don't have any proof—!|10秒はとっくに経ったんだから、証拠がないなら私はみんなを――！
+334|Sig|I do!|ある！
+336|Sig|I have proof.|証拠なら……ある。
+339|Sig|There was a journal in the lab, wasn't there, K?|Ｋ、バイオラボに日記帳があっただろう？
+340|Sig|Show it to me.|見せてくれ。
+341|K|A...journal?|日記帳……ですか？
+342|Sig|It would have been in the safe.|金庫の中に入ってたはずだ。
+343|K|Ah, well, Alice would have it then.|ああ、それなら……アリスさんが持っているはずです。
+344|Sig|Phi, can you...? I don't feel right touching a dead woman's body.|ファイ、女性の遺体だ。
+345|Sig|Could you take a look?|悪いがおまえが調べてくれ。
+346|Phi|Sure.|わかった。
+347|nov|Her hands barely shook as she quickly searched through Alice's clothing.|ファイはひとことだけそう言って、アリスの服を丹念にまさぐった。
+348|nov|It was only seconds before she stopped.|するとほどなく、ファイの手が止まった。
+349|nov|Slowly and carefully she drew something out.|腰のあたりに添えられていた手が、ゆっくりと引き抜かれる。
+351|nov|There it was.|当たりだ。
+352|nov|The journal.|例の日記帳だった。
+353|nov|Phi turned to hand it to me, but I shook my head.|ファイは俺のほうに向かってそれを差し出したが、俺は小さく首を振ってこう頼んだ。
+354|Sig|You read it.|ファイ、おまえが読んでくれ。
+355|Sig|It's in Latin. I can't make heads or tails of it.|書いてある文章はラテン語なんだ。
+357|nov|She cocked an eyebrow at me and flipped the small book open.|それを確かめるようにファイがページをめくる。
+358|nov|When she looked back up at me it was with both suspicion and surprise.|ひと通りざっと眺めてから、ファイは言った。
+359|Phi|Yeah, it is Latin.|確かに……ラテン語だな。
+360|Phi|But translating this is impossible.|だが、これを解読するのは至難の業だぞ？
+361|Phi|It's full of words I've never heard before, I can barely understand any of this...|専門用語だらけで、なにが書いてあるのかさっぱり……。
+362|Sig|Page 216.|216ページだ。
+363|Phi|Huh?|え……？
+364|Sig|Turn to page 216.|216ページを開いてくれ。
+365|Sig|You should be able to read that one.|そこならおまえにも読めるはず。
+366|nov|Phi's frown deepened, but she did as I'd suggested.|ファイは怪訝そうな表情を浮かべながらも、俺の指示どおり目的のページを開いた。
+367|nov|I watched her eyes quickly scan the page before looking up at me with renewed suspicion.|そのページの上に素早く視線を走らせるファイ……。
+369|Phi|Yeah, I can read this page.|どうしてわかった？
+370|Phi|How did you know?|このページなら私も読めるって。
+372|Phi|No, wait, how did you even know there was a journal in the lab?|いや、そもそもその前に、バイオラボに日記帳があると知っていたのはなぜだ？
+377|Sig|I just..._knew_...|ただ……なんとなく……。
+378|Phi|You "just knew"? C'mon—|なんとなくって、おまえ――！
+379|Sig|Look, just read it, okay?!|いいからそのページを読むんだ！
+380|Sig|Clover wants to hear what it has to say!|四葉だって聞きたがってる！
+381|Sig|Right?!|そうだろう！？
+382|Clo|U-Uh, yeah...|……え、あ、うん……。
+385|Phi|Right.|わかった。
+386|Phi|Give me a moment to look it over.|それじゃあ、訳していくぞ。
+387|nov|After a few moments of whispering to herself in Latin, Phi began to translate, paraphrasing the contents of the journal.|ファイはそう言って、ページに記されていた内容を丁寧に翻訳しながら読み上げていった。
+389|nov|Radical-6 reduces the processing speed of the brain by a factor of the root of one sixth.|・ラジカル６に感染した者の思考速度は、/通常時の【ルート６分の１】にまで低下する。
+390|nov|One of the symptoms of Radical-6 infection is an overwhelming urge to commit suicide.|・ラジカル６は他にも【感染者の自殺衝動を喚起する】/という特徴を持っている。
+391|nov|Research has shown that it would probably respond to the right sort of anti-viral medication, but no one has been able to develop one yet.|・治療するためには抗ウイルス薬の投与が必要だが、/いまだその薬の開発には成功していない。
+392|nov|Nearby towns are filled with the corpses of people who took their own lives.|・今、街は自殺をした者たちの屍であふれ返っている。
+393|nov|The uninfected have only barely managed to survive, and have been sent into underground shelters supervised by the government.|・かろうじて生き残った非感染者たちは、/政府の用意した地下シェルターへと収容された。
+395|Phi|"Oh Lord, please...|『ああ、神よ……。
+396|Phi|Let their future be a bright one..."|願わくば、彼らの未来に光のあらんことを……』
+397|nov|Phi shut the journal with a soft slap.|その結びの１行を読み上げて、ファイは日記帳をぱたりと閉じた。
+398|nov|A sickly silence drifted through the room.|重苦しい沈黙があたりに満ちていく。

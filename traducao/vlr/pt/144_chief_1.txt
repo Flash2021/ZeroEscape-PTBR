@@ -1,0 +1,326 @@
+341|Escute, Sigma-san, será que esses números não são a quantidade de livros?
+342|A quantidade... de livros?
+343|É.
+344|Quer dizer, acho que "BOOK 334" pode ser "arrume os livros nesta ordem: três, três e quatro"...
+345|Atrás dos cartões de visita tava escrito "BOOK 334", livro 334.
+346|O Quark falou que isso podia querer dizer "arrume os livros nesta ordem: três, três e quatro"...
+347|O que é isto...?
+348|Eu vi o que tinha dentro agora há pouco. Parece um porta-cartões.
+349|Porta-cartões...?
+350|É. ^Uma pasta cheia de cartões de visita, como o nome já diz.
+351|E atrás desses cartões tem uns desenhos que não dá para entender...
+352|Acho que, se a gente trocar os cartões de lugar, vai aparecer alguma pista.
+353|Hum. ^Enfim, vamos tentar...
+354|Acho que é assim...
+355|Então vamos ver a parte de trás dos cartões!
+356|Talvez os desenhos se juntem e formem alguma coisa que faça sentido...!
+357|Não dá... ^Não sei.
+358|Hum... ^Que problema...
+359|Sigma-san, aquelas folhas sobre os cartões de visita, que estavam no cofre... São elas a pista, não tem dúvida, né?
+360|Se é assim, o lugar dos cartões com nome de homem já está decidido...
+361|Que tal começar por eles?
+362|Sigma-san, o lugar dos cartões com nome de homem você já sabe, né?
+363|Então agora vamos pensar nas mulheres.
+364|Primeiro, a Carole. Naquelas folhas estava escrito que ela gosta de ficar onde mesmo?
+365|Na ponta esquerda... acho.
+366|Então a Carole fica embaixo do Bob ou embaixo do Tony, né?
+367|E onde é que a Ann quer ficar?
+368|Parece que perto do Bob.
+369|Então, se a Carole ficar embaixo do Bob, a Ann só pode ir para a direita dele.
+370|Mas e a Ellen...?
+371|Parece que ela quer ficar mais acima do que a Ann.
+372|Então não tem como a Ann ficar à direita do Bob, né?
+373|Porque a direita do Bob é a linha mais alta de todas...
+374|Como não existe linha mais acima, a Ellen ia ficar sem lugar, né?
+375|Então...?
+376|Então só dá pra Ann ficar embaixo do Bob.
+377|E aí...?
+378|Aí a Carole fica embaixo do Tony, com certeza.
+379|É. ^Com isso, já decidimos o lugar de duas das seis.
+380|O resto é fácil, né?
+381|Sigma-san, onde mesmo que fica a Carole?
+382|Embaixo do Tony.
+383|E isso é do lado de quem?
+384|Do Michael...
+385|E onde é que a Kate quer ficar?
+386|Também do lado do Michael.
+387|Então qual é o lugar da Kate?
+388|Então ela fica à direita do Michael.
+389|Sigma-san, você lembra onde a Sophie quer ficar?
+390|Acho que era na ponta direita...
+391|Então a Sophie só pode ficar em cima do John ou embaixo do Ian, né?
+392|Mas embaixo do Ian também é à direita do Michael...
+393|Já tem gente lá. Esse lugar já é da Kate.
+394|Então...?
+395|Então só dá pra Sophie ficar em cima do John.
+396|Sigma-san, se não me engano, a Ellen quer ficar mais acima do que a Ann, né?
+397|É.
+398|Mas em cima do John a Sophie já está...
+399|Então a Ellen fica em cima do Chris.
+400|E a Lola, que sobrou, vai para onde?
+401|Embaixo do Chris, em cima do Michael...
+402|Conversando com o Quark, vi que os cartões com nome de mulher só podem ficar nestes lugares:
+403|Ann, embaixo do Bob. ^Carole, embaixo do Tony. ^Ellen, em cima do Chris. ^Lola, em cima do Michael.
+404|Sophie, em cima do John. ^Kate, embaixo do Ian. ^Bom, agora é só pôr os cartões nessa ordem.
+405|Hum... ^Não sei.
+406|Será que não faltam pistas?
+407|Parece que faltam pistas. ^Vou examinar mais um pouco a sala.
+408|Tsc... ^Não abre.
+409|Está trancada?
+410|É, parece que sim.
+411|Mas não tem nada que pareça um buraco de fechadura. ^Só tem um buraco em forma de losango no meio...
+412|Será que é para enfiar alguma coisa aqui?
+413|Ei, Sigma-san, dá para não ficar aí parado segurando uma coisa perigosa dessas?! ^Que medo!
+414|Ah, esta lança curta?
+415|É.
+416|Ué? ^Espere um pouco... ^A ponta dessa lança...
+417|Beleza, abriu!
+418|Sigma, essa gaveta tem um buraco em forma de losango.
+419|A ponta daquilo que você achou agora há pouco... não entraria direitinho aí?
+420|Uma gaveta trancada. ^Tem um buraco em forma de losango no meio.
+421|Como o Tenmyouji falou, parece que a ponta daquilo que eu achei agora há pouco entra direitinho aqui...
+423|Será que, se eu enfiar alguma coisa aqui...?
+424|Tem alguma coisa aí dentro...
+425|É uma chave...?
+426|Ora, ora, mas que PC antigo.
+427|Tem alguma coisa aparecendo na tela.
+428|É um leão mordendo um hambúrguer bem grande?
+429|Tenho certeza que não...
+430|Parece que o leão tem duas cabeças.
+431|Parece um monstro que sai em alguma lenda.
+432|Embaixo dele tem os campos pra digitar o ID e a senha.
+433|Mas...
+434|O teclado não responde de jeito nenhum.
+435|Então não tem como digitar nada, né?
+436|Hum...
+437|Um PC antigo. ^O teclado não obedece de jeito nenhum, então não dá pra fazer nada.
+438|Por enquanto, o jeito é deixar esta máquina pra lá.
+439|Um cofre grande.
+440|Que cofre gigantesco.
+441|Um cofre deste tamanho deve estar cheio, com uns 100 trilhões de dólares.
+442|Heh, isso é ideia de criança...
+443|Ou talvez guarde alguma coisa que ninguém pode ver de jeito nenhum.
+444|Como, por exemplo, vídeos uisquisitos.
+445|Que história é essa de vídeos uisquisitos...?
+446|Enfim, vamos abrir.
+447|Não, acho que assim não vai...
+448|...Viu?
+449|Está trancado?
+450|Exatamente.
+451|Em cima da manivela tem um painel redondo.
+452|Pelo jeito, funciona do mesmo modo que o da porta da câmara de descompressão.
+453|Então é só fazer a mesma coisa que daquela vez...
+454|Beleza, vamos tentar!
+455|Oba, Sigma-san! ^Parece que você conseguiu!
+456|Hum, muito bem, Sigma. ^Belo trabalho.
+457|Então, sem perder tempo, vamos ver o que tem dentro.
+458|100 trilhões de dólares!
+459|Vídeos uisquisitos!
+460|Tá, tá...
+463|Que pena, hein?
+464|Só tinha um fichário e... um cervo.
+465|Um cervo... Então a gente "cerviu" de bobo...
+466|Grr... Sinto como se estivessem zombando de nós.
+467|Hum... ^E agora, o que eu faço...?
+468|Grr... ^Que problema...
+469|Escute, Sigma-san, a gente arrancou o papel que estava grudado no globo e ficou com um mapa-múndi, né?
+470|Será que as linhas desenhadas naquele mapa não têm a ver com este mecanismo aqui?
+471|Sigma-san, você ouviu direito o que eu disse agora há pouco?
+472|Olhe bem, mais uma vez, para aquele mapa-múndi que estava grudado no globo.
+473|O ponto vermelho estava ligado ao verde, o roxo ao amarelo e o branco ao azul-claro por umas linhas, não estava?
+474|Com certeza são esses os pares de cores que tem que ligar.
+475|Resumindo, é só ligar vermelho com verde, roxo com amarelo e branco com azul-claro.
+476|Tomando cuidado para as linhas não se cruzarem, é claro.
+477|Vai, tente mais uma vez!
+478|Sigma-san, se você não sabe, que tal fazer assim?
+479|Primeiro, ligue o branco com o azul-claro pelo caminho mais perto do roxo.
+480|Depois, ligue o vermelho com o verde pelo caminho mais perto do amarelo.
+481|E, no fim, ligue o amarelo com o roxo, desviando dessas duas linhas.
+482|Como se estivesse desenhando um S. ^Aí acho que dá certo...
+483|Se não me engano, o Quark falou assim:
+484|Primeiro, ligar o branco com o azul-claro pelo caminho mais perto do roxo. ^Depois, o vermelho com o verde pelo caminho mais perto do amarelo.
+485|E, no fim, ligar o amarelo com o roxo, desviando das duas linhas que eu acabei de fazer.
+486|Parece que assim dá certo...
+487|Não dá... ^Não sei.
+488|Que cor eu tenho que ligar com que cor?
+489|Se você não sabe isso, é porque faltam pistas.
+490|Ah...
+491|O que foi?
+492|Falando nisso, naquele globo...
+493|No globo...?
+494|Parece que faltam pistas. ^O Quark falou "naquele globo..."
+495|Um cervo empalhado pendurado na parede.
+496|A parte pintada do cervo e a da parede se juntam, e parece que tá escrito "E".
+497|É um E...
+498|Não dá pra ver o cervo empalhado, o balão tá na frente...
+500|É o cervo empalhado.
+501|Parece que a parte pintada de vermelho se junta com a da parede e forma um desenho que faz algum sentido...
+502|Mas daqui não dá para saber direito. ^Tem que olhar de outro ângulo.
+503|Parece que a parte pintada do cervo se junta com a da parede e forma algum desenho.
+504|Mas, deste ângulo, não dá pra saber direito o que é.
+505|Vovô, o cervo está olhando para cá...
+506|Ignore, ignore. Ele só está "obcervando".
+507|Como eu já falei, tem um fichário dentro do cofre.
+508|Tem duas folhas presas nele.
+509|Uma estante.
+510|A parte pintada da garrafa de conhaque e a parte vermelha da parede do fundo se juntam, e parece que tá escrito "H".
+511|É um H...
+512|Uma estante. ^Tem alguma coisa nela que não encaixa.
+513|Uma estante. ^A parede do fundo tá pintada com tinta vermelha...
+514|Bom, pus a garrafa de conhaque de primeira em cima do porta-copos...
+515|Hum... ^Pus aquela garrafa de agora há pouco...
+516|Você só pôs de volta no lugar o que já ficava aí. ^Não vejo nada de diferente.
+517|É, né...?
+518|É um porta-copos verde. ^A marca da garrafa que ficava em cima dele está bem nítida.
+519|Um porta-copos verde. ^A marca da garrafa que ficava em cima dele tá bem nítida.
+520|E-Espere um pouco!
+521|Sigma-san, será que não é melhor deixar esses livros como estão?
+522|Lembra que, atrás dos cartões de visita, estava escrito "BOOK 334"?
+523|Se aquilo queria dizer "arrume os livros nesta ordem: três, três e quatro"...
+524|Saquei... ^Então já tá do jeito que era pra ficar.
+525|Os livros já tão na ordem: três, três e quatro. ^Acho que não preciso mais mexer neles.
+526|O lado esquerdo da fileira de baixo da estante. ^Agora não tem nenhum livro aqui.
+527|O meio da fileira de baixo da estante. ^Agora não tem nenhum livro aqui.
+528|O lado direito da fileira de baixo da estante. ^Agora não tem nenhum livro aqui.
+529|Tem um cervo empalhado pendurado na parede.
+530|Uma parte da parede tá pintada com tinta vermelha.
+531|Uma parte da parede tá pintada com tinta vermelha. ^Bem do lado tem um lugar pra encaixar alguma coisa.
+532|A parede tá pintada com uma tinta vermelha.
+533|Bem do lado tem um negócio que parece uma tomada.
+534|Por que tem uma tomada num lugar tão alto...?
+535|Não... Aquilo não deve ser uma tomada elétrica.
+536|Então o que é?
+537|Não será um encaixe para segurar alguma coisa?
+538|Segurar alguma coisa...?
+539|Como, por exemplo, esse cervo empalhado que você está carregando, Sigma-san?
+540|Oh, é exatamente isso!
+541|Esse cervo tem dois pinos nas costas. ^Acho que eles entram direitinho naquele encaixe.
+542|Vamos, tente de uma vez.
+543|Beleza, encaixou.
+544|Sigma, o que está fazendo?
+545|Aquilo que você achou agora há pouco... não entraria direitinho naquele encaixe?
+546|Vamos, prenda logo ali.
+547|Uma parte da parede tá pintada com tinta vermelha. ^Bem do lado tem uma coisa que parece um encaixe...
+548|O Tenmyouji falou pra eu prender "aquilo" nesse encaixe...
+549|Uma parte da parede tá pintada com tinta vermelha.
+550|Bem do lado tem um lugar pra encaixar alguma coisa, com a forma de uma tomada...
+551|Tem algum aparelho aqui.
+552|O que é este negócio em forma de disco...? ^Um robô de limpeza daqueles que vendem na TV?
+553|Que é algum aparelho, não há dúvida, mas nem eu nunca vi uma máquina destas.
+554|E a energia? Está desligado?
+555|Tá, não dá nem sinal de vida.
+556|Depois disso, nós três tentamos de tudo pra ligar aquele aparelho...
+557|Não tem jeito. ^Ele não dá o menor sinal de que vai funcionar.
+558|O jeito é desistir...
+559|É. ^Acho melhor deixar este aparelho para lá e continuar procurando.
+560|É mesmo.
+561|Um aparelho misterioso. ^Acho que, por enquanto, posso deixar pra lá sem problema.
+562|Uma armadura medieval com elmo.
+563|A parte pintada do elmo e a da armadura se juntam, e parece que tá escrito "L".
+564|É um L...
+565|Uma armadura medieval. ^Uma parte dela tá pintada com uma tinta.
+566|Parece que a parte pintada do elmo se junta com a da armadura e forma alguma letra.
+567|Mas, deste ângulo, não dá para ter certeza. ^Está meio torto...
+568|Parece que a parte pintada do elmo se junta com a da armadura e forma alguma letra.
+569|Mas, só olhando deste ângulo, não dá pra garantir que letra é.
+570|Aliás, esta armadura tá segurando uma coisa que parece uma arma na mão esquerda...
+571|Uma armadura medieval...
+572|Não, para ser exato, é uma "madura medieval".
+573|Uma armadura completa tem que ter começo, meio e fim. Mas este aí está sem a cabeça, ou seja, sem o começo...
+575|Então tira o começo da palavra, e fica "madura"...
+576|Hum.
+577|Só que "madura" é esquisito demais de falar, então, pra facilitar, eu vou chamar de armadura mesmo, tá?
+578|Como quiser. Era só uma brincadeira.
+579|Aliás, ele tá com uma pintura vermelha do pescoço até os ombros.
+580|Talvez seja sangue.
+581|E-Ei, vovô! ^Não diga uma coisa dessas, dá medo!
+582|Ele já é assustador assim, parecendo um cavaleiro sem cabeça...
+583|Então, Sigma, pode pôr a cabeça nele?
+584|Isso que você está carregando deve ser a cabeça dele.
+585|Vamos, por favor.
+586|Hum. Agora, sim, é uma "armadura" perfeita.
+587|Escute, Sigma-san, ponha logo a cabeça nele!
+588|Uma armadura medieval sem cabeça. ^Tenho a impressão de que eu já tô com a cabeça dele.
+589|Uma armadura medieval sem cabeça. ^Tem uma pintura vermelha do pescoço até os ombros.
+590|Uma armadura medieval sem cabeça. ^Tá segurando uma coisa que parece uma arma na mão esquerda.
+591|Uma armadura medieval sem cabeça. ^Tá segurando uma coisa que parece uma arma na mão direita.
+592|Uma armadura medieval sem cabeça. ^Tá segurando umas coisas que parecem armas nas duas mãos.
+593|Tá longe demais, não alcanço.
+594|Opa? ^O que é aquilo...?
+595|Aquele desenho de espantar pombo?
+596|A-Acho que não, Sigma-san...
+597|Aquilo deve ser um alvo.
+598|Um alvo?
+599|Quer dizer que é para acertar ali.
+600|Acertar? Com arco e flecha?
+601|Seu tonto. Olhe para a sua própria mão.
+602|Você já está segurando uma coisa que parece servir, não está?
+603|Beleza, é só usar este estilingue e...
+604|Espere, Sigma. ^E você tem munição para esse estilingue?
+605|Munição? ^Não, isso eu não tenho...
+606|Então como é que você ia acertar aquele alvo?
+607|Com a energia do ki, é claro...
+608|Haa... Ai, ai...
+609|Bem que imaginei que seria isso. ^Agora há pouco peguei uma coisa que estava caída por ali.
+610|Tome, pegue.
+611|O que o Tenmyouji me deu... foi aquela chave pequena que a gente usou pra ligar o aparelho de reconhecimento facial.
+612|Valeu, me ajudou muito! ^Agora não vou precisar gastar o meu ki!
+613|Então, sem perder tempo, lá vou eu!
+614|Mirando bem...
+615|3... ^2... ^1... ^Fogo!
+616|Oh, acertou em cheio!
+617|Foi bem no meio, né?
+618|Sigma-san, que tal usar aquilo que você achou agora há pouco...?
+619|Acho que é perfeito para acertar um alvo...
+620|Tem um desenho que parece um alvo no balão. ^Vou tentar usar aquilo de agora há pouco...
+621|Tem um desenho que parece um alvo no balão.
+622|Parece que quer dizer "acerte aqui". Mas com o quê...?
+623|Tem um balão flutuando.
+624|Quark, por que não pega pra você?
+625|Não quero... ^Eu não sou criança.
+626|Se você não é criança, quem é que é, então?
+627|Eu... tenho 20 anos.
+628|M-Mentira?!
+629|É claro que é mentira. ^Pfff...
+630|Tem um balão flutuando no meio da sala.
+631|Os pedaços do balão que estourou.
+632|Ei, Tenmyouji, você já tem uma certa idade. Que tal descansar um pouco naquela cadeira ali?
+633|Hunf. ^Não estou tão velho a ponto de você precisar se preocupar comigo.
+634|Ah, é? ^Então, sem cerimônia, eu...
+635|Uuupa, assim.
+636|Olhe, Sigma! Em cima da cadeira...!
+637|É, tem a cabeça da armadura... um elmo.
+638|Tem uma alavanca do lado da cadeira.
+639|Que tal puxar?
+640|O que acontece se eu puxar?
+641|Você já deve imaginar.
+642|Será que aquela parede que girou agora há pouco vai girar de novo?
+643|É para confirmar isso que estou dizendo para puxar a alavanca.
+646|Tá bom. Vamos tentar.
+647|Um, dois e... já!
+648|Tá bom.
+649|Então, primeiro eu sento na cadeira...
+650|Agora, a alavanca...
+651|Um, dois e... já!
+652|Se eu puxar esta alavanca de novo... será que eu volto direitinho?
+653|Bom, tanto faz. ^O jeito é tentar.
+654|Iááá!
+655|Tá escrito "P" na parede, com tinta vermelha.
+656|É um P...
+657|Uma mesa redonda. ^Não tem mais nada.
+658|Tem alguma coisa em cima da mesa redonda...
+659|Será uma... bateria fininha?
+660|A porta por onde a gente entrou.
+661|Sigma, aonde você pensa que vai?
+662|Essa é a porta por onde nós entramos... Não adianta voltar.
+663|Mesmo que você volte por onde viemos, lá adiante só tem a porta cromática fechada.
+664|Você sabe disso, não sabe?
+665|A porta por onde a gente entrou. ^Não adianta voltar.
+666|Uma porta que parece ser a saída.
+667|Ei, Sigma-san, o que você está fazendo?
+668|Destranque logo isso.
+669|Uma porta que parece ser a saída. ^Pra abrir isto...
+670|Uma porta que parece ser a saída. ^Tá trancada, não abre.
+671|Parece ser o aparelho que destranca a porta. ^Tá escrito "LOCK".
+672|Tenmyouji, Quark, tão prontos?
+673|Estou!

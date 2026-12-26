@@ -1,0 +1,282 @@
+0|nov|Luna and I stepped out of our AB Room a little later than the others.|俺とルナはやや遅れてＡＢルームを出た。
+1|nov|They were already gathered in front of the projection, awaiting the announcement of the results.|他の３人はすでにディスプレイの前に集まり、今や遅しと結果発表を待ちわびているようだった。
+2|Lun|You chose "ally," right?|シグマさん【協力】を選びましたね？
+3|Lun|Are you sure that was okay?|いいんですか？
+4|Sig|Yeah, of course.|ああ、なにも問題ない。
+5|Sig|Phi did too.|ファイは間違いなく【協力】を選んでるはずだからな。
+6|Lun|You sound pretty sure of yourself...|『間違いなく』って……すごい自信ですね。
+7|Sig|Oh, it's not confidence.|自信じゃない。
+8|Sig|I already know.|確信だよ。
+10|Lun|What...?|なにを……ですか？
+13|Sig|Uh, let's just go have a look, shall we?|とにかく、俺たちもディスプレイの前に向かおう。
+14|Sig|We'll know pretty quick whether I knew anything or not.|俺の確信が正しいかどうかは、結果が発表されれば自ずと明らかになることだ。
+15|Lun|Okay.|わかりました。
+16|Lun|Let's go.|行きましょう。
+20|Sig|What else was I gonna do?|仕方ないだろう？
+21|Sig|I promised.|約束しちまったんだから。
+23|Sig|It'll be fine.|大丈夫だよ。
+24|Sig|I'm sure Phi chose "ally" too.|ファイもきっと【協力】を選んでくれてるはずだ。
+25|Lun|Really...?|そうでしょうか……？
+26|Sig|C'mon, what's with you?|おいおい、なんだよ、その言い方……。
+27|Sig|Do you not trust Phi?|もしかしておまえ、ファイのこと信じてないのか？
+28|Lun|No, that's not what I mean... It's just...|いえ、そういうわけではありませんが……。
+32|Sig|Why are we even talking about this? We'll know what happened in just a few seconds.|結果が発表されれば、すべては明らかになることだ。
+33|Lun|You're right.|わかりました。
+39|Sig|What the hell, Phi!|おい、ファイ！
+41|Sig|Why'd you choose "betray"?!|なんで【裏切り】を選んだりしたんだ！
+42|Sig|You chose "ally" before!|さっきは【協力】だったはずなのに――どうして！
+43|Phi|I see...|なるほど……。
+44|Phi|So you remember it too?|するとおまえも覚えてるわけだな？
+45|Phi|The...other round two.|さっきの……この第２ラウンドのことを。
+49|nov|That wasn't even close to the response I'd expected.|なんだろう、この奇妙な感覚……。
+50|nov|It felt...anticlimactic?|なんというか、拍子抜けしたような感じで……。
+51|Sig|H-Hey, hold on a minute here...|ちょ、ちょっと待ってくれ……。
+52|Sig|You...you know?|おまえも……知ってるのか？
+53|Sig|You remember how I chose "betray" last time in round two?|前回の、この第２ラウンドのことを……。
+55|Phi|Yeah, of course.|ああ、もちろんだ。
+56|Phi|Why do you think I chose "betray" this time?|だからこそ、私も【裏切り】を選んだんだよ。
+57|Phi|Don't you remember what I said?|言っただろう？
+58|Phi|That I'd make you pay?|『私はいつか必ずおまえに制裁を下す』って……。
+59|Sig|Y-Yeah... I do remember that...|あ、ああ……言ったな……。
+62|Sig|Then..._this_...is you making me pay...?|これってわけか……。
+67|nov|Wait!|んんん？？？
+68|nov|No no no, that didn't make any sense.|待て待て待て待て、待ってくれ……。
+70|nov|Something wasn't right!|おかしいじゃないか！
+71|nov|How could we both know about an earlier round two?|そもそも俺は、俺たちは――どうして【前回の】第２ラウンドのことを知ってるんだ？
+72|nov|How could there have _been_ an "earlier" round two?|というか【前回の】――ってなんだよ！
+73|nov|Was it some sort of...alternate history?|今とは違う【別の歴史の】ってことか……？
+75|nov|What the hell was I _thinking_?!|なにを考えてるんだ、俺は……。
+76|nov|That was conspiracy theory shit!|【別の歴史】って、そんなもんあるわけないだろうが！
+77|nov|Even if there was some sort of alternate timeline or universe or whatever, there was no way I could know what had happened in it!|仮に存在したとしても、その歴史でなにが起こったのかなんて、俺には知るよしもない。
+78|nov|No way I could know...|……はずだ。
+79|nov|At least I didn't _think_ there was any way I could know...|……はずだったのだ。
+81|nov|But if I _could_...then how?|なのに……どうして俺は知ってる？
+83|nov|I remembered Phi choosing "ally," then scowling at me when I broke my promise and swearing revenge...|あのときファイは確かに【協力】を選び、俺に侮蔑のこもったまなざしを向けて、こう言ったのだ。
+90|nov|Why did I know that?|なんで俺はそんなことを知ってるんだろう……？
+92|nov|Perhaps more importantly, why did _Phi_ remember it?|ファイまでもが、そのことを覚えていると言う。
+93|nov|What the hell did any of this mean?|これは一体どういうことなんだ……？？？
+96|nov|It had happened before, hadn't it?|ああ、そういえば、前にも同じようなことがあったな。
+97|nov|During round one of the AB Game, when I was playing against Alice.|ＡＢゲームの第１ラウンド――アリスと対戦したときのことだ。
+98|nov|I'd seen...something.|あのときも同じだった。
+99|nov|Phi and I had chosen "betray"...|俺とファイのペアが選んだのは【裏切り】――。
+100|nov|But for some reason I'd seen a reality where we'd chosen "ally" instead...|にもかかわらず、なぜか【協力】を選んだ場合の歴史についても、俺は知っていて……。
+103|nov|Suddenly I realized that I wasn't alone.|気がつくと、いつのまにか俺のすぐ隣には３人の姿があった。
+104|nov|I looked up to see Luna, Clover, and K.|ルナ、四葉、Ｋの３人だ。
+105|nov|They all began to speak at once.|彼らは口々にこう言った。
+106|Lun|What happened?|一体……どういうことなんです？
+107|K|Why did you choose "betray," Phi?|ファイさん、なぜ【裏切り】に投票したりしたんですか？
+108|Clo|Yeah.|そうだよ。
+109|Clo|You're the only one who didn't vote "ally."|【裏切り】を選んだの、ファイだけなんだからね！
+112|Sig|Hey!|おい、ファイ！
+115|Sig|I thought we promised!|約束したじゃないか！
+117|Phi|"We"?|『一緒に』？
+118|Phi|I don't remember that.|そんな約束……した覚えはないが？
+119|Sig|W-What?|な、なんだと……？
+120|Phi|_You_ promised _me_.|確かにおまえは約束してくれたな。
+121|Phi|You said you'd choose "ally."|必ず【協力】を選ぶと……。
+122|Phi|But I don't recall promising you anything.|だが私のほうからは、なにも言っていないはずだ。
+123|Phi|I was free to choose whatever I wanted.|【協力】を選ぶとも【裏切り】を選ぶとも……。
+124|Sig|H-Hold on...|そ、そんな……。
+125|Phi|You should have seen this coming.|言っただろう？
+126|Phi|I told you I'd make you pay, and now I am.|『私はいつか必ずおまえに制裁を下す』って……。
+129|Sig|Huh?|……は？
+130|nov|I had absolutely no idea what she was talking about.|そんなセリフ、まるで聞いた覚えはなかった。
+131|Phi|You reap what you sow.|自業自得だよ。
+132|Phi|This is your fault. You chose "betray" first.|おまえが最初に【裏切り】を選んだのが悪いんだ。
+133|Sig|First...?|最初……？
+134|Sig|Do you mean in round one...?|最初って……前回の、第１ラウンドのことか？
+135|Phi|No.|違う。
+136|Phi|I mean the first round two.|今回の、この第２ラウンドの、最初のことだ。
+139|Sig|Uh...have you lost it?|お、おまえ……なにわけのわかんないこと言ってんだよ。
+140|Sig|Take a real good look at the results up there.|もう一度ディスプレイをよく見てくれ。
+141|Sig|This is round two. My vote was "ally." Yours was "betray."|今回の第２ラウンドに関しては、俺の投票先は【協力】であって【裏切り】じゃない。
+142|Sig|I didn't betray you. I've _never_ betrayed you.|俺は今まで、おまえに対して【裏切り】を選んだことなんて一度も―――
+143|Phi|Yes you have.|ある。
+144|Phi|Remember?|あるだろう？
+145|Phi|Don't lie to me, Sigma.|覚えてないとは言わせないぞ、シグマ。
+147|Phi|Drop the act.|とぼけるなよ。
+148|Phi|There's no way you don't know by now.|おまえはもう知ってるはずだ。
+149|Sig|Know about what...?|なにを……？
+150|Phi|What's happening to you.|自分の身になにが起こってるのかを……。
+151|Phi|The strange things you've been seeing.|これまでに経験してきた不可思議な現象、それが一体なんなのかを……。
+154|Sig|Do you mean the...|それってもしかして……
+155|nov|..."premonitions?"|『予知のことか？』
+156|nov|I wanted to say it, but as the word formed itself in my mouth, I felt a tingle along the back of my neck.|……言いかけたそのとき――。
+157|nov|Someone was looking at me.|ふいに視線を感じた。
+158|nov|I turned around to see Luna, Clover, and K.|振り返るとそこにはルナ、四葉、Ｋ、３人の姿があった。
+159|Lun|What are the two of you talking about?|一体……なんの話をしてるんです？
+160|Phi|It's nothing.|いや、なんでもない。
+161|Phi|Forget about it.|気にするな。
+162|K|I'm afraid it's not that simple.|気にするなと言われましても、気にならないわけがありません。
+163|K|You were the only person who chose to "betray" this round.|今回のラウンドで【裏切り】を選んだのは、ファイさん、あなただけしかいないのですからね。
+164|K|Is there some connection to what you and Sigma were discussing?|そのことと、今の話と、なにか関係があるのではありませんか？
+165|Phi|Yes, there is a...connection.|確かに……関係はある。
+166|Phi|But you wouldn't believe me.|だが、説明したところで、どうせ信じてはもらえまい。
+167|Clo|You don't know that.|そんなのわからないじゃん。
+168|Clo|We might believe a lot...|話してみないと……。
+171|nov|Phi looked away and scowled.|ファイは視線をそらし、顔をしかめた。
+172|nov|For several long moments her eyes stared off into the distance, and I could also see her mind working.|どこか遠くのほうを眺めるように目を細め……
+173|nov|Finally she sighed and spoke.|やがてため息まじりに言った。
+174|Phi|Right. Well, I've got 9 points now.|とにかく、これで私のＢＰは目標値に達したことになる。
+175|Phi|So, sorry, but I'm outta here.|悪いが、行かせてもらうことにしよう。
+176|Sig|Huh?|あ～？
+177|Sig|What do you mean?|行かせてもらうって……どこに！
+178|Phi|Do I really have to explain it?|決まってるだろう？
+179|Phi|I'm leaving. Through the number nine door.|あの【９】の扉の先にだよ。
+180|Sig|H-Hey!|お、おい！
+181|Sig|Wait!|待てよ、ファイ！
+183|nov|I scrambled around in front of her, and threw my arms out.|俺はファイの前にまわり込むと、両手を広げて彼女の行く手をはばんだ。
+184|Phi|You're in my way.|邪魔だ。
+185|Phi|Move.|どけ。
+186|Sig|No!|ダメだ！
+187|Sig|I'm not letting you go!|行かせるわけにはいかない！
+190|Sig|What happened to you?|おまえ、本当にどうしちまったんだよ……？
+191|Sig|I didn't think you were the kind of person who'd ditch the rest of us so you could get away.|俺たちを置き去りにして、ひとりで出て行くなんて……。
+195|Phi|When someone betrays your trust, it feels like a part of you dies. For me I guess it was the part that cared.|人は信じていた者に裏切られたとき、底なしの虚無感を覚える。
+196|Phi|I don't think you have even the slightest idea what that feels like.|その虚無の闇の深さを、おまえは知らんのだ。
+197|Sig|"Betrays your..." Wait, are you saying...|『信じていた者』って……まさか……。
+200|Phi|Whatever. Just get out of my way.|いいからどけ。
+201|Sig|No! I'm not moving!|だからダメだって言ってるだろう！？
+203|Phi|Then you leave me no choice.|それじゃあ仕方がない。
+204|nov|As she spoke, Phi bent down...|ファイはそう言って深く身を屈めると、いきなり――！
+205|nov|Then shot up into the air and over my head.|俺の頭上を高々と飛び越え、背後の装置の前に……降り立った。
+206|nov|I spun around to see her standing next to the number nine door, her hand on the lever.|それは【９】の扉を開放するための装置だった。
+207|Sig|Y-You...|お……おまえ……。
+208|Phi|Nice try.|ふっ、残念だったな。
+209|nov|She grinned, and tightened her grip on the lever.|ファイがニヤリとくちもとをゆるめて見せる。/彼女は装置のレバーを強く握りしめて言った。
+210|Phi|Plaudite! Acta est fabula!|Plaudite, acta est fabula！
+211|Sig|Wh-What the hell's that?|な、なんだ、それは……。
+212|Phi|It's Latin.|ラテン語だよ。
+213|Phi|"Applaud!|『拍手を！
+214|Phi|The play has ended!"|芝居はもう終わった！』
+215|Phi|That's what it means.|そういう意味のな。
+216|Sig|L-Latin...?|ラ、ラテン語……？
+217|Phi|See you later.|それじゃあな。
+218|Sig|Wait!|待て――！
+219|Sig|Stop!|やめろ――！
+221|nov|I felt myself speaking before I even knew what the words were.|思わず口をついて出たのは、こんな言葉だった。
+222|Sig|Elapsam semel occasionem non ipse potest Iuppiter reprehendere!|Elapsam semel occasionem non ipse potest Juppiter/reprehendere！
+223|Sig|Not even Jupiter can find a lost opportunity!|『一度過ぎ去ってしまった機会は、ユピテルでさえも取り戻すことはできない』
+226|Sig|Are you sure this is how you want it to end?!|おまえ、本当にいいのかよ！？
+228|Sig|What about the Nonary Game? Zero? The bombs?|ノナリーゲームのことも、ゼロのことも、それから爆弾のことも、
+229|Sig|We still don't know the truth about any of it!|俺たちはまだ、なにひとつ真相をつかめてないんだぞ！？
+230|Sig|If you leave now, we never will!|このままここを出て行っちまったら、なにもかもわからずじまいに終わっちまうだろう。
+231|Sig|Is that really what you want?!|それでもいいって言うのか！？
+240|Phi|...Fine.|わかったよ……。
+241|nov|A bolt of searing light roared through my brain.|次の瞬間――俺の脳裏に閃光が走った。
+242|nov|When I came to, I was floating in a field of nothingness.|気がつくと、俺の意識は肉体を離れ……なにもない虚空の中を漂っていた。
+245|nov|Phi slowly let go of the lever.|ファイはひとことだけそう言って、装置のレバーから手を放した。
+246|Sig|Phew...|ふぅーっ……。
+247|Sig|Look, I'm sorry.|さっきはすまなかったな。
+248|Sig|About betraying you...|【裏切り】を選んじまったりして……。
+249|Sig|I'm honestly not sure why I did it...|自分でも、よくわからないんだ……。
+251|Phi|Forget about it.|ああ、そのことならもういい。
+252|Phi|This time you chose "ally" and I chose "betray."|今回はおまえが【協力】を選び、私が【裏切り】を選んだんだ。
+253|Phi|I think we're even.|これでおあいこということにしてやろう。
+254|K|Ah... What are you talking about?|あの……おふたりとも、さっきからなんの話をしてるんでしょうか？
+255|Clo|When did you betray her?|『あのとき』って、いつのこと？
+256|Lun|Are you talking about round one?|もしかして、第１ラウンドのことですか？
+257|Sig|No.|いや、違う。
+258|Sig|We aren't talking about round one, we're—|そうじゃなくて―――
+259|Phi|Just drop it.|無駄だ。
+260|Phi|There's no point.|やめておけ。
+261|Phi|I doubt they'd understand even if you _did_ tell them.|彼女たちに話しても、おそらく理解してはもらえんだろう。
+262|Sig|Yeah...|あ、ああ……。
+263|Sig|You're right.|そうだな……。
+267|Clo|I don't get it...|なんだかよくわからないけど……
+268|K|Well, at least it seems Phi has decided to remain.|とにかく、その……ファイさんは……
+269|Lun|You've really changed your mind?|考え直してくれたってことで、いいんですよね？
+271|Phi|I'll stick around a little longer.|ここにとどまることに決めたよ。
+272|Phi|Like he said, I can't leave until we've figured out what's going on.|シグマが言ったとおり、このまますべてを終わらせるわけにはいかないからな。
+273|nov|The AB Game will continue until someone opens the number nine door.|・ＡＢゲームは、/誰かが【９】の扉を開くまで継続される。
+274|nov|If someone reaches 9 BP and doesn't open the door, the game will keep going.|・仮に誰かのＢＰが【９以上】になったとしても、/その人物が【９】の扉を開きさえしなければ、/ゲームは続行ということになる。
+275|Clo|Oh man... That's a relief.|ふーっ……よかった。
+276|Lun|Please don't scare us like that again...|ひやひやさせないでくださいよ、ファイさん。
+286|Phi|As long as you have the star keys, you can play the AB Game as many times as you want.|【星のカードキー】を使えば、何度でもＡＢゲームができるってことになるな。
+293|Clo|Oh... That's right.|あ、そういえば……。
+295|Clo|Didn't Zero Jr. say something about that?|確か、ゼロ兎が言ってたよね？
+299|Sig|What are your bracelets, guys?|みんな、バングルを見せてくれ。
+301|Sig|...A red solo.|【赤】の【ソロ】だ。
+303|Clo|Me too.|私も同じ……【紫色】の【ペア】……。
+304|Lun|That means we'll be a team this time!|ってことは、次は四葉さんとコンビを組むことになるわけですね。
+305|Lun|I think we'll do great!|四葉さん、よろしくお願いします。
+307|Phi|Who's going to be my partner, then?|じゃあ、私の相方は誰になるんだ？
+308|Phi|I'm a cyan pair...|私は【水色】の【ペア】なんだが……。
+309|K|They do not appear to be here.|この中にはいないようですね。
+310|K|I, for instance, am a yellow pair.|私は【黄色】の【ペア】ですし……。
+312|Sig|Wait a second...|あれ？
+314|Sig|If Luna and Clover are a magenta pair...|ルナと四葉は【紫ペア】……
+315|Sig|Phi's a cyan pair and K's a yellow pair...|ファイが【水ペア】で、Ｋが【黄ペア】だとすると……
+316|Sig|Who the hell am I supposed to partner up with?|【赤ソロ】の俺は、次は一体、何色のペアとチームを組めばいいんだ？
+317|K|The cyan pair, I imagine.|おそらく【水色】の【ペア】の方だと思います。
+318|Clo|Phi and her mysterious partner.|ファイと『まだわかってないもうひとり』ってことになるね。
+319|Sig|How do you figure that?|どうしてわかる？
+320|K|Sigma, what colors are added together to create cyan?|シグマさん……【水色】は何色と何色の合成色ですか？
+321|Sig|Uh... Green and blue, right?|【緑】と【青】……だったかな？
+322|K|What color would you get by adding your red to that?|それに、シグマさんの【赤】を加えると、何色になるでしょうか？
+323|Sig|Red, green, and blue would be...white.|【赤】と【緑】と【青】で――【白】だ。
+324|K|Exactly.|そのとおりです。
+325|Phi|So you're saying the next set of Chromatic Doors are going to be white?|つまり、次に開くべきＣＤの色は――【白】ってことか？
+327|Phi|How do you know?|なぜ知ってる？
+328|K|Because I have seen them.|見たからです。
+329|K|After leaving the archives, we found a warehouse very similar to this one.|資料室を抜けて、道なりに進んだところに、ここと同じような倉庫があって……。
+330|K|In it was a set of white doors.|そこで【白い扉】を……。
+331|K|Well, to be precise, a set of doors which radiated white light.|まあ、正確に言うと【白く発光した扉】ですが……。
+332|Clo|Yeah, I saw 'em too.|ああ、それだったら、私たちも見たよ。
+333|Clo|After we were finished in the garden we went to the same warehouse he's talking about.|ビオトープの探索を終えたあとで……。
+334|Clo|They had the same little lock thingies.|扉のわきには、例のロックの状態を示す装置もついてたから、たぶん間違いないと思う。
+335|Clo|I'm one hundred percent sure they're the next Chromatic Doors.|あの【白い扉】が、次のＣＤだよ。
+336|Lun|What about the people back in the infirmary?|ってことは、いま医務室にいる４人も知ってるってことですよね？
+337|Lun|Do they know about the white doors?|【白い扉】の存在を……。
+339|K|If we exclude Quark from their number, then I believe they do.|探索中に倒れたクォークくんを除けば、おそらく。
+342|Sig|I wonder what colors they are?|ところで、他の４人のバングルは何色なんだろうな？
+343|Phi|As far as pairs go...|今のところ足りないのは【水ペア】と【黄ペア】……。
+344|Phi|We're missing a cyan and a yellow.|それから……。
+345|K|If Sigma's a red solo, then we should have a green solo and a blue solo back in the infirmary.|シグマさんが【赤ソロ】であることを考えると、残り２つの【ソロバン】は【緑】と【青】でしょうね。
+347|Clo|Well, I'm going back to the infirmary.|とにかく私、医務室に戻ってみる。
+348|Clo|I'm kinda worried about Alice and Quark.|アリスとクォークのことが気がかりだし……。
+349|Lun|I'll go too.|じゃあ、私も……。
+350|K|As will I.|私も行きましょう。
+351|Sig|Oh! That's right!|あ、そうだ！
+352|Sig|Wait, guys!|ちょっと待ってくれ！
+353|Sig|There's something I need to tell you!|その前に、みんなに伝えておきたいことがあるんだ！
+354|Clo|Huh?|伝えて……
+355|Lun|What is it?|おきたい……
+356|K|Go on...|こと……？
+357|Sig|I meant to say something earlier, but... I guess there was just so much other stuff going on...|ああ……。タイミングがなくて、言いそびれちまってたんだが……。
+358|nov|I looked at Phi.|俺はファイのほうに目を向けた。
+359|nov|She nodded back.|ファイがまぶたを閉じて、ゆっくりとうなずく。
+361|Sig|See...|実は……。
+362|Sig|The truth is...|実はな……。
+365|K|Wh-What?!|な――なんですって！？
+366|Lun|Oh no...|反物質爆弾が、もうひとつ……
+367|Clo|You found another bomb?!|見つかったっていうの！？
+369|K|Where?!|どこにあったんですか！
+370|Sig|In the garden.|ビオトープの……茂みの奥に……。
+372|Clo|That's not possible! We didn't see anything like that!|私たちが探索したときには、そんなものはなかったよ！
+373|Phi|Could you have missed it?|見落としていたという可能性は？
+374|Clo|No!|ないよ！
+375|Clo|No way!|絶対にない！
+376|Clo|We checked every part of that room!|私と天明寺さんとディオの３人で、隅々までしっかりと調べたもん！
+378|Sig|There was a number on this one, too. It said "01."|ちなみに、爆弾に記されていた番号は【01】だった。
+379|Sig|Since the one we found in the crew quarters said "03" on it, well...|キャビンで発見されたものは【03】だったから……
+380|Lun|You think there might be a third bomb out there somewhere?|【02】が……どこかにあると……？
+381|Phi|I think there's a good chance.|その可能性は高いと思う。
+384|K|Very well, we should split up and find this other bomb.|とにかく、みんなで手分けして探してみましょう。
+385|K|It could be anywhere...|その【02】の爆弾を……。
+386|Sig|Yeah, I agree.|ああ、そうだな。
+387|Lun|But...even if we do find it, what are we supposed to do?|ですが……仮に見つけることができたとして、そのあとは、どうすればいいんでしょう？
+388|K|That is a concern for later.|どうすべきかは、あとで考えればいいことです。
+389|K|At the moment, our primary concern should be finding it.|今はひとまず、それを見つけ出すことが先決かと……。
+390|Phi|You can't fight an enemy you can't see, after all.|敵の姿が見えないことには、戦いようがないからな。
+391|K|Precisely.|ええ、そのとおりです。
+392|Clo|All right, I'll head back to the infirmary and let everybody else know.|それじゃあ私は、医務室にいる４人にこのことを伝えてくる。
+394|Lun|How about we set a time to meet back here, just in case?|念のため、待ち合わせの時刻を決めておきませんか？
+395|Lun|The time we have left until the Chromatic Doors open is...let's see...|えーと……次の第１扉が開く時間は……。
+396|Sig|Quite a bit, actually...|だいぶあるな……。
+397|Phi|One hour and 57 minutes.|１時間と57分後か……。
+398|K|I think approximately half of that should be enough. When we have one hour remaining, we should meet back at the infirmary. Acceptable?|では、そのおよそ半分――残り時間が【１時間】になったときに、医務室に集合ということでいかがでしょう？
+399|Lun|That sounds good to me.|わかりました。
+400|Clo|Right.|了解だよ。
+401|Clo|I'll tell the others too.|他のみんなにも伝えておくね。
+402|Sig|Good.|よし！

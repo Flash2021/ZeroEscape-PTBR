@@ -1,0 +1,276 @@
+0|Assim, nós nove, presos ali, acabamos de conferir a bomba. Depois disso, por algum tempo, ninguém disse nada.
+2|Só ficamos nos estudando, com olhares cheios de desconfiança...
+3|A primeira a quebrar o silêncio foi a Phi.
+4|Pelo que vejo, não parece ser uma bomba-relógio.
+5|Deve ser detonada por controle remoto...
+6|É, isso mesmo.
+7|Ela explode se alguém apertar o botão do controle.
+8|Ou seja, enquanto ninguém apertar, estamos seguros.
+10|Quem foi que achou isto primeiro?
+11|Fui eu.
+12|Eu e o Quark-kun a achamos quando examinávamos este quarto.
+13|Então nós dois nos dividimos para chamar vocês...
+14|Como soube que era uma bomba?
+15|Porque... já vi uma.
+16|Quando?
+17|Quando, eu não sei.
+18|Porque perdeu a memória?
+19|Sim...
+20|Ei, ei, então não dá pra saber se é uma bomba mesmo.
+21|Não dá pra engolir a história de um cara sem memória...
+22|Não.
+23|Isso aí é uma bomba, sem dúvida nenhuma.
+24|Eu garanto.
+26|Eu...
+27|Eu e a Luna.
+28|A gente achou quando examinava este quarto.
+29|Você e a Luna não tavam no lounge?
+30|É.
+31|A gente revirou um monte de coisas, mas no fim não achou nada lá...
+32|Então eu e a Clover-san desistimos do lounge e viemos para este quarto 2...
+33|Sim, as duas realmente saíram no meio da busca.
+34|Eu queria examinar o lounge mais um pouco, por isso fiquei...
+35|Então foi depois disso que vocês acharam a bomba.
+38|Mas tava na cara que era...
+39|Por quê...?
+40|Por quê? Porque, no treinamento, a gente...
+41|Clover!
+42|Com a bronca seca da Alice, a Clover calou a boca, assustada.
+43|Enfim, isso aí é uma bomba, sem dúvida nenhuma.
+44|Eu garanto.
+45|Como você sabe?
+46|Eu sei porque sei.
+47|Agora há pouco você também falou do controle remoto com toda a certeza, não foi?
+48|Por que sabe uma coisa dessas?
+49|Por enquanto, digamos que sei por causa do meu trabalho.
+50|Que trabalho é esse...?
+51|Isso... eu não posso dizer.
+52|Como assim, não pode dizer?!
+53|Não é hora de esconder as coisas!
+54|Por favor!
+55|Confiem em mim!
+56|Vou repetir: isso aí é uma bomba, com toda a certeza.
+57|E não é uma bomba comum, dessas que se acham em qualquer canto.
+58|É uma bomba... de antimatéria.
+59|Bomba...
+60|...de antimatéria?
+61|Uma bomba que usa a energia da aniquilação?!
+62|Você entende do assunto, hein?
+63|É exatamente isso.
+64|Ei... o que é "aniquilação"?
+65|Ora, que surpresa você não saber.
+67|Por quê?
+68|Porque o seu nome... é Quark.
+69|O que é um quark você sabe, não sabe?
+70|Sei.
+71|Isso o vovô já me contou.
+72|É uma das partículas elementares, as menores partes que formam a matéria...
+73|Mas fora isso eu não sei nada...
+74|Ah, é?
+75|Então por que você não explica para ele, Tenmyouji-san?
+76|Eu?
+77|Se você sabia o que é um quark, consegue explicar isso, não consegue?
+78|Hum... e agora...?
+79|Explicar com palavras simples é mais difícil do que parece.
+80|Então quer que eu explique?
+81|Quero, por favor.
+82|A Phi fez que sim em silêncio e começou a falar com o Quark.
+83|Primeiro, existem neste mundo as antipartículas, com propriedades opostas às das partículas elementares.
+84|Por exemplo, o elétron é uma partícula com carga negativa, mas também existe o pósitron, com carga positiva.
+85|O pósitron é a antipartícula do elétron comum.
+86|Do mesmo jeito, o próton tem o antipróton, e o nêutron tem o antinêutron.
+87|Antimatéria é o nome que se dá a toda matéria formada por essas antipartículas.
+90|E a antimatéria tem uma propriedade especial: ela desaparece quando se choca com a matéria comum.
+91|É o fenômeno que chamamos de aniquilação.
+92|A massa que desaparece nessa hora se transforma inteirinha em energia.
+93|A bomba que usa essa quantidade imensa de energia... é a bomba de antimatéria.
+99|Hum... é...
+100|Desculpa.
+101|Não entendi direito mesmo.
+102|A-Ah, é...?
+103|Então, e se eu explicar assim?
+104|Neste mundo existem dois tipos de seres vivos com propriedades opostas, a mulher e o homem, certo?
+105|O que você acha que acontece quando os dois se juntam?
+106|Hum...
+107|No mundo da teoria quântica, a mulher e o homem desaparecem deste mundo no instante em que se juntam.
+108|Porque as propriedades de um são o oposto das do outro.
+109|O positivo e o negativo se cancelam, e a existência deles vira zero.
+110|Esse é o fenômeno chamado de aniquilação...
+111|Mas, em troca...
+112|Já sei!
+113|Nasce um bebê!
+114|É isso mesmo.
+115|Esse bebê é justamente a energia que surge da aniquilação.
+116|Não é matéria, mas guarda um potencial imenso.
+117|Que explicação grosseira, hein?
+118|Mas ficou mais fácil de entender, não ficou?
+120|Tá, mas só com essa história de bebê não dá pra saber o tamanho do perigo.
+121|Mais ou menos quanto dá?
+122|O tamanho da explosão...
+123|Isso é fácil de calcular com a famosa fórmula que o Einstein descobriu: E = mcˆ2.
+124|Toda a massa que se perde na aniquilação se transforma em energia...
+125|É só somar a massa da antimatéria e a da matéria e multiplicar pelo quadrado da velocidade da luz. Assim temos a energia liberada.
+126|Vamos supor, por exemplo, que a quantidade de antimatéria seja de 350 mg.
+127|Então, é claro, a quantidade de matéria comum correspondente também é de 350 mg, certo?
+128|No total, 700 mg.
+129|Isso.
+130|Se tudo isso passar pela aniquilação, a energia gerada é de mais ou menos... 63 trilhões de joules.
+131|63 trilhões... de joules?
+132|É igual à energia da bomba atômica lançada em Hiroshima.
+133|E-Ei, tá de brincadeira...?!
+134|Só 350 mg se comparam a Hiroshima?!
+135|Para ser exata, são 700 mg, somando a antimatéria e a matéria...
+136|Dá na mesma!
+137|Continua sendo menos de 1 g!
+138|Mas fiquem tranquilos.
+139|Se esta bomba for igual à que eu conheço...
+140|...a quantidade de antimatéria carregada nela, os átomos de anti-hidrogênio, deve ser de uns 25 microgramas.
+141|25 microgramas...
+142|Colocando na fórmula de agora há pouco, a energia gerada seria de uns 4,5 bilhões de joules.
+143|E, na prática, isso é forte quanto?
+144|É como explodir 1 tonelada de TNT.
+145|1 tonelada?!
+146|É... 1 tonelada...
+147|Ei, ei, como é que a gente vai ficar tranquilo com isso?!
+148|Dá e sobra pra mandar pelos ares um prédio inteiro de dez andares!
+149|Mas é muito melhor do que uma bomba atômica, não é?
+150|E ainda não conhecemos o prédio inteiro.
+151|Se fugirmos para o mais longe possível, ainda teremos chance de sobreviver...
+152|Não, mas... esperem.
+153|Quem garante que esta é a única bomba?
+154|O que quer dizer...?
+155|Olhem bem para a bomba mais uma vez.
+156|Está escrito "03", não está?
+157|É, tá mesmo...
+158|Se isso for o número da bomba...
+159|...pode ter uma 02 e uma 01 em algum lugar...?
+160|Sim...
+161|E, no pior dos casos, também pode haver uma 04 ou mais...
+169|E-Enfim, não dá pra deixar esse troço aqui desse jeito.
+170|Vamos tirar daí e levar pra algum...
+172|O Dio foi falando e estendeu a mão para a bomba... No instante seguinte...!
+173|Não!
+174|Não encoste nela!
+175|A mão da Alice agarrou depressa o pulso do Dio.
+176|Onde você está com a cabeça?!
+177|Quer morrer?!
+178|Alguém plantou essa bomba aí!
+179|É claro que ela vai explodir se você tentar tirar à força!
+180|Então o que é que a gente faz...?!
+181|Por enquanto, só dá para deixar como está.
+182|Até acharmos um jeito de desativar o detonador...
+183|Vamos largar esse troço perigoso aí e continuar o jogo?!
+184|Não tem outro jeito.
+185|E você tem alguma ideia de que jeito seria esse?
+188|Tenho...
+189|Só uma...
+190|Então conte para nós.
+191|Como se desativa o detonador?
+192|Deve existir uma senha de emergência.
+193|É só digitar essa senha que o aparelho para de funcionar.
+194|Senha... de emergência?
+195|É, isso.
+196|Mas a bomba não tem teclado nenhum, nem de números.
+197|Olhe bem mais uma vez.
+198|Viu? Tem um conector nesta parte.
+199|É aqui que se liga um terminal próprio.
+200|Aí dá para digitar a senha por ele.
+201|Mas quem será que fez uma coisa destas...?
+202|Quem, eu não sei.
+203|Mas quando, até dá para saber.
+204|Quando?
+205|Quando eu e você examinamos este quarto 2, Sigma, isto não estava aqui, certo?
+206|Então só pode ter sido plantada depois.
+207|Mas depois quando...?
+208|Quando a gente viu as três portas cromáticas, a vermelha, a azul e a verde, tava todo mundo junto...
+209|E, depois disso, cada um ficou o tempo todo com mais alguém.
+210|Vir até este quarto escondido dos outros... seria impossível.
+211|Será mesmo?
+212|Depois do Jogo AB, nós nos separamos em três grupos, para o lounge, a enfermaria e o alojamento.
+213|Talvez desse para fazer isso logo antes.
+214|Como assim...?
+215|Ah, é mesmo.
+216|Você não sabe, né, Sigma-san?
+217|Antes de se separar nas três salas, nós oito examinamos os corredores primeiro.
+218|Naquela hora, estava cada um para um lado...
+219|Hum.
+220|Foi isso mesmo.
+221|Naquele momento, qualquer um poderia vir até este quarto.
+222|Às escondidas, sem os outros verem.
+223|Falando nisso, eu não vi o Sigma naquela hora.
+224|O que você tava fazendo...?
+225|O que eu tava fazendo...? É que... bem...
+226|Fiquei no armazém, pensando sozinho...
+235|Ei, que olhar é esse de vocês todos...?
+236|Vocês tão desconfiando de mim...?
+237|Não, não é bem isso...
+238|Tá na cara de vocês que é exatamente isso!
+240|Que brincadeira é essa?!
+241|Eu não sei nada de bomba nenhuma!
+242|Não sabe nada?
+243|Mas, na Sala AB, você disse que tinha visto uma bomba explodir, ou algo assim.
+244|A-Aquilo... foi só...
+245|É claro que eu não podia dizer que tinha sido algo parecido com uma premonição...
+254|E-E-E-Espera aí!
+255|Isso não faz sentido!
+256|O Tenmyouji acabou de falar que qualquer um podia ter vindo até este quarto!
+257|Então por que só eu tenho que ser suspeito?!
+258|E, pra começo de conversa... pra começo de conversa!
+259|Quem garante que o culpado é um de nós?!
+260|Pode ter uma décima pessoa escondida em algum lugar deste prédio, e ela é que plantou a bomba...
+261|Não tem.
+263|Se houvesse um intruso desses entre nós, seria impossível o Zero não perceber.
+264|E, se ele percebesse, não acredito que deixaria solto alguém que atrapalha o andamento do jogo.
+266|O quê?
+267|Esse Zero de quem você fala é o Zero que é uma IA, não é?
+268|É claro.
+269|Isso está meio confuso.
+270|Que tal chamarmos, daqui para a frente, o Zero que é uma IA de "Coelho Zero"...
+271|...e o verdadeiro Zero, que o controla, de "Chefe Zero"?
+272|Está bem.
+273|Pode ser.
+274|Enfim, de um jeito ou de outro...
+275|...seja o Coelho Zero, seja o Chefe Zero, não acredito que eles deixariam à vontade um décimo visitante indesejado.
+276|E se essa décima pessoa for o próprio Chefe Zero?
+277|Eu acho que não.
+278|Por quê...?
+279|Porque o Coelho Zero falou, ué.
+280|Que o verdadeiro Zero, o Chefe Zero, tá no meio da gente.
+283|Eu pensei: talvez a Phi e a Clover tivessem mesmo razão...
+285|* Não existe uma décima pessoa.
+286|* E o Chefe Zero está escondido entre nós.
+287|Nesse caso, foi o Chefe Zero que plantou a bomba?
+288|Se foi, quem será ele...?
+289|A Alice...
+290|O Dio...
+291|A Luna...
+292|O K...
+293|A Clover...
+294|O Tenmyouji...
+295|A Phi...
+296|Ou então...
+297|Não quero acreditar nisso, mas também pode ser o Quark...
+300|Não, espera...
+301|Por que o Chefe Zero, o organizador deste jogo, teria o trabalho de plantar uma bomba?
+302|Para dar emoção ao jogo?
+303|Para aumentar a sensação de perigo?
+304|Hum...
+305|Isso não me convencia.
+306|Então o culpado... seria outra pessoa, e não o Chefe Zero...
+309|P-Pessoal!
+310|É uma emergência!
+311|O-O que foi, assim de repente...?
+312|Apertem os botões dos dois lados da pulseira!
+313|Ih...
+314|Tá de brincadeira!
+315|Só faltam quatro minutos para as primeiras portas cromáticas abrirem!
+316|Vamos depressa!
+317|Sim, vamos.
+318|A busca pelo culpado da bomba fica para depois.
+319|Beleza, vamos lá, gente!
+119|Ficou.
+9|Hum...
+36|Isso.
+66|Hã?
+262|Por quê?!
+265|Com licença...

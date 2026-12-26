@@ -1,0 +1,22 @@
+0|Clo|So... This is the crew quarters, huh?|ここが……キャビンのある区画……。
+1|K|Just as the note said...|確かにメモにあったとおりですね。
+2|K|We had no trouble getting in here.|すんなりと入ることができました。
+3|Lun|That means we can go to the infirmary, or the lounge...|ということは、私たちが調べた医務室や、四葉さんたちが通ってきたラウンジにも……。
+4|Dio|Yeah. We can check out any of them.|ああ、みんなで入れるってことになるな。
+5|Qua|Hey, look Grandpa!|ねえ、見て見て、じっちゃん。
+6|Qua|They've got a poster of a lady in here! It looks like the ones you've got back home.|じっちゃんの大好きなエロいグラビアのポスターが貼ってあるよ。
+7|Ten|Hmmm.|ふむ。
+8|Ten|This one's pretty hot.|確かにこれはエロいのぉ。
+9|Ten|I think we're talking at least 14, maybe even 15, EU.|エロリティの高いグラビアじゃ。
+10|Qua|Agreed.|うんうん。
+11|Ten|I sure would like to take it home with me...|ひっぺがしてお持ち帰りしたいところじゃが……。
+12|Ten|Unfortunately, I don't think this is really the time for that.|残念ながら、今はそれどころではなさそうじゃ。
+13|Ten|Let's keep moving.|先を急ぐとしよう。
+19|nov|Alice and Clover seemed to be close too...|アリスと四葉にも面識があるようだし……。
+20|nov|Just how many of these people knew each other already?|一体この中には、知人の関係にある奴らはどれだけいるんだろう？
+21|Ten|Let's go, buddy.|さあ行こう、クォーク。
+22|Ten|I can't wait to get out of here and back to my, uh, grandpa videos.|早くここを出て、すこッチなビデオを浴びるほど見るんじゃ。
+23|Qua|You mean the ones you keep in the locked cabinet?|すこッチなビデオって……少しエッチなビデオのこと？
+24|Ten|Shhh!|シィーッ！
+25|Ten|You're being too loud, Quark!|声がでかいぞ、クォーク！
+26|Ten|You have to say these things quietly...|そういうことは、もっと控えめな音量でじゃなぁ……。

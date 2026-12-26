@@ -1,0 +1,270 @@
+0|nov|For several long moments, we just stared in silence.|かくして閉じ込められた９人全員が爆弾の確認を終えた。
+2|nov|Slowly we began to eye one another, old suspicions suddenly reawakened.|ただ疑心暗鬼の視線をさまよわせながら、互いの顔色をうかがうばかり……。
+3|nov|It was Phi who finally broke the silence.|そんな中、まず初めに口火を切ったのはファイだった。
+4|Phi|It doesn't look like it has a timed detonator.|見たところ、どうやら時限式のものではなさそうだな。
+5|Phi|There must be a remote somewhere.|遠隔操作で起爆させる仕組みか……。
+6|Ali|You're right.|ええ、そう。
+7|Ali|It'll probably use an active button or switch of some sort, not a dead-man switch.|何者かがリモコンのスイッチを押せば爆発する。
+8|Ali|If we can get it, we should be safe as long as we don't press the button.|逆に言うと、それが押されない限りは安全ってことになるわ。
+10|Sig|Who was the first person to find this?|最初にこれを見つけたのは誰なんだ？
+11|K|It was me.|私です。
+12|K|I found it while Quark and I were investigating this area.|私とクォークくん、ふたりでこの部屋を調べていたときに発見しました。
+13|K|We split up to collect the rest of you.|そこで、ふたりで手分けをして、みなさんを呼びに行くことに……。
+14|Phi|How did you know it was a bomb?|どうして爆弾だとわかった？
+15|K|I have...seen it before.|見たことが……あるからです。
+16|Phi|When?|いつ？
+17|K|I'm not sure.|いつかはわかりません。
+18|Phi|Because of the amnesia?|記憶喪失、だからか？
+19|K|Yes...|はい……。
+20|Dio|Are you kidding me? We don't even know if it's a real bomb.|おいおい、それじゃあ本当に爆弾かどうかわからないじゃないか。
+21|Dio|Are you gonna tell me you believe that guy who can't remember his own fucking name knows a bomb when he sees it—|記憶喪失の人間の話を鵜呑みにするわけには―――
+22|Ali|No.|いいえ。
+23|Ali|K is right.|そこにあるのは間違いなく爆弾よ。
+24|Ali|That's a bomb. I'm sure of it.|私が保証するわ。
+26|Clo|Me...|私……。
+27|Clo|And...and Luna.|私とルナ。
+28|Clo|We found it while we were searching this room.|ふたりでこの部屋を調べてたときに見つけたの。
+29|Sig|I thought you and Luna were in the lounge...|四葉とルナは、ラウンジにいたはずじゃなかったか？
+30|Clo|Well, yeah.|うん。
+31|Clo|We looked all over but we couldn't find anything there...|いろいろと引っかきまわしてみたんだけど、でも結局あの部屋からはなにも見つからなくて……。
+32|Lun|So we gave up on the lounge and came here.|それで、私と四葉さんはラウンジの探索をあきらめて、この２号室へ……。
+33|Phi|I can confirm that.|ああ、確かに四葉とルナは、途中で出て行ったな。
+34|Phi|I wanted to look around the lounge some more, so I stayed back.|私はもう少しラウンジを調べてみたかったから、その場にとどまったのだが……。
+35|Phi|You guys must have found it when you got here, then?|するとあの後で、ふたりは爆弾を発見したというわけか。
+38|Clo|Well, I mean, I could tell just by looking at it...|そんなの見れば一目瞭然だったし……。
+39|Phi|Why?|なぜ……？
+40|Clo|Well, during my train—|なぜってそれは、研修のときに―――
+41|Ali|Clover!|四葉！
+42|nov|Clover's eyes widened and she clapped her hands over her mouth.|アリスの鋭い一喝を受けて、四葉はあわてたように口をつぐんだ。
+43|Ali|Anyway, this is definitely a bomb.|とにかく、そこにあるのは間違いなく爆弾よ。
+44|Ali|I guarantee it.|私が保証するわ。
+45|Phi|How do you know?|どうしてわかる？
+46|Ali|I just do, okay?|わかるから、わかるの。
+47|Phi|You sounded pretty sure about the switch, too.|さっきも、リモコンのスイッチの件について断定調で話したな？
+48|Phi|How do you know all this?|なぜそんなことを知ってる？
+49|Ali|Let's just say it's an occupational hazard.|とりあえず『仕事柄知っている』とだけ言っておこうかしら。
+50|Phi|What kind of occupation do you have...?|どんな仕事だよ……？
+51|Ali|I...can't tell you that.|それは……言えないの。
+52|Phi|Spare me the bullshit!|言えないってなんだ！
+53|Phi|This isn't time for keeping secrets!|隠し事をするような状況じゃないだろ！
+54|Ali|Please!|いいからお願い！
+55|Ali|Just trust me!|私のことを信じて！
+56|Ali|Look, I know I'm repeating myself, but I'm sure that's a bomb.|繰り返しになるけど、そこにあるのが爆弾であることは確かなの。
+57|Ali|And it's not just any kind of bomb.|それも、そのへんに転がってるようなありふれた爆弾じゃないわ。
+58|Ali|It's an antimatter bomb.|【反物質――爆弾】
+59|Phi|Antimatter...?|反物質……
+60|Sig|What...?|爆弾……？
+61|Phi|Wait, you mean a bomb that uses annihilation energy?!|それはもしかして、対消滅のエネルギーを利用した爆弾のことか！？
+62|Ali|Oh, you know what that is?|よく知ってるわね。
+63|Ali|Anyway, yes. You're right.|そのとおりよ。
+64|Qua|Uh... What's Annie Hill Nation?|ねえ……『ついしょーめつ』ってなぁに？
+65|Ali|Ha, I would have thought you'd know.|あら、あなたが知らないとは意外ね。
+67|Qua|Why?|どうして？
+68|Ali|Well, your name is Quark.|だってあなたの名前――『クォーク』じゃない。
+69|Ali|You do know what that means, right?|『クォーク』が何なのかぐらいは知ってるんでしょ？
+70|Qua|Yeah.|うん。
+71|Qua|Grandpa told me about it.|それだったら、じっちゃんから聞いたことがある。
+72|Qua|He said it's an elementary particle. One of the smallest bits of matter...|物質を構成する最小の単位、素粒子のうちのひとつだって……。
+73|Qua|But I don't really know anything else.|でも、それ以外のことはなにも……。
+74|Ali|I see.|そう。
+75|Ali|Can you explain it to him, Tenmyouji?|だったら天明寺さん、あなたから教えてあげてくれる？
+76|Ten|Me?|わしが？
+77|Ali|Well, you know him best. I thought you could explain it best.|『クォーク』のことを知ってたぐらいだから、説明できるでしょ？
+78|Ten|Hmm... Lemme think...|うーむ……弱ったのぉ……。
+79|Ten|I dunno, it's hard to think of a way to explain it in simple terms.|簡単な言葉で説明するのは、意外と難しいもんじゃ。
+80|Phi|You want me to do it?|では、私から説明しようか？
+81|Ten|Yes, please.|ああ、頼む。
+82|nov|Phi nodded, and turned to Quark.|ファイは静かにうなずくと、クォークに向かって話し始めた。
+83|Phi|Okay, to begin with, we usually refer to bits of matter as "particles," but there are also these things called "antiparticles."|まず、この世界には、素粒子とはまったく逆の性質を持った『反粒子』というものが存在する。
+84|Phi|For example, an electron is a particle with a negative charge.|たとえば電子はマイナスの電荷を持った素粒子だが、それとは逆にプラスの電荷を持った陽電子というものも存在し、
+85|Phi|It has a sort of opposite which is the antiparticle called the "positron." It has a positive charge instead of a negative one like the electron.|これが通常の電子にとっての『反粒子』ということになるんだ。
+86|Phi|So protons have antiprotons, and neutrons have antineutrons.|他にも、陽子に対しては『反陽子』、中性子に対しては『反中性子』というものがある。
+87|Phi|"Antimatter" is a general term that covers all the antiparticles.|【反物質】とは、これらによって構成された物質の総称のことだ。
+90|Phi|The thing that's interesting about antimatter is that because it's the opposite of normal matter, when they collide they both sort of cancel each other out.|ところで【反物質】は『通常の物質と衝突すると消えてしまう』という特殊な性質を持っている。
+91|Phi|When they cancel each other out, though, it releases a whole bunch of energy.|これが【対消滅】と呼ばれる現象で、
+92|Phi|That process is called "annihilation."|このとき消失した質量は、ごっそりと丸ごと【エネルギー】に変換されることになる。
+93|Phi|So an antimatter bomb is a bomb that uses annihilation energy.|このときに発生する膨大な【エネルギー】――これを利用したものが――【反物質爆弾】だ。
+99|Qua|Um...|えーと……うんと……。
+100|Qua|Sorry.|ごめん。
+101|Qua|I don't really get it.|やっぱりよくわからないや。
+102|Phi|O-Oh...|そ、そうか……。
+103|Phi|All right, how about this.|では、こう言ったらわかってもらえるかな？
+104|Phi|You've got men and women, right? They're kind of like complete opposites.|この世界には、女性と男性というまったく逆の性質を持った２種類の生き物が存在するだろう？
+105|Phi|What happens when you put them together?|このふたつが結合すると、どうなると思う？
+106|Qua|Um...|うーん……。
+107|Phi|Well, if there were, uh, quantum men and women, then when you put them together they'd disappear.|量子論の世界では、女性と男性は結合した瞬間に、この世から消えてしまうんだよ。
+108|Phi|Because their opposite elements cancel each other out.|それぞれまったく逆の性質を持った者同士だからな。
+109|Phi|Like when a plus cancels out a minus, you get zero.|【＋】と【－】で打ち消しあって、存在が【０】になってしまうんだ。
+110|Phi|That's annihilation.|これが【対消滅】と呼ばれる現象……。
+111|Phi|But when you get annihilation, you also get—|だがその代わりに―――
+112|Qua|I know!|わかった！
+113|Qua|A baby!|赤ちゃんが生まれるんだね！
+114|Phi|Exactly.|そういうことだ。
+115|Phi|In this case, the baby you get is the energy from the annihilation.|その赤ちゃんこそが【対消滅】によって生じた【エネルギー】だ。
+116|Phi|It's not a real baby, of course, but like a baby it's got all sorts of potential to do amazing things.|物質ではないが、膨大なポテンシャルを秘めている。
+117|Ali|That's kind of a strange explanation.|ずいぶんと乱暴な説明ね。
+118|Phi|You followed it though, right?|だが、わかりやすくなっただろう？
+120|Dio|Yeah, but that thing under the bed isn't going to be making a baby.|とはいえ、赤ん坊のたとえだけじゃあ、こいつがどれほどヤバイ代物なのかはわからないぜ？
+121|Dio|Just how big of a...uh...|だいたいどれぐらいになるんだ？
+122|Dio|Just how big of an explosion are we going to get here?|爆発の規模は……。
+123|Ali|It's pretty simple, actually. Just use Einstein's E=mcˆ2.|それだったら、アインシュタインが発見した有名な公式――【E=mc^2】を使えば簡単に導き出せるわ。
+124|Ali|The mass lost during annihilation will be converted to energy, so...|対消滅によって失われた質量、それがそっくりそのままエネルギーに変換されるわけだから……。
+125|Phi|So you would take the total mass of matter and antimatter and multiply it by the speed of light squared. That should get you the amount of energy.|反物質と物質を合わせた質量に、光の速さの２乗をかければ、放出されるエネルギーの値が出ることになるな。
+126|Ali|For example, let's say that it has 350 mg of antimatter.|たとえば仮に、反物質の量を【350mg】と設定してみることにしましょうか。
+127|Ali|That would mean there would also be 350 mg of matter, right?|すると当然、それに対応する通常の物質の量も、同じく/【350mg】ってことになるわよね？
+128|Phi|So you'd have 700 mg total.|合わせて【700mg】か。
+129|Ali|Yes.|そうね。
+130|Ali|That means annihilation would produce...roughly sixty-three trillion joules.|そのすべてが対消滅反応を起こした場合、生み出されるエネルギーの値はざっと――【63兆ジュール】に……。
+131|Sig|Sixty-three _trillion_ joules?|63兆……ジュール？
+132|Ali|That's about as much energy as the Hiroshima bomb.|ちょうど広島に投下された原爆のエネルギーと同じよ。
+133|Dio|What the... You've gotta be kidding me!|お、おい、冗談だろ……！？
+134|Dio|But there's only 350 mg of stuff in there!|たったの【350mg】で、広島に匹敵するってえのか！？
+135|Ali|Well, technically it's 700 mg, since you have the matter and the antimatter...|正確にいうと、反物質と物質を合わせて【700mg】/だけど……。
+136|Dio|That's not the point!|どっちだって同じだろうが！
+137|Dio|We're talking about something that weighs less than a gram being equal to a bomb that weighed like 10,000 lbs!|１ｇを切ってることに変わりはない！
+138|Ali|Don't get so excited.|でも、安心して？
+139|Ali|I think I know what kind of bomb this is.|ここにある爆弾が、私の知っているものと同じだとするなら、
+140|Ali|It's probably using antihydrogen. There should only be about 25 ug of material in there.|おそらくこの中に装填された反物質――【反水素原子】の量は【25μｇ】程度だと思うから。
+141|Lun|That's less than a thousandth of a gram...|【25μｇ】ですか……。
+142|Lun|So you'd only get about forty-five billion joules of energy, right?|さっきの計算式に当てはめると、発生するエネルギーの量は、およそ【45億ジュール】ということになりますね。
+143|Qua|What does that mean?|それって具体的にいうと、どれぐらいの威力なの？
+144|Ali|About as much explosive power as one ton of TNT.|１ｔのＴＮＴ火薬、それが爆発するのと同じぐらいよ。
+145|Dio|A ton?!|１ｔ――！？
+146|Ali|Yes. Well, approximately.|そう……１ｔ……。
+147|Dio|And how, _exactly_, should I "not worry" about that!?|おいおい、それのどこが安心できるっていうんだ！
+148|Dio|That's enough to blow up a ten-story building!|10階建てのビルを丸ごと吹っ飛ばすのに十分な量じゃないか！
+149|Ali|True, but it's a lot less powerful than an atomic bomb.|でも、原子爆弾よりは遥かにマシでしょう？
+150|Ali|We don't know how big this place is.|この建物の全体像はまだわからないんだし。
+151|Ali|If we can get far enough away from the bomb, we might have a chance of survival.|できるだけ遠くへ逃げれば、生き延びられるチャンスだって……。
+152|K|Perhaps, but...|いや、しかし……待ってください。
+153|K|How do we know this is the only bomb?|この爆弾がひとつだけとは限らないのではありませんか？
+154|Ten|What do you mean?|どういうことじゃ……？
+155|K|Look at it carefully.|もう一度、爆弾をよく見てください。
+156|K|It's got a number three. Do you see it?|【03】と記されているでしょう？
+157|Sig|Yeah, you're right.|ああ、確かに……。
+158|K|If the bombs are numbered...|もしもこれが、爆弾の番号を示しているのだとするなら。
+159|Sig|Then there could be a number two bomb or a number one bomb out there, huh?|【02】や【01】が、どこかに存在するかもしれないっていうのか……？
+160|K|Yes.|ええ……。
+161|K|There's no way to know if this is the final bomb either. There could be a fourth, or a fifth, or...|さらに最悪の場合は【04】以上がどこかにある可能性も……。
+169|Dio|A-Anyway, we can't just sit here and do nothing.|と、とにかく、こいつをこのままにしておくわけにはいかねえよな。
+170|Dio|We should move it...somewhere.|取りはずして、どこかへ……。
+172|nov|Dio stepped forward and reached for the bomb—|次の瞬間――！
+173|Ali|No!|ダメ！
+174|Ali|Don't touch it!|さわらないで！
+175|nov|Alice grabbed Dio by the wrist and jerked him away from the bed.|アリスの手の平が、ディオの手首を素早くつかんだ。
+176|Ali|What the hell do you think you're doing?!|一体なに考えてんのよ！
+177|Ali|Have you got a death wish or something?|死にたいの！？
+178|Ali|This bomb is here because somebody planted it!|これは誰かが仕掛けた爆弾なのよ！？
+179|Ali|Do you really think they didn't rig it to go off if some _idiot_ tried to move it?|無理にはずそうとすれば、爆発するに決まってるじゃない！
+180|Dio|Well then what the fuck are we supposed to do?!|じゃあ、どうすりゃいいんだよ……！
+181|Ali|We'll just have to leave it be for now.|とりあえず、このままにしておくしかないわね。
+182|Ali|Until we can find the detonator or figure out how to turn it off...|起爆装置を不能にする手段が見つかるまでは……。
+183|Dio|Then you're telling us we should just prance off and ignore the incredibly deadly bomb that is probably going to kill us all?!|こんな物騒なもんを放置したまま、ゲームを続けるっていうのか！？
+184|Ali|There's not much else we can do.|仕方ないでしょう？
+185|Ten|Do you know how to turn it off?|その手段とやらに、なにか思い当たることはあるのか？
+188|Ali|Well...|あるわ……。
+189|Ali|There is a way...|ひとつだけ……。
+190|Ten|Then spill the beans, lady.|では教えてくれ。
+191|Ten|How do we turn the damn thing off?|どうすれば起爆装置を不能にできる？
+192|Ali|There should be an emergency deactivation password.|緊急解除用のパスワードがあるはずなの。
+193|Ali|If you enter that password, the device should, well, deactivate.|それを入力すれば、装置の機能を停止できるわ。
+194|Sig|So we just need to get this password?|緊急解除用の……パスワード？
+195|Ali|Yes, that's right.|ええ、そう。
+196|Sig|But there's no keyboard or anything on the bomb.|だが爆弾にはキーボードもテンキーもついてなかったぞ？
+197|Ali|Look again.|もう一度、よく見てもらえる？
+198|Ali|You see it? Right here. There's a port.|ほら、この部分にコネクタがついてるでしょ？
+199|Ali|If we can find the password input device, we just connect it here.|ここに【専用の端末】を接続するのよ。
+200|Ali|Then we can enter the password.|そうすれば、そこからパスワードが入力できるようになるわ。
+201|Lun|Who would do something like this...?|それにしても、一体誰がこんなものを……。
+202|Ali|I have no idea.|誰かはわからない。
+203|Ali|But we can figure out _when_ they did it.|でもいつかはわからないこともないわ。
+204|Sig|Oh yeah?|いつだよ？
+205|Ali|When you and I searched this room, we didn't find anything, right?|私とシグマでこの２号室を調べたとき、こんなものはなかったでしょう？
+206|Ali|So that means the bomb must have been planted after we'd left.|だから、仕掛けられたのはその後ってことになるわ。
+207|Sig|After we left, huh...|後って言ったって……。
+208|Sig|But when we went and checked the Chromatic Doors, we were all there.|【赤・青・緑】――３枚のＣＤを確認したときには全員がそろってたし……。
+209|Sig|And after that we've all been around other people.|それからはずっと、みんな誰かしらと一緒に行動をともにしてたじゃないか。
+210|Sig|There's no way anyone could have snuck off to plant it.|そいつの目を盗んでこの部屋を訪れるなんて……不可能だろう。
+211|Phi|I don't know about that.|それはどうかな。
+212|Phi|After we finished the AB Game, we all split up.|ＡＢゲームを終えてから、我々はラウンジ、医務室、キャビンのある区画へと３方向に分かれたわけだが、
+213|Phi|But if someone planted it right before then...|その直前なら、もしかしたら可能だったかもしれない。
+214|Sig|What do you mean?|どういうことだ……？
+215|Qua|Oh yeah.|ああ、そっか。
+216|Qua|You don't know do you?|シグマさんは知らないんだね？
+217|Qua|Before we went off to the three rooms, we searched the hallway.|ぼくら８人は３つの部屋に分かれる前に、最初は通路のほうを調べてたんだよ。
+218|Qua|Everybody was all split up.|そのときにはまだ、みんなバラバラに行動してて……。
+219|Ten|Hm.|ふむ。
+220|Ten|Yeah...|そうじゃったな。
+221|Ten|Anyone could have come by here then.|確かにあのときならば、誰でもこの部屋を訪れることはできたじゃろう。
+222|Ten|It would have been easy to sneak away.|他のみんなに隠れて、こっそりとな。
+223|Clo|You know, I don't remember seeing you around, Sigma.|そういえばあのとき、シグマの姿は見かけなかったね。
+224|Clo|What were you doing?|なにしてたの……？
+225|Sig|Hah... Well, I was, uh...|なにって……それは……その……。
+226|Sig|I was just kind of...deep in thought, I guess. I stayed behind in the warehouse when you guys went off.|倉庫に残って、ひとりで考え事を……。
+235|Sig|Hey! Why're you guys giving me that look?!|おい、みんなしてなんだよ、その目は……。
+236|Sig|You don't think _I_ planted it, do you...?|もしかして俺のこと、疑ってるのか……？
+237|Ali|I never said that.|別に、そういうわけじゃないけど……。
+238|Sig|Not out loud you didn't!|思いっきり『そういうわけ』ありまくりな顔してるじゃないか！
+240|Sig|You've gotta be kidding me!|冗談はやめてくれ！
+241|Sig|I don't know anything about this bomb!|俺は爆弾のことなんてなにも知らないぞ！
+242|Phi|Really? Are you sure?|なにも知らない？
+243|Phi|Back when we were in the AB Room, you said you saw the moment when the bomb exploded.|だがおまえ、ＡＢルームの中で、爆弾が炸裂する瞬間を見たとかなんとか言ってたじゃないか。
+244|Sig|Th-That was...um...just a...|あ、あれは……ただの……。
+245|nov|I could hardly say "premonition." ^¶If they didn't think it was the worst lie on the planet, they'd think I was insane.|『予知』……らしきもの……/などと言えるはずもなく……。
+254|Sig|Wait wait wait wait!|ちょ、ちょ、ちょ、ちょっと待ってくれ！
+255|Sig|This doesn't make any sense!|おかしいだろう！？
+256|Sig|According to Tenmyouji, any one of us could have been in here!|天明寺の話によると、誰でもこの部屋を訪れることは可能だったそうじゃないか！
+257|Sig|Why am I the only one who's under suspicion?!|なのに、なんで俺だけが疑われなきゃならないんだよ！
+258|Sig|Also, _also_!|それに、そもそも、そもそもだなぁ！
+259|Sig|There's no way to know the culprit here is actually one of us!|俺たちの中に犯人がいるとは限らんだろうが！
+260|Sig|Maybe there's someone else in here, and they set up the—|この建物のどこかに10番目の人物が隠れ潜んでて、そいつが爆弾を仕掛けた可能性だって―――
+261|Phi|Impossible.|ないな。
+263|Phi|There's no way that would get past Zero.|そんな異分子がまぎれ込んでいるとしたら、あのゼロが気づかないわけがない。
+264|Phi|And there's no way Zero would let anybody do something that would get in the way of the game going forward.|そしてゼロが気づいているとするなら、ゲームの進行を妨げるような存在をそのまま野放しにしておくとは思えない。
+266|Phi|What?|なんだ？
+267|Lun|When you say "Zero"...you mean the AI, right?|その【ゼロ】っていうのは【ＡＩのほうのゼロ】のことですよね？
+268|Phi|Of course.|もちろんだ。
+269|K|This is confusing.|なんだか、まぎらわしいですね。
+270|K|From now on let's refer to the Real Zero, the one behind all of this, as "Zero Sr."|これからは【ＡＩのほうのゼロ】のことを【ゼロ兎】と、
+271|K|Which would, of course, make the AI "Zero Jr."|それを操っている【本当のゼロ】のことを【ゼロボス】と、それぞれ呼ぶことにしませんか？
+272|Phi|Okay.|わかった。
+273|Phi|Fine with me.|いいだろう。
+274|Phi|Anyway...|とにかくいずれにせよ……
+275|Phi|Whichever one it is, they're not going to let a tenth person in. There's no way.|ゼロ兎だろうと、ゼロボスだろうと、奴らが10番目の招かれざる客を放置しておくとは思えないんだよ。
+276|Sig|But what if the tenth person is Zero Sr.?|その10番目の客が、ゼロボスという可能性は？
+277|Clo|I don't think it could be.|それはたぶん、ないと思うよ？
+278|Sig|Why not?|どうして……？
+279|Clo|Well, Zero Jr. said so.|だってゼロ兎が言ってたじゃん。
+280|Clo|He said that the real Zero was one of us.|本当のゼロ――【ゼロボス】は、私たちの中にいるって。
+283|nov|Phi and Clover were right...|俺は思った。
+285|nov|There couldn't be a tenth guest.|・10番目の客はいない。
+286|nov|And Zero Sr. was, without a doubt, one of us.|・そしてゼロボスは、俺たちの中に潜んでいる。
+287|nov|But if that was the case, then could Zero Sr. have planted the bomb?|だとしたら、そのゼロボスが爆弾を仕掛けたのだろうか？
+288|nov|If not, then who had?|もしもそうだとすると、それは一体誰なのか……？
+289|nov|Alice?|アリスか……。
+290|nov|Dio?|ディオか……。
+291|nov|Luna?|ルナか……。
+292|nov|K?|Ｋか……。
+293|nov|Clover?|四葉か……。
+294|nov|Tenmyouji?|天明寺か……。
+295|nov|Phi?|ファイか……。
+296|nov|Or...|あるいは……
+297|nov|It seemed insane, but...could it have been Quark?|まさかとは思うが、クォークであるという可能性も……。
+300|nov|No...|いや、待て……。
+301|nov|Why would Zero Sr. have gone to all the trouble of setting a bomb?|このゲームの主宰であるゼロボスが、わざわざ爆弾なんてものを仕掛ける必要があるか？
+302|nov|To make this game...more exciting?|ゲームを盛り上げるため？
+303|nov|To make it seem more dangerous?|危機感をあおるため？
+304|nov|No...|うーん……。
+305|nov|It didn't fit at all.|どうも釈然としないな。
+306|nov|But if that was the case... Then the person who planted the bomb was someone other than Zero Sr.|すると犯人は……/ゼロボスとは別の人物ということになるが……。
+309|Lun|O-Oh no!|み、みなさん！
+310|Lun|This is bad!|大変です！
+311|Sig|What is it?|ど、どうしたんだよ、突然……。
+312|Lun|Press the buttons on your bracelet!|バングルの左右のボタン、押してみてください！
+313|Sig|Aw shit...|うっ……。
+314|Sig|Is this for real?!|マジかよ！
+315|Qua|We've only got four minutes until the Chromatic Doors open!|ＣＤの第１扉が開くまで、あと４分しかないじゃん！
+316|Ali|Let's go then!|急いで移動しましょう！
+317|Phi|You're right.|ああ、そうだな。
+318|Phi|This bomb thing is going to have to wait until later.|爆弾の犯人探しは、ひとまず後まわしだ。
+319|Sig|All right. C'mon everybody!|よし、行こう、みんな！

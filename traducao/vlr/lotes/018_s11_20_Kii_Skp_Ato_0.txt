@@ -1,0 +1,15 @@
+1|Ten|Think this actually works?|動くのか？
+4|Phi|Hey.|おい、見ろ。
+5|Phi|Someone's coming.|通路の向こうから……誰か来る。
+6|Sig|Luna, Clover, and K...|ルナ、四葉、Ｋ……！
+7|Ten|...With Dio, Quark, and Alice tagging along, looks like.|それに、ディオとクォークとアリスもいるようじゃ。
+9|Clo|*Pant* *Pant* *Pant*|はぁはぁはぁ……。
+11|Clo|We bumped into them a little while ago.|すぐそこで会ったの。
+12|Ali|Who'd have thought we'd bump into you, too?|まさか、シグマたちとも合流するとは思わなかったわね。
+16|Sig|All three routes end up here.|３つのルートに分かれて進んでも、結局は合流するようになってたってわけか。
+17|K|That map... It's just like the one we found in the crew quarters.|そのマップ――【キャビン】にあったものと同じですね。
+18|Sig|Crew quarters?|【キャビン】……？
+19|Qua|Oh, we found a map like that too.|あ、それだったらぼくたちも見つけたよ。
+20|Qua|There was one in the lounge.|【ラウンジ】で。
+21|Sig|There's a lounge?|そっちは【ラウンジ】か……。
+22|Sig|Anyway, ours was in the infirmary.|俺たちが入ったところは【医務室】だったが……。

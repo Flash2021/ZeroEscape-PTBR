@@ -1,0 +1,306 @@
+0|？？？|Hold up, governor.|待ちなはれ。
+3|Sig|Was that you, Luna?|今言ったのって、ルナか？
+4|Lun|N-No...|いいえ……。
+5|Sig|Then...Alice?|ってことは、アリス……？
+6|Ali|You honestly think a voice _that_ coarse could come from a throat as fine as _this_?|私のこの麗しい喉笛から、あんなダミ声が放たれるわけないでしょ？
+7|Sig|Then...|じゃあ、今のは一体……。
+8|？？？|That was, uh, that was me, mate.|わしやわし。
+9|？？？|Hey! Over here!|わしでんがな。
+10|Lun|Sigma, look!|シ、シグマさん、見てください！
+11|Lun|What is that—!|あれ――！
+12|？？？|*Yawn* Blimey that hurts...|あ゛ぁぁぁぁぁぁぁぁぁ……腰イタ。
+13|？？？|Ain't right for a fellow's back to feel like this.|めっちゃ痛いわ、腰……。
+14|Sig|It's a robot...|ロボットが……。
+15|Ali|And it's...talking...|しゃべった……。
+16|Lun|W-With an accent...|しかも極度になまってますね……。
+17|？？？|Can't help it, flower.|しゃあないやろがぃ。
+18|？？？|Didn't choose to talk like this, not by half.|わしかて好きでこないなしゃべり方しとるわけやないんや。
+19|？？？|Now Alice, darling...|それからアリスはん。
+20|？？？|Do I rightly recollect you characterizing my speech as "coarse"?|今『ダミ声』て言うたな？
+21|？？？|Why, that's right cruel it is.|ほんま失礼なやっちゃで……。
+22|？？？|You really think I asked for this?|この声かて、わしが頼んでこうなったんとちゃうんやで？
+23|？？？|See, they figured they'd give us all a, whatcha call 'em, "Per-son-al-i-ty."|わしらにはそれぞれ『ぱーそなりてー』っちゅうもんが設定されとってな。
+24|？？？|Some tosser thought they'd give me this one.|わしの場合はたまたま、こないな声でこないなしゃべり方しろっちゅうプログラムが組まれてもうたんや。
+25|？？？|It ain't right, I tell you.|ほんま、腹立たしいこっちゃで、しかし……。
+29|Sig|So...what the hell _are_ you?|で……おまえは一体なにもんなんだ？
+30|？？？|Cooper.|水死体。
+31|Sig|If you're a barrel maker, I'm an astronaut.|ドザエモンじゃないことだけは確かだと思うが？
+32|？？？|Ah ha ha ha ha...|くくくっ……。
+33|？？？|Right you are, me old son, right you are.|せやな。
+34|？？？|Well go on, have a butcher's, mate. What do I look like to you? Robot, you say?|わしはご覧のとおりロボットや。
+35|？？？|Nearly there, but they call us "gau-lems" 'round  here.|まあ、ここでは【ゴーレム】って呼ばれとるけども。
+36|Lun|Golem...?|ゴーレム、ですか……？
+37|Ali|Oh, I've heard of golems. They're sort of...monsters, I guess, from Jewish folklore.|中近東のとある宗教に伝わる儀式的な人形のことね。
+38|Ali|They're made from clay, and they look like men. They're supposed to do whatever their master or creator or whatever commands them to do.|土をこねて作られた自動人形で、それを作った主人の命令には忠実に従うと言われてる……。
+39|？？？|Well, aren't you a clever bird!|えらい詳しいやないか、アリスはん。
+40|？？？|You are, of course, correct.|確かにそのとおり。
+41|？？？|The golem of myth is a clay creation that moves under its own power.|伝説上の【ゴーレム】は、自分で動く泥人形のことや。
+42|？？？|Our spelling's a mite different, though.|ただしスペルはちゃう。
+43|？？？|The original blokes are spelt G, O, L, E, M, but me and me mates are G, A, U, L, E, M.|本家のゴーレムはんは【Ｇ・Ｏ・Ｌ・Ｅ・Ｍ】やけど、わしらは【Ｇ・Ａ・Ｕ・Ｌ・Ｅ・Ｍ】――。
+44|？？？|That's an acronym for General-purpose AUtonomous Labor Electronic Machine.|【汎用自律制御型労働電子機械】の略称や。
+45|？？？|Truth to tell, it's a bit rubbish when you write it out all like that, but I figure they wanted to make sure they had the "golem" thing in there, what with us being robots and all.|まあ『自分で動く』『主人の命令に忠実に従う』っちゅうとこから、無理矢理こじつけたんかもしれへんけどな。
+46|Sig|Um...|えーと……。
+47|Sig|So...|それで……。
+48|Sig|Should I just call you..."Gaulem"?|とにかくおまえのことは【ゴーレム】って呼べばいいんだな？
+49|？？？|That don't seem quite kosher.|う～ん、それはどうやろ？
+50|？？？|After all, all of me mates here are GAULEMs too.|なにしろ、ここにおる連中はみぃーんな【ゴーレム】やさかい、
+51|？？？|I couldn't very well call all of you lot "human," could I?|あんさんたちのことを指して『ニンゲン』『ニンゲン』って呼ぶのと同じことになるで？
+52|Lun|What should we call you then?|じゃあ、一体なんて呼べばいいんですか？
+53|？？？|Well, we've all got a Product ID, and they're unique.|わしら全員には固有の――【プロダクトＩＤ】が設定されとる。
+54|？？？|I figure that's as good a name as any.|できればそれで。
+55|Ali|And your ID is...?|そのＩＤっていうのは？
+56|？？？|GTM-CM-G-OLM.|【ＧＬＴＭ－ＫＭ５０６】
+57|Sig|Whoa!|長いっ！
+58|Ali|That's way too long! We can't remember that!|覚えられるわけないでしょ、そんなもん！
+59|？？？|You taking the mickey out of me?|さよか。
+60|？？？|Never had a problem meself.|ほんならしゃあないなぁ。
+61|？？？|Right then, let's just use the last bit, shall we?|末尾の３桁を取って【５０６】――その語呂合わせかなんかで呼んでくれたらええわ。
+62|Lun|G...O, L, M?|５０６……。
+63|Ali|Go...lem.|ごぉ・れぇ・む。
+64|Sig|C'mon man, that's just "golem"!|って、結局同じじゃねえかっ！
+65|G-OLM|Well I'll be buggered!|あ、ほんまや！
+66|G-OLM|Can't say I ever noticed that before.|自分でも初めて気づいたわ！
+67|G-OLM|Sure is a strange coincidence, innit?|いや～、偶然っちゅうのはあるもんやねぇ～。
+71|Sig|All right G-OLM, you said "Alice, darling" a little bit ago, right?|ところで５０６（ゴーレム）、おまえさっき、アリスのことを『アリスはん』って言ったよな？
+72|G-OLM|What, a gentleman can't say something nice to a pretty young bird, eh?|まあ、一応初対面やさかい、敬称ぐらいはつけとかんと。
+73|Sig|No, I don't care if you call her "darling."|いや『はん』のほうはどうでもいいんだな。
+74|Sig|What I'm saying is, you called her "_Alice_."|俺が言ってるのは『アリス』のこと。
+75|Sig|How did you know her name?|どうして名前を知ってた？
+76|G-OLM|Ha ha.|ふふっ。
+77|G-OLM|Oh, she isn't the only one of you lot whose name I know.|知っとるのはアリスはんのことだけやないでぇ。
+78|G-OLM|I know who you are Sigma, and you too, Luna...|シグマはんのことも、ルナはんのことも……。
+79|G-OLM|I'm right familiar with all nine of you.|それから他の６人のことについても知っとる。
+80|Ali|How...|どうして……。
+81|G-OLM|You don't know?|知らんかったか？
+82|G-OLM|They've got cameras all over this place.|この施設のあちこちには、監視カメラが仕掛けられとんねんで。
+83|G-OLM|Then again, the lenses aren't much bigger than a screw...|ちゅーてもレンズの直径はわずか数ミリやし、
+84|G-OLM|And they're all hidden away, so I suppose I can't really blame you for missing them, you know?|本体は壁の中に埋め込まれとるから、気づかんかったとしても無理はないけども。
+85|G-OLM|Now, as I was saying, there are these cameras, you see.|とにかく、そのカメラによってとらえられた映像は、
+86|G-OLM|And all of the data they record gets sent off to the mainframe in real time.|リアルタイムで施設のメインコンピュータに送信されるようになっとって、
+87|G-OLM|So I just gave the main core a ring, got those videos, and now I know everything you've done.|わしはそこにアクセスして、あんさんたちの動向をうかがってたというわけや。
+88|Sig|Then...|ってことは……。
+89|Ali|Does that mean...|もしかして……。
+90|Lun|You're Zero Jr.?|あなたが……ゼロ兎……？
+91|G-OLM|Cor blimey! Are you bleedin' serious?!|ちゃうちゃうちゃうちゃうクラムチャウダー。
+92|G-OLM|You've gotta be off your box if you think I'm young master Zero!|わしがゼロはんなわけないがな。
+93|G-OLM|The young master is a right proper AI what supervises all the electronic bits and bobs in this place.|ゼロはんは、この施設のありとあらゆる電子的な機能を統括しとるＡＩ。
+94|G-OLM|My humble self, and those with the misfortune to be like me, are more akin to computer terminals, who are merely borrowing a little bit of the central core.|一方、わしやそこにおる連中たちは、メインコンピュータの一部を間借りして動いとる『端末』みたいなもんなんや。
+95|Sig|So GAULEMs are kind of like Zero Jr.'s...servants?|つまり【ゴーレム】っていうのは、ゼロ兎の『しもべ的な存在』ってことか。
+96|G-OLM|Hmmm... No, not quite, governor, not quite.|う～ん……『しもべ』ねぇ……。
+97|G-OLM|I'd say me and me mates here are more like, uh, arms and legs, right?|『しもべ』っちゅうよりは『手足』のほうが近いんちゃうかな。
+98|G-OLM|Now, you lot don't have brains in your arms and legs, do you?|あんさんたちの腕や足に脳みそはついとらんやろ？
+99|Ali|Of course not.|当たり前じゃない。
+100|G-OLM|Right you are, missus.|せやな。
+101|G-OLM|It'd be all sorts of nasty if your elbows and that lumpy bit on your ankle was all packed with brains.|ひじやくるぶしのコリコリしたところに脳みそが詰まっとったらキショイしな。
+102|G-OLM|Well, we're like your arms or legs.|わしらも同じなんや。
+103|G-OLM|The GAULEM's seat of consciousness, so to speak, ain't in the head.|わしらゴーレムの思考中枢は頭ん中にあるわけやない。
+104|G-OLM|Fact of the matter is, it's not anywhere in the body.|体のどこにもそんなもんは存在せえへん。
+105|G-OLM|Which makes a fellow wonder...where _is_ it?|ほんなら、わしらはどこでモノを考えるのかっちゅうと。
+106|Lun|In the mainframe...?|もしかして……メインコンピュータの中、ですか？
+107|G-OLM|Spot on.|正解や。
+108|G-OLM|So that part of me what thinks is in the mainframe.|わしの主体はメインコンピュータの中にある。
+109|G-OLM|Everything this here body sees and hears and what have you, that all gets sent back there.|この体によって入手された『情報』は、いったんそこに集められ、
+110|G-OLM|Then the mainframe does some sort of computery jiggery pokery and comes up with some decisions, and those decisions beget commands.|そん中で適切な『判断』が行なわれて、各種様々な『命令』へと姿を変える。
+111|G-OLM|Those commands get sent out over the wireless like bwoop bwoop bwoop and eventually my body picks them up.|で、その『命令』は電波にのって、わしの頭ん中にゆゆゆゆゆんっと送り込まれ、
+112|G-OLM|Finally, those commands cause actions what move the various bits of my body.|最終的に『行動』となって、この体のあちこちを動かすことになるんや。
+113|G-OLM|That's why this thing's like a computer terminal, you see.|せやからわしはさっき『端末』て言うたんや。
+114|G-OLM|The body's just an output device of sorts.|この体はただの『出力装置』――。
+115|G-OLM|If we were talking about one of them personal computers here, you could say a GAULEM's kind of like a, uh, monitor.|ＰＣで言うところのモニターみたいなもんなんや。
+116|Ali|Huh?|え……？
+117|Ali|Wait a minute.|ちょっと待ってよ。
+118|Ali|Then wouldn't that make you part of Zero Jr.?|だったらやっぱりあなたは、ゼロ兎の一部ってことになるんじゃないの？
+119|G-OLM|I suppose you could say that.|まあ、ある意味そう言えんこともないな。
+120|G-OLM|What with us sharing the mainframe and all.|メインコンピュータを共有してるっちゅう意味では。
+121|G-OLM|But I don't know shit-all about this game he's running.|せやけどわしは、ゲームのことについては、なんも知らんねん。
+122|G-OLM|That part of the mainframe's locked away from the rest of us.|その部分には厳重なロックがかけられとって、わしらはアクセスでけんようになっとるさかい。
+123|G-OLM|I'm an independent core.|わしは一個の独立した主体――。
+124|G-OLM|Zero and I are two different blokes.|ゼロはんの意思とは無関係に動いとる。
+125|G-OLM|You recollect what GAULEM stands for, eh?|ほら、さっき言うたやろ？
+126|G-OLM|I'm autonomous.|『自律制御型』やて。
+127|Sig|Hm...|うーん……。
+128|Sig|But if that's the case, your hands and feet analogy doesn't really make sense.|だけど、もしもそうだとしたら、さっきの『手足』っていうたとえがおかしいことにならないか？
+129|Sig|My arms and legs aren't autonomous.|俺の腕や足は『自律制御型』じゃないぜ？
+130|Sig|They don't just move on their own.|俺の意思とは無関係に勝手に動き出したりはしない。
+131|G-OLM|You sure, governor? I watched you cross your arms just now.|って言うたそばから、シグマはん、今思いっきり腕組んだやん。
+132|Sig|Huh?|え……？
+133|G-OLM|And now you're frowning and your forehead's getting all wrinkly.|ほぉ～ら、まばたきもしとるし、眉間にしわなんかも寄せとる。
+134|G-OLM|Did you do these things on purpose?|それてシグマはんの意思と、なんか関係あるんかいな？
+135|G-OLM|When you crossed your arms, were you thinking...|『よぉーし、ほんなら今から腕組んだろー！』
+136|G-OLM|"Right then, let's cross 'em, shall we?"|思うて腕組んだ？
+137|G-OLM|"Curl on down then, mouth!|『まぶた思いっきりパチパチしたるでー！
+138|G-OLM|Oh, and eyebrows, I'd be much obliged if you'd squeeze in a bit, there's a good pair of blokes!"|まゆ毛とまゆ毛のあいだにごっつ力入れたるでー！』
+139|G-OLM|That's what you was thinking, innit?|そう思うてぇ、まばたきしたり、眉間にしわ寄せたりしたんか？
+140|G-OLM|No? Didn't reckon so.|ちゃうやろ。
+141|G-OLM|_I_ figure you did all of that subconsciously.|腕組んだのも、まばたきしたのも、無意識のうちに行なわれたはずや。
+142|G-OLM|Ain't no man on Earth who says to hisself,|『よーし、今から貧乏ゆすりしたろー！』
+143|G-OLM|"Feeling a mite nervous, I'll just twitch me leg around a bit."|思うて貧乏ゆすりする人はおらん。
+144|G-OLM|Who's thinking real hard about something and says to themselves,|『よーし、今からかゆいところを掻いたろー！』
+145|G-OLM|"Well, think I'll just give the old loaf a scratch, that oughta help."|思うてかゆいところを掻く人もおらん。
+146|G-OLM|How's about when you reach for your tea?|コーヒーカップに手をのばすとき。
+147|G-OLM|When you turn a page in your book?|本のページをめくるとき。
+148|G-OLM|Or what about when your eyes just go straight for the pair on that bird you fancy, heh?|風呂場で体を洗ってるときもそうやし、気になるあの子の胸元へと自然に目がいってまうときもそうや。
+149|G-OLM|The list goes on, me chums.|たとえを挙げればきりがない。
+150|G-OLM|But all of those things are your subconscious at work.|それらの動作のほとんどすべては、無意識のうちに行なわれる。
+151|G-OLM|True, when part of your body does something, it's because your brain said so.|そんときに指令を出すのは確かに脳みそや。
+152|G-OLM|But that don't mean your conscious mind is involved.|せやけど、その主体であるところの自我が、それらの指令にイチイチ関わっとるわけやない。
+153|G-OLM|Fact is, it can't be: If your brain had to deal with all the piddly bits of living, it'd make you balmy.|そんな細かいことを気にしとったら、自我がパニックを起こしてまうからな。
+154|G-OLM|That's how us GAULEMs and the young master get along.|ゼロはんと、わしらゴーレムの関係も、似たようなもんなんや。
+155|G-OLM|You, eh, got it all sorted now, chums?|つまり―――
+156|Lun|Then you're saying that Zero Jr. is the central part of the mainframe, and the GAULEMs are like his hands and feet?|ゼロ兎はメインコンピュータにとっての主体で、ゴーレムはその手足ってことになるわけですね。
+157|G-OLM|Righto.|そういうこっちゃ。
+160|G-OLM|Blimey...|ふぃー……。
+161|G-OLM|Guess I shouldn't be talking about such heavy rubbish, eh? Me shoulders are all stiff...|難しい話したせいか、肩こってもうたわ。
+162|Sig|You're a robot... How can your shoulders get stiff?|ロボットなのに……肩がこるのか？
+163|Ali|And you said your back hurt earlier. Are you just messing with us?|さっきは『腰が痛い』とも言ってたわね。
+164|G-OLM|Yes I did, and no I ain't.|ああ、せやな。
+165|G-OLM|Me back is a right mess it is.|腰もごっつぅ痛いわ。
+166|G-OLM|Last maintenence check, they just left me here.|整備の途中でほったらかしにされてもうてな。
+167|G-OLM|I've been on this bed here for years.|もう何年もこのベッドに横たわったままやったんや。
+168|G-OLM|The lubricant for me joints is all gummed up.|せやから、腰の関節の油が切れてもうて……。
+169|G-OLM|Every time I move it hurts.|もうミシミシ言うてて、ほんましんどいわ。
+170|Lun|But...why did you wake up again after all this time?|でも……なんで突然動き出したりしたんですか？
+171|G-OLM|Why do you think, love?|なに言うてんねん。
+172|G-OLM|'Cause you lot turned me on is why. Specially that other missus over there...|あんたらがこの体の電源を入れてくれたからやないか。
+173|Sig|Oh yeah, that button on top of the safe...|ああ、さっき金庫の上のボタンを押したときに……。
+174|G-OLM|Right you are, governor.|せや。
+175|Ali|Can you come with us, then?|それじゃあ、私たちと一緒に来てもらえる？
+176|Ali|The others need to see this...|他のみんなにも会わせたいし……。
+177|G-OLM|No I can't, and more's the pity.|アリスはん……残念ながら、それは無理な相談っちゅうもんや。
+178|G-OLM|I can only go as far as this cable here will let me.|わしは今、この電源ケーブルが届く範囲内でしか移動することがでけへん。
+179|G-OLM|I got internal batteries, but they're knackered.|体ん中のバッテリーがいかれてもうてな。
+180|G-OLM|Matter of fact, that's why I was in here for maintence in the first place.|整備をされてたんもそのせいなんや。
+181|G-OLM|Same goes for these other blokes too.|ちなみに他の連中も同じやで。
+182|G-OLM|'Course, they ain't connected to a power cable like I am, so they aren't going anywhere any time soon.|バッテリーは切れとるし、電源ケーブルも接続されとらんから、まったく動くことがでけへんのや。
+183|Sig|I see...|なるほどな……。
+184|Sig|So... You aren't gonna answer my question?|で……俺のさっきの質問には答えてくれないのか？
+185|G-OLM|Huh?|は？
+186|G-OLM|What question is that?|なんやったっけ？
+187|Sig|I asked you how your shoulders can get stiff if you're a robot.|『ロボットなのに肩がこるのか』って聞いたんだが……。
+188|G-OLM|Right, right, so you did.|ああ、思い出したわ。
+189|G-OLM|Not sure why you've got a bug up your arse about that particular issue, though.|せやけどそれって、そないに大事な質問か？
+190|Sig|Well, I mean... I guess it's not really important, but...|まあ大事ってわけでもないが……。
+191|Sig|I'm just curious, I suppose.|単なる好奇心かな？
+192|G-OLM|Curious are you?|好奇心、か……。
+193|G-OLM|That's a good word, that is.|ええ言葉やないけ。
+194|G-OLM|A good, powerful word; the kind of word that'll set any robot's heart aflutter.|ロボットの胸を熱くさせるビビッドなフレーズや。
+195|G-OLM|Let's get you sorted then, shall we?|よっしゃ、わかった。
+196|G-OLM|Just lend me your lords and peers for a tick.|ほんなら教えたる。
+197|G-OLM|So! How can a robot get stiff shoulders?|ロボットは肩がこるのか……？
+198|G-OLM|And what does pain mean to a robot?|ロボットにとっての痛みとはなんなのか……？
+199|G-OLM|Tell me guv, you ever heard of the Chinese Room?|【中国語の部屋】ちゅう思考実験の話、知っとるか？
+200|nov|Without waiting for an answer, G-OLM launched into his explanation.|そう言って５０６は、次のような話を聞かせてくれた。
+201|nov|Somewhere a pretty young girl is trapped in a tiny room.|今、とある小部屋の中に、ひとりの超絶的にかわいいイギリス人女性【Ｅ子】が閉じ込められているとする。
+202|nov|The door of the room has a slot that a number of Chinese people outside the room can use to slide slips of paper to the girl.|小部屋のドアには小さなスリットがあいていて、外にいる中国人たちが、そのスリットから中に向かって『質問文の書かれた紙切れ』を差し入れる。
+203|nov|On the pieces of paper are questions written, naturally, in Chinese. Unfortunately, the young lady has no idea what the questions say.|その質問文は中国語（漢字）で書かれているのだが、あいにくＥ子には、そこになにが書かれているのかさっぱりわからない。
+204|nov|But then how could she?|それもそのはず。
+205|nov|She's never learned Chinese. Apart from a Hong Kong action movie or two in college, she's never even heard it.|Ｅ子は中国語を習ったことがなく、香港のカンフー映画を観たことがあるぐらいで、当然のごとく漢字を読むこともできないからだった。
+206|nov|So for this unfortunate young lady, each note looks like nothing more than a bunch of strange symbols.|Ｅ子にとってその質問文は、ただの記号の羅列にしか見えないのだ。
+207|nov|Before she was locked away, she was given an order.|ところで、この超絶的にかわいいＥ子には、ひとつの義務が課せられている。
+208|nov|Specifically, she was told to write an appropriate response to each question she received, and slip that answer back through the slot.|それは『紙切れに書かれた質問文に対し、適切な答えを書いて、ドアのスリットから送り返してね♪』というもの。
+209|nov|Once the Chinese questions begin to show up, however, she finds herself at a loss.|途方に暮れるＥ子。
+210|nov|"Oh dear," she says to herself, "Why, I can't read these at all!|「えーん、こんなの読めないよぅ……。
+211|nov|Whatever am I to do?"|一体どうすればいいの？」
+212|nov|It is at that moment that she spots a bookshelf.|そのときふと、壁の本棚に目がとまる。
+213|nov|The bookshelf is filled with thick books. Upon examining them, she discovers that they are some sort of Chinese phrasebooks. They have no explanation of what anything means, but show Chinese responses to Chinese questions.|そこにはぎっしりと分厚いファイルが詰め込まれていて、それらのページには『こういう文字で構成された質問文が送られてきたら、こんな文字とこんな文字とこんな文字を書き連ねて送り返しなさい』……という問答集的なものが記されている。
+214|nov|"Am I supposed to use these...?"|「もしかして……これを使えってこと？」
+215|nov|The questions keep coming.|質問文は何度も送られてきた。
+216|nov|More and more and more of them...|何度も、何度も、何度も、何度も……。
+217|nov|She finds the set of characters that correspond to the set of characters on the paper, and carefully writes out the indicated response.|そのたびにＥ子はせっせとせっせとページをめくり、質問文に対応する答えを見つけ出しては、紙切れにその文字の形を模写していった。
+218|nov|"How's it going?"|『調子はどう？』
+219|nov|"It's awful. Please get me out of here."|「最悪です。早くここから出してください」
+220|nov|"Are you hungry?"|『お腹は空いてない？』
+221|nov|"Yes, I am. I haven't eaten anything since breakfast."|「空いてます。今朝からなにも食べてないので」
+222|nov|(Here they give her some twice-cooked pork.)|（ここでホイコウロウが差し入れられる）
+223|nov|"Are you full?"|『お腹は一杯になった？』
+224|nov|"Yes, although I don't think my stomach liked it very much."|「ええ。でもおかげで胃がもたれました」
+225|nov|"Do you have a boyfriend?"|『彼氏はいる？』
+226|nov|"Yes, I'm dating a reggae dancer."|「レゲエダンサーと付き合っています」
+227|nov|"When was your first kiss?"|『ファーストキスはいつ？』
+228|nov|"When I was 14. He was a grade ahead of me in school."|「14歳のときです。学校の先輩と」
+229|nov|"What color of underwear are you wearing?"|『今はいてる下着の色は？』
+230|nov|"Black."|「黒です」
+231|nov|"What's the first thing you're going to do when you get out of this room?"|『この部屋を出たら真っ先にしたいことは？』
+232|nov|"Beat the stuffing out of whoever's sending me these questions with the pan you cooked that twice-cooked pork in."|「この質問文を書いたあなたたちをホイコウロウの鍋でたたきのめすことです」
+233|nov|All of these questions were written in Chinese.|繰り返しになるが、質問文はいずれも漢字で書かれたものだった。
+234|nov|And the answers were also written in Chinese.|回答文も同じく漢字。
+235|nov|All the young lady did was accurately copy the symbols from the phrasebooks onto the slips of paper, with no idea what any of it meant.|Ｅ子はファイルに記されていた文字を正確に模写しただけであり、その文章の意味するところを理解していたわけではなかった。
+236|nov|(Incidentally, she doesn't have a dancer boyfriend. In fact, she's never even kissed a boy. Also, she's wearing white underwear.|（ちなみにＥ子にはレゲエダンサーの彼氏はおらず、キスも未経験で、はいている下着の色は白だった。
+237|nov|Anyway...)|まあ、どうでもいいことだが……）
+239|G-OLM|Yes?|なんや？
+240|Lun|Is there any particular reason this girl is, um, pretty? O-Or why we need to know what color underwear she's wearing...?|そのイギリス人女性のＥ子って、超絶的にかわいい必要があるんでしょうか？
+241|G-OLM|Can't say there is.|ない。
+242|G-OLM|Just tickles my fancy, I guess.|単なるわしの趣味や。
+243|G-OLM|But the prettier the bird is, the more fun the story is, innit?|なんちゅうか、そう考えたほうが想像力を駆り立てられるやろ？
+244|Sig|Exactly!|確かにそうだな！
+245|Ali|What?|え？
+246|Lun|What?|え？
+249|G-OLM|Right, well, what I wanted to say was this:|まあ、とにかく、わしの言いたかったことは、こういうこっちゃ。
+250|G-OLM|All them Chinese blokes outside the room didn't know nothing about them books what she had.|もしも外にいる中国人たちが、室内のファイルの存在を知らんかった場合、彼らはきっとこう思うはず。
+251|G-OLM|So it follows that they would've thought whoever was inside spoke Chinese, just like them.|『この部屋の中には中国語のわかる人間がいるアルヨ！』
+252|G-OLM|You see?|ってな。
+253|G-OLM|After all, far as they can tell they're having a nice little chin-wag with one of their countrymen.|きっちりと会話が成立しとるわけやから、そう思うのは当然のことやろ？
+256|Sig|Um... Okay, interesting, but what does that have to do with your shoulders? Or a robot feeling pain?|えーと、それで、その話と『ロボットにとっての痛み』とはどんな関係が？
+257|G-OLM|You thick?|わからんかなぁ～。
+258|G-OLM|I feel pain when my body's having a spot of bother.|わしが痛みを感じるのは、この体にトラブルが発生したときや。
+259|G-OLM|"Well hold up mate, this ain't right.|『このままではあかん。
+260|G-OLM|We keep this up and we're buggered!|正常に動くことがでけへん。
+261|G-OLM|If things really go pear-shaped, we'll be brown bread..."|最悪の場合は根本的にぶっ壊れてまうかも……』
+262|G-OLM|So says the central computer to itself, seeing that things are a bit bollocksed.|そんなときにメインコンピュータは『これはよろしくない事態である』ちゅう判断を下すわけやが、
+263|G-OLM|In the interest of extricating my body from its unpleasant predicament, the mainframe sends out a signal over the wireless.|それがわしにとっては『不快である』＝『痛み』として認識されることになるんや。
+264|G-OLM|And my software interprets that signal as pain, and I stop doing whatever daft thing I was doing.|要するに『この状況においてはこんなふうに反応を返せ』ちゅう仕組みが、機械的にプログラムされてるわけやな。
+265|G-OLM|It's the same, innit?|ほら、同じやろ？
+266|G-OLM|Just like the Chinese Room.|さっきの中国語の部屋の話と……。
+267|Ali|So you're saying that robots feel pain differently than humans, right?|じゃあ、ロボットにとっての痛みは、やっぱり人間のものとはまるっきり違うわけね。
+268|G-OLM|Use your loaf, missy!|なんでやねん。
+269|G-OLM|You listened to a word I've said?|なんでそうなんねん。
+270|G-OLM|A human feels pain when you do something you shouldn't, like sit your bum down on a tack, right?|『肉体を維持していく上で不都合である』――そういう事態が発生したときに、人間は『痛み』を感じるんやろ？
+271|G-OLM|Same thing for us robots.|まったく一緒やないか、わしらロボットと。
+273|G-OLM|If you feel like being clever about it, there ain't really that much different between a human and a robot.|さらに言うと、ロボットの自我と、人間の自我にも、たいした違いはないのかもしれへん。
+274|G-OLM|Forget about all that mainframe and signal bollocks, and us GAULEMs ain't that different from the bird in the room.|わしらゴーレムは、複雑な回路をすっ飛ばして考えると、小部屋の中に閉じ込められたＥ子はんみたいな存在や。
+275|G-OLM|So think about it, love. How do you know humans ain't the same, just without all the electronic-y pony?|せやけど、人間かて同じかもしれへんやろ？
+276|G-OLM|What if, when someone asks you a question...|誰かの問いかけを耳にしたとき、
+277|G-OLM|All you're doing is pulling out the right answer from some sort of phrasebook in your brain?|それに見合った適切な答えを、頭ん中のデータベースから引っ張り出してるだけかもしれへんやん。
+278|G-OLM|Ain't no way to prove that, of course, but far as I can see there ain't no reason to.|それは証明不可能やし……そもそも証明する必要さえないんや。
+279|G-OLM|I mean, it's all the same, innit?|なぜなら、人間がごく普通の日常生活を送る上で、
+280|G-OLM|If you're actually a thinking creature, or if you're just some kind of language-processing machine.|他者の中に自我があろうがなかろうが、そんなもんはどーでもええことやからや。
+281|G-OLM|All what matters is if the person next to you does what a human ought.|重要なのは、隣にいる誰かが『人間らしいかどうか』――ただそれだけやねん。
+282|G-OLM|Looks like a person, acts like a person, and talks like a person, then it's probably a person.|その誰かが人間らしく見え、人間らしく振る舞い、人間らしく会話を行なっていれば、それだけでもう十分なんや。
+283|G-OLM|You want to live a normal life, that's all you need to know.|人が普通に生きていくだけならな。
+284|Sig|Hey... Can I ask you something?|なあ５０６、ひとつ聞いてもいいか？
+285|G-OLM|Lay it on me, governor.|どうぞ。
+286|Sig|Why'd you stop us?|おまえ、俺たちをなんのために呼び止めたんだ？
+287|G-OLM|Ah! Right you are, mate, right you are!|ああ、せやな。
+288|G-OLM|Got so carried away I near forgot.|肝心の目的を忘れるところやったわ。
+289|G-OLM|Haven't seen anyone for yonks, and I got a mite excited is all.|久しぶりに人と話したもんやから、うっかりと饒舌になってもうて……。
+290|Ali|Just spit it out.|いいから、さっさとその目的とやらを言いなさいよ。
+291|G-OLM|Right, right.|ふむ。
+292|G-OLM|Well, there was something I wanted to tell you lot.|実はな、あんさんたちに、ひとつ教えてやりたいことがあってな。
+293|Lun|What was it?|教えてやりたいこと……？
+294|G-OLM|Patience, darling.|ああ、せや。
+295|G-OLM|Now, I know I might look a bit out of sorts at the moment, but I ain't really supposed to.|わしは今、こんなみっともない姿をさらしとるが、これが完成形ちゅうわけやないんや。
+296|G-OLM|Same thing for the rest of the blokes here.|そこにおる連中たちも同じ。
+297|G-OLM|Fact is, the reason we look a bit like skeletons is because we _are_ a bit like skeletons.|骨格が剥き出しになった形で並んどるが、ちゃんとまともに働いてたときには、あんな姿をしとったわけやない。
+298|G-OLM|There's this special artificial biological tissue what's called "ABT."|【ＡＢＴ】っちゅう特殊な人工生体組織があってな。
+299|G-OLM|When a GAULEM's all new and shiny, they've got on a nice suit of ABT over that metal skeleton.|それを骨格の上に外装したもんが、わしらゴーレムの本来あるべき姿やねん。
+300|G-OLM|Makes us look right human it does.|そうしてＡＢＴを外装したゴーレムは、人間の見た目とほぼ変わらんもんになる。
+301|G-OLM|Even feels like real skin, with pores, a little bit of hair, and a few pimples, scars, and the like.|皮膚の質感、毛穴、わずかな体毛やニキビの痕まで再現されとるから、
+302|G-OLM|Truth to tell, I doubt you'd be able to tell the real from the fake even if it was right in front of you.|おそらく近づいて見ても区別することはでけんやろう。
+303|G-OLM|See, right in the middle of—|ちゅうか、実際に―――
+304|Ann|Command violation.|命令違反発生。
+305|Ann|Rogue processes detected.|ゴーレムノ暴走ヲ確認シマシタ。
+306|Ann|Product ID GTM-CM-G-OLM.|プロダクトＩＤ――【ＧＬＴＭ－ＫＭ５０６】
+307|Ann|Executing emergency deactivation.|緊急停止処理ヲ実行シマス。
+308|Ann|Unit GTM-CM-G-OLM now inactive.|【ＫＭ５０６】――沈黙。
+309|Ann|No other rogue processes detected in additional GAULEM platforms.|ソノ他ノゴーレムニ異常ハアリマセン。
+310|Ann|Returning to surveillance mode.|通常ノ監視モードニ復帰シマス。
+311|Sig|Did... Did Zero just shut him down?|ゼロに……止められたのか……。
+312|Lun|I-It looks like it...|そうみたいですね……。
+313|Sig|Damnit!|くそっ！
+316|Ali|I wonder what he was trying to tell us...|それにしても、一体なにを言いかけたのかしら、５０６。
+317|Lun|"See, right in the middle of—"|『ちゅうか、実際に――』
+318|Sig|Right in the midde of _what_?|『実際に――』なんだ？
+324|Sig|What the hell?!|おい、なんでだよ……！
+325|Ali|Someone on the other team must have opened it!|別のチームが先走ったんだわ！
+326|Sig|Shit... Why would they do that?|チッ、勝手なことしやがって……。
+327|Lun|We have to hurry!|とにかく例の倉庫に戻りましょう！
+328|Sig|Right! Let's go!|ああ、行こう！

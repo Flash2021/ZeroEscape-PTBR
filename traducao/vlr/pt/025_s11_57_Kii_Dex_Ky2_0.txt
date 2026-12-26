@@ -1,0 +1,127 @@
+0|Bom, como a gente se junta?
+1|Nessas horas, quem está em desvantagem é que devia ter o direito de escolher.
+2|Quem tá em desvantagem?
+3|Quem tem 1 BP.
+4|A Alice, a Phi, a Luna e o Sigma... São esses quatro, não é?
+5|Isso.
+6|Então vou perguntar.
+7|Alice, com quem você quer ir...?
+8|Com qualquer um, menos o Dio.
+9|Com o Dio, de jeito nenhum.
+10|Nem morta.
+11|Ei, ei, fiquei malvisto mesmo, hein...?
+12|É óbvio!
+13|Você escolheu "trair" no último Jogo AB!
+14|Já falei mil vezes...
+15|Aquilo foi o Quark que...
+16|Não confio em você.
+17|E no Quark você confia, é?
+18|Se é qualquer um menos eu, você pode acabar indo com o Quark.
+19|O Quark está dormindo agora.
+20|Por isso mesmo é que dá para ficar tranquila.
+21|O Quark estava nos braços do K naquele momento.
+22|A cor dele não era ruim.
+23|Dormia tranquilo, como uma criança cansada de brincar.
+24|Agora é a vez da Phi, né?
+25|Phi, com quem você quer ir?
+26|Com qualquer um, menos o Tenmyouji...
+27|O motivo é o mesmo da Alice.
+28|Acabei de ser traída por ele.
+29|Bom, não posso reclamar...
+30|Então, para atender à Alice-san e à Phi-san, qualquer combinação serve, menos a opção C.
+31|Ou seja, a A ou a B...
+32|Esperem.
+33|Há mais duas pessoas com 1 BP.
+34|E você, Luna?
+35|Eu...
+36|Eu vou com qualquer um.
+37|Mas a Clover-san e o K-san me traíram agora há pouco...
+38|Os dois têm pulseira de dupla.
+39|E a sua também é de dupla, Luna, então não tem como vocês irem juntos.
+40|É...
+41|Então, por último, o Sigma.
+42|O que você quer...?
+43|Eu...
+44|Hum... deixa eu ver...
+45|Eu e a Clover somos dupla.
+46|Portanto, só podemos ir com um dos três solos...
+47|Eu quero levar o Quark pela porta verde.
+48|Ou seja, a opção C.
+49|Não pode.
+50|Negado.
+51|Você não ouviu o que nós dissemos?
+52|Eu falei que não quero ir com o Tenmyouji.
+53|Portanto, não aceito a opção C.
+54|Eu também não.
+55|A opção C está fora de questão.
+56|Prefiro morrer a ir com o Dio.
+57|Ai, ai...
+58|Não tinha jeito...
+59|Se fosse uma só, vá lá, mas com duas pessoas recusando daquele jeito não havia o que fazer.
+60|E eu também não ia conseguir arrancar o Quark do K, pegar a Clover pela mão e entrar à força na porta verde...
+62|Já que é assim, eu escolho outra porta.
+63|Restavam duas...
+64|A porta azul...
+65|Ou a porta vermelha...
+66|Eu...
+67|Eu vou com o Tenmyouji, pela porta azul...
+68|Comigo?
+69|Eu acabei de escolher "trair", lembra?
+70|Por isso mesmo.
+71|Da próxima vez, eu vou fazer você cooperar, com certeza.
+72|Não, você não vai ter outra saída a não ser cooperar.
+73|Oh... quanta confiança.
+74|E em que você se baseia?
+75|Heh...
+76|Agora não dá tempo.
+77|Depois eu conto.
+80|Bom, que seja.
+81|Então eu aceito o desafio.
+82|Podemos ir com a opção A, então?
+83|Eu e a Luna vamos com o Dio pela porta verde.
+84|E eu e o K levamos o Quark pela porta vermelha, certo?
+85|Alguém é contra...?
+88|Muito bem.
+89|Então está decidido.
+90|K, Alice.
+91|Cuidem bem... do Quark, por favor.
+92|Não precisa se preocupar.
+93|Pode deixar.
+95|Vamos, rápido, Tenmyouji, Clover!
+96|As portas vão fechar!
+97|Certo!
+98|Não precisa nem falar!
+99|Corri com os dois para dentro da primeira porta azul.
+104|Eu vou com o Dio, pela porta vermelha...
+105|Ora, ora, não fica bem eu mesmo dizer, mas tem gosto pra tudo.
+106|Bom, pelo menos vou agradecer.
+107|Valeu.
+108|Tudo bem pra você, Clover?
+109|Bom, ele não é alguém em quem dê pra confiar...
+110|Mas, se a Alice topar essa combinação, a opção B...
+111|Por mim, tudo bem.
+112|Eu e o K vamos com o Tenmyouji-san, que é solo, pela porta verde.
+113|É muito melhor do que ir com o Dio.
+114|Sem problemas.
+115|Tsc...
+116|Eu também não tenho objeções.
+117|Se a Luna ficar ao lado do Quark, fico tranquilo.
+118|Sim.
+119|Pode deixar o Quark-kun comigo.
+120|E vocês, Phi, K?
+121|Nenhum problema.
+122|Vou com a Luna e levamos o Quark pela porta azul.
+123|Por mim, a opção B também está ótima.
+124|Porta verde, não é?
+125|Beleza.
+126|Então tá decidido.
+127|Quando eu disse isso, o K passou com cuidado para a Luna o corpo do Quark, que ele trazia junto ao peito.
+129|Vamos, rápido, Dio, Clover!
+130|As portas vão fechar!
+131|Falou!
+132|Eu sei!
+133|Corri com os dois para dentro da primeira porta vermelha.
+138|Entrar na porta azul com o Tenmyouji
+139|Entrar na porta vermelha com o Dio
+140|Entrar na porta verde com o Quark
+61|Tá bom.

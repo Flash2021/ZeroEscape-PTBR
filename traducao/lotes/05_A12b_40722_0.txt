@@ -1,0 +1,65 @@
+0||They stepped through the door to find themselves in a wide hallway.|扉を開くと、幅の広い通路に出た。
+1|淳平|Another hallway...|ここは……。
+2||Junpei, June, Lotus, and Santa stopped for a moment, and looked at their surroundings.|淳平、紫、八代、サンタ……４人できょろきょろとあたりを見まわす。
+3||A short distance away, a metal grate extended across the width of the hallway.|通路のど真ん中には鉄格子が嵌められていた。
+4|サンタ|Come on! Open...!|こんのっ……！　オラッ！　
+5|八代|It's not going to open because you rattled it you know.|鉄格子がそんなに簡単に外れるわけないでしょ。
+6|サンタ|Dammit...|くそっ、だめか……。
+7||They took hold and shook, but it refused to move.|喰らいついて揺すってみたが、もはや当然というべきか、びくともしない。
+8|紫|Look over here!|見てください、こっち！　
+9||Nearby was a pair of elevators.|逆方向……船の側面に位置するところには２基のエレベータがあった。
+10|淳平|Elevators. And the buttons...|エレベータか。ボタンは……。
+11|淳平|Of course they don't work.|……押しても反応がないな。
+12|紫|The power must be out here too... Just like by the staircase.|大階段のときと同じですね……。やっぱり、電力系統が遮断されているんでしょうか。
+13|淳平|That leaves this door...|残るはこの扉だけか……。
+14|淳平|Well, looks like we don't have any choice.|どうやら、ここを開くしかなさそうだな。
+15|サンタ|Yeah.|ああ。
+16|紫|Sure does.|そうですね。
+17|八代|Well then, let's open it.|開けてみましょう。
+18|淳平|All right, here I go.|よし、行くぞ。
+19||Junpei grabbed hold of the knob, and quietly pushed the door open.|淳平はノブをつかむと、それを静かに開いた。
+20||He entered, slowly, trying to take in as much of his surroundings as he could.|慎重な足取りで中へと踏み込み、ぐるりとあたりを見まわす。
+21||The others followed shortly.|他の３人も淳平のあとに続いた。
+22|サンタ|Oh... So it's a kitchen...|なんだ、厨房かよ……。
+23||Santa did not look pleased.|サンタががっくりと肩を落とす。
+24|紫|What were you expecting?|なにを期待してたんですか？　
+25|サンタ|Isn't it obvious?|そんなの決まってんだろ？　
+26|サンタ|The exit. I was hoping this would be the way out of here.|出口だよ、外に出るための……。
+27|淳平|Heh. You really think it'd be that easy?|ふっ、そう簡単に出してくれるわけないだろ？　
+28|サンタ|Yeah, yeah, I know. Still...|わかってっけどさぁ。
+29||As they talked, Lotus headed deeper into the room.|そんなやり取りを交わしているあいだに、八代はさらに奥へと進んだ。
+30||...Until at last she stood in front of a door.|彼女は１枚の扉の前に立ち言った。
+31|八代|If we can just get through this door, we should come out on the other side of that grate we saw earlier.|ここを開けば、さっきの鉄格子の向こう側に出られそうね。
+32|淳平|But...don't we need a key for that...?|鍵は……？　
+33|淳平|...Sorry. I guess that wasn't very constructive...|やっぱりダメか……。
+34||Neither Junpei nor Lotus looked terribly happy.|淳平がつぶやくと、八代は肩をすくめて見せた。
+35|淳平|Anyway, let's take a look...|とりあえず、確認しておくか……。
+36||Junpei dug the ship map from his pocket, and spread it out in front of him.|淳平はポケットから船内マップを取り出し、大きくそれを広げた。
+37||As he did...|すると……。
+38|八代|H-Hey!|ちょ、ちょっと……！　
+39|サンタ|What's that?!|なんだよ、それ……！　
+40|淳平|Huh? Oh yeah, I guess I forgot to tell you.|ん？　ああ、そういえばまだ言ってなかったな。
+41|淳平|I found this a little while ago.|さっきの部屋で見つけたんだよ。
+42|淳平|It's a map of the B Deck--⑳n⑳w15.|このＢデッキの船内マッ――⑳n⑳w15.
+43||Before Junpei could finish, Lotus snatched the map away from him.|言い終わる前に、マップは手元から奪い去られた。
+44|八代|--Let me see that!|――貸して！　
+46||She ran her finger across it, muttering to herself.|彼女はそれを前に広げて、ウムウムとうなずいた。
+47|八代|I knew it. See? Look.|やっぱりそうだわ。ほら、見て。
+48|淳平|Yes, yes, hold your horses...|な、なんだよいきなり……。
+49||Junpei did as he was told.|うながされてマップをのぞき込む淳平……。
+50|紫|What did you figure out?|なにかわかったんですか？　
+51||Santa and June moved over to look at the map as well.|サンタと紫も同じように首をのばした。
+52|サンタ|This's handy...|こいつは……。
+53|八代|See? We came in here. If we go out there, then we'll be on the other side of the grate.|ね？　ここから入ってここから出れば、鉄格子の向こう側に……。
+54||With her finger Lotus traced a path on the map.|八代の指先がマップの上をなぞる。
+55|サンタ|How about that. She's right, we can get out through there.|確かに、これなら向こう側に出られそうだな。
+56|八代|There we go. Here, you can have it back.|そういうこと。はい、返すわ。
+57||Satisfied that she had been correct, Lotus folded the map and handed it back to Junpei.|確認を終えると、八代はマップを折りたたんで、淳平の胸元に押しつけた。
+58|淳平|T-Thanks...|お、おう……。
+59||He took it, and slid the valuable piece of paper back into his pocket.|淳平はそれを受け取り、ポケットに戻した。
+60|紫|There's a card reader on the right side of the door.|ドアの右側にカードリーダーがついてますね。
+61|サンタ|Then that means the [key card] is somewhere in here, right?|ってことは、この部屋のどこかに[カードキー]が……？　
+62|八代|That seems the most likely.|たぶん、そういうことでしょうね。
+63|淳平|All right, we know what we need to do then.|よし、そうとわかれば話は早い。
+64|淳平|Let's get moving! First off, I say we split up and look for clues.|さっそく行動開始だ。手分けして探そう。
+65|紫|Okay!|了解です！　

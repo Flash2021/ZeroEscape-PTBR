@@ -1,0 +1,153 @@
+0|Phi|Hmm...|くっ……。
+1|Phi|The light's flashing.|赤いランプが点滅してるな。
+2|Phi|I guess the countdown has started.|どうやら時限装置が作動したのは間違いなさそうだ。
+3|Phi|So...what are we going to do?|だが……どうすればいい……。
+4|Phi|Without a way to enter the passwords, we're screwed.|パスワードの入力装置がないことにはどうにも……。
+7|Phi|Right.|仕方がない。
+8|Phi|We'll just have to split up and look for it.|ひとまず分かれて捜索することにしよう。
+9|Phi|I'll look around here, you go check somewhere else.|私はこのキャビンをくまなく探してみるから、シグマ、おまえは別の場所を……。
+10|Sig|Okay.|ああ、了解だ。
+11|Phi|If we get to T minus 5 minutes, then we'll meet back in the floor B warehouse.|５分前になっても見つからなければ、Ｂ階の倉庫で落ち合うことに……。
+15|nov|I wasn't sure what to say.|すぐに答えることはできなかった。
+16|nov|If we hadn't found it by then...|５分前になっても見つからなければ……/そのときには……
+17|nov|Was there really any point in meeting up again?|そのときには……俺たちは……。
+20|Phi|What's with that look?|おい、なんだよ、その顔は……。
+21|Phi|Don't worry.|大丈夫……。
+22|Phi|We'll figure it out, I promise.|きっとなんとかなるさ。
+23|Phi|You know what they say: Swimsuits never quit.|ほら、信じる者にはスク水だって言うだろ？
+24|Sig|What? No! That's not...that's not a thing!|言わねえよっ！
+25|Sig|And it doesn't make any sense!|言わねえし、意味わかんねえし……。
+26|Sig|Besides, why the hell are you cracking jokes right now?|こんなときに、よくそんなつまらん冗談が言えるな。
+27|Phi|I'm just, um, trying to show you that life's still worth living.|だが、少なくとも生きる希望はわいてきただろう？
+28|Phi|After all, if you quit now, there goes any possibility of you ever seeing me in a swimsuit.|なんてったって、この危機を無事に切り抜けたら、私のスク水姿が拝めるんだからな。
+29|Sig|Oh. I see...|そういう意味かよ……。
+30|sem|(Well, I admit I am a _bit_ curious...)|（確かにちょっとだけ、興味がないこともないが……）
+31|Phi|All right, looks like we're on the same page.|さあ、わかったらさっさと行け！
+32|Phi|Now get moving! We don't have time to stand around!|入力装置を――見つけるんだ！
+36|Sig|Be careful, all right?|おまえも……気をつけてな。
+37|nov|I checked the time on my bracelet as I headed out of the crew quarters and into the hallway.|俺はひとことそう告げてキャビンの２号室をあとにした。
+38|nov|It wasn't good news.|通路に出る。
+41|Sig|Only 15 minutes.|あと15分か……。
+42|Sig|I need to hurry.|急がないと……。
+43|nov|I broke into a run.|俺は扉に向かってまっすぐ駆け寄り、次の目的地を目指した。
+44|nov|Before long I found myself in front of the infirmary.|医務室の前に立つ。
+45|nov|All too often what you're looking for is right in front of you.|ついさっきまでいた場所だが、灯台もと暗しという可能性がないこともなかった。
+46|nov|We'd spent a lot of time in the infirmary, so it seemed kind of fitting somehow that it might have been there all along.|もしかしたらディオは、この部屋のどこかに入力装置を隠したのかもしれない。
+47|nov|Or maybe Dio had dropped it there recently. There was no way to know.|とにかく、思い当たるところは手当たり次第に探してみるしか方法はなかった。
+48|nov|And in any event, I had to start looking somewhere.|俺は焦燥感に駆り立てられるようにして、力強くその扉の奥へと踏み込んでいった。
+50|Sig|You're still here?|おまえ……まだここにいたのか……？
+52|Lun|The others are taking the people who are asleep to the white doors.|眠っていた３人については、他のみなさんにお任せすることにして、
+53|Lun|I chose to stay here.|私はひとり、ここに残ることにしたのです。
+54|Lun|I thought you might come back...|もしかしたらシグマさんが、ここに戻って来るかもしれないと思ったので……。
+55|Sig|Why?|どうして、そんなことを……？
+56|Lun|Because the ADAM is here.|【ADAM】自動診断解析装置がここにはあるからです。
+57|Lun|I thought you might want to use it.|シグマさんはあれを使うためにここへ……。
+58|Lun|Isn't that why you're here?|違いますか？
+59|Sig|Wh-What?|な、なにを言ってるんだ、おまえ……！
+60|Sig|I mean, yeah, I want to know what's going on with me.|確かに、俺の体のことは気になる。
+61|Sig|It's driving me nuts.|気になって気になって仕方がない。
+62|Sig|Hell, I feel sick!|胃壁がぐるりと反転しちまいそうなぐらいにな！
+63|Sig|But this isn't the time for that!|だが、今はそんなことを言ってる場合じゃないだろう！
+64|Sig|Being a robot isn't going to mean a lot of if I die anyway!|この切羽詰まった状況の中で、左手のことなんてすっかりと忘れちまってたよ！
+65|Lun|Oh...|そう……ですか……。
+66|Lun|Why did you come here then?|だったら、どうしてここへ……？
+67|Sig|Isn't that obvious?!|決まってるだろう！？
+68|Sig|I'm trying to find that input thing so we can turn off the bombs!|爆弾を解除するための入力装置を見つけ出すためだよ！
+70|Sig|Yes!|ああ！
+71|Sig|Why would I lie?!|嘘なんかついてどうする！
+76|Lun|I see.|わかりました。
+77|Lun|I seem to have made a mistake.|では、私の思い過ごしだったようですね。
+78|Lun|I knew you couldn't use the ADAM without me...|【ADAM】を操作するには、私のサポートが必要――。
+79|Lun|So I stayed behind because I thought I might be able to help.|ですから、お力になれるのではないかと思って、ここにとどまっていたのですが……。
+80|Lun|I guess I shouldn't have done that.|どうやら余計なお世話というやつだったみたいですね。
+81|Lun|I'm sorry...|すみませんでした。
+83|nov|She turned and headed toward the exit.|言い残し、軽く頭を下げるルナ……。
+86|nov|I couldn't just let her leave like that.|思わず、引き止めずにはいられなかった。
+87|nov|I sighed.|俺は深くため息をついて言った。
+88|Sig|How long would it take?|解析には……どれぐらいかかる……？
+89|Lun|Not more than 5 minutes or so.|５分もあれば……。
+90|Sig|Are you sure? Only 5 minutes?|本当に……５分で終わるんだな……？
+97|Sig|Let's do it.|それじゃあ頼む。
+98|Sig|Analyze my body...|俺の体を……調べてくれ……。
+99|nov|I lay down on the table.|俺は診療台の上に横たわった。
+100|nov|Luna picked up the ADAM's scanner and began to run it across me, slowly and methodically.|ルナが俺の全身をなめまわすように、ADAMの端末をすべらせていく。
+103|nov|In a few minutes she was finished.|それからしばらくして、ルナの手が止まった。
+104|Lun|That's it.|終わりました。
+105|Lun|You can get up now.|起き上がってもいいですよ。
+106|nov|I sat up and hopped off the table.|俺はうながされるがままに身を起こし、診療台の上から飛び降りた。
+107|nov|The screen was already starting to show my results.|振り返ると装置のモニターに、結果らしきものが表示されているのがわかった。
+108|Sig|So, uh, what does it say...?|どう……だったんだ……？
+109|nov|My eyes were glued to her face, looking for any sign of what the answer might be.|こわごわと、探りを入れるようにたずねてみる。
+110|nov|She studied the readout for several long seconds before replying.|ルナはモニターをのぞき込み、そこに表われた文字の羅列をじっくりと眺めてから答えた。
+111|Lun|Well...|結果を……ご報告します。
+112|Lun|It says you're not a robot.|シグマさんは――ロボットではありませんでした。
+113|Lun|You're human.|人間です。
+114|nov|I let out a breath I hadn't realized I'd been holding.|聞いた瞬間、胸の中にわだかまっていたしこりがふわりと解きほぐれていくような感覚を覚えた。
+116|nov|My relief didn't last long.|しかし、安堵したのも束の間――。
+117|Lun|But...your body isn't...entirely human.|ただし……全身が、というわけではありません。
+119|Lun|You're part machine.|シグマさんの体の一部は機械によって構成されています。
+120|Sig|Wait, what are you saying?|どういう……ことだ……？
+121|Lun|Look, here...|これを見てください。
+123|Lun|They're made out of a titanium alloy.|材質はチタン合金――。
+124|Lun|On top of that skeleton is Artificial Biological Tissue. It's also called "ABT."|その上を覆っているのが、例の【ＡＢＴ】――人工生体組織です。
+126|Sig|What? What does that mean?|【サイバネティック・アーム】って……なんだよ……。
+127|Lun|Cybernetic? It means a mechanical system that interfaces with a biological one.|文字通り、サイバネティクスの技術を利用して作られた、機械的な腕のことです。
+128|Lun|You see all these...root-like things around the titanium bones?|骨格のまわりに、複雑に張りめぐらされた植物の根のようなものがあるでしょう？
+129|Lun|Those are artificial nerves.|これは、同じく人の手によって作られた人工神経です。
+130|Lun|They're probably connected to your own nerves, which is how you can move your arms.|この神経が生身のそれと接続しているために、シグマさんは両腕を自由に動かすことができるのでしょう。
+131|Lun|I imagine they allow you to feel things through your arms too.|痛覚や触覚が正常に機能しているのも、おそらくこのためだと思われます。
+132|Sig|What?!|バカな！
+133|Sig|No! This is ridiculous!|ありえない！
+134|Sig|I think replacing my arms with robot ones is something I'd remember!|俺はこの両腕にそんなもんを取りつけた覚えはないぞ！
+135|Sig|And I know they weren't always like this! When I was a kid, I broke my arm and they took an X-ray of it.|子どものころ骨折して、レントゲンだって撮ったことがあるんだ！
+136|Sig|The doctor told me I had really thick bones, and that I must have done something pretty insane to break them!|そのときに医者はこう言ってたよ！
+138|Sig|When the hell did this happen?!|なのに――なんでだよ！
+139|Sig|Why did somebody replace my arms!?|一体いつ、誰が、俺の両腕をそんなもんにすげ替えたって言うんだ！
+142|Sig|Wait...|いや、待てよ……。
+143|Sig|Okay, let's say you're right, and my arms are cybernetic.|百万歩譲って、俺の腕がその【サイバネティック・アーム】とかいうやつだったとしよう。
+144|Sig|Wouldn't that mean I don't have to worry about the bracelet going off?|だとしたらもう、俺はバングルの存在を恐れなくてもいいってことか……？
+146|Lun|No...|いえ……。
+147|Lun|Unfortunately you probably _do_ still have to worry about that.|残念ですがそれは……ないと思います。
+149|Lun|The cybernetic arms are made to function just like real arms, which means they interface with the rest of your body...|バングルに仕込まれた注射針は、人工神経を直接つらぬくように出来ているからです。
+150|Lun|...Which means that anything injected into them is spread to the rest of your body.|そうして注ぎ込まれた薬液は、神経の細い管を伝って、あっという間に体内へ……。
+151|Sig|How do you know that?!|なぜ、そんなことを知ってる！
+152|Lun|I just...do.|知っているから……知っているのです。
+153|Sig|That's not an answer!|答えになってないだろうが！
+154|Lun|Yes, you're right...|ええ、そうですね……。
+155|Lun|But not everything has an answer.|でも、この世の中にはそういうことだってあるのです。
+156|Lun|There are some things you just can't explain...|答えようがなくても、知っているということが……。
+157|Sig|What?|なんだと……？
+158|Lun|Don't you know how that feels?|シグマさんにだって身に覚えがあるのではありませんか？
+159|Lun|How did you know about the garden?|どうしてシグマさんは、ビオトープのことを知っていたのです？
+160|Lun|How did you know that Dio planted the bombs?|ディオさんが爆弾を仕掛けた犯人だとわかったのはなぜですか？
+161|Sig|Uh...|それは……。
+162|Sig|That's...um...|それは……その……。
+167|Lun|I'm sorry, Sigma.|すみません、シグマさん……。
+168|Lun|I wish we could talk some more, but our time is up.|続きをうかがいたいのは山々なのですが、残念ながら時間が来てしまったようです。
+169|Sig|Time...?|時間……？
+170|nov|I pressed the buttons on my bracelet and felt my stomach drop.|俺はあわてて、バングルの左右のボタンを押してみた。
+173|Sig|One...minute...|……１……。
+175|Sig|We've only got a minute left...?|あと１分しか……ないっていうのか……。
+179|Lun|There's one last thing...|最後にひとつだけ、お伝えしておきたいことがあります。
+180|Lun|I was given very specific instructions.|実はある方から、どうしてもこのことを伝えるようにと頼まれていたので……。
+181|nov|I shuddered.|俺は背筋に冷たい戦慄を覚えた。
+182|nov|Not because I was scared of what was about to happen...|それは目前に迫った死に対する恐怖のせいではなかった。
+183|nov|Because I was scared of Luna.|ルナの……彼女のこの落ち着き払った態度……。
+184|nov|She was calm, unnaturally so, like a machine with a human face.|人形のように感情の失せたそのたたずまいが、俺には恐ろしくてたまらなかったのだ。
+185|nov|We were about to die...|どうしてそんなふうに冷静でいられる……？
+186|nov|How could she be so calm?!|もうまもなく、俺たちの存在は消え失せようとしているというのに……。
+187|Lun|Please pay attention.|いいですか……？
+188|Lun|This is very important.|大事なことです。
+189|Lun|You must be sure to remember it.|必ず覚えていてくださいね。
+190|nov|Remember...?|覚える……？
+191|nov|I was about to die. How was I supposed to remember anything?|覚えるって、どういうことだ……？
+193|Lun|"Should you encounter a two-headed lion devouring the sun, remember:"|『もしも太陽を食らう双頭の獅子を見たら、この文字列を思い出せ』
+194|Lun|"GTF-DM-L-016"|『【ＧＬＴ・ＦＴＭ・０１６】』
+195|Lun|"With this key, the first gate shall be open to you."|『それが第１の門を開く鍵となるだろう』
+196|Lun|There you go.|言伝は……以上です。
+199|Lun|I hope we can meet again someday.|シグマさん、またいつかどこかで、会えるといいですね。
+200|Lun|I'll be waiting...|私……待ってますから……。
+201|Lun|I'll be waiting...|シグマさんのこと……。
+202|Sig|...What?|……えっ？
+203|nov|Before she could answer—|直後――。
+204|nov|The world exploded into noise and light, and I disappeared along with it.|俺の意識は混沌の中へと呑み込まれて消えた。

@@ -1,0 +1,263 @@
+390|E se a gente jogar isto na parede com _toda_ a força...?
+391|Nem pense. ^E se tiver alguma coisa perigosa aí dentro?
+392|É verdade...
+393|Uma caixa de extintor com fechadura. ^Como será que se abre?
+394|Bom...
+395|Com este pino que eu arranquei do extintor...
+396|Hum. ^Parece que destrancou.
+397|É, deu certo.
+398|Então abra essa caixa...
+399|Tem uma fechadura.
+400|É...
+401|Falando nisso, Sigma...
+402|Você já não tem a coisa que se enfia nessa fechadura?
+403|...Hã? ^Você quer dizer...
+404|Uma fechadura.
+405|Eu também acho que já tenho a coisa que se enfia aqui, como a garota disse.
+407|Uma fechadura. Será que a caixa abre se eu enfiar alguma coisa aqui?
+408|Vamos procurar uma chave que sirva aqui.
+409|Sim, vamos.
+410|Uma fechadura. ^Tenho que achar uma chave que sirva.
+411|Tem um papel com umas instruções na parede.
+413|São as instruções do extintor...
+414|Mas o que está escrito é meio estranho, não acha?
+415|É... Verdade.
+416|Tem umas instruções de extintor na parede... ou _quase_ isso.
+417|Sigma, isto não está explicando como abrir a caixa do extintor?
+418|Como abrir... a caixa?
+420|"Arranque o pino do extintor e enfie na fechadura."
+421|Acho que é isso o que quer dizer...
+422|Não são as instruções do extintor. São as instruções pra abrir a caixa do extintor.
+423|Parece que quer dizer "arranque o pino do extintor e enfie na fechadura".
+424|O que é isto...?
+425|Espuma de embalagem...?
+426|Tem umas pecinhas de metal encaixadas nela.
+427|São quatro... ^Parecem soquetes de chave.
+428|Cada soquete tem um formato diferente.
+429|É.
+430|Bom, vamos levar os quatro.
+431|O que é isto...?
+432|Pode ser... uma senha.
+433|Uma senha...?
+434|Sigma, você não tem um bloco de notas ou algo assim?
+435|Não, não tenho nada...
+436|Então decore essa senha.
+437|Consegue?
+438|C-Claro, deixa comigo! ^A minha memória é ótima!
+439|Ué? ^A tela tá mostrando uma coisa diferente.
+440|Hum... ^Então existe uma outra senha...
+441|O monitor do aparelho tá brilhando com uma luz esquisita.
+444|À direita do monitor tem três fendas. ^Todas tão com um cartão.
+445|Não cabe mais nenhum cartão aqui.
+447|As três fendas de cartão à direita do monitor tão ocupadas.
+449|Nas fendas à direita do monitor, tem dois cartões.
+450|São três fendas ao todo, então ainda deve caber mais um...
+462|O que está fazendo, Sigma...?
+463|Ainda sobraram duas fendas para cartão. Então...
+464|Tá, eu sei.
+465|É só pôr cartões nas outras também, né?
+466|Isso. ^Aí deve acontecer alguma coisa...
+468|Nas fendas à direita do monitor, tem um cartão.
+469|Tem umas fendas de cartão à direita do monitor.
+470|Será que o cartão que eu peguei agora há pouco entra aqui...?
+471|Que trambolho é este...?
+472|Não é um caixa eletrônico?
+473|Ah, tá. ^Entendi.
+474|Então o cofre aqui embaixo tá cheio de maços de dinheiro?
+475|Tomara.
+476|Tomara nada! ^Agora não é hora de pensar em dinheiro!
+477|A gente tem é que _sair daqui_ o mais rápido possível!
+478|É, isso é verdade...
+479|No fundo do elevador, tem um aparelho misterioso.
+480|O monitor deste aparelho não tá mostrando nada.
+481|É. ^Será que ele liga se fizermos alguma coisa?
+482|E o que é "alguma coisa"?
+483|Vai saber.
+484|Um aparelho misterioso. ^Parece que não tá ligado.
+485|A base do aparelho. ^Parece bem pesada.
+486|E ainda tá bem presa no chão. Não dá pra mexer nela.
+487|A base do aparelho.
+488|Eu tô com o cartão de memória vermelho na mão.
+489|Tentei enfiar na fenda vermelha, à direita do monitor.
+490|Eu tô com o cartão de memória azul na mão.
+491|Tentei enfiar na fenda azul, à direita do monitor.
+492|Eu tô com o cartão de memória verde na mão.
+493|Tentei enfiar na fenda verde, à direita do monitor.
+494|Opa, o monitor ligou!
+495|O aparelho está funcionando.
+496|Ei, Sigma, vai tirar o cartão?
+497|Não adianta nada fazer isso. Deixe aí.
+498|Hum...
+499|As três fendas tão com um cartão. ^Acho que não tem mais nada pra fazer aqui.
+500|Uma entrada de cartão de memória... ^uma fenda pra cartão.
+502|Isto é uma fenda pra cartão...
+503|Será que o cartão que eu peguei agora há pouco entra aqui...?
+504|São fendas. Alguma coisa entra aí.
+505|São três...
+506|Pelo jeito, são para cartões...
+507|Tem três fendas enfileiradas. Parecem ser pra cartões.
+508|Hum... Fendas pra cartão...
+509|Por que será que são de três cores?
+510|Não será para pôr em cada uma o cartão da mesma cor?
+511|Então a gente precisa de cartões de cores diferentes.
+512|Fendas pra cartão, de três cores. ^Tenho que procurar cartões que sirvam aqui.
+513|Será que não dá pra arrombar a porta com este extintor?
+514|Por que não tenta?
+515|Se estiver cheio de explosivo, você vai voar em pedacinhos.
+516|Ei, ei, que medo...
+518|Um extintor. ^A não ser que pegue fogo aqui dentro, não vou precisar disto.
+519|Um extintor.
+520|Ei, Sigma, por falar em extintor...
+521|Tinha umas instruções sobre isso na parede, você viu, não viu?
+522|Vi. ^E daí?
+523|O resto... eu não preciso dizer, preciso?
+524|Quer que eu arranque o pino deste extintor...?
+525|Isso. Tente.
+526|Um extintor... ^O que um extintor tá fazendo num elevador?
+527|Não é óbvio?
+528|É para o caso de pegar fogo.
+529|Peraí, quer dizer que tem algum troço aqui que cospe fogo?
+530|Não é impossível...
+531|Para com isso. ^Desse jeito eu não vou ter coragem de encostar em mais nada...
+532|Um extintor... ^Tomara que eu nunca precise usar.
+533|A gente quase nunca usa extintor na vida real, né?
+534|Quem não precisa usar é que é feliz.
+535|É, tem razão. ^Viva a paz!
+536|Tem um extintor no canto do elevador.
+537|Falando nisso, como é que se usa um extintor mesmo...?
+538|Um painel com o símbolo de um bebê.
+542|O símbolo de um bebê.
+544|Um bebê... O símbolo de um bebê...
+545|Sigma, você não viu um bebê em algum lugar deste elevador?
+546|Gugu, dadá.
+547|Não estou falando de você.
+548|Pare de brincar e tente lembrar.
+549|Você viu alguns bebês, não viu?
+550|Hum, bebês... Bebês...
+552|Talvez este painel...
+553|...tenha a ver com o número de bebês daquele pôster.
+554|O símbolo de um bebê...
+555|Pelo jeito, este painel tem alguma coisa a ver com o número de bebês daquele pôster...
+556|O símbolo de um bebê.
+557|É, parece que sim.
+559|O símbolo de um bebê... ^acho.
+560|O símbolo de um bebê... ou coisa parecida.
+561|O símbolo... de um bebê...
+562|Ai... ^Um bebê...
+563|Eu também queria um... Um bebê...
+564|Q-Que papo é esse, de repente...?
+565|Nada, é que... fiquei olhando para esse símbolo e saiu.
+566|Você gosta de criança?
+567|Sim, gosto.
+568|Tem namorado?
+569|S-Seu idiota! ^É <F:B>_claro_ que não!
+570|Ah, é...?
+571|Então quer fazer um aqui?
+572|Fazer o quê?
+573|Um bebê.
+575|A-Ai...
+576|Escute bem! Nem pense em tentar nenhuma gracinha!
+577|Se você fizer qualquer movimento suspeito...
+578|...eu _racho a sua cabeça ao meio_!
+579|T-Tá, já entendi... ^Foi só uma brincadeira.
+580|O símbolo de um bebê de fralda.
+581|Não quero ficar com a cabeça rachada ao meio, então é melhor me comportar.
+583|Tem uma caixa na base do aparelho.
+584|Não tem mais nada dentro.
+588|Uma caixa quadrada de ferro... ^Um cofre?
+589|É. ^O que será que tem dentro?
+590|Se está num cofre, ^com certeza é alguma coisa importante.
+591|Tipo o quê?
+592|Um pepino-do-mar.
+593|O que isso tem de importante?!
+594|Então... ^uma cabeça decepada.
+595|Para com isso... Agora eu fiquei imaginando...
+596|Enfim, vamos abrir.
+597|Como?
+598|No meio da porta tem um teclado de 3 x 3 quadrados, não tem?
+599|Deve ser só mexer nisso aí...
+601|Tá. ^Vou tentar...
+602|Aêêê! ^Abriu!
+603|Muito bem, Sigma! ^Grande feito!
+604|Hum... ^Moleza.
+605|Ué? ^Por quê? Também abriu com esta outra senha.
+606|Hum. Este cofre deve ter duas senhas.
+607|Mais importante: olhe.
+608|O que tem dentro não é a mesma coisa de antes.
+609|É-É mesmo...
+610|Acho que este cofre tem um fundo falso, mas na parede.
+611|Tem uma divisória no meio, e ela gira junto com o piso redondo.
+612|Como aquelas paredes giratórias das casas de ninja.
+613|Então, dependendo da senha, o que tá no fundo troca de lugar com o que tá na frente...
+614|Acho que sim.
+616|Bom, isso não importa.
+617|Pegue logo o que tem aí...
+618|É. Vamos sair daqui de uma vez!
+619|Droga... ^Não deu.
+620|É claro que não.
+621|Não vai adiantar nada digitar qualquer coisa.
+622|Precisamos achar uma pista...
+623|Tsc... Errei de novo.
+624|Não adianta chutar.
+625|O jeito é procurar uma pista.
+626|Hum. Decisão sensata.
+627|A porta do cofre tá fechada com tudo.
+628|Não adianta digitar qualquer coisa. ^Tenho que procurar uma pista.
+629|Isto é... ^uma chave?
+630|Ei, Sigma...
+631|Você não ouviu um barulho agora?
+632|Barulho onde?
+633|É... acho que foi... por ali.
+634|Sigma! O mesmo barulho!
+635|Do mesmo lugar...!
+636|O que é isto...?
+637|Parece um labirinto.
+638|É pra gente resolver isto?
+639|Provavelmente...
+640|Beleza! ^É comigo mesmo!
+641|Beleza, vou tentar de novo!
+642|Isso aí! ^Resolvi!
+643|Nada mau, Sigma.
+644|Hum. ^Isso é coisa de criança. Resolvo até de olho fechado.
+645|Ah, Sigma.
+646|Hã?
+647|Saiu alguma coisa de dentro da caixa.
+648|É mesmo... ^Isto é... um cartão de memória?
+649|Droga, não dá... ^Não consigo.
+650|Como você é lerdo... ^Até uma criança de oito anos resolve isso.
+651|Que saco! Então faz você!
+652|Posso... mesmo?
+654|Não! ^Eu mesmo faço! Vou resolver isto sozinho, custe o que custar!
+655|Ai, ai... ^Está bem...
+656|H-Hum... É mais difícil do que parece...
+658|Que droga... Este labirinto é dureza...
+659|Vá avançando o bloco verde e tapando os buracos com o vermelho.
+660|Às vezes também é preciso parar ou voltar atrás.
+661|É igual à vida.
+662|Tsc... Falou a sabichona.
+663|Não dá... ^Não entendo nada.
+664|Ai, ai... ^Está bem, não tem jeito.
+665|Direita, cima, direita, baixo, esquerda, baixo...
+666|O resto, pense sozinho.
+667|E-Ei, já que chegou até aí, fala logo o resto!
+668|Desculpe. ^É que eu gosto de ver homens como você em apuros.
+669|V-Você... é uma sádica de nascença, né?
+670|Direita, cima, direita, baixo, esquerda, baixo...
+671|Tsc, que difícil...
+672|Não tem jeito mesmo. ^Uma dica enorme, enorme, enorme, _enorme_, hein?
+673|Direita, cima, direita, baixo, esquerda, baixo, ^direita, baixo, esquerda, cima, esquerda, cima.
+674|Chegando até aí, está praticamente resolvido. Decorou?
+675|Direita, cima, direita, baixo, esquerda, baixo, ^direita, baixo, esquerda, cima, esquerda, cima. É isso?
+676|Isso.
+677|Direita, cima, direita, baixo, esquerda, baixo, ^direita, baixo, esquerda, cima, esquerda, cima...
+678|V-Você... está de brincadeira?
+679|Não conseguir resolver um labirinto fácil desses...
+680|D-Desculpa...
+681|Não tem jeito. ^Mova a caixa exatamente como eu disser.
+682|Assim você vai resolver, sem falta... ^Está bem?
+683|T-Tá, por favor...
+685|E, no final, esquerda, cima, direita. ^Assim, o bloco verde vai parar no canto inferior direito.
+686|Direita, cima, direita, baixo, esquerda, baixo, ^direita, baixo, esquerda, cima, esquerda, cima.
+687|Esquerda, cima, direita... ^Valeu, entendi!
+688|"Direita, cima, direita, baixo, esquerda, baixo, ^direita, baixo, esquerda, cima, esquerda, cima"...
+689|E, no final, "esquerda, cima, direita"... ^Acho que foi isso que a garota falou.

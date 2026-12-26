@@ -1,0 +1,320 @@
+1|Lun|Why...?|シグマさん、どうしてですか……？
+2|Lun|What happened to "It's not fair to betray someone who isn't voting"?|『【裏切り】を選ぶなんてフェアじゃない』
+3|Lun|I thought...|そう言ってたのに、なんで……。
+6|nov|There was nothing I could think of to say.|俺は返答に窮した。
+7|nov|Even I didn't really understand why I'd picked "betray" instead.|自分でも、よくわからなかったのだ。
+9|nov|It had almost felt...unconscious, like some other part of my mind was making the decision.|しいて言うなら『無意識のうちに』……そうとしか言いようがなかった。
+10|nov|Perhaps I'd been possessed by some sort of evil spirit that had moved my finger to the "betray" button against my will...|まるでなにか悪い霊にでも取り憑かれたかのように、俺の指先は勝手に【裏切り】のボタンを……。
+11|Sig|R-Right, well, we should go see the results.|とにかく……結果を見に行こう……。
+12|Lun|Really? We already know what they are.|見なくたってわかります。
+13|Lun|It's just simple math...|どうなっているかなんて……。
+14|nov|The look in her eyes was more painful than any punch I'd ever taken.|ルナのとがめるような視線が痛かった。
+15|nov|I turned away and almost ran toward the projector. Anything to get away from those eyes.|俺はそれを振り払うように、ひとりディスプレイの前へと向かった。
+25|Sig|No...|な、なんでだ……？
+26|Sig|How can Alice's vote be "betray"...?|どうしてアリスの投票先が……【裏切り】に……。
+29|Sig|That's not possible!|まさか――！
+30|Sig|A-Alice...|ア――アリス……。
+31|nov|She was standing inside the second room from the left.|アリスは左から２番目の部屋――第２ＡＢルームの中にいた。
+32|nov|The room that should have been empty...|誰も入っていないはずのその部屋に……。
+34|nov|My mind was still reeling. Where had she come from!?|魂が抜けたようにぼんやりとつぶやく。
+35|nov|As I was trying to form a sentence, she began to move toward us.|と同時に、アリスの足がゆっくりと動き始めた。
+37|nov|From around me I heard a chorus of muted gasps.|まわりのみんなが息を呑む音が聞こえてくる。
+38|nov|It seemed we were united in our surprise and confusion.|全員、予想外の出来事に言葉を失っているようだった。
+39|nov|Alice drew to a stop in front of me and glanced up at the display.|やがてアリスは俺の前でぴたりと足を止め、ディスプレイの結果をチラリと眺めてから言った。
+40|Ali|Thought you'd get an easy couple points, huh?|ふーん、やってくれるわね。
+41|Ali|Not so easy when you have to look your victim in the eye, is it?|私が医務室にいたままだったら、どうするつもりだったの？
+42|Ali|Coward.|この卑怯者。
+43|Sig|_Me_ a coward?! You've got some balls saying that to me after _you_ picked "betray"!|卑怯者って……【裏切り】を選んだおまえに言われる筋合いはない！
+44|Sig|Why are you even here?!|だいたい、なんでおまえがこんなところにいるんだよ！
+45|Ali|You gave me the anti-virus, didn't you?|抗ウイルス薬、打ってくれたんでしょう？
+46|Ali|Tenmyouji told me.|天明寺さんから聞いたわ。
+47|Ali|Thank you.|ありがとう。
+48|Ali|I mean that from the bottom of my heart, honestly.|その件についてだけは、素直にお礼を言っておくわ。
+49|Lun|B-But you should still be under the effects of the anesthetic...|で、でも……麻酔薬の効果はまだ……。
+50|Ali|Yes, well, I still am. A bit.|ええ、切れてないみたいね。
+51|Ali|I have a throbbing headache and I can barely stand. It's horrible.|おかげで頭はガンガンするし、クラクラとめまいもするし、最悪よ。
+54|Ali|I'm more resistant to anesthetics than most people.|私、麻酔薬に対する耐性がひと一倍強いの。
+55|Ali|A result of my training.|そういうふうに鍛えられてるから。
+56|Ali|I have a feeling Zero Sr. knew that.|たぶんゼロボスはそのことを知ってたのね。
+57|Ali|They gave me way more than the standard dose of that gas when they kidnapped me.|ここに拉致されてきたときには、普通の人の何倍もの薬が投与されたんだと思うわ。
+58|Ali|In any event, a few minutes ago I woke up in the infirmary.|とにかくそんなわけで、私は医務室で目覚めたの。
+59|Ali|Tenmyouji explained what was going on, and I got here as fast as I could.|で、天明寺さんから事情を聞いて、あわててここに駆けつけたってわけ。
+60|Sig|So you showed up right after we'd gone into the AB Room?|じゃあ俺たちがＡＢルームに入ってから、おまえは……。
+62|Ali|Right in the nick of time, too.|ギリギリのタイミングですべり込んだのよ、あの部屋に……。
+63|Ali|About 10 seconds before the deadline, as I recall.|確か、締め切り時刻の10秒前のことだったわ。
+66|Lun|You did that just so you could betray us?|わざわざ【裏切り】を選ぶために、ここへ……？
+67|Ali|Right.|そうよ。
+68|Ali|What, don't I get to do that?|いけない？
+69|Ali|I mean, it turned out to be the right thing to do, didn't it?|実際に、来て正解だったじゃない。
+70|Ali|You two chose "betray."|あなたたちの投票先は【裏切り】――。
+71|Ali|If I'd stayed back there, I'd have lost 2 points.|もしも私が医務室にとどまったままだったら【２点】を失ってたことになるんだから。
+72|Lun|So you're saying it was self defense...?|つまり、自衛のためだったと……。
+74|Sig|You're full of shit.|嘘だ。
+75|Sig|Self defense my ass.|違うだろう。
+76|Sig|You chose "betray" because you wanted out.|おまえはこのゲームに勝つために【裏切り】を選んだんだ。
+77|Sig|You had 6 BP.|おまえのＢＰは【６】だからな。
+78|Sig|If I'd picked "ally," you would've had 9.|もしも俺たちが【協力】を出していたら【３点】が加算されて【９】になっていたはず……。
+79|Sig|_That's_ what you were trying to do, right?|それが本当の狙いだろう？
+80|Ali|So what if I was?|だとしたら、なんだっていうの？
+81|Sig|Are you serious?|教えてやろう！
+82|Sig|You would have _killed me_!|立派な殺人未遂だよ！
+83|Sig|Look!|見ろ！
+84|Sig|I only have 1 BP!|俺のＢＰは【１】なんだぞ！？
+85|Sig|You were _this close_ to murdering me!|俺は危うく、おまえに殺されるところだったんだ！
+88|Sig|Just admit it.|おまえは俺を殺して脱出するつもりだった。
+89|Sig|You were planning to kill me so you could escape.|そうだな？
+90|Ali|D-Don't be stupid...|バ、バカなこと言わないでよ……。
+91|Ali|I knew you'd choose "betray."|あなたたちが【裏切り】を選ぶのはわかってたわ。
+92|Ali|There was—|だから―――
+93|Sig|Tell the truth!|嘘をつくな！
+94|Ali|That _is_ the truth!|嘘じゃないわよ！
+95|Ali|Why am I the only one getting the third degree here?!|だいたい、なんで私ばっかりが責められなきゃいけないわけ！？
+96|Ali|Look at those results!|あの結果をよく見なさいよ！
+97|Ali|Two other people just tried to kill someone!|殺人未遂を犯した人間なら、他にふたりもいるじゃない！
+98|Sig|Phi and Dio.|ファイと……ディオか……。
+99|Ali|Yes!|そうよ！
+100|Ali|If Dio had chosen "ally," Phi would've killed Tenmyouji.|ディオが【協力】を選んでいたら、ファイは天明寺さんを……
+101|Ali|And if she'd chosen "ally," Dio would have killed her.|ファイが【協力】を選んでいたら、ディオはファイを、殺すことになってたはず。
+106|Lun|I don't want to be rude, but it looks like Clover and K tried to trick one another...|こんな言い方をするのもなんですが、相手を出し抜いて脱出しようとした人も、ふたりいますね……。
+107|Lun|...Not that it seems to have worked.|四葉さんと、Ｋさんです……。
+108|Lun|If either one had chosen "ally," the other one would have 9 BP right now.|どちらか一方が【協力】を選んでいたら、もう一方のＢＰは必ず【９】になっていたはずで……。
+113|nov|I turned to look at the results again.|なんてことだ……。
+114|nov|Before, I'd only been looking at my own.|俺はディスプレイに表示された結果をあらためて眺め、愕然とした。
+115|nov|I hadn't realized that there was only one word, all across the roster: "betray."|そこにはずらりと【裏切り】の文字が並んでいたからだ。
+116|nov|Whatever trust we'd managed to build had fallen apart.|信頼関係が崩壊している。
+117|nov|Everyone was suspicious of everyone else.|みんなそれぞれ疑心暗鬼に陥っているのかもしれなかった。
+118|nov|Had it been the bombs?|その理由のうちのひとつは、おそらく――
+119|nov|Or had it been something else?|例の、爆弾か……。
+122|nov|Whatever the reason, if it kept up, we'd never manage to escape.|とにかく、このままじゃまずい……。
+123|nov|We'd be trapped in a cycle of 0-point rounds for the rest of our lives.|こんなことを続けてたら、俺たちは永遠にこの施設から出られないことになる。
+124|nov|Something had to be done.|なんとかしなければ……。
+125|nov|I closed my eyes and took a deep breath.|俺はまぶたを閉じ、大きく息を吸い込んでから言った。
+126|Sig|All right guys, pay attention.|なあ、みんな！
+127|Sig|You've probably already all figured this out, but we can't keep going like this.|わかってるとは思うが、このままじゃダメだ！
+128|Sig|If we don't start being a little more trusting, we're never gonna get out of here. We need to work together!|みんなで一丸となって、力を合わせていかないと――！
+129|nov|I might as well have been talking to a wall.|しかしその言葉に耳を貸す者はなく……。
+130|K|My apologies, Sigma...|すみません、シグマさん……。
+131|K|But I need to think on something for a bit.|少し考えたいことがあります。
+132|K|I would appreciate being left alone.|ひとりにさせてください。
+134|Dio|I'll be leaving too.|俺も行かせてもらうぜ。
+135|Dio|Things are getting a little too intense here for my...delicate constitution.|こういう殺伐とした感じ、苦手なんだよ。
+136|Dio|Sorry.|悪いな。
+138|Phi|Well, in that case...|それでは私も……。
+139|Sig|Et tu, Phi?|ファイもかよ……。
+140|Phi|Yeah, sorry.|ああ、すまんな。
+141|nov|Without another word she turned and left the warehouse.|言い残してファイが倉庫の出口へと向かう。
+142|nov|Dio and K quickly followed suit.|そのときにはすでにＫの姿も、ディオの姿も消え失せていた。
+143|Ali|See?|ほらね？
+144|Ali|There's your answer.|これが答えよ。
+145|Ali|In the end, everyone's just thinking about themselves.|結局みんな、自分のことだけしか考えてないの。
+146|Ali|So I would appreciate it if you could not treat me like I'm the only villain here.|だから、私だけを悪者みたいに言わないでくれる？
+149|Ali|C'mon Clover, let's go.|さあ、行くわよ、四葉。
+150|Clo|H-Hold on, I'm coming!|あ、ちょ、ちょっと待ってよ、アリス！
+151|Clo|Are you feeling okay?|体のほうは大丈夫なの？
+152|Clo|I was really worried, you know...|ほんとに心配したんだからね？
+153|nov|I watched them walk away, Clover practically jumping with delight to have Alice back.|四葉はアリスの体にまとわりつくようにして、無邪気にはしゃいでいる。
+154|nov|Before long they reached the yellow door and disappeared beyond it.|徐々に遠ざかっていくふたりの背中……。
+158|Lun|Everyone's gone...|みんな……行ってしまいましたね……。
+163|Sig|You...aren't going to leave too?|おまえは……行かないのか……？
+164|Lun|No.|ええ……。
+165|Sig|Are you sure? I chose "betray"...|俺は……【裏切り】を選んだんだぜ……？
+166|Lun|I know...|知っています……。
+167|Lun|But I still believe in you, Sigma.|でも、私はシグマさんのことを、信じてますから……。
+168|Lun|I think your hand must have just slipped or something.|きっと、手がすべっただけだったんだと思います。
+169|Lun|...Right?|そうでしょう……？
+170|nov|My chest hurt, and when I blinked I felt something hot and wet prick the corners of my eyes.|なんだか胸が痛かった。
+172|Sig|Luna, I...|ルナ……。
+173|nov|I bit my lip.|俺は小さくつぶやいてくちびるを噛んだ。
+174|nov|Before I could think of anything to say, the metallic rumble of the doors closing echoed through the warehouse.|重々しい金属音が響いたのは、それからまもなくのことだった。
+180|Sig|As many times as we want, huh...|ゲートを無限に開放できる……？
+181|Lun|Yes, as long as we have the star keys.|【星のカードキー】を使えば、何度でもＡＢゲームができる。
+182|Lun|That means we can keep playing the AB Game over and over, too.|どうやら、そういうことみたいですね。
+185|Lun|Um, Sigma... Could you show me your bracelet?|ところでシグマさん……バングルを見せてもらえないですか？
+186|Sig|Why?|バングルを……？
+187|Lun|Do you remember what Zero Jr. said?|ほら、ゼロ兎が言ってたじゃないですか。
+190|Sig|Yeah, I remember.|ああ、そうか……。
+191|Sig|Um, let's see here...|俺のバングルは……
+192|Sig|I'm a cyan pair.|【水色】の【ペア】だ。
+193|Sig|What about you?|ルナは……？
+194|Lun|I'm a magenta pair.|私は【紫色】の【ペア】です。
+195|Sig|I wonder what the others are?|他の７人はどう変わってるんだろう……？
+196|Lun|They could be anything, I suppose.|さあ……。
+197|Lun|We won't know until we have a look.|確かめてみないと、わからないですね。
+198|Sig|Hm... ^ We've got about...|えーと……。次のＣＤ――【白の第１扉】が開放される時間は……。
+199|Sig|...80 minutes until the next set of Chromatic Doors open.|１時間21分――およそ80分後か。
+202|Sig|So, what should we do now?|さてと、どうするか……。
+203|Lun|Everyone else has gone off on their own...|みんなバラバラになってしまいましたね……。
+205|Sig|Physically and emotionally.|体も、それから心も……。
+206|Sig|I really don't like how this is going...|このままじゃ絶対にまずい……。
+207|Sig|It won't matter how many times we repeat the AB Game if nobody trusts anybody else.|何度ＡＢゲームを繰り返したって同じだ。
+208|Sig|We'll never be able to get out of here...|俺たちは永遠にこの施設から出られないことに……。
+209|Lun|Maybe it would help if we all had a common goal...|なにか共通の目的があるといいんですが……。
+210|Lun|Something to unite our hearts and minds.|そうすれば、心をひとつにできるような気がします。
+211|Sig|Yeah, but we've already got something like that.|共通の目的って……そんなもん、すでに存在してるじゃないか。
+212|Sig|We all want to get out of here.|みんなで一緒にここから脱出することだよ。
+213|Sig|That seems like a pretty clear goal to me, but everybody chose "betray."|なのに、全員が【裏切り】を……。
+214|Sig|Including me...|その中にはもちろん、俺も含まれてるわけだが……。
+217|Lun|Well, what if we have an enemy?|じゃあ、敵を見つけるというのはどうでしょう？
+218|Sig|An enemy?|敵……？
+220|Lun|A common foe!|共通の敵です。
+221|Lun|Like the person who set the bombs, for instance...|たとえば、ふたつの爆弾を仕掛けた犯人とか……。
+222|nov|After coming back from the lab, I'd told her about the bomb while she gave Alice and Quark the Axelavir.|バイオラボでふたつめの爆弾を発見したことは、すでにルナに伝えていた。
+225|Sig|Yeah, that might work.|そいつは名案かもな。
+226|Sig|If we can figure out which one of us planted those bombs, then everyone else would work together against them...|俺たちの中に隠れ潜んでいる犯人――。
+228|Lun|Right.|ええ。
+229|Sig|But...how do we figure out who it is?|だが……どうやって探せばいいんだ……？
+230|Lun|Well, do you have any clues?|なにか手がかりはないんですか……？
+231|Sig|Um...|手がかり……。
+232|Sig|Hm... Clues, huh?|手がかりねえ……。
+237|Sig|That's right!|そうだ！
+238|Sig|The memory card!|あのメモリーカード！
+239|nov|I pulled it out of my pocket and held it out toward her.|俺はポケットの中からそれを抜き出し、ルナのほうへと差し出して見せた。
+240|Lun|What's this?|なんですか、これ……？
+241|Sig|I told you, a memory card.|だから、メモリーカードだよ。
+242|Sig|It was under the bomb we found in the lab.|バイオラボの爆弾の下に落ちてたんだ。
+243|Sig|I think whoever set the bomb dropped it.|たぶん、犯人のものだと思う。
+244|Lun|Really?|犯人……の？
+246|Sig|I don't know what's on it, though.|だが中になにが記録されてるのかわからないんだ。
+247|Sig|We couldn't find any kind of memory card reader.|このメモリーカードを挿し込めるマシンが、見当たらなくてな……。
+248|Lun|Oh...|そう、ですか……。
+249|Lun|I guess we can't really use it then...|それじゃあ、手がかりには……。
+254|Lun|...Oh...|……ん？
+255|Lun|Wait a second...|待ってください……。
+256|Lun|You know what, I think I might have seen something...|そういえばこれ、どこかで見たことが……。
+258|Lun|Yes! I remember!|あ、わかりました！
+259|Lun|The infirmary!|医務室です！
+260|Lun|I saw it when I was searching the infirmary with Dio and Quark!|ディオさんとクォークくんと一緒に医務室を探索したとき――！
+261|Lun|There was a memory card just like that one!|あのときに……これとそっくり同じ形をしたメモリーカードが――！
+262|Sig|Then...|ってことは、もしかして……。
+263|Lun|Yes!|はい！
+264|Lun|I think we can see what's on it!|中身を確認することができると思います！
+265|Lun|The computer there should be able to read it!|あそこにあったモニターに、このメモリーカードを挿し込めば！
+266|nov|Luna and I exploded into the infirmary, nearly running into Alice, Clover, and Tenmyouji.|俺とルナは医務室に転がり込んだ。
+268|nov|Quark was there as well, of course, but he was just as we'd left him: asleep on the bed.|もちろん室内にはクォークもいたが、彼は相変わらずベッドの上でまぶたを閉じたままだった。
+269|Ali|What are you doing here?|なにしに来たの？
+270|nov|I opened my mouth to retort, then thought better of it.|その言い方にカチンとくる。
+271|nov|If I really wanted people to start trusting each other, well, real change starts at home.|だが今は争っている場合ではなかった。
+272|nov|As quickly as I could, I explained the second bomb and the memory card, and how we'd come to the infirmary in hopes that we could discover the contents of the latter.|俺はまず、爆弾【02】とメモリーカードのことについてアリスに報告し、続けて『その中身を閲覧できるかもしれない』という件について３人に伝えた。
+275|Ali|O-Okay.|わ、わかったわ。
+276|Clo|Then stick it in already!|それじゃあさっそく調べてみようよ。
+277|Ten|Go ahead.|シグマ、よろしく頼む。
+278|Sig|Right.|ああ、了解だ。
+279|nov|Just as Luna had said, there was a small slot under the screen, exactly the right size to fit a memory card.|ルナが言ったとおり、デスクの前の液晶モニターには確かにメモリーカードを挿し込むためのスロットがついていた。
+281|nov|Within moments, the screen was filled with what appeared to be random letters.|するとまもなく、画面を埋め尽くすように不規則なアルファベットの文字列が表示された。
+282|Sig|Wh-What is this...?|な、なんだ、これは……。
+283|Ten|Hm...|ふむ……。
+284|Ten|Six rows, twenty-two letters each...|22文字のアルファベットが６行か……。
+285|Clo|It looks like the odd rows use one set of letters and the even rows use another set.|１行目３行目５行目と、２行目４行目６行目は、まったく同じ文字で出来てるみたいだけど……。
+286|Lun|In other words, the first two rows just repeat...|つまり１行目と２行目の繰り返しになっているということですね。
+287|Clo|Yeah.|うん……。
+288|Sig|Is this some kind of code or something?|なにかの暗号か……？
+289|Ten|It doesn't look random to me...|デタラメな文字列とは思えん。
+290|Ten|I think there might be a pattern, I just don't know what it is.|おそらくそうじゃろう。
+291|Clo|Was there anything else on there?|他にデータは……？
+292|Lun|No, it doesn't look like it.|ないみたいです。
+293|Sig|So all we get is this...gibberish.|メモリーカードに保存されてたのは……こいつだけってことか……。
+296|Sig|Hey Alice, you haven't said anything for a while. What's up?|なあアリス、さっきからなんで黙ってるんだ？
+297|Ali|Does any of this look familiar to you, Clover?|四葉、これを見て、なにか気づいたことはない？
+298|Clo|Um...what do you mean?|気づいたこと……？
+299|Ali|Have you seen something like this before?|研修のときに見たでしょう？
+300|Ali|Maybe during your training?|これに似たものを……。
+301|Sig|Training...?|研修……？
+302|Clo|Ah!|ああ、そっか！
+303|Clo|This is—!|これって――！
+304|Ali|So you _do_ recognize it.|やっとわかったみたいね。
+305|Ten|All right, knock it off, you two! How about you share it with the rest of the class?!|おい、ふたりだけで納得しとらんでわしらにも教えんか！
+306|nov|Alice sighed and stretched her neck from side to side.|天明寺が語気を強めてアリスに詰め寄る。
+308|Ali|I believe this is an encoded message from a terrorist organization.|これはたぶん……とあるテロ組織の暗号表だと思うわ。
+309|Lun|What?|テロ組織？
+310|Ali|They call themselves the Myrmidons.|【クレイドールズ】っていう名前の、組織。
+311|nov|Myrmidons...|クレイドールズ……？
+312|nov|For some reason I felt like I'd heard that name before...|どこかで聞いたことがあるような……。
+313|Lun|What are the Myrmidons?|何なんですか、そのクレイドールズって……。
+314|Ali|Put simply, they're a bunch of thugs who are trying to destroy or dismantle most of human civilization.|世界を破滅に導こうとしている不穏な集団よ。
+315|Ten|So this thing we're looking at...|そいつらが使っているのが……
+316|Ten|You think it's theirs?|この暗号表というわけか。
+317|Ali|Well, they have a number of different codes, but I do think this is one of them.|もちろんパターンはいくつもあるけど、これはそのうちのひとつだと思うの。
+318|Clo|Then the bomb...?|じゃあ、爆弾を仕掛けたのは……。
+319|Lun|It was set by one of the "Myrmidons," wasn't it?|そのクレイドールズのメンバーってことになりますね。
+320|Ali|Yes.|ええ。
+321|Ali|Well, I can't say for sure, of course, but it seems likely.|断言はできないけど……おそらく。
+324|Sig|Uh... Damn, I have got a _ton_ of questions for you.|ああー、えーと……質問したいことは山ほどある。
+325|Sig|But let me start with this one:|だが、まずはこれから聞かせてくれ。
+326|Sig|What the heck does that thing say?|ここには一体、なんて書いてあるんだ？
+327|Ali|I don't know.|そんなの……わからないわよ。
+328|Sig|What?|わからない？
+329|Ali|How am I supposed to decode it?|わかるわけないでしょう？
+330|Ali|I don't have the key.|解読するための【キー】がないんだから。
+331|Ali|Without a key, it would take literally hundreds of years to decode.|完全にお手上げよ。
+332|Ten|What about you, Clover?|四葉もか……？
+333|Clo|Well if Alice doesn't know how, I sure don't.|アリスがわからないのに、私がわかるわけないじゃん。
+334|Ten|I-I see...|そ、そうか……。
+335|Ten|Hm...|うーむ……。
+336|Sig|Not much we can do, then.|仕方がない。
+337|Sig|We can come back to that code stuff later. I've got another question...|それじゃあひとまず、暗号表の解読についてはあとにまわすとして……ふたつめの質問だ。
+338|Sig|Alice. Clover. Who the hell _are_ you?|アリス、四葉――おまえらは一体何者なんだ？
+339|Sig|Why do you know about this code?|どうしてこの暗号表のことを知ってる？
+340|Ali|That's...|それは……。
+341|Sig|You told me your job was to "eliminate enemies of the state" or something like that.|そういやおまえ、前に『国家の敵を排除するのが仕事だ』って言ってたよな？
+342|Sig|Just what the hell kind of a job is that?|具体的にはどんな仕事なんだよ？
+343|Sig|I think it's time you told us what you do.|そろそろ聞かせてもらえないか？
+352|Ali|Sorry, but I can't.|悪いけど、それは言えないわ。
+353|Sig|Why not?!|なんでだよ！
+354|Ali|Because you might be one of them! You might be the person who set the bomb!|あなたが爆弾を仕掛けた犯人――クレイドールズのメンバーかもしれないからよ！
+355|Sig|That's idiotic!|バカな……！
+356|Sig|Of course I'm not—|そんなわけ―――
+357|Ali|Really? And where's your proof?|そうじゃないっていう保証なんてどこにもないでしょ！
+358|Ali|For all I know, you're my enemy! I can't tell you anything!|敵に情報を与えるわけにはいかないのよ！
+359|Sig|I'm not your enemy!|俺は敵なんかじゃない！
+360|Sig|I'm your ally!|おまえの味方だ！
+361|Sig|I'm your _friend_!|おまえの仲間だ！
+362|Sig|I just want all of us to get out of here!|おまえと一緒にこの施設から脱出したいと思ってるんだよ！
+363|Sig|Just...please, tell us!|だから――！
+366|Sig|Please...|だから……教えてくれ……。
+367|Sig|We need to find out who did this so we can all escape.|一緒に脱出するためには犯人を突き止める必要がある。
+368|Sig|But we have too little information. We need your help.|だがそれをするには、まだまだ情報が足りなさ過ぎるんだよ。
+371|Sig|Fine.|わかった。
+372|Sig|If you won't tell us about yourself, then just tell us about the Myrmidons.|自分のことを話したくないなら、クレイドールズのことでもいい。
+373|Sig|What else do you know about them?|その組織のこと、もっと詳しく聞かせてくれないか……？
+378|Ali|I'm sorry...|ごめんなさい……。
+379|nov|Before I could blink, she'd leapt up and run out of the room.|アリスが素早く振り返り、部屋を飛び出していく。
+380|Sig|Hey! Wait! Alice!|おい、待てよ、アリス！
+381|nov|I took off after her.|俺はひと声放って、アリスの後を追い駆けた。
+384|Ali|How long are you going to keep following me?|いつまでついて来るつもり？
+385|Sig|Until you tell me what you know.|おまえが知ってることを話してくれるまで。
+386|Ali|Then why don't you just ask Clover?|だったら、四葉に聞けばよかったじゃない。
+387|Sig|Clover?|四葉に……？
+388|Ali|You already know she works with me.|あの子が私の仲間だって、もう気づいてるんでしょう？
+391|Sig|Well, yeah...|ああ……。
+392|Ali|Then why don't you—|だったら――！
+393|Sig|I wanted to hear it from you.|俺はおまえのくちから、聞きたかったんだ。
+394|Ali|Why?!|なんでよ！
+395|Sig|That's a good question.|さあ～、なんでだろうな。
+396|Sig|Remember the crew quarters? Or this garden?|キャビンと、このビオトープ……。
+397|Sig|We got paired up for two separate rounds.|俺は２度も続けて、おまえと探索をともにした。
+398|Sig|That means I've spent more time with you than anybody else here.|つまり、８人の中で一緒に過ごした時間が一番長いのは、/アリス――おまえってことになる。
+399|Sig|Maybe that's it.|だからかもしれない。
+400|Sig|I guess I'm just curious about you.|気になるんだよ、おまえのことが……。
+401|Ali|Wh-What are you talking about?|な、なによ、それ……。
+402|nov|She spun around to hide it, but I caught a blush of red on her cheeks.|アリスの頬が赤く染まる。
+403|nov|We walked down the path to where it ended next to the pond.|それを隠すようにくるりと振り返り、アリスはボードウォークの先に向かって歩き始めた。
+404|nov|I stayed silent.|やがてたどりついた場所は池の前……。
+405|nov|Alice sat down on the bench. We gazed at the smooth surface of the pond for several long minutes before she began to speak.|アリスは近くにあったベンチに腰を下ろすと、ぼんやりと池のみなもを眺めながら言った。
+406|Ali|You don't hate me?|憎んでないの……？
+407|Sig|What? Why?|どうして……？
+408|Ali|I...I tried to kill you.|私はあなたを……殺そうとしたのよ……。
+409|Sig|You mean in the AB Game?|さっきの……ＡＢゲームのことか？
+410|Ali|Yes.|ええ……。
+413|Ali|I was so scared...|怖かったのよ、とても……。
+414|Ali|Who wouldn't be? Kidnapped and locked up, forced to play some sort of bizarre game...|突然こんなところに閉じ込められて、わけのわからないゲームをさせられて……。
+415|Ali|And then we found that bomb.|爆弾のことだってそう……。
+416|Ali|I know I probably sounded calm, but as soon as we found that thing all I wanted to do was run away from it as fast as I could.|あれを見つけたとき、冷静に話してたように聞こえたかもしれないけど、本当は怖くて仕方がなかったの……。
+417|Ali|Things just went downhill from there...|それに輪をかけるように、あのことが重なって……。
+418|Sig|What do you mean?|あのこと……？
+419|Ali|I remember hearing that Quark had collapsed, and running to the infirmary with everyone else.|クォークが倒れたって聞いて、みんなで医務室に駆けつけたときのことよ。
+420|Ali|When I got there, I realized I couldn't understand what anyone was saying.|あのとき私、みんながなにを言ってるのか、まるでわからなかったの……。
+421|Ali|And everything looked...I don't know how to describe it. It was like watching a video on fast-forward, only it was _real_.|まわりのすべての光景が、なんていうか、早送りの映像のように見えて……。
+422|Ali|Then I started to feel like... It's hard to explain.|そのうち自分が誰なのかもわからなくなって……。
+423|Ali|I guess you could say I didn't feel like I was myself, and it only got worse.|まるで自分が自分じゃないような、そんな感覚にとらわれて……。
+424|Sig|That was probably the Radical-6.|ラジカル６の……せいか……。
+425|Ali|Yes, I think so.|ええ、たぶんそうだと思うわ。

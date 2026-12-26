@@ -1,0 +1,330 @@
+335|ニルス２|How did she come by it?|どういう経緯で……？　
+336|セブン|Well, she found it, see...|四葉はこのバングルを――
+337|セブン|On the other side of door [1], A Deck. In the Captain's quarters.|Ａデッキにある[１]の扉の先――船長室の中で見つけたらしいんだ。
+338|セブン|She asked me to hold onto it 'cause it was too big and bulky for her to be luggin' around.|で、かさばるから持っててくれって……そう頼まれてな。
+339|淳平|He's lying.|嘘だ。今のセブンの言葉は真っ赤な嘘……
+340||Junpei could tell right away that Seven wasn't telling the truth.|淳平にはそれがわかった。
+341|淳平|He even told us earlier...|そもそもあいつはこう言っていた……
+342|セブン|I haven't actually looked at it yet. Didn't want to disturb the crime scene, you know? Basic stuff.|中はまだ見てねえ。現場保存は捜査の鉄則だからな。
+343|セブン|...Well, I did borrow one thing.|と言いつつ、実はひとつだけ、拝借させてもらった物もあったりするんだが……。
+344|淳平|He probably said that so Snake doesn't find out about Clover...|多分、それはニルスに四葉の事を悟らせないためのもので……
+345||...|……………………。
+346||...|…………。
+347|セブン|All right, Junpei. Been nice knowin' ya.|というわけで、淳平……留守番のほう、よろしく頼むぞ。
+348|淳平|Wha... ⑳f2.What⑳f0.?!|えっ………………ええっ！！？　
+349||7 + 2 + (0) = 9|７＋２＋（０）＝９
+350|セブン|C'mon man, I'm just kidding.|なんてな。冗談だよ。
+351|淳平|...|………………。
+352|セブン|Still, just in case, I wanna make sure the (0) bracelet gets picked up by the RED.|だがこの（０）のバングルが、ＲＥ"に認識されるかどうかは一応調べておきたい。
+353|セブン|Snake, gimme a hand, all right?|ニルス、ちょっと手を貸してくれ。
+354||Without waiting for a response, he started walking toward the door.|言い残し、歩き出すセブン……。
+355||Junpei and Snake followed him, quietly.|淳平とニルスは黙ってそのあとに続いた。
+356||Before long, they found themselves in front of the larger of the 2 doors.|大きいほうの[９]の扉の前――。
+357||Seven and Snake put their palms on the RED.|セブンとニルスは、わきに取り付けられたＲＥ"に手の平をのせた。
+358||Once they'd done that, Seven put the number (0) bracelet on the scanner panel as well.|続けてセブンが、手に持った（０）のバングルをスキャナーパネルに押し当てる。
+359||A 3rd asterisk appeared on the screen.|表示板に３つめのアスタリスクが灯った。
+360||7 + 2 + (0) = 9|７＋２＋（０）＝９
+361||Now they just needed to pull the lever and the door would open--|あとは、レバーを下げれば扉は開くはず……。
+363|淳平|Huh? Why isn't it opening?|なんでだ……？　開かないぞ……？　
+364|セブン|Umm...|ふむ……。
+365|セブン|Well, the 3rd asterisk lit up, so...|３つめのアスタリスクは灯ったから、
+366|セブン|It must've registered the (0) bracelet.|（０）のバングルが認識されてないってことはなさそうだが……。
+367|ニルス２|Maybe it isn't actually (0)...|（０）じゃ……ないのかもしれないよ。
+368|淳平|...Huh?|……えっ？　
+369|セブン|...What?|……なんだって？　
+370|ニルス２|That bracelet may not actually produce the number (0) when scanned.|そのバングルに割り振られてる数字は（０）じゃないのかもしれない。
+371|ニルス２|⑳f2.That⑳f0. is what I'm saying.|そう言ってるんだ。
+372|淳平|...|…………。
+373|セブン|...|…………。
+374|ニルス２|Why don't we try a few different combinations?|別の組み合わせで、試してみたらどうかな？　
+375|ニルス２|Perhaps we can determine what number that bracelet actually contains.|そうすれば、そのバングルの本当の数字がわかるかも……。
+376|淳平|Got it!|わかった。
+377||Junpei nodded.|淳平はうなずいて……
+378|主観|《They decided to use the following combination...》|《次の組み合わせで認証を行なってみることにした》
+379|*|Snake + Junpei + the bracelet|ニルス＋淳平＋謎のバングル
+380|淳平|Let's try Snake, me, and the bracelet.|ニルス＋俺＋謎のバングルでやってみよう。
+381||Snake + Junpei = 2 + 5 = 7|ニルス＋淳平＝２＋５＝７
+382|淳平|If this combination works, then the number for this bracelet is (2).|この組み合わせで[９]の扉が開いたら、謎のバングルには（２）が割り振られていることになる。
+384||The door didn't open. ^The mysterious bracelet wasn't (2).|扉は開かなかった。^したがって謎のバングルは（２）番ではないということになる。
+385|ニルス２|...It didn't open.|……開かないね。
+386|セブン|Guess it's not (2).|その謎のバングルは（２）番じゃあないみたいだな。
+387|淳平|Then...|……ってことは。
+388||Junpei continued...|淳平は続けて……
+389|主観|《They decided to use the following combination...》|《次の組み合わせで認証を行なってみることにした》
+390|*|Junpei + Seven + the bracelet|淳平＋セブン＋謎のバングル
+391|淳平|Let's try me, Seven, and the bracelet.|俺＋セブン＋謎のバングルでやってみよう。
+392||Junpei + Seven = 5 + 7 = 12　→　1 + 2 = 3|淳平＋セブン＝５＋７＝１２　→　１＋２＝３
+393|淳平|If this combination works, then the number for this bracelet is (6).|この組み合わせで[９]の扉が開いたら、謎のバングルには（６）が割り振られていることになるわけだ。
+394||They scanned in their bracelets...|すると……どうだろう……？　
+395|*|Snake + Junpei + Seven + the bracelet|ニルス＋淳平＋セブン＋謎のバングル
+396|淳平|Let's try all 3 of us and the bracelet.|ニルス＋俺＋セブン＋謎のバングルでやってみよう。
+397||Snake + Junpei + Seven = 2 + 5 + 7 = 14|ニルス＋淳平＋セブン＝２＋５＋７＝１４
+398||→　1 + 4 = 5|→　１＋４＝５
+399|淳平|If this combination works, then the number for this bracelet is (4).|この組み合わせで[９]の扉が開いたら、謎のバングルには（４）が割り振られていることになるな。
+401|セブン|It didn't open...|開かないな……。
+402|ニルス２|Then this bracelet is not (4).|つまり、謎のバングルは（４）番ではないということになるね。
+403|淳平|...Then.|……ってことは。
+404||Junpei continued...|淳平は続けて……
+405|主観|《They decided to use the following combination...》|《次の組み合わせで認証を行なってみることにした》
+406|セブン|It opened...|ひ……ひらいた……。
+407|ニルス２|Yes, so it would seem.|ああ、そのようだね。
+408||Seven clearly hadn't thought their experimentation would produce anything useful, and looked rather confused.|心の準備ができていなかったのか、セブンは幾分かうろたえた素振りを見せた。
+409||Snake was, as usual, calm and smug.|一方ニルスのほうは、相変わらず泰然自若といった風情だ。
+411||The door slid closed.|扉はズシリと閉まった。
+412||Junpei's forehead furrowed as he thought.|淳平は眉間にしわを寄せて言った。
+413|淳平|That means the bracelet is actually (6)...|つまり、謎のバングルに割り振られた数字は（６）だったってことか……。
+414||5 + 7 + (6) = 18 → 1 + 8 = 9|５＋７＋（６）＝１８　→　１＋８＝９
+415|淳平|But...how is that possible?|だけど、どうして（６）なんだ……？　
+416|淳平|The display on the bracelet clearly shows a (0)...|バングルの文字盤には（０）と表示されているのに……。
+417||...|……………………。
+419||Suddenly, from somewhere far beneath them, they heard the creak and groan of tearing metal.|船体のきしむ音が聞こえてきた。
+421||With it, came the sound of water pouring into parts of the ship that had, until recently, been dry.|どこか遠くのほうから、濁流のほとばしるような音も……。
+422|セブン|Aw man, that's not good... I guess our time's just about up, huh?|マズいな……。タイムリミットがきちまったのか……？　
+423|ニルス２|At any rate, we know now that the door can be opened. Let's go!|とにかく――扉が開くことはわかったんだ。行こう！　
+424|淳平|But... Snake, are you sure?|行くって……。ニルス、おまえはどうするんだよ？　
+425|セブン|Yeah... You know that only Junpei and I can go through this way...|そうだ。先に進めるのは、俺と淳平だけだぜ？　
+426|ニルス２|You needn't worry. I have a solution to this problem. ^My last resort, but if now is not the time for last resorts, then when?|安心しろ。いい考えがあるんだよ。^最後の手段を――使うんだ。
+427|淳平|Last...|最後の……
+428|セブン|...Resort?|手段……？　
+429||...|……………………。
+430||...|…………。
+431||...|……………………。
+432||...|…………。
+433||Junpei, Seven, and Snake ran, full-tilt, down a long, straight hallway.|今、淳平、セブン、ニルスの３人は、長い直線通路を歩いている。
+434||They were headed for the stern of the ship, and had no time for distractions.|船尾のほうを目指しながら足を動かし続ける３人。
+435||As they ran, Seven spoke.|と、ふいにセブンが言った。
+436|セブン|Gotta admit, you really surprised me there, kid. I couldn't figure out how the hell you were gonna get outta that one.|それにしても驚いたな。まさかそんな手があったとは……。
+437|セブン|How come you didn't do that right off the bat?|なあニルス、どうして最初からその手を使わなかったんだ？　
+438|ニルス２|As I told you, it was a last resort.|だから言っただろう？　最後の手段だって……。
+439|ニルス２|Had I used it at the beginning of the game, I would have come under a great deal of suspicion.|初めからそんなことをしたら、真っ先にぼくが疑われることになるじゃないか。
+440|ニルス２|I imagine that most people would have taken it to mean that I was Zero.|『こいつが犯人だ！　こいつこそがゼロに違いない！』
+441|ニルス２|Once they'd convinced themselves of that, I wasn't optimistic about my chances of making it out of here alive, let alone unscathed.|そう言って、みんなで寄ってたかって、ぼくのことを糾弾し始める。
+442|ニルス２|I felt it best to play my cards close to the chest, as it were.|そうなるのは目に見えてわかってた。
+443|ニルス２|That way, if I were in a situation where there was nothing else I could do...|だから、本当にどうにもならなくなったときにだけ――
+444|ニルス２|...I'd have a little...trick up my sleeve.|ギリギリの状況に追い詰められたときにだけ――
+445|ニルス２|I'd just take my bracelet off.|はずそうと思ってたんだよ、あの[バングル]を……。
+446||Snake's plan had been simple, but effective:|そう……。^つまりそういうことだった。
+447||He'd simply removed his bracelet.|今、ニルスの左手首にバングルはない。
+448||How? To Junpei, it had looked as though Snake had simply crushed the bones of his hand until they were small enough to fit through the wristband.|『どうして……？』
+449||Of course, that would have been practically impossible, so...|抜き取ったからだ。
+450||How had he done it?|『どうやって……？』
+453|四葉|My brother's left arm is...um, it's not like a normal person's arm...|お兄ちゃんの左腕は……普通の人とは違うの……。
+454|四葉|...It's fake. It's not a real arm.|人工的に……作られたものなんだ……。
+455||Snake had slid the bracelet off, and tossed it into the coffin.|ニルスのバングルは、礼拝堂の棺の中に放り込んでおいた。
+456|淳平|I know this is kind of a weird thing to say, but I'm glad that's a fake arm...|その左手が義手でよかった……というのもなんだけど、ホッとしたよ。
+457|セブン|Don't have to be afraid of the door if you don't got a bracelet.|バングルさえなければ、怖いものなんてなにもないからな。
+458|ニルス２|You are correct.|まあ、そうだね……。
+459||He'd walked through the door easily, without authenticating.|ニルスは認証など行なわず、当たり前のようにナンバリングドアをくぐり抜け……
+460||He stepped out the other side, unscathed, and begun running down the hall alongside Seven and Junpei.|かくして今、淳平とセブンのわきを並んで歩いているのだった。
+461||They kept running for a while longer, and eventually came upon a set of stairs leading downward on the right side of the hallway.|そうして歩き続けることしばし……。
+463||They stopped, and peered down the staircase.|その前で立ち止まり、下の様子をうかがう。
+464|セブン|I think these stairs connect to the bottom deck.|この階段、どうやらボトムデッキへとつながっているらしいな。
+465|淳平|Doesn't looks like it's under water...|浸水は……していないみたいだ。
+466||They nodded quickly to one another, and jogged down the stairs.|それを確かめてから、淳平たち３人は転がるように階段を駆け下りていった。
+467||It took only a few minutes to make their way to the bottom deck.|またたく間にボトムデッキに到着――。
+468||There was a single hallway in front of them, at the end of which was a single door.|さらに通路を進むと、突き当たりに１枚のドアを見つけた。
+469|淳平|Let's go through that door!|あのドアを進むぞ！　
+471||Junpei threw it open.|淳平は素早くそれをひねると、突き抜けるようにそのドアを開いた。
+472||Inside was a massive iron gate.|駆け込むと、そこには大きな鉄の扉が立ちはだかっていた。
+473||A plate was affixed to the top of it.|扉の上には１枚のプレートが……。
+474||It read "⑳f1.INCINERATOR⑳f0.".|[INCINERATOR]と書かれている。
+475|淳平|Incinerator?|インシネレーター？　
+476|ニルス２|Oh my... That doesn't sound very pleasant.|ああ、それはたぶん[焼却炉]のことだ。
+477|ニルス２|Do you see a lever near the gate, perhaps?|扉の近くにレバーがついてないかな……？　
+478|淳平|Y-Yeah... Right over here...|あ、ああ……。確かに……ついてるが……。
+479|セブン|How did you know that?|おまえ……なんでそんなこと知ってんだよ？　
+480|ニルス２|Well, I'd be happy to regale you with the story. I imagine it should only take...half a day or so.|話してあげてもいい。だけど半日は覚悟してくれ。
+481|淳平|...|…………。
+482|セブン|...|…………。
+483|淳平|Ugh...|チッ……！　
+484||Junpei grumbled, gave Snake a dirty look, and jogged over to the lever.|淳平は舌打ちをして床を蹴り、レバーの前へと駆け寄った。
+485|ニルス２|If you pull it, the door ought to open.|それを操作すれば、扉は開くはずだ。
+486|淳平|Got it!|わかった。
+487||He pulled the lever down.|手短に答えてレバーを下げる。
+488||With the rumble of an ancient motor, the door opened.|扉がモーターの音を響かせて豪快に開いた。
+489||There was no need to hold back, and no time to hesitate.|臆することなどなにもない。^ためらっている時間もなかった。
+490||They pushed their way inside.|それが開くと同時に、淳平たち３人はもつれあうように、その奥に向かってなだれ込んでいった。
+491|淳平|...!|……っ！　
+492||Standing in front of them were Ace and Lotus.|瞬間――^視界に飛び込んできたのは一宮と八代の姿だった。
+493||Ace still held the revolver in his hand.|一宮の手には依然としてリボルバーが握りしめられたままだった。
+494||It was still pressed hard against Lotus's temple. ^A small dark bruise had begun to form near the tip.|その銃口は八代のコメカミにぴたりと突きつけられている。
+495|一宮|...|…………。
+496|八代|...|…………。
+497||Even from several yards away, Junpei could see that Lotus was shaking.|八代は一宮の腕の中でわなわなと震えていた。
+498||She was terrified.|極度の緊張に顔をこわばらせながら、切々と訴えるようなまなざしを向けている。
+499||But perhaps more interesting was what Junpei saw behind them...|そして……そのふたりの背後には……
+500||--[9]--|――[９]――
+501||Another number [9] door.|またしても[９]の扉が大きく立ちはだかっていた。
+502|淳平|What...? Why...?|そんな……どうしてだ……
+503|淳平|Why is there ⑳f2.another⑳f0. one?|どうしてここにも……[９]の扉が……？　
+504||The door stopped Junpei in his tracks. It simply shouldn't have been there.|めまぐるしく回転を始める淳平の頭……。
+505||As his brain finally began to consider why--|しかしその思考は、たちまちにして妨げられることになった。
+506||The whine of a warning klaxon filled the air, drowning out any thought.|突如、天井から、切り裂くような警報が降り注いできたためだった。
+507|放送|Warning.|Emergency Alert.
+508|放送|Warning.|Emergency Alert.
+509|放送|Emergency incineration command...|Emergency incineration command
+510|放送|...Has been acknowledged.|has been confirmed.
+511|放送|Automatic incineration will take place in...|Automatic incineration will take action in...
+512|放送|...9 minutes.|――９ minutes.
+513|放送|Please evacuate the incinerator immediately.|Please evacuate the incinerator immediately.
+514|一宮|Oh my... How exciting.|う～ん……いいねぇ～。盛り上がってきたじゃないか。
+515|一宮|You've run quite a show here, Zero!|なかなかいい演出だと思うぞ、ゼロ。
+516||A terrifying smile twisted Ace's face.|一宮が不敵に微笑んで続ける。
+517|一宮|What's the matter? Too frightened to understand?|頭の悪そうなおまえらのために翻訳してやろう。
+518|一宮|Here, let me explain--|今のアナウンスはな――
+519|ニルス２|It said that the incineration system is about to activate.|焼却システムの開始を告げるものだ。
+520|ニルス２|In 9 minutes, this room will be engulfed in flame.|あと９分でこのドームは火の海になる。そう言ったんだ。
+521|一宮|Huh? Who are you...?|ん……？　おまえは誰だ……？　
+522|ニルス２|You don't recognize me? I'm hurt. It's me, Snake.|わからないのか？　ニルスだよ。
+523|一宮|Snake...?|ニルス……？　
+524|一宮|Ah, yes, you are alive.|ああ、そうかそうか、生きてたんだったな、おまえ。
+525|一宮|I'm afraid your bizarre style had me confused.|そんなヘンテコな衣装を着てるもんだから、わからなかったよ。
+526|一宮|I'm...quite glad to see that you're alive.|よくぞご無事で……。生きててなによりだった。
+527||Ace's voice didn't change.|一宮は抑揚の失せた平板な声で、そう言った。
+528|ニルス２|...|…………。
+529||Snake ground his teeth.|ニルスのコメカミがぴくりと震える。
+530|一宮|If you don't mind my asking, how did you get here?|ところでおまえら、どうやってここにきたんだ？　
+531|一宮|Snake, Junpei, Seven... The 3 of you couldn't have opened a door with a [9]...|ニルス、淳平、セブン――この３人では[９]の扉は開けないはずだが……。
+532|ニルス２|...|………………。
+533|一宮|Did you use Clover's bracelet, perhaps?|もしかして、四葉のバングルを使ったのか？　
+534|ニルス２|W-What?!|な――なんだと！？　
+535||2 + 5 + 7 + (4) = 18 → 1 + 8 = 9|２＋５＋７＋（４）＝１８　→　１＋８＝９
+536|一宮|Ah. Well, your reaction suggests that you did not.|ふむ。どうやらその反応からすると、違うようだね。
+537|ニルス２|Hold on!|待て……！　
+538|ニルス２|Why did you think we'd have Clover's bracelet!?|どうして突然、四葉のバングルなんて話が出てくるんだ！　
+539||Junpei felt his chest tighten.|マズい――。^淳平は慄然とした。
+540|一宮|Oh... They...haven't told you?|まさか、おまえ……。まだ教えてもらってないのか？　
+541|ニルス２|T-Told me what?|な、なにをだ……？　
+542|一宮|Hm, clearly not.|そうか、その様子だと、やはり知らないようだな。
+543|一宮|Normally, I would take some time and enjoy the moment, but I'm afraid my time is at a premium just now.|本来であれば、もっとたっぷりともったいつけて焦らしてやるところなんだが、
+544|一宮|I'll have to make this quick.|あいにくと時間がない。手っ取り早く教えてやろう。
+545|一宮|Clover--|四葉はな――――
+546|淳平|Don't do it, Ace! Keep your goddamn mouth shut!|やめろ、一宮！！　それ以上言うな！！　
+547|一宮|Clover--|四葉は――――
+548|淳平|I said ⑳f2.stop it⑳f0.!|やめろと言ってるだろう！！　
+549|淳平|Don't listen to him, Snake!|ニルス！！　聞くな！！　聞いちゃダメだ！！　
+550||Junpei could feel his voice going hoarse, but Snake didn't listen to him.|淳平は声を限りに叫んだ。
+553|ニルス２|What happened to Clover?|四葉が…………どうしたんだ…………？　
+554||Ace looked at him. ^The corner of his mouth curled into the hook of a cruel smile.|一宮が答える。^当たり前のようにさらりと……。
+555|一宮|Clover died.|四葉はな、死んでしまったんだよ。
+556||The color left Snake's face.|ニルスの顔がみるみるうちに青ざめていく。
+557||He shook his head, weakly...|彼は機械仕掛けの人形のように、ぎくしゃくと首を振ってつぶやいた。
+558|ニルス２|No... That's not true... That's impossible...|そんな……。そんなバカな……。
+559|ニルス２|It's a lie. It has to be a lie...|嘘だろ……。嘘に決まってる……。
+560|一宮|Oh, it's quite true. I can assure you of that. I killed her myself, you see.|嘘なもんか。私が殺したんだ。間違いない。
+561|ニルス２|⑳f2.What⑳f0.!?|な――――――なんだと！！！？　
+562|一宮|I'm sorry, did I stutter?|もう一度言ってやろうか？　
+563|一宮|⑳f2.I killed her⑳f0..|私が――殺したんだ。
+564|ニルス２|...|…………。
+565||Snake's face twisted into a mask of rage, mottled red rising to dot his pale skin.|ニルスの顔がぐしゃりとゆがむ。
+566||His entire body shook. ^He looked, to Junpei, disturbingly like a demon.|彼は鬼神のごとき形相を浮かべて、ぷるぷると肩を震わせていた。
+567|一宮|I would have rather she died with less suffering...|本当なら、もっと苦しませずに逝かせてやりたかったんだがな。
+568|一宮|A bullet in her brain, perhaps, would have been ideal.|この銃を使って、頭を撃ち抜いて……。
+569|一宮|Unfortunately, that would have made quite a bit of noise.|だが、そんなことをしたら銃声が響き渡ってしまう。
+570|一宮|Circumstances being what they were, I was forced to settle for the knife. The one the 9th Man had, you remember?|だからナイフを使ったんだよ。９番の男が持っていた、あのナイフをな。
+571|ニルス２|...|――――――。
+572|一宮|I believe I caught her just below the shoulder blade.|ちょうど肩甲骨の下あたりだったか。
+573|一宮|I was rather lucky, in fact. My first thrust went right between her ribs.|上手い具合に肋骨の隙間をすり抜けてくれてね。
+574|一宮|Her flesh was so soft.|ああ、そうそう、彼女の肉はとってもやわらかかったよ。
+575|一宮|My knife slid in so easily... There was no resistance.|なんの抵抗もなくスッとナイフの刃が埋ずもれていった。
+576|一宮|That feeling was... I confess, I feel rather excited. It is a...powerful memory.|あの感触……。思い出しただけでもゾクゾクするね。
+577|一宮|Someday, perhaps, I hope I can feel it again.|できることなら、もう一度味わいたいぐらいだ。
+578|放送|Incineration will begin in...|Incineration will start in...
+579|放送|...7 minutes.|――７ minutes.
+580|ニルス２|I'm going to kill you...|殺してやる……。
+581||Snake's words were a guttural growl, barely audible.|ニルスがぼそりとつぶやく。
+582|一宮|Hm? What was that?|あ？　なんだって？　
+583|ニルス２|I'll kill you... I'll kill you...|殺してやる……。殺してやる……。
+584|一宮|Ah, so you're going to kill me.|ああ、殺してやるって言ったのかぁ。
+585|一宮|Please do. Come now, I'm waiting.|どうぞ。やれるもんならやってみたまえ。
+586|淳平|Don't do it! Don't listen to him, Snake!|よせ！　ニルス！　
+587|セブン|Stop it, kid! He's screwin' with your head!|ダメだ！　奴の挑発にのるな！　
+588|一宮|Is there a problem? What are you waiting for, boy?|ほら。どうした。かかってこいよ。
+589|一宮|Don't you want me to send you to join your sister?|すぐに妹のところに行かせてやるぜ？　
+590|淳平|Don't! Snake!|ダメだ！！　ニルス！！　
+591|セブン|Don't do it!|やめろ！！　
+592||But Snake could no longer hear them. ^Snake could no longer hear anything.|しかし引き止めるふたりの声も虚しく――。
+593|ニルス２|Uaaahhh.... Aaaaaahhh...|ぅぅっ……。ぅぅっ……。ぅぅっ……。
+594|ニルス２|Graaa⑳f2.aaahhhh⑳f0.!|うわぁぁあああぁああぁぁぁあああぁああああぁあああぁあぁぁぁっ！！！！！　
+595||Snake moved like a bolt of lightning.|ニルスの体が弾けた。
+596||His scream echoed through the incineration chamber, full of rage and despair.|狂ったように雄叫びをあげ、猛然と一宮に向かって突進していく。
+597|淳平|Snake!|ニルス！！！　
+598|セブン|Snake!|ニルス！！！　
+600||...|………………………………。
+601||...|……………………。
+602||...|…………。
+603|八代|Eyaaaaaaaagh!|キャァァァ―――ッ！！！　
+604||Another scream filled the room.|切り裂くような悲鳴がとどろく。
+605||It was Lotus.|声をあげたのは八代だった。
+606||She ran across the room toward Junpei, her eyes wide with terror.|彼女はその顔に恐慌の色を張りつけて、こちらに向かって駆けてきた。
+607|淳平|Lotus!|八代！？　
+608|セブン|Hurry! This way!|早く！　こっちにこい！　
+609||Snake's ill-fated attack had loosened Ace's grip on her, and she'd made a run for it.|どうやら一宮が銃をかまえたとき、その隙をついて彼の手から逃れたらしい。
+610||She reached Seven and Junpei, and ducked behind them.|バタバタとほうほうの体で走り寄ってくる八代――。
+611|八代|U-Unh...|う、うう……。
+612|放送|Incineration will begin in...|Incineration will start in...
+613|放送|...5 minutes.|――５ minutes.
+614|一宮|Give me the woman.|その女を渡せ。
+615||He raised the gun.|一宮が銃をかまえて告げる。
+616|一宮|I need her.|そいつがいないと困るんだよ。
+617|一宮|Without her bracelet...|私と、その女と、例の９番のバングルで認証を行なわないと、
+618|一宮|...I will be unable to open this door.|この背後にある[９]の扉から、脱出することができないんだ。
+619||1 + 8 + 9 = 18 → 1 + 8 = 9|１＋８＋９＝１８　１＋８＝９
+620|一宮|Quickly now. I don't have time for your shenanigans.|だから……早くしてくれ。時間がないんだ。
+621||In the center of the room, Snake's body lay eerily still.|部屋の中央には動かなくなったニルスの体……。
+622||He looked like a human larva, prone and vulnerable on the floor.|まるでサナギと化した甲虫のように、背中を丸めて横たわっている。
+623|一宮|I see. Then it would seem I have no choice.|ふむ。なるほど。やむをえんな。
+624|一宮|The rest of you must die as well.|ならばきみたちには、ここで死んでもらうことにしよう。
+625|一宮|Fortunately, I have 5 bullets left.|幸いなことに、弾はまだ５発も残っている。
+626|一宮|1 for Junpei, another for Lotus, and the last 3 for that lump of idiotic man you call "Seven".|淳平くんに１発、八代に１発、そこのバカデカイ男に３発お見舞いして、
+627|一宮|I will take Lotus's body with me, and leave this room.|私は八代の体を引きずりながら、この部屋をあとにすることにしよう。
+628|放送|Incineration will begin in...|Incineration will start in...
+629|放送|...4 minutes.|――４ minutes.
+630|一宮|Well, it looks as though our time together is at an end.|さあ、そろそろ時間だ。
+631|一宮|I rather enjoyed playing with you.|きみたちと遊べて楽しかったよ。
+632|淳平|Damnit...!|くっ……。
+633||Junpei could see Ace's finger tighten.|動く……。^一宮の指先が動く……。
+634||He could see it begin to squeeze down on the trigger.|トリガーに絡めたひとさし指――。
+635||His body tensed, preparing for the catastrophic impact of hot lead against human flesh.|ギリギリと内側に向かって絞られていく……。
+636|一宮|Good-bye.|それじゃあな。
+637||Then it happened.|と――次の瞬間――！　
+638|ニルス２|...kill you...|……してやる。
+639||Snake stood up.|ニルスの体がふらりと起き上がった。
+640|一宮|What?! No... That's impossible!|な――！　バカな――！　
+641||For the first time, Ace's composure broke.|一宮が動揺の声をあげる。
+642||With obvious effort, Snake lunged forward, one step closer to Ace. ^Then another...|ニルスは一歩ずつ一歩ずつ彼のもとに向かって近づいていった。
+643||He looked, for all the world, like a zombie.|その足取りは、まるで亡霊のようで……。
+644|ニルス２|I'll kill you... I'll kill you...|殺してやる……。殺してやる……。
+645||His voice was the mournful wailing of the undead.|くちびるからこぼれた声もまた、亡き者のうめき声のようだった。
+646|一宮|Stay...stay away from me! Get back!|く……くるな！　それ以上近づいてみろ！　
+647|一宮|Stop! If you come any closer, I'll...I'll... Get away from me!|今度こそ――！　今度こそ――！　本当におまえを――！　
+648||Little by little, Ace was retreating.|じりじりと後ずさっていく一宮……。
+649|ニルス２|...|…………。
+650||Snake didn't stop.|ニルスは足を止めない。
+651||He continued his stiff, inexorable approach, his eyes twin pools of pure fury.|ひたひたと、ひたひたと、一宮のもとに向かって近づいていく。
+652|一宮|L-Listen to me! I said, don't come any closer!|き、聞こえないのか！　くるなと言ってるだろうが！　
+653|一宮|Shit! You bastard!|えーい、くそっ――！　この死に損ないめ！　
+654||Ace's revolver leapt 5 times.|立て続けに５発――。
+655||5 times, the air in the incinerator was split by the crack of a bullet.|一宮の握りしめたリボルバーが火を噴いた。
+656||Snake's body twitched as 5 clouds of blood and torn flesh leapt into the air across his body.|飛び散る鮮血――。^躍るニルスの体――。
+657||A fine pink mist drifted from his body and disappeared.|舞い上がった血しぶきが霧となり、さらさらと宙を流れて消えていく。
+658||Junpei didn't have time to ponder what that meant before--|直後――。
+659|ニルス２|...!|…………っ。
+660||...And then his strength was gone. His legs crumbled and his broken and battered body slid to the floor.|ついに力尽きたのか、ニルスはひざからくずおれるように、床の上に倒れ伏した。
+661|放送|Incineration will begin in...|Incineration will start in...
+662|放送|...3 minutes.|――３ minutes.
+663|一宮|Heh, finally. You're--|ふん、今度こそ死ん――
+664||But Snake wasn't done.|いや、まだだ。^まだだった。
+665|ニルス２|I'll...kill you...|殺して……やる……。
+666||Even as the pool of blood beneath him grew, he began to move.|ニルスは依然、その動きを止めない。
+667||He half-crawled, half-slid, toward Ace.|手足をもがれた昆虫のように、無様に這いつくばって一宮のもとへ――。
+669||One bloody arm wrapped itself around Ace's leg...|しがみついた。^一宮の足に……。
+670|ニルス２|You won't...get away...|つかまえた……ぞ……。
+671||...And the other gripped his thigh with strength that should have been long gone.|片腕を絡めてそれを抱きしめ、もう片方の手で太ももをつかむ。
+672|一宮|Y-You son of a bitch! You're...you're a monster!|き、きさま――化け物か！　
+673|一宮|Get off of me! Let me go! Damn you!|放せ！　放すんだ！　くそっ！　
+674||He kicked at Snake with his free leg, driving his foot into Snake's face, his arm, his shoulder...|一宮はニルスのわき腹を蹴りあげた。
+675|一宮|Gah! Agh!|このっ！　このっ！！　
+676||It made no difference.|肩を蹴り、腕を踏みつぶし、握りしめた拳で何度も何度も顔面を殴った。
+677||Snake refused to release him.|それでもニルスは一宮の足を放そうとしない。
+678||Once a snake has ensnared its prey, rarely does it release it.|さながら獲物をくびり殺す蛇のごとく、みっちりと巻きついて絞めあげていた。

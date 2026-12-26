@@ -1,0 +1,132 @@
+335|一宮|With quick thinking, my plan went into motion immediately.|私はすぐに行動を開始することにした。
+336|一宮|I held the number 9 bracelet over the RED.|９番のバングルをＲＥ"にかざし――
+337|一宮|I waved my own bracelet in front of the RED, and then grabbed "Snake's" arm and shoved his hand against the scanner panel...|続けて自分も認証をすませてから、最後に男の腕をつかんで、少々強引にスキャナーパネルへ……。
+338|一宮|The door opened.|そして……
+339|一宮|I threw the man through it.|開け放たれた[３]の扉の奥へと、男を蹴り込んだのだ。
+340|一宮|...|……………………。
+341|一宮|9 seconds later, the door shut.|その９秒後――扉は自動的に閉鎖。
+342|一宮|81 seconds passed.|さらに８１秒が経過し……。
+343||The man inside the door passed away.|男はあわれ……帰らぬ人となったのだった。
+344||...|……………………。
+345||...|…………。
+346|一宮|After that, I returned to my post as though nothing had happened.|その後、私は何食わぬ顔をして担当の個室へと引き返した。
+347|一宮|After conducting my own search, I returned to the large hospital room when the 1 a.m. bell rang.|そして午前１時の時報を耳にして、この大病室に戻ってきたというわけだ。
+348||Ace's eyes were cold, and his cheeks were hollow and pallid.|一宮は爬虫類のような顔をしてそう言った。
+349||When he spoke, only his lips and tongue moved. The rest of his face was eerily still.|温もりの失せた瞳……。^垂れ下がった頬……。
+351|淳平|...|…………。
+352||Junpei glared at Ace.|淳平は一宮を睨みつけた。
+353||He took a deep breath, and thought about the next question he had to ask.|大きく息を吸い込み、次の質問を喉元にためる。
+354||He didn't want to. He knew what the answer would be.|本当は聞きたくなんかなかったけれど……。
+355||He just didn't want to hear it.|でも、どうしても聞かないわけにはいかなかった。
+356||Junpei swallowed, then spoke.|胸が張り裂けるような想いをぐっとこらえて、淳平はたずねた。
+357|淳平|Ace... Did you kill Clover?|一宮……。四葉を殺したのも……おまえだな……？　
+358|一宮|Yes.|そのとおり。
+359|淳平|Why... Why did you kill her?|どうして……。なぜ殺した……。
+360|一宮|She was Snake's sister.|あいつはニルスの妹だ。
+361|一宮|It was possible he had told her something dangerous.|ニルスからなにか聞いてるかもしれない。そう思ったんだよ。
+362|一宮|Additionally, she had gone through door [1].|それに、あのガキは[１]の扉に入ってしまった。
+363|一宮|It seemed likely she might have found it.|ということは、もしかしたら[アレ]と接触してしまったかもしれない。
+364|淳平|Found what?|アレ……？　アレってなんだ……？　
+365|一宮|Why don't you go through door [1] yourself?|アレはアレさ。なんなら[１]の扉に入って見てきたらどうかね？　
+366|一宮|Perhaps it's hidden somewhere.|おそらく、どこかに隠されているはずだ。
+367||Seven and Lotus interrupted.|すると、セブンと八代が割り込んできて言った。
+368|セブン|Yeah, but Lotus and I went through door [1], too.|俺と八代だって[１]の扉には入ったぜ？　
+369|八代|We didn't see anything suspicious.|ええ。だけど……特に怪しいものなんてなかったわ。
+370|一宮|Yes, I thought as much after I heard your report at the central stairs.|だろうな。大階段の前で報告を聞いたときから、そうだろうと思っていたよ。
+371|一宮|I doubt the 2 of you could find it.|きみたちはアレを、見つけられなかったんだ、たぶん。
+372|セブン|...?|……？　
+373|八代|...?|……？　
+374|一宮|But perhaps Clover was different.|だが、四葉は違うかもしれん。
+375|一宮|Perhaps she had found it.|さっきも言ったとおり、四葉はアレと接触した可能性があった。
+376|一宮|I was, therefore, desperate to find her.|だから私は死に物狂いで彼女を探したんだ。
+377|一宮|And at last I did, in the 1st class cabin.|やがてたどりついた場所は――１等船室。果たしてそこに彼女の姿はあった。
+378|一宮|I spoke very calmly.|私は彼女のもとへと近づいていき、穏やかな声色でたずねた。
+379|一宮|Did you...see it?|きみは……アレに会ったのかね？　
+380|四葉|S-See what?|ア、アレってなに……？　
+381|一宮|Don't act as if you don't understand. You were in the captain's quarters, weren't you?|とぼけるんじゃない。船長室で……会ったんだろう？　
+382|四葉|H-Huh? What are you talking about...?|さ、さあ～。なんのこと……？　
+383|一宮|Hm. Very well.|ふっ。わかった。いいだろう。
+384|四葉|...|…………。
+385|一宮|By the way... What are you doing here, Clover?|ところで四葉……こんなところでなにをしてる？　
+386|四葉|What...? Nothing...|なにって……別に……。
+387|一宮|There's blood on your shoes. It looks fresh.|靴の先に血がついてるな。つい最近ついたもののように見えるが……？　
+388|四葉|...|…………。
+389|一宮|Did you go take a look at the 9th Man's corpse?|９番の男の死体でも、見に行ったのかね？　
+390|四葉|...|…………。
+391|一宮|I see...|なるほど……。
+392|一宮|Your silence suggests that you noticed. You saw something, didn't you?|答えないということは、どうやら四葉、きみは気づいてしまったようだね？　
+393|一宮|You saw that his bracelet was...gone.|あの男のバングルが……なくなっていることに。
+394|四葉|...No!|……いやっ！　
+395||Clover ran.|瞬間――四葉の体が爆ぜた。
+396||She made for the exit, but Ace stood in her way.|一宮のわきをすり抜けて、出口に向かおうとする。
+397|一宮|You aren't going anywhere!|逃がすかぁ――っ！！！　
+398||He caught her by the collar as she passed, and threw her to the floor, hard.|一宮は四葉のえり首をつかみ、力任せに引きずり倒した。
+399|四葉|Ahh...!|あうっ……！　
+400|一宮|You're staying here!|大人しくしろ！　
+401|四葉|NO!|やだっ！！　
+402||She leapt back up and darted past him, into the hallway.|すぐに起き上がる四葉――。
+403||Ace followed at a run.|廊下のほうへと飛び込んでいく。
+404|一宮|Tsk... Don't you run, little girl!|なっ……待て、小娘っ！！　
+406||He was faster.|そして――――。
+407||...|……………………。
+408||...|…………。
+409|一宮|That was how I killed Clover.|これが、四葉殺害の、経緯だ。
+410||His face hadn't changed.|一宮は表情を崩さず、淡々と当たり前のようにそう言った。
+411||If he felt guilt, or remorse, or anything one might feel after taking the life of another human being, it didn't show.|その顔からは、良心の呵責や罪の意識などといったものは、微塵も感じられなかった。
+412|セブン|You son of a bitch...|テ、テメエ……。
+413||Seven's whole body trembled with rage, and his voice rumbled with hate.|セブンが肩を震わせながら、熱い声をもらす。
+414|サンタ|...|……っ。
+415|八代|...|…………。
+416|紫|...|…………。
+417||Santa's eyes were blood-thirsty and Lotus and June's faces were distorted by anger and hatred.|サンタの瞳にもメラメラと殺気の炎が宿り、八代と紫の顔にも憎悪と憤怒の色がありありと浮かんでいた。
+418|一宮|...Heh.|……ふっ。
+419||Ace looked at them and smiled. It was a cold, cruel thing, with no humor in it.|そんな４人の様子を見て、一宮は冷ややかに笑った。^自嘲しているようでもあった。
+420||He shook his head and sighed.|彼はしきりに首を振り、深々とため息をついて言った。
+421|一宮|I admit it... I've lost. I have lost, completely and utterly.|とにかく……私の負けだ。完敗だよ。
+422|一宮|But don't misunderstand, Junpei. I didn't lose to you.|だが淳平くん、勘違いしないでくれたまえ。私はきみに負けたわけではないぞ。
+423|一宮|I lost to Zero. Not you.|私が敗北を喫した相手とは――ゼロだ。私はゼロに負けたのだ。
+424|淳平|...|…………。
+425|一宮|I'm rather disgusted with myself for falling into such a simple trap.|今思えば、どうしてこんなわかりやすい罠にはまってしまったのかと、
+426|一宮|I look the fool.|自分でもあきれるほどだよ。
+427|一宮|And it was a trap, make no mistake.|そう……。これは罠だったんだ。
+428|一宮|I was trapped and manipulated by Zero.|私はまんまとゼロの術中にはまり、見事に踊らされてしまったんだ。
+429|淳平|...|…………。
+430|一宮|The man I killed in the shower room... If he wasn't Snake, then I have no idea who he was.|シャワー室で殺された男――。'男とやらが何者なのかはわからない。
+431|一宮|But he was wearing Snake's clothes, and that was no coincidence.|だが、とにかくあの男にはニルスの服が着せられていた。
+432|一宮|He had also been injected with something that reduced his cognition and prevented him from identifying himself or resisting me.|さらに抵抗を封じるためか、睡眠薬らしきものまで投与されていて、
+433|一宮|And we can't forget the components that were removed from the RED before we arrived.|おまけにＲＥ"には、抜き取られたはずの基盤が突き刺さっていた。
+434|一宮|I have no doubt that Zero planned all of this.|どう考えても、ゼロがすべてを仕組んだとしか思えない。
+435|一宮|Zero made sure I would kill that man.|私にあの男を殺させるよう、ゼロがお膳立てを整えたんだ。
+436|淳平|...|…………。
+437|一宮|It follows, of course, that Zero knew everything I would do.|つまり、ゼロにはすべてお見通しだったというわけさ。
+438|一宮|That I would try to take the number 9 bracelet...|私がいずれ９番のバングルを回収するであろうことも、
+439|一宮|That I would try to kill Snake... Everything...|ニルスに対して殺意を抱くであろうことも……全部な。
+440|淳平|...|…………。
+441||Suddenly, Junpei remembered the paper he'd found in the safe.|そのときふと、淳平は思い出した。
+442||He remembered the last words Zero had written on it...|あの金庫の中に収められていた紙切れ――。^そこに記されていた最後の言葉――。
+443|主観|I must punish them.|私は彼らに天誅を下さねばならない。
+444|主観|For the innocent lives they sacrificed.|犠牲となった無垢な命のために……。
+445|主観|This is the only warning they will receive.|これは私からの犯行予告であると同時に犯行声明でもある。
+446|主観|That innocent souls might be saved, I now state the truth. ^--Zero|穢れなき魂を救済すべく、今ここに真実を記す。^――ゼロ
+447||And he remembered other words, words he'd heard from Clover...|さらに続けてよみがえってきた言葉があった。^それは四葉の言葉だった。
+448|四葉|I think Zero is...one of us...|たぶんゼロは……この中に……いると思う……。
+449|淳平|...|………。
+450||One by one, Junpei looked at the 5 people standing in front of him.|淳平は５人の顔を順番に眺めていった。
+451||Ace...|一宮……。
+452||Santa...|サンタ……。
+453||June...|紫……。
+454||Seven...|セブン……。
+455||Lotus...|八代……。
+456|淳平|"Zero is...one of us..."?|この中に……ゼロが……？　
+457|淳平|No... Wait...|いや……待て……。
+458|淳平|There's one more person...|もうひとり……いる……。
+459|淳平|Snake. The man who died in the shower room isn't Snake.|ニルス――。シャワー室で爆死したのは彼ではなかった。
+460|淳平|That means he's almost certainly still alive.|つまりニルスはまだ生きている可能性が高いってことだ。
+461|淳平|Maybe Snake is Zero.|なら、ニルスがゼロだということだって十分考えられる。
+462|淳平|Maybe he made Guy X wear his clothes so that we'd all think he was dead.|もしかしたらニルスは、自分が死んだかのように見せかけるために、'男に自らの服を着せたのかもしれない。
+463|淳平|Where's Snake now...?|ニルスは今、どこにいるんだ……？　
+464|淳平|What if he's off somewhere, laughing at us...|どこかで俺たちの様子をうかがい、あざ笑っているのかもしれない……。
+465|淳平|If he is Zero, he must've been lying to us about everything else...|目ではなく……耳で動向を探り……。
+466|淳平|Is he...watching us...?|いや……あるいは……それとも……。
+467||...|……………………。
+468||...|…………。

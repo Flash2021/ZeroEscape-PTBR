@@ -1,0 +1,297 @@
+334||That was when Lotus spoke up.|するとそこに……
+335|八代|You know, if you think about it, the Nonary Game is really a lot like baccarat.|そう言えば、ノナリーゲームって、おいちょかぶに似てるわよね。
+336||Apparently, she'd been listening.|八代がやってきてそう言った。
+338|八代|Of course, it doesn't use any of that stupid [digital root] junk.|まあ、おいちょかぶのほうは[数字根]なんていう面倒くさいものは使わないけどね。
+339|八代|You just drop the tens digit, and that's ⑳f2.it⑳f0..|札の数を足して２ケタになったら、十の位を切り捨ててしまえばいいだけで……。
+340|八代|Still, it does have the same idea of your final number needing to be a single digit.|でも『合計数をひとケタに変えて勝負する』という意味では同じじゃない？　
+341|サンタ|Oh... Yeah, I guess you got a point.|なるほど……。言われてみりゃあ、確かにそうだな。
+342|八代|And in both games, ⑳f1.whoever has (9) wins⑳f0..|それから『最終的に（９）を作った者が勝ち』ってところも似てるわ。
+343|淳平|The person who makes (9)...wins?|（９）を作った者が……勝ち？　
+344|八代|Did you forget already? Don't you remember what Zero said?|忘れたの？　ゼロが言ってたじゃない。
+345|淳平|"It is hidden, but an exit can be found."|
+346|淳平|"Seek a way out... Seek a door that carries a [9]."|
+347|淳平|So, if we wanna get off this boat...|つまり、この船から脱出するには、
+348|淳平|...We have to make a team whose numbers have the digital root of （9）...|最終的に[数字根が（９）になるようなチームを作らなければならない]ってことか。
+349|サンタ|And only the people in that team are going to make it out alive...|そのチームを作った奴らだけが、生き残ることができると……。
+350|八代|Of course!|そういうこと。
+351|八代|That's why it's called the [Nonary Game].|だから――[ノナリーゲーム]なのよ。
+352|淳平|What...?|……は？　
+353|サンタ|Huh?|……え？　
+354|八代|You don't know?|知らない？　
+355|八代|[Nonary] means something derived from 9, or Base-9.|[ノナリー]っていうのは『９個からなる～、９進法の～』って意味なのよ。
+356|八代|It's derived from the Latin prefix "nona" which means 9.|語源はラテン語の『ノナ』――９の接頭辞。
+357|八代|While we're at it, the prefix for 1 is "uni". ^You know, like the unicorn--the horse with 1 horn.|ちなみに１の接頭辞は『ユニ』ね。^一角獣……ユニコーンの『ユニ』よ。
+358|八代|2 is "bi"...like binary. ^Binary means composed of 2 parts.|２は『バイ』……バイナリの『バイ』。^バイナリっていうのは２進数って意味ね。
+359|八代|3 is "tri". I'm sure you've heard that one plenty. ^Like trio, triple, and triangle... You get the idea.|３の『トリ』はよく耳にするでしょ？　^トリオとかトリプルとかトライアングルとか。
+360|八代|After that you have quart, quinti, sext, septim, and so on.|そのあとは『クゥォルト』『クィント』『セクサ』『セプト』と続いて……
+361|八代|And of course the prefix for 8 is "octo", like octopus.|最後に８の接頭辞である『オクト』はオクトパス――タコの名前についてるわ。
+362|八代|It's called that because it has 8 legs. Get it?|ほら、タコって足が８本じゃない？　だから。
+363|淳平|I see...|なるほど……。
+364|淳平|So then "nona" means (9).|それと同じで『ノナ』っていうのは（９）を表わすわけか。
+365||Lotus nodded.|八代はうなずいて続けた。
+366|八代|So, how many of us are trapped on this ship?|ところで、この船に閉じ込められたのって何人だったっけ？　
+367|サンタ|That'd be 9.|９人だな。
+368|八代|And what are the bracelet numbers we have?|それぞれに割り振られたバングルナンバーは？　
+369|淳平|They go from 1 to 9.|１から９までだ。
+370|八代|And our time limit? How many hours did we have?|タイムリミットは？　何時間だったかしら？　
+371|サンタ|Zero said 9 hours...|ゼロは９時間と……。
+372|八代|And finally...to get out of this ship?|それじゃあ最後……この船から脱出するには？　
+373|淳平|We need to find the door with a [9] that's hidden somewhere in the ship.|どこかにある[９]の扉を開かなければならない。
+374|サンタ|By making a team with the digital root of （9）...|数字根が（９）になるチームを作って……。
+375||Lotus nodded again.|八代はふたたびうなずいて言った。
+376|八代|And there you have it.|つまり……そういうこと。
+377|八代|The number (9) is everywhere in this game.|このゲームには、あちこちに（９）という数字が散りばめられてるのよ。
+378|八代|He's got a real theme of (9)s for this whole thing.|（９）をテーマにしたゲーム……。
+379|八代|No wonder it's called the [Nonary Game].|だから――[ノナリーゲーム]ってわけ。
+380||...|……………………。
+381||...|…………。
+382||Somewhere far away, Junpei heard the creak of stressed metal.|ふと、どこか遠くのほうから金属のきしむ音が聞こえてきた。
+383||It sounded almost like Zero laughing at them...|それはゼロの高らかな笑い声のようでもあり……
+384||...Or the sad, desperate scream of a pig headed to the slaughterhouse.|屠殺場へと向かう１頭のブタの哀れな悲鳴のようでもあった。
+385|*|You mean, like, the stock market?|株式の？　
+386|淳平|You mean, like, the stock market?|株式の？　
+387|サンタ|Nah, that's not what I mean. Why the hell would you think that?|ちげーよ。なにすっとぼけたこと言ってんだ。
+388|サンタ|I mean, yeah, I do stocks too, but...|まあ確かに、株式のほうの株もやらねえこともねえが。
+389||This last statement, more or less thrown away by Santa, caught Junpei very much by surprise.|淳平は目を白黒させて言った。
+390|淳平|You!? A stockbroker?!|おまえが！？　株を！？　
+391|サンタ|Yeah. Got a problem with that?|ああ。なんか文句でもあんのか？　
+392|淳平|No, you just... You don't look like the type.|いや、ちょっと意外だったから、ついな。
+393||What Junpei didn't say, of course, was that he didn't think Santa looked smart enough to be a stockbroker.|サンタって頭悪そうだし……とはもちろん言わなかった。
+394|サンタ|Man, that stuff's just like gambling, you know?|あんなもん、ただのギャンブルだ。
+395|サンタ|All you gotta do is bet on the winning horse.|勝ち馬に賭けりゃあそれでいい。
+396|サンタ|Nothing that hard about it.|難しいことなんてなにもないぜ？　
+397|淳平|You sure sound pretty confident.|やけに自信たっぷりな言い方だな。
+398|淳平|So...are you betting on winning horses?|それで……勝ってんのかよ？　
+399|サンタ|Course I am.|もちろんだ。
+400|サンタ|You remember a couple years back when the stock for Cradle Pharmaceuticals shot through the roof?|数年前にクレイドル製薬の株価が、バカみたいに高騰したことがあっただろ？　
+401|サンタ|Stacked a few bills over that, if I do say so myself.|あんとき、鼻血が出るぐらいに儲けさせてもらってな。
+402|淳平|Uh huh...|ほぅー……。
+403||"Uh huh" was all Junpei could think of.|『ほぅー』としか言いようがなかった。
+404||He'd never even heard of [Cradle Pharmaceuticals]...|[クレイドル製薬]なんて聞いたこともないし……。
+405||Fortunately, he was saved quickly from further embarrassment.|すると、そのときだった。
+406|八代|Hey! How long are you going to stand around wasting time?!|ちょっと！　あんたたちいつまでダベッてんのよ！　
+407|八代|Stop screwing around!|無駄話なんかしてる暇ないでしょ！　
+408||The voice screaming at them from the other room was unmistakably Lotus's.|隣の部屋――寝室のほうから八代の声が届いた。
+409||Junpei and Santa looked at each other.|淳平とサンタは顔を見あわせた。
+410|サンタ|...The lady has spoken.|……だそうだ。
+411||Santa sighed.|サンタがため息まじりにポツリとこぼす。
+412|サンタ|We'd better get back to work before we really piss her off.|あの女の逆鱗にふれる前に動こうぜ。
+413|サンタ|I don't want her beating me up.|別の意味で、鼻血を見ることになりそうだからな。
+414||And with that, Santa walked off, slowly...|言い残し、立ち去っていくサンタ……。
+415|淳平|Hey, wait! We weren't done!|いや、ちょっと待てよ！　話はまだ――！　
+416||He started after Santa, intended to catch him, but...|すかさず引き止めようとしたのだが……
+417|八代|...|――――。
+418||Lotus appeared from the next room, blocking his path.|八代の姿がぬっと現われ、淳平の行く手をさえぎった。
+419||Her posture suggested she was not about to let him pass.|彼女は仏頂面を浮かべて仁王立ちしている。
+420||There was nothing for it. He had lost.|どうやらあきらめるしかなさそうだ。
+421|淳平|Okay, okay. I'll get back to work, damnit.|わかったよ。動けばいいんだろ、動けば。
+422||Her glare suggested any other choice would not have ended pleasantly for him.|ウムウム……うなずく八代。
+423||Junpei mumbled to himself under his breath, and went back to his search.|淳平は聞こえないように舌打ちをして、しぶしぶ探索に戻った。
+424||Junpei messed around a bit with the key he had, and looked blankly at the picture that slid down.|淳平は手に入れた鍵を何気なくもてあそびながら、下のほうにスライドした絵をぼんやりと眺めた。
+425|サンタ|What's the deal with this picture anyway...|それにしても……いったい何なんだ、この絵は……。
+426||Santa had only been mumbling to himself, but it drew Lotus's attention.|サンタがつぶやく。
+427||She looked at the picture, and paused.|続けて八代がくちを開いた。^完成した絵をじっと見つめながら……。
+428|八代|I...I think I've seen this picture before.|私……これと似たような絵を見たことがあるわ。
+429|淳平|Where?|どこで？　
+430|八代|In a book.|本の中で。
+431|八代|There's a British biochemist named [Sheldrake]. He has a rather interesting theory.|イギリスの生化学者[シールドレイク]という人が面白い学説をとなえててね。
+432|八代|I saw this picture in his book.|それについて書かれた本の中で見たのよ。
+433|淳平|What's this interesting theory?|面白い学説って？　
+434|八代|[Morphogenetic field], which relies on the theory of [morphic resonance]...|[形態形成場仮説]あるいは[形成的因果作用の仮説]ともいうらしいけど……。
+435|サンタ|Man, I can't deal with this. Just listening to you talk about it is giving me a headache.|あー、ダメだ、聞いただけで頭が痛くなってきそうだ……。
+436||Santa put his hands on his head, as though he were in great pain.|サンタがコメカミのあたりを指で押さえて、ぷるぷると首を振る。
+437||Lotus merely arched an eyebrow in his direction and continued.|それを見て、八代は眉をひそめ……
+438|八代|It's not a difficult concept to grasp.|別にそんなに難しい話じゃないんだけどな。
+439|八代|In essence, he states that the "shapes of living organisms and their behavioral patterns...|要するに『生物の形や行動パターンといったものは、
+440|八代|...Are transmitted through a field not visible to the eye..."|目には見えないフィールドを介して伝わっているんじゃないか』ってことで……。
+441|サンタ|Uh, what part of that isn't difficult, exactly?|おいおい、それのどこが簡単だって言うんだ。
+442||Lotus did not look pleased.|八代は腰に手をあてて言った。
+443|八代|All right, how about this...|じゃあ……こう言ったらわかってもらえるかしら？　
+444|八代|⑳f1.Theory of the Telepathic Mechanism⑳f0..|『テレパシーのメカニズムに関する仮説』
+445|淳平|Telepathy?|テレパシ～？？？　
+446|八代|Yes, telepathy.|そう、テレパシー。
+447|八代|Well, perhaps not exactly telepathy, but... It is close enough, for a simple approximation.|本当はちょっと違うんだけどね。まあ、ざっくり言うとそうなるわ。
+448||Santa suddenly burst into laughter.|するとサンタはケラケラと笑い……
+449|サンタ|HAHAHAAHA! Are you serious!? Telepathy?|はははははっ、なんだよ、テレパシーって！　
+450|サンタ|Who do you think we are? Kids from the 70s?|昭和の小学生じゃあるまいし。
+451|サンタ|I can't believe someone would actually do serious research on something like that.|そんなもんを真面目に研究してる学者がいるとは驚きだね。
+452|八代|Yes, I agree.|ええ、そうね。私もそう思うわ。
+453||Lotus's response was surprisingly curt. Junpei had expected at least some conflict.|意外なことに、八代の反応は素っ気なかった。
+455|八代|I read the book, but I can hardly say I understood it.|私はただ本を読んだだけで、なにもその仮説を信じてるわけじゃないもの。
+456|八代|I'm in no position to defend or condemn anything it said.|擁護するつもりなんてさらさらないわ。
+457|八代|It was probably just someone latching on to a statistical out-lier from some study and turning it into a ridiculous theory.|単なるトンデモ理論。
+458|八代|There's no scientific merit to any of it, I'm sure.|仰々しい言葉を並べ立てて、さもありなんと説明しただけの疑似科学。
+459|八代|But even so... I...|私だってそう思ってる。そう思ってるけど……。
+460|淳平|...|…………。
+461|サンタ|...|…………。
+462|八代|Anyway, I saw a picture like that one in his book.|まあとにかく、その本の中で見たのよ、これと似たような絵を。
+463||Lotus indicated the picture they'd all been looking at.|八代の指し示した先には、例の絵があった。
+464||After a moment she walked up to the strange picture, examined it, and then spoke.|彼女はそこに近づくと、唐突にこんなことをたずねてきた。
+465|八代|Hey... What do you think this picture looks like?|これ……なにに見える？　
+466||Santa answered first.|先に答えたのはサンタだった。
+467|サンタ|Wadda ya mean? Isn't it just, like...abstract, or something like that?|なにって……ただの抽象画だろ？　
+468|サンタ|It's just black and white scribbles. There's no meaning there. That's it.|白と黒だけで描かれた意味不明な絵だ。そうとしか言いようがない。
+469|八代|What about you, Junpei? Does it look like anything to you?|淳平くんはどう？　なにかに見えない？　
+470|淳平|Hmm... I guess it looks like...|うーん……そうだなぁ……。しいて言うなら……
+471|*|A man's face.|男性の横顔
+472|淳平|A man's face?|男性の横顔かな？　
+473|淳平|This is the head, and this is the nose and the mouth...|このへんが頭で、このへんが鼻と口で……。
+474||Junpei indicated parts of the picture that looked exactly like the other parts.|淳平は指先を宙に泳がせながらそう答えた。
+476|八代|Nope. You're wrong.|残念。ハズレよ。
+477||Lotus smiled triumphantly.|八代がしたり顔でほほ笑む。
+478|八代|This is a ⑳f1.dog⑳f0..|正解は――『小型犬』
+479|八代|See...like this.|ほら、こんな感じで……。
+480|*|Butterfly.|チョウ
+481|淳平|It's Butterfly.|チョウかな。
+482|淳平|Cho "Butterfly" Yusofa.|チョウ・ユソファに見える。
+483|淳平|This is the head, and this is the nose and the mouth...|このへんが頭で、このへんが鼻と口で……。
+484|八代|W-Wait, what!?|ちょ、ちょっと待って！　
+485|八代|What's a Cho Yusofa?|チョウ・ユソファって……なに？　
+486|淳平|What?! You mean you...you don't know? He's a former pro wrestler, and a huge movie star!|え！？　知らないのか！？　香港の有名な映画俳優だよ！　
+487|淳平|He was just in this movie called "Man-Bag"! Oh man it was so sweet...|『男たちのカバン』なんて、もう最高にクールでさ！　
+488|淳平|He was all like "Nom nom nom nom" throwing the bag around like a big mouth...|ユソファが『ばくばくばくばくぅ～』って言いながらカバンの口をばくばくさせると、
+489|淳平|...And then, like, guns and gadgets and stuff would just fly out of it...|中から拳銃とか剣玉とか、いろんなもんが出てくんの。
+490|淳平|Damn, just thinking about it gives me chills.|くぅー、思い出しただけでも鳥肌が立つぜ。
+491||After 3 seconds of silence, Lotus looked at Junpei.|３秒程度の沈黙を経て、八代が言った。
+492|八代|You're just screwing with me, aren't you, Junpei?|淳平くん、ふざけてるでしょ？　
+493|淳平|...|……………………。
+494|八代|Forget it. I'm just gonna tell you.|もういいわ。正解を言うわね。
+495|八代|This is a ⑳f1.dog⑳f0..|これは――『小型犬』よ。
+496|八代|See...like this.|ほら、こんな感じで……。
+497|*|Koi.|ニシキ鯉
+498|淳平|Koi?|ニシキ鯉かな？　
+499|淳平|See, here's the head and the tail...|このへんが頭で、このへんが尻尾で……。
+500|淳平|And this here's the hands and the feet back here...|それから、これが手で、これが足な。
+501|淳平|Looks like he's got some wings on his back, too.|背中には羽も生えてるみたいだ。
+502||Junpei indicated parts of the picture that looked exactly like the other parts.|淳平は指先を宙に泳がせながらそう答えた。
+503||After 3 seconds of silence, Lotus looked at Junpei.|３秒程度の沈黙を経て、八代が言った。
+504|八代|I...really don't think that's how koi looks.|それって……ニシキ鯉じゃないと思うんだけど……。
+505|淳平|...|……………………。
+506|八代|Junpei, are you just screwing around?|淳平くん、ふざけてるの？　
+507|淳平|...|……………………。
+508|八代|Forget it. I'm just gonna tell you.|もういいわ。正解を言うわね。
+509|八代|This is a ⑳f1.dog⑳f0..|これは――『小型犬』よ。
+510|八代|See...like this.|ほら、こんな感じで……。
+511|*|A dog.|小型犬
+512|淳平|Maybe a dog?|小型犬かな？　
+513|淳平|See, you've got the head here, and these are the front paws... And then these are the back paws.|ほら、ここが頭で、ここが前足。こっちは後ろ足だろう。
+514|*|A small boat floating in a lake.|湖に浮かぶ小舟
+515|淳平|A small boat floating in a lake?|湖に浮かぶ小舟かな？　
+516|淳平|That's the front of the boat, and there are the oars sticking out...|このへんが舟の頭で、このへんからオールが突き出てて……。
+517||Junpei indicated parts of the picture that looked exactly like the other parts.|淳平は指先を宙に泳がせながらそう答えた。
+519|八代|Nope. You're wrong.|残念。ハズレよ。
+520||Lotus smiled triumphantly.|八代がしたり顔でほほ笑む。
+521|八代|This is a ⑳f1.dog⑳f0..|正解は――『小型犬』
+522|八代|See...like this.|ほら、こんな感じで……。
+523|*|Funyarinpa.|ふにゃりんぱ
+524|淳平|A funyarinpa?|ふにゃりんぱかな？　
+525|淳平|See...? I mean this totally looks like one... Here, and here...|このへんなんかまさに、ふにゃりんぱの特徴を如実に表わしてるし……。
+526||Junpei indicated parts of the picture that looked exactly like the other parts.|淳平は指先を宙に泳がせながらそう答えた。
+527||After 3 seconds of silence, Lotus looked at Junpei.|３秒程度の沈黙を経て、八代が言った。
+528|八代|What the hell is a funyarinpa?|何なのよ、ふにゃりんぱって……。
+529|淳平|What do you mean "what the hell is a funyarinpa"? You mean...you don't know?!|ふにゃりんぱはふにゃりんぱだよ。知らないのか？　
+530|八代|How the hell would I know!?|知らないわよ、そんなもん！　
+531|淳平|How could you not know?!|おやおや、このご時世にふにゃりんぱを知らない奴がいるとは驚きだな。
+532|淳平|That's...that's practically blasphemous.|ふにゃりんぱに対しても失礼だぞ？　
+533|淳平|Say you're sorry! Apologize to the funyarinpa! Goodness, you are such a rude woman.|謝れ！！　ふにゃりんぱに謝れ！！　この無礼者が！！　
+534||Another 3 seconds of awkward silence went by.|ふたたび３秒の沈黙が流れた。
+535||Lotus opened her mouth as she shook.|八代は肩を震わせて言った。
+536|八代|Junpei, are you just screwing around?|淳平くん、ふざけてるの？　
+537|淳平|...|……………………。
+538|八代|Forget it. I'm just gonna tell you.|もういいわ。正解を言うわね。
+539|八代|This is a ⑳f1.dog⑳f0..|これは――『小型犬』よ。
+540|八代|See...like this.|ほら、こんな感じで……。
+541|*|⑳C5│dog correct＝１⑳C0|⑳C5│小型犬正解＝１⑳C0
+542|*|⑳C5│debug dog not correct⑳C0|⑳C5│デバッグ　小型犬不正解⑳C0
+543|*|⑳C5│Go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+544||Junpei traced the black contours.|言いながら淳平は、黒い部分の輪郭をなぞるようにして説明した。
+545|淳平|See?|な？　
+546|サンタ|Ahh...I see it...|ああ、なるほど……。
+547|サンタ|I guess you've got a point...|言われてみると、確かにそう見えるな……。
+548||Santa despite his constant aloofness, was clearly impressed.|サンタが感嘆の声をもらす。
+549||Junpei glanced over at Lotus.|振り向いて八代のほうを見ると……
+550||She looked stunned.|彼女は呆気に取られたような顔をしていた。
+551|八代|How did you know? You're right.|よくわかったわね。正解よ。
+552|八代|I didn't think you would have been able to guess that.|絶対にわからないと思ったんだけどなぁ……。
+553||For a brief moment, Junpei felt a swell of pride.|些細なことではあったが、淳平はほんの少しだけ誇らしいような気持ちになった。
+554|淳平|So?|それで？　
+555|淳平|Now we know what it's a picture of, but... I don't see how that helps us.|絵の正体はわかったけど……だから何なんだよ。
+556||Lotus pointed out parts of the picture, and eventually a dog took shape in them.|言いながら八代は、黒い部分の輪郭をなぞるようにして説明してくれた。
+557||It looked as though she had a point. ⑳w15.|なるほど。^言われてみると確かに――⑳n⑳w15.
+558||It was a ⑳f1.dog⑳f0..|『小型犬』だ。
+559||Santa also nodded in agreement.|隣のサンタの首もコクコクと縦に揺れている。
+560|淳平|So?|それで？　
+561|淳平|Now we know what it's a picture of, but... I don't see how that helps us.|絵の正体はわかったけど……だから何なんだよ。
+562||Lotus nodded, and began to speak.|八代はうなずいて話し始めた。
+563|八代|A TV show from Great Britain did an experiment once.|イギリスのあるテレビ局でね、こんな実験をしたの。
+564|八代|They took 2 similar pictures.|まず、これと同じような絵を２枚用意する。
+565|八代|Both of them were difficult to identify, initially...|両方とも、パッと見ただけではわからないんだけど……
+566|八代|But once you'd figured out the answer, you couldn't see it as anything else.|でも正解を教えられたら、もうそれにしか見えなくなってしまうような……
+567|八代|These 2 pictures...|そんな絵をね、２枚用意したの。
+568|八代|The first was a ⑳f1.woman wearing a hat⑳f0..|片方は『帽子をかぶった貴婦人の絵』
+569|八代|The other one... Well, to make it easier...|もう片方は、とりあえずわかりやすくするために、
+570|八代|...Let's just say it was this ⑳f1.picture of a dog⑳f0..|『この小型犬の絵だった』ってことにしておきましょうか。
+571|八代|So. Their experiment...|でね？　実験を行なったテレビ局は、この２枚の絵をどうしたのかっていうと……。
+572|八代|First, they sent the pictures to other parts of the world outside the reach of British airwaves.|まずそれらを、この局の放送電波が届かない遠隔地へと送ったの。
+573|八代|To Ireland, the U.S., Africa, Europe, etc...|アイルランドやアメリカ、アフリカ、ヨーロッパの各地へと……。
+574|八代|Then, in each country, they gathered a number of test subjects. Roughly 1,000 people.|そして被験者が募られた。総数は約１０００人。
+575|八代|They were shown the 2 pictures, and asked "What does this picture look like to you?"|その１０００人に対して２枚の絵を見せ『なにに見えるか』とたずねたそうよ。
+576|八代|The results weren't really interesting on their own...|結果は次の通り――。
+577|八代|[9.2%] of the people saw the ⑳f1.lady⑳f0. in the ⑳f1.lady picture⑳f0..|『貴婦人の絵』を見て『貴婦人の絵だ』とわかった人の割り合いは[９．２％]
+578|八代|[3.9%] saw the ⑳f1.dog⑳f0. in the ⑳f1.dog picture⑳f0..|『小型犬の絵』を見て『小型犬の絵だ』とわかった人の割り合いは[３．９％]だった。
+579|八代|Then, 2 days later... They aired a new program on their show.|それから２日後……。
+580|八代|During the 30 minute show, they broadcast the ⑳f1.dog picture⑳f0., and its solution.|次にテレビ局は、３０分の番組の中で『小型犬の絵』だけを答えとともに流したの。
+581|八代|The audience was estimated to be 200,000 people.|視聴者の数はおよそ２００万人。
+582|八代|After the broadcast, it was a safe bet that the number of people who knew the solution to the ⑳f1.dog picture⑳f0. was at least that many.|これにより『小型犬の絵』について正解を知っている者は、このときの放送を境に一気に２００万人に増えたわけね。
+583|八代|After another 2 days passed, they gathered more research subjects from areas outside the reach of British TV and radio.|そしてさらに２日が経ち、もう一度、世界各地において被験者が募られることになった。
+584|八代|This time, they only found a sample of roughly 850 people. Naturally, none of them had participated in the 1st test.|今度の数は８５０人前後。もちろん全員が１回目の被験者とは別人。
+585|八代|They were, however, given the same test, and the same 2 pictures.|でも、行なわれたことはまったく同じ。２枚の絵を見せて、『なにに見えるか』と質問したのよ。
+586|八代|The results...were startling.|すると驚くべき結果が出た。
+587|八代|[10%] of the people saw the ⑳f1.lady⑳f0. in the ⑳f1.lady picture⑳f0..|『貴婦人の絵』を見て『貴婦人の絵だ』とわかった人の割り合いは[１０％]だった。
+588|八代|The previous test sat at a [9.2%] success rate. Not much of a change statistically.|前回は[９．２％]だったから、まあ、これはほぼ誤差の範囲と見ていいわね。
+589|八代|The ⑳f1.dog picture⑳f0., however, produced a very different result.|問題は『小型犬の絵』のほう。
+590|八代|The percentage of people able to successfully find the ⑳f1.dog⑳f0....|それを見て『小型犬の絵だ』とわかった人の割り合いは、
+591|八代|It went from [3.9%] to [6.8%]. A very significant increase.|前回が[３．９％]だったのに対して、今回は[６．８％]と大幅に増えていたの。
+592|八代|So, do you understand? Do you realize the significance of this experiment?|わかる？　これがなにを意味するのか……。
+593|八代|There was no way the second group could have seen the picture.|繰り返しになるけど、被験者たちは番組を見てるはずがないのよ。
+594|八代|They lived far away from Britain, and couldn't have seen it.|局のあるイギリスから遠く離れたとこに住んでたんだもの、当然よね。
+595|八代|But even so, it was only the success rate for the ⑳f1.dog picture⑳f0. that went up.|にもかかわらず、答えと共に放映された『小型犬』の方だけ正解率が上がったの。
+596|八代|Why? How did that happen? What does it mean?|なぜ？　どうして？　これは一体どういうこと？　
+597||Lotus looked back and forth, from Junpei to Santa and back again.|八代は真剣なまなざしで、淳平とサンタを交互に見つめた。
+598||Normally calm and collected, she looked now as though she were very nearly possessed, and there was something manic about her manner.|まるでなにかに取り憑かれているような、狂気的な雰囲気を放っている。
+599||Santa took an involuntary step backward.|その勢いに気おされたのか、サンタは顔をこわばらせて足を引いた。
+600||Junpei didn't budge, and stared straight back into Lotus's eyes...|けれど淳平は、ひるむことなく八代のことを見つめ返し……
+601|淳平|Oh wait, does this have something to do with that "field" or whatever it was that you were talking about earlier?|もしかして……さっき言ってた『フィールド』とやらが関係してるのか？　
+602|淳平|...A "field not visible to the eye"...|『目には見えないフィールド』――。
+603|淳平|So if more people know the answer...|答えを知っている者が多ければ多いほど、
+604|淳平|...Then that information will pass through the field...|そのフィールドを介して情報が伝わりやすくなるとか……。
+605|八代|...|…………。
+606|淳平|...|…………。
+607|八代|...|……………………。
+608|淳平|...|……………………。
+609|八代|Pssyyyych!|んなわけないでしょ～。
+610||Her manner suddenly shifted, and Lotus smiled broadly at Junpei and Santa.|破顔一笑……というやつだろうか。
+612||She waved her hand dismissively, doing her best to laugh the whole confrontation off.|買い物帰りのおばちゃんみたいに手首をスナップさせて続ける。
+613|八代|Oh, I was just kidding. You really shouldn't take me seriously.|冗談よ、冗談。真に受けないでくれる？　
+614|八代|Well, I mean, the things I just told you about are true. They really did happen.|あ、話したことは全部事実よ？　公表されてるものとしてはね。
+615|八代|But the results of that experiment really aren't anything to go by. They could have easily falsified them.|だけど実験の結果は、意図的に操作されてる可能性もあるし……。
+616|八代|In the end, I'm sure they were just in it for the ratings. They are a TV station, after all.|たぶん話題づくりのための捏造、ヤラセ番組だったのよ、きっと。
+617||At last, it seemed that Santa had gained control of his composure.|するとサンタは息を吹き返したように……
+618|サンタ|R-Riiiight! Man, I gotta admit, you had me there for a minute!|だ、だよなぁー！　びっくりしたぜ。
+619|サンタ|I, uh, really thought you were serious...|本気で信じてるのかと思っちまったじゃねえか。
+620|八代|*Giggle* Of course not!|ふふふっ、そんなわけないじゃな～い。
+621|八代|Like I told you before, I'm sure it's all just pseudoscience.|最初に言ったでしょ？　単なるトンデモ理論か、疑似科学だって。
+622|サンタ|O-Oh, okay, right! Ha ha ha hahahaha!|そっかそっか、ははははははっ……！　
+623||Santa and Lotus laughed, and gave one another jovial claps on the shoulder.|ふたりは互いの肩をたたいて笑い合っている。
+624|淳平|...|…………。
+625||Junpei, however, didn't feel so much like laughing.|だが淳平は笑う気にはなれなかった。
+626||Something felt...wrong...unclear...|なにかこう、すっきりしないというか、釈然としないものがあって……。
+627||...|……………………。
+628|八代|All right, enough nonsense.|さあ、与太話はこれでおしまい。
+629|八代|We've got the key. Let's get out of here.|鍵は手に入ったんだし……早く行きましょう？　
+630|サンタ|Word.|だな。
+631||Lotus and Santa walked away from the picture.|八代とサンタが絵の前を離れる。
+632||...But Junpei stayed, staring at the picture of the dog.|淳平はひとりその場に残り、絵の中の犬を見つめていた。
+633|淳平|A "field not visible to the naked eye"...|『目には見えないフィールド』……。
+634|淳平|[Morphogenetic field]...|[形態形成場仮説]か……。
+635||The more he thought about it, the more his head hurt.|考えれば考えるほど、頭の奥のほうがチリチリとうずくようだった。

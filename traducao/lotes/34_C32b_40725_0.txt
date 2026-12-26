@@ -1,0 +1,32 @@
+0||They passed through the opened door and headed to the next room.|開かれたゲートをくぐり抜けて、次の空間へ……。
+1||Junpei jogged down the short staircase and looked around.|短めの階段を駆け下りて、淳平はあたりを見まわした。
+2|淳平|What the hell is this place...|なんだ、ここは……。
+3||The words had sprung unbidden to his lips, but it was clear why.|思わず声がこぼれる。
+4||Junpei shivered.|凍えるような悪寒が背筋を駆け抜けていき、淳平はぶるっと身を震わせた。
+5||Lotus and Seven reached the bottom of the stairs and stopped short, terrified.|隣の八代とセブンも顔をこわばらせている。
+6|八代|This room is really creepy...|気味の悪い部屋ね……。
+7|セブン|I think we oughta get the hell out of here, ⑳f2.now⑳f0..|一刻も早く退散したいところだが……。
+8||He jogged up the stairs on the opposite side of the room and shook the door on the wall next to the catwalk.|セブンはそう言って奥の階段を駆けのぼっていき、足場の向こうに設置された１枚の扉をガタガタと揺すった。
+9||It didn't open, and he muttered to himself.|そしてつぶやく。^肩をすくめて……。
+10|セブン|Figures...|まあ……だろうな。
+11|八代|It's locked, isn't it?|ロックがかかってるのね？　
+12|セブン|Yup. Dunno why I thought this one'd be any different.|ああ、いつもの通りだ。
+13|八代|So, what is this room for anyway?|で、今度は一体なんの部屋なの？　
+14|淳平|Um...|えっと……。
+15||Junpei looked around the room again.|淳平はあらためて室内を見まわしてみた。
+16|淳平|Well, there's a chair in the center of the room...|部屋のど真ん中に椅子か……。
+17|八代|It looks uncomfortable, to say the least. I'd rather not sit in it if I can avoid it...|椅子っていっても、座りたくはならないデザインね……。
+18||The back of it was covered with electrodes connected to a nest of wires.|その背もたれのところには電極らしきものが突き刺さっていて、そこから何本ものコードが草のように生えていた。
+19|セブン|Looks like it's placed over some kinda glass panel?|椅子の足もとはこれ、ガラス張りか？　
+20|セブン|Too dark to look through it though...|向こう側は真っ暗でなにも見えないな……。
+21||Junpei turned to look at the right side of the room.|視線を右に傾けてみる。
+22||There was a table covered with a piece of cloth.|するとそこには布の掛けられたテーブルがあった。
+23|淳平|This isn't...dried blood on the tablecloth...is it?|この、テーブルの布に付いてるのは血か……？　
+24||On top of the table were a number of metal instruments. ^Junpei didn't know what they were for, and he had a feeling he didn't want to find out.|その上には、なにに使うのかよくわからない金属製の器具類が置かれていた。
+25|八代|What the hell is this...|なんなのよ、これ……。
+26|八代|What are these tools for...|こんな道具で、一体なにを……。
+27|淳平|...That's not something I even want to think about.|……あまり考えたくはないな。
+28||Junpei shook his head in an attempt to clear it, and tried to focus on something else.|淳平は目を背けるように視線を戻した。
+29|セブン|No doubt about it, this room's dangerous.|とにかく――ヤバイ臭いがする部屋だってのはよくわかった。
+30|セブン|Let's make our search quick so we can solve the puzzle and get the hell outta here.|長居は無用だな。とっととこの部屋をやっつけて、外に出よう。
+31|セブン|C'mon!|さあ、行動開始だ……！　

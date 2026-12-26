@@ -1,0 +1,320 @@
+0|Sig|Wait.|待ってくれ……。
+1|Phi|Huh?|……ん？
+2|Sig|You only need to search one person.|ここにいる全員を……調べる必要なんてないぞ。
+3|Phi|What? Why?|どうして……？
+4|Sig|Because I figured out who did it.|犯人が……わかったからだ。
+5|Sig|I...I _know_ who did it.|いや、俺は犯人を……知ってるからだ。
+6|nov|The words were out of my mouth before I'd even realized I was saying them.|言葉はふいにくちをついてあふれた。
+8|Phi|How can you...?|知ってる？
+9|Phi|There's no way...|知ってるっておまえ……まさか……。
+10|Sig|Yeah.|ああ、そうだ。
+11|nov|I met Phi's gaze and nodded, then turned away.|俺はファイに向かって深くうなずくと、くるりと身をひるがえして言った。
+12|Sig|I know who set the bombs.|この施設に３つの爆弾を仕掛けた犯人――。
+13|Sig|That person...|その人物は―――
+14|Sig|is <F:B>you!|おまえだな！
+15|Sig|Dio!|ディオ！
+16|Sig|You did it!|おまえだな！
+18|nov|The room was suddenly silent.|一同が息を呑む音が聞こえた。
+23|Dio|C-Come on, what is this? Are you high?|な、なにをおまえ、たわけたことを……。
+24|Sig|Well, we're about to find out.|たわけたことかどうかは、これから証明してみせる。
+25|Sig|Sorry K, but could you hold him down?|Ｋ、すまんが奴を取り押さえてくれないか。
+26|K|A-Ah, well...|い、いや、しかし……。
+27|Sig|It's on him, I promise.|所持品を調べれば、すべては明らかになることだ。
+29|Dio|Knock it off, Sigma!|ふざけるな！
+30|Dio|You're doing this all backwards!|それじゃあ前後が逆だろうが！
+31|Sig|So? This isn't a court.|逆だってかまわないだろう？
+32|Sig|Besides, all we want is to know who set the bombs.|俺たちにとっては、犯人が見つかりさえすれば、それでいいんだから……。
+33|Dio|Rrrgh...|くっ……。
+34|Sig|And why are you getting so worked up anyway?|だいたいおまえ、どうしてそんなうろたえる必要がある？
+35|Sig|If you're innocent, then a search will show that and I'll look like an idiot.|もしもおまえが犯人じゃないというなら、自ら進んで体を調べさせればいいじゃないか。
+36|Dio|Nice try, but that's some bullshit totalitarian logic. I don't think so.|悪いが、そんなデタラメな論理に従うわけにはいかねえんだよ。
+37|Dio|What are you even basing this on?|そもそも根拠は何なんだ？
+38|Dio|How do you "know" I set the bombs?!|どうして俺が犯人だなんて。
+39|Sig|Because...|俺は……知ってるからだ。
+40|Dio|Just spit it out!|なにを……？
+41|Sig|I know about the Myrmidons.|【クレイドールズ】のことを……。
+42|Ten|The Myrmi-what?|クレイ……
+43|K|I beg your pardon?|ドールズ……？
+44|Clo|N-No...|そ、そんな……。
+45|Clo|How do you know that, Sigma?|なんでシグマが知ってるの……？
+46|Sig|Oh, that's not all I know.|知ってるのはそれだけじゃない。
+47|Sig|I know about Free the Soul, and I know about Brother.|【フリー・ザ・ソウル】のことも【ブラザー】のことも知ってる。
+48|Phi|What the hell are you talking about?|おい、そいつは一体何なんだ……？
+49|Sig|I can tell you the details later.|詳しいことは後で説明する。
+50|Sig|But there's no question that you were the one who set up the bombs.|とにかくこいつが、爆弾を仕掛けた犯人であることは間違いないんだ。
+51|Dio|Who the fuck do you think you are?!|お、おまえなぁ！
+52|Dio|None of that has anything to do with me!|与太話もいい加減にしろよ！？
+53|Dio|I don't know who the "Myrmidons" are!|俺はクレイドールズなんて組織のことは知らねえし、
+54|Dio|And I don't know what Free the Soul is, and I certainly don't know anything about some old fart called "Brother!"|フリー・ザ・ソウルのことも、ブラザーなんて老いぼれのことも―――
+55|Sig|Heh...|ふっ……。
+56|Sig|Oh, Dio. Tell me, how does that foot taste?|語るに落ちるとはこのことだな、ディオ。
+57|Sig|"Who" the Myrmidons are? I don't recall saying the Myrmidons were people.|どうしておまえ、クレイドールズが組織の名称だってわかったんだ？
+58|Sig|And what about Brother?|それからブラザーのことも……。
+59|Sig|How would you know his age if I haven't said anything besides his name?|俺は老人だなんてひとことも言ってないが？
+60|Dio|...Urgh...|……っ……。
+63|Clo|Wait...so...|それじゃあ……。
+64|Clo|He's "Left"? But...but that means he's a terrorist!|それじゃあディオが、あのテロ組織のリーダー【レフト】だっていうの！？
+65|Ten|A terrorist?|テロ……
+66|K|Oh dear...|組織……？
+67|Phi|..."Left"?|レフト……？
+68|Dio|Heh...heh heh...ahahahahahaha!|ふはっ、ふはっ、ふははははははははっ……！
+69|Dio|Well, looks like I won't be able to talk my way out of this one.|残念ながら、これ以上言い逃れはできそうもねえな。
+70|Dio|Seriously though, when did we get so famous?|それにしても、一体いつからクレイドールズは、そんなに有名になったんだ？
+71|Dio|The Myrmidons aren't supposed to be something anybody knows about, let alone you two jokers.|シグマや四葉が知ってるような、メジャーな組織じゃないはずなんだがな。
+74|Dio|Okay, you got me.|確かに……認めよう。
+75|Dio|Yes, I'm the leader of the Myrmidons.|俺はクレイドールズのリーダー。
+76|Dio|My real name is Left.|本名はレフトと言う。
+77|Dio|I was sent here to stop Zero Sr.'s AB plan.|ゼロボスが企てた計画――【ＡＢ計画】を阻止するために、俺はこの施設へと送り込まれてきたんだ。
+78|Dio|That's why I planted the bombs.|爆弾を仕掛けたのはそのため。
+79|Dio|If it looked like the plan might actually succeed, I was supposed to blow this whole place sky-high.|計画が達成されそうになったときには、この建物もろとも吹っ飛ばすようにと指示されていて……。
+80|Sig|AB plan...?|ＡＢ計画……？
+81|Clo|What's that?|なんなのよ、それは……。
+82|Dio|Oh ho...|ふっ……。
+83|Dio|Well, looks like you don't know everything after all.|さすがにそこまでは知らなかったか。
+84|Dio|I should've been more careful. Then again, it's not like it really matters.|うっかりとくちを滑らせちまったが……まあいい。
+85|Dio|After all, you're going to die here.|どのみちおまえらは、ここでくたばることになるんだからな。
+86|Clo|...What?|くたばる……？
+87|Sig|Goddamnit, no—|まさか――おまえ――！
+88|nov|I leapt toward him—|俺はとっさにディオに向かって飛びかかっていこうとした。
+90|Dio|Whoa there, heh!|おっと！
+91|Dio|Better not come any closer!|それ以上近づくな！
+92|Dio|You think I'm not prepared for this?|一歩でも足を進めてみろ！
+93|Dio|Take one step, and it'll be your last.|次の瞬間には、おまえらの体は蒸発し、きれいさっぱりと消え失せていることになるだろう。
+94|K|Then...that thing you're holding...|ということは、今あなたが手にしているその機械は……。
+95|Phi|It's the detonator.|反物質爆弾の……起爆装置……。
+96|Dio|Yeah, I guess it is.|まあ、そういうことだ。
+97|Dio|Now _back the fuck off_!|わかったら、さっさと下がれ！
+98|Lun|D-Dio, please, calm down!|ディ、ディオさん、落ち着いてください！
+99|Lun|If you press that button you'll die too!|そのスイッチを押したら、ディオさんも爆発に巻き込まれることになるんですよ！
+100|Dio|So?|ああ、別にかまわんよ。
+101|Dio|Believe me, there's plenty more where this came from.|どうせ俺には、代わりがいるんだからな。
+102|Sig|What...?|代わり……？
+103|Dio|Now that we've cleared that up, back! Off!|いいから、うだうだ言ってねえで、さっさと下がれよ！
+106|Dio|Come on, move it!|ほら、なにをしてる！
+107|Dio|Go go go!|早くしろ！
+108|nov|We had no choice.|この状況でうかつに手を出すのは危険だ。
+109|nov|Slowly, carefully, we backed away.|俺たちはどうすることもできず、一歩、また一歩と、背後の壁に向かってしりぞいていった。
+110|nov|All of us, except for one...|ところがそんな中、たったひとりだけ、その場に踏みとどまっている者がいた。
+111|nov|Tenmyouji.|天明寺だった。
+112|Dio|Hey! Grandpa!|おい、ジジイ！
+113|Dio|Your hearing gone?|耳が遠くて聞こえなかったのか！？
+114|Dio|I said _back off_!|下がれと言ってるんだ！
+115|Ten|No.|断る。
+116|Dio|Rrgh!|くっ……！
+117|Dio|You...|キサマ……！
+118|Dio|I'm not screwing around here!|俺は本気だぞ！
+119|Ten|I can see that.|そうか。
+120|Ten|So why don't you do it?|ならばさっさと押すがよい。
+121|Ten|Go ahead. Press that button.|その起爆装置とやらのスイッチを……。
+122|Sig|What!?|な――！
+123|Lun|Tenmyouji!|天明寺さん！
+124|Ten|Something wrong?|ほら、どうした？
+125|Ten|Hurry it up. I'm not getting any younger.|早くせんか。
+128|Ten|Oh?|おや？
+129|Ten|Do I sense hesitation?|指先が震えておるようじゃのぉ。
+130|Ten|What's the matter, Dio?|怖いのか？
+131|Ten|Scared?|怖いんじゃろ、キサマ。
+132|Ten|Well?|え？
+133|Dio|Urgh...|うっ……。
+134|Dio|Gnnnnnn...|ううぅぅっ……。
+135|Dio|You son of a bitch...|この……くそジジイ……。
+136|Ten|Ho ho ho ho ho...|ふぉっふぉっふぉっふぉっふぉっ……。
+137|Ten|So you were just bluffing?|やはりただのハッタリじゃったか。
+138|Dio|I'm not bluffing, goddamnit!|ハッタリなんかじゃねえ！
+139|Dio|You hear me!?|いいか！
+140|Dio|I'll do it!|見てろよ！
+141|Ten|Oh, I'm sure you will.|ああ、しかと見届けてやるとも。
+142|Ten|But there's really something I should tell you...|だがその前に……ひとつだけいいことを教えてやろう。
+143|Ten|See, that detonator you're holding...|キサマが持っておるその起爆装置じゃがな……。
+144|Ten|...It's a fake.|実はそれ……偽物なんじゃよ。
+145|Dio|Wh-What?!|な――なんだと！？
+146|nov|For just an instant, Dio's eyes twitched down to the device in his hand.|瞬間、ディオの目が手もとの装置に向かってふらりと泳いだ。
+147|nov|That was all the opening Tenmyouji needed.|その隙を、天明寺は逃さなかった。
+148|Ten|Yaaaaah!|キェェェ――――ッ！
+149|nov|He cried out as he leapt through the air—|彼は鋭い奇声を放つと同時に、高々と宙を舞い――
+150|nov|Tenmyouji's leg shot out, knocking the detonator from Dio's hand.|振り上げたその右足で、ディオの持っていた起爆装置を蹴り飛ばしたのだった。
+153|Sig|Shit!|うっ……！
+154|Sig|Not good!|まずい……！
+155|Phi|What happened?|どうしたんだ……？
+156|Sig|The detonator...|起爆装置が……。
+157|Sig|He doesn't have it anymore...|起爆装置が……ディオの体から……。
+158|Phi|What...?|……え？
+159|Clo|Wh-What's happening...?|な、なんなの、これ……。
+160|Lun|Th-There's a red light on it now...|赤いランプが……点きましたけど……。
+161|Dio|Ah ha ha ha ha ha!|だぁぁぁはっはっはっはっはっ！
+162|Dio|Oh, you really fucked up, Tenmyouji!|バカなことをしたな、天明寺！
+163|Dio|This is what happens when you try to show off!|年甲斐もなくカッコつけようとするから、こういうことになるんだよ！
+164|Ten|Wh-What?|な、なんじゃと……？
+165|Sig|I'm sorry...|すまん……。
+166|Sig|This is my fault.|悪いのは俺だ。
+167|Sig|I didn't have time to tell you how it worked...|先に言っておくべきだったんだ、あの起爆装置の仕組みを……。
+168|K|What are you saying?|ど、どういうことですか……？
+169|Sig|The detonator isn't supposed to be separated from Dio.|あの装置はディオの体から離しちゃいけなかったんだよ。
+170|Sig|If it is, then the timer on the bombs automatically activates.|離したらその瞬間に、爆弾のタイマーが作動するようになってて……。
+171|Dio|Damn...|やれやれ……。
+172|Dio|How much do you know?|おまえ一体どこまで知ってんだよ……？
+175|Dio|Fine. Whatever.|まあいい。
+176|Dio|Well, he's right.|とにかくシグマが言ったとおりだ。
+177|Dio|If that thing ever gets more than a meter away from me, it activates.|あの起爆装置は、俺の体から１ｍ以上離れると、
+178|Dio|When it does, it starts the timers on all the bombs.|爆弾に向かってタイマーを作動させるよう命令を発信する仕組みになっている。
+179|Dio|So thanks to this old fart, you get to try and defuse a bunch of activated bombs on a countdown.|要するに天明寺がバカなことをしてくれたおかげで、爆弾は『遠隔操作式』から『時限式』へと変わったってことだ。
+180|Dio|You can go ahead and destroy the detonator if you want.|したがって、もはやあの起爆装置を破壊しても無駄だ。
+181|Dio|Once the timers have been activated, they'll go off anyway.|爆弾に内蔵されたタイマーは、すでに作動しちまってるからな。
+182|Phi|How long do we have?|タイムリミットは……？
+183|Phi|When do they explode?!|爆発するのはいつだ……！
+184|Dio|You should know, Sigma.|シグマ、知ってるんだろう……？
+185|Dio|Why don't _you_ tell her?|おまえから教えてやってくれ。
+188|Sig|Thirty minutes.|30分後だ。
+189|Clo|Th-Thirty minutes?!|さ――30分！？
+190|Clo|That's crazy!|たったの30分しかないっていうの！？
+192|Lun|H-How do we stop them?!|と、止めるには、一体どうすれば……！？
+193|Sig|The emergency deactivation passwords.|緊急解除用のパスワード――そいつを入力するしかないだろう。
+194|K|None of us know them, though.|しかし……パスワードなんて誰も……。
+195|Sig|Right, none of _us_ know.|ああ、確かに俺たちは知らない。
+196|Sig|But there's someone who does, isn't there?|だが、すぐ目の前にいるだろう？
+198|Dio|Heh heh...|くくくくくっ……。
+199|Dio|Okay, okay.|わかったよ。
+200|Dio|I'll give you one, since I'm such a swell guy.|それじゃあ冥土の土産に教えてやろう。
+201|Dio|The password for bomb number two is...|爆弾【02】のパスワードは――
+203|Ten|Bomb number two...?|爆弾……【02】じゃと……？
+204|Clo|But we haven't found that one yet!|それって、まだ見つかってない爆弾じゃない！
+205|Dio|Oh?|あれ？
+206|Dio|Ah, well, my mistake.|そうだったっけ？
+207|Dio|It must have slipped my mind.|こいつはうっかりしてたぜ。
+208|Dio|Well, there's nothing you could do anyway.|とはいえ、どのみちおまえらにはどうすることもできねえんだ。
+209|Dio|You don't have the input device.|解除用の入力装置はないんだしな。
+210|Dio|Really, it'll be much easier if you all just give up.|まっ、いさぎよくあきらめることだな。
+211|Sig|Where's the input device?!|入力装置はどこにある！
+212|Dio|Oh gosh, I wonder...|さあてね、どこかな……。
+213|Phi|Where did you put the number two bomb?!|爆弾【02】を仕掛けた場所は！
+214|Dio|Shoot, you know, ah, I just can't remember...|悪いが、忘れちまったよ。
+215|Sig|You son of a bitch...|くっ……テメエ……。
+216|Dio|Anyway, I think it's time for me to be moving on.|というわけで俺はひと足にいかせてもらうことにするぜ。
+217|Ten|Moving on?|いく……？
+218|Clo|To where?|いくってどこに……？
+219|Dio|What, I have to explain everything?|決まってるだろう？
+220|Dio|To the next world, of course.|ここではない、別の世界にだよ。
+222|Sig|Wait!|やめろ！
+223|Dio|Heh heh heh...|くくくくくっ……。
+224|Dio|What, hoping I might spill the beans? Nice try.|あいにくだが俺は、教える気なんてさらさらないぜ？
+225|Dio|Unless one of you is secretly a medium, I think you're shit out of luck.|もっとも、この中にイタコでもいるってえんなら、あの世から教えてやってもいいがな。
+226|Ten|Wait, a medium...?|あの世から……？
+228|Dio|Well, I'm out. Peace!|それじゃあな。
+229|Sig|Wait!|待て！
+231|nov|I threw myself toward Dio and wrapped my hand around his wrist, slamming it to the floor.|俺はすかさずディオに向かって飛びかかっていった。
+232|nov|He struggled, but I put all my weight on it and kept his arm pinned.|その手首をガッシリとつかみ、体重をかけてねじ伏せる。
+233|Dio|Shit!|くそっ！
+234|Dio|Let go of me, goddamnit!|やめろ！
+235|Dio|Get _off_ of me!|放せ！
+236|Dio|Let me goooo!|放せ！
+237|nov|He continued to struggle, but I wasn't going to let him go.|ディオは俺の下で必死になって暴れている。
+238|nov|I shifted my weight to free one of my hands, and started trying to pry his open.|俺は奴を組み伏せながら、どうにかして握りしめた右の手の平を開こうと格闘していた。
+239|Dio|Hey! Hey!|テメエ！
+240|Dio|I'm not fucking around, all right?!|ふざけてんじゃねえぞ、コラ！
+241|Dio|Let go of my goddamn arm!|放せって言ってんだろうが、ボケッ！
+242|nov|By then the others had run over and piled onto Dio along with me.|そうこうしているあいだに、他の者たちも次々と集まってきては、ディオの体にのしかかっていった。
+243|nov|Even then he refused to stop.|それでもディオは抵抗をやめない。
+244|nov|With increasing desperation, he tried to get the hand I had grabbed to his mouth.|右手に握りしめた【あの物体】を、くちの中に運び込もうともがいている。
+245|Phi|We don't have a choice.|やむをえん……。
+246|Phi|Luna, go get the Soporil!|ルナ、マンドレインを！
+248|Sig|If we put him to sleep, we can't get what we need out of him!|こいつを眠らせたら、必要な情報が聞き出せなくなっちまう！
+249|Phi|You think I don't know that?!|そんなことはわかってる！
+250|Phi|What other choice do we have?!|だが仕方がないだろう！？
+251|Phi|Every minute we spend wrestling this prick is a minute we don't have to deal with those bombs!|こうしているあいだにも、タイムリミットは刻々と迫っているんだ！
+252|Phi|We don't have time for this!|いつまでも、こいつと戯れてる時間なんてないんだよ！
+253|Sig|Rgh...|チッ……！
+254|Sig|Shit!|くそっ……！
+255|Phi|What're you doing, Luna?!|ルナ、なにをしてる！
+256|Phi|Go!|早く準備を！
+257|Lun|Right!|今やってます！
+258|Lun|Okay, I've got it!|できました！
+259|Lun|I'm ready when you are!|いつでもＯＫです！
+260|Dio|Grraaaaaah!|くそぉ――っ！
+261|Dio|You can do whatever you want to me, you fucking cowards!|覚えてろよキサマらぁ――っ！
+262|Dio|You're still gonna die!|どうせおまえらの命も、あとわずかなんだ！
+263|Dio|Go ahead, tell yourselves you can fix it! Run around like idiots before you get blown to atoms!|せいぜい残りの数十分、取り乱して、うろたえ/まくって、右往左往でもするがいいさ！
+264|Dio|Serves you fucking right!|ざまあみろってんだ！
+265|Dio|You're gonna burn!|このクソ野郎どもめが！
+266|Phi|Oh for God's sake...|ルナ、頼む……。
+267|Phi|Luna, shut him up!|早くこいつのくちを塞いでくれ。
+268|Lun|Right!|わかりました！
+269|Lun|H-Here it goes!|いきます！
+270|Dio|Graaaaaaagh!|ウォォォォォォ――――――ッ！
+271|Dio|Urrrrgggraaaaah!|グォォォォォォ――――――ッ！
+272|Dio|Hnnnnnnnngggghhh—!|ヌヮァァァァァァァ――――――――ッ！！！！
+275|Phi|*Pant* *Pant*|はぁはぁはぁ……。
+276|Clo|*Pant* *Pant*|はぁはぁはぁ……。
+277|nov|As they began to climb off of him, I finally pried Dio's hand open.|俺はみんなが息を整えているあいだに、ディオの右手をこじ開けた。
+278|nov|There it was, just what I'd expected.|そこには俺の予想通り――【あの物体】があった。
+279|nov|A small, unassuming capsule.|カプセルに収められた薬……。
+280|nov|I didn't know what was in it exactly, but it was undoubtedly some kind of poison.|詳しい成分はわからないが、毒薬であることは間違いない。
+281|nov|I stumbled toward the sink, and tossed it into the drain.|俺はそれをつかみ取ると、シンクのほうへと足を進め……
+283|Sig|How much time do we have left?|あと何分だ？
+285|K|About twenty minutes or so, I think.|おそらく20分程度ではないかと……。
+286|Phi|And how much time until the white doors open?|次のＣＤ――【白の第１扉】が開くまでの時間は……？
+287|Sig|The same.|同じく20分だな……。
+290|Lun|So...what do we do...?|それで……一体どうすれば……。
+291|Sig|We put in those passwords and stop the bombs.|繰り返しになるが、爆弾の機能を停止させるにはパスワードを入力するしかない。
+292|Clo|We searched Dio, but he doesn't have anything that might be the input device.|でも、今ディオの所持品を調べてみたけど、入力装置みたいなものは持ってなかったよ？
+293|Sig|Hm...|そうか……。
+294|Sig|Well, only one thing to do then.|だったら仕方がない。
+295|Ten|And that is?|どうするんじゃ……？
+296|Sig|We split up and find it.|みんなで手分けして、そいつを探すんだ。
+297|Sig|Unless any of you have another suggestion?|それしかないだろう？
+300|nov|A dismal silence filled the room.|室内に冷たい沈黙が満ちていく。
+301|nov|Even though no one spoke, I could see despair on every face.|全員の表情には、深い絶望の色が浮かんでいた。
+302|Phi|All right, no point sitting around.|とにかく、ここでじっとしていても仕方がない。
+303|Phi|Until those things actually go off, we've still got a chance.|最後まであきらめずに、やるべきことをやってみよう。
+306|Phi|Sigma, you come with me.|まずはシグマ、おまえは私と一緒に来てくれ。
+307|Phi|We're going to have to go look at the number three bomb.|爆弾【03】を確かめに行くんだ。
+308|Phi|See if the timer really has started or not.|本当に時限装置が作動しているかどうか……。
+309|Sig|Right.|ああ、了解だ……。
+310|Phi|All the rest of you, listen up.|次に残った４人についてだが、
+311|Phi|I want you to take Alice, Quark, and Dio to the floor B warehouse.|おまえらは、アリス、クォーク、ディオの３人を抱きかかえて、Ｂ階の倉庫に向かってほしい。
+312|Clo|What?|Ｂ階の……？
+313|Ten|Why there?|倉庫に……？
+314|Phi|Just listen.|ああ。
+315|Phi|Worst case scenario, we'll open the white doors and go through them to...wherever they go.|万が一の場合は【白の第２扉】を開いて先に進む。
+316|Phi|Maybe we'll get lucky.|そうすれば、あるいは助かる可能性も……。
+320|K|We will take them to the floor B warehouse.|それでは我々は、眠っている３人を連れて/Ｂ階の倉庫へ……。
+321|K|Once we've done so, we will begin to search for the input device and the number two bomb.|着いたらすぐに、入力装置と、爆弾【02】の捜索に取りかかることにしましょう。
+322|Phi|Good. Thanks.|ああ、頼んだぞ。
+323|Phi|Okay, we don't have much time left!|さあ、時間がない！
+324|Phi|Now get moving!|わかったらさっそく行動開始だ！
+325|Phi|Sigma!|行くぞ！
+326|Phi|You're with me!|シグマ！
+327|nov|Phi turned without waiting, and headed for the door.|ファイはそう告げるなり――
+328|nov|Before I could blink she was gone.|扉を開いて、医務室の外へと飛び出していった。
+329|nov|I gave everyone else in the infirmary a quick thumbs-up and a shaky smile, then hurried after her.|俺は残ったみんなに親指を立てて見せてから、急いでファイのあとを追い駆けた。
+332|K|Twenty-five minutes or so, I believe.|おそらく25分程度ではないかと……。
+334|Sig|The same.|同じく25分だな……。
+338|Sig|We put in the password and stop the bombs.|繰り返しになるが、爆弾の機能を停止させるにはパスワードを入力するしかない。
+339|Clo|We searched Dio, but he doesn't have a note or anything with the codes on it...|でも、今ディオの所持品を調べてみたけど、メモみたいなものは持ってなかったよ？
+341|Sig|Well, only one option left, then.|だったら仕方がない。
+343|Sig|Intuition.|勘だよ。
+344|Sig|We trust our hunches.|勘に頼るしかないだろう。
+345|K|That's...|そんな……。
+346|K|Are you suggesting we just...guess?|デタラメにパスワードを入力してみるって言うんですか？
+347|Sig|Do you have a better idea?|それ以外に方法があるか？
+348|K|Well, no, but...|いや、しかし……。
+350|Phi|There's another way.|方法ならある。
+351|Lun|What is it?|な、何なんですか、その方法って……。
+352|Phi|Before I can tell you, everyone has to promise to do exactly as I say.|その前に、全員が私の言った通りに動くと約束してくれ。
+353|Phi|No questions.|ただし、質問は禁止だ。
+354|Phi|What's your answer?|この２点について守ってくれるというなら、教えよう。
+355|nov|We all nodded.|一同、固唾を呑んでうなずく。
+356|Phi|Good.|よし……。
+357|Phi|First of all, Sigma, you're coming with me.|まずはシグマ、おまえは私と一緒に来てくれ。
+358|Sig|R-Right.|あ、ああ、了解だ……。
+359|Phi|The rest of you, listen up.|次に残った４人についてだが、
+361|Clo|Huh?|え……？
+362|Ten|Why?|どういうことじゃ……？
+363|Phi|Didn't I say "no questions"?|質問は禁止と言ったはずだが？
+366|Phi|Good.|ふむ。
+367|Phi|That's it. We're done.|方法は以上になる。
+368|K|That's...it?|そ、それだけ……ですか？
+369|Phi|Is there a problem?|なにか文句でもあるのか？
+370|Phi|I seem to recall you promised to do exactly what I told you to do.|私の言ったとおりに動くと約束しただろう？
+378|nov|Before I could blink she was gone.|扉を開いて、医務室の外へと飛び出していった。
+379|nov|I gave everyone else in the infirmary a quick thumbs-up and a shaky smile.|俺は残った４人に向かって軽く笑みを浮かべて見せ……
+380|Sig|Take care of these guys, okay?|それじゃあ、眠ってる３人のこと、頼んだぞ。

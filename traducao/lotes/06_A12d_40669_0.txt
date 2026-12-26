@@ -1,0 +1,330 @@
+0|淳平|A rusty knife...|錆びた包丁か……。
+1|淳平|I don't think we'll be able to use it while it's like this...|このままじゃ使い物にならなそうだな……。
+2||The knife seemed important, Junpei thought, but it wasn't going to be much use the way it was.|淳平は何気なくそうつぶやいた。
+4|紫|It's ⑳f1.futile⑳f0..|『futility（フューティリティ）』ってやつですね。
+5|淳平|⑳f1.Futile⑳f0....?|『フューティリティ』……？　
+6|紫|You know... A waste, useless, pointless...|『無駄なもの、無益なもの、役立たず』って意味です。
+7|淳平|Oh...|ふーん……。
+8|淳平|Um... Any particular reason you wanted to bring that up?|それで？　なんで突然そんな英単語を……。
+9|紫|Oh, no reason, really...|あ、いえ、特に意味はないんですけど……。
+10|紫|I was just thinking about ⑳f1.Futility⑳f0....|ちょうど『フューティリティ』について考えてたところだったので……。
+11|淳平|Huh?|はぁ？　
+12||She wasn't making much sense...|意味がわからない……。
+13||Junpei tried rephrasing his question.|淳平は重ねてたずねた。
+14|淳平|Why were you thinking about ⑳f1.Futility⑳f0.?|どうして『フューティリティ』なんてもんについて考えてたんだよ？　
+15||At last, she answered.|すると紫はこう答えた。
+16|紫|Well, it has something to do with the Titanic.|タイタニックと関係があるからですよ。
+17|淳平|The Titanic?|タイタニックと？　
+18|紫|Yep.|そうです。
+19|紫|Have you ever heard the story that the sinking of the Titanic was predicted?|『タイタニックの沈没は予言されていた』って話、聞いたことないですか？　
+20|*|Yes, I have.|知っている
+21|淳平|Ooooooh yeah. I know what you're talking about.|ああ、それってあれだろ？　
+22|淳平|There was a novel that had a bunch of stuff in it that described the sinking of the Titanic before it actually sank.|タイタニックが沈没するよりも前に書かれた小説の内容が、実際に起こった事故の様子と酷似していた、とかいう……。
+23|紫|Yeah, that's the one.|はい。
+24|紫|The title of the novel is ⑳f1.Futility⑳f0..|その小説のタイトルが――『フューティリティ』だったんですよ。
+25|紫|It was written 14 years before the Titanic sank.|書かれたのはタイタニック号が沈没する１４年も前のことになります。
+26|紫|But--|にもかかわらず――
+27|淳平|I know, I know.|だから知ってるって。
+28|淳平|I mean, I didn't know the name of the book, but...|さすがに小説のタイトルまでは知らなかったが、要するに……
+29|淳平|The story was the same, right? It was just like what happened on the Titanic?|いろいろと書いてあった内容が一致してたんだろ？　タイタニックのそれと。
+30|紫|Yeah...|ええ……。
+31|淳平|Well...I heard it was all a hoax.|だけど……それって捏造だったみたいだぜ？　
+32|紫|...A hoax?|……捏造？　
+33|淳平|I heard that the stuff that matched up to the Titanic so well was actually added after it sank.|船の設定に関する記述はタイタニックが沈んだ後に書き加えられたものらしい。
+34|淳平|Apparently, the only thing that was the same originally was that a ⑳f1.boat ran into an iceberg and sank⑳f0..|『客船が氷山に激突して沈没する』ってとこだけは、最初からあったみたいだが。
+35|紫|But...the novel was published in 1898, 14 years before the accident...|でも……小説が出版されたのは確かに１８９８年、事故の１４年前だって……。
+36|淳平|Like I said, that was the first print of the book.|だから、それは初版本だったんだよ。
+37|淳平|14 years later, the author heard about what happened to the Titanic.|それから１４年が経ち、作者はタイタニック号の事故について知ったんだ。
+38|淳平|He figured that was his chance, you know?|そこで、いわゆる便乗商法ってやつだな、
+39|淳平|He just went back and changed some stuff in his novel...|彼は１４年前に書いた小説の設定を、
+40|淳平|...So that it matched the Titanic exactly.|タイタニックのそれと合うように加筆修正して再版したってわけだ。
+41||Surprised by Junpei's response, June seemed rather taken aback.|淳平がそう告げると、紫は気の抜けた声をもらした。
+42|紫|R-Really?|そう……だったんですか……。
+43|淳平|Really...|そう……だったんですよ……。
+44|淳平|There's no such thing as premonitions or any of that stuff.|予言だの予知だの、そんなもんあるわけないだろ？　
+45||For a moment, June looked very unhappy, more so than Junpei thought was normal for such a discussion.|がっくりと肩を落とし、うなだれる紫……。
+46||...But it lasted only a moment.|けれどそれもほんの束の間のことだった。
+47||With no apparent reason, she suddenly looked up at him, alarmed.|すぐに気を取り直したらしく、彼女はパッと顔をあげて言った。
+48|紫|But! But, but!|でも！　でもでもでも！　
+49|紫|That wasn't the only book that predicted the Titanic sinking!|タイタニックの沈没を予言した本は、それだけじゃないんですよ！　
+50|淳平|...It wasn't?|それだけじゃない……？　
+51|紫|Yep.|そうです。
+52|*|No, I haven't.|知らない
+53|淳平|No, I haven't... What is it?|いや、聞いたことないな……。なんだそれ？　
+54|紫|In 1892, 14 years before the Titanic sank...|１８９８年、タイタニックの事故が起こる１４年前に
+55|紫|A novel was published.|１冊の小説が出版されたんです。
+56|紫|It was called ⑳f1.Futility⑳f0..|タイトルは――『フューティリティ』
+57|紫|It was written by an American novelist named Morgan Robertson.|書いたのはモーガン・ロバートソンというアメリカの作家で、
+58|紫|The story was about a ⑳f1.big cruise ship colliding with an iceberg and sinking⑳f0..|話の内容は『大型客船が氷山に激突して沈没する』というものでした。
+59|紫|Of course, if that was the only similarity, there wouldn't be any reason to mention it...|もちろん、それだけなら不思議でもなんでもないのですが、
+60|紫|It wasn't though...|問題は……そこに書かれていた船の設定に関する記述なんです。
+61|紫|The name of the ship, its nationality, course, departure time...|船名、船籍、航路、出航時期、船の各種スペック……
+62|紫|...Size, displacement, maximum speed, number of passengers and crew, the number of lifeboats...|全長や、排水量、最高速度、乗客乗員数、搭載されていた救命ボートの数……
+63|紫|Even the location of the accident itself, and the cause, and the location of the damage...|あとは、事故が起こった海域から、事故の原因、損傷箇所に至るまで、
+64|紫|Everything matches the Titanic almost exactly.|何もかもがタイタニックのものとそっくりそのまま、ほぼ同じだったんですよ。
+65|紫|It was almost as if he'd seen the whole thing happen.|まるで見てきたかのように、そこには事故のことが克明に描写されてたんです。
+66|紫|...But this book was written 14 years before the Titanic sank.|事故が起こる１４年も前に書かれたものなのに……。
+67|淳平|...|…………。
+68|紫|But that's not all. It wasn't just "⑳f1.Futility⑳f0." that predicted the sinking of the Titanic.|まだあります。タイタニックの沈没について予言した本は、『フューティリティ』だけじゃないんです。
+69|紫|There were 2 other, similar stories written by a man named William Thomas Stead.|ウィリアム・トーマス・ステッドという人が書いた小説の中にも、同じようなことが。
+70|紫|Both of them before the accident...|もちろん書かれたのは事故の前のことです。
+71|紫|One in 1886, and one in 1892.|１８８６年と１８９２年――
+72|紫|Stead wrote 2 stories that had striking similarities to the Titanic disaster.|ステッドは氷山に激突して沈没する客船の話を、なんと２度も書いてるんです。
+73|紫|In one, 2 ships collided, and many of the passengers died because there weren't enough lifeboats. In the other, a ship collided with an iceberg, and sank.|両方とも『救命ボートが足らずに乗客たちがパニックを起こす』という内容でした。
+74|淳平|Hmm... I dunno. I mean, I'll give you that it seems a little weird, but...|うーん……。それだけじゃあ何ともなぁ……。
+75|淳平|I'm pretty sure it wasn't too uncommon for ships to hit icebergs back in the day, or even other ships.|当時は客船が氷山とぶつかるのも、さほど珍しいものじゃなかったと思うし……。
+76|紫|Right. I knew you'd say that.|まあ、そうですね。そう言うと思ってました。
+77|淳平|?|？？？　
+78|紫|But...what if Stead had some sort of special powers...?|でも、ステッドが特殊能力の持ち主だったとしたら……どうです？　
+79|紫|To be more specific, what if he had the ability to do ⑳f1.automatic writing⑳f0....?|具体的にいうと『自動書記能力』なんですけど……。
+80|淳平|What? Automatic writing? Wait, are you...|自動書記～？　それってあれか？　
+81|淳平|Are you talking about when someone's possessed by a spirit... And then they write a bunch of stuff without knowing what they're writing?|霊に取り憑かれた人の手が、本人の意思とは無関係に、勝手に動き始めて文章を書いてしまうっていう……。
+82|紫|Yes.|そうです。
+83|淳平|What do you mean "yes"... That stuff's a load of bull!|そうですって……そんなもん思いっきりマユツバじゃないか！　
+84|*|⑳C5│Answered yes I believe in curses in A11d⑳C0|⑳C5│A11dで呪い信じてると答えた⑳C0
+85|*|⑳C5│Answered No I don't believe in curses in A11d⑳C0|⑳C5│A11dで信じてないと答えた⑳C0
+86|*|⑳C5│Go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+87|紫|But Jumpy, you said you believe in curses...|でも淳平くん、呪いとか信じてるって……。
+88|淳平|C'mon, that's totally different...|それとこれとは話は別だ。
+89|淳平|Okay, let's say--hypothetically--that automatic writing isn't a total load.|というか、百万歩ゆずって自動書記なんてものがあったとしても、
+90|淳平|These guys still couldn't have predicted the sinking of the Titanic.|だからといって、タイタニックの事故を予言できたことにはならないだろ？　
+91|淳平|When this Stead dude wrote his thing... Nobody had died on the Titanic yet.|そのステッドとかって奴が小説を書いたときには当然、事故による死者なんて存在しなかったわけで……。
+92|淳平|So if automatic writing is about being possessed by dead people... Who the hell possessed him so he could write that stuff?|自動書記が霊の憑依によって行なわれるものだとするなら、一体誰が、彼に事故のことを書かせたっていうんだ。
+93|紫|That's not it.|違うんですよ。
+94|淳平|What's not it?|なにが違う。
+95|紫|Stead wasn't possessed by a spirit.|ステッドは霊に取り憑かれてたわけじゃないんです。
+96|紫|He was doing the possessing.|取り憑いてたんですよ。
+97|淳平|...|…………。
+98|淳平|...|……………………。
+99|淳平|What are you smoking?!|はあ～？？？　
+100|紫|William Thomas Stead was a passenger on the Titanic.|ウィリアム・トーマス・ステッドはタイタニック号の乗客だったんです。
+101|紫|He just wrote down what he saw with his own eyes...|彼はただ、自分の目にした光景をそっくりそのまま書いただけなんですよ。
+102|紫|...20 years before it happened...|事故が起こる……２０年以上前に……。
+103||...|……………………。
+104||...|…………。
+105||He decided it was probably best to say nothing.|もはや、なにを話しても無駄だと思った。
+106||What June was saying was insane and utterly absurd. If he tried to take what she was saying seriously, he'd go mad.|荒唐無稽、支離滅裂、まともに相手をしていると、こっちのほうまで頭がおかしくなってしまいそうだった。
+107|淳平|Erm, well, ah, ha ha...|あー、そのー、えーと……
+108||Junpei smiled uncomfortably.|淳平は引きつった笑みを浮かべて言った。
+109|淳平|Well...uh... Why don't we talk about this some other time...okay?|まあ……なんだ。その話はまた今度にしようや、な？　
+110|紫|Huh...? But...|え……？　でも……。
+111||Her voice trailed off, and she glanced at the floor, troubled.|困惑の表情を見せる紫……。
+112|淳平|Come on, let's get back to it.|ほら、続きだ、続き。
+113||Junpei tapped June gently on the shoulder and awkwardly reached around her to pick up the knife from the box.|淳平は彼女の肩を軽くたたいて、目の前の包丁をつかみ取った。
+114||As Junpei walked into the room, a blast of cold air washed over him.|淳平は室内に踏み込んだ。
+115||Almost instinctively, he folded his arms tight across his chest, doing what he could to conserve body heat.|とたんに身を切るような寒さに襲われる。
+117|淳平|Brr... It's cold in here!|うぅぅぅっ……寒むっ！　
+118|淳平|What is this place...|何なんだ、ここは……。
+119|サンタ|Are you blind?|何なんだって……見りゃわかんだろ？　
+120|サンタ|It's a freezer.|冷凍庫だよ。
+121||Santa's teeth had already begun to chatter.|あとを追ってきたサンタも奥歯をガチガチと鳴らしている。
+122||Hardly surprising...|そりゃそうだ。
+123||The freezer was far too cold for someone dressed as he was.|いくらなんでもノースリーブじゃ、この室温はつらすぎるだろう。
+124||Lotus, however, was in an even worse situation.|むろん八代はなおさらで……。
+125|八代|Oh, no way! That's way too cold for me.|ああぁぁ――っダメ！　こんなのとてもじゃないけど耐えられないわ！　
+126|八代|I'll freeze solid in seconds.|３秒で冷凍マグロになっちゃいそう……。
+127|八代|Sorry, but I'm afraid I'll have to pass on this one. I'm going to leave the rest to you.|悪いけど、私は遠慮させてもらうわね。あとは任せたわ。
+128||And with that, she ran out of the room.|彼女はそう言って、そそくさと部屋を出て行った。
+129||As Lotus left, June came in.|入れ違いになって、今度は紫が室内に……。
+130|紫|Whoa... It's really cold in here...|うわぁぁぁ……寒いですね……。
+131||White puffs of steam hovered in front of their faces as they talked.|言葉とともに吐き出された息が、白いかすみとなって消えていく。
+132||June had already started to shiver.|紫は身を縮めてガタガタと震えていた。
+134|淳平|Hey, you don't need to be in here.|おまえはいいよ。
+135|淳平|You had a fever just a little bit ago. You should stay outside. We got this.|さっきまで熱があったんだ。外にいろよ。
+136|紫|No, I'm fine.|いえ、大丈夫ですよ。
+137|紫|My fever's gone now.|熱ならもう下がりましたから……。
+138|淳平|But--|だけど――
+139||Junpei had scarcely opened his mouth...|と……言いかけた次の瞬間だった！　
+140|紫|Huh...?|えっ……？　
+141||...When the thunderous sound of metal upon metal rang out from behind them.|背後から音が届いた。
+142||In unison, they spun around, to find that the door they had only recently come through...|振り返ると、ついさっきまで開かれていたはずのドアが……
+143||...Was closed.|閉まっていた……。
+144|淳平|!|――――！　
+145|紫|!|――――！　
+146|サンタ|!|――――！　
+147||Junpei rushed to the door.|淳平はあわててドアに駆け寄った。
+148|淳平|No! Why did it suddenly close?!|なんでいきなり閉まってんだよ！？　
+149||Desperately, he grabbed hold of the doorknob--|ノブをつかんで開こうとする。
+151|淳平|Ow!|痛って――！　
+152||It was cold--beyond cold. Merely touching it was painful.|冷たさを通り越して痛みを感じた。
+153|淳平|The knob's frozen...!|このドアノブ……！　ガチガチに凍ってやがる！！　
+154|紫|But, why...!?|そんな、どうして……！？　
+155||They quickly deduced that the pipe next to the door had ruptured.|どうやらわきの水道管が破裂したらしい。
+156|淳平|Looks like the pipe next to it broke, and...|この、わきの水道管が破裂したんだ。それで……。
+157||Water released by the rupture had hit the door and frozen instantly.|亀裂から水が噴き出してドアにかかり、瞬時に凍りついてしまったようだ。
+158||Santa shoved Junpei aside and pounded against the door.|サンタが淳平を押しのけてドアをたたく。
+159|サンタ|Hey! Lotus! You're out there, right? Open the door!|おい！　八代！　そっちにいるんだろ！？　開けてくれ！　
+160||She wasted no time in responding.|返事はすぐに届いた。
+161|八代|What do you want? What's going on?|もう、なによー。どうしたっていうの？　
+162|サンタ|The door won't open!|ドアが開かなくなっちまったんだ！　
+163|サンタ|Try opening it from that side. Please!|そっちから開けてみてくれ！　頼む！　
+164|八代|Ugh, fine.|ったくしょうがないわね。
+165|八代|If you say so. Hold on...|わかったわ。ちょっと待ってて。
+166||Soon, they could hear Lotus on the other side of the door...|するとほどなく……
+167|八代|Ung...! Hunn--!|んんーっ！　んんーっ！　んんーっ！　
+168||Then the grunting ceased, and they could hear light panting, as if from exertion.|八代のうなり声が響き……そして……
+169|八代|It's no use. It won't budge.|ダメ。びくともしないわ。
+170|八代|You've got more people in there. You figure it out.|そっちのほうが人数多いんだから、なんとかしなさいよ。
+171|サンタ|...|…………。
+172|紫|...|…………。
+173|淳平|...|…………。
+174|サンタ|...Goddamnit.|……だそうだ。
+175||Santa was shaking like a newborn deer.|そう言ったサンタの両足は小鹿のようにわなわなと震えていた。
+176||June was hugging herself and was shivering violently.|紫も肩を抱いて激しく身を震わせている。
+177||Even Junpei, with the heaviest clothes of any of them, was clearly feeling the cold.|淳平も同じだ。
+178||With every breath they took, they could feel the cold working its way deeper and deeper into their bodies.|息を吸い込むたびに、体の芯からじわじわと凍えていくようだった。
+179|淳平|A-A-Anyway... L-Let's f-find a way out...|と、と、と、とにかくなにか……方法を探そう。
+180|淳平|If we don't get moving, w-we're gonna be permanent residents!|このままじゃ３人とも氷の柱になっちまう……。
+181|紫|T-T-Two heads a-a-are better than n-none.|さ、さ、さ、三人寄れば文殊の智恵です。
+182|紫|I-I'm sure we'll figure something out...|きっとなんとかなりますよ……。
+183|サンタ|Y-Y-Y-Yeah. Y-You're right.|そ、そ、そ、そうだな……。
+184|サンタ|L-Let's just take a good l-look around this room, okay?|とりあえずこの部屋を……片っ端から探してみよう。
+185|淳平|R-Right!|りょ、りょ、りょ、了解だ……！　
+186||They pushed in close to one another, and began to search.|３人は寄り添うように固まって庫内の捜索を始めた。
+187||Junpei picked up the dry ice with his sleeves so as to avoid burning himself.|淳平はヤケドしないよう、シャツのそでをのばしてドライアイスをつかんでいた。
+189|サンタ|Dry ice is just frozen carbon dioxide, right?|ドライアイスって、二酸化炭素が固体になったものだったよな、確か。
+190|淳平|Yeah, it is.|ああ、そうだな。
+191|サンタ|I wonder how warm it has to get for it to turn back into gas again...|だいたい何度ぐらいから気体になるんだろう……？　
+192|淳平|Hell if I know. How's that gonna help us, anyway?|さあ～。そんなこと聞いてどうすんだよ。
+193|サンタ|Oh, well, I figured we might be able to use it to get out of here.|いや、ここから出るのに、なにか役に立つんじゃないかと思ってさ。
+194||They were about to move on when June spoke up.|そこに紫が割り込んできて言った。
+195|紫|Carbon dioxide's sublimation point is -109 degrees.|二酸化炭素の昇華点は、およそ－７９度です。
+196|紫|Any warmer than that, and it'll turn into gas. Any lower, and it becomes a solid.|それよりも温度が高ければ気体に、低ければ固体になります。
+197||Junpei looked at her, dumbfounded.|淳平は目を丸くして……
+198|淳平|How do you know that?|おまえ、よくそんなこと知ってるな。
+199|紫|Tee-hee. Despite my looks, I'm the Qleen...bleh. Ahem...the ⑳f2.Queen⑳f0. of random knowledge.|えっへん！　こう見えても私ザツバッ……雑学王ですから。
+200|淳平|Looks bad to mess up when you're showing off.|噛むなよ……。
+201|紫|Argle mouf *Mumble* *Mumble*|ハムフヘホヘフハハハハハヒンヘフ……。
+202|淳平|Oh, you're so cold your mouth's going numb?|『寒くてロレツがまわらないん』だな。
+203|紫|Yef. Wats wite.|ハヒ。ホウヘフ。
+204|淳平|...You're just doing that on purpose, aren't you?|おまえ……わざとやってんだろ？　
+205||June giggled, and did her best to hide her guilt. At least she was still feeling good enough to joke around, Junpei told himself.|淳平が突っ込むと、紫は寒さをこらえながらもおどけた仕草をして見せた。
+206|サンタ|C'mon guys... Don't you think that's kinda weird?|それにしても不思議だよな……。
+207|サンタ|I wonder why it doesn't turn into a liquid first...|なんで二酸化炭素は液体にはならねえんだろう？　
+208||Santa was now shivering at an astounding rate, but his curiosity seemed unaffected.|サンタがぶるぶると震えながらたずねてくる。
+209||Junpei...|淳平は……
+210|*|He wanted out of the freezer, ⑳f2.now⑳f0..|早く脱出したい。イラッとする。
+211||His patience was wearing thin.|イラッとして答えた。
+212|淳平|How the hell would I know!? And how the hell is that gonna help us get out of here?!|知らねえよ！　知らねえし、知ったところで何になるんだよ！　
+213|淳平|We don't have time for this crap--|今はそんなことよりも――！　
+214|紫|But it can turn into a liquid.|なりますよ。
+215||Junpei stopped mid-sentence, surprised by June's interjection.|紫が淳平の言葉をさえぎって続ける。
+216|紫|Carbon dioxide turns to liquid if you put it under high enough pressure.|高い圧力を加えれば、二酸化炭素も液体になります。
+217|淳平|This isn't really a good time for a chat about science!|おいおい、まともに答えてる場合じゃねえだろうが！　
+218|紫|But...I was wondering the same thing...|だって……私も疑問に思ってたから。
+219|淳平|Wondering what!?|なにを……！　
+220|紫|Wondering why carbon dioxide doesn't turn into a liquid unless it's under pressure.|常圧で、二酸化炭素が液体にならないことを……。
+221|サンタ|Right? It just seems weird...|だろ？　不思議だよなぁ……。
+222|サンタ|Water's a liquid between 32 degrees and 212 degrees...|水は０度から１００度の間で液体になるのに、
+223|サンタ|So why isn't that the case for carbon dioxide?|なんで二酸化炭素はならねえんだよ。
+224|サンタ|H20 and C02 are pretty similar.|Ｈ２Ｏも、ＣＯ２も、似たようなもんじゃねえか。
+225|淳平|No, they're not! They're totally different substances!|似たようなもんじゃねえよ！　全然違う物質だろうが！　
+226|淳平|Look, guys, if we keep this up we're just gonna freeze to death!|というか――このままだと俺たち、本当に氷の彫像になっちまうぞ！？　
+227|淳平|You good with that? You wanna die talking about sublimation and gases?! 'Cause I sure as hell don't!|いいのか！？　いいわけねえよな！　
+228||He fixed both of them with a glare.|淳平は威圧的なまなざしで２人のことを睨みつけ……
+229|淳平|Now let's get back to work.|さあ、わかったらさっさと動くんだ。
+230|淳平|Assuming you don't want to end up like a pair of ice sculptures.|来年の札幌雪祭りに飾られたくないならな。
+231||Junpei turned around, the problem dealt with.|言い残して振り返る。
+232|紫|But Jumpy...|でも、淳平くん。
+233||...Or so he thought.|すると背中に声が届いた。^紫の声だった。
+234|紫|There's a kind of ice that doesn't turn into liquid when it goes above 32 degrees.|０度以上でも液体にはならない氷って、あるみたいですよ？　
+235||?|？？？　
+236|紫|I...heard about it...|私……聞いたことがあるんです。
+237|紫|Its melting point is 96 degrees.|融点が３６度の水が存在するって……。
+238|サンタ|Ice with a melting point of 96 degrees?|融点が……３６度の水？　
+239|サンタ|You mean there's ⑳f1.water that freezes at 96 degrees⑳f0.?|それって『３６度でも凍っちまう水』ってことか？　
+240|紫|Yeah. Well, you could also look at it as ⑳f1.ice that won't melt until it's 96 degrees⑳f0....|ええ。逆にいうと『３６度になるまで溶けない氷』とも言えますけど……。
+241|主観|"Water that freezes at 96 degrees?"|《『３６度でも凍ってしまう水』？？？》
+242|主観|"Ice that won't melt until it's 96 degrees?"|《『３６度になるまで溶けない氷』？？？》
+243|*|That's interesting.|気になる
+244||Now that...that was difficult to ignore.|なにやら聞き捨てならない言葉のように思えた。
+245||Junpei had to ask.|淳平はたずねた。
+246|*|It doesn't matter.|どうでもいい
+247|淳平|Well... It doesn't matter...|まあ……どうでもいいか……。
+248|淳平|We need to focus on getting out of here first, or we won't be talking much longer.|そんなことよりも、とにかくここから脱出しないとな。
+249||He did his best to pretend he'd heard nothing, and resumed his investigation of the room.|淳平は聞こえなかったふりをして、庫内の探索を再開した。
+250|*|It did seem rather odd.|確かに不思議だ。首をかしげる。
+251|淳平|It ⑳f2.is⑳f0. kind of weird...|確かに、不思議だな……。
+252||June answered.|答えたのは紫だった。
+253|紫|But it can turn into a liquid.|なりますよ。
+254|紫|Carbon dioxide turns to liquid if you put it under high enough pressure.|高い圧力を加えれば、二酸化炭素も液体になります。
+255|紫|But at 1 atmosphere, normal air pressure...|でも常圧の――１気圧のもとでは……。
+256|サンタ|It won't turn into a liquid, right?|液体にはならないんだよな？　
+257|紫|That's right. Instead of melting, it'll do what's called "sublimating" and change immediately from a solid state to a gaseous one.|はい。昇華といって、固体からすぐに気体になってしまいます。
+258|サンタ|See, that is weird.|ほら、やっぱり不思議じゃねえか。
+259|サンタ|Water's a liquid between 32 degrees and 212 degrees...|水は０度から１００度の間で液体になるのに、
+260|サンタ|So why isn't that the case for carbon dioxide?|なんで二酸化炭素はならねえんだよ。
+261||June replied, with an answer that stunned both of them.|すると紫がこんなことを言った。
+262|紫|There's a kind of ice that doesn't turn into liquid when it goes above 32 degrees.|０度以上でも液体にはならない氷って、あるみたいですよ？　
+263|淳平|?|？？？　
+264|サンタ|?|？？？　
+265|紫|I...heard about it...|私……聞いたことがあるんです。
+266|紫|Its melting point is 96 degrees.|融点が３６度の水が存在するって……。
+267|淳平|Ice with a melting point of 96 degrees?|融点が……３６度の水？　
+268|サンタ|You mean there's ⑳f1.water that freezes at 96 degrees⑳f0.?|それって『３６度でも凍っちまう水』ってことか？　
+269|紫|Yeah. Well, you could also look at it as ⑳f1.ice that won't melt until it's 96 degrees⑳f0....|ええ。逆にいうと『３６度になるまで溶けない氷』とも言えますけど……。
+270||⑳f1.Water that freezes at 96 degrees⑳f0.?|『３６度でも凍ってしまう水』？？？　
+271||⑳f1.Ice that won't melt until it's 96 degrees⑳f0.?|『３６度になるまで溶けない氷』？？？　
+272||Junpei was cold as hell, but this was too interesting to ignore.|寒さは極限にまで達していたが、これを聞き逃してはなるまいと淳平は思った。
+273||He did his best to warm up by rubbing his arms and stamping his feet, then put the question to June.|両足をばたつかせて体を温めながら、淳平はたずねた。
+274|淳平|So what's this ⑳f1.ice with a melting point of 96 degrees⑳f0. called?|なんだよ、その『融点が３６度の水』って……。
+275|紫|I heard it's called [ice-9].|[Ｉｃｅ９（アイスナイン）]っていうみたいです。
+276|サンタ|[ice-9]...?|[Ｉｃｅ９]……？　
+277|紫|Originally, [ice-9] was a made-up substance invented by a science-fiction author.|元々は、アメリカの'Ｆ作家が考えた架空の物質だったみたいなんですけど、
+278|紫|...But recently, scientists have discovered that such a substance actually exists.|でも最近、それが本当に存在することが発見されたらしくて……。
+279|淳平|Wait. Hold up.|待て。待ってくれ。
+280|淳平|So is this thing called [ice-9]? Or is it water?|その[Ｉｃｅ９]とやらは、氷なのか？　水なのか？　
+281|紫|Like I said, if the ice is over 96 degrees it'll be liquid, if it's under that, it'll solidify.|だから３６度を超えると液体に、それ以下だと固体になる水のことですよ。
+282|紫|So you could think of it as a polymorph of H2O.|私たちがよく知っている普通の水――Ｈ２Ｏの多形体みたいなものです。
+283|紫|Here, think of it like diamonds and graphite...|ダイヤモンドと黒鉛みたいな関係……と言えばわかってもらえるでしょうか。
+284|紫|They're both made of carbon, right?|ダイヤモンドも黒鉛も、両方とも炭素（Ｃ）でできてるでしょう？　
+285|紫|But depending on the structure of the crystallization, the hardness and structure are completely different.|だけど結晶の構造が違うから、硬さも性質も全然違っていて……。
+286|淳平|So you're saying normal water and this ice-9 are like that...|要するに、普通の水とＩｃｅ９の関係も、それと似たようなものだと……。
+287|紫|Yep.|そうです。
+288||She wasn't finished.|さらに紫は続けた。
+289|紫|Have you heard the story about the crystallization of glycerin?|グリセリンの結晶化の話って知ってますか？　
+290|紫|For 150 years after the discovery of glycerin, people cooled it, warmed it...|グリセリンは、発見されてから１５０年近くものあいだ、
+291|紫|They did all sorts of things to it.|冷やそうと、温めようと、寒いオヤジギャグを連発しようと、
+292|紫|But whatever they did, it never crystallized.|決して結晶化することはなかったそうなんです。
+293|紫|However, one day in 1920...|ところが１９２０年代のある日……
+294|紫|Some glycerin on its way to England by ship was discovered to have crystallized during the trip.|イギリスへと輸送中だったグリセリンが、一隻の貨物船の中で偶然結晶化したらしいんです。
+295|紫|Scientists around the world wanted to research this new, crystallized form of glycerin, and asked for seeds.|そこで、世界中の科学者たちは研究のためにそのグリセリンの種結晶を分けてもらうことにしたのだそうです。
+296|紫|Oh, a seed is a sample of the original crystallized substance.|種結晶とは、結晶を作るための核となるもののこと。
+297|紫|With a seed crystal, further crystallization of glycerin would be easy.|この核さえあれば、比較的容易に結晶を作ることが可能になる、ということでした。
+298|紫|However... Something very strange happened.|ところが、ここで驚くべき現象が発生したんです。
+299|紫|Not only did the glycerin encouraged by seed crystals begin to crystallize...|どういうわけか、その核を使ったグリセリンばかりか、
+300|紫|Even the samples nearby did, even though they were tightly sealed.|容器に密閉しておいたはずのグリセリンまでもが、突如結晶化を始めたらしいんです。
+301|紫|And it didn't end there.|しかも、話はそれだけでは終わりませんでした。
+302|紫|After that day, it doesn't matter where in the world it is,|この時期を境に、世界中に存在するありとあらゆるグリセリンが、
+303|紫|all glycerin crystallizes naturally when cooled to less than 64 degrees.|１７．８度まで温度を下げさえすれば、自然に結晶化するようになったというんです。
+304|紫|Before that day, no matter how glycerin was cooled, it refused to crystallize.|それまでは、冷やそうとなにをしようと、決して結晶化することはなかったのに……。
+305|紫|But once the crystallization had begun...|ひとたび結晶化が生じたとたん、それはまるで……
+306|紫|It was almost like... How do I put it...|まるで……なんて言えばいいんでしょう……？　
+307|紫|It was almost like all the glycerin in the world was communicating.|あたかもグリセリン同士が互いにささやきあっているかのように……
+308|紫|Communicating in some way that we can't sense...|目には見えないなにかで情報を伝えあっているかのように……
+309|紫|And now it's happening everywhere.|その現象はまたたく間に世界各地へと広がっていったんです。
+310||Junpei...|淳平は……
+311|*|...Was honestly impressed.|素直に感心した
+312||...Was honestly impressed.|素直に感心した。
+313||It was, in fact, a pretty interesting story.|実に興味深い話だと思った。
+314|淳平|Wow... That's pretty interesting. But...uh...|なるほどな。面白い話だ。面白い話ではあるが……。
+315|淳平|What does that have to do with ice-9?|それで……その話とさっきのＩｃｅ９の話、どういう関係があるんだよ？　
+316||To his surprise, it was Santa, and not June, who answered.|淳平は腕を組んでたずねた。
+318|*|...Was kind of annoyed.|正直うんざりだった
+319||...Was kind of annoyed.|正直うんざりだった。
+320||June was nice, but he'd had enough of her ridiculous stories.|また例のオカルト話かよ……。^そう思った。
+321||So all of a sudden a substance began to crystallize without a seed crystal?|種結晶なしで、単に温度を下げるだけで結晶化できるだって？　
+322||That seemed unlikely... No, impossible.|バカバカしい。^そんなことあるわけがない。
+323||In fact, it was utterly ridiculous.|話にならないぜ、まったく……。
+324||Even so, Junpei couldn't help but ask...|心の中で悪態をつきながらも淳平はたずねた。
+325|淳平|What does that have to do with ice-9?|それで……その話とさっきのＩｃｅ９の話、どういう関係があるんだよ？　
+326||To his surprise, it was Santa, and not June, who answered.|答えたのは紫ではなく――意外なことにサンタだった。
+327|サンタ|What she's saying is that it's a lot like ice-9. What happened, I mean.|要するに、今の話とＩｃｅ９の話は同じだってことだろ。
+328|淳平|A lot like...? That would be bad.|同じって……同じじゃ困るだろうが。
+329|淳平|If water everywhere started freezing at 96 degrees...|水が３６度で凍っちまうような現象が、世界各地に広まったりしたら……
+330|淳平|...Man...|そんなことになったら…………
+331|サンタ|It'd be the end of the world.|この世は終わりだな。
+332||Junpei felt that Santa might not be treating the idea of the end of the world with the proper concern.|サンタはあっさりとそう言った。
+334|サンタ|At any rate, we're not gonna have to worry about the end of the world unless we can get out of here pretty damn quick.|まあその前に、俺たちの人生のほうが終わりに近づいてるっぽいけどな。
+335||He was right.|確かに……。
+336||Junpei shivered.|淳平は発作を覚えたかのようにブルッと身を震わせた。

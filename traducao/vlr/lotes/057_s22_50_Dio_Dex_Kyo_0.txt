@@ -1,0 +1,57 @@
+0|nov|The door ground open, and I stepped out.|扉が開くと同時に、俺は外へと転がり出た。
+1|nov|All around me other AB Rooms were disgorging their occupants.|他のみんなも次々と部屋から飛び出してくる。
+2|Phi|Wait!|待て！
+3|Phi|Dio!|ディオ！
+4|nov|Phi's voice echoed hollowly across the room.|ファイの鋭い声が広い空間に響いた。
+5|nov|I followed her eyes to the number nine door.|彼女の視線は【９】の扉のほうへと向けられている。
+6|nov|...And to Dio.|その先には、扉に駆け寄るディオの姿があった。
+7|Sig|Dio...|ディオ……。
+8|Sig|So he's going for it.|やっぱり【９】の扉を……！
+9|nov|I broke into a run, hoping foolishly that I might be able to catch him.|俺は急いでディオを追いかけた。
+10|Ten|No! He's going to try and open it!|まさか――【９】の扉を開ける気か！？
+11|K|So it has come to this, then...|やはり、こうなりましたか……。
+12|Clo|What's going on?!|どういうこと！？
+13|Clo|He hasn't even seen the results yet!|まだ結果も見てないのに……！
+14|nov|It took only seconds for Tenmyouji and K to explain the math to her.|Ｋは、さっきファイが俺に教えてくれたことを、そっくりそのまま天明寺と四葉に伝えた。
+15|Clo|No...|そんな……。
+18|nov|The announcer's voice hadn't even faded when Dio reached the door. With a grunt, he swung the lever down.|全員が放送に気を取られた瞬間、ディオが一気に【９】の扉の開放レバーを下ろした。
+19|Dio|Yes!|よし！
+20|Dio|It's opening!|開いたぜ！
+21|Clo|Wait!|ちょっと、待ちなさいよ！
+22|K|There's no point in trying to stop him now.|今さら止めても意味がありません。
+23|K|The door has already opened.|もう【９】の扉は……開いてしまったのですから。
+24|Clo|But...!|でも――！
+25|nov|Dio leapt through the door without so much as a backward glance.|ディオは俺たちのほうには目もくれず【９】の扉の先へと駆け込んだ。
+26|nov|Phi paused in front of it, then turned to look at me.|一方、ファイは扉の前に立ち止まったまま……。
+27|Phi|What happened?|シグマ、おまえのＢＰはどうなったんだ？
+28|Sig|I...I chose "ally."|俺は……【協力】を選んだ。
+29|Sig|I made a promise.|四葉との約束を破るわけにはいかない。
+30|Sig|Clover trusted me.|だから……。
+31|Clo|Sigma...|シグマ……。
+32|Phi|I see.|そうか……。
+33|Phi|Makes sense.|わかった……。
+34|Phi|I guess that's how this ends, then.|残念だが仕方がない……。
+35|Phi|You had to make a choice that was right for you.|おまえは悔いのない選択をしたかったのだろう。
+36|Phi|And now I have to make the choice that's right for me.|ならば私も――悔いのない行動を取らせてもらうまでだ。
+37|Phi|Goodbye...|じゃあな。
+38|Phi|Sigma.|シグマ。
+39|nov|Phi turned, her eyes sad, and followed Dio through the door.|ファイは悲しげな表情を浮かべたままくるりと身をひるがえすと、素早くディオのあとを追って【９】の扉の先へと飛び込んでいった。
+52|Ten|Well, that's it. There's nothing we can do now.|これで……わしらが自力で脱出する方法は、なくなったわけか……。
+53|K|We can only hold out hope that help will arrive.|あとは……助けが来るのを、待つしかありませんね……。
+56|Clo|Sigma...thank you.|シグマ……ありがとう……。
+57|Clo|For...for choosing "ally."|【協力】を……選んでくれて……。
+59|Sig|Well, a promise is a promise, right?|約束は……約束だからな……。
+62|K|What about Luna, Alice, and the old woman? Who killed them?|ところで、あの老婆と、ルナさん、アリスさん……この３人を殺した犯人は誰だったのでしょう？
+63|Ten|Maybe one of the people who just escaped...|脱出したふたりのうちのいずれかか……。
+64|Sig|Or maybe one of us...|あるいは……この中にいるのか……。
+65|Clo|Well...|ううん……。
+66|Clo|There's one other person...|もうひとりいるよ？
+67|Sig|Oh yeah...|クォーク、か……。
+68|Ten|Oh God! Quark!|ああ、そうじゃ！
+69|Ten|You're right!|クォーク！
+70|Ten|I still have to find Quark!|クォークを探さねば！
+71|nov|Suddenly full of energy, Tenmyouji leapt up and took off for one of the warehouse's exits.|天明寺はふっと我に返った様子で、あわてふためくように倉庫の出口に向かって駆けて行った。
+72|nov|That left only myself, Clover, and K.|その場に残されたのは、俺、四葉、Ｋの３人……。
+73|nov|We stared at the number nine door in silence.|俺たちは黙って、閉ざされた【９】の扉を見つめ続けた。
+74|nov|It would never open again.|二度と開くことのない鋼鉄の扉を……。
+75|nov|What else could we do but stare?|ただ茫然と見つめることしかできなかったのだ。

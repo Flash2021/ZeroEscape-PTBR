@@ -1,0 +1,320 @@
+0|Clo|Is...is Akane really under here?|本当に……この下に茜が？
+2|Qua|What should we do?|でも、どうすればいいんだろう？
+3|Qua|Are we going to dig her out?|みんなで協力して掘り起こすの？
+4|Sig|No no, I don't think we'll have to do anything like that.|いや、その必要はないと思う。
+5|Sig|You see the keyhole on the grave?|ほら、墓石に鍵穴がついてるだろう？
+6|Sig|If I just...|ここに……
+7|Sig|Insert this here...|こいつをねじ込めば、きっと……。
+8|nov|I pulled the key off my ankle and fitted it into the hole.|俺はそう言って、足首に巻きつけられた鍵をぶちりと引き千切った。
+10|nov|I twisted it to the right until I heard something unlock.|右側にひねると、小気味のいい開錠音が響いた。
+11|nov|With a quiet grinding, the grave began to shift...|続けて、墓石のわきに変化が……。
+12|Ali|Wh-What is this...?|な、なんなのよ、これ……。
+13|Clo|It doesn't look like a coffin...|棺じゃなさそうだね……。
+15|Phi|It's a treatment pod.|治療用のポッドだよ。
+16|Ali|Oh my God...|治療用の……
+17|Clo|It is, isn't it...|ポッド……？
+18|nov|The glass on the cover had frosted over, making it opaque.|カバーのガラス部分は、霜に覆われているのか、真っ白に染まっていた。
+19|nov|We couldn't see who, or what, was in it.|中の様子は見えない。
+21|Phi|Let's see what's inside.|とにかく、開けてみよう。
+22|nov|She grabbed ahold of the lever on the side of the pod...|ファイがポッド側面のレバーを握りしめる。
+25|Phi|I think it's locked.|ロックがかかってるらしい。
+26|Sig|What?|え……？
+27|Ann|Treatment Pod TP-00, stage one defrosting complete.|治療用ポッド…【TP-00】…解凍準備…完了。
+28|Ann|Stage two will be complete in ten minutes.|解凍所要時間ハ…10分…デス。
+29|Ann|Once stage two is complete, the lock will automatically disengage.|解凍完了後…ロックハ…自動的ニ…開放サレマス。
+30|Sig|Right, cold sleep.|コールドスリープ、か……。
+31|Qua|What?|え……？
+32|Sig|These pods can put people into cold sleep.|この治療用ポッドには、コールドスリープの機能もついてるんだよ。
+33|Sig|It uses something called CAS to freeze human bodies without destroying their cells.|ＣＡＳ冷凍という仕組みを使って、細胞を破壊することなく人体を凍結保存することができるんだ。
+34|Qua|So Ms. Akane's like an ice cube?|じゃあ中にいる茜さんは、ガチガチに凍りついちゃってるんだね？
+35|Sig|I think so.|だと思う。
+36|Qua|Then we've gotta wait till she melts?|それが溶けるまで、待たなきゃいけないんだ。
+38|Phi|So how about you tell us your story while we wait, K?|それでは待っているあいだに、Ｋの詳しい話とやらを聞かせてもらおうか。
+39|Phi|Specifically...|どうして茜のことを知ってたんだ？
+40|Phi|Why do you know Akane?|おまえ。
+43|K|I remembered.|思い出したのです。
+44|Phi|What do you remember?|なにを……？
+45|K|Everything.|すべてを……。
+46|K|I was born and raised in this facility. It's called "Rhizome 9."|私はこの施設――【リゾーム９】で生まれ、育ちました。
+47|K|A rhizome is an underground plant stem that spreads by sending out roots.|【リゾーム】というのは、地中に張りめぐらされた【根】のことです。
+48|K|Kind of makes sense, doesn't it?|どうです？
+49|K|This facility is a little like a rhizome.|この建物の構造と似ているでしょう？
+50|K|Supposedly that's why they call these installations that.|そこから名付けられたものだと聞いたことがあります。
+51|K|The number comes from the facility's number.|【９】のほうは文字通り、施設の番号を表わしています。
+52|K|There are fifty-four Rhizomes on the Moon, and this is the ninth one.|この月には54個の【リゾーム】があり、ここはそのうちの【９番目】の施設ということです。
+53|K|Well, I suppose the other ones don't really matter to you, do they?|まあ、施設のことなど、どうでもいいですね。
+54|K|In any event, I grew up here with Akane and Zero Sr.|とにかく私は、そのようなわけで、ここの住人である茜さんやゼロボスのことを知っているのです。
+55|K|I watched them create the AB Project...|もちろん――【ＡＢ計画】のことも……。
+56|Ali|The AB Project...?|【ＡＢ計画】……？
+57|K|Yes. Its purpose is to send Phi and Sigma—or their consciousnesses, at least—to the past.|簡単に言うと、シグマさんとファイさん、おふたりの意識を過去へ飛ばすことを目的とした計画のことです。
+58|Sig|Back forty-five years, right?|45年前の……過去にだな？
+60|Phi|So you want us to change history, huh?|そうして我々に、歴史を改変させようという魂胆か。
+61|Phi|Go back and keep Radical-6 from getting out and stop the reactors from exploding.|ラジカル６の漏洩を未然に防ぎ、対消滅反応炉の爆破を阻止する。
+62|Phi|That's our mission?|それが、我々に課せられた使命だと……。
+63|K|Well, not exactly...|いいえ、少し違います。
+64|Sig|What do you mean?|違う……？
+65|K|It's true that the ultimate goal of the project is to keep Radical-6 from spreading to the general population.|確かに計画の最終目的は、ラジカル６の漏洩を未然に防ぐことにあります。
+66|K|But even if you do make it back, you won't be able to do much.|けれど、あなた方が過去へさかのぼっても、おそらくなにもすることはできないでしょう。
+67|K|By now, it's already too late.|そのときにはもう、手遅れなのです。
+68|Phi|Too late?|手遅れ……？
+70|K|Let me begin at the beginning.|最初から、順を追ってご説明しましょう。
+71|K|You might be thinking that Zero Sr. and Akane were the ones who created all this...|まず、この計画をくわだてたのは、ゼロボスと茜さんだと思っていらっしゃるかもしれませんが、
+72|K|But that's not entirely correct.|それは厳密に言うと、事実と微妙に異なります。
+73|K|They only followed the histories they'd already seen.|彼らはただ、過去に経験してきた歴史を――なぞっただけなのです。
+74|K|It was the only choice they had.|人類を破滅の危機から救うために……。
+75|K|Nothing less than the future of mankind is at stake.|そのためには、シグマさんとファイさんに、記憶を保持したままの状態で、
+76|K|We need the two of you to jump through timelines while maintaining your memories.|世界ジャンプを行なっていただく必要がありました。
+77|K|That is why you had to play the AB Game, and why the Chromatic Doors were necessary.|ＡＢゲームやＣＤのルールは、そのために用意されたものです。
+78|K|By forcing multiple options, you could make numerous jumps.|意図的に歴史を枝分かれさせることによって、おふたりに複数回のジャンプを行なっていただく。
+79|K|We speculated that jumping more would strengthen your memories.|そうすることによって、おふたりの記憶を強化しようという思惑がそこにはありました。
+80|K|The puzzles were also there for a purpose.|部屋に散りばめられたいくつものパズル……これらを設置したのも計画のためです。
+81|K|Some theories hold that the moment of insight when you solve a puzzle strengthens your connection to the fourth dimension.|パズルを解く際の【ひらめき】には、４次元への干渉作用を強める働きがあると言われています。
+82|K|That was the reason for the puzzles.|そのためにおふたりに、それを行なっていただくことにしたのです。
+83|K|Your infection with Radical-6 was also a vital part of our plan.|ラジカル６の感染も、計画にはなくてはならないものでした。
+84|K|By slowing down your brains' processing speed, we can store your "potential."|脳内の情報処理速度を遅らせることによって、意識のポテンシャルを限界までためる。
+85|K|With that "energy" stored up, we just had to provide a life-or-death situation to launch your consciousness into the fourth dimension...|その状態で【死】に瀕するような危機を与えて、意識を４次元へと弾き出したのです。
+86|K|Like a bullet from a slingshot.|あたかもスリングショットによって撃ち出される、弾のようにね。
+90|Ten|Hold on just a minute here.|待ってくれ。
+91|Ten|You keep talking about Sigma and Phi...|さっきからおまえさんはずっと、シグマとファイに関することばかりを話しておる。
+92|Ten|But what about the rest of us?|他の者たちについては、どうなんじゃ……？
+93|Ten|Why did you bring _us_ here?|わしらは一体なんのために、この施設に……。
+94|K|That's simple.|簡単なことですよ。
+95|K|In earlier histories, you were all here in Rhizome 9.|前の歴史でも、みなさんはこの施設――【リゾーム９】にいたからです。
+96|K|We needed you here to accurately replicate those histories.|その歴史をそっくりそのまま再現するには、みなさんの存在は必要不可欠であり……。
+99|K|...Although I suppose that's probably not a good enough explanation for you.|……と、こんなことを言っても、おそらく納得していただけないでしょうね。
+100|K|In a sense, though, it is the truth. Our primary goal was to replicate history, the rest is...|事実として、歴史をトレースすることが最重要課題だったのは間違いないのですが……。
+103|K|...Yes, I suppose I should explain.|まあ仕方がありません。
+105|K|I will try and do so in a way you can understand.|みなさんに納得していただけるような形で、説明させていただくことにしましょう。
+106|K|First, Alice and Clover.|まず、アリスさんと四葉さんについてですが、
+107|K|They were abducted forty-five years and one month ago, on December 22nd, 2028.|ふたりは今から45年とひと月ほど前、2028年の12月22日に拉致されました。
+108|K|The location is Earth, of course.|場所はもちろん地球です。
+109|K|More specifically, Los Angeles, California.|アメリカのロサンゼルス。
+110|K|Correct?|そうですね？
+111|Ali|Y-Yes...|え、ええ……。
+113|K|After being kidnapped, your bodies were sent to a facility under Akane's direction.|その後おふたりの体は茜さんが指揮する組織のアジトへ。
+114|K|You were placed in treatment pods and immediately put into cold sleep.|そこで治療用ポッドの中へと格納され、すぐにコールドスリープにかけられたのです。
+115|K|Four months later you arrived at this facility.|おふたりがこの施設に搬送されてきたのは、それからおよそ４ヶ月後のことになります。
+116|K|The date you finally arrived was April 14th, 2029.|2029年４月14日――。
+117|K|Your trip from Earth to this facility was aboard a spaceship powered by an annihilation engine.|おふたりの体は凍結されたままの状態で、宇宙船へと運び込まれました。
+118|K|Following your arrival, your pods were placed in long-term storage.|対消滅エンジンを搭載した宇宙船です。
+119|K|Does that make sense?|そして、治療用ポッドとともに、この施設へ……。
+120|Ali|Are you telling me we were sleeping in those pods here for forty-five years?!|まさか、それから45年間も、同じポッドの中で眠り続けてたっていうの！？
+121|K|Yes.|そうです。
+122|K|In preparation for this day.|この日のためにね。
+123|Clo|But...why?|どうして……。
+124|Clo|What do you need us for?|なんでそんなことを……。
+125|K|You are an esper, aren't you Clover?|四葉さん、あなたは能力者ですね？
+126|K|I mean that you are able to access the fourth dimension.|４次元へとアクセスする力を持っている。
+127|K|Am I wrong?|違いますか？
+128|Clo|Did Akane tell you?|茜から……聞いたの？
+129|K|In a manner of speaking...|ええ、まあ……。
+130|K|As I've already explained, the purpose of this project is to send Sigma and Phi's consciousnesses to the past.|この計画の目的は、何度も申し上げている通り、シグマさんとファイさんの意識を過去に飛ばすことにありました。
+131|K|Espers are able to sort of...resonate with one another, which can amplify their power.|その際、近くに能力者がいると、共鳴作用を起こして現象が発現しやすくなる。
+132|K|You understand?|だからです。
+133|K|This is why we brought you here, Clover.|だから四葉さん、あなたをこの施設へと連れてきたのです。
+136|Ali|What about me?|私は……？
+137|K|We needed your help, Alice, to deactivate Dio's bombs.|アリスさんは、ディオが仕掛けた爆弾を解除するために必要でした。
+139|Ali|But...I didn't do anything...|私……なにもしてないけど……。
+140|K|But you _did_.|いいえ、したのですよ。
+141|K|In another history.|別の歴史でね。
+142|K|You were able to perform a prime decomposition on the 25-digit integer that Dio left behind.|あなたはディオの残した25桁の整数を、素早く素因数分解してみせた。
+143|K|Only you could do that sort of thing.|そんなことができるのは、あなたしかいません。
+144|K|Because of your feat of mathematics, we were able to determine that Dio had planted the bombs.|その結果、爆弾を仕掛けた犯人がディオであることがわかり、
+145|K|Then we were able to question him and get the password for the number three one.|彼を追及することによって、爆弾【03】のパスワードも判明することになったのです。
+146|K|Finally, we used that information to stop the detonation in this timeline.|それがめぐりめぐって、この歴史で爆弾を解除する際にも役立てられることに……。
+147|K|Without your help, Alice, we would have been reduced to nothing more than so much space dust.|アリスさん、あなたがいなければ、我々は今頃宇宙の藻屑と化していたでしょう。
+148|K|This history exists because of your presence.|つまり、あなたが存在したからこそ、この歴史は生み出されたということです。
+151|K|Now let me explain why we needed Tenmyouji and Quark.|次に、天明寺さんとクォークくん、おふたりの件についてお話しします。
+152|K|Tenmyouji is simple:|まずは天明寺さんから……。
+153|K|We needed you for the same reason we needed Clover.|あなたが計画に必要だった理由は、四葉さんと同じです。
+154|K|You are able to access the fourth dimension.|あなたも４次元への干渉能力を持っている。
+155|K|Almost half a century ago, you used that ability to save a young girl, didn't you?|今から半世紀ほど前、あなたはその能力を使って、ひとりの少女を救いましたね？
+156|Ten|Yeah, I did...|ああ、確かに……。
+157|K|We needed you to resonate with Sigma and Phi, so we brought you here.|そこで、四葉さんと同じく共鳴作用を起こすために、あなたをここへとお連れしたのです。
+158|K|All it took was a messenger...|使者をあなたのもとへと差し向けて……。
+159|Ten|"Do you want to see Akane?|『茜に会いたくはないか？
+160|Ten|If you do, come with me."|会いたければ私と一緒について来い』
+161|Ten|I was a fool and fell for it...|そんな誘い言葉にのせられて、わしは……。
+162|K|...And you brought Quark with you.|クォークくんは、その付き添いとして、ここに……。
+163|K|In fact, you insisted that he come.|天明寺さん自らが『クォークくんを連れて行きたい』とおっしゃったので……。
+164|Qua|Yeah, I know.|うん、知ってる。
+165|Qua|I guess you were worried about leaving me alone, huh?|じっちゃんは、ぼくを残して行くのが不安だったみたいなんだ。
+166|Qua|He kept saying he couldn't run off to the moon and leave me behind...|『クォークを置き去りにして、ひとりで月に行くわけにはいかん』そう言って……。
+167|Ten|I'm sorry, Quark...|すまんな、クォーク……。
+168|Ten|If I hadn't been so stupid and selfish, none of this would have happened to you...|わしのわがままのせいで、おまえを危険な目にあわせてしもうた……。
+169|Ten|I never thought this would happen...|まさか、こんなことになるとは思いもよらず……。
+170|Ten|Can you ever forgive me?|許してくれ……。
+171|Qua|Oh, don't worry about it.|ううん、いいんだよ。
+172|Qua|I mean, I agreed to come with you.|ぼくだって、了解したんだから。
+173|Qua|I thought the Moon would be way more interesting than boring old Earth.|荒廃した地球にいるよりは、月の基地に行ったほうがマシだと思って……。
+174|Qua|What kid would turn _that_ down?|それで、船に乗ったんだ。
+175|Ten|We didn't see the messenger after we got on the ship.|使いの者とは、船に乗る前に別れた。
+176|Ten|It was on autopilot. As soon as we got in, it headed straight for the moon.|船は自動操縦で、この月へ……。
+177|Ten|During the trip, Zero told me to keep quiet once we got there.|ゼロから口止めをされたのは、そのときのことじゃ。
+178|Ten|I don't remember anything after we landed.|着陸したあとのことは、よくわからん。
+179|Qua|Then there was a bunch of that white smoke, and we passed out.|白い煙を吸い込んで、意識を失っちゃったからね。
+180|Qua|And when I woke up, I was in the AB Room.|気がついたら、ＡＢルームの中だったんだ。
+183|K|Now, Dio...|さて、次はディオについてです。
+184|K|His real name is "Left," and he's the leader of a terrorist organization called the Myrmidons.|ディオの本名は【レフト】――テロ組織【クレイドールズ】のリーダーです。
+185|K|He was ordered to come here.|彼は上層部からの指令を受けて、この施設へと送り込まれてきました。
+186|K|The Myrmidons are under the control of an organization called "Free the Soul," which is in turn controlled by a man known as "Brother."|命じたのは、クレイドールズの母体であるフリー・ザ・ソウルの主宰――【ブラザー】
+187|K|It was Brother who orchestrated the release of Radical-6 into the general population forty-five years ago.|45年前のウイルス漏洩事件も、ブラザーが画策し、実行したものです。
+188|K|Do you remember what Phi mentioned earlier?|ところで、先ほどファイさんがおっしゃっていたとおり、
+189|K|The ultimate purpose of the AB Project is to change history and keep Radical-6 from being released.|ＡＢ計画の最終目的は、歴史を改変し、ラジカル６の漏洩を未然に防ぐことにありました。
+190|K|If we succeed, that would be bad for Brother and his organization.|したがってＡＢ計画が成功してしまうと、ブラザーや彼の組織にとっては、非常にまずいことになる。
+191|K|Our success would prevent them from creating the ideal world they're working toward.|彼らの思い描く理想郷が、実現できないことになってしまいますからね。
+192|K|That is why Brother sent Left, his trusted lieutenant, to this facility.|そこでブラザーは、腹心の部下であるところのレフトを、この施設へと潜り込ませたのです。
+193|K|They needed to stop the AB Project...|ＡＢ計画を阻止するために……。
+194|K|So, Dio was given two tasks.|ディオに与えられた任務は具体的にはふたつありました。
+195|K|The first was to eliminate Akane, the architect of the AB Project.|ひとつめは、ＡＢ計画の首謀者である茜を抹殺すること。
+196|K|The second was to join the AB Game, and win it.|そしてふたつめは、ＡＢゲームに参加して、それに勝利することでした。
+197|K|If Dio won the game, the AB Project would not be completed, at least not in that timeline.|ディオがゲームに勝てば、少なくともその歴史の延長線上では、ＡＢ計画は完遂しないことになります。
+198|K|In other words, in that world the project would have been stopped.|つまり、その歴史を含んだ世界の中では、計画は阻止されるということです。
+199|K|If things didn't go as planned, Dio was given a contingency plan.|さらにディオには、非常手段としての指令も与えられていました。
+200|K|"If you cannot murder Akane and win the game...|『もしも茜の殺害に失敗し、ゲームにも勝てないことが明らかになったときには、
+201|K|Destroy Rhizome 9."|自己の判断によって、リゾーム９全体を破壊してもかまわない』
+202|K|Hence, the bombs.|ディオが爆弾を仕掛けたのは、このためだったのです。
+205|Phi|Can I ask you something?|なあ、ひとつ聞いてもいいか？
+206|K|Perhaps.|なんでしょう……？
+207|Phi|How did Brother know about the AB Project?|ブラザーはどうして、ＡＢ計画のことを知ってたんだ？
+208|K|He was also an esper.|彼もまた、能力者だったからですよ。
+211|K|We can set Brother aside for now, though.|まあ、ブラザーのことについては、今はいいでしょう。
+212|K|May I proceed?|それよりも先を続けたいのですが、よろしいですか？
+213|nov|No one objected.|話の続きが気になったのだろう、異議を唱える者はなかった。
+214|nov|We were all curious.|俺たちは黙ってうなずいた。
+215|K|Excellent.|とはいえ、すでに５人の説明を終えてしまいました。
+216|K|That explains everyone, save two...|シグマさんとファイさんを除けば、残るは２人……。
+217|K|Luna and myself.|ルナさんと、私だけになります。
+218|K|Sigma and Phi already know the truth about Luna.|しかしルナさんの件については、シグマさんとファイさんはすでにご存知のことと思いますし、
+219|K|I don't believe I should reveal any more, however.|それに……彼女のことを、私のくちから申し上げるのは気が引けます。
+220|K|I think it would be more appropriate if you could ask Luna yourselves, at a later time.|ですから、ご存知ない方は、後ほどルナさんから直接話をうかがっていただけないでしょうか。
+221|K|Would that be all right with you?|それでかまいませんね？
+222|K|Luna?|ルナさん。
+223|Lun|Y-Yes.|え、ええ……。
+224|Lun|That's okay.|はい……。
+225|K|As for me...|次に、私についてですが……。
+226|K|As I said before, I was born and raised here.|私は先ほども申し上げたとおり、この施設で生まれ、育ちました。
+227|K|The rest of you were brought to this facility, but I've never left.|要するにここに集められたわけではなく、初めからここに存在していたということです。
+228|K|That makes me someone close to Zero Sr. and Akane.|したがって私は、計画の首謀者であるゼロボスや、茜さんの側に近い人間ということになります。
+229|Qua|Hey, I've been wondering...|ねえ、さっきからずっと気になってたんだけどさ。
+230|Qua|Who _is_ Zero Sr.?|結局……ゼロボスって何者なの？
+231|K|You've already met him, Sigma.|シグマさんは、お会いになったことがありますね？
+232|K|In another timeline...|別の歴史で……。
+234|Sig|Well, I saw a hologram.|ホログラムの映像だったけどな。
+235|Sig|I still don't know who he is.|だが、正体はわからない。
+237|Ann|Stage two is complete.|治療用ポッド…【TP-00】…解凍ガ…完了シマシタ。
+238|Ann|TP-00 unlocking...|ロックヲ…解除シマス。
+239|K|It looks like it's finished.|どうやら準備が整ったようです。
+240|K|Shall we open the pod?|ひとまずポッドを開いてみませんか？
+241|Sig|Yeah, let's do it.|ああ、そうだな。
+243|nov|All of us gathered around the pod.|俺たちはポッドの周囲に集まった。
+244|nov|The glass was still covered with frost, hiding the contents.|カバーの内側には、相変わらず霜が付着していて、中の様子はよく見えない。
+245|Phi|Okay...|さてと……。
+246|Phi|Let's get started then.|それではさっそくだが、感動のご対面といこうか。
+247|Phi|Ready?|準備は……いいな？
+248|nov|Phi laid her hand on the lever and looked around at us.|ファイがレバーを握りしめてたずねてくる。
+249|nov|I swallowed.|俺はゴクリと喉を鳴らして答えた。
+250|Sig|Yeah. Any time.|ああ、いつでもＯＫだ。
+252|Phi|Here we go.|それじゃあ開くぞ？
+253|Phi|Three...|３……。
+254|Phi|Two...|２……。
+255|Phi|One...|１……。
+256|Sig|Wh-What...?|こ――これは……一体……。
+257|nov|Suddenly my head was full of memories from other timelines.|瞬間――脳裏に記憶がよみがえった。
+259|nov|I'd seen something like this before.|あのときも、俺は今と同じようなことを経験した。
+260|nov|The warehouse of floor B...|Ｂ階の倉庫……。
+261|nov|In front of the white door...|【白い扉】の前……。
+262|nov|K was lying in front of me. I grabbed his mask and saw—|目の前に横たわったＫの仮面をはずすと、/そこにあったものは――
+263|nov|My...own...face.|俺の……顔だった。
+264|nov|I'd never figured out who he really was.|あいつが何者だったのかは、依然として不明のままだ。
+265|nov|Why was there a man with my face underneath K's armor?|どうしてＫのボディスーツの中に、俺と同じ顔をした人物がいたのか……。
+266|nov|It didn't make sense...|わからない……。
+268|nov|After I'd seen him, I was injected with tubocurarine, and that was the end of that.|あのあと俺の体には、ハイメトリンが投与され……。
+269|nov|But...wait.|いや、待てよ……。
+270|nov|If the person in the pod was the same person I'd seen on the floor of the warehouse...|どういうことだ……？
+273|nov|...Who was wearing K's armor?|今、Ｋのボディスーツを着ているのは……誰なんだ？
+274|K|You've finally noticed.|やっと気づいたようですね、シグマさん。
+275|K|Didn't I tell you?|言ったではありませんか。
+276|K|"You won't be alone."|『私はあなたたちのすぐそばにいる』と……。
+277|K|"I will be at your side, watching over you."|『すぐそばにいて、ずっとあなたたちのことを見守っている』と……。
+279|Sig|Oh my God... You're...|まさか……おまえが……。
+280|K|Yes...|ええ、お察しのとおりです。
+281|K|I am...|私は――
+282|Aka|Akane Kurashiki.|倉式……茜です。
+283|Clo|It's...it's you...|あなたが……茜……。
+284|Clo|June—I mean, Akane, from... But...you're old...|私が知ってる茜の――紫の――46年後の……姿……。
+285|Aka|Yes, that's correct.|ええ、そうです。
+286|Aka|I haven't spoken to you in a very long time, Clover.|お久しぶりですね、四葉さん。
+287|Aka|Or you...Junpei.|それから……淳平くんも。
+288|Clo|J-Junpei!?|じゅ――淳平！？
+289|Ten|Akane...|茜……。
+290|Ten|Long time no see.|久しぶりじゃな……。
+291|nov|I could barely hear what they were saying.|彼らのやり取りは耳に入ってこなかった。
+292|nov|My mind was still reeling.|くちからも言葉は出て来ない。
+293|nov|It felt like all the air had been knocked out of me, and it was all I could do to not collapse right then and there.|俺は杭で打ちつけられたように、その場に立ち尽くしていた。
+294|Phi|When... How long...|一体いつから……その中に……。
+295|Aka|Do you remember when the two of you saved me in the warehouse?|シグマさん、ファイさん、おふたりはＡ階の倉庫で、私のことを助けてくださいましたね？
+296|Aka|Once you'd saved me, you went back to your future—well, your minds did, at least.|あの後、あなたたちは意識を失い未来へと帰って行った。
+297|Aka|I carried your bodies to the third AB Room and then took Dio's to the fifth.|私はそれから、あなた方の体を第３ＡＢルームへ、続けてディオの体を第５ＡＢルームへと運び入れ、そして……
+298|Aka|After that, I went into the first room and borrowed K's armor.|私自身は第１ＡＢルームの中に入って、Ｋの着ていたボディスーツを拝借したのです。
+299|Phi|So by the time you and Clover came out, you'd already...|では、四葉を抱えて出て来たときには、すでに……。
+301|Sig|Wait...|いや、待て……。
+302|Sig|That doesn't make any sense.|それはおかしい。
+303|Sig|Dio killed you.|だって、別の歴史では、おまえはディオに殺されていたはずじゃないか。
+304|Sig|And then Luna took your body to the sixth room.|その死体はルナの手によって、第６ＡＢルームの中へと運び込まれた。
+305|Sig|You couldn't have been in K's armor.|したがって、あのときＫのボディスーツを着ていたのが、おまえであるはずはないんだ。
+306|Aka|No, it was me.|いいえ、私ですよ。
+307|Aka|In this timeline, at least.|この歴史ではね。
+308|Aka|In this one, I wasn't murdered by Dio.|この歴史では、私はディオさんに殺されてはいません。
+309|Aka|You two saved me.|あなた方が助けてくださったからです。
+310|Aka|It's just like Schrödinger's cat.|【シュレディンガーの猫】ですよ。
+311|Aka|Your actions in the future decided who would be inside the armor in the past.|あなた方の未来の行動が、選択が、過去の事象であるはずのスーツの中身を決めたのです。
+312|Sig|What...? No, that's nuts.|そんな……バカな……。
+313|Phi|All right, what about the other history—the one where you _weren't_ saved. What happens then?|だとしたら、別の歴史――我々がおまえを助けられなかったほうの歴史では、どうなる？
+314|Phi|Who's wearing the armor?|その歴史ではＫのボディスーツを着ていたのは誰なんだ？
+315|Aka|That's quite simple.|お教えしましょう。
+316|Aka|The man in front of you.|あなた方のすぐ目の前にいる――彼ですよ。
+317|Phi|Him?|こいつが……？
+318|Aka|That's correct.|そうです。
+319|Aka|Whenever I'm not in the armor, he is.|別の歴史では、彼がボディスーツを……。
+322|Phi|What about the memory loss?|記憶喪失というのは……？
+323|Aka|For my part, I confess that I lied.|私の場合は、すみません、嘘をついていました。
+324|Aka|He, on the other hand, was telling the truth.|しかし、彼が記憶を失っていたのは本当です。
+325|Aka|Large doses of Soporil can cause memory loss. I gave him a...rather large dose.|私は彼にマンドレインを打ったのですが、その薬の過剰投与による副作用で、彼は全生活史健忘に……。
+328|Qua|So...who is he?|で……この人は一体誰なの？
+329|Aka|You've never seen him before?|見覚えはありませんか？
+330|Qua|No...|ううん、ないけど……。
+331|Aka|What about the rest of you?|他の方々はいかがでしょう？
+332|Ali|I have no idea who he is.|知らない顔ね。
+333|Ten|I've never seen him before.|わしも見覚えはないな。
+334|Clo|Me either...|私も……。
+335|Phi|Total stranger.|同じく、初めて見る顔だ。
+336|Sig|H-Hey, c'mon... What're you guys saying...?|お、おい、なに言ってんだ、おまえら……。
+337|Sig|Right here...?|ここに……あるだろうが……。
+338|Sig|Same face...?|そっくりそのまんまの顔が……。
+343|Qua|A-Are you all right, Mr. Sigma?|シ、シグマさん……大丈夫……？
+344|Qua|Did you hit your head or something?|どこかで頭でも打ったんじゃ……。
+345|Sig|...Huh?|……え？
+346|Sig|What?!|――ええ！？
+347|nov|It didn't make any sense.|なにがなんだか、わけがわからない。
+348|nov|Why didn't they recognize me?!|頭の中が掻き乱されるようで、うまく考えをまとめることができなかった。
+349|Aka|Sigma, your consciousness can jump through time.|シグマさん、あなたの意識は時間を飛び越えることができます。
+350|Aka|You can inhabit your body in the past...or in the future.|過去の肉体へも……場合によっては未来の肉体へも、入り込むことが……。
+351|Sig|Wh-What does that mean?|な、なにが言いたい……？
+352|Aka|Don't you get it?|わかりませんか？
+353|Aka|You've jumped to the future...|あなたの意識は――未来へと飛んできたのですよ。
+354|Aka|...From forty-five years ago...|45年前の……過去から……。
+356|nov|I looked around frantically...|俺は素早くあたりを見まわした。
+357|nov|A pond!|小さな池が目に飛び込んでくる。
+358|nov|I ran to it and threw myself down onto my knees.|そこに向かって駆け寄った。
+359|nov|Crawling on all fours, I approached the edge.|獣のように這いつくばって、池のふちへと手をかける。
+360|nov|My heart was hammering inside my chest.|動悸が止まらない。
+361|nov|A cold sweat trickled down my spine.|冷たい汗がとめどなく噴き出しては、頬を伝い流れ落ちていく。
+362|nov|Calm down...|落ち着け……。
+364|nov|Calm down, damnit...|落ち着くんだ……。
+365|nov|I struggled to take deep breaths.|自分に言い聞かせるように繰り返してから……
+366|nov|Then slowly...|俺は……
+367|nov|slowly...|ゆっくりと……
+368|nov|I peered into the pond, looking for my reflection—|目の前の水面を……
+371|Sig|What...|嘘だ……。
+372|Sig|No... This can't be real...|嘘だろ……。

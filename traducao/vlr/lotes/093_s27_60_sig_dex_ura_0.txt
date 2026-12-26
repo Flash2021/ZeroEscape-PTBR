@@ -1,0 +1,131 @@
+2|Lun|Why...?|シグマさん、どうして……。
+3|nov|I didn't have an answer for her.|ルナが戸惑いがちに問いかけてきたが、俺はなにも答えられなかった。
+4|nov|All I could think about was that white liquid.|白い液体のことで頭がいっぱいで、なにも考えることができない。
+5|nov|What was it?|あれはいったい何だったんだ……？
+6|nov|Some kind of discharge...?|体液……？
+7|nov|Blood...?|血……？
+8|nov|No!|バカな……！
+9|nov|It couldn't be blood!|そんなはずはない！
+10|nov|Blood wasn't white! That was insane.|俺の体を流れる血潮が純白に染まっているなんて、そんなこと……。
+13|nov|I was lost in thought when Luna spoke.|と、そのとき……ルナがふいに言った。
+14|Lun|Um, I'm going to the infirmary.|あの、私……医務室に行きますね。
+15|Sig|Huh?|え……？
+16|Sig|Don't you want to see the results?|結果は……？
+17|Lun|Why?|見ません……。
+18|Lun|I already know what they're going to be.|見る必要がないですから……。
+19|nov|Her usually warm personality seemed to have gone cold.|どこかよそよそしいルナの態度……。
+20|nov|Whether it was because I'd chosen "betray" or because she'd noticed that something was wrong with my body, I couldn't say.|それは俺が【裏切り】を選んだせいなのか、それとも俺の体の異変についてルナが気づいてしまったせいなのか……。
+24|Lun|Excuse me...|失礼します……。
+25|nov|And with that she was gone.|そんな言葉を残して、俺のもとを静かに去って行った。
+26|nov|I turned back to the projection.|振り返るとディスプレイの前には３人の姿があった。
+28|nov|With heavy steps, I headed toward K, Dio, and Tenmyouji.|俺は重い両足を引きずるようにして、彼らのもとへと向かった。
+33|Ten|What the hell?!|な、なんじゃと……？
+34|K|Sigma has 9 BP...?|シグマさんのＢＰが……【９】？
+35|Dio|See?! I told you!|ほら見ろ！
+36|Dio|The bastard's finally showing his true colors!|こいつはこういう奴なんだよ！
+39|Ten|What the hell are you doing?!|一体どういうつもりなんじゃ！
+40|Ten|Clover isn't even voting!|四葉は投票していないのに【裏切り】を選ぶとは！
+41|K|I have misjudged you.|見損ないましたよ、シグマさん。
+42|K|I never thought you would do something so cowardly.|あなたがそんな卑怯な真似をするとは思いませんでした。
+45|nov|There was nothing I could say.|なにも……言い返すことはできなかった。
+46|nov|I _had_ chosen "betray" of my own volition.|俺は実際に自分の意思で【裏切り】を選んでしまったのだから……。
+47|nov|But...had I really?|いや、本当にそうか……？
+48|nov|Had I really pressed that button of my own free will?|俺は本当に、自分の意思で、あのボタンを押したのか？
+49|nov|The more I thought about it, the more I felt as if some other force had guided my hand to the button.|いま思うと、無意識のうちに【Ｂ】のボタンに触れていたような気がする。
+50|nov|Perhaps it had been fear?|たぶん俺は……怖かったのだろう。
+51|nov|I was scared by the white fluid that had appeared on my palm...|体に起こった異変のことが……。
+53|nov|Maybe that had been the tipping point, and I had decided that I had to escape as soon as possible, damn the consequences.|だから一刻も早くこの施設から脱け出したくて……。
+54|nov|If I got out, then the nightmare would be over...|そうすれば、この忌まわしい悪夢から目覚めることができるのではないかと思って……。
+55|nov|That's all it was, right?|そう、悪夢……。
+56|nov|A nightmare.|悪夢に違いなかった。
+57|nov|It couldn't be real.|こんなもの、現実であるはずがないのだ。
+58|nov|White blood was insane, impossible...|俺の血が白いなんて、そんなバカなこと……。
+61|nov|That was when I looked up, and saw the others staring at my hand.|と、そのときになってようやく気づいた。
+63|sem|(Shit!)|（……っ……。
+65|nov|I quickly put my hand behind my back, but it was already too late.|俺はあわてて左手を握りしめると、それを腰の裏へと隠した。
+67|nov|They moved toward me like wolves closing in for the kill.|まわりに集まった３人はゆっくりと顔をあげ、怪訝なまなざしを俺のほうへと向けた。
+68|K|S-Sigma...|シ、シグマさん……。
+69|K|What was _that_?|今のは……なんですか？
+70|Ten|He was cut...|血じゃな……。
+71|Ten|It must have been blood...|傷口からあふれ出しておった。
+72|K|But...why was it white?|しかし……どうして血が白いのです？
+73|Dio|Isn't that obvious?!|決まってるだろう！
+74|Dio|He's not human!|こいつは――人間じゃないからだよ！
+75|K|Not human?|人間じゃ……ない？
+76|Sig|No!|違う！
+77|Sig|What're you saying?!|なにを言ってるんだ！
+78|Sig|Of course I'm human! I'm one hundred percent human!|俺は正真正銘の人間だ！
+79|Ten|Then explain that white stuff.|では、どうして体から白い液体が……？
+80|Sig|I swear to God, I have no idea what it is!|知らない！
+81|Sig|You have to believe me!|わからないんだ、本当に！
+82|K|I'm afraid you're not being very convincing...|まるで説得力がありませんね……。
+83|Sig|Oh, you're one to talk! We can't even see you!|全身鋼鉄まみれのおまえに言われたくはない！
+84|Sig|You could be a robot!|おまえこそ、実はロボットなんじゃないのか！？
+85|Sig|Maybe that's not even a suit, that's just _you_! Robot you!|中に入ってるのは生身の人間じゃなくて、本当は機械の類がぎっしりと詰め込まれてるんじゃ――。
+86|K|No.|いいえ。
+87|K|That seems extremely unlikely.|さすがにそれはないと思います。
+88|K|However bad my amnesia might be, I am quite sure of my humanity.|いくら記憶を失っていても、自分が人間か、そうでないかぐらいはわかりますから。
+89|K|I am, without a doubt, not a robot.|私は間違いなく、前者のほうです。
+90|Sig|They probably just programmed you to think that!|そう思い込むようにプログラミングされてるだけかもしれないだろうが！
+91|Dio|All right, it's pretty obvious this guy's dangerous and probably unhinged.|とにかく、こいつが危険な存在であることは明らかだ。
+92|Dio|We should take him down.|みんなで取り押さえよう。
+93|K|I agree.|ええ、そうですね。
+94|Ten|Looks like there's no other way.|やむをえんな。
+95|Ten|Now that he's got 9 BP from stabbing Clover in the back, there's a good chance he'll try and get out of here by himself.|四葉を裏切ってＢＰは【９】になっておるし、ひとりで脱出されてはかなわんからな。
+96|Sig|Hey... Hold on a minute...|おい……よせよ……。
+97|Sig|Let's not do anything rash!|バカな真似は……。
+101|Sig|Hn!|くっ……！
+102|nov|I didn't have a choice!|俺は素早く身をひるがえすと【９】の扉のほうへ――
+103|nov|I spun around and ran for the number nine door—|向かおうとした……。
+105|Dio|No!|待て――！
+106|Dio|I don't think so!|させるか！
+108|Sig|Let go!|放せ！
+109|Sig|Let go of me!|放してくれ！
+110|nov|I was no match for all three of them.|３人にいっせいに飛びかかって来られてはかなわない。
+111|nov|Before I could take two steps I was on the floor, pinned.|俺はあっという間に組み伏せられ、身動きが取れない状態に。
+112|nov|The desperation was only getting stronger, however, and I writhed and twisted in a futile attempt to get free.|それでもどうにかして拘束を逃れようと、必死になってもがき続けた。
+113|Sig|Goddamnit! You have to let me go!|頼む！放してくれ！
+114|Sig|This is all some kind of mistake!|これはなにかの間違いだ！
+115|Sig|A misunderstanding!|誤解だ！
+116|Sig|It's...it's a conspiracy!|陰謀だ！
+117|Dio|Ha! So, there's a conspiracy to...turn your blood white?|ふっ、陰謀で血液が白くなんのかよ……？
+118|Dio|You're a funny guy.|笑わせてくれるぜ。
+119|Ten|Stop trying to get away! It's over!|そろそろ観念したらどうじゃ、シグマ！
+120|Sig|Shit!|くそっ――！
+121|Sig|Get off me!|放せ！
+122|Sig|Let me gooooo!|放せ！
+123|K|If you won't calm down, then you leave me no choice.|どうやらおとなしくなる気配はなさそうですね。
+124|K|I'd hoped we could avoid this...|仕方がありません。
+125|K|Try not to struggle too much.|眠ってもらいましょう。
+127|Sig|Don't—!|やめろ――！
+128|Sig|Hrrrkkk... Urrrkkk...|うっ……ううっ……ううぅぅっ……。
+129|nov|The first thing I felt when I woke up was the hard pain of a bruise all the way across my neck.|目を覚ましたとき、首のまわりに痛みが走った。
+130|nov|K must have suffocated me...|どうやら頸動脈を絞められて、落とされたらしい。
+131|nov|My head felt like it had been stuffed with cotton, and I had to put out a hand to steady myself as I stood up.|そのせいか、頭の中がぼんやりとかすんでいる。
+133|Sig|Where am I...?|ここは……。
+134|Sig|...Is this the infirmary...?|医務室、か……。
+135|nov|How long had I been out?|どれぐらい意識を失っていたのだろう……？
+136|nov|My foot bumped into something, and I looked down to see the injection gun.|ふと足もとを見ると、薬のビンが装填された注射銃が転がっていた。
+137|nov|A glass vial labeled "Soporil" was still attached to it.|ビンのラベルには【マンドレイン】と記されている。
+138|nov|The anesthetic...|例の麻酔薬だ……。
+139|nov|After choking me, they'd made sure I wasn't getting up in the near future.|もしかしたら頸動脈を絞められて意識を失った上に、さらに加えてこの麻酔薬を投与されたのかもしれなかった。
+140|nov|That meant I could have been asleep for a long time...|だとすると……かなり長いこと眠っていたことになりそうだが……。
+141|Sig|Where _is_ everyone...?|ところで……みんなはどこに……？
+142|nov|I glanced around the room.|つぶやいて、あたりを見まわしてみたが……
+143|nov|It was empty, except for me.|誰も……いなかった。
+144|nov|It took me a moment to realize what was especially odd about that...|診療台の上にクォークの姿はなく……
+145|nov|Even Quark and Alice had disappeared.|ベッドに横たわっていたはずのアリスの体も消え失せていた。
+146|Sig|What the hell's going on...?|どういうことだ……？
+147|nov|That was when I noticed it.|そのときふと、俺はあることに気づいた。
+148|nov|Quark and Alice weren't the only things that had disappeared.|消え失せていたものは、クォークやアリスの姿だけではなかったのだ。
+149|nov|Two other things, two other very important things, were also gone.|もうひとつ、いや、ふたつ……なくなっていたものがあった。
+150|nov|My bracelet...and my _left hand_.|それは俺のバングルと――左手だった。
+151|nov|For a long moment I just stared, dumbstruck.|俺は我が目を疑った。
+152|nov|What I was seeing couldn't possibly be real.|自分の身になにが起こったのか、よくわからない。
+153|nov|But there it was, a smooth cross-section of my arm where a hand should have been.|ただ茫然と、露出した手首の断面を眺めることしかできなかった。
+154|nov|A thick, white liquid dripped slowly from the stump.|その断面からはポタポタと、白い液体がしたたり落ちている。
+155|Sig|Wha...what is this...|何なんだ、これは……。
+156|Sig|Oh God oh God oh God oh God...|何なんだ、何なんだ、何なんだ……。
+157|Sig|Yeeeeaaaaaaaarrrrggggghh!|わぁぁああぁぁぁあああぁぁぁあああぁぁぁあぁぁああぁぁぁ―――――――――――――！！！！
+158|nov|A scream clawed its way out of my body, taking my mind with it.|次の瞬間、俺の意識は引き千切られたようにぷつりと途絶えた。
+159|nov|Then after that...nothing.|後のことはもう……なにもわからなかった。

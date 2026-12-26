@@ -1,0 +1,58 @@
+0|Hum...?
+2|Direita, esquerda e meio...
+3|São três portas, mas parece que tão todas trancadas.
+4|O que será este aparelho...?
+5|Tem uma alavanca...
+6|Sigma, pode baixar?
+7|Pode deixar.
+9|A porta da direita...
+10|...abriu.
+11|Hum...
+12|Mas não dá pra entender...
+13|Por que só a da direita abriu...?
+14|Como é que se abrem as outras duas...?
+17|Ah, não vamos nos prender a detalhes.
+18|Enquanto houver um caminho, só nos resta seguir em frente.
+19|Vamos.
+20|Dizendo isso, a Alice entrou pela porta aberta.
+21|Eu e a Clover fomos logo atrás dela.
+22|Uau... Que incrível...
+23|Quem será que vai usar tanta calcinha assim?
+25|Ué, o que tá guardado nestas prateleiras não é tudo calcinha?
+26|Então...
+27|Calcinha?
+28|É, tava escrito na porta. "Panty" é calcinha em inglês, né?
+29|Clover... ali não está escrito "PANTY". É...
+30|"PANTRY".
+31|P... Pantry?
+32|Quer dizer "despensa", o lugar onde se guarda comida.
+33|Hã? A-Ah, era isso...?
+34|Ha, ha, hahahahaha...
+35|A Clover riu, com o rosto todo vermelho.
+36|Aliás, o que será aquilo ali...?
+37|Não é um tanque de água?
+38|Tem um montão de água guardada aí.
+39|E, nas prateleiras, em vez de calcinha, deve ter farinha...
+40|Farinha... Ou seja, comida em geral.
+41|Então este lugar...
+42|...foi feito pra pessoa ficar aqui por muito tempo.
+43|Acho que sim...
+44|Afinal, pra que é que construíram este lugar...?
+45|Talvez seja... um lugar pra isolar os infectados...
+46|O quê?
+47|Nós não contamos?
+48|Sobre o Radical-6...
+49|Então aquela história do vírus era verdade mesmo.
+50|Quer dizer que toda esta água e esta comida são pra manter os infectados presos por muito tempo?
+53|Tão de brincadeira!
+54|Eu não tô infectado com vírus nenhum!
+55|Eu é que não vou passar o resto da vida trancado num lugar destes!
+56|Eu também não!
+57|Mesmo que haja comida, é inadmissível não ter uma calcinha para trocar!
+58|O problema é esse...?
+59|Aliás, já deu, né? Será que dá pra esquecer essa história de calcinha...?
+60|Enfim, vamos examinar a sala.
+61|Vamos começar a busca!
+1|Não tem saída?
+8|Opa?
+24|...Hã?

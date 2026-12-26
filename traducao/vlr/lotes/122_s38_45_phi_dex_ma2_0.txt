@@ -1,0 +1,172 @@
+0|nov|Phi and I climbed up through the hatch and out onto the top of the AB Room.|俺とファイは屋根の上によじのぼった。
+1|nov|It took us only a moment to spot them.|あたりを見まわす。
+3|sem|(Akane!)|（――茜！）
+4|nov|Behind her was Dio.|さらにその背後にはディオの姿もあった。
+5|nov|He was moving quickly and quietly, a knife glinting in his right hand.|ディオは足音を忍ばせながら、ゆっくりとゆっくりと茜に向かって近づいていた。
+7|sem|(Shit—!)|（――まずい！）
+8|nov|There was no time to yell to her.|声をあげている間もなかった。
+9|nov|I scrambled down from the top of the AB Room—|俺はあわててＡＢルームの上から飛び降りた。
+10|nov|Phi wasn't following me.|だがファイがやって来ない。
+11|nov|When I looked back, she was still standing on the roof.|彼女は依然として屋根の上にとどまったままだった。
+12|Sig|Phi!|おいファイ！
+13|Sig|What the hell are you doing?!|なにをしてる！
+14|Sig|Get down here and—|早くこっちへ――
+15|nov|Before I could finish, she moved.|言い終わる前に、ファイの足は動き出していた。
+16|nov|She ran across the roof, launched herself into the air—|彼女は放たれた矢のごとく屋根の上を駆け抜けていき、そして――
+17|Sig|Wh-What the...|ファイ……おまえ……。
+18|Phi|He's fine.|大丈夫だ。
+19|Phi|Just unconscious.|気絶してるだけだよ。
+20|nov|I bent down and held my fingers in front of his mouth.|俺は身を屈めてディオのくちもとに手を添えた。
+21|nov|He was still breathing.|確かに……息はあった。
+22|Phi|I don't think he saw me.|おそらく、私の姿は見られていないはず……。
+23|Phi|He probably has no idea what happened to him.|なにが起こったのかもわかっていないだろう。
+24|Sig|Guy went down like a sack of potatoes.|哀れだな……。
+25|Phi|He had it coming.|自業自得だよ。
+26|nov|I heard footsteps come to a stop right in front of us.|と、そのとき……
+27|nov|I looked up.|足音が響いた。
+29|Aka|So you came.|やはり来ていただけましたね。
+30|Aka|I've been waiting for you.|お待ちしてましたよ、シグマさん、ファイさん。
+33|Aka|You're here to hear the rest, right?|話の続き、聞きに来たのでしょう？
+35|Sig|Just...wait a minute.|待ってくれ……。
+36|Sig|What the hell is your deal?!|おまえ、一体どういうつもりなんだ？
+37|Sig|How can you be so calm?!|どうしてそんなふうに冷静でいられる？
+38|Sig|If we hadn't shown up just now, you'd...you'd...|俺たちが来なかったら、今頃おまえは……。
+39|Aka|Have been stabbed in the heart by this young man and died, yes.|ええ、ディオに胸を刺されて死んでいたと思います。
+40|Aka|Although, that reminds me. I haven't thanked you yet.|そういえば、お礼がまだでしたね。
+41|Aka|Thank you very much.|ありがとうございます。
+42|Aka|I very much appreciate you saving me.|助けていただいて。
+43|Sig|Th-That...! What...?!|お、おまえなぁ――！
+44|Phi|Hold on.|どうして知ってる？
+45|Phi|How do you know about being stabbed by Dio?|ディオに刺し殺される歴史を……。
+46|Phi|Are you an esper too?|おまえも……能力者だからか？
+47|Aka|Yes.|はい。
+48|Aka|Indeed I am.|そうです。
+49|Aka|I am able to jump through time just like you.|私もあなたたちと同じように、時間を飛び越えることができます。
+50|Sig|Then what the hell were you thinking?!|だったらどうして――！
+51|Sig|If you knew he was going to stab you, why were you going to let him do it?!|なんでそのことを知っていながらノコノコとＡＢルームを出て来たりしたんだ！
+52|Aka|Because I had to.|それが――運命だからです。
+53|Sig|You what...?|運命……？
+54|Aka|Think back.|よく思い出してみてください。
+55|Aka|Why are you here?|あなたたちが今、ここにいるのはなぜですか？
+56|Aka|If I hadn't been killed by Dio, no one else would have been murdered.|私がディオに殺されなければ、別の歴史で他の方々が殺害されることもなく、
+57|Aka|Consequently, your own abilities would never have manifested.|結果的には、あなたたちの能力が発現することもなかったはずです。
+60|Aka|I did explain, didn't I?|言ったでしょう？
+61|Aka|The purpose of the AB Project was to send the two of you to the past. Or your minds, at least.|【ＡＢ計画】とは、あなたたち２人の意識を過去に飛ばすことが目的だと……。
+62|Aka|In order for that to happen, some death was necessary.|そのために【死】は必要不可欠だったのです。
+63|Aka|When a human brain is faced with danger, its processing speed increases.|人間は危機に瀕したとき、脳の情報処理速度が限界を超えて加速されることがあります。
+64|Aka|Information is processed more quickly, and time almost seems to slow—a few seconds can feel like an eternity.|要するに頭の回転が速くなり、わずか１秒のあいだに永遠とも思えるような時間の流れを経験するということです。
+65|Aka|Unfortunately, that in itself isn't enough to send oneself through time.|しかし、単にそれを速めるだけでは、時間を飛び越えることはできません。
+66|Aka|The amplitude of the consciousness is simply too small.|意識の振幅が小さ過ぎるからです。
+67|Aka|In order to increase the amplitude, we need to slow down the brain before the increase happens.|その幅を大きくするためには、事前に思考速度を遅らせておく必要がありました。
+68|Aka|It's a little like a slingshot.|ちょうどスリングショットと同じようなものです。
+69|Aka|You pull back on the rubber band and then let go.|ゴムをギリギリまで限界まで引きのばしてから手を放す。
+70|Aka|The potential energy you stored in the band is released and converted into kinetic energy.|すると、たまりにたまったポテンシャルは運動エネルギーへと変換され、
+71|Aka|That's what fires the bullet out of the slingshot.|弾を前方に向かって撃ち出すことになります。
+72|Aka|Now, while a slingshot can only fire in one direction, your mind isn't similarly limited.|ここで言う『前方』とは、未来のこととは限りません。
+73|Aka|When the bullet of your consciousness is fired from the slingshot of your brain, it travels past the three-dimensional world and into the four-dimensional one.|このたとえは、スリングショットの弾丸が、
+74|Aka|From that perspective, time is no longer fixed.|３次元的な空間から離脱し、４次元的な時空間へと飛び出していくことを意味しています。
+75|Aka|In other words, you can travel to the future; the past; whenever you like.|そうなれば、過去へとさかのぼることも可能です。
+76|Aka|Your consciousness has been released from the three-dimensional cage.|要は、弾丸が――意識が――３次元の呪縛から解き放たれるということです。
+77|Aka|In order for that to happen, I had to infect you with Radical-6.|そのために、あなた方にはラジカル６に感染していただきました。
+78|Sig|Whoa...what?|俺たちが……ラジカル６に……
+79|Phi|We're infected with Radical-6?|感染している……？
+80|Aka|Yes.|ええ。
+81|Aka|Don't you remember, Sigma?|シグマさん、覚えていませんか？
+82|Aka|Luna should have told you about it in another timeline.|ルナが別の歴史で言っていたこと。
+83|Lun|Are...are you sure?|本当に……いいのですか？
+84|Lun|Infecting all these people with such a horrible disease...|あんな危険なウイルスを感染させて……。
+85|Aka|Every single one of you has been infected.|あなた方は、ひとり残らずラジカル６に感染しています。
+86|Aka|Well, apart from Luna, of course.|ゴーレムであるルナを除いて、全員がです。
+89|Aka|Unfortunately, it was necessary.|理由は、今申し上げたとおりです。
+90|Aka|We needed to slow your minds in order to "store up" your potential energy.|まずはあなたたちの思考速度を遅らせ、ポテンシャルをためる必要がありました。
+91|Aka|Then we provided a dire situation that would accelerate your processing speed.|その状態で【死】に瀕するような危機を与えて、脳の情報処理速度を加速させたのです。
+92|Aka|The result is what you are now experiencing.|結果は、今あなたたちが経験しているとおりになります。
+93|Aka|Your consciousness now occupies four-dimensional spacetime.|あなたたちの意識は３次元空間から撃ち出され、４次元の時空間へ……。
+96|Aka|Even that, however, wasn't enough.|けれど、単に意識を飛ばすだけでは不十分でした。
+97|Aka|You had the ability to travel, but your memories could easily be lost during the trip.|記憶が保たれていない可能性があったからです。
+98|Aka|If the project was to succeed, you had to be able to retain everything you learned in each reality.|この計画を完全に成し遂げるためには、あなた方に、すべての歴史の出来事を覚えていてもらう必要がありました。
+99|Aka|That was the reason you were forced to jump so many times.|そこであなた方には、繰り返し何度も何度も時間を飛び越えてもらうことにしたのです。
+100|Aka|With each jump, your ability to remember improved.|そうすることによって、徐々に記憶は強化されていき、
+101|Aka|Eventually you would be able to retain everything.|やがてはすべての記憶を保持したまま、時間跳躍を行なうことができるようになります。
+104|Aka|That is why we made you play the AB Game.|ＡＢゲームを行なっていただいたのは、だからです。
+105|Aka|That was why you had to select different Chromatic Doors.|カラードドアを選択させたのも、そのためです。
+106|Aka|By forcing specific choices, we could cause you to make more jumps.|意図的に歴史を枝分かれさせることによって、あなたたちにより多くのジャンプを行なっていただこうと……。
+107|Sig|I get it...|なるほど……。
+108|Sig|I think I finally understand.|話はわかった。
+109|Sig|Well, okay, there are a lot of things I _don't_ understand, but all of what you've just told me makes sense.|いや、まだまだわからないことだらけだが、少なくとも今おまえが聞かせてくれたことだけは、だいたいな。
+110|Sig|You did...all of _this_ so that Phi and I could jump through four-dimensional space with our memories intact.|すべては、俺とファイの記憶を保ったまま、意識を４次元へと飛ばすために行なわれた。
+111|Sig|Right?|そういうことなんだな？
+112|Aka|Yes...|ええ……。
+113|Sig|But...why did you need us to do that?|だが……その最終的な目的はなんだ？
+114|Sig|People have died for this.|別の歴史でのこととはいえ、多くの人間が命を失った。
+115|Sig|I mean, let's count how many different ways people died... Murder, antimatter explosion, suicide...|殺されたり、爆弾で吹っ飛ばされたり、ラジカル６のせいで自殺したりしてな。
+116|Sig|I've died. So has Phi. So have _you_.|その犠牲者の中には、俺も、ファイも、茜――おまえ自身も含まれている。
+117|Sig|So why would you do all this?|なぜだ……？
+118|Sig|What does it matter that Phi and I jump through time?|どうしてこんなバカげたことを……。
+119|Aka|Haven't I told you?|言ったはずです。
+120|Aka|Death was unavoidable.|【死】は必要不可欠だったと……。
+121|Aka|You were all destined to die.|そうすることが運命だとも言いました。
+122|Aka|Sacrifices had to be made, for the sake of the project.|計画を遂行するには、避けては通れない道だったのです。
+123|Sig|I already know all that!|その話はもう聞いた！
+124|Sig|What I'm asking you is _why_!|俺が知りたいのは、計画の――究極の目的だ！
+125|Sig|What is so goddamn important that it's worth all this?!|みんなの命を犠牲にしてまで、成し遂げなければならないことって何なんだよ！
+126|Aka|Ah...|それは……。
+129|Aka|I'm sure you'll figure it out eventually.|それはいずれ……わかるでしょう。
+130|Phi|What...?|いずれ……？
+131|Phi|Just when is "eventually"?|いずれって、いつのことだ……？
+132|Aka|In a future not very far from now.|そう遠くない未来に……。
+133|Sig|Bullshit!|ダメだ！
+134|Sig|That's not good enough!|そんなものは認めないぞ！
+135|Sig|Why can't you tell us _now_?!|今すぐ言うんだ！
+137|nov|Instead of answering, Akane knelt down next to Dio and picked his knife up off the floor.|茜は答えずに、ディオのかたわらにしゃがみ込んだ。
+139|Aka|I'm going to keep this with me.|このナイフは、私が預かっておきます。
+140|Sig|Don't change the subject!|話をそらすな！
+141|Aka|But it's almost time...|しかし……そろそろ時間なので。
+142|Sig|What are you talking about?|なにを言ってる。
+143|Sig|We've got plenty of time!|時間ならまだたっぷりとあるだろうが！
+144|Aka|No.|いいえ。
+145|Aka|In a few moments, you'll return to the original timeline.|あなた方はまもなく、もとの未来へと戻ることになります。
+147|Aka|This is the way it has to be.|歴史的にそういうことになっているのです。
+148|Aka|Don't fight it.|あきらめてください。
+151|Aka|Lagomorph!|ラゴモルフ！
+152|Zero|Yes.|はい。
+153|Phi|Lagomorph...?|ラゴモルフ……？
+154|Aka|You call him Zero Jr. His official designation is "Lagomorph."|あなた方がゼロ兎と呼んでいる彼の、正式名称です。
+156|Aka|Lagomorph, this is an order:|ラゴモルフ、命令です。
+157|Aka|Unlock my bracelet.|私のバングルをはずしなさい。
+158|Zero|Compliance.|わかりました。
+159|Aka|Now everything is in place.|さあ、準備は整いました。
+160|Aka|I have put the bracelet onto Dio.|今、ディオの左手首にはバングルが嵌められています。
+161|Aka|All we have to do is place his body in the fifth AB Room—the second one from the right.|あとは彼の体を、第５ＡＢルーム――右から２番目の部屋に運び込めばいいだけです。
+162|Phi|That's the one Quark is in, right?|クォークが眠ってる部屋だな？
+163|Aka|Correct.|そうです。
+164|Aka|I will move him.|彼の搬送は、私が行なっておくことにしましょう。
+165|Aka|I will also put your bodies back into the third AB Room.|それから、あなたたち２人の肉体も、出て来た第３ＡＢルームに戻しておきます。
+166|Aka|Once that's done, I will reset its puzzle to an unsolved state.|室内の仕掛けもリセットし、すべてもと通りに……。
+167|Sig|Why do you need to do all that?|どうしてそんなことを……？
+168|Aka|To recreate the history that you remember.|これまで通りの歴史を再現するためですよ。
+169|Aka|Your consciousness is about to leave your body and return to the future.|先ほども申し上げたとおり、あなた方の意識はまもなく未来へと帰ります。
+170|Aka|Your body will be emptied, and your other consciousness will jump back in...|そうして空っぽになった肉体という器に、今度は別の意識が飛び込んで来ることに……。
+171|Aka|If your bodies aren't back in the third AB Room by then, it would be...bad.|そのときに、あなた方の体が第３ＡＢルームの中に存在しないと、大変困ったことになってしまいます。
+172|Phi|So you're saying some version of us is going to wake up in that room and repeat the same history again?|つまり、別の意識があの部屋で目覚めて、もう一度同じ歴史を繰り返すというわけか。
+173|Phi|Well, I guess this could actually be our second or third time...|いや、二度目なのか、三度目なのかはわからないが……。
+174|Aka|You are exactly correct.|そういうことです。
+177|Aka|Lastly, I'm going to leave this with you.|最後に、これをお渡ししておきましょう。
+178|nov|She paused, and pulled something out of her pocket.|茜はそう言って、懐からなにかを取り出した。
+179|nov|It was a small key attached to a string.|ひものついた【小さな鍵】だった。
+180|Aka|I'll tie it onto your ankle so that you won't lose it, all right, Sigma?|なくさないように、シグマさんの足首に結わいつけておきますね。
+181|Sig|What's it say on there...?|なんだよ、この鍵は……。
+182|Aka|"Tu fui, ego eris."|【Tu fui, ego eris.】
+183|Phi|It's Latin.|ラテン語だな。
+184|Phi|It means, "What you are, I was...|【私はかつてあなただった。
+185|Phi|What I am, you will be."|あなたはいずれ私になるだろう】……そういう意味の。
+187|Sig|What am I supposed to do with it?|それが、なんだっていうんだ？
+188|Aka|It will help you meet someone who's very important.|その場所に行けば、あなたの大切な人に会うことができます。
+189|Sig|What...?|大切な……人？
+190|Aka|Go.|さあ、行きなさい。
+191|Aka|Return to the future.|未来に戻るのです。
+192|Aka|You won't be alone.|私はあなたたちのすぐそばにいます。
+193|Aka|I will be at your side, watching over you.|すぐそばにいて……ずっとあなたたちのことを見守っています。
+194|Aka|Now hurry!|ですから……さあ、早く！
+195|Sig|Wait!|待てよ！
+196|Sig|I still—|俺はまだ――！

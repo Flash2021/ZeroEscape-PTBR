@@ -1,0 +1,128 @@
+0|淳平|My choice...is door [1].|俺の希望は……[１]の扉だ。
+1||Santa was unconvinced.|すると、すかさずサンタの突っ込みが入った。
+2|サンタ|Hey, wait a minute there. ^You cheatin'?|おい、ちょっと待てよ。^おまえなんかイカサマしてねえか？　
+3|淳平|Cheating...?|イカサマ……？　
+4|サンタ|I'm asking if you changed your number after you heard what doors we wanted.|俺たちの希望を聞いてから、扉の番号を変えたんじゃねえかって言ってんだ。
+5|淳平|How could I do that? I wrote it down on the paper earlier.|そんなことできるわけないだろ？　この紙に書いてあるんだから。
+6|サンタ|Lemme see that.|見せてみろよ。
+7|淳平|Sure. Here.|構わないぜ。ほらよ。
+8||Junpei shrugged and handed it to him.|淳平は紙切れを手渡した。
+9||Santa examined it furiously. ^The others peered at it as well.|サンタがそれを確かめる。^他の者たちものぞき込んだ。
+10||As they did, Junpei quickly slipped the piece of paper he'd been hiding into his pocket.|その隙に、淳平は両手に隠し持っていた紙切れを、ポケットの中でこっそりと握り潰した。
+11||Although he'd never know it now, Santa had been justified in his suspicions. Junpei ⑳f2.had⑳f0. switched papers.|そう……すり替えたのだ。
+12|淳平|I had 3 pieces of paper ready...|あらかじめ用意しておいた３枚の紙……
+13||For doors [1], [2], and [6].|『１の扉』『２の扉』『６の扉』と書いた紙だ。
+14|淳平|And I put the one with "Door 6" on it into the pot.|そのうちの１枚は箱の中に入れ、残りは右手、左手それぞれに隠し持つ。
+15||He put a small mark on it, so that he would know which one was his.|このとき、自分のものだとわかるように印を付けておくことも忘れなかった。
+16|淳平|I just needed to made sure I drew last...|最後に自分の紙が残るように気をつけながら開票を進めていけば……
+17|淳平|After I saw everyone else's result, I just chose whatever door I wanted.|あとは皆の投票の結果を見て、選びたい扉の紙とすり替えるだけだ。
+18|淳平|If the number I'd already put in matched, then I didn't have to switch the paper out--|選びたい扉が箱に入れておいた番号のものなら、すり替える必要すらない――
+19|淳平|Well? What does it say?|どうだ？　なんて書いてある？　
+20||He fought the urge to smirk.|淳平は笑みを殺してひょうひょうとたずねた。
+21|サンタ|Hmph... You got lucky.|ふんっ……上手いことやったな。
+22||Santa snorted, and tossed the paper aside, frustrated.|サンタは鼻を鳴らして、紙切れを投げ捨てた。
+23|一宮|Very well. We've decided who will go through door [1].|さて、とりあえずこれで[１]の扉に入るメンバーは決まったことになるな。
+24|一宮|It will be Clover, Junpei, and myself.|私と、四葉と、淳平くんだ。
+25||1 + 4 + 5 = 10 → 1 + 0 = 1|１＋４＋５＝１０　→　１＋０＝１
+26|一宮|Our only problem is the 2 remaining teams...|問題は残りの２チームだが……。
+27|サンタ|June and I want door [6].|俺と紫は[６]の扉を選んだ。
+28|セブン|Lotus and I want door [2].|俺と八代は[２]の扉だ。
+29|紫|That's not good...|困りましたね……。
+30|紫|We can't open either of those doors with only 2 people...|どちらのチームも、２人だけじゃナンバリングドアは開けないですし……。
+31|サンタ|...|…………。
+32|セブン|...|…………。
+33|紫|...|…………。
+34|八代|Fine.|仕方ないわね……。
+35|八代|Seven, we'll go through door [6].|セブン、私たちが[６]の扉に乗り換えましょう。
+36||3 + 6 + 7 + 8 = 24 → 2 + 4 = 6|３＋６＋７＋８＝２４　→　２＋４＝６
+37|セブン|Sure thing.|ああ、俺は別にかまわないぜ。
+38|セブン|I didn't really wanna go through door [2] anyway.|なにも[２]の扉にこだわりがあったわけじゃねえしな。
+39|セブン|Besides, if we've got a younger girl with us, it'll lower the average age.|それに、若い女がチームに加わりゃあ、ババアの濃度も薄まるってもんだ。
+40|セブン|Right, June?|なあ、紫？　
+41|紫|Eh...Well... I... Um...|え……いや……私は……その……。
+42||June was at a loss for words.|しどろもどろになる紫。
+43||Lotus was not.|その背後にぬぼーっとたたずんで、八代はつぶやいた。
+44|八代|That pig... ⑳w60. You just wait and see...|あの黒豚め……。今に見てなさい……。
+45||Her eyes were the eyes of a woman prepared to kill. A shiver ran down Junpei's spine.|殺気のこもったまなざしに、淳平はぞくりとした。
+46|八代|Calling me old...|そもそもババアって……
+47|八代|This is why men are such a pain in the ass...|これだからデリカシーがない男は……
+48|八代|They're about as subtle as a brick.|絶対に許さないんだから……
+49|サンタ|And they're at it again...|うへぇ、まだ言ってやがる……。
+50||Even after they separated at the staircase, Lotus was still muttering angrily to herself.|その後、大階段で別れる段階になっても、八代はぶつぶつと呪詛の言葉をもらし続けていた。
+51|淳平|I'll see you later, June.|じゃあな、紫。
+52|紫|Jumpy...|淳平くん……。
+53||Circumstances dictated that Junpei and June would have to part ways again, but this time it didn't sting quite so much.|紫ともそこで別れることになったのだが、大病室のときとは違って、さほど未練がましい想いは抱かなかった。
+54|淳平|Don't make that face. It'll be like what Seven said.|そんな顔するなって。ほら、セブンも言ってただろ？　
+55|セブン|We aren't gonna be split up permanently 'til we find door [9].|[９]の扉を見つけるまで、俺たちが離れ離れになることはないんだ。
+56|セブン|We might get separated for a little while, but we'll see each other again.|一時的に分離したとしても、必ずどこかで合流するようになってる。
+57|セブン|Otherwise, we can't open door [9].|そうしないと、誰も[９]の扉を開けなくなっちまうからな。
+58|セブン|That's how the Nonary Game works.|そういうふうにできてんだよ、このノナリーゲームってやつは。
+59||Seven's words took a weight off of Junpei's shoulders and felt much better.|その言葉のおかげで、ずいぶんと心が楽になった。
+60|淳平|It'll be fine. I'll see you soon.|だから、大丈夫だ。またあとでな。
+61|紫|...All right. See you later.|……はい。必ず、またあとで。
+62||Lingering uneasy remained, but they went their separate directions without much trouble.|多少のぎこちなさは残るものの、淳平と紫は笑顔で別れることができた。
+63||...|……………………。
+64||...|…………。
+65||Junpei, Ace, and Clover headed toward A Deck...|かくして、淳平、一宮、四葉の３人は大階段エリアのＡデッキへ……。
+66|淳平|Here's A Deck. It was the door on the left, right?|ついたぞ、Ａデッキだ。左手の扉だったよな？　
+67|四葉|...|…………。
+68|一宮|That should be it, yes.|たしかそのはずだ。
+69|淳平|Then here we go.|それじゃ、開けるぞ。
+70||It opened, and they walked through.|すると……。
+71|淳平|It's just as Santa and Lotus said.|サンタと八代が言ってたとおりだな。
+72||At the end of the hallway sat a door with a large, red [1] upon it.|通路の彼方――突き当たりのところに[１]と記された扉があった。
+73|淳平|A numbered door.|ナンバリングドアだ。
+74||To the left of it, bolted to the wall, was the RED.|左側の壁にはＲＥ"も取り付けられている。
+75|一宮|There's the RED. I'll go first.|ＲＥ"もあるな。では、私から先に行かせてもらおう。
+76||Ace went first, and waved his wrist over the scanner panel.|まずは一宮が、そのスキャナーパネルに手の平をのせた。
+77|一宮|Now the two of you if you would.|さあ、ふたりとも。
+78||Junpei was next.|続けて淳平が認証を行なう。
+79|四葉|...|…………。
+80||Finally, listlessly, Clover lifted her arm.|最後に四葉が、力なく左腕を持ち上げた。
+81||She leaned toward the scanner panel.|そのまま、寄りかかるようにスキャナーパネルをたたいた。
+82||The 3rd asterisk clicked to life, shining brightly.|３つめのアスタリスクが鮮やかに灯った。
+83||Ace took hold of the lever.|それを見て、一宮がレバーをつかんだ。
+84|一宮|Now...|さて……
+85||He took a deep breath, and turned to Junpei and Clover.|大きく深呼吸を繰り返してから、彼は言った。
+86|一宮|Are you ready? Shall I pull it?|準備はいいか……？　行くぞ……？　
+87|淳平|Yeah, any time.|ああ、いつでもＯＫだ。
+88|四葉|...|…………。
+89||Clover said nothing.|四葉に返事はなかった。
+90||She nodded, little more than a lethargic twitch of the head.|ただ首だけを小さく下ろして、肯定の意思だけをほのかに示した。
+91|一宮|Very well then. Let's go.|よし、それじゃあ行こう。
+92|一宮|3... ⑳w30.2... ⑳w30.1!⑳w30.⑳n|３……⑳w60.２……⑳w63.１……！　⑳w70.⑳n
+93|淳平|And it's open! Move it!|開いた！　急げ！！　
+94||They stumbled into the room.|淳平たち３人はもつれあうように部屋の中へと飛び込んでいった。
+95|淳平|Where... Where is it...!|どこだ、どこにある……！　
+96||Frantically, Junpei scanned the room.|室内を見まわす。
+97||His eyes stopped on the device that would determine whether they lived or died.|死の名を冠したその装置は、たちまちにして淳平の目に止まった。
+98|淳平|There it is! Over there!|あった！　"ＥＡ"はあそこだ！　
+99||Next to the door they'd come through was the DEAD.|"ＥＡ"は入ってきた扉のすぐわきに設置されていた。
+100||As one, they ran to it.|３人――ひと塊となってそこに群がる。
+101||They put their hands over it as if they were fighting for it.|奪い合うように手の平を重ねて、次々と認証を行なっていった。
+102|淳平|...|…………。
+103|一宮|...|…………。
+104|四葉|...|…………。
+105|淳平|It stopped...|止まった……。
+106|一宮|Yes... It did...|ああ……止まったな……。
+107||Junpei could feel his heart pounding against the inside of his ribs.|それでも心臓はなおも踊るように脈打っていた。
+108||Ace and Clover were breathing hard and fast.|今にも喉から飛び出してしまいそうだった。
+109|一宮|Phew... I don't believe I'll ever get used to that.|ふぅ……。いつまで経っても慣れないな、この感覚は。
+110|淳平|I'm not sure it's something I'd want to get used to.|俺は慣れたくなんてないな。
+111|淳平|We should finish this game before imminent death becomes a normal thing.|こんなバカげたゲーム、慣れる前にとっとと脱け出してしまいたいよ。
+112|一宮|Haha... I agree.|ふっ……。たしかに、そのとおりだな。
+113|淳平|Now then...|さて、と……。
+114||Junpei looked around again, this time more slowly.|淳平はあらためて室内を見まわしてみた。
+115|淳平|There's another door.|ドアがあるな。入ってきたのとは別の。
+116|淳平|Let's try opening it...|開けてみるか……。
+117||He took hold of the knob and easily, gently, pulled it open.|ノブをつかんで軽く引き寄せてみると、それはあっさりと開いた。
+118|淳平|So... This is the wheelhouse...?|操舵室……か……。
+119||He closed the door again, and turned to Ace and Clover.|それを確かめてからドアを閉め、淳平はふたりのほうへと向きなおった。
+120||He fixed each in turn with a meaningful stare, then spoke.|そして告げる。^力強く。
+121|淳平|Ace, you investigate the wheelhouse next door!|一宮、あんたは隣の操舵室を調べてくれ！　
+122|一宮|V-Very well...|あ、ああ……わかった。
+123|淳平|Clover, you're in charge of this room!|四葉、おまえの担当はこの部屋だ！　
+124|四葉|...|………………。
+125|淳平|Say something!|返事！　
+126|四葉|O-Okay... I will...|う、うん……わかったよ……。
+127|淳平|All right then! Let's get started!|よし、それじゃあ始めよう！　探索開始だ！　

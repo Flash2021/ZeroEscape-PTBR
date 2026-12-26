@@ -1,0 +1,92 @@
+3|nov|Then suddenly the world shifted.|と、次の瞬間――。
+4|nov|For just an instant, I was somewhere else entirely.|頭の中にひとつの光景がよみがえってきた。
+5|nov|My mind reeled and then, just as I'd begun to adjust...|なんの前ぶれもなく……唐突に……。
+6|nov|It was gone.|それは一陣の風のごとく脳裏を駆け抜けていき……
+7|nov|As if nothing had happened.|そしてまもなく何事もなかったかのように消えていった。
+8|Sig|Wha...what was that...?|な……なんだったんだ……。
+10|nov|It was the same sensation I'd felt when I saw the vision of the bombs exploding...|例の爆弾が炸裂する光景――あのビジョンを見たときと同じだ……。
+11|nov|Had it been a premonition?|とすると……予知？
+15|Sig|This is bad!|まずい！
+16|Sig|I need to find Alice, now!|とにかく一刻も早くアリスを見つけ出さないと！
+17|Sig|But...where could she be?|だが……どこに行けばいい……？
+18|Sig|Damnit Alice, where are you...!|アリスは一体どこにいるんだ……？
+20|Sig|The floor B warehouse!|そうだ！
+21|Sig|Of course!|あそこに行ってみよう！
+22|nov|I set off at a dead run.|俺は声をあげると同時に駆け出した。
+23|Sig|Shit...|くそっ……。
+24|Sig|Empty.|誰もいないな……。
+25|Sig|She's not here...|ここじゃなかったのか……。
+27|Sig|If what I just saw _was_ a vision of the future...|もしもさっきのビジョンが予知だったとしたら……。
+30|Sig|I've gotta hurry!|とにかく急ごう！
+31|Sig|Hmmm...|【資料室】……。
+33|Sig|Might as well try the archives!|【資料室】に行ってみよう！
+35|sem|(Well, this is the archives...)|（ここは【資料室】……）
+36|sem|(Hasn't been that long since I was here.)|（さっき俺たちが探索した場所……）
+46|Sig|Hmmm...|【ビオトープ】……。
+48|Sig|Might as well try the garden!|【ビオトープ】に行ってみよう！
+50|sem|(Phi, Quark, and K searched this place...)|（ここは【ビオトープ】……）
+61|Sig|Hmmm...|【食料庫】……。
+63|Sig|Might as well try the pantry!|【食料庫】に行ってみよう！
+65|sem|(Alice, Tenmyouji, and Dio searched this room...)|（ここは【食料庫】……）
+76|Sig|What about the crew quarters...|【キャビン】……？
+77|Sig|Yeah...|そうだ……。
+78|Sig|Yeah!|そうだよ！
+79|Sig|That has to be it!|間違いない！
+82|nov|No point in complaining.|ぼやいていても仕方がない。
+83|nov|I just needed to look somewhere else.|別の場所に行ってみよう。
+84|nov|I turned and headed toward the exit.|俺はくるりときびすを返し、部屋の出口へと向かった。
+85|Sig|So this is the pantry, huh...|ここが……【食料庫】か……。
+86|Sig|Alice, Tenmyouji, and Dio searched this room.|アリス、天明寺、ディオの３人が探索した場所だ。
+87|Sig|Damn...|チッ……。
+88|Sig|Nothing here either!|ここもハズレかよ！
+90|Sig|If she loses it like Quark did, and nobody's around to stop her...|さっきの……クォークのように……。
+91|Sig|Shit, I need to hurry!|とにかく急ごう！
+92|nov|I decided to try the garden, where Phi, Quark, and K had gone after passing through their door.|俺は次に、ファイ、クォーク、Ｋが訪れた場所――【ビオトープ】へと行ってみることにした。
+93|nov|The first thing I noticed when I stepped inside was the smell.|一歩踏み込むなり、ムッとむせ返るような臭気が鼻腔の奥をつらぬいた。
+94|nov|Plant life was everywhere, and the air was filled with the fresh scent of it growing, underlaid with the sweet, dry tones of dead leaves underfoot.|腐葉土と肥料と葉緑素の放つ独特の香り……。
+95|nov|While the air outside had been dry and harsh, in here it was warm and wet, like a forest after a spring rain.|湿度も高く、じとじとと肌にまとわりつくようで、生ぬるい空気は何万年も前からそこに堆積していたかのようによどんでいた。
+96|Sig|Just like K said.|確かに……Ｋの言ったとおりだ。
+97|Sig|Plants and stuff everywhere...|あたり一面植物だらけじゃないか……。
+98|Sig|Damn.|くそっ……。
+99|Sig|She's not here either.|ここにもいない。
+100|Sig|This is bad.|まいったな……。
+101|nov|We'd been searching for Alice for a while, and I'd found nothing.|すでにアリスの捜索を始めてから、だいぶ時間が経っている。
+102|nov|I hoped that nothing had happened to her, but...|何事もなければいいのだが……。
+105|nov|I searched every corner of floor B.|その後……。
+106|nov|She was nowhere to be seen.|俺はＢ階をくまなく探してみた。
+110|Sig|This is pointless.|仕方がない……。
+111|Sig|I should just get back to floor A.|Ａ階に戻ってみよう。
+112|Sig|Maybe someone else has found her.|もしかしたら誰かが見つけてるかもしれないし……。
+113|Sig|Doesn't look like anybody's here...|キャビンの通路……。
+115|Sig|I should have a look in the rooms.|部屋のほうに行ってみるか……。
+117|nov|The first thing I saw when I stepped through the door was the blossom of red on her chest.|扉を開くと目に飛び込んできたのは、胸を真っ赤に染めたアリスの姿だった。
+118|nov|It was almost like getting punched.|頭の中が凍りつく。
+120|Sig|Oh God... It's all the same...|同じだ……。
+121|Sig|This is it...this is what I saw...|さっき頭の中によみがえってきた……あの光景と……。
+122|nov|I walked up to her slowly, and pressed two fingers against her neck.|俺は激しくうろたえながら、アリスのもとに向かってゆっくりと近づいていった。
+130|Sig|This can't...|嘘だろ……。
+131|Sig|What happened...?|これは一体……どういうことなんだ……。
+132|nov|I was terrified.|戦慄を覚えずにはいられなかった。
+133|nov|Not only was I looking down at the corpse of a friend, it was a corpse I had seen before.|それはアリスの死体を目の当たりにしたせいでもあったが、同時に、自分の身に降りかかった奇妙な現象が理解の範疇を超えていたせいでもあった。
+134|nov|The icy fingers of fear walked themselves down my spine.|得体の知れぬ不気味な気配が、ひたひたと胸の隙間に忍び込んでくる。
+139|nov|My legs began to wobble, and I put a hand against the wall to steady myself as my heart thundered in my chest.|よたよたとぎこちない足取りで前に進みながら、俺は胸に手を添えてゆっくりと呼吸を整えた。
+141|sem|(This looks pretty bad, but you don't actually _know_ anything yet...)|（まだ……そうと決まったわけじゃないだろう？）
+152|Sig|No...|嘘だ……。
+155|nov|Embedded in her chest was a scalpel.|彼女の胸にはメスが突き刺さっていた。
+156|nov|I was no doctor, but judging by the angle it looked like it had pierced her heart.|位置から考えて、心臓をひと突きされたものと思われる。
+157|nov|Had someone stabbed her...?|『された』……？
+158|nov|No...|いや、違うのか……。
+159|nov|What if she...|もしかしたら……アリスは自分で……。
+160|Ali|We're all going to die...|どうせ……みんな死ぬのよ……。
+164|Sig|No...|そんな……。
+165|Sig|_No_...|そんな…………。
+166|nov|Something in my brain snapped.|瞬間――俺の中でなにかが弾け飛んだ。
+167|Sig|Yeeeeaaaaaaaarrrrggggghh!|うぉぉぉおおぉぉぉぉおぉおおぉぉおぉぉおおぉぉおおぉぉ―――――――――――――っ！！！！
+168|nov|A scream clawed its way out of my body, taking my mind with it.|俺は理性を失って張り裂けんばかりの咆哮をあげた。
+169|nov|The last thing I felt was my body slumping to the floor as the world went dark.|直後――
+171|nov|When I came to, I was floating in a field of nothingness.|気がつくと俺は、なにもない虚空の中を漂っていた。
+174||Floor B Warehouse|Ｂ階の倉庫
+175||Archives|資料室
+176||B. Garden|ビオトープ
+177||Pantry|食料庫
+178||Crew Quarters|キャビン

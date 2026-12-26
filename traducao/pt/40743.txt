@@ -1,0 +1,462 @@
+0|Bom... Antes de começar, eu tenho um pedido a fazer.
+1|Junpei parou diante da porta [3], virou-se devagar e disse:
+2|Ace, Seven e Lotus... Podem pôr a palma da mão naquele RED?
+3|...Hm?
+4|...Hã?
+5|...Hã? Por quê?
+6|Se é para entrar nos chuveiros, dá para ir pela "porta sem número"--
+7|Não é isso. A gente não vai entrar.
+8|Por isso, assim que fizerem a autenticação, se afastem da porta.
+9|Pra quê...?
+10|Só façam o que eu estou pedindo, sem perguntar.
+11|Vocês não querem saber quem matou o Snake e a Clover?
+12|Diante do tom misterioso de Junpei, Seven concordou, meio a contragosto.
+13|Tsc... Já entendi.
+14|E você, Ace? E a Lotus...?
+15|Está bem.
+16|Certo.
+17|A autenticação foi rápida.
+18|Depois disso, seguindo a instrução de Junpei, os três se afastaram devagar da porta [3].
+19|Agora, na tela do RED, havia três asteriscos acesos.
+20|Se...
+21|...se este aparelho não reage à palma da mão...
+22|...e sim à aproximação da pulseira...
+23|...então nem é preciso encostar a mão...
+24|Para acender o quarto asterisco, Junpei passou a pulseira na frente do painel do scanner.
+25|Ele não ⑳f1.pôs a palma da mão⑳f0.. Só ⑳f1.aproximou a pulseira⑳f0..
+27|O quarto asterisco apareceu na tela.
+28|Eu sabia...
+29|Para a autenticação no RED, não era preciso encostar a mão. ^Bastava aproximar a pulseira.
+30|Depois de confirmar isso, Junpei baixou a alavanca.
+31|A porta [3] se abriu, como uma boca enorme.
+32|E, 9 segundos depois...
+33|...ela se fechou, com um rugido.
+34|Junpei foi até os outros, que tinham se afastado.
+35|Santa e June também estavam lá.
+36|...
+37|...?
+38|Talvez por não terem tido chance de falar, os dois continuavam calados.
+39|Olhavam para Junpei com cara de quem não entendia nada.
+40|Os outros três também.
+41|O que foi que ele quis fazer?
+42|Sei lá...
+43|Confusos, não paravam de inclinar a cabeça.
+45|Obrigado. Agradeço a colaboração.
+46|As cabeças se inclinaram ainda mais.
+47|Sem se importar, ele prosseguiu.
+48|A propósito, Ace... Eu queria te perguntar uma coisa... Posso?
+49|O que é?
+50|Você sabe... quem eu sou?
+51|O q-- Que pergunta é essa, de repente--
+52|Só responde. Quem sou eu?
+53|Ora, é óbvio... Você é o Junpei-kun.
+54|Que pena. Errou. ⑳N
+55|Eu sou... o Santa.
+56|O qu-- ⑳f2.O quê?!⑳f0.
+57|Ace gritou, transtornado.
+58|Os outros também estavam perplexos.
+59|...?!
+60|O mais abalado era Santa, que teve o nome citado...
+61|Mas, se alguém se metesse agora, tudo iria por água abaixo.
+62|Sem perder tempo, Junpei continuou:
+63|Esta roupa que eu estou usando, eu peguei emprestada do Junpei.
+64|E a que o Junpei está usando é a minha... Ou seja, a gente trocou de roupa.
+65|Que absurdo! Isso é impossível!
+66|Então eu não sou o Santa...?
+67|É claro que não!
+68|Por quê? Por que você acha que eu não sou o Santa?
+69|Se você fosse o Santa, nós quatro não teríamos conseguido abrir a porta [3]!
+70|1 + 7 + 8 + 3 = 19!
+71|1 mais 9 dá 10! A raiz digital seria (1)!
+72|E, no entanto, a porta [3] se abriu com a nossa autenticação!
+73|E por quê?! Porque o número da sua pulseira não é (3), e sim--
+74|(5)... É isso?
+75|...!
+76|...
+77|Só então, no meio daquela enxurrada de palavras, Ace pareceu perceber o seu erro.
+78|Rangendo os dentes, encarou Junpei.
+79|Isso mesmo. O número da minha pulseira é (5).
+80|E Junpei ergueu o pulso esquerdo para que todos vissem.
+82|Foi mal, Ace... Eu joguei um verde.
+83|Nem preciso dizer que eu não sou o Santa. Eu sou o Junpei.
+84|É óbvio. Um fato tão óbvio que chega a ser ridículo...
+85|Só que, pelo jeito, esse fato ⑳f1.tão óbvio⑳f0. você não conseguiu enxergar.
+86|...
+87|Eu te perguntei, não foi?
+88|"Por que você acha que eu não sou o Santa?"
+89|E você respondeu:
+90|"Se você fosse o Santa, a porta [3] não teria aberto"...
+91|Normalmente, ninguém diria isso.
+92|Ninguém usaria o número da pulseira como a primeira prova de que eu não sou o Santa.
+93|O normal... seria responder outra coisa.
+94|Uma única frase... ^"O rosto é diferente"...
+95|...
+96|Ace... Você tem prosopagnosia. Não tem?
+97|...perguntou Junpei, em voz baixa.
+98|Prosopagnosia?
+99|Os outros começaram a cochichar.
+100|O que é isso?
+101|Sei lá...
+102|A prosopagnosia é...
+103|Lotus, que sabia o que era, começou a explicar a eles em voz baixa.
+104|Ace olhou de relance para eles e deu um suspiro profundo.
+105|Haa... Está bem... Eu admito.
+106|De fato, eu tenho prosopagnosia. Não consigo distinguir o rosto das pessoas.
+107|Mas... o que é que isso tem de mais?
+108|Você se diverte rindo da deficiência dos outros?
+109|Não me entenda mal.
+110|Eu não tenho a menor intenção de rir. Na verdade, até lamento por você.
+111|Só que, se a minha dedução estiver certa...
+112|...é bem provável que o assassino do Snake tenha prosopagnosia.
+113|O rosto de Ace se fechou. ^Ele estreitou os olhos e perguntou:
+114|O que você quer dizer...?
+115|Junpei deslizou os dedos pelo cano de ferro de uma das camas e respondeu:
+116|Vou ser direto.
+117|Ace... eu acho que o assassino é você.
+118|Todos os outros se voltaram para Junpei de uma só vez.
+119|Ele sentia os olhares cravados nele.
+120|A sala ficou em completo silêncio... ^Dava para ouvir com clareza todos prendendo a respiração.
+121|Hmph, que ridículo. Com base em quê você...
+122|Eu tenho 3 motivos.
+123|O primeiro... aconteceu algumas horas atrás.
+124|Na frente das três portas desta enfermaria, a gente discutiu sobre o que fazer.
+125|Os sete que estavam aqui nunca poderiam seguir em frente juntos.
+126|Foi aí que a Lotus disse que a gente devia escolher uma pessoa para sacrificar...
+127|...
+128|Lotus desviou os olhos, constrangida.
+129|Junpei a olhou de relance e prosseguiu:
+130|Nessa hora, Ace, você disse: "Eu fico aqui"...
+131|Por que você disse isso...? É simples.
+132|Você não queria que a gente visse o corpo que estava nos chuveiros.
+133|...
+134|Se você ficasse aqui sozinho...
+135|...os outros seis só poderiam entrar pela porta [7] ou pela [8].
+136|Pela porta [3], a dos chuveiros, seria impossível passar todo mundo.
+137|E disso, Ace, você sabia.
+138|Foi por isso que você se ofereceu pra ficar.
+139|Ora, ora, pare com isso...
+140|Eu até entendo que você tenha inveja do meu ato de bravura, mas...
+141|...isso não é motivo para manchar a minha boa ação.
+142|Eu só quis salvar a vida de vocês, num espírito de autossacrifício.
+143|Espírito de autossacrifício... sei...
+144|Junpei cutucou a orelha com a ponta do dedo mindinho.
+145|Você não sabia...
+146|...que, fosse qual fosse a porta, todos acabariam voltando a esta enfermaria?
+147|O q-- O que você está dizendo...?! É claro que eu não sabia!
+148|Será mesmo...?
+149|É claro que sim...!
+150|Ace cerrou os punhos e insistiu com veemência.
+151|Hah...
+152|Junpei tirou o dedo da orelha e soprou de leve a ponta dele.
+153|Bom, deixa pra lá.
+154|Ainda tenho mais 2 motivos pra achar que o assassino é você.
+155|O segundo, como eu já disse, é a sua prosopagnosia.
+156|"Quem não distingue rostos só pode ser má pessoa"... É isso?
+157|Isso se chama preconceito, Junpei-kun.
+158|Não. Eu não desconfio de ninguém por um motivo idiota desses.
+159|Então por quê...?
+160|Antes de explicar, preciso contar uma coisa importante.
+161|O corpo que está lá nos chuveiros...
+162|Aquele... não é o Snake.
+163|O qu-- ⑳f2.O quê?!⑳f0.
+164|O rosto de Ace foi ficando cada vez mais pálido.
+165|Os outros também estavam abalados. ^Dava para sentir a agitação no ar.
+166|A Clover me contou. O braço esquerdo do Snake é artificial.
+167|Só que o corpo dos chuveiros... vamos chamar ele de [Sr. X]...
+168|O braço esquerdo do Sr. X era, sem dúvida, de carne e osso.
+169|Portanto, o Sr. X não é o Snake.
+170|Não... Não pode ser...
+171|Como se delirasse, Ace balançava a cabeça sem parar.
+172|Junpei não deu a menor importância e continuou.
+173|Agora, vamos supor que o assassino não tivesse prosopagnosia.
+174|Nesse caso, ele logo teria percebido que ⑳f1.o Sr. X não era o Snake⑳f0..
+175|A roupa era a mesma, mas o rosto era diferente. Dava pra saber na hora.
+176|Só que, por alguma razão, o assassino o matou.
+177|Por quê...? Pra quê...?
+178|Pra que matar, assim do nada, um desconhecido que tinha acabado de aparecer?
+179|...
+180|Agora, se o assassino ⑳f2.tem⑳f0. prosopagnosia, faz sentido.
+181|Ele confundiu o Sr. X com o Snake e o matou.
+182|Espere. Espere aí.
+183|Digamos, só para argumentar, que eu tenha confundido esse Sr. X com o Snake.
+184|Mesmo que isso fosse verdade, eu não teria um motivo.
+185|Por que eu teria que matar o Snake...?
+186|São 2 os motivos.
+187|O primeiro é que o Snake conhecia o seu passado.
+188|Se ele contasse pra todo mundo, ia ser ruim pra você. Ia dar muita dor de cabeça.
+189|Então, pra calar a boca dele, você resolveu acabar com ele.
+190|...
+191|O segundo...
+192|O Snake provavelmente guardava rancor de você...
+193|E você, é claro, sabia disso.
+194|Pra você, ele não era nada além de uma ameaça.
+195|Você nunca sabia quando ele podia te atacar...
+196|Pensando nisso, você não tinha sossego. Vivia com medo.
+197|Então, pra se livrar logo dessa ameaça, você--
+198|Ei, espera um pouco...
+199|Santa interrompeu de repente.
+200|O passado do Ace... O que foi que aconteceu, afinal?
+201|Por que o Snake teria rancor dele...?
+202|Por causa disto.
+203|E Junpei entregou a Santa um pedaço de papel.
+204|O que é este papel?
+205|Franzindo a testa, Santa foi lendo o texto em voz alta.
+206|"O Jogo Nonário já foi realizado uma vez, há 9 anos."
+207|"O portador da pulseira número (2) também participou daquele jogo."
+208|"Ele foi planejado por... Hongou Gentarou, CEO da Farmacêutica Cradle"...
+209|O que... é isto...?
+210|Santa ergueu o rosto devagar e perguntou.
+211|Junpei respondeu:
+212|É um recado do Zero. Estava dentro do cofre da cabine de primeira classe.
+213|E então, de repente...
+214|Já chega!⑳n⑳w30.
+215|Ace levantou a voz. ^Com o rosto vermelho, estava furioso.
+216|É óbvio que isso é uma invenção!
+217|Alguém está tentando me incriminar!
+218|"Me"... Você acabou de dizer "me incriminar", não foi?
+219|...perguntou Junpei, estreitando os olhos.
+220|...!
+221|Ace prendeu a respiração, e o seu olhar vagou pela sala.
+222|Com o que acabou de dizer...
+223|...você admitiu que é [Hongou], o CEO da Farmacêutica Cradle.
+224|Não é verdade?
+225|Foi como um papel de tornassol.
+226|Num instante, o rosto de Ace foi do vermelho ao azul.
+227|Sim, está bem, eu admito...
+228|De fato, eu sou o CEO da Farmacêutica Cradle... Hongou Gentarou.
+229|Mas... o que é que isso tem de mais?
+230|Eu não sei nada sobre esse tal Jogo Nonário de 9 anos atrás.
+231|Tudo o que está escrito nesse papel é mentira.
+232|Alguém escreveu isso para me fazer cair numa armadilha...
+233|Aliás, para começar... Para começar...
+234|Talvez para impedir uma réplica, ou para desviar do assunto, Ace emendou uma frase na outra.
+235|Junpei-kun, você vem insistindo que eu fiz tudo sozinho.
+236|Pois eu gostaria que você pensasse bem.
+237|Como é que eu, sozinho, poderia ter matado o Snake...?
+238|Não é o Snake. É o Sr. X.
+239|Tanto faz qual dos dois!
+240|O fato é que o assassino o jogou pela porta [3], não foi?!
+241|Foi, provavelmente.
+242|Então seria impossível eu cometer o crime sozinho.
+243|Só com esse Sr. X e comigo... a porta [3] não abre.
+244|Abre, sim... Pois é, ela abre.
+245|...?!
+246|...?!
+247|?!
+248|?!
+249|O q... O quê...?
+250|De olhos injetados, Ace soltou uma voz transtornada.
+251|Olhando direto para ele, Junpei disse, com toda a calma:
+252|Sabe, Ace...
+253|Enquanto você estava desacordado, eu peguei uma coisa que estava com você.
+254|Lembra que, aqui na enfermaria, você levou uma injeção de anestésico e apagou?
+255|Foi nessa hora. Foi aí que eu... tirei do seu casaco... isto aqui--
+256|Enquanto falava, enfiou a mão no bolso.
+258|N-Não pode ser!!
+259|A mão direita de Ace se mexeu.
+260|Ao ver aquilo, Junpei abriu um sorriso.
+261|Hah, te peguei, Ace... Esse movimento da sua mão é a melhor prova que existe.
+262|Quer que eu adivinhe o que tem no bolso de dentro do seu casaco...?
+263|...
+264|A pulseira... número 9. ...Acertei?
+265|...
+266|O Ace, o Sr. X e a pulseira número 9...
+267|Com a autenticação dos três, dá pra abrir a porta [3].
+268|1 + 2 + 9 = 12　→　1 + 2 = 3
+269|Ou seja, você podia muito bem ter matado o Sr. X sozinho, Ace!
+270|Bastava ter a pulseira número 9, guardada aí dentro do seu casaco!
+271|Ace baixou a mão direita.
+272|...
+273|Estava de cabeça baixa. ^Não dava para ver a sua expressão.
+274|Só dava para ver o canto da sua boca, que tremia, num espasmo patético.
+275|Se quiser se fazer de bobo, tudo bem.
+276|Se quiser insistir que não está com a pulseira, vá em frente.
+277|Só que você vai tirar esse casaco.
+278|Se não quiser, a gente tira à força. ...Né, Seven?
+279|P-Pode apostar! Deixa comigo!
+280|E Seven bateu com força no próprio peito, de punho cerrado.
+282|Heh heh... Heh heh... ⑳N
+283|⑳f2.Hahahahahahahahaha!!⑳f0.
+284|De repente, Ace desatou a gargalhar.
+285|De braços abertos, olhando para o teto, fazia ecoar uma risada seca.
+286|Ha... hahaha...
+287|Até que... a gargalhada parou de repente.
+288|...
+289|O rosto que ele mostrou em seguida tinha perdido toda a cor.
+290|Com uma expressão vazia, como se lhe tivessem arrancado todos os sentimentos, ele disse:
+291|Meus parabéns, Junpei-kun.
+292|De fato, como você disse, eu estou com a pulseira número 9 neste momento.
+293|Eu a peguei enquanto todos procuravam as placas tiradas do RED.
+294|Naquela hora, saí às escondidas do quarto que eu devia revistar...
+295|...e fui até a cabine de primeira classe, no Convés B.
+296|Ace falava sem expressão alguma. ^As palavras fluíam sem tropeços, como se ele lesse um documento de escritório...
+297|O meu objetivo, é claro, era recolher a pulseira número 9.
+298|Neste Jogo Nonário, o (9) é um curinga.
+299|Some (9) a qualquer número, e a raiz digital continua a mesma.
+300|1 + 9 = 10　→　1 + 0 = 1
+301|2 + 9 = 11　→　1 + 1 = 2
+302|3 + 9 = 12　→　1 + 2 = 3
+303|...
+304|Ou seja, o (9) é um número muito conveniente.
+305|Só de ter a pulseira com esse número...
+306|...é possível conduzir o jogo com bastante vantagem.
+307|Foi para consegui-la que eu fui à cabine de primeira classe.
+308|E então...
+309|...eu recolhi com sucesso a pulseira número 9.
+310|E, além disso, tive um ganho inesperado.
+311|Isso mesmo, a ⑳f1.faca⑳f0. daquele homem. Consegui pegá-la também.
+312|Recolhi as duas coisas e saí rapidamente da cabine.
+313|Desci a escada e já ia voltando para o quarto...
+314|...quando avistei o Snake--
+315|Ou melhor, esse outro homem. Eu o vi de costas.
+316|Percebi que ele ia para a enfermaria e fui atrás dele.
+317|O homem com a roupa do Snake estava parado diante da porta [3].
+318|Eu me aproximei e falei com ele pelas costas.
+319|Eu disse: "Snake..."
+320|O homem se virou.
+321|Da boca aberta, como a de um idiota, não saiu palavra alguma.
+322|Ele parecia grogue. Era como um sonâmbulo.
+323|Teria tomado algum tipo de sonífero...?
+324|...Essa dúvida até me ocorreu, mas logo sumiu.
+325|Convencido de que aquele homem era o Snake, eu pensei:
+326|"Este sujeito foi um dos jogadores do Jogo Nonário de 9 anos atrás."
+327|É claro que eu não me lembrava do rosto, mas, sendo cego, só podia ser ele.
+328|Nesse caso, ele com certeza guardava rancor de mim.
+329|Mas, então, por que não tinha me dito nada até aquele momento?
+330|Não tinha nem sequer tentado se aproximar.
+331|Será que, por não enxergar, ele não tinha percebido quem eu era...?
+332|Ou será que era cúmplice do Zero e estava tentando me enganar...?
+333|De todo modo, alguém que conhece o meu passado é uma ameaça.
+334|O mais seguro era me livrar dele antes que ele tentasse alguma coisa.
+335|Resolvi agir na mesma hora.
+336|Passei a pulseira número 9 no RED...
+337|...fiz a minha autenticação e, por fim, agarrei o braço do homem e o levei à força até o painel...
+338|E então...
+339|...com um chute, joguei o homem pela porta [3], escancarada.
+340|...
+341|9 segundos depois, a porta se fechou automaticamente.
+342|E mais 81 segundos se passaram...
+343|E o homem, coitado... partiu desta para melhor.
+344|...
+345|...
+346|Depois disso, voltei para o quarto que eu devia revistar, como se nada tivesse acontecido.
+347|E, quando ouvi o relógio bater 1 da manhã, voltei para esta enfermaria.
+348|Ace falava com a cara de um réptil.
+349|Os olhos, sem nenhum calor... ^As bochechas, caídas...
+351|...
+352|Junpei encarou Ace.
+353|Respirou fundo, com a próxima pergunta presa na garganta.
+354|Na verdade, ele não queria perguntar...
+355|Mas não podia deixar de fazer aquela pergunta.
+356|Contendo um sentimento que parecia lhe rasgar o peito, Junpei disse:
+357|Ace... Quem matou a Clover... também foi você, não foi...?
+358|Exatamente.
+359|Por quê...? Por que você a matou...?
+360|Ela era a irmã do Snake.
+361|Podia ter ouvido alguma coisa dele. Foi o que eu pensei.
+362|Além disso, aquela pirralha entrou na porta [1].
+363|Ou seja, podia ter tido contato com [aquilo].
+364|Aquilo...? Aquilo o quê...?
+365|Aquilo é aquilo. Por que não entra na porta [1] e vê com os próprios olhos?
+366|Deve estar escondido em algum lugar.
+367|Seven e Lotus se intrometeram:
+368|A Lotus e eu também entramos na porta [1], sabia?
+369|É. Mas... não tinha nada de suspeito.
+370|Imagino que não. Já suspeitava disso desde que ouvi o relato de vocês na escadaria.
+371|Vocês não conseguiram encontrar aquilo. Provavelmente.
+372|...?
+373|?
+374|Mas a Clover, talvez sim.
+375|Como eu disse, havia a possibilidade de ela ter tido contato com aquilo.
+376|Por isso, eu a procurei desesperadamente.
+377|E, por fim, cheguei à cabine de primeira classe. Lá estava ela.
+378|Eu me aproximei e perguntei, num tom gentil:
+379|Você... se encontrou com aquilo?
+380|A-Aquilo o quê...?
+381|Não se faça de boba. Nos aposentos do capitão... você se encontrou, não foi?
+382|S-Sei lá... Do que você tá falando...?
+383|Hmph. Entendi. Tudo bem.
+384|...
+385|A propósito, Clover... o que está fazendo num lugar como este?
+386|O quê...? Nada...
+387|Há sangue na ponta do seu sapato. Parece ser bem recente...
+388|...
+389|Você foi ver o corpo do 9º homem, por acaso?
+390|...
+391|Entendo...
+392|Se não responde, é porque você percebeu, não é, Clover?
+393|Que a pulseira daquele homem... sumiu.
+394|...Não!
+395|Naquele instante... o corpo de Clover disparou.
+396|Ela tentou passar por Ace e chegar à saída.
+397|Você não vai fugir!!!
+398|Ace a agarrou pela gola e a derrubou com toda a força.
+399|Aah...!
+400|Fique quieta!
+401|Não!!
+402|Clover se levantou na mesma hora...
+403|...e correu em direção ao corredor.
+404|O qu-- Espere aí, sua pirralha!!
+406|E então...
+407|...
+408|...
+409|Foi assim... que eu matei a Clover.
+410|Ace disse aquilo sem mudar de expressão, como se fosse a coisa mais natural do mundo.
+411|No seu rosto, não havia o menor sinal de culpa ou de remorso.
+412|S-Seu desgraçado...
+413|Os ombros de Seven tremiam, e a sua voz ardia.
+414|...
+415|...
+416|...
+417|Nos olhos de Santa ardia o desejo de matar, e no rosto de Lotus e de June havia ódio e fúria.
+418|...Heh.
+419|Ao vê-los assim, Ace riu com frieza. ^Parecia rir também de si mesmo.
+420|Balançou a cabeça várias vezes, suspirou fundo e disse:
+421|Enfim... eu perdi. Foi uma derrota completa.
+422|Mas não se engane, Junpei-kun. Eu não perdi para você.
+423|Quem me derrotou foi... o Zero. Foi para o Zero que eu perdi.
+424|...
+425|Pensando bem, como é que eu fui cair numa armadilha tão óbvia...?
+426|Chego a ficar espantado comigo mesmo.
+427|Isso mesmo... Foi tudo uma armadilha.
+428|Caí direitinho no plano do Zero e dancei conforme a música dele.
+429|...
+430|O homem morto nos chuveiros... Eu não sei quem é esse tal Sr. X.
+431|Mas o fato é que alguém o vestiu com a roupa do Snake.
+432|E, para que não resistisse, até lhe deram algo como um sonífero.
+433|Ainda por cima, a placa que devia ter sido tirada do RED estava no lugar.
+434|Por onde quer que se olhe, só pode ter sido tudo armado pelo Zero.
+435|O Zero preparou o cenário para que eu matasse aquele homem.
+436|...
+437|Ou seja, ele já tinha previsto tudo.
+438|Que, mais cedo ou mais tarde, eu iria recolher a pulseira número 9...
+439|...e que eu teria vontade de matar o Snake... Tudo.
+440|...
+441|Naquele momento, Junpei se lembrou de uma coisa.
+442|O papel que estava dentro do cofre... ^As últimas palavras escritas nele...
+443|Eu preciso fazer cair sobre eles o castigo divino.
+444|Pelas vidas inocentes que foram sacrificadas...
+445|Este é o aviso do crime e, ao mesmo tempo, a sua confissão.
+446|Para salvar as almas puras, registro aqui a verdade. ^――Zero
+447|E outras palavras lhe voltaram à memória. ^As de Clover...
+448|Acho que o Zero... tá... entre nós...
+449|...
+450|Junpei olhou para o rosto dos cinco, um por um.
+451|Ace...
+452|Santa...
+453|June...
+454|Seven...
+455|Lotus...
+456|O Zero... está entre nós...?
+457|Não... Espera...
+458|Existe... mais uma pessoa...
+459|O Snake... Quem morreu nos chuveiros não foi ele.
+460|Ou seja, é bem provável que ele ainda esteja vivo.
+461|Então é bem possível que o Zero seja o Snake.
+462|Talvez ele tenha vestido o Sr. X com a própria roupa pra fingir que tinha morrido.
+463|Onde será que o Snake está agora...?
+464|Talvez esteja nos vigiando de algum lugar e rindo da gente...
+465|Não com os olhos... mas com os ouvidos...
+466|Não... Ou então... Será que...
+467|...
+468|...

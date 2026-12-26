@@ -1,0 +1,172 @@
+0|Bom saber: parte 1
+1|A barra de menu
+2|A barra de menu, na parte de baixo da tela, tem vários botões úteis.
+3|Da esquerda para a direita, são estes:
+5|[Arquivo]
+6|Abre o Arquivo, que é a tela que você está vendo agora.
+7|É aqui que ficam guardadas as informações que você reúne:
+8|as instruções do jogo, as dicas encontradas e muito mais.
+9|Bom saber: parte 2
+10|[Notas]
+11|Abre a tela de Notas. Use o cursor para escrever o que quiser lembrar depois. As anotações ficam lá até você apagar.
+13|[Fluxograma]
+14|Abre o Fluxograma da história.
+15|Nele, você pode clicar em qualquer parte que já tenha lido e saltar para aquele ponto.
+16|Bom saber: parte 3
+17|[Salvar]
+18|Se quiser parar no meio do jogo, clique em Salvar. Assim, dá para continuar depois a partir do ponto em que você salvou.
+20|[Histórico]
+21|Perdeu alguma fala? Abra o Histórico!
+22|Ele mostra de novo os diálogos que já passaram.
+23|Fuga e Romance
+24|As partes Fuga e Romance
+25|Este jogo é formado por duas partes:
+26|a Fuga e o Romance.
+28|O que é a Fuga?
+29|É a parte em que você examina a sala, encontra dicas e itens e tenta escapar.
+31|O que é o Romance?
+32|É a parte em que a história avança pelos diálogos. As escolhas que você faz nela mudam o rumo da história.
+33|Fuga: examinar
+34|[Controles da Fuga]
+36|Como examinar?
+37|*Clique no ponto da tela que quiser examinar.
+38|*Ou mova o cursor com as teclas W/A/S/D e aperte Enter.
+40|O que acontece quando clico em alguma coisa?
+41|Uma destas reações:
+42|*Se for algo suspeito, a câmera se aproxima.
+43|*Algumas coisas só dão dicas.
+44|*Outras são recolhidas e vão para os itens ou para os documentos.
+45|Fuga: câmera
+46|Como mudar a direção da câmera?
+47|*Clique e arraste para a esquerda ou para a direita.
+48|*Ou aperte as teclas Q e E.
+49|Como chegar perto de algo suspeito?
+50|*Se for importante, a câmera se aproxima sozinha quando você clica.
+51|*Isso se chama "modo zoom".
+52|E como sair do modo zoom?
+53|*É simples.
+54|*Arraste para baixo ou clique no triângulo ciano na parte de baixo da tela.
+55|*As teclas Esc, Q e E também voltam para a visão normal.
+56|*Pronto!
+57|Fuga: tela de itens
+58|O que é a tela de itens?
+59|*É onde você examina os itens obtidos, combina uns com os outros e gira cada um para ver de todos os lados.
+61|Como abrir a tela de itens?
+62|*Clique no ícone de item, no canto superior esquerdo da tela, ou aperte Tab.
+64|O que é o ícone de item?
+65|*É o desenho no canto superior esquerdo da tela.
+66|*Parece uma mão segurando um círculo.
+67|*Dentro do círculo aparece o item que está na sua mão.
+68|*Para trocar de item, use a tela de itens ou a tecla V.
+69|Fuga: usar itens
+70|Como usar um item?
+71|*Deixe o item na mão (ele aparece no ícone de item) e clique no lugar onde quer usá-lo.
+73|E como deixar um item na mão?
+74|*Na tela de itens, passe os itens até o que você quer ficar na frente. Para não segurar nada, deixe "VAZIO" na frente.
+76|Tela de itens: como passar os itens?
+77|*Use os botões da tela ou as setas para a esquerda e para a direita.
+78|Fuga: examinar itens
+79|Tela de itens: como examinar um item?
+80|*Clique no botão "Examinar", no canto inferior esquerdo, ou no centro da tela.
+81|*Ou aperte a tecla Enter.
+82|Fuga: combinar itens
+83|*Para combinar, primeiro deixe um dos itens na frente dos outros. Depois, clique no botão "Combinar" (ou aperte Tab).
+85|*Em seguida, deixe o segundo item à direita do sinal de + e clique de novo no botão "Combinar" (ou aperte Tab).
+87|*Se a combinação for possível, um novo item será criado. Se não for, aparecerá a mensagem "Não dá para combinar".
+88|Fuga: documentos
+89|O que são os documentos?
+90|*Durante a busca, você pode encontrar papéis com informações importantes, que não são itens.
+91|*Esses são os documentos. Eles ficam guardados na aba "DOCS".
+93|Como ver os documentos de novo?
+94|*Na barra de menu, clique no botão "ARQ." (Arquivo) e depois na aba verde "DOCS".
+95|Fuga: se empacar, parte 1
+96|E se eu empacar na busca?
+98|*Clique no botão de dificuldade, na ponta direita da barra de menu, e mude para "Fácil".
+100|*Assim, os personagens que estão com você dão dicas mais detalhadas.
+102|*Mas atenção: ¶depois de mudar para "Fácil", não dá para voltar¶para "Difícil" até concluir essa Fuga.
+104|*Ao recomeçar a Fuga do início ou entrar em outra, a dificuldade volta para "Difícil".
+105|Fuga: se empacar, parte 2
+106|E se eu empacar em um minijogo?
+107|*As Fugas têm vários minijogos.
+108|*Se não conseguir resolver um deles de jeito nenhum, clique no botão "VOLTAR", no canto inferior direito, para sair dele e voltar para a sala.
+109|*Tente várias vezes para receber dicas. Quanto mais você tenta, mais detalhadas elas ficam.
+110|*Mas as dicas _detalhadas_ só aparecem no "Fácil".
+112|★Então, não esqueça: se empacar em um minijogo, mude para "Fácil" e tente várias vezes. Assim, você recebe dicas mais detalhadas.
+113|Fuga: o cofre
+114|Sobre o cofre de cada sala
+115|*Cada cofre tem duas senhas:
+116|a da fuga e a do arquivo secreto.
+117|*Com a senha da fuga, você consegue a chave para sair da sala.
+118|*Com a senha do arquivo secreto, você consegue o arquivo de ouro ou o arquivo de prata.
+119|*Esses arquivos trazem detalhes e curiosidades sobre a história e os personagens. Eles não são necessários para escapar.
+121|★Para escapar da sala, é preciso achar a senha da fuga e abrir o cofre com ela.
+122|Romance: controles básicos
+123|[Controles do Romance]
+125|Como avançar a história?
+126|*Clique em qualquer ponto da tela.
+127|*Ou aperte a tecla Enter.
+129|Como fazer uma escolha?
+130|*Clique na opção que quiser.
+131|*Ou escolha com as teclas W/A/S/D e aperte Enter.
+132|Romance: MANUAL e AUTO
+133|Como avançar a história no seu ritmo?
+134|*Se estiver em AUTO (ou PULAR), clique no botão de avanço, na ponta direita da barra de menu, até aparecer "MANUAL".
+135|*A tecla Ctrl faz a mesma coisa.
+137|Como fazer a história avançar sozinha?
+138|*Se estiver em MANUAL, clique no botão de avanço, na ponta direita da barra de menu, até aparecer "AUTO".
+139|*A tecla Ctrl faz a mesma coisa.
+140|Romance: PULAR
+141|Como acelerar a história?
+143|*Às vezes, você vai passar de novo por uma parte que já leu.
+144|*É para isso que serve a função PULAR!
+145|*Se estiver em AUTO, clique no botão de avanço, na ponta direita da barra de menu, até aparecer "PULAR". O texto que você já leu vai passar depressa.
+146|*A tecla Ctrl faz a mesma coisa.
+147|§Atenção:§ só dá para pular o texto que você já leu.
+148|Teclas
+149|Teclas que valem na Fuga e no Romance:
+151|Escolher/Avançar texto\t: Enter ou Espaço
+152|\t  botão esquerdo do mouse
+153|Cancelar/Voltar\t: Esc ou C
+154|\t  botão direito do mouse
+156|Arquivo\t: Seta para a direita ou 3
+157|Notas\t: Seta para a esquerda ou 1
+158|Fluxograma\t: Seta para baixo ou 2
+159|Salvar\t: Z
+160|Histórico\t: Seta para cima ou 4
+161|\t  roda do mouse
+162|Teclas da Fuga
+163|Teclas da parte Fuga:
+164|Examinar/Avançar texto\t: Enter ou Espaço
+165|Mover o cursor\t: W/A/S/D
+166|Mover o cursor depressa\t: Ctrl + W/A/S/D
+167|Mover a câmera\t: Q/E
+168|Sair do modo zoom\t: Esc ou C
+169|Tela de itens\t: Tab
+170|Trocar de item\t: V
+172|Teclas da tela de itens:
+173|Examinar o item\t: Enter
+174|Combinar itens\t: Tab
+175|Escolher o item\t: Seta para a esquerda/direita
+176|Girar o item em 3D\t: W/A/S/D
+177|Teclas do Romance
+178|Teclas da parte Romance:
+179|Avançar texto/Escolher opção\t: Enter ou Espaço
+180|Mover o cursor\t: Seta para cima/baixo
+181|Mudar para avanço automático\t: Ctrl¶\t  (quando estiver em MANUAL)
+182|Mudar para avanço acelerado\t: Ctrl¶\t  (quando estiver em AUTO)
+183|Mudar para avanço manual\t: Ctrl¶\t  (quando estiver em PULAR)
+184|Outras teclas
+185|*Teclas da tela do Arquivo:
+186|Trocar de aba\t: Q/E
+187|Escolher o arquivo\t: W/S
+188|Trocar de página\t: A/D
+189|Abrir o arquivo escolhido\t: Enter ou Espaço
+190|Abrir a tela de Notas\t: Ctrl
+191|*Teclas da tela de Notas:
+192|Escrever/Apagar\t: Segurar Enter ou Espaço
+193|Mover o lápis\t: W/A/S/D
+194|Trocar entre ¶lápis e borracha\t: Ctrl
+195|Apagar todas as notas\t: Tab
+196|*Teclas da tela de Histórico:
+197|Subir/Descer\t: W/S
+198|\t  roda do mouse

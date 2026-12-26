@@ -1,0 +1,255 @@
+865|HERO|"ALL-ICE"... ^Two devices...▼|『ＡＬＬ－ＩＣＥ』・・。^ふたつの装置・・。▼
+457|HERO|If the solution for one of these was "ALL", then what would the solution to the other one be?▼|片方の答えが『ＡＬＬ』なら、もう片方の答えは・・？▼
+352|ニルス２|Good lord, Junpei. You're killing me here. ^You still don't get it?▼|淳平くん、いい加減にしてくれないか・・。^まだ答えがわからないのかい？▼
+665|ニルス２|The other device was very similar to this one. ^The answer to ⑳f2.that⑳f0. puzzle was "ALL".▼|これと似たような装置。^そこで出題された問題の答えは『ＡＬＬ』だった。▼
+289|ニルス２|And we found the words "ALL-ICE" on the coffin...▼|そして謎の棺には『ＡＬＬ－ＩＣＥ』の文字が・・。▼
+456|ニルス２|If the solution for one device was "ALL", then what might the solution to the second device be?▼|片方の答えが『ＡＬＬ』なら、もう片方の答えはなんだろう・・？▼
+402|淳平|I get it! ^So ⑳f2.that's⑳f0. how it works!▼|なるほど！　^そういうことか！▼
+332|ニルス２|Excellent. I'm counting on you.▼|さあ、あとは任せたよ。▼
+500|ニルス２|Junpei, I just had a thought... Would you care to hear it? ^What am I saying, of course you would.▼|淳平くん、もうひとつ思いついたことがあるんだが、聞いてもらえるかな？▼
+319|ニルス２|Do you recall the plate on the coffin?▼|棺に貼り付けられていたプレート・・。▼
+466|ニルス２|It had "ALL-ICE" engraved on it.▼|あそこには『ＡＬＬ－ＩＣＥ』という文字が刻まれていた。▼
+864|ニルス２|"ALL-ICE"... ^I don't have to...spell it out for you, do I...?▼|『ＡＬＬ－ＩＣＥ』・・。^あとは・・言わなくてもわかるね？▼
+508|ニルス２|Junpei, you already solved a puzzle on a device similar to this one, didn't you?▼|淳平くん、きみはさっき、▼
+824|淳平|Yeah. ^That puzzle was a lot easier, though... This one's pretty tough.▼|ああ。^あっちのパズルは楽勝だったが、こっちはどうも・・。▼
+425|ニルス２|I see. ^By the way, the answer for that puzzle...▼|ふむ。^ところで、あっちのパズルの正解は――▼
+414|ニルス２|I heard "A", "L", and "L". ^That would be "all", correct?▼|『Ａ』『Ｌ』『Ｌ』・・『ＡＬＬ』だったとかって言ってなかったかい？▼
+817|淳平|Yeah, it said "all", and I had to make those letters green.▼|そうだ。^『ＡＬＬ』の文字を緑色にすればクリアって問題だった。▼
+789|淳平|What about it?▼|それがどうしたんだ・・？▼
+775|ニルス２|Well, I thought perhaps that might be a hint.▼|いや、そのことがヒントになってるんじゃないかって、そう思ってね。▼
+674|ニルス２|The solution to that puzzle was "ALL".▼|あっちのパズルの正解は『ＡＬＬ』だった。▼
+454|ニルス２|If that's so... What is the answer for this one?▼|じゃあ・・こっちの問題の正解は？▼
+358|ニルス２|Have you figured out what you're supposed to enter here, Junpei?▼|淳平くん、何を入力すればいいのか、わかったのかい？▼
+378|淳平|Hmm... ^It looks like the word that's supposed to go here has 3 letters...▼|うーん・・。^入力すべき言葉は３文字みたいなんだが・・。▼
+479|淳平|It's got 3 lines, and I think each line is 1 letter.▼|３文字ぶんの符号だけしか、打ち込めないようになってたからな。▼
+428|ニルス２|I see.▼|そうか。^だとすると、その３文字は、それぞれ・・▼
+781|ニルス２|Well, if that is the case, then perhaps the letters you need are made up of 2 symbols, 4 symbols, and 1 symbol, respectively.▼|２つ、４つ、１つの符号によって構成されているのかもしれないね。▼
+263|ニルス２|After all, isn't that what you just said?▼|ほら、さっききみが言ってただろ？▼
+583|ニルス２|One line has 2 spaces, the next 4, and the last only a single space.▼|短点みたいなものが、２つ、４つ、１つの順に並んでるって。▼
+427|淳平|I see... ^So in other words, I've gotta enter either the dots or the dashes...▼|なるほど・・。^要するに短点か長点のいずれかを――▼
+133|淳平|...in a set of 2, then a set of 4, and then just 1.▼|２つ、４つ、１つの順で入力すればいいんだな。▼
+830|ニルス２|Yes, well, so it would seem.▼|ああ、たぶんね。▼
+282|淳平|All right, let's give it another shot.▼|うし、もう一度やってみるか。▼
+296|HERO|Before I do that, though...▼|だがその前に・・。▼
+517|HERO|Let's see what happens when I--▼|何気なくスクリーンに触れてみた。^すると・・。▼
+805|HERO|Whoa! ^Well, now we've got something on the screen, at least.▼|うなるような響きとともに、スクリーンにひとつの画像が浮かびあがった。▼
+382|淳平|Huh? ^What is this?▼|ん・・？　^なんだ、これ・・。▼
+565|淳平|Oh...wait a minute...▼|ああ、そう言えば・・▼
+422|淳平|I saw something like this when I figured out that Morse code puzzle back in the communications office...▼|通信室でモールス信号の仕掛けを解いたときも、同じような符号が・・。▼
+543|ニルス２|Morse code?▼|モールス信号・・？▼
+825|淳平|Yeah... ^The dots on here look like dits for Morse code.▼|ああ。^画面にモールス信号の短点みたいなやつが、▼
+704|淳平|There's 2 dots on the 1st line, 4 on the 2nd, and 1 on the last...▼|２つ、４つ、１つの順に並んでるんだ。▼
+269|ニルス２|Ah, I'm afraid I don't understand...▼|うーん、よくわからないが・・。▼
+785|ニルス２|Well, perhaps you should give it a shot anyway?▼|とにかく、まずは触って確かめてみたらどうだい？▼
+279|淳平|All right, I'll try.▼|そうだな、やってみよう。▼
+534|HERO|Maybe I oughta run through the instructions.▼|操作方法を確認しておこう。▼
+449|HERO|If I just tap the button, it'll enter a "dit".▼|ボタンを押してすぐに離せば、短点が入力される。▼
+448|HERO|If I hold the button down, it'll enter a "dah".▼|しばらくのあいだボタンを押し続ければ、長点が入力される。▼
+581|HERO|Once we enter our answer, it'll automatically determine if it was the correct answer or not.▼|入力し終わったら、自動的に正解か不正解か判断されるらしい。▼
+386|HERO|I can also switch through the code sheets I've got by touching the 3 icons over on the right.▼|また手に入れた資料は、右側の３つのアイコンで切り替えることができる。▼
+281|淳平|All right, let's do this!▼|よし、いくぞ！▼
+423|ニルス２|I see. It seems you have solved the puzzle, Junpei. ^Excellent work.▼|ふむ、どうやら解けたようだね。^見事だよ、淳平くん。▼
+639|ニルス２|The answer was "ICE".▼|結局、答えは『ＩＣＥ』だったというわけか。▼
+380|淳平|How did you know...?▼|よくわかったな・・？▼
+273|ニルス２|All I had to do was listen to the sounds the machine made. After that, it was a trivial matter to decode them.▼|モールス信号の音を聞けば、それぐらいはわかるさ。▼
+272|ニルス２|Ah, yes...▼|ところで淳平くん・・▼
+385|ニルス２|I believe I heard a noise from somewhere on the right of the device after you solved the puzzle.▼|解き終わったあとに、装置の右端から音が聞こえたようだが・・。▼
+474|ニルス２|It sounded rather like something sliding open.▼|スライド式のフタが開くような音だったな。▼
+320|ニルス２|Do you see anything that could have made that noise?▼|どうだろう？　^何か変化はないかい？▼
+820|淳平|Yeah, that's true...▼|ああ、確かに・・。▼
+267|ニルス２|Ah yes, one more thing.▼|それからもうひとつ・・。▼
+412|ニルス２|I heard a sound from behind the shutter.▼|例のシャッターの奥のほうから音が聞こえてきたよ。▼
+588|ニルス２|Perhaps the coffin is unlocked now?▼|もしかしたら、ロックが解除されたのかもしれない。▼
+409|ニルス２|I hear a noise from the back of this device.▼|この装置の裏手のほうから、小さな音が聞こえてきた。▼
+593|ニルス２|Rather like metal striking wood, or something similar I would say.▼|木製の何かにかかった留め金が、はずれるような音・・。▼
+782|ニルス２|Well, it's nothing we need to concern ourselves about.▼|まあ、気にするほどのものでもないかもしれないけれど・・。▼
+650|HERO|The control panel. ^Pushing the buttons on it doesn't do anything.▼|装置の操作盤。^どのボタンを押しても反応はない。▼
+469|ニルス２|It has "ALL-ICE" engraved on it.▼|あそこには『ＡＬＬ－ＩＣＥ』という文字が刻まれていた。▼
+424|ニルス２|I see. ^By the way, the answer for that puzzle was--▼|ふむ。^ところで、あっちのパズルの正解は――▼
+478|淳平|It's a sliding panel... ^Just like the last one...▼|スライド式のフタ・・。^さっきと同じだ。▼
+384|HERO|I already solved a puzzle on this thing. I don't need directions!▼|装置の仕掛けは解いたし、もう方位を気にする必要はないだろう。▼
+490|HERO|I'm not a compass, so I don't need to worry about directions.▼|陰陽師ではないので、方位を気にする必要はない。▼
+491|HERO|I'm not an actor, so I don't need to be directed.▼|風水師ではないので、方位を気にする必要はない。▼
+446|HERO|I wonder what sort of dye reaction Zero needed to get Snake's robe to look like that... It's really quite fetching.▼|ニルスが華麗に着こなしている、法衣を気にする必要はない。▼
+648|HERO|The compass. I don't need to bother with that anymore.▼|方位磁針だ。もう気にする必要はないだろう。▼
+787|四葉|Well, you've got the nautical table, Junpei? The rest oughta be super-easy then!▼|淳平、航海図は手に入れたから、もう楽勝だよね？▼
+823|淳平|Yeah, you can count on me!▼|ああ、任せとけ！▼
+499|四葉|Junpei, I don't think you're gonna be able to solve it by just plugging in random stuff...▼|淳平、デタラメにやっても無駄だと思うんだけど・・。▼
+259|淳平|A-Ah, right...▼|あ、ああ、そうだな・・。▼
+442|淳平|I wonder if there's a hint or something that might give us a specific course...▼|どこかに所定のルートを示す手がかりがあるといいんだが・・。▼
+292|淳平|Anyway, let's give it another shot.▼|まあ、とにかくもう一度やってみよう。▼
+744|HERO|This looks like it probably works the same way the steering wheel in the wheelhouse did.▼|見た目から予測できるのは、操舵室の舵輪と同じような動きをしそうなこと。▼
+450|HERO|If I just touch the direction I want it to turn to, the compass will turn that direction.▼|回したい方向に触ると、それに合わせて方位磁針も回転を始めるみたいだ。▼
+679|HERO|Then I just gotta press "STOP" when the compass is pointing where I want it to.▼|あとは、止めたい方角に近づいたら・・『ＳＴＯＰ』を押せばいい。▼
+489|HERO|I'm betting something'll happen if I can do it right...▼|おそらく、正しい操舵を行なえば、自動的に何かが起こるはずだ。▼
+535|HERO|Maybe I should go over the instructions one more time.▼|あらためて操作方法を確認しておくか。▼
+810|四葉|Yay! You did it, Junpei!▼|わぁ～い、正解したみたいだよ、淳平！！▼
+351|四葉|Good boy! Who's a good boy!▼|すごいすごい！！　^ナデナデしてあげよっか！！▼
+264|淳平|Agh! Knock it off!▼|えーい、やめろ！！　^うっとうしい！！▼
+375|セブン|Hey, we don't have time for screwin' around right now.▼|おいおい、じゃれついてる場合じゃねえだろ。▼
+302|セブン|Check out the right side of the monitor...▼|それよりも見ろよ、モニターの右側・・。▼
+470|セブン|It just kinda slid open, and somethin' came out.▼|フタがスライドして、なんか出てきたぜ？▼
+566|淳平|Oh...yeah...▼|ああ、ほんとだ・・。▼
+411|四葉|I heard a noise too...▼|あと・・音も聞こえてきたね。▼
+836|四葉|You know that big box in the hall by the exit?▼|出口側の壁際に、格納庫みたいなやつがあるでしょ？▼
+434|四葉|I think it made a noise...▼|あそこのシャッターのあたりから、聞こえてきたの。▼
+520|四葉|Like something unlocking, you know?▼|何かロックが解除されたような音が・・。▼
+245|淳平|A noise, huh...▼|シャッターの・・あたりから？？？▼
+504|四葉|Junpei, it looks like there's a compass on there.▼|淳平、なんか方位磁針みたいなのが付いてるよ。▼
+270|淳平|Ah, now I get it...▼|ああ、これを見ればもう、何をすべきかは一目瞭然だ。▼
+792|四葉|What do you mean?▼|どういうこと・・？▼
+407|淳平|I guess you weren't there Clover, but I solved a puzzle like this one in the wheelhouse.▼|四葉はたぶん知らないと思うが、操舵室に似たような仕掛けがあってな。▼
+430|淳平|I think I just need to do the same thing here.▼|おそらく、あれと同じように操ればいいんだろう。▼
+670|四葉|The same thing?▼|同じようにって・・？▼
+654|淳平|The important part is this nautical table we just found.▼|さっき手に入れた航海図――。▼
+416|淳平|I just have to match up the directions on the compass with the lines on the nautical table.▼|そこに記された航路の通りに、方位磁針の向きを合わせてやればいいんだ。▼
+441|淳平|I used the steering wheel in the wheelhouse, but this time I think I'm gonna use the wheel attached to the side here.▼|操舵室のときは舵輪だったが、今回はわきに付いてるハンドルを使ってな。▼
+567|四葉|Okay then, show me. Now!▼|じゃあ、さっそくやってみせてよ。▼
+558|淳平|Of course.▼|了解だ。▼
+417|淳平|I just need to match the directions of the compass with the routes on the map.▼|ある定まったルートの通りに、方位磁針の向きを合わせてやればいいんだ。▼
+790|四葉|What are the ⑳f1.routes⑳f0.?▼|その『定まったルート』っていうのは・・？▼
+392|淳平|I don't know...▼|わからん・・。▼
+797|四葉|What the hell...▼|なによ、それ・・。▼
+776|淳平|Well, I'll just give it a shot.▼|とにかく、ダメモトでやってみるさ。▼
+453|淳平|If it doesn't work, then I'll look for some clues.▼|わからなければ、手がかりを探せばいいだけのことだ。▼
+571|淳平|Okay, let's get started.▼|それじゃあ、始めるぞ。▼
+754|HERO|This wheel is attached to this machine. ^Nothing happens when I turn it.▼|装置のハンドル。^まわしても反応はない。▼
+501|四葉|Junpei, are you just guessing?▼|淳平、もしかして、カンでやろうとしてない？▼
+544|淳平|N-No, of course not...▼|い、いや、大丈夫だ・・。^今度こそ・・。▼
+799|淳平|Whatever. Let's try again!▼|まあ、とにかくもう一度やってみよう。▼
+506|四葉|Junpei, there's a wheel over here...▼|淳平、なんかハンドルみたいなのが付いてるよ。▼
+271|淳平|Ah, that should work like the steering wheel.▼|ああ、それはおそらく舵輪の代わりだろう。▼
+620|四葉|Sterling?▼|ダーリン？▼
+553|淳平|No, I'm too poor for that.▼|違うっちゃ。▼
+619|四葉|Stealing?▼|ダージリン？▼
+626|淳平|That might solve my money problems, but I'd rather not.▼|それは紅茶だっちゃ。▼
+564|淳平|Oh, right...▼|ああ、そうか・・。▼
+842|淳平|You were in the chart room, weren't you?▼|四葉はあのとき海図室のほうにいたから、ほとんど見てないのか。▼
+700|淳平|There was a puzzle like this in the wheelhouse.▼|実は、操舵室のほうに、似たような仕掛けがあってだな・・。▼
+388|淳平|I can figure out how this one works just by looking at that compass.▼|隣に付いてる方位磁針を見れば一目瞭然。▼
+401|淳平|I figure this thing will work just like that other one.▼|たぶんこの装置は、あれと同じように操ればいいんだろう。▼
+666|四葉|The other one?▼|同じようにって・・？▼
+390|淳平|I don' t know...▼|わからん・・。▼
+616|HERO|Some sort of huge machine with a compass attached to it.▼|方位磁針の付いた大きな装置だ。▼
+615|HERO|Some sort of huge machine with a compass attached to it. ^It looks like there's something to the right of the monitor.▼|方位磁針の付いた大きな装置だ。^モニターの右側に何かが・・。▼
+447|HERO|I wonder what the hell this thing is for... ^There's something on the front that looks like a compass...▼|なんの装置だろう？　^正面に方位磁針のようなものが付いているが・・。▼
+709|HERO|There's a dim map of the world on here...▼|装置のモニターだ。^ぼんやりと世界地図が映っている。▼
+243|HERO|A monitor for this thing. ^Looks like there's something on the right-hand side of it...▼|装置のモニターだ。^右側に何かが・・。▼
+387|HERO|I can compare the nautical table I just found with this...▼|さっき見つけた航海図と見比べてみると・・▼
+426|淳平|I see... ^Interesting...▼|ふむふむ・・。^なるほどな・・。▼
+431|HERO|I think I just need to turn this device according to the instructions on the nautical table.▼|どうやらこの装置は、航海図に引かれた航路の通りに操ればいいようだ。▼
+548|淳平|No matter how many times I look at it, all I can see is a map of the world.▼|うーん・・。^何度見てもただの世界地図だよな。▼
+370|四葉|Hey, Junpei...▼|ねえ淳平・・。▼
+438|四葉|I think we saw a map near the entrance, didn't we?▼|そう言えば、入口の近くにも、地図みたいなやつがなかった？▼
+538|四葉|Maybe you can compare the map with this thing, and that might tell you something, right?▼|もしかしたら、あの地図と、この装置の地図・・▼
+546|淳平|Near the entrance... ^All right, let's go take a look.▼|入口の近く・・。^行ってみるか。▼
+304|HERO|Clover said she saw a map like this near the entrance...▼|四葉は入口の近くで、似たような地図を見かけたと言っていたが・・。▼
+745|淳平|This monitor is part of this machine...▼|装置のモニターか・・。▼
+484|淳平|It's really dim though. It's got a map of the world on it, but I can barely see it...▼|ぼんやりしててわかりにくいが、世界地図が映ってるみたいだな。▼
+636|HERO|That's the exit. ^We gotta get it open as fast as we can!▼|出口の扉だ。^一刻も早くあの扉のロックを解除しなければ！▼
+694|HERO|There are some monitors hanging down from the ceiling here.▼|天井からモニターがぶら下がっている。▼
+364|淳平|Hey, Clover, why don't you hang off those monitors?▼|四葉、あのモニターにぶら下がってみたらどうだ？▼
+549|四葉|No way! ^Why should I have to do something like that?!▼|嫌だよっ！　^なんでそんなことしなきゃいけないわけ！？▼
+584|四葉|Ooooh, I get it! You're gonna try and sneak a peek inside my underwear, aren't you?!▼|そうやって私のパンツの中、のぞこうとしてるんでしょ！！▼
+638|淳平|That's...impossible. How could I see ⑳f2.inside⑳f0. them?▼|パンツの中は・・のぞけないと思う。▼
+788|四葉|Wha--?! You! ^You...you pervert! You're a dirty old man!▼|くっ・・！　^この変態！　^エロ河童！▼
+806|淳平|Whoa, hey! ^Lay off, all right! I'm not an old man!▼|違う！　^誤解だ！　^俺は河童なんかじゃない！▼
+839|四葉|You should be saying you're not dirty!▼|エロのほうを否定しなさいよ！！▼
+715|HERO|There's a sliding panel on the right side of the monitor.▼|モニターの右側にスライド式のフタがある。▼
+712|HERO|There's a panel on the side of the monitor that looks like it's covering something.▼|モニターの右側にフタのようなものが付いている。▼
+662|HERO|The metal shutter looks pretty sturdy. ^It's framed with black and yellow warning stripes.▼|頑丈そうな鉄のシャッター。^黄色と黒のしま模様でふち取られている。▼
+286|淳平|All right, let's open it.▼|よし、あけてみよう・・。▼
+561|HERO|Oh holy shit...▼|開いた瞬間――戦慄が脊髄をつらぬいた。▼
+624|HERO|That is pretty damn creepy.▼|凍えるような悪寒がぞわぞわとのぼりつめてくる。▼
+706|HERO|There's a coffin in there...▼|そこにあったのは一基の棺だった。▼
+236|HERO|A coffin... ^A coffin...▼|棺・・。^棺・・。▼
+563|HERO|Oh man... Does Seven think...?▼|セブンのほうを見る。▼
+815|HERO|Yeah, he's all pale.▼|セブンもまた、血の気の失せた表情を浮かべて、▼
+376|HERO|He's thinkin' the same thing I am...▼|頬のあたりをひくひくと引きつらせていた。▼
+550|セブン|No way... ^Could this be...▼|まさか・・。^こいつは・・。▼
+493|ニルス２|I'm sorry, but what's going on?▼|一体なにがあったんだい・・？▼
+476|四葉|It's a coffin!▼|棺だよ、棺。▼
+444|四葉|I wonder if there's a vampire in it...▼|もしかして、中に吸血鬼が入ってたりとか・・。▼
+596|HERO|Right, I guess Clover and Snake don't know the story...▼|四葉とニルスは何も知らないのか・・。▼
+531|HERO|Man, I can't bring myself to tell 'em...▼|のん気な物言いに、返す言葉もなかった。▼
+780|ニルス２|Well, at any rate, let's have a look around.▼|とにかく・・調べてみよう。▼
+496|淳平|I've got a bad feeling about this...▼|なんか・・嫌な予感がするな・・。▼
+398|四葉|I don't think we're gonna find a relaxing, sunny garden on the other side of that thing...▼|どう考えてもこの先に、▼
+559|セブン|Oh c'mon, what the hell are you so scared of?▼|ったく、何をビビッてんだ、おまえら・・。▼
+512|セブン|Lemme handle this...▼|どけ。^俺に任せろ。▼
+356|セブン|Hah!▼|せーのっ――！▼
+379|セブン|Hnnnnnnnnnnngggggh!▼|どぅぉらぁぁぁぁ――――――っ！！！▼
+313|セブン|Damnit! ^Damn thing won't budge.▼|チッ・・！　^ダメだ、びくともしねえ！▼
+408|ニルス２|I have to admit, I'm very curious about what might be hiding on the other side...▼|それにしても気になるね・・。▼
+255|HERO|A sort of shutter. ^It's locked, and we can't get it open.▼|シャッターだ。^ロックがかかっていて開かない。▼
+721|HERO|There's nothing in the coffin.▼|棺の中にはもう何もない。▼
+275|淳平|All right! Fine! I'll open it!▼|よし！！　^それじゃあ開けるぞ！！▼
+570|HERO|Okay, Junpei, you can do this. It's just a box. ^It's just a box...▼|大きく深呼吸を繰り返す。▼
+560|HERO|Oh holy shit this is a coffin. There is going to be something horrible in there, I just know it.▼|目を細め、奥歯をぐっと噛みしめて・・▼
+574|HERO|Okay, okay. Deep breaths.▼|俺は勢いよく棺のフタを開いた。▼
+360|HERO|Here we go...▼|すると――――。▼
+357|セブン|Hahahahahahaha...▼|ははっ、ははっ、ははははははっ・・。▼
+562|セブン|Oh man, there's nobody in there...▼|なんだよ、誰もいやしねえじゃねえか・・。▼
+605|セブン|Shit, can't believe I was scared of somethin' like that...▼|ったく、おどかしやがって・・。▼
+791|四葉|What do you mean "nobody"...? Were you expecting someone to be in there?▼|誰もって・・誰かいるとでも思ったの？▼
+327|セブン|Eh, it's a long story. ^Ask Junpei about it sometime.▼|話すと長くなる。^あとで淳平にでも聞いてくれ。▼
+176|四葉|?▼|？？？▼
+784|HERO|Well, just like Seven said, there's nobody in there.▼|セブンの言ったとおり、棺の中には誰もいなかった。▼
+699|HERO|There is some⑳f2.thing⑳f0. in there, though.▼|だが、何もなかったわけではない。▼
+772|HERO|Well, 2 somethings, actually.▼|底のところに２つの物体が転がっていたのだ。▼
+794|淳平|What is that...?▼|なんだろう・・？▼
+720|HERO|There's nothing in the coffin anymore.▼|棺の中にはもう何もない。▼
+728|HERO|There's something down there on the bottom...▼|底のところに何かある・・。▼
+711|HERO|There's a metal plaque on the coffin.▼|棺には金属製のプレートが貼り付けられていた。▼
+607|HERO|Snake's touching it...▼|ニルスがそれを指先でなぞり・・言った。▼
+863|ニルス２|"ALL-ICE"... ^Ah, the two machines...▼|『ＡＬＬ－ＩＣＥ』・・そう刻まれてるね。▼
+128|HERO|*Gulp* ^Holy shit.▼|ごくり・・俺は固唾を呑んだ。▼
+532|HERO|Man, this is serious...▼|手の平にじっとりと汗が浮かぶ。▼
+266|ニルス２|Ah well. Let's open it, shall we? ^Clover, if you could give me a hand...▼|とにかくあけてみよう。^四葉、手伝ってくれ。▼
+568|四葉|Okay! ^I got it!▼|うん！　^わかった！▼
+594|ニルス２|Ready? ^3...2...1!▼|いくぞ。^――せーのっ！！▼
+760|四葉|Uuunnnnn!▼|ふにゃぁぁぁ――――っ！！！▼
+547|ニルス２|No luck... It doesn't seem to be ready to open.▼|ダメだ・・。^まったく開く気配がない。▼
+813|四葉|Yeah, but it's not like it's screwed shut or something.▼|でも、釘で打ち付けられてるって感じじゃなかったね。▼
+828|ニルス２|Yes, I believe it's locked in some other way.▼|そうだね。^何かロックがかけられているような感じだったが・・。▼
+371|四葉|Hey, Seven, you think you could open it up with your superhuman strength?▼|ねえ？　^セブンの馬鹿力でなんとかならない？▼
+545|セブン|N-No...I...▼|い、いや・・俺は・・。▼
+802|四葉|What's wrong?▼|どうしたの・・？▼
+432|セブン|I think I'll just pass on this one, okay?▼|遠慮しとくよ・・。▼
+795|四葉|What the heck...▼|なによ、それ・・。▼
+764|ニルス２|Very well, we'll just have to give up on the coffin for now.▼|とにかく、ひとまずは、この棺のことはあきらめるしかなさそうだね。▼
+515|ニルス２|Let's look around the room a little more, shall we?▼|他をあたろう。▼
+866|HERO|"Alice sleeps in a small chamber past the forest of knowledge, beneath the navel of the Gigantic."▼|『ギガントのへその下、知識の森を抜けた小部屋にアリスは眠っている』▼
+462|HERO|Is that actually true...?▼|同じ言葉がぐるぐるとぐるぐると、頭の中を駆けめぐっていた。▼
+647|HERO|The coffin. ^It doesn't have a lock that I can see.▼|棺だ。^ロックがかかっていて開かない。▼
+710|HERO|There's a metal plaque on it that says "ALL-ICE".▼|金属製のプレートには『ＡＬＬ－ＩＣＥ』と刻まれている。▼
+682|HERO|There are 2 things on the bottom of the coffin.▼|底のところに２つの物体が転がっている。▼
+528|セブン|Looks like we've got a plate with an emblem on it, and...▼|ひとつは、紋章の刻まれたプレートだな。▼
+677|四葉|The [Neptune key]!▼|これ――[海王星の鍵]じゃん！！▼
+827|四葉|Yes! We finally found it!▼|やったぁー！！　^やっと見つかったんだ！！▼
+557|四葉|Now we can get through the hallway!▼|これさえあれば、あの通路の先に進むことが・・！！▼
+631|ニルス２|That's correct, Clover, but we do need to get out of this room first, you know?▼|その前に、この部屋を出ないことにはどうにもならないよ？▼
+822|四葉|Yeah, yeah... I know...▼|わかってるけど・・。わかってるけどさぁ・・。▼
+569|四葉|Okay! ^Let's get the hell out of here as quickly as possible!▼|ああ、もう！！　^とにかく早くこの部屋を出よっ！！▼
+391|淳平|I don't have any objections to that.▼|まったく異論はないな。▼
+397|HERO|I don't think we'll use the [Neptune key] in this room.▼|[海王星の鍵]は、この部屋では使わないだろう。▼
+485|HERO|It's really important, though, so I'll keep it in my pocket for now.▼|大事なものだから、ポケットの奥にしまっておくことにして、と・・。▼
+295|HERO|As far as this other thing goes...▼|もうひとつのほうは・・。▼
+733|淳平|There's something written on these pieces of paper...▼|この赤い紙・・何か記号が書かれてるな。▼
+527|淳平|Looks like we've got 3 sheets of the stuff.▼|１枚だけじゃなくて、３枚あるみたいだが・・。▼
+724|HERO|There's nothing left in the cabinet.▼|棚の中にはもう何もないようだ。▼
+695|HERO|There are some pieces of red paper on the middle shelf of the cabinet.▼|棚の中段に赤い紙切れが置いてある。▼
+667|HERO|The pipe.▼|パイプだ。▼
+344|HERO|Fluorescent bulbs fill the room with harsh, white light.▼|蛍光灯が白い光を放っている。▼
+736|HERO|These monitors hang down from the ceiling. ^Each screen shows a room on the ship.▼|天井から垂れ下がったモニター。^画面には船内の様子が映し出されている。▼
+646|HERO|The card reader. ^It says "OPEN".▼|カードリーダーだ。^『ＯＰＥＮ』と表示されている。▼
+285|HERO|All right, let's just swipe this card...▼|右手に握りしめたカードキー・・。▼
+505|四葉|Junpei, look! ^It's unlocked!▼|淳平、見て！！　^ロックが解除されたみたい！！▼
+811|セブン|Yeah! ^Now we can go back to the library!▼|うっしゃ！！　^これで書庫に戻れるぜ！！▼
+383|ニルス２|Hurry up, Junpei! We don't have time!▼|淳平くん、時間がない！！▼
+519|ニルス２|Let's ⑳f2.go⑳f0.!▼|さあ――行こう！！▼
+497|HERO|I've got the card for this thing. ^What am I waiting for?▼|この装置に通すべきカードは見つかった。^あとは・・。▼
+645|HERO|The card reader. ^It says "LOCK".▼|カードリーダーだ。^『ＬＯＣＫ』と表示されている。▼
+492|HERO|I'm not gonna be able to open this door until I find the card that goes to this thing.▼|この装置に適合するカードキーを見つけない限り、▼
+277|淳平|All right! ^Let's go!▼|よしっ！！　^行こう！！▼
+750|HERO|This thick metal door is blocking our way out. It's locked, and I can't get it to open.▼|分厚い鋼鉄の扉が立ちはだかっている。^ロックがかかっていて開かない。▼

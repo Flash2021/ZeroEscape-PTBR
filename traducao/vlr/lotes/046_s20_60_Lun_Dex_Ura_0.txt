@@ -1,0 +1,155 @@
+4|Lun|Sigma...why...|シグマさん……どうして……。
+7|Lun|Y-You promised...|約束したじゃないですか。
+8|Lun|How could you...?|それなのに……。
+11|Lun|Why won't you say something?|なんで黙ってるんですか……？
+14|Lun|At least give me an e-excuse!|言い訳ぐらいしてくださいよ！
+15|Lun|Say...say you wanted to protect everybody...or you slipped and hit the wrong button!|みんなを守るためだったとか、うっかり手がすべっただけだとか……！
+16|Lun|Anything!|なんでもいいんです！
+17|Lun|I don't care if it's a lie!|見え透いた嘘のような言い訳でも……！
+18|Lun|Just...just say something...|そうじゃないと私……。
+19|Lun|I...I can't trust you anymore...can I...?|私……もう……シグマさんのことを……。
+26|Lun|I see.|そうですか……。
+27|Lun|All right then.|わかりました。
+28|Lun|You did it so that you could get more points, right?|シグマさんは、少しでもＢＰを【９】に近づけたかったから【裏切り】を選んだんですね？
+29|nov|I wanted to say no, but I couldn't.|『違う』――とは言えなかった。
+30|nov|She was right.|事実だったからだ。
+31|nov|I shut my eyes and turned away.|俺はきつくまぶたを閉じ、くちびるを噛んだ。
+32|Lun|I trusted you...|シグマさん……信じてたのに……。
+35|Lun|Goodbye.|失礼します。
+36|nov|Luna's face twisted as she spun away, but not before I saw tears glistening in the corners of her eyes.|ルナはあふれる涙をこらえるように顔をゆがめると、それを隠すように素早く振り返り、俺のもとを去って行った。
+37|nov|My heart sank into my stomach like a lump of lead.|後悔の念がじわりと胸の底に広がる。
+38|nov|I'd lost something very precious.|俺はとてつもなく大事ななにかを失ってしまったような気がした。
+40|nov|Like they say, trust takes years to build but only a second to break.|一度失ってしまった信頼を取り戻すには十年はかかると言われている。
+41|nov|If only I could have taken that second back... But that was impossible.|もしも過去にさかのぼることができたならと、俺はありえもしないことを考えて首を振った。
+42|nov|Life only moves in one direction, and you only get to make your choices once.|人はたった１度きりの人生を、前に向かってしか歩むことはできない。
+43|nov|The past is the past, and it stays there.|過去の選択をやりなおすことなど……誰にもできはしないのだ。
+51|nov|Clover yelled after him, but Tenmyouji ignored her and continued toward the magenta door.|怒気の混じった四葉の声が天明寺を呼び止める。
+53|nov|She glared at his receding back and muttered something under her breath.|四葉は悔しそうな表情を浮かべて、天明時の背中を睨みつけている。
+54|nov|Something must have happened between them...|どうやらふたりのあいだで、なにかいさかいがあったようだが……。
+57|Lun|Tenmyouji, you're going to go look for Quark, right?|天明寺さん、クォークくんを探しに行くんですよね？
+58|Ten|Yeah. So?|ああ、そうじゃが……？
+59|Lun|I want to help.|私もお手伝いします。
+60|Ten|No thanks.|断る。
+61|Lun|...R-Really?|……え？
+62|Ten|...Nah, much as I'd like to say that, I need all the help I can get.|……と言いたいところじゃが、今はなによりも人手が必要じゃ。
+63|Ten|Think you can give me a hand?|手を貸してくれるか？
+64|Lun|Of course!|もちろんです！
+65|Lun|Let's go!|さあ、行きましょう！
+66|nov|They headed off through the magenta door together.|ルナと天明寺は連れ立って【紫色の扉】の先へと消えていった。
+69|nov|Clover was left standing by herself, brows furrowed and head down, deep in thought.|ひとり残された四葉……。
+72|nov|Then suddenly she stood up straight and took off through the cyan door.|それからすぐに顔を上げると、四葉は【水色の扉】に向かって駆け寄り、倉庫を飛び出していった。
+73|nov|I turned and saw that only Phi and K were left.|振り返るとそこには、ファイとＫの姿だけがあった。
+74|Sig|Where's Dio?|ディオは……？
+75|K|He went off toward the yellow door while you and Luna were talking.|シグマさんとルナさんが話しているあいだに【黄色の扉】から……。
+76|Sig|He just...walked out?|出て行ったのか……？
+77|K|Yes.|ええ。
+78|K|He did check the results before he left...|ゲームの結果だけは確認したようですが……。
+79|Sig|I bet he wasn't very happy.|納得いかなかっただろうな、ディオの奴……。
+80|Sig|If Phi had chosen "betray," he'd be sitting pretty with 9 BP right now...|ファイが【裏切り】に投票していれば、あいつのＢＰは今頃【９】になってたはずで……。
+81|K|I imagine he would.|そうですね。
+82|K|Fortunately, Phi is much too clever for that.|しかしファイさんがそんな愚かな行為をするはずがありません。
+83|K|That was why I chose "ally." It was an easy decision.|ですから私は、迷わず【協力】を選んだのです。
+84|Sig|But if you'd betrayed her, then you'd have been able to get out of here.|【裏切り】を選べば脱出できたのに……？
+85|K|Perhaps...|約束しましたから。
+86|K|But I made a promise to Phi.|ファイさんと……。
+87|Sig|A promise, huh...|約束、か……。
+90|Sig|Were you really sure K wouldn't betray you?|ファイは、Ｋが【裏切り】を選ぶかも、とは思わなかったのか？
+91|Phi|Of course not. I'm not an idiot.|もちろん、思わなかったと言えば嘘になる。
+92|Phi|I didn't really have a choice though.|だが私には【協力】を選ぶ以外に手はなかったんだ。
+93|Phi|The only option was to trust him.|あとはＫを信じるしか……。
+94|Sig|That so...|信じる……。
+96|Phi|Don't you think that's important?|大事なことだろう？
+97|Phi|Trusting someone, I mean.|人を信じるっていうのは……。
+100|Phi|All right. We should go and look for Quark too.|さあ、私たちもクォークを探しに行こう。
+101|K|Indeed.|そうですね。
+102|K|Best we split up, wouldn't you say?|では、分かれて捜索することにしましょう。
+103|nov|We did say, and each one of us left for a different area of the facility.|Ｋの提案に従って、俺たちは３方向に分かれてクォークを探すことになった。
+104|nov|I took the magenta door...|俺は【紫色の扉】へ……。
+105|nov|Phi went to the yellow door...|ファイは【黄色の扉】へ……。
+106|nov|And K took the cyan door.|Ｋは【水色の扉】へ……。
+108|nov|But no matter how hard I looked, Quark was nowhere to be found.|いくら探してもクォークを見つけることはできず……。
+109|nov|Eventually, I decided to head back to the warehouse.|俺はひとまず、倉庫へと引き返してみることにした。
+111|Sig|T-Tenmyouji?!|て――天明寺……！
+112|Sig|What's going on?!|おい、どういうことだ……！？
+113|Sig|You...you found Quark!?|クォークが……見つかったのか……！？
+114|Ten|Wouldn't be here if I hadn't.|見つからなかったら、ここにはおらんわい。
+115|Sig|Where was he?!|どこにいたんだよ……！
+116|Ten|Like I'm gonna tell you that.|そんなもの、おまえさんに教えてやる義理はないわ。
+117|Sig|Wh-What...? Did I do something wrong...?|な、なにを怒ってるんだ……？
+118|Ten|You broke your promise to Luna.|おまえさんはルナとの約束を破り【裏切り】に投票した。
+119|Ten|I don't like people who break promises.|そういう男は……気に食わんのじゃよ。
+120|nov|There was no rebuttal for that.|返す言葉がなかった。
+122|Sig|Well... I'm glad you found him.|とにかく……よかったじゃないか。
+123|Ten|Hah.|ふんっ。
+124|Ten|You got some balls saying that, acting like you give a shit about him.|心配などしていなかったくせによく言うわ。
+127|Sig|Is...is he okay?|それで……大丈夫なのか？
+129|Sig|He looks tired...|なんだかぐったりしてるみたいだが……。
+130|Ten|He's just sleeping.|眠ってるだけじゃよ。
+131|Ten|Seems somebody shot him up with some kind of anesthetic.|何者かに麻酔薬のようなものを打たれたらしい。
+132|Sig|Someone...? Who?|何者かって……誰だよ？
+133|Ten|Hell if I know.|知らん。
+134|Ten|And honestly, I don't really care anymore.|今となっては興味もない。
+135|Sig|Why not?|なぜ……？
+136|Ten|Quark's safe.|クォークはこうして無事に見つかったんじゃ。
+137|Ten|Now all I have to do is get him out of here and this'll all be over.|あとはこの施設から脱出すれば万事解決する。
+139|Sig|You make it sound like you can get out right now...|この施設から……脱出する？
+140|Ten|I can. Well, he can.|そうじゃ。
+141|Sig|How?|どうやって……？
+142|Ten|Didn't you see the results?|結果発表を見なかったのか？
+143|Ten|Quark's BP is—|クォークの現在のＢＰは――。
+144|Sig|Nine.|【９】……。
+148|Sig|So you're gonna have him pull the lever and open the number nine door?|つまり、クォークにレバーを下げさせて【９】の扉を開くっていうのか？
+150|Ten|Course, he's gonna need my help to do that.|じゃがこのとおりクォークは意識を失っておるから、わしの介助が必要になるがな。
+151|Sig|But...what about you?|だが、天明寺、あんたはどうするんだよ？
+152|Sig|You've only got 4 BP.|あんたの今のＢＰは【４】――。
+153|Sig|Even if you can get the door open, you'll...|扉を開くことはできても、その先には……。
+157|Zero|If my BP is too low, then I'll just have someone with enough BP open the door...|だったら自分のＢＰが【８以下】だったとしても、
+158|Zero|...and I'll just slip through when it's open..."|【９以上】の誰かが扉を開いてるあいだに、素早くその向こう側へと駆け込めばいいじゃないか』って……。
+163|Ten|Think I don't know that?|知っておるわ、そんなことぐらい……。
+164|Ten|It doesn't matter though.|じゃが、わしはクォークさえ助かれば、それで……。
+165|Ten|So long as Quark is safe, then I...|それだけで……かまわんのじゃ……。
+166|nov|My guard was down.|天明寺はそう言ったか思うと、いきなり――！
+167|nov|I barely even saw him move. It wasn't until pain exploded in my stomach that I realized Tenmyouji had kicked me.|強烈なまわし蹴りを俺の腹に向かってたたき込んできた。
+168|Sig|Hurgh... Guuuh...|うっ……ううっ……ううぅぅっ……。
+169|nov|I let out a strained sort of wheeze and collapsed to the floor.|情けないうめき声をもらして、床の上に倒れ伏す。
+170|nov|Blinking against the pain, I managed to find Tenmyouji again. He'd maneuvered Quark up to the number nine door.|首だけをあげて天明寺の姿を探すと、彼はすでに【９】の扉を開くための装置の前に立っていた。
+171|Sig|Hnng... Guhhh...|うっ……ううっ……。
+172|Sig|S-Stop...!|おい……！
+173|Sig|Tenmyouji...!|やめろ……天明寺……！
+174|nov|Moving made me retch, and before I could recover and call out again, he'd done it.|腹を押さえて懸命に声を絞り出す。
+175|nov|Tenmyouji's hand pressed Quark's against the lever.|だが、そのときにはもう遅かった。
+176|nov|He looked back at me over his shoulder.|天明寺は力を失ったクォークの左手をつかむと、その上に自分の右手を重ね、そして――。
+177|Ten|Sorry.|すまんな、シグマ。
+178|Ten|Door's almost open, so it's time I was on my way.|まだ扉は開き切ってはおらんが、失礼させてもらうぞ。
+179|Sig|Tenmyouji...don't...don't be an idiot...!|天明寺……バカな真似は……やめろ……！
+180|Sig|If you go through there...you'll...|そのゲートをくぐったら……おまえは――！
+181|Ten|Believe me, I know.|じゃから、知っておると言っておろうが。
+182|Ten|But I gotta stay with him as long as I can.|じゃが、わしはどうしても、こいつのそばにいてやらねばならんのじゃよ。
+183|Ten|Couldn't live with myself if I just tossed him out there unconscious, you know?|眠ってるこいつをゲートの向こうへと放り込んで、はい、さようなら、というわけにはいかんからな。
+184|Sig|Then...stay here...|だったらふたりで……ここにとどまればいいだろうが！
+185|Ten|Can't do that.|それもできん。
+186|Sig|Why not?!|どうして……！
+187|Ten|There's a killer here.|この施設の中には殺人鬼がおるからじゃ。
+188|Ten|It's too dangerous. I can't take that risk with Quark's life.|クォークをこんな危険な場所にとどめておくわけには。
+189|Ann|The number nine door has been opened.|【９】ノ扉ガ…開放…サレマシタ。
+190|Ann|It will remain open for 9 seconds.|【９】ノ扉…閉鎖マデ…残リ…９秒…デス。
+191|Ten|See ya.|ではな。
+192|Sig|Tenmyouji! Wait!|おい、待てよ、天明寺！
+193|Sig|Don't do this!|天明寺！
+194|Sig|Tenmyouji!|天明寺！
+195|Sig|Tenmyoujiiiiiii!|天明寺――――――――っ！！！
+196|Ann|The number nine door has closed.|【９】ノ扉ヲ…閉鎖シマシタ。
+197|Ann|This ends the Nonary Game.|コレニテ…【ノナリーゲーム】ハ…終了トナリマス。
+199|Ann|As the game is over, all doors other than the number nine door have been unlocked.|ナオ…ゲームノ終了ニトモナイ…施設内ニアル…【９】ノ扉以外ノ…スベテノ扉ハ…開放サレマス。
+200|Ann|Escape is not possible.|ドウゾ御ユックリト…オ過ゴシクダサイ。
+201|Ann|Please enjoy your stay.|残リノ余生ヲ…コノ施設ノ中デ…。
+204|nov|That was how it ended.|かくして、ゲームはひっそりと幕を閉じた。
+205|nov|Had Tenmyouji died? Had Quark escaped? I didn't know.|その後、天明寺がどうなったのかはわからない。
+207|nov|I laid my hand gently against my aching stomach, and stared up at the ceiling.|俺はいまだ痛みの残る腹に手を添えたまま、黙って天井を見つめ続けた。
+208|nov|Faint approaching footsteps echoed through the warehouse.|そのときふと、他のみんなが駆け寄って来る足音が耳に届いた。
+209|nov|One of them was a killer...|この中に……殺人鬼が……？
+210|nov|Whatever.|まあいい。
+211|nov|It didn't matter anymore.|もはやそんなことはどうでもよかった。
+212|nov|I was never going to see the outside world again.|いずれにせよ、俺はこの閉ざされた施設の中で一生を終えるのだ。
+213|nov|Perhaps it would be better if I just let them kill me.|だったらいっそ、すぐにでも殺してもらったほうが……。
+214|nov|I lay back and closed my eyes.|俺は覚悟を決め、そっとまぶたを閉ざした。

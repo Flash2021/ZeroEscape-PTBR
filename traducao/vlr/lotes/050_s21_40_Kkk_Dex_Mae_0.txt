@@ -1,0 +1,57 @@
+1|nov|I took a deep breath and unlocked the AB Room.|気持ちの整理がつかないまま【月のカードキー】でＡＢルームの扉を開けた。
+2|nov|No matter how hard I looked for answers, all I found were more questions. Who had killed Alice and Luna? Where was Quark?|アリスとルナを殺したのは誰なのか、クォークはどこに行ったのか、疑問はいくつも浮かび上がってくるのに、ひとつとして答えは出なかった。
+3|nov|I wasn't in any kind of mood to play along with Zero's ridiculous games, but at this point I didn't really have a choice.|とてもゲームをするような気分ではなかったが、投票の締め切りは刻一刻と迫っている。
+4|nov|I heaved a silent sigh, and started toward the entrance to my AB Room.|俺は暗澹たる気分を抱えたまま、部屋の入り口へと一歩足を進めた。
+5|K|Sigma. What would you say to voting "ally"? I would reciprocate, of course.|シグマさん、一緒に【協力】を出しませんか？
+7|K|You have 5 BP.|シグマさんの現在のＢＰは【５】――。
+8|K|If we both ally, then you will gain 2 points, leaving you with 7 in total.|このラウンドでお互いに【協力】を出せば【２点】が加算されて【７点】になります。
+9|K|Should you also cooperate mutually in the following round, you would gain another 2 points, bringing you to 9.|そして次回もまた、対戦相手とともに【協力】を出しあえば、さらに【２点】が加わって【９点】に……。
+10|K|Conversely, if you were to choose to betray me during this round, you would gain 3 points, for a total of 8.|逆に、シグマさんが今回【裏切り】を選んで【３点】が加算されたとしても、合計値は【８】……。
+11|K|In other words, you will be unable to reach 9 BP until the round following this one.|つまりいずれにせよ、次回のＡＢゲームでしか【９点】にはならないということです。
+12|K|That being the case, choosing "ally" is the most logical choice.|であるならば、ここはお互いに歩み寄って、確実に【２点】を獲得したほうが賢明でしょう。
+13|Sig|True, but...|それは、そうだが……。
+14|Sig|How many points do you have?|Ｋ、おまえのＢＰはいくつだった？
+15|K|Me?|私……ですか？
+16|Sig|As I recall, you and Clover chose "betray" in the first AB Game.|確か１回目のＡＢゲームでおまえと四葉は【裏切り】を選んだんだよな？
+17|Sig|That means you should have 6 BP right now.|だったら【３点】が加算されて、今のＢＰは【６点】
+18|Sig|If you betray me and get another 3...|すると……今回のＡＢゲームで同じように【３点】が加われば――
+19|Sig|You could get all the way to 9 this round.|Ｋ……おまえのＢＰは【９点】になる可能性があるじゃないか。
+20|K|Ah. Yes, that is true, however...|それは……そうですが……。
+21|K|Escaping as soon as possible is not my goal.|私はなにも、いち早く脱出したいわけではありません。
+22|Sig|But you picked "betray" in the first round, didn't you?|だが、最初のＡＢゲームでは【裏切り】を選んだだろう？
+23|K|That was in the interest of my own safety.|あれは、あくまでも念のためです。
+24|K|As I had only 3 points at the time, the prospect of losing 2 of them was very unsettling.|【３点】の状態で【２点】を引かれたら、なんとも心もとないでしょう。
+25|K|Now that I have 6 BP, I have some room for error.|その点、今は気が楽なものです。
+26|Sig|Why wouldn't you want to get out of here as soon as you possibly could?|でも普通なら、早く外に出たいと思うんじゃないか？
+27|K|Of course I would _like_ to.|もちろん、私もここから出たいとは思っています。
+28|K|But attempting to do so would be...unwise.|ただ『いち早く』とは考えていないだけです。
+29|Sig|Why's that?|なんでだよ？
+30|K|Isn't it obvious?|なんでって……当然でしょう？
+31|K|If I escape on my own, everyone else will be trapped here forever.|私が脱出したら、残されたみなさんは永久に出られなくなってしまうのですよ？
+32|Sig|Huh?|永久に？
+33|Sig|What are you talking about?|どういう意味だ？
+34|K|Have you forgotten what Zero told us?|ゼロが言っていたではありませんか。
+37|K|I trust you remember now?|【９】の扉は一度しか開けない。
+38|Sig|So if someone opens it and escapes...|誰かが一度開いて脱出したら、その後は誰も……。
+39|K|Precisely.|そうですよ。
+40|K|Did you not realize...?|気づいていなかったんですか？
+41|K|Hmm, perhaps I shouldn't have said anything...|余計なことを言いましたかね……。
+42|Sig|Hey, don't tell me you're planning to just leave us all in the lurch and take off by yourself...|おまえ……まさか、みんなを置いて、ひとりで脱出するつもりなんじゃ……。
+43|K|I would never do that.|するわけないでしょう。
+44|K|Consider the following:|それに、落ち着いて考えてみてください。
+45|K|If I did manage to get to 9 points before anyone else, do you think the rest of our companions would allow me to leave?|もしも私が【９点】になったとして……みなさんは私をすんなりと脱出させてくれますか？
+46|K|Especially knowing that, if they did, they would remain here for the rest of their lives?|自分たちが永久に取り残されるのに？
+47|Sig|Well, no, of course we'd stop you.|それは、もちろん止めるだろうな。
+48|K|You see?|でしょう？
+49|K|Working toward leaving as a group is the most logical choice for me.|ならば私は、波風立てず、みなさんと一緒に脱出する道を選びますよ。
+51|K|Our time is nearly up.|そろそろ時間のようです。
+52|K|I trust you will choose wisely.|それでは、よろしくお願いします。
+53|Sig|Yeah, of course.|ああ、わかった。
+54|Sig|You too.|おまえも頼むぞ。
+56|nov|K had made a compelling argument, but I still had to make my choice.|Ｋからは【協力】を選べと言われたが……。/さて、どうするか……。
+57|nov|Would he really choose to ally?|そもそも、Ｋは本当に【協力】を選ぶのか……？
+58|nov|If I chose "ally" and he chose "betray," he'd have 9 points and I'd have 2.|もし俺が【協力】を選んで、Ｋが【裏切り】を出したとしたら、ＫのＢＰは【９点】になる。
+59|nov|Still, even if he did have 9 points, he might not try and escape right away...|ただ【９点】になっても、ひとりで先に脱出するとは限らないが……。
+60|nov|The question was, how much could I trust him?|そこまで信用できるのか？
+61|nov|How much trust could I give a man whose face I'd never seen?|顔もわからない相手を？
+62|Ann|Ten seconds remain until Ambidex Game polling closes.|アンビデックスゲーム…投票ノ…締メ切リマデ…残リ…10秒…デス。

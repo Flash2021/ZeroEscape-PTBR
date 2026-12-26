@@ -1,0 +1,320 @@
+0|?|Where...?|ここは……。
+1|Lun|I see you've finally woken up, Kyle.|やっと気づいたみたいですね、カイルさん。
+2|?|Kyle...?|カイル……？
+3|Lun|Ah, yes.|ああ、そっか……。
+4|Lun|Of course.|そうですよね。
+5|Lun|You've only just woken up in this timeline.|この歴史ではカイルさんはまだ目覚めたばかり。
+6|Lun|It's only natural for some of your memories to be missing.|記憶を失っているのは当然です。
+7|nov|I lurched upright, jumped off the bed, and ran around to the other side of the partition.|その言葉を聞いて、私は駆け出した。
+9|nov|The mirror over the sink was covered with a film of dirt.|目の前には水垢のこびりついた鏡があった。
+10|nov|I wiped it off with my sleeve, and my reflection stared back at me.|私はそれを服のそでで拭うと、目を凝らして鏡の奥をのぞき込んだ。
+11|nov|There was no mistake.|間違いなかった。
+12|nov|The reflection belonged to...|そこに映っていたのは確かに……。
+13|Kyle|Kyle Klim...|カイル・クライム……。
+14|Kyle|So I'm Doctor Klim—Zero Sr.'s clone?|つまり私はクライム博士の――ゼロボスのクローンということですか？
+15|Lun|What...?|ちょ、ちょっと待ってください……。
+16|Lun|How do you know that?|なんで知ってるんですか？
+17|Lun|Shouldn't you still be suffering from amnesia?|カイルさん……あなたは全生活史健忘を患っているはずでは？
+18|nov|An excellent question, one I didn't quite know the answer to myself.|なぜだろう、自分でもよくわからなかった。
+19|nov|I knew who Kyle Klim was.|私はカイル・クライムのことを知っていた。
+20|nov|In another history, he had been called "K" and had worn a suit of armor...|別の歴史で、彼が『Ｋ』と呼ばれていたことも、ボディスーツを身につけていたことも……。
+21|nov|He hadn't just worn the armor in that history, though... Apparently he'd worn it all his life.|もっともボディスーツについては別の歴史だけに限ったことではなく、彼はそれを幼少期から着用させられていたようだが……。
+22|nov|Kyle had been born and raised in this lunar installation, which seemed to be called "Rhizome 9."|彼はこの月面基地――リゾーム９で生まれ育ったのだ。
+23|nov|Rather late in his life Akane had appeared as a mother figure, and he had consequently grown very attached to her.|茜のことを母のように慕いながら……。
+24|nov|I knew everything about him.|私はそれらのすべてを知っていた。
+25|nov|But even though I _knew_ it, I didn't _feel_ it.|知っていたのに、なぜか実感がわいてこなかった。
+26|nov|Was I really Kyle Klim?|私は本当にカイル・クライムなのだろうか？
+27|nov|Every time I looked in the mirror, I saw his face...|何度鏡を見ても結果は同じ……。
+28|nov|The spitting image of Sigma Klim in his younger days.|そこに映っていたのは間違いなく、若き日のシグマ・クライムと瓜ふたつの顔をした人物だった。
+29|nov|I looked down.|ふと、足もとを見る。
+30|nov|There was Dio, still handcuffed.|そこには手錠で拘束されたディオの姿があった。
+31|nov|I turned back around to Luna.|私は振り向いてたずねた。
+32|Kyle|What day is today?|ルナさん、今はいつなんです……？
+33|Lun|January 27th, 2074.|2074年の１月27日です。
+34|Kyle|Then today is the last day of the AB Project.|１月27日というと、ＡＢ計画の最終日ですね。
+35|Kyle|Akane has explained everything in the garden...|ビオトープで、茜さんが計画の全貌について告白し……
+36|Kyle|Then she drew a knife and attacked Phi.|ナイフを取り出して、ファイさんに襲いかかっていった。
+37|Kyle|How long have I been asleep?|あれからどれぐらい経っているのでしょう？
+38|Lun|About five hours in real time.|実時間で５時間ほどです。
+39|Lun|For them it would have seemed like a little more than two hours.|みなさんの体感時間でいうと２時間とちょっとということになるでしょうか。
+40|Kyle|So they still haven't been treated for their Radical-6?|ということは、ラジカル６の治療はまだ……。
+41|Lun|No, they've all been given the anti-viral.|いえ、抗ウイルス薬はすでに全員に投与してあります。
+42|Lun|It just takes a while to have an effect...|ただ、効き目があらわれるまでには、まだだいぶ時間がかかるので……。
+43|Kyle|Ah, I see.|なるほど、わかりました。
+44|Kyle|So the consciousness of the younger Sigma has gone back into the past...|とにかく今は、若いシグマさんの意識が、およそ45年前の過去へとさかのぼっていった……
+45|Kyle|It should have happened right after Akane attacked Phi, right?|その後ということですね？
+47|Kyle|Why am I here...?|どうして私はここに……？
+48|Lun|The doctor carried you back here.|博士が運んで来たのです。
+49|Lun|You were in the pod in the garden.|ビオトープの墓石のわきに現われたポッドの中から……。
+50|Kyle|So the person you call "the doctor" is Sigma Klim, as inhabited by his age-appropriate consciousness?|その博士というのは、年老いたシグマさんの意識が入り込んだクライム博士のことですね？
+51|Lun|Y-Yes, but...|そ、そうですが……。
+52|Lun|How do you know that?|本当にどうしてそんなことを……。
+55|Kyle|Dio seems to have remained unconscious.|ディオさんは依然として意識を失ったままのようですね。
+57|Lun|I've been administering Soporil whenever he...gets restless.|追加でマンドレインを投与しておきましたから。
+58|Kyle|What about the others?|他のみなさんは……どこに？
+59|Lun|They've all gone off to different areas.|みんなバラバラの場所にいます。
+60|Lun|Tenmyouji and Quark, for instance...|まず天明寺さんとクォークくんですが……。
+61|Qua|Oh! Umm...|ああ、えーと……
+62|Qua|Right! Mr. Klim!|カイルさん！
+63|Ten|So the sleepyhead's finally up, huh?|目覚めたようじゃな。
+64|Kyle|What are you two doing here?|こんなところで、なにをしてるんです？
+65|Ten|You don't know where we are?|ここがどこかわからんのか？
+66|Kyle|This is the upper floor of the pressure exchange chamber.|減圧室の上の階ですよね。
+67|Kyle|The real one...|地上にあるほうの……。
+69|Qua|We were just about to get dressed and head out.|ちょうど今から防護服を着て、外に出ようと思ってたところなんだ。
+70|Kyle|You plan to return then?|もしかして、帰るつもりですか？
+71|Kyle|To Earth, I mean.|地球に……。
+72|Ten|Yeah.|そのとおりじゃ。
+73|Qua|Sigma told us where we could find the shuttle that brought us here.|ここに来るときに使った宇宙船の場所、シグマさんに教えてもらったんだ。
+74|Qua|Well, guess he's not really the Sigma I knew anymore. He's Doctor Klim now—or Zero Sr., depending on how you look at it.|ああ、シグマさんじゃなくて、クライム博士――ゼロボスって言ったほうがいいかな。
+75|Kyle|Why?|どうして……。
+76|Ten|What do you mean, "why"?|なにが『どうして』なんじゃ？
+77|Kyle|Um, well...|いや、その……。
+78|Kyle|I'm just curious why you would choose to return to a devastated planet when you could stay here.|今、荒廃した地球に帰るよりは、ここにとどまったほうが賢明なのではないかと……。
+79|Ten|How's staying here gonna help?|とどまってどうする？
+80|Ten|You aren't gonna say something idiotic about how we should wait here until Sigma changes the past, are you?|まさか『シグマが過去を変えるのを待てばいい』などと、たわけたことを言い出すのではあるまいな？
+82|Ten|You can't "wait" for something that's already happened.|そもそも『待つ』という動詞は、現在起こりつつある事象に対してしか適用されない。
+83|Ten|Grammar doesn't work that way.|『過去になにかが起こるのを待つ』というのは、
+84|Ten|Hell, _nature_ doesn't work that way.|文法的な表現としても、万物の法則的なものとしても、絶対にありえんのじゃ。
+85|Ten|You following me?|どういうことかわかるか？
+86|Ten|We've already lived through history.|今ここにある時の流れは、
+87|Ten|Sigma failed to keep the virus from getting out.|シグマが過去においてウイルスの漏洩を阻止することに失敗した、その歴史の延長線上にあるんじゃよ。
+88|Ten|About forty-five years ago, Radical-6 created a pandemic, and the antimatter reactors blew up. That all happened.|今からおよそ45年前、ラジカル６は世界中に拡散し、対消滅反応炉は間違いなく爆破された。
+89|Ten|Whatever Sigma does in the past, history's not gonna change.|シグマが過去においてどれだけ奮闘しようと、今我々の目の前にある歴史は変わらない。
+90|Ten|In fact, it's _because_ of what he did, or didn't do, in the past that we've got this past and present.|いや、シグマがなにもできなかったからこそ、今のこの歴史は存在しておるんじゃ。
+91|Ten|Let me give you an example.|ここでひとつたとえ話をしよう。
+92|Ten|Imagine a group of a hundred motorcycles, driving down an endless freeway.|今、100台のバイクにまたがった集団が、果てしなく長いハイウェイを走っているとする。
+93|Ten|Eventually they hit a junction.|その途中で、集団はひとつの分岐点に差し掛かった。
+94|Ten|The road splits in two.|道がふた手に分かれていたんじゃ。
+95|Ten|One freeway continues off northwest, and the other stretches out to the northeast.|一方は北西方向へと続き、もう一方は北東方向へとのびていた。
+96|Ten|So one guy, we'll call him S, pipes up.|ここでひとりの人物――Ｓ氏がこう言う。
+97|Ten|"Let's go northwest!" he says.|『北西方向へ進もう！』
+98|Ten|So they take the northwestern road, but about a mile past the intersection something horrible happens.|この言葉に従って集団は北西方向へと進路を取ったのじゃが、分岐点から１kmほど進んだところで悲劇が起こる。
+99|Ten|A semi driving the other way veers into their lane, and plows through the bikers.|対向車線を走っていた大型トレーラーが、バイクの車列に突っ込んだのじゃ。
+100|Ten|Ninety of them die.|この結果、100人中90人が死亡。
+101|Ten|The surviving ten are wounded, but survive.|生き残った10人も、心や体に深い傷を負うことになった。
+102|Ten|They don't stop, though.|それでも彼らは立ち止まることができなかった。
+103|Ten|They keep riding down that highway, and eventually they'd gone 10,000 miles.|ハイウェイをひたすら走り続けて、やがて事故現場から１万kmほど進んだところへとたどりつくことになった。
+104|Ten|Then, suddenly, something happens that they couldn't have predicted.|ここで突如、予想だにしなかった超常現象が起こる。
+105|Ten|S, who had survived, suddenly has his consciousness thrown back in time.|生存者10名のうちの１人だったＳ氏の意識が、過去へと飛ばされてしまったのじゃ。
+106|Ten|He ends up back in his own body, just before they reach the junction.|Ｓ氏の意識は、分岐点の少し手前を走っていた自分自身の肉体へとすっぽりと収まった。
+107|Ten|He remembers everything.|それからほどなくして、集団は分岐点へ……。
+108|Ten|So what does S do?|さあ、Ｓ氏はどうするか？
+109|Ten|What anybody would do.|決まっている。
+110|Ten|"Let's got northeast!"|『北東方向へ進もう！』
+111|Ten|That means all one hundred of the bikers survive to reach their destination happy and healthy.|かくして集団は100人中１人の犠牲者を出すこともなく、無事に目的地へとたどりつくことになった。
+112|Ten|And they all live happily ever after.|めでたしめでたし……
+113|Ten|...That's what you're thinking, right?|……と、なると思うか？
+114|Ten|It's a great outcome for the hundred bikers that went northeast.|北東方向へと進んだ100人はいいじゃろう。
+115|Ten|But what about the ten that went northwest and survived the accident?|じゃが、北西方向へと進路を取り、事故に巻き込まれながらもかろうじて生き延びた10人はどうなる？
+117|Qua|Wouldn't it be nine people?|９人じゃないの？
+118|Qua|I mean, S's mind went back in time, right?|だって、Ｓ氏の意識は過去にさかのぼったんでしょ？
+119|Ten|Ah, right.|ああ、そうじゃな。
+120|Ten|Okay, nine people then.|ではわかりやすく９人ということにしよう。
+121|Ten|What happens to the reality they were living?|彼らの存在はどうなるんじゃ？
+122|Ten|Does it just disappear when S changes the past?|Ｓ氏が過去を変えたから、消えてしまうのか？
+123|Ten|It's not as if it was _only_ bad things that happened during that 10,000 mile trip.|しかし事故現場から１万km進むまでのあいだには、不幸な出来事しかなかったというわけではなかろう。
+124|Ten|Maybe one of them fell in love with a woman working at a gas station they stopped at, and had a child.|ある者は、途中で立ち寄ったガソリンスタンドの娘と恋に落ち、子どもをもうけたかもしれない。
+125|Ten|Maybe one of them picked up a homeless kid, who joined them on their adventure.|ある者は、身寄りのない子どもを拾い、仲睦まじく旅を続けたかもしれない。
+126|Ten|That 10,000 mile journey would be full of stories.|その１万kmにも及ぶ道のりには、数々のドラマがあったはずじゃ。
+127|Ten|Friendships, farewells, romances...|出会いがあり、別れがあり、友情が育まれ、恋が芽生えたはずなんじゃ。
+128|Ten|The loss of those ninety lives is horrible and unfortunate...|確かに90人が命を失ったという出来事は、筆舌に尽くしがたいほどの不幸であり災いじゃ。
+129|Ten|But what would re-writing their history mean?|しかし、その歴史を書き換えたことによって、
+130|Ten|The nine who survived lived full lives.|１万kmの道のりで生まれた数々のドラマを、かけがえのない出会いを、友情を、恋を、奇跡を、
+131|Ten|How can it be right to just erase all that?|すべてかき消してしまってもいいということにはならんじゃろう。
+132|Ten|The survivors overcame their own misery and loss, and made the best they could of the hand they'd been dealt.|９人は事故による深い悲しみを乗り越え、けなげに、懸命に、必死になって生き抜いてきたんじゃ。
+133|Ten|Isn't that worth something?|それはなによりも貴いことではないのか？
+134|Ten|Isn't that the best thing that humans can aspire to?|人の最も美しい姿がそこにあるのではないのか？
+135|Ten|Is there really any point to a world were everything is happy?|世界は幸福だけに満ちあふれていればいいのか？
+136|Ten|Are people who struggle for a better life just idiots?|努力する者は愚かなのか？
+137|Ten|Being human is about fighting even when it seems hopeless, and finding happiness even in a world that hates it.|逆境に耐え、不幸に苦しみ、それでも幸せをつかみ取ろうと必死になってもがいたりあがいたりするさまは、
+138|Ten|Are you saying that's worthless?|無様で滑稽で価値のないものだとでも言うのか？
+140|Ten|If you're saying re-writing the past will erase all these other timelines...|ある歴史が書き換えられたことによって、それ以外のすべての歴史が消えてしまうというなら、
+141|Ten|Then whatever god wrote those rules can fu—... Look, I'm just not gonna accept that, all right?|わしはそんな法則を作った神を心の底から呪うじゃろう。
+142|Ten|You get it?|なぜなら……。
+143|Kyle|If Sigma changes the past...|天明寺さんとクォークくん、ふたりがめぐり会うという歴史も……消えてしまいますからね。
+144|Kyle|Then you and Quark will never meet.|シグマさんが、過去を変えたら……。
+145|Qua|I-Is he right...?|じ、じっちゃん、そうなの……？
+147|Ten|It's not gonna happen.|そんなことにはならんと言っておるんじゃ。
+148|Ten|We're here, right now. This is reality.|事実、わしらは今、この世界にしっかりと存在しておる。
+149|Ten|Even if Sigma does change the past, we're not just gonna...disappear or something.|シグマが過去を変えても、わしらが消えてしまったりはしないんじゃよ。
+150|Qua|Oh...|そっか……。
+151|Qua|Then that means we get to stay together?|それじゃあぼく、これからもずっとじっちゃんと一緒にいられるんだね。
+152|Qua|Good.|よかった。
+153|Ten|Thanks, kid...|ふっ、クォーク……。
+154|Kyle|I understand how you feel.|とにかく、今のご説明でわかりました。
+155|Kyle|Why you want to return to Earth is clear.|おふたりが地球に帰るという理由が……。
+156|Kyle|You have lives there, I imagine.|そこにはおふたりの暮らしがあるのでしょう。
+157|Kyle|There are likely people waiting for you.|おそらく、おふたりが戻られるのを待っている人たちも。
+159|Qua|Uh-huh.|うん。
+160|Kyle|Have you already said goodbye to the others?|他のみなさんとのお別れは、もう済まされたのですか？
+161|Qua|Phi, Luna, Alice, and Clover all saw us off.|ファイさん、ルナさん、アリスさんと四葉さんは、快く送り出してくれたよ。
+162|Qua|We told them we'd see them again someday, and then came here.|またいつか絶対に会おうねって、約束して別れたんだ。
+163|Kyle|They were the only people you want to say goodbye to?|挨拶されたのは４人だけですか？
+164|Ten|No point saying anything to Dio.|ディオに別れの言葉など告げる必要はなかろう。
+165|Qua|Besides, he's asleep.|そもそも眠ったままだったしね。
+166|Qua|You were asleep too...|あと、カイルさんも……。
+167|Ten|Sorry, but we didn't really know much about you.|申し訳ないが、カイル、わしらはおまえさんのことをよく知らんのじゃよ。
+168|Kyle|You have a point.|確かにそうですね。
+169|Kyle|Akane was in the armor in this timeline, after all...|この歴史でボディスーツを身につけていたのは茜さんですし……。
+170|Kyle|What about Sigma?|シグマさんとは……？
+171|Qua|Well, he's not really Mr. Sigma anymore...|シグマさんはもう、ぼくらの知ってるシグマさんじゃなくなっちゃってたから……。
+172|Kyle|Of course.|なるほど。
+173|Kyle|He is Doctor Klim now that his consciousness has returned.|今の彼は、年老いた意識が入り込んだ正真正銘のクライム博士ですからね。
+174|Ten|Yeah, but more importantly he's the guy who brought us all here.|それに、奴はわしらを閉じ込めた犯人でもあるんじゃ。
+175|Ten|Not a lot of warm feelings there, you know.|どうしてそんな奴に挨拶など……。
+176|Kyle|And...Akane?|では……茜さんは？
+179|Ten|Never mind her.|その話はするな……。
+180|Ten|She's just like him.|彼女も同じじゃ。
+181|Ten|Not the Akane I knew.|彼女もまた、もうわしの知っておる茜ではなくなってしまっておった。
+182|Ten|She must have seen some pretty awful things over the years.|おそらくこの半世紀のあいだに、想像を絶するような数々の出来事を経験してきたのじゃろう。
+183|Ten|Hell, she might not even be human anymore.|もはやあいつは、人ですらなくなってしまっておるのかもしれん。
+184|Ten|But the Akane Kurashiki I know isn't here.|あの頃の倉式茜は……もうここにはおらんのじゃ。
+185|Ten|She's not anywhere...|ここにも……どこにもな……。
+186|Ali|In the end, Clover and I were just pawns.|結局、私と四葉は駒に過ぎなかったのよ。
+187|Ali|Pawns to be used and then gotten rid of.|使い捨ての駒。
+188|Ali|Still, it's not like we're completely resentful.|もちろん100％恨んでるってわけじゃないのよ？
+189|Ali|We had to be here to help change the past.|過去を変えるには、私たちの存在が必要不可欠だった。
+190|Ali|That part's easy to understand.|そのことは十分理解してるつもり。
+191|Ali|But...|でも……。
+192|Clo|It kinda sucks, though.|それにしたって、ひどいよね？
+193|Clo|I mean, Sigma and Phi have it easy.|シグマとファイはいいよ？
+194|Clo|They get to go back to December 25th in 2028.|いずれは2028年12月25日へとさかのぼって、
+195|Clo|They'll stop the Radical-6 and save the world, and then they'll have a nice, normal future to look forward to.|その年の大晦日にウイルスの漏洩事件を防ぎ、明るい未来を歩むことができるんだから。
+196|Clo|In other words, they get to go back to point E and just enjoy history like it was supposed to happen.|要するに、点Ｅから右のほうにのびた歴史のラインを進行することができるってこと。
+197|Ali|But we don't.|けれど、今ここにいる私たちはそうじゃない。
+198|Ali|We're stuck with point C as our starting point.|私たちは点Ｃから上に向かってのびているライン上しか歩むことはできないのよ。
+199|Clo|You told us about Tenmyouji's story, right?|さっき天明寺さんから聞いた話、してくれたよね？
+200|Clo|The one with the motorcycles.|バイクの話。
+201|Clo|It would be like if Alice and I were kidnapped right before the intersection.|そのたとえで言うと、私とアリスは分岐点の手前で突然さらわれ、
+202|Clo|Then whoever grabbed us takes us to wherever the bikers are going, 10,000 miles to the northwest.|北西方向へと１万kmも進んだところに、無理やり連行されて来たようなものなんだ。
+203|Ali|Don't get us wrong: We know why we had to be here.|繰り返しになるけど、私たちが必要だったっていうのはわかるの。
+204|Ali|Without us, S's consciousness wouldn't have been able to go back to right before the intersection...|私たちがいなければ、Ｓ氏の意識が分岐点の手前までさかのぼっていくことはできず……
+205|Clo|If that couldn't happen, then the fate of those ninety dead bikers would be sealed.|そうなると、90人のライダーたちが亡くなった事故を防ぐこともできなくなっちゃう。
+207|Ali|It's still not the best situation for those of us left in the northwest.|北西方向に残された私たちはどうなるのって話。
+208|Ali|We're stuck in the reality where the ninety bikers died.|私たちにとっては、90人のライダーたちが亡くなったという事実に変化はないのよ。
+209|Clo|Are we just supposed to go live on Earth? It's a wasteland now...|このまま荒廃した地球で暮らしていけってこと？
+210|Clo|And what about our friends and families? We left a whole world behind forty-five years ago.|45年前に残してきた友だちや家族や愛する人たちを全部忘れて？
+211|Ali|Even if it is for the greater good...|いくら大義のためとは言え……
+212|Clo|It just doesn't seem fair, does it?|それってやっぱり……
+213|Ali|Yeah, it's a little bit much.|あんまりじゃない？
+214|Clo|So we went and talked to the old lady.|って話をね、あの老婆――茜にしてみたの。
+215|Ali|She told us that there _is_ one way...|そしたら、ひとつだけ方法があるって……。
+216|Clo|One way we could get back to the past...|私とアリスを過去へと飛ばすための方法が……。
+217|Kyle|Let's say you _do_ go back to the past...|しかし、仮に過去へとさかのぼったとしても、
+218|Kyle|Wouldn't that cause your minds to get thrown back here?|その過去にいる四葉さんとアリスさんの意識が、こちらに飛ばされて来たら意味がないのでは？
+219|Kyle|That seemed to be how Sigma and Phi's jumps worked, at least...|確か、シグマさんとファイさんの時間跳躍の仕組みは、そのようになっていたかと……。
+220|Ali|Yes, you're right.|ええ、そうね。
+221|Clo|But this is different.|だから、違うんだって。
+222|Kyle|Different? How so?|違うって……なにが違うのです？
+223|Ali|From what she said, it sounds like there's a way we can send our bodies back in time too.|肉体ごと、過去へとさかのぼる方法があるらしいのよ。
+224|Kyle|That's ridiculous!|そんなバカな！
+225|Kyle|It would create a paradox!|それではパラドックスが起こってしまいますよ！？
+226|Kyle|How could you have two Clovers and two Alices at the same time?|同じ時間に２人のアリスさん、２人の四葉さんが存在することになってしまいます！
+227|Clo|But that wouldn't happen.|ううん、そうはならないみたい。
+228|Ali|Akane says there's a way around that.|茜は、その方法がひとつだけあるって言ってたわ。
+229|Kyle|How on Earth does she plan to do that?|それは一体……。
+230|Clo|Schrödinger's...|シュレディンガーの……
+231|Ali|...Cat.|猫よ。
+232|Phi|Oh. Hey, Kyle.|ああ、カイルか。
+233|Phi|Figured you'd come here eventually.|きっと来るだろうと思ってたよ。
+234|Kyle|Where's Doctor Klim?|クライム博士はどこです？
+235|Kyle|Luna said you were with him...|ルナさんから『ファイさんと一緒にクライム博士もいる』とうかがって来たのですが……。
+236|Phi|He said he was tired, so he's off resting right now.|あいつなら、疲れたと言って休んでるよ。
+237|Phi|There's a bedroom at the end of the hallway.|ここを出たところの通路の先に寝室があってな。
+238|Phi|He's in there, if you're curious.|そこで。
+240|Phi|Oh, right. He told me to turn on this hologram projector thing when you showed up.|ああ、そういえば、おまえが来たら、そこのホログラム装置を起動してくれと言ってたな。
+241|Phi|Want me to start it?|起ち上げてみるか？
+242|Kyle|S-Sure...|え、ええ……。
+243|Doctor|Glad to see you.|やあ、よく来たね。
+244|Doctor|There isn't anything in particular that I have to tell you.|私からきみに伝えるべきことは特にない。
+245|Doctor|However, I imagine there are a great number of things weighing on your mind.|だがきみのほうは、私にたずねたいことが山ほどあるだろう。
+246|Doctor|I'd love to answer all your questions, but unfortunately my circumstances make that an impossibility.|本当はそのすべてに答えてあげたいところなのだが、あいにく私にはそれができない事情があってね。
+247|Doctor|I hope you can forgive me.|この無礼を、どうか許してほしい。
+248|Doctor|Everything I know, Phi should also know.|私が知っていることのすべては、そこにいるファイがなにもかも知っている。
+249|Doctor|I have instructed her to answer any questions anyone might have.|聞きたいことがあるなら、彼女に頼む。
+250|Doctor|Anyone other than Kyle, that is.|カイルではない……別の誰かへ。
+251|Kyle|Wh-What does he mean, "other than Kyle"?|カ、カイルではないって……どういうことでしょう？
+253|Phi|Is there anything you want to ask?|それよりも、聞きたいことがあるんじゃないのか？
+254|Kyle|R-Right... Well...|え、ええ……まあ……。
+255|Kyle|I guess I may as well cut to the chase.|それでは、単刀直入におたずねします。
+256|Kyle|Just who are you, Phi?|ファイさん、あなたは一体何者なんです？
+257|Phi|I'm not Superman, that's for sure.|少なくとも化け物でないことだけは確かだ。
+258|Phi|And I'm not Batman, or Spiderman, or Aquaman, or a merman, or a wolfman.|憑き物、くせ者、乾き物……。
+259|Phi|I'm not a brahman, or common, or ramen. I'm not a caiman either, so you don't really need to worry about anything.|ケダモノ、魔物に、忍びの者でもないから安心しろ。
+260|Kyle|Please don't dodge the question.|ごまかさないでください。
+262|Kyle|About five hours ago, Akane attacked you with a knife.|ファイさん、あなたは今から５時間ほど前、ビオトープでナイフを振りかざした茜さんに襲われ、
+263|Kyle|That triggered something, which sent your mind back to the past, correct?|そのときのことがトリガーとなって、過去へとさかのぼっていきましたね？
+264|Kyle|Specifically, you were sent to point D—April 13th, 2029.|飛ばされた地点は【点Ｄ】――2029年の４月13日。
+265|Kyle|On that date, your body was already in Akane's custody.|場所は茜さんが指揮する組織のアジトです。
+266|Kyle|...Although by then you were in cold sleep.|しかしそのときにはすでに、ファイさんの体はポッドの中でコールドスリープにかけられた状態にあった。
+267|Kyle|You wouldn't have regained consciousness, but your mind was now inhabiting that body.|つまり意識を取り戻すことはなかったということです。
+268|Kyle|That pod was your home for forty-five years.|それからおよそ45年ものあいだ、
+269|Kyle|You slept there, frozen, until the time was right.|あなたはポッドの中で氷漬けになったまま、一度も目覚めることなく昏々と眠り続けた。
+270|Kyle|Then, on January 25th, 2074, you were finally thawed out.|そして2074年１月25日――ついにあなたの体は解凍された。
+271|Kyle|Even though you didn't wake up.|それでもまだあなたは目覚めない。
+272|Kyle|Still unconscious, you were carried to the AB Room.|気を失ったままの状態で、ＡＢルームの中へと運び込まれた。
+273|Kyle|That was when your consciousness changed bodies again.|すると今度はその肉体に、別の意識が飛び込んできた。
+274|Kyle|A version of you from December 25th, 2028 arrived, pushing you out...|2028年12月25日から飛ばされて来た意識です。
+275|Kyle|And sending you back to December 25th, 2028.|それに弾かれるようにして、あなたの意識は逆に2028年の12月25日へとさかのぼっていった。
+276|Kyle|This is when you finally woke up.|ここでようやくあなたは目覚めることになる。
+277|Kyle|In 2028, you found and joined forces with Sigma, whose older mind was inhabiting his younger body.|意識を取り戻したあなたは、同じく未来から弾かれて来た『心は老人・体は青年』のシグマさんとともに、
+278|Kyle|Together, you attempted to infiltrate the Mars mission test facility.|火星探査用のシミュレーション実験施設へと潜り込むことになった。
+279|Kyle|Unfortunately, your plan failed.|しかし作戦は失敗……。
+280|Kyle|The Radical-6 _did_ escape on New Year's Eve.|大晦日に起こるとわかっていたラジカル６の漏洩事件を、あなたとシグマさんは阻止することができなかった。
+281|Kyle|That failure determined the path you followed.|このため、あなたたちは、
+282|Kyle|Instead of going along the line that branches out to the right from point E, you headed straight to point D.|点Ｅから右手にのびたライン上へは進行することができず、そのまま直進して点Ｄへと至った。
+283|Kyle|Point D being April 13th of the following year.|翌年の４月13日のことです。
+284|Kyle|That was the day that you made your way to Akane's hideout and asked to be put into one of the treatment pods.|この日、あなたは茜さんが指揮する組織のアジトへと向かい、自ら志願して治療用ポッドの中に入った。
+285|Kyle|Another consciousness enters your body around that time, from the future.|ここで眠りについたあなたの肉体に、今度は未来からやって来た別の意識が飛び込んで来ることになる。
+286|Kyle|It is, of course, the version of you that left your body when Akane attacked you in the garden.|その意識とは、そう、つい先ほど、ビオトープで茜さんに襲われたときに飛んで行ったあなたの意識です。
+287|Kyle|This caused the two versions of you to swap places...|これと入れ替わるようにして、あなたの意識はビオトープにあった自らの肉体へ……。
+288|Kyle|And you moved forty-five years into the future, where you woke up on the garden floor.|そして……その延長線上にあるのが――
+289|Kyle|That put you on the line that comes...here.|今、現在の、あなたというわけです。
+290|Kyle|So if we discount the time you spent in cold sleep...|したがって、コールドスリープの期間を差っ引いて考えると、
+291|Kyle|For you, only three and a half months have passed since that happened.|実はあなたの意識にとっては、あれからわずか３ヶ月半しか経っていないことになります。
+292|Kyle|"That" being when you were sent back into the past from the garden.|『あれから』というのは『ビオトープで過去へと飛ばされてから』という意味ですが。
+293|Kyle|Have I missed anything?|この認識で間違いありませんか？
+294|Phi|No, everything you talked about you got right...|まあ、今のところは……。
+295|Kyle|What do you mean by that?|『今のところ』とはどういう意味です？
+296|Phi|I'm kind of an unknown variable in this equation. You could think of me as a kind of...x-factor.|私は今おまえが知っているルール『＋α』の存在なんだ。
+297|Phi|It's taken me the last three and a half months to understand it.|この３ヶ月半でわかったことだが……。
+298|Kyle|And I haven't understood anything in the last three and a half seconds.|私には、今の３秒半ではなにもわかりませんでした。
+299|Kyle|Could you please explain?|説明してください。
+300|Phi|It's kind of like the relationship between classical mechanics and modern physics.|要するに古典力学と現代物理学の関係みたいなものだよ。
+301|Phi|Strictly speaking, you can't combine velocities with (v1 + v2).|速度の合成は、厳密に言うと（v1＋v2）で表わされるわけではない。
+302|Phi|(v1 + v2) / (1 + (v1 x v2) / cˆ2) is the actual equation.|（v1＋v2）/（1＋（v1×v2）/c^2）――これが本当の速度合成の式だ。
+303|Phi|Of course, the sort of velocities we encounter in day-to-day life don't come close to being cˆ2, which is the speed of light squared.|だが、我々が実生活で経験するような速度v1とv2を掛けたぐらいでは（c^2＝光速の２乗）には遠く及ばない。
+304|Phi|That means that (1 + (v1 x v2) / cˆ2) is usually going to evaluate to something pretty close to 1.|したがって（1＋（v1×v2）/c^2）は、ほぼ（１）に近い値となり、
+305|Phi|Since that would mean dividing by 1, it's usually okay to just skip that step and use (v1 + v2).|ゆえに（v1＋v2）だけを使っていても、なんら支障はないということになるのだ。
+306|Phi|You see what I'm saying?|要するにおまえの認識は、
+307|Phi|In most situations it _works_, even if it isn't technically _correct_.|今知られているルールの範疇では正しいが、厳密に言えば正しくはないということになる。
+308|Phi|So you knew enough to get the stuff you were talking about right.|しかし、それでも『今のところは』なんの支障もない。
+309|Phi|As long as you stick to that, you won't run into any problems.|その認識でとらえていたとしても、なんら問題はないということだ。
+310|Kyle|I don't quite understand...|わかりませんね……。
+311|Kyle|In fact, I feel like _you're_ dodging _my_ questions.|なんだか、はぐらかされたような気分です。
+312|Phi|So was that what you wanted to ask about?|それで、聞きたいのはそんなことだったのか？
+313|Kyle|No.|いいえ。
+314|Kyle|What I really want to know is what happened between Christmas and New Year's Eve in 2028.|私が一番知りたかったのは『2028年のクリスマスから大晦日にかけて、なにが起こったのか』です。
+315|Kyle|You and Sigma infiltrated the Mars mission test site, didn't you?|あなたはシグマさんとともに火星探査用のシミュレーション実験施設に潜り込んだんですよね？
+317|Kyle|What happened there?|そこでなにがあったんですか？
+318|Kyle|How did Sigma lose his eye and both his arms?|シグマさんの片目と両腕は、どうしてあんなことに……。
+319|Kyle|And why was Radical-6 in there in the first place?|ラジカル６が施設に存在していた理由も不明です。
+320|Kyle|What could a deadly virus have to do with a simulated mission to space?|なぜ、あのウイルスは……。
+321|Phi|Sorry, but I can't tell you that.|悪いがその件については、教えるわけにはいかないんだ。
+322|Kyle|Why?|どうして……？
+323|Phi|Because... It would change history.|歴史が……変わってしまうからだよ。
+324|Phi|There is a history where the virus didn't escape.|『あの施設でウイルスの漏洩を防いだ歴史』は確かに存在する。
+325|Phi|That's the line that goes to the right of point E.|点Ｅから右にのびたラインがそれだ。
+326|Phi|In that timeline, humanity isn't heading for annihilation, and Earth isn't red.|その歴史の延長線上では、人類が絶滅の危機に瀕するようなことはなく、地球が赤く染まることもない。
+327|Phi|The future is much brighter.|要するに、明るい未来が待っているということだ。
+328|Phi|But if I tell you what you're asking me right now, then that reality will disappear.|しかし今、おまえに真実を告げたら、その歴史が消えてしまう可能性がある。
+329|Phi|You understand?|だから言えないんだ。
+330|Kyle|I don't.|意味がわかりません。
+331|Kyle|Why would all of that disappear if you told me what I want to know?|どうして私に真実を告げたら、明るい未来が消えてしまうと言うんですか？
+332|Phi|You're about to go back to the past, right?|おまえはこれから過去に戻るつもりだろう？
+333|Kyle|The past?|過去に？
+334|Kyle|Don't be silly.|ご冗談を。
+335|Kyle|I can't do that...|私にそんな能力は……。
+336|Phi|Then where the hell did you learn all this stuff!?|だったら、今までとうとうと述べてきたことはなんだったんだ！
+337|Phi|I just listened to you tell me a bunch of things you shouldn't have known about!|すべて、なにもかも、おまえが知っているはずのない情報だろう！

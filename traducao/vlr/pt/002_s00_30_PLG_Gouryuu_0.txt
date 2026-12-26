@@ -1,0 +1,381 @@
+0|Depois disso, a Alice explicou à Clover tudo o que tinha acontecido até ali.
+1|A Clover ouvia em silêncio. Mas, quando a Alice falou do Zero e do Jogo Nonário...
+2|Não pode ser...
+3|É mentira...
+4|Foi o que ela disse, com os olhos arregalados.
+5|Será que ela sabe de alguma coisa...?
+6|Enquanto a Alice explicava a situação, o interrogatório do misterioso homem mascarado também continuava, sem trégua.
+7|Desde quando você não tem memória?
+8|Desde quando? É difícil dizer...
+9|Só posso responder que é desde o começo... desde que nasci.
+10|Também perguntamos a data de nascimento, o endereço, a profissão, a família, a infância, as lembranças dele, mas ele só balançava a cabeça, calado, a cada pergunta.
+11|É amnésia global, não é?
+12|É um tipo de perda de memória.
+13|A pessoa continua sabendo falar, tem noção de como o mundo funciona e se lembra do que aprendeu a fazer...
+14|Mas, quando se trata do próprio passado, não consegue se lembrar de nada.
+15|É uma doença assim.
+16|Dizem que quase sempre a origem é psicológica. É muito raro que ela apareça por causa de uma pancada na cabeça.
+17|Você tem ideia do que pode ter causado isso...?
+18|Bem... o que terá sido?
+19|Talvez eu tenha sofrido uma terrível desilusão amorosa. Ha, ha, ha...
+20|Ele disse isso e deu risada.
+21|Sem mudar nem um pouco a expressão...
+22|Claro que isso era por causa da máscara. Mas eu também não conseguia acreditar que o rosto escondido atrás dela estivesse sorrindo.
+23|Conversa fiada!
+24|É tudo mentira!
+25|Vocês tão mesmo acreditando no que esse cara diz?!
+26|O Dio esbravejou, mas ninguém respondeu.
+27|Não que alguém acreditasse no sujeito...
+28|Pelo menos, eu não acreditava.
+29|Mas, fosse a história verdade ou não, uma coisa parecia certa: aquele homem estava do mesmo lado que nós. No pulso esquerdo dele também havia uma pulseira.
+31|Olhando bem, dava para ver uma frestinha entre o mostrador da pulseira e a armadura. Ela parecia estar presa direto no pulso dele, e só o mostrador aparecia por um buraco na armadura.
+33|O número era 3, igual ao nosso...
+34|A cor era verde, e logo embaixo estava escrito "PAIR".
+35|A Clover também tinha uma no pulso. O número 3, "PAIR", cor verde... Tudo exatamente igual à do homem mascarado.
+39|Quanto tempo será que passou depois disso?
+40|Talvez por eu ter dormido demais, a minha cabeça estava embaçada.
+41|Eu tinha perdido completamente a noção do tempo.
+42|Levaram o meu relógio preferido, e, no lugar dele, me puseram essa pulseira grosseira, que teimava em mostrar só o número 3.
+43|Naquele espaço parado, onde nem a luz do sol entrava, não havia nenhum jeito de saber que horas eram.
+46|Droga!
+47|Também não...
+48|Não abre.
+49|Você não acreditou em mim?
+50|Não é isso, é que...
+51|Aqui também tem um aparelho, não é?
+52|Como naqueles elevadores...
+53|Mas este não parece ser um leitor de cartão...
+54|Hum...
+55|Ei, mas e aquilo...? O que vocês acham que é?
+56|Aquilo...?
+57|Aquela pichação.
+58|Ali, na parede de lá, viu?
+59|Ah, eu também estava curiosa sobre isso.
+60|"TWO MILKMEN GO COMEDY."
+61|É o que está escrito, não é?
+62|"Dois leiteiros vão comédia"...?
+63|A gramática tá meio esquisita, não tá...?
+64|Aquilo deve ser uma mensagem de boas-vindas.
+65|Uma mensagem... de boas-vindas?
+66|Isso mesmo.
+67|Desculpa, mas eu não entendi...
+68|Como assim?
+69|É um anagrama.
+70|Ana Grama? Quem é essa?
+71|Isso, isso mesmo! É a prima da Ana Conda, que mora no jardim!
+72|...Você é burro?
+73|Anagrama.
+74|É o jogo de palavras em que se trocam as letras de lugar para formar outra palavra ou frase, não é?
+75|Exato.
+76|...Olhem.
+77|A Phi disse isso e escreveu duas frases com a ponta do pé, na poeira acumulada no canto do chão.
+78|"TWO MILKMEN GO COMEDY!"
+79|"WELCOME TO MY KINGDOM!"
+82|Saquei...
+83|Trocando as letras de "Two milkmen go comedy"...
+84|...fica "Bem-vindos ao meu reino"...
+85|É isso, né?
+86|Hum.
+87|É isso.
+88|Se isso não é uma mensagem de boas-vindas, o que é?
+89|Mas...
+93|Cadê o dono da casa?
+94|Trazer os convidados à força e não servir nem um cafezinho é muita falta de educação.
+95|É verdade.
+96|Se bem que isso só vale se o Zero... não estiver entre nós.
+97|O-O quê?
+98|Hi, hi...
+99|Hi, hi, hi, hi...
+100|Hi, hi, hi, hi, hi, hi, hi, hi, hi...
+101|O que é isso...?
+102|Ei, olhem!
+103|Ali!
+104|Assim não dá, né, Phi-kun?
+105|Você disse antes de mim o que eu ia dizer.
+106|O Zero...
+107|A gente também tem uma ordem certinha pra fazer as coisas, sabia?
+108|Mas tudo bem, porque a coisa tá ficando divertida.
+109|Hi, hi, hi, hi, hi, hi, hi...
+110|Seu desgraçado... Onde é que você tá?!
+111|Para de se esconder e aparece!
+112|Você... é meio burrinho?
+113|Eu sou um coelho, sabia...?
+114|Você acha que coelho falante existe de verdade?
+115|Isso eu sei!
+116|Eu sei que você é computação gráfica ou alguma coisa inventada!
+117|O que eu tô querendo dizer não é isso, é que...!
+118|"Onde é que tá a pessoa que controla você?" É isso?
+119|Se for, então não é só a cabeça que é ruim. O ouvido também é.
+120|O que foi que você disse?!
+121|Você não ouviu o que eu respondi pra Phi-kun agora há pouco?
+122|Não me diga que...
+123|Não me diga que é verdade... Tem mesmo um Zero...
+124|...entre nós?
+125|É, bom, é por aí.
+126|Mas... isso não é meio estranho?
+127|Agora mesmo você está respondendo direitinho às nossas perguntas.
+128|Quer dizer que a sua imagem e a sua voz não são uma coisa gravada antes...
+129|Então o Zero verdadeiro está controlando você com um controle remoto ou coisa assim?
+130|Mas não tem ninguém aqui com jeito suspeito de quem está fazendo isso...
+131|Claro que não.
+132|Porque eu... sou uma IA.
+133|Uma IA...?!
+134|Uma inteligência artificial recriada dentro de um computador quântico.
+135|Quem me fez foi, claro, o Zero verdadeiro.
+136|Quer dizer que, entre vocês nove, tá a pessoa que me botou no mundo.
+137|Se é o papai ou a mamãe, eu deixo pra imaginação de vocês...
+138|Hi, hi, hi, hi...
+141|Por isso, não fui eu que trouxe vocês pra cá.
+142|É óbvio, né?
+143|Eu nem tenho corpo...
+144|Eu sou só o apresentador.
+145|Só faço o que me mandam.
+146|Apresentador...?
+147|Eu falei, não falei?
+148|O apresentador do jogo.
+149|Aquele tal de "Jogo Nonário: Edição Ambidex"...
+150|Isso.
+151|O meu trabalho é fazer o jogo correr direitinho.
+152|Por quê...?
+153|Aquilo... já devia ter acabado...
+154|(Eu sabia...
+155|Ela sabe de alguma coisa.)
+156|E... o que é esse "Jogo Nonário", afinal?
+157|"Nonário" é um adjetivo que significa "formado por nove".
+158|E "nona", sozinho, é o prefixo que indica o número nove.
+159|Portanto, acredito que o Jogo Nonário seja um jogo que tem o nove como tema...
+160|Exatamente.
+161|O nove é um número muito importante neste jogo.
+162|Afinal, é o número que marca a linha de chegada.
+163|Linha de chegada... Não me diga que...
+164|Isso.
+165|É a que tá bem na frente de vocês...
+166|Aquela porta ali.
+167|Se abrirem a porta com o número 9... vocês vão... poder escapar!
+168|C-Como é que se abre...?
+169|Muito bem.
+170|Vou explicar.
+171|Vocês tão com uma pulseira no pulso, né?
+172|O nome dessa pulseira é Bracelet, viu?
+173|Phi-kun, qual é o número que tá aparecendo aí?
+174|3.
+175|E o resto do pessoal...?
+176|É igual.
+177|Está aparecendo o número 3 em todas.
+178|Né?
+179|Vamos chamar esse número de BP: "Bracelet Points", os pontos da pulseira.
+180|E só quem chegar a 9 ou mais pode abrir a porta de número 9 e escapar.
+181|Olhem, tem um troço do lado da porta que parece um aparelho de destrancar, né?
+182|É só usar aquilo.
+183|Quando alguém com 9 BP ou mais abaixar a alavanca, a porta abre.
+184|Poréééééém!
+185|Aqui tem três coisinhas pra tomar cuidado, nhoc!
+186|Uuuuuum!
+187|A porta de número 9 só fica aberta por nove segundos, nhoc!
+188|Passou de nove segundos, ela fecha sozinha. Cuidado, nhoc!
+189|Dooooois!
+190|A porta de número 9 só pode ser aberta uma única vez, nhoc!
+191|Depois que ela fechar, nunca mais abre de novo. Então, vão preparados, nhoc!
+192|Trêêêêês!
+193|Pode ser que algum de vocês pense assim:
+194|"Ah, tá.
+195|Então, mesmo se eu tiver 8 BP ou menos...
+196|...é só passar correndo pro outro lado enquanto alguém com 9 ou mais estiver com a porta aberta, né?"
+197|Mas isso não pode, nhoc!
+198|Porque, se alguém fizer isso, essa pessoa vai...
+199|Vai o quê...?
+200|Ah, é... Acho que ainda não é hora de falar.
+201|Enfim, essa pessoa vai levar uma penalidade daquelas, nhoc!
+202|Ei, que raio de "penalidade" é essa?!
+203|Eu já disse!
+204|Depois eu conto!
+205|Hum, com licença...
+206|O quê?
+207|Por que você começou a falar "nhoc" no fim das frases?
+208|Hum... é que... sei lá... deu vontade.
+209|Achei que ia ficar mais fofo...
+212|Essa bobagem não interessa.
+213|Diga logo o principal.
+214|Como é que se chega a 9 BP?
+215|É só usar a Sala Ambidex.
+216|Só que o nome é comprido e dá preguiça, então eu chamo de Sala AB.
+217|São aqueles...
+218|Os elevadores?
+219|É, isso mesmo.
+220|E usar como?
+221|Entrando nela... é claro.
+222|Pelo teto?
+223|Não.
+224|As escotilhas do teto eu fechei enquanto vocês conversavam.
+225|Então não dá mais pra abrir.
+226|É que eu também faço parte do computador principal, que manda em tudo por aqui.
+227|Porta eletrônica, eu abro e fecho com a maior facilidade, nhoc!
+228|Então como é que a gente entra...?
+229|A porta da frente tava trancada e não abria.
+230|Tinha um leitor de cartão do lado, não tinha?
+231|É só passar o cartão-chave na fenda... que ela destranca!
+232|E onde estão esses cartões-chave?
+233|Com a gente é que não estão, e neste armazém também não...
+234|É, aí não tem.
+235|Então onde estão?
+236|Acho que vocês vão achar... depois das portas cromáticas.
+237|Portas cromáticas?
+238|São aquelas três portas coloridas ali, à direita de vocês.
+239|Hã?
+240|Espera um pouco.
+241|Aquelas portas também estavam trancadas e não abriam...
+242|Quark-kun.
+243|O quê?
+244|Tem uns botõezinhos dos dois lados da pulseira, né?
+245|Aperta os dois ao mesmo tempo?
+246|Por quê?
+247|Aperta, vai, por favor.
+248|O resto do pessoal também.
+249|Ei, que número é este...?
+250|Os dois da esquerda são as horas, e os dois da direita são os minutos.
+251|Quer dizer que agora são meia-noite e dez?
+252|Não, não é isso.
+253|Ah, diminuiu...
+254|Os minutos passaram de 10 para 09.
+255|Então este número mostra quanto tempo falta para alguma coisa.
+256|É isso?
+257|É.
+258|O resto... nem preciso dizer, né?
+259|Será o tempo que falta para as portas cromáticas destrancarem...?
+260|Acertou!
+261|Muito bem, Tenmyovô!
+262|Hunf...
+263|Então, daqui a nove minutos, as portas cromáticas abrem sozinhas.
+264|Poréééééém!
+265|Igual à porta de número 9, elas também não ficam abertas pra sempre, nhoc!
+266|Cinco minutos...
+267|Passou de cinco minutos, elas fecham sem dó. Cuidado, nhoc!
+268|Mas isso vale pra porta da frente, a primeira porta...
+269|Primeira porta...?
+270|Todas as portas deste prédio são duplas, nhoc!
+271|As portas cromáticas também.
+272|São duas: uma do lado de cá e outra do lado de lá.
+273|E a segunda porta, a do fundo, infelizmente, também tá trancada, nhoc!
+274|Mas por que tanta complicação...?
+275|É pra separar vocês.
+276|Separar...?
+277|Isso.
+278|Clover-kun, você sabe quais são as três cores primárias da luz?
+279|P-Por que tá perguntando pra mim?
+280|Porque você é a única que ainda não falou nada comigo.
+281|Eu quero me comunicar com o maior número de pessoas possível, nhoc!
+282|É isso que me faz crescer...
+283|Vai, responde.
+284|As três cores primárias da luz...
+285|Sabe quais são?
+286|Vermelho, verde e azul, não é...?
+287|Misturando essas três, dá pra fazer quase qualquer cor...
+288|E, pra fazer o magenta, quais cores tem que misturar?
+289|Vermelho e azul...
+290|E o amarelo...?
+291|Verde e vermelho...
+292|E o ciano...?
+293|Azul e verde...
+294|Acertou tudo, nhoc!
+295|Agora, falando nas letras das pulseiras de vocês...
+296|Elas também são de três cores, né?
+297|Já chega.
+298|Não precisa dizer mais nada.
+299|Se alguém de pulseira vermelha se juntar com alguém de pulseira azul, dá para abrir a segunda porta magenta.
+300|O verde com o vermelho abre a segunda porta amarela.
+301|E o azul com o verde abre a segunda porta ciano.
+302|É isso, não é?
+303|Maravilha!
+304|É isso mesmo, nhoc!
+305|Só faltou explicar um detalhezinho de nada...
+306|O que acontece quando se juntam pessoas da mesma cor, não é?
+307|É.
+308|O que você acha que acontece?
+309|Como é que eu vou saber...?
+310|Nesse caso, é uma exceção: dá pra abrir a porta da cor complementar, ou seja, a cor oposta, nhoc!
+311|Hum.
+312|Entendi...
+313|Vermelho com vermelho abre a porta ciano...
+314|Azul com azul, a amarela...
+315|E verde com verde, a magenta. É isso?
+316|Acertou de novo, nhoc!
+317|Tenmyovô, a sua cabeça ainda não tá tão gasta assim, hein!
+318|O que você quer dizer com isso...?
+319|Exatamente o que eu disse.
+320|E era pra ser um elogio...
+322|Ah, tanto faz.
+323|Vamos continuar.
+324|Tem dois tipos de pulseira, né? As que mostram "PAIR" e as que mostram "SOLO".
+325|Daqui pra frente, as primeiras vão se chamar "de dupla", e as segundas, "de solo".
+326|Neste jogo, as duas pessoas da dupla da mesma cor são consideradas uma só, com o mesmo destino, nhoc!
+327|Dois em um.
+328|Não pode ir cada um pra um lado.
+329|Enquanto os dois forem uma dupla, têm que entrar sempre pela porta da mesma cor, nhoc!
+330|Já quem é solo não tem nenhuma restrição.
+331|É óbvio, né?
+332|Já é uma pessoa sozinha mesmo.
+333|Pode ir pra onde quiser, nhoc!
+334|Agora, vamos conferir de novo que tipo de pulseira cada um tem.
+335|Primeiro, o Sigma-kun.
+336|Qual é a cor da sua pulseira?
+337|Vermelha.
+338|De dupla ou de solo?
+339|De dupla.
+340|Agora, a Phi-kun.
+341|E a sua pulseira...?
+342|Igual à do Sigma. Vermelha, de dupla.
+343|E a Alice-kun?
+344|Vermelha, de solo.
+345|E o Dio-kun e o Quark-kun...?
+346|Azul, de dupla...
+347|A minha também. Azul, de dupla.
+348|Agora a Luna-kun, a Clover-kun e o Tenmyovô, os três de uma vez, vai!
+349|A minha é azul, de solo.
+350|A minha é... verde, de dupla...
+351|A minha é verde, de solo.
+352|E, pra terminar...
+353|Hum, como é que eu chamo você?
+354|Eu...
+355|Eu sou...
+356|Vejamos...
+357|Podem me chamar de... K.
+358|Eu sabia! Era mentira essa história de amnésia!
+359|Não é mentira.
+360|É que, por um instante, isso me passou pela cabeça.
+361|A letra K...
+362|E que raio de K é esse?!
+363|Bem...
+364|Eu não sei.
+365|O que será?
+366|S-Seu filho da...
+367|Calma, calma. Isso pode ficar para depois, não pode?
+368|Agora... hum... K...
+369|Posso chamar você de K, certo?
+370|Sim.
+371|Se não me engano, a sua pulseira era igual à da Clover.
+372|Exatamente.
+373|A minha pulseira é de dupla...
+374|E a cor é verde.
+375|Ok!
+376|Pronto, já conferimos a de todo mundo.
+377|Então, vamos voltar ao assunto.
+378|O que é preciso fazer pra abrir a segunda porta...?
+379|Por exemplo, Sigma-kun: o que você tem que fazer pra entrar na porta magenta?
+380|Pelo que você falou, a dupla da mesma cor não pode se separar, então...
+381|Eu e a Phi, que somos a dupla vermelha, temos que nos juntar com a Luna, que é a solo azul, não é?
+382|Vocês também podem se juntar comigo e com o Dio-san.
+383|Porque nós também somos uma dupla azul...
+384|Opaaaa!
+385|É mesmo, eu ainda não falei.
+386|Só dá pra abrir a segunda porta com exatamente três pessoas, nhoc!
+387|Com duas ou menos, não dá. Com quatro ou mais, também não.
+388|Então só dá pra ir com a Luna.
+389|É isso aí.
+390|Aliás, a segunda porta, lá no fundo, só abre depois que a primeira porta, a da frente, fecha.
+391|É pra evitar que, enquanto os três certinhos tão abrindo a segunda porta...
+392|...uma quarta ou quinta pessoa, que não tem nada a ver com a história, entre correndo na marra.
+393|Mesmo que a segunda porta abra, se a primeira estiver fechada, não tem o que fazer, né?
+394|Pois é.
+397|Bom...
+398|Ficou comprido, mas a minha explicação das regras termina por aqui, nhoc!
+399|Alguma pergunta...?

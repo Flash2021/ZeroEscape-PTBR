@@ -1,0 +1,17 @@
+0|K|Oh, thank goodness!|ああ、よかった……！
+1|K|You've finally returned!|みなさん、やっと来ていただけましたね！
+2|K|I was beginning to get anxious.|お待ちしていたのですよ！
+3|Sig|Did something happen...?|なにか……あったのか？
+4|K|Yes...|ええ……。
+5|K|It's Quark, you see. He...|クォークくんが……。
+6|Ten|What?|クォークが……。
+7|Ten|What happened to Quark!?|クォークがどうしたんじゃ！
+8|K|He collapsed.|倒れたのです。
+9|K|It happened so suddenly. We were just searching our room...|つい先ほど、部屋を探索していたときに。
+10|Ten|Wh-What?!|な――なんじゃと！？
+11|K|Please, you must hurry to the infirmary!|とにかく、すぐに医務室に来てください！
+12|K|Clover is looking after him, but his condition could change at any moment.|今は四葉さんが付き添って看ていますが、いつ容態が急変してもおかしくはありません！
+13|K|You should go...|ですから……。
+14|Ten|Oh no...|くっ……！
+15|nov|Tenmyouji shoved K aside and leapt through the yellow door.|天明寺がＫを押しのけるようにして【黄色の扉】の先へと飛び込んでいく。
+16|nov|The rest of us exchanged a few startled looks, then ran off after him.|残った俺たちも互いにうなずきあうと、すかさず彼のあとを追って走り出した。

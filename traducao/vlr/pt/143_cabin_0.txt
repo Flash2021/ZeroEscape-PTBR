@@ -1,0 +1,326 @@
+0|É um... rolo gigante de papel-alumínio?
+1|Um pino com três argolas. ^Será que encaixa em alguma coisa?
+2|Um pino de metal com três argolas. ^Talvez dê pra usar junto com alguma coisa.
+3|Um pino de metal com três argolas. ^Talvez dê pra combinar com alguma coisa.
+4|Falando nisso, aquilo que eu achei agora há pouco... era oco por dentro. Acho que este pino entra certinho ali...
+6|Um pino de metal com três argolas. ^Parece que dá pra enfiar na parte oca daquilo.
+7|Vamos tentar combinar.
+8|Uma das pontas tem dentes. ^De qualquer lado que se olhe, acho que isto é parte de uma chave.
+9|Mas, do jeito que tá, ela escorrega da mão. Acho que não dá pra usar.
+10|É verdade.
+11|Como é oca por dentro, igual a um canudo, talvez alguma coisa se encaixe nela.
+12|Uma das pontas tem dentes. De qualquer lado que se olhe, isto é parte de uma chave.
+13|Mas, do jeito que tá, ela escorrega da mão. Acho que não dá pra usar.
+14|É verdade...
+15|Como é oca por dentro, igual a um canudo, talvez alguma coisa se encaixe nela.
+16|Uma das pontas tem dentes. ^De qualquer lado que se olhe, isto é parte de uma chave.
+17|Mas, do jeito que tá, ela escorrega da mão. Acho que não dá pra usar.
+18|Como é oca por dentro, igual a um canudo, talvez alguma coisa se encaixe nela.
+19|Deve ser parte de uma chave. Do jeito que tá, não dá pra usar.
+20|Um objeto de metal que parece ser parte de uma chave. ^É oco por dentro.
+21|Falando nisso, aquilo que eu achei agora há pouco... tinha a forma de um pino.
+22|Acho que entra certinho nesta parte oca...
+23|Um objeto de metal que parece ser parte de uma chave. ^Acho que dá pra enfiar aquilo aqui.
+25|Uma chave pequena.
+26|Uma chave pequena. ^Onde será que tem um buraco de fechadura que sirva...?
+27|Será que esta não é a chave daquele lugar?
+28|Você sabe, no quarto 3...
+29|É uma chave pequena.
+30|Mas não vejo nenhum buraco de fechadura neste quarto.
+31|Não será para usar em outro lugar?
+32|Em outro lugar...?
+33|Por exemplo... no quarto 3...
+34|Uma chave pequena. ^Onde será que tem um buraco de fechadura que sirva...?
+35|Uma chave pequena. ^Será que é do quarto 3...?
+36|Um estilete grande. ^Dá pra cortar o papel-alumínio com ele.
+37|Um estilete grande. ^É bem pesado.
+38|Um estilete grande. ^Acho que corta qualquer coisa fina.
+39|Ei, onde você arranjou uma coisa perigosa dessas?!
+40|No quarto 3...
+41|Não vai usar isso para nada estranho, vai?
+42|Não vou.
+43|Mas que estilete grande, hein?
+44|Será que é profissional? ^Desse jeito, deve cortar qualquer coisa.
+45|Qualquer coisa... ^até a porta de saída?
+46|Você está no primário, é?
+47|Ei, não fique balançando uma coisa perigosa dessas por aí.
+48|Não tô balançando nada...
+49|Onde você achou isso...?
+50|Hum...
+51|Não vá me dizer que é "o seu estilete de vida", hein?
+52|Eu não ia dizer isso! ^Achei no quarto 3.
+53|Hum... ^Mas que estilete grande.
+54|A lâmina é bem afiada. Acho que corta até uma chapa fina de cobre com facilidade.
+55|Chapa fina de cobre...?
+56|É só um exemplo.
+59|Ainda tem mais partes com desenhos. ^Vou cortar mais.
+60|O-O que é isso...?!
+61|O pergaminho lendário de um feiticeiro?
+62|Quem dera. ^Eu ia querer que ele tirasse a gente daqui agora mesmo.
+63|Mas é uma pena, isto não é nenhum pergaminho com feitiços.
+64|Acho que... é só um rolo de papel-alumínio.
+65|"Só"? Mas ele é absurdamente grande...
+66|Deve ter mais que o dobro do tamanho de um normal.
+67|Vamos abrir um pouco pra ver.
+68|Sim. ^Que tal rolar no chão?
+69|Rola, rola, rola...
+70|Opa, tem alguma coisa impressa nele, ó.
+71|Tem umas figuras e uns desenhos listrados.
+72|Então isso é mesmo um feitiço...
+73|Claro que não. ^Isto só pode ser uma pista de alguma coisa.
+74|Mas, desse jeito, é ruim de carregar, não é?
+75|É mesmo.
+76|Bem que podia dar pra cortar pelo menos as partes com as figuras e as listras...
+77|Que coisa gigante é essa...?!
+78|Um atum?
+79|Em que mundo isto aqui parece um atum?!
+80|É que está todo brilhante...
+81|Acho que é um rolo de papel-alumínio.
+82|Só que grande pra caramba. ^Deve ser profissional.
+83|Deve ter o dobro, não, o triplo do tamanho de um de cozinha.
+84|Pode abrir um pouco para eu ver?
+85|Tá bom. Vou rolar no chão.
+86|Rola, rola, rola...
+87|Oh, tem alguma coisa impressa nele.
+88|Tem umas figuras e uns desenhos listrados.
+89|É mesmo... ^Será uma pista de alguma coisa?
+90|Pode ser.
+91|Mas, desse jeito, é ruim demais de carregar.
+92|Bem que podia dar pra cortar pelo menos as partes com as figuras e as listras...
+93|O que é isto...?
+94|É todo brilhante...
+95|Será que é... um rolo de papel-alumínio?
+96|É grande pra caramba. Deve ser profissional.
+97|Deve ter o dobro, não, o triplo do tamanho de um de cozinha.
+98|Vou abrir um pouco pra ver. ^É só rolar no chão.
+99|Rola, rola, rola...
+100|Hum...? ^Tem alguma coisa impressa nele.
+101|Tem umas figuras e uns desenhos listrados.
+102|Será que é... uma pista de alguma coisa?
+103|Mas, desse jeito, é ruim demais de carregar.
+104|Bem que podia dar pra cortar pelo menos as partes com as figuras e as listras...
+105|Um rolo de papel-alumínio com figuras e listras desenhadas.
+106|Assim é ruim de usar. Eu queria cortar pelo menos as partes com as pistas...
+108|Assim é ruim de usar. Eu queria cortar pelo menos as partes com as pistas...
+109|Hum? Cortar?
+110|Será que, se eu usar aquilo...?
+111|Um rolo gigante de papel-alumínio.
+112|Se eu usar aquilo, acho que dá pra cortar as partes com as figuras e as listras.
+113|Papel-alumínio com quatro figuras misteriosas. ^Se eu puser isto na gaveta da mesa...
+114|Tem quatro figuras misteriosas desenhadas no papel-alumínio.
+115|Papel-alumínio com quatro figuras misteriosas. ^Brilha como um espelho.
+117|Papel-alumínio com quatro figuras misteriosas. ^Que tal pôr na gaveta da mesa...?
+118|Papel-alumínio com listras desenhadas. ^Se eu puser isto na gaveta da mesa...
+119|Tem umas listras estranhas desenhadas no papel-alumínio.
+120|Papel-alumínio com listras estranhas. ^Brilha como um espelho.
+122|Papel-alumínio com listras estranhas. ^Que tal pôr na gaveta da mesa...?
+123|Papel-alumínio com listras e diagonais desenhadas. Se eu puser isto na gaveta da mesa...
+124|Tem listras e diagonais desenhadas no papel-alumínio.
+125|Papel-alumínio com listras e diagonais. ^Brilha como um espelho.
+127|Papel-alumínio com listras e diagonais. ^Que tal pôr na gaveta da mesa...?
+129|Tem umas listras misteriosas desenhadas no papel-alumínio.
+130|Papel-alumínio com listras misteriosas. ^Brilha como um espelho.
+132|Papel-alumínio com listras misteriosas. ^Que tal pôr na gaveta da mesa...?
+133|O que será este desenho sem pé nem cabeça...?
+134|Ei, isto brilha como um espelho, não brilha?
+135|Brilha.
+136|Então que tal pôr na gaveta da mesa?
+137|Na gaveta... da mesa?
+138|O que será este desenho sem pé nem cabeça...?
+139|Ei, isto brilha como um espelho, não brilha?
+140|Brilha.
+141|Então que tal pôr na gaveta da mesa?
+142|Na gaveta... da mesa?
+143|Uma fita cassete pequena.
+144|Uma fita cassete pequena... ^Será que tem alguma coisa gravada?
+145|É uma fita cassete pequena. Será que tem alguma coisa gravada?
+146|Se tiver, é claro que eu quero ouvir.
+147|É verdade... ^Bem que podia haver em algum lugar um aparelho para tocar isto...
+148|É uma fita cassete pequena. ^Não terá alguma coisa gravada?
+149|Se tiver, é claro que eu quero ouvir.
+150|É verdade... ^Bem que podia haver em algum lugar um aparelho para tocar isto...
+152|Uma fita cassete pequena. ^Pra tocar isto...
+153|Uma moeda.
+154|Uma moeda com uma mulher gravada em relevo.
+155|É uma moeda. Tem uma mulher linda gravada em relevo.
+156|Bom, não tão linda quanto eu...
+158|Hum. É uma moeda, sem dúvida.
+159|Com isto, aquela parte prateada...
+160|Que parte... prateada?
+163|Um pino de metal.
+165|Ei, pra que você acha que serve isto?
+166|Não sei... não faço ideia...
+167|Que tal enfiar num buraco de fechadura?
+168|Num buraco de fechadura...?
+169|Ei, pra que você acha que serve isto?
+170|Não sei... não faço ideia...
+171|Que tal enfiar num buraco de fechadura?
+172|Num buraco de fechadura...?
+173|Um pino de metal. ^Não sei pra que serve.
+174|Vou perguntar pra Phi ou pra Alice...
+175|Um pino de metal. ^Ela falou pra eu enfiar num buraco de fechadura...
+176|A chave que tava no cofre. ^Com ela, deve dar pra abrir a porta de saída...
+180|Ei, Sigma, o que você está fazendo?!
+181|Vamos logo para a saída!
+182|Já peguei a chave. Vamos pra saída.
+183|Esse quarto eu já examinei de ponta a ponta.
+184|Vamos logo para a saída...!
+186|Se não me engano, a Alice tá examinando este quarto...
+187|Enfim, vamos entrar.
+188|Ora, Sigma... ^O que veio fazer aqui?
+189|Só vim ver como você tá indo.
+190|Ah, é? ^Aqui não descobri nada de novo...
+191|Sigma, está com pena de deixar alguma coisa nesse quarto?
+192|N-Não...
+193|Ah, é? Então ande logo para a saída.
+195|Acho que a Phi tá neste quarto.
+196|Vamos dar uma olhada lá dentro.
+197|Ah, é o Sigma.
+198|Achou alguma coisa?
+199|Não, nada de especial...
+200|Ah, é...?
+201|Ei, o que você está fazendo, Sigma?!
+202|A saída é do outro lado! Vamos!
+204|Droga... ^Tem uma algema aqui.
+205|Assim não dá pra girar a maçaneta.
+206|Hum? ^Espera...
+207|Esta chave que eu tô segurando...
+208|Beleza, a algema saiu.
+209|Agora dá pra girar a maçaneta.
+210|Tem uma algema presa na maçaneta da porta. ^Será que, com aquela chave...?
+211|Tem uma algema presa na maçaneta da porta. ^Ela tem um buraco de fechadura...
+212|Tem um livro de gato em cima do cofre, miau.
+213|Tem um livro em cima da mesa.
+214|O título é... ^hum... ^Como é que se lê isto?
+215|"Scro-e-din-ger's Cat"?
+216|Tem um desenho de gato na capa, miau.
+217|Opa, não, não. É aquela minha mania de sempre...
+218|Quando o assunto é gato, eu não consigo evitar, acabo falando em gatês, miau.
+219|Depois disso, peguei o livro e folheei umas páginas.
+220|Mas era tudo cheio de termo técnico, e não entendi nadinha do que tava escrito.
+221|Não me pareceu nenhuma pista importante... Deixei o livro em cima do cofre e voltei a examinar o quarto.
+222|Uma mesa. ^O tampo é de vidro.
+223|O papel-alumínio virou um espelho e reflete a figura desenhada na parede.
+224|A figura da parede e o desenho do próprio papel-alumínio aparecem um em cima do outro...
+225|Não tô entendendo nada...
+226|Resmunguei e abri a gaveta de novo.
+227|A figura da parede e o desenho do papel-alumínio aparecem um em cima do outro.
+228|Mas não dá pra entender nada. ^Abri a gaveta de novo.
+229|A figura da parede aparece refletida no papel-alumínio, que virou uma espécie de espelho.
+230|E a figura refletida se junta com a figura do próprio papel-alumínio...
+231|Parecem um círculo, uma estrela, um losango e um triângulo...
+232|Hum... ^O que será que isso quer dizer...?
+234|Hum? Espera aí.
+235|Círculo, estrela, losango e triângulo... ^Será que estas quatro figuras são as daquele quarto...?
+237|Ah, é isso! Não tem erro!
+238|Estas quatro figuras são as mesmas que tavam escondidas naquele pôster!
+239|Se não me engano, tinha um número em cada figura...
+240|Não, espera. ^Das quatro figuras, duas tão viradas pro outro lado.
+241|A estrela e o triângulo do pôster tavam de cabeça pra baixo, diferente das que tão aqui.
+242|Então acho que tenho que virar de cabeça pra baixo os números da estrela e do triângulo.
+243|No pôster do quarto 4 tinha quatro figuras iguais às que tão aqui.
+244|Cada uma das quatro figuras tinha um número, mas a estrela e o triângulo tavam de cabeça pra baixo...
+245|A figura da parede aparece refletida no papel-alumínio, que virou uma espécie de espelho.
+246|E a figura refletida se junta com a figura do próprio papel-alumínio...
+247|Parecem um círculo, uma estrela, um losango e um triângulo...
+248|Hum... ^O que será que isso quer dizer...?
+249|Pelo tampo de vidro dá pra ver quatro figuras. ^Círculo, estrela, losango e triângulo...
+250|Círculo, estrela, losango e triângulo... ^Será que isso não indica algum código...?
+251|Se for, cada uma dessas figuras deve corresponder a algum número...
+252|Círculo, estrela, losango e triângulo... Tenho a impressão de que cada uma dessas quatro figuras corresponde a algum número.
+253|Pus na gaveta o papel-alumínio que eu cortei. ^Agora é só fechar.
+254|Da mesa sai uma gaveta plana, mas não tem nada em cima dela.
+255|O tampo é de vidro. Se eu puser o papel-alumínio na gaveta e fechar, dá pra ver os desenhos por cima.
+257|O tampo é de vidro. Se eu puser alguma coisa na gaveta e fechar, acho que dá pra ver por cima.
+258|Será que, se eu puser aquele papel-alumínio aqui...?
+259|Uma mesa... ^O tampo é de vidro.
+260|E também tem uma gaveta plana...
+261|Tem alguma coisa em cima da mesa.
+262|Parece uma pecinha... de metal...
+263|O desenho da parede aparece no papel-alumínio.
+264|O papel-alumínio virou um espelho e tá refletindo o desenho da parede, né?
+265|E esse desenho aparece em cima do desenho do próprio papel-alumínio...
+266|Hum... ^Não tô entendendo nada...
+267|Resmunguei e abri a gaveta de novo.
+268|O desenho da parede e o do papel-alumínio aparecem um em cima do outro.
+269|Mas não dá pra entender nada. ^Abri a gaveta de novo.
+270|O desenho da parede aparece refletido no papel-alumínio, que virou uma espécie de espelho.
+271|E o desenho refletido se junta com o desenho do próprio papel-alumínio...
+272|4, 9, 8, 5...?
+273|É mesmo... Parece isso.
+274|Pelo tampo de vidro dá pra ver quatro números. ^4, 9, 8, 5...
+275|Ah, espere um pouco...! Será que isto não é um código?!
+276|Código? De quê?
+277|Não é óbvio?! ^Neste quarto só tem um lugar onde se digita um código de quatro números!
+278|Pelo tampo de vidro dá pra ver quatro números: 4, 9, 8, 5.
+279|A Alice falou que podia ser um código...
+280|Da mesa sai uma gaveta plana, mas não tem nada em cima dela.
+282|Mas que gaveta diferente, hein? ^Nunca vi uma gaveta toda plana.
+283|É verdade. Talvez seja prática para trabalhar olhando alguma coisa...
+284|Olhando alguma coisa?
+285|Olhe, o tampo é de vidro, não é?
+286|Se você puser alguma coisa aqui e fechar a gaveta, dá para ver por cima, através do vidro.
+289|Aliás, Sigma, esse papel-alumínio que está com você... ^parece que tem alguma coisa desenhada nele...
+290|Da mesa sai uma gaveta plana. ^Será que, se eu puser o papel-alumínio aqui...?
+291|Uma mesa... O tampo é de vidro.
+292|E também tem uma gaveta plana.
+293|Tem alguma coisa em cima da mesa...
+294|É um estilete...?
+295|O desenho da parede e o do papel-alumínio se juntam, e parece que tá escrito "LOCKER".
+296|Falando nisso, em outro quarto também tinha um mecanismo igual a este.
+297|O que eu vi pelo tampo de vidro era a pista, e foi com ela que eu consegui abrir o armário.
+298|Então isto aqui é tipo uma pista da pista?
+299|"Este mecanismo e o armário têm a ver um com o outro"... Talvez seja isso que ele quer dizer.
+301|O desenho da parede aparece refletido no papel-alumínio, que virou uma espécie de espelho.
+302|E o desenho refletido se junta com o desenho do próprio papel-alumínio...
+303|"LOCKER"... Parece que é isso que tá escrito.
+304|Hum... "Locker" é armário, né...?
+305|Pelo tampo de vidro dá pra ler "LOCKER", armário. ^O que será que isso quer dizer...?
+306|Ei, tem alguma coisa em cima da mesa.
+307|Parece uma pecinha de metal.
+308|E parece que é oca...
+309|O desenho da parede aparece no papel-alumínio.
+310|O papel-alumínio virou um espelho e tá refletindo o desenho da parede?
+311|E esse desenho aparece em cima do desenho do próprio papel-alumínio...
+312|Hum... ^Não tô entendendo nada...
+315|Mas não dá pra entender nada. ^Abri a gaveta de novo.
+318|3, 4, 7, 2...?
+319|Hum. É mesmo, parece isso.
+320|Pelo tampo de vidro dá pra ver quatro números. ^3, 4, 7, 2...
+321|Será que isto é um código...?
+322|Se for...
+323|Pelo tampo de vidro dá pra ver quatro números: 3, 4, 7, 2.
+324|A Phi falou que podia ser um código...
+327|Que mesa esquisita, com o tampo de vidro.
+328|Se não tivesse gaveta, eu até entenderia. Mesas desse tipo são bem comuns.
+329|Mas assim dá para ver tudo o que está na gaveta...
+331|Hum? ^Espere... ^Será que é para pôr alguma coisa em cima desta gaveta?
+334|Ei, Sigma, aliás...
+335|Esse papel-alumínio que está com você... não tem alguma coisa desenhada nele?
+336|Da mesa sai uma gaveta plana. ^Será que, se eu puser o papel-alumínio aqui...?
+337|É uma mesa... Uma mesa com o tampo de vidro.
+338|E também tem uma gaveta plana.
+339|Tem quatro figuras desenhadas na parede, na frente da mesa.
+340|O que é isto? ^Mancha na parede é que não é.
+341|Um triângulo, uma forma que parece uma cunha, outro triângulo...
+342|E esta última, na ponta direita...? ^Parece a silhueta de uma raposa...
+343|Neste quarto também...?
+344|Tem um desenho esquisito na parede, na frente da mesa.
+345|Tem quatro figuras de forma estranha desenhadas na parede, na frente da mesa. ^O que será que elas querem dizer?
+346|Tem um desenho que parece uma linha tracejada na parede, na frente da mesa.
+347|Que listras esquisitas são estas...?
+348|Ah, isso também me intrigou.
+349|É um código de barras?
+350|Acho que não...
+351|Então é o quê?
+352|Quem sabe... ^Não pergunte para mim, está bem?
+354|Opa, neste quarto também tem um desenho esquisito.
+355|"Também"? Nos outros quartos havia algum?
+356|Tinha. ^Do mesmo jeito, na parede, na frente da mesa.
+357|Ah, é? ^O que será que quer dizer?
+358|Tem um desenho que parece uma linha tracejada na parede, na frente da mesa. ^Será um código?
+359|Tem um desenho na parede, na frente da mesa.
+360|O que é isto? ^Um simples rabisco é que não é.
+361|São 10 traços na horizontal e, mais ou menos no meio, um negócio que parece um sinal de visto...
+362|Hum... ^Não dá, não entendo. ^É indecifrável.
+363|Poxa, aqui também...?

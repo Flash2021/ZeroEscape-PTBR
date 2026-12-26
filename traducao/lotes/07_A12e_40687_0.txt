@@ -1,0 +1,314 @@
+0|淳平|I think...we've been here before.|ここは……見覚えがあるぞ。
+1||A metal grate stretched from wall to wall.|通路の中央に鉄格子――。
+2||Beyond it were ⑳f1.2 elevators⑳f0. and the ⑳f1.entrance to the kitchen⑳f0..|その鉄格子をへだてた向こう側には『２基のエレベータ』と『厨房への入口』が見えた。
+3|八代|The elevators are over there, so that means...|エレベータがあっちにあるってことは……。
+4|サンタ|We went into the kitchen through that door, and came out on this side.|あっちのドアから厨房に入って、こっちのドアから出てきたってことみたいだな。
+5|紫|That means the map was right!|やっぱり船内マップは正しかったんですね！　
+6|サンタ|Looks like.|みたいだな。
+7|淳平|Then let's use it to plan our next move.|それじゃ、そのマップを使って作戦会議でもするか。
+8|八代|Next move?|作戦会議？　
+9|淳平|Yeah, we need to decide where to go from here, don't we?|ああ。この先の進路を決めるためには必要だろう？　
+10|サンタ|He's right. Let's get started.|そうだな。ちゃちゃっとやっちまおう。
+11|淳平|From the looks of it, there are 4 possible routes.|みたところ、ルートは４つ考えられるな。
+12|淳平|Let's just keep it simple and call them A, B, C, and D.|仮にこれらをＡ・Ｂ・Ｃ・"としよう。
+13|淳平|First, A and B...|まずはＡとＢについてだが――。
+14|紫|They both seem to connect to a room that looks L-shaped.|ＡとＢは両方ともＬ字型の部屋につながっているようですね。
+15|サンタ|Yeah there were two doors...|ああ、だがその２枚の扉は……
+16|サンタ|But they were both locked, and we couldn't open them.|両方とも鍵がかかってて、開かなかった。
+17|淳平|Now route C...|次にＣ方向の通路だが、これは……
+18|淳平|This goes all the way to the main staircase.|大階段のほうにのびてるな。
+19|サンタ|That means it's door [5]. One of the numbered doors...|例のナンバリングドア――[５]の扉のほうか。
+20|紫|Then do you think we would meet up with the other 4 after this hallway...?|じゃあ、別れた他の４人はこの通路の先に……？　
+21|八代|No, I don't think we will.|いえ、たぶんもういないと思うわ。
+22|紫|Why not?|どうしてですか？　
+23|八代|Look. There, by the stairs. See how the gate is opened?|見て？　階段のほう。ゲートが開いてるでしょ？　
+24|八代|When we went into the kitchen, it was closed...|さっき厨房に入る前に見たときには閉まってたはず……。
+25|八代|But it's open now... What do you think that means?|だけど今は開いてる。……ということは？　
+26|淳平|They opened it...|あの４人が開いたってことか……。
+27|八代|Most likely.|たぶんね。
+28|サンタ|Then if we take route C, we're going backwards.|どっちにしろ、Ｃ方向に進めば後戻りだ。
+29|紫|That would be pointless.|あまり意味がありませんね。
+30|淳平|Then that means...|ってことは…………。
+31||All 4 looked at the map.|全員の視線が一点に向かう。
+32||They all looked at the staircase, its lazy curve leading down, deeper into the ship.|そこにはゆるやかなカーブを描いた下り階段が……。
+33|八代|Route D, then.|"ね。
+34|サンタ|D it is.|"だな。
+35|紫|Yep, route D.|"ですね。
+36|淳平|Then we're set.|よし、決まりだ。
+37||They jogged down the stairs, until they reached the [C Deck].|階段を駆け下りていくと、すぐに[Ｃデッキ]についた。
+38|淳平|Everything looks okay here.|Ｃデッキか……特に異常はなさそうだな。
+39|サンタ|Let's check the next deck just to be sure.|念のため、もうひとつ下のフロアも確かめてみようぜ。
+41|淳平|Yeah, just like I thought. D Deck is totally underwater.|やっぱりか。"デッキは完全に水没しちまってるんだな。
+42|紫|Just like the bottom of the central staircase...|あの大階段の下と同じですね……。
+43||The water gazed back at them, its smooth surface like a great mirror.|鏡面のようになだらかなみなも……。
+44|淳平|At least the water level hasn't really changed.|水位がさほど変わっていないのが唯一の救いだな。
+45|八代|Small comfort...|そうね……。
+46|サンタ|May as well head back to C Deck.|そんじゃ、とりあえずＣデッキに戻るか。
+47|淳平|Hmm... What else is here.|さてと……。ここにはなにがあるのかなっと。
+48|紫|There are 2 elevators over there at the top of the stairs. ^Just like the floor above.|階段の正面にエレベータがありますね。２基。^上のフロアにあったのと同じものみたいです。
+49|サンタ|Hold on, these are kind of different.|いや、上のやつとは微妙に違うみたいだぞ。
+50|サンタ|See? There's a card reader on the side.|ほら、扉のあいだにカードリーダーが設置されてる。
+51|八代|Another strange mark...|またこの妙なマーク……。
+52|淳平|Hey, look, it's Lotus's symbol.|これは八代のマークだな。
+53|八代|Huh?|……は？　
+54|淳平|See, it's the woman symbol with horns on it. ^That seems like--|メスのマークに鬼のような角が生えてる。^だから――
+55|淳平|Ouch! Ouch ouch ouch ouch!|うぅぅぅ――――っ痛イタイタイタイタイタイタイタイッ！！！　
+56||Lotus had taken hold of Junpei's hair.|八代に髪をつかまれた。
+57||She began to shake him violently, and he thought he heard a low growl coming from her throat.|激しく前後に揺さぶられた挙句に無理やり引きずり倒された。
+58|八代|What was that about the mark again?|それで、マークがなんですって？　
+59|淳平|N-Nothing...|な、なんでもないです……。
+60||Such violence... ^Junpei began to wonder if she was not the Devil itself...|この暴挙……。^鬼と呼ばずしてなんと呼ぼう！　
+61||With an uncomfortable smile, June spoke up.|すると紫が苦笑いを浮かべて言った。
+62|紫|This is a [Mercury symbol].|これは[水星のマーク]ですよ。
+63|紫|The horns symbolizes the wings on Hermes's staff.|角のように見えるのは、ヘルメスの杖の翼を模したものです。
+64|サンタ|Hermes, herpes, whatever.|ヘルメスだかヘルペスだか知らねえが……
+65|サンタ|If we can't get this thing to work, these elevators aren't going anywhere.|とにかくこの装置を何とかしない限り、エレベータは動きそうにねえな。
+66|八代|In other words, we need a [key card] with the [Mercury symbol] on it.|つまり[水星のマーク]が記された[カードキー]が必要ってことね。
+67|サンタ|Probably.|たぶんそういうことだろう。
+68|八代|I guess we can't get on then. Let's just disregard the elevators for now.|ま、しょうがないわね。エレベータはあきらめましょう。
+69|淳平|How about this hallway on the left?|こっちの左側の通路はどうなんだ？　
+70|紫|Whoa... There are so many doors...|うわぁ……。扉だらけですね。
+71||They weren't sure how many, but certainly enough to be discouraging.|途方に暮れてしまうぐらいの数だった。
+72|サンタ|Damnit. If we try and search all these, the sun's gonna go down before we've done half of 'em.|おいおい、こんなもんいちいち調べてたら日が暮れちまうぜ。
+73|紫|I think the sun already set...|日はもう暮れてると思いますけど……。
+74|淳平|I have a feeling this ship is the only thing that's going to be going down any time soon.|沈むとしたら、太陽じゃなくて船のほうだろうな。
+75|サンタ|That's even worse!|だったらなおさらヤバイだろうが！　
+76|八代|Well, we can come back to this hallway later.|とりあえずこっちの通路は後まわしね。
+77|八代|Let's check the hallway on the other side, shall we?|その前に反対側を調べてみましょう。
+78|淳平|Time to head back to the stairs.|それじゃ、来た道を引き返すか。
+79||To their right was a small hallway.|階段の前には、右手にも短めの通路がのびていた。
+80|サンタ|And now the right hallway.|今度は右側に行ってみるか。
+81||Quickly, they headed into it...|その通路を素早く駆け抜けていくと……
+82||It was approximately the same size as the alcove in front of the stairs.|階段の前と同じぐらいの広さの空間に出た。
+83||The hallway led toward the stern, and at its end was a set of double doors.|船尾方向に観音開きの扉が４枚並んでいる。
+84|淳平|There are doors here too... Well I guess it's just 4 this time.|ここも、扉か……。まあ、４枚だけならさっきよりははるかにマシだが。
+85|八代|Let's open them.|開けてみましょう。
+86|淳平|All right, let's start with...this one.|よし。そこの一番近いところからいってみるか。
+87||Junpei nodded, and grabbed the one closest to him.|淳平はうなずいて、扉に手をかけた。
+88||He gave it a small tug and felt it move.|軽く引き寄せてみる。
+89|淳平|It isn't locked... I'm going to open it.|鍵は……かかってないな。いくぞ。
+90||Thrilled to have found an unlocked door, he threw it open.|それを確かめてから、淳平は勢いよくその扉を開いた。
+91||Junpei didn't know what to make of what he saw.|淳平は我が目を疑った。
+92|淳平|Wha--|なっ――
+93||He simply stood, unable to speak.|言葉を失い、しばし茫然とその場にたたずむ。
+94||The others simply stared, open-mouthed.|他の３人も眉の上まで目を見開いて、ぱくぱくと虚空を食んでいた。
+95||After a few long moments, Santa managed to speak.|やがて絞り出すようにサンタが言った。
+96|サンタ|Wha...what the hell is this...|おい……いったい何なんだ、ここは……。
+97|サンタ|This place is...huge...!|この……だだっ広い、空間はよ……。
+98||A massive room stretched out in front of them--more a cavern than a room.|目の前に開けた空間は、とりとめがないほどに広く茫漠としていた。
+99||Its vastness was oppressive, and it bore down on the 4 companions. It was not empty, however. The entire room was filled with lines upon lines of beds.|開放感を覚えるどころか、むしろ心細さを感じさせるほどの広さだった。
+100|淳平|There are beds everywhere...|端から端までびっしりと……すごい数のベッドだな。
+101||They were simple things, little more than pipe and thin mattresses.|ところ狭しと並ぶそれらは、鉄パイプの骨組みに薄っぺらいマットレスを敷いただけの簡素なものだ。
+102|紫|Is...is this a hospital?|病室……でしょうか……。
+103||He had at last been able to put a name to the harsh scent that pervaded the room...|そうとわかったのは、あたりを漂う刺激臭のせいだった。
+104|八代|It definitely has the smell...|たしかに、消毒液の匂いがするわね……。
+105|サンタ|Could be. I see medicine cabinets and surgical tools.|そうかもな。薬品やら医療器具の置かれた棚もあるし。
+106|淳平|Hey, look there. The 4 doors at the end--|いや、それよりも。奥の壁にある、あの４枚の扉――
+107||3 of them were emblazoned with large single-digit numbers made with thick, red paint.|そのうち３枚には、真っ赤な塗料でデカデカと、それぞれ１桁だけの数字が書き殴られていた。
+108|淳平|The left door says [3].|左端の扉には[３]
+109|淳平|The second door is blank, but the third has a [7].|ひとつ飛ばして、左から３番目の扉には[７]
+110|淳平|And the right-most door is [8]...|そして、一番右側の扉には[８]……。
+111|淳平|There's no doubt--they're [numbered doors].|間違いない――[ナンバリングドア]だ。
+112|サンタ|Why is the second door blank?|なあ、[３]と[７]のあいだの扉にだけ、なにも書かれていないみたいだが……。
+113|サンタ|That seems kind of strange, don't you think?|こいつは一体……なにを意味してるんだ？　
+114|淳平|No point worrying about it right now. Let's see if these'll open first.|考えてもわかんねえ。今はとにかく、扉を調べてみよう。
+115|八代|Yes, that sounds like a good plan.|ええ、そうね。
+116||Junpei headed toward the doors, weaving his way between the beds.|淳平たち４人はベッドのあいだを縫うようにして、奥の壁へと向かった。
+117||He started with door [3], on the left, and moved to the right until he reached door [8].|左端の[３]から右端の[８]に向かって、順番に扉を調べていく。
+119|紫|It's no use...|やっぱりダメですね……。
+120|八代|Well, of course.|そりゃそうよ。
+121|八代|If it was that easy to open these doors, what would be the point of the Nonary Game?|あっさり開いちゃったらノナリーゲームが成立しなくなるもの。
+122|八代|We have to activate the RED, or the numbered doors won't...|ＲＥ"で認証しない限り、ナンバリングドアは…………
+123|八代|...Wait a minute...|って……あれ？　
+124|淳平|What's wrong?|どうしたんだ？　
+125|八代|Look. The display on the RED... ^There's nothing on it...|見てよ、ＲＥ"の表示板のところ……。^サインが出てないわ。
+126|サンタ|Huh?|サイン？　
+127|八代|Don't you remember? The RED at the central staircase?|ほら、大階段のところのＲＥ"には出てたじゃない。
+128|八代|If no one was inside, it said [VACANT]...|誰も入ってないときには[ＶＡＣＡＮＴ（空室）]って……。
+129|淳平|Oh yeah... You're right...|ああ、そういえば……確かに……。
+130|八代|But this one...|でも今は……。
+131|紫|There's nothing on it.|なにも表示されてませんね。
+132|八代|Right?|でしょ？　
+133|サンタ|I wonder if it's broken?|ぶっ壊れてんのかな？　
+134|淳平|Only one way to find out.|試してみよう。
+135||...|…………。
+136||...|…………。
+137||...|…………。
+138||...|…………。
+139|サンタ|It's not responding...|無反応……だな。
+140||All 4 took turns placing their hands over the RED, but it refused to respond.|４人全員で代わる代わる手の平をのせてみたのだが、ＲＥ"はうんともすんとも言わなかった。
+141||They pulled at the lever, and still it did nothing.|レバーをガチャガチャと動かしてみても変化はなく、それはかたくなに沈黙を守り続けていた。
+142||As they soon discovered, it wasn't only the RED for door [8] that was behaving strangely...|しかもそれは[８]の扉のＲＥ"だけに限ったものではなかった。
+143|淳平|How about the RED on door [7]...|[７]の扉のＲＥ"も……
+144|淳平|And door [3]...?|[３]の扉のＲＥ"もか……。
+145|紫|None of them are working...|全部、同じように機能していないなんて……。
+146|淳平|What does it mean?|こいつは一体、どういうことだよ。
+147|サンタ|Haha. I knew it. They're broken.|はははっ、やっぱりだ。ぶっ壊れてんだよ。
+148|サンタ|Zero sure sucks at maintenance.|ゼロの野郎のメンテナンス不足だな。
+149|八代|No... That's impossible.|そんなバカな……。ありえないわ。
+150|八代|You really think Zero, who prepared all of this...|ここまで用意周到に準備してきたゼロが、
+151|八代|...Would make such a stupid, simple mistake?|こんな初歩的なところでミスを犯すと思う？　
+152|サンタ|Maybe, but that doesn't explain why this thing ain't workin'.|つったって……動かねえもんは動かねえんだしさ……。
+153||It was at that moment that they heard a voice from behind them.|と、そのときだった――。^後ろから声が届いた。
+154|ニルス|I believe the bottom of the device has been removed.|基盤が抜き取られてるみたいだよ。
+155||They spun around to see--|誘われるように振り返ると、そこにいたのは……
+156|淳平|Snake!|ニルス……！　
+157||...But it was more than just Snake.|……だけではなかった。
+158|淳平|Ace, Clover, Seven!|一宮、四葉、セブンも！　
+159||Although they were glad to see one another, it wasn't terribly surprising that they had.|とはいえ……驚きはさほど大きくはなかった。
+160||If it had been the other party who'd opened the gate in front of the kitchen, it wasn't unreasonable that they'd bump into one another eventually.|厨房の前のゲートを開いたのは、おそらく彼らだろうと予想していたからだ。
+162||The rest of Snake's team, however, did look rather surprised.|むしろ目を丸くしていたのは、ニルスを除いた３人のほうだった。
+163|四葉|How...?|どうして……？　
+164|セブン|How did you guys...|なんでおまえらが……
+165|一宮|How did you end up here?|こんなところに……？　
+166|サンタ|That's my line.|それはこっちが聞きたいぜ。
+167|一宮|Perhaps we should exchange information.|では、お互い情報交換といこうか。
+168||...|……………………。
+169||...|…………。
+170||After a moment of silence and surprise, everyone suddenly began to talk, desperate to exchange information.|かくして互いのチームの情報交換が始まった。
+171||They talked about the rooms they'd been through, and how they'd ended up in the same place.|どんな部屋を通り抜け、なぜここへと至ったのか。
+172||Of course, none of it was very useful information, but that hardly mattered.|だが結局のところ、役に立ちそうな情報は、なにひとつ得られなかったし、与えることもできなかった。
+173||They were happy to simply see one another again.|それでも落胆することがなかったのは、再会の喜びのほうが上まわったからだ。
+174||Although the level of cheer varied greatly from person to person, each one of them was wearing some manner of smile.|大小の差はあれど、全員の顔にゆったりとした笑みが浮かんでいた。
+175||Almost as though they had already forgotten about the death of the 9th Man...|まるで９番の男が亡くなったことなど、忘れてしまったかのように……。
+176||No, thought Junpei, perhaps that wasn't it.|いや、ひょっとするとそうではないのかもしれない。
+177||Perhaps thoughts of his death were what drove them to smile at one another.|あの男の死を意識すればこその笑みなのではないか。
+178||Not in a morbid or hateful way, no. The 9th Man had died... ^But they were still alive, and that was something to be happy about.|彼は死んだ。^だが我々は生きている。
+179||A sort of simple, uncomplicated joy, Junpei thought, the joy of being alive.|そういう本能的な、原始的な喜びなのではないかと淳平は思った。
+180||Still alive...|我々は生きている……。
+181||He felt sorry for the 9th Man, but more than anything Junpei was just happy to be alive.|あの男には悪いけれど、少なくとも淳平にとっては、そのことが素直に嬉しかった。
+182|一宮|...There you have it. Our half of the story.|……というわけなんだ。
+183||His part finished, Ace fell silent.|話の最後を、一宮はそんな言葉で締めくくった。
+184||For a moment, Junpei was silent, in thought. Then he spoke.|淳平は腕を組んで言った。
+185|淳平|Okay, lemme see if I've got all this straight...|つまりこういうことだな？　
+186|淳平|When you guys got here, the bases for the REDs were already gone.|おまえらがここを訪れたときには、すでにＲＥ"から基盤は抜き取られていたと。
+187|紫|And you looked all over this room, but you couldn't find anything.|そこでこの大病室の中をくまなく探してみたものの、結局それは見つからず……。
+188|サンタ|So you figured...|だったらあっちの……
+189|サンタ|...That there might be something in the hallway with all the doors.|扉がずらっと並んだ通路のほうにあるんじゃねえかと、おまえらはそう考えたわけだ。
+190|八代|So you went and had a look?|で、探しに行ったのね？　
+191|セブン|Yeah.|そうだ。
+192|淳平|And while you were looking around, you heard voices?|すると探しているあいだに声が聞こえてきた。
+193|四葉|Uh-huh.|うん。
+194|紫|So you followed the voices and came back here.|そこで声を追って大病室に戻ってみると……
+195|ニルス|Indeed. And that was how we found you.|そう。きみたちがいたというわけさ。
+196|サンタ|Why don't we check those 3 REDs again, just in case?|一応、確認のためにＲＥ"を調べておくか？　
+197|淳平|You're right...|そうだな……。
+198|淳平|Hm? There's a long, thin gap on the bottom...|ん、装置の底の部分に細長い溝のようなものがみえるな……。
+199|淳平|I think it's a slot for...something. Probably electronic.|スリットというか、スロットというか、とにかく電子部品を差し込むためのものだってのは間違いなさそうだ。
+200|紫|Well...this isn't good...|それにしても、弱りましたね……。
+201|紫|If the RED is inactive... We can't keep going...|ＲＥ"が動かなければ、この先には進めないわけで……。
+202|淳平|Well, what about that hallway over there?|あっちの直線通路のほうは？　
+203|淳平|Isn't there anywhere else we can go?|どこか先に進めそうなところはなかったのか？　
+204|一宮|No, there isn't.|いや、なかったな。
+205|一宮|There are plenty more hospital rooms, but nothing else.|病室なら腐るほどあったが、他にはなにも……。
+206|八代|Hospital rooms? That's what's behind all those doors?|病室？　ってことは、あのたくさん並んでた扉は病室の扉ってこと？　
+207|一宮|Yes. There are a number of individual rooms, in addition to this large one.|そうだ。この大病室とは違って、個室のな。
+208|四葉|There was a door at the end of the hallway, but it was locked.|あとは、通路の突き当たりのところにドアがあったけど、鍵がかかってて……。
+209|ニルス|There was an astrological symbol engraved near the keyhole, however.|鍵穴のところには、例の星のマークが刻まれてたよ。
+210|ニルス|I was able to get a good, ah, feel of it. I believe it was the [symbol of Jupiter].|触れてみてわかったんだ。あれは[木星のマーク]だね。
+211|サンタ|Not again... Those goddamn things are everywhere...|またか……。いたるところにあるんだな。
+212|紫|I wonder what they all mean?|一体なんの意味があるんでしょう……？　
+213||For a moment, everyone was silent, deep in thought.|『うーん』……うなり声があちこちから聞こえてきた。
+214|淳平|While we're asking what things mean... What's the deal with this room?|なんの意味といえば、この大病室もそうだな。
+215|淳平|I mean... I thought this was a cruise ship, but I can't imagine a cruise ship would have a hospital like this...|一体何なんだ、ここは……。この船は客船じゃなかったのか……？　
+216||Of all people it was Seven who answered, and with calm confidence.|するとセブンが当たり前のように言った。
+217|セブン|Well, I figure it's probably a hospital ship.|この船はおそらく病院船なんだろう。
+218|セブン|Chances are, it's the [Gigantic].|名前はたぶん――[ギガント]
+219|淳平|The Gigantic...?|ギガント……？？？　
+220||Junpei looked confused.|淳平は眉をひそめて首をかしげた。
+221||So did everyone else.|他の者たちも一様に不思議そうな顔をしている。
+222|八代|What is this "Gigantic"...?|何なのよ、そのギガントって……。
+223||Seven knit his brows for a moment, then began to explain.|八代がたずねると、セブンはうなずいて話し始めた。
+224|セブン|The Gigantic...|ギガントっていうのはな……。
+225|セブン|She was a sister ship to the Titanic, built in the early 20th century.|２０世紀初頭に建造された、タイタニック号の姉妹船でな、正式名称はギガンティック号という。
+226|セブン|Actually the Titanic had 2 sister ships, and they looked exactly the same. ^The Gigantic was said to be 1 of them.|タイタニック号には、外観も内装もそっくりな３隻の姉妹船があった。ギガント号はそのうちの１隻ってわけだ。
+227|セブン|They intended to make her a passenger liner like the Titanic, but World War I began soon after the ship launched.|当初はタイタニック号と同じく、客船として運用される予定だったんだが、進水後まもなく第一次世界大戦が勃発した。
+228|セブン|The British navy took her over and made her a hospital ship.|その影響によってイギリス海軍に接収され、病院船へと改装されたそうだ。
+229|セブン|At some point during the war, the Gigantic was damaged by a German mine in the Aegean Sea.|その後ギガント号は、エーゲ海においてドイツ軍の敷設した機雷に接触。
+230|セブン|She ran aground afterwards, so she didn't end up sunk.|損傷を受けながらも、どうにか付近の浅瀬に乗り上げ、沈没は免れたらしい。
+231|セブン|What happened to her after that?|それからギガント号はどうなったのか……？　
+232|セブン|One theory going around is that a man named [Lord Gordain] bought her.|一説によると、イギリスの大富豪――[ゴルダイン卿]なる人物が、その船を買い取ったのだと言われている。
+233|セブン|Seemed like he'd been one of the few to survive the Titanic sinking.|なんでも、ゴルダイン卿はタイタニック号の生存者のうちの１人で、事故のトラウマからか、タイタニック号に関する、
+234|セブン|That trauma turned him into some kind of obsessive collector of all things related to the Titanic.|ありとあらゆる遺品を蒐集していたのだとか。
+235|セブン|Soon enough, the guy wanted the Titanic itself.|その蒐集癖が高じて、彼はいつしかタイタニック号そのものを欲するようになった。
+236|セブン|Which was impossible of course. It's stuck at the bottom of the Atlantic Ocean.|しかしそれはかなわぬ夢……。タイタニック号は海の底だ。
+237|セブン|But the Gigantic wasn't, and seeing as she was identical...|そこで、彼はタイタニック号とうりふたつの姉妹船――ギガント号に目を付けたってわけだ。
+238|淳平|So, you're saying this [Lord Gordain] bought this ship...?|その[ゴルダイン卿]とかいう奴が買い取ったのが……この船だっていうのか？　
+239|セブン|Yeah. At least I think I am.|そうだ。少なくとも俺はそう思ってる。
+240|サンタ|That's impossible! No way we're in some boat that's almost 100 years old!|そんなバカな！　１世紀も前に造られた船が現存してるわけがない！　
+241|八代|Pipe down. Just pay attention.|まあまあ、話を聞こうじゃないの。
+242|八代|...What, that's it? Well, have you got any proof?|それで？　根拠はなんなの？　
+243|セブン|Proof?|根拠？　
+244|八代|Proof that this ship is really the Gigantic.|この船がギガント号だと思う根拠よ。
+245|セブン|Well, uh...|そりゃあおまえ、あれだ。
+246|セブン|This ship's got stuff that's like the Titanic and a hospital ship. ^So I just figured--|この船はタイタニック号と、病院船、ふたつの特徴を兼ね備えてる。だから――
+247|八代|Oh for goodness... Don't tell me that's your only reason?|まさか……それだけの理由？　
+248|セブン|N-No, I've got more...|いいや、まだある。
+249|八代|Like...?|なによ……？　
+250|セブン|Well, uh, I mean...|えーと、それは、その、なんだ……。
+251||Seven looked around desperately, doing anything to avoid meeting Lotus's piercing stare.|セブンは梅干しのように顔をしかめた。
+252||He scratched his head for a moment, then gave up.|ニットキャップの上からわしゃわしゃと頭を掻きむしる。
+254||Finally, he opened his mouth.|くちびるから蚊の鳴くような声がこぼれた。
+256|セブン|I dunno...|わからん……。
+257||Lotus sighed and shook her head...|八代はため息をついて首を振り……
+258|八代|I guess your memory isn't back yet, is it?|記憶喪失……まだ治ってないのね？　
+259|セブン|Yeah... Sorry about that...|ああ、すまんな……。
+260|淳平|Hey hey hey hey! Whoa! Wait a minute! "Memory isn't back"!?|ちょ、ちょ、ちょ、ちょっと待ってくれ！　記憶喪失ぅ～！？！？　
+261||Junpei was, he felt, legitimately shocked by what seemed to be new, and very important, information.|淳平はすかさず頓狂な声を放った。
+262||Everyone else, however, seemed unimpressed.|だが他の者たちはいたって平然としている。
+263||In fact, they all looked at Junpei as though he had said something very strange.|むしろ奇異の目は、淳平のほうへと向けられていた。
+264|サンタ|Yeah...?|はぁ……？　
+265|八代|Your point being...?|今更……？　
+267||He decided to revise his attitude for the next question.|予想外の冷ややかな反応に、淳平はこわごわと探りを入れるようにたずねた。
+268|淳平|Wait... Was I the only one that...didn't know?|もしかして……知らなかったのって……俺だけ？？？　
+269||Everyone nodded.|うなずく一同。
+270|淳平|Why!?|どうして？？？　
+271|セブン|Oh...yeah, I guess I didn't tell you, huh...|ああ、そうか、おまえにはまだ言ってなかったな。
+272|セブン|I told the rest of 'em before we ran into you on the stairs.|あの大階段のところへおまえがやってくる前に、他のみんなには教えたんだよ。
+273|セブン|I told 'em I couldn't remember a damn thing from before I woke up.|『目覚める前のことを、なにも思い出すことができねえ』ってな。
+274|淳平|...What?|そんな…………。
+275||Then, almost as if to save Junpei from further embarrassment...|するとそのとき――
+276||...A bell began to ring from far away.|どこか遠くのほうから鐘の音が聞こえてきた。
+277|セブン|Huh. A bell.|鐘の音、か。
+278|淳平|It sounds like the clock in the main stairway.|大階段にあった、あの時計の音のようだな。
+279||Junpei counted each chime, carefully.|淳平は耳を澄ませてその数をかぞえた。
+280|淳平|10... ⑳w110.11... ⑳w110.12.⑳w110. 12.|……１０……⑳w110.１１……⑳w110.１２。⑳w125.１２回か。
+281|紫|It's midnight...|１２時ですね……。
+282|四葉|Then we've still got 6 hours left, right?|タイムリミットまであと６時間……。
+283|セブン|We don't have any time to screw around.|時間がもったいねえな。
+284|セブン|Let's get going. We gotta find the missing parts for the REDs.|とにかく動こう。ＲＥ"の基盤を探しに行くんだ。
+285|八代|What do you mean "find"? How on Earth do you propose we do that?|探すって言ったって……どこを探せばいいのよ？　
+286|セブン|We've looked everywhere in this room.|この大病室の中はすでに調べた。
+287|セブン|That only leaves one place to look.|すると残された場所はひとつしかない。
+288|八代|One...?|ひとつ……？　
+289|セブン|Well, I guess that's not really right...|いや、ひとつじゃねえか……。
+290|淳平|?|？？？　
+291|八代|W-Wait!|ちょ、ちょっと待ってよ！　ここにある部屋を全部探せっていうの！？　
+292|八代|W-Wait!|
+293|八代|Don't tell me you mean we need to search all of the other rooms?!|
+294|八代|Don't tell me you mean we need to search all of the other rooms?!|
+295|セブン|Don't freak out. We already searched 4 of them.|安心しろ。すでに４部屋は俺たちが調べた。
+296|八代|4 rooms...|４部屋って……。
+297|セブン|We just have to split up the rest between the 8 of us.|あとは８人で手分けして当たればなんとかなるだろう。
+298|セブン|If each person does 6 rooms, that'll be 48 rooms, right?|ひとりにつき６部屋ずつ調べりゃあ４８部屋は片付くことになる。
+299|八代|So there are 48 rooms left?|残りは４８部屋なの？　
+300||Her earlier experiences had apparently not encouraged Lotus to trust Seven.|八代がうろんげにたずねる。
+301||Seven scratched his head awkwardly.|セブンはわき腹をボリボリと掻いて答えた。
+302|セブン|I dunno.|知らん。
+303|八代|...|…………。
+304|淳平|--All right, so everyone knows which area they're searching?|――各々、担当するエリアと順序は理解したか？　
+305|セブン|Yeah.|おう。
+306|紫|Yes!|バッチリです！　
+307||Junpei was chosen to search the ⑳f1.rooms on the starboard side, moving from fore to aft⑳f0..|たとえば淳平だったら『右舷の通路の外側にある部屋を、船首方向から船尾方向に向かって』といった感じで、それぞれの担当が決められた。
+308|淳平|We'll all meet up when the clock goes off again. ^...Ah, how about in that room with all the beds?|時間は次の鐘の音が鳴るまでだ。集合場所は……大病室でいいよな？　
+309|一宮|Yeah, sounds straightforward enough.|ああ、問題ない。
+310|八代|I'll shout if I find any of the components we need.|基盤を見つけたら、とりあえず声をあげて知らせればいいのよね？　
+311|四葉|I hope we can find them within the time limit...|時間までに見つかればいいんだけど……。
+312|ニルス|If we can't, then we will just have to come up with another plan.|まあ、それだけ探しても見つからないのなら、別の対策を練ったほうがいいってことだね。
+313|サンタ|Right.|そういうこったな。
+314|淳平|Then let's do this!|それじゃ、いくぞ！　
+315||The details decided, they left to begin searching.|かくして室内の捜索が始まった。８人はそれぞれの持ち場へと散っていった。
+316||Out into the hallway they went, each to the rooms they'd been assigned.|
+317||However...|しかし……………。
+318||...|………………
+319||...|…………。

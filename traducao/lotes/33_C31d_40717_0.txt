@@ -1,0 +1,231 @@
+0|淳平|Hup.|よしっと。
+1||Junpei put the wet tile into his pocket.|淳平は水に濡れたパネルをポケットにしまった。
+2||He was about to turn away when--|と――次の瞬間。
+3||There was a noise behind him.|背後から物音が……。
+4|淳平|What the...?|なんだ……？　
+5|セブン|U-Ugh...|う、うう……。
+6||He spun around to see Seven kneeling on the floor.|振り返るとセブンが、床の上に片ひざをついていた。
+7||His face was rigid and pale. ^Droplets of sweat covered his forehead.|表情は険しく、精彩を欠いている。^そのひたいには大量の汗が浮かんでいた。
+8|淳平|H-Hey... What's going on? You okay, man?|お、おい、どうしたんだよ、セブン……。
+9|セブン|Ugh...|うう…………。
+10|淳平|You're sweating like crazy. A-Are you all right...?|すごい汗じゃないか。だ、大丈夫か……？　
+11|セブン|Uhh...|うう……。
+12||He was concerned... He'd never seen Seven like this before.|気づかうようにたずねる淳平……。
+13||Slowly the other man lifted himself to his feet on shaky legs.|セブンはゆっくりと立ち上がって答えた。
+14|セブン|...|…………。
+15|セブン|...|…………。
+16|セブン|...Phew.|…………ふぅ。
+17|セブン|Yeah, I'm fine. Just got a little dizzy, that's all.|ああ、大丈夫だ……。ちょっとめまいがな……。
+18||His face was pale, and his breathing was heavy. ^Sweat was pouring off his face and staining his shirt.|くすんだ顔色。^荒い息づかい。^ダラダラとしたたり落ちてゆく汗。
+19|淳平|That's definitely more than just "a little dizzy"...|大丈夫って……どう見てもそうは思えないぞ。
+20|淳平|Are you sure? You don't look so good...|なあ、ほんとに平気かよ……？　
+22|セブン|...|………………。
+23||Seven didn't answer. ^Half of his face was twisted, as if distorted by extreme pain, and his eyes were glazed.|しかしセブンは答えない。^顔の半分を苦しそうにゆがめて、視線をふらふらとさまよわせている。
+24||Finally he spoke.|やがて……彼はぽつりとこぼした。
+25|セブン|What am... What am I doing here?|どうして俺は……ここに……。
+26|淳平|?|？？？　
+27||His words made no sense.|唐突なセブンの言葉に淳平はとまどった。
+28|淳平|W-What are you talking about...?|な、なに言ってんだよ、セブン……。
+29|淳平|We opened the number [2] door and walked in here. Don't tell me you forgot...?|[２]の扉を開いて俺たちはこの部屋に……。忘れちまったのか？　
+30|セブン|No, no, that's...that's not what I mean.|いや、違うんだ。そういうことじゃねえんだ。
+31||He shook his head several times, as if trying to clear something from it.|セブンは何度も何度も首を振り、そしてこう続けた。
+32|セブン|It ain't much, but... I think some of my memories came back.|少しな、記憶が戻ったんだよ……。
+33|セブン|I... I...|俺は……。俺は……。
+34|セブン|I... ^I think I've been here before...|俺はここに……。^来たことが……。あるらしい……。
+35|淳平|...|…………。
+36|セブン|...|…………。
+37|淳平|Huh?|……え？　
+38|セブン|I said I've been in this room before!|だから……！　この部屋に来たことがあるって言ってんだよ！　
+39|淳平|You were here?! When?! Why!?|来たことがあるって…………いつ！？　どうして！？　
+40|セブン|Aoi, Light, Nona...|『アオイライトノナ……』
+41||Suddenly Seven was mumbling to himself. They were words Junpei didn't understand...|ふいに意味不明な言葉がこぼれる。
+42||Seven's hoarse voice trailed off, and Junpei couldn't make out what he'd said.|語尾はかすれて、うまく聞き取ることができなかった。
+43|淳平|What the hell was that?|なんだよ、それ……。
+44||Seven's brow furrowed furiously, and he ground his teeth back and forth.|セブンは眉間にしわを寄せ、奥歯をギリギリと噛みしめた。
+45|セブン|It's...it's right there...|もう少し……。もう少しなんだ……。
+46|セブン|I feel like I'm ⑳f2.this close⑳f0. to remembering everything, but I just can't--|あと少しですべてを思い出しそうなのに……！　
+47||Seven stopped, frustrated. ^He pulled his hat off, and ran a hand through his hair.|ニットキャップを取って、髪の毛を掻きむしる。
+48||Then suddenly, he looked up, his eyes wide.|すると突然――その手が止まった。
+50|セブン|That's right! An experiment!|そうだ……！　実験……！　
+51|セブン|There was some kinda experiment going on on this ship!|この船で実験が行われてたんだ……！　
+52|淳平|An experiment?! What... What sort of experiment?|実験……！？　実験って……なんの……！？　
+53|セブン|They were...they were trying to control people! ^Or...or something like that...|人を操る……！　^人を意のままに操るための――実験だ！　
+54|淳平|Wh-What the hell are you talking about...|な……なんだよ、それ……。
+55||Junpei didn't know what to make of Seven's story. Instead, he simply stared as Seven continued.|あまりにも突拍子もない話に淳平は絶句した。
+56|セブン|Aoi, Light, and Nona...|『アオイ・ライト・ノナ……』
+57|セブン|Those were their names. Well, some of them. The kids that were in the experiment, I mean...|さっき言ったのは、実験の被験者となった子どもたちの名前だ。
+58|セブン|I think there were...4 or 5 more... But I don't remember all their names.|他にも４、５人はいたはずだが、全員の名前は思い出せねえ……。
+59|淳平|...|…………。
+60|セブン|Yeah, that's right... That's why I'm here...|ああ、そうだ、そうだったんだ……。だから俺は……ここに……。
+61||Seven began to mumble to himself, and wander aimlessly about the room.|セブンはひとりつぶやきながら、うろうろと室内を歩き始めた。
+62|セブン|...|…………。
+63||He looked...confused.|その表情にはあせりの色が浮かんでいる。
+64||So far as Junpei could tell, the man was simply rambling, and there were odd twitches to his movements.|コメカミのあたりを引きつらせながら、セブンはさらにうわごとのように声をもらし続けた。
+65|セブン|Experiment... ^Cradle Pharmaceuticals... ^Those kidnapped kids...|実験……。^クレイドル製薬……。^少年少女連続不明事件……。
+66|セブン|Was I working that case...?|俺はその事件について追っていた……？　
+67||Seven continued to mumble to himself about things that meant nothing to Junpei.|疑問形のつぶやき……。
+68|淳平|...|………………。
+69||Junpei didn't have any answers for him, of course. ^He couldn't understand what was happening to Seven. All he could do was wait.|むろん淳平には答える術はない。^激しく困惑しながらも、ただ黙って成り行きを見守ることしかできなかった。
+70||After a few minutes, Seven finally stopped.|やがて……セブンの足がふいに止まった。
+71|セブン|Wait, under this bed...|そうだ、たしかこのベッドの下に……。
+72||He crouched down and looked under the bed. ^His face registered mild surprise, and he began to mumble to himself again.|彼は身を屈めてベッドの下をのぞき込むと、ひっそりと小さな声をもらした。
+73|セブン|The hole's gone...? No, maybe it was a different room.|穴がつぶされてる……？　いや、別の部屋なのか……。
+74|セブン|There's gotta be a ton of rooms on this boat that look just like this one...|ここと同じような構造をした部屋なら、他にもたくさんあるだろうし……。
+75||At last, Junpei could contain himself no longer.|たまりかねて淳平はたずねた。
+76|淳平|Hey, uh, what exactly do you remember?|なあ、一体なにを思い出したっていうんだよ……？　
+77|淳平|Maybe you could stop talking like a crazy person and tell me what's going on here?|ひとりで納得してないで、俺にも教えてくれないか……？　
+78||Seven stood up slowly.|セブンがゆっくりと身を起こして答える。
+79|セブン|Well, it's not like I really remember everything.|思い出したって言っても、全部ってわけじゃねえんだ。
+80|セブン|I've only got bits'n pieces, and they're scattered and don't make much sense...|取り戻した記憶は断片的で、まとまりがなく、ぼんやりとかすれちまってる。
+81|淳平|I don't care. Tell me the bits and pieces, then!|それでもかまわないよ！　断片的でもいいから教えてくれ！　
+82||Junpei could feel it... Whatever Seven had remembered, it was important--very important.|淳平は真剣なまなざしで訴えた。
+83|セブン|O-Okay...|あ、ああ……。
+84||Seven drew a large, muscled hand down, across his face. ^As he wiped the sweat from his brow, he spoke.|セブンがゴツゴツと骨ばった手の平で顔面を覆う。^まとわりついた汗をしぼり取るように拭い、彼は言った。
+85|セブン|From what I can remember, I think I was...|どうやら俺は……
+86|セブン|...A cop...|……刑事……だったらしい……。
+87|淳平|A cop?!|刑事……！？　
+88|セブン|Yeah...|そうだ……。
+89|セブン|I was looking for that group of kids that got kidnapped 9 years ago.|今から９年前、俺は[少年少女連続不明事件]について追っていた。
+90|セブン|You remember that, right? It was all over the news.|知ってるだろ？　あの事件のこと。
+91|淳平|Y-Yeah... I was still in school...|あ、ああ……。あのころ俺は中学１年生……。
+92|淳平|I don't remember all the details, but I do remember some of it.|詳しいことはよくわからないが、概要ぐらいなら……。
+93|淳平|I think it was a bunch of kids right around my age... They all just disappeared. Nobody knew why.|確か、当時の俺と同い年ぐらいの子どもたちが、突然、行方不明になっちまったんだよな……。
+94|淳平|It was all over TV and the newspapers, every day...|新聞でもテレビでも、連日のように報道してたっけ……。
+95|淳平|So you're saying you were investigating it?|そうか……。セブンはあの事件を……。
+96|セブン|Yeah, that's what it looks like.|ああ、そうらしい。
+97|セブン|And I guess I found something...|で、捜査を進めていくあいだに――
+98|セブン|There was this medical company called "Cradle Pharmaceuticals" that had something to do with those kids.|クレイドル製薬って名前の製薬会社が、事件に関与してることを突き止めてな。
+99|セブン|After I figured that out, I managed to get some information out of somebody who worked for them.|その会社の内部の人間から、情報を引き出すことに成功したんだ。
+100|セブン|I think it was...|そいつはこう言った。
+101|？？？|"Tonight, a ship is set to take the children to a large passenger liner docked offshore."|『今夜、Ｘ埠頭から船が出る。子どもたちはその船に乗せられ、沖合いに停泊している大型客船へと連行されるらしい』
+102|セブン|...Yeah, that hadta been it.|……ってな。
+103||...|……………………。
+104||...|…………。
+105|セブン|...That's why I went to the wharf.|そして俺は、その埠頭へと向かった。
+106|セブン|From the shadows I searched the harbor until I found the ship he was talking about.|物陰に身をひそめて様子を探ると、岸壁に一艘の不審船が横付けされているのがわかった。
+107|セブン|There was a bunch a movement near it.|その船上と周囲にちらほらと人影が見えてな。
+108|セブン|Men in black suits. Many of 'em were carrying large bags.|どうやら黒いスーツに身を包んだ男たちが大きな袋に詰め込まれたなにかを、船の中へと運び込んでるみてぇだった。
+109|セブン|The bags... There was something about the way they moved as they were carried...|その重量感、たわみ方を見て俺は悟った。
+110|セブン|No doubt about it: There were human beings in those bags.|間違いねぇ。奴らが運び込んでいるのは『人』だ、とな。
+111|セブン|I moved before I realized it.|気づいた時にはもう、俺の体は動いていた。
+112|セブン|I came out of hiding with my gun already in my hand.|物陰から飛び出し、銃をかまえた。
+113|男|"Don't move."|『動くな』
+114|セブン|I felt metal touch the back of my head.|だが次の瞬間、俺の後頭部には硬い金属が押し当てられていた。
+115|男|"Drop the gun."|『銃を捨てろ』
+116|セブン|He kept digging the cold metal thing into my skull.|撃鉄の下げられる音が、頭蓋骨に直接響いた。
+117|セブン|"Guh..."|『チッ……』
+118|セブン|There was nothing I could do. I did what he said and laid my gun on the ground.|悔しいが、どうしようもなかった。俺は声に従い、ゆっくりと足もとに銃を置いた。
+119|セブン|Then suddenly--|その直後――
+120|セブン|There was a sharp pain in my neck... A needle.|首筋に鋭い痛みを覚えた。なにか針のようなものを突き刺されたらしい。
+121|セブン|"A...drug...?"|『注射……か……？』
+122|セブン|That was my last thought.|俺はそのままうつ伏せになって倒れた。
+123|セブン|My face hit cold concrete. I was out like a light after that.|頬には冷たいコンクリートの感触があった。それを最後に、俺の意識は途切れた。
+124||...|……………………。
+125||...|…………。
+126|セブン|"Ugh..."|『う、うぅ……』
+127|セブン|I woke up on a hard floor.|硬い床の上で俺は目を覚ました。
+128|セブン|"...Dammit! Shit, my head hurts..."|『……くそっ、頭がガンガンするぜ』
+129|セブン|"Where am I..."|『どこだ、ここは……』
+130|セブン|A small, shabby bed. A dirty sink.|粗末なベッド……。薄汚れた洗面台……。
+131|セブン|A toilet with no privacy...|ドアの付いていない剥き出しのままの便器……。
+132|セブン|I'd seen it countless times as a cop.|どうやらそこは、刑事である俺にとって馴染みのある場所のようだった。
+133|セブン|"I'm in a cell huh."|『独房……か？』
+134|セブン|Facing the toilet was a door set into the wall.|便器の反対側の壁には１枚の扉があった。
+135|セブン|I was still pretty woozy but I made my way over to it.|俺はよろめきながら身を起こして、その前に近づいていった。
+136|セブン|I pushed and pulled on it. But...|扉に手の平をついて前後左右に圧力をかけてみた。だが……
+137|セブン|"It won't open..."|『開かねぇ……。』
+138|セブン|Not like I expected much else. Who'd be dumb enough to put me in a cell and leave it unlocked?|当然だ。独房にぶち込んでおいて、鍵をかけないわけがない。
+139|セブン|I threw myself against the door a few times, but it wouldn't budge.|何度か体当たりも喰らわしてみたが、無駄だった。
+140|セブン|"I knew it..."|『だよな……』
+141|セブン|I gave up and made my way back to the bed. And sat down.|俺はひとりつぶやいて、その場にどさっと腰を下ろした。
+142||...|……………………。
+143||...|…………。
+144|セブン|I sat there for a very, very long time... Who knows how long.|それからどれぐらいの時間が経ったか……。
+145|セブン|Then I heard a faint voice.|俺の耳に、ふと、かすかな声が届いた。
+146|？？？|"There...s! Over...! It's...9....!"|『…っ…ぞ！　…っ…だ！　きゅ…の……ら………に！』
+147|セブン|The voice was far away. I couldn't understand what it was sayin'.|声は遠かった。なんて言っているのか、聞き取ることはできなかった。
+148|セブン|But I ⑳f2.could⑳f0. hear one.|だが、それは確かに俺の鼓膜を震わせていた。
+149|セブン|It was pretty high--probably a little kid.|変声期を迎える前の甲高い声――。そう、子どもの声だ。
+150|セブン|"...!"|『……っ！』
+151|？？？|"Hur...! O...ere!"^ "...kay...ing!"|『…………く！　………だ！』^『わ…っ…！　………って！』
+152|セブン|No, it was several.|声は一つじゃなく、重なり合って響いていた。
+153|セブン|"Hmm, I hear 5 or 6, maybe more..."|『複数いるな。５人か、６人か、いや、もっとか……。』
+154|セブン|"Where? Where are they coming from?!"|『どこだ！　どこから聞こえてくる！？』
+155|セブン|I pressed my ear to the wall and tried to listen through it...|俺はきょろきょろとあたりを見まわし、壁に耳をつけてみた。
+156|セブン|"No! That's not it!"|『違う……！　こっちじゃねえ！』
+157|？？？|"What...go...ow?"|『…け……ど…………だよ』
+158|セブン|"Left...? It's comin' from under the bed...?"|『左か……？　左のベッドの下か……？』
+159|セブン|I hauled on the metal frame and flipped the thing over.|俺は鋼鉄のフレームをがっしりつかむと、力任せにベッドをひっくり返した。
+160|セブン|And there it was.|見つけた。すぐにわかった。
+161|セブン|The bed'd hidden an air vent under it. The hole in the wall was covered by a metal grate.|ベッドが置かれていた壁の下の方に――金網に覆われた通気孔があった。
+162|セブン|I dropped flat on the floor and peered through the grate. I couldn't see shit.|腹ばいになって奥をのぞき込んでみたが、暗くてなにも見えやしない。
+163|セブン|But I knew it in my gut--this was where those voices were coming from.|だが、その先から声が聞こえてくることは間違いなかった。
+164|セブン|"Hold up... Why are there kids here...?"|『どういうことだ……？　なんでこんなところに子どもたちが……』
+165|セブン|But then what my inside man told me popped into my head...|思い出したのはクレイドル製薬の内通者の言葉だった。
+166|？？？|"Tonight, a ship is set to take the children to a large passenger liner docked offshore."|『今夜、Ｘ埠頭から船が出る。子どもたちはその船に乗せられ、沖合いに停泊している大型客船へと連行されるらしい』
+167|セブン|"Whoa whoa whoa... Am I ⑳f2.on⑳f0. that ship...?"|『おいおいおい、まさか、ここはその『大型客船』の中だってのか……？』
+168|セブン|...|……………………。
+169|セブン|It didn't matter. All I knew was I hadta get to those kids.|とにかく、どうにかして子どもたちのところへたどりつけねぇもんかと俺は考えた。
+170|セブン|I checked out the metal grate.|その時目に入ったのは、金網だった。
+171|セブン|"Hmm, could I fit...?"|『行けるか……？』
+172|セブン|I stuck my fingers in and grabbed it.|俺は指をカギヅメのように折り曲げて、網の目をガッシリとつかんだ。
+173|セブン|And then--|そして――――
+174|セブン|"Hhhhggh!"⑳N|『うぅぅ――っ！！　⑳N
+175|セブン|" Urrrrgghhh!"⑳N|ぐぅぅぅ―――っ！！！　⑳N
+176|セブン|"UuuuurrrrrrrRRRRGGGHHH!"⑳n⑳N|どわらぁぁぁああぁぁあぁぁあああああぁあぁぁぁぁああああああぁぁああああああぁぁぁぁぁあああぁぁぁああああぁぁあぁあぁあぁぁぁぁ――――――――――――――⑳n⑳N
+177|セブン|" Hrrrraah--!"⑳n|だぁしゃあああっ！！！！』⑳n
+178|セブン|"*Pant* *Pant* *Pant*... Yeah! How'dya like that you son-of-a-bitch!"|『はぁはぁはぁ……。うっしゃあ！　ざまあみろぃ、こんちきしょうめ！』
+179|セブン|I finally got the damn thing off.|目の前には、ぽっかりと空いたダクトへの入り口。
+180|セブン|Sweat was drippin' down my face, so I wiped it off and crawled inside.|俺はひたいに噴き出した汗を拭って、さっそくその奥へと潜り込んでいった。
+181||...|……………………。
+182||...|…………。
+183|淳平|...|…………。
+184||Junpei waited for Seven to resume his story.|淳平はセブンのくちびるがふたたび動き始めるのを待った。
+185||The longer he waited, however, the clearer it became that Seven had no intention of doing so.|ところが、待てど暮らせど、セブンは話の続きを語ろうとはしなかった。
+186|セブン|...|……………………。
+187||He had gone silent, and simply stared off into the air, his eyes blank.|ただじっと押し黙ったまま、どこか遠くのほうをぼんやりと見ている。
+188|淳平|Hey... ^What happened after that?|なあ、そのあとは……？　^そのあとは……どうなったんだよ……？　
+189||He'd waited long enough.|しびれを切らした淳平……。^うながすように問いかける。
+190||But Seven shook his head.|するとセブンは静かに首を振り……
+191|セブン|I don't... I don't remember what happens after that.|わからねえんだ……。こっから先が……。
+192|セブン|I think I found some kinda door out of the duct...|確か、ダクトの先にあった扉を開いて、
+193|セブン|And I think I found some kids too...|何人かの子どもたちを見つけたはずなんだが……。
+194||...|……………………。
+195||...|…………。
+196|セブン|Not good... Why can't I remember what happened next...?|やっぱりダメだ……。この先がまったく思い出せねえ……。
+197|淳平|Oh man... What happened to the kids, Seven?!|そんな……。そこにいた子どもたちはどうなったんだよ！　
+198|淳平|Did you save them?!|セブンが助け出したのか……！？　
+199|セブン|I dunno... I dunno if it was me...|かもしれないし、そうじゃないかもしれねえ……。
+200|セブン|I just... I've got this feeling...|なんとなく……。なんとなくだが……。
+201|セブン|I think one of the kids died. ^...A girl, I think.|ひとり……亡くなっちまったような……気がする……。^女の子が……。
+202|淳平|Huh?|……え？　
+203||Deep in his heart, Junpei felt something very cold.|胸の底がひやりと凍えた。
+204|セブン|...|…………。
+205||Seven's head dropped, and Junpei saw on it a look of sadness the likes of which he had never seen on the man before. ^The large man's eyes blinked rapidly, as if he were fighting back tears, and he swallowed hard.|セブンは悲しげな表情を浮かべてうなだれている。^涙をこらえているのか、彼は何度もまばたきを繰り返した。
+206|セブン|*Sigh*|はぁ……。
+207||His sigh was like the melancholy setting of an old, abandoned building. ^He shook his head and spoke.|吐き出されたため息が重い。^セブンは力なく首を振って続けた。
+208|セブン|Anyway, just... Please don't ask me any more, okay?|とにかく、このぐらいで勘弁してくれ……。
+209|セブン|I really don't remember anything else...|こっから先は、本当に思い出せねえんだ……。
+210||After that, Junpei could hardly try to force any answers out of the other man...|胸ぐらをつかんで、激しく問い詰めることもできず……。
+211|淳平|It's fine. Don't push yourself.|……そうか。まあ、しょうがない。
+212|淳平|Going by what he said...|わかったことだけでもまとめてみるか……。
+213||Junpei left Seven to pull himself together, and instead began thinking everything over.|淳平はあきらめて、頭の中で情報を整理することにした。
+214|淳平|The children who had been kidnapped 9 years before...|９年前に発生した[少年少女連続不明事件]――。
+215|淳平|Apparently, a company called [Cradle Pharmaceuticals] had been behind it all...|どうやら、その事件の黒幕は[クレイドル製薬]という製薬会社の人間のようで、
+216|淳平|They'd taken the children to the same ship we're on now.|彼らは子どもたちをさらって、この船へと連れてきたらしい。
+217|淳平|They had been brought here for an [experiment].|目的は――[実験]のため。
+218|淳平|Seven said it had something to do with controlling human beings.|『人を意のままに操るための実験だ』とセブンは言った。
+219|淳平|The 16 children who'd been kidnapped were the subjects.|その実験の被験者とされたのが、さらわれた１６人の子どもたちで、
+220|淳平|Seven had said 3 of their names were [Aoi], [Light], and [Nona].|その中には[アオイ][ライト][ノナ]という名前の少年（または少女）がいたらしい。
+221|淳平|I think that's all I got...|とまあ、このくらいか……。
+222|淳平|Oh, and Seven is, or was at some point, a cop.|あとはセブンが刑事だということも判明したが……。
+223|淳平|I can't really use any of this information anyway...|どのみちこれだけの情報じゃどうにもならないな。
+224|淳平|I didn't learn anything about the Nonary Game, or Zero...|ノナリーゲームのことも、ゼロのことも、相変わらず謎のままだし……。
+225|淳平|Why were we brought to the same ship where they'd done those experiments 9 years ago?|連続不明事件から９年経った今、どうして俺たちが同じ船に拉致されてきたのかもわからない。
+226|淳平|And just what the heck is this about controlling human beings...?|というか、そもそも『人を意のままに操るための実験』ってなんだよ……。
+227|淳平|That's nuts... Did they really conduct an experiment like that?|そんなバカバカしい実験が、本当に行なわれたっていうのか？　
+228||...|……………………。
+229||...|…………。
+230||Before long, Junpei realized he had spent quite some time deep in thought.|そうして考え続けているあいだにも、時間は刻々と過ぎ去っていった。
+231|淳平|I don't have time to just stand here thinking, I need to get moving.|このままじっとしててもしょうがないし……動くか。
+232||Junpei shook his head quickly to clear it, and returned to his investigation, thoughts swirling in his mind.|淳平は悶々と渦巻く思考の連鎖を断ち切るように、探索へと戻っていった。

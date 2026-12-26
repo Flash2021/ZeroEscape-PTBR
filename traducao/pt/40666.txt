@@ -1,0 +1,129 @@
+0|O termômetro estava parafusado na parede.
+1|Junpei começou a soltar os parafusos com a chave de fenda.
+2|Enquanto ele a girava, Santa disse de repente:
+3|Ei, Junpei...
+4|Sabe por que os termômetros de febre só vão até 42 graus?
+5|Sem parar as mãos, Junpei respondeu:
+6|Não faço ideia. Nunca pensei nisso.
+7|Acima de 42 graus, as proteínas do corpo humano endurecem.
+8|É igual a ovo cozido. Pode esfriar o quanto quiser, que ele não volta a ser cru.
+9|Resumindo: a pessoa morre.
+10|Por isso o termômetro não precisa de marca nenhuma acima de 42.
+11|Por que Santa tinha começado aquela conversa, assim do nada...?
+13|Ah, é? Não sabia.
+14|Junpei deu uma resposta qualquer e continuou girando a chave.
+15|Só que, em condições normais, ninguém tem uma febre dessas.
+16|Seja qual for o vírus, é raríssimo passar de 42 graus.
+17|Agora, se a causa for outra, aí a história é diferente...
+18|...Tipo o quê?
+19|Deixa eu ver... Tipo ficar trancado numa sauna...
+20|Ou então ser jogado num incinerador e queimado vivo...
+21|Haha! É, aí com certeza passa de 42 graus.
+22|Disse Junpei, rindo.
+23|Logo depois, o parafuso caiu.
+24|Ele soltou o termômetro da parede.
+25|Isso, saiu!
+26|Quando se virou, Santa encarava um ponto da parede com uma expressão feroz.
+27|O q-que foi...? Aconteceu alguma coisa...?
+28|...
+29|...
+30|Não, nada. Esquece.
+31|Respondeu Santa, seco, e se afastou.
+32|O que foi isso...?
+33|Visto de costas, ele parecia triste, de algum modo.
+34|Junpei estendeu a mão para uma vassoura comprida.
+35|Quando a pegou, uma voz soou de repente ao lado dele.
+37|A casinha dos coelhos...
+38|...Hã?
+39|Junpei se virou.⑳N
+40|Com o rosto ainda pálido, June deu um sorrisinho.
+41|É que, vendo essa combinação, eu acabei lembrando.
+42|Da casinha dos coelhos...
+43|Que combinação...?
+44|Você e a vassoura, Junpei-kun.
+45|Você vivia brincando de girar a vassoura, lá na frente da casinha...
+46|É mesmo...?
+47|Você esqueceu?
+48|Junpei ficou olhando para a vassoura em sua mão.
+49|Então... será que aquelas férias de verão também...?
+50|Perguntou June, triste. ^Junpei balançou a cabeça.
+51|Não, disso eu me lembro. É claro que não ia esquecer.
+52|Uma coisa tão forte daquelas...
+53|Foi quando estavam no 6º ano.
+54|Junpei e June eram os responsáveis pelos animais da turma.
+55|O trabalho principal era cuidar dos coelhos. Toda manhã, tinham que limpar a casinha deles.
+56|No último dia de aula antes das férias, Junpei dormiu um pouco além da conta.
+57|Chegou correndo à escola e encontrou June parada em frente à casinha.
+58|Assim que ele falou com ela, June desabou em lágrimas.
+59|Sem entender o que tinha acontecido, Junpei olhou lá dentro.
+60|A primeira coisa que viu foi sangue. Muito sangue vermelho.
+61|A casinha estava coberta de coelhos mortos.
+62|Mesmo depois que os professores e os colegas chegaram, June não parou de chorar.
+63|Eu não parava de chorar de jeito nenhum,
+64|aí você chegou perto de mim... e me falou assim:
+65|"Não chora mais. Eu vou pegar quem fez isso, com certeza."
+66|Só com essas palavras é que eu consegui parar de chorar...
+67|E o trabalho ⑳f2.mesmo⑳f0. começou depois que você parou.
+68|Você inventou que ia pegar o culpado comigo.
+69|Hihi...
+70|O rosto pálido de June relaxou um pouquinho.
+71|Aí nós dois resolvemos armar uma tocaia, né?
+72|É, foi mesmo.
+73|A escola também criava galinhas e porquinhos-da-índia.
+74|Era bem provável que o culpado voltasse.
+75|Por isso, Junpei e June decidiram esperar por ele à noite, na escola.
+76|Escondidos atrás da casinha, prendiam a respiração, em silêncio.
+77|A noite de verão.
+79|O canto dos grilos.
+81|As estrelas brilhando no céu.
+83|E June... ^O perfil de Akane Kurashiki.
+84|Todas aquelas imagens continuavam gravadas na memória de Junpei.
+85|Mas, no fim, o culpado nunca apareceu, né...?
+86|E olha que a gente ficou de tocaia as férias inteiras.
+87|Mas, depois daquilo, ninguém mais atacou os animais.
+88|Eu acho que a nossa tocaia não foi à toa.
+89|Ouvir aquilo de June deixou Junpei mais leve.
+90|Bom, pensando agora, foi uma baita loucura.
+91|Loucura?
+92|June fez uma cara de quem não entendeu.
+93|É, ué. A gente era criança naquela época.
+94|Se o culpado tivesse aparecido mesmo... ^na certa ia estar com uma faca, sei lá.
+95|Você também estava com medo, não estava?
+96|Eu... não estava com medo.
+97|Porque você, Junpei-kun...
+98|...porque você... estava do meu lado.
+99|Ao dizer isso, June ficou vermelha.
+100|Aliás, ninguém queria cuidar dos animais, né?
+101|Envergonhada, ela mudou de assunto.
+102|No começo, só eu me ofereci.
+103|É que os meninos, principalmente, têm preguiça de cuidar de bicho.
+104|Mas aí, depois, você se ofereceu também...
+105|Eu ia ter que pegar alguma tarefa de qualquer jeito.
+106|Então era melhor ter uma parceira quietinha.
+107|Alguém que não fosse me dedurar pra professora quando eu matasse o serviço...
+108|Hã? Foi por isso que você se ofereceu?
+109|É, foi.
+110|Fazendo-se de desentendido, Junpei virou o rosto.
+111|Foi mesmo?
+112|............É claro.
+113|É claro que o verdadeiro motivo era outro.
+114|Ele tinha se oferecido porque poderia ficar sozinho com June.
+115|Mas, a essa altura, confessar o que sentia naquela época dava vergonha.
+116|Junpei jogou a vassoura para o alto, de leve, e a agarrou no ar.
+117|Bom, não é hora de ficar lembrando do passado.
+118|A gente tem que achar logo um jeito de sair daqui...
+119|Tá.
+120|Então eu vou olhar pra lá.
+121|Respondeu June, e se afastou de Junpei.
+122|Bom, então eu também vou...
+123|Uou...!?
+124|Ah, é aquela poça de sangue...
+125|Junpei se virou, e ali estava o corpo de Snake.
+126|Um monte de carne, despedaçado sem piedade.
+127|Ficar lembrando do passado do lado de um cadáver... O que é que eu estou fazendo numa hora destas...?
+128|Não, vai ver é ⑳f2.justamente⑳f0. por ser uma hora destas...
+129|Justamente numa hora daquelas é que se pensa naquilo que fica no extremo oposto da ⑳f1.morte⑳f0..
+130|Mesmo sabendo muito bem que não era decente, Junpei sentia algo arder no fundo do peito.
+131|Eu tenho que sobreviver... De qualquer jeito.
+132|...Junto com ela.
+133|Olhando para os pedaços escuros de carne, foi o que Junpei desejou, com todas as forças.

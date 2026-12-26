@@ -1,0 +1,330 @@
+520|HERO|Some kind of machine... ^Maybe a control panel?▼|何かの装置・・。^制御盤か？▼
+391|サンタ|It looks like some kinda control panel.^ It's got 3 terminals on the back.▼|何かの制御盤みてえだな。^裏側に３つの端子が付いてるが・・。▼
+521|HERO|Some sort of control panel, apparently. ^Interesting that it has 3 terminals on the back...▼|何かの制御盤らしきもの。^裏側に付いた３つの端子が特徴的だ。▼
+406|HERO|It's a wheel that seems to be part of the winch.▼|ウインチから取れた円形のハンドル。▼
+604|HERO|There are some pegs on the back that look like they go into the holes on the winch.▼|裏側には、穴に挿し込むための突起が付いている。▼
+563|一宮|The gold disc. ^It has a number of lines engraved on it.▼|金の円盤だな。^直線的な溝が何本も彫られているね。▼
+336|一宮|I can make out 3 colors here... Red, blue, and...black.▼|赤、青、黒・・この３色に分かれているようだが・・。▼
+323|一宮|Hmm... I wonder what they mean...▼|一体どんな意味があるのやら・・。▼
+564|HERO|The gold disc. ^There are a bunch of lines carved into it.▼|金の円盤だ。^直線的な溝が何本も彫られている。▼
+583|サンタ|The silver disc.▼|銀の円盤だ。▼
+387|サンタ|It has a bunch of lines on it, but the red ones really stand out, right?▼|何本ものラインが刻まれてるが、中でも特に赤い線が目立つな。▼
+580|淳平|The red ones, huh...▼|赤い線、か・・。▼
+582|HERO|The silver disc. ^The red lines are especially noticeable.▼|銀の円盤だ。^赤い線がやけに目立つ。▼
+236|サンタ|A wooden box full of coal.▼|さて、その石炭をどうするか、だが・・。▼
+309|サンタ|Guess there's really only one thing we can do with this stuff...▼|まっ、この空間で石炭を使う場所っつったら、ひとつしかねえよな。▼
+407|HERO|It's a wooden box full of coal.▼|木箱の中に石炭がギッシリと詰まっている。▼
+637|HERO|There's really only one thing to do with coal.▼|この石炭の使い道と言えば、思いつくのはひとつしかない。▼
+543|HERO|The bronze disc. ^It has a bunch of lines on it, in 3 different colors: red, blue, and black.▼|銅の円盤だ。^赤、青、黒、３色のラインが刻まれている。▼
+235|HERO|A winch, rope, and hook. ^There's nothing hanging off it any more.▼|ウインチのロープとフックだ。^もう何も吊るされていない。▼
+234|HERO|A winch, rope, and hook. ^The wooden box is right underneath.▼|ウインチのロープとフックだ。^真下に木箱がある。▼
+233|HERO|A winch, rope, and hook. ^The wooden box is hanging off the hook.▼|ウインチのロープとフックだ。^木箱が吊るされている。▼
+662|HERO|This pillar goes up toward the ceiling.▼|支柱が天井に向かってのびている。▼
+632|HERO|There's a whole lot of coal on the conveyor belt.▼|ベルトコンベアの上には、流れてきた大量の石炭が敷き詰められている。▼
+425|一宮|Junpei, do you really think you should be paying so much attention to the conveyor belt?▼|淳平くん、もうそのコンベアを気にする必要はないんじゃないかな？▼
+631|HERO|There's a whole lot of coal moving along the conveyor belt.▼|ベルトコンベアの上には、流れてきた大量の石炭が敷き詰められている。▼
+242|一宮|Ah, so the conveyor belt carries all the coal from the right side...▼|ああ、コンベアが動いて、右のほうから運ばれてきたんだ。▼
+451|HERO|Looks like it's a conveyor belt made for moving coal around... ^For ⑳f2.conveying⑳f0. it, you might say...▼|石炭を運ぶためのベルトコンベアのようだ。▼
+449|HERO|Looks like a conveyor belt made for carrying coal. ^And over on the right...▼|石炭を運ぶためのベルトコンベアらしい。^その左側にあるものは・・。▼
+418|一宮|I'd say this is probably here to move coal from place to place.▼|このベルトコンベアは、石炭を運ぶためのもののようだね。▼
+397|一宮|It probably comes from over there...▼|向こう側から流れてくる石炭を、▼
+103|一宮|...And then the belt carries it down the tunnel and out here.▼|トンネルのところどころにある穴から取り出し、炉にくべるんだ。▼
+519|淳平|So, if the conveyor belt was moving...▼|ってことは、もしもこのコンベアを動かしたら・・。▼
+744|一宮|Yes, the coal would almost certainly come out here.▼|ああ、石炭が流れてくるかもな。▼
+450|HERO|Looks like a conveyor belt. ^It's not conveying anything right now.▼|石炭を運ぶためのベルトコンベアらしい。^今は動いていない。▼
+232|HERO|A tunnel. ^It goes all the way across the ship.▼|トンネルだ。^船を横断するようにまっすぐのびている。▼
+410|HERO|It's coal. ^It's shiny and black and...coal-like.▼|石炭だ。^黒々と艶めいている。▼
+516|HERO|Since the belt started moving, it's transported quite a bit of coal.▼|ベルトコンベアが動いたことにより、大量の石炭が運ばれてきた。▼
+385|HERO|It all drops off the left end of the belt, right into the wooden box.▼|流れ着いた石炭は左端の終点へと達し、自動的に木箱の中に詰め込まれたようだ。▼
+621|HERO|There's a lot of coal on the conveyor belt. ^Consequently, there's a lot of coal in the box, too...▼|ベルトコンベアの上に大量の石炭がある。^同じく左手の木箱の中にもそれが・・。▼
+645|HERO|This box is empty.▼|木箱の中は空っぽだ。▼
+480|HERO|Of course, I could always put something in it...▼|だが何かを入れられそうな気もする・・。▼
+237|HERO|A wooden box. ^Let's see what's inside...▼|木箱だ。^中に入っている物は・・。▼
+523|HERO|Stairs stretch from the catwalk to the boiler.▼|キャットウォークからボイラーに向かって階段がのびている。▼
+550|HERO|The conveyor belt comes out of a sort of arch-shaped tunnel.▼|ベルトコンベアを覆うように、アーチ型のトンネルがまっすぐのびている。▼
+597|淳平|There are a number of these little windows along the inside of this thing.▼|トンネルの側面・・ところどころに小さな扉が付いてるな。▼
+365|サンタ|I think you're supposed to put coal in through these, but...▼|コンベアで運ばれてきた石炭を、そこから取り出して、炉にくべるんだろう。▼
+106|サンタ|...They're welded shut. ^I don't think we can get these open.▼|だが・・扉がガッチリと溶接されちまってる。^開きそうもないぜ。▼
+556|HERO|The engine's running now. ^There's nothing else we need to do.▼|蒸気機関はすでに稼動している。^これ以上、何かをする必要はなさそうだ。▼
+683|淳平|Uh... I can't figure out how I'm supposed to light this thing...▼|うーん、点火装置・・このあたりには見当たらないな・・。▼
+428|一宮|Junpei, have you thought about looking at the other side?▼|淳平くん、反対側はどうだろう？▼
+763|淳平|You're right. ^I should take a look over there.▼|そうだな。^行ってみるか。▼
+707|HERO|Well, there's nothing on this side that looks like it ignites the furnace. ^I should look somewhere else.▼|ボイラーの側面に点火装置は付いていない。^他を探そう。▼
+458|淳平|Man, this thing is huge.▼|それにしてもでかいボイラーだな。▼
+351|淳平|I guess a ship this big needs something like that to power it.▼|この船を蒸気の力で動かすには、こんなに大きな釜が必要なのか。▼
+677|一宮|True, but I doubt a single boiler of this size could actually move a ship like this at any reasonable speed.▼|この釜ひとつでは、たいして速度は出ないと思うが・・。▼
+761|一宮|You'd need at least 3--no, 4, of these.▼|この船をまともに動かそうと思ったら、同じ釜があと３つか４つは必要なはずだ。▼
+328|淳平|Huh, I guess you know a lot about boats, huh?▼|ほぅー、詳しいな。▼
+705|一宮|Well, not really. It's just common sense, you know?▼|常識だよ、この程度のことは・・。▼
+659|HERO|This is the massive furnace for this boiler.▼|巨大なボイラーの釜。▼
+606|HERO|There is a door built into it near the bottom, where you can put coal in.▼|下のほうの丸い部分に、石炭を投入するための扉が取り付けられている。▼
+524|HERO|Stairs to the upper floor. ^They're connected to the boiler.▼|上のフロアの階段だ。^ボイラーとつながっている。▼
+657|HERO|This is the huge oven for this boiler. ^There's a big gear built into part of it.▼|巨大なボイラーの釜だ。^空洞部分に大きな歯車が設置されている。▼
+655|HERO|This is the huge oven for this boiler. ^I don't see anything on this side that might ignite this thing.▼|巨大なボイラーの釜だ。^こちら側にも点火装置らしきものは見当たらない。▼
+656|HERO|This is the huge oven for this boiler. ^There are 3 open areas in it.▼|巨大なボイラーの釜だ。^アーチ型にくり抜かれた部分が３ヶ所ある。▼
+289|HERO|Each of the open areas has a gear in it.▼|空洞になったところには、それぞれひとつずつ、大きな歯車が設置されている。▼
+658|HERO|This is the huge oven for this boiler. ^There's a big gear in each of the 3 open areas.▼|巨大なボイラーの釜だ。^空洞部分に大きな歯車が設置されている。▼
+660|HERO|This is where the coal goes. ^...Or would go, if all 3 of these things hadn't rusted shut.▼|石炭の投入口だ。^３つあるが、いずれも錆びて開かない。▼
+517|淳平|So this...is where you put coal into the furnace?▼|ここって・・石炭を入れるところだよな。▼
+539|一宮|That's right.▼|その通りだ。▼
+353|一宮|I had a look at it earlier, but it's rusted shut, I'm afraid.▼|さっき調べてみたが、そこの扉は錆びていたよ。▼
+498|一宮|Perhaps you should check the other side?▼|反対側を調べてみてはどうだね？▼
+611|淳平|There's a barrel under the stairs. Sweet.▼|階段の下に樽があるな。▼
+687|一宮|Unfortunately, it's empty.▼|残念ながら、中は空っぽだよ。▼
+605|HERO|There is a barrel under the stairs.▼|階段の下に樽がある。▼
+213|HERO|A barrel...▼|樽だ・・。▼
+697|サンタ|We should get Seven to throw the barrel from the top of the stairs.▼|その樽を、セブンが階段の上から転がしてきたら、▼
+399|サンタ|It'd be just like that old game, remember?▼|大昔のゲームみたいになるな。▼
+243|一宮|Ah, yes, with the gorilla who threw barrels...▼|ああ、あのゴリラがボスのゲームか・・。▼
+262|一宮|And you tried to jump over the barrels, and make your way to the top...▼|我々はジャンプして樽をよけながら、最上階を目指すと・・。▼
+612|HERO|There's a barrel under the stairs. ^It's empty.▼|階段の下に樽がある。^中は空っぽだ。▼
+609|淳平|There're a bunch of wooden boxes over here by the wall.▼|壁際に木箱が積んであるな。▼
+333|サンタ|I already looked through those. There's nothing there.▼|さっき調べてみたが、何も入ってなかったぜ？▼
+228|HERO|A number of wooden boxes piled up under the stairs. ^There's nothing in them.▼|階段の下に木箱が積み上げられている。^中には何もない。▼
+561|淳平|The gears...▼|歯車が・・。▼
+644|一宮|They're spinning...▼|回転したようだね・・。▼
+717|サンタ|What the hell are you guys waiting for!?▼|何ボケッとしてんだよ、おまえら！！▼
+441|サンタ|Let's start looking!▼|さっさと調べるぞ！！▼
+623|サンタ|There's a pair of wooden boxes here.▼|木箱が２つ、ぶら下がってるな。▼
+640|サンタ|There's...^nothing in them.▼|中には・・^何も入ってねえな。▼
+622|HERO|There's a pair of boxes here.▼|木箱が２つぶら下がっている。^両方とも空っぽだ。▼
+608|淳平|There was a pillar like this on the other side.▼|この柱、反対側にもあったな。▼
+739|サンタ|Yeah, you're right...▼|ああ、確かに・・。▼
+593|HERO|There are 2 pillars that reach up toward the ceiling.▼|２本の支柱が天井に向かってそびえ立っている。▼
+447|サンタ|Look, Ace!▼|おい見ろ、一宮！！▼
+415|サンタ|It's some kind of snowman secret meeting!▼|ちっちゃい雪だるまたちが寄せ集まって、何やら密談してるぞ！！▼
+673|一宮|Those are just bags full of sand.▼|あれは砂の詰め込まれた袋だよ。▼
+759|一宮|You use them as a counterweight when you're lifting something with a pully system.▼|滑車を使って荷物を持ち上げるときに、重りとして使用するものだ。▼
+459|サンタ|Man, you're too serious...▼|チッ、シャレのわからねえやつ・・。▼
+595|HERO|There are a number of cloth bags over here. ^There's nothing but sand in them.▼|布製の袋が１ヶ所に集められている。^中には砂しか入っていない。▼
+652|HERO|This is the control panel for the conveyor belt. ^It's covered in lights.▼|ベルトコンベアの制御盤。^いくつものランプが灯っている。▼
+461|淳平|Maybe this hole...is where the control panel goes...▼|たぶんこの穴・・制御盤を嵌めるためのものだと思うんだが・・。▼
+709|HERO|Well, there's only one way to find out... In you go!▼|つぶやきながら、四角い穴に制御盤を押し込んでみた。▼
+288|サンタ|Dude, you did it. ^Everything looks all right...▼|やるじゃねえか。^上手くいったみてえだな。▼
+486|淳平|Okay, but... What do we do now?▼|だが・・次はどうすればいいんだろう？▼
+731|一宮|Why don't you press the button next to it?▼|隣に付いているボタンを押してみたらどうだい？▼
+578|淳平|The orange one?▼|オレンジ色のランプが点いてる、このボタンか？▼
+748|一宮|Yes.▼|そうだ。▼
+248|淳平|All right, I'll do that.▼|よし、わかった、押してみよう。▼
+505|淳平|Pushing!▼|ポチッとな。▼
+528|HERO|Sweet! All sorts of lights are lighting up on this thing!▼|直後、制御盤に付いたいくつものランプが、いっせいに明かりを灯した。▼
+264|HERO|And...oh! Yes, I think I just heard something turn on!▼|と同時に、何やら機械的な作動音が・・。▼
+483|淳平|Oh!? ^What's that!? ^What happened!?▼|お！？　^なんだ！？　^何が起こったんだ！？▼
+429|サンタ|Junpei, look! The conveyor belt's moving!▼|淳平、見ろ！　^ベルトコンベアが動き始めたぞ！▼
+552|淳平|The conveyor belt..?▼|ベルトコンベアが・・？▼
+107|HERO|...Well, I guess it's done moving now.▼|ベルトの上に目を向けると、そこには大量の石炭が・・。▼
+639|HERO|There's still a bunch of coal on the belt, though...▼|さらに終着点からあふれた石炭は、▼
+388|HERO|It looks like a bunch of it got dumped off the end of the belt into that wooden box where we found the control panel.▼|制御盤が収められていた木箱の中へと転がり落ちていた。▼
+280|淳平|Coal... ^Coal, huh...▼|石炭・・。^石炭か・・。▼
+431|一宮|Junpei, this hole here...▼|淳平くん、この四角い穴・・。▼
+287|一宮|Don't you think that panel you just found would fit in it?▼|さっき手に入れた物を嵌めるのにぴったりだと思わないかね？▼
+627|HERO|There's a square hole on the side of the tunnel. ^There are 3 slots here. They look like connection terminals for something.▼|トンネルの側面にあいた四角い穴。^奥に接続端子らしきスロットが３つある。▼
+405|サンタ|It's a square...hole. ^Nothing in here.▼|四角形の・・穴だな・・。^何も入ってねえぞ。▼
+241|一宮|Ah, look at the back wall there.▼|ただ、奥の面に気になるものがあるね。▼
+337|一宮|I can see 3 small slots... Terminals for some sort of connector, perhaps?▼|接続端子のようなスロットが３つ付いている。▼
+752|サンタ|You mean you think we're supposed to plug something in here?▼|ここに何かの装置を嵌め込むってことか？▼
+500|一宮|Perhaps.▼|そうかもしれんな。▼
+575|HERO|The light in the button isn't on anymore. ^I don't need to press it.▼|ボタンのランプが消えている。^もうこれを押す必要はなさそうだ。▼
+646|HERO|This button is glowing orange. ^Nothing happens when I press it.▼|オレンジ色に輝く小さなボタン。^押しても反応はない。▼
+272|HERO|But maybe...▼|だが、さっき手に入れたアレを使えば・・。▼
+445|サンタ|Look at that button... ^It's glowing orange, right?▼|ボタンか・・。^オレンジ色のランプが点いてるな。▼
+538|サンタ|That's gotta mean something...▼|なんか意味がありそうだが・・。▼
+352|HERO|I guess pressing it ⑳f2.is⑳f0. the best way to find out if it does anything, Santa.▼|つぶやいて、サンタがボタンを押し込んだ。^けれど・・。▼
+321|サンタ|Hm... ^Nothing.▼|チッ・・。^なんの反応もねえな。▼
+231|HERO|A small, square door.▼|正方形の小さな扉だ。▼
+651|HERO|This is the bottom of the massive boiler.▼|巨大なボイラーの下の部分だ。▼
+711|HERO|Well, we put a bunch of coal into the furnace.▼|炉の中にはたっぷりと石炭が詰め込まれている。▼
+374|HERO|If we can get it to light...▼|あとは、これに火を点ければ、きっと・・。▼
+479|HERO|Now I just need to figure out how to light it.▼|点火装置を探そう。▼
+620|HERO|There's a hole that'll let us put coal into the furnace.▼|炉の中へと石炭を投入するための穴があいている。▼
+463|HERO|Maybe, if we can get some coal in there, and set it on fire...▼|もしかして、この中に石炭を放り込んで、火を点けたら・・。▼
+487|淳平|Okay, let's do it.▼|よし、やってみよう。▼
+255|HERO|All right, that's the last of it... No coal left in the wooden box.▼|箱に詰まった石炭を残らず穴の中へとぶち込んでみた。▼
+263|HERO|And...nothing. Great.▼|だが・・何も起こらない。▼
+701|HERO|Well, I guess I should have expected that. Why would just throwing coal into a cold furnace do anything?▼|当然だ。^ただ炉の中に石炭を放り込んだだけなのだから・・。▼
+240|HERO|Ah well, a man can dream...▼|すると一宮が言った。▼
+426|一宮|Junpei, explain it to me again.▼|淳平くん、念のため確認させてくれ。▼
+762|一宮|You're planning to stoke the furnace with coal...▼|きみがこれからやろうとしていることは・・▼
+108|一宮|...Which will heat the water stored up there, and make steam...▼|『炉の中へと放り込んだ石炭に火を点け、それによって、▼
+109|一宮|...Which will then drive something else.▼|どこか上のほうにたくわえられている水を熱し、水蒸気を発生させる』▼
+260|一宮|Am I correct?▼|・・という行為で間違いないな？▼
+380|サンタ|In other words, you wanna generate enough pressure with the steam to power the turbine...▼|要するに『発生した水蒸気の圧力によって、▼
+101|サンタ|...And drive the steam engine, right?▼|どこかにあるタービンをまわし、蒸気機関を作動させる』ってことだろ？▼
+733|淳平|Y-Yeah, I guess that's the...uh...gist of it.▼|あ、ああ・・。^具体的に言うと、そういうことに、なるのかな？▼
+322|一宮|Hmm. ^Well, in that case, this isn't enough coal.▼|ふむ。^だとしたら、まだまだ石炭は足りないようだね。▼
+648|サンタ|This furnace is enormous.▼|釜はこれだけデカイんだ。▼
+518|サンタ|So we're gonna need a whole hell of a lot more coal than this.▼|もっとガッツリと石炭をぶち込んでやらなくちゃな。▼
+689|一宮|Very well then, if the 3 of us work together, then we should manage to fill it much faster.▼|よし、それでは３人で協力して石炭をくべよう。▼
+368|紫|I...I want to help, too...▼|私も・・手伝います・・。▼
+456|HERO|Man, I totally didn't even see her walk up...▼|ふいに紫がやってきて、そう言った。▼
+267|淳平|Are...are you feeling up to that?▼|おまえ・・大丈夫なのかよ？▼
+734|紫|Y-Yes...▼|はい・・。▼
+110|淳平|...Yeah right. You look like you're one stiff breeze away from falling over, June.▼|嘘つけ。^頭から小麦粉かぶったみたいな顔してるじゃねえか。▼
+364|淳平|I think you'd better rest some more, all right?▼|もう少し休んでろよ・・^な？▼
+273|紫|But...I--!▼|でも――！▼
+469|淳平|No arguing! ^You need your rest! So you just stay there. We'll handle this.▼|いいから！　^さっきの場所で休んでろって！▼
+111|紫|...▼|・・・・・・。▼
+488|紫|Okay... ^I understand...▼|はい・・。^わかりました・・。▼
+256|HERO|All right... Time for some manly work!▼|かくして・・男３人での作業が始まった。▼
+437|HERO|Let's get this coal into those furnaces!▼|コンベアの上にのった石炭を、次から次へと炉の中に向かって放り込んでいく。▼
+104|HERO|...Man, this is a lot of work...▼|やがて・・・。▼
+247|一宮|All right, I think this should be sufficient.▼|よし、そろそろいいだろう。▼
+254|サンタ|All right, now we just gotta light it.▼|あとは、こいつに火を点ければ・・。▼
+427|サンタ|Junpei, hand me your matches.▼|淳平・・マッチ貸してくれ。▼
+716|淳平|What makes you think I have matches?!▼|んなもん、持ってねえよ！▼
+355|サンタ|I see...▼|ふむ・・。▼
+590|サンタ|Then how're we gonna light it?▼|それじゃあどうやって、こいつに火を点けりゃあいいんだ？▼
+496|一宮|Perhaps there's a device nearby that will allow us to remotely ignite the coal.▼|もしかしたらどこかに、点火装置のようなものがあるのかもしれん。▼
+442|一宮|Let's take a look, shall we?▼|それを探そう。▼
+522|淳平|Some sort of ignition device, huh...▼|点火装置・・か・・。▼
+363|サンタ|I think you put fuel into the furnace through that hole.▼|炉の中に燃料を放り込むための穴だな。▼
+316|サンタ|Hey, Junpei, why don't you put some of that coal we found in there?▼|なあ淳平、さっき手に入れた石炭、こんなかにぶち込んでみたらどうだ？▼
+373|サンタ|If we can get it to light, maybe something cool'll happen, you know?▼|そのあと火を点けりゃあ、もしかしたら何か起こるかもしれないぜ？▼
+402|HERO|It's a hole. I think it's for putting fuel into the furnace.▼|炉の中へと石炭を投入するための穴があいている。▼
+334|一宮|I believe this opening is for fueling the furnace.▼|炉の中に石炭をくべるための穴だな。▼
+376|一宮|If we were to put some coal in here, and ignite it...▼|もしかしたら、ここに石炭を放り込んで、火を点ければ・・。▼
+592|淳平|Then the steam engine might start working?▼|蒸気機関が作動する・・？▼
+409|一宮|It's certainly possible.▼|かもしれん。▼
+261|HERO|An opening for fueling the furnace.▼|炉の中へと石炭を投入するための穴があいている。▼
+326|淳平|Hot!▼|熱っち！！！▼
+715|サンタ|What kind of an idiot are you?▼|バカじゃねえのか、おまえ・・。▼
+401|サンタ|It's a hellish inferno in there. ^Of course it's going to be hot.▼|その扉の向こうは今や灼熱地獄だ。^熱いに決まってんだろうが。▼
+549|HERO|The coal behind that door is burning hotter than the fires of hell. ^I probably shouldn't open it.▼|炉の中では石炭が燃え盛っているようだ。^扉をあけるのはやめておこう。▼
+551|HERO|The conveyor belt runs into a sort of arched tunnel.▼|アーチの向こうに、コンベアを覆ったトンネルの側面が見える。▼
+392|一宮|It looks like there's a door over here, in this tunnel...▼|コンベアを覆ったトンネル・・。^その側面に設置された扉だね。▼
+541|一宮|The belt over there must deliver the coal, which is then picked up and thrown into this door...▼|コンベアにのって流れてくる石炭を、あそこから取り出して炉にくべるんだ。▼
+553|一宮|The door appears to be welded shut, however.▼|今はあの扉は、ガッチリと溶接されていて開かないがね。▼
+626|HERO|There's a small door on the side of the tunnel. It's welded shut, and won't open.▼|トンネルの側面についた小さな扉だ。^溶接されていて開かない。▼
+217|一宮|A golden gear...▼|金の歯車か・・。▼
+386|淳平|It doesn't look like it was always golden like this.▼|もともと金色をしてたってわけじゃなさそうだな。▼
+700|一宮|Well then, I imagine it was prepared especially for this game.▼|つまり、このゲームのために用意されたもの、ということか・・。▼
+225|HERO|A huge golden gear. ^I have a feeling it's important.▼|巨大な金の歯車だ。^何か意味がありそうだが・・。▼
+649|HERO|This gear is rusty, but it looks like it's still pretty sturdy.▼|錆びた歯車だが、かなりしっかりした造りになっている。▼
+430|一宮|Junpei, the gold disc we found...▼|淳平くん、手に入れた金の円盤・・▼
+285|一宮|Do you remember where it was when we found it?▼|この窪みのどこに嵌め込まれていたか、覚えているかね？▼
+686|淳平|Um... I think it was on the bottom left.▼|確か・・左下だったと思ったが・・。▼
+732|淳平|Why?▼|それが、どうかしたのか？▼
+484|一宮|Oh, I was just thinking...▼|いや、ちょっとね・・。▼
+420|HERO|I'm pretty sure the gold disc was on the ⑳f1.bottom left⑳f0. when we found it.▼|金の円盤は、確か窪みの『左下に』嵌められていたはずだが・・。▼
+610|一宮|There's a a strange indentation here... It looks like a triangle made from 3 overlapping circles.▼|円を３つ重ねたような、不思議な窪みがあるな。▼
+619|一宮|There's a golden disc in the bottom left corner...▼|その左下のところに、金色の円盤が嵌め込まれているが・・。▼
+562|HERO|The gold disc is in the indentation.▼|窪みの中に金の円盤が嵌め込まれている。▼
+566|HERO|The golden gear. ^There's nothing in the indentation.▼|金色の歯車だ。^窪みの中にはもう何もない。▼
+565|HERO|The golden gear. ^If we turn it 180 degrees...▼|金色の歯車だ。^１８０度回転したことによって、▼
+105|HERO|...The section of it that was hidden under the floor comes into view.▼|これまで床の下に隠れていた部分が姿を現わしたらしい。▼
+216|HERO|A golden gear. ^There's something in the indentation on this part of it...▼|金色の歯車だ。^窪みの中に何かが・・。▼
+403|淳平|It's a silver gear...▼|銀の歯車だな・・。▼
+286|サンタ|Do you think it's made of pure silver?▼|もしかして、純銀製か・・？▼
+471|淳平|No way. ^Silver's way too soft to use for a gear.▼|まさか。^そんなわけないだろう？▼
+411|淳平|It's gotta be a steel or iron gear that's been coated with silver.▼|鉄の歯車にメッキが施されてるだけだよ。▼
+680|サンタ|Ugh... ^Shouldn't have called it a silver gear then.▼|チッ・・。^期待させやがって・・。▼
+515|淳平|Shouldn't have got your hopes up. ^Were you thinking you'd haul this thing back?▼|期待って・・^このでかい歯車を持って帰るつもりだったのか？▼
+468|サンタ|Nah, but I think Seven could probably carry it, don't you?▼|セブンなら、運べるんじゃねえ？▼
+226|HERO|A huge silver gear. ^I've got a feeling it's important.▼|巨大な銀の歯車だ。^何か意味がありそうだが・・。▼
+317|サンタ|Hey, Junpei, you remember that silver disc?▼|なあ淳平、取りはずした銀の円盤って・・▼
+684|淳平|Uh... I think it was...on the top?▼|一番上のところ・・じゃなかったっけ？▼
+485|サンタ|Oh, nothing, just thinking...▼|いや、ちょっとな・・。▼
+421|HERO|I'm pretty sure we found the silver disc in the ⑳f1.top slot⑳f0. of the weird indentation.▼|銀の円盤は、確か窪みの『一番上に』嵌められていたはずだが・・。▼
+638|サンタ|There's some kinda weird indentation on this thing.▼|円を３つ重ねたような、ヘンテコな窪みがあるな。▼
+443|サンタ|Like a...triangle made out of 3 circles...▼|三色パンを上から見下ろしたみてえな形だ。▼
+624|サンタ|There's a silver disc in the top of it...▼|その上のところに、銀色の円盤が嵌め込まれてるが・・。▼
+581|HERO|The silver disc is in the indentation.▼|窪みの中に銀の円盤が嵌め込まれている。▼
+585|HERO|The silver gear. ^There's nothing in the indentation anymore.▼|銀色の歯車だ。^窪みの中にはもう何もない。▼
+584|HERO|The silver gear. ^If we turn it 180 degrees...▼|銀色の歯車だ。^１８０度回転したことによって、▼
+230|HERO|A silver gear. ^There's something in the indentation on this part of it...▼|銀色の歯車だ。^窪みの中に何かが・・。▼
+625|HERO|There's a small door in the side of this tunnel. ^It's welded shut, and won't open.▼|トンネルの側面についた小さな扉だ。^溶接されていて開かない。▼
+227|HERO|A huge, bronze gear. ^This has to be important...▼|巨大な銅の歯車だ。^何か意味がありそうだが・・。▼
+574|HERO|The indentation where I found the bronze disc in the ⑳f1.bottom right⑳f0..▼|かつて『右下の部分に』銅の円盤が嵌め込まれていた窪みだ。▼
+636|HERO|There's nothing here anymore.▼|今はもう何もない・・。▼
+630|紫|There's a weird indentation that looks like 3 circles put together...▼|円を３つ重ねたような、奇妙な形の窪みがありますね・・。▼
+389|紫|It looks like a calotte model of...ah...▼|オゾンの空間充填モデルみたいです・・。▼
+719|淳平|What...?▼|は・・？▼
+318|淳平|Hey, are you all right?!▼|っていうかおまえ、大丈夫なのかよ！！▼
+747|紫|Yes... ^I'm...um...^fine...▼|はい・・^大丈夫・・^です・・。▼
+238|HERO|Aaaand now she can't stand...▼|と言ったそばから、紫はふらりとよろめいた。▼
+512|淳平|See? I told you. ^Now get some rest, all right?▼|ほら、言わんこっちゃない。^おとなしく休んでろって。▼
+746|紫|Yes... ^I'm sorry...▼|はい・・。^すみません・・。▼
+542|HERO|The bronze disc is in the indentation.▼|窪みの中に銅の円盤が嵌め込まれている。▼
+400|HERO|It's a bronze gear. ^There's nothing in the indentation anymore.▼|銅の歯車だ。^窪みの中にはもう何もない。▼
+544|HERO|The bronze gear. ^If we turn it 180 degrees...▼|銅の歯車だ。^１８０度回転したことによって、▼
+545|HERO|The bronze gear. ^There's something in the dent...▼|銅の歯車だ。^窪みの中に何かが・・。▼
+540|HERO|The back side of the catwalk and the pipe.▼|キャットウォークの裏側とパイプだ。▼
+338|HERO|I can see an iron gate. It looks pretty sturdy.▼|頑丈そうな鋼鉄の扉が見える。▼
+653|HERO|This is the door we came through when we entered the steam engine room.▼|この蒸気機関室に入ってきたときの扉だ。▼
+246|HERO|All of the lights are yellow.▼|すべてのランプが淡い黄色の光を放っている。▼
+330|サンタ|Huh... ^I wonder why these lights are like this...▼|さっき通りがかったときには、▼
+722|サンタ|When I went by earlier, I think the 2 columns on the right were lit up red.▼|右側の２列だけ、赤い光を放ってたような気がするんだが・・。▼
+764|一宮|You're right...▼|確かに・・。▼
+271|一宮|But it seems they're all yellow now.▼|だが今は、すべてのランプの色がそろっている。▼
+367|一宮|I would imagine that indicates something is ⑳f1.ready to activate⑳f0., wouldn't you?▼|もしかしたら『何かの準備が整った』というサインじゃないかな？▼
+245|HERO|All of the lights are lit with a soft yellow light.▼|すべてのランプが淡い黄色の光を放っている。▼
+641|一宮|These 2 columns are different from the others...▼|右端の２列だけが、他と違うな。▼
+576|一宮|The lights are red.▼|赤いランプが点いているが・・。▼
+602|HERO|There are a whole bunch of lights here. Most of them are yellow, except for 2 columns on the right.▼|ずらりと並んだランプ。^右端の２列だけが赤い光を放っている。▼
+344|HERO|I don't need to move the slider.▼|もうレバーを操作する必要はなさそうだ。▼
+382|淳平|Is this...▼|もしかして・・。▼
+358|サンタ|I think it might be...▼|もしかすると・・。▼
+398|一宮|It probably is.▼|もしかするな・・。▼
+362|一宮|I think this is how we might ignite the furnace.▼|こいつが、ボイラーの炉の点火装置なのかもしれん。▼
+532|サンタ|That means that if we move that thing down...▼|だとしたら、このレバーを下げれば・・。▼
+250|淳平|All right, let's do it!▼|よし、やってみよう！▼
+310|HERO|Here we go!▼|声を放つと同時にレバーを下げた・・。^すると・・・。▼
+311|サンタ|Hey Junpei, Ace, look at this!▼|おい淳平、一宮、見ろ・・！！▼
+635|サンタ|There's big gears turning under the boiler here!▼|ボイラーの下にある歯車が・・！！▼
+100|淳平|...?▼|・・？？？▼
+587|淳平|The three sliders on the left are down, but this one is up.▼|左側の３つのレバーは下がってるのに、これだけ上がってるな。▼
+596|一宮|There are a number of lines engraved in these...▼|まわりをふち取るように、溝のようなものも彫られているね。▼
+356|一宮|I suspect we are meant to do something rather specific with them.▼|明らかに、なんらかの意図が感じられるな。▼
+432|サンタ|Junpei, why don't you move that slider down?▼|淳平、試しにそのレバー、下げてみろよ。▼
+706|HERO|Well, there's no harm in trying, I suppose...▼|サンタの言葉に従ってレバーを下げてみた。^しかし・・・。▼
+477|一宮|Nothing... Hm...▼|無反応・・か・・。▼
+475|サンタ|Nothing happened.▼|何も起こらねえな・・。▼
+460|一宮|Maybe it needs to be...prepared, somehow.▼|もしかしたら何か・・準備のようなものが必要なのかもしれないね。▼
+765|サンタ|You're saying if we did...something, somewhere else, it'd respond somehow?▼|どこかで何かをすりゃあ、反応が返ってくるようになる、と・・。▼
+742|一宮|Yes, I suppose that's one way of putting it...▼|ああ、おそらくな・・。▼
+476|HERO|Nothing happens when I move the slider down.▼|レバーを下げても、これといった反応はない。▼
+664|HERO|This slider is locked in place. ^It won't move.▼|レバーはガッチリと固定されている。^動かない。▼
+663|HERO|This slider is down.▼|赤いレバーが設置されている。▼
+350|HERO|I guess Ace feels like giving it a try...▼|一宮がそれをつかんで上にスライド・・^させようとしたのだが・・。▼
+324|一宮|Hmm... ^Nothing. ^It won't move at all.▼|うーむ・・。^ダメだな・・。^微動だにしない。▼
+448|HERO|Looks like Santa wants to give this one a shot...▼|サンタがそれをつかんで、上にスライド・・^させようとしたのだが・・。▼
+688|サンタ|Urgh! Damnit... ^Nothing... ^This thing won't budge.▼|チッ・・！　^ダメだ・・。^まったく動かないぜ。▼
+704|HERO|Well, let's see if I can get this thing to go anywhere...▼|それをつかんで上にスライド・・^させようとしたのだが・・。▼
+678|淳平|Ugh! ...Man! ^No dice. ^This thing isn't going anywhere.▼|くっ・・！　^ダメだ・・。^びくともしない。▼
+547|HERO|The catwalk on the upper floor. ^There's a staircase that reaches out from the catwalk to the boiler.▼|上のフロアのキャットウォークだ。^階段がボイラーに向かってのびている。▼
+598|HERO|There are a number of wooden boxes piled up at the bottom of the stairs. ^They're all empty.▼|階段の下に木箱が山積みになっている。^中は空だ。▼
+481|サンタ|Oh man, Junpei, I can't believe I missed something so important!▼|淳平、俺は大事なことを見逃していたのかもしれねえ！▼
+721|淳平|What's so important?▼|だ、大事なことってなんだ・・？▼
+446|サンタ|Look at those stairs... Look at them carefully!▼|あの階段をよく見ろ！▼
+531|サンタ|That gap! ^That height! ^That angle! ^It's perfect!▼|あの隙間！　^あの高さ！　^そしてあの角度！　^まさに完璧だ！▼
+495|淳平|Perfect? ^Perfect for what...?▼|完璧？　^何が完璧なんだ・・？▼
+720|サンタ|Whatever, just bring Clover here, right now!▼|いいから今すぐ四葉を連れて来い！▼
+530|サンタ|Tell her she needs to walk up and down these stairs!▼|で、あの階段を上ったり下りたりさせるんだ！▼
+332|淳平|Huh?▼|はぁ～？？？▼
+279|HERO|Clover's not here... What the hell is he talking about?▼|四葉なんてここにはいないし・・。^何言ってんだ、こいつは。▼
+345|HERO|I don't really get it, but apparently these stairs are perfect for...something.▼|よくわからないが、完璧な階段らしい。▼
+567|HERO|The hand rail.▼|手すりだ。▼
+628|HERO|There's a thick, iron door blocking our way.▼|分厚い鉄の扉が立ちはだかっている。▼
+758|淳平|You think this is...▼|もしかして、ここが・・。▼
+745|一宮|Yes. ^It looks like the exit.▼|ああ。^どうやら出口のようだね。▼
+454|サンタ|Looks like this door slides up into the ceiling.▼|上に向かってスライドするタイプの扉だな。▼
+669|HERO|This thick, iron door blocks our way out. ^It's probably the exit.▼|分厚い鉄の扉が立ちはだかっている。^どうやらここが出口のようだ。▼
+395|HERO|It looks like this thing unlocks the door.▼|扉のロックを解除するための装置のようだ。▼
+618|HERO|There's a depression here that looks like it's the outline of 3 circles laid on top of each other in a triangle.▼|頭のところに、円を３つ重ねたような窪みがある。▼
+464|淳平|Maybe... ^Maybe if we put those 3 discs we found into this thing...▼|手に入れた３枚の円盤・・。^ここに嵌めれば、きっと・・。▼
+708|HERO|Well, there's only one way to find out. Let's stick 'em in...▼|つぶやきながら、装置の窪みに円盤を嵌めてみた。^しかし・・・。▼
+331|淳平|Huh...? ^That's odd... ^Nothing's happening.▼|ん・・？　^変だな・・。^何も反応がないみたいだが・・。▼
+462|サンタ|Maybe you're...I dunno...putting them in the wrong places?▼|嵌めるとこ、間違ってるんじゃねえのか？▼
+497|一宮|Perhaps you have them facing the wrong directions?▼|あるいは向きが違うのかもしれん。▼
+499|一宮|Perhaps you should rotate the discs to make some of the lines connect to one another?▼|円盤を回転させて、特定の角度にあわせる必要があるんじゃないかな？▼
+325|淳平|Hmm... ^Well, no harm in trying.▼|なるほど・・。^やってみるか。▼
+775|HERO|⑳C4Instructions for operation:▼|⑳C4操作方法の説明。▼
+723|HERO|When the disc is clicked, it will rotate a certain amount.▼|円盤をクリックすると、円盤が一定角度回転します。▼
+726|HERO|When the white arrow is clicked, the discs are switched.▼|白い矢印をクリックすると、円盤が入れ替わります。▼
+504|HERO|Please note when the discs are switched, the angles for the discs are reset. ⑳C0▼|入れ替えを行った際、円盤の角度はリセットされるので注意してください。⑳C0▼
+724|HERO|When the disc is pressed, it will rotate a certain amount.▼|円盤を調べると、円盤が一定角度回転します。▼
+727|HERO|When the white arrow is pressed, the discs are switched.▼|白い矢印を調べると、円盤が入れ替わります。▼
+725|HERO|When the disc is touched, it will rotate a certain amount.▼|円盤にタッチすると、円盤が一定角度回転します。▼
+728|HERO|When the white arrow is touched, the discs are switched.▼|白い矢印をタッチすると、円盤が入れ替わります。▼
+251|淳平|All right, let's give it another try!▼|よし、もう一度だ！！▼
+579|HERO|The red lines on these discs...▼|円盤に刻まれた赤いライン・・。▼

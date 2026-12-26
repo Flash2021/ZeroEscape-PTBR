@@ -1,0 +1,73 @@
+0|淳平|I should probably hold onto this key...|とりあえず、この鍵は持っておくか……。
+1||Junpei grabbed the key and shoved it into his pocket.|淳平は手に入れた鍵をポケットにねじ込んだ。
+2||He intended to leave immediately, but... ^Something stopped him.|すぐにその場を離れようとして……^けれど思いとどまる。
+3|淳平|...|…………。
+4||His reflection stared back at him from the mirror, but he had scarcely recognized himself.|鏡に映り込んだ自分の顔が、まるで別人のように見えたからだった。
+5|淳平|What's up with my face...|なんて顔だ……。
+6||His confusion was well-justified.|思わずつぶやく。
+7|淳平|I look like a zombie...|まるで死人じゃないか……。
+8||His face was drawn and pale, and the dark circles under his eyes made him look as though he was nearly dead.|土葬された棺おけの中から、今まさに這い上がって来ましたとでも言わんばかりの疲れ果てた顔つきをしていた。
+9|淳平|Man... What the hell happened to me?|本当に……一体なにがあったっていうんだ……。
+10|淳平|How did I end up here...?|どうして俺は……こんなところに……。
+11|淳平|I left work, headed back to my apartment... And...|たしか、バイト上がって、部屋に帰って……それから……
+12|淳平|And...|それから……
+13||Even as he said it, something in his mind opened, and a memory bobbed to the surface.|その刹那――ひとつの記憶が蘇ってきた。
+14||It was the last thing Junpei remembered before waking up in the strange room.|それは淳平がこの部屋で目覚める前の、最後の記憶だった。
+15||It was past midnight when he came home.|帰宅したのは夜の１２時過ぎだった。
+16||Junpei shuffled up the stairs, and opened the door to apartment 201.|淳平はアパートの階段を駆けのぼり、２０１号室のドアを開いた。
+17||Inside was his apartment. ^A small, one-bedroom affair, that ran him about $630 a month.|そこが淳平の住居だった。^家賃６万３千円のワンルーム……。
+18||He moved into it when he entered college, and so far he'd been there for 3 years and 7 months.|大学に入るときに見つけた物件なので、住み始めてから、かれこれ３年と７ヶ月以上経つことになる。
+19|淳平|"I'm back... Not like anyone will respond..."|『ただいまー……って返事はなくても、つい言っちゃうんだよな。』
+20||He stepped inside and turned on the lights.|淳平は部屋に入ると、壁のスイッチに手をのばした。
+21||The fluorescent lights on the ceiling blinked and flickered slowly to life, as if waking from a deep slumber.|天井の蛍光灯が眠たそうに瞬きを繰り返してから、思いついたように無機質な白い光を灯した。
+22|淳平|"Man... Work was rough today."|『ふぅ……。今日もよく働いたぜーっと。』
+23||Their cold light illuminated the landscape he'd come home to so many times before... ^Everything was as he'd left it.|いつもと同じ……。^なにも変わらない景色……。
+24||The magazines piled up in the corner. The text books collecting dust. The CD cases covering the floor. The jeans and t-shirt he'd worn the day before, then tossed onto the floor.|部屋の片隅に積み上げられた雑誌、埃をかぶった大学のテキスト、散乱したＣ"ケース、脱ぎっぱなしのジーンズとＴシャツ……。
+25||There was one thing that didn't belong, however.|だがそんな中、たったひとつだけ、いつもと違うものがあった。
+26|淳平|"...Huh?"|『……ん？』
+27|淳平|"A breeze...?"|『風……？』
+28||The white curtain framing his window swayed gently in the cold wind.|深まりゆく秋の匂いをはらんだ冷たい夜風が、白いレースのカーテンをふわりふわりと揺らしている。
+29|淳平|"Huh. That's weird... Did I leave that open...?"|『変だな……。窓なんて開けたっけ……？』
+30||Junpei walked toward the window, trying to remember if he'd closed it or not before he left.|疑問に思いながらも、淳平は窓際へと近づいていった。
+31||One of the panes was hanging open. ^He stuck his head out, and looked around.|片側だけ開かれた窓。^首を突き出してあたりをうかがう。
+32|淳平|"Hmm... Everything looks okay."|『うーん……別におかしなとこはないよなぁ。』
+33|淳平|"I must have forgotten to close it."|『やっぱり、ただの締め忘れか。』
+34||He closed the window.|淳平はかぶりを振って窓を閉めた。
+35||Then it happened.|と――次の瞬間――！　
+36|淳平|"Wha--!?"|『なっ――！？』
+37||Junpei turned, and found himself face to mask with a man dressed all in black.|振り返るとそこには、黒装束を身にまとった男が亡霊のようにたたずんでいた。
+38||The man wore a deep hood, and a bulky gas mask--his face was entirely hidden.|頭にはすっぽりとフードをかぶり、顔にはガスマスクをつけている。
+39|淳平|"Who are--"⑳n|『誰だ、おま――』⑳n
+40||Suddenly he couldn't finish. Junpei tried to yell, but all he could manage was a strangled croak.|叫ぼうとしたその声は、喉もとから絞り出される前に虚しい吐息となって鼻腔の先へと抜けていった。
+41|淳平|"Ugh...ah..."|『う……ぁ……』
+42|淳平|"I...can't..."|『力が……抜け……』
+43||Junpei collapsed to the floor--a crumpled heap of limbs, like a discarded puppet.|淳平はガクリとくずおれ、泥人形のように床の上へと倒れ込んだ。
+44||Too late, he noticed the white smoke that was quickly filling his apartment.|目の前には白い煙……。
+45||A small object, shaped distressingly like a grenade, sat on the floor in front of his face, hissing. The white smoke poured out of it at an incredible rate.|手榴弾に似た形の小さな物体から、それは勢いよく噴き出していた。
+46||The smoke had grown so thick that the details of Junpei's apartment began to fade into the white haze.|あたりが白く染まっていく……。
+47||He could feel his mind begin to fade as well, a white haze that was not the smoke creeping into the edges of his vision.|……頭の中も……白く白くかすんでいき……。
+48|？？？|Consider this a privilege. You have been chosen.|光栄に思うといい。おまえは選ばれたのだ。
+49||A rasping voice wormed its way out of the gas mask.|声が響いた。
+50||It was cold and harsh, and distorted in some way Junpei couldn't put his finger on.|ざらざらと錆びついたノイズ混じりの声だった。
+51|？？？|You are going to participate in a game.|これからおまえにはゲームをしてもらう。
+52|？？？|The [Nonary Game].|[ノナリーゲーム]――。
+53|？？？|It is a game...where you will put your life on the line.|生死をかけた運命の……ゲームだ。
+54||That was the last thing Junpei remembered.|それが目覚める前の最後の記憶となった。
+55||The white smoke overpowered him, the masked man faded from his vision, and he felt his consciousness fall away into the white mist.|次の瞬間にはもう、淳平の意識は白いかすみの中へと溶けていた。
+56|淳平|That's right! That guy with the gas mask!|そうだ、そうだよ！　あのガスマスクをかぶった男！　
+57|淳平|That son of a bitch must have taken me here!|あいつが俺をこんなところに閉じ込めやがったんだ！　
+58|淳平|When I get my hands on him...!|あのやろう……。
+59||He ground his teeth in frustration and strained to remember anything about his attacker's figure.|淳平はギリリと奥歯を噛み締め、その男の姿を思い浮かべる。
+60|淳平|...Well, I guess there's no way to know if that was a man or not.|……いや、まあ、あれじゃあ男かどうかもわからなかったけど。
+61||The voice had been cold and mechanical--likely passed through a voice-changer--and the body had been covered in a thick cloak.|声は（ボイスチェンジャーかなにかを使っていたのだろう）機械的なそれに変えられていたし、体型は分厚いマントに覆われて判然としなかった。
+62|淳平|Just who was that...|あいつは一体……。
+63|淳平|They'd said, "You have been chosen"...|『おまえは選ばれたのだ』――とか、奴は言ってたが……
+64||What it might mean... That was beyond him.|淳平にはまるで心当たりはなかった。
+65|淳平|What the hell is going on... Why me...|わけがわかんねぇよ……目的も、なにも……なんで、俺なんだよ……。
+66||There was only one thing from his memory that seemed important...|ただひとつだけ、おぼろげながら推測できたことと言えば……。
+67|？？？|You are going to participate in a game.|これからおまえにはゲームをしてもらう。
+68|？？？|The [Nonary Game].|[ノナリーゲーム]――。
+69|？？？|It is a game...where you will put your life on the line.|生死をかけた運命の……ゲームだ。
+70|淳平|The Nonary Game, huh...|ノナリーゲーム……。
+71|淳平|What the hell is a Nonary Game!? ⑳f2.Goddamnit⑳f0.!|ノナリーゲームって何なんだよ、くそっ！　
+72||With a yell, Junpei drove his fist into the mirror.|淳平は握りしめた拳で鏡を打った。

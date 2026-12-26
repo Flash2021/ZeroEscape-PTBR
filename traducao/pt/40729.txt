@@ -1,0 +1,168 @@
+0|Isso, a porta abriu!
+1|Junpei soltou um grito de alegria.
+2|Ao lado dele, Ace abriu um sorriso franco.
+3|Vamos, Junpei-kun. Vá logo buscar a June-kun.
+4|Eu e o Santa ficamos aqui, vigiando a porta...
+5|Santa então disse:
+6|Precisa vigiar, por acaso?
+7|Mesmo que a porta feche, a gente já sabe como alinhar os discos.
+8|Bem... É verdade...
+9|Então vamos nós três buscar a June-kun?
+10|Não, eu passo. Deixo com o Junpei.
+11|Com ar de preguiça, Santa se sentou na escada.
+12|Ora, você é mesmo do contra...
+13|Ace balançou a cabeça e deu um suspiro que veio do fundo da alma.
+14|Bom, eu vou buscar a June. Esperem aí.
+15|Dizendo isso, Junpei se virou, passou ao lado de Santa e desceu a escada correndo.
+16|E foi até a esteira...
+17|Ah, Junpei-kun...
+18|Quando ele se aproximou, June se levantou com calma.
+19|Você está bem...?
+20|Perguntou ele, com carinho.
+21|Estou. Já estou ótima. Desculpa por ter te preocupado.
+22|Corada, June baixou a cabeça num pedido de desculpas.
+23|Não dava para saber se aquele rubor era de febre ou de vergonha.
+24|...Deixa eu ver a sua testa.
+25|Para tirar a dúvida, Junpei pôs a mão de leve na testa dela.
+26|Ah...
+27|Hm. Parece que baixou bastante.
+28|Mesmo assim, ainda não estava normal.
+30|Está bem mesmo...?
+31|Perguntou ele outra vez, por via das dúvidas.
+32|June inflou as bochechas...
+33|Ai, Preocunpei-kun, você é muito junpeiado...
+34|Ah, errei! Junpei-kun, você é muito preocupado...
+35|E começou a dar risadinhas.
+36|...
+37|Se a piada ^(aquilo era uma piada?) ^tinha graça ou não, era outra história, mas o sorriso dela trouxe paz ao coração de Junpei. ^Pelo jeito, ela estava bem.
+38|Junpei abriu um pequeno sorriso e deu um peteleco de leve na testa dela.
+39|Bom, vamos lá.
+40|Vamos...?
+41|Ah, é, eu ainda não te contei...
+42|A porta da saída abriu. Então--
+43|E-Entendi! Vamos!
+44|June cerrou os punhos e assentiu com força.
+45|Os dois voltaram em direção à saída.
+46|Ué? Quem é aquele ali...?
+47|É o Santa...?
+48|Santa estava sentado na escada.
+49|E olhava fixo para alguma coisa em sua mão direita.
+50|Junpei e June se aproximaram devagar e pararam diante dele.
+51|O que você está olhando?
+52|Perguntou Junpei.
+54|Uma foto... Da minha irmãzinha...
+55|Irmã? Você tem uma irmã mais nova, Santa-san?
+56|Perguntou June.
+58|É... Ela era a menina dos meus olhos.
+59|June fez uma cara de desentendida...
+60|Pra caber no olho... ela tinha uns 2 milímetros de altura?
+62|...
+63|Santa a fuzilou com o olhar.
+64|A-Ah... Desculpa.
+65|Com 2 milímetros ⑳f2.ia⑳f0. doer, né? Uns 0,2, então...?
+66|...
+67|...
+68|Santa não deu nem um sorrisinho.
+69|...Desculpa.
+70|E aí?
+71|...
+72|Santa voltou os olhos para a foto e, de repente, deixou escapar:
+73|Pra ela, eu era o Papai Noel.
+74|Papai Noel?
+75|Junpei não entendeu. ^E inclinou a cabeça.
+76|Ao lado dele, June também parecia confusa.
+77|⑳C5│Passed through both B1 and B2⑳C0
+78|⑳C5│Didn't pass through⑳C0
+79|⑳C5│Go with the flow⑳C0
+80|A gente não tinha pais... Eles morreram num acidente quando a gente era pequeno.
+81|Então, pra ela, eu era tipo um pai...
+82|Todo ano, no Natal, também era eu quem dava o presente dela.
+83|Na véspera, de noite, eu deixava escondido do lado do travesseiro.
+84|Aí, na manhã seguinte, ela entrava voando no meu quarto, com um sorriso de orelha a orelha...
+85|"Irmão, olha, olha! O Papai Noel me deu presente! É a boneca que eu queria!"
+86|"Ele recebeu a minha carta este ano também!"
+87|...Era assim.
+88|A tal carta, era eu que mandava ela escrever.
+89|"Vamos escrever o que você quer e mandar pro Papai Noel"... Eu dizia isso.
+90|O endereço era inventado, lá pros lados do norte da Europa. Ela colava o selo e punha na caixa do correio.
+91|Uns dias depois, a carta voltava pra nossa casa, por endereço desconhecido...
+92|Eu pegava antes dela e abria.
+93|Aí juntava as moedas que tinha guardado o ano inteiro e corria pra loja.
+94|Todo ano, todo ano, era assim que eu dava os presentes dela.
+95|...
+96|Junpei ouvia a história em silêncio.
+97|...
+98|Ao lado dele, June olhava para baixo, sem jeito.
+99|Ouviu-se o estalar da antepara.
+100|Sem ligar para o som, Santa continuou contando, sem se alterar.
+101|Só que, num certo ano, a carta veio um pouco diferente...
+102|Naquele ano, ela não tinha escrito nada do que queria.
+103|O que tinha no lugar era isto:
+104|"Este ano, não preciso de presente."
+105|"Em vez disso, realiza um desejo meu."
+106|"Que a gente continue feliz assim, pra sempre, sempre..."
+107|...Era isso.
+108|Mas, no fim, eu não consegui realizar esse desejo.
+109|Como Papai Noel... eu sou um fracasso...
+110|Disse Santa, com os olhos cheios de tristeza.
+111|Era como se não devessem perguntar o que veio depois.
+112|Mas...
+113|Aconteceu... alguma coisa?
+114|Perguntou June, erguendo os olhos para ele.
+115|Com o rosto angustiado, Santa respondeu, com a voz pesada:
+116|Ela morreu...
+117|Foi assassinada... Nove anos atrás...
+118|...
+119|...
+120|Junpei não conseguiu dizer nada. ^Um peso enorme lhe caiu no peito.
+121|Sem suportar aquilo, ele desviou o olhar.
+123|Vocês sabiam...?
+124|Muito, muito tempo atrás, existiam dois Papais Noéis.
+125|Um era o "Papai Noel branco", e o outro, o "Papai Noel preto"...
+126|O branco levava presentes pras crianças boazinhas,
+127|e o preto aprontava com as crianças más.
+128|Mas as brincadeiras dele foram piorando a cada ano...
+129|Até que um dia o branco não aguentou mais ver aquilo e matou o preto a facadas.
+130|O Papai Noel branco ficou coberto de sangue... e a roupa dele se tingiu de vermelho.
+131|Por isso... é que a roupa do Papai Noel é vermelha... Dizem.
+132|Ou seja, aquele vermelho era a cor do sangue do Papai Noel preto.
+133|Junpei ouvia a história em silêncio.
+134|Ao lado dele, June fitava Santa, com o rosto abatido.
+135|Por fim... Santa continuou:
+136|Qual dos dois... será que eu sou...?
+137|O Papai Noel branco ou o Papai Noel preto...?
+138|...
+139|...
+140|...
+141|...
+142|Bom, vamos.
+143|Disse Santa, como quem corta alguma coisa, e se levantou de um salto.
+144|Guardou a foto no bolso, virou-se e subiu a escada correndo.
+145|...
+146|...
+147|Junpei e June se olharam.
+148|Silêncio... ^Nenhuma palavra... ^O ar era pesado...
+149|Ei, o que é que vocês tão fazendo?!⑳n⑳N
+150|Andem logo!
+151|A voz de Santa veio lá de cima...
+152|...Vamos.
+153|Vamos.
+154|Os dois assentiram de leve e foram atrás dele.
+155|Lá estava também Ace.
+156|Cansado de esperar, apoiado no corrimão.
+157|Finalmente voltaram...
+158|A porta estava fechada. ^Mas não havia motivo para pânico. ^Eles já sabiam como abri-la.
+159|É. Desculpa a demora.
+160|Junpei resolveu depressa o enigma dos discos e abriu a porta outra vez.
+161|Vamos.
+162|E entraram...
+163|Uns 4 ou 5 metros à frente, encontraram uma porta de ferro.
+164|Eles a abriram e seguiram adiante.
+165|E o que havia ali era...
+166|Um... depósito?
+167|Não, está mais para um porão de carga. É onde guardavam a carga do navio.
+168|Quantas caixas de madeira... De que época será que elas são...?
+169|Junpei, Ace e June... ^olhavam para todos os lados.
+170|Então ouviu-se a voz de Santa.
+171|Enfim, vamos começar procurando a saída.
+172|Bora, mãos à obra!

@@ -1,0 +1,15 @@
+1128|BLOW mostra quantos dos quatro números digitados:¶a) fazem parte do código;¶b) mas estão no lugar errado.
+1129|São dez tentativas para cada código.¶Se errar dez vezes, o código muda e você começa de novo.
+1137|Um novo destino foi adicionado ao fluxograma.
+1140|A dificuldade foi mudada para "Fácil". Para tentar no "Difícil",¶entre nesta fase de novo.
+1141|Os dados salvos estão corrompidos. Escolha "Apagar dados" na tela de título para apagá-los.
+1142|Não foi possível ler os dados salvos.¶Desligue o aparelho e coloque o cartão de novo.
+1143|Os dados salvos estão corrompidos. Iniciando a limpeza dos dados...
+1144|Sair do jogo?
+1145|Água-viva artificial
+1155|Chip marcado com "NO1"
+1156|Chip marcado com "NO1"
+1159|Painel circular
+1161|Planta murcha
+1163|Planta viçosa
+1165|Chave branca

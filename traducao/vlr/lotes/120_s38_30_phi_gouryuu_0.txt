@@ -1,0 +1,104 @@
+0|nov|We made our way to the warehouse on floor A and met up with the others.|その後……。/俺たち３人はＡ階の倉庫で他のメンバーと合流……。
+1|nov|It took only a few minutes to decide to head to the infirmary.|ひとまず医務室へと向かうことにした。
+2|nov|As soon as we arrived, we began to treat Alice and Quark for Radical-6.|部屋につくと、すぐに治療が始まった。
+4|nov|I gave Luna the Axelavir that I'd found in the Q room.|俺はＱの部屋で見つけた抗ウイルス薬【アクセラビル】をルナに手渡した。
+5|nov|She quickly prepared it and...|ルナは手早く準備を済ませると、それを――
+6|nov|Injected Alice and Quark.|アリスとクォークに注射した。
+7|Lun|Thank goodness...|ふぅーっ……。
+8|Lun|It will take some time for them to recover completely...|これでもうひと安心です。
+9|Lun|But they should be fine.|完全に快復するまでには、しばらく時間がかかりますが。
+10|Clo|Good...|よかった……。
+11|K|Indeed.|ええ、ほんとに……。
+12|Clo|Thank you, Luna.|ありがとう、ルナ。
+13|Clo|And thanks for finding the medicine, you guys.|それから、薬を見つけてくれたシグマと、ファイと、天明寺さんも……。
+14|Clo|Thank you so much.|本当にありがとう。
+15|Sig|Don't sweat it.|いや……。
+16|Phi|No need to thank us.|礼には及ばんよ。
+17|nov|Tenmyouji said nothing, just walked over to Quark's unconscious body.|天明寺はなにも言わずにクォークのもとへと向かった。
+18|nov|He took the small boy's hand in his own and held it tight.|そのかたわらに立ち、手の平をしっかりと握りしめる。
+19|nov|I could see tears at the corners of his eyes as he turned away from us.|瞳には涙……。
+22|nov|Suddenly I remembered... Dio. Where had he gone...?|ところで、ディオはどうしたのだろう……？
+23|nov|It didn't take me long to find him.|と思ってあたりを見まわすと……いた。
+24|nov|He was sprawled, unconscious, on the floor beneath the sink.|洗面台のすぐ下のところ、彼は両足をだらしなく投げ出して座っていた。
+25|Sig|Handcuffs...?|手錠……？
+26|K|Oh, we found those in the crew quarters.|ああ、それはキャビンで見つけたものです。
+27|K|Before you returned, we went to check on the bomb in room 2, and we found them there.|シグマさんたちがやって来る前に、２号室の爆弾を確かめに行って、そのときに……。
+28|K|Of course, the bomb was indeed turned off.|爆弾、確かに解除されていましたね。
+29|K|Thank you again for dealing with them.|シグマさん、ファイさん、重ねて感謝申し上げます。
+30|K|You are, quite literally, life-savers.|あなた方は命の恩人です。
+31|K|You have my eternal gratitude.|本当に……ありがとうございました。
+32|nov|I coughed awkwardly and looked pointedly around the room.|俺は視線をそらして、鼻頭をポリポリと掻いた。
+33|nov|I glanced over at Phi to see she was doing the same thing.|隣のファイも、まるで俺のことを真似るように同じ仕草を見せていた。
+36|nov|After that we headed back to the floor A warehouse to play the AB Game.|それから俺たちはＡＢゲームを行なうべくＡ階の倉庫に戻った。
+37|nov|Specifically me, Phi, K, and Luna.|俺たちというのは、俺、ファイ、Ｋ、ルナの４人のことだ。
+38|nov|Clover and Tenmyouji decided to remain in the infirmary, just in case something happened with Alice, Quark, or Dio.|四葉と天明寺は医務室にいる。
+40|nov|Luna would represent Clover's team.|四葉を含む３人のチームは、ルナが代表して投票を行なうことになった。
+41|nov|With Quark and Dio sleeping, K would represent their team by default.|Ｋのチームの投票は、クォークとディオが眠っているため、必然的にＫの手に委ねられることに……。
+42|nov|...Which left me, Phi, and Tenmyouji.|では、俺たちは……？
+44|Sig|You should vote.|ファイ、おまえが投票してくれ。
+45|Phi|No, I'll let you handle it.|いや、おまえに譲るよ。
+46|Phi|I chose "betray" in the last round.|私は前回のラウンドで【裏切り】を選んでいる。
+47|Phi|You probably don't trust me right now.|信用できないだろう？
+48|Sig|What? That doesn't matter now...|なにを今さら……。
+49|K|Excuse me.|すみません。
+50|K|I apologize for interrupting, but I think you _should_ be the one to vote in the next round, Phi.|横から失礼しますが、ファイさん、次のラウンドはあなたが投票すべきだと思いますよ？
+51|Phi|Why?|どうして……？
+52|K|You already have 9 BP.|あなたのＢＰはすでに【９】に達しています。
+53|K|There's no reason for you to choose "betray" now.|この期に及んで【裏切り】を選ぶとは考えにくい。
+54|K|You see?|だからです。
+55|Sig|Hey, you're acting like I might actually try and betray her.|おいおい、それじゃあまるで、俺だったら【裏切り】を選ぶ可能性があるって言ってるみたいじゃないか。
+56|K|Not necessarily...|そうは言っていませんが……。
+57|Lun|Um...|あの……えーと……。
+58|Lun|What does it matter what he's suggesting?|そんなこと、どっちでもよくないですか？
+59|Lun|We're almost there!|私たちの勝利は目前に迫ってるんですよ？
+60|Lun|We just have to play the AB Game three more times.|【星のカードキー】を使って、あと３回ＡＢゲームを繰り返せば、
+61|Lun|Then we can all get 9 points.|私たちは全員ＢＰを【９以上】にすることができます。
+62|Lun|But that means each representative has to choose "ally" all three times...|ただし、代表者が必ず３回とも【協力】を選ぶ必要がありますが……。
+64|Phi|I'll vote.|それでは私が投票しよう。
+65|Phi|You sure you're all right with this, Sigma?|シグマ……本当にいいんだな？
+67|Sig|I trust you.|よろしく頼む。
+68|nov|I handed her the star key.|俺はそう答えて【星のカードキー】をファイに手渡した。
+69|K|Shall we open the doors?|では、扉を開きましょう。
+72|Lun|Oh, right. We have to wait for the deadline.|ああ、そういえば、締め切り時刻まで待たないといけないんでしたね。
+73|K|Oh...|ええ……。
+74|K|Well, we _could_ vote earlier...|その前でも投票を行なうことはできますが、
+75|K|But then each voter would be stuck inside the AB Room for 45 minutes.|そうすると、あの狭苦しい部屋の中に45分間も閉じ込められることに……。
+79|Lun|Okay.|仕方がありませんね。
+80|Lun|Let's go back to the infirmary, then.|一度医務室に引き返すことにしましょう。
+81|K|I agree.|そうですね。
+82|K|Please, lead the way.|戻りましょう。
+83|nov|Luna and K set off toward the yellow door.|ルナとＫはそう言って【黄色の扉】のほうへと向かった。
+84|nov|I was about to follow, when...|俺もあとに続こうと……思ったのだが……。
+85|Phi|Hold on...|待ってくれ……。
+86|Phi|I just remembered something.|思い出したんだ……。
+87|Sig|What?|なにを……？
+88|Phi|The AB Room on the left...|この一番左端のＡＢルーム――別の歴史で最初に開いたときには、中に……
+89|Phi|In one of the other histories, she...|中に……彼女が……。
+90|Sig|O-Oh...yeah...|あ、ああ……。
+91|Sig|You're right.|そういえば……確かに……。
+92|Sig|Akane's body was in there...|確かにここには……茜の死体が……。
+95|Sig|What does this mean?|どういうことだ……？
+96|Sig|Why didn't we find her body this time?|なんでこの歴史では、茜の死体は見つからなかったんだろう……？
+97|Phi|Maybe because she wasn't murdered.|殺されなかったから……かもな。
+98|Sig|But...how?|だが……どうして……。
+99|Sig|When did history change?|一体いつ歴史は変わったんだ……？
+104|Phi|Do you remember what Akane said?|なあシグマ、茜が最後に言ったこと、覚えてるか？
+109|Sig|The Schrödinger's cat thing...|【シュレディンガーの猫】か……。
+110|Phi|Exactly.|うむ……。
+111|Sig|I wonder what she meant about us deciding its fate?|『決めるのは俺たち』って、どういうことだ……？
+112|Phi|Perhaps she was saying her own fate wasn't decided yet.|もしかしたら、茜の生死はまだ確定していないのかもしれない。
+114|Phi|The history where she's alive and the history where she's murdered are both "real" right now.|生きている状態と死んでいる状態、ふたつが重なり合ったまま共存しているってことだよ。
+115|Sig|What? No, that's impossible.|そんなバカな……。
+116|Sig|We've already opened the box.|俺たちはすでに、箱のふたを開いてるじゃないか。
+117|Sig|We opened the door to this AB room and there was no body.|このＡＢルームの扉を開けて、茜が死んでいないことを確かめたはずだ。
+118|Phi|No, we haven't opened the box.|いや、まだだ。
+119|Phi|We haven't found a body, but we haven't found her alive yet either.|まだ我々は、茜が生きている姿を実際に目にしたわけではない。
+120|Phi|In other words, we haven't actually observed her.|つまり――観測していないということだ。
+121|Phi|The hologram was a recording from before this game started...|ホログラムの映像は、計画が実行される前に記録されたもののようだったし……。
+127|nov|Where was Akane now?|茜は今……どこにいるんだ……？
+128|nov|Where was she waiting for us...?|どこで俺たちのことを待ってる……？
+131|nov|Or...what if she wasn't anywhere "now"...|いや……『今』じゃないのか……。
+132|nov|What if she was waiting for us in another timeline?|『今』ではなく、別の時間で……。
+133|nov|Or what if she was waiting for us in the past...? Was that even possible?|『過去』の世界で……俺たちのことを……。
+134|nov|If she was...|だとしたら……。
+135|nov|What would that mean...?|だとしたら……もしかして……。

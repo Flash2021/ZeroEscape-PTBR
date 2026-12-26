@@ -1,0 +1,320 @@
+0|Sig|Oh...|ここは……。
+1|Dio|This must be the prep room...|減圧準備室……だな。
+2|Phi|I think I searched this place with Dio and Luna.|私、ディオ、ルナの３人で探索した場所だ。
+3|Sig|Well, this is probably just another one that looks like it.|いや、正確に言うと、構造は似ているが別の場所ってことになる。
+4|Sig|You really think you would have been able to get to something on the other side of the number nine door?|俺たちは、さっきのバカでかいリフトで上にのぼってきたわけだし……。
+5|Dio|Hold up.|待て。
+6|Dio|You know about the one on floor B too?|おまえも、Ｂ階の減圧室のこと、知ってるのか？
+8|Sig|I visited it with Tenmyouji when we were looking for Quark.|クォークを探してたときに、天明寺と一緒に……。
+9|Dio|Huh.|そうか。
+10|Phi|So you know that the pressure in here is a lot higher than the pressure outside?|では、この施設内の気圧が、外よりもかなり高く設定されているということも……？
+12|Phi|Oh, you didn't.|なんだ、そのことは知らないのか。
+13|Sig|What are you talking about?|どういうことだ……？
+14|Phi|Didn't I just say what I'm talking about?|どういうこともなにも、いま言ったとおりだよ。
+15|Phi|The air inside this facility is kept at a higher pressure than the air outside.|この施設の中の気圧は、外よりも高くなっている。
+16|Phi|Apparently they're doing it to keep the virus from getting in.|そうすることによって、ウイルスを含んだ外界の空気を、内部に侵入させないようにしているらしい。
+17|Phi|If you're leaving, you have to lower the pressure until it matches what's outside.|したがって外に出るには、その前に、外の気圧と同じになるまで減圧を行なう必要があるみたいで……。
+18|Phi|This room is where you prepare for all of that.|ここはそのための、準備室なんだよ。
+19|Phi|See those suits over on the wall?|ほら、壁にずらりと防護服が並んでるだろう？
+20|Phi|They keep you from getting infected once you're outside.|あれはウイルスの感染を防ぐためのもので、
+21|Phi|You have to put one on before you can go into the pressure exchange chamber downstairs.|あれを着て、下の階にある減圧室に入らないと、外には出られないんだとさ。
+22|Sig|How do you know all that...?|なんでそんなこと知ってるんだよ……？
+23|Phi|Luna told me.|ルナから聞いたんだ。
+24|Sig|Really...?|ルナから……？
+25|Sig|Wait, why did _Luna_ know all that?|じゃあ、ルナはどうして……。
+26|Phi|Apparently it was all in a manual she found in a room we searched.|室内に置いてあったマニュアルに、そう書いてあったらしい。
+27|Sig|Hm...|マニュアル、か……。
+28|Sig|Whoa whoa, wait, go back!|って、ちょっと待て！
+29|Sig|You said there's some kind of mysterious _virus_ out there!|それじゃあなにか！？
+31|Dio|Well...I wouldn't say it's mysterious.|得体は……知れてるだろ。
+32|Dio|I think it's that Radical-6 thing Alice was talking about.|アリスが話してた、例の【ラジカル６】だよ。
+33|Dio|Don't quote me on that, though.|たぶんな。
+34|Sig|That sounds...bad...|そんな……。
+35|Phi|Well, we've come this far. We can't turn back now.|とにかく、ここまで来た以上、後戻りはできない。
+36|Phi|Let's get those suits on and head outside.|防護服を着て、外に出てみよう。
+37|Dio|No argument here.|異論はない。
+38|Dio|Let's do it.|賛成だ。
+39|nov|We climbed into the protective suits in silence, then headed down to the pressure exchange chamber.|俺たち３人は防護服を装着し、階下の減圧室に向かった。
+40|nov|With a quiet hum, the process began.|そして減圧が始まる。
+41|nov|I could hear the soft hiss of air leaving even through my helmet.|ヘルメット越しに、空気の抜けていく音が微かに届いた。
+42|nov|There was nothing to do until it finished but wait.|俺たち３人はその場にたたずんだまま、ただ減圧が完了するのを静かに待ち続けた。
+43|nov|Then, out of nowhere, Dio spoke up.|と、そのとき……ふいにディオが言った。
+44|Dio|I never thought I'd succeed so easily.|しかし、こんなにも簡単に目的が達成できるとは思わなかったぜ。
+45|nov|It took me a moment to realize his voice was coming from the speaker in my helmet.|声はヘルメット内部のスピーカーから俺の耳に届いた。
+46|nov|Apparently the radio was designed to activate automatically.|自動的に無線通信ができる仕組みになっているようだった。
+47|Sig|You mean getting out of here?|目的って、ここから脱出することか？
+48|Dio|No, you're thinking too small.|いや、そんなスケールの小さな話じゃねえよ。
+49|Dio|Hmm...|そうだ。
+50|Dio|I guess I can tell you who I really am.|お前らにだけは教えてやろう、俺の正体……。
+51|Phi|What?|正体？
+52|Dio|You see, the thing is... I'm a hero.|実はな、俺の正体は――正義の味方なんだ。
+53|Dio|I was sent here from far away to save mankind.|人類を救うために遥か彼方の星からやって来た正義のヒーロー、それが俺ってわけ。
+58|Dio|What?|なんだ？
+59|Dio|Too surprised to speak?|驚き過ぎて言葉も出ねえか。
+60|Sig|Uh, Dio... I think maybe you should...calm down a bit.|ちょっと……落ち着いたほうがいいと思うぞ、ディオ。
+61|Phi|We're all excited to be getting out of here, but...|脱出を目前にして舞い上がってるのはわかるが……。
+62|Dio|Never mind. You're clearly too small-minded to understand.|まあ、所詮おまえらみたいな愚民どもには理解できんだろうな。
+63|nov|We were still going back and forth when the quiet hiss of air escaping slowed...|などと、くだらない話をしているうちに……
+64|nov|...And stopped.|空気の抜けていく音が……止まった。
+65|nov|A door at the end of the room slowly ground open.|と同時に、奥の扉が重々しい音を響かせながらゆっくりと開き始めた。
+66|nov|We walked through to find ourselves in a nearly identical room.|その奥へ踏み込むと、そこには同じような部屋がもうひとつあった。
+67|nov|After two more decompressions, the last door finally opened.|俺たちはさらに減圧を２回ほど繰り返してから、ついに最後の扉を――開いた。
+68|nov|I stepped outside and gasped.|一歩外に踏み出したとたん、俺は思わず息を呑んだ。
+69|nov|A dark landscape like none I'd ever seen lay spread out before me.|目の前に広がった荒涼たる景色……。
+70|nov|I couldn't help but stare.|愕然とせずにはいられなかったのだ。
+71|Sig|Wha...what the hell...|な――何なんだ、ここは……。
+72|Phi|Looks like a desert.|砂漠……だな。
+73|Sig|I can see _that_!|そんなもんは見ればわかる！
+74|Sig|The question is _which_ desert!|一体どこの砂漠なんだ！
+75|Phi|I don't know.|場所はわからん。
+76|Phi|I can tell you what day it is, though.|だが、今がいつなのかなら……。
+77|Sig|Huh?|いつだ……？
+79|Phi|The moon's red. See?|月が真っ赤に染まっているだろう？
+80|Phi|This must be a total lunar eclipse.|あれはおそらく皆既月食によるものだ。
+81|Sig|Oh yeah, I remember you talking about that in the lounge.|ああ、そういえば、ラウンジを探索してたときに説明してくれたな。
+82|Phi|During a total lunar eclipse, the Moon is entirely covered by the Earth's shadow.|皆既月食とは、満月が地球の影にすっぽりと覆われたときに観測される現象……。
+83|Phi|That doesn't mean the Moon just disappears or turns black, though.|だがそのときの月は、暗闇の中に呑み込まれてしまうわけではない。
+84|Phi|It actually reflects light that's passed through the Earth's atmosphere.|赤銅色に染まって見えるのが普通だ。
+85|Phi|...But this makes it appear to be red.|これは、地球の大気を通過した太陽光が月面に映えるためで、
+86|Phi|Essentially what's happening is that the Moon is reflecting the sunset.|簡単に言うと、夕焼けの光が月面に投影されることによって、赤く色づいて見えるんだ。
+89|Phi|Do you remember when the next total lunar eclipse was going to happen?|ところでシグマ、次の皆既月食がいつ起こるか、覚えてるか？
+90|Sig|Yeah. December 31st this year, so...New Year's Eve.|確か、今年の12月31日……大晦日だったはず。
+91|Sig|That's what the magazine said, at least.|ラウンジに置いてあった雑誌にそう書いてあったからな。
+94|Phi|Well, there you go.|つまり、そういうことだよ。
+95|Sig|So today is December 31st.|今日は12月31日――。
+96|Sig|Wait, shit, if I got grabbed Christmas morning, then that means I've been here six days?!|俺が連れ去られる前に意識を失ったのは、クリスマスの未明のことだったから……。
+99|Phi|Looks like it.|そうらしい……。
+102|Phi|We should get to the nearest town.|とにかく一番近くにある街に向かおう。
+103|Sig|Okay... And where would that be?|街って……そんなもんどこにあるんだよ。
+104|Phi|There has to be one around somewhere.|どこかにはあるだろう。
+105|Phi|Even deserts have _some_ towns, whether they're in the Mojave, Sahara, or Gobi...|ここがネバダ砂漠だろうと、サハラ砂漠だろうと、ゴビ砂漠だろうと……。
+106|Phi|That's not what I'm worried about though...|ただ、それよりも心配なのは……。
+107|Sig|What _are_ you worried about?|なんだ……？
+110|Phi|Forget it. Doesn't matter right now.|いや、やめておこう。
+111|Sig|Oh come on!|なんだよ！
+112|Sig|Tell me!|言えよ！
+113|Sig|I'm curious now!|気になるじゃないか！
+114|nov|Impossible as it might seem, I could have sworn I heard her frown.|俺が詰め寄ると、ファイは視線をそらしてこう言った。
+115|Phi|I'm worried about whether or not there are any survivors.|心配なのは、人が……生きてるかどうかだ。
+116|Phi|If Alice was right about the virus...|もしかしたら、ウイルスのせいで……。
+117|Sig|Are you saying humankind might be extinct?!|人類は絶滅したっていうのか！？
+119|Sig|What the hell!|バカな！
+120|Sig|No way! That's impossible!|そんなわけあるか！
+121|Sig|A whole species can't just die out in six days! That's—|たかだか６日間で、世界が滅びるなんて、/そんなこと――！
+122|Phi|I hope it's not the case, of course. But there's the possibility...|私だって、そうではないことを祈ってるさ。
+125|Phi|Whatever. We should get moving.|さあ、いいから行こう。
+126|Phi|There's still four people stuck in there, including Quark.|施設にはまだクォークを含めて４人の人間が残っている。
+127|Phi|We need to find help and come back for them.|あいつらを救出するためにも、我々は先に進まなければ。
+130|Sig|Okay.|ああ、わかったよ。
+131|nov|I turned to take a step—|そう答えて一歩、足を踏み出しかけたそのとき――。
+132|nov|There was a rough crackle over the radio, and the sound of someone falling.|スピーカーからノイズ混じりの衝撃音が届いた。
+133|nov|I turned back around to see Phi on the ground.|何事かと思い振り返ると、そこには地面に倒れ伏したファイの姿があった。
+134|Sig|H-Hey!|お――おい！
+135|Sig|Are you all right?|大丈夫か！
+136|Sig|What happened?!|どうしたんだ！
+137|nov|I ran over and helped lift her back up.|あわてて駆け寄り、その体を抱き起こす。
+138|nov|She fumbled for a second then clambered to her feet.|するとファイはふらふらとよろめきながら立ち上がり……
+139|Phi|Where...where are we?|ここは……どこだ……？
+140|nov|Her voice was low and rough.|ぼんやりとかすみを吐くようにつぶやいた。
+142|Phi|Ah, I see.|ああ、そうか、そういうことか……。
+143|Phi|Hm.|わかったぞ。
+144|Phi|_This_ timeline...|おそらくここは、あの歴史の……。
+145|Sig|Timeline...?|歴史……？
+146|nov|She didn't respond.|問いかけたが答えは返ってこなかった。
+147|nov|I was about to begin a more irate line of questioning when she suddenly grabbed me by the shoulders.|茫然と立ち尽くしていると、突如――ファイは俺の両肩を強くつかんで言った。
+148|Phi|Hey!|おい！
+149|Phi|Where's Dio?!|ディオはどこだ！
+150|Sig|D-Dio...?|ディ、ディオ……？
+151|Sig|Oh yeah... I haven't seen him since we got out.|ああ、そういえば、さっきから姿が見当たらないな……。
+152|Sig|I'm sure he was with us when we left...|出て来たときは一緒だったはずだが……。
+153|Phi|Shit...|チッ……。
+154|Phi|We need to split up and find him!|手分けして探すぞ！
+155|Sig|Wh-Why...?|ど、どうして……？
+156|Phi|Because he needs to tell me something!|奴から聞き出さなければならないことがあるからだ！
+157|Phi|Why are you asking me this?!|わかってるだろう！？
+160|Sig|...What?|……は？
+161|Phi|Don't tell me you forgot—|もしかして、忘れてしまったのか？
+162|Phi|Wait...maybe not...|いや、違うのか……。
+163|Phi|He must not have made this jump...|そもそも飛んで来てないんだな、ここには……。
+164|nov|She wasn't making any sense.|言ってることがよくわからない。
+166|Phi|Damnit!|ああ、くそっ！
+167|Phi|Look, forget about that!|もういい！
+168|Phi|Just find Dio!|とにかくディオを見つけるんだ！
+169|Phi|I'm going over to that hill, so you take the other direction.|私はあっちの丘のほうを探してみるから、おまえは向こうを頼む。
+170|Sig|O-Okay...|わ……わかった……。
+171|nov|But she'd already taken off without waiting for my answer.|答えるや否や、ファイは背後の丘を目指して駆け出していった。
+172|nov|I watched her for a few moments, confused, before turning and heading off to look for Dio myself.|遠ざかっていくその背中をしばし見届けてから……
+177|Sig|Don't see him anywhere.|いないな……。
+178|Sig|Where the hell'd that guy go?|一体どこに行っちまったんだ、ディオの奴……。
+179|nov|I was looking around, trying to decide where to go next, when I heard them.|荒野に立ち尽くしたまま、あたりを見まわす。
+180|nov|The signal must have degraded, but I could still make out a few words.|と、そのとき――スピーカーからノイズ混じりの声が聞こえてきた。
+181|Phi|——ey——hell are you——ing?|おい………なとこ…で………してるんだ？
+182|Phi|——e, Dio.|ディオ……。
+183|nov|Their voices were cutting in and out, but...|途切れ途切れの音声……。
+184|nov|I'd heard that last word clear as day.|だがその最後の言葉だけは、はっきりと聞き取ることができた。
+185|nov|"Dio."|『ディオ』――。
+186|nov|Sounded like Phi had found him.|どうやらファイは奴を見つけたらしい。
+187|nov|I spun around and took off in her direction.|俺は素早く身をひるがえすと、急いでファイのもとを目指した。
+189|Phi|——that——ansmitter?|……は……通信機か？
+190|sem|(Transmitter...?)|（通信機……？）
+191|Phi|——see——|なるほど……。
+192|Phi|Phone——ome?|……と………………るんだな？
+193|Phi|Bet Free——Soul's anxious——from you.|………………ソウルの………と……。
+194|Dio|——hell do you——?|……え………それを……。
+195|Phi|Heh...|ふっ……。
+196|Phi|I know ev——about you.|おまえのことな………………知ってるさ。
+197|Phi|——know you're——midons.|おまえが…………ドールズの…………だってこともな。
+198|nov|The transmission was getting clearer.|少しずつ音声がクリアになっていく。
+199|nov|I had to be getting closer.|確実にふたりのもとに近づいているようだ。
+200|Phi|Never mind that. I——ask you something.|なあディオ、そんなことよりも、ひとつ聞きたいことがあるんだ。
+201|Phi|What's the password for the number zero——|【ゼロゼロ】の……解除用パスワードはなんだ？
+202|sem|("Number zero"...?)|（【ゼロゼロ】……？）
+203|Dio|——the hell——you, man?|おまえは一体……何者なんだ……？
+204|Phi|I am no man.|ただの、生ものだ。
+205|Dio|How the hell can you crack jokes right now?|こんなときに、よくそんなくだらん冗談が言えるな。
+206|Phi|You haven't given me my answer.|いいから教えろ。
+207|Phi|What's the deactivation code?|【ゼロゼロ】の解除用パスワードはなんだ？
+212|Phi|Hey, what're you—|おい、キサマ……なにをするつもりだ……。
+213|Phi|Rgh—!|くっ――！
+215|nov|Shit!|まずい！
+216|nov|That didn't sound good!|なにかあったらしい！
+217|nov|I sped up, and quickly crested the hill in front of me.|俺は両足にさらなる力を込めて、目の前の丘を一心不乱に駆け登っていった。
+219|nov|There they were—|すると目に飛び込んできたのは――
+220|Sig|Stop!|待て！
+222|nov|I went down the hill as fast as I could, half running, half sliding.|俺は猛々しく叫んで地を蹴った。
+224|nov|With the suits on, I couldn't tell who was who, but I had to stop them!|どちらがファイで、どちらがディオなのかはわからない。
+230|nov|I clambered to my feet, slightly winded from my ordeal.|息を切らして立ち上がる。
+231|nov|The suited figure I'd slammed against lay on the ground next to the other one.|かたわらには、防護服に身を包んだ何者かが倒れていた。
+232|nov|I moved over to peer through the visor...|俺は身をかがめてシールドの奥をのぞき込んだ。
+233|Sig|...Dio.|やっぱり……ディオか……。
+234|nov|His eyes were closed, almost like he was just sleeping.|ディオは眠るようにまぶたを閉じていた。
+235|nov|My tackle must have knocked him out.|おそらく俺の強烈なタックルを食らってのびてしまったのだろう。
+236|Phi|Thanks.|ありがとう、シグマ。
+237|Phi|That was a close one.|助かったよ。
+238|Sig|No sweat.|いや、礼なんていいんだ。
+239|Sig|What's this transmitter you were talking about?|それよりも……通信機ってなんだ？
+240|Phi|You heard, huh?|聞こえてたのか……。
+242|Phi|Well, it's right over there.|それだよ。
+243|Phi|See that briefcase-looking thing?|そこに転がってるアタッシュケースみたいなもの……。
+244|Phi|He was trying to use that to get in touch with somebody.|ディオはそれを使って、外部と連絡を……。
+245|Sig|Where the hell did he get it?|こんなもん、どこにあったんだよ……？
+246|Phi|Probably had it hidden somewhere.|たぶん、そのへんに隠してあったんだろう。
+247|Sig|Wait...hidden?|隠してあったって……。
+248|Sig|Are you saying Dio's been here before?|つまりディオはここに……施設の外に来たことがあるって言うのか？
+249|Phi|Yeah, probably.|ああ、たぶんな。
+250|Phi|My guess is he came here, hid the transmitter, and then snuck into the building.|最初にここに来て、この通信機を隠してから、施設の中に潜り込んだのだと思う。
+251|Sig|Snuck in...?|潜り込んだ……？
+252|nov|I wasn't quite sure what to make of that, so I decided to take a closer look at the transmitter.|俺は釈然としない思いを抱きながらも、何気なく通信機の画面をのぞき込んだ。
+253|nov|There was a screen on the upper part with a bunch of numbers that looked...well, like nothing.|そこには意味不明な数字の羅列が表示されていた。
+254|Sig|What the heck is this?|なんだ、これは……。
+255|Sig|78153 61098 83809 42419 90551...?|【78153 61098 83809 42419 90551】……？
+256|Sig|Is that some kind of phone number?|電話番号かなにかか……？
+257|Phi|No, it's too long for that.|にしては長すぎるだろう。
+258|Phi|It's twenty-five digits.|【25桁】もあるんだぞ？
+259|Sig|What is it then?|じゃあ、なんだと……？
+260|Phi|Don't know.|わからん。
+261|Phi|I assume it's some kind of code, but I don't see a key to decode it with.|おそらくなにかの暗号だとは思うが、解読するためのキーが見当たらないからな。
+262|nov|I heard a odd crackling noise in my helmet.|と、そのとき……別の声がヘルメットの中に響いた。
+263|nov|It took me a moment to realize it was a voice... _Dio's_ voice.|ディオの声だった。
+264|Dio|Ha ha ha...hahaha..._hahahahahahahaa_!|ふふっ、ふふっ、ふははははははははっ……！
+265|Sig|What's so funny?|なにがおかしい……？
+266|Dio|Sorry, haha, you guys just had it so fucking backwards I couldn't help myself.|いや、あまりにも見当はずれなことを言ってるもんで、ついな。
+267|Dio|You can't find the key to decode it?|解読するためのキーが見当たらないだって？
+268|Dio|Well no shit.|おまえら一体どこに目をつけてるんだ？
+269|Dio|The key's right in front of your face.|キーだったら、すぐ目の前にあるだろう。
+270|Phi|What...?|……？
+271|Dio|_That's_ the key.|そこに打ち込まれた【25桁】の数列――それ自体がキーなんだよ。
+272|Dio|The message is somewhere else. You need those twenty-five numbers to decode it.|要するに暗号化されたメッセージは別の場所にあって、そいつはそれを解くための鍵になってるってことだ。
+273|nov|None of what he was saying made any sense to me.|言ってることがさっぱりわからない。
+275|Sig|Dio, what's going on here?|なあ、どういうことなんだ、ディオ……？
+276|Sig|Who were you trying to call with this thing?|おまえは一体何者なんだ……？
+278|Dio|What, you don't know?|なんだ、おまえは知らんのか……。
+279|Dio|At least _one_ of you is appropriately ignorant...|そこのガキは、なにもかも知ってるみたいだったが……。
+283|Dio|Might as well tell you.|教えてやろう。
+284|Dio|I don't really have any reason to hide my identity now that my mission's a success.|任務は無事に完了したし、今さら正体を明かしたところで、どうということはあるまい。
+285|Dio|Besides, she'll probably tell you if I don't.|それに、どっちにしろファイが、いずれはおまえに話すことになるんだろうしな。
+286|Dio|Might as well hear it straight from the horse's mouth.|だったら俺のくちから聞かせてやるよ。
+287|nov|Dio shifted to put his hands behind his head, but didn't bother to get up.|そう言ってディオは静かに語り始めた。
+291|nov|I belong to an organization called the Myrmidons.|俺が所属しているのは【クレイドールズ】という組織だ。
+292|nov|You've probably never heard of it.|たぶん聞いたことがあるという奴はいないだろう。
+293|nov|But there might be a few people out there who've heard of "Free the Soul."|あるいは【フリー・ザ・ソウル】という名前なら、耳にしたことのある奴もいるかもしれない。
+294|nov|If you haven't, well, it's a sacred religious order with over a million true believers.|信者数が100万人を超える崇高な教団だ。
+295|nov|The Myrmidons are the hand of Free the Soul. We do what needs to be done to bring us closer to the new world Free the Soul promises.|クレイドールズはフリー・ザ・ソウルが目指す新世界のために活動する実行部隊だ。
+296|nov|There are some people who might call us terrorists...|テロ組織なんて物騒な名前で呼ばれることもある。
+297|nov|Then again, from their point of view I suppose we might be. We're trying to tear down the corrupt world they've built, after all.|まあ確かに、古い世界の連中から見れば、俺たちは自分たちの体制を破壊するテロリストに違いなかろう。
+298|nov|But when the sun dawns for the first time on our new world, we'll be hailed as saints—holy messengers who cleansed the filth from a dying planet.|だが、いつか新世界が現実のものとなったとき、俺たちは腐敗した旧世界を浄化した聖人として、この名を刻まれるんだ。
+299|nov|Well, only a handful of people will really become saints. Not even all of the Myrmidons will be guaranteed sainthood.|聖人となれるのは、クレイドールズの中でも一部の人間だけに限られる。
+300|nov|First you have to be raised with the teachings of Free the Soul from birth. Then you have to be chosen to join the ranks of the elite, and achieve great things.|生まれたときからフリー・ザ・ソウルの教えのもとに訓練を積み重ね、精鋭部隊となり、相応の功績を残した者だけ……。
+301|nov|Returning from this mission would secure my position.|俺もここから帰還すれば、そのひとりとなれるだろう。
+302|nov|Free the Soul is built around the teachings of a man named "Brother," who founded our order many years ago.|フリー・ザ・ソウルの創始者である【ブラザー】――その教えは非常に深遠で、常人には理解しがたいものだ。
+303|nov|His teachings are too profound for ordinary people to understand, but you could say that the core ideas of his doctrine are to separate oneself from worldliness, to destroy greed, and to divorce the soul from the body to cleanse it.|だが、あえて簡単に言うならば、世俗から離れ、欲望を滅し、魂を肉体から解放して浄化することが、その教義の本質的な部分と言えるだろう。
+304|nov|Those who follow his teaching with discipline and devotion will be reborn as a new form of human.|信者たちは厳しい戒律を守ることによって、やがて新人類として生まれ変わる。
+305|nov|Only this new species will be able to live in equality, in a world without war or starvation.|そして、その新人類だけが、争いや飢えのない新世界において、真の意味で平等に暮らすことができるのだ。
+306|nov|Brother was born into a poor family.|ブラザーは貧しい家庭にお生まれになった。
+307|nov|I've been told he didn't know his father, and that he lost his mother at a young age. The only family he had was his younger brother, a boy named "Left."|父親は行方知れずの上、母親も若くして亡くし、幼い弟とふたりきりで暮らしてきたそうだ。
+308|nov|They say Brother had a special power, and that he was able to touch the thoughts of other people and see into them.|ブラザーは特別な力を授けられていて、他人の思考と同調、共鳴することができる。
+309|nov|It left him constantly exposed to the filthy greed of mankind.|そのせいで、人間の汚い欲望に常にさらされてきた。
+310|nov|When Brother was sixteen, Left was found dead.|そしてブラザーが16歳になったとき、ブラザーの弟レフトが死体となって発見された。
+311|nov|His body was covered in bruises, but the police only made a cursory investigation, and quickly ruled his death a suicide.|全身に殴られた痕があるというのに警察はろくに調べもせず、自殺と断定して事件を闇に葬った。
+312|nov|Later Brother would find out that the killer had paid the police a massive bribe to keep the truth hidden.|その警察の幹部が加害者から金をつかまされていたというのは、後から偶然知ったそうだ。
+313|nov|He burned with rage, but also found himself immersed in cold despair. Eventually he received a divine revelation.|やがてブラザーは、燃え盛るような憤怒と凍えるような絶望の果てに、ひとつの天啓を受けられた。
+314|nov|Mankind was thoroughly corrupted by greed. They had to be purified, and a new world created...|欲望にまみれた人類を浄化し、新世界を作ること――。
+315|nov|God had given Brother his mission.|それがブラザーの使命だと、神がおっしゃったのだ。
+316|nov|That was when he began to teach others the truth, and at the age of twenty-six he started Free the Soul.|それからブラザーは少しずつ教えを広めていき、26歳のときにフリー・ザ・ソウルを設立なさった。
+317|nov|Once Free the Soul was established, he devoted his resources to research on human cloning, so that he could create the new species he'd foretold.|その後ブラザーが一番最初になさったことは、新人類を生み出すためのクローン研究所を作ることだった。
+318|nov|He abducted—I mean, he _invited to assist him_—a team of scientists from a research facility in the United States, and a year later the first ten new humans were born.|アメリカの最高権威の研究所から優秀な研究員のチームをごっそりと丸ごと拉致、いや、招聘してきて、１年後には最初の新人類10名が生まれることになった。
+319|nov|Those ten were the first generation of Myrmidons.|第１期クレイドールズのメンバーがこの10名になる。
+320|nov|Incidentally, I'm from the 4th generation.|ちなみに俺は第４期のメンバーだ。
+321|nov|Our DNA comes from Left, Brother's younger brother.|俺たちはみんな、ブラザーの弟――レフトの遺伝子から生み出されている。
+322|nov|That means that we all share a face.|つまり全員が同じ容姿をしているということだ。
+323|nov|And we are all given the same name: "Left."|名前も等しくレフトとつけられる。
+324|nov|Some people think that's weird, but individuality seems much weirder to me.|これを言うと気味悪がられることもあるが、俺にはそれぞれ別々の個体を持っていることのほうが不思議に思える。
+325|nov|If everyone looks the same, there's no such thing as race, or even individuality.|みんなが同じ姿なら、人種も個体差も関係ない。
+326|nov|With cloning, you don't even need different genders.|性別すら必要なくなる。
+327|nov|How could you get more equal than that?|これ以上の平等はないだろう。
+328|nov|Still, there's a little random deviation, and other factors can influence a clone's development.|それでも研究所で生まれた後、訓練を続けていけば能力に差は出てくる。
+329|nov|I was the best of my generation, so I was chosen to lead the Myrmidons.|俺は同期の中でも優秀だった。
+331|nov|I was probably sent here because Brother noticed the calibur of my skills.|今回の任務が与えられたのも、ブラザーが俺の能力を認めてくださったからだろう。
+332|nov|My mission was to infiltrate this facility.|今回の任務は、あの施設に潜入することだった。
+333|nov|When I was given my orders, I thought this was going to be my chance.|俺はこの仕事を任されたとき、正直チャンスだと思った。
+334|nov|In all my life, I've only ever once been punished for breaking our laws.|俺は以前、一度だけ戒律を破って罰を受けたことがある。
+335|nov|It had to do with...women.|女関係だ。
+336|nov|I had come in contact with someone unclean, and I was considered corrupted.|俺は悪魔と通じ、不浄な存在となった。
+337|nov|Even if I was punished harshly and purified my soul, my dishonor remained.|厳罰を受けて魂を浄化しても汚名は残る。
+338|nov|I wanted to prove my loyalty to Brother, so I was determined to be successful on this mission, no matter what.|ブラザーに対する忠心を示すためにも俺はなんとしてもこの任務を成功させたかった。
+339|nov|My entire purpose is to be part of the foundation of Brother's new world.|ブラザーのため、新世界の礎となることこそが、俺の存在意義だ。
+340|nov|Now that I've fulfilled that purpose, for the first time in my life I understand what true happiness is.|それをこうして成し遂げた今、俺は生まれて初めて無上の喜びを知ったと言えるだろう。
+341|Dio|Oh holy father, holy Brother, holy master...|ああ、我が父よ、兄よ、ブラザーよ……。
+342|Dio|My sacred mission is at last complete.|私はついに聖なる任務を成し遂げました。
+343|Dio|With these two hands, mankind is saved.|人類を……この手で救ったのです。
+344|Dio|I am your will made flesh.|それもあなたのご加護があったからこそ……。
+345|Dio|In your name, I give thanks.|心から感謝致します。
+346|nov|His voice had taken on an almost reverent tone, and as he finished speaking he made some sort of odd sign over his chest.|ディオは祈るようにそう言って、胸の前で奇妙な印を結んだ。
+347|nov|Phi shoved his hands away.|それを乱暴な手つきで、ファイが払いのける。
+348|Phi|I don't care about your goddamn mission.|ふざけるなよ、ディオ……。
+349|Phi|You did this to us!|おまえのせいで……。
+350|Phi|Now we're going to...to...|おまえのせいで……私たちは……。
+351|nov|She grabbed the rock he'd held over her only minutes ago, and lifted it over her head.|ファイは近くに転がっていた岩石を両手でつかむと、それを頭上に向かって高々と振り上げた。
+352|Sig|Uh...Phi...|おい……ファイ……。
+353|Sig|What are you...|おまえ一体……なにを……。
+354|Phi|Shut up!|いいからおまえは黙ってろ！
+357|Phi|You still haven't answered my question.|ディオ、さっきの続きだ。
+358|Phi|I'm going to ask you one more time.|もう一度聞く。
+359|Phi|What is the password for the number zero bomb?|爆弾【00】の解除用パスワードはなんだ……？
+360|Sig|B-Bomb?!|ば――爆弾！？
+361|Phi|Goddamnit!|うるさい！
+362|Phi|Didn't I tell you to shut up!?|黙ってろと言っただろう！
+365|Phi|Now. Tell me.|さあ、教えるんだ。
+366|Phi|What's. The. Password.|【00】のパスワードを……。
+367|nov|She swung the rock down, toward Dio's head—|ファイが岩石を振り下ろす素振りを見せる。
+369|Dio|Wait!|待てよ！
+370|Dio|Okay, okay!|わかったよ！
+371|Dio|Fine!|わかった！
+372|Dio|It's not gonna do you any good, though.|だが、そんなもんを聞いてどうするんだ？
+373|Dio|I completed my mission.|俺の任務は無事に完了した。
+374|Dio|What are you going to do with the password at this point?|それを知ったところで、今さらなんの意味もないと思うが……。
+375|Phi|Not your problem! Just give it to me!|つべこべ言わずにさっさと教えろ！
+376|Phi|Otherwise...|さもないと……。
+383|Dio|Fine.|いいだろう。
+384|Dio|No skin off my back.|教えてやる。
+385|Dio|The password for the zero bomb is...|【00】の解除用パスワードは――

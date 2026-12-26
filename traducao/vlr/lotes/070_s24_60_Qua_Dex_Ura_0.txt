@@ -1,0 +1,100 @@
+0|nov|Clover and I walked slowly out of the AB Room.|俺と四葉はゆっくりとＡＢルームを出た。
+1|nov|Dio glanced over at us as he exited his own room.|奥の部屋から出てきたディオが、うかがうようにこちらを見ている。
+2|nov|I looked away before he could make eye contact.|俺はなるべく奴と目を合わさぬよう、さりげなく視線をそらした。
+4|Clo|...Why? After all that stuff you said...|あれだけ言ってたのに……どうして……？
+7|Clo|I mean, it's not like I'm criticizing you.|あ、ううん、別に責めてるわけじゃないの。
+8|Clo|I think you made the right decision...|決断は……正しかったと思う。
+13|Sig|Sorry...|すまん……。
+14|Clo|You don't need to apologize.|別に謝ることないって。
+15|Clo|I think I would've chosen "betray" if I was in your position...|私がシグマの立ち場だったとしても【裏切り】を選ぶと思うし……。
+18|Clo|We'll find another way, all right?|とにかく、別の方法を探そう？
+19|Clo|We just have to keep an eye on Dio.|ディオの隙をついて、薬を奪うの。
+20|Clo|As soon as he gives us an opening, we take it.|ふたりで協力すれば、きっとなんとかなると思う。
+21|Clo|A-And I'm sure Alice will help us too...|あ、あとそれから、アリスにも手を貸してもらって……。
+22|Sig|Did you tell her...?|もしかして……言ったのか？
+24|Clo|It's okay.|大丈夫だよ。
+25|Clo|We can trust Alice...|アリスは信用できるし……。
+26|Clo|There's no way she told him.|ディオにはバレてないはずだから……。
+29|Clo|Anyway, let's go check the results.|さあ、とりあえず結果だけ、確認しに行こう。
+30|Sig|Y-Yeah...|あ、ああ……。
+35|Dio|What the hell is this?!|どういうことだよ！
+36|Sig|Sorry... I decided to choose "betray."|悪いが……【裏切り】を選ばせてもらった。
+37|Dio|Oh, so you don't care what happens to Quark?!|おまえ――クォークがどうなってもいいのか！？
+38|Sig|What kind of a cold-hearted bastard are you?!|それはおまえが言うセリフじゃないだろう！
+39|Dio|Geez...|チッ……。
+40|Sig|Please...|頼む……。
+41|Sig|Just give it back...|抗ウイルス薬を……返してくれ……。
+42|Phi|H-Hey...Sigma? What are you talking about?|お、おい、どういうことだ、シグマ……？
+46|Lun|Wh-What?!|な、なんですって……！？
+47|Lun|You mean he has it?|それじゃあ今、ディオさんは、持ってるって言うんですか？
+49|Dio|Nah, I don't have it.|いや、持ってねえよ。
+50|Sig|What?!|――なに！？
+51|Dio|Well, I won't have it in about...2 seconds.|ああ、正確に言うと『２秒後には持ってないことになる』だな。
+52|nov|The moment the words left his mouth, I knew what he planned to do.|その２秒間になにが行なわれるのか、俺は瞬時に悟った。
+53|Sig|No!|よせ！
+54|Sig|Don't!|やめろ！
+55|nov|I leapt toward him as I spoke, but it was already too late.|叫び声を放つと同時にフロアを蹴る。
+57|nov|Dio snatched the vial out of his pocket, brought it up—|ディオはポケットの中から薬のビンを抜き取ると、それを思い切り――！
+58|nov|And threw it to the ground.|床に向かって投げつけた。
+59|Lun|N-No...|そ、そんな……。
+62|Sig|You _bastard_!|テ、テメエ――ッ！
+63|Clo|What are you doing?!|なんてことすんのよ！
+64|Dio|A promise is a promise.|約束は……約束だ。
+65|Dio|If you'd chosen "ally," this never would've happened.|おまえらが【協力】を選んでりゃあ、こんなことにはならなかった。
+66|Dio|You wanna blame someone? Blame yourselves.|恨むなら、自分たちを恨め。
+67|Sig|Guh...!|くっ……！
+68|nov|I'd had enough.|もう我慢の限界だった。
+69|nov|Something snapped in my brain.|頭の中で、なにかが弾けるような音が聞こえた。
+70|Sig|Bastard!|キ、キ、キ、キサマァァァ……。
+71|Sig|Grrrrrraaaaaaaaaaaggggghhh!|うわぁぁぁあぁぁぁああぁぁぁぁぁああぁぁぁぁあああぁぁぁ――――――――――――っ！！！！
+72|nov|I let out a gutteral roar, and leapt forward—|俺は猛り狂ったように咆哮を放つと、ディオの眼前に向かって――！
+73|nov|Only to be stopped short by a firm hand on my arm.|飛びかかっていこうとしたその間際、何者かによって腕をつかまれ引き止められた。
+74|nov|It was Phi.|ファイだった。
+75|Phi|Hold it.|よせ、やめろ。
+76|Sig|Why are you stopping me?!|なんでだよ！
+78|Phi|Because this isn't the time for that.|そんなことをしている場合ではないからだ。
+79|Sig|Huh?|あ？
+80|Sig|What do you mean this isn't the time for—|場合じゃない……？
+81|Phi|Look at the number nine door.|見ろ――【９】の扉。
+83|nov|K was indeed standing in front of the door.|そう、そこにはＫがいたのだ。
+85|Sig|What...what is he...?|あいつ……なにを……。
+86|Clo|No!|まさか――！
+87|Sig|9...|【９】……。
+88|Sig|His BP is 9...|ＫのＢＰが……【９】だ……。
+89|Dio|What?!|な――なんだと！？
+90|nov|Suddenly we were all running, toward K and the number nine door.|俺たちはいっせいに走り出した。
+93|Sig|K!|おい、Ｋ！
+94|Sig|What the hell do you think you're doing?!|どういうつもりだ！
+95|K|What am I doing?|どういうつもり、ですか……。
+96|K|Well, that should be obvious, but if you insist: I am attempting to leave.|難しい質問ですが、あえて答えるとするなら……『ここから出るつもり』です。
+97|Dio|Are you fucking kidding me?!|テメエ、ふざけてんのか！？
+98|K|I assure you I would do no such thing.|悪ふざけや冗談の類で、こんなことはしませんよ。
+99|K|I am perfectly serious.|私はいたって大真面目です。
+100|K|After a rational assessment of the facts, I have concluded that this is the wisest course of action.|これは合理的な判断にもとづくものなのです。
+101|K|What is currently our highest priority?|私たちにとって、目下の最優先事項とはなんでしょう？
+102|K|The answer is, of course, to save Quark.|クォークくんを、救うことです。
+103|K|He must be taken to a hospital as soon as possible.|一刻も早く、彼を病院へと連れて行かなければ……。
+104|K|For that to happen, one of us must escape and call for help.|そのためには誰かがここを出て、助けを呼んで来なければならないのです。
+105|K|Currently, the only one of us capable of doing so is myself.|そして今、それができるのは、この私しかいません。
+106|K|That is why I intend to escape.|だから私は、ここから出て行くのです。
+107|Phi|And leave us all behind...|みんなを置き去りにして、か……。
+108|K|Unavoidable, but as I said, I do intend to call for help.|ですから、助けを呼んで来ると言っているではありませんか。
+109|Lun|Couldn't you have at least waited until the next round?|せめて次のラウンドまで待てなかったんですか？
+110|Lun|Then you could have raised Quark's BP to 9, and taken him with you...|そうすれば、クォークくんのＢＰを【９】にして、一緒に連れて行くことだって……。
+111|K|And what would happen if Dio was Quark's opponent in the next round?|次のラウンドでのクォークくんの対戦相手、それがディオさんだったらどうなります？
+112|K|I have no illusions about what Dio would do.|間違いなくクォークくんのＢＰは減ることになりますよ？
+115|K|This is the most logical choice.|私はより、確実な道を選んだまでです。
+118|Clo|W-Wait...|あ、あれ……？
+119|Clo|Where's Alice?|そういえば、アリスはどこ……？
+120|K|Ah, yes. Alice is in the AB Room.|ああ、アリスさんなら、ＡＢルームの中にいます。
+121|K|She has collapsed, but you needn't be concerned.|倒れてはいますが、ご心配には及びません。
+122|K|She is only...sleeping.|ただ……眠っているだけですから。
+123|Clo|Oh no...|そんな……。
+124|Clo|What did you do to Alice?!|アリスになにをしたの！？
+125|K|You will need to ask her yourself.|それは……アリスさんから直接うかがってください。
+126|K|I must take my leave.|では、失礼します。
+127|Dio|Hey!|やい！
+128|Dio|Goddamnit!|テメエ！
+129|Dio|Wait!|待ちやがれ！
+130|nov|Dio charged at K...|ディオが怒鳴り声をあげながら、Ｋに向かって飛びかかっていく。
+132|nov|...But the larger man easily sidestepped him and tumbled nimbly through the door just before it closed.|すでに閉まりつつあった扉の先へと転がり込んでいった。

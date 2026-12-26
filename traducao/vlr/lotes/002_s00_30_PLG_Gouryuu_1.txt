@@ -1,0 +1,176 @@
+337|Sig|Red.|【赤】だ。
+338|Zero|Are you a pair, or a solo?|【ペアバン】と【ソロバン】の区別は？
+339|Sig|I'm a pair.|【ペアバン】だよ。
+340|Zero|Phido is next!|次はファイくん。
+341|Zero|Tell us about your bracelet.|きみのバングルは……？
+342|Phi|It's just like Sigma's. Red and a pair.|シグマと同じ……【赤】の【ペアバン】だ。
+343|Zero|What about you, Alas?|アリスくんはどうだろう？
+344|Ali|It's red, and I'm a solo.|【赤】の【ソロバン】よ。
+345|Zero|B.O.? Quirk?|ディオくんとクォークくんは……？
+346|Dio|Blue, pair.|【青】の【ペアバン】……。
+347|Qua|Yeah, mine's the same.|同じく【青】の【ペアバン】だよ。
+348|Zero|Moony! Cleaver! Tenmyoldy! All at once!|続けてルナくん、四葉くん、天明爺さん、３人まとめてドドドーンといってみようか。
+349|Lun|I'm a blue solo.|私は【青】の【ソロバン】です。
+350|Clo|I'm a...green pair.|私は【緑】の【ペアバン】……。
+351|Ten|Green solo.|わしは【緑】の【ソロバン】じゃ。
+352|Zero|And finally...|ほいじゃあ最後……。
+353|Zero|...Um, who are you?|えーと、きみのことはなんて呼べばいいかな？
+354|Masked Man|I'm...|私は……。
+355|Masked Man|uh...|私は……。
+356|Masked Man|Let's see...|そうですね……。
+357|Masked Man|I suppose you can call me...K...|【Ｋ】とでも呼んでいただければと……。
+358|Dio|I knew it! You were just lying about that amnesia crap!|おまえ、やっぱり記憶喪失は嘘だったんだな！
+359|K|I'm not lying.|嘘ではありません。
+360|K|This was just a...how do I put it...a flash of insight, I suppose.|ただ一瞬、頭の中をよぎったのです。
+361|K|I saw the letter K...|【Ｋ】というアルファベットが……。
+362|Dio|So?! What does "K" have to do with anything?!|何なんだよ、その【Ｋ】てぇのはよ！
+363|K|I wish I knew.|さあ……。
+364|K|Sadly, I have no idea.|わかりません。
+365|K|Does it mean anything to you?|何なのでしょうか？
+366|Dio|...Asshole...|テ、テメエ……。
+367|Ali|Come on now boys, you can fight later.|まあまあ、その話はあとでもいいでしょう？
+368|Ali|Now, ah...K...|それよりも……えーと……【Ｋ】……。
+369|Ali|Can I call you that?|【Ｋ】でいいのよね？
+370|K|Yes.|はい。
+371|Ali|I'm guessing your bracelet is the same as Clover's.|あなたのバングルは確か、四葉と同じだったと思うけど。
+372|K|That's right.|そのとおりです。
+373|K|It says "PAIR"...|私のバングルは【ペアバン】……。
+374|K|And the text is green.|色は【緑】になります。
+375|Zero|Okay!|ＯＫ～。
+376|Zero|I'm glad we got all that bracelet business out of the way.|これで全員の確認が終わったね。
+377|Zero|Now, lettuce return to the subject at hand...|それじゃあ、話をもとに戻すとしよう。
+378|Zero|How do you open the secondary door?|ＣＤの第２扉を開くにはどうすればいいか……？
+379|Zero|So, Siggy, what would you do to get through the magenta door?|たとえばシグマくん、きみが【紫色の扉】に入るにはどうすればいい？
+380|Sig|Well, Phi and I can't split up since we're part of the same pair...|さっきの話によると、同色の【ペアバン】２名は分かれることができないらしいから……。
+381|Sig|If we're red, then...I guess we should pair up with Luna, right? Since she's a blue solo.|【赤ペアの俺とファイ】は【青ソロのルナ】と組めばいいんじゃないか？
+382|Qua|Or you could work with Mr. Dio and me.|あとは、ぼくとディオさんとも組めるよ。
+383|Qua|We're blue too...|だってぼくらも【青のペアバン】だし……。
+384|Zero|Whoops!|あぁ――っと！
+385|Zero|Oh celerysticks, I forgot to tell you.|そういえばまだ教えてなかったね。
+386|Zero|You have to have _exactly three people_ in your group to open the secondary door.|第２扉を開くことができるのは、きっかり３人だけなんだウサ。
+387|Zero|That means you can't have two people, or four people, or, well, anything other than three really.|２人以下でも、４人以上でもダメ。
+388|Sig|Then our only choice is to pair up with Luna.|じゃあ、ルナと組む以外にないってことか。
+389|Zero|Pretty much.|そうなるね。
+390|Zero|Aaaaand I guess I should probably tell you that the secondary door won't open until the primary door closes.|ついでに言っとくと、奥の第２扉は、手前の第１扉が閉まらない限り開くことはできないから。
+391|Zero|It's made that way to keep out _cheaters_.|これは、正しい組み合わせの３人が第２扉を開いているあいだに、
+392|Zero|We didn't want a fourth or fifth person just running in at the last minute like "AAAAAAAAAAH WAIT FOR ME" when the right people open the door.|全然関係ない４人目５人目がダダダダダァ――ッと強引に駆け込んじゃうのを阻止するためのもの。
+393|Zero|But if the primary door closes first, then that's impossible!|第２扉が開いてても、第１扉が閉まってたら、どうすることもできないでしょ？
+394|Zero|You see? It all makes sense.|だから。
+397|Zero|Anywho...|さてと……。
+398|Zero|Might have run a hare too long in my explanation, but now I'm aaaaaaaaall done.|長くなっちゃったけど、これにてぼくからのルール説明はひとまず終了なんだウサ～。
+399|Zero|Any questions?|なにか質問は……？
+400|nov|I took a moment to go over everything we'd learned so far.|俺は頭の中で、今の話をまとめた。
+401|nov|▼What do I have to do to escape?|▼ここから脱出するにはどうすればいいか……？
+402|nov|Open the number nine door.|【９】の扉を開けばいい。
+403|nov|▼How do I open the number nine door?|▼【９】の扉を開くには……？
+404|nov|I have to get 9 or more Bracelet Points (also known as "BP").|【ＢＰ＝バングルポイント】を/【９】以上にしなければならない。
+405|nov|▼How do I get more BP?|▼【ＢＰ】を【９】以上にするには……？
+406|nov|I don't have the whole answer to that one yet, but it looks like I have to head into the "Ambidex Room" to get it.|具体的にどうすればいいのかはわからないが、とにかく/【ＡＢルーム＝アンビデックスルーム】に/入る必要があるらしい。
+407|nov|▼How do I get into the Ambidex Room?|▼【ＡＢルーム】に入るには……？
+408|nov|I'll need a key card for that.|カードキーを見つけなければ……。
+409|nov|▼Where is the key card?|▼カードキーはどこにある……？
+410|nov|Zero said it's on the other side of the Chromatic Door.|ゼロは【ＣＤ＝カラードドア】の先にあると/言っていた。
+411|nov|▼What do I do to open the primary CD?|▼【ＣＤ】の第１扉を開くには……？
+412|nov|Nothing, actually. Apparently it just opens on its own after a certain amount of time.|所定の時間になると自動的に開くようだ。
+413|nov|Pressing the buttons on both sides of the bracelet simultaneously shows how much time is remaining.|（バングルの左右のボタンを同時に押すと、/残り時間がわかるようになっている）
+414|nov|▼How do I get through the secondary door?|▼【ＣＤ】の第２扉を開くには……？
+415|nov|For starters, there's a limit to how many people can go in.|まずは人数制限がある。
+416|nov|Specifically, three people.|３人だ。
+417|nov|If combining the colors on the bracelets of those three people gives you the same color as the door, then the door will open. If everyone has the same color, then you can open doors with that color's complementary color.|その３人のバングルの表示色を合成したものが、/扉の色と同じであれば、/その扉を開くことができるという。
+418|nov|§Matching:§¶Red + Blue = Magenta¶Green + Red = Yellow¶Blue + Green = Cyan|（基本：赤＋青＝紫色緑＋赤＝黄色青＋緑＝水色）
+419|nov|§Complementary:§¶Red + Red = Cyan¶Blue + Blue = Yellow¶Green + Green = Magenta|（例外：赤＋赤＝水色青＋青＝黄色緑＋緑＝紫色）
+420|Zero|Good?|うむ。
+421|Zero|Excellent. It looks like none of you have any questions. Yay.|どうやら質問はないみたいだね。
+422|Sig|Huh?|え！？
+423|Sig|No, wait!|おい、ちょっと待てよ！
+424|Sig|We have questions!|あるよ！
+425|Sig|Of course we have questions!|あるに決まってんだろうが！
+426|Sig|What's the point of this game?!|このゲームの目的は何なんだ！
+427|Sig|Why did you take _us_?!|どうして俺たちが選ばれた！
+428|Sig|Where are we?!|そもそもここはどこなんだ！
+429|Sig|And—and who the _hell_ is the real Zero!?|それからもうひとつ――【本当のゼロ】っていうのは一体誰なんだ！
+430|Ann|Chromatic Doors have opened.|カラードドアガ…開放…サレマシタ。
+431|Ann|Five minutes remain until Chromatic Doors close.|カラードドア…閉鎖マデ…残リ…５分…デス。
+432|Zero|Ohhhh, so sorry guys, but it looks like your time's up.|悪いけど、時間がきちゃったみたいなんだウサー。
+433|Zero|You'd better hop to it and get those secondary doors open.|というわけでぇ～、きみたちはすみやかにＣＤの第２扉を開いて―――
+434|Dio|Fuck that!|ふざけるな！
+435|Dio|We aren't gonna open shit!|そんなもん知ったことか！
+436|Dio|You can take your Lame-ary Game and shove it up your ass!|ノナリーゲームだか、イナリーゲームだか知らねえが、
+437|Dio|If you think we're just gonna swallow your psychotic crap and play along, you've got another think coming, you smart-ass little rodent!|そんなルールに俺たちが黙って従うとでも思ったら大間違いなんだよ、このブタ野郎！
+438|Zero|...I'm a rabbit...|ウサギ……なんだけど……。
+439|Dio|Shut up!|うるせえ！
+440|Zero|Well, shoot...|やれやれ。
+441|Zero|I thought you might say that.|まあ、そう言うだろうとは思ってたけどね。
+442|Zero|Unfortunately, you have no choice but to follow the rules...|でも残念ながら、きみたちは従わざるをえないんだよ、このルールに……。
+443|K|Why is that?|なぜです……？
+444|Zero|When the time comes, those three doors will automatically close.|時間がきたら、あそこにある３枚の扉は、自動的に閉鎖される。
+445|Zero|If anyone is left outside after they close, they'll...|そのとき誰かがこの倉庫に残ってたら、その人には……。
+446|Qua|They'll what?|その人には……？
+447|Zero|They'll be penalized.|【ペナルティ】が科せられることになっちゃうんだウサ。
+448|Dio|You keep saying that! What the hell is this "penalty" anyway?!|だから何なんだよ、その【ペナルティ】ってぇのは！
+449|Zero|Well...|要するに……
+450|Zero|Death.|死んじゃうってことだよ。
+451|Zero|Your bracelets contain two drugs.|実は、きみたちのバングルには２種類の薬剤が装填されててね。
+452|Zero|The first is an anesthetic called Soporil β. The other is a muscle relaxant called tubocurarine.|ひとつは【マンドレインβ】っていう麻酔薬で、もうひとつは【ハイメトリン】っていう筋弛緩薬。
+453|Zero|Your bracelet _also_ has a bunch of needles on the inside.|ルール違反を犯すと～、バングルの中から注射針が飛び出して、
+454|Zero|If you break the rules, those needles hop out and inject you.|この【２つの薬剤】を、順番に投与するようになってるんだウサ。
+455|Zero|First is the Soporil, which puts you to sleep. Nine minutes later, the tubocurarine is injected, numbing your respiratory muscles.|まずはマンドレインを注ぎ込んで意識を失わせ、その９分後にハイメトリンを注入して呼吸筋を麻痺させる。
+456|Zero|I guess you could say it'll really take your breath away!|文字通り『息の根を止める』ってやつだね。
+457|Zero|You should know that the Soporil is only there out of the kindness of Zero's heart.|最初に麻酔薬を投与するのは、ゼロの恩情によるものだよ。
+458|Zero|Oh, and I mean the _real_ Zero, not me.|あ、いま言った『ゼロ』っていうのは『本当のゼロ』のことね？
+459|Zero|Zero just doesn't want to see anybunny suffer.|みんなが苦しむところを見たくないんだってさ。
+460|Zero|Isn't that just soooo compassionate? If I had a heart, it'd be melting right now!|なんと慈悲深いお方なのだろう、本当のゼロは！
+461|Zero|Anyway, all it means is that you'll die pretty painlessly, so hey, there's nothing to worry about really.|まあそんなわけで、比較的楽ぅ～に死ねるみたいだから安心してね。
+462|Zero|Of course, none of that will happen if you just follow the rules...|っていうか、そもそもルール違反を犯さなければいいだけのことなんだけど……。
+463|Ann|Three minutes remain until Chromatic Doors close.|カラードドア…閉鎖マデ…残リ…３分…デス。
+464|Zero|Well then, looks like it's time for me to hop on out of here.|さてと、そろそろ本当に行かなくちゃ。
+465|Zero|Good luck, guys!|まあ、せいぜい頑張ってくれたまえよ。
+466|Zero|See you all later!|ほいじゃあまた後で。
+467|Zero|Have a nice trap!|Have a nice trap～！
+470|nov|So there was poison in the bracelet...|このバングルの中に毒薬が……？
+471|nov|It seemed a little hard to believe, but it wasn't like I had anything other than a computer-generated rabbit's say either way.|にわかには信じがたかったが、嘘だと断言できるだけの根拠もなかった。
+472|nov|What were we going to do?|どうすればいい……？
+473|nov|There was a lot to think about...|どうすれば……。
+474|nov|But we didn't have very much time.|考えているあいだにも、時間は刻々と過ぎ去っていった。
+477|Lun|What are we waiting for?!|みんな、なにをぐずぐずしてるんですか！
+478|Lun|We need to go!|とにかく動きましょう！
+479|Lun|We need to get through those other doors!|第２扉の先に進むんです！
+480|Qua|But...how do we figure out which door to go though?|進むって言っても……誰がどの扉に入ればいいのか……。
+481|Phi|You still don't get it?|時間がない。
+482|Phi|Fine. Just pay attention. We don't have much time.|私から手短に説明しよう。
+483|Phi|Zero's explanation was pretty confusing, so let me put it in small words for you:|さっきのゼロの説明はわかりにくかったかもしれないが、
+484|Phi|There are only three possible options.|実は、考えられうる組み合わせは、たったの３つしかないんだ。
+485|Phi|Option A.|パターンＡ――。
+486|Phi|Sigma and I pair up with Luna. Our red and her blue can open the magenta door.|【赤ペアの私とシグマ】が【青ソロのルナ】と組んで【紫色の扉】を開く。
+487|Phi|That would mean Clover and K would go with Alice. Their green goes with her red to make yellow.|この場合、必然的に【緑ペアのＫと四葉】は【赤ソロのアリス】と組んで【黄色の扉】を開くことになる。
+488|Phi|That just leaves Dio and Quark as the blue pair, and Tenmyouji as the green solo. The only door they can open is the cyan one.|残った【青ペアのディオとクォーク】は【緑ソロの天明寺】と組んで【水色の扉】を開けばいい。
+489|Phi|Got it?|次。
+490|Phi|Option B.|パターンＢ――。
+491|Phi|Sigma and I go with Tenmyouji, so we can use red and green to make yellow for that door.|【赤ペアの私とシグマ】が【緑ソロの天明寺】と組んで【黄色の扉】を開く。
+492|Phi|That means Clover and K pair up with Luna to open the cyan door.|この場合、やはり必然的に【緑ペアのＫと四葉】は【青ソロのルナ】と組んで【水色の扉】を開くことが決まる。
+493|Phi|This leaves Dio and Quark with Alice, and together they can open up the magenta door.|残った【青ペアのディオとクォーク】は【赤ソロのアリス】と組んで【紫色の扉】を開くんだ。
+494|Phi|And finally...|そして最後……。
+495|Phi|Option C would be where we pair up with like colors to open complementary-colored doors.|パターンＣは補色を使った組み合わせになる。
+496|Phi|That means Sigma, Alice, and I go through the cyan door...|【赤ペアの私とシグマ】は【赤ソロのアリス】と組んで【水色の扉】を……
+497|Phi|Clover, K, and Tenmyouji go through the magenta door...|【緑ペアのＫと四葉】は【緑ソロの天明寺】と組んで【紫色の扉】を……
+498|Phi|And Dio, Quark, and Luna go through the yellow door.|【青ペアのディオとクォーク】は【青ソロのルナ】と組んで【黄色の扉】を……それぞれ開くのがこのパターンだ。
+499|Phi|Problem is, which do we choose?|問題は……これら３つの組み合わせのうち、どれを選ぶかだが……。
+500|Lun|Please Sigma, choose something!|シグマさん、決めてください！
+501|Sig|What?|え――
+502|Sig|W-Wait, _what_?!|ええっ！？
+503|Sig|Why me...?|なんで俺が……。
+504|Lun|If you don't want to, then maybe Alice or Clover can choose.|嫌ならアリスさんでもいいし、四葉さんでもいいです。
+505|Lun|Or Tenmyouji or Dio or...anyone!|天明寺さんでもディオさんでもクォークくんでもかまいません。
+506|Lun|Once one person chooses, everyone else's decisions will be made for them.|とにかく誰かひとりが選べば、おのずとみんなの行方が決まるんです。
+507|Lun|But please, you have to hurry!|だからさあ！
+508|Lun|We're almost out of time!|早く！
+509|Ann|One minute remains until Chromatic Doors close.|カラードドア…閉鎖マデ…残リ…１分…デス。
+510|Sig|All right, all right!|わかった、わかったよ！
+511|Sig|I'll pick!|俺が決めればいいんだろ！？
+512|nov|Nobody seemed upset, but they probably knew as well as I did that we don't have time for bickering.|タイムリミットが迫っているせいか、異議を唱える者はなかった。
+513|nov|I took a deep breath and spoke.|俺は一度だけ大きく深呼吸をしてから言った。
+514|Sig|Okay.|俺は……。
+515|Sig|Phi and I will...|俺とファイのペアは……。
+516||Go through the magenta door with Luna.|ルナと組んで【紫色の扉】に入る
+517||Go through the yellow door with Tenmyouji.|天明寺と組んで【黄色の扉】に入る
+518||Go through the cyan door with Alice.|アリスと組んで【水色の扉】に入る

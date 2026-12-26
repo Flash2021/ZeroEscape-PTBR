@@ -1,0 +1,195 @@
+0||The hallway that left the cargo room headed straight toward the stern.|貨物室を出ると、船尾のほうに向かって長い直線通路がのびていた。
+1|サンタ|A long hallway huh.|扉の先は長い通路、か。
+2|淳平|Let's check it out.|とにかく進んでみよう。
+3||Junpei and the other 3 proceeded down it, silently.|淳平たち４人……。^その通路を黙々と歩き続けた。
+4||Some distance along it, a large room opened up on the left-hand side.|しばらく進むと、左手に開けた空間が……。
+5||It looked...familiar.|そこは見覚えのある場所だった。
+6||An iron grate covered each of the elevators.|２基のエレベータのあいだに鉄格子が立ちはだかっている。
+7||Junpei and his companions drew to a stop, and began to discuss what their next move should be.|淳平たちは立ち止まり、短いやり取りを交わした。
+8|一宮|We've seen this elevator before.|ここは例のエレベータの前だな。
+9|紫|We got off the one on the left just a little while ago.|さっきは左側のエレベータから降りてきましたよね。
+10|サンタ|Then we went through the number [6] door, and that took us to the engine room...|そのあと[６]の扉を開いて、蒸気機関室へ……。
+11|一宮|Yes, and after that we passed through the cargo room...|さらに貨物室を通過し……。
+12|紫|And now we're back here...|そして今、もう一度ここに戻ってきたと……。
+13|淳平|In other words, we made a loop. We're back where we started.|つまりＵの字を描くように、あっちからこっちへと回り込んできたってわけだ。
+14||Junpei approached the elevator.|淳平はエレベータの前に近づいていった。
+15|淳平|Hmm...|うーむ……
+16|淳平|We needed a card to get to this point...|降りる時はカードキーが必要だったが……。
+17|紫|I don't see a card reader here.|ここにはそれらしい機械は見当たりませんね。
+18|一宮|Perhaps we aren't able to activate it from this location.|ここからでは動かせない、ということかもしれないね。
+19|サンタ|Why don't you just try pushing the button?|とりあえずボタンを押してみたらどうだ？　
+20|淳平|Yeah...|そうだな……。
+21||Gently, he pushed the triangular button on the wall.|わきに取り付けられた三角形のそれを押してみる。
+22||A moment passed...|すると……。
+23||...|………………。
+24||...|…………。
+25|淳平|It works?!|動いた！？　
+26||The elevator door opened, and then eventually shut again.|開いた扉はしばらく経つと、ふたたびその口を閉じた。
+27|紫|I think so.|動きましたね。
+28||Pushing the button had apparently restored power to the elevator.|どうやらエレベータのボタンを押したことによって、これまで遮断されていた電力系統がつながったらしい。
+29|サンタ|Good, now we can go back if we need to.|動くならいいじゃねえか。これで自由に行き来できるようになったんだろ？　
+30|一宮|What do we do? Should we return to C Deck?|どうする？　一度Ｃデッキに戻ってみるかね？　
+31|淳平|No, this hallway keeps going.|いや、通路はまだ先へと続いてるみたいだ。
+32|淳平|Even if we do end up going back, I think we should see what's down there first.|戻るとしても、そっちを調べてからのほうがいいだろう。
+33|サンタ|I agree. Let's go.|そうだな。行こう。
+34||Their decision made, Junpei and his companions left the elevators behind, and continued down the hallway.|淳平たちは通路へと戻り、さらに船尾のほうを目指して、ひたすら足を動かし続けた。
+35||Some time later...|やがて……。
+36|サンタ|Looks like it ends here.|ここまでみたいだな。
+37||Santa, who had been walking several paces in front of the rest, suddenly stopped.|先頭を歩いていたサンタの足がぴたりと止まった。
+38|淳平|Only 1 door...|ドアが１枚だけ、か……。
+39||They searched around just in case.|ぐるりとあたりを見まわす。
+40|紫|There isn't anything else. It's the only way to go.|他に進めそうなところは見当たりませんね。
+41||It was the door, or nothing.|４人の前にたたずむドア――^それを開く以外に道はなさそうだった。
+42|淳平|All right. Let's open it.|よし、あけてみよう。
+43||Junpei took a deep breath, readied himself, then grabbed the doorknob and pulled the door open.|淳平は大きく深呼吸を繰り返してから、ドアの取っ手をゆっくりと下げた。
+44||He paused for a moment, then stepped through, into the room.|室内に踏み込む。
+45||...And there he saw the number that had hung over their heads since they'd woken up.|と同時に、ひとつの数字が突き刺さるように視界の中へと飛び込んできた。
+46||--[9]--|――[９]――
+47|淳平|The [9] door...|[９]の……扉……。
+48||Like the numbers on every other door, this one, too, was a rough shape made of red paint.|いつものように真っ赤な塗料で書き殴られている。
+49||Its door was set into the back wall of the room.|それが記された扉は、長方形の室内の奥の壁にあった。
+50|淳平|Ha... Haha...!|は……はは……っ。
+51||Junpei leapt toward it with a sudden burst of hopeful energy.|淳平は弾かれたように、その扉の前へと駆け寄った。
+52||It was a large double door--heavy, and full of solemn importance.|それは観音開きの大きな扉だった。
+54||He grabbed the door handle and shook--|取っ手をつかんで揺すってみた。
+55|淳平|...Of course it wouldn't be that easy.|……まあ、開くわけないよな。
+56||The RED sat on the wall, next to the door.|扉のわきにはＲＥ"も付いていた。
+57||Displayed on it--|言うまでもなく、表示は――
+58|淳平|[VACANT] huh...|[ＶＡＣＡＮＴ（空室）]……か。
+59|淳平|We finally found it...|いよいよだな……。
+60||Junpei felt himself overwhelmed by a torrent of emotion. ^At last, they'd found the exit, but cold gripped his heart, and he knew all too well why.|万感の想いに包まれる。^胸の底がひやりと凍えた。
+62||As he stood, frozen, unsure of what to think or feel--|と、そのとき――。
+63|紫|J-Jumpy!|じゅ、淳平くん！　
+64|淳平|Huh?|ん？　
+65|紫|Look! Behind you!|見てください！　後ろ！　
+66||He spun around.|背中に紫の声が届いた。^振り返る。
+67||...And couldn't believe what he saw.|直後――淳平は我が目を疑った。
+68|淳平|Wha--!?|なっ――
+69|淳平|A [9] door...|[９]の扉が……
+70|淳平|There's another one...|もう１枚……だと。
+71|淳平|Why...|どうして……。
+72||Junpei's voice was barely audible, even to himself.|ぼんやりとつぶやいて歩き出す。
+73||He stumbled toward the second door, as if somehow compelled.|ふらふらと誘われるように、その扉のもとへと近づいていった。
+74||It was a small single door.|それは片開きの小さな扉だった。
+75||It sat in the starboard corner of the room, on the same wall as the door they'd entered from, but in the opposite corner.|入ってきた扉の逆側……右舷船首方向の隅に取り付けられている。
+76|淳平|It's [9] no matter how you look at it...|[９]……だよな。どう見ても……。
+77|淳平|The RED is there too... So this is a real one...?|ＲＥ"もあるし……。本当に、これも……。
+78||Junpei shook the door handle pointlessly, and muttered to himself.|淳平はその扉をガタガタと揺さぶりながら、同じ疑問を繰り返した。
+79|淳平|Why... Why the hell are there 2 doors?|なんでだよ……。どうして[９]の扉が２枚もあるんだ……。
+80||It was Santa who answered.|答えたのはサンタだった。
+81|サンタ|There were always 2 doors.|どうしてもなにもない。最初から２枚用意されてたってことだろ。
+82|サンタ|I mean, if you think about it...|そもそもゼロは――
+83|サンタ|Zero never actually said there was only one door with a [9] on it.|『９の扉は１枚しかない』なんてことは、ひとことも言ってないんだからな。
+84|淳平|"It is hidden, but an exit can be found."|
+85|淳平|"Seek a way out... Seek a door that carries a [9]."|
+86|サンタ|Of course, we just assumed that there was only 1.|にもかかわらず、俺たちは勝手に思い込んじまってたんだ。
+87|サンタ|After all, why would there be more than 1?|無意識のうちに……。[９]の扉は１枚しかないってな。
+88|淳平|Oh man...|そんな……。
+89|淳平|Geez...|なんてこった……
+90|淳平|We fell for it...|ゼロにしてやられた……。
+91|淳平|There are 2 doors.|[９]の扉は２枚あった。
+92|淳平|That means that all 9 people who had met at the central staircase could escape. No one would be left behind.|……ってことは、最初に大階段に集まった９人は、全員で脱出することができたはずなんだ。
+93|淳平|Now it makes sense why the bracelets are numbers [1・2・3・4・5・6・7・8・9]...|９人のバングルナンバーは言うまでもなく[１・２・３・４・５・６・７・８・９]だ。
+94|淳平|Divided into teams of 4 and 5 people...|これを４人と５人のチームに分けたとき……
+95|淳平|The digital root of both teams ends up being (9).|片方のチームの数字根が（９）になれば、もう片方のチームも、必ずその数字根は（９）になる。
+96|淳平|Take [1278] and [34569] for example... The digital root for both teams would be (9).|たとえば[１２７８]と[３４５６９]……どちらも数字根は（９）だ。
+97|淳平|Or [2349] and [15678]... The digital root is still (9).|たとえば[２３４９]と[１５６７８]……これもやはり数字根は（９）になる。
+98|淳平|There are a bunch of combinations that work, and they all end up the same way.|他にも組み合わせはたくさんあるが、どんな場合でも結果は同じだ。
+99|淳平|If one team has digital root of (9), so would the other one.|一方の数字根が（９）なら、もう一方の数字根も必ず（９）になる。
+100|淳平|What does that mean?|これは一体なにを意味するのか……？　
+101|淳平|The answer's simple.|……簡単なことだ。
+102|淳平|From the very beginning--|つまり、ノナリーゲームとはそもそも、初めから――
+103|淳平|The Nonary Game ⑳f1.was designed to save all 9 people⑳f0..|[９人全員が助かるように設計されたゲームだった]――
+104|淳平|That's how it was meant to be...!|そういうことじゃないか……！　
+105|淳平|Zero didn't lie.|……確かに、ゼロは嘘はついていない。
+106|淳平|He never said there'd be only 1 [9] door.|『９の扉は１枚しかない』とはひとことも言っていないからだ。
+107|淳平|But anyone who'd found themselves in the game would have assumed that was the case. Fights would have broken out.|それでも閉じ込められたプレイヤーたちは、当たり前のように争いを始める。
+108|淳平|One team would likely betray or deceive the other.|一方のチームが、もう一方のチームを裏切り、あざむき……どうにかして蹴落とそうと試みる。
+109|淳平|Someone might be hurt.|場合によっては血が流れることだって……
+110|淳平|Someone might get ⑳f2.killed⑳f0..|殺し合いが行なわれることだって……あるかもしれない。
+111|淳平|But eventually, they'd reach this very same room, and realize how pointless all their infighting was.|そうして生き残ったプレイヤーたちは、最後にこの部屋へとたどりつき、気づくんだ……。
+112|淳平|⑳f1.There were 2 doors. There was no need to kill each other.⑳f0.|『９の扉は２枚あった……。殺し合いなんてする必要はなかったのだ……』と。
+113||They'd understand, and be appalled, overwhelmed with guilt at what they'd done.|彼らはそのことを知って愕然とし、狂おしいまでの罪悪感にとらわれる。
+114|淳平|This game was designed for that purpose...|おそらく、そういうゲームなんだ……。
+115|淳平|This Nonary Game...|このノナリーゲームというものは……。
+116|淳平|We were all arguing and fighting over doors at the beginning.|幸いなことに、俺たちのあいだでは[９]の扉の争奪戦は行なわれていない。
+117|淳平|But if there'd been one slip-up, one tiny mistake that led to more, everything could've been so much worse now.|だが、一歩間違えば俺たちだって、狂気に取り憑かれていたのかもしれないんだ……。
+118||The thought of it sent a chill down his spine.|そう思うとゾッとした。^背筋が凍えるようだった。
+119|サンタ|So... What are we going to do, Junpei?|で……どうするよ？　淳平。
+120||A voice broke through Junpei's frantic thoughts. ⑳N|ふいに声が届いた。⑳N
+121||Santa's voice.|サンタの声だ。
+122|淳平|Eh...? Oh, right...|え……？　あ、ああ……。
+124|サンタ|Hey, keep it together, man.|おいおい、しっかりしてくれよ。
+125|淳平|...Sorry.|……悪い。
+126|サンタ|Geez... So, what do we do?|ったく……それで、どうなんだよ。
+127|淳平|What do you...|どうって……。
+128|サンタ|We need to think about our next step...|考えなきゃなんねーだろ。この先どうするべきか……。
+129|淳平|...|…………。
+130|サンタ|Our numbers are (1・3・5・6). That's a digital root of (6).|俺たちのバングルナンバーは（１・３・５・６）で、その数字根は（６）…。
+131|サンタ|The 4 of us can't open the number [9] door.|だがそれだと[９]の扉を進むことができねえ……４人ではな。
+132|淳平|The 4... Wait, don't tell me--|４人では……って、まさか。
+133|サンタ|Yup, there's one combination that'll let 3 of us open the [9] door.|そう、３人でならたった１つだけ、[９]の扉を進むことができる組み合わせがある。
+134|サンタ|That's why I'm asking, what now?|だから聞いてんだよ。どうする？　……ってな。
+135|淳平|What now...|それは……。
+136||It took him no time at all to determine the answer.|答えはすぐにわかった。
+137||There was only one combination of 3 people that would give a digital root of (9).|３人の数字根が（９）になる組み合わせは、たったひとつしか存在しない。
+138||1 + 3 + 5 = 9|１＋３＋５＝９
+139||That would mean...|つまり――――
+140|淳平|No, We gotta go back!|いや、ダメだ！　引き返そう！！　
+141||That wasn't a possibilty he was willing to consider.|その事実に気づくと同時に、淳平は声を放った。
+142||Santa and Ace agreed.|サンタと一宮が答える。
+143|サンタ|Yup.|だな。
+144|一宮|I agree. We cannot leave June behind.|私も賛成だ。紫くんを置き去りにするわけにはいかない。
+145||Junpei let out a breath he hadn't realized he'd been holding.|返事を聞き、ほっと胸を撫で下ろす淳平。
+146|紫|A-Are you sure...?|い……いいんですか……？　
+147|紫|I...I don't mind...staying...|私は……別に……残っても……。
+148||June's body betrayed her true feelings.|そうは言いながらも、紫の瞳は熱くうるんでいた。
+149||Her eyes were wet with the beginnings of tears, and her legs shook.|足もかすかに震えている。
+150|サンタ|It's okay. There's no way we'd leave you behind.|いいんだよ。おまえはなにも気にしなくても。
+151||Santa had said what Junpei had known the moment he realized which 3 people could go through the door.|サンタが言った。^さらに淳平がそれを補う。
+152|淳平|Besides, I'd rather drown at the bottom of the ocean than escape with this sausage-fest.|野郎３人で脱出するぐらいなら、海の底に沈んだほうがマシだ。
+153|淳平|Maybe I'll get to go to Atlanta.|ひょっとしたら、織姫さまに会えるかもしれないしな。
+154|一宮|Ah... Are you sure you don't mean...Atlantis?|それを言うなら『乙姫』だろう……？　
+155|淳平|...|……………………。
+156|淳平|Oh...right...|あっ、そっか。
+157|淳平|Ha ha ha ha... Hahahahahahaha!|ははっ、ははっ、あははははははははっ！　
+158||Perhaps it was the sudden reassurance that no one wanted to leave June behind, but Junpei laughed harder than he had in some time.|緊張が解けたせいか、淳平は声をあげてケラケラと笑った。
+159||Santa and Ace smiled.|つられてサンタと一宮も笑みをこぼす。
+160|紫|You guys...|淳平くん、サンタさん、一宮さん……。
+161||June blinked tears from her eyes and bit her lip. She didn't seem to know what else to say.|紫は瞳をうるうるとさせて、くちびるをきつく噛みしめた。
+162|一宮|Very well. Best we head back to C Deck then. We should be able to take the elevator we passed earlier.|とにかく、さっきのエレベータに乗ってＣデッキに戻ろう。
+163|一宮|Perhaps Clover, Seven, and Lotus will have returned from door [1].|もしかしたら、四葉、セブン、八代の３人が、[１]の扉の探索から戻ってきてるかもしれない。
+164||Even as Ace spoke, they knew finding the others wouldn't improve the situation.|一宮はそう言った。
+165|紫|But, even with all 7 of us...|でも、合流したとしても７人じゃ……。
+167||Ace knew it. ^They all knew it.|わかっていた。^そんなことはわかっていた。
+169|一宮|Standing around here isn't going to accomplish anything, don't you agree?|だが、ここに留まっていても仕方がないだろう？　
+170|一宮|Let's find the other 3 first, and then search for another solution.|まずは他の３人と合流して、なんとか打開策を見つけよう。
+171|紫|I guess you're right...|そう……ですね。
+172|一宮|All right. Let's go.|さあ、行こう。
+173||Ace looked at all 3 of them, then turned and headed through the door.|一宮はそう告げるなり、外に向かって飛び出していった。
+174|サンタ|Yeah.|ああ。
+175|紫|...Okay!|……はい！　
+176||Santa and June followed.|サンタと紫がそのあとを追う。
+177|淳平|...|…………。
+178||Junpei started toward the door, then stopped.|さらに淳平も……^あとに続こうと……^思ったのだが……
+180|淳平|Come to think of it...|そういえば……
+181|淳平|...What ⑳f2.is⑳f0. this room?|……この部屋は一体、何なんだ？　
+182||It didn't seem terribly important now, but...what exactly was it?|今さらながら、そんな疑問が脳裏をかすめた。
+183|淳平|We were so focused on the doors, we didn't even look around...|[９]の扉のことばかりに気を取られていて、まともに調べてなかったが……。
+185||A red carpet ran between 2 columns of wooden benches that ran the length of the room.|床には木製の長椅子がずらりと並んでいる。
+187|淳平|...|………………。
+188|淳平|It looks like it's set up for some kind of ceremony.|まるで、なにかの式場みたいだ。
+189|淳平|But what kind...?|でも、一体何の……。
+190||Facing the [9] door was the carpet leading to the bow of the ship.|[９]と書かれた大きな扉からまっすぐ船首の方向へとのびたカーペット。
+191||And at the end...|その色を辿って振り返る。
+192||Was it...an altar, perhaps? ^There was a small, rectangular alcove at the end of the carpet, and inside the alcove was a raised platform.|祭壇……だろうか？　^四角く切り取られた箱型の空間……。
+193||Resting on top of the platform was a coffin.|一段高くなったその壇上には、一基の棺が横たわっていた。
+194|淳平|A coffin...?|棺……？　
+195|淳平|What on Earth is a coffin doing in a place like this?|どうしてこんなところに……棺が……？　
+196||But before Junpei had time to answer that question--|すると―――
+197|サンタ|Hey, Junpei! The hell are you doing?! Let's move!|おい、淳平！　なにやってるんだ！　早くしろ！　
+198||Santa's voice echoed in from the hall outside.|ドアの向こうから急き立てる声……。
+199|淳平|Right! Okay! I'll be right there.|あ、ああ、わかった！　いま行く！　
+200||Junpei turned on his heel and left the quiet, somber room.|淳平は素早く身をひるがえし、薄暗いその部屋をあとにした。
+201||...|……………………。
+202||...|…………。

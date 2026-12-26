@@ -1,0 +1,142 @@
+0|Hum...?
+1|Dio!
+2|Ah, são vocês.
+3|Se são só vocês dois, é porque não acharam o Quark.
+4|A Clover e a Alice me contaram, lá no armazém do andar A.
+5|Que o Quark sumiu e todo mundo tá procurando ele.
+6|Quer dizer que ele também não voltou para aquele armazém?
+7|É.
+8|Vai ver ele tá pastando por aí.
+9|Comendo um dente-de-leão, uma flor de mostarda...
+10|Q-Que papo é esse...?
+11|É o mato da beira da estrada que dá pra comer.
+12|Dio!
+13|Isso não é hora de brincadeira!
+14|Leva a sério e procura também!
+15|Hããã?
+16|Por que é que eu tenho que fazer isso?
+17|Que preguiça...
+18|Você não tá preocupado com ele?!
+19|É claro que não. Eu acabei de conhecer aquele moleque.
+20|O... O que disse?!
+21|E se aquele moleque for o Chefe Zero, hein?
+22|Pode ser que, a esta hora, ele esteja por aí todo folgado, girando uma taça de conhaque.
+23|E olhando a gente correr de um lado pro outro.
+24|Que asneira!
+25|É, isso não tem como...
+26|Não tem como? Você garante?
+27|Ninguém sabe que cara o Zero tem.
+28|Não seria estranho se fosse uma criança.
+29|Eu até avisei o Tenmyouji pra não confiar muito naquele moleque.
+30|Eu confio no Quark!
+31|Hã! Então toma cuidado pra não fazer papel de trouxa.
+34|Nesse momento, quem apareceu foi...
+35|Sigma!
+36|O Tenmyouji e o Dio também estão aí!
+37|Que bom!
+38|Venham os três, agora!
+39|O que foi, Phi?
+40|Venham e vocês vão entender!
+41|Rápido!
+42|Mas ir pra onde?
+43|Para o alojamento!
+44|N-Não pode ser...
+45|Meu Deus...
+51|O corpo ainda estava quente... mas não havia pulso.
+52|E a Luna também...
+55|As duas... tão mortas...
+56|Todos estavam reunidos ali. Inclusive a Luna e a Alice...
+58|Mas ninguém dizia nada.
+59|Um silêncio frio como gelo enchia o quarto.
+60|Eu também só conseguia ficar ali, parado.
+61|Era a segunda vez que eu via um cadáver. Mas o peso de ver o de um desconhecido e o de alguém com quem eu tinha acabado de conversar era completamente diferente.
+62|O choque se enroscava no meu coração como arame farpado e apertava tanto o meu peito que até soltar o ar doía.
+63|Quem foi... que achou elas primeiro...?
+64|Com muito custo, consegui pôr as palavras para fora.
+65|Quem respondeu foi a Phi.
+66|Acho que foi a Clover.
+67|Quando eu e o K chegamos, ela estava ao lado do corpo da Alice, em pé, como agora.
+68|Àquela altura, as duas já estavam mortas...
+69|Não foi a Clover que matou?
+70|Matou...?
+71|Eu...?
+72|Você brigou com a Alice depois do Jogo AB, não foi?
+75|Vocês já se conheciam antes. Vai ver você sempre quis que ela morresse.
+76|É mais provável você ter um motivo do que a gente, que nem conhecia ela.
+79|A Luna é a mesma coisa.
+80|Ela viu você matar a Alice, e aí você matou ela também, pra ela não falar...
+81|Para com isso, Dio.
+82|Por falar em motivo, o próprio Jogo AB também pode ser um.
+83|Como assim?
+84|Se o adversário morre e não pode votar, a escolha dele vira "cooperar", automaticamente.
+85|Aí basta trair para ganhar 3 pontos com facilidade...
+86|Quem é o adversário da Luna...?
+87|Eu e o Dio.
+88|Então quer dizer que o Dio-san também pode ter um motivo, assim como a Clover-san.
+89|Sim.
+90|A Alice o viu matar a Luna, e então ele a matou também...
+91|Por que é que eu ia fazer uma coisa dessas?!
+92|Eu acabei de dizer.
+93|Para levar vantagem no próximo Jogo AB.
+94|É claro que eu não ia matar ninguém por uma coisa dessas!
+95|Mais do que o motivo, o que me intriga é o estado da Alice.
+96|Também me intrigou.
+97|O estado da Alice?
+98|As roupas dela quase não estão desarrumadas.
+99|Não fosse a faca, pareceria que está dormindo.
+100|É... é verdade.
+101|Não mataram ela dormindo?
+102|Com camas aqui, por que ela dormiria sentada no chão?
+103|É pouco provável.
+104|Para começar, já não é natural tirar um cochilo numa situação destas.
+105|Então alguém fez ela dormir, ué.
+106|Fez ela dormir?
+107|Como?
+108|Ei, ei... Como foi que o Chefe Zero trouxe a gente pra cá?
+109|Saquei...
+110|Aquela fumaça branca...
+111|Ou seja, o Chefe Zero fez a Alice-san e a Luna-san respirarem aquela fumaça e depois as matou...
+112|Hum...
+113|Bom, de um jeito ou de outro, o culpado é alguém que tá aqui...
+114|Opa, "aqui" não.
+115|Esqueci de um cara suspeito.
+116|Não me diga... que está falando do Quark?
+117|O moleque some e logo depois tem um assassinato... É suspeito demais, né?
+118|O Quark nunca faria uma coisa dessas!
+119|Então por que ele sumiu?
+120|Isso... deve ter acontecido algum imprevisto...
+121|Então talvez seja o contrário.
+122|Se ele não é quem matou, pode ser quem morreu.
+123|Não foi por isso que ele sumiu de repente?
+124|S-Seu desgraçado...!
+125|Dio, retira o que você disse!
+126|Isso já passou dos limites!
+127|Que é isso, que é isso...?
+128|Vão me dizer que vocês também não pensaram nisso?
+138|Bom, tá na hora do Jogo AB.
+139|Isso não é hora de...
+140|Então você não vai votar?
+141|Que bom, hein, Clover?
+142|A dupla do Sigma é a Alice.
+143|E, daquele jeito, acho que ela não vai conseguir votar...
+144|Se o Sigma não votar, você, que é a adversária dele, ganha de graça.
+147|Ei, ei, acorda.
+148|Você tem a chance de escapar na maior moleza...
+149|Escapar...?
+150|É.
+151|Você tá com 6 BP...
+152|O Sigma disse que não vai votar. Então é só você trair...
+153|A Clover-san ganha 3 pontos e fica com 9.
+154|Ei, espera aí.
+155|Eu não falei que não vou votar.
+156|Então vai votar?
+159|Vai, né?
+162|Heh, essa eu quero ver.
+163|Se não me engano, o Sigma também tá com 6 BP, igual à Clover.
+164|A próxima rodada vai ser um duelo de 6 contra 6...
+165|Se um passar a perna no outro, chega aos 9 BP e pode escapar daqui.
+166|E aí, quem será que vai ganhar...?
+171|Haha!
+172|Agora ficou interessante!
+175|Enfim, vamos para o armazém do andar A.
+176|Vamos, pessoal.

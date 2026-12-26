@@ -1,0 +1,65 @@
+4|Sig|Were you telling the truth?|ファイ、さっき言ったことは本当なのか？
+5|Sig|If our BP hits 0, do we really—|ＢＰが【０以下】になったら、本当に――。
+6|Phi|Well, you chose "betray" because of what I said, right?|私の言葉を信じたからこそ、おまえは【裏切り】を選んだのだろう？
+8|Phi|Don't worry.|安心しろ。
+9|Phi|You made the right choice.|それが正しい選択だ。
+10|Sig|You better not have lied to me so I'd choose "betray."|まさか、俺に【裏切り】を選ばせるために、嘘をついたんじゃないだろうな？
+11|Phi|Well, Zero will tell you if I lied or not.|嘘か真かはゼロが教えてくれるだろう。
+12|Sig|Zero...?|ゼロが……？
+20|Phi|You'll see in a minute.|だそうだ。
+21|Phi|Let's go, Sigma.|行くぞ、シグマ。
+23|Sig|What do you mean, Zero's gonna tell me?|さっきの言葉はどういう意味なんだよ！
+24|Sig|Hey! Phi! Hold on!|ちょっと待てよ、ファイ！
+25|Sig|Damnit...|くそっ……。
+35|Lun|S-Sigma...?|シ、シグマさん、ファイさん……。
+36|Lun|Wh-Why did you and Phi d-do that...?|これは一体……どういうことですか……？
+37|Lun|All we had to do was choose "ally" three times, and we could all escape together...|みんなで３回【協力】を選べば、一緒に脱出することができるのに……。
+38|Lun|After this we only would have n-needed two more rounds and we would have all had 9 points...|【２点×３回】で【６点】……。
+39|Lun|But now we...|最初のＢＰは【３】だから【３＋６】で【９】――目標値に達します。
+40|Lun|...Why...?|なのに……どうして……。
+41|nov|I hung my head.|俺は答えることができずにうなだれた。
+42|nov|There was no way I could look her in the eye and try to explain what I'd done.|ルナの目を見ることさえできなかった。
+44|Phi|...It was me.|私が……指示したんだ。
+45|Phi|I told him to betray you.|【裏切り】を選べってな。
+46|Lun|What...?|そんな……。
+47|Phi|There's a way to get out faster.|３回よりも早く脱出できる方法がある。
+48|Phi|If you're successful twice with "betray," you'll get 3 points each time, which gives you 6.|２回【裏切り】を成功させれば【３点×２回】で【６点】だ。
+49|Phi|That means you'll have 9 BP after the 2nd AB game.|すると、ＡＢゲーム２回目にして、ＢＰが【９】に……。
+50|Lun|I know that.|わかっていますよ、そんなことは。
+51|Lun|Is that why you chose "betray"? So you can escape before the rest of us?|だから、誰よりも早く脱出するために、あなたたちは【裏切り】を選んだんでしょう？
+52|Phi|Hey, don't get me wrong.|いや、誤解するな。
+53|Phi|I'm not trying to get out first or anything.|そういうわけではない。
+54|Phi|Just wanted to have a little leverage.|私は、少しでも有利にゲームを進めるために……。
+55|Lun|How is leverage supposed to help you?|有利に進めて、どうしようっていうんです？
+56|Phi|Well, I was planning on getting out of here with everybody else any—|最終的には、みんなで一緒に脱出を……。
+57|Lun|You're lying.|嘘ですよ、そんなの……。
+58|Lun|What makes you think I'm going to believe that?|信じられるわけないじゃないですか。
+59|nov|Their eyes met for a long moment, but all I could see in Luna's was sadness and disappointment.|ルナは悲しげな表情を浮かべて、じっとファイのことを見つめている。
+60|nov|Phi opened her mouth, then shut it again and looked away.|ファイはそれ以上なにも言わずに固く口を閉ざしていた。
+61|nov|I was about to apologize to Luna when—|俺はルナに対して素直に謝ろうと思い、とっさに口を開きかけた。
+63|Ali|Hey!|ちょっと！
+64|Ali|What were you thinking?!|どういうこと！？
+65|Clo|I'm sorry Alice...|アリス、ごめん……。
+66|Clo|I didn't think you'd choose "ally"...|まさかアリスが【協力】を選ぶなんて思わなかったの。
+67|Ali|What?! You really think I'd betray _you_!?|私が四葉相手に【裏切り】を選ぶわけないでしょう！？
+68|Clo|Well, no, that's what I thought at first...|私も最初はそう思ったんだけど……。
+69|Ali|But K told you to choose "betray," didn't he?|Ｋが【裏切り】を選ぶように言ったのね？
+70|K|Yes, I did.|ええ。
+71|K|I was sure you would vote similarly.|アリスさんは間違いなく【裏切り】を選ぶと思いましたので……。
+72|Ali|Are you listening? I'm not going to vote "betray" against Clover!|だから、四葉がいるのに、そんなことするわけないでしょう！？
+73|K|Is that so? You never considered that we might choose to betray you?|ではお聞きしますが、私たちが【裏切り】を選択するとはまったく考えませんでしたか？
+74|Ali|What...?|……え？
+75|K|Clover would never choose that, of course.|あなたは四葉さんが【裏切り】に投票するとは考えないでしょう。
+76|K|But what if _I_ was your sole opponent?|しかし、私であったらどうでしょうか？
+77|K|I understand it might seem...strange of me to say this, but who would trust a man who hides his face?|自分で言うのもなんですが、この状況で顔を隠した人間を信用するのは難しい。
+78|K|If I were in your position, I would be quite certain my masked opponent would choose "betray."|私がアリスさんの立場でしたら、相手が【裏切り】を出す可能性を考えます。
+79|Ali|Well...|それは……。
+80|Ali|But it wasn't just you! Clover was there too!|でも……四葉がいるもの。
+81|K|Yes she was, but if I'd chosen to end an argument by force, do you think she would have had any chance?|もしも私が実力行使に出たら、四葉さんには抵抗できないでしょう。
+82|K|I was certain you'd choose "betray" for that very reason.|私はアリスさんがそう考えて【裏切り】を選ぶのではないかと考えました。
+83|Ali|So that was why you did it?|だから、自分も【裏切り】を選んだってこと？
+84|K|Yes.|ええ、そうです。
+85|Clo|After he explained his thinking to me, I thought he had a good point...|Ｋからそう言われて、私もそうかもしれないと思って。
+94|nov|That was when I finally noticed Dio, Quark, and Tenmyouji.|一方、ディオ、クォーク、天明寺たちのほうでも……。
+103|nov|It looked like things hadn't gone as planned for the other teams either.|どうやらアリスとＫがやりあっているあいだに、このチームでもひと悶着あったらしい。
+104|nov|Nonetheless, we all seemed to have reached some sort of truce.|今はもう、落ち着いているようだが……。

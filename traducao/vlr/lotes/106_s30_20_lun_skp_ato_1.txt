@@ -1,0 +1,111 @@
+379|Sig|He said he was trying to resuscitate her.|Ｋはあの部屋で、ルナに対する蘇生処置を行なっていたと言っていた。
+380|Sig|If he was really trying to save her, why not take her to the infirmary?|だがそんなことをするなら、近くの医務室へと運び込んだほうが早かっただろう。
+381|Sig|It was close, and it has all sorts of medical equipment.|医務室のほうが、なにかと設備も整ってるわけだし……。
+383|Phi|That's pretty weak reasoning.|根拠としては弱いな……。
+384|Phi|Unless we can be certain that the infirmary would have significantly improved her chances, taking her there could actually have been _more_ dangerous.|医務室に搬送したほうが、確実に生還率は高まるはずだという保証でもない限り……。
+391|Sig|That footage alone isn't enough to tell us who the killer is.|さっきの映像だけでは、誰が犯人なのかはわからない。
+392|Sig|But if we take one other thing into account, then the case against Clover gets a lot stronger.|だが、ここにひとつの要素を加えることによって、四葉の犯行説は濃厚になってくるんだよ。
+393|Phi|And what is that element?|その要素とは……？
+394|Sig|Dio's behavior at the white doors.|【白の扉】の前で見せた、ディオの言動だ。
+396|Sig|K wanted us to enter the white doors.|あのときＫは、俺たちに向かって【白の扉】に入るよう求めた。
+397|Sig|I told him I wouldn't leave three people to die.|それに対して俺は『他の３人を見殺しにして、先に進むことはできない』……そう答えたわけだが……。
+398|Sig|Do you remember what Dio said?|このときディオがなんて言ったか、覚えてるか？
+399|Dio|Use your fucking head for once!|バカなこと言ってんじゃねえぞ、テメエ！
+400|Dio|You're going to get us killed!|その結果、ここにいる４人も全員死ぬことになるんだぞ！
+401|Sig|He obviously knew that only you and I would be going through the door.|これは明らかに、俺とファイの【２人だけで】白の扉に入れることを知っている者の言い方だ。
+402|Sig|Do you get it?|つまりディオは……。
+403|Phi|Yeah. He knew we had Luna's bracelet.|我々がルナのバングルを所持していることを知っていた。
+404|Phi|Which means he also knew Luna was dead.|すなわちルナの死についても把握していたことになる。
+405|Phi|Is that what you're getting at?|そういうことだな？
+407|Sig|If he didn't know she was dead, he would never have said that.|もしもディオが、ルナが亡くなっていることを知らなかったなら、あんな言い方をするわけがない。
+408|Sig|The moment K suggested we go through the doors, he would have brought it up.|そもそもＫからの要求が提示された時点で、異議を唱えるはずだろう。
+409|nov|"That's impossible!|『不可能だ！
+410|nov|How're they supposed to get through without Luna?!"|ルナがいないっていうのに、どうやって２人だけで【白の扉】に入るっていうんだ！』
+411|Sig|But he didn't even mention her.|ところが奴は、ルナのことについては一切なにも言わなかった。
+412|Sig|Like he didn't expect her to be there.|ルナがいないことを、さも当然のごとく感じているようだった。
+413|Sig|Why would he do that?|なぜか？
+414|Sig|I can only think of two reasons.|可能性はふたつに絞られる。
+415|Sig|One, that when Dio entered that room Luna was already dead.|ディオがキャビンの２号室に入ったときには、ルナはすでに亡くなっていたか、もしくは……
+416|Sig|Or two, he killed Luna himself.|ディオ自身がルナを殺したか、だ。
+417|Sig|The second one doesn't seem likely, though.|しかし後者の場合、やはりディオの言動を考えると不自然であるような気がする。
+418|Sig|If Dio _had_ killed Luna, he probably would have made a point to hide that.|もしもディオがルナを殺したのなら、
+419|Sig|I'm guessing he probably would have asked where she was.|むしろそのことを隠すために、あえてルナの不在について聞いてくるはずじゃないか。
+420|nov|"Where's Luna?|『どうしてルナはいないんだ？
+421|nov|Sigma and Phi won't be able to get through the white doors without her."|ルナがいなければ、シグマとファイは【白の扉】に入れないぜ？』
+422|Sig|He seems like the kind of guy who'd go out of his way to feign ignorance of a crime he committed.|そんなふうにしらばっくれて、あたかも『自分はルナの死とは無関係である』という態度を装うのが普通だろう。
+423|Sig|In this case, though, he said nothing.|だが、さっきも話したとおり、ディオはルナのことについてはなにも言わなかった。
+424|Sig|That doesn't clear him, of course.|なにも言わなかったのだから、当然奴はシロだろう……ということにはならないが、
+425|Sig|But it does make it a lot less likely that he was the killer.|少なくともそのことによって、ディオが犯人であるという可能性は低くなったと言わざるをえない。
+426|Sig|If he wasn't the killer, then we're left with only one other option...|すると、残るは前者のみ……。
+428|Phi|When Dio entered the room, Luna was already dead.|『ディオがキャビンの２号室に入ったときには、ルナはすでに亡くなっていた』か……。
+429|Sig|Yeah. That's how I see it.|ああ、そういうことになる。
+432|Phi|Interesting.|なるほど。
+433|Phi|That's pretty much what I thought too.|私の考えとほぼ同じだ。
+434|Phi|And it does seem like Clover had a motive.|四葉には動機もあるしな。
+435|Sig|You mean what Alice noticed?|例の……『四葉が気づいたアリスが気づいたこと』ってやつだな？
+437|Phi|Hm. That is true...|ああ、確かにそのとおり……。
+438|Phi|This footage isn't enough to tell us who the killer is.|さっきの映像だけでは、誰が犯人なのかはわからない。
+439|Phi|But if we take one other thing into account, then she starts to look a lot more guilty.|だが、ここにひとつの要素を加えることによって、四葉の犯行説は濃厚になってくるんだよ。
+440|Sig|And what is that other thing?|その要素とは……？
+441|Phi|What Dio said to us at the white doors.|【白の扉】の前で見せた、ディオの言動だ。
+443|Phi|K wanted us to go into the white doors, right?|あのときＫは、私たちに向かって【白の扉】に入るよう求めた。
+444|Phi|You told him you wouldn't leave three people behind to die.|それに対してシグマは『他の３人を見殺しにして、先に進むことはできない』……そう答えたわけだが……。
+445|Phi|What did Dio say to you?|このときディオがなんて言ったか、覚えてるか？
+448|Phi|He would only have said that if he knew that only two of us would be going through the door.|これは明らかに、私とシグマの【２人だけで】白の扉に入れることを知っている者の言い方だ。
+449|Phi|Do you understand?|つまりディオは……。
+450|Sig|Dio knew that we had Luna's bracelet.|俺たちがルナのバングルを持っていることを知っていた。
+451|Sig|Which would mean he also knew she was dead.|すなわちルナの死についても把握していたことになる。
+452|Sig|Right?|そういうことだな？
+454|Phi|If he hadn't known she was dead, he would have said something else.|もしもディオが、ルナが亡くなっていることを知らなかったなら、あんな言い方をするわけがない。
+455|Phi|He would have objected the moment K suggested we go through the door.|そもそもＫからの要求が提示された時点で、異議を唱えるはずだろう。
+458|Phi|But he said nothing.|ところが奴は、ルナのことについては一切なにも言わなかった。
+459|Phi|Almost as if he'd never expected her to be there in the first place.|ルナがいないことを、さも当然のごとく感じているようだった。
+460|Phi|Now why would he do that?|なぜか？
+461|Phi|I can think of two reasonable explanations.|ここで可能性はふたつに絞られることになる。
+462|Phi|Either Luna was already dead when Dio entered room 2 in the crew quarters...|ディオがキャビンの２号室に入ったときには、ルナはすでに亡くなっていたか、もしくは……
+463|Phi|Or he killed her himself.|ディオ自身がルナを殺したか、だ。
+464|Phi|If the latter was correct, however, I suspect he would have behaved differently.|しかし後者の場合、やはりディオの言動を考えると不自然であるような気がする。
+465|Phi|If Dio had killed Luna, he would have made sure to do something that he thought would cast suspicion off of himself.|もしもディオがルナを殺したのなら、
+466|Phi|Most likely, he would have asked about her absence.|むしろそのことを隠すために、あえてルナの不在について聞いてくるはずじゃないか。
+469|Phi|Although it clearly wouldn't provide an ironclad alibi, I imagine he'd think it would make him less suspicious.|そんなふうにしらばっくれて、あたかも『自分はルナの死とは無関係である』という態度を装うのが普通だろう。
+470|Phi|That's why it's relevant that he said nothing about Luna.|だが、さっきも話したとおり、ディオはルナのことについてはなにも言わなかった。
+471|Phi|Of course, this doesn't mean he's innocent of killing her.|なにも言わなかったのだから、当然奴はシロだろう……ということにはならないが、
+472|Phi|But it does make it seem a lot less likely.|少なくともそのことによって、ディオが犯人であるという可能性は低くなったと言わざるをえない。
+473|Phi|So, if what I'm saying is correct...|すると、残るは前者のみ……。
+474|Phi|What does it mean?|つまり―――
+475|Sig|That when Dio entered the room, Luna was already dead.|『ディオがキャビンの２号室に入ったときには、ルナはすでに亡くなっていた』か……。
+476|Phi|Exactly.|ああ、そういうことになる。
+479|Phi|Clover also has a motive.|さらに付け加えると、四葉には動機もあるしな。
+482|Phi|The movement of the AB Rooms convinced Alice that Luna had killed the old woman.|アリスはＡＢルームが移動されていたことから、老婆を殺したのはルナであると考えた。
+483|Phi|Once Clover realized that, she probably started to think that Luna had killed Alice to keep her from telling anyone else the truth.|そのことに気づいた四葉は『ルナが口封じのためにアリスを殺害したのではないか』との思いを抱くに至った。
+484|Phi|She probably lead Luna to the crew quarters to confront her.|そこで四葉は真相を問いただすべく、ルナをキャビンの２号室へと導いた。
+485|Phi|Maybe she hoped seeing Alice's corpse would cause Luna to confess.|アリスの遺体を前にすればルナも素直に白状するだろう。
+486|Phi|Maybe she knew something we don't.|そう考えたのかもしれない。
+487|Phi|But Clover didn't get what she wanted: Luna didn't confess.|ところがルナは犯行を認めようとはしなかった。
+488|Phi|Then, during her interrogation, something happened.|そして９分間に渡る追及の末……事件が起こった。
+489|Phi|It's hard to say what.|そのキッカケがなんだったのかはわからない。
+490|Phi|Luna might have said something that set Clover off.|ルナが四葉の逆鱗にふれるようなことを言ってしまったのか、
+491|Phi|Or maybe she admitted to a crime she didn't commit, just to get Clover to stop.|あるいは、四葉の執拗な追及に負けて、ルナが首を縦に振ってしまったのか……。
+492|Phi|Whatever it was, something happened that drove Clover to murder.|とにかくそのときになにかがあって、四葉は凶行へと至ったのだろう。
+495|Sig|When did Clover get the injection gun?|四葉が注射銃を手に入れたのはいつだ……？
+496|Phi|I would guess after she went through the yellow door.|最初のＣＤ【黄色の扉】をくぐり抜けたあとじゃないか？
+497|Phi|She would have been exploring the infirmary with Alice and K.|あのとき四葉は、アリスやＫとともに、医務室を捜索している。
+498|Phi|That seems the most likely place to find it.|医務室なら、それがあったとしても不思議ではなかろう。
+501|Phi|Anyway, this is all just a theory, right?|……と、今まで言ってきたのは、ただの仮説だからな？
+502|Phi|We don't have any proof so... Keep it quiet, okay?|確証があるわけではないから……くれぐれも誤解しないように。
+503|Sig|Yeah, I know.|ああ、わかってるよ。
+504|Sig|Oh, there was one last thing...|なあ、最後にひとつだけ確認させてくれ。
+505|Sig|Was there any other footage that showed _anything_?|他に手がかりになりそうな映像は……なかったんだよな？
+506|Phi|No.|ああ。
+507|Phi|Nothing to tell us where Clover, Tenmyouji, and Quark went.|四葉、天明寺、クォークの行方をつかめそうな記録はなかったし、
+508|Phi|And nothing about the old woman or Alice's murders either.|老婆とアリスが殺されたときの映像も見当たらなかった。
+509|Sig|So Zero Sr.'s identity...|ってことは、ゼロボスの正体も……？
+510|Phi|Still unknown.|もちろん、不明のままだ。
+512|Sig|Well, let's go find Clover.|とにかく四葉を探しに行こう。
+513|Sig|I guess we're not going to know the truth unless we get it straight from the horse's mouth.|あいつから真相を聞かない限り、どうにもならないしな。
+517|Phi|I wonder if Clover's even alive...|四葉……生きてるかな……。
+521|Sig|She is... She has to be...|生きてるさ……きっと……。
+525|Phi|I sure hope so.|だといいんだがな……。
+529||It's Clover.|四葉だ
+530||It's Dio.|ディオだ
+531||It's K.|Ｋだ

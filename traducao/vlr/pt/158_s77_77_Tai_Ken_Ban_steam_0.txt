@@ -1,0 +1,40 @@
+145|Para avançar a história, clique em qualquer ponto da tela.¶¶Também dá para avançar com a tecla Enter.
+146|Se clicar no botão de avanço, na ponta direita da barra de menu, ele muda de "MANUAL" para "AUTO", e a história passa a avançar sozinha.
+147|Se clicar no botão de avanço quando ele estiver em "AUTO", ele muda para "PULAR", e a história passa depressa.
+148|Para voltar ao avanço manual, clique no mesmo botão quando ele estiver em "PULAR". Ele volta para "MANUAL".¶¶A tecla Ctrl também troca entre os três modos.
+5|Aqui é...
+10|Hum...
+12|É isso mesmo.
+15|Sim...
+16|Mas... "alguém"... quem?
+21|Não sei.
+22|Não pergunte para mim.
+25|Será uma mina de carvão...?
+26|Hum...
+41|O meu nome é Phi.
+47|Não.
+49|Peraí.
+51|Sou eu.
+53|Oi, prazer!
+56|...Né?
+57|É, isso mesmo.
+59|Em pessoa.
+61|Alice sou eu.
+62|E esta é a Luna...
+63|M-M-M-Muito prazer!
+64|Conto com vocês!
+68|Clover!
+70|Ali...ce...
+71|Que lugar... é este...?
+77|Eu sou...
+79|Eu não me lembro.
+80|De nada...
+93|E o nome dele é...
+94|<F:B>JOGO NONÁÁÁÁÁÁRIO!
+111|Muito bem.
+115|Resumindo...
+129|Vamos ver?
+130|Vamos.
+131|Não dá...
+132|Tá trancada.
+134|Provavelmente...

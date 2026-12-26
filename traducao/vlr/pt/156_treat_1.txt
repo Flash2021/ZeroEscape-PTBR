@@ -1,0 +1,331 @@
+356|Ah, francamente!
+357|Se você descobriu a segunda senha, por que não descobre a primeira?!
+358|Eu já decifrei.
+359|A primeira senha é...
+361|A primeira senha é P, A, S, T: "PAST".
+362|Tenho certeza de que é essa.
+363|Vamos, digita essas quatro letras naquele aparelho.
+364|A Clover falou que a primeira senha é "PAST"...
+365|Ei, eu tava aqui pensando: será que isto não é a pista daquela senha?
+366|Que senha...?
+367|Não é óbvio? ^A daquele monitor portátil que tava em cima do sofá!
+368|Apareceu uma tela que parecia de autenticação, lembra?
+369|Lembro. ...E?
+370|Se não me engano, aquela senha tinha quatro letras.
+371|E, do lado esquerdo desta tela que parece um jogo de tabuleiro, também tem os números de 1 a 4...
+372|Viu? Não parece que tem alguma relação?
+374|A Clover falou "será que isto não é a pista da senha do monitor portátil?"...
+375|Entendi. ^Em resumo, isto é uma espécie de código, né?
+376|Deve ser.
+377|Então como é que se decifra?
+378|O que parece servir de pista são as letras e os sinais no meio, né?
+379|Em volta do "m" tem uma seta pra direita, no sentido horário... ^E, em volta do "h", uma no sentido contrário...
+380|Tá falando disto, né?
+381|É. ^Se a gente soubesse o que isso representa, acho que dava pra decifrar...
+382|Hum... ^Não dá. ^Não sei.
+383|A gente tem que juntar mais informação...
+384|Quer dizer que faltam pistas, é...?
+386|Deve ser um código, mas parece que ainda faltam pistas pra decifrar.
+387|Ei, sobre esse "m" e esse "h" que tão escritos no meio...
+388|Será que eles não são os minutos e as horas?
+389|É mesmo!
+390|O "m" é de minuto, e o "h", de hora!
+391|Então cada seta deve querer dizer...
+392|"Avance o número dos minutos no sentido horário" e "ande o número das horas no sentido contrário"...
+393|E os horários que a gente usa pra isso são os que tavam nas três cápsulas, com certeza.
+394|Não é só nas cápsulas. ^Tem que contar a hora daquele relógio de parede também...
+395|Entendi... ^Então era por isso que tava escrito "NO.4" naquele relógio.
+396|Além dos horários das cápsulas 1, 2 e 3, o daquele relógio de parede também era uma pista...
+397|Pronto, o mistério do "m" e do "h" já tá resolvido. Agora ficou fácil, né?
+398|É só andar com o peão, igual num jogo de tabuleiro, e juntar as letras das casas em que ele parar, né?
+399|Aí o que é que dá...?
+400|A senha de quatro letras é... ^hum...
+402|Ei, naquele monitor portátil, antes da tela de digitar a senha, apareceu uma mensagem, né?
+403|É. ^Se não me engano... ^"Primeira senha: ^quatro peões.¶Segunda senha: ^um peão." Era isso?
+404|Será que esses peões não são os do jogo de tabuleiro?
+406|Hum, em resumo, o que eu quero dizer é que...
+407|Na primeira senha, os peões são quatro, então nas quatro vezes¶tem que começar do "START"...
+408|E, na segunda senha, o peão é um só, então é só continuar andando a partir da casa em que ele parou.
+409|Será que deu pra entender a minha explicação...?
+411|Sigma, por enquanto, que tal a gente resolver a primeira senha antes?
+412|O relógio da tampa da cápsula 1... que horas ele marcava mesmo?
+413|Acho que eram 7h15...
+414|Então em que casa o peão para?
+415|Na casa em que a gente chega andando 15 a partir do "START" e voltando 7.
+416|Em resumo, 15 - 7: oito casas depois do "START".
+417|E que letra tem lá?
+418|Hum... ^É o P.
+419|Agora, a próxima. ^E o relógio da cápsula 2? ^Lembra que horas ele marcava?
+420|Se o certo é olhar por trás da tampa, 6h20?
+421|E isso quer dizer que...?
+422|20 - 6: é só andar 14 casas com o peão.
+423|Começando de onde?
+424|Do "START".
+425|Na primeira senha são quatro peões, então tem que usar outro peão, não o de antes.
+426|E que letra tem na casa em que ele para?
+427|É o A.
+428|Isso. ^É só fazer a mesma coisa com o terceiro e o quarto peão.
+429|Usando o horário da cápsula 3 e o do relógio de parede, né?
+430|Isso mesmo.
+432|E-Ei, você ainda não entendeu?
+433|Que horas tavam escritas atrás da tampa da cápsula 3?
+434|Junto com o raio laser vermelho, dava pra ler 0h15.
+435|Então quantas casas o terceiro peão tem que andar, começando do "START"?
+436|Nem precisa fazer conta. ^São 15 casas.
+437|Que letra tem lá?
+438|É o S, é...?
+440|Muito bem, qual é a última letra da senha? Vou fazer do mesmo jeito que até agora.
+441|Os ponteiros do relógio de parede com "NO.4" escrito marcavam 4h05.
+442|Então é 5 - 4: é só pegar a letra que fica uma casa depois do "START".
+443|E que letra é essa...?
+444|Nem preciso contar. ^Só pode ser o T.
+446|Muito bem... Com isso, já tenho as quatro letras.
+447|A primeira é P. A segunda é A.¶A terceira é S. A quarta é T.
+448|"PAST"... Essa é a senha que eu tenho que digitar no monitor portátil.
+449|A senha do monitor portátil eu já sei.^¶É "PAST".
+450|Beleza, vou digitar essas quatro letras naquele aparelho.
+451|Na tela aparece uma figura que parece um jogo de tabuleiro. ^Será pista de alguma coisa...?
+452|Tem um botão embaixo do monitor.
+453|Aperta, Sigma.
+454|Tá bom.
+455|Apertei.
+456|Oh, o monitor se acendeu.
+457|Parece que apareceu alguma coisa...
+458|Dentro da sala das cápsulas tem três cápsulas de tratamento, uma do lado da outra.
+459|Na parte de trás delas tem uns números...¶Da esquerda pra direita, ^tá escrito "01", "02" e "03".
+460|Do outro lado do vidro enorme dá pra ver três cápsulas de tratamento.
+461|Nas cápsulas tem uns números. Da esquerda pra direita: "01", "02" e "03".
+462|Um fichário, é...?
+463|Parece que tem uma folha presa nele.
+464|Tá escrito "Como abrir a porta da sala das cápsulas".
+465|Não dá... ^Não abre mesmo.
+466|Tem um painel no meio desta porta.
+467|É. ^Pelo visto, é isto que destranca a porta.
+468|Não entendi muito bem, mas, enfim, vou mexer nele pra ver.
+469|Conseguiu, Sigma! ^Parece que tava certo!
+470|Ufa... ^Consegui dar um jeito.
+471|Enfim, agora a porta deve ter destrancado...
+472|Hum... ^Que difícil...
+473|Força, Sigma!
+474|Hum, que problema... ^E não parece ser um quebra-cabeça que precise de pistas...
+475|Este eu tenho que dar um jeito de resolver sozinho...
+476|Sigma, que tal dividir os números que o código pode ter, de 1 a 9, em três grupos?
+477|Um grupo é 1234, outro é 5678, e o outro é só o 9.
+478|Aí você vê, em cada grupo, qual é o número de HB.
+479|Ah... "número de HB" é o número de HITs mais o de BLOWs, tá?
+480|Vamos, tenta.
+481|Hum, continuando o que eu tava falando...
+482|Vamos supor que o grupo 1234 tenha dado HB 1.
+483|Aí, entre o 1, o 2, o 3 e o 4, com certeza tem um número do código, né?
+484|E se depois o grupo 5678 der HB 3?
+485|Entre o 5, o 6, o 7 e o 8, com certeza tem três números do código.
+486|Aí a gente já tem, nesses dois grupos, os quatro números do código.
+487|Então dá pra saber que o 9 com certeza não é usado, né?
+488|E, ao contrário, se o grupo 5678 der HB 2, o 9 com certeza é usado, é...?
+489|Isso, isso.
+490|É só ir assim, eliminando as possibilidades, uma depois da outra.
+491|Vamos, tenta mais uma vez.
+492|Hum, mais uma vez, continuando o que eu tava falando...
+493|É no caso de o grupo 1234 dar HB 1 e o 5678 dar HB 3.
+494|Quando for assim, aproveita o 9!
+495|É que já dá pra saber que o 9 com certeza não é usado.
+496|Aí você joga ele no meio do grupo 1234.
+497|Por exemplo, monta 9234 e confere uma vez.
+498|Se der HB 1, dá pra saber que o 1 com certeza não é usado, né?
+499|E, ao contrário, se der HB 0, o 1 com certeza é usado, né?
+500|E, nesse caso, também dá pra saber que o 2, o 3 e o 4 com certeza não são usados.
+501|Depois é só misturar com o grupo 5678, do jeito que quiser, e ir conferindo...
+502|...que já, já você descobre os outros três números que com certeza são usados.
+503|Vamos, tenta mais uma vez!
+504|Com as explicações da Clover, eu entendi como descobrir os quatro números que com certeza são usados.
+505|Depois é só mudar a ordem deles, usando os HITs e os BLOWs como pista.
+506|Beleza, mais uma vez...!
+507|Droga...! ^Não sei!
+508|Eu repassei na cabeça o que a Clover me falou.
+509|No monitor aparecem o que devem ser os sinais vitais do Quark.
+510|Temperatura, pulso, pressão, respiração... ^Não vejo nada de anormal em nenhum dos números.
+511|No monitor aparecem o que devem ser os sinais vitais do Quark. ^Parece que não tem nada de anormal.
+512|Tem uma mensagem no monitor.
+513|"É necessário fazer testes antes da ativação. ^Realize os dois testes a seguir."
+514|"1: teste de tratamento em planta.¶2: ^teste de congelamento em planta."
+515|"Não é possível colocar um ser humano na cápsula até que os testes sejam concluídos."
+516|Ei, o que é isto...?!
+517|Tá escrito que não dá pra pôr uma pessoa aí dentro até os testes acabarem.
+518|E como é que fica o Quark?!
+519|Calma. ^É só fazer os testes, do jeito que tá escrito aí.
+520|Um teste de tratamento numa planta e um teste de congelamento, também numa planta, é...?
+521|Isso.
+522|O primeiro até dá pra entender, já que esta é uma cápsula de tratamento...
+523|Mas e o segundo? Congelamento...?
+524|Hum, não sei, mas... ^a gente não tem que seguir as instruções, de qualquer jeito?
+526|Vamos, não dá pra perder tempo! ^Pelo Quark, a gente tem que acabar logo com esses testes!
+527|A-Ah, é mesmo... ^Tá bom.
+532|"Manutenção concluída. ^Insira o chip de ativação."
+533|O que é "chip de ativação"...?
+534|Não sei, mas acho que é só enfiar ele que dá pra ativar esta cápsula.
+535|Ei, ei, isso é óbvio...
+536|Mas é importante, não é?!
+537|Porque, se a gente conseguir ativar esta cápsula...!
+538|É, eu sei.
+539|Você quer dizer que dá pra... tratar o Quark, né?
+540|Isso!
+541|Então, primeiro, esse tal chip de ativação...
+542|E-Ei, espera aí!
+544|Isso que você tá segurando, Sigma... O que é?
+545|Ah, isto...?
+546|Isto é... hum...
+550|Ei, Sigma... será que o chip de ativação não é aquilo que a gente pegou agora há pouco?
+551|Aquilo que tava dentro do relógio...
+552|No monitor tem a mensagem "Insira o chip de ativação".
+553|Tenho a impressão de que já tenho esse tal CHIP DE ATIVAÇÃO.
+556|O chip de ativação tá enfiado.
+557|Ah, a cor do monitor...
+558|Mudou...
+559|Parece que apareceu alguma coisa escrita...
+560|É aqui que se enfia o tal chip de ativação, é...?
+561|Parece que sim.
+562|Parece ser a entrada do CHIP DE ATIVAÇÃO.
+564|"Em manutenção. ^Por favor, aguarde."
+565|Quer dizer que esta cápsula da esquerda não dá pra usar, é...?
+566|Parece que não...
+567|No monitor aparece "Em manutenção". ^Parece que esta cápsula da esquerda não dá pra usar.
+568|Tem uma entrada de alguma coisa. ^Tentei enfiar ali o chip que eu tô segurando, mas ele não encaixou direito.
+569|Parece que não é aqui que se usa este chip.
+570|Tem uma coisa que parece ser a entrada do CHIP DE ATIVAÇÃO. Tentei enfiar ali o chip que eu tô segurando, mas ele não encaixou direito.
+572|Tem uma entrada de alguma coisa.
+574|São três cápsulas de tratamento, uma do lado da outra.
+575|Vamos chamar, da esquerda pra direita, de cápsula 1, cápsula 2 e cápsula 3.
+576|Daqui não dá pra ver direito, mas tem uns números escritos na parte de trás...
+578|E tem também... hum... uma alça.
+579|Não deve ser pra abrir a tampa da cápsula?
+580|A tampa da cápsula 1. ^Não tem nada de diferente nela.
+581|A cápsula 1, com o Quark dentro. ^Acima da alça tem o desenho de um relógio.
+582|A cápsula 1. ^Acima da ALÇA tem o desenho de um RELÓGIO.
+583|A cápsula 1, com o Quark dentro. ^Acima da alça tem um símbolo esquisito.
+584|A cápsula 1. ^Tem uma ALÇA na tampa.
+585|Ei, Sigma, acima da alça tem um símbolo estranho desenhado.
+586|É, tem mesmo...
+587|A cápsula 1. Acima da ALÇA tem um símbolo esquisito.
+588|A tampa da cápsula 2. ^No lado de dentro do vidro tem o desenho de um RELÓGIO.
+589|A tampa da cápsula 2. ^Tem alguma coisa desenhada no lado de dentro do vidro.
+590|A cápsula 2. ^Tem uma ALÇA na tampa.
+591|A tampa da cápsula 3. ^O raio laser bate nela.
+592|A tampa da cápsula 3. ^Tem um HORÁRIO escrito em números digitais.
+593|A tampa da cápsula 3. ^Tem alguma coisa desenhada.
+594|A cápsula 3. ^Tem uma ALÇA na tampa.
+595|O Quark tá dentro da cápsula, em tratamento. Melhor não abrir.
+596|Isto é... ^o desenho de um relógio. ^Parece que os ponteiros marcam 7h15.
+597|Será que a posição certa é essa?
+598|É, sim. ^No lado da cabeça da cápsula tem um 12 gravado, bem pequenininho.
+599|O desenho de um relógio. ^Os ponteiros marcam 7h15.
+600|No lado de dentro do vidro tem o desenho de um relógio.
+601|O desenho de um relógio, é...?
+602|Por acaso você achou que era um mamilo com dois pelos?
+603|Não achei, não!
+604|Os ponteiros marcam 6h20.
+605|Hum... 6h20, é...?
+606|No lado de dentro do vidro tem o desenho de um relógio.^¶Os ponteiros marcam 6h20.
+607|Olha, Sigma!
+608|A luz do laser completou os números digitais que tavam escritos!
+609|É... ^Dá pra ler 0h15.
+610|Os números digitais que tavam atrás da tampa. Com o raio laser em cima, dá pra ler 0h15.
+611|Tem um horário escrito em números digitais.
+612|11 horas... ^e 1 minuto?
+613|Tem um horário escrito em números digitais. ^Será 11h01?
+614|Ei, Sigma, tinha alguma coisa aparecendo no monitor. ^Não vai olhar?
+615|Aquele monitor me deixou curioso demais. O monitor azul-claro do lado desta cápsula.
+616|A planta tá deitada dentro da cápsula, cheia de vida.
+617|A planta tá deitada dentro da cápsula, toda congelada.
+618|Por enquanto, eu pus a planta murcha aí... ^E agora, o que é que eu faço?
+619|Enfim, vamos fechar a tampa.
+620|Tá bom.
+621|Muito bem... ^Agora é a vez desta planta murcha.
+622|Será que vai dar certo...?
+623|Vá saber. ^Enfim, é só fazer igual à outra vez: a tampa...
+624|Modo de identificação automática... modo de diagnóstico... ^ativados.¶Iniciando... tratamento... da planta.
+625|Teste de tratamento... ^concluído. Abrindo... a cápsula.
+626|Por enquanto, eu pus a planta viçosa aí... ^E agora, o que é que eu faço?
+629|Muito bem... ^Agora é a vez desta planta viçosa.
+632|Modo de identificação automática... modo de diagnóstico... ^ativados.¶Iniciando... congelamento... da planta.
+633|Teste de congelamento... ^concluído. Abrindo... a cápsula.
+634|Com isso, o teste de tratamento acabou. Agora é o de congelamento.
+635|Mas que incrível foi aquele teste de tratamento.
+636|Será que, entrando aí, dá até pra rejuvenescer?
+637|Você já é uma pirralha. Pra que é que quer rejuvenescer mais?
+638|Não é pra mim. É pra você, Sigma.
+639|Não fala como se eu fosse um tiozão!
+640|O teste de tratamento acabou. ^Agora é o de congelamento.
+641|Com isso, o teste de congelamento acabou. Agora é o de tratamento, né?
+642|Mas a planta virou farelo... ^O teste não foi um fracasso?
+643|Acho que não tem problema. ^Pelo menos deu pra ver que o congelamento funciona direito...
+644|O teste de congelamento acabou. ^Agora é o de tratamento.
+645|Ei, o que é que você tá fazendo?
+646|...Hã?
+647|Você já sabe o que tem que fazer, né?
+648|Ah, hum... No monitor tava escrito pra fazer o teste de tratamento e o de congelamento numa planta...
+649|Então é só pôr aqui a planta que a gente pegou, né?
+650|A cápsula de tratamento. ^É só pôr a planta aqui...
+651|No monitor tava escrito pra fazer o teste de tratamento e o de congelamento numa planta, né?
+652|Quer dizer que é só pôr a planta aqui?
+653|Acho que deve ser isso...
+655|Não tem mais nada...
+656|A cápsula de tratamento. ^Não tem nada nela.
+657|Sigma, aqui também tem uma planta!
+658|Esta aqui tá murcha...
+659|Mas o caco de plástico espetado é igual.
+660|Hum, não sai mesmo.
+661|O jeito é levar esta também com vaso e tudo, é...?
+662|Uma planta, é...?
+663|Ela tá murcha. ^Coitadinha...
+664|Com certeza não regaram...
+665|Hum...
+666|Aliás, tem alguma coisa espetada no caule dela.
+667|É uma espécie de caco... de plástico vermelho...
+668|Deixa eu ver. ^Vou tentar arrancar.
+669|Ué? ^Isto não sai...
+670|Parece que tá preso em alguma coisa lá no fundo.
+671|Então o jeito é levar com vaso e tudo.
+672|...Hã?
+673|É que esse negócio vermelho pode ser alguma coisa importante, ora.
+674|De fato... ^pode ser, mas...
+675|Uma planta murcha... Talvez dê pra usar naquele tal teste.
+676|Aliás, tem alguma coisa espetada nela, né?
+677|Uma espécie de caco... de plástico vermelho...
+679|Esta aqui tá bem viçosa.
+680|Mas o caco de plástico espetado é igual.
+681|Hum, não sai mesmo.
+682|O jeito é levar esta também com vaso e tudo, é...?
+684|Que folhas verdinhas, e quantas! ^Ela tá cheia de energia, de vigor e de potência sexual!
+685|Não entendi direito essa última parte...
+687|É uma espécie de caco de plástico verde...
+688|Deixa eu ver. Vou tentar arrancar.
+689|Ué? ^Isto não sai...
+691|Então o jeito é levar com vaso e tudo.
+692|...Hã?
+693|É que esse caco verde pode ser alguma coisa importante, ora.
+694|De fato... pode ser, mas...
+695|Sigma! ^Será que não dá pra usar esta planta naquele tal teste?!
+696|A-Ah, é mesmo.
+697|Fora isso, tem uma espécie de caco verde espetado no caule...
+698|Bom, deixa pra lá. ^Enfim, vou levar.
+699|E-Ei, o que é isso?!
+700|Não dá pra acreditar... Ela tava toda murcha e agora tá cheia de vida, nem parece a mesma.
+701|Mentira... ^Isso é impossível...
+702|Parece até mágica.
+704|Aliás, a gente não precisa mais desta planta, né?
+705|Então, agora que ele melhorou, vamos pedir pro nosso amigo se retirar, e...
+706|Upa...
+707|Ué? ^Parece que caiu alguma coisa.
+708|Aquele caco que tava espetado no caule, é...?
+709|Vai ver, na hora do tratamento, ele foi expulso, como um corpo estranho.
+710|Ih! ^Ela tá dura de tão congelada!
+711|Com certeza a culpa é das suas piadas sem graça, Sigma.
+712|Eu falei alguma coisa...?
+713|Olha, as folhas também tão estalando de tão duras...
+714|Creck, creck... ^Creck, creck...
+715|Ai!
+716|Ei, ei, o que é que você tá fazendo, Clover...? ^Ela virou farelo...
+717|É-É que...
+628|Tá bom.
+630|Será que vai dar certo...?
+683|Uma planta, é...?

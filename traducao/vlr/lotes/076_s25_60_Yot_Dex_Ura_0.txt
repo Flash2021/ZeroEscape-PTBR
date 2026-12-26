@@ -1,0 +1,101 @@
+5|Sig|What you want to do after that is up to you.|そのあとどうするかについては、おまえに任せる。
+6|Sig|You can come with me if you want, or you can stay here.|俺と一緒に来るか、それともここにとどまるか……。
+7|Sig|Your choice.|どちらにするかは、おまえしだいだ。
+8|Clo|That's as good as saying you chose "betray"...|それってもう【裏切り】を選んだって言ってるようなもんじゃん……。
+9|Sig|Heh...|ふっ……。
+10|nov|I grinned, and headed toward the display.|俺はニヤリとくちもとをゆるめて、ディスプレイの前へと向かった。
+15|Ali|What did you do, Clover?|四葉、これは一体どういうこと……？
+16|Clo|S-Sorry...|ご、ごめん……。
+17|Clo|It wasn't me...|でも、投票したの、私じゃないんだ……。
+18|Ali|Sigma, huh?|シグマなのね？
+19|Clo|Y-Yeah...|う、うん……。
+20|Ali|Care to explain this, then?|シグマ、どういうことなのか、説明してくれる？
+21|Sig|What's there to explain?|どういうこともなにもない。
+22|Sig|It's exactly what it looks like.|見てのとおりだ。
+23|Sig|I'm getting out of here.|俺はひと足先に――脱出させてもらうことにする。
+24|Dio|What...?|なんだと……？
+25|Lun|Are you going with him, Clover?|四葉さんも……一緒に？
+26|Clo|I...|私は……。
+28|nov|When they all turned to look at Clover, I made my move.|みんなの視線がいっせいに四葉に集まる。
+30|nov|My feet pounded across the metal floor of the warehouse as I ran for the number nine door.|目指すは【９】の扉ただひとつ――。
+32|Dio|Hey! Wait!|おい、待て――！
+33|nov|He'd have to do better than shout if he wanted to stop me.|背中にディオの声が届いたが、気にしている場合ではなかった。
+34|nov|It was closer, I was almost there...|俺は足を止めずに走り続けた。
+35|nov|I took one last running leap—|わきめも振らず、がむしゃらに地を蹴り、ただひたすらに【９】の扉を目指して……。
+36|nov|And slammed into the wall, the unlocking device right in front of me.|すると、ほどなく――
+38|nov|With a yell of triumph, I threw the lever down.|俺はそこに向かって勢いよく飛びかかっていくと、殴りつけるようにレバーをたたき込んだ。
+39|nov|The door began to open.|【９】の扉が開いていく……。
+40|nov|A heavy metallic grinding noise filled the room.|ゴリゴリと重々しい金属音を奏でながら……。
+41|Dio|Shit!|くそっ……！
+42|Dio|That son of a bitch actually did it?|あの野郎、マジで開きやがった……。
+43|nov|His voice sounded almost surprised.|ディオの愕然とした声が後ろから聞こえてくる。
+44|nov|I turned to face him.|その声に誘われるように、俺はゆっくりとつま先をそちらへ向けた。
+46|Sig|But it looks like this is goodbye.|これでもうお別れだ。
+48|Sig|Don't worry.|だが、安心してくれ。
+49|Sig|I'll go to the police as soon as I get out, and come back with help.|外に出たら真っ先に警察に通報し、助けを呼んで戻って来る。
+50|Sig|I'm not going to just leave you all here to die.|おまえらを見殺しになんて絶対にしない。
+51|Dio|Don't give me that shit!|嘘をつくな！
+52|Dio|I know a liar when I see one!|くちもとがゆるんでるじゃねえか！
+53|Sig|Really?|そうか……？
+54|Sig|Maybe you should get your eyes checked.|気のせいだろう。
+55|Dio|Guh...|くっ……。
+56|Dio|Are you guys just going to let him run off like this?!|おいみんな、奴をこのまま行かせちまっていいのか！？
+57|Ali|No way.|ダメよ。
+58|Ali|I can't allow that.|許せないわ。
+59|Ali|He took advantage of a sick kid.|病人であるクォークが投票できないのをいいことに【裏切り】を選ぶなんて……。
+60|Ali|He's just a coward!|そんなの――あまりにも卑怯よ！
+61|Phi|Agreed.|同感だな。
+62|K|I also agree.|私もそう思います。
+63|Dio|That's it, then.|よし、それじゃあ決まりだ。
+64|Dio|Let's get him.|奴をとっ捕まえるぞ。
+65|Dio|Ready?|いいな？
+66|Ali|Yeah.|わかったわ。
+67|Phi|He's toast.|了解だ。
+68|K|Just leave it to us.|任せてください。
+69|Sig|H-Hey now, don't do anything you'll regret...|お、おい、バカな真似はやめろ……。
+70|Sig|This door only opens once, you know.|【９】の扉は１度しか開かないんだぞ……？
+71|Sig|If you stop me, then—|今さら俺を捕まえたって、もう――。
+72|Dio|Give it up!|観念しろ、シグマ。
+73|Dio|Charge!|行けぇぇぇ――――っ！
+74|Sig|Shit!|くそっ――！
+75|nov|I spun back around to face the door.|俺は短く言葉を吐いて振り向いた。
+76|nov|There it was, right in front of me. _Freedom_.|目の前には開いてゆく【９】の扉――。
+77|nov|I leapt for it—|その先に向かって、素早く飛び込んでいく。
+78|nov|Or at least I tried.|いや、飛び込んでいこうとした……。
+82|nov|It happened in the blink of an eye.|あっという間の出来事だった。
+83|nov|Suddenly my cheek was being pressed against the cold, steel floor of the warehouse.|気がつくと俺の頬は冷たい床の上に押しつけられていた。
+86|Sig|Shit!|くそっ！
+87|Sig|Let me go!|放せ！
+88|Sig|Let go of me, goddamnit!|放してくれ！
+89|nov|I could feel something huge, heavy, and metal pressed against my back.|俺の背中には金属の硬い感触があった。
+90|nov|K had to be holding me down.|どうやらＫが圧しかかっているらしい。
+91|nov|I flailed and kicked, but it didn't do any good.|懸命に手足をバタつかせてもがいたが、１ミリも前に進むことはできなかった。
+92|Sig|What're you doing?!|おい、どうするんだよ！
+93|Sig|You're just killing yourselves!|このままじゃ全滅だぞ！
+94|Sig|The door only opens once! If I don't—|さっきも言ったが【９】の扉は１度しか――！
+95|Ali|I know.|わかってるわ。
+96|Ali|Go, Clover.|四葉、行きなさい。
+98|Ali|You're the only one of us with 9 BP.|私たちの中で、ＢＰが目標値に達しているのはあなたしかいないの。
+99|Ali|Nobody else can get out.|つまりあなたしか、この先には進めないってこと。
+101|Ali|This is an order from your commanding officer.|これは上官の命令よ。
+102|Ali|You are to escape from this facility. Once you've accomplished that, call for help.|あなたが外に出て、助けを呼んで来るの。
+103|Clo|That's...|そんな……。
+104|Ali|Stop complaining and _go_!|いいから四の五の言わずに行きなさい！
+105|Ali|If that door closes it's all over!|扉が閉まったら、もう終わりなのよ！
+106|Ali|None of us will get out of here alive!|誰ひとりここを出ることはできなくなるわ！
+107|Ali|Leave!|だから――！
+108|nov|The door had already begun to close.|そんなやり取りを交わしているあいだに、すでに【９】の扉は閉まり始めていた。
+109|nov|The space was narrowing quickly, but was still wide enough for a single person to make it through...|その開口部分は徐々に狭まり、今や人ひとりがようやくくぐり抜けられる程度に……。
+110|Ali|Fine...|わかったわ……。
+111|Ali|You didn't leave me much choice.|それじゃあ仕方がないわね……。
+112|Clo|Aah!|きゃっ！
+113|nov|I couldn't see what had happened, but I heard enough to guess.|その声と音でわかった。
+114|nov|Alice had shoved Clover through the door.|どうやらアリスが、四葉の背中を突き飛ばすかなにかしたらしい。
+115|nov|Looking up, I could see Clover's feet just beyond the doorway.|視線を前方に向けると、閉まりゆく【９】の扉の先に、四葉の細い両足が見えた。
+116|Clo|Alice—!|アリス――！
+117|Ali|Go.|お願い。
+118|Ali|Call for help.|助けを呼んで来て。
+119|Ali|I'm counting on you.|頼んだわよ……！
+120|Clo|Alice!|アリス――！
+121|Clo|No!|アリス――！
+122|Clo|I can't—!|アリス――――――ッ！！

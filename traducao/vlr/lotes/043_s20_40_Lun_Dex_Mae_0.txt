@@ -1,0 +1,134 @@
+0|Dio|Hey, look, two of the AB Gates are closed already.|おい、奥のほうにある２つのＡＢルーム……扉が閉まってるぞ。
+1|Phi|Probably Tenmyouji and Clover.|おそらく天明寺と四葉が入ったんだろう。
+2|Dio|Wasn't he a pair?|天明寺は確かペアバンだったはずだ。
+3|Dio|Doesn't Quark need to go with him?|クォークがいなくても平気なのかよ。
+4|Phi|As long as one person in each pair is there, it should be okay.|ペアバンの２人のうちどちらかが投票すればいいはずだ。
+5|Dio|Sharing their destiny, huh?|一心同体ってやつか……。
+6|Phi|Pretty much.|たぶんな。
+7|K|That's good news for you, Sigma.|となると、シグマさんも１人でＡＢルームに入れることになりますね。
+8|K|After all, you're a pair, but your partner is...|シグマさんはペアバン。
+9|K|Well, I'd rather not _say_ it.|しかしそのパートナーはもう……。
+11|Sig|I know.|そうだな……。
+14|Dio|Good luck for you, huh Luna?|だけど、まあルナにとっちゃあ好都合だよな。
+15|Lun|What?|え……？
+16|Lun|I don't understand what you mean...|どうしてですか……？
+17|Dio|Well, if Alice was still alive, you'd have a hard time choosing "betray."|もしもアリスが生きてたら【裏切り】を出しにくいじゃねえか。
+18|Dio|She only had 1 BP left.|アリスの現在のＢＰは【１】――。
+19|Dio|If you'd picked "betray" you could have killed her.|おまえが【裏切り】を選んだら、アリスを殺しちまいかねない。
+20|Dio|Course, that's not really a problem now...|……だろ？
+21|Lun|Stop that, Dio.|やめてください、ディオさん……。
+22|Lun|I would have chosen "ally" regardless.|私はアリスさんがいようといまいと【協力】を出すつもりでしたよ。
+23|Lun|I mean...|だって……。
+24|Lun|Sigma's going to be my opponent.|だって対戦相手にはシグマさんもいるんですから……。
+25|Lun|And I...I trust him.|私はシグマさんを……信じてるんです。
+26|Sig|Really...?|ルナ……。
+29|Dio|Oh ho! This is interesting!|ほぅ～、こいつはおもしれぇ～。
+30|Dio|If one of you guys picks "betray," we are gonna get a _show_!|これでどっちかが【裏切り】を選んだら修羅場が見られそうだな。
+31|Lun|Dio!|ディオさん――！
+32|K|Ignore him. How do you and Phi plan to vote?|それよりも、ディオさん、ファイさん、あなたがたはどちらに投票するつもりなのですか？
+33|Dio|You even gotta ask?|んなもん、聞くまでもないだろうが。
+34|Dio|"Ally."|【協力】だよ。
+35|Dio|Of course.|俺たちは必ず【協力】を選ぶ。
+36|Dio|Right, Phi?|……なあファイ？
+37|Phi|I don't know about that.|そいつはどうかな。
+38|Phi|It's a difficult question.|難しい問題だ。
+40|Phi|Well, if we choose "ally" and K chooses the opposite, then he'll have 9 points. He can go through the number nine door whenever he wants.|我々が【協力】を選び、Ｋが【裏切り】を選べば、ＫのＢＰは【９点】になり【９】の扉から脱出できてしまう。
+41|Phi|But it's not as simple as just choosing "betray" either.|では【裏切り】のほうを選択すればいいのかというと、そんな単純な話でもない。
+42|Phi|If K decides to ally for some reason, then you'd end up with 9 points.|その場合、もしもＫが【協力】を選ぶと、今度は私のパートナーであるディオが【９点】になってしまうからだ。
+43|Dio|So we should both choose "ally"!|だからお互いに【協力】を選べばいいんだよ！
+44|Dio|Seems easy to me.|それで済むことじゃねえか！
+45|K|You're planning on betraying me, aren't you Dio?|ディオさん、そんなことを言ってあなたは【裏切り】を選ぶつもりですね？
+46|K|As soon as you go through that door, it will be only the two of you in that room.|部屋に入ってしまえばそこは密室――。
+47|K|I've no doubt you could overpower Phi, if you had the desire to.|ディオさんは男性ですから、ファイさんを力づくでねじ伏せることなどたやすいでしょう。
+48|Dio|Give me a _little_ credit!|バカなことを言うな！
+49|Dio|No one has more gentlepoints than me. You think someone of my stature would resort to _violence_?! The nerve!|ジェントル指数では右に出る者がいないと言われているこの俺様が、そんな野蛮な行為をするわけがないだろう！
+51|Phi|What...?|なんだ……？
+52|Lun|This is just a thought, but... Why don't all of you promise to choose "betray"?|私、思ったんですけど……お互いに【裏切り】を選ぶって、宣言しあったらどうですか？
+53|Lun|Then you wouldn't have to worry about anything.|そうしたら、悩む必要はないと思うんですよね。
+54|Lun|If you knew the other person was going to betray you, you'd have no choice but to do the same...|だって相手が【裏切り】を選ぶってわかってたら、当然自分のほうも【裏切り】を選ばざるをえないわけで……。
+55|Phi|That seems pretty...negative for you, Luna.|ルナ、おまえにしては珍しくネガティブな発言だな。
+56|Lun|I-I'm sorry...|す、すみません……。
+57|Phi|Nothing to apologize for.|別に謝ることじゃない。
+58|Phi|We appreciate your suggestion, and we'll take it into consideration.|提案は、ありがたく受け取っておこう。
+59|Phi|But unfortunately I don't think it's a very good idea.|だがな、それは得策とは言えないんだよ、ルナ。
+60|Phi|See, my goal is to beat this game.|なぜなら私の目的は――このゲームに勝つことだからだ。
+61|Lun|But...Phi...|ファイさん……。
+62|Phi|Maybe that wasn't the best way to put it.|いや、誤解するな。
+63|Phi|When I say I want to beat it, I mean defeat it, completely.|勝つと言っても『みんなで』だ。
+64|Phi|I want to get us all out of here.|私が目指しているのは、全員でいっせいに【９点以上】になること。
+65|Phi|We haven't beat the Nonary Game until we're all out of this place.|そしてそろってこの施設から脱出することだ。
+66|Phi|I guess we won't _all_ be getting out anymore, though...|しかし残念なことに『全員で』という夢は、もうかなわないことになってしまったが……。
+67|Lun|Oh... You mean Alice...|アリスさんの……ことですね……。
+68|Phi|Yeah...|ああ……。
+71|Phi|At any rate, all of us choosing "betray" every time is hardly ideal.|とにかく、互いに【裏切り】を選び続けるというのは、最も建設的ではない手段だ。
+72|Phi|We'd never escape.|それをすると、我々は永遠にこの施設から脱出できないことになる。
+73|Sig|Then what are you going to do?|じゃあ、どうするんだよ……？
+75|Phi|K needs to choose "ally."|Ｋに【協力】を出してもらう。
+76|Phi|It's the only way.|それしかないだろう。
+77|K|How will you make sure I do that?|いや、そんなことをおっしゃられても困りますよ、ファイさん……。
+78|K|I have no guarantee that you'll choose "ally" as well.|あなたがたが【協力】を選ぶという保証など、どこにもないのですからね。
+79|Phi|Would you do it if I could give you that guarantee?|その保証とやらがあれば【協力】を選んでくれるのか？
+80|K|Well...|ええ……。
+81|K|Yes, I suppose so.|まあ……。
+82|Phi|You promise?|約束だぞ？
+84|Phi|Good.|わかった。
+85|Phi|Let's do this.|それじゃあこうしよう。
+86|Phi|Dio.|ディオ。
+87|Dio|Huh?|ん？
+88|Phi|There's someone behind you.|おまえの後ろに……誰か立ってるぞ？
+89|Dio|What...?|……え？
+90|nov|The moment Dio turned his head, Phi was off.|ディオが振り向いた直後のことだった。
+91|nov|With seemingly superhuman strength, she leapt through the air, across the room, and through the AB Gate.|ファイはくるりときびすを返すと、そのまま宙を舞うようにＡＢルームの中へと飛び込んでいった。
+92|Dio|What the fuck!?|な――！
+93|Dio|You bitch!|テメエ！
+94|Dio|Goddamnit, Phi!|ファイ！
+95|Dio|Open this fucking door!|一体どういうつもりだ！
+96|nov|He pounded on the door, screaming, but it showed no signs of opening again.|ディオが扉に食らいついてそこをたたく。
+98|Dio|Fuck!|くっそ！
+99|nov|He gave the door one last slam for good measure, then ran to the next open one.|無駄だと気づいたのか、ディオはすぐにその場を離れ、隣のＡＢルームの中へと駆け込んでいった。
+101|Ann|Invalid pair detected.|不正ナ組ミ合ワセヲ…検出シマシタ。
+102|Ann|Please retry with valid partner.|ＡＢルーム…ヘハ…所定ノ…メンバーニテ…入室シテクダサイ。
+103|Ann|Members of a pair cannot vote in separate rooms.|ペアバングルノ…２名ガ…ソレゾレ…別々ノ…部屋デ…投票ヲ…行ナウコトハ…デキマセン。
+104|Dio|What?!|おい、なんでだよ！
+105|Dio|Why the fuck not!?|こんなのありか！？
+106|Dio|This is against the rules! How am I supposed to vote?!|ルール違反じゃねえのかよ！
+109|Dio|Guh...|チッ……。
+110|Dio|This is bullshit!|ふざけやがって……！
+111|Sig|I see...|なるほどな。
+112|Sig|This is how Phi can guarantee her choice...|これがファイの示した保証か……。
+113|Sig|Dio can't vote now, so the chance that Phi will choose "ally" just went way up.|ディオから選択権が奪われた今、ファイが【協力】を選ぶ可能性はかなり高くなったと言える。
+114|Sig|After all, if you pick "ally" and she betrays you, then...|なぜなら、Ｋが約束どおり【協力】を選び、ファイが文字通りそれを【裏切って】しまったら……。
+115|K|Dio will have 9 points.|ディオさんのＢＰは【９点】に達してしまいますからね。
+116|Sig|Exactly.|そういうことだ。
+117|Lun|But don't you think Phi might be worried that K will break his promise?|でも、ファイさんは『もしかしたらＫさんが約束を破るかも』って考えないでしょうか……？
+118|Lun|After all, if he can be pretty sure that Phi is going to choose "ally," then...|だって、ファイさんがほぼ確実に【協力】を選ぶってわかってるんだったら、Ｋさんは……。
+119|K|You needn't worry.|大丈夫ですよ。
+120|K|Her plan is very clever.|ご心配には及びません。
+121|K|I will definitely choose "ally."|私は必ず――【協力】を選びますから。
+124|Ann|Two minutes remain until polling closes.|投票ノ…締メ切リマデ…残リ…２分…デス。
+125|K|We don't have much time left.|さあ、時間がありません。
+126|K|Let's go.|行きましょう、シグマさん、ルナさん。
+127|Sig|Right.|ああ。
+129|Lun|Um, Sigma...|あの、シグマさん……。
+130|Sig|Hm?|ん？
+131|Lun|You...you _are_ going to choose "ally," right?|本当に……【協力】を選んでくれますよね？
+132|Sig|Of course.|もちろんだ。
+133|Sig|We both have 5 BP right now.|俺たちの今のＢＰは【５】――。
+134|Sig|Even if I did betray you, I'd only get 3 points. That's not enough to escape.|裏切って【３点】取っても、このラウンドで脱出できるわけじゃない。
+135|Sig|So I'd have to wait until the next round anyway.|どっちにしろ……外に出られるのは次回以降に持ち越しになる。
+136|Sig|Make sense?|だから―――
+137|Lun|Oh...I see...|そういう……理由なんですか……？
+140|Sig|Huh?|……え？
+141|Lun|Oh, nothing. Never mind.|いえ、なんでもありません。
+142|Lun|Anyway, you promised!|とにかく、約束ですからね！
+143|Lun|You have to choose "ally"!|必ず【協力】を……！
+144|Sig|Right. I will.|ああ、わかったよ。
+145|Ann|Thirty seconds remain until polling closes.|投票ノ…締メ切リマデ…残リ…30秒…デス。
+146|sem|Now...|さてと……。
+147|sem|What am I going to do?|どうするんだ、俺……。
+148|sem|Well, I guess there isn't really any question.|いや、どうするもこうするもないか……。
+149|sem|After all, I promised Luna that I'd pick "ally."|【協力】を出すって約束しちまったからな。
+150|sem|But...|だが……。
+151|sem|What if she was lying to me?|だがもしも仮に、あのルナの言葉が嘘だったとしたら、どうする？
+165|Ann|One...|――１――
+166|Ann|Round two of the Ambidex Game has been completed.|アンビデックスゲーム…第２ラウンド…終了。

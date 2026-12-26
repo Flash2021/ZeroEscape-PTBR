@@ -1,0 +1,320 @@
+0||The Ambidex Game will now begin.¶To enter your vote, please touch the "START" button on your screen.¶¶Once you have entered your vote, the door will lock automatically.¶It will not open again until the polling period has finished.| /アンビデックスゲームヲ開始シマス。/投票ヲ行ナウ場合ハ画面内ノ下ニアル/【START】ボタンニ触レテクダサイ。//コノトキ入口ノ扉ハ自動的ニ閉鎖サレマス。/閉ジタ扉ハコノラウンドガ終了スルマデ/開放サレナイノデ注意シテクダサイ。
+1||Vote has been recorded.¶¶Please wait.| ////投票ヲ受ケ付ケマシタ。//シバラクオ待チクダサイ。
+2||Triangular tip|三角ソケット
+3||Square tip|四角ソケット
+4||Pentagonal tip|五角ソケット
+5||Hexagonal tip|六角ソケット
+6||Key found in safe|金庫で見つけた鍵
+7||Fire extinguisher pin|消火器のピン
+8||Blue memory card|青のメモリーカード
+9||Green memory card|緑のメモリーカード
+10||Red memory card|赤のメモリーカード
+11||Square socket wrench|四角ソケットレンチ
+12||Pentagonal socket wrench|五角ソケットレンチ
+13||Hexagonal socket wrench|六角ソケットレンチ
+14||Triangular socket wrench|三角ソケットレンチ
+15||Handle (blue)|工具のハンドル（青）
+16||Handle (green)|工具のハンドル（緑）
+17||Handle (red)|工具のハンドル（赤）
+18||Handle (yellow)|工具のハンドル（黄）
+19||Box with bronze lid|銅色のふたの箱
+20||Box with gold lid|金色のふたの箱
+21||Box with silver lid|銀色のふたの箱
+22||Green coin|緑のコイン
+23||Red coin|赤のコイン
+24||White coin|白のコイン
+25||Yellow coin|黄のコイン
+26||Freshly-picked cucumber|もぎたてキュウリ
+27||Metal detector|金属探知機
+29||Lever handle|レバーハンドル
+30||Bronze key|銅色の鍵
+31||Gold key|金色の鍵
+32||Silver key|銀色の鍵
+33||Small knife|小さめの包丁
+34||Metal rod|金属製の棒
+35||Freshly-excavated onion|掘りたてタマネギ
+36||Torn scrap of paper|破れた紙の切れ端
+37||Doubly-torn scrap of paper|上下の破れた紙きれ
+39||Torn note|破れたなにかのメモ
+41||Paper with dots|点が描かれたメモ
+42||Large shovel|大きなシャベル
+43||Piece of metal|金属製の部品
+44||Freshly-picked tomato|とれたてトマト
+45||Aluminum foil (shapes)|アルミ箔：図形
+46||Aluminum foil (pattern 1)|アルミ箔：シマ模様１
+47||Aluminum foil (pattern 3)|アルミ箔：シマ模様と斜線
+48||Aluminum foil (pattern 2)|アルミ箔：シマ模様２
+49||Large roll of aluminum foil|大きなアルミ箔のロール
+50||Small cassette tape|小さなカセットテープ
+51||Coin|コイン
+52||Box cutter|カッターナイフ
+54||Small piece of metal|小さな金属部品
+55||Part of a key|鍵の一部
+56||Small key|小さな鍵
+57||Small metal pin|小さな金属製のピン
+58||Battery|バッテリー
+60||Historical adventure saga|歴史冒険小説
+62||Philosophy collection|哲学書
+63||Philosophy books|哲学書
+64||Collection of literary analyses|文学書
+65||Literary analyses|文学書
+66||High-quality brandy|高級なブランデー
+67||Expensive brandy|高級なブランデー
+68||Cheap brandy|安物のブランデー
+72||Globe|地球儀
+74||Helmet|兜
+78||Tablet|ハンディモニター
+82||Slingshot|スリングショット
+84||Mounted deer|鹿の剥製
+86||Short spear|短槍
+88||"Test" clipboard|クリップボード【TEST】
+89||"Numbers" clipboard|クリップボード【数字】
+90||Compass|コンパス
+91||Expanded compass|開いたコンパス
+93||Protractor|分度器
+94||USB scanner|USBスキャナ
+95||USB scanner: Green|緑に光るUSBスキャナ
+96||USB scanner: Yellow|黄に光るUSBスキャナ
+97||Lever handle|レバー
+98||(Not an item)|（アイテムじゃない）
+99||Rainbow tree root|虹色の木の根
+100||Disc-shaped part|リング状の機械部品
+101||Blue book|青い本
+103||Green book|緑の本
+105||Orange book|オレンジの本
+107||Red book|赤い本
+109||Book with bookmark inside|しおりの挟まった本
+110||Book with bookmark|しおりの挟まった本
+111||Cylinder|シリンダー
+112||Cylinder covered in ink|青インクつきのシリンダー
+115||Blue die|青のサイコロ
+117||Green die|緑のサイコロ
+119||Red die|赤のサイコロ
+121||Screwdriver|ドライバー
+125||Blue ink|青インク
+127||Lion doll|ライオンのぬいぐるみ
+128||Stuffed lion|ライオンのぬいぐるみ
+129||Memory card|メモリーカード
+131||Music box|オルゴール
+133||Report|レポート用紙
+134||Notebook paper|レポート用紙
+135||Weight|分銅
+137||Zero Jr. doll|ゼロ兎のヌイグルミ
+138||Zero Jr. with protective suit|防護服を着たゼロ兎
+139||Zero Jr. in suit|防護服を着たゼロ兎
+147||Laser emitter (yellow)|照射パーツ【黄色】
+153||Child-size protective suit|小さな防護服
+154||Small protective suit|小さな防護服
+155||Laser emitter (purple)|照射パーツ【紫色】
+159||Jar of white powder|白い粉の入った薬ビン
+160||Jar containing white powder|白い粉の入った薬ビン
+161||Empty jar|空の薬ビン
+163||Jar containing water|水の入った薬ビン
+167||Pretty key|きれいな鍵
+169||Metal stake|杭のような金属部品
+171||Metal coin-like thing|コインのような金属部品
+175||Scalpel|メス
+177||Plaid sheets|格子柄のシーツ
+178||Plaid fabric|格子柄のシーツ
+179||New plaid sheets|新しい格子柄のシーツ
+180||Clean plaid fabric|新しい格子柄のシーツ
+181||Dirty sheets|汚れたシーツ
+182||Dirty fabric|汚れたシーツ
+183||Worn-out key|古ぼけた鍵
+185||EMPTY|EMPTY
+186||Do you wish to change the difficulty to "Easy"?¶You will be unable to switch back to "Hard" if you do.|難易度を【EASY】に変更しますか？//このステージをプレイしているあいだは、/難易度をHARDに戻すことはできません。
+187||The difficulty has been changed to "Easy."¶¶To play this room on "Hard," you must re-start it.|難易度を【EASY】に変更しました。//再度このステージに入り直すことで、/難易度【HARD】へ挑戦できます。
+188||Darts|ダーツの矢
+190||Memory card (green)|メモリーカード：緑
+191||Memory card (red)|メモリーカード：赤
+192||Memory card (blue)|メモリーカード：青
+193||Elevator¶After escape|エレベータ/脱出後
+194||AB Room: Past¶After escape|ＡＢルーム：過去/脱出後
+195||AB Room: Past|ＡＢルーム：過去
+196||AB Game¶Round 3¶§Ally§|ＡＢゲーム/第３ラウンド/【協力】
+197||Headquarters¶April 13th, 2029|アジト/2029年４月13日
+199||Elevator|エレベータ
+200||AB Game¶Round 1|ＡＢゲーム/第１ラウンド
+201||AB Game¶Round 1¶§Betray§|ＡＢゲーム/第１ラウンド/【裏切り】
+202||AB Game¶Round 1¶§Ally§|ＡＢゲーム/第１ラウンド/【協力】
+209||AB Game¶Round 2|ＡＢゲーム/第２ラウンド
+210||AB Game¶Round 2¶§Betray§|ＡＢゲーム/第２ラウンド/【裏切り】
+211||AB Game¶Round 2¶§Ally§|ＡＢゲーム/第２ラウンド/【協力】
+236||AB Game¶Round 3|ＡＢゲーム/第３ラウンド
+237||AB Game¶Round 3¶§Betray§|ＡＢゲーム/第３ラウンド/【裏切り】
+242||Alice¶Game Over|ALICE；GAMEOVER
+243||Alice¶End|ALICE；END
+244||Archives|アーカイブ
+245||B. garden¶After escape|ビオトープ/脱出後
+246||B. garden|ビオトープ
+247||Into the CDs|ＣＤ前
+248||Blue door|青の扉
+251||Crew quarters¶After escape|キャビン/脱出後
+252||Crew quarters|キャビン
+253||Director's office¶After escape|所長室/脱出後
+254||Director's office|所長室
+255||Control room¶After escape|対消滅機関制御室/脱出後
+256||Control room|対消滅機関制御室
+257||Archives¶After escape|資料室/脱出後
+259||Pressure Exchange Chamber¶After escape|減圧室/脱出後
+260||Pressure Exchange Chamber|減圧室
+261||Dio¶Game Over|DIO；GAMEOVER
+262||Dio¶End|DIO；END
+263||Infirmary¶After escape|医務室/脱出後
+264||Infirmary|医務室
+265||Q¶After escape|Ｑの部屋/脱出後
+266||Q|Ｑの部屋
+267||GAULEM bay¶After escape|ゴーレムルーム/脱出後
+268||GAULEM bay|ゴーレムルーム
+270||Green door|緑の扉
+273||Wasteland¶Bomb number 0¶deactivation code|砂漠/爆弾【00】の解除パス
+274||Director's office¶Bomb number 1¶deactivation code|所長室/爆弾【01】の解除パス
+275||Infirmary¶Bomb number 2¶deactivation code|医務室/爆弾【02】の解除パス
+276||Warehouse B¶Bomb number 3¶deactivation code|Ｂ倉庫/爆弾【03】の解除パス
+277||Warehouse B¶If you find the two-headed¶lion¶(Key to Gate 2)|Ｂ倉庫/双頭の獅子を見かけたら/（第２の門の鍵）
+278||Infirmary¶If you find the two-headed¶lion¶(Key to Gate 1)|医務室/双頭の獅子を見かけたら/（第１の門の鍵）
+279||Infirmary¶Old woman's ID card|医務室/老婆のIDカード
+280||K¶Game Over|K；GAMEOVER
+281||K¶End|K；END
+282||Laboratory¶After escape|バイオラボ脱出後
+283||Laboratory|バイオラボ
+284||Infirmary¶There isn't enough anti-viral¶medication!¶§Lock No. 04§|医務室/抗ウイルス薬が足りない！？/【ロックNo.04】
+285||B. garden¶What is the long string¶of numbers?¶§Lock No. 05§|ビオトープ/長い桁数の数字とは！？/【ロックNo.05】
+286||Warehouse B¶How can Phi and K be saved?¶§Lock No. 01§|Ｂ倉庫/ファイとＫを救うには！？/【ロックNo.01】
+287||Warehouse A¶How do we stop Phi?¶§Lock No. 08§|Ａ倉庫/ファイを引き止めるには！？/【ロックNo.08】
+288||Infirmary¶Who planted the bomb?¶§Lock No. 09§|医務室/爆弾を仕掛けたのは誰だ！？/【ロックNo.09】
+289||B. garden¶Where is the number 0¶bomb?¶§Lock No. 10§|ビオトープ/爆弾【00】はどこに！？/【ロックNo.10】
+290||Warehouse A¶Five minutes of life!¶§Lock No. 03§|Ａ倉庫/死亡まであと５分！？/【ロックNo.03】
+291||Lounge¶Where did Alice go?¶§Lock No. 06§|ラウンジ/アリスはどこに！？/【ロックNo.06】
+292||Infirmary¶Who planted the bomb?¶§Lock No. 07§|医務室/爆弾を仕掛けたのは誰だ！？/【ロックNo.07】
+293||Crew quarters¶Is there proof it wasn't¶murder?¶§Lock No. 02§|キャビン/他殺ではない証拠とは！？/【ロックNo.02】
+294||Lounge¶After escape|ラウンジ/脱出後
+295||Lounge|ラウンジ
+296||Luna¶Game Over 1|LUNA；GAMEOVER1
+297||Luna¶Game Over 2|LUNA；GAMEOVER2
+298||Luna¶End|LUNA；END
+299||Warehouse A¶Deactivate bomb number 0!|Ａ倉庫/爆弾【00】を解除せよ！
+300||B. garden¶Deactivate bomb number 1!|ビオトープ/爆弾【01】を解除せよ！
+301||Control room¶Deactivate bomb number 2!|対消滅機関制御室/爆弾【02】を解除せよ！
+302||Crew quarters¶Deactivate bomb number 3!|キャビン/爆弾【03】を解除せよ！
+303||B. garden¶Decode the code!|ビオトープ/暗号を解読せよ！
+304||Director's office¶Solve the mystery of the¶two-headed lion!|所長室/双頭の獅子の謎を解け！
+305||Q¶Put in the ID and password!|Ｑの部屋/IDとPASSを入力せよ！
+306||Security¶After escape|モニタールーム/脱出後
+307||Security|モニタールーム
+308||Phi¶Game Over|PHI；GAMEOVER
+309||Phi¶End|PHI；END
+310||End or Beginning|END or BEGINNING
+311||Magenta door|紫の扉
+313||Quark¶Game Over|QUARK；GAMEOVER
+314||Quark¶End|QUARK；END
+315||Rec room¶After escape|娯楽室/脱出後
+316||Rec room|娯楽室
+318||Red door|赤の扉
+321||Do you wish to jump?|ジャンプしますか？
+325||Sigma¶Game Over|SIGMA；GAMEOVER
+326||Sigma¶End|SIGMA；END
+327||Cyan door|水色の扉
+328||Jumpstart|SWITCH
+329||Pantry¶After escape|食料庫/脱出後
+331||Tenmyouji¶Game Over 1|TENMYOUJI；/GAMEOVER1
+332||Tenmyouji¶Game Over 2|TENMYOUJI；/GAMEOVER2
+333||Tenmyouji¶End|TENMYOUJI；END
+334||Treatment center¶After escape|治療室/脱出後
+335||Treatment center|治療室
+336||Infirmary¶Another Time|医務室/ALTERNATIVE
+337||Another Time¶End|ALTERNATIVE；END
+338||Yellow door|黄の扉
+339||Clover¶Game Over|YOTSUBA；GAMEOVER
+340||Clover¶End|YOTSUBA；END
+341||Blue battery|青いバッテリー
+343||Red battery|赤いバッテリー
+345||Chevron block|くの字型のブロック
+351||Combined blocks|ブロックを合体させたもの
+353||Combined blocks (star)|星型のブロック
+355||Boxers soaked in detergent|洗剤の染みたトランクス
+357||Bottle of detergent|洗剤ボトル
+363||Handle|ハンドル
+375||Name tag|名札
+377||Oil-covered key|オイルに浸した鍵
+379||Radio|ラジオ
+381||Rusty key|錆びた鍵
+385||Boxers|トランクス
+387||You cannot combine these items.|組み合わせられない。
+388||Blue capsule|青のカプセル
+389||Green capsule|緑のカプセル
+390||Red capsule|赤のカプセル
+391||Yellow capsule|黄色のカプセル
+392||Empty capsule|空のカプセル
+395||Saline solution|食塩水
+396||Frog|カエルの標本
+397||Roots|植物の根
+398||Seed|植物の種子
+404||Liquid waste tank|廃液タンク
+405||Bottle of alcohol (sun)|酒のボトル【SUN】
+406||Bottle of alcohol (moon)|酒のボトル【MOON】
+407||Bottle of alcohol (island)|酒のボトル【ISLAND】
+408||Bottle of alcohol (ocean)|酒のボトル【OCEAN】
+409||Bottle of alcohol (planet)|酒のボトル【PLANET】
+410||Liqueur (red)|リキュール【RED】
+411||Liqueur (yellow)|リキュール【YELLOW】
+412||Liqueur (white)|リキュール【WHITE】
+413||Liqueur (green)|リキュール【GREEN】
+414||Liqueur (blue)|リキュール【BLUE】
+415||Empty glass|空のグラス
+418||Two needles|２本の針
+419||Blue ocean|[デ]偽BLUE OCEAN
+420||Blue planet|[デ]偽BLUE PLANET
+421||Green sun|[デ]偽GREEN SUN
+422||Red moon|[デ]偽RED MOON
+423||Red planet|[デ]偽RED PLANET
+424||White island|[デ]偽WHITE ISLAND
+426||Globe|地球の模型
+427||Northern hemi-hemisphere|北半々球
+429||Southern hemi-hemisphere|南半々球
+431||Mysterious disc|謎の円盤
+432||Most of the n. hemisphere|ほぼ北半球
+433||N. hemisphere with disc|円盤のついた北半球
+434||Most of the s. hemisphere|ほぼ南半球
+435||S. hemisphere with disc|円盤のついた南半球
+436||This will clear any notes from this page.¶Are you sure you want to do this?|このページのメモをクリアします。/よろしいですか？
+439||Hourglass with red sand|赤い砂の砂時計
+441||Hourglass with yellow sand|黄色い砂の砂時計
+443||Girl|少女
+444||Young Boy|少年
+445||Newscaster|女性アナ
+446||Old Woman|老婆
+447||Dio|ディオ
+448||G-OLM|５０６
+449||Clover|四葉
+451||Alice|アリス
+452||Euler|火田さん
+453||Zero|ゼロ
+454||Tenmyouji|天明寺
+455||K|Ｋ
+456||Kyle|カイル
+457||Akane|茜
+458||46137.0|紳士
+459||Jenny|夜露死苦さん
+460||Woman's Voice|美女
+462||Rabbit|ウサギ
+463||Woman B|女Ｂ
+464||Woman A|女Ａ
+465||Announcer|アナウンス
+466||Luna|ルナ
+468||Quark|クォーク
+469||Sigma|シグマ
+470||Operator|管制官
+471||Doctor|博士
+472||Automated Message|党員
+473||Masked Man|仮面の男
+474||Woman|女
+475||Detective|刑事
+476||Old Man|老人
+477||Phi|ファイ
+478||System|システム
+479||OPTIONS|オプション
+480||Spoken Language|音声
+481||Skip Text|未読スキップ
+482||Cursor Speed|カーソル速度
+483||BGM|ＢＧＭ音量

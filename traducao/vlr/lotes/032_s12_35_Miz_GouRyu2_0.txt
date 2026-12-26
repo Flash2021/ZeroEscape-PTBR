@@ -1,0 +1,217 @@
+2|Zero|Weeell, actually there's a little bit more, but...|本当はもうちょっとだけ言わなきゃいけないことがあるんだけど……。
+3|Zero|That'll just have to wait, I guess.|まあ、あんまり長々と説明しても退屈だろうし……。
+4|Sig|What?|おい！
+5|Sig|Why does it have to wait?!|なんだよ、それは！
+6|Zero|Hush now, it'll be okay.|いいからいいから。
+7|Sig|No it won't!|よくないだろうが！
+8|Ann|Thirty minutes remain until Ambidex Game polling closes.|投票ノ…締メ切リマデ…残リ…30分…デス。
+9|Zero|Anyway, I've gotta hop along now.|というわけだから、そろそろぼくは失礼するよ。
+10|Zero|Don't do something harebrained and wait till the last minute! You've got plenty of time so think it out!|時間はまだたっぷりとあるんだから、最後までじっくりと悩んで結論を出すといいんじゃないかな。
+11|Zero|Buh-bye now!|ほいじゃあまた後で。
+12|Zero|Have a nice trust!|Have a nice trust～！
+15|Sig|Man...|まいったな……。
+16|Sig|What are we going to do?|一体どうすりゃいいんだ……。
+17|Phi|About the AB Game?|ＡＢゲームのことか？
+19|Sig|Should we choose "ally"? Or "betray"?|【協力】を選ぶべきか……【裏切り】を選ぶべきか……。
+20|Phi|Yeah, it's a tough call.|確かに……難しい問題だな。
+23|Phi|This is really kind of an interesting game.|このゲームは実に興味深い。
+24|Phi|It seems like it's based on the prisoner's dilemma.|おそらく【囚人のジレンマ】を下敷きにしているのだろうが……。
+25|Sig|What's that?|なんだよ、それ……。
+26|Phi|You've never heard of it?|知らないのか？
+27|Phi|It's a thought experiment that uses game theory to examine why people do or don't cooperate.|【囚人のジレンマ】とは、ゲーム理論等でしばしば引き合いに出される有名な問題のことだ。
+28|Phi|Let's say Apple and Banana have committed a serious crime.|今ここに、重大な罪を犯して逮捕された【リンゴちゃん】と【バナナくん】がいるとする。
+29|Sig|Apple and...Banana?|リンゴちゃんと……バナナくん？
+30|Phi|I just gave them the first names I thought of.|名前は適当に付けたものだ。
+31|Phi|They don't mean anything.|気にするな。
+33|Phi|Anyway. Apple and Banana are caught by the police, and sent off to separate cells far away from one another.|とにかくリンゴちゃんとバナナくんは共犯の関係にあり、遠く離れた別々の独房に閉じ込められているんだ。
+34|Phi|In other words, there's no way for them to contact each other.|だから、ふたりは互いに連絡を取り合うことはできない。
+35|Phi|And they're not, like, telepaths or something.|テレパシーも使えない。
+36|Phi|So that's the setup.|そういう設定だ。
+37|Phi|You following me?|ここまでは……いいな？
+38|Sig|Yeah, keep going.|ああ、続けてくれ。
+39|Phi|So a detective shows up.|そこにひとりの刑事がやって来る。
+40|Phi|He visits each cell, and tells them both exactly the same thing.|刑事はそれぞれの独房へとおもむき、ふたりに対してまったく同じ話をするんだ。
+41|Phi|It goes something like this...|それはこんな話……。
+42|Detective|You can both clam up, if that's what you want.|もしおまえらふたりが、自分たちの犯した罪を認めず、このまま黙秘を続けるのなら、
+43|Detective|We've got enough to put you both in the slammer for two years if you do.|おまえらはふたりとも懲役【２年】だ。
+44|Detective|Now, if you flip on your pal over there and tell me everything...|だが、おまえの相方が口を割らなかったとしても、おまえさえすべてを白状してくれると言うなら、
+45|Detective|I can get your sentence reduced to one year.|おまえの刑は【１年】に減らしてやろう。
+46|Detective|That means your buddy'll serve fifteen, but that ain't your problem, right?|ただしこのとき、おまえの相方は懲役【15年】の刑に処されることになる。
+47|Detective|Course, if _he_ decides to spill the beans, it goes the other way.|逆に、おまえのほうが黙秘を続けて、相方のほうが白状したら、
+48|Detective|He gets one year...|相方は【１年】でシャバに復帰し、
+49|Detective|And you get to spend fifteen years eating government cheese.|おまえは【15年】もの長きに渡って、刑務所の臭い飯を食い続けることになるだろう。
+50|Detective|You're probably wondering if both of you confess.|では、ふたりがそろって自白をした場合はどうなるか？
+51|Detective|Well, I can shave off a little time for saving me trouble, but you'll still both do ten years.|その場合、ふたりの刑期は等しく【10年】になる。
+52|Detective|So, punk, what's it gonna be?|さあ、どうする？
+53|Detective|You gonna give me what I want? Or you gonna keep that trap shut?|素直にすべてを打ち明けるか、それともこのまま黙秘を続けるか……。
+54|Detective|Course, I told your partner the same thing I just told you.|むろん、おまえの相方もこの話を知っている。
+55|Detective|I wonder if you can trust him to keep the cat in the bag...?|奴はどうするだろうな。
+56|Detective|No rush. I'll give you plenty of time to think about it.|よく考えて結論を出してくれ。
+57|Sig|So...that's the prisoner's dilemma?|それが……【囚人のジレンマ】？
+59|Phi|What would you do?|シグマ、おまえならどうする？
+60|Phi|Say you were in Apple or Banana's shoes?|もしもおまえがリンゴちゃんだったとしたら……。
+61|Sig|Well... Hmm...|えーと……そうだな……。
+62|Sig|If my erstwhile criminal associate Banana is going to keep his mouth shut...|まずは、相方であるバナナくんが黙秘を続けると仮定してみよう。
+63|Sig|Then the best choice for me is to spill the beans.|その場合、リンゴちゃんであるところの俺は、黙秘を続けるよりも、自白したほうが得ってことになる。
+64|Sig|That way I only serve one year.|なぜならそのほうが、ムショにぶち込まれている期間を１年も短くできるからだ。
+65|Sig|But...what if he confesses too?|ではバナナくんが自白をすると想定した場合はどうか？
+66|Sig|Then the smart thing would be for me to do the same.|この場合もやっぱり、罪を認めたほうがリンゴちゃんにとっては有利になる。
+67|Sig|After all, if he cuts a deal and I don't then I'll spend fifteen years in prison.|黙秘すれば、15年もブタ箱の中で暮らさなければならないが、
+68|Sig|If I confess, I can shave five years off of that.|洗いざらいすべてをぶちまければ、その期間を５年も短縮することができるからだ。
+69|Sig|Then it seems like the best choice is always going to be to confess...|つまりいずれにせよ『自白したほうがリンゴちゃんにとっては得』ってことに……。
+70|Phi|Interesting.|なるほどな。
+71|Phi|But you're forgetting something important.|だが、おまえは大事なことを忘れている。
+72|Sig|Which is?|大事なこと……？
+73|Phi|That Banana will be thinking the same thing.|相方のバナナくんも、間違いなく同じように考えるだろうってことだよ。
+74|Phi|So you'll both confess, and you'll both end up serving ten years.|その結果、ふたりはともに罪を打ち明け、懲役10年の刑に処されることになるんだ。
+75|Phi|Do you get it?|これがどういうことか、わかるか？
+78|Phi|If you'd both trusted each other, then neither of you would have served more than two years.|ふたりが互いにそれぞれの幸せを願っていたら、ふたりの刑期は２年で済んだはず……。
+79|Phi|But because you both made the decision based on your own self-interest...|ところが、ふたりが自分の利益を追求したがために、
+80|Phi|You're going to spend eight more years in prison.|それよりも８年も長く服役しなければならないことになってしまった。
+81|Phi|In other words, the logical decision leads not only to a less desirable outcome on the group level...|つまり個人の合理的な判断は、集団に対して不利益をもたらすばかりでなく、
+82|Phi|...But also a pretty shitty situation on the personal level too.|その判断を行なった個人にとっても、不幸な結果を招くということだ。
+83|Phi|You see now?|な？
+84|Phi|The AB Game...|似てるだろう？
+85|Phi|_is_ the prisoner's dilemma.|ＡＢゲームと……。
+87|Sig|They are pretty much the same thing.|ほとんどそのまんまじゃないか……。
+88|Sig|If we trust Alice, we can both increase our BP by 2.|俺たちとアリス……双方が互いにそれぞれの幸せを願えば、ＢＰをともに等しく【２点】ずつ増やすことができる。
+89|Sig|But if we don't trust each other...|だが、双方が互いに利己的な判断を行なってしまうと、
+90|Sig|In the long run it won't benefit either of us.|それはアリスだけではなく、結果的には俺たちにとっても得にならないことに……。
+91|Phi|Hmm...|ふむ……。
+92|Phi|Yeah, but this is where it gets interesting...|さらに興味深いのは、次の点にある。
+93|Phi|Let's say for a moment all nine of us are on one team.|今、仮に閉じ込められた９人全員を、ひとつの仲間、ひとつのチームと考えてみることにしよう。
+94|Phi|Who would we be playing against?|すると９人にとっての敵は誰になる？
+95|Sig|Zero, of course.|もちろんゼロだ。
+96|Phi|Right.|そうだな。
+97|Phi|So we can assume the nine of us are fighting Zero in the AB Game.|要するに我々９人は、このＡＢゲームでゼロと戦っている、とも言えるわけだ。
+98|Phi|If you look at it that way...|では、もしもそう考えた場合、
+99|Phi|What would we want to do to beat him?|この９人によって構成されたチームが、ゼロに勝利するためにはどうすればいいと思う？
+101|Phi|Just look at the point totals.|総得点で考えると、わかりやすいだろう。
+102|Phi|Say we all picked "ally." What would our total points be?|たとえば９人全員が【協力】を選んだ場合、チーム全体の総得点はいくつになる？
+103|Sig|Uh, well, 2 times 9 is 18, so...|（２×９＝18）――。
+104|Sig|18 points.|【18点】だ。
+105|Phi|Okay, now let's say one of the pairs chooses "betray."|じゃあ、ペアバンのうちのひと組だけが【裏切り】を選んだとしたら？
+106|Sig|The pair who picked "betray" will get 3 points each, so in total they'll have 6 points.|裏切ったペアバンの２名には【３点】ずつ加算されて、合計で【６点】――。
+107|Sig|But the solo they betrayed will have 2 points subtracted, so...|だが、裏切られたソロバンのほうからは【２点】が引かれることになるから、
+108|Sig|The total gain for that game would only be 4 points.|その対戦で得られる点数は【４点】になるな。
+109|Sig|The other two groups would choose "ally" for that round, right?|残る２つの対戦は【協力】で統一されてるんだよな？
+111|Sig|So for the other teams you'll get 6 each, which will give you...2 times 6 is 12...|だとすると、さっきの【４点】に（２×６）＝【12点】を加えて、
+112|Sig|...Plus 4... ^16 points total.|合計で【16点】が、チーム全体の総得点ってことになるだろう。
+113|Phi|So what does that tell you?|さて、この結果からわかることはなんだ？
+114|Sig|If we consider all nine of us to be on the same team...|俺たち９人をひとつのチームとして考えるなら、
+115|Sig|We need to all always choose "ally" to get the most points.|その利益を最大にするには『全員一丸となって【協力】を選ばなければならない』ってことか。
+116|Sig|If even one person chooses "betray," the total points we get goes down.|そこにひとつでも【裏切り】が混ざれば、総得点は減ってしまう、と……。
+117|Phi|Exactly.|そういうことだ。
+118|Phi|In this game, if each individual acts for the benefit of the whole group, everyone benefits.|このゲームにおいては、各自が集団の利益を考えて行動するのが、最も有効な策となる。
+119|Phi|But if everyone starts looking out for themselves, it'll impact the group negatively...|それがおのおの個人の利益を追求し出すと、集団にとってマイナスになるばかりか、
+120|Phi|And eventually it'll impact _them_ negatively too.|むしろめぐりめぐって自分の首を絞めることにもなりかねない。
+121|Phi|If all of us choose "betray," then the group gets 0 points.|９人全員が【裏切り】を選べば、チーム全体の総得点は、言うまでもなく【０点】だ。
+122|Phi|Ultimately, nobody benefits.|誰も得しない。
+123|Phi|Not even the individual.|それを選んだ本人さえも……。
+124|Phi|In other words, selfish but logical decisions hurt everyone, and they hurt you.|つまり、各自の合理的な判断が、全体にとっても個人にとっても不利益をもたらすということだ。
+129|Sig|Okay, I think I get it.|わかったよ。
+130|Sig|What you're saying is that I should pick "ally."|要するにおまえは【協力】を選ぶべきだと……そう言いたいんだな？
+132|Phi|I mean the opposite.|逆だ。
+133|Sig|What?|……え？
+134|Phi|If you're going to make the most logical choice here, the only option is "betray."|今ここで最も理にかなった選択を行なうとするなら、我々の投票先は【裏切り】の一択で決まりということになる。
+135|Sig|What?! Why!?|な、なんでだよ！
+136|Sig|You just explained why that was a terrible idea!|今の話と全然違うじゃねえか！
+137|Phi|No, I didn't.|いいや、違わない。
+138|Phi|It's not the prisoner's solution: It's the prisoner's _dilemma_.|【囚人のジレンマ】が『ジレンマ』たるゆえんは、
+139|Phi|Even though there's an outcome where everybody's happy, the choice you'd have to make for that outcome isn't the rational one.|『みんながハッピーになれる選択肢があるにもかかわらず、それを合理的には選べない』という点にあるんだ。
+140|Phi|You want to pick it, but you can't.|選びたくても選べない。
+141|Phi|A dilemma.|だから――『ジレンマ』なんだよ。
+144|Phi|If we choose "ally" and Alice does too then yes, it'll be great.|我々が【協力】を選び、アリスも同じく【協力】を選んでくれたとしたら、そりゃあもう最高に幸せなことだ。
+145|Phi|All three of us will get 2 points.|３人がそろって【２点】を獲得できることになるからな。
+146|Phi|That would be ideal, obviously.|それが理想形――。
+147|Phi|And it would help everybody.|我々が目指すべき形はそこにある。
+148|Phi|But what if Alice chooses "betray"?|だが、もしもアリスが【裏切り】に投票したらどうなる？
+149|Sig|Our BP will go down to...1.|俺たちのＢＰは……【１点】に……。
+150|Phi|Right.|だよな。
+151|Phi|And if that happens, we're screwed.|そうなったらもう後がない。
+153|Ann|Twenty minutes remain until Ambidex Game polling closes.|投票ノ…締メ切リマデ…残リ…20分…デス。
+154|Phi|Unless we can be certain that Alice will choose "ally," we don't have a choice: We have to choose "betray."|とにかく、アリスが【協力】を選ぶという確証がない以上、我々は【裏切り】を選ばざるをえないんだよ。
+155|Phi|Unfortunately, we don't have any way to know that for certain.|【協力】で統一すれば、集団の利益は最大になる。
+156|Phi|That means we have to make the rational choice.|そんなことはわかっている。
+157|Phi|It would be great to make the right choice...but we can't.|わかっているが……選べないんだ、どうしてもな。
+158|Sig|Hey...|なあ……。
+159|Sig|Did you just say "we're screwed"?|今おまえ『後がない』って言ったよな？
+161|Sig|If you don't mind telling me...|どういうことだ？
+162|Sig|What did you mean by that?|『後がない』って……。
+164|Sig|I'm guessing something happens if our BP hits 0, right?|ＢＰが【０以下】になったら、なにかまずいことが？
+166|Sig|I mean, the way you said it sure makes it seem like something's going to happen...|話の流れからすると、そういうことだよな？
+168|Sig|Do you know something?|おまえ、なにか知ってるのか？
+170|Sig|You _do_ know something. What are you hiding?|俺になにか隠してるんだろう？
+175|Sig|Yeah, you know, there's been something weird about you from the moment we met.|思えば最初から、おまえの言動は怪しかった。
+176|Sig|I mean, for starters, how'd you know my name?|そもそも俺の名前を知ってたのはなぜなんだ？
+177|Phi|Oh, knock it off.|いい加減にしてくれ……。
+178|Phi|This is getting old.|その話はもうウンザリだ。
+179|Sig|I don't care if it's getting _ancient_!|おまえがウンザリしようがうんこ座りしようが関係ない！
+180|Sig|This is important!|大事なことだろう！？
+181|Sig|I don't know you!|俺はおまえのことを知らない！
+182|Sig|But you seem to know me somehow!|にもかかわらずおまえは俺のことを知っていた！
+183|Sig|The only explanation I can think of that makes any kind of sense is that you're working with Zero!|普通に考えれば、ゼロの仲間だとしか思えんだろうが！
+184|Phi|What about you?|そっちこそ……どうなんだ？
+185|Sig|Wh-What?|……あ？
+186|Phi|Are _you_ working with Zero?|おまえのほうこそ、ゼロの仲間なんじゃないか？
+187|Sig|Me?|俺が？
+188|Sig|Why would you think that?|どうして？
+189|Phi|You're too calm.|落ち着き過ぎているからだ。
+190|Phi|You wake up trapped in some kind of twisted game and it doesn't even faze you? That hardly seems normal.|突然こんなわけのわからないところにぶち込まれたというのに、どうしてそんなふうに平然としていられる？
+191|Sig|Oh come on, I could ask you the same thing!|おいおい、それはこっちのセリフだろう！
+192|Phi|Don't change the subject.|話をそらすな。
+193|Phi|We're talking about you.|今はおまえの話をしている。
+194|Phi|Maybe you actually _do_ know me.|もしやおまえも……私のことを知っているのではないか？
+195|Sig|What?! Where the hell did that come from?!|な――なにを言い出すんだ、突然……。
+196|Sig|Look, I already told you, I've never seen you...|さっきも言ったとおり、俺はおまえのことなんて１ビットたりとも…………。
+197|Sig|...Before...in my...life...|１ビット…………たりとも…………。
+201|Phi|Sigma...|シグマ……。
+204|Phi|Just let it go.|もうあきらめよう……。
+207|Phi|Our time's up. This is it.|残念だが、時間がきてしまったようだ……。
+210|Phi|Before...well, before it ends...|最期にひとつだけ言っておこう。
+211|Phi|I wanted to tell you thanks.|シグマ、おまえには感謝してる。
+212|Phi|You know we're about to die, but you still stuck with me.|こうして死を覚悟しながらも、おまえはこの場に踏みとどまってくれた。
+213|Phi|So...thank you, Sigma.|ありがとう、シグマ……。
+214|Phi|Goodbye...|シグマ……。
+217|Sig|What...what was that?|な……なんだったんだ、今のは……。
+218|Phi|What's wrong?|どうしたんだ？
+219|Sig|I saw...|見たんだ……。
+220|Phi|Saw what?|なにを？
+221|Sig|The...the explosion...|爆発の……瞬間を……。
+222|Phi|Explosion?|爆発？
+223|Sig|I think there's a bomb somewhere in this building.|たぶん、この施設のどこかだと思う。
+224|Sig|I'm not sure, but it sounded like it was on a timer.|ある場所に、時限爆弾みたいなものが仕掛けてあって、
+225|Sig|You and I were trying to stop it, but we couldn't do anything, and...|俺とファイは、どうやらそれを止めようとしてたみたいなんだが、結局どうすることもできなくて……。
+226|Sig|And...|それで……。
+227|Sig|And...|それで……。
+228|Phi|W-Whoa, Sigma!|ちょ、ちょっと待て、シグマ！
+229|Phi|Calm down!|落ち着いてくれ！
+230|Phi|What are you talking about?|おまえ……一体なにを言ってるんだ？
+231|Sig|Guuuhh... Aagh...|うっ……うぅぅっ……。
+232|Phi|What is it now?|おい、今度はなんだよ……？
+233|Sig|My head...|頭が……。
+234|Phi|It hurts?|痛むのか……？
+235|Sig|Yeah...|ああ……。
+236|Phi|You know, you said it hurt when you first woke up in the AB Room too.|そういえば、最初にＡＢルームの中で目覚めたときも、言ってたな。
+237|Sig|It didn't just _hurt_... It felt like it was going to explode...|確かにあのときも……頭が割れそうなほど痛んで……。
+238|Phi|Are you all right?|大丈夫か……？
+239|Sig|I think so...|たぶん……。
+240|Phi|Maybe you should rest a little.|ちょっと休んだらどうだ……？
+241|Sig|Yeah... Maybe I could just...lay my head on your lap...|おまえがひざ枕……してくれるなら……。
+246|Phi|*Sigh* Of course.|はぁ……バカバカしい。
+247|Phi|I shouldn't have worried.|心配して損した……。
+250|nov|Phi and I spent the rest of the time until the door opened in silence.|その後しばらくのあいだ……俺とファイは無言の時を過ごした。
+251|nov|The AB Game was forgotten as I tried to make sense of what I'd seen.|俺はＡＢゲームのことなどすっかり忘れて、さっき目の当たりにした爆発の光景について、ひとり静かに想いをめぐらせていた。
+252|nov|Had it been...real, in any way?|あれは一体なんだったのだろう……？
+253|nov|Or was it just a hallucination, brought on by stress or maybe some strange drug they'd dosed me with while I was out?|幻覚……？
+254|nov|It had seemed real, though.|白昼夢……？
+255|nov|Was it...a premonition?|それにしてはやけに現実味のある光景だったが……。
+256|nov|I had to stifle a bark of laughter at the thought.|まさか……予知ってことは……ないよな？
+257|nov|Seeing the future? This wasn't some crappy sci-fi novel—this was real life.|そう思ってから、俺はあまりのバカバカしさに自嘲の笑みを浮かべた。
+258|nov|Things like that didn't happen.|そんなこと、あるはずがない。
+260|nov|I was just tired.|きっと疲れが出たんだろう。
+261|nov|The stress of the Nonary Game was probably getting to me more than Phi thought.|突然こんなところに閉じ込められて、精神的にまいってしまっているのだ。
+262|nov|I was tired, and I was emotional. A hallucination was strange, but really, it was perfectly understandable.|そのせいで、あんな幻覚を……。
+263|nov|But... What if I wasn't losing it? What if I was fine?|でも……本当にそうなんだろうか……？
+264|nov|What if it hadn't been a hallucination...|あれが……幻……？
+267|nov|I sat there for what felt like hours, my mind running in circles.|いつまで経っても堂々めぐりの繰り返し……。

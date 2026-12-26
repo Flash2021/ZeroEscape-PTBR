@@ -1,0 +1,330 @@
+337|セブン|Hey, Junpei! What're you doing over there...?▼|おい淳平、何をしてる・・？▼
+533|セブン|Only one thing to do now that you got that thing full of water.▼|その壺を使って水を汲んだ。^次にするべきことはひとつだろう。▼
+290|セブン|C'mon, what're you waitin' for?▼|さっさと例のもんをやっつけちまおうぜ？▼
+359|HERO|Huh? Take what down?▼|例のもん・・？？？▼
+608|HERO|The vase is full of water from the bathtub.▼|壺の中には、バスタブから汲み上げた水がたっぷりと溜まっている。▼
+564|ニルス|So, you've filled the vase with water, have you?▼|壺の中に水がたまっているね。▼
+363|ニルス|I assume you intend to dump it onto Seven's head?▼|その水をセブンの頭からぶっかけてみるつもりかい？▼
+348|ニルス|Hmm... Not a bad idea.▼|うむ、悪くないね。▼
+672|ニルス|Very well. I would appreciate it if you would put this plan into action post-haste.▼|すぐに実行に移してもらいたいと切に願うよ。▼
+131|淳平|...▼|・・・・・・。▼
+488|セブン|Looks like a vase. ^Maybe you could use that...▼|壺だな。^そいつを使えば、おそらく・・。▼
+243|HERO|A vase. ^It could probably hold quite a bit.▼|壺だ。^何かをたっぷりと溜められそうだが・・。▼
+244|ニルス|A vase? ^Where did you find this?▼|壺？　^こんなものどうしたんだい？▼
+536|淳平|Over in the kitchen.▼|リビングのほうで見つけたんだよ。▼
+381|ニルス|I see...▼|そうか・・。▼
+681|ニルス|Well, I suppose that might be useful for bludgeoning Seven over the head.▼|セブンの頭を殴るときに使えそうだな。▼
+586|淳平|That's not what we're using it for.▼|いや、殴らないから。▼
+450|HERO|It's a vase. ^It's pretty big. I think it could probably hold quite a bit.▼|壺だ。^底が深いので、何かをたっぷりと溜められそうだ。▼
+428|セブン|It's a ceramic plate of some kind...▼|陶器で出来たプレートか・・。▼
+418|セブン|It looks like a blank sheet of music.▼|五線譜が書いてあるが、音符はひとつものってねえな。▼
+237|HERO|A sort of proto-score on a ceramic plate. ^It looks like a blank sheet of music.▼|陶器で出来た白い譜面。^五線譜以外には何も記されていない。▼
+347|ニルス|Hmm. A rectangular plate...▼|長方形のプレートだね。▼
+661|ニルス|This texture... It feels like it's probably ceramic--you know, fired clay, like a plate or a bowl.▼|この感触からすると、材質はセラミック――陶器かな？▼
+695|ニルス|What color is it?▼|色は・・？▼
+692|淳平|Well...it's white.▼|白だな。▼
+405|ニルス|Is there anything written on it?▼|何か書いてあるかい？▼
+708|淳平|Yeah, a staff...like for music.▼|ああ、五線譜らしきものが・・。▼
+507|淳平|No notes, though. Huh...▼|だが、音符はひとつも記されてない。▼
+402|ニルス|Interesting... ^How strange...▼|ふむ・・。^妙だね・・。▼
+206|HERO|A ceramic music score sheet. ^It's got a staff, but no notes.▼|陶器で出来た白い譜面。^五線譜以外には何も記されていない。▼
+656|セブン|This is some kinda transparent glass plate.▼|ガラス製の透き通ったプレートだな。▼
+456|セブン|It's got a ⑳f1.C⑳f0. note on the staff here a couple'a times.▼|五線譜の上に『ド』の音符だけが書いてあるが・・。▼
+558|淳平|Seven, you can read music? ^Huh. Didn't call that one.▼|セブン、楽譜なんて読めるんだ？　^意外だな。▼
+698|セブン|What, you think I'm some kinda idiot? ^Yeah, I know how to read music!▼|バカにすんな！！　^ドレミぐれえわかるわ！！▼
+239|HERO|A transparent music score sheet, apparently made from glass. ^It has a number of ⑳f1.C⑳f0. notes on it.▼|ガラス製の透き通った譜面。^『ド』の音符だけが記されている。▼
+717|ニルス|Yes, yes... Well, this feels like glass.▼|ふむふむ・・この感触はガラスだね。▼
+230|ニルス|A rectangle of glass... Transparent, I assume?▼|ガラスで出来た長方形のプレート・・。▼
+365|ニルス|I can feel something printed on the surface... What is it?▼|表面には何が・・？▼
+234|淳平|A sheet of music with some ⑳f1.C⑳f0. notes on it.▼|五線譜の上に『ド』の音符だけが書いてあるな。▼
+242|セブン|A transparent plate made of glass, yes?▼|ガラス製の透き通ったプレートだな。▼
+444|淳平|It's a sheet of music with a couple of ⑳f1.D⑳f0. notes on it.▼|五線譜に『ファ』の音符だけが記されてるな。▼
+240|HERO|A transparent music score sheet, apparently made from glass. ^It has a number of ⑳f1.D⑳f0. notes on it.▼|ガラス製の透き通った譜面。^『ファ』の音符だけが記されている。▼
+216|ニルス|A glass rectangle... ^Where did you find this?▼|長方形のガラスで出来たプレートか・・。^どこで見つけたんだい・・？▼
+424|淳平|It was sitting in the bathtub, under the water.▼|バスタブの底に沈んでたんだ。▼
+546|ニルス|Really. ^Underwater, hm...▼|ほぉー。^バスタブの底にねえ・・。▼
+440|セブン|It's a rectangular piece of glass. ^You can see right through it.▼|長方形の板だな。^ガラス製で透き通ってるぜ。▼
+415|淳平|It has a couple of ⑳f1.G⑳f0. notes written on it...▼|五線譜に『ソ』の音符だけが記されてるが・・。▼
+355|セブン|Huh. I wonder what that means...?▼|一体どんな意味があるんだか・・。▼
+241|HERO|A transparent music score sheet, apparently made from glass. ^It has a number of ⑳f1.G⑳f0. notes on it.▼|ガラス製の透き通った譜面。^『ソ』の音符だけが記されている。▼
+441|ニルス|It's a rectangular plate of some sort... ^...And made of glass, it seems.▼|長方形の板・・。^ガラスで出来ているみたいだね。▼
+455|淳平|It's got a music staff, and a couple of ⑳f1.G⑳f0. notes on it, but...nothing else.▼|表面には五線譜と『ソ』の音符だけが書かれてるんだ。▼
+750|ニルス|⑳f1.G⑳f0....▼|『ソ』か・・。▼
+238|HERO|A transparent music score sheet, apparently made from glass. ^It has a number of ⑳f1.A⑳f0. notes on it.▼|ガラス製の透き通った譜面。^『ラ』の音符だけが記されている。▼
+380|ニルス|I see... This feels like glass.▼|ふむふむ、この感触はガラスのようだね。▼
+231|ニルス|A rectangular plate of glass...▼|長方形のガラスで出来たプレートか・・。▼
+407|ニルス|Is there something written on the surface...?▼|表面に・・何か書いてないかい？▼
+709|淳平|Yeah, it's a sheet of music with a couple of ⑳f1.A⑳f0. notes...▼|五線譜の上に『ラ』の音符だけが記されてるな・・。▼
+480|ニルス|Just ⑳f1.A⑳f0.s?▼|『ラ』だけが・・？▼
+710|淳平|Yeah, that's it. Kinda weird, huh?▼|そうだ。書かれてるのは『ラ』だけだ。▼
+651|淳平|This couch looks just big enough for 3 people.▼|３人がけのソファか・・。▼
+491|セブン|Looks perfect for me.▼|俺様にピッタリだな。▼
+129|淳平|...What?▼|何が・・？▼
+537|セブン|Perfect for an elegant gentleman like myself...▼|エレガントなたたずまいが・・。▼
+593|淳平|The couch looks a lot more elegant...▼|ソファのほうがエレガントなのはわかるが・・。▼
+336|セブン|Hey! There's something you aren't sayin'!▼|なんだよ！▼
+668|淳平|Uh... Never mind...▼|いや、なんでもない・・。▼
+592|HERO|The couch does look pretty elegant. ^Doesn't really go with Seven, though.▼|上品なソファだ。^下品な男には似つかわしくない。▼
+618|HERO|There are a couple of lights up on the wall.▼|壁にライトが取り付けられている。▼
+594|HERO|The cover of a musical score is sitting on the table.▼|テーブルの上に譜面の表紙が置かれている。▼
+625|HERO|There's a heavy piece of paper sitting on the table. It's been folded in half.▼|テーブルの上にふたつ折りになった厚紙が置いてある。▼
+632|HERO|There's an expensive-looking chair sitting over here.▼|高そうな椅子が置いてある。▼
+423|HERO|It says "SCORE" on this paper. ^I guess you put sheet music in it?▼|『ＳＣＯＲＥ』と書かれた表紙。^おそらく譜面を挟むためのものだろう。▼
+217|HERO|A heavy piece of paper, folded in half.▼|ふたつ折りになった厚紙だ。▼
+416|HERO|It has the letters "S", "C", "O", "R", and "E" on the front of it...▼|おもてのところに『ＳＣＯＲＥ』と記されている。▼
+745|淳平|"Score"... That must mean ⑳f1.musical score⑳f0..▼|『スコア』・・『楽譜』って意味か。▼
+396|HERO|If that's true, then the score we just found was probably in here.▼|だとすると、さっき見つけた譜面は、▼
+116|HERO|...At least, at some point.▼|もともとここに挟み込まれていたものだったのかもしれない。▼
+408|セブン|Is this a cover for something?▼|こいつは何かの表紙か？▼
+422|セブン|It looks like you could slip something into it, but there's nothin' in there.▼|あいだに何かを挟み込んで使うみてえだが、肝心の中身が見当たらねえな。▼
+685|淳平|Well, it says "SCORE" on the front.▼|おもてのところに『ＳＣＯＲＥ』って書いてあるな。▼
+562|セブン|So you think this was for filing sports scores or something?▼|ってことは、得点表みてえなもんをファイリングするためのもんか。▼
+509|淳平|No, I don't think so... I think "SCORE" probably means "musical score".▼|いや、この場合の『ＳＣＯＲＥ』は『楽譜』って意味だろう。▼
+561|淳平|So this is like a folder for some sheet music or something.▼|つまり譜面を挟み込むための表紙ってことだ。▼
+623|HERO|There're a couple lights on the wall here.▼|壁にライトが取り付けられている。▼
+624|HERO|There's a cover for a musical score sitting on the table.▼|テーブルの上に譜面の表紙が置かれている。▼
+627|HERO|There's a piece of heavy paper, folded in half, sitting on the table.▼|テーブルの上にふたつ折りになった厚紙が置いてある。▼
+429|セブン|It's a chair.▼|椅子だな。▼
+210|セブン|A chair, huh...▼|椅子だ・・。▼
+583|セブン|That chair looks nice... Mind if I take a load off?▼|椅子に座ってもイイッすか？▼
+386|淳平|I think you'd be doing the opposite.▼|ダメッす。▼
+582|HERO|That chair does look pretty comfortable.▼|座り心地のよさそうな椅子だ。▼
+333|セブン|Hey Junpei, where are you going? ^Didn't we come outta that door?▼|おい淳平、どこに行くつもりだ？　^そいつは入ってきた扉だぜ？▼
+508|セブン|No point to going back there.▼|もとに戻っても意味がねえ。▼
+263|セブン|All that's out there are a locked numbered door and...▼|その先にあるのは、閉ざされたナンバリングドアと・・・・▼
+213|淳平|A dead body... Or what's left of it...▼|無惨に砕け散った男の亡骸・・か・・。▼
+130|セブン|...Yeah...▼|そうだ・・。▼
+587|HERO|The 9th Man's body is on the other side of that door. ^Maybe I don't want to go out there after all.▼|扉の向こうには９番の男の死体がある。^戻る気にはなれない・・。▼
+566|淳平|Somebody spent a lot of time carving the legs of this chair.▼|猫足の椅子か・・。▼
+425|淳平|It'll snap like a twig if Seven sits on it, though.▼|セブンが座ったらバラバラになっちまいそうだな。▼
+503|セブン|Mind your own business!▼|余計なお世話だっ！！▼
+209|HERO|A chair with intricately carved legs.▼|猫足の椅子だ。▼
+208|HERO|A chair with intricately carved legs...▼|猫足の椅子・・。▼
+207|HERO|A chair with intricately carved legs, meow.▼|猫足の椅子だにゃー。▼
+662|セブン|This's some sorta antique desk.▼|アンティークな筆記机だな。▼
+493|セブン|Makes sense though, I guess. This whole room's full of antiques.▼|まあ、部屋中すべてがアンティークだらけみてえなもんだが・・。▼
+720|セブン|You could get a nice handful of cash for all the stuff in here...▼|全部まとめて売りさばいたら、とんでもねえ額になりそうだぜ。▼
+266|HERO|An old-fashioned desk. ^Adds a little class to the room.▼|古めかしい筆記机だ。^気品を感じさせる。▼
+434|HERO|It's a heavy piece of paper that's been folded in half.▼|ふたつ折りになった厚紙だ。▼
+417|HERO|It has "SCORE" printed on the front of it.▼|おもてのところに『ＳＣＯＲＥ』と記されている。▼
+744|淳平|"SCORE"...that's gotta mean ⑳f1.musical score⑳f0..▼|『スコア』・・『楽譜』って意味か。▼
+510|淳平|No, I don't think so... I think "SCORE" probably means ⑳f1.musical score⑳f0..▼|いや、この場合の『ＳＣＯＲＥ』は『楽譜』って意味だろう。▼
+374|セブン|I get it... You're gonna use this vase, right? ^That's pretty clever, Junpei.▼|なるほど、壺を使うってわけか・・。^冴えてるじゃねえか、淳平。▼
+676|セブン|We just gotta fill this thing with water...▼|そいつに水を入れりゃあ、上手いこといきそうだな。▼
+699|淳平|What? ^What are you talking about?▼|は？　^なんの話だ？▼
+526|セブン|Oh man... You don't get it?▼|おいおい、気づいてねえのかよ・・。▼
+477|セブン|Just grab that vase and take a look around. ^You'll figure it out soon enough.▼|それ持ってまわりを見渡してみろ。^すぐにわかるはずだ。▼
+622|HERO|There was once a vase on this table.▼|壺が置いてあった台だ。▼
+341|淳平|Hey, Seven, look! ^It's a Martian, and he looks pretty pale!▼|おいセブン、見ろ！！　^あんなところに顔色の悪い火星人がいるぞ！！▼
+390|セブン|Idiot...▼|あほ・・。▼
+457|セブン|It's just a vase on a table.▼|ありゃあ、ただの壺と、猫足の台だろーが。▼
+679|セブン|Well, I guess maybe it does look a little bit like an anemic Martian...▼|まあ確かに、貧血気味の火星人に見えないこともないが・・。▼
+633|HERO|There's an expensive-looking vase sitting on the table.▼|台の上に高そうな壺が置いてある。▼
+635|HERO|There's an iron grate in front of the fireplace.▼|暖炉の手前に鉄柵がある。▼
+292|淳平|Dang, Santa's not gonna be able to get through that grate...▼|これじゃあサンタさんが出て来れないな。▼
+360|セブン|Huh? ^You mean that guy with the silver hair?▼|あ？　^あの銀髪野郎のことか？▼
+514|淳平|No, wrong Santa...▼|いや、そっちのサンタじゃなくて・・。▼
+490|セブン|Looks like the fire's gone out.▼|鉄柵だな。^暖炉の火は消えてる。▼
+475|セブン|Just get that thing out of it.▼|とっとと中のもんを取り出そうぜ。▼
+597|HERO|The fire in the fireplace is out. ^I can see something behind the iron grate...▼|暖炉の火は消えている。^鉄柵の向こうに何かが見える。▼
+466|HERO|I've got a vase filled with water. It's heavy.▼|今、手には水の入った壺がある。▼
+367|HERO|I can't just throw it at the grate, though. ^I gotta pour the water right onto the fire itself.▼|だが柵に水をかけても意味がない。^直接火元にかけないと・・。▼
+479|HERO|Just throwing the water at the grate isn't going to help. ^I've gotta pour it right onto the fire.▼|柵に水をかけても仕方がない。^直接火元にかけないと・・。▼
+634|HERO|There's an iron grate in front of the fireplace. ^There's something behind it...▼|暖炉の手前に鉄柵が立てられている。^その奥に何かが・・。▼
+621|HERO|There was a fire here a bit ago, but it's out now.▼|火の消えた暖炉だ。▼
+214|淳平|A fireplace...huh. ^Don't see one of these too often.▼|暖炉か・・。^珍しいな。▼
+273|セブン|Aren't a lot of people these days with real fireplaces and real fires.▼|火のついた暖炉なんて、なかなかお目にかかれるもんじゃねえよな。▼
+433|淳平|It's a fireplace.▼|暖炉だ。▼
+432|淳平|It's a fireplace...▼|暖炉・・。▼
+332|セブン|Hey Junpei, what's this...?▼|淳平、これは・・？▼
+588|淳平|The Thinker... ^By Auguste Rodin.▼|考える人・・。^ロダンだな。▼
+547|セブン|Right on!▼|正解！！▼
+215|HERO|A fireplace.▼|暖炉だ。▼
+489|HERO|Looks like it burns coke. ^...Well, "burned", past tense. It's out.▼|おそらくコークスと思しき燃料。^火は消えている。▼
+283|HERO|Charcoal...? No, looks like coal... ^Maybe that stuff called coke?▼|炭・・いや、石炭か。^コークスってやつかもしれない。▼
+522|HERO|Now that the fire's out, I think I can see something in there...▼|火の消えたその燃料の向こう側に・・何かがある。▼
+478|HERO|Just the fuel, no fire burning it now. ^I think there's something else in there...▼|火の消えた燃料。^その向こうに何かがある。▼
+258|淳平|All right, time to put this fire out.▼|うしっ、それじゃあ水をぶちまけるぞ。▼
+247|セブン|About time, buddy! Let's do it!▼|おう、派手にやってくれ！▼
+329|淳平|Here we go!▼|せーのっ！▼
+325|セブン|Hahaha! Good job!▼|はははっ、上出来、上出来。▼
+270|セブン|Another success! ^That fire didn't stand a chance.▼|上手くいったな。^鎮火成功だ。▼
+385|HERO|I think there's something in the back of the fireplace, behind the fire...▼|暖炉の奥・・メラメラと燃え盛る炎の中に何かが見える。▼
+548|セブン|Right on, buddy! Do it!▼|さあ淳平、盛大にやってくれ！▼
+298|淳平|Do...what?▼|やる・・？▼
+287|セブン|Come on, it's not hard to figure out! You seriously...? ^Throw that shit on there!▼|わかってんだろ！？　^例のアレをぶちまけるんだよ！▼
+531|淳平|Okay, I'll take this out now.▼|あ、ああ・・。^そうだな。▼
+701|セブン|What're you waiting for?! ^Hurry up and do it!▼|何をぐずぐずしてやがる！　^早くしろ！▼
+249|セブン|After we put out this fire, we're gonna grab that thing in the back, right?▼|この火を消して、奥にあるもんを取り出すんだろ！？▼
+648|HERO|There's something in the fireplace, behind the fire...▼|暖炉の中・・メラメラと燃え盛る炎の奥に何かが見える。▼
+278|HERO|But if I wanna get at it, I'm gonna have to put out the fire. How am I gonna do that...▼|この火を消すには・・・。▼
+357|淳平|Huh...? ^There's something in the back...▼|ん・・？　^暖炉の奥に何かあるな・・。▼
+486|HERO|Let's see if I can reach it...▼|つぶやいて、おそるおそる手をのばしてみた。▼
+474|HERO|Just a little--▼|すると――。▼
+319|淳平|Goddamnit that's hot!▼|あっつ！！！▼
+719|セブン|You aren't real smart, are you?▼|バカか、おまえは・・。▼
+289|セブン|C'mon, course it's gonna be hot. It's a fire.▼|火の中に手を突っこみゃあ、熱いに決まってんだろうが。▼
+305|セブン|Even a monkey knows it shouldn't stick its hand in a fire.▼|猿でもわかるぞ？▼
+354|HERO|How am I gonna get it out...?▼|これを取り出すには・・・。▼
+373|HERO|I feel like something happened here...▼|ここで何かが起きたような気がする・・▼
+280|HERO|Can't remember what, though. ^Whatever. Back to searching...▼|ただ、何が起きたのかは思い出せない。^探索を続けよう。▼
+254|淳平|All right, I'll just pull this out now...▼|よし、取ってみよう。▼
+301|淳平|Don't wanna get burned, so let's pull down the sleeves...▼|火傷しないよう、シャツのそでをのばして、と・・。▼
+430|HERO|It's a closet door.▼|クローゼットのドアだ。▼
+655|HERO|This is a suitcase made of leather the color of rich mahogany.▼|革張りのスーツケースだ。▼
+678|セブン|Well shoot... ^Looks like there's nothing in it...▼|やれやれ・・。^空っぽか・・。▼
+435|HERO|It's a leather suitcase. ^There's nothing inside.▼|革張りのスーツケースだ。^中には何もない。▼
+436|HERO|It's a leather suitcase.▼|革張りのスーツケースだ。▼
+293|セブン|Dang, nothing in there.▼|チッ、何も入ってねえな・・。▼
+638|HERO|There's nothing in here any more.▼|中にはもう何もない。▼
+421|HERO|It looks like there's something inside this cabinet...▼|戸棚の中に何かある・・。▼
+334|セブン|Hey Junpei, you're a Taurus...right?▼|淳平、おまえ、Ａ型だろ・・？▼
+128|淳平|...What? ^Why?▼|ん・・？　^なんでだ？▼
+691|セブン|Well, you're so well-organized.▼|几帳面だからだよ。▼
+506|セブン|Most people wouldn't bother to search something that didn't seem to mean much.▼|そんなどーでもいいところ、普通は調べねえし・・。▼
+438|HERO|It's a light switch.▼|照明のスイッチだ。▼
+545|HERO|Pretty sure this is for switching lights on and off.▼|照明のスイッチ・・。▼
+338|セブン|Hey, Junpei, I wrote a little song for you.▼|淳平、几帳面なおまえのために歌を作ってやったぞ。▼
+579|セブン|Take a listen. ^"The Ballad of the Well-Organized Man"...▼|聴いてくれ。^『キチョウメンの歌』▼
+740|セブン|♪ Well-organized...　Well-organized...▼|♪　キチョウメ～ン　キチョウメ～ン。▼
+741|セブン|♪ You're orderly, but not an orderly...▼|♪　機長じゃないけど　キチョウメ～ン。▼
+738|セブン|♪ ...That ain't no bull.▼|♪　記帳が得意さ～。▼
+671|HERO|Urge to kill...rising...▼|ほのかに殺意がわいてきた。▼
+330|セブン|Hey Junpei, I wrote you another verse... ^Listen...▼|淳平、２番を作ったぞ。^聴いてくれ。▼
+742|セブン|♪ You've got it all laid out, when you're not out getting laid...▼|♪　貴重じゃないけど　キチョウメ～ン。▼
+739|セブン|♪ Not a torus but a Taurus.▼|♪　胃腸が弱いさ～。▼
+344|HERO|His death will be slow.▼|強力な殺意がわいてきた。▼
+221|HERO|A light switch. ^Well, nothing happens when I switch it.▼|照明のスイッチだ。^押しても反応はない。▼
+449|セブン|It's a toilet... ^Doesn't seem to be anything in the toilet or the tank.▼|トイレか・・。^タンクの中にも便器の中にも何もねえな・・。▼
+447|HERO|It's a toilet. ^Nothing strange going on here.▼|トイレだ。^特に変わったところはない。▼
+448|HERO|It's a toilet. ^Nothing suspicious here...I think...▼|トイレだ。^特に変わったところは・・ないよな。▼
+471|セブン|Junpei, look! ^There's a hand coming out of the toilet!▼|淳平、見ろ！！　^便器の中から白い手が！！▼
+473|セブン|Just a joke there, kid.▼|冗談だ。▼
+517|淳平|Not funny, man...▼|つまらん・・。▼
+465|セブン|I'm too old for this shit.▼|便器だけに、つまらないほうが良いでしょう。▼
+401|淳平|Incontinence is a problem many older men struggle with, but there's help.▼|お～い、一枚持ってってくれ！▼
+211|HERO|A clean bathroom. ^There's nothing in the toilet bowl or the tank.▼|きれいに清掃されたトイレ。^タンクや便器の中には何もない。▼
+645|セブン|There's some toilet paper on the wall there.▼|壁にトイレットペーパーが取り付けられてるな。▼
+519|セブン|Nothing that looks suspicious...▼|怪しいところは・・特になさそうだぜ？▼
+644|HERO|There's some toilet paper in a dispenser on the wall.▼|壁にトイレットペーパーが取り付けられている。▼
+646|HERO|There's some toilet paper...in a dispenser...on the wall.▼|壁にトイレットペーパーが・・取り付けられている。▼
+255|淳平|All right, I'm gonna pull off some of this toilet paper!▼|よーし、このトイレットペーパーをくるくるしちゃうぞー！▼
+549|淳平|Rolling, rolling, rolling... Rolling, rolling, rolling...▼|くるくるくるくる・・くるくるくるくる・・。▼
+335|セブン|Hey Junpei... ^I don't really think you need that much...▼|淳平・・。^ふざけすぎだ・・。▼
+687|淳平|Well, let's just wipe the slate clean then, shall we?▼|まあ、さっぱりと水に流してくれ。▼
+643|HERO|There's some toilet paper in a dispenser on the wall. ^Nothing that looks suspicious.▼|壁にトイレットペーパーが取り付けられている。^怪しいところは特にない。▼
+437|HERO|It's a light switch. ^Nothing happens when I press it.▼|照明のスイッチだ。^押しても反応はない。▼
+581|セブン|Testing, testing.▼|あー、あー、あー。▼
+342|セブン|Hey, it's great to see you all here. I just flew in from New York, and boy are my arms tired!▼|本日は晴天なり、本日は晴天なり。▼
+716|セブン|Yes, thank you, I'll be here all week! ^Try the veal!▼|聞こえますか？　^どうぞ。▼
+585|淳平|That's not a mic, Seven. ^It's...just a shower head.▼|セブン、それはマイクじゃないぞ？　^ただのシャワーヘッドだ。▼
+694|セブン|Wha--?! ^What the hell?!▼|な――^なんだって！！？▼
+431|HERO|It's a dry shower head. ^Doesn't seem like I can get any water to come out of it.▼|乾いたシャワーヘッドだ。^水は出そうもない。▼
+602|セブン|The lights, huh...▼|ライトだな・・。▼
+515|セブン|Nope, doesn't look like there's anything hidden there.▼|特に何かが隠されてるってわけじゃなさそうだ。▼
+617|HERO|There are a couple of light fixtures in the bathroom. ^They seem perfectly ordinary.▼|バスルームのライト。^特に異状はない。▼
+112|HERO|...And there we are in the mirror. What a pair... A college kid and a terrifying giant of a man in a beanie.▼|ふと鏡を見ると、そこにはニット帽をかぶった大男と自分の姿が・・。▼
+576|HERO|Stuck in a cramped bathroom... ^With this beast of a man...▼|狭いバスルーム・・。^野獣のような男とふたりきり・・。▼
+697|HERO|What would my parents say?▼|非常に残念なシチュエーションだ。▼
+346|セブン|Hm? ^Something wrong, Junpei? You looked real sad all of a sudden.▼|ん？　^なんだよ、シケた面しやがって。▼
+669|淳平|Uh...no, nothing.▼|いや・・別に。▼
+626|HERO|There's a mirror here.▼|鏡がある。▼
+223|HERO|A mirror...▼|鏡だ・・。▼
+505|セブン|Mirror, mirror, on the wall...▼|鏡よ鏡よ鏡さん。▼
+705|セブン|Who is the toughest, sexiest, and most beautiful young man of them all?▼|世界でいちば～んたくましくてセクシーな美青年ってだ～れ？▼
+746|セブン|"That is ^of course ^Seven."▼|『ソレハ^　モチロン^　セブンサン^　デス』▼
+327|セブン|Hahahahaha!▼|ワッハッハッハッハッ！！▼
+631|HERO|There's a round mirror mounted on the wall here.▼|壁にまるい鏡が取り付けられている。▼
+654|HERO|This faucet must be for putting water in the bathtub.▼|バスタブに水を注ぐための蛇口だ。▼
+689|淳平|Well, the sink's clean... ^Any water?▼|きれいな洗面台だな。^水は・・？▼
+520|セブン|Nothing's coming out... ^We've got the faucet on all the way, but I can't hear anything...▼|出ねえな・・。^蛇口をひねっても音さえ聞こえてこねえ。▼
+445|HERO|It's a sink. ^The water doesn't appear to be working.▼|バスルームの洗面台。^水は１滴も出ない。▼
+630|HERO|There's a plug for a bathtub on the end of the chain.▼|チェーンの先にバスタブの栓がついている。▼
+616|HERO|There a plug on the end of this chain.▼|チェーンの先に栓がついている。▼
+260|淳平|All right, why don't we just...drain this water?▼|よし、このバスタブの水・・流してみるか。▼
+711|セブン|Yeah. Good plan.▼|おう、ズボッとやってくれ。▼
+259|HERO|All right, where's that thing... A good tug oughta be enough to get it out.▼|チェーンをつかみ、栓を抜いてみた。▼
+118|HERO|...Huh?▼|すると・・・。▼
+339|セブン|Hey, Junpei, hold on a minute...▼|おい、ちょっと待てよ、淳平・・。▼
+398|セブン|If you pull that plug, all the water's gonna drain out right?▼|その栓をひっこ抜いたら水が流れちまうぜ？▼
+463|セブン|I'm not sure we wanna jump the gun like that...▼|その前にすることがあんだろうが・・。▼
+629|HERO|There's a plug at the end of this chain.▼|チェーンの先に栓がついている。▼
+392|HERO|If I pull the plug, it'll drain the water. ^Before I do that, though...▼|これを抜けば、バスタブの水を流すことができる。^だがその前に・・。▼
+567|HERO|Something's bothering Seven. ^Maybe I'll hold off on pulling this plug for a moment.▼|セブンに何か考えがあるらしい。^とりあえず栓を抜くのはやめておこう。▼
+619|淳平|There is a plug at the end of this chain. ^Let's see if I can pull it out...▼|チェーンの先に栓がついてるな。^抜いてみるか。▼
+706|セブン|Whoa, hold up!▼|いや、ちょっと待て！▼
+109|淳平|...?▼|・・？▼
+387|セブン|I was just thinkin'... We might be able to use the water...▼|もしかしたらこの水・・使えるかもしれねえ・・。▼
+125|淳平|...Use the water?▼|使える・・？▼
+640|HERO|There's nothing in the bathtub any more.▼|バスタブにはもう何もない。▼
+628|HERO|There's a plate sitting at the bottom of the bathtub.▼|バスタブの底に１枚のプレートが・・！▼
+609|HERO|The water's dirty, but the rest of the bathtub looks comparatively clean.▼|水が汚れている割りには、バスタブの外側は汚くない。▼
+264|HERO|Almost like the dirty water was moved there from somewhere else, intentionally...▼|まるでわざと濁った水を入れているみたいだ・・。▼
+495|セブン|Man, this water's dirty...▼|それにしても汚ねえ水だな・・。▼
+281|セブン|Can't see more than...4 inches or so...▼|透明度１０ｃｍって感じだぜ・・。▼
+368|セブン|I can't see anything down there...▼|底のほうなんて、ほとんど何も見えねえし・・。▼
+350|淳平|Hmm... ^Do you think...▼|ん・・？　^もしかして・・。▼
+123|セブン|...Think what?▼|もしかして・・なんだ？▼
+610|HERO|The water's filthy. If there's anything under it, I sure can't see it.▼|水が濁っていて、底のほうまで見通すことができない。▼
+573|HERO|Still, If I wanna be sure...▼|それを確かめるには・・。▼
+393|HERO|If I wanna be sure, I'm gonna need to pull the plug.▼|それを確かめるには、栓を抜く必要が・・。▼
+591|HERO|The bathtub's full of gross, cloudy water.▼|バスタブの中に濁った水がたまっている。▼
+115|HERO|...Anyway, let's see if I can get that plug out.▼|とりあえず、栓を抜いてみよう。▼
+261|淳平|All right... ^Shouldn't be too hard to fill this vase up.▼|うしっ・・。^この青い壺に、水を汲んでみよう。▼
+714|セブン|Yeah...▼|ふむ・・。▼
+397|セブン|If we fill the vase up, then we can toss it...▼|その壺に水を汲んで、例の場所にぶちまければ・・。▼
+361|淳平|Huh?▼|？？？▼
+518|HERO|Not really sure what he's saying... ^Whatever.▼|言ってることがよくわからないが・・。^まっ、いっか。▼
+483|HERO|Let's just get this vase full of water.▼|とにかくこの壺に水を汲んで、と・・。▼
+331|セブン|Hey Junpei, we just found that blue vase, right?▼|なあ淳平、そういやさっき青い壺を見つけたよな？▼
+725|セブン|You think maybe we could use it for something?▼|あの壺・・使えるんじゃねえか？▼
+257|HERO|All right, so I've got this tub full of nasty water... ^And a vase.▼|目の前には濁った水がある。^そして所持品の中には壺が・・。▼
+589|淳平|The bathtub is full of water.▼|バスタブの中に水がたまってるな。▼
+406|セブン|Is there ash or something in this water? ^It looks kinda...gray.▼|ああ、灰でも混ぜたのか？　^ネズミ色に濁ってるぜ。▼
+484|淳平|Let's just pull the plug.▼|栓・・抜いてみるか。▼
+511|セブン|No, hold on!▼|いや、ちょっと待て！▼
+500|セブン|Maybe we can...I dunno...use it for something?▼|もしかしたらこの水・・使えるかもしれねえ・・。▼
+124|淳平|...Use it for something?▼|使える・・？▼
+590|HERO|The bathtub's full of cloudy water.▼|バスタブの中に濁った水がたまっている。▼
+340|セブン|Hey, Junpei... ^Maybe we could douse it with this, you know?▼|なあ淳平・・。^この水、例の場所にぶちまけてみたらどうだ？▼
+614|セブン|Then maybe we could grab whatever's in the back.▼|そうすりゃあ、奥にあったもんを取り出せるかもしれないぜ？▼
+499|HERO|Maybe we can use it...▼|例の場所にこの水をかければ、きっと・・。▼
+358|淳平|Huh...? ^This faucet is...really...hard to turn...▼|ん・・？　^この蛇口、異様に固いな。▼
+494|HERO|Man, doesn't matter how hard I yank on it, this thing won't budge.▼|両手に渾身の力を込めるが、蛇口は微塵も動いてくれない。▼
+328|セブン|Heh. Hard for you to turn, kid? ^How 'bout you let a man give it shot?▼|チッ、貧弱な奴だな。^どいてろ。▼
+353|セブン|Hnngh! ^HnnnnnRRRRGGGGGHH!▼|ふんぬっ！！　^ぬぬぬゎぁ～～～っ！！▼
+291|セブン|Damnit! Nothing... ^Might as well be a damn rock.▼|くそっ、ダメだ・・。^びくともしねえ。▼
+420|セブン|It looks like something's holding that knob in place.▼|根元んとこで固定されてるみてえだ。▼
+684|淳平|Well, if you can't do it, Seven... Guess we might as well give up.▼|セブンで無理ってことは・・あきらめるしかなさそうだな。▼
+653|HERO|This faucet isn't going to be producing water any time soon. ^It's impossible to turn the knob.▼|固く閉じられた蛇口がある。^水を出すのは無理そうだ。▼
+426|HERO|It's a bed. ^Don't know that it's real important, though.▼|ベッドだ。^そんなことよりも・・。▼
+204|淳平|A bed...▼|ベッドか・・。▼
+469|ニルス|Junpei, I cannot help but notice your interest in the bed.▼|淳平くん、やけにそのベッドが気になるようだね。▼
+539|ニルス|Perhaps you are hoping we will spend time on it, together...▼|もしかしてぼくを・・・・・・。▼
+317|淳平|Gah! Y-You--! I-- ^Don't say stuff like...damn! ^That's not a mental image I want!▼|バ、バカ！　^変なこと言うなよ！　^想像しちまっただろ！▼
+427|HERO|It's a bed. ^I don't want anybody getting the wrong idea, so I'm just gonna leave it alone, okay?▼|ベッドがある。^妙な誤解を招くので、これ以上調べるのはやめておこう。▼
+600|HERO|The lights are lit.▼|ライトに明かりが灯っている。▼
+236|HERO|A small table with a mirror on it. ^Boring...▼|ドレッサーだ。^そんなことよりも・・。▼
+460|淳平|It's totally a table with a mirror.▼|ドレッサー・・鏡台か。▼
+250|ニルス|Ah yes. You know, that sort of thing is known as a "vanity". ^Were you aware of that, Junpei?▼|『ＶＡＮＩＴＹ』とも言うね。^淳平くん・・知ってるかい？▼
+525|ニルス|Of course, "vanity" also refers to self-love, conceit, and narcissism.▼|『ＶＡＮＩＴＹ』にはね・・^『虚栄心』や『うぬぼれ』といった意味もあるんだよ。▼
+274|ニルス|As such, you could say that every day, when a woman looks into one of these...▼|つまり女性という生き物は、毎朝毎朝、▼
+559|ニルス|She is staring at her own conceit and narcissism.▼|自分自身の『虚栄心』や『うぬぼれ』と、向かい合っているってわけさ。▼
+300|ニルス|Doesn't that strike you as terribly sad?▼|なんだか虚しいね・・。^そう思わないかい？▼
+265|HERO|An antique vanity. ^There's nothing in the drawer. ^Yep, totally empty.▼|アンティークな鏡台。^引き出しの中には何もない。^空虚だ。▼
+246|HERO|A window. ^There's an iron plate nailed to it.▼|窓だ。^外側から鉄板が打ち付けられている。▼
+205|HERO|A bed.▼|ベッドだ。▼
+446|HERO|It's a small, round chair. ^Looks like it probably goes to the vanity.▼|小さなまるい椅子。^ドレッサーの椅子のようだ。▼
+245|HERO|A white desk. ^Feels kinda...fancy.▼|白い机がある。^なんだかちょっとファンシーだ。▼
+682|淳平|Well, at least we've got light...▼|ライト、か・・。▼
+700|ニルス|What?!▼|――えっ！！？▼
+324|淳平|H-Huh? What the hell, man? ^It's...it's just a light.▼|ど、どうしたんだよ・・。^何をそんなに驚いてるんだ？▼
+524|ニルス|O-Oh... Of...of course...▼|い、いや・・ちょっとね・・。▼
+165|淳平|?▼|？？？▼
+601|HERO|The lights are on.▼|ライトが光を放っている。▼
+530|ニルス|Oh... ^Wow, this fabric feels great. ^I bet that chair's really comfortable.▼|ふむ。^なかなかいい肌触りだね。^座り心地もよさそうだ。▼
+235|HERO|A small round chair. ^It's really soft.▼|小さなまるい椅子。^触るとふにゃっとする。▼
+571|淳平|Squish...▼|ふにゃっ・・。▼
+570|淳平|Squish... Squish...▼|ふにゃっ・・ふにゃっ・・。▼
+569|淳平|Squish... Squish... Squish...▼|ふにゃっ・・ふにゃっ・・ふにゃっ・・。▼
+568|淳平|Squish... Squish... Squish... Squish...▼|ふにゃっ・・ふにゃっ・・ふにゃっ・・ふにゃっ・・。▼

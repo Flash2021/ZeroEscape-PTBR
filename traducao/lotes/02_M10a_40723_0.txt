@@ -1,0 +1,330 @@
+0|淳平|Where have we not looked...|まだ調べていない場所か……。
+1|淳平|Everyone searched A Deck already, right?|俺以外のみんなはＡデッキを調べてきたんだよな？　
+2|岩男|Yeah. We were kinda in a rush though, so we probably missed some things.|ああ。焦ってたんで隅々まで完璧に、とはいえないかもしれないがな。
+3|淳平|Why don't we check out the lower floors first?|だったら先に下のフロアから調べてみよう。
+4|淳平|We should see how deep this place goes.|どこまで行けるか、まずは降りられるところまで降りてみるのがいいと思う。
+5|銀髪|I can work with that.|異議なしだ。
+6|獅子翁|Then let's go.|では、行ってみるとしよう。
+7|桃色髪|Whoa...|うわぁ……。
+8|踊り子|What the hell! It's completely submerged!|なによこれ！　完全に水没しちゃってるじゃないの！！　
+9|岩男|Damn...|おいおい……。
+10|岩男|If the water level keeps rising like this, we're all gonna drown...|このままどんどん水かさが上がってきて、全員仲良く溺死、なんてのはゴメンだぞ……
+11|王子|No, I don't believe that's something we have to worry about.|いや、今のところその心配はなさそうだよ。
+12||The prince knelt down and gently drew his hand across it.|眠れる王子がひざまずき、そのみなもを軽く撫でて言った。
+13|王子|See? The water's not flowing... ^That means the origin of the water has been stopped.|ほら、水が流れていない……。^ということは、どこかでせき止められているんじゃないかな。
+14|王子|Perhaps this Zero fellow has used some sort of remote control to seal a watertight door lower down...|もしかしたらあのゼロって奴が、遠隔操作かなにかで水密扉を閉めたのかもしれない。
+15|王子|He said that our time limit was 9 hours.|タイムリミットは９時間……ゼロはそう言っていた。
+16|王子|In other words, this water won't rise for 9 hours.|ならば逆に言うと、９時間は持ちこたえるということに……。
+17|岩男|Then you're sayin' we won't sink 'til then?|それまでは沈まないっていうのか……？　
+18|王子|Well, that may be a little too optimistic. No point to wishful thinking.|あくまでも希望的観測だよ。そうであってくれたらと願ってるのさ。
+19|銀髪|Tsk... That's depressing.|チッ……嫌な話だぜ。
+20|獅子翁|If we don't determine a way to advance from this point, we are stuck on A Deck and C Deck.|しかし、ここから先に進めないとなると、我々の動ける範囲はＡデッキからＣデッキまでということになるな。
+21|岩男|Looks that way...|みたいだな……。
+22|銀髪|Hey, hold on, how about we check C Deck before we jump to any conclusions. ^We might find something there.|結論を出す前に残りのＣデッキも調べてみようぜ。^もしかしたら何か手がかりが見つかるかもしれないだろ。
+23|淳平|You're right.|だな。
+24|淳平|I think we should look at the metal doors by the big staircase too. They're pretty suspicious.|とりあえず目立つのは、大階段の正面にある鉄の扉か。
+25|踊り子|No numbers on either door. ^And I don't see an authentication device either.|２枚とも数字は書かれてないのね。^認証装置らしきものも付いてないみたい。
+26|踊り子|...Nope, it's locked.|……ダメね。鍵がかかってる。
+27|岩男|This one too. Damn, none of the doors are opening.|こっちもだ。くそ、どこもかしこも開きやがらねぇ。
+28|銀髪|Hey guys, over here. There's another door behind the stairs.|おい、こっちだ。階段の裏手にも１枚あったぞ。
+29|獅子翁|This one doesn't open either...|ここも開かないか……。
+30|岩男|We'll see about that... Hey, old man! Give me a hand!|こうなりゃ……おい、おっさん！　手伝え！　
+31|獅子翁|Using force, I see. Let's give it a try.|力ずく、というわけか。やってみよう。
+32|岩男|URAGHHHHHHHHH!|ドオオオラアアアア！！　
+33|獅子翁|*Pant* *Pant* It won't budge.|はぁ……はぁ……だめか。
+34|踊り子|Could you not just start shouting out of nowhere! You almost gave me a heart attack, you know?!|ちょっと、いきなり暴れないでよ！　びっくりするでしょ！？　
+35|岩男|...Oh, sorry.|……すまん。
+36|獅子翁|It doesn't appear to have moved even with 2 of us trying... It's very well made.|しかし、二人がかりで体当たりしてびくともしないとは……そうとうに頑丈な作りのようだな。
+37|踊り子|Idiots. Try using your brain first.|バカね。考える前に筋肉頼りなんて。
+38|岩男|Huh?|あ？　
+39|踊り子|Take a closer look.|ほら、よく見てみなさいよ。
+40|岩男|A keyhole...?|鍵穴……？　
+41|踊り子|Right. It's obvious what we need to open this door.|そう。ほかの扉と違って、ここは開く方法がわかってるんだから。
+42|岩男|...|…………。
+43|銀髪|A key, huh...|鍵、ねぇ……。
+44|踊り子|You got a problem?|なにか文句でも？　
+45|銀髪|No. I just really doubt we'll find a key that easily.|いいや。ただ、そう簡単に鍵が見つかるのかと思っただけだ。
+46|踊り子|...|…………。
+47||Ignoring the tense air between the two, Junpei moved closer to examine the doorknob.|ピリピリとした空気が流れる中、淳平はドアノブの周辺を観察した。
+48|淳平|What's this...?|なんだこれ……？　
+49||Just above it was a strange mark in the shape of a circle surrounding a dot.|鍵穴のすぐ上のところには、円の中に点を打ったような奇妙なマークが刻まれていた。
+50|淳平|There's a mark on it... Does it mean something?|妙なマークが付いてるな……なにか意味があるのか？　
+51|桃色髪|Hey look, over here too.|ねえ、こっち。後ろの方も見てよ。
+52|淳平|Hm?|ん？　
+53||Pink Hair was looking at double doors they hadn't examined yet.|桃色髪に呼ばれ、振り返ると２枚の扉があった。
+54|岩男|More doors...|こっちも扉か……。
+55|桃色髪|I think they're elevators. ^There's an inverted triangle button by them.|扉っていうかエレベータだよね、これ。^横に逆三角形のボタンがついてるし。
+56|淳平|May as well try pressing it.|押してみるか。
+57|淳平|...|…………。
+58|淳平|Nothing...|反応がないな……。
+59|茜２|Maybe the power isn't on?|電気がきてないんですかね？　
+60|淳平|Or we need to do something with this card reader.|もしくは、このドアの横にあるカードリーダーが関係している……とかかな。
+61|淳平|And there's a strange mark here too.|ん、ここにも妙なマークがあるな。
+62|淳平|What is this...|なんなんだろうな、これ……。
+63|淳平|It looks like a lower-case "h" with a dash drawn across the upper stem of the "h"...|小文字の『ｈ』の縦棒に『－（マイナス）』を加えたみたいな記号だが……。
+64||Junpei stared at it for a while.|淳平は首をかしげた。^すると茜が言った。
+65|茜２|This is the symbol of [Saturn].|[土星のマーク]ですね。
+66|茜２|It's an astrological symbol.|占星術なんかで使われるシンボルみたいなものです。
+67|淳平|Then...the mark on the other door...|じゃあ、さっきの扉にあったのは……？　
+68|茜２|I think that was the [Sun symbol].|あれは[太陽のマーク]だと思います。
+69|桃色髪|We saw the same symbols on A Deck.|星のシンボルはＡデッキにもあったよね。
+70|岩男|We did?|そんなもんあったか？　
+71|踊り子|I don't remember that...|記憶にないわね……。
+72|淳平|A Deck huh. I haven't been there so I wouldn't know...|Ａデッキか。俺はまだ行ったことがないからな……。
+73|獅子翁|We may as well check again since we're talking about it.|せっかくだ。もう一度しっかりと調べに行こうじゃないか。
+74||Lion's words urged them on, and they took the stairs up.|獅子翁のその言葉で一行は再び大階段を上ることとなった。
+75|桃色髪|There, the 2 doors next to the stairs...|ほら、あの階段の両脇に設置された２枚の扉……。
+76|桃色髪|The one on the left had a keyhole with a similar symbol engraved on it.|左側のほうにだけ鍵穴が付いてるんだけど、そのすぐ上のところに印がついてるの。
+77|淳平|She's right. It looks similar to what we saw downstairs.|おお、本当だ。さっきのやつとどことなく似てる。
+78|茜２|This is an [Earth symbol].|これは[地球のマーク]です。
+79|茜２|The horizontal line symbolizes the equator and the vertical one represents the Prime Meridian.|横の棒は赤道、縦の棒は子午線を表わしています。
+81|淳平|I see...|ふうん……。
+82||Junpei looked up at the ceiling.|そのとき、淳平は何気なく天井を見上げた。
+83|淳平|Hm, the ceiling...|ん、あの天井……。
+84|淳平|Metal plates... It's as if it's covering something up.|鉄板か……まるで蓋をするみたいに打ち付けられてるな。
+85|獅子翁|Perhaps it was a dome of some kind.|おそらく元はドーム型の天窓でもあったのだろう。
+86|桃色髪|I wish we could get out through there...|あそこから出られたらいいのにね……。
+87|銀髪|Be realistic. We'd need a lot of explosives to open that up.|現実を見ろよ。爆薬でも仕掛けない限り、ぶち破ることは不可能だぜ。
+88|淳平|The windows too... They're all covered.|窓も同じか……。どれも鉄板でふさがれてる……。
+89||There were several windows along both sides of the ship--or at least there had been. They, too, were covered with metal plates.|船の両舷に取り付けられたいくつもの窓……。
+91|淳平|In other words...|つまり……要するに……
+92|淳平|We're trapped. All the exits go nowhere...|八方塞がりってことか……。
+93||Junpei was not happy.|淳平はつぶやいて顔をしかめた。
+94||The girl with pink hair spoke up.|すると桃色髪の少女が言った。
+95|桃色髪|Well, I'm sure they go somewhere. We just can't open them.|正確には３フロアあるから２４方塞がりだよ。
+96||Then the mountain spoke.|岩男が続ける。
+97|岩男|You don't know that. For all we know, they just open into walls, or take us in circles.|上下を加えれば２６方塞がりだな。
+98||The prince did not agree.|それを否定したのは眠れる王子だった。
+99|王子|No, I'm sure they go somewhere. Otherwise, what point would there be?|いや、やはり２４方塞がりだよ。
+100|王子|And we can open them. Well, 2 of them, at least.|２つの道は……まだ残ってるんだからね。
+101|淳平|You mean the numbered doors...|数字の書かれた扉――ナンバリングドアか……。
+102||All eyes turned toward the doors with numbers on them.|全員が一斉に扉のほうを向いた。
+103||The atmosphere in the room grew tense.|とたんにあたりは妙な緊迫感に包まれた。
+104|踊り子|H-Hey... Wait a minute.|ね、ねえ、ちょっと待ってよ。
+105|踊り子|I think I said this earlier, but I don't think we should do that.|さっきも似たようなこと言ったけど、私は反対よ。
+106||The dancer moved in front of the doors, as if to block them.|踊り子が８人の視線を妨げるように扉の前に立った。
+107|踊り子|We'd have to be crazy to open these doors.|あのドアを開くなんて馬鹿げてるわ。
+108|踊り子|If we do that, we're doing exactly what Zero wants us to do.|それこそ犯人の――ゼロの思う壺じゃない。
+109||Suddenly, everyone began to speak at once.|それをキッカケにして、他の者たちも次から次へと意見を主張し始めた。
+110|岩男|May as well give it a shot. We can't stay here forever.|俺は賛成だ。いつまでもここにいるわけにもいかないしな。
+111|獅子翁|Yes, I am in favor as well.|そうだな。私も賛成だ。
+112|踊り子|No! I'm totally against this!|私は絶対に反対よ！　
+113|桃色髪|But shouldn't we at least try?|とりあえず進んでみるべきなんじゃないの？　
+114|踊り子|We don't know what will happen. We should stay here!|何が起きるかわからないし、ここに留まるべきよ！　
+115|銀髪|We don't have time for that! In 8 and a half hours, this ship is going to sink!|そんな時間がどこにあるんだよ！　８時間３０分後にこの船は海の底へと沈むんだぞ！　
+116||The clamor of voices made it next to impossible to determine who was saying what.|侃々諤々、喧々囂々、誰がなにを言っているのかさえわからない。
+117||Their arguments grew more and more intense, until people were shouting and screaming at one another.|いつしかそれは怒号と変わり、罵声が飛び交い、いよいよ議論は収拾がつかない状態へとおちいった。
+118|淳平|...⑳n|…………。⑳n
+119|淳平|⑳f2.Hey⑳f0.! Shut ⑳f2.up⑳f0.!|なあ！　ちょっといいか！　
+120||They fell silent, and all eyes turned to Junpei.|全員がいっせいに淳平のほうを見る。
+121||He felt each stare burning into him, but he refused to flinch.|突き刺さる視線をものともせず、淳平は平然と続けた。
+122|淳平|Before we try and decide where we're going to go, there's something else we oughta do.|進むか留まるかを決める前に、やっておくべきことがあると思うんだ。
+123|桃色髪|What's that?|やっておくべきこと……？　
+124|淳平|We need to exchange information.|情報交換だよ。
+125|淳平|We don't know anything about each other.|俺たちはまだ、お互いのことをなにもわかってない。
+126|淳平|I want to know who you guys are...|知りたいんだ、あんたたちが何者なのか……。
+127|淳平|Who you are, where you came from, why you ended up here...|どこの誰で、なんでこんなところにいるのか……。
+128|淳平|Don't tell me you aren't curious too...?|気になるだろ？　他のみんなだって。
+129||They were silent.|沈黙が訪れた。
+130||Some of them looked the other way, or bit their lip, or crossed their arms and stared at the ceiling.|ある者は視線をそらし、ある者はくちびるを噛み、ある者は腕を組んで天井を見上げた。
+131||But one of them spoke up. ^It was Akane.|そんな中……ひとりが静かに言った。^茜だった。
+132|茜２|I agree. I think Jumpy is right.|私も賛成です。淳平くんの言う通りだと思います。
+133|岩男|Jumpy...?|ジュンペイ……？　
+134|茜２|Oh! I'm sorry. I'm talking about him... I just call him Jumpy. His name is Junpei...|あ、ああ、ごめんなさい。この人のことです。
+135||She pointed toward Junpei.|そう言って茜は、淳平のほうに向かって手の平を差し出して見せた。
+136|茜２|We're childhood friends. We went to the same elementary school...|私たち、幼なじみなんです。小学校が同じで――
+137|岩男|Wait! Stop!|待て待て待て待て！　
+138|岩男|Don't tell us stuff we didn't ask you about!|聞いてもいないことを勝手にベラベラとしゃべるんじゃねえ！　
+139|岩男|Zero's probably watchin' us right now.|ゼロはおそらく、どこかで俺たちのことを監視してるはずだ。
+140|岩男|What're you gonna do if he's listenin' in?!|奴に聞かれたらどうする……？　
+141|茜２|Would...that be bad...?|聞かれたら……マズいんですか？　
+142|岩男|Hell yeah it would!|マズいに決まってんだろーが！　
+143|岩男|We don't know how much that bastard knows about us.|ゼロが俺たちのことを知ってるとは限らない。
+144|岩男|Maybe he just picked a bunch'a random people to kidnap.|無作為に、適当にターゲットを選んで拉致ってきただけかもしれん。
+145|岩男|If that ⑳f2.is⑳f0. the case, then it'd be dangerous for us to let him know too much.|だとすると、奴に素性がバレるのは危険だ。
+146|岩男|If Zero knows who we are, he could go after our families.|家族が脅迫されたり、逆に俺たちの方が脅されることにもなりかねん。
+147|岩男|Maybe he'd tell us he had 'em to get us to do stuff, you know?|家族の誰かを人質に取ったと言ってな。
+148|茜２|But...we still need to know what our names are...|でも……せめて名前ぐらいは教えてもらわないと……。
+149|茜２|It's going to be hard to talk to each other if we don't have names.|呼び方がわからないと不便じゃないですか。
+150|岩男|All right, then why don't we have code names?|だったら、コードネームで呼び合うことにすればいい。
+151||To him, apparently, it seemed like the obvious solution.|岩男はあっさりと、当たり前のようにそう言った。
+152|茜２|Code names?|コードネーム……？　
+153|岩男|Yeah, we'll each pick somethin'.|便宜的に仮の名前で呼び合うんだよ。
+154|岩男|Like... I'll be [Seven].|たとえば俺だったら――[セブン]とかな。
+155|淳平|Seven? Why are you Seven?|セブン？　なんでセブンなんだ？　
+156||It seemed a fair question.|淳平がたずねる。
+157||The mountain stuck out his left arm.|岩男は左の前腕をまっすぐ立ててこう答えた。
+158|岩男|Cause this bracelet number says (7).|ほら、俺のバングルナンバーが（７）番だからだよ。
+159|銀髪|Oh, I get it. Yeah, that's a good idea.|なるほど、確かにそいつは名案だ。
+160||He smirked.|銀髪がニヤリとくちもとをゆるめた。
+161|銀髪|All right, I'm gonna be [Santa].|だったら俺は[サンタ]でいこう。
+162|銀髪|Any of you chumps know Japanese? No? Well, "san" means "3". So I'll be Santa. You know like Santa Claus. Fits don'tcha think?|三太郎の三太じゃねえぞ。サンタクロースのサンタだ。
+163|獅子翁|Then your bracelet number...|ということは、きみのバングルナンバーは……。
+164|銀髪|Yeah, it's got a (3) on it. Good job, grandpa.|そう、もちろん（３）だ。
+165||Just like the mountain had done, Silver thrust out his left hand.|銀髪は岩男と同じように左手のバングルを突き出して見せた。
+166||Sure enough, the face of his bracelet read (3).|そこには確かに（３）という数字が表示されていた。
+167|獅子翁|Very well then. I'll go next, shall I?|わかった。それでは私もきみたちにならおう。
+168|獅子翁|My bracelet number is (1).|私のバングルナンバーは（１）だ。
+169|獅子翁|Given that, I think [Ace] seems appropriate.|（１）だから……[一宮（イチミヤ）]というのはどうかね？　
+170|踊り子|I'll be [Lotus], then. As I'm sure you all know, it has 8 petals.|だったら私は[八代（ヤシロ）]で頼むわ。
+171|踊り子|Which means, of course, that my bracelet number is...|バングルナンバーはご覧の通り――
+172|踊り子|(8).|（８）番だから。
+173|王子|I would appreciate it if you would call me [Snake].|ぼくのことは[ニルス]と呼んでもらいたい。
+174|王子|My bracelet number is (2).|バングルナンバーは言うまでもなく――（２）番だよ。
+175|王子|Since Ace has chosen cards, then I choose dice--"snake-eyes" clearly. Which is particularly relevant given that I am blind.|といっても、ぼくにはその数字は見えないんだけどね。
+176|獅子翁|You can't see...?|見えない……？　
+177|踊り子|I knew it...|やっぱりあなた、目が……。
+178||He'd kept his eyes closed during their entire ordeal, which had suggested something strange, but to hear it said so casually... ^It was something of a surprise.|その閉ざされたまぶたから薄々感づいていたことではあったが、やはり明確に事実を告げられると衝撃を覚えずにはいられなかった。
+179||Everyone seemed a little nervous at the prince's proclamation, but no one seemed to know how to react to it.|他の者たちも一様に、どう対応していいのかわからないといった感じで戸惑いの表情を浮かべていた。
+180|桃色髪|Me next.|じゃあ次は私だね。
+181||There was one person, however, who didn't seem to be surprised in the least.|だがそんな中、たったひとりだけ、動じる素振りさえ見せぬ人物がいた。
+182||The girl with pink hair.|桃色髪の少女だった。
+183|桃色髪|I want to be [Clover].|私は[四葉（ヨツバ）]がいいな。
+184|桃色髪|You know, like a 4-leaf clover... Good luck, right?|四葉のクローバーの四葉……縁起がいいでしょ？　ほら
+185||Looking almost bored, she held out her left hand.|彼女は何食わぬ顔でそう言って、左腕を突き出して見せた。
+186||The face of her bracelet showed the number (4).|バングルのデジタル表示は、彼女の言った通り、数字の（４）を示していた。
+187||They'd come around to Junpei.|さすがにここまできては、流れを断ち切るわけにはいかない。
+188||He held out his bracelet...|淳平はバングルを高くかざして言った。
+189|淳平|All right, my number's (5), ^so my code name is gonna be--|俺の数字は（５）だ。^コードネームは――
+190|踊り子|Why have one? It's not like there's any point to it now.|今さら必要ないでしょ？　そんなもの。
+191||The dancer cut him off in mid-sentence.|割り込んできたのは踊り子だった。
+192|踊り子|I mean... We all know your name already. You're Junpei.|みんなもう知ってるもの。あなたの名前は『ジュンペイ』だって……。
+193|淳平|O-Oh...|あ、そっか……。
+194||They all nodded.|うなずく一同……。
+195||Akane stepped forward, nervously.|すると、茜が一歩前に出て言った。
+196|茜２|Then you should all call me by my name too.|だったら私も、本名で呼んでください。
+197|茜２|Because...I mean... It doesn't seem...|だって……そうじゃないと……。
+198|岩男|It doesn't seem fair to "Jumpy"?|『ジュンペイくんに悪いから』か？　
+199|銀髪|You're thinking it's not cool for you to hide your name after you told us his?|『自分だけ本名を伏せるわけにはいかない』と……。
+200|茜２|...|…………。
+201||Akane fidgeted awkwardly.|茜はばつが悪そうにうなだれている。
+202||Junpei decided he had to do something.|その様子を見て、淳平は問いかけた。
+203|淳平|What's your bracelet number?|おまえのバングルナンバーは？　
+204|茜２|It's (6)...|（６）……ですけど……。
+205||She hesitated for a moment, then held out her left hand.|ためらいがちに、そっと左腕を持ち上げる茜……。
+206||As she'd claimed, the bracelet's face showed a (6).|バングルの文字盤には確かに（６）という数字が輝いていた。
+207||Junpei looked at it for a moment and thought.|それを見て、淳平はいきなりこう切り出した。
+208|淳平|All right then... Why don't we call you [June]?|だったら――[紫]っていうのはどうだろう？　
+209|獅子翁|June?|ムラサキ……？　
+210|淳平|Yeah, you know... It's the 6th month of the year.|頭に『ム』が付く単語なら、なんでもいいわけだろ？　
+211|淳平|So you're [June].|だから……[紫]で。
+212|茜２|Jumpy...|淳平くん……。
+213||Akane kneaded her hands and looked up at Junpei, uncertain.|茜が困惑気味に眉根を寄せる。
+214||He smiled back at her, reassuringly.|淳平は穏やかに微笑んで言った。
+215|淳平|Are you good with that?|おまえも、それでいいよな？　
+216|茜２|...Yeah.|……はい。
+217||She thought about it for a few more minutes, then seemed to come to a decision and gave Junpei a small nod.|ややあってから、茜は――^[紫]は小さくうなずいた。
+218|淳平|Okay then...|ええっと……
+219||Their names decided, Junpei ran over them quickly in his head.|淳平はこれまでの情報を素早く頭の中で整理した。
+220|淳平|So this is how everyone breaks down...|ここまでで自己紹介したメンバーはたしか……
+221|淳平|(1) is [Ace].|（１）番は[一宮]
+222|淳平|(2) is [Snake].|（２）番は[ニルス]
+223|淳平|(3) is [Santa].|（３）番は[サンタ]で……
+224|淳平|(4) is [Clover].|（４）番は[四葉]
+225|淳平|(5) is me.|（５）番は俺で……
+226|淳平|(6) is [June].|（６）番の茜は、[紫]
+227|淳平|(7) is [Seven].|さらに（７）番は[セブン]
+228|淳平|And (8) is [Lotus].|（８）番は[八代]……。
+229|淳平|That means that 8 of us have revealed our bracelet numbers.|これで、俺を含めて８人のバングルナンバーが判明したことになるのか。
+230|淳平|The only one left is--|あとは――
+231|セブン|That glasses guy with hair like a bird's nest.|そこの鳥の巣頭の、メガネをかけた男だけだな。
+232|サンタ|You haven't said a thing so far have you?|そういえばあんた、出会ったときから一言もしゃべってないよな。
+233|鳥の巣|...|…………。
+235||His skin was pale, his breathing was heavy, and he was soaked with nervous sweat.|顔色は青く、息づかいは荒く、べっとりと油ぎった汗を浮かべながら、両脚をガクガクと震わせている。
+236|鳥の巣|...|………………。
+237||His behavior seemed very suspicious, or perhaps simply emotionally unstable. ^It was difficult to tell.|ひとことで言うと挙動不審。^あるいは情緒不安定。
+238||Whatever the case, it seemed clear that he had only a fingertip's-worth of a grip on his sanity.|ギリギリ紙一重のところで精神を保っているような、そんな危うさが見て取れた。
+239||The girl with pink hair, [Clover], walked up to him, slowly.|その男に向かって、桃色髪の少女――[四葉]がゆっくりと近づいていく。
+240||She put her hands on her hips and eyed him suspiciously.|彼女は男の前に立つと、腰に手をあてて言った。
+241|四葉|What number are you?|あなたは何番なの？　
+242|鳥の巣|...|…………。
+243||He didn't answer.|男は答えない。
+244||His bloodshot eyes twitched from person to person, and his breath came in hot pants.|血走った両目をギョロギョロと動かしながら、熱い吐息をもらしている。
+245|四葉|Hey, I'm talking to you...|ねえ、聞いてるんだけど……。
+247||The man licked his dry lips with a shaking tongue and spoke with a voice like old paper.|すると男の乾いたくちびるからようやく声がこぼれた。
+248|鳥の巣|I-I-Isn't it o-obvious?|そ、そ、そ、そんなこと、聞くまでもないだろ？　
+249|鳥の巣|There are 9 people here.|今ここには９人の人間がいる。
+250|鳥の巣|A-A-A-And you know who numbers 1 through 8 are.|そ、そ、そ、そして……１～８までの数字が出揃った。
+251|鳥の巣|I'm th-the only one left.|残った数字が……ぼくだよ。
+252|四葉|So you're (9)?|（９）番ってこと？　
+253|鳥の巣|Y-Y-Y-Yeah.|そ、そ、そ、そうだ。
+254||He extended a trembling arm.|男は途切れ途切れに言葉を繋いで、左の手首をこちらに向けた。
+255||The bracelet did indeed say (9).|バングルの文字盤には確かに（９）という数字が浮かんでいた。
+256||Clover looked at it contemptuously.|それを見て、四葉がたずねる。
+257|四葉|What's your code name?|コードネームは？　
+258|鳥の巣|C-C-C-Code...n-name?|コ、コ、コ、コードネーム……？　
+259|四葉|What do you want us to call you? We all made up names. You should too.|呼び方のことよ。みんな自己申告したんだから、あなたも……。
+260|鳥の巣|I-I-I-I-I d-don't need one.|そ、そ、そ、そんなもの、ぼくには、必要ないね。
+261|四葉|Why not?|どうして？　
+262|鳥の巣|B-B-B-Because I'm n-n-not going to stay here. ...With y-you.|ぼ、ぼ、ぼ、ぼくは、きみたちと一緒に、行動するつもりは、ないからだよ。
+263||He took a shuddering breath and exhaled.|男は口をぱくぱくと開いて忙しなく呼吸を繰り返していた。
+264||Clover looked at him with something very like disgust.|そんな男の様子を、四葉は汚らわしいものでも見るようにじっとりと見つめ……
+265|四葉|You've got some sorta plan?|なにか考えでもあるっていうの？　
+266|鳥の巣|I-I do.|あ、あるさ……。
+267|四葉|Yeah? What's that?|どんな考えが？　
+268|鳥の巣|Y-Y-Y-You sure you w-want to know?|お、お、お、教えてほしいかい？　
+269|四葉|Yeah...?|う、うん……。
+270|鳥の巣|A-All right. Let me sh-show you.|わかった。それじゃあ教えてあげよう。
+271|鳥の巣|I-I-I-I'm going to do ⑳f2.this⑳f0.!|こ、こ、こ――――――こうするんだよ！！！　
+272|四葉|Aaah!|キャッ！　
+273||By the time they realized what he was doing, it was too late to stop him.|引き止める間もなかった。
+274||The man's body moved like a snake's. ^In the blink of an eye, he had slid around behind her, and wrapped his arm around her waist.|男は四葉の体を抱きすくめると、そのまま蛇のように絡みついて彼女の背後へとまわり込んだ。
+275|サンタ|Hey, what the hell do you think you're doing!?|テ、テメエ！　なにやってんだゴルァ！　
+276||Silver--[Santa] leapt forward, toward Clover and the 9th Man.|銀髪の男――[サンタ]が怒鳴り声をあげてフロアを蹴った。
+277||He was halfway there, when--|鳥の巣男に向かって飛びかかっていく。
+279|鳥の巣|S-Stay back!|く、くるな！！！　
+280||Suddenly the man's hand dove into his pocket.|男がズボンの後ろポケットからなにかを取り出した。
+281|淳平|Wha?!|なっ……！？　
+282||He held it to Clover's pale, quivering neck.|男はそれを四葉の首筋に押し当てた。
+283|鳥の巣|I-I-If you g-get any closer--!|そ、そ、そ、それ以上近づいてみろ！　
+284|鳥の巣|I-I'll cut her open!|こいつの喉笛に、か、か、か、風穴が、あくことになるぞ！　
+285|淳平|Guh...|ぐっ……。
+286|鳥の巣|Y-Yeah, that's right...|そ、そうだ、それでいい……。
+287||The man's smile was neither friendly nor reassuring. Sweat poured down his neck, soaking the collar of his shirt.|男は引きつった笑みを浮かべ、頬を伝う汗を右の肩で拭った。
+288|ニルス|Clover...are you all right?|四葉……大丈夫かい？　
+289||The prince--[Snake's] voice sounded oddly concerned.|眠れる王子――[ニルス]が不安げに声をかける。
+290|四葉|Y-Yeah... I'm fine...|う、うん……。大丈夫……。
+291||Her voice shook, making her words even less convincing.|四葉は声を震わせながらそう答えた。
+292|淳平|What the hell are you trying to do?!|一体なんの真似だ……？　
+293|鳥の巣|I-I told you...|だから……だから言っただろう……？　
+294|鳥の巣|This is my plan...|これが、ぼくの、考えだ……。
+295|セブン|What're you gonna do to her, you sick son of a bitch?|そいつをどうするつもりだ……？　
+296|鳥の巣|D-Don't worry... I-I'm not going to d-do anything to her...|あ、安心しろ……。どうもしやしないさ……。
+297|鳥の巣|If she just does what I t-tell her to, I'll let her go.|素直に、言うことを、聞いてくれれば、すぐに解放してやる。
+298||He started to move backward, slowly, keeping his grip on Clover.|男は胸元の四葉を引きずるようにして、じりじりと後ずさりを始めた。
+299|四葉|Uh...|ううっ……。
+300|鳥の巣|S-Slowly... T-T-That's right, just follow me.|ゆ、ゆっくりだ……そそ、そう、ぼくにあわせて、動くんだ。
+301||Keeping their distance, Junpei and the others followed.|間合いを保ちながら、淳平たちも前に進む。
+302||Eventually, the man reached the wall.|ほどなく、男のかかとが壁際へと達した。
+303||He gave a start as his back touched it, then glanced around quickly and spoke.|男は壁にぴたりと背中をつけて言った。
+304|鳥の巣|H-Here. V-V-Verify...|こ、ここだ、に、に、に、認証しろ……。
+305|四葉|Huh?|……え？　
+306|鳥の巣|The left. Look on your left. ^ D-Do you see the device on the wall?|左だ。左を見ろ。^壁に装置が付いてるだろう？　
+307|鳥の巣|P-Place your hand on the scanner panel, the round part.|その装置のスキャナーパネル――円盤のところに手の平をのせるんだ。
+308|四葉|What if I don't?|こ……断ったら……？　
+309||The man's nostrils flared and he looked like he was about to choke.|四葉が喉を鳴らしてたずねる。
+311|鳥の巣|A-A-A-Are you an idiot?! W-W-What do you think?!|き、き、き、きみはまったく、状況が、わかっていないようだね。
+312|鳥の巣|I c-c-could slit your throat right now!|なんなら今すぐ、きみの喉をかっさばいたっていいんだよ……？　
+313|鳥の巣|I'll kill you if I have to.|ぼくはなにも困りはしない。
+314|鳥の巣|A-All I need is your bracelet.|ぼくが必要としているのは、きみの、バングル、だけなんだからね。
+315|四葉|...|………………。
+316|鳥の巣|Just do it! D-Do it now!|ほら！　さっさとしろ！　
+317||He pressed the knife against Clover's neck, hard.|男はナイフの刃をさらに深く四葉の首筋に押し当てた。
+318|四葉|O-Okay, I'll do it...|うっ……。わ、わかった、わかったから……。
+319||Slowly, she stretched her left hand out toward the device.|四葉がゆっくりと左腕をのばす。
+320|四葉|L-Like this...?|こ、こう……？　
+321||Her back was to it, and she had to feel around for a moment before she found the circular panel.|こちらを向いたまま、手探りで背後の装置に触れた。
+322||It made a cold, electronic noise, and on the display above her hand, an asterisk appeared.|冷たい電子音が鳴り響く。
+324|淳平|So that's how it works...|そうか、そういうことか……。
+325|淳平|He called that round part of the device the "scanner panel".|あの装置の円盤部分……確か[スキャナーパネル]とか言っていたか。
+326|淳平|If we put our left hand on it, our bracelet number gets entered into the device.|おそらく、あれに手の平をのせることによって、バングルナンバーが入力される仕組みになってるんだ。
+327|淳平|Then...|だとすると……。
+328|淳平|"Should you total the numbers on your [numbered bracelets]..."|バングルナンバーの合計数――
+329|淳平|"...and find that the [digital root] of that number is equal to the number of that door the door will open."|その[数字根]が、扉に書かれた数と一致した場合のみそれは開く。
+330|淳平|"Should you total the numbers on your [numbered bracelets]..."|
+331|淳平|"...and find that the [digital root] of that number is equal to the number of that door the door will open."|
+332||Junpei shifted his eyes to the door itself.|淳平は装置の右側に目を向けた。
+333||The number on it was [5].|そこにあったのは[５]と記された扉だった。
+334|淳平|Door [5]...|[５]の扉……か。
+335|淳平|But why does this guy know so much about how this thing works...?|しかし、どうしてあの男は装置の仕組みについて知っているんだ……？　
+336|淳平|It's like he knows exactly what to do...|それも、まるで熟知しているように……。

@@ -1,0 +1,73 @@
+0|Mas que...?
+1|É quase igual ao andar de cima.
+2|Mas as portas são coloridas...
+3|De costas para o elevador, a da esquerda é verde...
+4|A da frente é azul...
+5|E a da direita foi pintada de vermelho.
+6|Será que... estas são as tais portas cromáticas?
+7|Olhem, do lado tem aquele aparelho que já vimos antes...
+8|"LOCK"... Trancada.
+9|Dito e feito, nem se mexe.
+10|As outras duas também não.
+11|Na força, não vão abrir.
+12|Alice, por que você tá olhando tanto pra pulseira...?
+13|Hum, nada de mais...
+14|Eu sabia.
+15|O tempo restante mudou.
+16|Tempo restante...?
+17|Ah, saquei.
+18|Duas horas... ^e seis minutos...?!
+19|Ei, ei, só pode ser piada, né?!
+20|A gente vai ter que esperar mais duas horas neste aperto?!
+23|Não tem jeito.
+24|Por enquanto, só nos resta voltar.
+25|Quark, conte a todos sobre aquele bilhete que achamos, sim?
+26|Tá bom.
+27|Hum?
+28|Por acaso, não seria um bilhete com o título "Regras extras"?
+29|Se for, nós também temos um.
+30|Nós achamos o nosso na enfermaria.
+31|A gente também.
+32|Tava no cofre do lounge...
+35|Sigma, que tal contar a todos sobre aquele bilhete que achamos?
+36|É mesmo.
+40|Nós achamos o nosso no alojamento.
+41|A gente também.
+42|Tava no cofre do lounge.
+45|Clover, conte a todos sobre aquele bilhete que achamos, sim?
+46|Hã...? Tá, pode ser...
+47|Hum?
+48|Será que não é um bilhete chamado "Regras extras"?
+49|Se for... nós também temos um.
+50|Nós achamos na enfermaria.
+52|Tava no cofre do alojamento...
+53|Aqui vão umas regrinhas extras, nhoc!
+54|Uma porta que já foi aberta pode ser aberta à vontade, por dentro e por fora, nhoc!
+55|Com as portas cromáticas é igualzinho!
+56|Depois de abertas, dá pra entrar e sair quantas vezes quiser.
+57|E aí também não tem mais limite de pessoas nem de cor de pulseira, nhoc!
+58|Mas, porém, contudo: essa Regra do Passe Livre só vale depois que vocês saírem da sala que fica atrás da porta cromática, nhoc!
+59|Antes de abrir a saída da sala, a porta é só de ida. Não adianta tentar voltar pelo caminho de onde vieram. Tomem cuidado... nhoc!
+60|Se isso for verdade, todo mundo pode voltar pelo mesmo caminho até o armazém do começo...
+61|O Zero não está dizendo "podem voltar". Está dizendo "voltem".
+62|Senão, aquele cartão-chave não teria sentido.
+63|O cartão-chave da Sala Ambidex...
+64|É deste que você está falando, não é?
+65|Na sala em que nós entramos também tinha. Igualzinho...
+66|Com os nossos, são seis ao todo...
+67|O mesmo número de Salas Ambidex.
+68|Enfim, vamos voltar para o armazém.
+69|Tsc, vamos obedecer ao Zero de novo?
+70|Se quiser, pode ficar aqui sozinho. Por mim, tanto faz.
+71|Um cachorro barulhento na porta da casa... Não é que combina com você?
+72|Seu velho...
+73|Quer morrer mordido, é...?
+74|E aí, o que você vai fazer?
+75|Vai voltar?
+76|Ou não vai?
+79|Tá bom.
+80|Eu vou, eu vou, pronto.
+33|Não tem jeito.
+37|Hum?
+43|Não tem jeito.
+51|A gente também.

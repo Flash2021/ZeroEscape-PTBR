@@ -1,0 +1,338 @@
+0|Espera...
+1|...Hum?
+2|Não precisa... revistar todo mundo.
+3|Por quê...?
+4|Porque eu já sei... quem é o culpado.
+5|Não, porque eu... conheço o culpado.
+6|As palavras transbordaram de repente da minha boca. Era um impulso forte, que nem eu mesmo conseguia controlar.
+8|Conhece?
+9|Como assim, conhece? Você... não me diga que...
+10|É, isso mesmo.
+11|Fiz que sim para a Phi, bem devagar. Depois me virei de uma vez e disse:
+12|O culpado que plantou três bombas neste prédio...
+13|Essa pessoa é...
+14|É <F:B>você!
+15|Dio!
+16|É você!
+18|Ouvi todos prenderem a respiração. O ar ficou carregado de tensão.
+23|Q-Que asneira é essa que você tá falando...?
+24|Se é asneira ou não, eu vou provar agora.
+25|K, desculpa, mas dá pra você segurar ele?
+26|N-Não, mas...
+27|É só revistar as coisas dele que tudo fica claro. Por isso... ^por favor.
+29|Tá de brincadeira?!
+30|Aí você tá pondo o carro na frente dos bois!
+31|E qual é o problema?
+32|Pra gente, basta achar o culpado, e pronto...
+33|Argh...
+34|Aliás, por que é que você precisa ficar tão nervoso?
+35|Se você não é o culpado, é só deixar revistarem você, por vontade própria.
+36|Foi mal, mas eu não vou obedecer a uma lógica furada dessas.
+37|Pra começar, baseado em quê?
+38|Por que é que eu seria o culpado?
+39|Porque eu... sei.
+40|Sabe do quê...?
+41|De "Myrmidons"...
+42|Myr...
+43|...midons?
+44|N-Não pode ser...
+45|Como é que você sabe disso, Sigma...?
+46|E não é só isso que eu sei.
+47|Sei da Free the Soul e sei do Brother também.
+48|Ei, que coisas são essas, afinal...?
+49|Depois eu explico direito.
+50|Enfim, foi este sujeito que plantou as bombas. Não tem erro.
+51|O-Olha aqui, seu...!
+52|Chega de falar besteira, hein?!
+53|Eu não conheço nenhum grupo chamado Myrmidons.
+54|Nem a Free the Soul, nem esse velho caindo aos pedaços do Brother...
+55|Heh...
+56|Pela boca morre o peixe, Dio.
+57|Como é que você sabia que Myrmidons é o nome de um grupo?
+58|E o Brother também...
+59|Eu não falei em nenhum momento que ele era velho.
+60|...Ngh...
+63|Então...
+64|Então quer dizer que o Dio é o Left, o líder daquele grupo terrorista?!
+65|Grupo...
+66|...terrorista?
+67|Left...?
+68|Hahaha, hahaha, hahahahahaha...!
+69|Que pena. Pelo visto, não dá mais pra escapar com desculpas.
+70|Mas, falando sério, desde quando os Myrmidons ficaram tão famosos?
+71|Não era pra ser um grupo assim, tão popular, que até o Sigma e a Clover conhecem.
+74|Tá certo... eu admito.
+75|Eu sou o líder dos Myrmidons.
+76|O meu nome verdadeiro é Left.
+77|O Chefe Zero armou um plano, o Projeto AB. Pra impedir isso, me mandaram pra este lugar.
+78|Foi pra isso que eu plantei as bombas.
+79|A ordem era mandar o prédio inteiro pelos ares, se o plano estivesse perto de dar certo...
+80|Projeto AB...?
+81|O que é isso...?
+82|Heh...
+83|Isso vocês não sabiam, pelo jeito.
+84|Acabei falando demais... mas tudo bem.
+85|De um jeito ou de outro, vocês vão bater as botas aqui mesmo.
+86|Bater as botas...?
+87|Não me diga que... você...!
+88|Num impulso, eu ia pular em cima do Dio. Mas...
+90|Opa!
+91|Nem mais um passo!
+92|Experimenta só dar mais um!
+93|Num piscar de olhos, o corpo de vocês vai evaporar e sumir sem deixar rastro.
+94|Quer dizer que essa máquina que está na sua mão é...
+95|...o detonador... das bombas de antimatéria...
+96|Bom, é isso aí.
+97|Se entenderam, vão pra trás, já!
+98|D-Dio-san, acalme-se, por favor!
+99|Se apertar esse botão, você também vai ser pego na explosão!
+100|É, e eu não ligo nem um pouco.
+101|Porque substituto pra mim é o que não falta.
+102|Substituto...?
+103|Chega de lenga-lenga e vão pra trás de uma vez!
+106|Ei, o que é que vocês tão fazendo?!
+107|Andem logo!
+108|Era perigoso reagir de qualquer jeito naquela situação.
+109|Sem poder fazer nada, fomos recuando, passo a passo, para a parede atrás de nós.
+110|Mas, no meio de todos, só uma pessoa continuou parada no mesmo lugar.
+111|Era o Tenmyouji.
+112|Ei, seu velho!
+113|É surdo, por acaso?! Não ouviu, não?!
+114|Eu mandei ir pra trás!
+115|Eu me recuso.
+116|Argh...!
+117|Seu desgraçado...!
+118|Eu tô falando sério, hein?!
+119|Ah, é?
+120|Então aperte de uma vez.
+121|O botão desse tal detonador...
+122|O qu...!
+123|Tenmyouji-san!
+124|Vamos, o que foi?
+125|Ande logo.
+128|Ora...
+129|Parece que a ponta dos seus dedos está tremendo.
+130|Está com medo?
+131|Está com medo, não está, seu patife?
+132|Hein?
+133|Ugh...
+134|Uuuugh...
+135|Seu... seu velho gagá...
+136|Ho, ho, ho, ho, ho...
+137|Era só um blefe, como eu imaginava.
+138|Blefe coisa nenhuma!
+139|Escuta aqui!
+140|Fica olhando, hein!
+141|Sim, vou olhar com toda a atenção.
+142|Mas, antes disso... vou lhe contar só uma coisa boa.
+143|Esse detonador que você tem na mão...
+144|Na verdade... ele é falso.
+145|O... O quê?!
+146|Por um instante, os olhos do Dio vacilaram e se voltaram para o aparelho na sua mão.
+147|O Tenmyouji não deixou passar aquela brecha.
+148|Iááááááá!
+149|Soltou um grito agudo e, ao mesmo tempo, saltou alto no ar...
+150|...e, com a perna direita erguida, deu um chute no detonador que o Dio segurava. O aparelho saiu voando.
+153|Ugh...!
+154|Essa não...!
+155|O que foi...?
+156|O detonador...
+157|O detonador saiu... de perto do corpo do Dio...
+158|...Hã?
+159|O-O que é isto...?
+160|A luz vermelha... se acendeu...
+161|Hahahahahahahaha!
+162|Que burrice você fez, hein, Tenmyouji?!
+163|É isso que dá querer bancar o herói com essa idade toda!
+164|O-O que você disse...?
+165|Desculpa...
+166|A culpa é minha.
+167|Eu devia ter contado antes como funciona aquele detonador...
+168|C-Como assim...?
+169|Aquele aparelho não podia sair de perto do corpo do Dio.
+170|No instante em que sai, o cronômetro das bombas começa a contar...
+171|Ai, ai...
+172|Até onde você sabe das coisas, afinal...?
+175|Bom, tudo bem.
+176|Enfim, é como o Sigma falou.
+177|Se aquele detonador ficar a mais de 1 metro do meu corpo...
+178|...ele manda um sinal pras bombas, com a ordem de ligar o cronômetro.
+179|Resumindo: graças à burrice do Tenmyouji, as bombas de controle remoto viraram bombas-relógio.
+180|Então agora já não adianta nem quebrar o detonador.
+181|Porque o cronômetro de dentro das bombas já começou a contar.
+182|Qual é o prazo...?
+183|Quando é que elas explodem...?!
+184|Sigma, você sabe, não sabe...?
+185|Conta você pra eles.
+188|Em 30 minutos.
+189|T-Trinta minutos?!
+190|A gente só tem 30 minutos?!
+191|É...
+192|C-Como é que se faz para parar isso...?!
+193|A senha de emergência... Só digitando ela.
+194|Mas... ninguém sabe a senha...
+195|É, a gente não sabe mesmo.
+198|Hehehehehe...
+199|Tá bom.
+200|Então eu vou contar, como presente de despedida pra vocês levarem pro túmulo.
+201|A senha da bomba 02 é...
+203|Da bomba... 02...?
+204|Mas essa a gente ainda nem achou!
+205|Ué?
+206|É mesmo?
+207|Que distração a minha.
+208|Se bem que, de um jeito ou de outro, vocês não podem fazer nada.
+209|Não têm nem o aparelho pra digitar a senha.
+210|Bom, é melhor desistirem com dignidade.
+211|Onde é que tá esse aparelho?!
+212|Sei lá, onde será...?
+213|Onde você colocou a bomba 02?!
+214|Foi mal, esqueci.
+215|Argh... Seu desgraçado...
+216|E é isso. Eu vou indo na frente.
+217|Indo...?
+218|Indo pra onde...?
+219|É óbvio, né?
+220|Pra outro mundo, que não é este.
+221|Espera!
+222|Não faz isso!
+223|Hehehehehe...
+224|Sinto muito, mas eu não tenho a menor intenção de contar.
+225|Se bem que, se tiver algum médium aqui, eu até posso contar lá do além.
+226|Do além...?
+227|Heh...
+228|Então tchau.
+229|Espera!
+230|Não faz isso!
+231|Na mesma hora, pulei em cima do Dio.
+232|Agarrei o pulso dele com firmeza e o derrubei com todo o meu peso.
+233|Droga!
+234|Para!
+235|Me larga!
+236|Me larga!
+237|O Dio se debatia, desesperado, embaixo de mim.
+238|Eu o prendia no chão e lutava para abrir, de qualquer jeito, a mão direita que ele mantinha fechada.
+239|Seu desgraçado!
+240|Tá achando que é brincadeira, é?!
+241|Eu mandei me largar, seu idiota!
+242|Enquanto isso, os outros foram chegando, um atrás do outro, e se jogando em cima do corpo do Dio.
+243|Mesmo assim, ele não parava de resistir.
+244|Com a mão direita fechada, ele se contorcia, tentando levar aquela coisa à boca.
+245|Não há outro jeito...
+246|Luna, o Soporil!
+247|Não pode!
+248|Se a gente apagar esse cara, não vai conseguir arrancar dele o que precisa saber!
+249|Isso eu sei!
+250|Mas não há outro jeito, há?!
+251|Neste exato momento, o prazo está se esgotando!
+252|Não temos tempo para ficar brincando com este sujeito!
+253|Tsc...!
+254|Droga...!
+255|Luna, o que está fazendo?!
+256|Prepare logo!
+257|Já estou preparando!
+258|Está pronto!
+259|Quando quiser!
+260|Drogaaaa!
+261|Vocês vão se arrepender, seus desgraçados!
+262|De qualquer jeito, a vida de vocês também já tá no fim!
+263|Podem passar esses minutinhos que sobraram em pânico, apavorados, correndo de um lado pro outro!
+264|Bem feito pra vocês!
+265|Seus filhos da puta!
+266|Luna, por favor...
+267|Cale logo a boca deste sujeito.
+268|Está bem!
+269|Lá vai!
+270|Uoooooooooh!
+271|Gwoooooooooh!
+272|Nuwaaaaaaaaaaaaaaah!!!!
+275|Puf, puf, puf...
+276|Puf, puf, puf...
+277|Enquanto todos recuperavam o fôlego, abri à força a mão direita do Dio.
+278|E ali, como eu esperava, estava aquela coisa.
+279|Uma cápsula com um remédio dentro...
+280|Eu não sabia a composição exata, mas com certeza era veneno.
+281|Peguei a cápsula, fui até a pia... e a joguei no ralo.
+283|Quantos minutos faltam pro fim do prazo...?
+285|Acho que uns 20 minutos...
+286|E quanto falta para abrirem as próximas portas cromáticas, as primeiras portas brancas...?
+287|Também faltam 20 minutos...
+290|Então... o que é que nós fazemos...?
+291|Vou repetir: pra fazer as bombas pararem, só digitando a senha.
+292|Mas eu olhei as coisas do Dio agora, e ele não tava com nada parecido com um aparelho de digitar.
+293|Ah, é...?
+294|Então não tem jeito.
+295|O que vamos fazer...?
+296|A gente se divide e procura esse aparelho.
+297|É o único jeito, né?
+300|Um silêncio gelado foi tomando conta da sala.
+301|No rosto de todos havia uma expressão de profundo desespero.
+302|Enfim, não adianta ficarmos aqui parados.
+303|Vamos fazer o que precisa ser feito, sem desistir até o fim.
+306|Primeiro, Sigma, você vem comigo.
+307|Vamos ver a bomba 03.
+308|Para saber se o cronômetro está contando mesmo...
+309|Tá, beleza...
+310|Agora, vocês quatro que restaram.
+311|Quero que carreguem a Alice, o Quark e o Dio e vão para o armazém do andar B.
+312|O armazém...
+313|...do andar B...?
+314|Sim.
+315|Se acontecer o pior, abram as segundas portas brancas e sigam em frente.
+316|Assim, talvez exista uma chance de vocês se salvarem...
+319|Está bem.
+320|Então nós vamos levar os três que estão dormindo para o armazém do andar B...
+321|Assim que chegarmos, vamos começar a procurar o aparelho e a bomba 02.
+322|Sim, conto com vocês.
+323|Vamos, não temos tempo!
+324|Se entenderam, mãos à obra!
+325|Vamos lá!
+326|Sigma!
+327|Assim que disse isso, a Phi...
+328|...abriu a porta e saiu correndo da enfermaria.
+329|Fiz um sinal de positivo com o polegar para os que ficavam e corri atrás dela.
+330|Quantos minutos faltam pro fim do prazo...?
+332|Acho que uns 25 minutos...
+333|E quanto falta para abrirem as próximas portas cromáticas, as primeiras portas brancas...?
+334|Também faltam 25 minutos...
+337|Então... o que é que nós fazemos...?
+338|Vou repetir: pra fazer as bombas pararem, só digitando a senha.
+339|Mas eu olhei as coisas do Dio agora, e ele não tava com nenhuma anotação nem nada parecido.
+340|Ah, é...?
+341|Então não tem jeito.
+342|O que vamos fazer...?
+343|Ir no palpite.
+344|Só dá pra confiar no palpite.
+345|Não pode ser...
+346|Está dizendo para digitarmos qualquer senha, ao acaso?
+347|Tem algum outro jeito?
+348|Não, mas...
+349|Esperem.
+350|Há um jeito, sim.
+351|E-E que jeito é esse...?
+352|Antes disso, quero que todos prometam fazer exatamente o que eu mandar.
+353|Só que é proibido fazer perguntas.
+354|Se vocês cumprirem essas duas condições, eu conto.
+355|Todos engoliram em seco e concordaram com a cabeça.
+356|Certo...
+357|Primeiro, Sigma, você vem comigo.
+358|T-Tá, beleza...
+359|Agora, vocês quatro que restaram.
+360|Quero que carreguem a Alice, o Quark e o Dio e vão para o armazém do andar B.
+361|Hã...?
+362|O que quer dizer com isso...?
+363|Eu não disse que era proibido fazer perguntas?
+366|Hum.
+367|O jeito é esse. É só isso.
+368|S-Só isso...?
+369|Alguma reclamação?
+370|Vocês prometeram fazer exatamente o que eu mandasse, não prometeram?
+373|Vamos, não temos tempo!
+374|Se entenderam, mãos à obra!
+375|Vamos lá!
+376|Sigma!
+377|Assim que disse isso, a Phi...
+378|...abriu a porta e saiu correndo da enfermaria.
+379|Dei um leve sorriso para os quatro que ficavam...
+380|Então, cuidem bem dos três que tão dormindo.
+196|Só que, bem na nossa frente, tem alguém que sabe, né...?

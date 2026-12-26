@@ -1,0 +1,69 @@
+1|Qua|Look, Mr. Sigma's back!|シグマさんが戻って来たよ！
+2|Ten|Hmph.|ふむ。
+3|Ten|Took you long enough.|どうにか間に合ったようじゃな。
+5|Sig|Where are...the others...?|他の……みんなは……？
+6|Qua|In the AB Rooms.|ＡＢルームの中だよ。
+7|Sig|They went in already?|先に入ったのか……？
+9|Sig|Why didn't you two?|ふたりは……入らなかったんだな？
+10|Sig|Have you been waiting for me?|もしかして俺のこと、待ってたのか？
+12|Qua|Grandpa said there was something he had to tell you before we voted, no matter what.|じっちゃんが、投票の前にどうしても話しておきたいことがあるからって。
+13|Sig|Oh?|話して……おきたいこと……？
+14|Ten|Nothing that significant.|まあ、たいしたことではないんじゃがな。
+15|Ten|Just wanted to tell you that we're gonna choose "ally" this round.|わしとクォークは次のラウンドで必ず【協力】を選ぶ。
+16|Ten|That's it.|ただそのことを、伝えておきたかったんじゃ。
+17|Sig|And you had to tell me that no matter what?|それが『どうしても話しておきたかったこと』なのか？
+18|Sig|Seems kinda pointless...|あんまり意味がないと思うけどな……。
+19|Sig|I mean, words are cheap. You can promise whatever you want.|【裏切り】を選ぶと宣言して【裏切り】を選ぶ奴なんていないわけだし……。
+20|Ten|True, but we've got something to back it up.|確かにそうじゃが、わしらには根拠がある。
+21|Ten|Just hear me out.|必ず【協力】を選ぶという根拠がな。
+22|Sig|Okay. Go ahead.|それは……？
+23|Ten|Quark and I both have 8 BP.|わしとクォークのＢＰはともに【８】――。
+24|Ten|We're already on the home stretch.|正直に言うが、すでにリーチがかかっておる状態なんじゃ。
+25|Ten|So what do we need to get to the magic number?|この状態で、わしらがＢＰを【９以上】にするには、どうすればよいか。
+26|Ten|Well, we need you to choose "ally."|まず前提条件として、シグマに【協力】を選んでもらう必要があるわけじゃが、
+27|Ten|If you do that, it doesn't really matter to us what we pick.|この条件のもとでは、わしらが【協力】を選ぼうと【裏切り】を選ぼうと、いずれにせよ同じなんじゃよ。
+28|Sig|You'd get to 9 whether you got 2 or 3 points.|【２点】もらっても【３点】もらっても、どっちにしろＢＰを【９以上】にできるってわけか。
+30|Ten|That being the case, we don't have any reason to betray you.|であるならば、あえてシグマを裏切るまでもない。
+31|Ten|And if we both choose "ally," we both gain points.|ともに【協力】を出し合ってポイントを増やしたほうが賢明じゃろう。
+32|Sig|True, but you must have considered that I'll choose "betray."|だが『もしも俺が【裏切り】を選んだら』とは考えないのか？
+33|Sig|That would mean you'd choose "betray" to protect yourselves.|その場合、防御のために【裏切り】を……って可能性もあるだろう。
+34|Qua|But that's why we're telling you we won't choose "betray."|だからじっちゃんは『それはしない』って宣言してるんだよ。
+35|Ten|Mm-hm.|ふむ。
+36|Sig|Can I trust you?|その宣言、信用してもいいのか？
+37|Ten|Of course.|もちろんじゃ。
+40|Sig|All right, tell me one thing.|じゃあ、もうひとつだけ聞かせてくれ。
+41|Sig|Let's say we do this and both ally. Everybody gets 2 points.|もしも仮に【協力：協力】の手になって、お互いに【２点】ずつ獲得できたとする。
+42|Sig|That means you and Quark will have enough to leave, which is great for _you_...|そうなったら天明寺とクォークのＢＰは、めでたく目標値を超えることになるわけだが……
+43|Sig|But I'll be stuck with a measly 5.|でも、俺のＢＰはたったの【５】にしかならない。
+44|Sig|How do I know you aren't going to just open the number nine door and leave us in the lurch?|そうなったときに、ふたりが【９】の扉から脱出しないって保証はあるのか？
+45|Ten|I can guarantee it.|保証は……ある。
+46|Sig|How?|どんな保証が……？
+47|Ten|I can give you my word.|わしの言葉がそれじゃ。
+48|Ten|I will not open the number nine door, even if I have enough points to do so.|わしらは目標値に達しても決して【９】の扉は開かない。
+49|Ten|I swear it.|そう誓おう。
+50|Ten|We aren't gonna abandon everybody else just so we can escape.|他の者たちを置き去りにして、ふたりだけで脱出するわけにはいかんからな。
+51|Qua|I swear too!|ぼくも誓う！
+52|Qua|I promise!|約束する！
+53|Sig|Man...|なんだよ……。
+54|Sig|So all you've got is a promise, huh...?|結局言質なんじゃないか……。
+55|Ten|When I make a promise, I keep it.|わしは約束は必ず守る。
+56|Ten|Trust me.|信じてくれ。
+57|Qua|Please!|お願い！
+58|Qua|You've gotta trust us!|信じて、シグマさん！
+65|Sig|All right, fine.|わかったよ。
+66|Sig|I'll trust you.|信じよう。
+68|Ten|We're counting on you, Sigma.|では頼んだぞ、シグマ。
+69|Qua|You gotta choose "ally"!|絶対に【協力】だよ！
+70|Qua|You promised!|約束だからね！
+71|nov|With that, they turned and ran into the AB Room second from the right.|ふたりはそう言って、右から２番目のＡＢルームへと飛び込んでいった。
+72|Sig|Well, guess I should get moving.|さてと、俺も入るとするか。
+74|nov|I had a decision to make.|さあ、どうする……？
+75|nov|Should I trust Quark and Tenmyouji?|天明寺たちの言葉を信じるべきか、それとも疑ってかかるべきか……。
+76|nov|Well, I could believe they were telling the truth and still betray them...|信じた上で【裏切り】を……という手もないことはない。
+77|nov|That would bring my BP to 6.|そうすれば、俺のＢＰは【６】になる。
+78|nov|I'd be that much closer to 9...|リーチだ。
+79|nov|And choosing "betray" would guarantee that they wouldn't try and escape without the rest of us.|さらに【裏切り】を選んでおけば、少なくともふたりが抜け駆けをして脱出することだけは阻止できる。
+80|nov|Betrayal seemed like the safe bet...|やはり安全策としては【裏切り】に投票しておくべきなのだろうか……。
+81|nov|But...|しかし……。
+88|nov|Tenmyouji I could betray easily enough, but Quark...?|相手が天明寺だけならまだしも、あの無垢な子どもを裏切ることができるか？
+89|nov|What the hell was I going to do?!|ああ、一体どうすりゃいいんだ！

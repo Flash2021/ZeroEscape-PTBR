@@ -1,0 +1,130 @@
+337|サンタ|All right guys, I think that's enough of that. I didn't think we'd get quite this far off-topic...|さあ、無駄話はこれで終わりだ。まさかこんなに長引くとはな。
+338|サンタ|I mean, I know I'm kinda at fault here, but we can't be screwing around anymore.|話を振ったのは俺だが、もうさすがに限界なんだよ。
+339|サンタ|Seriously...|マジで――ヤバイんだ……。
+340|サンタ|I might go by the name ⑳f1.Santa⑳f0. right now, but I didn't grow up in Iceland.|俺は確かに『サンタ』だが、フィンランドで育ったわけじゃない。
+341|サンタ|I freakin' hate the cold.|寒いのは苦手なんだ。
+342|サンタ|So, let's get crackin' all right? We gotta find a way out of here.|というわけだから諸君……さっさと動こう。早く脱出方法を探そうぜ。
+343||Santa stomped off, clearly doing his best to pretend the cold wasn't affecting him.|寒さを紛らすためだろうか、サンタは矢継ぎ早にそう告げると、ひとりで探索に戻っていった。
+344|淳平|Selfish, isn't he.|ったく勝手な奴だ……。
+345||Still, Santa was right, and it was high time they got back to their search.|そうは言いながらも、淳平も動かずにはいられない。
+346|淳平|[Ice-9] is interesting and all, but we can discuss it more once we get out of this freezer.|[Ｉｃｅ９]か……。気にはなるけど、考えるのは後まわしだな。
+347||Junpei looked at June, nodded, and resumed his search of the room.|淳平は紫のほうを見て深くうなずき、凍えた室内を物色し始めた。
+348||Warm water dripped from the ruptured pipe near the door.|ドアのわきには破裂した水道管があった。^そこからチョロチョロと温かい水が流れ落ちている。
+349|淳平|Put water into the bottle with dry ice...|ドライアイスの詰め込まれたペットボトルにこの水を注いで……
+350|淳平|And make sure the lid's closed...|しっかりとふたを閉める……と。
+351|淳平|Now I just have to put this [make-shift bomb] on the doorknob...|そして完成した[ペットボトル爆弾]をドアノブにぐるぐるとくくりつけてやれば……。
+352|淳平|All right, that's set.|準備……完了だ！　
+353|淳平|So...uh...what do we do now?|あとは……どうすりゃいいんだっけ？　
+354|サンタ|We just need to give it a little, uh, tap.|衝撃を加えるんだよ。
+355|サンタ|The bottle's already about to pop.|すでにボトルはパンパンにふくれあがってる。
+356|サンタ|If we just throw a rock or something at it, it'll go off all on its own.|小石でもぶつけてやりゃあ、勝手にドカンだ。
+357|淳平|A small rock? A small rock...|小石……小石か……。
+358||Junpei looked down at the floor...|つぶやいて足もとを見る。
+359||Scattered across it were pieces of dry ice left over from the larger chunk he'd crushed earlier.|さっき砕いたドライアイスの残骸が、床の上にいくつか散らばっているのを見つけた。
+360|淳平|All right, this oughta do the trick.|よし、これでいこう。
+361||He pulled his sleeve down over his hand to keep from getting burned, and grabbed the chunk of dry ice.|淳平はシャツのそでをのばして手の平を覆い、その上からドライアイスのカケラをつかんだ。
+362|サンタ|Ah, some dry ice huh? Not a bad idea.|なるほど、ドライアイスか。それならいけそうだな。
+363||It was a pretty good size... ^About as big as a pool ball.|カケラと言っても小さなものではない。^ビリヤードの球ぐらいの大きさがある。
+364|淳平|All right guys, stand back. Actually, we should probably hide somewhere.|危ないから離れてろ。どこか物陰にでも隠れてるんだ。
+365||Both Santa and June looked at him with new concern.|淳平がそう告げると、サンタと紫は困惑の表情を浮かべ……
+366|サンタ|Where, exactly, do you expect us to hide, genius?|物陰って言われてもな……。
+367|紫|There isn't really anywhere big enough...|身を潜められそうなところはどこにも……。
+368||...|…………。
+369||...|……………………。
+370|淳平|Yeah, there is!|あんだろーが！　
+371|淳平|Look! Right here! We can hide in there!|ほら！　ここだよ！　この中だ！　
+372||Junpei pulled open the door to the small cellar.|淳平はそう言って、床下貯蔵庫の扉をガバッと開いた。
+373|*|⑳C5│Already obtained the frozen pork⑳C0|⑳C5│凍った豚肉ゲット済み⑳C0
+374|*|⑳C5│If you forgot to take the[frozen pork]⑳C0|⑳C5│[凍った豚肉]を取り忘れた場合⑳C0
+375|淳平|Come on! Get inside, quick!|さあ！　早くこの中に！　
+376||Santa and June nodded and jumped down, into the hole.|サンタと紫はうなずいて、穴の中へと飛び込んでいった。
+377||Junpei quickly followed.|淳平もそのあとに続く。
+378||In his hand, he could feel the chill of the frozen carbon dioxide, even through his sleeve.|手の中にはずっしりと重い二酸化炭素の塊――。
+379||He tightened his grip, took aim, and prepared to throw.|それを強く握りしめて、大きく振りかぶった。
+380|淳平|All right, here I go!|よし、それじゃあいくぞ！　
+381|淳平|3!⑳w45.⑳n|３！　⑳w45.⑳n
+382|淳平|4!⑳w45.⑳n|４！　⑳w45.⑳n
+383|淳平|5!⑳w45.⑳n|５！　⑳w45.⑳n
+384|紫|You're counting the wrong way!|増えてます！　
+385|淳平|Oops!|間違えたぁ！　
+386|サンタ|That is a really sad excuse for a joke, man...|ったく、いつの時代のコントだよ……。
+387|淳平|Sorry, dude.|すまんすまん。
+388|淳平|All right, for real this time. You guys ready?|今度こそ本気でいくからな。準備はいいか？　
+389|紫|Yes! Whenever you're ready!|はい！　いつでもＯＫです！　
+390|サンタ|Just throw the damn thing...|いいからさっさと投げろよ……。
+391|淳平|All right, here I go!|よし、それじゃあいくぞ！　
+392|淳平|3!⑳w45.⑳n|３！　⑳w45.⑳n
+393|淳平|2!⑳w45.⑳n|２！　⑳w45.⑳n
+394|淳平|1!⑳w45.⑳n|１！　⑳w45.⑳n
+395||Junpei threw the chunk of dry ice as hard as he could.|淳平は渾身の力を込めてドライアイスのカケラを投げつけた。
+396||With the same motion, he ducked down into the cellar with Santa and June, just as--|と同時に素早く身を屈める。^直後――！　
+397||...|……………………。
+398||...|…………。
+399||Junpei leapt up out of the cellar and ran to the door.|淳平たちは穴から飛び出し、ドアに駆け寄った。
+400|紫|Jumpy! ^The ice on the door! Is it gone?!|淳平くん！　^ドアについてた氷が――！　
+401|淳平|Yeah! It's gone!|ああ、なくなってるな！　
+402|サンタ|The blast must've shattered it!|爆発の衝撃で砕け散ったんだ！　
+403|淳平|Yes! All right, let's see if it opens!|よし、あけてみよう！　
+404||Junpei grabbed the knob and pushed, with all his might.|淳平はノブをつかんでそれをひねると、一気にドアを押し開けた。
+405||The door gave way easily, and all 3 of them tumbled out of the freezer at once.|３人――先を争うように絡まりあって冷凍庫から転がり出た。
+406|紫|Hooray! We're out!|やったぁ～～～！　出られたぁ～～～！　
+407||June, relieved, collapsed onto the floor.|ふねふねとのたくるような声をもらして、紫がその場にしゃがみ込む。
+408|サンタ|Move!|どけ！　
+409||Santa shoved past Junpei and ran straight to the grill, which he immediately grabbed.|サンタは淳平を押しのけると、そのまま真っすぐ突っ走っていき、グリルにムギュッとしがみついた。
+410|サンタ|Ow! Goddamnit! Hot hot hot hot hot! Fuck!|熱っち！！　熱すぎなんだよ、バカ野郎！！　
+411||He proceeded to kick the grill in a futile but amusing fit of rage.|いつものようにわめき散らして、グリルをガンガンと蹴っている。
+412|淳平|Well, you did just grab the grill... What did you think would happen?|そりゃあ、焼くためのものだしな……。暖を取るためのものじゃない。
+413|淳平|Hey... Where's Lotus?|そういえば……八代はどこだ？　
+414||It took Junpei only a moment to find her... She was sitting on the counter, idly scratching her chest.|視線を左右に振り向けると、彼女はカウンターの上に腰をおろして胸の谷間のあたりをポリポリとかいていた。
+415|八代|*Yawn* Welcome back. I was starting to get tired of waiting for you guys.|ふぁ～あ……おかえりなさい。待ちくたびれちゃった。
+416||With a great yawn, Lotus lowered herself off of the counter.|八代は大あくびをしながらそう言って、カウンターの上からひょいと飛び降りた。
+417||Junpei clenched his teeth and walked toward her.|淳平は拳を握りしめて、彼女のもとへと向かった。
+418|淳平|What...were you doing...?|おまえ……なにしてたんだよ……。
+419|八代|What do you mean, what was I doing? I was waiting.|なにって……待ってたんだけど？　
+420|淳平|We were gonna die!|死ぬところだったんだぞ！　
+421|八代|Oh yeah?|そう。
+422|八代|But you didn't, so everything worked out all right, didn't it?|でも死んでないじゃない。よかったよかった。
+423|淳平|What the hell...|テ、テメエ……。
+424|八代|Just kidding! It might not look like it, but I was really worried.|冗談よ。こう見えても心配してたんだからねぇ～。
+425|淳平|Don't gimme that crap!|嘘つけ！　
+426|八代|I'm telling the truth! I mean, if you died, then I'd be in trouble too.|嘘じゃないわよ～。あなたたちに死なれたら困るもの。
+427|八代|If you died, then I'd be stuck here, and I'd die too. See?|私もここに閉じ込められたまま……結局はお陀仏。でしょ？　
+428|淳平|...|…………。
+429|八代|I did all I could.|できる限りのことはやったわ。
+430|八代|I even looked around to see if there was anything I could use to pry open the door.|なにか扉をこじ開けられそうなものはないかって探したりもした。
+431|八代|But I couldn't find anything.|だけど……なかったの。見つからなかったのよ。
+432|八代|...So all I could do was wait.|だったらもう待つしかないでしょう？　
+433|八代|I mean...what else did you want me to do? Call the cops?|それともなに？　１１９番に電話でもかけてればよかったのかしら？　
+434||It was true that there wasn't much she could have done, but something about her tone...|八代は悪びれることもなくそう言った。
+435||Junpei gritted his teeth.|淳平はふつふつと込み上げてくるものをぐっとこらえ……
+436|淳平|Fine.|そうか、わかったよ。
+437|淳平|But there's one thing I have to ask you.|だがひとつだけ確かめておきたいことがある。
+438|八代|What's that?|なに？　
+439|淳平|You didn't close the door...did you?|扉を閉めたのは……おまえじゃないよな？　
+440|八代|Wh-What?! You think I closed the door on you?|ちょ、ちょっとやめてよ！　疑ってるわけ！？　
+441|八代|Why would I do something like that?! It closed on its own!|私がそんなことするわけないじゃない！　扉は勝手に閉まったの！　
+442|八代|I told you before, if you die, then I die too!|さっきも言ったけど、あなたたちに死なれたら、私だって困るんだから。
+443|淳平|...Yeah I guess so.|……まあ、そうだよな。
+444||It seemed that an accident was the only explanation for the door's closure.|そもそも扉が開かなくなったのは事故みたいなもんだし……
+445|淳平|If she had really wanted to kill us, all she had to do was bar the door from the outside...|もしも八代が俺たちを殺そうとしていたのなら、扉の外からカンヌキをかければいいだけだ。
+446|淳平|But she didn't. ^Well, she didn't do ⑳f2.anything⑳f0..|けど、彼女はそれをしなかった。^なにもしなかったってのは未必の故意とは言えるかもしれないが……
+447|淳平|She's only lazy, or negligent at least. Not an attempted murderer.|少なくとも明確な殺意があったわけじゃないともいえる……。
+448||Junpei swallowed his anger, and did his best to apologize.|淳平は素直に非礼を詫びた。
+449|淳平|Well. I'm sorry. I'm sorry I doubted you.|悪かったな、疑ったりして……。
+450|八代|Hmm? Oh. Yes, well, that's all right. As long as you understand.|ん？　うん、まあ、わかってもらえれば、それでいいんだけどさ……。
+451||Lotus looked away and twirled her hair between her fingertips.|八代は軽く視線をそらして、指先に髪を巻きつけた。
+452||His vengeance against the grill complete, Santa swaggered back toward Junpei and Lotus.|するとそこにサンタが現われ……
+453|サンタ|Hey! No more screwin' around you 2!|おい、おまえらいつまでくっちゃべってんだよ。
+454|サンタ|Break time's over.|休み時間はこれで終わりだ。
+455|サンタ|Especially for you, lady. You've just been sitting on that fat ass of yours while we were freezing to death.|特にそっちの女は、さっきからずっと休みっぱなしだしな。
+456|八代|How rude! I was plenty busy!|失礼ねえ！　私だっていろいろと――！　
+457|サンタ|Yeah, yeah, how about you put all that energy into something besides bitching. Let's go!|いいから口の前に手と足を動かせ！　捜索再開だ！　
+458|*|⑳C5│Already obtained the frozen pork⑳C0|⑳C5│凍った豚肉ゲット済み⑳C0
+459|*|⑳C5│If you forgot to take the[frozen pork]⑳C0|⑳C5│[凍った豚肉]を取り忘れた場合⑳C0
+460|サンタ|Oh, yeah...|あ、そうそう……。
+461|サンタ|Hey Junpei, you forgot something.|淳平、忘れもんだ。
+462||With that, Santa tossed something about the size of a football in Junpei's direction.|サンタはそう言って、ラグビーボールぐらいの大きさのなにかをふわりと投げて寄こした。
+463||He caught it in mid-air.|淳平はそれをハシッと受け止めて眺めた。
+464|淳平|What's this...|なんだよ、これ……。
+465|サンタ|It's the [frozen pork]. I took it out of the freezer.|[凍った豚肉]だよ。冷凍庫の中から取ってきたんだ。
+466|サンタ|It...looked kinda suspicious.|見るからにどうも……怪しいんでな。

@@ -1,0 +1,330 @@
+342||Tears poured down my face.|ポロポロと大粒の涙があふれてくる。
+343||I wiped them off, even as more took their place, and forced myself forward.|それを何度も何度も拭いながら、私は懸命に足を進めていった。
+344||Finally, I reached it.|ほどなく、そのゴテゴテとした装置の前についた。
+345||I looked at the screen. ^It was blank.|モニターをのぞき込んでみる。^なにも表示されていない。
+346||All I saw was my own frightened face staring back at me from the glass, drenched in tears.|ただ、泣き濡れてぐしょぐしょになった私の顔だけが、ガラスに反射して浮かび上がっていた。
+347|主観|All I can see on this screen is a reflection of my own face.|モニターのガラスに、俺の顔が映っていた。
+348|主観|I'm lookin' kinda freaked out...|あせりの表情を浮かべている……。
+349|主観|I know I'm sweating like crazy, but seeing it kinda drives it home.|汗がとめどなく噴き出しては、頬を伝い流れ落ちていった。
+350|主観|Okay, Junpei, just calm down, all right?|落ち着け……。^落ち着くんだ……。
+351|主観|Everything's gonna be okay.|俺はモニターの中の自分に向かって言い聞かせた。
+352|主観|--Gah! ^Man, I wish that thing would just shut up...|それを嘲笑うかのように冷酷なアナウンスが響き渡る。
+353|放送|Incineration will begin in...|Incineration will start in...
+354|放送|...15 minutes.|――１５ minutes.
+355|主観|All right, back to this thing.|とにかく、こんな状況でこんな装置が飛び出してきたのだ。
+356|主観|If it's only showing up now, then it's gotta be important.|なにか重要な意味があるに決まっている。
+357|主観|But...what the hell am I supposed to do with it...?|だが……いったいなにをどうすればいいのか……。
+358|主観|Hmm...|手をこまねいていると……。
+359|八代|Hey! Move!|ちょっと、どきなさいよ！　
+360|主観|Gah! ^Hey, we're all tense lady, that doesn't mean you get to shove people around!|八代が俺の肩を突き飛ばして、装置の前に立った。
+361|八代|Okay, it's turned on. There's nothing on the screen, though...|主電源は入ってるみたいね。でもモニターにはなにも表示されてないと……。
+362|八代|This is bad... This is really bad... If there's nothing on here, how are we supposed to do anything with it...|弱ったわね……。なにも映ってないんじゃ、手の打ちようが……
+363|主観|Sure, I'll just push buttons, I'm sure that'll--|言いながら、八代はキーボードのエンターキーと思しき部分をパシッと叩いた。
+365|主観|Huh. Well, at least it's on now.|突如、モニターに映像が浮かび上がった。
+366|主観|What's on the screen, though...|俺、四葉、セブンの３人は八代の肩越しから食い入るようにそれを覗き込んだ。
+367|四葉|What is this...?|なに……？　
+368|セブン|What's up?|なんだ……？　
+369|八代|It looks like some sort of...puzzle...|パズル……みたいね？　
+370|主観|It's got a bunch of numbers and letters scattered across a 5 by 5 grid.|５×５のマス目の中に数字やアルファベットが散らばっている。
+371|主観|The numbers range from 1 to 8...|その下にも９つのマス目が一列に並んでいた。
+372|四葉|Do you think that if we solve this puzzle...|もしかして……このパズルを解けば……。
+373|八代|The incinerator'll stop? Yeah. Well, we can hope, right?|焼却システムが止まる。そういうことかもしれないわね。
+374|主観|All right puzzle... How do you work?|俺たちはあらためてパズルをじっくりと眺めた。
+375|主観|Ah man, that goddamn voice again...|天井から例の声が降り注いでくる。
+376|放送|Incineration will begin in...|Incineration will start in...
+377|放送|...13 minutes.|――１３ minutes.
+378|主観|Shit, 13 minutes... ^Can we really do this?|１３分……。^いけるだろうか……？　
+379|主観|My heart feels like it's gonna pop...|俺の心臓はバクバクと暴れるように脈打っていた。
+380||My heart was pounding like it was about to explode.|私の心臓はバクバクと暴れるように脈打っていた。
+381||I stared at the puzzle on the screen.|今、画面にはわけのわからないパズルのようなものが表示されている。
+382||I was sure I had to solve it, somehow, but...|たぶん、このパズルを解けってことなんだろうけど……。
+383||I had no idea how...|でも……どうやって解けばいいのか、私にはまるでわからなかった。
+384||My connection to Jumpy had been gone for a while.|淳平くんとのアクセスは途絶えて久しい。
+385||His mind was gone... I couldn't get any more information from him.|彼の頭の中から知識を汲み出すことはできなかった。
+386||I felt the seconds tick by as I stared at the screen, completely lost.|時間は刻々と過ぎ去っていく。
+387||My cheeks felt hot as tears poured over them...|拭っても拭っても、涙があふれてきて止まらなかった。
+388||Then I heard a voice.|するとそのとき――。
+389||"Hey! What are you doing?!"|「おーい、なにをやってるー！」^……くぐもった声が聞こえてきた。
+390||It was muffled. I turned around...|私は反射的に振り向いた。
+391||Pressed against the window in the entry door was a face--a frightening, evil face.|入口側の扉に嵌め込まれた窓――。^その向こうに気持ちの悪い顔が見えた。
+392||It was Hongou. ^How long had he been watching me?|本郷だった。^本郷がその窓からこちらの様子をうかがっていたのだ。
+393||"Awwwww... Don't know what to do?!"|「どうすればいいのかわからないのかーい！」
+394||He was yelling, but his voice was still muffled.|彼は大声を張り上げて言った。
+395||"It's simple really, ^but I suppose I might as well tell you! ^Just solve the puzzle on that machine! ^Ahahahahaha!"|「それじゃあ教えてやろう！　^簡単なことだよ！　^そのマシンに表示されているパズルを解けばいいんだ！　^あひゃひゃひゃひゃひゃひゃひゃひゃ！」
+396||His laughter was muffled by the door, but it still tore at my heart like the claws of a vicious monster.|扉の向こうから下卑た笑い声が響く。
+397||I bit my lip and glared at Hongou, struggling to hold back hot tears.|私はくちびるを噛んで涙をこらえ、本郷をきつく睨みつけた。
+398||"You're a terrible person! I hate you!"|「変態！！　異常者！！」――^火を吐くように吠え立てる。
+399||"Oh my! How could you call a gentleman such as myself a terrible person? That's not very nice. ^I'm quite fair. I don't use tricks or play dirty. ^You see? I've even left you a way out."|「おいおい、こんな誠実な紳士を捕まえておいて、変態はないだろ、変態は……。^そう、私は常に誠実でフェアな男だ。卑怯な真似は一切しない。^今回だって、ちゃんと助かる道は残してあるわけだし……」
+400||"A...a way out?"|「助かる……道？」
+401||"Didn't you hear me? All you have to do is solve that puzzle. Do that and you can stop the incinerator!"|「言っただろう？　パズルを解きさえすればいいんだよ。そうすれば焼却システムを止めることができる」
+402||"What's the point of stopping it?! You'll only capture me and make me do this all again! ^I'm not going to listen to you! If you're just going to throw me back in here I might as well just die now!"|「止められたって……どうせ同じでしょう！　あなたに捕まってもう一度同じようなことをさせられるんだ！　^私はあなたの言いなりにはなりません！　こんなことを何度も何度も繰り返されるぐらいなら、私はここで死にます！」
+403||"My goodness... Haven't you listened to anything I've said? I told you I'm a fair man."|「やれやれ……。きみはまるで私の話を聞いていないようだね。私はフェアな男だと言ったじゃないか」
+404||"?"|「……？」
+405||"If you solve the puzzle the verification function of the RED will in turn activate. If this experiment is to deliver valid results there must be a chance of success. If you succeed you ⑳f2.will⑳f0. escape."|「パズルを解いたらＲＥ"の認証機能も復活するようになってるんだよ。今のような理由で実験を投げ出されては困るからね。それで先手を打っておいたんだ」
+406||"The verification function...of the RED?"|「ＲＥ"の……認証機能って……」
+407||Then I remembered...|私は思い出した。
+408||Before Hongou left the room, he had scanned 2 bracelets into the RED...|この部屋を出ていく直前、本郷がＲＥ"のスキャナーパネルにふたつのバングルをかざしていたことを……。
+409||"Ah so you do remember. Right now there are 2 numbers in the RED. The first is (1) and the second is (3). ^Say...Akane what's your number?"|「気づいたかね？　今、ＲＥ"にはふたつの数字が入力されている。ひとつは（１）、もうひとつは（３）だ。^ところで茜くん、きみのバングルナンバーはいくつだったかな？」
+410||I looked down at my left hand. ⑳N|私は左の手首を確かめた。⑳N
+411||The face on my bracelet showed a (5).|バングルの文字盤には――^（５）――と表示されている。
+412||1 + 3 + 5 = 9!|１＋３＋５＝９……！　
+413||I ran to the door with the [9] on it...|私は走った。^[９]の扉に向かって――。
+414||I grabbed the RED and put my hand against the scanner panel.|わきに取り付けられたＲＥ"の前に駆け寄る。
+416||...|…………。
+417||...|……………………。
+418||"You really aren't one for listening are you?"|「ったく、きみは本当にひとの話を聞かない奴だな！」
+419||I hear Hongou's muffled voiced from across the room.|遠くから本郷の声が聞こえてくる。
+420||"I already told you didn't I? Once you solve the puzzle the verification function of the RED will activate. ^In other words if you haven't solved the puzzle you can't enter your number! What kind of fool are you?!"|「『パズルを解いたらＲＥ"の認証機能も復活する』……そう言っただろう？　つまり解かなければ認証は受け付けないってことだ。^当然じゃないか。きみはバカなのか？　そのぐらい確かめなくても理解したまえ」
+421||"Why... Why are you doing this?"|「どうして……。なんでこんな酷いことを……」
+422||"Hmph. You could never understand. You don't know what it's like to spend every day surrounded by monkeys."|「ふんっ、きみにはわかるまい。猿に囲まれて日々を生きていくことのつらさなど……」
+423||"..."|「…………」
+424||"Now start the experiment! Solve the puzzle!"|「さあ、実験を始めよう！　パズルを解くんだ！」
+425||"I can't! I don't know how!"|「無理です！　私には解けません！」
+426||"Of course you don't! Isn't that the point?! You understand don't you?! ^Access the morphogenetic field and find the solution!"|「そんなことは承知の上だ！　だったらどうすればいいか考えろ！　^わかるだろう！？　形態形成場にアクセスして解法を受信するんだ！」
+427||"I can't!"|「できません！」
+428||"Then you'll die! You'll burn alive! Ah ha ha ha! It's going to be quite hot in there in a few minutes! ^I imagine it will be very painful! Hya ha ha ha ha! Hyahahahaha... ⑳f2.Ahahahahahahahaha⑳f0.!"|「できなければおまえは死ぬだけだ！！！　生きながらにして身を焼かれてな！！！　^熱いぞぉ～！　苦しいぞぉ～！　あひゃ！　あひゃ！　あひゃひゃひゃひゃひゃひゃひゃひゃ！！！」
+429||His horrible laugh echoed across the room, and even after his face disappeared from the window, I could hear it.|ふたたび下劣な笑い声が響いた。^その笑い声とともに、不気味な本郷の顔は窓の向こうから消え去った。
+430||Incineration will begin in...|Incineration will start in...
+431||...10 minutes.|――１０ minutes.
+432||I was crying, great gulping sobs broken by hiccups that shook my body.|私は泣いていた。^ひっくひっくとしゃくりあげるように泣いていた。
+433||I was terrified. ^I could feel my fear pressing down on me like a tremendous weight.|怖くて怖くてたまらなかった。^恐怖に押しつぶされてしまいそうだった。
+434||Somehow, I forced my shaking legs to carry me back to the device.|ガクガクと震える足を引きずるようにして、やっとの思いで装置の前へ……。
+435||I stared at the monitor.|モニターを見つめながらつぶやく。
+436||"I can't... I just can't there's no...no way... I can't figure this out..."|「無理だよ……。解けないよ……。こんな問題、私には解けない……」
+437||What was I going to do? I didn't know... I didn't know!|どうすればいいの？　^どうすれば……。^どうすれば……。
+438||I didn't even know where to start.|なにから手をつけていいのかもわからない。
+439||Fear scattered my thoughts, and all I could think of was how I was going to die.|あせればあせるほど、頭の中は混乱の度合いを増していった。
+440||My palms were sweating, and my blood was boiling in my veins.|手の平にはじっとりと汗が浮かんでいる。
+442||It was hot. ^So hot. ^I couldn't breathe. ^I felt dizzy.|熱い。^息ができない。^くらくらとめまいがしてくる。
+443||My heart roared in my chest, as if it would pound itself to pieces.|心臓は狂ったように脈打ち、今にも張り裂けてしまいそうだった。
+444||I reached into my pocket.|私はポケットからあるものを取り出した。
+445||I wrapped my hand around the thing I'd come back to get... ^The doll Jumpy had given me... ^At least I had that...|淳平くんにもらった人形……。^私の大切な宝物……。
+446||I held it tight with both hands and prayed.|それを両手で強く握りしめて、私は祈った。
+447||Help me, ^Jumpy...|助けて……。^淳平くん……。
+448||Help me...^ Help me...^ Help me...|助けて……。^助けて……。^助けて……。
+449||Jumpy!|淳平くん――！　
+450||Jumpyyyyyy!|淳平くん――！！　
+451||Jumpy!|淳平くん――！！！　
+452||Please!|お願い―――！！！　
+453||⑳f2.HELP ME!⑳f0.|助けて―――！！！　
+454||Jumpy!|淳平くん――！！！　
+455|淳平|Akane!|――茜！！！　
+457|セブン|Akane!?|茜……！？　
+458|八代|Who the hell is Akane...|なんなのよ、茜って……。
+459|淳平|Shut up! Just shut the hell up!|うるさい！！　おまえらは黙っててくれ！！　
+460|主観|Seven and Lotus don't understand.|セブンと八代……困惑の表情を浮かべて顔を見あわせる。
+461|主観|I think Clover and Snake have an idea though.|四葉とニルスはなにか察したらしい。
+462|主観|Clover's looking at me...|四葉は固唾を呑んで俺のことを見つめ、
+463|主観|...And I think Snake may have figured it out...|ニルスはこちらの様子を探るようにじっと耳を澄ませていた。
+464|主観|No, it doesn't matter. They're in my way.|いずれにせよ……邪魔であることに変わりはなかった。
+465|主観|Where'd she go? Maybe over here...|俺は急いで４人のもとを離れ、広いドームの片隅へと向かった。
+466|淳平|Akane! Akane! Can you hear me?! Akane!? Say something!|茜！　茜！　聞こえるか、茜！　聞こえたら返事をしてくれ！　
+467|主観|...|……………………。
+468|主観|Fuck! ^Did something break our connection?|くそっ！　^邪魔が入ったせいで交信が途絶えてしまったのか。
+469|主観|I swear I just heard her...|さっきは確かに茜の声が聞こえたんだが……。
+470|主観|...Shit!|俺は焦燥感に駆り立てられるようにして、ふたたび大声を放った。
+471|淳平|Akane! Answer me! Akane!⑳w80.⑳n|茜！！！　答えてくれ！！！　茜！！！　⑳w135.⑳n
+472||"Jumpy!?"|「淳平くん――！？」
+473||I spun around.|私はとっさに振り向いた。
+474||I heard a voice.^ His voice...|声が聞こえたのだ。^彼の声が……。
+475||I looked around.|きょろきょろとあたりを見まわす。
+476||He wasn't in the room, of course...|もちろん、こんなところにいないことはわかっていた。
+477||But I'd heard it so clearly... ^Like he was right there...|けれど、あまりにも鮮明に聞こえたから……。^まるですぐそばにいるような気がして……。
+478||"Jumpy!"|「――淳平くん！！！」
+479||I screamed as loud as I could.|私はもう一度強く叫んだ。^魂を絞り出すように烈々と――。
+480|淳平|Akane!|茜！！！　
+481||"Jumpy!"|「淳平くん！！！」
+482|主観|That's her! She's there!|俺たちは互いの名を呼びあった。何度も――
+483||Then, that means...|――何度も。^まるでふたりの存在を確かめあうように。
+484|淳平|Akane!|茜！！　
+486|淳平|Akane! Are you in an incinerator right now!?|おまえ、もしかして今、焼却炉にいるんじゃないか！？　
+487||"Yes I am!"|「は、はい！　そうです！」
+488||"How...how did you know!?"|「でも……どうしてわかったんですか！？」
+489||I couldn't believe that he knew that.|言い当てられたことに驚き、思わず聞き返してしまう。
+490|主観|Now I understand what Santa meant...|サンタの残した言葉から察したのだ。
+491|主観|"Right. There's only one way to help her."|『たったひとつだけ……あるんだ』
+492|主観|"You were brought here to help my sister. To save Akane."|『亡くなった妹を――茜を助ける方法が……』
+493|主観|I think I get it now...|だとすると……。
+494|放送|Incineration will begin in...|Incineration will start in...
+495||...7 minutes.|――７ minutes.
+496||"Jumpy! We don't have time!"|「淳平くん！　とにかく時間がないんです！」
+497||As quickly as I could, I told him that I had to solve the puzzle in order to stop the incinerator.|私は、本郷に出題されたパズルのこと、それを解かなければ焼却システムが停止しないことを彼に告げた。
+498|淳平|Got it.|わかった。
+499|主観|...And I do.|俺はひと言だけ、そう答えた。
+500|主観|I get everything now...|それは茜に対する返事というよりは、俺自身の心からこぼれた呟きに近かった。
+501|主観|At last, I finally understand what all of this means.|ああ、そうか、そういうことだったのか……。
+502|主観|I know why the Nonary Game was held today.|俺はここにきて、ようやく気づいたのだ。
+504|主観|I know why we were kidnapped and brought here.|――どうして俺たちは、こんなところに拉致されてきたのか……？　
+505|主観|It was all for this moment.|すべてはここへと至るために――。
+506|主観|All of this was planned out to lead to this one moment.|今、この瞬間、この時へとたどりつくために、画策されたものだったのだ。
+507|主観|Oh my God...|ああ、なんてことだ……。^なんてことだ……。
+508|主観|This is...this is insane! ^I...I can't believe it, but there's only one possible answer...|頭が混乱の極致へと達する。^しかし考えられうる可能性はひとつしかない。
+509|主観|――June is――|――紫は――
+510|主観|――Zero is――|――ゼロは――
+511|主観|――Akane Kurashiki――|――倉式茜は――
+512|主観|She recreated the history of the future that she had a glimpse of, 9 years ago.|今から９年前に垣間見た未来の歴史を再現することによって、
+513|主観|She tried to save herself that way 9 years ago--|９年前の自分自身を救おうとしたのだ。
+514|主観|No! She's trying to save herself right now!|いや、今まさに救おうとしているのだ！　
+515|主観|That means that there's only one thing for me to do.|ならば、今なすべきことはひとつしかない。
+516|主観|Even if this is all some sort of insane plan...|たとえそれが知略に満ちたはかりごとだったとしても――
+517|主観|I ⑳f2.will⑳f0. save her...|――俺は――
+518|主観|I will save...|――彼女を――
+519|主観|...Akane Kurashiki.|――倉式茜を――
+520|主観|I ⑳f2.must⑳f0. save her, no matter what!|――なんとしてでも救わなければならないのだ！！！　
+521|放送|Incineration will begin in...|Incineration will start in...
+522||...6 minutes.|――６ minutes.
+523||The voice reminded me of how much time I had left.|無機質な声が残り時間を告げる。
+524||"Jumpy...!?"|「淳平くん……！？」
+525|淳平|Yeah, I know! Just hang on, all right? I promise I'll get you out of there!|ああ、わかってるよ！　待ってろ！　必ず助けてやるからな！　
+526|淳平|I'm not gonna let you die! I promise!|絶対におまえを死なせたりはしない！　絶対に！　絶対にだ！　
+527|淳平|So don't worry, all right? Just give me a few minutes. ...Okay?|だから安心して待ってるんだ。……いいな？　
+528||"Okay..."|「はい……」
+529||My voice shook as I answered.|私は涙声でそう答えた。
+530||It was hot in the room. ^It felt like my heart was on fire.|熱かった。^胸の底が燃えるようだった。
+531||6 minutes or not, my heart burned with my feelings for him.|６分と経たずに私の心は、彼への想いに焼き尽くされてしまいそうだった。
+532||...|……………………。
+533||...|…………。
+534|主観|All right, time to get to work, Junpei!|俺は急いで装置の前へと引き返した。
+535|主観|Is Snake talking to them about something...?|そこにはニルス以外の３人が群がっていた。
+536|主観|Whatever. It doesn't matter!|ニルスも彼らのかたわらで、なにやらアドバイスをしている様子だった。
+537|主観|Get out of my way!|俺は彼らを掻き分けて、モニターの前へと躍り出た。
+538|八代|H-Hey, what are you--?!|ちょ、ちょっとなによ……！　
+539|淳平|Just trust me, okay?!|いいから黙ってろ！　
+540|主観|Sorry, Lotus, I didn't mean to snap but there's a lot more at stake here than your pride.|俺は威圧的な大音声を放ち、八代を鋭く恫喝した。
+541|主観|I'll apologize later, all right?|その勢いにたじろいだのか、八代はおとなしく口を閉ざした。
+542|主観|Now, let's have a look at this thing...|モニターへと向きなおる俺――。
+543|主観|We've got numbers all over this grid.|指の関節をポキポキと鳴らし、画面に浮かんだ数字の群れを睨みつけた。
+544|主観|I think the panels are out of order...|パネルの並びはめちゃくちゃだ……。
+545|主観|So I just need to switch these out?|このパネルを入れ替えていけばいいのか？　
+546|主観|Staring at it isn't going to accomplish anything.|……ダメだ、にらめっこしてても埒が明かない。
+547|主観|I'll just have to try it...!|とにかくやってみるしかない……！　
+548|淳平|Think of what I did all those times before...!|思い出せ、これまでやってきたことを……！　
+549|淳平|I'm gonna do this on my own, [with my own mind]! I'm gonna solve this problem!|俺自身の力で！！　　[自分だけの力]で！！　　　――こいつを解いてみせる！！　
+550|淳平|Yes! That's it!|うしっ！　解けたぜ！　
+551|淳平|Akane! Did you get it?!|茜！　どうだ！？　伝わったか！？　
+552||"Yes! I did! I solved it! I mean really you solved it for me but... I copied everything you did! ^Now I just have to press 'Enter'!"|「はい！　私のほうも解けました！　っていうか、解いてくれたのは淳平くんですけど……。私はただ、それをなぞっただけで……。^あとはエンターキーを押すだけです！」
+553|淳平|Then what the hell are you waiting for!? Push it!|なにをしてる！　だったらさっさと押すんだ！　
+554||"Okay! I will!"|「はい！　わかりました！」
+555||I hit the enter key.|私はマシンのほうへと向きなおり、エンターキーを強くたたいた。
+557||...|…………。
+558||...|……………………。
+559||Emergency shut down command has been confirmed.|Emergency shut down command has been confirmed.
+560||Incineration system has been disabled!|Incineration system has been shut down.
+561||"Jumpy!"|「淳平くん！」
+562||"It worked! It worked! The incinerator shut down! It worked!"|「成功です！　止まりました！　自動焼却システムが停止したんです！」
+563||Tears rolled down my face as I cried out to him, but they were a very different sort of tears.|私はポロポロと涙をこぼしながら、歓喜の声をあげた。
+564||A wonderful feeling of accomplishment and relief flooded my body. ^At the same time, what strength I'd had left disappeared, and I collapsed to the floor.|心地よい達成感に包まれる。^とたんに体から力が失せていった。
+565||For a while I just lay there, laughing and crying, and enjoying being alive.|へなへなとその場に座り込み、さらに声をあげて泣きじゃくった。
+566||Every time I thought about him, I thought my heart would burst.|胸の中は、ただただ彼に対する感謝の気持ちでいっぱいだった。
+567|淳平|Phew...|ふぅーっ……。
+568|主観|I can't quite believe I did that...|俺は安堵の吐息をもらして、ひたいに噴き出した汗を拭った。
+569|主観|But I am so glad...⑳f2.so⑳f0. glad... ^|よかった……。^よかった……。^胸の奥のほうがじんわりと熱くなる。
+570|主観|I...I feel like my heart's on fire...|だが――
+571|主観|No, I don't have time to be thinking about that kinda shit.|感慨に浸っている場合ではなかった。
+572|主観|I need to tell Akane...|俺は茜に向かって言った。
+573|淳平|Akane! Sorry, but things are kinda busy over here.|茜！　すまん！　ちょっとこっちのほうが立て込んでてな！　
+574|淳平|I'm gonna have to hang up now, okay?|一度アクセスを中断させてくれ！　
+575||"Oh! Of course! That's fine!"|「あ、はい、わかりました……！」
+576||I wiped the tears from my eyes and nodded vigorously, even though I knew he couldn't see me.|私は両手を握りしめて強く答えた。
+577||Then I looked over at the corner of the floor...|ふと、フロアの片隅に目を向ける。
+578||There were the 2 bracelets Hongou had left behind.|するとそこには、本郷が投げ捨てたふたつのバングルが転がっていた。
+579||...|……………………。
+580|淳平|Now...|さてと……。
+581|主観|Well, Seven and Lotus don't look particularly happy with me.|つぶやいて視線をすっと下げると、そこにはセブンと八代の姿があった。
+582|主観|Not a very nice look to give someone who just saved your lives, guys.|まるで穢らわしい物でも見るような目つきで、俺のことをじっとりと見ている。
+583|セブン|Junpei...are you...|淳平……おまえ……。
+584|八代|...Okay?|大丈夫……？　
+585|淳平|Ah shut it.|うるせえな。
+586|主観|⑳f2.Right⑳f0.. Okay, so maybe they have a reason to be pissed off.|ひと言だけ答えて、装置のほうへと向きなおった。
+587|主観|So what if I haven't pressed the 'Enter' key yet...|実はまだ、俺のほうもエンターキーを押していなかったのだ。
+588|主観|All right, nothing holding me back now!|もはや、ためらうことなどなにもない。
+589|主観|Here goes!|俺は右手を大きく振りかぶると、殴りつけるようにそのキーをたたいた。
+590|主観|...Wait...|ところが…………。
+591|放送|Incineration will begin in...|Incineration will start in...
+592|放送|...90 seconds.|――９０ seconds.
+593|セブン|!?|―――！！？　
+594|八代|!?|―――！！？　
+595|四葉|!?|―――！！？　
+596|ニルス２|It...doesn't sound like it's stopping.|どうやら……止まらないようだね……。
+597|淳平|What the shit?! Why isn't it stopping?|なんでだよ！　なんで止まらないんだ！　
+598|主観|Okay, maybe I didn't hit the key hard enough. Just hit it again... ^...And again. ^...And again...!|俺はデタラメにエンターキーをたたきまくった。
+599|主観|Okay, that's not working either. The alarm's still going off!|しかし警報は止まない。^鳴り続けている。
+600|主観|What the hell is going on?!|なぜ……！　^どうして……！　
+601|主観|I've got all the right numbers in the right boxes. It's ⑳f2.perfect⑳f0.!|マス目に並んだ数字に誤りはない。^完璧に配置されている。
+602|主観|So why the fuck isn't this thing stopping?!|なのに――なぜなんだ！　^どうして止まらない！　
+603|放送|Incineration will begin in...|Incineration will start in...
+604|放送|...60 seconds.|――６０ seconds.
+605|主観|Wait... Of course!|そのときだった――。^俺はふっと気づいた。
+606|主観|That's what the numbers that showed up after the puzzle mean!|パズルの下に表示された不可解な数式。
+607|主観|[2 + 4 + 5 + 7 + 8]|[２＋４＋５＋７＋８]
+608|主観|Snake, Clover, me, Seven, and Lotus. ^ Then...|ニルス・四葉・俺・セブン・八代。^だとすると…………。
+609|主観|Door [9]...|俺は弾かれたように顔をあげた。^その視線の先には[９]の扉が――。
+610|主観|No... That's it! ^That number on the door isn't a [9]!|いや、違うんだ！　^あの扉に書かれているのは[９]じゃない！　
+611|主観|It's not even a number!|数字の[９]ではなく―――――
+612|淳平|It is hidden, but an exit can be found.|
+613|淳平|Seek a way out... Seek a door that...|
+614|主観|Holy shit... ^Of course...|そうか……。^そういうことだったのか。
+615|主観|Then we just have to put the right number into the RED and...|だとしたら、それが指し示す数字をＲＥ"に入力すれば――。
+616|放送|Incineration will begin in...|Incineration will start in...
+617|放送|...30 seconds.|――３０ seconds.
+618|淳平|Run, guys! Get to the door! ⑳f2.Run⑳f0.!|急げ！！　あの扉へ向かうんだ！！　走れ！！　
+619|主観|Oh shit oh shit oh shit oh shit! Don't have much time!|告げると同時にフロアを蹴った。
+620|主観|Man, I sure hope they can just trust me on this one or we are all ⑳f2.fucked⑳f0.!|他の者たちもついてくる。
+622|主観|All right, no time to explain, just ⑳f2.go⑳f0.!|そこに着くなり、俺は叫んだ。
+623|淳平|Quick! Verify your numbers on the RED!|早くしろ！！　ＲＥ"に認証を！！　
+624|ニルス２|Verify...?|認証って……。
+625|セブン|Who?!|誰が……！？　
+626|四葉|What combination?!|どの組み合わせで……！？　
+627|淳平|All of us! We all need to verify!|全員だよ！！　ここにいる全員で認証するんだ！！　
+628|八代|Why!?|どうして！？　
+629|淳平|You really think this is a good time to ask questions!? Just ⑳f2.do it⑳f0.!|説明ならあとでしてやる！！！　だから早く！！！　
+630|主観|Hurry hurry hurry hurry hurry!|４人の体が動いた。^ＲＥ"に向かって飛びかかっていく。
+631|放送|Incineration will begin in...|Incineration will start in...
+632|放送|...10 seconds...|――10 seconds.
+633|放送|9...⑳w60.⑳n8...⑳w60.⑳n7...⑳w60.⑳n|NINE...⑳w60.⑳n EIGHT...⑳w60.⑳n SEVEN...⑳w60.⑳n
+634|放送|6⑳w45.⑳n|――SIX――⑳w45.⑳n
+635|放送|5⑳w45.⑳n|――FIVE――⑳w45.⑳n
+636|放送|4⑳w45.⑳n|――FOUR――⑳w45.⑳n
+637|放送|⑳f1.3⑳f0.⑳w45.⑳n|――THREE――⑳w45.⑳n
+638|放送|⑳f1.⑳f2.2⑳f0.⑳f0.⑳w45.⑳n|――TWO――⑳w45.⑳n
+639|放送|Central gate has been opened.|Central gate has been opened.
+640|放送|Incineration system has been disabled!|Incineration system has been shut down.
+641|主観|Oh thank fucking Christ!|瞬間、全員の表情に安堵の色が浮かんだ。
+642|主観|No! No time to be happy! Time to ⑳f2.go⑳f0.!|しかし、ひと息ついている場合ではない！　
+644|淳平|Hurry! We've only got 9 seconds before the door closes! Go go ⑳f2.go⑳f0.!|急げ！　早くしないと扉が閉まっちまうぞ！　さあ、早く！　
+645|主観|C'mon guys, move it!|うなずく４人――。^扉の奥へと駆け込んでいく。
+646|主観|Okay, they're all through! Move it, Junpei!|俺もすぐにそのあとを追った。
+647|主観|Just in time--!|そうしてゲートをくぐり抜けた直後――。
+648|主観|...And there goes the door.|扉がうなりをあげて閉ざされた。
+649|主観|No, don't calm down yet! You're not done!|だが……まだだった。^まだ息をつけない。
+650|主観|We've still gotta find the DEAD.|もうひとつすべきことが残っていた。
+652|四葉|*Pant* *Pant* *Pant*...|はぁはぁはぁ……。
+653|八代|*Pant*... *Pant*... *Pant*...|はぁ…はぁ…はぁ…。
+654|ニルス２|*Pant*... *Pant*... *Pant*...|はぁ……はぁ……はぁ……。
+655|セブン|Shit...|ふぅ～っ……。
+656|セブン|Looks like we made it, huh?|どうにか、切り抜けた、みてえだな……。
+657|セブン|Ha... Ha ha ha! Ahahahahahahahaha!|ははっ、ははっ、あははははははははっ！！　
+658|主観|Man, that guy sure can laugh when he wants to.|セブンが高らかに笑う。
+659|主観|Looks like Clover and Lotus are totally out of energy...|四葉と八代は力をなくして、へなへなとその場に座り込んだ。
+660|主観|Snake is shaking his head wearily.|ニルスは天を仰いで、首を振っている。
+661|主観|I just want to take a nap, but...|俺は壁に背中をあずけて、ふぅーっと大きく息を吐いた。
+662|淳平|Akane! Akane! Can you hear me?! Akane!?|茜！　茜！　聞こえるか、茜！　
+663|主観|I want to tell her we made it... I want to tell her how good I feel...|笑みを浮かべて問いかけてみる。
+664|主観|But...nothing...|しかし茜からの返事はもう……^戻ってはこなかった。
+665||The door opened. ^Standing in front of it was my brother.|開け放たれた[９]の扉――。^その向こうには兄の姿があった。
+666||"Akane!"|「――茜！！！」
+667||"Aoi!"|「――お兄ちゃん！！！」
+668||I cried his name, even though my voice was almost gone from screaming, and leapt into his arms.|熱い声をほとばしらせて、兄の胸へと飛び込んでいく。
+669||"Oh Aoi..."|「お兄ちゃん！　お兄ちゃん！」
+670||"Akane...!"|「茜……！」
+671||I buried my face in his chest and cried again. ^I cried and cried and cried.|私は兄の胸に顔を埋ずめて泣いた。^ぐしゃぐしゃになった頬をこすりつけるようにしてむせび泣いた。
+672||The steady thump of his heart in my ear made me feel like I was home. ^Its beat was almost like a lullaby.|鼓動が耳に心地よく響いていた。^それはまるで子守唄のように優しい旋律を奏でていた。
+673||I wrapped my arms around him as far as they would go and held him as tight as I could.|兄の匂いを胸いっぱいに吸い込む。^その汗の匂いもまた、鼻先をくすぐるようで愉快だった。
+674||Just to be there felt like a miracle.|今ここにいることの奇跡を覚えた。
+675||I hadn't felt the warmth of another human body in what had seemed like an eternity.|私は兄の温もりに酔い痴れ、しばし我を忘れて恍惚の波に身をゆだねた。
+676||I just wanted to stay there in his arms forever...|ずっとそうしていたかった。^ずっとずっと……。^けれど……。
+677||But I couldn't.|そうもしていられなかった。
+679||The moment I'd passed through the door, my bracelets had begun the countdown to death.|ゲートをくぐり抜けたそのときから、左の手首に嵌められたバングルが、死のカウントダウンを始めていたからだ。
+680||I leapt away from him and looked around.|あわてて兄の胸から身を引き剥がす。
+681||The door had already closed.|振り返ると、いつのまにか[９]の扉が閉まっていた。
+682||I spotted the DEAD only a short distance away.|その近くに"ＥＡ"がある。

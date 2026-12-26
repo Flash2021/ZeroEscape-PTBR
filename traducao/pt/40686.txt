@@ -1,0 +1,134 @@
+0|Fora da sala do chuveiro, um corredor seguia para os dois lados.
+1|Tem uma porta grande de ferro lá no fundo, à direita.
+2|Vamos até lá?
+3|Mal tinham dado alguns passos quando ouviram um som metálico atrás deles.
+4|Hm...?
+5|Eles se viraram. ^Seven estava mexendo em alguma coisa na porta da sala do chuveiro.
+6|O que você está fazendo, Seven...?
+7|Vai que a gente precisa voltar pra cá.
+8|Então prendi a porta com o cabo da vassoura. Bora, vamos.
+9|Dito isso, Seven passou por Junpei e seguiu pelo corredor.
+10|Junpei foi logo atrás dele. ^June e Santa também...
+11|Logo chegaram à porta do fundo.
+12|Junpei ia pôr a mão nela, quando June disse:
+13|Junpei-kun, olha ali...
+14|O que foi?
+15|Não tem uma coisa colada na parede?
+16|Ele seguiu com os olhos o dedo dela.
+17|No corredor da direita... ^havia alguma coisa colada na parede do fundo.
+18|Aquilo é...
+19|Junpei correu até lá e arrancou o papel da parede.
+20|É um mapa do navio...
+21|Em cima, à esquerda, está escrito [C-Deck].
+22|Então é o mapa deste andar...
+23|Opa, depois a gente olha com calma. Agora, temos que seguir em frente.
+24|Junpei dobrou o mapa e o enfiou no bolso.
+25|E voltaram para a frente da porta...
+27|Santa deu um passo à frente.
+28|Com a mão no vão da porta, ele perguntou:
+29|Prontos...? Vou abrir, hein...?
+30|Três cabeças fizeram que sim, devagar.
+31|Depois de ver isso, Santa abriu a porta de um só golpe, com toda a força.
+32|E os quatro... correram para dentro.
+33|Isto aqui é...
+34|Ei, ei, tá de brincadeira...
+35|Nem era preciso olhar ao redor para saber que lugar era aquele.
+36|A gente voltou pra cá...?
+37|Era... o lugar onde estavam até pouco tempo antes...
+38|A enfermaria, tomada por um número sem fim de camas.
+39|...
+40|...
+41|Lá estavam Lotus e Clover.
+42|Ace também já tinha se levantado.
+44|Clover-chan, Lotus-san... e Ace-san! Vocês estão bem!
+45|Ué? A Lotus-san está vindo pra cá com uma cara horrível...
+46|Ao ver Junpei e os outros, Lotus e Clover correram até eles.
+47|Lotus parou diante de Junpei...
+48|E, de repente, lhe deu um tapa violento na cara.
+49|Como você tem a ⑳f2.cara⑳f0. de aparecer aqui, hein?!
+50|Vociferou ela.
+51|...
+52|Lotus o agarrou pela gola e o sacudiu com força para a frente e para trás.
+53|Ao lado dela, Clover também o encarava com os olhos cheios de ódio.
+54|Quem se meteu no meio foi Seven.
+55|Para com isso. Temos coisa pior pra resolver.
+56|Disse ele, com voz ameaçadora.
+57|Lotus fuzilou Seven com o olhar e soltou Junpei.
+58|O que foi...?
+59|Vai lá ver.
+60|Hã...?
+61|Prendi a porta com uma chave de fenda.
+62|É aquela ali, a que não tem número escrito.
+63|Não tá trancada, então podem entrar por lá.
+64|Seguindo em frente, tem uma sala com chuveiro. A porta também tá presa, com um cabo de vassoura... Enfim, vão lá ver.
+65|Então dá para entrar nessa sala sem passar pela porta numerada?
+66|É, dá.
+67|O que é que há lá, afinal...?
+68|Indo lá, você vai saber.
+69|Vamos...?
+70|É. Vamos.
+71|Lotus e Clover se olharam, assentiram em silêncio e entraram pela porta.
+72|Foi então que Ace se aproximou.
+74|Ora, ora...
+75|"Eu sei que vão voltar para me buscar."
+76|Foi mesmo o que eu disse... mas não imaginei que seria tão cedo.
+77|Ace balançou a cabeça, sem forças.
+78|E então...? Devo ir também...?
+79|Deve.
+80|Seven assentiu.
+81|Entendi.
+82|Foi só o que Ace disse, antes de ir atrás de Lotus e Clover.
+83|...
+84|...
+85|É aqui.
+86|Estavam diante dos dois elevadores, em frente à escada que levava ao cassino e à cozinha.
+87|...
+88|Entre eles, havia um leitor de cartões gravado com o ⑳f1.símbolo de Mercúrio⑳f0..
+89|E agora, na mão de Junpei, estava o [cartão-chave de Mercúrio]...
+90|Isso aí é...
+91|É. Eu achei quando procurava na sala do chuveiro.
+92|O símbolo de Mercúrio... Entendi.
+93|Sem perder tempo, ele passou o cartão no leitor.
+94|Com um leve som eletrônico, a luz do aparelho se acendeu.
+95|Bom... tudo pronto. Vamos, pessoal.
+96|Os sete entraram no elevador.
+97|Parece que só dá pra apertar dois botões de andar.
+98|"C" e "Bottom"... é?
+99|Todos os outros botões estavam destruídos e não dava para apertá-los.
+100|Vamos de "Bottom"... Pra baixo.
+101|Junpei apertou o botão.
+102|A porta se fechou.⑳N
+103|...E o elevador começou a descer devagar.
+104|Pouco depois, chegaram ao que parecia ser o [Convés Inferior]...
+105|Logo à direita da saída, um corredor de uns 7 ou 8 metros.
+106|No fim, não havia passagem.
+107|Mas não era um simples beco sem saída.
+109|É uma porta numerada...
+110|É... É a porta [2].
+111|Na mesma hora, improvisaram uma reunião.
+112|O que a gente tem que decidir é quem entra na porta [2], né?
+113|Desta vez não precisa daquele papo de deixar gente pra trás, né?
+114|Não... Mesmo passando pela porta numerada, devemos nos reencontrar em algum outro lugar.
+115|Não há mais motivo para brigarmos.
+116|...
+117|Então é só escolher quem vai na frente pra ver como é lá dentro, né?
+118|Bem, primeiro, algum voluntário?
+120|Eu vou.
+121|O primeiro a se oferecer foi Seven.
+122|...Me deixa ir também.
+123|Nesse caso, eu também tenho que ir.
+124|Em seguida, Junpei ergueu a mão... ^E, com isso, Lotus se juntou aos dois.
+125|5 + 7 + 8 = 20 → 2 + 0 = 2
+126|Bom, a gente já vai.
+127|Tá. Tomem cuidado, viu?
+128|Pô, vocês dois parecem até casados...
+129|Não... É que...
+130|June ficou vermelha. ^Junpei também se atrapalhou todo.
+131|Para de falar besteira, pô.
+132|Para disfarçar, ele baixou depressa a alavanca do RED.
+133|A porta se abriu. ^Do outro lado também havia um corredor curto.
+134|Vamos lá!
+135|Lotus correu para dentro.
+136|Beleza.
+137|Lá vou eu...!
+138|Seven foi em seguida e, por último, Junpei foi atrás dos dois.

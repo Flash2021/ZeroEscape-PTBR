@@ -1,0 +1,57 @@
+﻿ZERO ESCAPE: THE NONARY GAMES - TRADUÇÃO PT-BR v1.0
+===================================================
+
+Tradução PT-BR: Flash21
+Apoie o tradutor (opcional): https://livepix.gg/flash21
+Arquivos da tradução: https://github.com/Flash2021/ZeroEscape-PTBR
+
+Jogo original: Zero Escape: The Nonary Games, de Spike Chunsoft (versão
+Steam), com os dois jogos do pacote:
+- 999: Nine Hours, Nine Persons, Nine Doors
+- Virtue's Last Reward
+Traduzidos a partir do texto japonês. Os nomes dos personagens são os da
+versão ocidental (Ace, Snake, June...), iguais aos da tela em inglês.
+
+O QUE É TRADUZIDO
+- História completa e todas as salas de enigmas.
+- Menus, opções, avisos, tutorial, fluxograma e arquivos.
+- Imagens com texto: botões, jornal, bilhetes, placas, mapas e outras.
+- O vídeo de abertura de Virtue's Last Reward.
+
+A tradução ocupa o lugar do inglês. As vozes podem ser em japonês ou em
+inglês: escolha nas opções de cada jogo.
+
+Algumas palavras continuam em inglês porque também estão em inglês na
+versão japonesa: CHECK, START, PAIR, SOLO e outras dos painéis.
+
+TEXTOS DE DENTRO DO EXECUTÁVEL (OPCIONAL)
+Em 999, "Yes/No", "No Data" e os nomes das salas no mapa ficam no ze1.exe,
+que não é alterado. Para traduzir também esses textos, o instalador
+oferece um arquivo auxiliar, o "d3d9.dll", que troca os textos na memória
+depois que o jogo abre. Se o seu antivírus reclamar dele, ou se você já
+usa outro d3d9.dll (como o ReShade), instale sem essa opção: todo o resto
+da tradução funciona igual.
+
+COMO INSTALAR
+1. Feche o jogo.
+2. Execute o instalador. Ele procura o jogo sozinho; confira o caminho
+   do "ze1.exe" (ou clique em Procurar e selecione o executável na pasta
+   do jogo) e clique em Avançar.
+3. Abra o jogo pela Steam e deixe o idioma do texto em inglês.
+
+São necessários cerca de 750 MB livres durante a instalação (depois de
+pronta, a tradução ocupa cerca de 440 MB).
+O instalador confere se os arquivos do jogo são da versão esperada antes
+de mexer em qualquer coisa.
+
+COMO DESINSTALAR
+Painel de Controle > Programas > "Zero Escape: The Nonary Games -
+Tradução PT-BR". Os arquivos do jogo voltam a ser exatamente os originais.
+(Também funciona usar "Verificar integridade dos arquivos" na Steam;
+nesse caso, apague à mão o "d3d9.dll" da pasta do jogo.)
+
+SE A STEAM ATUALIZAR O JOGO
+Se a Steam restaurar os arquivos, o jogo volta para o inglês: basta
+executar o instalador de novo. Se o instalador disser que o arquivo não é
+da versão esperada, o jogo recebeu uma atualização e a tradução precisa
+ser ajustada para a nova versão.

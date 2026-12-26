@@ -1,0 +1,317 @@
+432|淳平|This wrench looks brand-new.▼|使い古された形跡はないな。^ずいぶん真新しいスパナだ。▼
+203|八代|Considering where we found it, I have to wonder how it was used.▼|置いてあった場所を考えると、どういうふうに使われてたのかしらね？▼
+313|淳平|Knock it off. ^I don't wanna think about that.▼|やめてくれ。^そのあたりは想像したくない。▼
+504|八代|You've already seen plenty of things that are a lot more cruel than that. ^He he... You're unexpectedly sensitive.▼|もっと酷いものも見てきたのに・・ふふっ、意外と繊細なのね。▼
+204|淳平|C'mon, let's not talk about stuff that doesn't matter, okay? ^We need to find somewhere where we can use this thing.▼|無駄話は後だ。^こいつを使えそうな所を探そうぜ。▼
+160|HERO|A brand-new wrench. ^Maybe I can use it to unscrew bolts or something.▼|真新しいスパナだ。^どこかのボルトをはずせるかもしれない。▼
+166|セブン|A key with the Sun symbol on it.▼|太陽のマークのついた鍵か。▼
+446|淳平|We should be able to open the other door with this.▼|これさえあれば、あの扉も開くことができるな。▼
+488|セブン|Yeah, but we gotta get outta this room before we can do that.▼|ああ、そのためにはまず、この部屋から出ないといけねえ。▼
+190|淳平|And we're probably gonna need the Sun key to do that.▼|そして出るためには、この部屋のどこに、この鍵を使うか・・だ。▼
+195|セブン|But none of the doors in this room have keyholes. ^I bet we gotta use it on something that's not a door.▼|この部屋の扉には鍵穴がないぞ。^扉以外のどこかだろうな。▼
+165|HERO|A key with the Sun symbol on it. ^I don't think it goes to any of the doors in this room.▼|太陽のマークのついた鍵だ。^この部屋の扉の鍵ではないらしい。▼
+293|淳平|It looks like this catwalk goes across about half of the room.▼|このキャットウォーク、部屋をぐるっと半周も囲んでるな。▼
+267|セブン|I think it's made like that so you can get around without standing on the floor.▼|床に降りなくても移動できるように作られてるんだろう。▼
+162|HERO|A catwalk that wraps around half of the room.▼|キャットウォークは部屋を半周できるような造りになっている。▼
+376|淳平|The cables sure don't look very pleasant.▼|ずいぶん仰々しいケーブルだな。▼
+428|八代|This looks like something from a prison movie.▼|監獄モノの洋画にでも出てきそうな椅子ね。▼
+421|セブン|They come all the way down from the ceiling. ^Just trying to look up that high's makin' my neck hurt.▼|天井あたりからケーブルがのびてるんだな。^こいつを見てると首が痛くなるぜ。▼
+393|HERO|There are a bunch of cables attached to the chair.▼|椅子からケーブルが何本ものびている。▼
+443|HERO|We don't need to search this thing anymore.▼|もう、この装置をいじる必要はなさそうだ。▼
+425|淳平|This hand-rail runs all the way from the entrance.▼|入口側からのびてる手すりだな。▼
+288|セブン|It doesn't go down one side of the stairs.▼|階段があるから、途中で途切れてるんだな。▼
+164|HERO|A hand-rail that goes from the exit to the stairs.▼|入口からのびている手すりは、階段のところで途切れている。▼
+373|淳平|The L-shaped pipe and the straight one are both connected to this tank thing.▼|Ｌ字のパイプと直線のパイプを継手でつないでるのか。▼
+422|セブン|They're pretty big pipes, but that tank is even bigger.▼|パイプもそれなりに太いが、継手も相当でかいな。▼
+374|HERO|The L-shaped pipe and the straight pipe both run into some sort of tank-like thing.▼|Ｌ字のパイプと直線のパイプが継手で繋がれている。▼
+420|八代|These stairs go to the exit.▼|こっちの階段は出口に近い位置に付けられてるのね。▼
+174|HERO|A short set of stairs that go to the exit.▼|出口近くに取り付けられた、短い階段だ。▼
+408|HERO|There's nothing here anymore.▼|ここにはもう何もないだろう。▼
+481|セブン|When you look at it from here, the catwalk looks pretty high up.▼|ここから見ると、ずいぶん高い位置にキャットウォークが付けられてるんだな。▼
+372|八代|That makes the stairs pretty steep. We'd better be careful going up and down them.▼|そのぶん階段が急になってるから、昇り降りには注意が必要ね。▼
+377|HERO|The catwalk's pretty high up.▼|ずいぶんと高い位置にキャットウォークが付けられている。▼
+178|淳平|All of the cables are running out of the chair...▼|このケーブル、あの椅子からのびてるな。▼
+248|八代|I can't see them very well, but...▼|よく見えないけど、▼
+290|八代|It looked like they're connected to some wires up on the ceiling.▼|天井に張りめぐらされてる電線とつながってるみたいね。▼
+161|HERO|A bunch of cables that run from the chair in the center of the room up to the ceiling.▼|中央に置かれた椅子からのびたケーブルだ。▼
+238|淳平|Hey... ^This pipe is connected to that thing over in the corner.▼|なあ。^このパイプって隅にある制御装置につながってるよな。▼
+265|八代|I imagine there are electrical wires running through that pipe to the device.▼|たぶん制御装置までパイプの中に電線を通してるのよ。▼
+170|HERO|A pipe that connects to the device on the other side of the wall.▼|制御装置と壁の向こう側をつなぐパイプだ。▼
+403|HERO|There's a lot of dust on the light.▼|照明のところにも、随分ホコリと煤がたまってるな。▼
+294|HERO|It makes it looks like this room hasn't been used in a long time.▼|状態から見て、この部屋は長いこと使われてなさそうだ。▼
+167|HERO|A light attached to the wall. ^It's dirty, but it's still really bright.▼|壁から突き出たライトだ。^汚れているが、それでも結構明るい。▼
+394|HERO|There are a bunch of pipes up near the ceiling.▼|天井付近にパイプが設置してある。▼
+256|HERO|I don't think there's going to be a puzzle up there. ^At least, I hope not. We can't even reach them...▼|手が届かない範囲だし、おそらく何も仕掛けられていないだろう。▼
+169|HERO|A pipe for...something. ^It runs outside this room somewhere.▼|何かのパイプだ。^部屋の外につながっている。▼
+336|淳平|Of course. The entrance is locked.▼|入口はやっぱりロックされてるな。▼
+298|八代|It's been like that in every room we've been in. What did you expect?▼|ここまで来て何を今さら・・って話ね。▼
+407|八代|There's no point to try to go back. Let's just think about going forward, all right?▼|もう戻ることよりも、先へ進むことだけを考えましょう。▼
+379|HERO|The entrance is still locked.▼|入り口はロックされたままだ。▼
+332|HERO|No point to going back. ^Let's just hurry up and get out of here.▼|戻っても仕方がない。^出口に急ごう。▼
+173|HERO|A set of rusty stairs that lead to the door we came through.▼|錆びついた階段は入口の扉に続いている。▼
+471|セブン|What, you wanna go back, Junpei?▼|なんだ？　^戻りたくなったのか、淳平。▼
+270|淳平|I wish solving this puzzle were that easy...▼|それで解決するなら、ぜひそうしたいところだ。▼
+391|HERO|The stairs that run to the door we came through.▼|入口側の階段だ。▼
+271|HERO|I wonder how many people died in this thing...▼|この装置によって、何人の人間が犠牲になったのだろう・・。▼
+382|淳平|The floor's glass... You really think it's safe to have a chair here?▼|この床、ガラス製なんだろうけど、椅子なんか置いて平気なのか？▼
+463|セブン|Well, you can tell just by standing on it that the glass's pretty damn thick.▼|踏んだ感じだと相当厚そうだ。^ちょっとのショックじゃ割れないだろう。▼
+212|八代|Don't you think it's a little strange that only this part is glass?▼|でも、なんでここだけガラスなのかしら？▼
+371|淳平|That chair looks pretty heavy all by itself... That glass could be dangerous.▼|椅子自体に重量がありそうだし、危なっかしいよな。▼
+465|HERO|We'd be in some serious trouble if that glass broke... I probably shouldn't walk on it.▼|万が一割れたら大変だ。^この上は歩かないようにしよう。▼
+172|HERO|A section of the floor made from thick glass. It looks like it's probably bulletproof.▼|防弾ガラスかと思うぐらい厚い床だ。▼
+249|淳平|I didn't think there'd be water under there...▼|まさか下が水槽になってたとはな。▼
+276|淳平|If it opens up, do you think the chair would drop into it?▼|ひょっとして真ん中から開いて、椅子が落ちる仕組みなのか？▼
+458|八代|Well, that could be dangerous. Water conducts electricity, you know.▼|そんなことしたら漏電して飛び火しかねないわよ。▼
+189|八代|And if it opens up, maybe the water would flow into this room...▼|案外ここが開いて、水位が上昇するのかもしれないわね。▼
+235|淳平|H-Hey, don't talk about stuff like that...▼|おっかない発想するなよ・・。▼
+415|HERO|There's water moving around under the glass.▼|分厚いガラスの下で水が揺らめいている。▼
+334|HERO|Now that I can see through it, I'm even more scared about the glass breaking...▼|向こう側が見えるとガラスが割れないか心配だ・・。▼
+416|淳平|These cables are really complicated... ^Does this thing really need all these cables?▼|いやに念入りにケーブルが付いてるな。^こんなに何本もいるのか？▼
+327|セブン|Maybe they're for adjusting the voltage, you know?▼|これで電圧でも調整するんじゃないのか？▼
+280|セブン|If you power just one cable, then the voltage is low. You turn on more cables if you want more voltage.▼|１本しか電気が通ってないと弱く、本数に応じて威力が増していく・・。▼
+281|淳平|If you pump electricity through all 10 cables, that'd probably be enough to electrocute someone.▼|１０本全てに電気がとおるとショック死とかありえそうだな。▼
+337|HERO|Oh man, just thinking about that scares the crap out of me. ^Let's try not to do that anymore, okay?▼|想像しただけで身震いがする。^いらぬ推測はやめておこう。▼
+412|HERO|There's something about those cables that creeps me out... They feel...⑳f2.heavy⑳f0..▼|仰々しく接続されたケーブルが無言の圧力を放っている。▼
+171|セブン|A really creepy chair. ^The manacles make me think it was used to torture people.▼|気味の悪い椅子だな。^金属製の手枷といい、まるで拷問用だな。▼
+462|淳平|Well, we can't open these manacles without a key.▼|鍵がなけりゃ手枷は開かないか。▼
+240|淳平|Hm... There's some sorta weird symbol on 'em...▼|ん・・この手枷、変なマークがついてるな。▼
+468|セブン|What kind of symbol?▼|淳平、さっき変なマークがついてるとか言ってたな。▼
+453|淳平|Well, if I've got this right, I think it's the Sun symbol.▼|ああ、俺の見間違いでなければ恐らくは・・^太陽のマークだ。▼
+384|HERO|The manacles are still locked in place. ^They've got a Sun symbol engraved on them.▼|手枷には鍵がかかったままだ。^そして太陽のマークが刻まれている。▼
+423|淳平|This Sun key should fit into the keyhole on these manacles.▼|この太陽の鍵、多分この手枷の鍵穴に挿せるはずだ。▼
+180|HERO|All right Sun key, in you go. ^Aaaaand... Yes!▼|太陽の鍵を穴に通すと小さな開錠音が聞こえる。▼
+233|淳平|Great, they're open.▼|よし、手枷が開いた。▼
+257|淳平|I don't think we're gonna need the Sun key again in here, though. ^Just seems unlikely.▼|さて、太陽の鍵だが・・^この部屋で使えそうな所はもうないか。▼
+183|HERO|All right, Sun key, you've done your job. Into my pocket with you!▼|この部屋での役目を終えた太陽の鍵を、なくさないようポケットにしまった。▼
+400|HERO|There's a Sun symbol engraved on these manacles.▼|手枷には太陽のマークが刻まれている。▼
+461|セブン|Well, they're open. What're you gonna do now?▼|開いたはいいが、どうするんだ？▼
+315|淳平|Let's just look around some more. ^I got a feeling that something'll happen.▼|他を調べよう。^これ単体で何かが起こるようには思えない。▼
+351|八代|Right. ^We should try and figure out what the device over in the corner is for, at any rate.▼|そうね。^せめてこの椅子とつながってる、奥の装置をなんとかしなきゃ。▼
+306|HERO|I've unlocked the manacles. ^We should probably try and figure out what the thing over in the corner does.▼|手枷は解除した。^他の場所を・・せめて奥の装置はなんとかしよう。▼
+252|HERO|I don't think examining the chair is going to cause that machine to do anything.▼|椅子の方を調べても装置には影響がなさそうだ。▼
+266|HERO|I should probably take a look at the monitor instead...▼|気にするべきはやはりモニターの表示か・・。▼
+380|HERO|The exit is unlocked. ^No need to sit here.▼|出口のロックは解除された。^もう座る必要はないだろう。▼
+413|淳平|There's something on the screen...▼|モニターに何か表示されてるな・・。▼
+520|HERO|[This device will conduct the experiment. ^Once the experiment has been completed, the door will unlock.]▼|[この装置で実験を行います。^実験が完了すると、扉のロックが解除されます]▼
+515|HERO|[First, adjust the switches to match the blocks in the sample above.]▼|[初めに、スイッチを調整してブロックの数を上のサンプルに合わせてください]▼
+242|セブン|Huh. ^I dunno what this thing is, but we gotta figure out this puzzle.▼|ふむ・・^何の装置かよくわからねえが、これを解けってことだな。▼
+302|八代|It's right next to a torture chair.▼|拷問椅子みたいな物の隣にあるし、▼
+474|八代|Whatever it is, I don't think it's good.▼|ろくでもないことをするための装置なのは確かね。▼
+191|淳平|Anyway... We just adjust the switches to match the blocks up on top, right?▼|とにかくスイッチを調整して、ブロックの数を上にあわせりゃいいんだろ？▼
+494|八代|You adjust the switches shown at the 4 corners of the screen, then press the check button.▼|画面四隅のスイッチを調整したら、画面に出てるチェックを押せばいいのね。▼
+309|八代|Junpei, we don't know what this thing does.▼|淳平くん、相手はよくわからない装置よ。▼
+496|八代|You can always come back to it later. There are...lots of other things you could do...▼|一度あきらめて、調べなおすのも手だからね。▼
+177|HERO|Adjust the switches to match the blocks on top, and then press the check button. ^All right...▼|スイッチを調整して、ブロックの数を上にあわせたら、チェックだ。▼
+511|HERO|[Adjustment is completed. ^Now proceeding to execution phase.]▼|[調整が完了しました。^続いて、実験へと移行します]▼
+521|HERO|[To complete the experiment, data must be collected from subject.]▼|[実験を行なうには、被験者からデータを採取する必要があります]▼
+516|HERO|[Once preparation is finished, place subject in chair.]▼|[準備が完了次第、被験者を椅子にセットしてください]▼
+484|セブン|Whoa, whoa, I thought we solved the puzzle already. ^What does it mean by "preparation?"▼|おいおい、仕掛けが解けたんじゃなかったのかよ。^それに準備って何だ？▼
+250|八代|I don't know... ^I've got a bad feeling about this.▼|わからないけど・・^なんだか嫌な予感だけはするわ。▼
+268|セブン|I think this means one of us has gotta sit in the chair.▼|被験者をセットってことは、俺たちの中で誰かがこの椅子に座るんだよな。▼
+452|八代|Well, Seven's never going to fit in that thing. ^It's either you or me, Junpei.▼|セブンは椅子に入らないでしょ。^となれば、私か淳平くんか・・。▼
+202|八代|Collecting data... I wonder if it's going to run electricity through the subject...▼|被験者からデータを採取って・・電気でも流されるのかしら。▼
+402|セブン|There's a human head on the screen... Maybe it's gonna zap the brain with a little electricity?▼|モニターに出ていたのは頭だったが、まさか脳味噌に電気を・・。▼
+430|八代|This really doesn't sound safe.▼|なんだか、無事にすむとは思えないわね。▼
+175|淳平|A-Anyway, we've still got to "prepare".▼|と、とにかく準備が終わらないと次に進めないんだ。▼
+442|淳平|We can talk about this after we've figured out what it means by "preparation", all right?▼|この話はまた後にして、今は何を準備すればいいのかを考えよう。▼
+456|セブン|Well, it wants us to prepare, so maybe we oughta ask it what we need to do.▼|まあ、この装置が言い出したことだ。^何すればいいかは、コレに聞くしかねえだろ。▼
+483|セブン|Whenever you turn on one of these switches, more blocks show up on the screen.▼|スイッチをＯＮにすると、ブロックの数が増えるのか。▼
+363|セブン|So I think you gotta figure out which buttons you have to press in order to get this screen to match the diagram.▼|いくつかのスイッチをＯＮにして、ブロックの数を同じにしろってことだな。▼
+487|淳平|Yeah, but it's hard to figure out what button does what...▼|でも、あちこち触ってると、いくつずつ増えてるのかわけがわからなくなるぞ。▼
+283|八代|If you want to see how many blocks each switch adds, just turn on one switch.▼|いくつ増えてるのか数えたかったら、ひとつだけＯＮにすればいいじゃない。▼
+480|八代|When all of them are off, there aren't any blocks, right? Then you can see how many each switch adds.▼|最初は全部ＯＦＦの状態で、表示されているブロックは０個でしょう？▼
+338|淳平|Oh yeah... I get it...▼|そうか、スイッチをひとつだけＯＮにすれば、増える数がわかるのか。▼
+482|淳平|When you turn each switch on, the numbers of blocks goes up. ^Each switch adds a different number of blocks.▼|スイッチを入れれば、ブロックが増える。^スイッチはそれぞれ増える値が違う。▼
+194|淳平|But if you think about it, all you've gotta do is a couple addition problems.▼|でも単純に考えれば、４つ同時に足し算を行うだけだ。▼
+282|淳平|If you turn a single switch on, and count its blocks, and do that for every switch... It's super-easy.▼|スイッチをひとつだけＯＮにして、増えるブロックの数を調べれば楽勝なはずだ。▼
+181|淳平|All right, I just need to do 4 addition problems here.▼|やってることは４つ同時の足し算だ。▼
+275|淳平|If I turn a single switch on, and count its blocks, and do that for every switch... It's super-easy.▼|スイッチをひとつだけＯＮにして、増えるブロックの数を調べれば楽勝なはずだ。▼
+513|HERO|[Error: The disposal tank is closed.]▼|[エラー：廃棄用水槽が閉鎖されています]▼
+517|HERO|[Please fill tank with water.]▼|[隔壁を開けて、水槽を充填してください]▼
+469|淳平|What tank? Oh man... Don't tell me we gotta do something with a water tank...▼|水槽ってどれのことだ？　^そもそも、水槽そのものをいじるわけじゃないよな。▼
+460|セブン|Well, there's probably something around here to open the tank, or whatever it's asking us to do.▼|まあ、普通に考えたら、水槽を制御する装置だろうな。▼
+292|淳平|It looks like the only controls are in this room.▼|制御する装置といったら、この部屋にはひとつしかなさそうだが。▼
+388|HERO|The screen says to fill the tank with water.▼|モニターには水槽に水をためろと書かれている。▼
+444|HERO|We need to find the controls for the tank, I guess.▼|探すべきは水槽そのものよりも、制御する装置のほうだ。▼
+512|HERO|[Error: Cannot communicate with external hardware. ^Check connection and power source.]▼|[エラー：外部デバイスが検知できません。^接続と電源を確認してください]▼
+219|淳平|External hardware? ^That must mean the chair... After all, there's all these cables running between them.▼|外部デバイス？　^この装置からケーブルでつながってる機械といったら椅子か。▼
+251|セブン|I don't see a power source for the chair, though.▼|でも椅子に電源なんて見当たらねえぞ。▼
+501|セブン|You think maybe it's controlled from somewhere else?▼|どっか別の場所で制御してるんじゃねえか？▼
+445|HERO|We need to turn on the chair's power.▼|この装置とつながっている椅子の電源を入れる必要があるようだ。▼
+514|HERO|[Error: The restraining device is locked but empty. The subject has not been properly placed.]▼|[エラー：拘束具が空ロックされています。被験者のセット不可]▼
+522|HERO|[Unlock the restraining device and re-seat subject.]▼|[すみやかに拘束具のロックを解除して被験者をセットしてください]▼
+459|淳平|Well, the restraining device has to be the chair...▼|拘束具って、この椅子しかないよな・・。▼
+447|八代|Well then, I guess we just need to unlock the chair.▼|まあ、その椅子のロックをはずせばいいってことでしょう。▼
+389|HERO|The screen says we need to unlock the chair.▼|画面の文字を見る限り、椅子のロックをはずす必要があるようだ。▼
+259|HERO|I feel like something happened here...▼|ここで何かが起きたような気がする・・▼
+262|HERO|I guess she's finished now. Quite a story... ^Oh...there's something new on the screen...▼|何か大事な話を終え、八代が椅子に座ると画面には新たな問題が表示されていた。▼
+188|セブン|Alright, Junpei. ^It looks like you've gotta match the number of pointed blocks.▼|いいか、淳平。^尖ってるのが何個なのか、を合わせるゲームだ。▼
+497|セブン|You can rotate it to the left and right, but the switches work a little different.▼|右や左にまわり込むが、操作すべきスイッチは４つだけ。▼
+310|セブン|Just focus on how many blocks are changed when you press the switch.▼|スイッチごとにいくつずつ増えるのか、それだけに注目しておけ。▼
+519|HERO|[The experiment has concluded. ^The door will now unlock.]▼|[実験が終了しました。^扉のロックが解除されます]▼
+245|HERO|I can hear the door unlocking... ^And now we've got a new message...▼|扉から解錠音がする。^モニターの文字もいつの間にか切り替わっていた。▼
+518|HERO|[Release subject from restraining device.]▼|[被験者の拘束を解除してください]▼
+321|淳平|Lotus, a-are you all right?▼|や、八代は無事か？▼
+492|八代|Yes, I am. ^I'm glad nothing bad happened, but I do think my life just got a little shorter.▼|ええ・・^何事もなかったからよかったけど、寿命が縮まるかと思ったわ。▼
+241|淳平|Hold on, I'll get you out right away.▼|すぐに拘束を解いてやるからな。▼
+361|HERO|Shouldn't take long for Seven and me to get her out of here...▼|そう八代を元気づけると、セブンの手を借りて八代の拘束を解いていった。▼
+314|八代|Let's get out of here ⑳f2.now⑳f0.. ^Being a guinea pig is not for me.▼|早く部屋を出ましょう。^実験動物にされるのは、もうこりごりよ。▼
+206|HERO|Damn straight. ^I don't ever want to see this thing again.▼|確かにそのとおりだ。^もうこれに触れるのも止めておこう。▼
+197|セブン|Calm down, Junpei. ^Just look at it carefully, all right?▼|落ちつけ、淳平。^どんな仕掛けかしっかりと見ろ。▼
+222|セブン|First off, the number of blocks ain't gonna change. ^All that's gonna change is the [shape].▼|まず、ブロックの数は変わらねえ。^変わるのは[形]だ。▼
+312|セブン|Just like in the first game, you gotta match your pointy blocks to the ones up top.▼|最初のゲームと同じで、尖ってるブロックの数を、上のやつに合わせるだけだぞ。▼
+209|セブン|Do you know how to figure out how many blocks change with each switch?▼|尖ってるやつが何個増えたか、調べる方法はわかるか？▼
+489|淳平|Yeah, turn everything off, then just do one switch at a time, right?▼|ああ。^全部ＯＦＦにして、ひとつだけスイッチを入れる、だろ？▼
+201|セブン|Close enough. ^You just gotta pay attention to how many blocks change.▼|それがわかってりゃいい。^大事なのは尖ってるのが何個増えたのか、だ。▼
+311|セブン|Just keep it simple. ^This is just like the last one you did. Well, okay, it's pretty close...▼|シンプルに考えろ。^こいつは、４つの足し算を同時にやってるだけだ。▼
+230|セブン|For instance, when the (1) on this switch is on, how many blocks turn pointy?▼|このスイッチが１になれば、尖ったのがいくつ増える、って感じでな。▼
+316|セブン|Let's just say 2 of 'em do, okay? ^Then if you press the (2) on another switch, 3 of 'em turn pointy.▼|あのスイッチが１なら、２つ尖った。^このスイッチが２なら、３つ尖った。▼
+439|セブン|Using those 2 switches, you made 5 blocks pointy. Make sense? ^That's how you gotta solve it.▼|ふたつのスイッチをあわせて、合計で５つ尖った。^って、計算するだけだ。▼
+490|淳平|Yeah, you're right. It's just more addition.▼|た、足し算だな。^そうだよな、やってることは足し算なんだ。▼
+364|セブン|So how many of the blocks turned pointy? ^If you're having trouble remembering that, maybe you should just memorize the number of pointy blocks for one side.▼|尖る数がいくつなのか。^覚えるのが辛かったら、尖る数は片面だけ覚えろ。▼
+436|セブン|Trying to remember which blocks turn pointy in all 4 sections is gonna make your head pop.▼|４ヶ所それぞれ、いくつずつ尖るのかなんて覚えてたら頭がパンクしちまう。▼
+278|セブン|If something happens right in front of you, it's easy to focus on that...▼|目の前で変化が起きたら、そこに目が行っちまうが・・▼
+435|セブン|Try to avoid that. Just focus on how many pointy blocks would show up on the side you decided to keep paying attention to.▼|ぐっとこらえて、見ると決めた片面が、いくつ増えたのかだけに注目するんだ。▼
+426|セブン|This is the last thing I can think of, Junpei.▼|俺からやれる最後のヒントだ、淳平。▼
+319|セブン|Look at it from the right. ^There are 7 pointy blocks on the top, and 6 on the bottom.▼|右側面を見ろ。^尖っているのは上が７つに、下が６つ。▼
+398|セブン|There are only gonna be a few combinations that'll let you match up your pointy blocks to the ones in the diagram.▼|尖らせる数を、この数にすることができる組み合わせはごく一部みてえだ。▼
+182|HERO|All right, Seven's last hint was to look at it from the right...▼|セブンからの最後のヒントは、右側面だけを見ろ・・だ。▼
+300|HERO|It's just addition, Junpei. You can do this. ^I just need to remember the number of pointy blocks I get when I touch the switches...▼|やることはただの足し算。^スイッチで尖る数だけ覚えればいけるはずだ。▼
+390|HERO|The screen says "DOOR UNLOCKED".▼|画面には[ＤＯＯＲ　ＵＮＬＯＣＫＥＤ]と表示されている。▼
+406|HERO|There's a whole lot of cables coming out of that thing.▼|装置の足もとには無数のケーブルがのびている。▼
+301|HERO|It's really kind of a mess... I can barely tell which is which.▼|入り乱れすぎて、どれがどれだかわからない。▼
+308|セブン|Junpei, this is no time to get scared, all right?!▼|淳平、ビビってる場合じゃねえぞ！▼
+349|セブン|Pull yourself together, Lotus! We're in this together, aren't we!?▼|八代もおびえながら一緒に闘ってんのを忘れるんじゃねえ！▼
+254|HERO|I don't think it's a good idea to leave right now.▼|今ここを離れてはダメだ。▼
+479|セブン|What's wrong, Junpei? ^What're you doing on the floor?▼|どうした淳平？　^いきなり這いつくばって。▼
+450|淳平|Well, I thought maybe if I got down here, I could see through the glass... ^It's not working, though.▼|いや・・この床、ガラス製の割りには向こう側が見えないなと思って。▼
+499|八代|You don't think it's just a large sheet of glass they put into an indentation?▼|単にくぼみに厚いガラスを敷いただけじゃないかしら？▼
+258|淳平|I dunno... I mean, why would they do that? ^And the placement of the chair...▼|わざわざ床にか？　^しかも、椅子が半分のり出してるところに。▼
+503|セブン|You're not making sense, Junpei. ^What's your point?▼|ハッキリしねえな。^何が言いたいんだ？▼
+451|淳平|Well, I'm not sure, but... Don't you think there's something under the glass?▼|断言はできないけど・・この向こうに、何かあるんじゃないのか？▼
+325|淳平|Maybe the glass is one-way... Like they have in a police station, you know?▼|片側だけ見えないガラス・・マジックミラーか？▼
+341|淳平|Or maybe it's just covered with something that makes it opaque...▼|いや、スモークフィルムでも貼り付けてあるのだろうか。▼
+95|HERO|...Nah, doesn't matter how close I get, I still can't see anything.▼|顔がつきそうな位置まで近づくが、向こう側が視認できない。▼
+214|HERO|Echoes when I knock on it though...▼|ただ、ノックした音が妙に響く・・。▼
+272|HERO|I wonder if it's hollow?▼|ひょっとして、下は空洞にでもなっているとか？▼
+323|セブン|Man, you ain't gonna give up on that thing, are ya? ^You know we don't got time for shit like that, kid.▼|おまえもしつこいな。^そんな悠長なことしてる場合じゃねえだろ。▼
+205|淳平|C'mon, that's why I want to take a good look at it. ^Think about all the other rooms we've gone though.▼|だからこそだ。^これまで通ってきた部屋を思い出せよ。▼
+500|淳平|You never know where you might find a puzzle, you know? ^We gotta be suspicious of everything.▼|どこに何が仕込まれてるかわからないからこそ、全てを疑う必要が・・ん？▼
+472|八代|What? ^Why on Earth are you putting your ear on the floor? It's filthy.▼|何よ。^今度は床に耳なんかつけて？▼
+243|HERO|Huh... That's weird. I think I can hear water down there...▼|気のせいだろうか・・？　^微かにだが、水が流れる音が聞こえる。▼
+273|HERO|I wonder if there's water down there, underneath the glass.▼|このガラスの向こうに水場でもあるのだろうか？▼
+434|HERO|Too dark to tell right now...▼|確かめようにも、こう暗くてはわからない。▼
+234|セブン|Guess the shark was someone's pet, huh? That's a bit of a surprise...▼|こんなものまで飼っていたとはな・・。▼
+498|セブン|You die on the chair, you get dumped into the water and he cleans up the mess. ^Convenient.▼|椅子で死んだら水槽にドボン。^で、そいつを片付ける役目ってところか。▼
+387|HERO|The only thing in the water is the dead shark.▼|狭い水槽の中にはサメの死体しか見当たらない。▼
+418|淳平|These shackles are just leather straps. ^I don't think they actually lock.▼|この足枷は途中から革なのか。^鍵とかついてるわけじゃなさそうだな。▼
+419|HERO|These shackles are leather straps.▼|この足枷は途中から革になっている。▼
+401|HERO|There's a dead shark floating in the water underneath the chair.▼|椅子の真下は水槽・・そこにはサメの死体が浮いている。▼
+322|HERO|Man, if this thing had been turned on, Lotus would've been toast...▼|もしこの椅子の仕掛が動いていたら、今頃八代は・・。▼
+395|HERO|There are a couple of letters in the color of blood written on the shark's belly. ▼|サメの腹に血で書いたような色で、不揃いのアルファベットが並んでいる。▼
+299|セブン|It's dead... ^Looks like the letters are "E", "D", "B", and "F".▼|死んでるな・・。^腹に書かれてる文字は、『Ｅ・Ｄ・Ｂ・Ｆ』か。▼
+475|セブン|Whatever these are for has to be in this room somewhere.▼|アルファベットが示す場所なんて、この部屋じゃ限られてるな。▼
+296|HERO|It says "E", "D", "B", and "F" on the shark's underside.▼|サメの腹には『Ｅ・Ｄ・Ｂ・Ｆ』と書かれている。▼
+476|HERO|Whatever those letters go to has to be in the room somewhere.▼|アルファベットが示す場所など、この部屋では限られている。▼
+291|HERO|It looks like the letters "E", "D", "B", and "F" on the shark's underside are for the buttons on the control panel.▼|サメの腹の『Ｅ・Ｄ・Ｂ・Ｆ』は、制御装置の押すべきボタンを表していたようだ。▼
+179|セブン|All of the dials are pointing in different directions.▼|ダイヤルがそれぞれ違う角度を指してるな。▼
+324|淳平|Maybe something'll happen if we turn them? ^Hah!▼|まわしてみれば何か変化があるんじゃないか？　^よっ！▼
+97|淳平|...Shoot. ^They're all rusted. I guess turning them doesn't really do anything.▼|ダメだ。^錆びついてて動かない。▼
+187|HERO|All the dials are rusted. ^I don't think where they're pointing means anything.▼|根元が錆びついたダイヤルだ。^角度にもこれといった意味はないだろう。▼
+392|HERO|There are a bunch of buttons here with the letters A through F on them.▼|ＡからＦのアルファベットのついたボタンが並んでいる。▼
+274|淳平|I wonder if they do anything...▼|・・押してみるか。▼
+213|HERO|Down you go!▼|ボタンが引っ込んだ。▼
+365|淳平|So if I press it again...▼|ということは、もう一度押すと・・。▼
+193|HERO|Back you come!▼|ボタンが戻った。▼
+264|淳平|I guess these buttons switch something on or off when you push them.▼|このボタンは、押すことでＯＮ／ＯＦＦを切り替えるタイプみたいだな。▼
+473|淳平|What?▼|なんだ？▼
+405|八代|There's a strange noise coming from the chair. ^It looks like it's been turned on.▼|椅子の方から音がするわね。^スイッチが入ったみたいだわ。▼
+263|八代|I guess the puzzle here was that the power had to be sent in a specific way.▼|特定の組み合わせで、パワーが供給される仕組みみたいね。▼
+424|HERO|This combination already made something happen.▼|すでにこの組み合わせで、どこかの状況が変わっているようだ。▼
+348|HERO|Probably shouldn't touch that any more.▼|もう触らないほうがいいだろう。▼
+317|淳平|Let's push some of them.▼|押してみるか。▼
+386|セブン|The needle on the gauge is at 0. ^It doesn't look like it's going to move.▼|メーターの針が０のままだな。^動く気配もみせねえ。▼
+385|HERO|The needle on the gauge is at 0. ▼|メーターの針は０を指したまま沈黙している。▼
+417|淳平|These levers have gotta turn something on.▼|このレバーは明らかに何かのスイッチを入れるものだな。▼
+335|セブン|Of course they would. ^All they can do is turn something on or off.▼|そりゃあそうだろう。^ＯＮかＯＦＦしかできねえんだ。▼
+477|セブン|What's important is what they turn on or off.▼|重要なのは２つのレバーが何に連動してるかってことだろう。▼
+211|八代|Don't say the floor is going to suddenly open up...▼|そこの床がいきなりバカンと開くってことはないわよね・・。▼
+246|HERO|I can see some oil or something down there at the base of the lever...▼|入念にレバーの根元を見ると、微かに油が見える。▼
+98|HERO|...Yeah, feels like it's got some movement to it. I should be able to pull this one.▼|軽く触った感じでも、倒すことができそうだ。▼
+185|八代|All right, let's pull the lever.▼|とりあえずレバーを倒してみましょう。▼
+94|HERO|...Is that...water?!▼|どこからか大量の水が流れる音が聞こえてくる。▼
+470|セブン|What the hell?! ^What's going on!?▼|うおっ、なんだっ！？　^いったい何が起きた！？▼
+485|淳平|Will you calm down? ^It's just water going somewhere.▼|落ち着け。^この音はどこかに水が流れたってことじゃないのか。▼
+297|八代|It sounds like it's underneath us. ^That means the floor... Oh!▼|足下から聞こえるわね。^ということは、床が・・あっ！▼
+307|八代|Junpei, look!▼|淳平くん、あそこっ！▼
+478|HERO|What's she--Oh damn! ^I can see through the glass now...▼|八代が指し示す方向に目をむけると、ガラスが透き通っているのが見えた。▼
+347|淳平|Probably shouldn't mess with that any more. ^You never know what might happen.▼|もういじらないほうがいいな。^なにが起こるかわからないし。▼
+397|セブン|There are a ton of knobs here... ^Doesn't seem like any of them do anything, though.▼|やたらとツマミがあるな。^だが、あちこちひねっても何も起こらねえ。▼
+210|八代|Do you think it's broken?▼|ひょっとして壊れてるんじゃない？▼
+247|HERO|I can't get it to do anything. ^I shouldn't waste my time messing around with it.▼|ぴくりとも反応しないし、調べるだけ無駄だ。▼
+350|淳平|Red, yellow... You think the colors mean something?▼|赤と黄色・・色分けされているのは何か意味があるのか？▼
+331|セブン|No idea. ^I mean, red looks more dangerous, but other than that...▼|さあな。^受ける印象としちゃあ赤の方が危険に思えるがな。▼
+375|HERO|The bottom of this one looks like it's covered in rust.▼|根元をのぞいてみると、赤錆がビッシリと付着している。▼
+253|HERO|I don't think it'll move at all.▼|とても動きそうにないぞ、これ？▼
+448|淳平|Well, I guess I might as well try. ^Let's give it a shot...▼|ものは試しだ。^やってみるか・・。▼
+96|HERO|...Nope, no dice. ^This thing isn't going anywhere.▼|軽い力で引いてみるが、レバーは１ミリも動く気配がない。▼
+339|セブン|Oh, gimme that. ^You just ain't man enough.▼|だらしねえな、どけっ。▼
+369|HERO|Sure pal, you give it a shot. Let's see just how much more of a man you are...▼|入れ替わるようにレバーをつかむと、セブンはそれを思いっきり引いてみせた。▼
+438|セブン|Urg! ^Hrrrrgh!▼|ふんぬっ！！　^ぬ～～～～っ！！！▼
+236|八代|Hey! ^You're going to break it!▼|ちょっと！　^そんなにしたら壊れるわよ！▼
+93|セブン|*Pant* *Pant* ^Man, that thing ain't goin' anywhere...▼|っはぁ、っはぁ・・だめだ、ちっとも動かねえ。▼
+454|HERO|Well, if Seven can't move it, then we might as well give up on that lever.▼|セブンの力でも無理だったんだ。^動かすのはあきらめよう。▼
+411|HERO|There's nothing suspicious about these lights. ^They're a little blurry from the dust, but that's about it.▼|何の変哲もないライトだ。^汚れのせいか光がくすんでいる。▼
+449|セブン|Well, I guess we can't force this one open. Figures...▼|やっぱ、力づくでどうにかなる扉でもねえな。▼
+277|淳平|If it was that easy, we wouldn't be having this tough of a time.▼|そんなことで出口が開くようなら苦労はしないけどな。▼
+455|八代|Well, it isn't, so why don't we have our tough time of it, and figure out a way to open the door?▼|それじゃ、苦労して出口を開く方法でも探しましょうか。▼
+381|HERO|The exit. ^I can't see anything that looks like a lock or a keyhole...▼|出口の扉だ。^鍵穴やロック装置のたぐいは見あたらない。▼
+295|淳平|It said the door will unlock if we complete the experiment.▼|実験が完了すればロックが解除されるとか書いてあったな。▼
+366|セブン|So in other words, we aren't getting out that door until we finish this "experiment".▼|逆に言えば、その実験とやらを終わらせるまでは開かないってことだな。▼
+457|八代|Well, let's do that, then.▼|なら、あの装置に従ってさっさと実験を終わらせちゃいましょう。▼
+437|淳平|Until the experiment's finished, the door won't open.▼|実験が終わるまで扉は開かないようだ。▼
+404|HERO|There's a metal pipe connected to a big tank-like thing.▼|金属製のパイプが継手につながっている。▼
+466|八代|What are Earth is hitting that pipe supposed to accomplish?▼|いきなりパイプなんて叩きはじめて、何してるの？▼
+305|淳平|I'm trying to fiind out if it's hollow.▼|中が空洞かどうかわかるかなと思ってさ。▼
+467|八代|What did you find out?▼|で、わかったの？▼
+260|淳平|I found out that I don't know enough about pipes to know if it's hollow or not.▼|素人じゃ何も判断できないってことが、よくわかった。▼
+429|HERO|This paint on this pipe is faded.▼|塗料が剥げかけている金属のパイプだ。▼
+383|八代|The hole's too small. You can't see in, even with the cover off.▼|この小さい穴じゃ、窓をはずしても中は見えないわね。▼
+464|淳平|Well, you can't see in, but I think there's enough room to stick your arm in.▼|見えないなら見えないなりに、腕を突っ込んで調べりゃいいさ。▼
+192|八代|Are you sure you want to do that? ^There could be something dangerous in there.▼|大丈夫？　^中に危険なものがあるから、頑丈なパイプで覆われてたんじゃないの？▼
+340|HERO|Okay, I admit, that scares me a little, but we need to see if there's anything useful in there.▼|八代の言葉に、ちょっとだけ決心が鈍った。^気を取り直して、もう一度調べてみよう。▼
+184|HERO|All right, here we go. Arm into the hole... ^Hey, I think I can feel something...▼|穴に腕を突っ込むと、指先に何かが当たる。▼
+303|HERO|It's small, cold, and hard... Doesn't feel like there's anything else in here.▼|小さいが硬く冷たいもの・・どうやら、穴の中にはこれしかなさそうだ。▼
+186|HERO|All right, let's see what this thing is.▼|その小さい物体を握って腕を引き抜き、それが何だったのかを確認する。▼
+410|淳平|There's nothing in there anymore.▼|もうなにもないか。▼
+409|HERO|There's nothing in the tank anymore.▼|穴の中には、もうなにもない。▼
+378|HERO|The cover's bolted on there pretty good.▼|窓枠がボルトで固定されている。▼
+360|HERO|Should be able to get those bolts off with this wrench we just found, though.▼|そこでさっき手に入れたスパナを使い、ボルトをはずしてみることに・・。▼
+370|淳平|Sweet! It's open!▼|よし、開いたぞ。▼
+163|淳平|A cover made of black glass. Looks like it's bolted on there.▼|ボルトで固定された黒いガラス窓か。▼
+208|セブン|Didn't we find a wrench, Junpei?▼|淳平、さっきスパナを手に入れたよな？▼
+502|セブン|You think maybe you could take the bolts off with it?▼|そいつでこのボルトをはずせねえか？▼
+486|HERO|Yeah, I might be able to get those bolts off with the wrench.▼|手に入れたスパナを使えば、ボルトをはずせそうだが・・。▼
+269|淳平|I thought there was a hole here, but I guess it's got a cover over it.▼|これ、穴が空いてるのかと思ったら、窓がついてるんだな。▼
+495|セブン|You aren't gonna be able to get that off. ^It's bolted on there pretty good.▼|こりゃあはずすのは無理そうだな。^ボルトでしっかり固定されている。▼
+326|セブン|Maybe there's something around here we can use to get that thing off'a there.▼|まずはコイツをはずす道具を探すか・・。▼
+198|八代|Can you see anything in there? ^If you can't see anything, I don't really think we need to bother with trying to open it.▼|窓から何か見えないの？　^何も入ってなければ開ける意味がないわ。▼
+304|淳平|It's too dark to see anything...▼|中は・・ダメだ、暗くてよく見えない。▼
+244|セブン|Huh...? ^Did I see something shiny in there?▼|ん・・？　^奥で何か光らなかったか。▼
+414|淳平|There's something shiny in there?▼|セブン、さっき光ったとか言ったよな？▼
+491|セブン|Yeah. Well, maybe. ^We oughta check, though. It would be pretty bad if we missed something important.▼|ああ、見間違いかもしれねえが、見落としはそれ以上に悪い結果しか生まねえ。▼
+328|セブン|Maybe we can find something to take that cover off with.▼|この窓をはずすのに役に立ちそうな物がないか、調べてみようぜ。▼
+359|HERO|Seven said he saw something shiny in the tank.▼|セブンは何か光るものが見えたと言っていた。▼
+279|HERO|If we can find something to get the bolts off, then I should be able to open up the tank.▼|ボルトをはずせるような道具があれば、窓をはずして中を調べられそうだ。▼
+261|HERO|I found the Sun key hidden inside the tank.▼|継手の中には太陽の鍵が隠されていた。▼
+431|淳平|This tank...thing...is connecting the pipes.▼|パイプ同士を接続する継手だな。▼
+427|セブン|This looks like it's supposed to split a pipe or something, you know? But this one just connects a pair of pipes. You could've done the same thing with more pipe.▼|こういう物ってのは、ひとつの流れをふたつに分けるために使うんだよな。▼
+289|セブン|It doesn't really seem like they need it here... I wonder if there's a reason for it.▼|でもこの部屋で継手を使う必要はなさそうだが・・何か意図があるのか？▼
+399|HERO|There doesn't seem to be any reason for the tank to be here. ^I wonder if it serves another purpose...▼|一見必要なさそうな継手だ。^何か意図があって設置されているのだろうか？▼
+396|HERO|There are a number of ominous-looking tools and instruments here.▼|見るからに禍々しい器具が並んでいる。▼
+318|セブン|Let's see... We've got an adze and hammer... ^A pair of forceps... ^...And these other things are too old and broken. I have no idea what they are.▼|手斧にハンマー。^鉗子に・・あとは原形をとどめてなくて、判別できないな。▼
+237|セブン|Hey... Doesn't this wrench look way too new to be here with all this other stuff?▼|ん・・スパナだけ妙に新しくないか？▼
+493|八代|Yes, it does... I didn't notice it before you mentioned it, but it's not rusty at all.▼|言われてみれば、これだけ錆びていないわね・・。▼
+285|HERO|In among the rusty tools of torture, there's a wrench that looks brand-new.▼|錆びついた拷問器具の中で、スパナだけが妙に新しい。▼
+168|HERO|A number of rusty torture tools are lined up here.▼|錆びついた拷問器具が台の上に並んでいる。▼
+255|セブン|I don't think there's anything else here we need.▼|もうここには、持っていくような物はないな。▼

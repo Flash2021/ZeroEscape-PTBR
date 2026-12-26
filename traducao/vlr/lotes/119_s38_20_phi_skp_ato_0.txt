@@ -1,0 +1,186 @@
+0|Phi|Huh.|ふむ。
+1|Phi|It opened.|開いたな。
+2|Ten|We should get back to the floor A warehouse, then.|ではＡ階の倉庫に戻るとしよう。
+3|Sig|Hey, wait...|いや、待ってくれ……。
+4|Sig|Did you guys hear something?|今、なにか聞こえなかったか？
+5|Phi|What...?|え……？
+6|Sig|You didn't hear it? It came from over there...|あっちのほうから……聞こえただろう？
+7|Sig|It sounds like something turning on...|なにか装置が起動するような音が……。
+8|Sig|See? I told you.|ほら、やっぱりだ。
+9|Sig|This screen wasn't on before.|このモニター、さっきまでなにも表示されてなかったのに……。
+10|Ten|You're right...|ああ、確かに……。
+11|Ten|Guess it was set to turn on when we opened the door.|扉を開けたと同時に起動したというわけか。
+12|Phi|It looks like an authentication screen.|どうやら認証画面のようだな。
+13|Phi|I think we need to put in an ID and a password.|【ＩＤ】と【パスワード】を入力しろってことみたいだ。
+14|Ten|Yeah, but _what_?|じゃが、一体なんと打ち込めばいいんじゃ……。
+17|nov|That was when I noticed the illustration.|そのときだった。
+19|nov|The lion is...eating the...sun...|ライオンが……太陽を……かじってる……。
+21|nov|The lion is...eating the—|ライオンが……太陽を……かじっ――――
+22|sem|MEMENTO MORI|【MEMENTO MORI, IF THE NINETH LION ATE THE SUN.】
+23|sem|Remember death.|【死を思い出せ。
+24|sem|If the nineth lion ate the sun.|もしも第９の獅子が太陽を食べたら】
+25|nov|Oh...|そうか……。
+26|nov|Of course...|そういうことか……。
+27|nov|_This_ was the real 9th lion.|おそらくこれが本当の――【第９の獅子】……。
+28|nov|But...|だとしたら……。
+29|nov|If that was the case...|だとしたら……きっと……。
+30|PRINT|MEMENTO MORI|MEMENTO MORI...
+36|nov|Damn...|ダメだ……。
+37|nov|I couldn't figure it out.|わからない……。
+38|nov|What was the ID I needed? What was the password?|ここに入力すべき【ＩＤ】と【パスワード】はなんだ？
+39|nov|Did I know them?|俺はそれを知ってるのか……？
+40|nov|Had I seen them before...? In another history?|どこか別の歴史で……見たことが……？
+43|nov|Perhaps it had something to do with that card...|もしかして……あのカードと関係が……？
+44|nov|Phi had found an ID card on the old woman's body, and if I recalled correctly it had said something about a password...|老婆の遺体からファイが見つけた例の【ＩＤカード】のことだ。
+46|nov|What the password _was_, though, I couldn't recall.|その続きがなんだったのかまでは思い出せないが……。
+47|nov|If the card was the key, though, then I'd need to put in the woman's name for the ID...|もしもそうだとすると入力すべき【ＩＤ】は【彼女の名前】ということに……。
+48|nov|Remember, Sigma... You need to remember...|思い出せ……。思い出すんだ……。
+49|nov|What was the old woman's name?|あの【老婆の名前】はなんだった……？
+50|nov|What was written on the back of the card?|カードの裏側に記されていた【Pass】は……？
+53|Phi|Sigma!|おい、シグマ！
+54|Phi|Look!|見ろ！
+55|Sig|Y-You're—|お――おまえは……。
+56|Ten|Akane...|茜……。
+57|Ten|Her name is Akane Kurashiki...|彼女の名前は【倉式茜】――。
+58|Ten|I've been looking for her for a very long time.|わしは彼女の行方を……ずっと追い続けてるんじゃ。
+61|nov|He walked toward her.|天明寺は茜のほうに向かってゆっくりと近づいていった。
+62|nov|Slowly, carefully, almost as if he was afraid of scaring her away, he reached out—|その前で立ち止まり、そっと手をのばす。
+64|Phi|She's a hologram...|ホログラム、か……。
+65|nov|Tenmyouji squeezed his eyes shut.|天明寺はそっとまぶたを閉じて、首を振り……
+66|Ten|Akane...|ああ、茜……。
+67|nov|He closed his hand around empty air and let it fall to his side.|小さくつぶやいて、その手を下ろした。
+68|nov|There was a moment of sad silence, and then she began to speak.|それからまもなくのことだった。
+70|Aka|I see you've finally arrived.|ようやくここまでたどりついたようですね。
+71|Aka|I've been waiting for you.|待っていましたよ。
+74|Aka|Well, I supposed that's slightly inaccurate.|といっても、私は今、あなたたちのことを見ているわけではないのですが……。
+75|Aka|What you see now is a holographic message I recorded before you came here.|これは事前に記録されたホログラムの映像なのです。
+76|Aka|Unfortunately this means I will not be able to answer your questions, at least not directly.|ですから、あなた方の質問に対しては、残念ながらお答えすることができません。
+77|Aka|I hope you will understand.|まずはこの点を、どうかご理解ください。
+80|Aka|Now... Where to begin...|さて、なにからお話ししましょうか……。
+81|Aka|You probably have a great many questions.|おそらく聞きたいことは、たくさんあるでしょうね。
+82|Aka|What day is it?|今はいつなのか？
+83|Aka|Where are we?|ここはどこなのか？
+84|Aka|Who is Zero, and what does he have to do with Akane Kurashiki?|ゼロとは一体何者で、私――倉式茜とどんなつながりがあるのか？
+85|Aka|But I imagine there is one question that rises above all the others...|でも、一番知りたいのは、きっと次のことについてでしょう。
+86|Aka|"Why were we brought here?"|『なぜ、自分たちはこの施設に閉じ込められなければならなかったのか？』
+87|Aka|The answer to that is simple.|ひとことで言いましょう。
+88|Aka|Everything that has happened here is part of our plan...|答えは簡単です。
+89|Aka|All of this was required for the success of the AB Project.|すべては、計画のために……。
+90|Aka|I assume you've heard the name by now, at least?|【ＡＢ計画】という名前、どこかで聞いたことがあるのでは？
+91|Aka|In any event, you were all needed in order to execute our plan.|あなた方をここに集めたのは、その計画を実行するためです。
+92|Aka|The Nonary Game was necessary for the same reason.|みなさんにノナリーゲームをしていただいたのも、同じ理由になります。
+95|Aka|Your question now, I imagine, is "Just what is this 'AB Project'?"|では、その【ＡＢ計画】とは、果たしてなんなのか……？
+96|Aka|The answer to that is also simple.|これについても、端的な言葉で説明することができます。
+97|Aka|Allow me to explain.|お教えしましょう。
+98|Aka|We created the AB Project for one purpose...|【ＡＢ計画】とは――
+99|Aka|To transport the consciousnesses of two people into the past. Those two people are you, Sigma, and you, Phi.|シグマさん、ファイさん、あなたたち２人の意識を過去に飛ばすこと――それを目的とした計画のことです。
+100|Sig|...What do you mean, "the past"?|俺と……ファイの意識を……過去に……？
+101|nov|The moment the words were out of my mouth I realized no one there could answer the question—not Phi, not Tenmyouji, and certainly not a pre-recorded hologram.|相手は記録されたホログラムの映像……。
+103|Aka|Have you figured out what this room is?|ところで、ここがなんの部屋なのかはもうご存知ですか？
+104|Aka|I assume you saw the "Q" on the door.|入口の扉に【Ｑ】とあったでしょう？
+105|Aka|It stands for "Quantum."|あれは『Quantum』――『量子』の頭文字を表わしています。
+106|Aka|That makes this the Quantum room.|言い換えるとこの部屋は『量子の部屋』ということに。
+107|nov|It took me a moment to realize she'd changed subjects without even pausing.|茜は唐突に話題を変えた。
+108|nov|There was nothing we could do, of course, but I still felt a twinge of frustration.|だが、それをさえぎることはできない。
+110|Aka|Take a look at the rear of the room.|後ろを見てください。
+111|Aka|Do you see that large enclosure?|大きな筐体がありますね？
+112|Aka|That houses our quantum computer.|あの中には、量子コンピュータのシステムが組み込まれています。
+113|Aka|The systems that control this entire facility run on that machine.|この施設のすべての機能を司るメインコンピュータ――その本体がまさにあれなのです。
+114|Aka|That includes the construct you refer to as Zero Jr., as well as the GAULEMs.|したがって、あなた方が『ゼロ兎』と呼んでいる彼も、それからゴーレムたちも、
+115|Aka|All of them do their thinking in that box.|あの筐体の中でものを考えていることになります。
+116|Aka|Isn't that strange, though?|なんだか不思議ですよね？
+117|Aka|It seems contrary to how we perceive the world.|そう思いませんか？
+118|Aka|The "body," the thing that you see and interact with, is somewhere else.|目に見える実体は別の場所にあるのに……
+119|Aka|But the mind and all its thoughts are in this box.|思考の主体は……あの箱の中に存在するなんて……。
+120|Aka|Perhaps it isn't so strange, though.|でも、もしかしたら、私たち人間も同じなのかもしれません。
+121|Aka|Perhaps humans are the same, with our minds and thoughts existing separate from our bodies.|本当は、私たちの思考の主体も、どこか別の場所に存在するのかも……。
+124|Aka|Our "core" is in our head, of course.|もちろん、私たちの思考中枢は頭の中にあります。
+125|Aka|We all have individual brains, think individual thoughts, and act according to individual wills.|私たちはそれぞれ別々の脳内で、別々にものを考え、別々の意思によって行動している。
+126|Aka|That makes communication difficult, though.|ですから、私たちが互いに意思の疎通をはかるには、
+127|Aka|So, we're forced to rely on inefficient mediums like language, photographs, non-verbal cues, etc, to transmit information.|言語や、絵や、表情や、身振り手振りといった媒介物を使う以外に方法はありません。
+128|Aka|Each one of us is an individual, and we have no direct connection to anyone else.|私たちひとりひとりは、独立した個体であり、物理的な接点を持たないからです。
+129|Aka|But...is that really true?|けれど……果たして本当にそうなのでしょうか？
+130|Aka|In the dimensions we are most familiar with, yes, it is. If we look at things from another, higher dimension, however...|それはあくまでも３次元的な現象に過ぎず、もう１次元高いレベルから見れば、もしかしたら……。
+131|Aka|We may all be connected after all.|もしかしたら私たちは、つながりあっているのかもしれません。
+132|Aka|Like the branches of a tree...|まるで樹木の枝のように……。
+133|Aka|Or a rhizome...|あるいは根――【リゾーム】のように……。
+136|Aka|Imagine a horizontal cross-section of the root system of a large tree.|１本の大木の根っこ、その水平方向の断面図を想像してみてください。
+137|Aka|All you can see are the spots where the roots intersect the plane of your cross-section.|面とはすなわち平面――２次元のことです。
+138|Aka|In the two dimensions you see, the roots all appear to be individual things, with no connection to one another.|この２次元の視点からとらえると、根っこの断面は接点を持たない、独立した存在のように見えます。
+139|Aka|But this isn't the case.|しかし、実際には違うのです。
+140|Aka|If you expand your view, and look at the root system in three dimensions instead of only two, you see the truth:|３次元的に見るならば、それぞれの根っこはひとつの個体として結合していることがわかるでしょう。
+141|Aka|All the roots join together at the trunk.|１本の幹を軸として、互いにつながり、接し合っているのです。
+142|Aka|In two dimensions, they appear to be separate.|２次元的にはバラバラなものに見えるのに……
+143|Aka|But, if you look at the roots from a third, higher dimension...|３次元的にはつながりあっている……。
+144|Aka|You see?|ならば――
+145|Aka|Things that might appear to be separate from one another in three dimensions could be connected to one another if you look at them in four dimensions.|３次元的にはバラバラに見えても、４次元的にはつながりあっている……。
+146|Aka|Doesn't that at least seem like it could be a possibility?|そんな存在があったとしても、不思議ではないと思いませんか？
+149|Aka|I believe that is how human consciousness actually works.|それこそがまさに『人間の意識』なのだと、私はそう考えているのです。
+150|Aka|Well, I'm not the only one, I suppose.|いえ……『私は』ではなく『私とゼロは』ですね。
+151|Aka|Zero and I share that belief.|正確に言うと……。
+152|Ten|Morphogenetic field theory...|形態形成場仮説……。
+153|nov|Tenmyouji mumbled something that sounded like nonsense.|ふと、天明寺はそんな言葉をぽつりとこぼした。
+155|nov|I opened my mouth to ask him what it meant, but Akane was already talking again.|だが問いかけるタイミングはなかった。
+157|Aka|Now, when I talk about a fourth dimension...|私は今『４次元的には』と言いました。
+158|Aka|I'm referring to the fourth dimension used in Minkowski spacetime.|ここで言う『４次元』とはミンコフスキー時空のことで、/３次元の空間に１次元の時間を加えたものです。
+159|Aka|Let's start with a single dimension, where all that exists is a point.|０次元の『点』――
+160|Aka|Connect points to one another, and you have a line.|それを連続させたものが１次元の『直線』になります。
+161|Aka|In one dimension, the only surface you can create is that—a line.|１次元の『直線』――
+162|Aka|But move to two dimensions, and create more lines, and you can create shapes...|それをずらりと並列させたものが２次元の『平面』です。
+163|Aka|These are two-dimensional surfaces.|２次元の『平面』――
+164|Aka|Move up to three dimensions, and you can connect these shapes to one another and form three-dimensional objects.|それを隙間なく重ねると３次元の『立体』になり……
+165|Aka|Now you have a three-dimensional surface, which encompasses a volume of space.|３次元の『立体』――
+166|Aka|Connect three-dimensional objects to one another, and you've formed a four-dimensional object which encompasses a volume of both space _and_ time.|それを時間軸方向へと連ねれば、私たちが見たことのない『４次元体』なるものが出来上がることになります。
+167|Aka|It is on that fourth-dimensional axis that our minds are connected.|その４次元的な時空間の中で、私たちの意識はつながりあっている……。
+168|Aka|If that was true, then what would prevent anyone from sending their consciousness backward or forward in time?|もしもそうだとすると――意識を過去や未来へ飛ばすことも、不可能ではないと思いませんか？
+169|Aka|That theory is the foundation of the AB Project.|そんな仮説をもとに立案されたのが、この――【ＡＢ計画】なのです。
+170|Aka|The "A" represents "after," and the "B" represents "before."|Ａは『After』の『Ａ』を、Ｂは『Before』の『Ｂ』を表わしています。
+171|Aka|It probably sounds silly to you.|バカバカしいと思いますか？
+172|Aka|A ridiculous story made up by a mad old woman.|荒唐無稽な作り話に過ぎないと？
+173|Aka|But look at what's happened to you.|けれど、あなた方は実際に、身をもってその現象を体験しているではありませんか。
+174|Aka|You've seen many different worlds and timelines, haven't you Sigma?|シグマさん、ファイさん、
+175|Aka|And what about you, Phi? I know you have too...|あなたたちふたりは何度も何度も時間を飛び越え、異なった世界、別の歴史を経験してきているはず……。
+176|Aka|Am I wrong?|違いますか？
+179|Aka|Tenmyouji should know what I'm talking about as well.|天明寺さん、あなたも同じです。
+180|Aka|I believe you experienced something very similar nearly half a century ago.|あなたも今から半世紀ほど前に、似たような現象を経験していますね？
+181|Aka|You sent your consciousness to the past to help save a little girl's life.|過去に意識を飛ばして、ひとりの少女とコンタクトを取り、その少女の命を救った。
+182|Aka|It was a long time ago, but...|覚えていますか？
+183|Aka|Perhaps you still remember?|あのときのこと……。
+184|Ten|Yeah, of course I do.|ああ、覚えておるとも……。
+185|Ten|How could I forget?|忘れるわけがなかろう……。
+186|Ten|That little girl was you, Akane...|その少女とは茜……おまえ自身のことではないか……。
+187|nov|Suddenly it felt like Phi and I were outsiders, trespassing on something we had no right to see.|天明寺は目を細めてそう言った。
+188|nov|Tenmyouji's face was taunt with emotion as he looked into Akane's eyes.|一体ふたりの過去にはなにがあったのだろう……？
+189|nov|It seemed almost like she was looking back at him.|たずねるのもはばかられるほどの空気がそこにはあった。
+192|Aka|Now...|さて……。
+193|Aka|Unfortunately, my time is up.|残念ですが、時間がきてしまったようです。
+194|Aka|The final stage of the project will begin very soon.|まもなく計画が始まります。
+195|Aka|I need to go prepare.|私はその準備のために、これからある場所へと向かわなければなりません。
+196|Aka|The next time we meet, I can tell you the rest of the story.|話の続きは、私のところに来ていただいたらお教えしましょう。
+197|Aka|So come and find me.|お待ちしていますよ。
+198|Aka|I'll be waiting.|あなたたちがお見えになるのを。
+201|Aka|One last thing...|最後にひとつだけ……。
+202|Aka|The cat in the box...|シグマさん、ファイさん……。
+203|Aka|Is it alive?|箱の中の猫は生きているでしょうか？
+204|Aka|Or is it dead?|死んでいるでしょうか？
+205|Aka|Sigma, Phi... You will decide its fate.|決めるのは――あなたたちです。
+206|Aka|Goodbye...|それでは、また……。
+207|Ten|Wait!|おい、待て！
+208|Ten|Akane, wait!|待ってくれ、茜！
+209|Aka|Ha ha ha...|ふふっ……。
+210|Aka|Oh, Tenmyouji.|天明寺さん。
+211|Aka|I can almost see you...|あなたが取り乱す姿、まるで手に取るようにわかりますよ。
+212|Aka|You don't need to worry.|でも、大丈夫です。
+213|Aka|Everything's going to be okay.|心配しないで。
+214|Aka|I _will_ see you again one day. I promise.|私はいつか必ず、あなたの前に姿を現わします。
+215|Aka|But I'm going to have to ask you to wait just a little longer.|だからそのときまで……待っていてください。
+216|Ten|Wait...|茜……。
+217|Ten|Akaneeeeeeeeee!|茜ぇぇぇ――――っ！
+218|nov|And then she was gone.|直後、茜の姿はかすみのように消えていった。
+219|nov|Tenmyouji collapsed to his knees, his back hunched and shaking.|天明寺はその場にくずおれ、背中を丸めて泣いていた。
+220|nov|I saw tears land on the white-knuckled fists he pressed against his thighs.|握りしめた拳の上に、幾粒もの涙がしたたり落ちていく。
+221|nov|I kept quiet. What was there to say?|とてもじゃないが、声をかけられる雰囲気ではなかった。
+222|nov|Phi and I looked at one another and nodded silently.|俺とファイは顔を見あわせ、無言のままうなずいた。
+223|nov|With a shaking hand, Tenmyouji pulled a photograph out of his pocket.|そのときふと、天明寺は嗚咽をかみ殺しながら１枚の写真を取り出した。
+224|nov|It was a picture of a girl...|そこに写し出されたひとりの少女……。
+225|nov|After all that we'd been through, her smile was enough to break your heart.|見ているこちらまでもが苦しくなるほど、無邪気な笑みを浮かべていた。

@@ -1,0 +1,297 @@
+0|Sig|No one here, huh...|誰も……いないな。
+1|Sig|Damn!|くそっ……！
+2|Sig|Where did she go?!|どこ行ったんだ、アリスの奴！
+3|nov|Complaining wasn't going to help anything.|ぼやいていても仕方がない。
+5|nov|I needed to go look somewhere else.|俺はくるりときびすを返し、部屋の出口へと向かった。
+6|Sig|Shoot...|チッ……。
+7|Sig|Nothing in the treatment center either.|この【治療室】もハズレか。
+8|Sig|We need to find her quick, or she's gonna do something bad.|早くアリスを見つけ出さないと、取り返しのつかないことにもなりかねない。
+9|Sig|If we hadn't stopped Quark...|さっきの……クォークのように……。
+10|Sig|I need to hurry!|とにかく急ごう！
+11|nov|I headed to the garden next.|俺は次に、さっき俺たち３人が訪れた場所【ビオトープ】へと行ってみることにした。
+12|nov|I'd only gone a few steps from the walkway through the grass when I stopped short.|ボードウォークを降りて、茂みの中へと分け入る。
+14|Sig|Alice!|ア――アリス！
+15|Phi|Oh, there you are.|ああ、シグマか。
+16|Phi|Good.|よく来てくれたな。
+17|Phi|I'm glad you showed up.|助かったよ。
+19|Phi|I just got here a minute ago.|私もついさっき、ここにやって来たところなんだ。
+20|Phi|She was like this when I found her.|そうしたら、ご覧のとおり、アリスが倒れててな。
+21|Phi|When you showed up, I was getting ready to carry her to the infirmary.|それで、これから医務室に運ぼうかと……。
+22|Sig|Then she's, uh...alive?|ってことは、アリスは、その……生きてるんだな……？
+24|Phi|Her breathing and pulse seem normal.|呼吸、脈拍、ともに正常。
+25|Phi|She doesn't appear to have any obvious external wounds...|目立った外傷もないから……
+26|Sig|So she's just unconscious.|気を失ってるだけってことか……。
+27|Phi|Looks like it.|そうらしい。
+28|Sig|What about the scalpel?|メスは？
+29|Phi|Doesn't look like she has it.|持っていないようだ。
+30|Phi|I figure she probably dropped it on the way here.|途中のどこかで落としたんじゃないか？
+31|Sig|Hmm...|そうか……。
+32|Phi|Anyway, we need to get her to the infirmary.|とにかく、こいつを医務室へ運ぼう。
+33|Phi|Gimmie a hand here.|さあ、手伝ってくれ。
+34|Sig|R-Right.|あ、ああ、わかった。
+35|nov|Alice was lighter than I'd expected, and Phi and I managed to set off toward the infirmary at a brisk trot.|俺は強くうなずいてアリスを抱き上げると、そのままビオトープの出口に向かって駆け出した。
+38|Lun|All right, please pay attention everyone.|みなさん、よく聞いてください。
+39|Lun|You need to hear this.|さっきと同じように、アリスさんの体にスキャンをかけてみました。
+40|Lun|The ADAM has finished scanning Alice.|【ADAM】――生体の自動診断解析装置を使って……。
+41|Ten|What did it say?|それで、結果は……？
+42|Lun|Her results are identical to Quark's.|クォークくんと同じです。
+43|Lun|She has also been infected with Radical-6.|アリスさんも――【ラジカル６】に感染していることがわかりました。
+44|nov|On our way back, Phi had gone off to retrieve the rest of the participants.|医務室には、すでに全員の姿があった。
+45|nov|Seven sets of eyes widened as Luna spoke.|ここにアリスを運び込む前に、ファイがみんなに声をかけて集めたのだ。
+47|Clo|No...|どうして……。
+48|Clo|What's going to happen to her?!|アリスは一体どうなっちゃうの！
+49|Lun|Well, like I said before, there's only one way to cure Radical-6.|さっきも言いましたが、治療する方法はたったひとつしかありません。
+50|Lun|There's a special anti-viral treatment.|ラジカル６に効き目のある【抗ウイルス薬】――それを投与することです。
+51|Lun|Do you know what immunoglobulin is?|正確に言うと【Immune Body】なのですが……。
+52|Dio|Immuno goblin?|イミューン・ボディ……？
+53|Lun|It's another name for antibodies. Some people have antibodies that can fight off Radical-6.|ウイルスを駆逐する【抗体】のことです。
+54|Lun|Those antibodies are the basis for Axelavir.|それを抽出、精製したものが【アクセラビル】で……。
+57|Sig|Wait, what about those pods in the treatment center?|なあ、治療室のポッドは使えないのか？
+58|Sig|Can't we just stick them in those?|あの中にアリスと、それからクォークを入れてやれば……。
+59|Lun|Right...|ええ。
+60|Lun|I thought of that too, so I went and took a closer look at them.|私もそう思って治療室に行き、ポッドのことをいろいろと調べてみました。
+61|Lun|Unfortunately...|ですが……。
+62|Sig|...They can't cure it.|治せないのか……？
+63|Lun|Correct.|はい……。
+64|Lun|They can suppress the symptoms for a while, but they can't kill the virus itself.|一時的に症状の進行を抑えることならできますが、体内のウイルスを殲滅することはできないみたいなんです。
+65|Lun|The only way we can help Alice and Quark is if we can find some Axelavir.|やはり抗ウイルス薬――アクセラビルがないと……。
+66|Ten|But the pods will keep them from getting any worse, right?|じゃがひとまず現状を維持することならできるんじゃな？
+67|Lun|Yes.|ええ……。
+68|Ten|Then what are we waiting for?|ならば考えるまでもない。
+69|Ten|One of you, grab Alice.|アリスとクォークを運ぶんじゃ。
+70|Ten|We're going to the treatment center!|治療室へ！
+71|nov|As he spoke, Tenmyouji moved over to Quark and lifted his small, unconscious body off the bed.|天明寺はそう言って、クォークのそばに駆け寄った。
+73|nov|Quark shifted slightly as Tenmyouji moved him, and something fell out of his pocket with a soft clink.|と、そのとき……。
+76|nov|I bent down slowly and picked it up.|俺はゆっくりと身を屈め、落ちたその物体を拾い上げた。
+77|Sig|Is this...medicine?|これは……薬のビン……？
+78|Clo|What?|薬……？
+79|Phi|Well what is it?|なんの薬なんだ？
+80|Sig|Hold on.|待ってくれ。
+81|Sig|There's a name on the label here...|ラベルに名前が書いてある。
+82|Sig|Axel... Axelav—|Ａ・Ｘ・Ｅ・Ｌ・Ａ・Ｖ・Ｉ・Ｒ……。
+84|Lun|Axelavir!|アクセラビル！
+85|Lun|You found it, Sigma!|それですよ、シグマさん！
+86|Lun|That's the one thing that can cure Radical-6!|それこそがまさに――/ラジカル６の抗ウイルス薬です！
+87|Dio|Uh...|でも……なんでだ？
+88|Dio|Why did Quark have it?|どうしてクォークの奴が、そんなもんを……。
+89|K|Perhaps he found it earlier...|もしかしたら、あのときに……。
+90|Sig|Earlier when?|あのとき？
+91|K|We explored the laboratory.|先ほど、私と四葉さんとクォークくんは【バイオラボ】というところを探索しました。
+92|K|It was on the other side of the red door.|【赤の扉】の先にあった部屋です。
+93|K|I happened to notice Quark putting something in his pocket...|そこでクォークくんは、なにかをポケットの中に……。
+94|Sig|He hid it?|隠したのか？
+95|K|Whether or not that was his intention is unclear.|隠す気があったのかどうかはわかりません。
+96|K|I did not have the opportunity to ask, as he collapsed immediately afterwards.|なにしろその直後にクォークくんは倒れてしまったので。
+97|K|It didn't feel...appropriate to go digging around in his pockets for it after that.|当然のことながら、たずねることも、ポケットをまさぐることもできませんでした。
+98|K|To be honest, it had also slipped my mind.|それどころではなかったのです。
+99|K|We were rather preoccupied with getting him to the infirmary as quickly as possible.|一刻も早くクォークくんをこの医務室に運ばなければと必死で……。
+100|Ten|Who cares about the details?!|ああ、そんな経緯など、どうでもよいわ！
+101|Ten|We have it!|とにかくこうして抗ウイルス薬は見つかったのじゃからな！
+102|Ten|Hurry up and give it to him, Luna!|さあ、ルナ、早くその薬をクォークに――！
+103|Clo|H-Hey, hold on a minute!|ちょ、ちょっと待ってよ！
+104|Clo|What about Alice?!|アリスはどうなるの！？
+105|Ten|Does it really matter if she goes first or not?|アリスはクォークのあとでかまわんじゃろう。
+106|Lun|Um...|それは……。
+107|Lun|I'm sorry, but...I don't think we can do that.|すみません、できないと思います。
+108|Ten|What...?|な、なぜじゃ……？
+109|Lun|There's only enough here for one person.|薬は１人分しかないからです。
+110|Lun|The only way we have to administer this is with the injection gun.|それに、薬を投与するには、今ここにあるものだと注射銃を使う以外に方法はありません。
+111|Lun|And the way it functions, it uses a whole bottle each time you pull the trigger.|ですが、その注射銃のトリガーを引けるのは、ひとつの薬のビンにつき１回だけなのです。
+112|Dio|In other words, we can't split the dose in two or something.|要するに、２回に分けて打つのは不可能ってことか。
+113|Lun|Right...|はい……。
+114|nov|While we all stood stunned, Phi moved.|その言葉を聞いて、ファイが動いた。
+115|nov|Stepping over to Quark, she quickly ran her hands through his clothes, then stepped back with a frown and a small shake of her head.|ファイはクォークの全身を手当たりしだいにまさぐり……
+117|Phi|Nothing.|ダメだ……。
+118|Phi|That one bottle was it.|他には持っていないらしい……。
+119|Sig|Do you think there might be some more back in the laboratory?|なあＫ、そのバイオラボとやらに、同じ薬は……？
+120|K|No.|いえ……。
+121|K|Unfortunately not.|残念ながら……。
+123|Ten|Oh God...|なんということじゃ……。
+124|Phi|Just enough medicine for one dose...|薬は１人分だけ……。
+125|Dio|Only one person can be saved...|１人しか助けることはできない……。
+126|K|Who should we give it to?|一体どちらに打てばいいのでしょう……。
+127|Lun|Alice?|アリスさんか……。
+128|Lun|Or Quark...?|クォークくんか……。
+129|Sig|What the hell is this?!|な、なにを言ってるんだ、おまえら！
+130|Sig|There's no way we're only going to save one of them!|どっちか１人だけなんて、選べるわけないだろう！
+131|Phi|Then what are we going to do?|では、どうすればいいと……？
+132|Sig|Do I have to spell it out?!|決まってるじゃないか！
+133|Sig|We're going to save them both!|ふたりとも、一緒に、助けるんだよ！
+134|Dio|How?|どうやって……？
+135|Sig|That's...|それは……。
+136|Sig|Um...|それは……。
+137|nov|I needed to calm down.|落ち着け……。
+138|nov|Think.|落ち着け……。
+141|nov|There had to be some way to save both of them.|ふたりを一緒に……助ける方法が……。
+142|nov|It was there, I knew it...|その方法とは――――。
+143|sem|_IG = Immunoglobulin_|【IB＝Immune Body】……。
+158|Sig|That's it!|そうか！
+159|Sig|I've got it!|わかったぞ！
+160|Sig|The IG Replicator in the laboratory! It's an immunoglobulin replication machine!|バイオラボにあった【IB REPLICATOR】――あれは【抗体の複製機】だったんだ！
+161|Phi|A...what?|抗体の……複製機……？
+162|Sig|It can copy immunoglobulin! Antibodies!|そうだ！
+163|Sig|Luna just said Axelavir is made from antibodies.|ルナはさっき、アクセラビルは抗体を抽出したものだと言った。
+164|Sig|That means we can make more Axelavir!|だから……あれを使えばアクセラビルをもうひとつ作ることが――！
+165|K|Hold on a moment.|ま、待ってください。
+166|K|There _is_ a strange device in the laboratory that says "IG Replicator" on it.|確かにバイオラボには【IB REPLICATOR】なる謎の機械が設置されていました。
+167|K|Clover and I examined it thoroughly when we were in that room.|それは、あの部屋を探索したとき、私と四葉さんで確認しています。
+169|Clo|We never could figure out what it did, though.|でも結局、なんの複製機なのかわからなかったんだよね。
+170|K|Exactly.|そうです。
+171|K|My question is...how do _you_ know about it, Sigma?|けれど……どうしてそのことをシグマさんがご存知なのですか？
+172|Sig|I saw it.|見たからだ。
+173|Sig|When I was in the lab...ratory...|バイオラボに行って……。
+174|K|When was that?|いつ……？
+178|Dio|Probably when you went looking for Alice, right?|アリスを探してたときじゃねえか？
+179|nov|No.|違う。
+180|nov|Dio was wrong.|そうではなかった。
+181|nov|I hadn't gone to the laboratory when I was looking for Alice.|アリスを捜索していたときに、俺はバイオラボを訪れてはいない。
+182|nov|I didn't think I'd _ever_ been to the laboratory...|では一体いつ、俺はそこに足を運んだのだろう……？
+183|nov|So how did I know about the IG Replicator?|【IB REPLICATOR】などという機械のことを、どうしてこの俺が……知ってるんだ……？
+186|Lun|If what he's saying is true, then we _should_ be able to duplicate the Axelavir.|とにかくシグマさんの話が確かなら、アクセラビルは複製できるはずです。
+187|Lun|That would mean we could cure Alice _and_ Quark.|そうすれば言うまでもなく、アリスさんとクォークくんのどちらにも、薬を投与することが可能になります。
+188|Phi|Hm...|ふむ……。
+189|Phi|Let's go have a look, then.|では確かめに行ってみるとするか。
+190|Phi|The laboratory, right?|バイオラボとやらに。
+191|Ten|Yeah.|ああ、そうじゃな。
+192|Ten|No time to waste.|病気が進行する前に、早く向かおう。
+193|nov|We all nodded.|天明寺の言葉を聞いて他の者たちがいっせいにうなずく。
+196|Sig|We can't leave them here all alone.|アリスとクォークを残して全員で行くわけにはいかない。
+197|Sig|Luna, do you think you could stay behind and look after them?|悪いがルナは、ここに残ってふたりのことを看ててくれ。
+199|Lun|Oh, of course.|あ、はい。
+200|Lun|I'd be happy to.|わかりました。
+201|Sig|All right then, let's go!|よし、それじゃあ行こう！
+202|Ten|So this is the lab, huh...|ここが……バイオラボか……。
+204|Ten|Where's this IG Replicator thing?|それで【IB REPLICATOR】とやらはどこに……？
+205|Sig|Right here.|ここだ。
+206|Sig|See?|ここにある。
+207|Phi|So this can copy the Axelavir?|こいつを使えば、抗ウイルス薬――アクセラビルのコピーが作れるんだな？
+208|Sig|I think so.|たぶんな。
+209|Clo|What are we waiting for?|ねえ、だったら早く始めようよ。
+210|Sig|Calm down, all right?|わかってる。
+211|Sig|Don't rush me.|そう急かすなって。
+212|nov|I carefully lowered the small vial of Axelavir into the slot on the side of the machine.|言いながら、俺はアクセラビルの小ビンを装置の片側のケースにセットした。
+213|nov|An empty vial already protruded from the other side.|もう片方のケースには、すでに空の薬ビンが装填されている。
+214|nov|Presumably, that was where the duplicated Axelavir would go.|おそらくこの中に、複製された抗体が注入される仕組みになっているのだろう。
+215|Sig|Ready?|いいか？
+216|Sig|When I push this button, it should—|開始ボタンを押すぞ？
+217|Ten|Skip it.|前置きは要らん。
+218|Ten|Just press the damn thing.|いいからさっさと始めるんじゃ。
+219|Sig|Right.|了解。
+220|Sig|Aaaaand...pressed!|それじゃあ……ポチッとな。
+221|Sig|D-Did it work?|で、できた……のか？
+222|Dio|Have a look.|見ろよ。
+223|Dio|The empty vial has something in it now.|空だったほうの小ビンの中に、液体が注入されてるぜ？
+224|K|And the vial Sigma used remains as it was.|シグマさんがセットしたほうの薬はそのままですね。
+225|K|It does not seem to have lost any of its contents.|中身が減っているというわけでもありません。
+226|Clo|So...it worked?|つまり……成功ってこと？
+227|Ten|Would've been pretty bad if it hadn't.|そうじゃなければ困るわぃ。
+228|Sig|All right, let's get this thing back to the infirmary!|とにかく、こいつを持って医務室に戻ろう！
+229|nov|I reached down and pulled both vials from the machine, intending to slip them deftly into my pocket.|そう言って、俺はふたつの小ビンを装置から抜き取り、素早くポケットの中に……ねじ込もうとした……。
+231|Sig|Ah shit...|うわっ、いけね……。
+232|Ten|What happened?!|どうしたんじゃ！
+234|Sig|My hand slipped.|うっかり手がすべって……。
+235|Clo|You dropped one of them?!|薬のビンを落としたのね！
+237|Sig|Just one, though...|１本だけ……。
+238|Ten|What in the hell...|なんということを……。
+239|Ten|What if you'd broken it, you idiot?!|割れたらどうするんじゃ！
+240|Sig|C'mon...|だ、大丈夫だよ……。
+241|Sig|If it'd broken, then we could have just made another copy...|もしも割れちまったとしても、もう一度複製すれば……。
+242|nov|Before Tenmyouji could reply, Phi spoke.|などと言っているあいだに……。
+243|Phi|U-Uh...guys...|こ――これは……！
+244|nov|I was surprised to hear her voice coming from near my feet.|ふと、足元のほうから声が届いた。
+246|nov|I looked down to see her staring intently at something beneath the table.|ファイはそこに片ひざをつき、テーブルの下の一点をじっと睨みつけていた。
+247|Ten|You see?!|ほら見たことか！
+248|Ten|It did break!|ビンが割れてしまったんじゃな！
+249|Phi|No, the vial's fine.|いや、違う。
+250|Phi|See?|このとおり、薬のビンは無事だ。
+251|nov|She held it up in one hand, but didn't move her eyes.|ファイが拾い上げたビンを、こちらに差し出して見せる。
+252|Dio|Then what the heck is going on down there?|じゃあ、一体どうしたっていうんだ……？
+253|Phi|Take a look.|見ればわかる……。
+254|nov|She slid back from the table, quickly and silently.|ひとことだけそう言って、ファイは静かにその場を立ち退いた。
+255|nov|The rest of us bent down to look...|残った俺たち５人は顔を見あわせ、続けてゆっくりと身をかがめた。
+257|Sig|A b-bomb?!|ば――爆弾……！？
+258|Dio|Wh-Whoa, really?|お、おい、マジかよ……。
+259|Dio|That makes two, then...|これでふたつめじゃねえか。
+260|Ten|Guess K was right after all.|Ｋの言ったとおりになってしまったな……。
+261|Clo|So there _were_ more bombs...|やっぱり爆弾は、ひとつだけじゃなかったんだ……。
+262|K|So it would seem.|ええ、そのようですね……。
+265|Phi|Was this here when you guys came through the first time?|Ｋ、四葉、おまえらがここを探索したときにこの爆弾は？
+266|K|No, it was not.|いいえ、ありませんでした。
+267|Clo|Yeah, I didn't see anything, and I looked real hard.|うん、なかったね。
+268|Phi|Then somebody must have set it while we were looking for Alice.|するとこいつは、アリスを探していたときに仕掛けられたことになるな。
+269|Dio|Who the hell would do that?|一体誰がこんなもんを……。
+270|Sig|We were all out looking for Alice... It could have been any of us.|アリスを捜索してたときなら、全員に可能性があるってことになるが……。
+271|Ten|No, not any of us.|いや、全員ではないぞ。
+272|Ten|I was back in the infirmary.|わしはあのとき医務室で待機しておった。
+273|Ten|Quark was still out, so I was keeping an eye on him.|そこで、麻酔薬を打たれたクォークのことを看ておったんじゃ。
+274|Dio|So we shouldn't consider you a suspect.|だから自分だけは容疑者から除外しろ。
+275|Dio|Is that right?|そういうことか？
+276|Ten|Yeah. Quark's off the list too.|ああ、クォークもな。
+277|K|But Tenmyouji, you have no proof that you spent the entire time in the infirmary, do you?|しかし天明寺さん、あなたがずっと医務室にいたという保証はないのではありませんか？
+278|Ten|What?|な、なんじゃと……？
+279|K|You could have quietly made your way to the laboratory, planted the bomb...|もしかしたらこっそりと抜け出して、このバイオラボを訪れたのかも……。
+280|Ten|That's insane!|バカな！
+281|Ten|Listen to yourself!|なにを言っておるんじゃ！
+282|Ten|There's no way in _hell_ I'd have left Quark all by himself to go plant a goddamn _bomb_!|わしがクォークをひとり残して、こんなところにやって来るわけがなかろう！
+283|nov|Tenmyouji was still staring furiously at K when Clover spoke up.|と、そのとき……。
+284|Clo|Hey, what's this thing...|ねえ、なんだろう、これ……？
+285|nov|I turned in time to see her grab something from under the table.|四葉がふいにそう言って、テーブルの下からなにかを拾い上げた。
+286|Phi|It looks like a...memory card.|メモリーカード……のようだな。
+287|Dio|Where was it?|どこにあったんだ？
+288|Clo|Um...right under the bomb.|えーと……爆弾のすぐ下のところ。
+289|Clo|It was down on the floor under the table.|テーブルの土台と床の隙間に挟まってたんだ。
+290|K|Could it have been put here by the same person who set the bomb?|爆弾を仕掛けた犯人――その人物のものではないでしょうか？
+291|K|There was nothing like it here when we examined this room.|私たちがここを調べたときに、そんなものはありませんでしたから……。
+292|Sig|Do you think they dropped it accidentally?|つまり犯人が、なにかの拍子に落としたってことか？
+293|K|Unless it was left here intentionally yes, I imagine so.|意図的に残したのでないとするなら、そうなりますね。
+294|Ten|What do you think's on it?|中にはどんなデータが……。
+295|Sig|Let's take a look.|調べてみよう。
+296|Sig|Could I see it for a minute?|四葉、そいつをちょっと貸してもらえないか？
+297|Clo|Yeah, I guess so...|うん、いいけど……。
+298|nov|I plucked the card out of her hand and looked around the room.|四葉がそう答えてメモリーカードを差し出す。
+299|nov|...Nothing.|俺はそれを受け取るとあたりを見まわして……。
+300|Sig|Shoot...|チッ……。
+301|Sig|No dice.|ここじゃ無理か……。
+302|Sig|We'll need to plug it into something that can read memory cards, but I don't see anything here.|こいつの中身を読み込めそうなマシンはここにはないな。
+303|Clo|So what do we do?|じゃあ、どうするの……？
+304|Sig|C'mon, if I knew I'd be doing it.|どうするって言ったって……。
+310|Dio|Uh, guys, I think maybe we should get back to the top floor.|おい、そろそろ上の階に戻らないと、まずいんじゃねえのか？
+311|Ten|Yeah, you're right.|ああ、そうじゃな。
+312|Ten|We've got what we came here for.|２人分の抗ウイルス薬も手に入ったことじゃし……。
+313|K|Um...|し、しかし……
+314|K|What should we do about the, ah, bomb?|この爆弾はどうするのです……？
+315|Dio|Not much we can do except leave it here.|そのままにしておくしかねえだろ。
+316|Dio|Alice said it'd be dangerous to touch them.|アリスは触れたらヤバいって言ってたしな。
+317|K|True, but...|ですが……。
+318|Phi|Drop it.|やむをえん……。
+319|Phi|We can talk about the bombs later.|爆弾をどうするのかについては、ひとまず保留としよう。
+320|Phi|Right now we need to take care of Alice and Quark.|それよりも今は、アリスとクォークを助けるほうが先だ。
+321|Sig|Right!|よし、とにかく戻ろう！
+322|Sig|So we'll go back to the infirmary, give them the Axelavir, then head to the floor A warehouse.|まずは医務室へ――！
+324|Clo|Right!|了解！
+325|Lun|This ought to do it.|これでもう、大丈夫なはずです。
+326|Lun|It might take a little while, but they should recover.|じきにふたりは快復すると思います。
+327|nov|Her voice was quiet as she backed away from Alice and Quark.|ルナは静かにそう言って……アリスとクォークのもとを離れた。
+328|nov|In her hand was the injection gun.|その手には使い終わった注射銃……。
+329|nov|She carefully removed the empty vial and placed it gently in the cabinet with the other one.|ルナはそこから空になった薬のビンを抜き取ると、もうひとつの空きビンとそろえて、棚の中にそっとしまった。
+330|nov|While we were in the laboratory, Luna had moved Quark to a crude cot.|今、クォークの体は粗末な簡易ベッドの上にある。
+332|nov|They both looked peaceful as they slept.|クォークはそこですやすやと安らかな寝息を立てていた。
+334|nov|The madness I'd seen on their faces before was completely gone.|この部屋で見せた狂気の表情は、きれいさっぱりと拭われていた。
+335|Ten|Are they really going to be all right?|本当に……大丈夫なんじゃな？
+337|Lun|The analysis I did on the vials confirmed that the duplicate was real Axelavir.|解析の結果、複製によって生み出された薬は間違いなくアクセラビルだと判明しました。
+338|Lun|The original was genuine too, of course.|もちろん、もうひとつのオリジナルのほうも本物……。
+339|Lun|Now that they've been treated...|それらをふたりに投与したので……。
+340|K|It's only a matter of time before the virus is eliminated.|まもなくウイルスは駆逐される、と……。
+341|Lun|I believe so, yes.|そのはずです。
+342|Clo|Oh man... What a relief.|ふぅ……よかった……。
+343|Clo|I was really worried...|本当に……。
+344|nov|Clover grinned.|安堵の表情を浮かべる四葉……。
+345|Sig|Agreed.|ああ、そうだな。
+346|nov|I gave her a reassuring pat on the back.|俺はひとことだけそう言って、四葉の肩を軽くたたいた。
+348|Phi|All right everybody.|さあ、みんな。
+349|Phi|We can be relieved later.|安堵の気分に浸っている場合ではなさそうだぞ。
+350|Phi|Right now we need to get to the AB Rooms, and fast.|早くＡＢルームに向かわなければ……。
+351|Dio|Damn...|チッ……。
+352|Dio|Don't even have time to catch our breath.|ひと息ついてるひまもねえって言うのかよ。
+353|Sig|C'mon let's go!|とにかく行こう！
+354|Sig|The floor A warehouse is waiting!|Ａ階の倉庫へ――！

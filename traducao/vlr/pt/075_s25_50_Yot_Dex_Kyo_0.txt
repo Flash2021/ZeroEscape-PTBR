@@ -1,0 +1,114 @@
+0|Sigma, qual você escolheu...?
+1|Ué, você não viu eu apertar o botão?
+2|Não...
+3|Ah, é...
+4|Bom, é só ver o resultado que você vai saber.
+6|Dei um tapinha no ombro da Clover e fui para a frente do monitor.
+11|Sigma, você cooperou!
+13|O Quark tá doente, é criança e ainda por cima não podia votar no Jogo AB. É desgraça em triplo.
+14|Nem eu ia ter coragem de trair alguém tão frágil e indefeso assim.
+15|Obrigada, Sigma...
+16|Não precisa agradecer.
+17|Só fiz o que era certo.
+18|Aliás, Phi, você e a Luna também cooperaram, né?
+19|É claro.
+20|O Tenmyouji estava com 1 BP e, além disso, já era certo que o voto dele ia ser "cooperar".
+21|Numa situação dessas, não há como trair.
+22|Se nós tivéssemos traído, o Tenmyouji-san...
+23|É, isso é verdade.
+24|Enquanto nas nossas duas partidas estava tudo em paz, entre a Alice, o K e o Dio começava uma pequena briga...
+26|O que você tem na cabeça, Dio?!
+27|Trair?! Só pode ter enlouquecido!
+28|Você queria me matar?!
+29|Não é bem assim...
+30|Então o que você pretendia?!
+31|Se nós tivéssemos cooperado, a esta hora eu...
+32|O injetor da pulseira teria funcionado, e você teria perdido a vida.
+33|Pois é justamente por isso.
+34|A Alice tava com 1 BP, então eu achei que vocês nunca iam cooperar.
+35|Ou seja, pela situação, era quase certo que vocês iam trair...
+36|Cooperar sabendo disso é suicídio.
+37|Você tem 6 BP! Não ia morrer!
+38|É, não ia morrer na hora.
+39|Mas ia ser quase a mesma coisa que receber uma sentença de morte.
+40|E essa sentença não ia ser só pra mim.
+41|Ia ser pra todo mundo, menos o K.
+42|C-Como assim...?
+43|Você não entendeu?
+44|Era quase certo que vocês iam trair.
+45|Se eu cooperasse, com quantos BP o K ia ficar?
+46|6 mais 3... São 9...
+47|Viu?
+48|Aí o jogo acaba.
+49|E a vida também.
+50|O K ia abrir a porta de número 9 e sair daqui...
+51|...e os outros oito iam ficar presos, levando uma vida inútil até o fim.
+54|Entendeu?
+55|Foi por isso que eu traí.
+56|Pra salvar todo mundo, menos o K. E isso inclui você, Alice.
+59|A Alice pareceu ficar sem argumentos. Respirou fundo pelo nariz e se afastou do Dio.
+60|Pouco depois, um ruído metálico e pesado ecoou à nossa volta.
+67|Então quer dizer que...
+68|Com os cartões-chave da Estrela, dá pra fazer quantos Jogos AB a gente quiser.
+69|Não é isso?
+72|Ei, falando nisso, o Coelho Zero não falou uma coisa assim?
+80|Saquei...
+81|A Luna e a Clover são dupla ciano, a Phi e a Alice são dupla magenta...
+82|Os outros três são solo: o K é vermelho, o Dio é verde e eu sou azul...
+83|Então como ficam as próximas combinações...?
+84|Acho que as próximas portas a abrir são as brancas, do armazém do andar B...
+85|Ah, disso eu já soube.
+86|Pela equipe da Alice.
+87|Enquanto esperávamos você e a Clover neste armazém.
+88|Então conta pra gente.
+92|A dupla amarela, o Tenmyouji e o Quark, vai com o solo azul, que sou eu, e abre uma porta branca.
+93|A dupla magenta, a Phi e a Alice, vai com o solo verde, o Dio, e abre uma porta branca.
+94|A dupla ciano, a Luna e a Clover, vai com o solo vermelho, o K, e abre uma porta branca.
+95|Ora...
+96|Desta vez só há a Opção A?
+97|Isso.
+98|Para abrir as segundas portas brancas, não há outra combinação possível.
+99|O Tenmyouji e o Quark não estão aqui, mas com certeza os dois são dupla amarela.
+100|Senão o Sigma, que é solo azul, não teria com quem ir.
+101|Isso é um pesadelo...
+102|Ter que ir com o Dio outra vez...
+103|Mas Alice combina com sonho, não combina?
+104|Você até já passeou pelo País das Maravilhas.
+106|Hum... Então... o que fazemos agora...?
+107|Parece que ainda falta bastante tempo para as primeiras portas brancas abrirem...
+108|Uns 80 minutos...
+111|De todo modo, o que preocupa é o estado do Quark.
+112|Parece que a cápsula não consegue curar a infecção pelo Radical-6.
+113|Que tal procurarmos o antiviral, o Axelavir, nem que seja sem muita esperança?
+114|Boa ideia.
+115|Vocês também podem ajudar?
+116|É claro.
+117|Está bem.
+118|Beleza.
+119|Tsc, que jeito, né...?
+120|Eu também dou uma mão.
+121|E você, Sigma?
+122|Precisa perguntar?
+123|Eu ajudo.
+124|Bom, então vamos nos dividir para procurar.
+125|Combinamos que o Dio e o K examinariam a despensa, a Luna e a Alice, a sala de tratamento, e eu, a Clover e a Phi, a câmara de descompressão.
+126|Então, quando faltarem dez minutos para as portas cromáticas abrirem, nos reunimos no armazém do andar B. Pode ser?
+127|Todos concordaram com a cabeça.
+128|Vendo isso, o K continuou:
+129|A Alice-san e a Luna-san vão para a sala de tratamento, não é?
+131|Então avisem o Tenmyouji-san sobre isso também.
+133|E, quando formos nos reunir, não se esqueçam de levar o Quark-kun...
+134|Não me agrada tirá-lo da cápsula enquanto ele luta contra a doença, mas é inevitável.
+135|Sem a pulseira dele, nem o Sigma-san nem o Tenmyouji-san conseguem abrir a segunda porta branca.
+136|Entendido.
+137|Bom, se está decidido, mãos à obra!
+138|Vamos!
+139|Ao comando da Phi, fomos saindo do armazém do andar A, um atrás do outro.
+12|Cooperei.
+5|Vamos.
+25|Ei!
+75|É, falou mesmo.
+89|Como ficam as combinações?
+105|Hunf...
+130|Sim.
+132|Está bem.

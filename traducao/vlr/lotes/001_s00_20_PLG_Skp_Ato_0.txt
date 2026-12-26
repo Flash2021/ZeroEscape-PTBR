@@ -1,0 +1,299 @@
+0|Sig|All right, it's open.|まあいい。とにかく道はひらけたんだ。
+1|Sig|Now let's get the hell out of here.|こんな狭苦しい部屋とはおさらばして、とっととずらかることにしよう。
+4|Sig|What?|ん？
+5|Sig|What's wrong?|どうしたんだ？
+8|Sig|Oh yeah...|ああ、そうか。
+9|Sig|Guess it's a little high for you, huh?|おまえにはちょっと厳しすぎるよな、この高さじゃ……。
+10|Sig|I'd say that's at least six feet, maybe more...|余裕で２ｍ以上はありそうだし……。
+11|Sig|All right, then.|仕方がない。
+12|Sig|Climb up on my shoulders.|肩車してやろう。
+13|Girl|Your...shoulders?|肩……車……？
+14|Sig|Yeah, that's right.|ああ、そうだ。
+15|Sig|Why, something wrong?|なにか問題でも？
+18|Sig|Wh-What? What's that look supposed to mean?|な、なんだよそのねっとりと糸を引くようなまなざしは！
+19|Sig|What do you think I'm gonna do?|もしかしておまえ、疑ってるのか？
+22|Sig|Oh come on!|おいおい、よしてくれ。
+23|Sig|I'm just trying to be rational here. No ulterior motive, hand to God.|俺はあくまでも純粋な善意と理性的な判断にもとづいて言っているのであって、
+24|Sig|Not like I'm hoping to get my face sandwiched between a girl's bare thighs or—|うら若き乙女の大腿部に挟まれたいとか絞められたいとか圧迫されたいなどとはこれっぽっちも―――
+25|Girl|I _knew_ it!|思っているではないか！
+26|Girl|You sick bastard!|このエロジジイ！
+27|Sig|I...I was just kidding...|じょ……冗談だよ。
+29|Sig|...Right. Look, I'm just trying to get us out of here. You got any brilliant ideas that don't involve your thighs?|さあ、くだらない話はこれぐらいにして、そろそろ本気で脱出しないとな。
+31|Girl|Fine.|わかったよ……。
+32|Girl|On your knees.|では、よつんばいになってくれ。
+33|Sig|...What?|……え？
+34|Girl|You're a little tall for me to just jump up on your shoulders.|肩車……してくれるのだろう？
+35|Girl|And I'm certainly not going to give you the satisfaction of making me climb.|首を下げてくれなければ、またがることができない。
+36|Girl|So, kneel.|だからほら、早く。
+37|Sig|Oh... Okay.|あ、ああ……。
+38|Sig|...There.|ほらよ。
+39|Sig|Ready!|準備完了だ。
+40|Sig|Bring it on!|どんとこぉ――い！
+41|Girl|Heh. Thanks.|ふっ、ありがとう。
+42|Girl|A little step up is just what I needed.|それでは遠慮なく……踏み台にさせてもらおう。
+43|Sig|What?!|へ？
+44|Sig|Wait, what are you going to do...?|……踏み台？？？
+45|Girl|Quiet. Here...we...go!|せーの……とりゃぁっ！
+47|Sig|Sh-She can fly?!|と、飛んだ……！？
+48|Sig|How in the hell...|この高さを……！？
+50|Girl|All right, give me your hand.|さあ、つかまれ。
+51|Sig|What? Oh. Uh...|つかまれって……おまえ……。
+52|Sig|...What the heck _are_ you?|おまえ一体……何者なんだよ……？
+53|Girl|Well, I'm not Superman, that's for sure.|少なくとも化け物でないことは確かだ。
+54|Girl|And I'm not Batman, or Spiderman, or Aquaman, or a merman, or a wolfman.|憑き物、くせ者、乾き物……。
+55|Girl|I'm not a brahman, or common, or ramen. I'm not a caiman either, so you don't really need to worry about anything.|ケダモノ、魔物に、忍びの者でもないから安心しろ。
+57|Girl|My name is Phi.|私の名前は【ファイ】――。
+58|Phi|I guess you could say...I am no man.|しいて言うならばただの……生ものかな？
+60|Phi|Just come on!|ほら、早くしろ！
+61|Phi|One of these days, Witch-king...|生ものだけに腐ってしまうぞ……？
+64|Sig|Whoa... What's up with this place?|おい……何なんだ、ここは……。
+65|Phi|It sure doesn't look like an elevator shaft.|エレベータシャフトの中……ではなさそうだな。
+66|Phi|Some kind of warehouse, maybe. Or a hanger...|倉庫か、貨物室か、なにかの格納庫か……。
+67|Sig|So we were in an elevator that doesn't...elevate.|つまり俺たちは、動かないエレベータの中に閉じ込められてた、と……？
+68|Phi|Yeah. It wasn't going to go anywhere...|動かないし、落ちない……だ。
+69|Sig|When that rabbit said it was gonna fall, he was just screwing with us?|それじゃあ『墜落する』っていうのは、ただのハッタリだったってわけか。
+70|Phi|So it would seem.|みたいだな。
+71|Sig|Then why...?|みたいだなって……。
+72|Phi|Forget it. Look.|おい、それよりも見ろ、あそこ。
+73|Phi|More people.|人がいる。
+74|Phi|Looks like an old guy, a young man...|老人が１人に、若い男が１人……。
+75|Phi|Two girls, and...|それから女が２人と、もう１人は……。
+76|Sig|...A kid?|子ども……か？
+77|Phi|They're all wearing bracelets.|全員腕輪をはめているようだな。
+78|Phi|Probably safe to assume they're trapped here too.|敵ではあるまい。
+79|Sig|Right, well, let's go say hi, then!|よし、行ってみよう！
+80|Sig|*Pant* *Pant* *Pant*|はぁはぁはぁ……。
+81|Sig|Hey! Hey there!|なあ、教えてくれ！
+82|Sig|Any of you guys know what the hell's going on here?|一体なにがどうなってるんだ……！
+83|Woman A|No, we don't.|わからないわ。
+84|Woman A|I haven't been out here much longer than you.|私たちもついさっき出て来たばかりなの、あのエレベータから……。
+85|Old Man|They grabbed you too, huh?|おまえさんたちも、さらわれてきたんじゃろう？
+86|Sig|...Grabbed...?|さらわれて……きた？
+87|Sig|Oh...yeah...|あ、ああ、そうだ。
+88|Sig|I got in my car...|大学から帰るときだった。
+89|Sig|I went to start the engine and then there was this white smoke...|止めてあった車に乗り込み、エンジンをかけようとしたら、足元から白い煙が……。
+90|Woman B|I think we all shared that particular experience.|私たちも同じです。
+91|Woman B|The smoke seems to be some kind of general anesthetic. When I woke up, I was in one of these "elevators."|白い煙を吸い込んで意識を失い、気がついたらあのエレベータの中に……。
+92|Sig|All five of you were in one elevator?|５人一緒にか？
+93|Young Boy|No.|ううん。
+94|Young Boy|Mr. Dio and I were in the same elevator, but...|ぼくと【ディオ】さんは同じエレベータの中にいたけど、あとの３人は……。
+95|Sig|Wait.|待ってくれ。
+96|Sig|Which one of you is Dio?|【ディオ】っていうのは……？
+97|Dio|That would be me.|ああ、俺のことだよ。
+98|Dio|This little guy here is Quark.|この少年は【クォーク】くんだ。
+99|Qua|Nice to meet you, Mister.|よろしくね。
+100|Sig|Uh, right, nice to meet you too.|ああ、よろしく……。
+101|Sig|So...what about the rest of you?|それで……残りの３人は？
+102|Dio|Tenmyouji, Alice, and Luna all woke up in different elevators.|【天明寺】と【アリス】と【ルナ】は、それぞれ別々のエレベータで目覚めたらしい。
+103|Dio|Correct me if I'm wrong...|……だよな？
+104|Old Man|No, you've got it right.|ああ、そのとおりじゃ。
+105|Sig|So...you'd be Tenmyouji then, right, sir?|あなたが……【天明寺】さん？
+106|Ten|Yup.|いかにも。
+107|Sig|And Alice is...|それじゃあ【アリス】と【ルナ】っていうのは……。
+108|Ali|Me.|私が【アリス】よ。
+109|Ali|She's Luna.|で、この子が【ルナ】……。
+110|Lun|H-H-Hello!|は、は、は、はじめまして！
+111|Lun|It's very nice to meet you!|よろしくお願いします！
+112|Sig|Um... Hey...|ど、どうも……。
+113|Sig|Nice to meet you too...|はじめまして……。
+114|sem|(What's she so nervous about?)|（なにを緊張してるんだ、この子は……）
+115|Dio|And you are...?|それで、おまえらは……？
+116|Sig|Right. Uh, I'm Sigma...|ああ、俺はシグマ。
+117|Sig|And this bundle of laughs is Phi.|こっちの……生意気なガキはファイだ。
+118|Sig|Good to meet you all, I guess.|よろしくな。
+119|Phi|Say. That. _Again_.|言いなおしてくれ。
+120|Sig|And this malnourished harpy is Phi.|こっちの……まな板なガキはファイだ。
+121|Sig|Better?|これでいいか？
+122|Phi|Bastard...|くっ、キサマ……。
+125|Dio|Um, are you two...|おまえたち……知り合いなのか？
+126|Sig|Ha!|まさか！
+127|Sig|Not likely.|全然！
+128|Sig|That elevator was the first time we'd seen each other.|さっき出会ったばかりだよ。
+129|Sig|I...think...|……たぶんな。
+130|Dio|You _think_?|たぶん？
+131|Sig|Uh, never mind. Forget I said anything.|ああ、なんでもない、気にしないでくれ。
+132|Sig|We met, just now, in that elevator.|とにかく初対面だ。
+133|Sig|That's the truth.|あのエレベータの中で会ったんだよ。
+134|Ten|Can I see your bracelet there?|なあ、すまんが腕輪を見せてもらえんかな？
+135|Sig|Huh?|腕輪……？
+136|Sig|Oh, yeah. Sure.|ああ、別にかまわないが……。
+137|Ten|Hm...|ふむ……。
+138|Ten|And yours...|それじゃあ次は、そこのおまえさん……。
+139|Ten|...Phi, right?|ファイとか言ったな？
+140|Ten|Let me have a look.|見せてくれ。
+141|Ten|Hmph. I thought so.|うーむ……やはりそうか。
+142|Sig|What?|なにが『そうか』なんだ？
+143|Ten|Quark, you and Dio show them your bracelets.|ディオ、それからクォーク、このふたりに腕輪を……。
+144|Sig|They both say "PAIR" and have a number 3.|数字の【３】に【PAIR】の文字……。
+145|Sig|Just like Phi and I.|同じだな、俺とファイにはめられてる腕輪と……。
+146|Sig|...No, wait, the color's different.|ただ、表示に使われている色だけは違うみたいだが……。
+147|Sig|Ours are red...|俺とファイのは【赤】なのに……
+148|Sig|...And yours are blue.|ディオとクォークのは【青】だ。
+149|Ten|Sharp eye there.|そのようじゃな。
+150|Sig|What about yours, uh, sir? ^...Tenmyouji, right?|天明寺さん、あんたの腕輪は……？
+151|Ten|Hn.|ふむ。
+152|Ten|Show him yours too, ladies.|アリスとルナも、見せてやってくれ。
+153|Sig|Oh...|ん？
+154|Sig|Red, blue, and...green?|【赤】と【青】と……【緑】？
+155|Sig|They're different...|ってよく見たら、表示されてる文字が、俺たちのとはちょっと違うな。
+156|Sig|You've all got 3s, but your bracelets say "SOLO."|数字の【３】は同じだが、その下の単語が【SOLO】になってる。
+157|Ten|Right.|そのとおり。
+158|Ten|You figure it out, then?|さて、なにか気づいたことは……？
+159|Sig|Figure what out?|気づいたこと……ねえ……。
+160|Phi|Sigma and I are the red pair.|私とシグマは【赤】の【ペア】……。
+161|Phi|Dio and Quark are the blue pair.|ディオとクォークは【青】の【ペア】……。
+162|Phi|Each pair got put in the same elevator.|同色のペアふた組が、同じエレベータに閉じ込められていたことになる。
+163|Phi|But Tenmyouji, Alice, and Luna were all solos, so...|一方、天明寺とアリスとルナは【ソロ】だから……
+164|Sig|...So they got put in their own separate elevators.|３人……別々のエレベータに分かれて収容されてたってわけか。
+165|Ten|Hm.|ふむ。
+166|Sig|Okay, that's great and all, but...|だけど……それが一体なんだって言うんだ？
+167|Sig|What do "PAIR" and "SOLO" _mean_?|【ペア】と【ソロ】にはどんな意味があると……？
+170|Ten|Don't got the foggiest idea.|わからん。
+171|Sig|Well, that's helpful.|わからんって……。
+172|Lun|I don't know why we're split up like this either.|色分けされてる理由もわからないですよね。
+173|Qua|Does anybody know what the "3" means?|数字の【３】も意味不明だし……。
+174|Dio|Maybe it has something to do with the game.|もしかしたら、例のゲームとやらと、なにか関係があるのかもな。
+175|Sig|Game?|ゲーム？
+176|Sig|Oh, yeah...|ああ、そういや言ってたな。
+180|Sig|You guys saw him too, right?|おまえらも見たのか……？
+181|Sig|That...rabbit...thing?|例のウサギの格好をしたあいつを……。
+182|Lun|Yes.|はい、見ました。
+183|Lun|In the elevator...|エレベータのモニターで……。
+184|Qua|He said something about the elevator falling.|そしたら……『エレベータが墜落する』みたいなことを言われて……。
+187|nov|The others explained that after they'd escaped from their own "elevators," they'd gone around the warehouse-y room we were in and tested the doors.|話によると……その後５人はどうにか無事にエレベータを脱出――。
+189|nov|Unfortunately, it turned out they were all shut tight, and impossible to open.|だが、いずれの扉もガッチリと施錠されていてびくともせず……。
+190|nov|They had been about to try and open this door—the one with a nine on it—when Phi and I appeared.|最後にここ――【９】と書かれた扉をこじ開けようとしているときに、俺とファイが姿を現わしたのだという。
+191|Sig|So... Any chance this one'll open?|で……こいつが開く気配は？
+192|Dio|You think we'd have done it last if there was?|あったらとっくに開いてるよ。
+193|Sig|There's some sort of...I dunno, machine, off to the left here, but...|扉の左側に、なにか装置みたいなもんがついてるが……。
+194|Dio|Well, give it a shot why don't you?|試してみたらどうだ？
+195|Sig|Hm.|なるほど。
+196|Sig|Looks like force probably isn't going to work either.|力技でどうにかなりそうな感じでもないし。
+197|Sig|Damn...|ふぅ……。
+198|Sig|Well, I didn't really think that'd work anyway.|やっぱりダメか。
+199|Dio|I don't think you'll be able to force that door with anything short of a tank.|戦車か、ミサイルでもないかぎり、ぶち破るのは無理だろうな。
+200|Sig|All right, well... How about those three doors over there?|あっちの……３枚の扉は？
+201|Qua|I told you already.|だから言ったじゃん。
+202|Qua|Each one's got a digital lock on it.|電子ロックがかけられてるんだよ。
+203|Qua|We can't pick the lock, and we can't break down the door.|素手じゃどうにもならないって。
+204|Sig|You sure about that?|本当だろうな？
+205|Qua|Why would I lie?|嘘なんかついてどうするんだよ。
+206|Sig|Hmph.|ふむ……。
+207|Sig|Okay, are there any other ways out?|他に出入りできそうな場所は……。
+208|Lun|No, unfortunately. Not that we've found, anyway.|残念ながら、見当たりません。
+209|Sig|Great...|そうか……。
+210|Ali|Well, there is one thing I'm a little curious about...|まあ、気になるところなら、ないこともないけど……。
+211|Sig|And that is?|というと……？
+212|Ali|I was the first to escape.|あの箱から一番最初に脱け出してきたのは、この私なの。
+213|Ali|That means I know who was in which elevator.|だから私は、誰がどのエレベータに閉じ込められてたのか知ってるのよ。
+214|Ali|I watched all of you come out, after all.|みんなが出て来たところを見てるからね。
+215|Sig|And?|それで……？
+216|Ali|Well...|まず私だけど……。
+217|Ali|I was in the one third from the right.|私は右から３番目のエレベータに閉じ込められてたわ。
+218|Ali|Tenmyouji was the second out.|次に天明寺さん。
+219|Ali|Your elevator was second from the left, I think?|あなたは左から２番目のエレベータから出て来たわね？
+220|Ten|Good memory.|よく覚えておるな。
+221|Ten|Yeah, that's where I was.|確かにそうじゃ。
+222|Ali|Third was Luna.|３人目はルナ。
+223|Ali|You climbed out of the rightmost elevator, didn't you?|あなたは一番右端のエレベータから姿を現わした。
+224|Lun|Yes.|はい。
+225|Lun|That's the one.|間違いありません。
+226|Ali|Dio and Quark were next.|続けて出て来たのはディオとクォークのペアだったわ。
+227|Ali|You came out of the elevator next to Luna's.|右から２番目のエレベータが、あなたたちのいた場所。
+228|Ali|Right?|そうね？
+229|Dio|Yeah.|ああ。
+230|Dio|We did.|そのとおりだ。
+231|Ali|And finally...|で、最後。
+232|Ali|The two of you were trapped in—|シグマとファイが閉じ込められていたのは――
+233|Phi|The third elevator from the left.|左から３番目のエレベータだ。
+234|Sig|Wait, then...|おい、まさか……。
+235|Ali|Yes.|そういうこと。
+236|Ali|No one has come out of the leftmost elevator.|一番左端のエレベータからは、まだ誰も出て来てないの。
+237|Lun|Are you...are you saying there's still someone in there?|あの中に……誰かいるっていうんですか？
+238|Ali|I can't say for certain, but it does seem strange.|わからないわ。
+239|Ali|Maybe we should go take a look?|調べてみないと。
+240|Sig|Yeah, good idea!|行ってみよう！
+241|Sig|Hey!|おい！
+242|Sig|Anybody in there?|誰かいるのか！
+243|Sig|If you can hear me, just...I don't know, make some noise!|いたら返事をしてくれ！
+246|Dio|Nothing...|応答なし、か……。
+247|Qua|Hey, look at this...|ねえ、扉になにか書いてあるよ。
+248|Sig|"Ambidex"...^"Room"...?|アンビデックス……ルーム……？
+249|Lun|Is that some kind of card reader?|右側にあるのはカードリーダーでしょうか。
+250|Lun|Maybe it...unlocks it or...something...|ロックの解除装置かもしれません。
+251|Qua|There's one next to each door...|よく見たら他のエレベータにもついてるね、同じ装置が。
+252|Dio|What do you think "Ambidex Room" is supposed to mean?|【AMBIDEX ROOM】って文字も書いてあるな。
+253|Ali|Well, it says it on all six of the elevators...|６基のエレベータ、全部に書かれてるわね。
+254|Lun|Maybe it has something to do with the game that Zero was talking about?|ゼロが言ってたあのゲームと、なにか関係があるんでしょうか？
+255|Qua|Oh, the "Nonary Game, Ambidex Edition"?|『ノナリーゲームアンビデックスエディション』ってやつだね。
+256|Sig|Maybe, maybe not.|さあな。
+257|Sig|I don't think we really need to worry about that right now, though.|だが今はそれよりも……
+258|Sig|We should be figuring out what's inside this thing.|こいつの中身を調べるほうが先だ。
+259|Sig|Anybody got a key card?|誰か、カードキーみたいなもん、持ってないか？
+260|Ten|Naw. I got nothing, not even dirt.|カードどころか、コイン１枚たりとも持ってはおらんよ。
+261|Dio|So they've taken _everything_ we were carrying? Wonderful.|どうやらアクセサリーの類を除いて、所持品は根こそぎ奪われちまったみたいだな。
+262|nov|The rest of us dug through our pockets as well, but it was pretty obvious that Dio was right.|他の者たちもポケットをまさぐる。
+264|nov|My own were completely empty—there wasn't even any lint in the creases.|俺も全身をくまなく調べてみたが、持っている物はなにひとつなかった。
+265|Dio|Maybe there's no one in there.|ひょっとして……中はもぬけの殻なんじゃないか？
+266|Sig|No!|そんなはずはない！
+267|Sig|There is. There's gotta be...|この中にはきっと誰かが……。
+268|Dio|And what makes _you_ so sure?|おいおい、なんでわかるんだよ。
+269|Sig|Huh? Uh...well...|なんでって……それは……。
+270|Sig|Um...|それは…………。
+273|Lun|What's that?!|なんの音――！？
+274|Qua|Look!|上だ！
+275|Qua|It's opening!|天井のハッチが開いたんだ！
+276|Qua|There _was_ someone in there!|エレベータの！
+278|Sig|What the... Who the hell...?|な……何者なんだ、こいつは……。
+279|Ali|Clover!|四葉――！
+280|Sig|Clover?|四葉……？
+281|Ali|Are you okay?!|大丈夫！？
+282|Ali|Clover!|四葉！
+283|Ali|Wake up!|しっかりして！
+286|sem|(What's going on here?|（どういうことだ……？
+287|sem|Do these two know each other?)|ふたりは知り合い……？）
+288|Ali|What did you do to her!?|あなた、この子になにをしたの！
+289|Masked Man|Nothing.|私はなにもしていません。
+290|Masked Man|She was like that when I woke up.|私が意識を取り戻したときには、すでにそのような状態だったのです。
+291|Masked Man|I really wouldn't worry, though.|大丈夫。
+292|Masked Man|She should be all right.|ご心配には及びません。
+293|Masked Man|Her breathing is steady.|息もしっかりしていますし……。
+294|Masked Man|I believe she's only sleeping.|おそらく眠っているだけでしょう。
+295|Ten|Then she hasn't woken up since they kidnapped her.|連れ去られてきてから、まだ目を覚ましていないということか。
+296|Masked Man|Ah...kidnapped?|連れ去られて……きた？
+297|Masked Man|Begging your pardon, but...|すみません。
+298|Masked Man|I'm afraid I don't understand what you mean.|おっしゃっている意味がよくわからないのですが……。
+299|Masked Man|...Where are we?|そもそもここはどこなんです？
+300|Masked Man|And...who are you?|あなたたちは一体……。
+301|Sig|Whoa, hold on.|待て。
+302|Sig|How about you tell us who you are first.|その前におまえの正体を明かしてもらおう。
+303|Sig|You leap out of that box dressed like some kinda robot, carrying an unconscious girl, and we've only got your word that you didn't make her that way.|おまえは誰だ！
+304|Sig|I think you owe us an explanation, pal!|どうしてそんな格好をしてる！
+305|Masked Man|I'm...|私は……。
+306|Masked Man|Hm. Who _am_ I?|私は一体……誰なんでしょう……？
+307|Sig|Wh-What?|な……なんだって？
+308|Masked Man|I don't remember.|覚えていないのです。
+309|Masked Man|I don't remember...anything.|なにも……。
+310|Masked Man|I have no idea where I am, who I am, or even what day it is.|ここがどこで、今がいつで、私は一体何者なのか……。
+311|Masked Man|If you happen to know any of those things, I would very much appreciate it if you shared that information.|逆に教えていただきたい。
+312|Masked Man|Not knowing one's identity is...vexing.|私は本当に……誰なんです？
+315|Dio|Oh, yeah, very original: the amnesiac routine! Please.|おいおいおいおい、ふざけんのもいい加減にしろよ！
+316|Dio|How are we supposed to take you seriously when you're wearing this...this...|だいたいその格好は何なんだ！？
+317|Dio|This robot suit! We can't even see your face!|金属製の仮面にボディスーツ。
+318|Dio|Are you going to tell us someone forced you into that thing?|誰かに無理やり装着させられたとでも？
+319|Masked Man|I assume so?|おそらく……。
+320|Masked Man|It seems the most reasonable explanation.|それ以外に考えられません。
+321|Masked Man|When I woke up, I was wearing this...armor, I suppose you could call it?|なにしろ目覚めたときには、すでにこの状態でしたから。
+322|Ten|You look pretty calm for a man who doesn't know who he is.|それにしては、やけに落ち着いて見えるがのぉ。
+323|Masked Man|"Look"?|見える？
+324|Masked Man|That's an odd choice of words.|その表現は適切ではないでしょう。
+325|Masked Man|I'm wearing a mask. How would you know how I "look"?|私の顔は、この仮面に覆われていて見えないはずです。
+326|Ten|Ah... You know what I meant, ya smartass.|そのくちぶりが不自然だと言っておるのじゃ。
+327|Clo|Uhh...|ん……うっ……うぅぅん……。
+328|Ali|Oh!|みんな、来て！
+329|Ali|She's waking up!|気がついたみたい！
+330|Ali|Clover!|四葉！
+331|Ali|Are you okay?|大丈夫！？
+332|Ali|Come on, talk to me!|しっかりして！
+337|Clo|Al...ice...|アリ……ス……。
+338|Clo|Where...are we...?|ここは……どこ……？

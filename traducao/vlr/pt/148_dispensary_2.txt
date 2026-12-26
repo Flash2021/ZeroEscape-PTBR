@@ -1,0 +1,99 @@
+754|É coelho, né?
+755|Tem um lençol costurado no lençol. ^Se eu tivesse alguma coisa afiada, acho que dava pra cortar.
+756|Será que não dá pra arrancar este lençol à força?
+757|Impossível não é, mas parece que vai dar trabalho. ^Está costurado com várias voltas de uma linha bem forte.
+758|Então, pra tirar isto daqui...
+759|O jeito deve ser cortar.
+760|Ei, Sigma, que tal usar aquela coisa afiada que você pegou agora há pouco?
+761|Coisa afiada... Você diz aquilo?
+762|Isso, aquilo.
+763|Tem um lençol costurado no lençol. ^Com aquilo que eu peguei agora há pouco, acho que dá pra cortar.
+765|A cama da esquerda. ^Não vejo nada de diferente nela.
+767|A cama da esquerda.
+768|Mas que cansaço... ^Queria me deitar um pouco.
+769|Phi, não quer se deitar juntinho comigo?
+770|Desculpe, mas não.
+771|Que frieza...
+772|Não se trata disso!
+773|A cama da esquerda. ^Não vejo nada de diferente nela.
+774|Xi, me deu um sono de repente...
+775|Não temos tempo para moleza.
+776|Um travesseiro. ^Parece que não tem nada de diferente.
+777|Ei, Sigma, aonde você pensa que vai?
+778|Essa é a porta por onde nós entramos...
+779|Dá para sair no corredor, sim, mas lá adiante só tem uma porta bem trancada.
+780|Não dá para voltar ao armazém. Por isso...
+781|Tá, eu sei.
+782|A porta por onde a gente entrou. ^Não adianta voltar.
+783|Sigma, o que está fazendo?!
+784|Se não destrancar, a porta não vai abrir!
+785|Você sabe disso, não sabe...?!
+786|Uma porta que parece ser a saída. ^Pra abrir isto...
+787|Uma porta que parece ser a saída. Tá trancada, não abre.
+791|Parece ser o aparelho que destranca a porta. ^Tá escrito "LOCK".
+792|Beleza, então lá vai!
+793|Vá.
+794|Pode ir.
+795|3... ^2... ^1!
+797|Sigma, ande logo! ^Você já está com a chave!
+798|Um aparelho com buraco de fechadura, que destranca a porta. ^Eu já tenho uma chave que parece servir aqui.
+799|Está escrito "LOCK". Deve ser o aparelho que destranca a porta.
+800|Também tem um buraco de fechadura. Não há dúvida.
+801|Quer dizer que é só procurar uma chave que sirva neste buraco? Aí dá pra abrir a porta do lado e seguir em frente...
+803|É, provavelmente.
+804|Parece ser o aparelho que destranca a porta. ^Tem um buraco de fechadura.
+805|Não tem mais nada aqui dentro.
+809|Isto é... um cofre. Provavelmente é igual ao que havia na Sala AB.
+810|É, onde eu e o Sigma ficamos trancados também havia um igual...
+811|Então ele abre do mesmo jeito?
+812|Que tal tentar?
+813|Beleza! ^Abriu!
+814|Hum! ^Muito bem, Sigma!
+815|Nada mau. Belo trabalho.
+816|Hum? ^Ele também abre com a outra senha?
+817|Parece que sim.
+818|A porta do cofre tá bem trancada.
+821|Não dá... ^Não sei.
+822|Hum...
+824|Não adianta digitar qualquer coisa. ^Vamos procurar uma pista.
+825|Tem um monte de coisas aqui dentro, tudo misturado.
+826|Primeiro, isto aqui...
+827|É um mapa...?
+828|Em cima, à esquerda, está escrito "FLOOR-A", andar A.
+829|Hum...
+830|Podemos olhar isso com calma depois.
+831|Ainda tem mais coisas no cofre. Que tal tirar tudo primeiro?
+832|Pode deixar.
+833|Isto são... cartões.
+834|São dois iguais...
+835|Estes são... os cartões-chave da Sala AB?
+836|Na frente está escrito "AMBIDEX ROOM".
+837|É, parece que são mesmo.
+838|Então, com isto, dá pra abrir a porta da Sala AB...
+839|Hum...
+840|Mas como é que a gente volta pro armazém, onde ficam as Salas AB?
+841|Mesmo que a gente volte por onde veio, a porta do armazém tá trancada...
+842|Parece que a resposta está dentro do cofre.
+843|Há um bilhete. Leia.
+851|Em resumo, basta sairmos desta sala, e vai dar para voltar ao armazém... É isso, não é?
+852|É, parece que sim.
+853|Tem mais um pedaço de papel aqui. O que será?
+854|Parece um recorte de jornal.
+855|Um recorte... de jornal?
+856|"Radical-6 se espalha, ainda sem sinal de fim".
+857|"O vírus Radical-6 castiga o mundo todo, e o contágio não para.
+858|A OMS (Organização Mundial da Saúde) anunciou há pouco...
+859|...que o número estimado de mortes atribuídas ao vírus passou de cem mil.
+860|A OMS pede aos governos de todos os países que isolem com urgência os infectados."
+861|Ei, o que é que isto quer dizer?!
+862|Que "Radical-6" é esse?!
+863|Isolar... ^Não me diga que...
+866|Enfim, vamos deixar para pensar nisso depois.
+867|Temos que sair daqui o quanto antes.
+868|Mas...!
+869|Chega! ^Faça o que eu estou dizendo!
+871|A última coisa que ficou no cofre... provavelmente é a chave. Se for, com ela...
+873|...dá pra abrir... a porta de saída?
+874|A Phi fez que sim com a cabeça, sem dizer nada.
+875|Vamos, depressa!
+850|Entendi...

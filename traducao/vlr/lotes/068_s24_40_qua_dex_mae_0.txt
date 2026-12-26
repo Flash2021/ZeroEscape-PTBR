@@ -1,0 +1,172 @@
+0|Sig|How's he doing?|どうだ？
+2|Lun|He seems to be stable, as far as I can tell.|特に異常はありません。
+3|Ten|Still sleeping.|相変わらず、眠ったままじゃよ。
+5|Sig|Mind if I have a look?|ちょっと、見させてもらっていいか？
+6|Lun|Please, go ahead.|ええ。
+7|nov|I made my way around the partition, to the side of Quark's bed.|俺はクォークのかたわらに立った。
+8|nov|The journal and the thing Phi and I had talked about would definitely need to be addressed, but for the moment the AB Game was what I needed to concentrate on.|さっきのファイとの話、日記の件、もちろん気にならないわけではなかったが、今は目前に迫ったＡＢゲームの件に集中したほうがよさそうだ。
+9|nov|Lives were at stake. Mine...|なにしろ、命がかかってるのだから……。
+10|nov|...And Quark's.|俺と……それからすぐ目の前にいる、クォークの……。
+11|nov|"Those infected by Radical-6 eventually develop a powerful urge to commit suicide."|『ラジカル６は感染者の自殺衝動を喚起する』
+12|nov|If the journal was telling the truth, then as soon as the anesthetic wore off, Quark would go insane again.|あの日記に書かれていたことが本当だとするなら、クォークは麻酔が切れたとたん、ふたたびあの狂態をさらすことになるのだろう。
+13|nov|What if we weren't able to restrain him a second time? What if he managed to kill himself before we got to him?|次も上手く抑えつけられるとは限らない。
+14|nov|Or perhaps he'd just get out of the infirmary and go hide somewhere.|あるいは暴れ出す前に、ここから逃げられてしまうかもしれない。
+17|nov|On the other hand, it wasn't like we could keep anesthetizing him forever.|かと言って、このまま永遠に麻酔薬を打ち続けるわけにもいかず……。
+18|nov|There was only one way to save Quark, and that was with Axelavir.|クォークを助ける方法はただひとつ……。
+20|nov|Unfortunately, Dio had stolen it.|しかしその薬は今、ディオの手中にある。
+21|nov|If we wanted to get it back, Clover and I would have to vote "ally."|取り戻すためには、次のＡＢゲームで、俺と四葉が【協力】に投票しなければならない。
+22|nov|But if I did, there was an excellent chance I would end up dead.|だがそんなことをすれば俺は確実に――死ぬ。
+23|nov|The question was, then, what to do?|さあ、どうする……？
+25|nov|Sacrifice myself to save Quark?|自らの命を犠牲にして、クォークの身を守るか……。
+26|nov|Or keep quiet about the danger he was in to save myself?|あるいはクォークが自らの命を絶つかもしれないという危険性を知りながら、それを黙って見過ごすか……。
+29|nov|It was so faint, I almost didn't hear it.|そのときふと……
+30|Qua|Grandpa...|じっちゃん……。
+31|Qua|...Grandpa...|じっちゃん…………。
+32|nov|He shifted a little, then fell silent again.|クォークのくちびるから微かな声がこぼれた。
+34|nov|It was enough, though.|その言葉は、俺の胸の奥底に深く沁み入るように響いた。
+35|nov|What on Earth had I been _thinking_?|ああ、一体なにを考えてたんだ、俺は……。
+36|nov|How could I have even considered letting a child die in my place?|こんなにも無邪気でいたいけな子どもを、見捨てようとしていたなんて……。
+37|nov|Suddenly my cheeks felt hot with embarrassment and disgust.|ほんの少しでも、そんな不埒な考えを抱いた自分を、俺は情けなく思った。
+38|nov|That I had considered letting Quark die, even for a minute, was pathetic.|身悶えるほどの慙愧の念が、俺の胸を熱く焦がした。
+39|nov|There was only one choice!|そうだ――！
+40|nov|There had only ever _been_ one choice!|そうだよ――！
+41|nov|No way was I going to leave Quark to die!|選択肢なんて、初めからひとつしかなかったんだ！
+43|nov|My hands tightened into fists as I looked down at him.|目の前には少年の安らかな寝顔……。
+44|nov|Any uncertainty I'd felt before was gone. I knew what I had to do.|見れば見るほどに、俺の中の決意は揺らぎないものとして固まっていった。
+48|Ten|Looks like it's almost time.|そろそろ時間じゃな。
+49|Ten|You two should head back.|シグマ、ルナ、おまえさんたちは倉庫に戻れ。
+50|Sig|What about you?|天明寺、あんたは……？
+51|Ten|Not going.|わしはここに残る。
+52|Ten|I'm worried about Quark.|クォークのことが心配じゃからな。
+53|Lun|But you're a solo. If you don't vote...|でも、天明寺さんはソロバンですし、投票しなかったら。
+54|Ten|I'll automatically ally.|自動的に【協力】に設定される。
+55|Ten|I know.|そんなことは知っておるわ。
+56|Ten|I heard the voice on the intercom just like you.|つい今しがたのアナウンスでも言っておったしな。
+57|Sig|What are you going to do if K and Alice vote "betray"?|だが、Ｋとアリスが【裏切り】に投票したらどうするんだよ？
+58|Ten|Nothing, I suppose.|別に……どうもせん。
+59|Ten|Just means I lost that round.|ただやられたと思うだけじゃ。
+62|Ten|I'd just be voting "ally" anyway.|いずれにせよ……わしは【協力】にしか投票できんのじゃよ。
+63|Ten|You know who my opponents are, right?|対戦相手であるアリスとＫのペア――。
+64|Ten|Alice only has 1 BP left.|そのうちアリスのほうは、ＢＰが【１】じゃからな。
+65|Ten|If I picked "betray" and they chose "ally," I'd kill her.|もしもわしが【裏切り】を選び、奴らが【協力】を選んでしまったら、わしはアリスを殺すことになってしまう。
+66|Ten|I'm not so desperate to escape that I'm gonna kill someone for it.|そんなことをしてまで、わしは脱出したいとは思わん。
+67|Ten|And even if I was, I can't leave Quark behind.|クォークを置いて行くわけにもいかんしな。
+68|Ten|Ya see? Doesn't matter if I go into the AB Room or not.|したがって、ＡＢルームに入ろうと、入るまいと、どっちにしろ同じなんじゃよ。
+69|Ten|My vote's the same either way.|わしの手は【協力】で決まっておるからな。
+70|nov|Tenmyouji's mind was made up.|天明寺の言い方には、強固な信念が感じられた。
+71|nov|Trying to persuade him to leave would have been pointless.|おそらくこの様子では、説得しても無駄だろう。
+72|Sig|All right.|わかったよ。
+73|Sig|Take care of Quark.|それじゃあクォークのこと、頼んだぞ。
+74|Ten|Of course.|ああ。
+75|Ten|You worry about yourself.|心配には及ばんよ。
+76|Sig|Let's go.|行こう、ルナ。
+77|Lun|Okay.|はい。
+78|nov|Luna and I headed out of the infirmary, leaving Tenmyouji and Quark behind.|俺とルナは連れ立って、医務室をあとにした。
+79|nov|When we got to the warehouse, we found everyone else waiting for us.|倉庫には、天明寺とクォークを除く全員の姿があった。
+80|nov|...Well, not quite everyone.|いや、全員ではない。
+81|nov|One other person was missing.|ひとりだけ……足りなかった。
+82|Sig|Hey, where's Dio?!|おい、ディオは！？
+83|Ali|Take a look at the doors.|ＡＢルームの扉……見ればわかるんじゃない？
+84|Sig|They're all closed...|全部……閉まってる……。
+85|Sig|When we came in here before, the one on the far right was open.|さっきはディオが開いた扉、一番右端のＡＢゲートは開いてたのに……。
+86|Ali|And that would mean...?|つまり……？
+87|Sig|That he went in, I guess.|ディオが中に入ったってことか。
+89|nov|That bastard...|あの野郎……。
+90|nov|He'd probably been worried I might try and take the Axelavir from him by force, so he'd hidden himself in the AB Room.|俺に力づくで抗ウイルス薬を奪われるのを警戒して、ＡＢルームの中に逃げ込んだんだな。
+91|nov|What a coward.|くそっ……。
+92|nov|I'd made up my mind to choose "ally," no matter what, but...|もちろん【協力】を選ぶことで、俺の中の決意は固まっていた。
+93|nov|A part of me had still considered trying to jump Dio if he dropped his guard...|とはいえ、もしもディオが油断するような素振りを見せたらその隙をついて一気に飛びかかってやろうと思っていたのだが……。
+94|nov|Now he'd made sure I wouldn't get the chance to try.|これでその最終手段も絶たれたことになるな……。
+96|Ali|Where's Tenmyouji?|ところで、天明寺さんは……？
+97|Lun|Oh, um...|ああ、えーと……。
+98|nov|Luna explained Tenmyouji's choice.|ルナが事情を説明する。
+100|Ali|I see.|そう。
+101|Ali|Well, I guess that means I don't have to worry about him picking "betray."|それじゃあ天明寺さんが【裏切り】を選ぶ心配はなくなったわけね。
+102|Lun|Right.|そうなりますね。
+103|Lun|What will you guys be choosing, then?|それで、アリスさんとＫさん、おふたりはどちらを選ぶつもりなんですか？
+104|Ali|"Ally," of course.|もちろん【協力】で決まりよ。
+105|Ali|I...um...|だって……。
+106|K|Because my BP is 6, I assume?|私のＢＰが【６】だから、ですね？
+107|Ali|Yes.|ええ、そう。
+108|Ali|As long as Tenmyouji votes "ally," I can't choose "betray."|天明寺さんが【協力】で確定している以上、こっちは【裏切り】は出せないわ。
+109|Ali|If I do, K's BP will go up to 9.|なぜなら、そんなことをしたら、ＫのＢＰが【９】になっちゃうから……。
+110|Lun|B-But what if he...forces you?|で、ですが……もしもＫさんが、ＡＢルームの中で、強硬手段に出たら……。
+111|K|Ha ha ha.|はははっ。
+112|K|You needn't worry.|ご安心ください。
+113|K|I would never do something so crass.|わたしはそのような粗暴な真似は致しません。
+114|Lun|Really...?|本当ですか？
+115|K|Of course.|ええ。
+116|Phi|Then you don't need to go in there.|だったら、ＫはＡＢルームに入らなければいい。
+117|K|...Excuse me?|……え？
+118|Phi|Alice can vote by herself.|投票はアリスひとりで行なうんだ。
+119|Phi|Then we don't have anything to worry about, right?|そうすれば、余計な心配はしなくて済むだろう？
+120|K|W-Well, um...|い、いや、しかし……。
+127|K|I apologize, but I'm afraid I can't agree to that.|申し訳ありませんが、それはできません。
+129|K|I just can't.|どうしてもです。
+130|K|Shall we go, Alice?|さあ、アリスさん、行きましょう。
+131|Phi|Hey! Hold on a minute there!|おい、ちょっと待てよ、Ｋ！
+132|nov|K continued briskly toward the AB Room as if he simply hadn't heard Phi.|呼び止めるファイの言葉も聞かずに、ＫはすたすたとＡＢルームのほうへと歩いていく。
+133|nov|Alice scrambled to follow him, perhaps concerned that he would lock her out.|閉め出されてはかなわないと思ったのか、アリスはあわててその後を追った。
+135|nov|Only seconds later they disappeared into the third room from the left.|ふたりは左から３つめのＡＢゲートを開き、その中へと消えていった。
+138|Lun|I hope Alice is going to be okay...|大丈夫でしょうか、アリスさん……。
+139|Phi|Well, there's nothing we can do now.|信じるしかあるまい。
+140|Phi|If K told the truth, she'll be fine.|今はＫの言葉を……。
+141|Ann|Five minutes remain until Ambidex Game polling closes.|投票ノ…締メ切リマデ…残リ…５分…デス。
+142|Phi|Time's almost up.|時間がない。
+143|Phi|Come on, Luna.|ルナ、行くぞ。
+144|Lun|R-Right!|は、はい！
+145|nov|They headed off at a trot toward the second room from the right, and were soon out of sight inside it.|短いやり取りとともに、ファイとルナが走り出す。
+147|Sig|All right Clover, time for us to go.|よし、四葉、俺たちも中に入ろう。
+149|Clo|Right behind you!|わかった！
+150|nov|I sighed to myself and headed toward the leftmost AB Room.|俺と四葉は一番左端のＡＢルームへ……。
+152|Clo|...What are you gonna do?|シグマ、どうするの……？
+153|Sig|I don't really have a choice, do I?|どうするもなにもない。
+154|Sig|There's only one thing I _can_ do.|俺はもう決めたんだ。
+155|Sig|I'm going to choose "ally."|【協力】を――選ぶ。
+156|Clo|You can't!|ダメだよ！
+157|Clo|You'll die!|そんなの自殺行為だってば！
+158|Sig|Well, you never know.|そうとは限らないだろう。
+159|Sig|Just because Dio told us to ally doesn't necessarily mean he's going to pick "betray."|ディオは【協力】を選べとは言ったが、自分は【裏切り】を選ぶとはひとことも言ってないんだからな。
+160|Clo|Do you really think a jerk like that is going to choose "ally" if he doesn't have to?!|あいつが――あの男が――【協力】を選ぶかもしれないって言うの！？
+161|Clo|No! No way!|ありえないよ！絶対！
+162|Clo|He's got 6 BP right now!|だって、ディオのＢＰは【６】なんだよ！？
+163|Clo|If he picks "betray," then he'll have 9 points!|【裏切り】を選んで【３点】取って、脱出しようと思ってるに決まってるじゃん！
+164|Sig|Well, what about you?|そういう四葉はどうなんだ……？
+165|Clo|Huh?|……え？
+166|Sig|You've got 6 BP too, right?|おまえのＢＰだって【６】じゃないか。
+167|Sig|If Dio chose "ally," and we chose "betray," then you'd have 9 BP.|ディオが【協力】を選んで、こっちが【裏切り】を選べば、おまえのＢＰも【９】になる。
+168|Clo|Wh-What?! No, that's not... I didn't even realize that until you brought it up!|そんな可能性、今の今まで１ミクロンも考えたことなかったよ！
+169|Clo|I'm just trying to tell you that Dio is going to pick "betray!" That's who he is!|だって、何度も言うようだけど、ディオは【裏切り】を選ぶに決まってるし！
+170|Sig|And I'm trying to tell you that I've made up my mind.|だったら俺も、何度も言わせてもらおう。
+171|Sig|That's who _I_ am.|俺はすでに覚悟を決めた。
+172|Sig|The only choice is "ally."|【協力】を選ぶ。
+174|Sig|It's the only chance we have to get that medicine back.|薬を取り戻すためには、そうするしかないんだよ。
+175|Clo|That's why Dio called you an IG!|だからディオに【IB】って言われるんだよ！
+176|Clo|What makes you think he's going to give us the Axelavir even if you do what he says?!|こっちが【協力】を選んだって、必ず薬を返してくれるとは限らないでしょう！？
+177|Sig|Maybe he won't, but I can guarantee that he'll destroy it if I pick "betray."|だが……【裏切り】を選べば間違いなく、ディオは薬のビンを破壊する。
+178|Sig|That's who he is.|あいつは……そういう奴だ……。
+183|Clo|...Fine.|わかったよ……。
+184|Clo|If you aren't gonna listen to me, then I guess I don't have a choice...|これだけ言っても聞いてもらえないんなら、仕方ないね……。
+185|Clo|I'll be pushing that button.|投票ボタン……押させてもらうから。
+187|nov|Before I realized what was going on, Clover ducked past me and ran toward the voting machine.|四葉が俺の脇をすり抜けて、投票装置の前へと駆け寄る。
+188|Sig|No!|待て！
+189|Sig|Stop!|やめろ！
+190|nov|I snatched her by the arm and hauled backward with all my strength.|俺はとっさに四葉の腕をつかむと、力任せに引き寄せた。
+191|Clo|Oooowwww!|痛ったぁぁぁい……。
+192|Sig|S-Sorry...|す、すまん……。
+193|Sig|Guess that was a little too hard, huh...|力を入れ過ぎたか……。
+195|Clo|What do you think you're doing?!|なに考えてんのよ！
+196|Clo|You can't just throw a girl around like that!|女性に対して暴力を振るうなんて卑怯だよ！
+197|Sig|Well, you're the one who tried to trick me...|それは、おまえが抜け駆けをしようとしたからで……。
+198|Clo|B-But I...!|だって――！
+199|Clo|I...|だって――！
+200|Clo|You're gonna die!|このままじゃシグマ、死んじゃうんだよ！
+201|Clo|Dio's going to kill you!|そんなの黙って見てられないよ！
+202|Clo|You can't do this!|嫌なの！
+203|Clo|I...I don't want you to die...|あなたに……死んでもらいたく……ないんだよ……。
+213|Sig|Thanks...|ありがとう……。
+214|Sig|It means a lot to hear you say that, Clover.|その言葉が聞けただけで、もう十分だ……。
+215|nov|I gave her my best reassuring nod, and turned to face the polling machine.|俺は短くそう告げて、投票装置の前に立った。
+216|Ann|Three...|――３――。
+217|Ann|Two...|――２――。
+218|Ann|One...|――１――。

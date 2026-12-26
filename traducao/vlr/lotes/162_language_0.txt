@@ -1,0 +1,4 @@
+0|English(United States)|English(United States)|日本語
+1||SKP2-Regular|FOT-RodinCattleyaPro-DB
+6||SKP2-Bold|SKP2-Bold
+9||SKP2-Italic|SKP2-Italic

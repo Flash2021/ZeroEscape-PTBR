@@ -1,0 +1,28 @@
+0|Foi nesse momento... ^que Seven falou, de repente:
+1|Isto aqui é uma mesa de bacará...
+2|Aliás, Junpei, você sabe as regras do bacará?
+3|Junpei balançou a cabeça.
+4|Não, não sei.
+5|Beleza, então eu explico.
+6|O bacará é um jogo meio diferente.
+7|Tem a ⑳f1.Banca⑳f0. e o ⑳f1.Jogador⑳f0.... e o jogo é adivinhar qual dos dois vai ganhar.
+8|E como é que se decide quem ganha, a ⑳f1.Banca⑳f0. ou o ⑳f1.Jogador⑳f0.?
+9|Pelas cartas que cada um tem na mão.
+10|São cartas de baralho comum, claro.
+11|Você soma as cartas da mão e olha só o último algarismo...
+12|Ganha quem tiver a unidade mais perto de (9). Se o seu número for menor que o do outro, você perde.
+13|É isso, fim da explicação.
+14|Quer dizer, na verdade tem um monte de regras mais detalhadas.
+15|Mas, resumindo bem, é mais ou menos isso.
+16|O último algarismo da soma das cartas...
+17|Se for (9), é a mão mais forte...
+18|Se for (0), é a mais fraca...
+19|A dezena não conta, é só descartar.
+20|Entendeu...?
+21|A-Ahã...
+22|Ninguém tinha perguntado, mas Seven estava todo orgulhoso.
+23|Bom, graças a isso, já deu pra ter uma ideia de como se ganha no bacará.
+24|Dito isso...
+25|Não sabemos se essas regras têm relação com o mecanismo que parece haver nesta mesa.
+26|Bom, vamos tentando de tudo um pouco...
+27|Junpei deu mais um passo e chegou perto da mesa de bacará.

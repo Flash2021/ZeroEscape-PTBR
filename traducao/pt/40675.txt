@@ -1,0 +1,308 @@
+0|Junpei apertou o botão de ligar do monitor.
+1|Opa, ligou.
+2|Com um leve som eletrônico, a tela se acendeu.
+4|Um monte de letras sem sentido começou a correr pela tela numa velocidade absurda.
+5|Hã??
+6|Junpei não acreditou no que via.
+7|Por quê...? A tela começou a se mexer sozinha...?
+8|Parece que sim.
+9|"Parece que sim"...? Você não acha estranho?
+10|O quê?
+11|Isto aqui não está ligado a computador nenhum, sabia?
+12|Só tem um teclado e uma tela.
+13|E o único cabo é o de energia, que a gente acabou de ligar.
+14|Então... por que está funcionando?
+15|Deve ser uma tela sem fio.
+16|Disse Lotus, com toda a calma.
+17|Tela sem fio?
+18|Ela se conecta ao computador por rádio. Só isso.
+19|Junpei-kun, de que época você saiu?
+20|Junpei coçou a ponta do nariz.
+21|E isso... é comum hoje em dia?
+22|Pelo menos no meu meio, é.
+23|???
+24|...Ah, parou.
+25|"PASS" e dois pontos...
+26|Pelo visto, precisamos digitar uma senha.
+27|De novo? Então tem alguma dica escondida nesta sala...
+28|Pode ir procurar?
+29|Tá, pode deixar.
+30|Ei, e você?!
+31|Vou tentar dar um jeito com os meus próprios meios.
+32|Próprios meios?
+33|Isso, próprios meios.
+34|Lotus...?
+35|Lotus puxou um banquinho e se sentou nele com um baque leve.
+36|E encarou a tela...
+37|Estalou os dedos e depois girou os ombros.
+39|Muito bem, vamos acabar com isto.
+40|Mal tinha murmurado isso...
+41|...e começou a martelar o teclado numa velocidade impossível de acompanhar com os olhos.
+42|Hã... ^O quêêê?!
+43|De tão espantado, Junpei soltou um grito.
+44|Surpreso?
+45|É claro que estou, né?!
+46|⑳C5│Passed throguh B1⑳C0
+47|⑳C5│Passed through A1⑳C0
+48|⑳C5│Go with the flow⑳C0
+49|Está tão rápido que nem dá pra ver os seus dedos!
+50|Quem é você, afinal?! Você trabalha com o quê?!
+51|Estou desempregada, no momento.
+52|Eu trabalhava numa empresa de softwares de segurança, mas... pedi demissão.
+53|...Por quê?
+54|Perguntou Junpei...
+55|Hm? ...Bem... é que... houve umas coisas.
+56|Por um instante, Lotus parou as mãos e fez uma cara triste.
+57|Entendi...
+58|Achando que não devia perguntar mais nada, Junpei se calou.
+59|...
+60|Os dedos dela voltaram a se mover, ^como em passos leves de dança...
+61|Na tela, uma sequência incompreensível de letras e números...
+63|E... o que você está fazendo agora?
+64|Preparando um ataque de força bruta.
+65|Força... o quê?
+66|Ataque de força bruta. É testar todas as possibilidades.
+67|Explicou Lotus, sem erguer o rosto.
+68|É o jeito mais garantido e mais trabalhoso de decifrar um código.
+69|Você testa todas as combinações possíveis de caracteres. Só de pensar, já cansa...
+70|Estou criando um programa que faz isso automaticamente.
+71|Bem, não é um método muito elegante...
+72|Mas, nestas condições, é o que dá para fazer.
+73|Enquanto falava, Lotus ia escrevendo o código sem parar...
+74|Era tanta habilidade que Junpei ficou admirado.
+75|Mas, voltando ao que falávamos antes...
+76|O que a gente falava...?
+77|Sobre a tela sem fio.
+78|Pensando bem, é mesmo estranho, não é?
+79|???
+80|Ah, bem... como posso explicar...?
+81|Digamos que você escreva um programa que faz somas, certo?
+82|Então você digita ⑳f1.1 + 1⑳f0....
+83|E aparece na tela a resposta, o número ⑳f1.2⑳f0....
+84|Olhe só, que estranho! Não é estranho?
+85|N-Não muito...
+86|Mas alguém de muito tempo atrás acharia, não é?
+87|???
+88|Será que não dá para entender...?
+89|Quem foi que calculou ⑳f1.1 + 1⑳f0.?
+90|O... computador, não? Você disse que está conectado sem fio...
+91|Mas alguém de muito tempo atrás não pensaria assim, certo?
+92|Pensaria: "Quem está fazendo a conta é este monitor".
+93|Então essas pessoas começam a investigar.
+94|Cutucam a tela com a ponta de uma caneta...
+95|"Hum, hum, apertando aqui, a cor muda assim."
+96|Depois mexem nos circuitos lá de dentro...
+97|"Entendi, esta fiação tem a ver com aquele resultado."
+98|E, no fim, chegam a cortar um dos fios...
+99|"Hum, eu sabia. Cortando o fio, o resultado não aparece mais."
+100|"Logo, quem faz as contas é o próprio monitor!"
+101|...
+102|E, na verdade, como você disse, quem calcula é o computador.
+103|Mas as pessoas daquela época não percebem isso...
+104|Nem lhes passa pela cabeça que exista uma conexão sem fio...
+105|Lotus continuava martelando o teclado.
+106|Junpei perguntou às costas dela:
+107|E... aonde é que você quer chegar, afinal?
+108|A lugar nenhum. ^É só que... pensei que talvez...
+109|...a relação entre as pessoas e o cérebro seja igual a essa.
+110|...Hã?
+111|Imagine que coloquem eletrodos em vários pontos do cérebro de alguém.
+112|O pesquisador talvez diga assim:
+113|"Hum, hum, estimulando aqui, a pessoa vê tal cor."
+114|"Entendi, estes neurônios controlam a função A."
+115|"Certo, vamos retirar esta parte para ver o que acontece."
+116|"Hum, eu sabia. Sem esta parte, a função A se perdeu."
+117|"Logo, é o cérebro que realiza o pensamento humano."
+118|Viu? É a mesma coisa.
+119|...
+120|Talvez o cérebro seja só um dispositivo de saída... um monitor.
+121|Quem pensa seria um "aparelho principal", que fica em outro lugar...
+122|E nós é que não sabemos disso. Nem cogitamos.
+123|Assim como o povo de antigamente não conhecia as ondas de rádio...
+124|...nem nos passa pela cabeça que exista um meio desconhecido que transporta a informação dos pensamentos.
+125|...
+126|Junpei não disse nada.
+127|Não que não tivesse o que rebater... ^É que a história era tão absurda que ele ficou pasmo.
+128|O cérebro é só um dispositivo de saída? Quem pensa fica em outro lugar...?
+129|Haha, que papo é esse...?
+130|Será que Lotus estava falando sério?
+131|Aquilo parecia conversa de seita, e Junpei se sentiu um pouco incomodado.
+132|Talvez a amnésia do Seven também seja isso.
+133|Continuou Lotus, sem parar de digitar.
+134|As memórias ficariam no "aparelho principal", em outro lugar, e, na verdade, ele não teria esquecido nada.
+135|Só não consegue lembrar porque o monitor, o cérebro, está com defeito.
+136|...
+137|O mesmo valeria para quem tem afasia ou visão cega.
+138|Talvez, na verdade, consigam falar. Talvez, na verdade, enxerguem.
+139|Só o monitor é que está com problema.
+140|E também... ah, sim. Quem tem prosopagnosia, talvez...
+141|E-Espera um pouco...
+142|Pro... sopag... o quê???
+143|Junpei inclinou a cabeça diante da palavra desconhecida.
+144|Não conhece? Prosopagnosia.
+145|Lotus se virou e olhou para ele.
+146|Junpei balançou a cabeça.
+147|Nunca ouvi falar. O que é isso?
+148|Em poucas palavras, é não conseguir identificar rostos humanos.
+149|A pessoa não distingue o rosto de um do rosto de outro.
+150|E, é claro, também não consegue memorizá-los.
+151|Por isso, mesmo que encontre um conhecido na rua, não sabe quem é.
+152|Se bem que, em geral, dá para reconhecer pela voz e pela roupa.
+153|Então pra ela todo mundo parece não ter rosto?
+154|Hmm... Parece que não é bem assim.
+155|Pense, por exemplo, nos macacos do zoológico.
+156|Para nós, todos parecem ter a mesma cara, não é?
+157|Não é que não tenham rosto, mas não conseguimos distinguir um do outro.
+158|Já o tratador, que convive com eles há anos, consegue.
+159|Bem, resumindo, é isso.
+160|Prosopagnosia... Não sabia que existia uma coisa dessas.
+161|Murmurou Junpei, cruzando os braços.
+162|E... do que é que a gente estava falando mesmo?
+163|De que "o cérebro talvez seja só um monitor".
+164|Você está falando sério?
+165|Imagine. Metade é brincadeira.
+166|E a outra metade?
+167|Bem...
+168|Se uma é brin-cadeira... a outra é brin-mesa?
+169|...
+170|...
+171|Que piada horrível...
+172|Hihi.
+173|Lotus deu um sorriso de quem ri de si mesma.
+174|Enfim, é só conversa fiada. Não leve a sério.
+175|Só falei o que me veio à cabeça, para matar o tédio.
+176|Mas... não preciso mais falar.
+177|...Por quê?
+178|Porque o tédio acabou.
+179|Dizendo isso, Lotus ergueu o braço direito...
+180|E, ao baixá-lo, bateu com força na tecla Enter.
+181|Então ficou pronto? O tal da força bruta?
+182|Sim. Olhe, vai sair o resultado.
+184|Letras e números passaram voando pela tela, até pararem em uma sequência irregular de poucos caracteres.
+185|Na linha logo abaixo, lia-se "Accepted".
+186|Hihi, moleza.
+187|Murmurou Lotus, cheia de si.
+188|Logo depois, a tela mudou sozinha.
+189|Eram nove quadrados... dispostos em 3 linhas por 3 colunas.
+190|A tela mudou de novo... Que negócio é este...?
+191|Não sei. Parece um quebra-cabeça...
+192|Então, devagar, Lotus se levantou da cadeira.
+193|E um sorriso se abriu em seus lábios.
+194|Mas você manda muito bem, hein...?
+195|Hihi. Ficou ainda mais apaixonado?
+196|Peraí, peraí, peraí. Como assim, "ainda mais"?
+197|Pra começar, eu nunca me apaixonei--
+198|Ora, ora, que teimoso. Não precisa ficar com vergonha, menino.
+199|Não sou teimoso, não estou com vergonha e não sou menino.
+200|Sou um jovem de 21 anos, saudável e boa-pinta.
+201|É claro que eu não ia me apaixonar por uma coroa como você, pô.
+202|--CRAC!--
+203|...Junpei teve a impressão de ouvir esse som.
+204|As mãos de Lotus pararam. Com os ombros tremendo de raiva, ela murmurou:
+205|Coroa... Você me chamou... de ⑳f2.CO⑳f0....⑳f2.ROA⑳f0....?
+206|Ah... Não, é que...
+207|Junpei ficou sem saber o que fazer.
+208|Chega. Suma daqui, está me atrapalhando.
+209|...Hã?
+210|Vá procurar alguma coisa que sirva de dica para a senha.
+211|Eu fico aqui e arrombo isto à força.
+212|...
+213|Vamos, está atrapalhando o meu trabalho. Xô, xô.
+214|Lotus fez um gesto com a mão, como quem o enxotava.
+215|Fazer o quê? Vou lá...
+216|Junpei saiu dali em silêncio.
+217|Por algum tempo, ele continuou a busca pela sala.
+218|Mas...
+219|Nada que ajude a descobrir a senha...
+220|Parece que a Clover também não achou nada de útil lá no laboratório...
+221|Que droga... Agora a gente travou de vez...
+222|Ele já estava quase desistindo, quando...
+223|Isso! Na mosca! Abriu, Junpei-kun!
+224|Do lado do monitor, veio um grito de alegria.
+225|O quê?!
+226|Junpei correu até Lotus.
+227|Deixa eu ver...!
+228|Parou ao lado dela e olhou para a tela.
+229|Agora aparecia ali uma imagem completamente diferente.
+230|Eram nove quadrados... dispostos em 3 linhas por 3 colunas.
+231|Q-Que negócio é este...?
+232|Não sei. Apareceu quando desbloqueei.
+233|Um quebra-cabeça...?
+234|Parece que sim.
+235|Dizendo isso, Lotus se levantou devagar da cadeira.
+236|...Hã? Não vai resolver pra mim?
+237|O que posso fazer? Não dá para programar nada nisto.
+238|Mesmo batendo nas teclas...
+239|...viu? Nenhuma reação.
+240|Nesse caso, não há mais nada que eu possa fazer.
+241|H-Hmm...
+242|Então, Junpei-kun, o resto é com você.
+243|O quê?!
+244|Ora, não posso descansar um pouquinho?
+245|Eu fiz direitinho a minha parte.
+246|Ugh... Isso é...
+247|Diante disso, ele não tinha o que responder.
+248|Lotus tinha mesmo feito a parte dela. ^Não dava para depender ainda mais dela.
+249|É, tem razão... Valeu, Lotus.
+250|De nada. Gosto de gente que agradece.
+251|Bom... Daqui pra frente, eu tenho que me virar sozinho.
+252|De braços cruzados, Junpei encarou o quebra-cabeça na tela.
+253|Foi nesse momento...
+254|...que uma voz soou atrás dele. ^Era a de Clover.
+255|Junpei, tem um minutinho?
+256|Ele se virou e foi até ela.
+257|O que foi...?
+258|⑳C5│Passed throguh B1⑳C0
+259|⑳C5│Passed through A1⑳C0
+260|⑳C5│Go with the flow⑳C0
+261|É que... tem uma coisa que eu queria perguntar...
+262|?
+263|Junpei, você entrou na porta [5] com o meu irmão, né?
+264|Ele não falou nada... de diferente?
+265|Hã...?
+266|Por que aquilo, do nada...? ^Foi o que ele pensou, mas não disse.
+267|Clover devia estar o tempo todo preocupada com Snake, o irmão que tinha sumido.
+268|Por isso, não era de estranhar que perguntasse aquilo de repente.
+269|Bom, deixa eu ver...
+270|Querendo ajudar nem que fosse um pouco, Junpei puxou pela memória.
+271|Mas...
+272|...
+273|Desculpa, Clover... Não me lembro de nada em especial...
+274|Só que ele falou que tinha a audição muito superior à das pessoas comuns...
+275|Foi só isso, eu acho...
+276|Ah...
+277|Foi tudo o que ela murmurou, antes de se virar para ir embora.
+279|Ah, espera um pouco.
+280|...Hm?
+281|Não sei se posso perguntar uma coisa dessas...
+282|Mas, se não for incômodo, você me conta...?
+283|O Snake... é que... ele nasceu...
+284|Você tá falando dos olhos...?
+285|É, isso.
+286|Não... Ele não nasceu assim...
+287|Quando era pequeno, ele sofreu um acidente...
+288|Um acidente de carro...
+289|E aí ele perdeu a visão...
+290|E o braço esquerdo também...
+291|...O braço esquerdo?
+292|Uhum...
+293|O braço esquerdo dele... não é como o das outras pessoas...
+294|É... artificial. Fizeram pra ele.
+295|Ele se machucou muito no acidente... Não teve outro jeito...
+296|...
+297|...
+298|...
+299|Posso ir...?
+300|Perguntou Clover, triste.
+301|Junpei assentiu em silêncio.
+302|Desculpa... por fazer você lembrar de uma coisa tão dolorosa...
+303|...Não foi nada.
+304|Clover balançou a cabeça e desceu a escada, cabisbaixa.
+305|Ah, é que...
+306|Não, deixa pra lá.
+307|Ei, como assim...?
+308|Desculpa. Não liga. Não é nada mesmo.
+309|Dizendo isso, Clover desceu correndo a escada logo ali ao lado.
+310|...
+311|Pô, qual é a dela...?
+312|Junpei murmurou, balançou a cabeça e voltou à busca.

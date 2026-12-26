@@ -1,0 +1,320 @@
+0|Sig|So you inhaled that gas, passed out, and woke up here in the AB Room?|で、白い煙を吸い込んで意識を失い、気がついたらＡＢルームの中だったってわけか。
+4|Ali|Well, there it is. Everything that's happened with the Myrmidons and me.|これが、クレイドールズと私に関することのすべてよ。
+5|Ali|I left a few of the details out, of course, but you get the idea.|もちろん細かい部分については端折ってるけど、だいたいの概要はわかったでしょう？
+8|nov|She gave me a sad sort of smile and stood up.|俺が礼を言うと、アリスは悲しげにくちもとをゆるめてベンチから腰をあげた。
+9|Ali|We should go back.|さあ、戻りましょう。
+10|Sig|Not yet.|いや、まだだ。
+11|Sig|Your story explained a lot, but there's still one big question.|話はわかったが、まだ肝心の答えが出てない。
+12|Ali|Which is?|答え……？
+13|Sig|Who here is a Myrmidon?|誰がクレイドールズのメンバーなのか？
+15|Sig|One of us planted the bombs.|爆弾を仕掛けた犯人は、俺たちの中に隠れ潜んでいる。
+16|Sig|And based off the code we found, it's pretty clear that person is a Myrmidon.|そいつがクレイドールズのメンバーであることは、組織の暗号表を所持していたことから明らかだ。
+17|Sig|Right?|……だろ？
+18|Ali|Yes.|ええ、そうね。
+19|Sig|And I agree that we need to figure out who they are.|だったら、そいつが誰なのかを突き止めないと……。
+20|Ali|What do you propose we do?|突き止めるって言っても、どうやって……？
+21|Sig|Well, that's what I wanted to ask you about.|それを聞きたいんだよ。
+22|Sig|Do you have any clues?|なにか思い当たることはないのか？
+23|Ali|Clues?|思い当たること……。
+24|Ali|Hmm...|思い当たることねえ……。
+25|Ali|Well, if I could decrypt that code, it might tell us something, but...|あの暗号表を解読できれば、もしかしたらなにかわかるかもしれないけど……。
+26|Sig|How can we do that?|どうすれば解読できる？
+27|Ali|I told you.|だから言ったでしょう？
+28|Ali|We need a key.|そのためには【キー】が必要なのよ。
+29|Ali|Without that, it's pointless.|それがわからないことにはどうにも……。
+30|Sig|What's a key?|キーってなんだ？
+31|Ali|A key is a key.|キーはキーよ。
+32|Ali|It allows you to sort of...unlock a code.|解読するための鍵のこと。
+33|Ali|Myrmidons usually use this huge string of numbers as a key...|クレイドールズはその鍵として、長い桁数の数字を使っていて……。
+35|Sig|A long string of numbers?|長い桁数の……数字……？
+36|Sig|Could that be...|それって……もしかして……。
+41|Sig|"78153 61098 83809 42419 90551"|【78153 61098 83809 42419 90551】
+42|Ali|Wh-What the hell...?|な、何なのよ、その数字は……。
+43|nov|I was almost as surprised as she was.|自分でもよくわからなかった。
+44|nov|The numbers had just kind of...appeared in my mind, and I was saying them before I knew what I was doing.|どうしてそんな数字が、突如くちをついてあふれたのか……。
+45|nov|Alice looked at me incredulously, and I stared back.|むしろ答えを教えてくれとでも言わんばかりに、俺はアリスのことをじっと見つめた。
+47|Ali|Where did...|ん……？
+48|Ali|Wait...|待って……。
+49|Ali|Can you say that again?|今の数字、もう一回言ってもらえる？
+50|Sig|Uh... ^78153 61098 83809 42419 90551.|【78153 61098 83809 42419 90551】だ。
+51|Ali|That's 198449351 to the third power.|それって【198449351】を【３乗】した数じゃない。
+53|Ali|That number you just told me...|だから、今シグマが言った【25桁の数】――
+54|Ali|Prime factor decomposition on that number gets you 198449351 to the third power.|それを素因数分解すると【198449351】の【３乗】になるのよ。
+55|Sig|You're talking about reducing an integer to a series of prime numbers that you multiply together to get it, right?|素因数分解って確か……『整数を素数の掛け算で表わすもの』のことだったよな？
+56|Sig|Like, if you have 30, then you'd get 2 x 3 x 5, right?|たとえば30だったら『２×３×５』みたいな感じで。
+57|Ali|Exactly.|そうよ。
+58|Ali|You probably learned that in junior high, right?|中学校で習ったでしょう？
+59|Sig|So you're saying that 198449351 is a prime...|ってことは【198449351】というのは素数で、
+60|Sig|And if you multiply it by itself three times, you'd get 7815361098838094241990551?|それを３回掛けたものが【7815361098838094241990551】になるっていうのか？
+62|Sig|Don't tell me you just did all of that in your head...|まさかとは思うが、暗算で導き出したわけじゃないよな？
+63|Ali|I did do all of that in my head.|いいえ、暗算よ。
+64|Ali|Simple mental arithmetic.|頭の中で計算したの。
+65|Sig|What?! No! No way!|バカな！
+66|Sig|That's impossible!|そんなことできるわけがない！
+67|Ali|I told you.|言ったでしょう？
+68|Ali|I'm better at math than most people.|数学は人よりも得意だって。
+69|Sig|That's not "better at math"!|得意とか得意じゃないとか、そういうレベルじゃないだろう！
+70|Ali|Well, look at you—you just recited a huge string of numbers.|そういうあなただって、たった今、膨大な桁数の数字をスラスラと暗唱したじゃない。
+71|Ali|That seems pretty astounding too.|私に言わせれば、そっちの記憶力のほうが驚異的だわ。
+74|Ali|Where did you find that number anyway?|ところで、今の25桁の数字、どこで知ったの？
+75|Sig|I...|それは……。
+76|nov|I didn't know what to say.|『どこで』と問われても、答えようがなかった。
+77|nov|What would I tell her? That it just came to me?|ただふいに、その数字が脳裏によみがえってきたとしか言いようがなく……。
+78|Ali|Can't tell me, huh?|そう、言えないのね。
+79|Ali|Fine.|わかったわ。
+80|Ali|I'm pretty sure that's the key to the code, though.|でも、とにかく今の数字が、例の暗号表を解読するためのキーになってることは間違いないと思う。
+81|Ali|I know the Myrmidons use prime factors for their keys...|クレイドールズが、素数をかけたものをキーとして使ってるってことはわかってるから……。
+82|Ali|And there aren't a lot of twenty-five-digit numbers that turn out to be the third power of a prime number...|デタラメな25桁の数字――その３乗根が、偶然素数になる確率なんて限りなくゼロに近いし……。
+83|Ali|I think there's a very good chance that number you memorized was specifically created by someone.|ってことは、25桁の数字は、何者かの手によって作為的に生成された可能性が高いってことになるわ。
+84|Sig|U-Uh...|な、なあ……。
+85|Sig|Could you explain that with...small words?|もうちょっとわかりやすい言葉で言ってくれないか？
+86|Ali|Well, look at the prime factors of your number:|だから要するに、25桁の数字を素因数分解したもの――
+87|Ali|198449351 to the third power. I think that's our hint for cracking the code.|【198449351】の【３乗】が、暗号を解くためのヒントになってるってこと。
+89|Ali|You still don't get it?|まだわからない？
+90|Ali|Try to remember the code we saw in the infirmary.|さっき医務室で見た暗号表、思い出してみて？
+91|Ali|What did it say on the monitor?|モニターにはなんて出力されてた？
+92|Sig|Um...I think the first row was...|えーと……確か……。
+94|Sig|"CQUJHNMTEONERAXDFMIOVP."|【ＣＱＵＪＨＮＭＴＥＯＮＥＲＡＸＤＦＭＩＯＶＰ】と。
+95|Ali|And the second row?|２行目は……？
+96|Sig|"BYOLWXYPXSVZEQGTKRTLED"...^¶...I think.|【ＢＹＯＬＷＸＹＰＸＳＶＺＥＱＧＴＫＲＴＬＥＤ】/……だったと思う。
+97|Sig|Then they just repeat.|３行目以降はその繰り返しだ。
+98|Ali|Wow... You've got a pretty impressive memory...|それにしても、やっぱりすごい記憶力ね、あなた……。
+99|Ali|We could really use someone like you back at the—um...|私たちの組織に欲しいぐらいだわ……。
+100|Sig|Well? Keep going.|いいから続きを教えてくれ。
+101|Sig|How do we decode that?|どうやったら解読できる？
+102|Ali|You use 198449351 to point you to the right letters.|今の文字列に、さっきの素数――【198449351】を当てはめてみるのよ。
+103|Sig|How do we do that?|当てはめるって、どうやって……？
+104|Ali|Well, the first number is 1, so take the first letter...|左上から順番に……
+105|Ali|The next number is 9, so go nine letters over from the first one. Then eight from that one...|１文字目のアルファベット→９文字目のアルファベット→８文字のアルファベット……
+106|Ali|Just keep going until you get something.|といった感じで、文字を拾い読みしていけばいいの。
+107|Ali|Make sense?|そうすれば、たぶん解けると思うわ。
+108|nov|I ran over what she'd said in my head.|俺は頭の中で繰り返した。
+109|nov|The prime number Alice had given me was 198449351.|アリスの言った素数は【198449351】――。
+110|nov|So what would we get if we picked out letters like she'd explained?|その数列のとおりに、暗号表の文字を拾い読みしていくとどうなるか……？
+111|nov|The first letter would be "C," from the top left.|まず１文字目は、左上の【Ｃ】だ。
+112|nov|Then you'd move nine to the right, which would give you "O."|次にそこから９個分、焦点を右に移動すると、そこにある文字は【Ｏ】だとわかる。
+113|nov|Then eight more to the right...|続けてさらに８文字分、右へ……。
+114|nov|Eventually we'd get a word.|そうして順番に文字をピックアップしていくと、ひとつの単語が浮かび上がってきた。
+115|nov|And that word was...|その単語とは――。
+116|Sig|Arg...|ダメだ……。
+117|Sig|I can't figure it out...|わからない……。
+118|Ali|You _what_?!|わからない！？
+119|Ali|Are you serious?!|わからないってどういうことよ！
+120|Sig|Hey! Get off my back!|仕方ないだろう！？
+121|Sig|If I don't know, I don't know!|わからないものはわからないんだから！
+122|Ali|What?|なによ、それ……。
+123|Ali|Ugh. Just forget it.|もういいわ。
+124|Ali|I'll figure it out on my own.|私が自力で解いてみるから。
+125|nov|She stalked off.|言い残し、アリスが去って行く。
+126|Sig|Wait!|おい、待てよ！
+127|nov|I went to follow her, but—|俺はあわてて追い駆けようとしたのだが……
+128|Ali|Stay where you are!|ついて来ないで！
+129|Ali|I don't have any use for another braindead man!|能のない男に用はないわ！
+130|nov|Her voice was unexpectedly furious, and it stopped me cold.|鋭く一喝されて足を止めた。
+131|nov|She fixed me with an icy glare, then turned and stalked off.|冷たい視線が胸をつらぬく。
+132|nov|I stayed frozen where I was and watched her go.|俺は身動きひとつ取ることができずに……
+136|Sig|I did it!|わかったぞ！
+137|Sig|"Completed"! That's it! That's the answer!|【COMPLETED】――それが答えだ！
+138|Ali|"Completed"?|【COMPLETED】？
+139|Ali|Are you sure?|それって確かなの？
+140|Sig|Yeah.|ああ、間違いない。
+141|Sig|I did exactly what you told me to do, and the word I got is "completed."|おまえが言ったとおりに文字を拾っていくと【COMPLETED】になる。
+142|Sig|Well, actually it's "completed completed completed."|いや、正確に言うと……/【COMPLETED COMPLETED COMPLETED】だ。
+143|Sig|The code and the letters repeat every two lines.|キーは【198449351】の【３乗】だったから、
+145|Sig|It just repeats.|平文は【COMPLETED】の繰り返しだとわかる。
+146|Ali|Hm...|そう……。
+147|Ali|Well, I can't remember the code like you can, but...|私は暗号表の文字列を正確に記憶してるわけじゃないから、なんとも言えないんだけど……。
+148|Ali|If you're certain, I believe you.|あなたがそこまで強く言うなら、たぶんそうなのね。
+149|Sig|I'm definitely certain.|たぶんじゃなくて、絶対だ。
+150|Ali|All right then.|わかったわよ。
+151|Ali|I wonder what "completed" is supposed to mean, though.|でも……【COMPLETED】ってなにかしら？
+152|Sig|What?|達成した。
+153|Sig|Aside from the obvious, you mean?|成功した。
+154|Sig|I'm guessing here it means "mission complete."|任務完了って意味だろう。
+155|Sig|So that's what the transmitter was for...|それを報告するために、奴はあの通信機で……。
+156|Ali|Huh?|奴……？
+157|Ali|What are you talking about?|奴って誰よ……？
+158|Ali|What transmitter?|通信機ってなに……？
+159|nov|I barely even heard her.|アリスの問いかけは耳に届かなかった。
+160|nov|Suddenly, my mind was full of memories that hadn't been there a moment before.|その言葉をもらしたとたん、たちまち記憶がよみがえってきたからだ。
+161|nov|It was like a wave had washed away the sand, revealing a bed of precious gems underneath.|それは怒涛のごとく押し寄せてきて、俺の頭の中で一気に弾けた。
+169|nov|Damnit!|くそっ……！
+170|nov|Why hadn't I realized it before?!|どうして今まで気づかなかったんだ！
+171|nov|I could remember a series of numbers, but not _this_?!|25桁の数字を思い出しておきながら、なぜ……！
+172|nov|At least I remembered it now...|そうだ、そうだよ……。
+173|nov|Dio was a member of the Myrmidons.|ディオこそがクレイドールズのメンバーだったんだ。
+174|nov|And not just any member: He was their leader.|しかも奴はそれらを統括するリーダーでもあり……。
+175|nov|That meant he _had_ to be the one who'd planted the bombs.|すると当然、爆弾を仕掛けたのもあいつということに！
+176|Ali|Hey, are you listening to me?|ねえ、ちょっと、聞いてる？
+178|Ali|Then answer my question.|だったら質問に答えなさいよ。
+179|Ali|What the hell was that?|奴って一体誰なの？
+180|Ali|What's this about a transmitter?|通信機っていうのはなに？
+181|nov|I didn't trust myself to try and explain it to her.|上手く説明できる自信がなかった。
+182|nov|More than likely she'd just think I was insane.|仮に話したところで、信じてもらえるかどうか……。
+183|nov|Even I could barely make sense of the sudden influx of new information.|そもそも俺自身、ついさっきよみがえってきた記憶がなんなのか、わからないのだから……。
+184|Ali|Wait... Don't tell me _you're_ one of the Myrmidons...|まさか、あなたがクレイドールズの一員だなんて……言わないわよね？
+185|Sig|If I was, do you really think I'd reveal myself like _this_?|だとしたら、こんなマヌケな形で自分の正体をバラすわけないだろう？
+186|Ali|Point.|まあ、確かにそれもそうね。
+187|nov|Out of nowhere, Clover appeared.|すると、そこに……。
+189|Clo|Oh, there you are.|こんなところにいたんだ……。
+190|Clo|I've been looking all over for you.|探したんだからね。
+191|Sig|Really?|探した……？
+192|Clo|We're all down in the floor B warehouse.|今、みんなＢ階の倉庫に集まってて……。
+193|Clo|Well, all of us but Luna and Quark...|みんなっていうか、ルナとクォーク以外だけど……。
+194|Ali|Why?|どうして……？
+195|Sig|We've still got 45 minutes until the white doors open.|次のＣＤ――【白の第１扉】が開くまで、あと45分もあるぞ？
+196|Clo|I know that!|知ってる！
+197|Sig|Oh, okay.|そうか、知ってるのか。
+198|Sig|Hey...|って、あれ？
+199|Sig|Wait a minute...|待てよ……。
+200|Sig|I thought you, K, and Quark didn't know about the white doors...|おまえとＫとクォークの３人は【白の扉】のことを知らないはずじゃ……。
+201|Clo|Tenmyouji told us about them!|医務室で天明寺さんから聞いたの！
+202|Clo|He said he'd show us where they were, so we all followed him down to the floor B warehouse.|それで、どこにあるか教えてくれるっていうから、天明寺さんに連れられてＢ階の倉庫へ――。
+203|Ali|I'm assuming you left Quark with Luna?|クォークのことは、ルナに任せることにしたのね？
+204|Clo|Yeah.|うん、そう。
+205|Clo|Anyway, when we showed up, Phi and K were already there...|そしたらそこに、ファイとＫとディオもいて……。
+206|Sig|So?|で……？
+207|Clo|Well, all of a sudden Phi, Tenmyouji, and Dio all started yelling at each other!|いきなり、ファイと天明寺さんとディオの３人が、ケンカを始めちゃったんだよ！
+208|Sig|What?!|ケ、ケンカを！？
+209|Ali|Why?|なんでまた……。
+210|Ali|Did something happen?|原因はなに？
+211|nov|According to Clover, the last AB Game had been the cause of their fight.|四葉の話によると、キッカケはさっきのＡＢゲームにあったらしい。
+212|nov|Even though Tenmyouji only had 1 BP, Phi had chosen "betray."|天明寺のＢＰが【１】であるにもかかわらず、ファイは【裏切り】を選んだ。
+213|nov|They started to fight, and since Dio had pressed "betray" on behalf of his team, eventually he got dragged in too.|そのことに端を発して、ふたりは言い争いを……。
+215|Ali|That seems odd.|でも、それってなんかおかしくない？
+216|Ali|Phi only had 1 BP, too. Her choice seems like a perfectly valid defensive move.|ファイだってＢＰは【１】だったんだから、正当防衛だと思うけど……。
+217|Clo|Argh!|ああ、もう！
+218|Clo|Just come with me!|いいからとにかく来てよ！
+219|Clo|K's trying to calm them down, but there's only one of him!|今はＫが必死になって仲裁に入ってるけど、１人で３人を抑えるには限界が――！
+220|Sig|Okay, okay!|わ、わかった！
+221|Sig|Come on Alice, let's go!|行こう、アリス！
+222|Ali|Coming!|ええ、了解よ！
+223|nov|All four of them were still there when we arrived.|まもなく目的地に到着――。
+225|nov|They seemed to have calmed down a bit, but the tension in the air was almost visible.|幸いなことに、ケンカはすでに収まっていた様子……。
+227|nov|I felt like I'd stepped into a room full of flammable gas. Even the smallest spark could turn the whole place into a raging inferno.|一触即発のムード……。
+228|nov|Even K, usually so calm and collected, was standing ramrod-straight with his hand balled into a fist at his side.|仲裁に入っていたはずのＫまでもが、臨戦態勢よろしく拳を握りしめて身がまえていた。
+229|nov|I looked at Alice, pursed my lips, and then headed over to the angry knot of people occupying most of the room.|俺、アリス、四葉の３人は、互いに顔を見あわせてうなずくと、素早く彼らのもとへと駆け寄っていった。
+230|Sig|Clover told me what's going on.|事情は四葉から聞いた。
+231|Sig|This whole thing is stupid. You need to knock it off.|くだらないことで争うのはやめるんだ。
+232|Ten|Stupid?!|くだらないこと！？
+233|Ten|What about this is stupid?!|これのどこがくだらないと言うんじゃ！
+234|Ten|We're talking about my _life_ you self-righteous dick!|こっちは命がかかっておるんじゃぞ！
+235|Sig|I know!|そんなことは知ってる！
+236|Sig|But yelling at each other isn't going to solve your problem!|だが言い争ったところで、問題が解決するわけじゃないだろう！？
+237|Sig|The best thing for us to do right now is to trust each other and get through this.|今はそれよりも、お互いに信じ合い、一致団結するほうが得策だ。
+238|Sig|Wouldn't you agree?|そう思わないか……？
+240|Ten|Hard to trust someone who tried to kill me.|わしを殺そうとした相手をどうやって信じろと言うんじゃ。
+241|Phi|Same to you.|それはこっちも同じだ。
+242|Phi|I told you letting Dio vote was a stupid idea. What did you _think_ he was going to do?|何度も言うようだが、天明寺、おまえはディオに投票権をゆだねた。
+243|Phi|You might as well have pressed the button yourself!|その時点で、私の殺害を容認しているに等しい。
+244|Ten|I couldn't just leave Quark alone.|じゃから、あのときはクォークのことで頭がいっぱいで。
+245|Phi|That's no excuse.|そんなものは言い訳にはならん。
+246|Phi|And where do you get off telling me I shouldn't have picked "betray"?|だいたい、おまえは私が【裏切り】を選んだことについて糾弾してくるが、
+247|Phi|Did you even think that through?|だったらなにか？
+248|Phi|What, I was supposed to pick "ally"?|私が【協力】を選ぶべきだったとでも言うのか？
+249|Phi|If I'd done that, I'd be dead right now!|もしもそんなことをしていたら、私はすでにこの世にはいないことになるんだぞ？
+250|Ten|I could say the same thing to you!|それはお互い様じゃろう！
+251|Ten|Damn good thing Dio didn't choose "ally"!|もしもディオが【協力】を選んでいたらと思うと、ゾッとするわい！
+252|K|Please, that's enough from both of you.|ふたりとも、そろそろやめませんか？
+253|K|Sigma's right. This isn't the time to be bickering with each other.|シグマさんが言ったとおり、今は仲たがいしているときではないでしょう？
+254|Dio|Oh you don't get to talk.|おまえが言うかね、そのセリフを……。
+255|Dio|You tried to betray Clover and escape on your own!|四葉を裏切って、ひとりで脱出しようとしたくせに。
+256|K|Perhaps, but I think that's better than nearly killing someone...|殺人未遂よりは、遥かにマシだと思いますが……。
+257|Dio|W-Well I only did it so that she wouldn't kill Tenmyouji!|だ、だからあれは、天明寺を救うためにだなぁ――！
+259|Sig|Goddamnit!|もう！
+260|Sig|Enough already!|いい加減にしろよ、おまえら！
+261|nov|I roared with fury, and my voice echoed and rebounded off the walls of the warehouse.|俺は力を込めて強く叫んだ。
+262|nov|Everyone fell silent.|あたりに静けさが満ちていく。
+263|nov|I didn't know how long that silence would last, so I decided to put it all on the table.|だがその静寂も、いつまで続くかはわからなかった。
+264|nov|There was only one way I was going to be able to take control of the situation...|この事態を収拾するには、たったひとつしか方法はない。
+266|Sig|Guys, listen to me.|みんな、よく聞いてくれ。
+267|Sig|We _really_ don't have time for this.|今はそれどころじゃないんだ。
+268|nov|I was met with a number of glares, but I soldiered on.|集まった一同を睨めつけるようにして続ける。
+269|Sig|See, the thing is... I figured out who planted the bombs.|実は……爆弾を仕掛けた犯人が……わかったんだよ。
+270|Clo|Wh-What...?|だ、誰なの、その犯人って……？
+271|Ali|Is this what you were talking about earlier?|もしかして、さっき言ってた……。
+272|Sig|Sort of, yeah.|そう。
+273|Sig|I know which one of you it is.|――『奴』のことだ。
+274|Ten|Well spit it out, then.|奴とは一体なんじゃ……？
+275|K|Please, explain what's going on here.|どういうことなのか、きちんと説明してください。
+276|Sig|I don't think I need to.|いや、説明するまでもないだろう。
+277|Sig|They're going to admit their guilt in just a few minutes.|じきに犯人のほうから自供を始めるはずだ。
+278|Dio|Wh-What...?|じ、自供……？
+279|Sig|You're all going to hear it straight from the horse's mouth.|ああ、そうとも。
+280|Sig|...Or I guess I should say _Dio's_ mouth.|ディオ――おまえが自白するってことだよ。
+281|Dio|Ha... Ha ha... Ahahahahahaha!|ふはっ、ははっ、はははははははははっ……！
+282|Dio|What are you _on_?|なにを言い出すかと思えば、やぶから棒に……。
+283|Dio|You think _I_ set those bombs?|この俺が犯人だとでも言うのか？
+284|Sig|Yes I do.|そうだ。
+285|Dio|Hey, if you're gonna accuse me, you better have some pretty damn good evidence, pal.|おいおい、ひとを疑うからには、それなりの根拠があるんだろうな？
+286|Sig|I'm not accusing you.|疑ってるんじゃない。
+287|Sig|I'm just stating a fact.|知ってるんだよ、俺は……。
+288|Dio|Oh yeah? And where the hell'd you get that "fact"?|だからその根拠はなんだって聞いてんだろうが！
+289|nov|Fun as it was, I knew taunting alone wouldn't be enough to make Dio confess.|普通に問い詰めたところで、ディオが素直に犯行を認めるとは思えなかった。
+290|nov|He'd just play dumb—he _was_ good at it—and I'd get nothing.|どうせシラを切り通すに決まっている。
+291|nov|That meant I was going to have to trick him.|そこで俺はひとつカマをかけてみることにした。
+292|Sig|Well, you see, I'm actually from Free the Soul.|実はな、俺はフリー・ザ・ソウルの……幹部なんだよ。
+293|Dio|Free the...Soul?|フ、フリー・ザ……ソウル……？
+294|Dio|What's that?|なんだ、そりゃ……。
+295|Dio|Some kinda hippie shoe company?|聞いたこともねえな……。
+296|Sig|Don't play dumb, Dio.|とぼけるなよ、ディオ。
+297|Sig|Or should I call you...Left?|いや、レフトと呼ぶべきかな？
+298|Sig|Brother ordered me to come here.|俺はブラザーの命令を受けて、この施設へとやって来たんだ。
+299|Sig|To keep an eye on you.|おまえの行動を監視するためにな。
+301|nov|It was quick, but for just a moment I saw his eyes twitch.|一瞬、ディオの視線が泳いだ。
+302|nov|I leapt on that moment of weakness like a hungry dog on a steak.|俺はそれを見逃さなかった。
+304|Sig|Skepticism is understandable. Admirable, even.|それじゃあ、俺とおまえだけしか知らないようなことを言ったら、信じてもらえるかな？
+305|Sig|But perhaps this will convince you...|たとえば……。
+306|nov|I pressed forward, pulling out every fact I could remember.|たたみかけるように続ける。
+307|nov|I told Dio about Brother's background, and how his younger brother, Left, had been murdered. I mentioned casually that the Myrmidons were all clones of a single person.|『ブラザーの生い立ち』や『弟のレフトが惨殺されたこと』さらには『クローン技術を用いてクレイドールズのメンバーが生み出されたこと』について、俺はディオに伝えたのだった。
+308|Sig|So?|どうだ？
+309|Sig|Still not convinced?|まだ信じられないか？
+310|Sig|How about this...|だったら、こいつはどうだろう……。
+311|Sig|7815361098838094241990551... Do a little prime factor decomposition on that, and you'll get 198449351 to the third power.|【7815361098838094241990551】――これを素因数分解すると【198449351】の【３乗】になる。
+312|Sig|If I'm not who I say I am, how on Earth could I possibly know that?|こんなこと、身内以外の人間が知ってるわけないよな？
+313|Dio|What...|そんな……。
+314|Dio|No, that's not possible...|そんなバカな……。
+315|Sig|Finally.|どうやら、やっと信じてもらえたみたいだな。
+318|Sig|So. Let's start over, shall we?|もう一度言おう。
+319|Sig|I was sent here to watch your every move.|俺はおまえの行動を監視するために、この施設に送り込まれたんだ。
+320|Sig|It seems our wise and noble Brother doesn't trust you. He suspects betrayal.|ブラザーは、もしかしたらおまえが裏切るんじゃないかと、お疑いになっているようでな。
+321|Dio|No! You're lying!|嘘だ！
+322|Sig|I assure you, I'm not.|嘘じゃない。
+323|Sig|But if you don't believe me, why don't you go outside and call him yourself with your transmitter?|なんなら表にある通信機で問い合わせてみたらどうだ？
+324|Dio|Rrrgh...|くっ……！
+326|Dio|_No_!|違う！
+327|Dio|You have to be lying!|そんなことはありえない！
+328|Dio|Brother trusts me!|ブラザーは俺のことを信頼してくださっている！
+329|Dio|That's why he chose me for this mission!|だからこそ俺は、この任務の遂行役として抜擢されたんだ！
+330|Dio|Why would he have made me the leader of the Myrmidons if he—|そもそも俺が、クレイドールズのリーダーに選ばれたのだって――！
+331|Sig|Huh?|え？
+332|Sig|Sorry, what was that?|今なんて？
+333|Dio|I said, why would he have made me the leader of the Myrmidons if—|だから、俺がクレイドールズのリーダーに選ばれたのも――！
+334|Sig|Heh.|ふっ……。
+335|nov|I grinned.|俺は思わずくちもとをゆるめた。
+336|Dio|W-Wait...what the hell...|……ま、まさか……おまえ……。
+337|Dio|Are you fucking kidding me?!|だましたのか！？
+338|Sig|Sorry, Dio.|悪いな、ディオ。
+339|Sig|I've never even seen Brother.|俺はブラザーなんて奴、見たこともねえよ。
+340|Dio|Then what the hell was all that?!|だったら、今の話はなんだったんだ！
+341|Dio|How did you know all those things!?|どうしておまえが、そんなことを知ってる！
+342|Sig|Dunno.|さあね。
+343|Sig|Maybe I was divinely inspired?|天啓でも授かったのかな？
+344|Dio|Don't give me that shit!|ふざけるな！
+345|Phi|Uh...what's going on?|なあ、一体どういうことなんだ……？
+346|K|What are these "Myrmidons"?|クレイドールズというのは、何なんです……？
+347|nov|Dio and I stared at one another while Clover and Tenmyouji quickly explained to Phi and K about the memory card and the number two bomb, and about the code we'd found that was from a terrorist organization called the Myrmidons.|事情を知らないファイとＫに向かって、四葉と天明寺が説明した。
+352|K|So you mean to say someone from the Myrmidons planted the bombs?|つまり、爆弾を仕掛けたのはクレイドールズという組織のメンバーということですね？
+353|Phi|And Dio pretty much just admitted to doing it?|で、今まさにそのことを、ディオが認めたと……。
+354|Sig|Yeah.|ああ、そういうことだ。
+355|Ali|Bastards...|許せない……。
+356|Ali|I'll never forgive you...|許せないわ……。
+357|nov|I heard a low, furious muttering behind me, and turned to see Alice, her lips pulled back into a snarl.|ふと、熱くたぎるような憤怒の声が俺の耳元をかすめた。
+359|Ali|I...|殺してやる……。
+360|Ali|am going...|殺してやる……。
+361|Ali|to _kill you_!|殺してやる―――っ！
+362|nov|Her voice rose to a scream as she charged toward Dio.|張り裂けんばかりの絶叫を放ち、アリスがディオに向かって飛びかかっていく。
+363|nov|He ducked out of the way smoothly, and pulled something from his pocket.|ディオはそれをひらりとかわし、ポケットからなにかを取り出した。
+364|Dio|Whoa there.|おっとっと……。
+365|Dio|I like my women a little feisty, but you're taking it a little too far, sweetheart. Tone it down.|威勢のいい女は嫌いじゃねえが、そのぐらいにしておいたほうが身のためだぜ、ババア。
+366|Ali|What?!|な、なんですって！

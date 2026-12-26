@@ -1,0 +1,323 @@
+0|É o cartão de memória que saiu do painel.
+1|Azul...
+2|Um cartão de memória azul.
+3|Sigma, você não viu nenhum lugar em que dê para encaixar esse cartão?
+4|Um lugar pra encaixar?
+5|Um lugar pra encaixar, é...?
+6|Um cartão de memória azul. ^Se for pra encaixar em algum lugar, só pode ser...
+7|Um cartão de memória. ^É o que saiu do painel, não é?
+8|É. ^O vermelho.
+9|Um cartão de memória vermelho.
+11|Cartão de memória normalmente se encaixa em algum lugar para usar, não é?
+12|Um cartão de memória vermelho. ^Se eu encaixar isto em algum lugar...
+13|Um cartão de memória verde...
+14|É. ^Saiu daquele labirinto...
+15|Um cartão de memória verde.
+18|Deve ser o cabo de alguma ferramenta. ^A parte de segurar é vermelha.
+20|Se isto é o cabo de uma ferramenta, será que tem que encaixar alguma coisa na ponta?
+21|É, pode ser.
+22|Um troço que parece o cabo de uma ferramenta. ^A parte de segurar é vermelha.
+23|Deve ser o cabo de alguma ferramenta. ^A parte de segurar é amarela.
+25|Um troço que parece o cabo de uma ferramenta. ^A parte de segurar é amarela.
+27|Deve ser o cabo de alguma ferramenta. ^A parte de segurar é azul.
+29|Um troço que parece o cabo de uma ferramenta. ^A parte de segurar é azul.
+31|Deve ser o cabo de alguma ferramenta. ^A parte de segurar é verde.
+35|Parece o soquete de uma chave.
+37|Acho que é o soquete de uma chave.
+38|O buraco é triangular.
+39|O soquete de uma chave. ^O buraco é triangular.
+42|É o soquete de uma chave.
+43|O buraco é quadrado...
+44|O soquete de uma chave. ^O buraco é quadrado.
+47|Sem dúvida, é o soquete de uma chave.
+48|O buraco tem a forma de um pentágono. Cinco lados.
+49|O soquete de uma chave. ^O buraco é pentagonal.
+52|Com certeza é o soquete de uma chave.
+53|O buraco tem a forma de um hexágono. Seis lados.
+54|O soquete de uma chave. ^O buraco é hexagonal.
+55|Uma chave de soquete vermelha.
+59|Uma chave de soquete amarela.
+63|Uma chave de soquete azul.
+67|Uma chave de soquete verde.
+71|O pino do extintor...
+72|O pino que tava no extintor.
+73|Sigma, por que está enrolando?
+74|Não vai me dizer que não sabe onde usar esse pino.
+76|Olhe bem a ponta dele. ^Parece uma chave, não parece?
+77|O resto... eu não preciso explicar, preciso?
+78|O pino que tava no extintor. ^A ponta tem a forma de uma chave.
+79|É uma chave mesmo! A gente achou a chave!
+80|Muito bem, Sigma!
+81|Agora enfie logo isso ali!
+82|A chave que a gente achou no cofre.
+83|Pra usar uma chave, só sobrou um lugar aqui...
+84|O que você está fazendo, Sigma?!
+85|A chave vai na fechadura do painel! Rápido!
+86|A chave que a gente achou no cofre. ^Se eu enfiar isto na fechadura do painel, aí talvez...
+87|A porta do elevador. Quem sabe na marra...
+88|Droga. Não dá. ^Nem se mexe.
+89|Não adianta tentar na marra. ^Temos que achar outro jeito...
+90|Outro jeito... hein...
+91|A porta do elevador. ^Tá fechada com tudo e nem se mexe.
+92|Abre-te, Sésaaaaaamo!
+93|Até parece que isso vai abrir com umas palavrinhas mágicas.
+94|E era esse o seu "outro jeito"...?
+95|A porta tá fechada com tudo. ^Nem se mexe.
+96|Isto é algum tipo de pôster, né? O que será que quer dizer?
+97|Sei lá. ^São desenhos de bebês e velhos...
+98|Por que não tenta arrancar da parede?
+99|Um painel com o símbolo de um coelho.
+103|O painel do elevador. ^Tem um símbolo acima dos botões.
+107|O botão tá aceso.
+108|Hã...? ^Acendeu.
+109|Antes não acontecia nada...
+110|Vai ver é porque o jogo começou.
+111|Quer dizer que tem algum truque nesse botão?
+112|Pode ser. ^Vamos examinar.
+113|Um monitor. ^Não tá mostrando nada.
+115|O monitor em que apareceu aquele coelho.
+116|Se não me engano, ele disse que se chamava Zero III...
+119|O símbolo do Zero III.
+120|O símbolo do Zero III.
+121|Tem o símbolo do Zero III aqui, então eu apertei o "0" deste painel.
+122|E o que acontece se eu apertar o "3"?
+124|Tem o símbolo do Zero III aqui, então eu apertei o "3" deste painel.
+125|E o que acontece se eu apertar o "0"?
+126|Este é... o símbolo de um rato!
+127|Já falei que é um coelho!
+128|Então isto tem alguma coisa a ver com o Zero III, que apareceu no monitor...
+129|O símbolo do Zero III.
+130|Pedra, papel, tesoura... ^pedra!
+131|Hum... ^Ganhei.
+132|Isso daí não é uma tesoura. É um coelho.
+133|O símbolo do coelho que apareceu no monitor: o Zero III.
+134|Hum... ^_Zero_... ^_terceiro_...
+135|Esses botões embaixo do símbolo não são meio estranhos?
+136|Por quê...?
+137|Elevador normal não tem botão "0", tem?
+138|Agora que você falou, é verdade...
+139|Será que o símbolo do Zero tem alguma coisa a ver com o botão "0"?
+140|O símbolo do coelho que apareceu no monitor: o _Zero_ III.
+141|Vou apertar o "0" deste painel.
+143|Já apertei o "0" deste painel. Por enquanto, vou deixar assim.
+144|Foi daqui que saiu o cartão.
+146|Uma frestinha...
+147|Uma fenda, você quer dizer.
+148|É tudo a mesma coisa!
+149|Enfim, é um buraco pra enfiar alguma coisa.
+150|Ou talvez não seja para enfiar nada.
+152|Tem uma abertura fininha no painel.
+153|Já tirei todos os parafusos...
+154|Tá pronta? ^Vou abrir, hein?
+155|Não precisa ficar perguntando. Abra logo.
+156|Tá, tá, tá...
+157|Ei, ainda tem parafuso aí.
+158|Tire logo.
+159|Para de me dar ordem, que saco...
+160|Se eu tirar os parafusos que sobraram, a tampa deve sair.
+161|Isto aqui tá coberto com uma grade de ferro, né?
+162|Está presa nos quatro cantos com uns parafusos de formato estranho.
+163|Isso deve querer dizer alguma coisa.
+164|É.
+165|Não dá pra ver o que tem lá no fundo?
+166|Não. Está escuro demais.
+167|Uma grade de ferro. ^Tá presa nos quatro cantos com uns parafusos de formato estranho.
+170|Aí! ^Tirei o parafuso vermelho!
+171|Sigma, você é cego?
+172|Acha mesmo que vai tirar esse parafuso com essa chave?
+173|A cor do cabo não bate, e o formato do soquete também não...
+174|Eu sei, eu sei!
+175|Foi só um errinho. Que garota chata...
+176|Esta chave de soquete não serve neste parafuso. ^Tenho que usar outra...
+177|Eu tô com o cabo na mão, mas, só com o cabo, não dá pra tirar parafuso nenhum.
+178|Sigma, esse cabo que está com você é da mesma cor que o parafuso.
+179|É.
+180|Até aí, tudo bem...
+181|Mas o que você pretende fazer com ele?
+182|Tirar o parafuso, ué...
+183|Só com o cabo...?
+185|O parafuso...?
+187|Só com o cabo, não dá pra tirar o parafuso. Será que tem que encaixar alguma coisa na ponta?
+189|Sigma, você está com um cabo na mão, certo?
+191|Mas ele não é da cor do parafuso. ^Tem certeza disso?
+192|A cor do cabo... e a cor do parafuso...?
+193|O cabo que tá na minha mão não é da mesma cor que este parafuso.
+194|Este soquete parece que serve aqui...
+195|Encaixou! ^O soquete encaixou!
+196|Está comemorando o quê? ^Só encaixar o soquete não tira o parafuso.
+197|...Hã?
+198|Como é que você vai girar esse soquete?
+199|É que... ^é... bom...
+200|Pelo jeito, só o soquete não basta pra tirar o parafuso.
+201|Hum... ^Que estranho...
+202|O que foi?
+203|O soquete não encaixa no parafuso.
+204|Não será porque o formato é outro? ^Olhe direito.
+205|O soquete que tá na minha mão não serve neste parafuso.
+206|Um parafuso. É hexagonal.
+207|A grade de ferro tá presa com um parafuso hexagonal.
+208|Um parafuso vermelho...
+209|Vermelho e de seis lados.
+210|Um parafuso hexagonal vermelho.
+211|Hum. ^Saiu.
+212|Um parafuso quadrado...
+213|A grade de ferro tá presa com um parafuso quadrado.
+214|Parafuso quadrado é raro.
+215|E a cor também. Quase não se vê parafuso azul por aí.
+216|Um parafuso quadrado azul.
+217|Beleza! ^Saiu o parafuso verde!
+218|É. Parece que sim.
+219|Um parafuso de cinco lados.
+220|A grade de ferro tá presa com um parafuso pentagonal.
+221|Hum... Um parafuso de cinco lados...
+222|E é verde...
+223|Um parafuso pentagonal verde.
+224|Bom, agora é só tirar o parafuso amarelo com isto e...
+225|Um parafuso triangular.
+226|A grade de ferro tá presa com um parafuso triangular.
+227|Mas que formato esquisito...
+228|Será que dá para tirar?
+229|Deixa comigo! ^Não tem nada que eu não consiga!
+230|Oh! O Sigma é trilegal!
+231|Tri... ^triângulo...
+232|Que besteira...
+233|Ei, do nada, mas... sabe a expressão "triângulo amoroso"?
+234|Não acha que ela é meio estranha?
+235|Porque, quase sempre, duas das pontas desse triângulo não se ligam uma com a outra...
+236|Então o certo seria chamar de "V amoroso". É o que eu acho...
+237|Escute... ^Isso tem alguma coisa a ver com tirar o parafuso?
+238|Ah... ^Não.
+239|Então pare de falar bobagem e pense logo num jeito de tirar isso.
+241|Um parafuso triangular amarelo.
+243|O labirinto que eu resolvi agora há pouco.
+245|Sigma, o que você está fazendo?
+246|Esse labirinto não serve para mais nada. Não precisa mexer nele.
+247|Como é que você sabe...?
+248|Como? ^Porque já saiu um cartão de dentro dele.
+249|E o cartão já está com a gente. Então...
+250|Mas quem garante que não tem mais nada aí?
+252|Eu garanto...
+254|...Hã?
+255|Enfim, não precisa mais mexer nesse labirinto. ^Eu garanto.
+256|Garante com base em quê...?
+257|Faça o que eu estou dizendo e pronto.
+259|O labirinto. ^Se der pra acreditar nessa garota, ele não serve pra mais nada...
+260|A porta tá aberta.
+261|Eu tô com o pino do extintor na mão.
+262|Mas parece que ele não entra nesta fechadura.
+263|Deve ser pra usar em outro lugar.
+264|Vou tentar usar a chave que a gente achou agora há pouco.
+265|Tem uma portinha com fechadura.
+266|No meio dela tem uma janelinha de plástico transparente.
+268|Dá pra ver uma coisa vermelha atrás do plástico. Parece um botão.
+269|Deve ser daqueles botões que só se apertam em caso de emergência.
+270|Hum, entendi.
+271|Agora é um caso de emergência, então... posso apertar, né?
+272|Tá pronta? Vou apertar, hein?
+273|Droga... ^Não vai.
+274|Parece que tá preso por dentro.
+275|Hum...
+276|Normalmente, dá pra apertar o plástico junto com o botão, não dá?
+277|Normalmente, sim. Só que agora é uma emergência...
+278|Tsc... ^Foi aquele tal de Zero que prendeu isto aqui.
+279|A portinha tem uma fechadura.
+280|Pelo jeito, só dá para apertar o botão se enfiarmos uma chave ali e abrirmos a portinha.
+281|Uma portinha com fechadura. ^Pelo jeito, só dá pra apertar o botão lá no fundo se eu abrir isto.
+282|Tá pronta? ^Vou enfiar aqui a chave que tava no cofre, hein?
+283|Não precisa avisar tudo o que vai fazer. ^Ande logo.
+284|Tá, já entendi. ^Lá vou eu...
+285|Vai, por favor.
+286|Isso! ^Destrancou!
+287|Hum. ^Agora é só abrir essa portinha...
+288|Uma fechadura.
+289|Uma fechadura...
+290|Hum... ^Uma fechadura...
+291|Qual é a dúvida?
+292|Só tem uma coisa que se enfia numa fechadura, não?
+293|Uma fechadura. Se eu enfiar alguma coisa aqui, com certeza...
+295|Tá pronta?
+296|Já falei para andar logo...!
+297|Tá, tá, já entendi.
+298|Então vamos lá.
+299|Três... ^dois... ^um...
+300|_Apertei!_
+301|A escotilha...
+302|A escotilha do teto... abriu.
+303|Escotilha...?
+304|O que um troço desses tá fazendo num elevador...?
+307|Um painel com o símbolo de um velho.
+311|O painel do elevador.
+312|Tem outro igualzinho do lado oposto.
+313|O painel do elevador.
+314|Tem um símbolo branco com fundo azul em cima dos botões.
+315|O que será que este símbolo quer dizer...?
+316|O painel do elevador. ^Tem um símbolo estranho em cima dos botões.
+317|Ué? ^Que estranho...
+318|Eu aperto o botão e não acontece nada.
+319|Não será porque não precisamos mais mexer nesse painel?
+320|Aperto o botão e não acontece nada. ^Quer dizer que não preciso mais mexer neste painel.
+321|E o outro painel, do lado da porta?
+323|O símbolo de um velho.
+325|Um velho... O símbolo de um velho...
+326|Sigma, uma pergunta.
+327|Você não viu uns velhos gagás em algum lugar deste elevador?
+328|Olha a boca. O certo é falar "vovô" e "vovó".
+329|Tanto faz. Viu ou não viu...?
+330|Ah, acho que foi naquele pôster...
+332|Talvez este painel...
+333|...tenha a ver com o número total de velhos gagás daquele pôster.
+334|Eu já falei que...!
+335|Está bem, está bem. ^Vovôs e vovós. Era isso?
+336|Hum.
+337|O símbolo de um velho...
+338|Pelo jeito, este painel tem alguma coisa a ver com o número de velhos daquele pôster...
+339|O símbolo de um velho.
+340|Um velho, hein...
+342|O símbolo de um velho...
+343|Ei, se você inclinar a cabeça, este símbolo parece um senhor caolho e bigodudo, babando...
+344|Não parece, não!
+345|É só o símbolo de um velho, de qualquer lado que se olhe.
+346|Tem um corrimão na parede.
+348|Tem um corrimão na parede. ^Mas as pontas são coloridas...
+349|Tem um corrimão na parede. ^As pontas tão me incomodando...
+350|Ei, olha! ^Tem um bastão mágico na parede!
+351|Que bastão mágico...?
+352|Não conhece? É um bastão das lendas, que cresce e encolhe conforme a vontade do dono.
+353|Um bastão que cresce... e encolhe... conforme a vontade...?
+354|A garota murmurou isso e ficou vermelha.
+355|Ela não deve saber que ele também cresce e encolhe mesmo quando o dono não quer...
+356|Ei, esse bastão... quer dizer, corrimão. As pontas são coloridas, viu?
+357|Isso não é meio estranho?
+358|É, verdade...
+360|Por que será que as pontas do corrimão são coloridas...?
+361|Ué... ^Foi só encostar que ele balançou...
+362|Dá para arrancar?
+363|Tá. Vou tentar.
+364|Parece uma caixa de extintor.
+365|Vou tentar abrir.
+366|Não adianta... ^Não abre.
+367|Tá trancada?
+368|Pelo jeito, sim.
+370|Espere... ^Sigma, você já tem uma coisa que pode abrir isto.
+371|Tá falando deste pino do extintor?
+372|Isso.
+373|Se enfiar isso na fechadura, talvez...
+374|Vamos, tente.
+375|Tá.
+376|Sigma, por que não usa aqui aquilo que pegamos agora há pouco?
+377|Aquilo que a gente pegou...?
+378|Uma caixa de extintor com fechadura.
+379|A garota disse pra usar aqui "aquilo que a gente pegou agora há pouco"...
+380|Mas como é que se abre este troço...?
+381|Hum... ^Tem uma fechadura...
+382|Uma caixa de extintor. ^Tá trancada e não abre.
+383|Será que não tem alguma coisa a ver com as instruções aí em cima?
+384|Instruções...?
+385|Nós vimos agora há pouco, não vimos?
+386|Se você fizer o que está escrito lá, talvez...
+387|Uma caixa de extintor com fechadura. ^Pelo jeito, as instruções aí em cima são a dica pra abrir isto...
+388|Tem uma caixa de extintor no canto do elevador.
+389|Hum... ^Uma caixa de extintor trancada, hein...
+190|Tô.
+419|Isso.
+240|Tsc...

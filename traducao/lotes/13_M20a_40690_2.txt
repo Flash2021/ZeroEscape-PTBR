@@ -1,0 +1,156 @@
+673|紫|You too, Santa...?|サンタさんまで……。
+674|四葉|I...I have to find my brother...|私も……お兄ちゃんを……探しに行かないと……。
+675|紫|W-Wait! All of you! Let's just calm down and think about this!|ちょ、ちょっと待ってください、みんな！　落ち着いて考えましょう！　
+676|紫|There has to be a way to get everyone out! There has to be!|全員で脱出できる方法が必ずあるはずです！　
+677|紫|R-Right, Jumpy?! ^Say something!|ねえ、そうでしょ、淳平くん！　^なんとか言ってくださいよ！　
+678|淳平|Y-Yeah, let's think... ^There's...gotta be another way...|あ、ああ、そうだな、考えよう……。^なにか方法を……。
+679||His words sounded hollow and fake...|我ながら頼りない言い方だな、と淳平は思った。
+680|紫|Fine! Forget about it! I'll figure it out on my own!|もう！　だったらいいです！　私がなんとかします！　
+681||She spun around, and ran toward Ace.|力強くそう言って、紫が一宮のもとに駆け寄る。
+682||He had slumped down next to the bed when June grabbed his arm and pulled.|一宮はベッドサイドに腰を下ろしていた。
+683|紫|Ace!|一宮さん！　
+685|紫|C'mon, Ace, please stand up! You can't give up yet!|ほら、立ってください！　あきらめるのはまだ早いですよ！　
+686|紫|We just have to sit down together and think about this! We'll figure out a way that we can all get out of here!|みんなで一緒に考えましょう！　全員で助かる方法を！　
+687||Then it happened.|と、次の瞬間だった――。
+688|一宮|Ugh...|うっ……。
+689||Ace fell forward.|一宮が前のめりになって倒れた。
+690||He slumped over onto the wooden floor, his body folded in half like a boxer out cold.|板張りの床の上……^ノックアウトされたボクサーのように一宮の体は無様に折れ曲がっていた。
+691|紫|Ace!|一宮さん！　
+692||June cried out and dropped to her knees beside him.|紫がひと声放ち、一宮のかたわらにひざまずく。
+693||She put her arm around his neck and did her best to lift him up.|彼の首筋に腕をまわし、その体を素早く抱き起こした。
+694|紫|What happened, Ace?! Say something!|ねえ！　どうしたんですか、一宮さん！　しっかりしてください！　
+695||She shook him, frantically.|激しく肩を揺さぶる。
+696||His eyes fluttered open.|一宮は静かにまぶたを開き……
+697|一宮|I'm all right...|大丈夫だ……。
+698||His voice was weak, and slightly slurred.|弱々しく絞り出すような声でそう言った。
+699|紫|How are you...all right?|大丈夫って……でも……。
+700|一宮|This...|これだよ……。
+701||He held out his left arm, and slowly opened his hand...|一宮が左腕を持ち上げる。^握りしめた拳をそっと開いた。
+703|紫|A syringe...?|注射器……？　
+704||In it was a syringe, and a small vial.|医療用の注射器と、バイアルだった。
+705||The vial was empty.|バイアルとは、注射剤が封入されたガラス製の容器のことだ。
+707||It had only recently been emptied--a few drops clung to the sides.|薬液はすでに抜き取られており、ほんの数滴を残して空になっていた。
+708||There was a label taped to the side of the container...|容器の側面にはラベルが貼ってあった。
+709||It read [Soporil-Beta].|[Ｍａｎｄｒａｉｎｅ－β]と印刷されている。
+710||"Soporil...Beta"...?|おそらく薬品名だと思われるが、読み方がわからない。
+711|紫|[Soporil-Beta]...? What does this do...|[Mandraine-β]……？　なんですか、これは……。
+713|紫|Did...did you use this?!|これを……打ったんですか！？　
+714|一宮|Yes... It's just...anesthetic... I'll be...fine...|ああ……。ただの……麻酔薬だよ……。心配には及ばん……。
+715|紫|Anesthetic?|麻酔薬……？　
+716|一宮|I found it...earlier...|ここにくる前に……見つけたんだ……。
+717|一宮|While we were searching the...hospital rooms...|個室のほうの病室を……探しているときに……。
+718|一宮|I thought it might be useful...later...|いつかなにかの役に立つのではないかと思い、忍ばせておいたのだが……
+719|一宮|Ha... I didn't think I'd be...using it on...myself...|ふっ……まさか自分で使うことに……なるとはな……。
+720|紫|Why did you do this...?|どうしてそんなことを……。
+721|一宮|Didn't I...tell you? I'd like to take a...nap...|言っただろう……？　ひと休みさせてもらうって……。
+722|一宮|I really am...very tired...|もう疲れたんだよ……私は……。
+723||Junpei knew that wasn't why he'd done it.|違う。^そんなわけがない。
+725||Ace had injected himself with anesthetic to forestall Junpei and June's attempts to bring him along.|一宮は、淳平や紫の反対を封じるために自ら麻酔薬を打ったのだ。
+726||If he couldn't move, there was nothing they could do.|身動きが取れなくなってしまっては、もはやどうすることもできない。
+727||He'd injected himself so that they would be forced to leave him behind.|なかば強制的に自分の身を置き去りにさせるべく、彼はこんなことを……。
+728|紫|Ace...|一宮さん……。
+729|一宮|Hm...? Is there something you want to...say?|おや……？　まだ用があるのかね……？　
+730|一宮|I'd just like to sleep...a little... Could you...keep it down...?|眠りたいんだ……。少し……静かにしてもらえないかな……？　
+731|紫|No! Don't, Ace! Don't fall asleep!|ダメです！　ダメですよ、一宮さん！　眠っちゃダメです！　
+732|一宮|Ah...you feel...warm...|ああ……きみの胸は……温かいな……。
+733|一宮|So...comfortable...|とても……心地がいい……。
+734|一宮|I think I'll have...a nice...dream...|なんだかいい夢が……見られ……そうだ……。
+735||Ace's eyelids drooped further and further...|一宮のまぶたがゆっくりと下りていく……。
+736||Almost as though he were...dying...|まるで死の床に就くかのように……。
+737|紫|Ace! ⑳f2.Ace⑳f0.!|一宮さん！　一宮さん！　
+738||She shook his shoulder, again and again...|紫が一宮の肩を揺さぶる。^何度も何度も……。
+739||But this time, he didn't respond.|しかしその後はもう、なんの反応も返ってくることはなかった。
+740|一宮|...|…………。
+741||Only the gentle rising and falling of his chest told them he was alive.|ただ安らかな寝息だけが聞こえてきた。
+742||Junpei was relieved to see he was, in fact, still breathing.|そのことが少しだけ、淳平の胸を安堵させた。
+743|淳平|...Let's get him up on a bed.|……ベッドの上に寝かせよう。手伝うよ。
+744||He lifted Ace up off the floor, and laid him on the bed he'd been leaning against.|淳平は一宮の体を抱きかかえ、ベッドの上に横たえた。
+745||When Junpei turned around, Lotus gave him a look of pity.|振り返ると、憐れむようなまなざしで、八代が淳平のことを見ていた。
+746|八代|Well, we really don't have a choice now.|さあ、これで選択の余地はなくなったわね。
+747|八代|We can't let his sacrifice go to waste.|彼の想いを無駄にしないためにも、私たちは前に進まなくちゃ。
+748|八代|...Right?|……そうでしょ？　
+749|淳平|...Like you even mean that.|……心にもないことを。
+750|八代|You say something?|なにか言ったかしら？　
+751|淳平|No... Nothing.|いや……なんでもない。
+752||It felt wrong, but he had to agree.|苦渋の想いを抱きながらも、うなずかざるをえなかった。
+753||Then suddenly, Santa spoke.|そのときふと、サンタが言った。
+754|サンタ|Yeah, but we're not done choosing yet, are we?|選択の余地は……まだ完全になくなったわけじゃないぜ？　
+755|八代|Huh? What do you mean?|……え？　……どういうこと？　
+756|サンタ|Well, we haven't decided who's going in what door.|俺たち６人がどの扉に入るのかは、まだ決まったわけじゃないだろ？　
+757|八代|Ah, yes. Yes, that's true.|ああ、なるほど、確かにそうね。
+758|サンタ|Ah, enough of this screwin' around. Let's decide.|無駄話はもうこりごりだ。さっさと決めちまおう。
+760|サンタ|You 1st Lotus. Which door do you want?|まずは八代、あんたは何番の扉に入りたい？　
+761|八代|I...um...I want door number [8].|私は……そうね……[８]番かしら。
+762|八代|It's the same number as my bracelet number.|私のバングルナンバーと同じだし。
+763|サンタ|Got it. You're [8].|わかった。[８]番だな。
+764|サンタ|You're next, Seven. Which one do you want?|それじゃあ次はセブンだ。あんたは何番の扉に？　
+765|セブン|I'll take [7]. I can't get along with that old lady.|俺は[７]を選ぶよ。そこのババアとは気が合いそうもないんでな。
+766|八代|⑳f2.What⑳f0.?! What did you just say!?|あ～ん！？　あんた今なんて言った！？　
+767||Her face distorted by rage, Lotus took a step toward Seven.|鬼のような形相で、八代がセブンに詰め寄る。
+768||He threw up his hands, and made a face like a child caught with his hand in the cookie jar.|すかさずセブンはホールドアップの姿勢……。
+769|セブン|Who me? I didn't say nothin'.|ナニモイッテナイヨ。
+771|八代|Ugh! You're going to get it next time!|チッ！　覚えてなさい！　
+772||She shot him a glare that would have melted steel, then turned and stalked off.|怨念のこもったまなざしを投げつけ、八代はくるりときびすを返した。
+773|サンタ|All right, who's next...|さてと、次は誰から聞こうか……。
+774||Santa's gaze moved across the 3 people left.|サンタが残りの３人を順番に眺める。
+775||Finally, they stopped on Junpei.|その視線は淳平の前でぴたりと止まった。
+776|サンタ|Junpei, which door do you want?|淳平、おまえはどの扉に……？　
+777||At last...|ついにきたか……。
+778||Junpei's mind was already made up.|淳平は覚悟を決め、答えた。
+779|*|Door [3].|[３]の扉を選ぶ
+780|淳平|I want to go through door number [3].|俺は[３]の扉に……入ろうと思う。
+781|サンタ|No. You can't.|ダメだ。それはできない。
+782|淳平|Huh? Why?|……あ？　なんでだよ。
+783|サンタ|Because it's impossible.|不可能だからだ。
+784|サンタ|If we split ourselves into 3 and 3, then we give up on going through door [3].|３対３で分かれたときに、どちらかのチームが[３]の扉に入ることはできないんだ。
+785|淳平|Why...?|どうして……？　
+786|サンタ|The bracelet numbers for the 6 of us are (345678).|ここにいる６人のバングルナンバーは（３４５６７８）――。
+787|サンタ|There are 2 combinations that can go through door [3] with 3 people: (345) or (678).|３人で[３]の扉に入るためには（３４５）か（６７８）で組むしかない。
+788|サンタ|That's it.|この２通りしかありえないんだ。
+789|サンタ|Of course, 2 teams can't go through the same door.|だが２つのチームが同時に１ヶ所に入ることはできないから――。
+790|淳平|I see... That means 1 team would get left behind.|なるほど……。どっちかのチームは取り残されることに……。
+791|サンタ|That's right.|そういうことだ。
+792|淳平|That doesn't happen if we go through door [7] or [8]?|[７]や[８]の扉なら、そういうことにはならないのか？　
+793|サンタ|No, they're fine. We've got 3 options.|ああ、大丈夫だ。取り得る手段は３つある。
+794||Santa began to explain.|サンタはそう言って説明した。
+795|サンタ|--Option A--|――プランＡ――
+796|サンタ|⑳ZHave 3, 5, and 8 go through door [7]...|（３５８）で[７]に入り、
+797|サンタ|And 4, 6, 7 go through door [8].|（４６７）で[８]に入る方法。
+798|サンタ|--Option B--|――プランＢ――
+799|サンタ|⑳Z4, 5, and 7 go through [7] ...|（４５７）で[７]に入り、
+800|サンタ|And 3, 6, and 8 go through [8].|（３６８）で[８]に入る方法。
+801|サンタ|--Option C--|――プランＣ――
+802|サンタ|⑳Z3, 6, and 7 go through [7]...|（３６７）で[７]に入り、
+803|サンタ|And 4, 5, and 8 get [8].|（４５８）で[８]に入る方法。
+804|サンタ|Those are the only 3 options. That's it.|以上の３通りだ。これ以外の選択肢はない。
+805|サンタ|At least, if we want to get all 6 of us out of here.|俺たち６人がそろってこの先へと進むにはな。
+806|淳平|Wait...|ん……？　
+807||That was when Junpei realized...|そのとき――^淳平はひとつの事実に気がついた。
+808||Plan A divides into 2 teams:|プランＡは――
+809||(358) and (467).|（３５８）と（４６７）で分かれる。
+810||Plan B divides into 2 teams:|プランＢは――
+811||(457) and (368).|（４５７）と（３６８）で分かれる。
+812||Plan C divides into 2 teams:|プランＣは――
+813||(367) and (458).|（３６７）と（４５８）で分かれる。
+814|淳平|But that means...|ってことは……。
+815||There was one thing they all had in common...|そう……。
+816|淳平|(5) and (6) can never be on the same team...!|どの組み合わせでも（５）と（６）が同じチームにならないじゃないか……！　
+817|淳平|If we want all 6 of us to go through a door, then June and I can't go into the same one...|つまり、６人がそろってこの先へと進むということは、紫と離れ離れになるってことで……
+818||June and Junpei had been friends when they were kids. ^He trusted her more than anyone else on the ship.|言うまでもなく、紫は淳平の幼なじみ……。^今ここにいるメンバーの中では最も信頼できる相手と言えた。
+819||If he chose [7] or [8] he'd be taken away from her.|[７]か[８]の扉を選べば、その彼女と離れてしまうことになる。
+820||Was that something he was prepared to do...?|いいのだろうか……？　^本当に……それで……。
+821|淳平|...|……………………。
+822|サンタ|Have you mulled it over enough or do you need more time?|考え事は終わったか？　
+823|サンタ|Anyway, that's the deal, so think it over.|さあ、というわけだから、もう一度考えなおしてくれ。
+824|サンタ|You've got 2 choices: [7] or [8].|選択肢は２つだ。――[７]か[８]か。
+825|サンタ|You can't choose [3].|[３]は絶対に選べない。選んじゃいけない。
+826|サンタ|If you choose [3], you're gonna be leaving 3 people behind to die.|[３]を選べば、取り残された奴が確実に死ぬことになるからだ。
+827|サンタ|So, what're you gonna do?|さあ、どうする……？　
+828|サンタ|[7] or [8]. Time to choose.|[７]か[８]か、どっちを選ぶ……？　
+829||Junpei thought hard.|淳平は悩んだ。
+830|主観|《After thinking it over his conclusion was...》|《悩んで悩んで悩み抜いた末に導き出した結論はこうだった》
+831|*|Door [7].|[７]の扉を選ぶ
+832|*|Door [8].|[８]の扉を選ぶ
+833|*|Take the risk and choose door [3].|それでもあえて[３]の扉を選ぶ
+834|*|Door [7].|[７]の扉を選ぶ
+835|*|Door [8].|[８]の扉を選ぶ

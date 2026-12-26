@@ -1,0 +1,11 @@
+LIBRARY d3d9
+EXPORTS
+  D3DPERF_BeginEvent=P_Begin
+  D3DPERF_EndEvent=P_End
+  D3DPERF_GetStatus=P_Status
+  D3DPERF_QueryRepeatFrame=P_Repeat
+  D3DPERF_SetMarker=P_Marker
+  D3DPERF_SetOptions=P_Options
+  D3DPERF_SetRegion=P_Region
+  Direct3DCreate9=P_Create9
+  Direct3DCreate9Ex=P_Create9Ex

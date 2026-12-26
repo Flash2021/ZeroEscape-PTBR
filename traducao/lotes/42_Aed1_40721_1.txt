@@ -1,0 +1,103 @@
+334|セブン|My memory came back to me, kid. You're Aoi Kurashiki, no doubt about it.|なにもかも思い出したんだよ。おまえは間違いなく倉式葵だ。
+335|セブン|Never thought I'd be back in this room, talkin' to you.|まさか９年も経って、またこの同じ部屋で話すことになるとはな……。
+336|サンタ|...|…………。
+337|セブン|But hey, I guess this was all part'a your plan, right?|と言っても、おまえにとっては想定の範囲内か……。
+338|セブン|After all, the person who planned the Nonary Game this time around was Zero...|なにしろ、今回のノナリーゲームを画策したのは――
+339|セブン|...And Zero's you.|――[ゼロ]――おまえ自身なんだからな。
+340|サンタ|Heh. Looks like you really do have your memories back, huh.|ふっ……。そうか、記憶を取り戻しちまったのか……。
+341||Santa's smile was sarcastic, and...something else.|サンタが不敵な笑みをこぼして告げる。
+342|サンタ|Well, I guess there's no point in hiding it then, huh?|それじゃあ、隠しても仕方ねえな。
+343|サンタ|Yeah, you got me. I'm Aoi Kurashiki. ^I was one of the kids in the Nonary Game 9 years ago.|そう、確かに俺は倉式葵だ。^９年前の実験の被験者。
+344|サンタ|I made it out. So did Snake over there.|そこにいるニルスとともに、ノナリーゲームをくぐり抜けてきたメンバーだ。
+345|サンタ|But there's 1 thing-- No, I guess there's 2 things you got wrong.|だがひとつ……いや、ふたつだけ、誤解してるみたいだから言っておこう。
+346|サンタ|Number 1, ^I ain't Zero.|俺は――^ゼロじゃない。
+347|セブン|What?!|……あ！？　
+348|淳平|Wait, what?!|……なんだって！？　
+349|サンタ|Sure, I was helping Zero out, but I'm really more of an...assistant. Like a secretary.|俺がゼロに協力していたことに違いはない。いわばゼロの参謀みたいなもんだ。
+350|サンタ|But an assistant's only an assistant.|だが、参謀は所詮、参謀。
+351|サンタ|I didn't come up with all this.|今回のノナリーゲームを画策したのは俺じゃないんだ。
+352|サンタ|All I did was follow Zero's orders.|俺はただ、ゼロの指示に従って動いてただけで……。
+353|淳平|Then... If you're not Zero, who is?|それじゃあ一体…………本当のゼロは…………。
+354|サンタ|Calm down there, Junpei. Didn't I say "2 things"?|まあ待てよ。『ふたつ』って言っただろ？　
+355|サンタ|You made 1 more mistake.|おまえらが誤解してることは、もうひとつあるんだ。
+356|サンタ|Junpei, you just said...|淳平、さっきおまえはこう言ったよな？　
+357|サンタ|"All of this was revenge for what happened 9 years ago."|『すべては９年前の復讐のために……』
+358|サンタ|"That's why this Nonary Game happened."|『今回のノナリーゲームは、そのために仕組まれたものだったんだ』……って。
+359|サンタ|But that's not it. Revenge isn't the only purpose.|違うんだ……。復讐がすべての目的だったわけじゃねえんだよ。
+360|サンタ|There's another reason you guys were playing the Nonary Game.|おまえらにノナリーゲームを行なわせた理由は、もうひとつあるんだ。
+361|淳平|...?|……？　
+362|サンタ|To save someone.|救出――。
+363|淳平|Save...someone?|救出……？　
+364|サンタ|Right.|そう。たったひとつだけ……あるんだ。
+365|サンタ|You were brought here to help my sister. ^To save Akane.|亡くなった妹を――^茜を助ける方法が……。
+366|セブン|Wh-What the hell are you talkin' about?!|な、なにを言ってる……？　
+367|セブン|Akane Kurashiki died 9 years ago in this room... I was there, I saw--|倉式茜は９年前、確かにこの部屋で――――。
+368|セブン|--!|――――！！　
+369||Suddenly, Seven froze.|瞬間――セブンの体が弾けた。
+370||His eyes went as wide as dinner plates, and he spun around toward June.|彼は吸い寄せられるように紫のほうを向いた。
+371||Junpei followed his gaze--|つられて淳平も同じほうを向く。
+372|セブン|Wha...|なっ…………。
+373||She was gone. ^Where June had been, there was nothing.|いない……。^紫の姿が消えていた……。
+374|セブン|What the hell...? Where's...where is she? Where's Akane Kurashiki?|どういうことだ……。倉式茜は……。茜は……。
+375||Seven began to mumble to himself, a strange series of words strung together as if his mind wasn't functioning properly.|うわ言のようにつぶやくセブン……。
+376||His face was twisted with effort, as though he were struggling with something they couldn't see.|その顔には苦悶の色が浮かんでいる。
+377||He gritted his teeth and pressed his hands against the sides of his head.|彼はギリギリと奥歯を噛みしめて頭を抱えた。
+378|セブン|Arg... My head... My head... It feels like it's gonna pop...|ううぅぅっ……。頭が……。頭が……。割れそうだ……。
+379||He groaned and fell to his knees.|うめき声をもらしてひざまずく。
+380|八代|Seven! What the hell is going on!?|セブン！　一体どうしたっていうの！　
+381|セブン|I don't know... I don't know, I just... I swear to God, my head feels like it's about to explode.|わからねえ……。わからねえが……とにかく頭が割れそうなほど痛むんだ。
+382||From somewhere far away, they all heard a deep, heavy noise.|どこか彼方のほうから重々しい響きが届いた。
+383||It sounded like a tremendous wheel slowly beginning to turn.|なにか巨大な歯車がゴトゴトとまわり始めたような音だった。
+384||Santa seemed to have entered an almost trance-like state. His words were calm and measured.|サンタが続ける。^超然とかまえて厳かに告げる。
+385|サンタ|What was the Nonary Project?|ノナリープロジェクトとは何だったのか……。
+386|サンタ|I'm sure you know already, but I'll tell you one more time.|知ってるとは思うが、もう一度だけ言っておこう。
+387|サンタ|It was a project designed to test a particular phenomenon.|それはある現象を証明するための実験計画だった。
+388|サンタ|And what was that phenomenon?|その現象とはなにか……？　
+389|サンタ|For 2 organisms to communicate with one another in the absence of physical contact...|ＱとＡが、物理的な接点を持たずにコンタクトを取ること。
+390|サンタ|The morphogenetic field theory.|形態形成場仮説――。
+391|サンタ|Could human beings use these invisible fields to exchange information?|人間には認知しえないフィールドを介し、ＱとＡが情報の交換を行なうことは可能かどうか……？　
+392|サンタ|That was what this experiment was conducted to determine.|それを確かめるための実験計画だったんだ。
+393|淳平|...|…………。
+394|サンタ|There were 2 separate locations. One was the Gigantic, and the other was a building in Nevada called "Building Q".|具体的にはギガントと、ネバダの模擬実験棟Ｑ棟の２ヶ所でそれは行なわれた。
+395|サンタ|The 9 children trapped in Building Q were faced with numerous puzzles, copies of identical ones on the Gigantic.|Ｑ棟はギガントの構造を完璧に模した施設で、そこに閉じ込められた９人は建物の中に散りばめられた数々の謎を解き、
+396|サンタ|They were told to send their answers into the morphic fieldset, and transmit them to their brothers and sisters on the Gigantic.|その解法を形成場に書き込むことによって、ギガントにいる９人の兄弟に伝えるよう求められた。
+397|淳平|...|…………。
+398|サンタ|The transmitters were put in Building Q...|送信者はＱ棟に、受信者はギガントに――
+399|サンタ|And the receivers were put on the Gigantic. Each sibling pair was supposed to be split up, but...|本来であればペアとなる兄弟は、それぞれ別々の場所に分かれて監禁されるはずだった。
+400|サンタ|But there was a mistake.|ところが……手違いがあった。
+401|サンタ|Akane was a transmitter. ^She should have been in Building Q. However...|茜は送信者――。^本当ならＱ棟にいなければならないはずだったんだが、
+402|サンタ|For some reason, she was placed on the Gigantic, with the receivers like me.|なぜか受信者である俺と同じ、ギガントのほうに移送されてきたんだ。
+403|サンタ|Perhaps she was mistaken for someone who was supposed to be in Group A.|おそらくグループＡに入る予定だった誰かと間違われたんだろう。
+404|サンタ|Whatever the case, Akane ended up on the Gigantic.|とにかく、その誰かと入れ替わりになって、茜はギガントのほうに……。
+405|淳平|...|…………。
+406|サンタ|I think I've told you enough. You get it, don't you?|さあ、ここまで言えば、もうわかるだろ？　
+407|サンタ|I'm pretty sure you know where this is going, Junpei.|淳平、おまえはもう薄々感づいてるはずだ。
+408|淳平|Wh-Where what is going...|な……なにを……。
+409|サンタ|Don't play dumb.|とぼけんなよ。
+410|サンタ|You know things you shouldn't. Things you ⑳f2.couldn't⑳f0..|おまえは決して知りえないことを知っている。
+411|サンタ|How did you know Ace had prosopagnosia...?|どうして一宮が相貌失認症だとわかった……？　
+412|サンタ|How did you know why Ace wanted to kill Kubota and how Nijisaki was killed?|なぜ、一宮が窪田を殺害した動機や、虹崎の殺害方法について知っていた……？　
+413|サンタ|Were you surprised when you found out Ace was Hongou?|一宮が本郷だとわかったとき、おまえは驚いたか……？　
+414|サンタ|And what about the coffin Snake was trapped in?|それからニルスを閉じ込めておいたあの棺――。
+415|サンタ|How the hell did you open it?|おまえは一体どうやって、あの棺を開けたんだ……？　
+416|淳平|Well...|それは…………。
+417|淳平|That's...|それは……………………。
+418||The answer to that is easy.|答えは簡単だ。
+419||He knew because ⑳f2.I⑳f0. knew.|それは⑳h4.――[私が]――⑳h4.知っていたから。
+420||Junpei was receiving information that I sent to him through the morphic fieldset.|淳平は形成場を介して、私の送った情報を受け取っていたのだ。
+421||It's simple, really.|だから知っていたのだ。ただそれだけのことだ。
+422||How do I know the alternate futures, then?|では、どうして私は異なる歴史のことを知っていたのか……？　
+423||Imagine a river that splits in 2, like an upside-down Y.|今ここにふた股に分かれた川があるとする。^『人』の字を考えてもらうとわかりやすいだろう。
+424||The river flows from the top to the bottom; from a single stream into 2 branches. ^It only flows in one direction. It can never flow backward.|当然のごとく、川は上流から下流に向かって流れる。^決して逆向きに流れることはない。
+425||Information is the same way. ^It moves from the past to the future, but never flows backward.|情報も同じ。^常に過去から未来に向かって流れ、逆流することはない。
+426||That's why people at the river's source, in the past, will never know about those downstream, in the future.|だから川上（過去）にいる人間は、川下（未来）のことを知ることはできない。
+427||But the people downstream will never know about one another either. ⑳N|また一方の川下にいる者は、もう一方の川下のことを知らない。⑳N
+428||Information only flows along the path of the river.|情報は川の流れに乗ってしか運ばれていかないからだ。
+429||But I am different. ^I can manipulate the morphic fieldset to pluck knowledge from the future.|けれど……私にはそれがわかる。^形成場を介して、川下の情報を知ることができるのだ。
+430||I know what happens on either fork of the river...|ふた股に分かれた川下（Ａ）のことも、川下（Ｂ）のことも、私にはわかる。
+431||...Even though the people on either fork know nothing about one another.|（Ａ）と（Ｂ）にいる人たちは、それぞれお互いの川下のことは知りえないのに……。
+432||Now... ^Who am [I]?|さて……。^ところで[私]とは一体誰なのだろう？　
+433||I am [I], the 9th letter of the alphabet.|私は私……。^英語でいうと[　Ｉ　（アイ）]――^（９）番目のアルファベット。
+434||But I am also [Zero].|であると同時に、私は[ゼロ]でもある。
+435||...No, that's not true. I'm not really Zero. Not yet. Perhaps you could say I am...[less than Zero].|いや、正確にいうと、今の私はまだゼロではないので[ゼロ未満]ということになるだろうか。
+436||Zero is my future. ^In 9 years...I ⑳f2.will⑳f0. be [Zero].|私は未来の[ゼロ]――。^今から９年後……^私は[ゼロ]に^成るのだ。

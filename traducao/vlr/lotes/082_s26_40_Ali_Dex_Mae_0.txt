@@ -1,0 +1,68 @@
+7|Sig|Where's Tenmyouji?|天明寺は……？
+8|Dio|Oh, he stayed back in the infirmary.|ああ、天明寺だったら、医務室に残ってるぜ。
+9|Sig|Wh-What?!|な、なんだって……！？
+10|Phi|Why?|どうして……！
+11|Dio|Well, when we were all heading out, I noticed he wasn't doing anything.|部屋を出るまぎわ、天明寺が来ないことに気づいたから、振り向いて聞いてみたんだ。
+12|Dio|So I asked him if he was coming with us...|『おい、行かないのか？』って……。
+13|Dio|And this was what I got...|そしたらあいつ、こんなことを……。
+14|Ten|I'm still worried about Quark and Alice.|抗ウイルス薬を打ったとは言え、クォークとアリスのことが心配じゃ。
+15|Ten|I think I'll stick around and make sure they're okay.|わしはここに残る。
+16|K|I see...|なるほど……。
+17|K|That means that Phi's only opponent will be Dio.|するとソロバンであるファイさんの対戦相手は、ディオさんひとりだけということになりますね。
+18|Sig|One on one, huh...|一騎打ちか……。
+19|Phi|Guh...|くっ……。
+20|Dio|It's cool.|大丈夫だ、ファイ。
+21|Dio|Nothing to worry about.|心配するな。
+22|Dio|I plan to choose "ally."|天明寺がいようといまいと、どっちにしろ俺は【協力】を選ぶつもりでいたんだ。
+23|Dio|You know why?|なぜかわかるか？
+24|Phi|Because I've only got 1 BP.|私のＢＰが【１】だから……とでも言うつもりか？
+25|Dio|Exactly.|そのとおりだよ。
+26|Dio|If you chose "ally" and I betrayed you, your BP would drop below 0 and, well, we know what happens then.|おまえが【協力】を選び、俺が【裏切り】を選んだら、おまえのＢＰは【－１】になって天に召されることになる。
+27|Dio|I want to win, but I'm not _that_ desperate.|そこまでして俺はこのゲームに勝ちたいなんて思わねえ。
+28|Dio|You see what I'm saying, right?|だからおまえも……わかってるな？
+31|Lun|Tenmyouji and Dio are a pair.|ディオさんのペアである天明寺さん。
+32|Lun|Tenmyouji only had 1 BP left.|そのＢＰもファイさんと同じく【１】――。
+33|Lun|Since Dio's said he's going to pick "ally"...|だから、ディオさんが【協力】を選ぶと宣言した以上、ファイさんも同じように【協力】を選ばざるをえない。
+34|Lun|...Phi can't really pick anything else.|そういうことですね？
+35|Lun|If she does, Tenmyouji will...um...|なぜなら、ファイさんが【裏切り】に投票してしまったら、天明寺さんは……。
+36|Dio|Yeah, that's pretty much it.|まあ、そういうこった。
+39|Clo|K and I are gonna being going one on one too, right?|一騎打ちっていうと、私とＫも同じだね？
+40|Clo|Since Quark's still sleeping...|Ｋのペアであるクォークは、まだ眠ったままだし……。
+41|K|That is correct.|そうなりますね。
+42|Sig|How many BP do you guys have?|ふたりのＢＰは……？
+43|Clo|I've got 6.|私は【６】――。
+44|K|As do I.|同じく私も【６】です。
+45|Sig|This'll be a tough one, then...|こっちは【６】と【６】……リーチ同士の対戦か……。
+46|Lun|If one of them can get the other to ally, and then betray that person, the betrayer will have 9 points...|【協力】と【裏切り】に分かれたら【裏切り】を選んだほうが【９点】に……。
+51|Clo|Look, K, I know you don't really have any reason to trust me, but...|Ｋ、こんなことを言っても、信じてもらえるかどうかわからないけど……。
+52|K|I know.|わかっています。
+53|K|You would like us both to vote "ally," yes?|お互いに【協力】を選ぼうと言うのでしょう？
+55|K|I agree.|もちろん――賛成ですよ。
+56|K|If we were to both betray, then we would gain no points.|【裏切り】と【裏切り】では【±０点】ですからね。
+57|K|We would lose nothing either, but that's hardly relevant.|なんの実りもありません。
+58|K|If both of us cooperate, then we will both gain 2 points, which is much more beneficial.|であるならば、ふたりで【協力】を選んで【２点】を獲得したほうが遥かに賢明です。
+59|Clo|Right... Okay, good.|ホッ……よかった。
+60|Clo|You're really gonna do it, right?|じゃあ、絶対だからね？
+62|Clo|Promise?|約束だよ？
+63|K|Promise.|約束です。
+65|Dio|Shit, this is bad!|おい、まずいぞ！
+66|Dio|We need to move, now!|早く部屋に入らないと！
+67|K|Indeed.|わかりました。
+68|K|Shall we?|行きましょう。
+69|nov|Dio, K, Phi, and Clover all took off immediately, heading into different AB Rooms.|ディオ、Ｋ、ファイ、それから四葉。４人がいっせいに散っていく。
+70|nov|Counting from the left, Dio went into room three, K went into room four, and Phi and Clover went into rooms five and six respectively.|左から順番に『第１ＡＢルーム・第２ＡＢルーム……』と呼ぶとして、ディオは第３ＡＢルームへ、Ｋは第４ＡＢルームへ、ファイと四葉はそれぞれ第５、第６ＡＢルームの前へと駆け寄った。
+71|nov|That left Luna and myself.|最後に残った俺とルナは……。
+72|Sig|What do you think about taking the one on the far left?|ルナ、左端のＡＢルームでいいな？
+73|Lun|Sounds good!|はい！
+74|nov|With that settled, we headed into AB Room number one.|ルナの合意を得て、第１ＡＢルームの前へ――。
+77|Lun|Um, it's probably a little late to say this, but...|シグマさん、今さらこんなことを言うのもなんですが……
+78|Lun|You know Alice is still in the infirmary.|対戦相手のアリスさんは今、医務室にいます。
+79|Lun|So...|ですから……。
+80|Sig|You're saying we should pick "ally," right?|【協力】を選ぶべきだって言うんだろう？
+81|Sig|Since Alice is going to default to that anyway...|アリスの投票先は自動的に【協力】に設定されるから……。
+83|Sig|I know.|わかってる。
+84|Sig|It's not really fair to betray somebody who isn't voting.|未投票の奴を相手に【裏切り】を選ぶなんてフェアじゃないからな。
+85|nov|Luna's face broke into a warm, happy smile.|俺がそう告げると、ルナはにっこりと微笑んだ。
+86|nov|Not to be sappy, but it was like a ray of sunshine on a cloudy day.|なんだか癒やされる笑みだ。
+87|nov|I grinned back at her before I knew what I was doing.|心がふわりと温められるような……。
+88|nov|For a minute, the Nonary Game didn't seem so scary.|俺は照れくさくなって、左手でポリポリと頭を掻いた。

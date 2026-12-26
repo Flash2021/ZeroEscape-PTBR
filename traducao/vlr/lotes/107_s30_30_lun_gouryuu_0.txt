@@ -1,0 +1,320 @@
+0|Sig|No one's here...|誰もいないな……。
+4|Phi|All right, let's start looking.|とりあえずこのＡ階から探してみよう。
+5|Phi|We'll go through the crew quarters and work our way toward the elevator.|キャビンから順番にエレベータのほうへと向かう形で。
+7|Sig|Yeah.|了解だ。
+8|Phi|You search rooms 1 and 2.|シグマ、おまえは１号室と２号室を調べてくれ。
+9|Phi|I'll take 3 and 4.|私は３号室と４号室を見てみる。
+10|Sig|Got it.|わかった。
+12|Sig|Luna...|ルナ……。
+13|nov|The most horrible thing about death is how it turns a person into a thing.|変わり果てたふたりの姿……。
+14|nov|It's a thing that looks like your friend, but it's not them anymore. Just this strange, cold, shell, and every time you look at it you feel a little of that coldness creeping in around the edges of your soul.|見るたびに胸がえぐられるようだった。
+15|nov|Seeing death puts a heavy ball of lead in your stomach that just sits there, poisoning you.|体の中心に重い塊がのしかかる。
+16|nov|I turned and left the room.|俺は目を背けるようにして部屋をあとにした。
+19|Phi|No good.|ダメだ。
+20|Phi|There's no one in 3 or 4.|３号室と４号室には誰もいない。
+21|Phi|What about yours?|そっちは……？
+22|Sig|Same.|同じだよ……。
+23|Sig|Nobody in them.|部屋に人影はない。
+24|Sig|Except...except Alice and Luna.|アリスとルナの遺体を……除けばな。
+27|nov|The lead ball pressed against the inside of my abdomen.|胸の底には、いまだ暗澹たる気分が渦巻いている。
+28|nov|I leaned back against the wall and let out a long, weary sigh.|俺は壁に背中をあずけてもたれかかると、大きく息を吐いてうなだれた。
+29|Phi|What's wrong?|おい、どうしたんだよ、シグマ……。
+30|Phi|You need to get it together.|しっかりしてくれ。
+31|Phi|What are we doing right now?|今、私たちがやらなければならないことはなんだ……？
+32|Sig|Looking for the others...|他のみんなを……探すことだろう……？
+34|Phi|I know how you feel, but sitting around being miserable isn't going to help anybody.|気持ちはわかるが、ふさぎ込んでいても仕方がない。
+35|Phi|Let's go.|行こう。
+39|Sig|You're right.|わかったよ。
+40|nov|Phi turned and headed for the door at the far end.|ファイが奥の扉のほうに向かう。
+41|nov|I heaved myself up off the wall and followed.|俺は壁から背中を引き剥がすと、気持ちを奮い立たせてファイの後を追った。
+42|nov|The first thing I felt was that strange cold sweat of terror.|瞬間――胸の中にあったどす黒い塊が一気に弾けた。
+43|nov|My stomach clenched in protest, pushing a wave of bile and nausea up into my throat.|不気味な闇の粒子がぞわぞわと、体を侵食するように広がっていく。
+44|nov|The lead ball turned to ice, and my legs began to tremble under its weight before they finally gave way and collapsed.|絶望の底へとたたき落とされた気分だった。
+46|nov|They were dead.|天明寺と四葉……。
+47|nov|I could _feel_ it the moment I looked at them, but I didn't want to believe it.|ふたりがすでに息絶えていることは、ひとめ見るなりわかった。
+48|nov|They _couldn't_ be dead.|それでもやはり信じることができない。
+49|nov|Perhaps...perhaps they were just sleeping...|一縷の望みを託してふたりの体をまさぐった。
+50|nov|The cool, limp feel of their skin under my shaking fingers dashed any hope I'd had left.|けれど……。
+52|nov|I wrapped a trembling hand around the end of the bed and hauled myself up onto it.|俺はベッドのふちに手をかけて、這い上がるように身を起こした。
+53|nov|Even when I closed my eyes I could still see them.|そこに腰を下ろし、まぶたを閉じる。
+54|nov|My heart hammered away at my ribs, and my chest felt so tight I could barely breathe.|心臓が暴れるように脈打っていた。
+56|nov|I forced myself to take long, deep breaths.|それから落ち着きを取り戻すまでには、だいぶ時間がかかった。
+57|nov|Finally, I opened my eyes.|俺は何度も深呼吸を繰り返してから、ようやくまぶたを開いた。
+58|Phi|They were in a blind spot.|死角になってたんだな。
+59|Sig|What...?|……え？
+60|Phi|The security camera.|モニタールームで見た、監視カメラの映像のことだよ。
+61|Phi|Remember how we didn't see anything in the real-time feed in the security room?|リアルタイムの医務室の映像に、ふたりの姿は映ってなかっただろう？
+63|Sig|I guess the partition was in the way...|ついたてが邪魔になって見えなかったのか……。
+64|Phi|Yeah.|そのようだ。
+67|Sig|They're handcuffed together.|手錠がはめられてるな……。
+69|Phi|Whoever did this really didn't want them going anywhere.|一方のリングは四葉の左手首を拘束し、もう一方のリングは天明寺の右手首を絞めつけている。
+70|Phi|The chain's been looped around the pipe below the sink.|それらふたつのリングをつなぐ鎖は、シンクの下のパイプの裏へ……。
+71|Sig|They would've been trapped here when the doors closed...|これじゃあ、まったく動きようがないな……。
+73|Sig|Why...?|一体どうしてこんなことに……。
+75|Phi|See the red marks on their wrists?|ふたりの手首に赤い傷痕が残っている。
+76|Phi|They were trying to get the handcuffs off.|手錠をはずそうともがいた痕だ。
+77|Sig|So you're saying it wasn't one of them that did this.|つまり手錠がはめられているのは、どちらかの意思によるものではないってことだな？
+79|Phi|Probably not.|たぶん、そういうことだろう。
+80|Sig|There's a cut on Tenmyouji's left hand...|天明寺の左の手の平、深い傷があるな。
+81|Sig|It looks like it's probably from a knife or something similar.|ナイフかなにかで切られたのか……。
+82|Sig|Must have been deep...|大量の出血をしているが……。
+83|Phi|Then the blood on his clothes probably came from that wound.|服に付着している血液も、出所はこの傷口のようだ。
+84|Phi|I don't see any others, at least.|他に目立った外傷はないしな。
+85|Phi|If this was the only one, it doesn't look fatal.|とはいえ、これが致命傷とは思えん。
+86|Phi|I don't think he died from this cut.|死因はおそらく……
+87|Sig|The penalty...|例の【ペナルティ】のせいか……。
+88|Sig|When the primary doors closed, they couldn't get to them.|【白の第１扉】が閉まる時刻になっても、ふたりは身動きを取ることができなかった。
+89|Sig|The needles in their bracelets activated, and...|だから、バングルに仕込まれた注射装置が作動して……。
+90|Phi|Yeah.|ああ、間違いなさそうだ。
+91|Phi|You can see the marks on their wrists from where they were injected.|ふたりの左手首には注射痕がある。
+92|Phi|The tubocurarine must have killed them.|たぶんハイメトリンを投与されて亡くなったのだろう。
+93|Sig|Do you think that's why they were handcuffed to the sink?|犯人はそれを狙ってふたりを拘束したのか？
+94|Phi|Hmm...|さあ、どうだろう……。
+95|Phi|They wouldn't have been able to get through the white doors without Quark...|そもそもクォークがいなければ、ふたりは【白の扉】の先へは進めなかったはずだし……。
+96|Phi|If someone wanted to use the penalty to kill them, they didn't need to tie them up.|時間切れを狙った故意の殺人だとするなら、あえてふたりを拘束する必要はなかったんじゃないか？
+97|Sig|Yeah, you've got a point...|確かに……それもそうだな……。
+100|Phi|Hmm...|ん……？
+101|Sig|What's wrong?|どうした……？
+102|Phi|I take back what I just said.|言ったそばからすまないが、もしかしたら前言撤回ということになるかもしれん。
+103|Sig|You find something?|なにか見つかったのか……？
+104|Phi|Yeah.|これだ。
+105|nov|Phi bent down to pick something up and handed it to me.|ファイは身を屈めてなにかをつかみ取ると、それを俺のほうに向かって差し出して見せた。
+106|Sig|A cyan bracelet...|表示色が……【水色】の……バングル……。
+107|Sig|This was Quark's!|クォークのバングルじゃないか……！
+108|Phi|Correct. It has 9 BP too. There's no mistake.|ＢＰも【９】になっているから……おそらく間違いないだろう。
+109|Sig|What is Quark's bracelet doing here?|どうしてこんなところに……クォークのバングルが……。
+110|Sig|Wait, no, hold on...|いや……待て……。
+111|Sig|If Quark's bracelet is _here_, then...that means...|そんなことよりも……なによりも……。
+115|Sig|No...|嘘だろ……。
+116|Sig|No...|やめてくれ……。
+117|Sig|This can't be happening...|やめてくれ……。
+119|Sig|Not Quark...|まさか……クォークまでもが―――
+120|Phi|Hey, Sigma!|待て！
+121|Phi|Calm down!|落ち着け、シグマ！
+122|Phi|Just because his bracelet's off doesn't mean Quark's dead!|バングルがはずれているからといって、クォークが死んでいるとは限らんだろうが！
+124|Phi|In fact, this could be _good_ news. A ray of hope!|これは絶望の底に射したひとすじの光明だと考えるんだ。
+125|Sig|Ray of hope...?|光明……？
+127|Phi|If Quark still had his bracelet on, then he would have ended up like Tenmyouji and Clover.|もしもクォークがバングルをはめたままだったら、あいつは今頃、天明寺や四葉と同じ運命をたどっていたはず……。
+128|Phi|But he's _not_ wearing it.|だが、クォークのバングルはここにある。
+129|Phi|That means he might have managed to avoid getting injected with tubocurarine.|ここにあるということは、ハイメトリンの魔の手を逃れた可能性もあるということだ。
+130|Sig|You mean the bracelet came off before the doors closed?|【白の第１扉】が閉鎖される前に、そのバングルははずれてた、と……？
+132|Sig|That's impossible.|ありえない……。
+133|Sig|Zero Jr. told us that they only come off when your heart stops, or when you escape.|ゼロ兎は『外に出るか、心臓が止まらない限り、バングルをはずすことはできない』……そう言ってたじゃないか。
+134|Phi|Maybe he got out, then.|じゃあ、外に出たのかもしれん。
+135|Sig|Right, he's got 9 BP...|ＢＰが【９】だから、か？
+136|Sig|Wait, so you're saying he escaped, then came back and left his bracelet here?|一度外に出てバングルをはずし、取れたそのバングルを持って、ふたたび舞い戻って来たと？
+137|Sig|No, that's impossible too.|いや、それも不可能だ。
+138|Sig|Zero Jr. said the number nine door only opens once.|ゼロ兎は『【９】の扉は１度しか開かない』と言ってた。
+139|Sig|Even if he was able to get outside, he couldn't come back in.|仮に外に出られたとしてもここに戻って来ることなんて。
+140|Phi|Why do you have to be so pessimistic?!|どうしてそんなふうに悲観的に考える！？
+141|Phi|Have you actually seen Quark dead? Huh?|実際にクォークが死んでいるところを見たわけじゃないだろう！？
+143|Phi|You need to think positive, Sigma.|前向きに考えるんだ、シグマ。
+144|Phi|Reality is what we believe it to be.|現実とは、我々が思い描いたとおりに構築されていくものだ。
+146|Sig|Really?|これがかよ……。
+147|Sig|So you're saying _this_ is what we wanted to happen!?|このむごたらしい光景が、俺たちの思い描いた現実だって言うのか！？
+148|Phi|That's _enough_!|いい加減にしろ！
+151|Phi|Quark is definitely alive!|クォークは絶対に生きてる！
+152|Phi|He has to be...|絶対に……。
+153|Phi|He _has_ to be...|絶対に……。
+154|Phi|I refuse to believe he isn't.|そう強く信じるんだ。
+155|Phi|I can't let an innocent kid like that get killed...|あんな罪のない子どもが殺されて……たまるものか……。
+158|nov|I wanted to ask if she meant Clover and Tenmyouji weren't innocent, and had deserved to die, but swallowed my words.|「じゃあ、四葉や天明寺には罪があると……？」
+160|nov|Fighting wasn't going to help us.|そんなことで、意味のない言い争いをしても仕方がない。
+161|nov|All I could do was hope that Phi was right.|それに……確かにファイの言ったとおりでもあった。
+162|nov|Perhaps Quark was still alive...|今はとにかく信じるしかないのだ……。
+167|Sig|What're you doing?|なにをしてる……？
+168|Phi|Examining their bodies.|ふたりの体を調べてるんだ。
+169|Phi|Tenmyouji first.|まずは天明寺からな。
+170|Sig|Why...?|なんのために……？
+171|Phi|Clues.|手がかりを見つけるために。
+172|Sig|What kind of clues...?|なんの……？
+173|Phi|To who might have killed them.|犯人を突き止めるための。
+175|Phi|Finding Quark's bracelet tells us something.|クォークのバングルが見つかったことによって、状況は変わった。
+176|Phi|If the killer saw it, that would make for an obvious motive.|もしも犯人がそれを見ていたとするなら、明確な殺意があったことになる。
+177|Sig|With Quark's bracelet, Clover and Tenmyouji would have been able to go through the white doors.|四葉と天明寺は、クォークのバングルがあったのだから【白の扉】に入れたはず。
+178|Sig|The killer handcuffed them to the sink to prevent that.|犯人はそれを阻止するために、ふたりに手錠をかけたってことか。
+180|Phi|That's my guess at least.|たぶんな。
+183|Phi|That's odd...|妙だな……。
+184|Sig|What's wrong?|どうしたんだ……？
+185|Phi|I can't find anything.|なにも見つからないんだよ。
+187|Phi|I _should_ have found something.|なにも見つからないことが、逆に妙だと言ってるんだ。
+188|Sig|What?|なぜ……？
+189|Phi|You remember when we ran into Tenmyouji in the rec room?|覚えてるだろう？
+190|Phi|He sprayed our wrists with luminol.|天明寺は娯楽室で、私たちの手首にルミノール試薬を噴きかけた。
+191|Phi|I'm sure I saw him pull the spray bottle out of his pocket...|そのときに使ったスプレーのボトル、確かにポケットにしまったのを私は見たんだ。
+192|Sig|...And now you can't find it.|それが、なくなってると……？
+194|Sig|Do you think the killer took it?|犯人が抜き取ったのか？
+195|Phi|I don't know.|わからん。
+196|Phi|I'm going to take a look at Clover too.|とにかく、四葉の遺体のほうもあらためさせてもらおう。
+197|Phi|Give me a minute.|考えるのはそれからだ。
+198|nov|Phi knelt down next to Clover as she spoke, and began to gingerly examine her corpse.|ファイはそう言って四葉のかたわらにしゃがみ込むと、彼女の全身をくまなく調べ始めた。
+199|nov|Then after a moment, I saw her hands stop.|やがて……その手が止まった。
+200|Phi|Look...|なあ、見てくれ。
+201|Phi|See her thigh?|四葉の大腿部……。
+202|Phi|Doesn't it look like there's something written there?|なにか書いてあるように見えないか？
+203|Sig|Yeah, it does...|ああ、確かに……。
+204|Phi|I'm sorry... I'll have to move your leg a little bit.|申し訳ないが……少しばかり、足の位置をずらさせてもらおう。
+205|Sig|It's written in...blood.|血文字だ……。
+206|Sig|It must be Tenmyouji's...|天明寺の血を使って書いたのか……。
+207|Phi|It says... "0 1 6."|【０１６】と読めるな……。
+208|Sig|What does that mean?|どういう意味だろう……？
+209|Phi|Hang on...|待ってくれ……。
+210|Phi|I feel like I've seen that somewhere...|なにか、思い出しそうな気がする。
+212|Phi|0 1 6...|【０１６】……。
+213|Phi|0 1 6...|【０１６】……。
+214|Phi|I know I've seen it somewhere...|確かにどこかで……聞いたはずなのだが……。
+220|Phi|It's no use...|ダメだ……。
+221|Phi|I can't remember.|思い出せない……。
+222|Sig|Don't get my hopes up like that...|なんだよ……。
+223|Phi|Anyway, these numbers have to have something to do with the killer.|いずれにせよ、この数字が犯人を示すなにかであることは間違いないだろう。
+224|Phi|She must have written them after she got hit with the Soporil.|たぶん四葉は【マンドレイン】――例の麻酔薬が打たれてから、この文字を書き残したんだ。
+225|Phi|There would have been a few minutes before she went all the way under when she could have done something...|朦朧とした意識の中、最期の時を覚悟して……。
+226|Phi|I think she probably used those last minutes to tell the rest of us who'd killed her.|せめて残された者に、犯人が誰なのかを伝えようとしたのだと思う。
+227|Sig|0 1 6, huh...|【０１６】か……。
+228|Sig|Maybe, but the only people who could have done it are K and Dio.|だがよく考えてみると、犯人の可能性があるのはＫかディオのどちらかだよな。
+229|Sig|Assuming it wasn't one of us, I mean...|今生き残ってるのは、俺たちを除けば、あのふたりだけしかいないわけだし……。
+230|Phi|No.|いや……。
+231|Phi|There's also Quark...|クォークも……いるぞ……？
+234|Phi|I mean, I'm not saying he did it, just...|もちろんクォークが犯人だと言っているわけではないが。
+235|Sig|Damnit.|まいったな……。
+236|Sig|This is hopeless.|完全に降参だよ……。
+237|Sig|I can't keep up anymore...|もう俺の頭ではついていけそうもない……。
+238|Sig|Everything here is a goddamn mystery!|とにかく、あらゆることが謎だらけで……。
+239|Sig|Like, what about that old woman we found?|最初に見つかった老婆の死体……。
+240|Sig|Who killed her?|彼女を殺したのは誰なんだ……？
+241|Sig|The movement of the AB Room makes Luna seem the most suspicious.|ＡＢルームが移動されていたことを考えると、最も怪しいのはルナだろう。
+242|Sig|But when would she have done it? And we don't have a good explanation for why she would have wrapped the knife up in the handkerchief.|だが彼女がそれをするタイミングはなく、凶器をくるんだハンカチが放置されていたのも不可解に思える。
+243|Sig|And of course, now Luna's dead too.|いずれにせよ、そのルナもまた、死体となって発見されることになった。
+244|Sig|So who could've killed _her_?|彼女を殺したのは果たして誰か……？
+245|Sig|The footage from the security camera, paired with Dio's behavior, makes Clover seem like the most likely suspect.|監視カメラの映像、およびディオの言動から、最も可能性が高いのは四葉であるように思われた。
+246|Sig|But now we'll never know for sure...|ところが今……
+250|Sig|Alice's killer is a _complete_ mystery...|アリスを殺した人物も不明……。
+251|Sig|We don't know what the hell "0 1 6" is supposed to mean...|【０１６】の正体もわからず……。
+252|Sig|We don't have any idea where Quark's gone...|クォークの行方もようとして知れず……。
+253|Sig|What the hell does any of this mean?!|一体全体、なにがどうなってるっていうんだ……！？
+254|Sig|Who killed everyone!?|誰が５人もの人間を殺した……！？
+255|Sig|Was it Zero?|ゼロか……！？
+256|Sig|Zero Sr.?!|ゼロボスなのか……！？
+257|Sig|And who _is_ Zero Sr.?!|そいつは一体何者なんだ……！？
+258|Sig|What the hell does he want?!|奴の目的は何なんだ……！？
+259|Sig|Why does this game even exist, and why did they kidnap us and bring us here!?|そもそもこのゲームはなんのために……！？
+261|Sig|While we're at it, where is this? _When_ is this?!|さらに付け加えるなら、ここがどこなのかも、今がいつなのかも、俺たちはまったくわかっていない！
+262|Sig|Mysteries,|謎……。
+263|Sig|mysteries,|謎……。
+264|Sig|mysteries...|謎……。
+265|Sig|I feel like my head's about to explode!|すべてが謎だらけで、頭が破裂しそうだ！
+266|Sig|Please, Phi!|なあファイ、教えてくれ！
+267|Sig|Give me something! Anything!|なにかひとつだけでもいい！
+268|Sig|A clue! A hint! C'mon, you've gotta have _something_!|この現状を打開するための手がかりはないのか！？
+274|Phi|The luminol...|ルミノール……試薬……。
+276|Phi|I think there's a very good chance someone took the spray bottle out of Tenmyouji's pocket.|何者かが、天明寺のポケットから例のスプレーを取り出した可能性は高いと思う。
+277|Sig|Okay, but...how is that important?|それが……どうしたっていうんだ？
+278|Phi|Well, let me ask you this.|逆に聞こう。
+279|Phi|Why do you think they took it?|その人物がルミノール試薬を持ち去ったのはなぜだと思う？
+280|Sig|So they could...test for blood?|血液反応を……調べるため？
+281|Phi|What would they need to do in order to do that?|それを調べるにはどうすればいい？
+282|Sig|They just need to spray the bottle at whatever they want to test.|目的の箇所に、スプレーの中身を噴きつけるだけだ。
+283|Phi|That's it?|だけ？
+284|Sig|No, wait, you're right...|いや、だけじゃない。
+285|Sig|Luminol reacts with organic compounds and glows, but the glow is really faint...|ルミノール試薬は、その発光の有無によって、血液の痕跡を調べる薬だ。
+287|Phi|So?|だから……？
+288|Sig|So you need to make it dark.|まわりを暗くする必要がある。
+289|Sig|You have to turn off the lights in order to see if anything's glowing.|光が放たれているかどうかを見るために。
+290|Phi|And that would mean...?|ということは……？
+291|Sig|That would mean...|ということは……。
+295|Sig|The rec room!|娯楽室！
+296|nov|Phi and I raced for the door.|俺とファイは先を争うように扉の前へと向かった。
+297|nov|We weren't sure what we'd find, but we knew where we were going.|目的地になにがあるのかはわからない。
+298|nov|I had a feeling deep in my gut that whatever we found would be the breakthrough I'd been looking for.|だが現状を打開するためのなにかがあることは、ほぼ間違いないように思われた。
+303|nov|Everything in my head ground to a halt. Even after all I'd seen, a room full of corpses had a profound effect.|あまりにも多くの死を見てきたせいか、俺の中の理性は完全に麻痺してしまっていた。
+304|nov|It was such a ridiculous thought that before I could stop myself, I laughed.|思わず、笑ってしまいそうになるほどだった。
+305|nov|That laugh made me think. Was laughter in this situation a defensive response designed to protect a brain from constant emotional bombardment?|あるいはそれは、追い詰められた精神を守るための自己防衛的な反応だったのかもしれない。
+306|nov|They say that right before an animal dies, it feels a moment of comfort.|あらゆる動物は死に直面した際、ある種の快感を覚えるという。
+307|nov|Right before death, the brain releases a huge amount of endorphins into the bloodsteam.|脳内麻薬であるエンドルフィンが、大量に放出されるためだ。
+308|nov|Pain is only a warning signal meant to help the body avoid death, but when death becomes a certainty, pain no longer has any use.|痛みとは死を回避するための警告的な信号であり、死が確実となったときにはなんの意味も持たなくなる。
+309|nov|In fact, that loss of pain can lead to incredible feats on the edge of death.|むしろそんなときには無痛状態へと導くことによって、火事場の馬鹿力を出させたほうが生存率は高まる。
+310|nov|Let's say that two species of animal come under attack from some overwhelming force. All of them are severely wounded and near death.|たとえばここに、外敵に襲われて瀕死の重傷を負ったふたつの生物種があるとする。
+311|nov|Species A feels pain, but species B doesn't.|一方は痛みを感じる種族Ａで、もう一方は痛みを感じない種族Ｂだ。
+312|nov|The horrible pain felt by species A prevents them from moving, but because they feel no pain, some of species B will manage to drag their wounded bodies to safety and survive.|Ａのほうは激痛に襲われて身動きを取ることができないが、Ｂのうちの何割かは、傷ついた体を引きずりながらもどうにか逃げ延びることができるだろう。
+313|nov|As a result, species A is eliminated, and only species B manages to survive.|この結果、生物種Ａはたちまちにして絶滅し、生物種Ｂのみが生存競争を勝ち抜くことになるのだ。
+314|nov|This process of natural selection has been repeated for thousands, no _millions_ of years.|この種の淘汰は何万年、いや、何億年も前から延々と繰り返されてきた。
+315|nov|All creatures that walk the face of the Earth are descended from species B.|今この世界に生き残っているすべての動物は、生物種Ｂの末裔である。
+316|nov|I'm no exception.|もちろん俺も例外ではない。
+317|nov|That's why I can look at a room full of corpses and laugh.|だからだ。
+319|nov|The genes I've been given by a million years of evolution have changed my fear into ecstasy.|何億年も前から受け継がれてきた遺伝子が、俺の中の恐怖を恍惚へと変えているのだろう。
+322|Sig|I guess this means you and I are the only survivors.|これで、生き残ってるのは俺とファイのふたりだけになったな。
+323|Phi|Don't make me keep saying it.|だから何度も言わせるな。
+324|Phi|Quark's still out there somewhere.|クォークもいると言っているだろうが。
+325|Sig|Yeah.|そうか。
+326|Sig|You're right.|そうだったな。
+327|Sig|He _is_ still out there.|確かにクォークもいる。
+328|Sig|So would that mean he killed them?|ってことは、あのふたりを殺したのはクォークってことになるな。
+330|Sig|I mean, you said yourself that there was no way there was a tenth uninvited player out there when Alice was killed.|おまえはアリスが殺されたとき『10番目の招かれざる客はいない』と言っていた。
+331|Sig|And we've also refuted the possibility of Zero Sr. being the tenth person.|さらにそのあと『ゼロボスが10番目の客である』という可能性についても否定された。
+332|Sig|There is no tenth person.|10番目の人間はいない。
+333|Sig|The only people alive are you, me, and Quark.|生き残ってるのは、俺と、ファイと、クォークだけ……。
+334|Sig|That means—|だとしたら―――
+335|Phi|You're being ridiculous.|ありえない。
+336|Phi|Look at their bodies.|もう一度ふたりの死体をよく見るんだ。
+337|Phi|There's an axe buried in K's back, and this spear has been thrust all the way through Dio's stomach.|Ｋの背中には斧が食い込み、ディオの腹部には槍が突き刺さっている。
+338|Phi|Do you really think a child Quark's size could do that?|あの非力な子どもに、こんな真似ができると思うか？
+339|Sig|All right then..|だったら……。
+340|Sig|Are you saying _you_ killed them?!|だったらファイ、おまえが殺したとでも言うのか！？
+341|Phi|Ugh... Are you insane?|ふっ、なにをバカなことを……。
+342|Phi|And just when would I have done that?|私が一体いつ、このふたりを殺せたと言うんだ。
+343|Phi|I've been with you this whole time.|私はずっとおまえのそばにいたじゃないか。
+344|nov|She was right.|確かに……ファイの言ったとおりだった。
+345|nov|After the end of the second round of the AB Game, Phi and I hadn't been out of each other's sight.|ＡＢゲームの第２ラウンドが終わってから、ファイはずっと俺と行動をともにしていた。
+346|nov|We'd gone through the white door, explored the security office, solved puzzles... All of it together.|【白の扉】にも一緒に入り、モニタールームもふたりで探索し、部屋を出てから今に至るまで、ファイはかたときも俺のそばを離れたことはなかった。
+349|nov|No, wait...|いや、待てよ……。
+350|nov|There had been one time...|一度だけ……あるじゃないか……。
+351|nov|One time when I wasn't watching...|俺がファイの姿から目を離したときが……。
+352|nov|The few minutes in the security office when I'd rested on the couch.|そう……。/モニタールームの長椅子で休んでいたときのことだ。
+353|nov|Could she have snuck out then?|あのときファイは、俺の目を盗んでこっそりと部屋を抜け出したのではないか……？
+354|nov|The rec room and the security office weren't that far away from one another.|この娯楽室とモニタールームは、さほど離れているわけではない。
+355|nov|If the round trip took about a minute, and she'd killed them in four minutes, then the whole thing would have only taken her five minutes.|急げば往復で１分、実際の犯行に４分かかったとしても、５分以内にすべての事を終えることができそうだ。
+356|nov|Five minutes...|５分……。
+357|nov|Five minutes, huh...|５分か……。
+358|nov|Just how long had I been out?|あのとき俺は、どれぐらい意識を失っていたのだろう？
+359|nov|No, that wasn't really right... I hadn't really been _out_...|いや、正確に言うと……意識を失っていたわけではないのだが。
+360|nov|I'd just felt like everything was being...fast-forwarded, probably because my mental processing speed had dropped.|おそらく思考速度が低下したことにより、目の前で起こるすべての現象を早送りのように感じていたのだと思う。
+361|nov|But how long had I been like that?|だとすると、その時間はどれぐらいだったのか……？
+362|nov|It might have only felt like a few seconds to me, but it could have been much longer...|俺の中ではわずか数秒の出来事だったとしても、実際にはもっと長い時間が経っていたはずで……。
+363|nov|...And where had something like mental processing speed dropping come from?|というか『思考速度が低下していた』って……なんだ？
+367|Sig|Uh, hey, what'cha doing there, Phi?|っておい、なにやってんだよ、ファイ。
+368|Phi|Checking their bodies, like before.|いつものとおり、ボディチェックだよ。
+369|Phi|I decided to start with Dio.|とりあえずディオのほうから調べてるんだ。
+370|Sig|Find anything?|なにか見つかったか？
+372|Phi|Two things, actually.|ふたつもな。
+373|Sig|Oh?|なんだ？
+374|Phi|Take a look at this.|まずはこれから見てもらおう。
+375|Sig|A knife?!|ナイフ……！？
+377|Sig|There's something engraved on the blade, too.|刃の部分になにか彫ってあるな。
+378|Sig|"Myrmidons"... Is that the name of the manufacturer?|【クレイドールズ】――このナイフのメーカーの名前か？
+379|Phi|Dunno.|わからん。
+380|Phi|It's not a name I've ever heard of before.|聞いたこともない名前だ。
+381|Phi|But look at the handle.|それよりも柄の部分を見てくれ。
+382|Phi|You've seen it before, right?|見覚えがあるだろう？
+383|Sig|This is the knife that was stabbed into Alice's chest!|アリスの胸に刺さってたナイフか！
+385|Phi|From the looks of it, I'd guess the blade is about 15 cm long.|刃渡りはざっと見たところ【15cm】ってところかな。
+386|Phi|I'd say it's probably about 3 cm tall, and 3 mm wide.|付け根の部分の峰から刃までの長さは【３cm】程度、峰の厚さは【３mm】ぐらいだろう。
+387|Sig|Hmm...|ん……？
+388|Sig|I think I've heard those numbers before...|どこかで聞いたことのある数字だな……。
+389|Phi|Like "wound cavity: 150 mm, wound length: 30 mm, wound width: 3 mm"?|【創洞長150mm創口長30mm鈍側創端幅3mm】のことか？
+390|Sig|Yeah, that's it!|ああ、それだ！
+391|Sig|When Luna scanned the old woman's body, those were the numbers it gave us for the wound!|ルナが医療用のスキャナーを使って老婆の遺体を調べたとき……。
+393|Phi|Hm...|ふむ。
+394|Phi|All right, well, "wound cavity" would be the depth of the wound...|【創洞長】とは、傷の深さのこと、
+395|Phi|"Wound length" would be how long it is from top to bottom...|【創口長】とは、表皮に刻まれた傷の長さのこと、
+396|Phi|And "wound width"  would be how wide the flat end of the wound is.|【鈍側創端幅】とは、同じく表皮に刻まれた傷のうち、先端が尖っていないほうの厚みのことだ。
+397|Phi|In other words...|要するに、これらの数字は……
+398|Sig|Those numbers describe the size and shape of the wound, right?|その傷を作った凶器の寸法を表わしてるわけだな？
+400|Sig|So if they match, then that means this knife was used to kill the old woman!|じゃあ、それが一致したってことは……
+402|Phi|Well, I was just eyeballing those measurements, so we can't be sure.|まあ、正確に計測したわけではないから、断言はできないけどな。
+405|Sig|Still, why does Dio have it?|それにしても、どうしてディオがこんなものを……。
+406|Phi|He must have...gotten it from Alice.|アリスの胸から抜き取ったからだろう。
+407|Sig|I know _that_.|そんなことはわかってる。
+408|Sig|What I mean is why'd he take it?|俺が知りたいのは『なぜ抜き取ったのか』だ。
+409|Sig|Did he want to destroy the evidence?|証拠隠滅のためか？
+410|Sig|Maybe he was the one who killed Alice...|つまり、アリスを殺したのはディオで……。
+411|Phi|That would match up with what we saw...|もしもそうだとすると、例の『やましいこと』ともつながるな。

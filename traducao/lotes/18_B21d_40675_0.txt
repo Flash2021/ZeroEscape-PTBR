@@ -1,0 +1,308 @@
+0||Junpei pushed the button on the front of the monitor.|淳平はモニターの電源ボタンを押した。
+1|淳平|Oh, that worked.|お、ついたぞ。
+2||With a soft hum, it turned on...|小さな電子音を奏でて、モニターに火がともった。
+4||Streams of letters that made no sense to Junpei began to scroll across the screen.|画面の中に意味不明な英語の文字列がズダダダダーッと駆け抜けるように流れ始めた。
+5|淳平|Wha?|んん？？　
+6||He had hoped it would turn on, but he hadn't expected...this...|淳平は我が目を疑った。
+7|淳平|Huh...? It's running on its own?|なんでだ……？　画面が勝手に動き始めたぞ……？　
+8|八代|It certainly looks like it.|みたいね。
+9|淳平|Uh... Isn't that kinda...weird?|みたいねって……不思議に思わないのか？　
+10|八代|What?|なにが？　
+11|淳平|Well, it's not connected to the main computer, right?|こいつにはマシンの本体が接続されてないんだぞ？　
+12|淳平|There's just this keyboard and monitor.|あるのはキーボードと液晶ディスプレイのみだ。
+13|淳平|The only cable connected to this thing is the power cable we just plugged in.|ケーブルも、さっき接続した電源のやつしか刺さってない。
+14|淳平|So...why is it working?|なのに……なんで動くんだよ？　
+15|八代|Maybe it's a wireless display.|ワイヤレスディスプレイなんでしょ。
+16||Clearly, this was a reasonable explanation to Lotus.|八代は平然とそう言った。
+17|淳平|A...wireless display?|ワイヤレスディスプレイ？　
+18|八代|Yes, it connects to your computer wirelessly. Hence the name.|本体とは無線で繋がってるのよ。ただそれだけのこと。
+19|八代|Have you been living in a cave, Junpei?|っていうか淳平くん、いつの時代の人間？　
+20||He most certainly had not, but...|淳平は鼻の頭をぽりぽりと掻いてたずねた。
+21|淳平|Is that...normal...?|それって……今は主流だったりするのか？　
+22|八代|Yes, at least where I worked.|少なくとも私のまわりではね。
+23|淳平|?|？？？　
+24|八代|...Oh, it stopped.|……っと。止まったわね。
+25|淳平|"Pass" with a colon...|[ＰＡ'']の４文字とコロンか……。
+26|八代|It looks like we need to enter a password.|どうやらパスワードを入力しないとダメみたいね。
+27|淳平|Again? There must be a hint around here somewhere...|またかよ。この部屋のどこかにヒントが隠されてるってことか……。
+28|八代|Could you go take a look?|探してきてくれる？　
+29|淳平|Yeah. I'm on it.|ああ、わかった。
+30|淳平|What are you going to do?|っておまえは！？　
+31|八代|I'll see if I can do something about this on my own.|私は自力でなんとかしてみるわ。
+32|淳平|On your own?|自力で？　
+33|八代|Yup, on my own.|そう、自力で。
+34|淳平|Lotus...?|八代……？　
+35||Lotus pulled over the nearest chair and dropped herself down onto it, in front of the keyboard.|八代は近くにあった丸椅子をたぐり寄せると、その上にすとんと腰を下ろした。
+36||For a second she stared at the screen...|画面を睨みつける八代……。
+37||She kneaded her hands, knuckles popping, and twisted her back left, then right.|指の関節をポキポキと鳴らし、続けて両肩をぐるぐるとまわした。
+39|八代|All right, let's kick some ass.|さぁ～て、いっちょやっつけてやりますか。
+40||Lotus smiled to herself and rubbed her hands together in anticipation.|つぶやいたかと思うといきなり――
+41||Then, before Junpei had time to blink, she was typing at an incredible speed, the click-clack of the keys running together like machine-gun fire.|目にも止まらぬ速さでキーボードをカタカタと叩き始めた。
+42|淳平|Uh... ^Wh-What?!|え……………………^ええっ！？　
+43||Junpei was, for once, at a loss for words.|淳平は驚きのあまり声をもらした。
+44|八代|Didn't expect that, did you?|意外だった？　
+45|淳平|Of course I didn't!|当たり前だろーが！　
+46|*|⑳C5│Passed throguh B1⑳C0|⑳C5│Ｂ１を通った⑳C0
+47|*|⑳C5│Passed through A1⑳C0|⑳C5│Ａ１を通った⑳C0
+48|*|⑳C5│Go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+49|淳平|You're typing so fast, I can't even see your fingers!|速すぎて、もはや打ち込んでる指が見えねーし！　
+50|淳平|What kind of job do you have?! What are you!?|お前、一体ナニモンだ！？　なんの仕事してんだよ！？　
+51|八代|I'm unemployed at the moment.|無職よ、今はね。
+52|八代|I used to work for a cyber-security firm, but I...quit.|前はセキュリティソフトの会社に勤めてたんだけど……辞めたの。
+53|淳平|...Why?|どうして……？　
+54||Lotus blinked.|淳平がたずねると……
+55|八代|Huh? Oh...um... It was just...something.|ん？　……うーん……まあ……ちょっとね。
+56||She stopped typing for a moment, and her face fell.|八代は一瞬だけ手を止めて、寂しげな表情を浮かべてみせた。
+57|淳平|I see...|そうか……。
+58||This was not an avenue of questioning to be pursued, Junpei realized, and quickly shut his mouth.|なんだかそれ以上は聞いてはならないような気がして、淳平はくちを閉ざした。
+59|八代|...|…………。
+60||Lotus's fingers began to move again, and in a few seconds she was back up to speed.|八代の指先が再び動き始める。^まるで軽やかなステップを刻むように……。
+61||As she typed, more letters and symbols that meant nothing to Junpei began to pour across the screen.|画面にはわけのわからない英数字の羅列……。
+63|淳平|Uh... What are you doing now?|で……今はなにをしてるんだ？　
+64|八代|I'm going to try and brute-force it.|ブルートフォースアタックの準備。
+65|淳平|Brute...what?|ぶるーと……なんだって？　
+66|八代|A brute force attack is... Well, the short version is that I just attack the thing head-on. The long version...|ブルートフォースアタック。総当たり攻撃のこと。
+67||Without looking up, or slowing down, she began to explain.|八代は顔を上げずに説明した。
+68|八代|A brute force attack is one of the simplest ways to break a cipher.|暗号を解読するための、最も確実で、最も面倒な手段。
+69|八代|It checks every possible combination until it finds the right one. For a complex cipher, it can take a very long time.|想定されうる文字列の組み合わせを、すべて確かめていく。そんな、考えただけでも気が遠くなるような作業……。
+70|八代|I'm writing a program that would run an attack like that on its own.|それを自動で行なってくれるプログラムを組んでいるのよ。
+71|八代|It's not the most elegant solution, certainly...|まあ、あまりエレガントなやり方とは言えないけど……
+72|八代|But, given the circumstances, there isn't much else I can do.|この環境じゃあ仕方ないわよね。
+73||Even as she talked, her fingers never slowed or missed a key.|言いながら、淡々とソースコードを書き込んでいく八代……。
+74||Junpei couldn't help but feel a little awed.|巧みな手さばきは、思わず見とれてしまうほど鮮やかだった。
+75|八代|Oh, but back to what we were talking about earlier...|ところで、さっきの話だけど……。
+76|淳平|What were we talking about?|さっきの話……？　
+77|八代|The wireless display.|ワイヤレスディスプレイの話。
+78|八代|It's kind of strange if you think about it, isn't it?|これってよく考えてみると、やっぱり不思議よね？　
+79|淳平|?|？？？　
+80|八代|Hmm... How do I put it...|ああ、えーと、なんて説明すればいいんだろう……？　
+81|八代|Well, let's say you write a program that calculates an addition problem for you, all right?|たとえば今、足し算を実行するプログラムを書くとするじゃない？　
+82|八代|So you enter ⑳f1.1 + 1⑳f0....|で『１＋１＝』と入力する。
+83|八代|The screen will show you ⑳f1.2⑳f0..|すると画面には、答えである『２』という数字が表示される事に……。
+84|八代|See? Isn't that strange?|ほら、不思議だぁー。不思議じゃない？　
+85|淳平|U-Uh...no? Not really...|あ、あんまり……。
+86|八代|Oh come on now. Of course a caveman like you would think it was strange. You said so just a minute ago.|だけど、大昔の人だったらそう思うわよね？　
+87|淳平|?|？？？　
+88|八代|You're just not getting it, are you?|わからないかなぁ……。
+89|八代|Who calculated ⑳f1.1 + 1⑳f0.?|『１＋１』の計算をしたのは誰？　
+90|淳平|The...uh, the main computer, right? You said it's connected to the monitor wirelessly.|コンピュータの……本体だろ？　さっき無線で繋がってるって……。
+91|八代|Yeah, but someone who grew up in a cave wouldn't know that, right?|でも、大昔の人だったらそうは思わないわよね？　
+92|八代|They'd probably think that this thing here, the monitor, is doing the calculating.|たぶん『このモニター自身が計算をしてるんだ』って、そう思うはず。
+93|八代|And once they've decided that, they'll start examining this monitor.|で、彼らは検証を始めてみるわけよ。
+94|八代|They might poke the screen or something...|モニターの表面をペン先で突ついたりして……
+95|八代|"Ah I see the color changes when I press it here..."|『ふむふむ、ここを押すとこんな風に色が変わるのか』
+96|八代|Then they might investigate the hardware on the inside...|次に中の基盤をウリウリといじくって……
+97|八代|"Oh I see, so this wire supplies power..."|『なるほど、ここの配線がこの出力と関係してるんだな』
+98|八代|Eventually, they might even cut the wires...|最後には、この配線をブチッと切断してみたりとかもして……
+99|八代|"Ah yes just as I expected. When this wire is cut no results appear..."|『ふむ、やっぱりそうだ。配線を切断したら、結果が出力されなくなった』
+100|八代|"Therefore it must be this device which does the calculations!"|『ゆえに、計算をしているのはこのモニター自身なのだ』
+101|淳平|...|………………………。
+102|八代|But the truth is that, just like you said, the computer is doing the calculating.|本当は淳平君の言った通り、コンピュータの本体が計算してるのにね。
+103|八代|But these cave people wouldn't know that...|でも大昔の人たちはそのことに気づかない。
+104|八代|Because they have no idea that the monitor and the computer are connected wirelessly.|まさか無線で繋がってるとは思いもよらないから……。
+105||Lotus continued to type.|八代は相変わらずキーボードを叩き続けている。
+106||Junpei scratched his head.|その背中に向かって淳平は問いかけた。
+107|淳平|So...uh...what are you trying to say?|それで……結局なにが言いたいんだ、おまえは。
+108|八代|Nothing. Really. ^It's just... I thought maybe...|別に。なにも。^ただ……もしかしたら……
+109|八代|What if the relationship between human beings and our brains is like that?|人間と脳の関係も同じなのかもしれないって……そう思ったから。
+110|淳平|...Huh?|……は？　
+111|八代|Well, let's say you stick a bunch of electrodes into parts of the brain.|たとえば人間の脳のいろんな場所に、電極を刺すとするじゃない？　
+112|八代|A scientist examining the signals they send out might say...|そのとき研究者は、こんなふうに言うかもしれない。
+113|八代|"Interesting. So stimulating this part of the the brain causes this person to see colors..."|『ふむふむ、ここを刺激するとこんな風に色が見えるのか』
+114|八代|"That must mean this neuron cluster controls that function."|『なるほど、ここの神経回路はＡという機能を司ってるんだな』
+115|八代|"Okay let's see what happens when I cut out this part..."|『よし、試しにこの部分を切除してみよう』
+116|八代|"Ah just what I thought! Cutting off this part causes that function to cease!"|『ふむ、やっぱりそうだ。この部分を切除したら、Ａという機能が失われた』
+117|八代|"Therefore human thought processes must occur in the human brain!"|『ゆえに、人間の思考活動は脳によって行なわれているのだ』
+118|八代|See? Doesn't it sound the same?|ね？　同じでしょ？　
+119|淳平|...|………………………。
+120|八代|Maybe the brain is just an output device--like this monitor.|人間の脳はただの出力装置――モニターなのかもしれないわ。
+121|八代|Maybe our thought processes actually occur somewhere else, in a "main body"...|思考活動を行なっているのは、どこか別の場所にある『本体』で……。
+122|八代|...We just don't know it. We never even think about it...|ただ私たちはそれを知らないだけなのかも。考えもしないのよ。
+123|八代|Just like those cave people wouldn't know about wireless communications...|大昔の人たちが電波の存在を知らなかったと同じように、私たちも、
+124|八代|...We can't imagine that there's some unknown medium that transfers information into our brains, where we experience that information as thoughts.|思考の情報を運ぶ未知の媒体が存在するなんて、思いもよらないから。
+125|淳平|...|…………。
+126||Junpei didn't say anything.|淳平はなにも言わなかった。
+127||Not so much because he had no retort. ^No, her argument just seemed...silly, and he was a little surprised to be hearing something like it from someone like her.|黙っていたのは反論できなかったから……^というわけではなく、あまりにも荒唐無稽な話に唖然としていたからだった。
+128|淳平|The brain is just an output device? Human thought actually occurs somewhere else...?|脳はただの出力装置？　思考の本体は別の場所にある……？　
+129|淳平|Haha, that's just crazy talk...|ははっ、なに言ってんだよ……。
+130||Did Lotus really think that, he wondered?|八代は本気でそんなことを言っているのだろうか？　
+131||It was a little creepy, Junpei thought. It sounded altogether too much like a bizarre cultish religion.|なんだかうさんくさい新興宗教の話を聞いているみたいで、淳平は薄気味の悪い想いを抱いた。
+132|八代|Maybe that's the cause of Seven's amnesia.|もしかしたら、セブンの記憶障害も、そういうことなのかもしれないわ。
+133||Oblivious to Junpei's increasing discomfort, Lotus continued.|八代は指を動かしながら、さらに続けた。
+134|八代|If memory is actually stored somewhere else, in some sort of "main body" somewhere, maybe he hasn't "forgotten" anything at all.|記憶は、どこか別の場所にある『本体』のほうに格納されていて、本当はなにも忘れてなんかいないのかもしれない。
+135|八代|He's just having a difficult time accessing his memories because the monitor--his brain--has been damaged.|ただ脳というモニターに障害があるから、上手く思い出せないだけで。
+136|淳平|...|…………。
+137|八代|I suppose that would explain aphasia and blindsight, too.|失語症や盲視の人も同じ。
+138|八代|Perhaps they actually can speak, or see...|本当はしゃべれるのかもしれない。本当は見えてるのかもしれない。
+139|八代|The monitor just isn't functioning properly.|ただモニターの調子が悪いだけでね。
+140|八代|Hmm... I guess people with prosopagnosia could be suffering from the same thing...|あとは……そう。相貌失認症の人だって、そうかもしれないし……。
+141|淳平|W-Wait a minute...|ちょ、ちょっと待て……。
+142|淳平|Pro...so-pag-what?|ソウボウ……シツニンショウ……？？？　
+143||He knew what aphasia was from watching medical dramas on TV, and blindsight was easy enough to guess, but he'd never heard the word "prosopagnosia" before...|突如聞き慣れぬ言葉を耳にして、淳平は首をかしげた。
+144|八代|What, you've never heard of prosopagnosia?|知らないの？　相貌失認症。
+145||Lotus spun around in her chair to look at him.|八代が振り返って淳平のことを仰ぎ見る。
+146||Junpei just shrugged and shook his head.|淳平は首を振って答えた。
+147|淳平|No. What is it?|初めて聞いた言葉だ。なんだよ、それ。
+148|八代|Well, put simply, it means a condition where the mind can't distinguish between human faces.|簡単にいうと、人間の顔を識別することができない症状のこと。
+149|八代|In other words, my face would look the same as Clover's, or even yours.|あの人とこの人の顔を区別することができないの。
+150|八代|So they can't remember faces, which is how most people recognize each other.|当然、顔を覚えることもできない。
+151|八代|That means that people with prosopagnosia have trouble recognizing even people they're close to.|だから道でばったり知り合いに出会っても、その人が誰なのかわからないのよ。
+152|八代|Usually, they can make do by associating people with other things--their voices, their clothes, their hair.|といっても、たいていは声や服装で判別できるみたいだけどね。
+153|淳平|Does that mean other people's faces look...like...blanks?|それって人間の顔が、全部のっぺらぼうみたいに見えるってことか？　
+154|八代|No... No, I don't think so.|うーん……そういうのとは、ちょっと違うみたいよ？　
+155|八代|You've seen monkeys, like in a zoo, right?|たとえば、猿山の猿を考えてみて？　
+156|八代|To you and me, all the monkey faces look the same.|私たちには、どの猿も同じ顔をしてるように見えるでしょう？　
+157|八代|Even though they've obviously got faces, it's almost impossible for a human to distinguish between them.|別にのっぺらぼうに見えるわけじゃないけど、それでも１頭１頭、区別することはできないはず。
+158|八代|The zoo staff that works with them would learn to identify different monkeys eventually, but you or I couldn't, unless one had a scar or something else to set it apart.|長年付き合っている飼育員なら、見分けることができるのにね。
+159|八代|That's how people would be to someone with prosopagnosia.|まあ、要するにそういうこと。
+160|淳平|Prosopagnosia, huh... I didn't even know that kinda thing existed...|相貌失認症か……。そんな症状があったとはな。
+161||Junpei did his best to act as though the entire lecture hadn't gone entirely over his head.|淳平は小さくつぶやいて腕を組んだ。
+162|淳平|And...uh...what were we talking about?|んで……なんの話だったっけ？　
+163|八代|The idea that your brain is just an output device, like a monitor.|『脳はただのモニターなのかもしれない』って話。
+164|淳平|Are you serious about that stuff?|それって本気で言ってるのか？　
+165|八代|Not really. I was just kidding for about half of it.|まさか。半分は冗談よ。
+166|淳平|What about the other half?|残りの半分は？　
+167|八代|Well...|そうね……。
+168|八代|I guess I was just adulting?|下段かしら？　
+169|淳平|...|…………。
+170|八代|...|…………。
+171|淳平|Not funny...|寒いな……。
+172|八代|*Giggle*|ふふっ。
+173||Lotus's smile had something rather masochistic to it.|八代は自虐的な笑みを浮かべて言った。
+174|八代|It's nothing more than a story I made up out of boredom. Don't take it seriously.|とにかくただの与太話みたいなものだから、真に受けないでね。
+175|八代|It was the first thing that came to mind, and I just talked about it to kill time.|ちょっと思いついたから、退屈しのぎに言ってみただけ。
+176|八代|But...it looks like I don't need to talk anymore.|でも……もう話す必要はなくなったわ。
+177|淳平|...Why?|どうして……？　
+178|八代|I don't have to kill time any longer.|退屈じゃなくなったからよ。
+179||As she spoke, Lotus raised her right arm high...|そう言って八代は右腕を高く掲げ――
+180||And brought it down on the Enter key.|それを振り下ろすと同時にエンターキーを強く叩いた。
+181|淳平|Then you finished that brute-whatever thing?|完成したのか。その、ブルートなんとかってやつ。
+182|八代|I certainly did. And let's see what we got.|ええ。ほら、結果が出るわよ。
+184||Chunks of text flickered on and off in quick succession, and then a line of numbers appeared, blinked, and disappeared.|画面の中、めまぐるしい速度で英数字が駆け抜けていったかと思うと、たちまちそれは数桁の不規則な文字列を示して止まった。
+185||The screen cleared, and all that was left was the word "Accepted".|そのすぐ下の行には[Ａｃｃｅｐｔｅｄ]と表示されている。
+186|八代|*Giggle* Piece of cake.|ふふっ、楽勝ね。
+187||Lotus would clearly have patted herself on the back, if it would not have made her look entirely ridiculous.|八代が余裕綽々といった感じでつぶやく。
+188||After a few seconds, the "Accepted" disappeared to be replaced with...|その直後、画面は自動的に切り替わった。
+189||9 squares, arranged in a 3 by 3 square.|正方形が９つ……３行×３列の形で並んでいる。
+190|淳平|The screen changed again... What the hell is that...?|画面が切り替わったが……なんだ、こりゃ……？　
+191|八代|No idea. It looks like a puzzle.|さあね。パズルのように見えるけど……。
+192||Suddenly, Lotus stood up.|すると八代はおもむろに席を立った。
+193||Lotus grinned, pleased with herself.|淳平が高く吠えると、八代のくちもとがニヤリとゆるんだ。
+194|淳平|Well, at any rate, you're pretty amazing...|それにしてもすごい腕前だな……。
+195|八代|*Giggle* Did you fall for me again?|ふふっ。惚れなおした？　
+196|淳平|Whoa, whoa, whoa. What do you mean, "again"?|待て待て待て。惚れ『なおす』ってなんだよ。
+197|淳平|I'm not into you--|そもそも俺は惚れてなんかいないし――！　
+198|八代|I know, I know. Don't be so stubborn, shy boy...|またまたぁ～、意地張っちゃって。照れなくてもいいのよ、坊や。
+199|淳平|I'm not being stubborn, I'm not shy, and I'm not a boy.|意地なんて張ってないし、照れてもいないし、俺は坊やでもない。
+200|淳平|I'm a young, healthy 21 year-old man.|俺は２１歳の若くて爽やかな好青年だ。
+201|淳平|I'm not gonna fall for an old lady like you.|おまえみたいな年増女に惚れるわけねえだろーが。
+202||Suddenly, the guttural roar of a furious animal filled the room.|――ピキーン！　――
+203||...Or so Junpei thought, for just a moment.|……という音が聞こえたような気がした。
+204||Lotus's hands suddenly stopped, and her shoulders stiffened.|八代はふいに手を止めると、わなわなと肩を震わせながらつぶやいた。
+205|八代|Old lady... Did you just say...⑳f2.OLD⑳f0....⑳f2.LADY⑳f0....?|年増……。いま年増って言ったわね……？　
+206|淳平|Erm... Well, I...|あ……いや、その……。
+207||Aw crap, thought Junpei, I went too far. ^Oh well. It was a nice life, while it lasted...|淳平はうろたえた。
+208|八代|I've had enough of you. Go somewhere else. You're bothering me.|もういいわ、どっか行って、目障りだから。
+209|淳平|...What?|……え？　
+210|八代|Go see if you can find a password hint or something.|パスワードのヒントになるようなものを探してきてよ。
+211|八代|I'll try and open this from here.|私はここで、強引にロックをこじ開けてみるから。
+212|淳平|...|…………。
+213|八代|You're distracting me. Go. Now.|ほら、仕事の邪魔よ、行った行った。
+214||Lotus waved her hand in the universal gesture of dismissal. Junpei was clearly not wanted.|八代は追い払うように手首を振ってみせた。
+215|淳平|Fine, I guess I'll go...|しょうがない。行くか……。
+216||Time to cut my losses, Junpei thought, and left as quietly and inoffensively as he could.|淳平は静かにその場を離れた。
+217||Junpei wandered around the room for a while, looking for anything that might help find the password for the computer.|それからしばらくの間、淳平は室内の捜索を続けた。
+218||Unfortunately...|けれど……
+219|淳平|Nothing. No clues whatsoever...|パスワードの手がかりになりそうなものはなにもなし、か……。
+220|淳平|Clover didn't find anything useful in the laboratory either...|実験室のほうにいる四葉も、役立ちそうなものはなにも見つけられなかったみたいだし……。
+221|淳平|Damn... Looks like we've hit a dead end this time.|まいったな……。完全に手詰まりだ……。
+222||But just as he was about to tell Lotus that his search had returned nothing...|あきらめかけたそのときだった――。
+223|八代|All right! Bull's-eye! Junpei, I did it!|よし！　命中！　開いたわよ、淳平くん！　
+224||Excited cheering erupted from near the monitor.|モニターのほうから歓喜の声が届いた。
+225|淳平|What!?|なんだって！？　
+226||He hurried back to find Lotus looking rather smug.|淳平はあわてて八代のもとへと向かった。
+227|淳平|Let me see...!|見せてくれ……！　
+228||She gestured for him to look at the screen, and he did.|彼女のかたわらに立ち、画面をのぞき込む。
+229||The strange text from before was gone. In its place was something entirely different.|するとそこには、さっきとはまったく違った別の画像が映し出されていた。
+230||9 squares, arranged in a 3 by 3 square.|正方形が９つ……３行×３列の形で並んでいる。
+231|淳平|...What is that?|な、なんだ、こりゃ……。
+232|八代|I don't have any idea. It just showed up after I cracked the password.|さあね。ロックを解除したら現われたの。
+233|淳平|You think it's a puzzle?|パズルか……？　
+234|八代|It certainly looks like one.|みたいね。
+235||As she spoke, Lotus stood up.|そう言って八代はおもむろに席を立った。
+236|淳平|...Huh? Aren't you gonna...I dunno...do more computer stuff?|……え？　解いてくれないのかよ。
+237|八代|I can't do any more. It won't let me do any more programming.|仕方がないじゃない。プログラムが組めないんだもの。
+238|八代|See, the keyboard...|キーボードを叩いても――
+239|八代|...Nothing.|ほらね、なんの反応もなし。
+240|八代|So, there's nothing more I can do.|こうなったら私にはどうすることもできないわ。
+241|淳平|Umm...|う、うーむ……。
+242|八代|Well, I guess I'll leave this to you then, Junpei.|というわけだから淳平くん、あとは任せたわよ。
+243|淳平|What!?|ええっ！？　
+244|八代|Let me take a break, all right?|なによ、ちょっとぐらい休ませてくれたっていいでしょ？　
+245|八代|I did my part.|私はきちんとやるべきことはやったんだから。
+246|淳平|Ugh... Well...|うっ……。それは……。
+247||He wasn't sure what to say to that.|そう言われてしまうと、なにも言い返すことができない。
+248||She certainly had done her part. In fact, without Lotus, they probably would have run completely aground. ^I shouldn't rely on other people so much, Junpei thought to himself.|確かに八代は役割を果たしたのだ。^これ以上、彼女に頼るわけにはいかないだろう。
+249|淳平|I guess you're right. Thanks Lotus.|まあ、そうだよな……。助かったよ、八代。
+250|八代|No problem. Make sure you know when you should thank people.|はいはい。素直でよろしい。
+251|淳平|Now... I better take care of this myself. No more relying on anyone else.|さて……ここから先は、自分の力でなんとかしないとな。
+252||Junpei crossed his arms and stared at the puzzle shown on the screen.|淳平は腕を組んでその場にたたずみ、画面に表示されたパズルをじっと鋭く睨みつけた。
+253||It was just at that moment that he heard a voice behind him.|と、そのときだった――。
+254||It was Clover.|ふと、背中に声が届いた。^四葉の声だった。
+255|四葉|Hey Junpei, do you have a minute?|ねえ淳平、ちょっといい？　
+256||He put the puzzle aside for the moment, and walked over to Clover.|淳平は振り返り、四葉のもとへと向かった。
+257|淳平|What's up...?|どうしたんだ……？　
+258|*|⑳C5│Passed throguh B1⑳C0|⑳C5│Ｂ１を通った⑳C0
+259|*|⑳C5│Passed through A1⑳C0|⑳C5│Ａ１を通った⑳C0
+260|*|⑳C5│Go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+261|四葉|I, um, I wanted to ask you something...|あのね、ひとつ聞きたいことがあって……。
+262|淳平|...?|……？　
+263|四葉|Junpei, you went into door [5] with my brother, right?|淳平、さっきお兄ちゃんと一緒に[５]の扉に入ったでしょ？　
+264|四葉|Did you hear him say, like...anything weird?|そのとき、なにか気になること、言ってなかった？　
+265|淳平|Huh...?|え……？　
+266||Why is she asking me this, Junpei wondered.|どうしてそんなこと、突然……。^とは思ったが、くちには出さなかった。
+267||The more he thought about it, however, the more it made sense. ^Snake had been gone for a long time.|四葉はずっと、いなくなってしまった兄、ニルスのことを気にかけているのだろう。
+268||Clover was quite attached to her brother. Of course she would have been worried about him.|だからふいにそんなことを聞いてきたとしても、不思議ではないと思った。
+269|淳平|Well let me think...|えっと、そうだな……。
+270||He thought back to when he'd gone through door [5], hoping he might remember something, even a small something, that would help her.|淳平は少しでも彼女の役に立てればと、懸命に記憶の糸をたどり始めた。
+271||However...|しかし……………。
+272||...|………………。
+273|淳平|Sorry, Clover... I can't really think of anything...|すまん、四葉……。特に思い当たることはないよ……。
+274|淳平|I mean, he did mention that his hearing "exceeds that of a regular person" or something like that but...|ただ『人並みはずれた聴覚を持ってる』とかなんとかって……
+275|淳平|That's about it.|そんな話ぐらいしか……。
+276|四葉|Okay...|そう……。
+277||Clover's words were barely audible. She nodded vaguely to Junpei, and turned to walk away.|ひと言だけポツリとこぼし、立ち去ろうとする四葉。
+279|淳平|Uh, hey, wait a minute...|あ、ちょっと待ってくれ。
+280|四葉|...Hm?|……ん？　
+281|淳平|Look, I don't know if I should...ask you things, but...|こんなこと、聞いていいのかどうかわからないが……。
+282|淳平|If you don't mind, I was hoping you could tell me if...uh...|もしも差し障りなかったら、教えてくれないか……？　
+283|淳平|Is Snake...um, I mean... Was he born...|ニルスは……えーと……その……生まれつき……
+284|四葉|You're talking about his eyes?|目のこと……？　
+285|淳平|Yeah...|ああ、そうだ。
+286|四葉|No... He wasn't born blind.|ううん……。生まれつきじゃないよ……。
+287|四葉|When he was a kid, he got in an accident...|お兄ちゃん、小さい頃、事故にあって……。
+288|四葉|A really bad car accident.|交通事故……。
+289|四葉|He couldn't see after that...|それで、視力を失っちゃったの……。
+290|四葉|And...his arm...|左腕も、そのときに……。
+291|淳平|...His arm?|左腕……？　
+292|四葉|Yeah...|うん……。
+293|四葉|My brother's left arm is...um, it's not like a normal person's arm...|お兄ちゃんの左腕は……普通の人とは違うの……。
+294|四葉|...It's fake. It's not a real arm.|人工的に……作られたものなんだ……。
+295|四葉|The accident hurt him really bad... To save him, they... They had to cut off his arm...|事故のときに大ケガを負って……。そうしなきゃならなくなって……。
+296|淳平|...|…………。
+297|四葉|...|…………。
+298|淳平|...|………………。
+299|四葉|Is that all you wanted to ask me?|もういい……？　
+300||Talking about her brother had clearly taken a great deal out of Clover.|四葉が寂しげに問いかけてくる。
+301||Junpei nodded.|淳平は静かにうなずいて言った。
+302|淳平|Look, I'm...I'm sorry. For making you talk about all that painful stuff...|すまなかったな……。つらいこと、思い出させてしまって……。
+303|四葉|It's not that.|……ううん。
+304||Clover only shook her head, and walked off down the stairs.|四葉は首を振り、とぼとぼと階段を下りていった。
+305|四葉|Um...well...|あ、えーと……。
+306|四葉|...Never mind.|やっぱいいや。
+307|淳平|Hey, hold on a minute, what does--|おい、なんだよ、それ……。
+308|四葉|Sorry. Just...forget about it. It's nothing.|ごめん。気にしないで。ほんとに、なんでもないから。
+309||Before he could say anything else, she spun around and ran back down the stairs.|四葉はそう言って、すぐそこの階段をトントンと駆け下りていった。
+310||...|………………。
+311|淳平|What the hell was that...|ったく、何なんだよ、あいつ……。
+312||After waiting a few minutes to see if she would return, Junpei sighed, shook his head, and went back to searching.|淳平は小さくつぶやいて首を振り、探索に戻った。

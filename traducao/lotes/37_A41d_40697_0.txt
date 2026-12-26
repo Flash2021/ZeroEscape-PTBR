@@ -1,0 +1,313 @@
+0|淳平|[SHELDRAKE-5]...?|[SHIELDLAKE－５]……？　
+1||Junpei read the text out loud.|浮かびあがった文字を見て、淳平はつぶやいた。
+2|セブン|I think I saw the rest of this collection somewhere...|そういや、この部屋のどっかに全集があったな。そいつが書いた本の……。
+3|四葉|Yeah, I think it was somewhere around here.|うん。確かそのへんにあったはず。
+4|セブン|Let's go take a look.|見てこよう。
+5|四葉|Okay.|私も行く。
+6||Seven and Clover walked off, leaving Junpei and Snake behind.|セブンと四葉が姿を消す。^淳平とニルスだけがその場に残った。
+7|淳平|Sheldrake...|……シールドレイク、か。
+8|ニルス２|Have you heard of him? Sheldrake, I mean.|知ってるのかい？　シールドレイクのこと。
+9||Junpei grinned.|ニルスが問いかけてくる。^淳平は答えた。
+10|淳平|Yeah. Lotus told me about him.|ああ。八代から聞いたよ。
+11|八代|There's a British biochemist named [Sheldrake]. He had a rather interesting theory.|イギリスの生化学者『シールドレイク』という人が面白い学説をとなえててね。
+12|八代|[Morphogenetic fields], which relies on the theory of [morphic resonance]...|形態形成場仮説、あるいは形成的因果作用の仮説ともいうらしいけど……。
+13|ニルス２|Really. From Lotus, huh...|ほぅ～。八代からねぇ。
+14|淳平|Well...Clover also said something to me about that stuff...|あとは……四葉からも。
+15|ニルス２|...She did?|四葉から？　
+16|淳平|Yeah. Uh...what was it...|ああ。確かこんなことを言ってたな。
+17|四葉|The ability to access a morphogenetic field is affected by a couple of things...|形態形成場にアクセスする能力は、ふたつの要素によって増強されるの……。
+18|四葉|The first is "epiphany"... And the other is "danger"...|ひとつは『ひらめき』……。もうひとつは『危機』……。
+19|ニルス２|*Sigh* That girl... I told her not to tell anyone...|やれやれ、まいったな……。あれだけ口止めしておいたのに……。
+20|淳平|You did? Why?|口止めを？　どうして？　
+21|ニルス２|Well...|うーん……。
+22||Junpei's eyes narrowed.|淳平がたずねると、ニルスはあごの先に手の平を添え、渋い表情を浮かべて見せた。
+23|淳平|Look man, I didn't push it 'cause we're in a hurry, but I'm kinda sick of this. How about you just tell me, okay?|なあ、時間がないから黙ってたんだが、そろそろ聞かせてもらえないか？　
+24|ニルス２|Tell you what?|なにを？　
+25|淳平|Don't gimme that. About the experiment.|とぼけんなよ。実験のことに決まってんだろ。
+26||Snake's shoulders slumped and he shook his head slowly.|ニルスが肩を落として首を振る。
+27|ニルス２|*Sigh*|……はぁ。
+28||He'd finally given up.|観念したような顔をして、彼は言った。
+29|ニルス２|Very well. Fine. I'll tell you everything.|わかったよ。すべて話そう。
+30|ニルス２|But not here. Let's move to the top floor.|だがここではなんだ。上のフロアに移動しよう。
+31||Junpei nodded.|淳平はニルスに従うことにした。
+32||With that, they climbed the stairs to the top floor.|そして上のフロアへ……。
+33||Snake was silent for a moment after they arrived, then finally crossed his arms and spoke.|彼は腕を組んで話し始めた。
+34|ニルス２|I suppose I might as well start by telling you why I kept quiet, and why I made sure Clover did as well.|まずは、ぼくがどうして今まで実験のことを黙っていたのか、なぜ四葉にも口止めをしたのか……それについて話そう。
+35|ニルス２|To be honest, the explanation is quite simple.|理由は単純なことなんだ。
+36|ニルス２|Zero told me not to. I had little choice.|ゼロから誰にもしゃべるなと命令されてたんだよ。だから黙ってたんだ。
+37|ニルス２|He didn't walk up and tell me, of course.|といっても、直接会って指示を受けたわけじゃない。
+38|ニルス２|He gave me a message engraved on a card.|そのメッセージは１枚のカードに刻まれてたんだ。このカードにね。
+39||Snake reached into his sleeve and pulled out a small, stiff piece of paper.|ニルスはそう言って、そでの中から１枚のカードを取り出して見せた。
+40|淳平|That's...|これは……
+41|淳平|A Braille card.|……『点字カード』じゃないか。
+42|淳平|It looks just like the one you showed us earlier.|大階段の前で見せてもらったものと似てるな。
+44|淳平|So you had 2 cards.|つまり、カードは２枚あったってことか。
+45|ニルス２|No, only one.|いや、このカード１枚だけだよ。
+46|淳平|Huh? What do you mean?|は？　どういうことだ？　
+47|淳平|I thought that card just had some rules for the Nonary Game on it...|カードにはノナリーゲームの詳しいルールが書いてあったんじゃないのか？　
+48|ニルス２|Yes, it did.|ああ、確かに書いてあったよ。
+49|ニルス２|And those were the rules I read you.|あのとき読み上げたルールは、すべて実際に点字カードに記されていたものだ。
+50|ニルス２|However...|だが……
+51|ニルス２|They were not the only thing on the card.|書かれていたのはそれだけじゃない。
+52|ニルス２|There was something I didn't read.|あえて読み上げなかった部分が――
+53|ニルス２|Well, perhaps I should say, there was something I ⑳f2.couldn't⑳f0. read.|決して読むことのできなかった記述が、他にもあったんだよ。
+54|淳平|And that was...?|それは……？　
+55|ニルス２|"Tell no one of the events that took place 9 years ago."|『９年前のことは誰にも言うな』
+56|ニルス２|"Tell and I activate your sister's detonator."|『言えば、妹の起爆タイマーを作動させる』
+57|ニルス２|It's a threat on our lives...|……そんな脅し文句さ。
+58|淳平|Oh...|なるほど……。
+59|淳平|Well, um...|そういうことだったのか……。
+60||Snake nodded.|ニルスはゆっくりとうなずいた。
+61|淳平|Well, what about Clover? Did she get a message from Zero too?|四葉には？　ゼロからのメッセージはなかったのか？　
+62|ニルス２|I don't believe she did.|ああ、なかったらしい。
+63|ニルス２|But doesn't it strike you as strange that Zero would shut my mouth, but not hers?|だけど、ぼくのくちだけを封じておいて、四葉の方は完全にフリーっていうのはおかしいだろ？　
+64|淳平|Yeah.|そうだな。
+65|ニルス２|To be on the safe side, however, I told her it was best not to tell anyone.|だから念のため、四葉にも誰にもしゃべるなと言っておいたんだ。
+66|ニルス２|Still...apparently she told you. That girl...|けど……きみには話してしまったみたいだね。まいったよ。
+67|淳平|What's wrong with her telling me?|別にまいることはないだろ。
+68|淳平|I figured some stuff out with the things she told me.|俺がこうして核心に近づけてるのは、四葉が話してくれたおかげなわけだし……。
+69|ニルス２|Hmm...|ふむ……。
+70|淳平|I mean, it looks like the whole "activate her detonator" thing was just a bluff.|それに起爆タイマーうんぬんってえのも、ただのハッタリだったみたいだしな。
+71|淳平|She's prancing around downstairs, happy as a clam now that you're back.|下のフロアで四葉、ぴんぴんしてるぜ？　
+72||Snake glanced down at Clover and Seven, examining one of the bookshelves.|今、四葉はセブンと一緒に本棚をのぞき込んで、なにやら話し込んでいる。
+73|ニルス２|That's very true. I've decided I can trust you.|そりゃそうだよ。安全だとわかったからこそ――
+74|ニルス２|I've decided to tell you the truth.|こうしてきみに真実を伝える気になったんじゃないか。
+75|ニルス２|The chance that Santa is Zero is very high.|ゼロの正体はサンタである可能性が高い。
+76|ニルス２|I feel I can assume Santa doesn't have the time to observe us at the moment.|そのサンタは今、おそらくぼくらを監視できる状態にはないだろう。
+77|ニルス２|And at any rate, even if he were, I very much doubt he would kill us.|いや、仮に監視できていたとしても、彼はぼくらを殺したりはしないはずだ。
+78|淳平|Why...?|どうして……？　
+79|ニルス２|Clover told me about the 4-leaf clover. About the words.|さっき四葉から教えてもらったんだよ。クローバーのリーフワードの件を。
+80|ニルス２|If he knew about that, then he was in my group during the 1st experiment. I'm sure of it.|それを聞いて確信したんだ。彼はあのときの仲間に違いないとね。
+81|ニルス２|He wouldn't kill us.|その彼が、ぼくらを殺すなんてことは考えられないんだ。
+82|ニルス２|No matter what the situation was...|たとえどんな事情があったとしても……。
+83||Snake paused, and cocked his head, as though he was listening to something very far away.|そう言ってニルスは、どこか遠くのほうを探るように耳を傾けた。
+84|ニルス２|...|…………。
+85||His face looked dark, as though something was weighing on him.|深みを帯びた表情に、寂しげな陰が宿る。
+86|淳平|Hey, uh...Snake...|なあ、ニルス……。
+87||Junpei wasn't quite sure what to say.|淳平はためらいがちに声をかけた。
+88||Snake turned and looked at him.|するとニルスはふっと淳平のほうに向きなおり……
+89|ニルス２|Yes, I know. You want to know what happened during the experiment.|ああ、わかってるよ。実験のことが知りたいんだろう？　
+90|淳平|Yeah.|そうだ。
+91|ニルス２|How much do you know?|きみはどこまで知ってるんだい？　
+92|淳平|Clover told me about--|俺が四葉から聞いたのは――
+93|ニルス２|I see.|……なるほど。
+94|ニルス２|The morphogenetic field and the experiments 9 years prior... How the experiment had taken place simultaneously at 2 locations, one being the ⑳f1.ship⑳f0. and the other being a ⑳f1.building in Nevada⑳f0..|形態形成場仮説と、それを応用した９年前の実験……それがこの船とネバダの実験場で行われたこと……。
+95|ニルス２|And the girl that died during the experiment...|そして、失ってしまったぼくらの仲間……。
+96|ニルス２|She...told you all that, did she...|四葉のやつはそこまできみに話したんだね……。
+97||Snake looked down. His face was tight.|ニルスは苦悶の表情を浮かべて、深くうなだれた。
+98||A slight tremor shook his body, and he tried to hide it.|その肩が小刻みに震えている。
+99||He was putting on a good front, but even Junpei could tell that he was holding back something deep and powerful.|なにか胸の底から込み上げてくるものを懸命にこらえているようだった。
+100|ニルス２|...|…………。
+101||He made as if to brush something from his face, and looked up at Junpei.|それを振り払うように顔をあげ、彼は前髪をかきあげて言った。
+102|ニルス２|At any rate, I now know how much you've learned. All that remains for us to determine...|とにかく、きみがどこまで知ってるのかはわかったよ。あとは……
+103|淳平|Is who did this, and why, right?|誰が、なぜ、なんのために、どのようにして実験を行なったのか。
+104|ニルス２|Yes.|そうだな。
+105|淳平|Can you tell me what happened?|聞かせてもらえるか……？　
+106|ニルス２|Yes.|……ああ。
+107||Snake nodded slowly.|ニルスは静かにうなずいて話し始めた。
+108|ニルス２|The people who organized the initial experiment were from a company called "Cradle Pharmaceuticals".|実験をくわだてたのは[クレイドル製薬]という製薬会社の連中だ。
+109|ニルス２|There were 4 of them running the show...|首謀者は４名――。
+110|ニルス２|[Gentarou Hongou]|[本郷源太郎（ホンゴウ・ゲンタロウ）]
+111|ニルス２|[Nagisa Nijisaki]|[虹崎渚（ニジサキ・ナギサ）]
+112|ニルス２|[Teruaki Kubota]|[窪田輝昭（クボタ・テルアキ）]
+113|ニルス２|[Kagechika Musashidou]|[武蔵堂景親（ムサシドウ・カゲチカ）]
+114|ニルス２|Hongou was the CEO of Cradle Pharmaceuticals.|本郷はクレイドル製薬のＣＥＯ……つまり社長だ。
+115|ニルス２|Nijisaki was his right-hand man, and did the lion's share of the planning.|その右腕となって働いていた参謀格の男が虹崎。
+116|ニルス２|Kubota led the company's research and development division.|窪田は研究開発部部長。⑳N⑳n⑳w150.
+117|ニルス２|Musashidou was their majority stockholder.|武蔵堂はクレイドル製薬の大株主だ。
+118|ニルス２|It was these 4 people who planned the initial experiment.|この４名が、実験を画策した主要なメンバーということになる。
+119|ニルス２|Hmm... Let me simplify it for you. Hongou designed it, and Nijisaki put it all together.|簡単にいうと……立案したのが本郷、実際に動いたのが虹崎、
+120|ニルス２|Kubota developed the technology required, and Musashidou provided the cash.|技術面で協力したのが窪田で、資金を提供したのが武蔵堂という構図になる。
+121|淳平|So it's Hongou, Nijisaki, Kubota, Musashidou...|本郷、虹崎、窪田、武蔵堂、か……。
+122||Junpei couldn't shake the sense that he had heard those 4 names somewhere before.|なぜだろう、淳平はどこかで、それら４人の名前を聞いたことがあるような気がした。
+123|ニルス２|Of course, more than 4 people were required to conduct an experiment of this scale.|もちろん、この４人だけですべてが行なわれたわけじゃない。
+124|ニルス２|To that end, they organized a top-secret team to assist them with their research.|実験を行なうにあたって、極秘の研究チームが組織された。
+125|ニルス２|All in all, they gathered 10 people or so.|集められたメンバーの数は十数名……。
+126|ニルス２|Those 10 completed their team, and they were able to begin the project.|彼らの協力を得て、計画は実行されることになった。
+127|ニルス２|They named it...the [Nonary Project].|その計画の名は――[ノナリープロジェクト]
+128|ニルス２|The purpose of the experiment was to research the prospect of controlling a human mind through sheer will.|実験の目的は、人間を自在に操る能力について研究することにあった。
+129|ニルス２|The...vessel, I suppose you could say, for this control was the morphogenetic field.|そのために利用されたのが――形態形成場仮説だ。
+130|淳平|...|…………。
+131|ニルス２|Why did the glycerin suddenly begin to crystallize?|グリセリンが、ある日を境に突然結晶化するようになったのはなぜか？　
+132|ニルス２|Why did the crystal structure of EDT undergo a sudden change?|Ｅ"Ｔの結晶構造が、ある日を境に突然変化してしまったのはなぜか？　
+133|ニルス２|Why did the rats improve their puzzle-solving skills with each generation?|ラットに問題を解かせる実験で、世代を経るごとに正解率が上昇していったのはなぜか？　
+134|ニルス２|Experiments with humans produced the same results.|人間で行なわれた実験でも同じ……。
+135|ニルス２|The more people who knew the answer to a question, the more there were who could answer correctly without having seen the problem before.|ある問題について、答えを知っている人間が多ければ多いほど、それを知らないはずの人たちの正解率もあがった。
+136|ニルス２|Why is that? How could it happen?|……それは一体、なぜなのか？　
+137|淳平|...|…………。
+138|ニルス２|The answer is that the "shape" of the answer has been stored in a field invisible to the naked eye.|目には見えないフィールドに『形態』――[モルフ]が格納されているからだ。
+139|ニルス２|And through that field the [resonant event] transmits information related to that answer.|そのフィールドを介して[モルフ]は関連する事物へと伝播していく。
+140|ニルス２|That's...essentially the idea behind morphogenetic fields.|これが……形態形成場仮説のざっくりとしたあらましだ。
+141|淳平|But that's just a theory...|だが、それはただの仮説であって……
+142|ニルス２|Can't bring yourself to believe it?|信じることはできない？　
+143|淳平|Yeah...|ああ……。
+144|ニルス２|Let's say someone killed another person because the devil told them to do it.|いま仮に、悪魔のささやきを耳にして、人を殺してしまった人物がいるとする。
+145|ニルス２|Whether the devil exists or not has no relevance to the murderer.|その事件を解明するのに、悪魔の実在や不在を証明する必要なんてないんだよ。
+146|ニルス２|They ⑳f2.believe⑳f0. the devil exists. Whether or not he does is immaterial.|重要なのは『そいつが悪魔の存在を信じていた』ということだけで……。
+147|淳平|So what matters here is that Hongou believed in the morphogenetic field...|つまり、少なくとも本郷たちは、形態形成場仮説を信じていたと……。
+148|ニルス２|That's right.|そういうことだ。
+149||Snake nodded.|ニルスは深くうなずいた。
+150|淳平|But I still don't get it...|だけど、まだよくわからないな……。
+151|淳平|You said they wanted to figure out how to control people...|『実験の目的は、人間を自在に操る能力について研究することにあった』
+152|淳平|Right? That is what you were saying...?|さっきそう言ったよな？　
+153|ニルス２|Yes.|ああ。
+154|淳平|So how were they going to do that with a morphogenetic field?|形態形成場仮説を使うと、どうしてそれが可能になるんだ？　
+155|ニルス２|I'll keep it simple.|簡単に言おう。
+156|ニルス２|Let's suppose 10,000 people have solved a certain problem.|今、百万人の人間に、ある問題の答えを教えたとする。
+157|ニルス２|The chance of you knowing that answer, even if no one has told you, will go up.|すると、なにも教えてもらっていないにもかかわらず、明日きみがその問題を解いてしまう確率は高くなる。
+158|ニルス２|Let's have another example, shall we?|もうひとつ例をあげよう。
+159|ニルス２|Say 1,000,000 people were to do a hand-stand right now.|今、百万人の人間がいっせいに逆立ちをしたとする。
+160|ニルス２|Tomorrow, the chances of you doing a hand-stand would be higher, even if you had heard nothing of this hypothetical mass hand-standing.|すると、そんなことはなにも知らないにもかかわらず、明日きみが逆立ちをする確率は高くなるんだ。
+161|ニルス２|Mankind's thought process and actions are all part of a resonant event.|人間の思考活動や行動パターンも、モルフのうちのひとつだからね。
+162|ニルス２|All of the resonant events encoded in the fields are projected onto you.|形成場に刻まれたそれらのモルフは、きみの中に投影されやすくなるのさ。
+163|ニルス２|Of course, this assumes you believe in this theory. Do you follow so far?|あくまでも『仮説を信じたら』の話だけれど……。ここまではいいかい？　
+164|淳平|Yeah...|ああ……。
+165|ニルス２|Now, if there was a person who had the same effect as those millions of people. What would happen?|では、もしも仮に、その百万人に匹敵する力を持った人物がいるとしたら、どうなるだろう？　
+166|ニルス２|If that one person were to do a hand-stand, other people would find themselves wanting to do hand-stands as well.|そいつがたった１人で逆立ちするだけで、他の人たちも自然と逆立ちしたくなってしまうような、
+167|ニルス２|Can you imagine what a person with powers like that would be able to do?|そんな不思議な人物がいるとしたら……。
+168|淳平|C'mon, there's no way--|そんな奴――
+169|ニルス２|I'm not done.|まあ待ってくれ。まだ続きがあるんだ。
+170|ニルス２|Imagine another scenario. Imagine another person...|もう１人……今度は逆のパターンを考えてみよう。
+171|ニルス２|This is an ordinary person. Let's say ⑳f2.he⑳f0. does a hand-stand.|何の力もない普通の人間が、たった１人で逆立ちしただけなのに、
+172|ニルス２|What if there was someone who could grab the resonant event he created by doing that, and use it to make other people do hand-stands?|その微弱なモルフを汲み取って、自然と逆立ちしてしまうような、そんな奇妙な人物がいるとしたら……？　
+173|ニルス２|What would happen then?|どうなる……？　
+174|淳平|...|…………。
+175|ニルス２|A person who has the power to write to the field and someone who can read from the same...|前者は形成場に書き込む力を持った者、後者は読み取る力を持った者のことだ。
+176|ニルス２|You could think of them as the Writer and the Reader, or the transmitter and the receiver.|ＷｒｉｔｅｒとＲｅａｄｅｒ、送信者と受信者と言ってもいいだろう。
+177|ニルス２|What would the world be like if there were people with abilities like these?|もしもそんな能力を持ったペアが存在するとしたら、どうなると思う？　
+178||Junpei thought about it for a moment.|淳平は目を細めて答えた。
+179|淳平|So the transmitter's resonant event can be transmitted through the field and sent to the receiver.|送信者のモルフ、思考活動や行動パターンが、形成場を介して受信者に伝わる。
+180|淳平|And then the transmitter can control the receiver however they wish...|つまりは、送信者が受信者を意のままに操ることができるようになると……
+181|淳平|That's what you're saying, right?|そう言いたいのか？　
+182|ニルス２|Yes. Close enough, at least.|ああ、そうだ。
+183|淳平|C'mon, that's just crazy--|そんなバカなこと――
+184|ニルス２|Well, if you want to prove that, then you'll have to test it first.|ありえないかどうかは、実際に検証してみなければわからない。
+185|ニルス２|...At least, that was how they thought.|……と、少なくとも本郷たちはそう考えたらしい。
+186|ニルス２|That was why they decided to do their experiment.|だからこそ、奴らは実験を行なうことにしたんだ。
+187|ニルス２|That was how the Nonary Project began.|ノナリープロジェクトはこうして開始されることになった。
+188||Snake suddenly looked very serious.|ニルスは険しい表情を浮かべ……
+190|ニルス２|By the way, Junpei.|……ところで淳平くん。
+191|ニルス２|Have you ever heard of the Ganzfeld experiment?|ガンツフェルト実験って知ってるかい？　
+192|*|⑳C5│Cleared route C⑳C0|⑳C5│Ｃルートクリア済み⑳C0
+193|*|⑳C5│didn't clear route C⑳C0|⑳C5│Ｃルートクリアしてない⑳C0
+194|*|⑳C5│go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+195||Junpei cleared his throat and tried to act calm.|淳平は答えた。
+196|淳平|Yeah, that was an experiment in telepathy, right?|ああ、テレパシーを検証するときによく使われる実験のことだろ？　
+197|淳平|You place a pair of subjects in separate rooms.|隔離された２つの部屋に、それぞれ被験者ＱとＡを配置する。
+198|淳平|Then you show one a picture, and ask the other what they see.|そしてＱに映像を見せ、その映像が何なのかをＡに当てさせる。
+199|ニルス２|Interesting. I'm impressed. Yes, that is exactly correct.|よく知ってるね。そのとおりだよ。
+200|淳平|No... I haven't.|いや……。聞いたことないな。
+201||Junpei shook his head.|淳平は首を振った。
+202|ニルス２|You place a pair of subjects in separate rooms.|隔離された２つの部屋に、それぞれ被験者ＱとＡを配置する。
+203|ニルス２|Then you show one a picture, and ask the other what they see.|そしてＱに映像を見せ、その映像が何なのかをＡに当てさせる。
+204|ニルス２|In theory, it is supposed to test for the existence of telepathy.|テレパシーを検証するときによく使われる実験のことだ。
+205|淳平|Oh...|なるほど……。
+206|淳平|So... Why'd you bring up the Ganzfeld experiment?|で、そのガンツフェルト実験がどうしたんだ？　
+207|ニルス２|It was used to screen subjects for the Nonary Project.|選別のために使われたのさ。
+208|ニルス２|The hospital in a remote town was affiliated with Cradle Pharmaceuticals.|ある地方都市に、クレイドル製薬の傘下にある総合病院があってね。
+209|ニルス２|Hongou used it to conduct experiments on visiting children in secret.|本郷達は、その病院を訪れた子供達に対して、密かにその実験を行なったんだ。
+210|ニルス２|Some of them, he found, had potential...|そして、素質のある子供達が――
+211|ニルス２|He began to gather children that showed promise... Children that seemed as though they might be able to access the field.|つまり形成場に対するアクセス能力の高い子供達が、集められることになった。
+212|ニルス２|Of course, none of them volunteered.|といっても、もちろん自発的に集まってきたわけじゃない。
+213|ニルス２|They were...kidnapped.|無理矢理……拉致されてきたんだ。
+214||His face barely moved as he spoke.|ニルスは淡々と語り続けた。
+215|ニルス２|There were 9 pairs of siblings taken, for 18 children total.|さらわれた子供達の数は、２人の兄弟が９組で、合計１８名だった。
+216|ニルス２|For reasons that were not fully understood at the time, each pair had one transmitter and one receiver.|不思議なことに、兄弟のうちの片方が送信能力に長けていると、もう片方は受信能力に長けているといった感じで、
+217|ニルス２|They were split perfectly.|９組の能力はきれいに２つに分かれていた。
+218|ニルス２|As such, the 18 children were split into 2 groups of nine.|それに則って、１８人は９人ずつ、２つのグループに分けられることになった。
+219|ニルス２|The children who were put in [Group Q] were the ones who excelled at transmitting.|[グループＱ]は送信能力に長けた者たちで構成されたチームだった。
+220|ニルス２|They were transferred to the mock experiment building known as Building Q in the Nevada desert.|彼らは、アメリカのネバダ砂漠に建設された模擬実験棟……通称Ｑ棟に移送されていった。
+221|ニルス２|The children who excelled at receiving were put in [Group A].|一方、受信能力の高い者たちで構成されたチームは[グループＡ]と呼ばれた。
+222|ニルス２|Group A was then placed on the former hospital ship Gigantic.|グループＡのメンバーは、病院船ギガントの船内に幽閉されることになった。
+223|ニルス２|From the experiments he had conducted so far, Hongou had learned the following:|これまでの研究から、本郷たちは次の事実に気づいていた。
+224|ニルス２|There are two things that can increase one's resonance with the fields.|形成場にアクセスする能力は、ふたつの要素によって増強される。
+225|ニルス２|The first is ⑳f1.epiphany⑳f0.. The other is ⑳f1.danger⑳f0..|ひとつは『ひらめき』――。もうひとつは『危機』――。
+226|ニルス２|Have you ever been faced with an especially difficult problem, and thought about it very long and very hard, until finally an answer suddenly appeared in your mind?|なにか困難な問題に直面したとき、悩んで悩んで悩み抜いた末にパッと頭の中に解法が浮かぶ瞬間があるだろう？　
+227|ニルス２|It may seem obvious to say so, but that is what is meant by "epiphany".|言うまでもなく、これこそがまさに『ひらめき』だ。
+228|ニルス２|The information obtained through that epiphany can be easily transmitted through the fields, where it can be easily interpreted.|この『ひらめき』によって得られた情報は、形成場に書き込まれやすく、また読み取りやすいそうだ。
+229|ニルス２|Adding danger to that equation allows for even easier field access.|さらに、そこに『危機』が加わることによって、形成場へのアクセス能力が一段と高まることもわかっていた。
+230|ニルス２|That's where Hongou came in.|……本郷たちはそこに目をつけたんだ。
+231|ニルス２|They set up a number of puzzles across the Gigantic.|彼らはギガントの船内に数々のギミックを仕掛けて、謎を散りばめておくことにした。
+232|ニルス２|The participants had to solve each one before they could move to the next room.|それらの謎を解かなければ先には進めない……そういう状況を作り出したんだ。
+233|ニルス２|Of course, he hadn't forgotten to include danger.|もちろん、彼らは『危機』を与えることも忘れなかった。
+234|ニルス２|He had detonated a bomb on the hull of the Gigantic. The children in Group A were forced to play the Nonary Game as the ship sunk.|ギガントのわき腹を爆破し、沈みゆく船の中でグループＡの子供達にノナリーゲームを行なわせたんだ。
+235|ニルス２|By forcing the children into a life or death situation, Hongou hoped to increase the likelihood of their tapping into the fields.|そうして子供達を極限状態へと追い込み、能力の発現をうながした……。
+236|ニルス２|The children from Group Q, on the other hand, were confined to the mock experiment building--Building Q.|一方その頃、グループＱの子供達は模擬実験棟――Ｑ棟に監禁されていた。
+237|ニルス２|Building Q duplicated the interior and puzzles of the Gigantic exactly.|Ｑ棟はギガントの構造をそっくりそのまま模したもので、
+238|ニルス２|Every detail was exactly the same.|室内に仕掛けられたギミックも、ギガントのそれとまったく同じものだった。
+239|ニルス２|Hongou explained the situation to the children in Group Q:|そして、本郷たちはＱの子供達に向かってこう言った。
+240|ニルス２|"Solve the puzzles you find throughout the rooms. When you have the answers, transmit that information to the children in Group A."|『部屋に散りばめられた謎を解け。解いたらその情報をＡの連中に伝えろ』
+241|ニルス２|"If you succeed they will be able to solve the puzzles and escape."|『上手く伝えることができれば、Ａの奴らは先に進むことができる。だが、逆に伝えることができなければ……』
+242|ニルス２|"But if you fail, then the Gigantic will sink and your brothers and sisters will drown."|『やがてギガントは沈み、おまえらの兄弟であるグループＡのメンバーは皆、海の藻屑と化すことになるだろう』
+243|ニルス２|...Those were his orders.|……とね。
+244|ニルス２|Do you know why the astronauts of Apollo 13 were able to return to Earth safely?|事故を起こしたアポロ１３号が、どのようにして地球に帰還したのか知っているかい？　
+245|ニルス２|It was because NASA had access to a replica of the Apollo 13 capsule.|ＮＡ'Ａには、アポロ１３号の船内の様子をそっくりそのまま再現したレプリカが存在したんだ。
+246|ニルス２|All of the equipment, the instruments, everything. All of it identical...|船の構造や取り付けられた装置の類はもちろんのこと、各種備品や小物に至るまで……
+247|ニルス２|Everything was just like the real Apollo 13.|なにもかもがアポロ１３号にあるものと同じだった。
+248|ニルス２|NASA was able to replicate the situation the astronauts found themselves in.|そのレプリカを使って、ＮＡ'Ａのスタッフたちは、実際にアポロ１３号で起こった事故をまったく同じように再現し、
+249|ニルス２|By putting themselves in the same situation, they attempted to solve the problems the astronauts were dealing with.|なにをどう使えばトラブルを解決することができるか、実際にレプリカの中に身を置いて考えたんだ。
+250|ニルス２|Once they found solutions, they reported their findings to the men aboard the actual capsule.|そして、導き出された方法をアポロ１３号の飛行士たちに伝えた。
+251|ニルス２|That was how they were able to return safely...|それが助けとなって、彼らはどうにか地球への生還を果たした……。
+252|ニルス２|It was the same with the Gigantic and Building Q.|これと同じようなことが、ギガントとＱ棟でも行なわれたんだ。
+253|ニルス２|The children from Group Q had to use the power of epiphany to solve the puzzles they found...|送信者であるグループＱの子供達は、室内に散りばめられた問題を『ひらめき』によって解決し、
+254|ニルス２|...And transmit what they learned through the fields.|その解法を形成場に書き込んでいった。
+255|ニルス２|The children in Group A, however...|一方、受信者であるグループＡの子供達は形成場にアクセスして解法を読み取り、
+256|ニルス２|They had to access the fields to learn how they might advance to the next stage.|それによって問題を解いて先へ先へと進んでいったんだ。
+257|ニルス２|That is the simplest explanation I can manage.|これが……９年前に行なわれた実験の、概要だ。
+258||Snake sounded defeated.|ニルスは最後にそう言って、力なくくちもとをゆるめてみせた。
+259||His half-hearted attempt at derision served only to show how much the story had affected him.|それは悲しい過去を振り払うための寂しげな自嘲のように見えた。
+260|淳平|...|…………。
+261||Just as Junpei was about to speak--|と、そのとき――。
+262|セブン|Hey! Junpei! Snake! How much longer are you two gonna sit around on those bony asses?!|おい！　淳平！　ニルス！　おまえらいつまでダベッてんだ！　
+263|セブン|Get down here already!|いい加減こっちにきて手伝ってくれ！　
+264||Seven's voice echoed up from below.|がなり立てるセブンの声……。^下のフロアから届いた。
+265||Snake took a deep breath and blinked rapidly, as if just waking up from a long nap.|ニルスは軽く肩をすくめて……
+266|ニルス２|He's right.|……だそうだ。
+267|ニルス２|Let's go, shall we? We don't have much time. We need to get out of here, and soon.|行こう。時間がない。早く脱出する方法を見つけないと。
+268||Snake headed for the stairs, but Junpei put out an arm to stop him.|階段のステップに足をのばすニルス――。
+270|淳平|Hold it. ^There's one more thing I want to ask you.|待ってくれ！　^最後にひとつだけ聞かせてほしい。
+271|ニルス２|...?|……？　
+272|淳平|Are you sure that there were 18 kids?|拉致されたのは……本当に１８人なのか？　
+273|ニルス２|Why...?|どうして……？　
+274|淳平|Well... I thought it was only 16...|いや、なんとなく、１６人のような気が……。
+275|ニルス２|Oh... Yes, that was what they said on the news, wasn't it?|ああ、なるほど、当時の報道を覚えてたんだね？　
+276|ニルス２|Yes, I have no doubt that 18 children were abducted, and used in Hongou's experiment.|だけど、さらわれたのは間違いなく１８人だよ。
+277|ニルス２|After all, you couldn't exactly play a Nonary Game with any less, could you?|そうじゃなければノナリーゲームができないだろ？　
+278|淳平|Well, yeah, but...|確かに、そうだが……。
+279|淳平|Are you saying that the news got it wrong?|じゃあ、報道のほうが間違いだったと？　
+280|ニルス２|Yes, I am. There were 2 more children.|そうだ。実際にはあと２人いたんだよ。
+281|ニルス２|However, they had no relatives that I'm aware of. I imagine no one filed a police report when they went missing.|その２人は身寄りがなかったらしくてね。捜索願いが出されてなかったんだ。
+282|ニルス２|They were brother and sister, like Clover and I.|ぼくらと同じ、兄と妹の兄妹だった。
+283|ニルス２|The brother's name was [Aoi]...|兄のほうの名前は[葵（あおい）]……。
+284|ニルス２|The sister's name was...|妹のほうの名前は…………
+285|ニルス２|Her name was...|名前は………………
+286|ニルス２|...|…………………………
+287||Snake couldn't seem to bring himself to continue.|ニルスの表情がたちまち曇る。
+288||It looked as if what he was about to say brought him great pain.|彼は痛みをこらえるように顔をゆがめて言った。
+289|ニルス２|Her name was [Akane].|妹の名前は――[茜（あかね）]
+290|ニルス２|That was the girl who...died...|亡くなった少女というのは……その子なんだ……。
+291|淳平|...!|――っ！！　
+292||Junpei felt as if he had been punched in the stomach.|脊髄をつらぬくように激震が走った。
+293||His vision went blurry, and his head felt light.|視界がぐらぐらと揺れる……。^頭の中が白く染まっていく……。
+294|淳平|Akane Kurashiki died? ^9 years ago...?|倉式茜が死んだ……？　^９年前に……？　
+295|淳平|Then...who is June?|じゃあ、今この船にいる『紫』は一体誰なんだ……。
+296|淳平|No...no no no no! That's impossible.|いや、違う……！　なに考えてんだ、いったい……。
+297|淳平|It can't be true...|そんなバカなこと、ありえない……。
+298|淳平|"Akane" isn't that uncommon of a name.|『茜』なんて名前、たいして珍しいものじゃないだろ。
+299|淳平|If Snake had known her last name, well, that's a different matter entirely.|苗字が同じだっていうのならまだしも……。
+300|淳平|So they share a name. A lot of other people do too. It doesn't mean anything.|ただ下の名前が同じだってだけで、なにをうろたえてるんだ。俺は。
+301|淳平|It was someone else. Of course it was. It has to be.|別人だ。別人に決まってる。当然じゃないか。
+302|淳平|Ha...haha...|は、はは……。
+303||Junpei shook his head, hard, and pulled himself back to reality.|淳平は奇怪な考えを振り払い、我を取り戻した。
+304|ニルス２|Is something wrong, Junpei? Your breathing sounds strange.|どうしたんだい……？　息づかいが荒いようだけど……。
+305||Then Snake had noticed...|ニルスが気づかうようにたずねてくる。
+306||Junpei cleared his throat and tried to act calm.|淳平は答えた。
+307|淳平|Oh, no, it's nothing. I'm fine.|いや、なんでもない。気にしないでくれ。
+308|淳平|Let's get back down there, all right?|さあ、探索に戻ろう。
+309||Snake raised an eyebrow, but said nothing. He headed down the stairs, Junpei bringing up the rear.|ニルスを導くようにして、階段を下りていく。
+310|淳平|...|…………。
+311|淳平|I couldn't do it...|聞けなかった……。
+312|淳平|Why didn't I ask...|なぜか……聞くことができなかった……。
+313|淳平|"What's her last name...?"|『その子の苗字は……？』
+314|淳平|I just couldn't get the words to come out...|ただそれだけのことが……。
+315||With every step he took, the cold, hard sound of feet against metal dug at his heart.|階段を踏みしめるたびに、硬質な金属音がズキズキと胸に響いた。

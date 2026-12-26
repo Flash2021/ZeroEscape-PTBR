@@ -1,0 +1,31 @@
+750|Lun|Let's keep going. ^There are more things in the safe.|続けましょう。他にもまだたくさん入ってるようです。
+751|Lun|This is...|これはたぶん……。
+752|Sig|The key card.|【カードキー】……だな。
+753|Ali|It has a moon on it. ^That means...|月のマークが描いてある。ってことは……。
+754|Sig|Yeah, this is the moon card that the announcement was talking about.|例のアナウンスで言ってた――【月のカードキー】ってやつか。
+755|Lun|There's two of them in here, just like with the sun card.|太陽のときと同じく、カードは２枚あるようです。
+756|Sig|You should take one, Alice.|アリス……１枚持っていけ。
+757|Ali|Why?|どうして……？
+758|Sig|Well, you're a solo. ^Luna and I'll take one, and you take the other one.|だっておまえはソロバンだろう？俺とルナで１枚持っておくから、もう１枚を……。
+759|Ali|Right. ^Thanks.|わかったわ。それなら、遠慮なくもらっておくことにしましょう。
+760|Sig|So...what've we got next?|さてと……。次はなんだ？
+761|Lun|It looks like a piece of paper...|メモ紙に……なにか書いてありますね。
+762|Sig|What is this?|これは……なんだ？
+763|Ali|Some kind of...diagram...?|なにかの図みたいだけど……。
+764|Lun|It doesn't make any sense.|意味がわかりませんね……。
+765|Lun|I wonder what it is...|一体なんの図なのでしょう……。
+769|Sig|Oh well. Just forget about it for now. ^We can always come back to it later.|まあいい。とにかく考えるのは後まわしだ。
+770|Ali|There's two more things in here.|残る物体はあとふたつね。
+771|Ali|What's this?|これはなにかしら……？
+772|Lun|It looks like a note.|これもやっぱりメモみたいですね。
+773|Ali|It says "IG = Immunoglobulin."|【IB＝Immune Body（イミューンボディ）】って書いてあるわね。
+774|Sig|What's "immunoglobulin"?|【Immune Body】ってなんだよ？
+775|Lun|It's another word for an antibody.|【抗体】のことですよ。
+776|Sig|You mean like the thing in your body that fights off bacteria and viruses and stuff?|【抗体】って、ウイルスとかを退治する？
+778|Ali|So...what is this supposed to tell us?|でも、それがなんだって言うのかしら……。
+779|Lun|Honestly, I have no idea.|このメモだけでは、さっぱりわかりませんね……。
+780|Sig|The only thing left is this key...|さて、残りのひとつは【鍵】だな……。
+781|Ali|That must be the key to the exit!|これって出口の【鍵】じゃない！？
+782|Lun|Yes, I think you're right.|そうですね。間違いないと思います。
+783|Lun|We should be able to use it to open the door...|これを使えばきっと、あの扉を開くことが……。
+784|Sig|Awesome! What're we waiting for?!|よし、行こう！

@@ -1,0 +1,114 @@
+0|Hum... então como ficam as combinações desta vez?
+1|Não temos tempo.
+2|Eu explico, como da outra vez.
+3|As combinações possíveis são três, igual à última vez.
+4|E a Phi nos mostrou estas três opções:
+5|--Opção A--
+6|A dupla ciano (eu e a Alice) vai com a solo amarela, a Luna, e abre a porta verde.
+7|A dupla magenta (Tenmyouji e Quark) vai com a solo ciano, a Clover, e abre a porta azul.
+8|A dupla amarela (Phi e Dio) vai com o solo magenta, o K, e abre a porta vermelha.
+9|--Opção B--
+10|A dupla ciano (eu e a Alice) vai com o solo magenta, o K, e abre a porta azul.
+11|A dupla magenta (Tenmyouji e Quark) vai com a solo amarela, a Luna, e abre a porta vermelha.
+12|A dupla amarela (Phi e Dio) vai com a solo ciano, a Clover, e abre a porta verde.
+13|--Opção C--
+14|A dupla ciano (eu e a Alice) vai com a solo ciano, a Clover, e abre a porta vermelha.
+15|A dupla magenta (Tenmyouji e Quark) vai com o solo magenta, o K, e abre a porta verde.
+16|A dupla amarela (Phi e Dio) vai com a solo amarela, a Luna, e abre a porta azul.
+18|Bom...
+19|O que a gente faz...?
+20|Eu não quero ir com o K.
+21|Por quê?
+22|No próximo Jogo AB, quem entra pela mesma porta vira adversário.
+23|Na última rodada, você e a Clover escolheram "trair", não foi?
+24|É por isso.
+25|Não me parece alguém em quem se possa confiar.
+26|Assim você me ofende.
+27|Mas, Tenmyouji-san, a verdade é que eu também... não queria ir com o senhor.
+28|Ah, é...?
+29|E por quê?
+30|O senhor está com 1 BP...
+31|Não importa como eu pense, não acredito que vá escolher "cooperar" na próxima rodada.
+32|E, mesmo que o senhor prometa cooperar, para mim continua sendo um problema.
+33|Porque eu não poderia escolher "trair".
+34|Se eu traísse e o senhor cooperasse de verdade, eu...
+35|Eu acabaria... matando o senhor.
+38|É por isso...
+39|É por isso que não quero ir com o Tenmyouji-san.
+40|E, pelo mesmo motivo, também não quero ir com a Alice-san, é claro.
+41|Não precisa se preocupar.
+42|O Sigma e eu vamos com a Clover.
+43|Ela é a pessoa em quem eu mais confio.
+44|É.
+45|Eu também quero ir com a Alice.
+46|E-Ei, espera aí!
+47|Não decidam sem mim!
+48|Eu gostaria de ir com o Sigma-san ou com a Phi-san.
+49|Porque eles escolheram "cooperar".
+50|Opa, gostei, Luna.
+51|O parceiro da Phi sou eu.
+52|Vem com a gente.
+53|Fechado?
+54|Nada disso.
+55|Também sou contra.
+56|Se a Alice for com a Clover, e a Luna for com o Dio...
+57|...a combinação só pode ser a opção C.
+58|Mas, como eu já disse, não quero ir com o Tenmyouji-san.
+59|E eu também não quero nada com o K.
+60|Então o que é que a gente faz, afinal...?
+62|O-O que foi, Quark?!
+63|Não adianta mais...
+64|Já era...
+65|Vai todo mundo morrer mesmo...
+66|O-O que é isso, de repente...?
+67|Não, não é assim...
+68|Não é assim...
+69|Não é que a gente vai morrer...
+70|Não é que vai...
+71|É que a gente tem que morrer...
+72|Aqui...
+73|Todo mundo...
+74|Q-Que bobagem é essa que você está dizendo?!
+75|Reaja, Quark!
+76|Acorde!
+77|Eu estou normal...
+78|Estranhos não são vocês?
+79|Levando a sério... um jogo ridículo destes...
+80|Vamos parar com isso...
+81|Vamos acabar com isso...
+82|Com tudo...
+83|Tudo, tudo...
+84|Enfim...!
+85|Enfim, vamos levá-lo para a enfermaria!
+86|Impossível.
+87|Não temos tempo para isso.
+88|Portas cromáticas... fecharão... em... 30 segundos.
+89|Não tem outro jeito.
+90|Por sorte, eu e o Quark somos uma dupla.
+91|Eu passo pela porta cromática com ele no colo.
+92|Mas... as portas ainda não tão decididas.
+93|Não vou mais ficar escolhendo.
+94|Pode ser qualquer porta. Alguém decida.
+95|Sigma-san!
+96|Por favor!
+97|P-Por que eu de novo...?
+98|Só decida, rápido!
+99|Não temos tempo!
+103|Engoli em seco e falei:
+104|Eu...
+105|Eu e a Alice vamos...
+106|Com a Clover, pela porta vermelha!
+107|Não pode.
+108|Isso eu não permito.
+109|Q-Qual é a sua, cara?!
+110|Não é hora de ficar discutindo!
+111|Escolha outra porta, seja qual for.
+112|Por favor.
+113|Na frente da porta vermelha, o homem de armadura de aço bloqueava o caminho.
+114|Passar à força por ele estava fora de questão.
+115|Droga...!
+116|Restavam duas portas...
+117|Qual escolher?!
+118|Entrar na porta verde com a Luna
+119|Entrar na porta azul com o K
+120|Entrar na porta vermelha com a Clover

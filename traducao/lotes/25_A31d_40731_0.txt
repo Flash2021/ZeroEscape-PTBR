@@ -1,0 +1,326 @@
+0||A voice he hadn't expected startled Junpei from his examination of the pocket watch.|淳平が手元のそれを眺めていると、ふいに声が届いた。
+1|一宮|Oh, a pocket watch. Might I take a look at it?|懐中時計か……。ちょっと見せてもらえるかね？　
+2||He spun around to find Ace standing in the doorway.|一宮だった。
+3||Junpei shrugged, and handed him the pocket watch.|淳平は懐中時計を手渡して言った。
+4|淳平|Hey man. What're you doing over in this room?|おいおい、なんであんたがこっちの部屋にきてんだよ。
+5|一宮|Oh, I just thought I'd come check up on the 2 of you. Is there a problem?|ちょっと様子を見にきただけだよ。いけないのかい？　
+6|*|Yeah, there is!|ああ、いけないね！　
+7|淳平|Yeah, there is!|ああ、いけないね！　
+8||Ace's eyebrows went up.|淳平は即答した。^さらに追い討ちをかける。
+9|淳平|You checked on us, now get outta here. We split this stuff up for a reason, all right?|とっとと出てってくれよ。作業分担ってもんがあるんだからさ。
+10|*|⑳C5│Clover mentioned experiment.⑳C0|⑳C5│四葉から実験の話聞いた⑳C0
+11|*|⑳C5│Clover didn't mention experiment.⑳C0|⑳C5│四葉から実験の話聞いてない⑳C0
+12|*|⑳C5│Go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+13|淳平|That's a lie. We didn't have to split up the work.|……嘘だ。そんなことはどうでもよかった。
+14|淳平|I just want to talk to Clover alone.|ただ、四葉とふたりきりで話がしたかっただけだ。
+15|淳平|That's why I sent Ace to the wheelhouse.|探索を始めるときに、一宮を操舵室へと追い払ったのもそのため。
+16|淳平|There's something I want to ask her.|どうしても四葉に聞いておきたいことがあったからだ。
+17|淳平|And I don't want anyone to overhear us...|それを誰かに聞かれるのはまずい……。
+18|淳平|I'm pretty sure Clover won't talk if there's anyone else around.|というか、別の誰かがいたら、きっと四葉はなにも話してくれないだろう。
+19|淳平|That's why when Ace showed up again, I got a little desperate. I had to make him leave.|だから一宮には、早く出て行ってもらいたかった。
+20|淳平|But why did I say that?|自分でも、どうしてあんなふうに冷たくあしらったのかわからなかった。
+21|淳平|I didn't need to speak to Ace that way. I feel kind of...off, somehow.|なんだか、頭の中の歯車がひとつ欠けてしまったような……そんな気がした。
+22|*|Well, not a problem, but...|別にいけないってわけじゃないが……
+23|淳平|Well, not a problem, but...|別にいけないってわけじゃないが……。
+24|*|⑳C5│Clover mentioned experiment.⑳C0|⑳C5│四葉から実験の話聞いた⑳C0
+25|*|⑳C5│Clover didn't mention experiment.⑳C0|⑳C5│四葉から実験の話聞いてない⑳C0
+26|*|⑳C5│Go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+27|淳平|That's a lie. I wanted to get rid of Ace.|……嘘だ。本当は一宮にいてもらうと困る。
+28|淳平|I sent him to the wheelhouse at the beginning for a reason.|この部屋の探索を始めるとき、一宮を操舵室へと追いやったのと同じ理由だ。
+29|淳平|I wanted to talk to Clover alone.|俺は、四葉とふたりきりで話がしたかった。
+30|淳平|There's something I want to ask her.|どうしても四葉に聞いておきたいことがあった。
+31|淳平|And I don't want anyone to overhear us...|それを誰かに聞かれるのはまずい……。
+32|淳平|I'm pretty sure Clover won't talk if there's anyone else around.|というか、別の誰かがいたら、きっと四葉はなにも話してくれないだろう。
+33|淳平|I'm a little desperate to send him back, quick. He has to leave.|だから本当は、一宮には早く出て行ってもらいたかった。
+34||Junpei looked desperately around the room--anywhere but at Ace--trying to find a convincing reason to dismiss him.|淳平はくちびるを尖らせてそう言った。
+35||Ace opened his mouth, then took another look at Junpei and shut it again. ⑳N⑳n⑳w30.|すると一宮が言った。⑳N⑳n⑳w30.
+36||A small smirk appeared on his face.|とろんと目尻を垂れ下げて……。
+37|一宮|Oh-ho. I see. Of course...|ははぁ～ん、なるほどな、そういうことか。
+38||He looked Junpei over.|ねっとりとまとわりつくような視線が、淳平の体をなめる。
+39||Then glanced at Clover...|さらにその視線は、背後で探索を続ける四葉のほうへも向けられ……
+40|一宮|I apologize for the intrusion.|邪魔をしてすまなかったな。
+41|一宮|Well... Best of luck.|まっ……上手くやりたまえ。
+42||Ace gave Junpei a knowing pat on the shoulder and left.|一宮は淳平の肩を軽くたたいて部屋を出て行った。
+43|*|⑳C5│Clover mentioned experiment.⑳C0|⑳C5│四葉から実験の話聞いた⑳C0
+44|*|⑳C5│Clover didn't mention experiment.⑳C0|⑳C5│四葉から実験の話聞いてない⑳C0
+45|*|⑳C5│Go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+46|淳平|*Phew*|ふーっ……。
+47||Junpei let out a sigh and brushed a few drops of sweat from his forehead.|淳平は大きく息を吐いて、ひたいに噴き出した汗を拭った。
+48||He turned, and found himself looking straight into Clover's eyes.|そのときふと……目があった。^四葉と……。
+49||She'd heard what Ace had said.|どうやら一宮の言葉が聞こえていたらしい。
+50||She regarded Junpei with caution.|四葉はその瞳に９９％の警戒心を宿しながら、淳平のことをじっとりと見ていた。
+51|四葉|What was that about...?|なんなの……？　
+52||She was clearly suspicious, and with good reason.|四葉がうろんげにつぶやく。
+53|四葉|Why are you looking at me like that...|さっきからチラチラこっち見て……
+54||Junpei's eyes widened, and he held up his hands in a gesture of innocence.|淳平はその疑念を拭うように両手を振り……
+55|淳平|Oh, no no no no. It's not like that...|あ、いや、違うんだ、そういうんじゃなくて……。
+56|四葉|What's it like, then?|そういうんじゃないなら、なんなのよ……？　
+57|淳平|I just wanted to hear the rest of that story.|俺はただ、あの話の続きが聞きたかっただけなんだ。
+58|淳平|I didn't get a chance to ask you about it until now...|これまでずっと、聞くタイミングがなかったから……。
+59|四葉|What story...?|あの話って……？　
+60|淳平|About the ⑳f1.experiment⑳f0.. Remember? The one you started to tell me in the operating room?|『実験』の話だよ。手術室で聞かせてくれただろ？　
+61|淳平|You said something about an experiment that happened here 9 years ago...|今から９年前に、この船で実験が行なわれたとか何とかって……。
+62||Clover bit her lip.|淳平がそう告げると、四葉はくちびるを噛んだ。
+63||She stared down at the floor for several long moments, and when she spoke, it was barely audible.|床の一点を見つめて、小さな声をもらす。
+64|四葉|I'm sorry, but... I don't want to talk about that right now...|悪いけど、今はその話、したくないの……。
+65|四葉|I'm just...not in the mood, okay?|する気分じゃないっていうか……。
+66|淳平|...|……………………。
+67|四葉|You understand right..?|わかるでしょ……？　
+68|四葉|I'm just... I keep thinking about my brother...|今はお兄ちゃんのことで……頭がいっぱいなんだよ……。
+69|四葉|I...I can't stop... I mean, who would do something like that...? To my brother...|誰がお兄ちゃんを……あんな目に……あわせたのか……。
+70|淳平|...|……………………。
+71|四葉|I can't forgive them. I'm not gonna let them get away with it...|許せない……。絶対に許せない……。
+72|四葉|They're going to pay for it... I promise...|必ず復讐してやる……。そう誓ったの……。
+73|四葉|So... So...|だから……。だから………………。
+74||Her shoulders were shaking.|四葉は肩を震わせていた。
+75||Drops of blood had sprung up on her lips where she was biting them.|噛みしめたくちびるから血がにじんでいる。
+76||She wiped it off, and looked up at Junpei, her eyes fierce and angry.|あふれ出すそれを手の甲で拭い、四葉はギロリと淳平のほうに目を向けた。
+77|四葉|Junpei? Who do you think did it?|ねえ……？　淳平は誰が犯人だと思う……？　
+78||Her voice was cold, and scarcely above a whisper.|感情の失せた声色……。^ひっそりとたずねてくる。
+79||Junpei gulped.|淳平はごくりと固唾を呑んで答えた。
+80|淳平|Well, if what Seven said was right, then there would have to be at least 2 of them.|仮にセブンの言ってたことが確かだとするなら、犯人は２人以上ってことになる。
+81|淳平|You need at least 3 people to open the numbered doors, and if you subtract Snake, that means there were at least 2 other people.|ニルスを加えて３人以上じゃなければ、ナンバリングドアは開けないからだ。
+82|四葉|You're right. ...So what does that mean?|そうだね。……ってことは？　
+83|淳平|Well, if we just look at the bracelet numbers we should be able to figure it out.|それぞれのバングルナンバーを考えれば、おのずと答えは見えてくるだろう。
+84|淳平|Who could have opened door [3] with Snake?|ニルスとともに[３]の扉を開くことができたのは、一体誰と誰か……？　
+85|淳平|Well, really, ⑳f1.who and who⑳f0. or ⑳f1.who, who, and who⑳f0....|あるいは『誰と誰と誰か』もしくは『誰と誰と誰と誰か』……。
+86|四葉|You mean it could have been 4 people?|犯人が４人もいるってこと……？　
+87|淳平|Well... Technically, it's possible...|可能性としては……ないこともない。
+88|四葉|Um...I dunno...|うーん……どうだろう……。
+89|四葉|That...doesn't seem very likely...|私は……その可能性は低いと思うけどな……。
+90|淳平|Why...?|どうして……？　
+91|四葉|Um, I'll tell you later...|あとで教えてあげるよ……。
+92|四葉|Why don't we just assume it was only 2 other people, for now?|とりあえず今は、犯人が２人だったとして考えてみない？　
+93|淳平|O-Okay... Got it. Let's do that, then.|あ、ああ、わかった……いいだろう。
+94|四葉|Then who do you think it could be?|だとすると、犯人は誰と誰だと思う……？　
+95||Junpei crossed his arms and thought.|淳平は腕を組んで考えた。
+96||Snake's bracelet number was (2)...|ニルスのバングルナンバーは（２）――。
+97||Which 2 bracelet numbers, added to (2), would give a digital root of [3]...|これに誰と誰のバングルナンバーを足せば、数字根は[３]になるか……。
+98|主観|《Which 2 bracelet numbers, added to (2), would give a digital root of [3]...》|《（２）に、誰と誰の番号を足せば、数字根は[３]になる？》
+99|*|Would it be ⑳f1.Ace⑳f0. and ⑳f1.Santa⑳f0.?|⑳X0.『一宮⑳X85.』 と 『サンタ⑳X260.』 だろうか？　
+100|淳平|Would it be ⑳f1.Ace⑳f0. and ⑳f1.Santa⑳f0.?|『一宮』と『サンタ』か？　
+101||2 + (1 + 3) = 6|２＋（１＋３）＝６
+102|淳平|The digital root for Snake, Ace, and Santa is [6].|ニルス、一宮、サンタだと……数字根は６か。
+103|淳平|No. They wouldn't be able to open door [3].|……いや、ダメだ。ニルスとこの２人では[３]の扉は開けない。
+104|淳平|Then maybe...|とすると……？　
+105|*|Would it be ⑳f1.Ace⑳f0. and ⑳f1.June⑳f0.?|⑳X0.『一宮⑳X85.』 と 『紫⑳X210.』 だろうか？　
+106|淳平|⑳f1.Ace⑳f0. and ⑳f1.June⑳f0.?|『一宮』と『紫』か？　
+107||2 + (1 + 6) = 9|２＋（１＋６）＝９
+108|淳平|The digital root for Snake, Ace, and June is [9].|ニルス、一宮、紫だと……数字根は９か。
+109|淳平|Nope. They couldn't open door [3].|……違うな。ニルスとこの２人では[３]の扉は開けない。
+110|淳平|And besides... There's no way in hell June is a murderer!|というか――紫が犯人だなんて、そんなことはありえないだろう！　
+111|淳平|...Damn. I need to think it over again.|……ったく。もう一度考え直してみるか。
+112|*|Would it be ⑳f1.Ace⑳f0. and ⑳f1.Seven⑳f0.?|⑳X0.『一宮⑳X85.』 と 『セブン⑳X260.』 だろうか？　
+113|淳平|Would it be ⑳f1.Ace⑳f0. and ⑳f1.Seven⑳f0.?|『一宮』と『セブン』か？　
+114||2 + (1 + 7) = 10 → 1 + 0 = 1|２＋（１＋７）＝１０　→　１＋０＝１
+115|淳平|The digital root for Snake, Ace, and Seven is [1].|ニルス、一宮、セブンだと……数字根は１になるな。
+116|淳平|The numbers aren't the right ones. They wouldn't be able to open door [3].|……計算が合わない。ニルスとこの２人では[３]の扉は開けないな。
+117|淳平|But in that case...who was it?|ってことは……？　
+118|*|Would it be ⑳f1.Ace⑳f0. and ⑳f1.Lotus⑳f0.?|⑳X0.『一宮⑳X85.』 と 『八代⑳X238.』 だろうか？　
+119|淳平|Would it be ⑳f1.Ace⑳f0. and ⑳f1.Lotus⑳f0.?|『一宮』と『八代』か？　
+120||2 + (1 + 8) = 11 → 1 + 1 = 2|２＋（１＋８）＝１１　→　１＋１＝２
+121|淳平|The digital root for Snake, Ace, and Lotus is [2].|ニルス、一宮、八代だと……数字根は２か。
+122|淳平|That's definitely not [3]. They wouldn't be able to open the door...|数字根が[３]にならないな。ニルスとこの２人では[３]の扉は開けないってことか……。
+123|淳平|Then which 2 could?|なら、誰と誰なんだ……？　
+124|*|Would it be ⑳f1.Santa⑳f0. and ⑳f1.June⑳f0.?|⑳X0.『サンタ⑳X105.』 と 『紫⑳X230.』 だろうか？　
+125|淳平|Would it be ⑳f1.Santa⑳f0. and ⑳f1.June⑳f0.?|『サンタ』と『紫』か？　
+126||2 + (3 + 6) = 11 → 1 + 1 = 2|２＋（３＋６）＝１１　→　１＋１＝２
+127|淳平|The digital root for Snake, Santa, and June is [2].|ニルス、サンタ、紫だと……数字根は２か。
+128|淳平|Nope. They couldn't open door [3].|ダメだ。ニルスとこの２人では[３]の扉は開けない。
+129|淳平|And besides... There's no way in hell June is a murderer!|というか――紫が犯人なわけないだろう！　
+130|淳平|What am I doing... Let's try this again.|何やってんだ俺は……ったく。考え直してみるか……。
+131|*|Would it be ⑳f1.Santa⑳f0. and ⑳f1.Seven⑳f0.?|⑳X0.『サンタ⑳X105.』 と 『セブン⑳X280.』 だろうか？　
+132|淳平|Would it be ⑳f1.Santa⑳f0. and ⑳f1.Seven⑳f0.?|『サンタ』と『セブン』か？　
+133||2 + (3 + 7) = 12 → 1 + 2 = 3|２＋（３＋７）＝１２　１＋２＝３
+134|淳平|The digital root for Snake, Santa, and Seven is--|ニルス、サンタ、セブンだと、数字根は……
+135|淳平|[3]...!|――[３]――！　
+136|淳平|Wait, hold on...|まさか……。そんな……。
+137|淳平|Are Santa and Seven...the killers?|サンタとセブン――この２人が犯人だっていうのか……。
+138|*|Would it be ⑳f1.Santa⑳f0. and ⑳f1.Lotus⑳f0.?|⑳X0.『サンタ⑳X105.』 と 『八代⑳X255.』 だろうか？　
+139|淳平|Would it be ⑳f1.Santa⑳f0. and ⑳f1.Lotus⑳f0.?|『サンタ』と『八代』か？　
+140||2 + (3 + 8) = 13 → 1 + 3 = 4|２＋（３＋８）＝１３　→　１＋３＝４
+141|淳平|The digital root for Snake, Santa, and Lotus is [4].|ニルス、サンタ、八代だと……数字根は４か。
+142|淳平|Nope. They couldn't open door [3].|違うな。ニルスとこの２人では[３]の扉は開けない。
+143|淳平|Then...|ということは……？　
+144|*|Would it be ⑳f1.June⑳f0. and ⑳f1.Seven⑳f0.?|⑳X0.『紫⑳X55.』 と 『セブン⑳X230.』 だろうか？　
+145|淳平|Would it be ⑳f1.June⑳f0. and ⑳f1.Seven⑳f0.?|『紫』と『セブン』か？　
+146|淳平|I really don't think June is the murderer, but...just in case.|紫が犯人なわけはないが……まあ念のためだ。
+147||2 + (6 + 7) = 15 → 1 + 5 = 6|２＋（６＋７）＝１５　１＋５＝６
+148|淳平|The digital root for Snake, June and Seven is [6].|ニルス、紫、セブンだと……数字根は６か。
+149|淳平|Of course they wouldn't be able to open door [3].|やっぱりな。ニルスとこの２人では[３]の扉は開けない。
+150|淳平|Then how about...|とすると……？　
+151|*|Would it be ⑳f1.June⑳f0. and ⑳f1.Lotus⑳f0.?|⑳X0.『紫⑳X55.』 と 『八代⑳X205.』 だろうか？　
+152|淳平|Would it be ⑳f1.June⑳f0. and ⑳f1.Lotus⑳f0.?|『紫』と『八代』か？　
+153|淳平|June, the murderer? No, not possible.|紫が犯人……？　バカな。そんなわけがない。
+154|淳平|But...just in case...|だが念のため計算だけでもしておくか……。
+155||2 + (6 + 8) = 16 → 1 + 6 = 7|２＋（６＋８）＝１６　１＋６＝７
+156|淳平|The digital root for Snake, June and Lotus is [7].|ニルス、紫、八代だと……数字根は７か。
+157|淳平|Of course they wouldn't be able to open door [3].|やっぱりな。ニルスとこの２人では[３]の扉は開けない。
+158|淳平|Then which 2 could?|なら、一体誰と誰なんだ……？　
+159|*|Would it be ⑳f1.Seven⑳f0. and ⑳f1.Lotus⑳f0.?|⑳X0.『セブン⑳X105.』 と 『八代⑳X255.』 だろうか？　
+160|淳平|Would it be ⑳f1.Seven⑳f0. and ⑳f1.Lotus⑳f0.?|『セブン』と『八代』か？　
+161||2 + (7 + 8) = 17 → 1 + 7 = 8|２＋（７＋８）＝１７　１＋７＝８
+162|淳平|The digital root for Snake, Seven and Lotus is [8].|ニルス、セブン、八代だと……数字根は８になるか。
+163|淳平|Nope. They couldn't open door [3].|違うみたいだな。ニルスとこの２人では[３]の扉は開けない。
+164|淳平|Then which 2 people could?|それじゃあ誰と誰なんだ……？　
+165|淳平|...|……………………。
+166|四葉|What's wrong...?|どうしたの……？　
+167||Clover looked at Junpei, and he looked back at her.|四葉が淳平の顔をのぞき込むようにしてたずねてくる。
+168||There was no point in hiding it.|隠していても仕方がない。
+169|淳平|Well, I thought about it and...|その、少し考えてみたんだが……。
+170||He told her his conclusions.|淳平は正直に今の事実を伝えた。
+172|四葉|That's what I thought...|だよね……。
+173||She looked less surprised than he'd expected.|さして驚く様子もなく、四葉は当たり前のようにそう言った。
+174|四葉|Santa and Seven...|サンタとセブン……。
+175|四葉|If it was 2 people, then that's the only combination that works...|犯人が２人だったとしたら、この組み合わせ以外には考えられないし……。
+176|淳平|Hey, wait a minute there...|なあ、ちょっと待ってくれ。
+177|淳平|Don't you think it's a little too early to be jumping to conclusions?|断定するのは、まだ早いんじゃないか？　
+178|淳平|Well, all I said is that those 2 would have been able to open door [3] with your brother.|俺はただ、その２人だったら[３]の扉を開けると言っただけで……。
+179|淳平|There might be other possibilities...|もしかしたら、別の可能性も……。
+180|四葉|Well? What other possibilities?|なに？　別の可能性って……。
+181|淳平|Ah...um...|それは…………。
+182||He didn't have an answer.|言いよどむ淳平……。
+183||He was ready to admit defeat when Clover spoke.|考えているあいだに四葉が言った。
+184|四葉|Are you saying you think that it was 3 or 4 people?|もしかして、犯人は３人もしくは４人じゃないかって……そう思ってる？　
+185|四葉|I really don't think that's likely...|だとしたら、さっきも言ったけど、可能性は低いと思うよ。
+186|淳平|Why not?|どうして……？　
+187|四葉|Can I...borrow your pen and paper?|手帳とペン……貸してもらえる？　
+188||Clover put her hand out expectantly.|四葉がそう言って、手の平を差し出してくる。
+189|淳平|Y-Yeah... Here.|あ、ああ……。ほら。
+190||Junpei pulled out his pen and pad of paper and handed them to her.|淳平はポケットからそれらを取り出し、彼女の手の平にのせた。
+191||She opened the notebook...⑳N|四葉は手帳を開くと、⑳N
+192||And wrote down several simple addition problems.|その上に簡単な足し算の式を書き始めた。
+193||Eventually, she had 8 which provided a digital root of [3].|それは８つあり、いずれも数字根が[３]になるものだった。
+194||a. 2 + (1 + 3 + 6) = 12|ａ．２＋（１＋３＋６）　　＝１２
+195||b. 2 + (1 + 4 + 5) = 12|ｂ．２＋（１＋４＋５）　　＝１２
+196||c. 2 + (4 + 7 + 8) = 21|ｃ．２＋（４＋７＋８）　　＝２１
+197||d. 2 + (5 + 6 + 8) = 21|ｄ．２＋（５＋６＋８）　　＝２１
+198||e. 2 + (1 + 3 + 7 + 8) = 21|ｅ．２＋（１＋３＋７＋８）＝２１
+199||f. 2 + (1 + 4 + 6 + 8) = 21|ｆ．２＋（１＋４＋６＋８）＝２１
+200||g. 2 + (1 + 5 + 6 + 7) = 21|ｇ．２＋（１＋５＋６＋７）＝２１
+201||h. 2 + (3 + 4 + 5 + 7) = 21|ｈ．２＋（３＋４＋５＋７）＝２１
+202|淳平|What's this...?|これは……？　
+203|四葉|These are the combinations for 3 or 4 people.|犯人が３人もしくは４人だった場合の組み合わせ……。
+204|四葉|These 8 combinations...are the only possible ones.|この８通りしか……ありえないんだ……。
+205|淳平|I see...|なるほど……。
+206|四葉|Junpei...?|ところで淳平……？　
+207|淳平|Yeah?|ん……？　
+208|四葉|I...I can trust you...right?|私……淳平のこと……信じてもいいんだよね……？　
+209|淳平|O-Of course... Why would you need to ask that?|あ、当たり前だろう……？　なに言ってんだよ……。
+210|四葉|Really...?|本当に……？　
+211|淳平|Yeah...|ああ……。
+212|四葉|So then I should get rid of (b), (d), (g), and (h), right?|それじゃあ、この式のうち（ｂ）（ｄ）（ｇ）（ｈ）は消しても……？　
+213|淳平|Of course. Just cross 'em out.|いいに決まってるだろ。消してくれ。
+214|淳平|And you should take off yours too... The ones with (4).|それからもちろん、四葉の番号――（４）が含まれてるやつもな。
+215|四葉|So...what does that leave?|そうすると……残るのは……？　
+216|淳平|(a) and (e).|（ａ）と（ｅ）だ。
+217||a. 2 + (1 + 3 + 6) = 12|ａ．２＋（１＋３＋６）　　＝１２
+218||e. 2 + (1 + 3 + 7 + 8) = 21|ｅ．２＋（１＋３＋７＋８）＝２１
+219|淳平|Wait... It can't be (a).|いや、待て……。（ａ）はありえない。
+220|四葉|Why...?|どうして……？　
+221|淳平|Because June's in that one. ^There's no way in hell she'd do something like that!|紫が含まれてるからだよ。^あいつが犯人だなんてことは――絶対に――ない！　
+222|四葉|Are you sure...?|信用できる……？　
+223|淳平|I'd bet my life on it.|ああ、命をかけて保証してやるよ。
+224|四葉|Okay then. I can cross off (a) too, right...?|わかった。それじゃあ（ａ）も消えるよね……？　
+225|淳平|Yeah.|消えるな。
+226|四葉|Well... What have we got left?|そうすると……？　どうなる……？　
+227|淳平|(e)...|（ｅ）だけが残るな……。
+228||e. 2 + (1 + 3 + 7 + 8) = 21|ｅ．２＋（１＋３＋７＋８）＝２１
+229|四葉|Do you know what this means...?|これってどういうことか、わかる……？　
+230|淳平|Everyone besides me, you, and June would be working together.|俺と四葉と紫――この３人以外の全員が共犯ってことになるな……。
+231|四葉|Do you think that's likely?|ありえると思う……？　
+232|淳平|Hmmm....|うーん……。
+233|四葉|If there were 4 people working together, they wouldn't be very cautious.|４人が結託してるんだったら、もっと大胆に仕掛けてきてもいいはずでしょ？　
+234|四葉|I don't think they'd try that hard to hide what they were doing if they outnumbered us, right?|私たち３人だけに、犯行を隠す必要なんてないと思うんだよね……。違う？　
+235|淳平|Well... You do have a point...|まあ、確かにそうかもな……。
+236|四葉|And besides, if Ace and Seven are working together...|それに、一宮とセブンがつるんでるんだとしたら、
+237|四葉|They could have easily gotten rid of me when I went to the shower room with them.|私と一緒にシャワー室に行ったときに、いくらでも始末のしようがあったはず……。
+238|四葉|But they didn't. They didn't even try anything.|でもふたりはなにもしてこなかった。そんな素振りさえ見せなかった。
+239|四葉|If they were the killers, why wouldn't they?|どうして……？　
+240||Her voice was calm, but Junpei had only to look her in the eye to know it was a forced calm.|四葉は冷静に語った。
+242||There were tears forming at the corners of her eyes, and she was blinking furiously to keep them back.|彼女は目にいっぱいの涙を浮かべていた。
+244||Perhaps by attempting an objective analysis of who might have killed her brother, she had been able to distance herself from the harsh reality of his death.|もしかしたら彼女は、犯人について客観的に分析を行なうことで、兄の死という過酷な現実から少しでも遠ざかろうとしていたのかもしれない。
+245||The more she struggled to act unconcerned, the more Junpei felt his heart tighten.|彼女が平然と振る舞えば振る舞うほど、淳平の胸はえぐられるように痛んだ。
+246|淳平|...|…………。
+247|淳平|I see...|なるほど、な……。
+248|淳平|Anyway, I understand now.|とにかく、今の話を聞いてわかったよ。
+249|淳平|It seems pretty unlikely that it was as many as 3 or 4 people.|３人もしくは４人が共犯だというのは、確かに可能性が低そうだ。
+250|四葉|Yeah...|うん……。
+251|淳平|Then that means there's a good chance it was Santa and Seven.|ってことは、やっぱりサンタとセブンの線が濃厚か……。
+252|四葉|That's how it looks...|だと思う……。
+253|淳平|But why would they do it...?|だが、動機はなんだろう……？　
+254||There was a moment of silence.|しばしの沈黙を経て、四葉は言った。
+255|四葉|Their motive...|動機は、たぶん――
+256||He laid his hand gently on her shoulder. He was close, so close, to the answer--|続きをうながそうとした――そのときだった。
+257||When Ace chose the worst possible moment to return.|最悪のタイミングで、一宮がふたたび姿を現わした。
+258||He raised a knowing eyebrow and then spoke.|彼は大袈裟に眉を持ち上げ、ひたいのしわを深くして言った。
+259|一宮|Have I...interrupted something?|お邪魔……だったかな？　
+260|淳平|...|…………。
+261|四葉|...|…………。
+262|淳平|What is it?|なんだよ……？　
+263|一宮|There was something I wanted to speak with you about, Junpei. Could you come with me for a moment?|いや、ちょっと淳平くんに話があってね。来てもらえるかい？　
+264||He turned on his heel, and walked back toward the wheelhouse.|きびすを返し、操舵室へと戻っていく一宮。
+265|四葉|...Go ahead.|……行って。
+266|淳平|Okay.|ああ。
+267||Junpei looked over at Clover. He gave her a short nod, hoped that she would be willing to talk to him again later, and followed Ace.|淳平は四葉に向かって軽くうなずき、彼のあとを追った。
+268|淳平|What did you want to talk about?|話って……？　
+269||Ace looked at Junpei and smiled. Perhaps more of a smirk than a smile...|淳平がたずねると、一宮は意味深な笑みを浮かべて言った。
+270|一宮|There was something I wanted to...check.|実は、ひとつ確かめておきたいことがあってね。
+271|淳平|Yeah? What's that?|確かめておきたいこと……？　
+272|一宮|If you'll excuse me...|ああ、ちょっと、いいかな？　
+273||With no warning, Ace slipped his hand into the pocket of Junpei's vest.|そう告げるなり、一宮は突然、淳平の着ていたベストのポケットへと手を突っ込んできた。
+274|淳平|H-Hey! What the hell are you doing?!|お、おい！　なにすんだよ！　
+275|一宮|I'm just checking.|ちょっと調べさせてもらうだけだよ。
+276|淳平|N-No! Stop!|や、やめろって！　
+277||He reached for Ace's arm--|あわてて一宮の手を引き抜く。
+278||But it was already too late.|だがそのときにはもう遅かった。
+279|淳平|Ah...|あっ……。
+280||In the older man's hand were the pieces of paper Junpei had balled up and hidden in his pocket.|引き抜いた彼の手には、くしゃくしゃに丸められた紙切れが握られていた。
+281|一宮|Just as I thought...|なるほどな、やっぱりか……。
+282|一宮|What exactly are these pieces of paper hiding in your pocket?|キミのポケットから出てきた２つの紙切れ。これはなんだね？　
+283|淳平|...|…………。
+284|一宮|You switched them didn't you? When we voted.|すり替えたんだな？　例の開票のときに……。
+285|淳平|...|……………………。
+286|一宮|Ah well. I can't say that I care.|まあ、私は別にかまわないんだがね。
+287|一宮|I managed to get through the numbered door I wanted, despite your mischief.|こうして自分の希望するナンバリングドアに入れたわけだし。
+288|淳平|Then...why did you...?|じゃあ……どうして……。
+289|一宮|Oh, simple curiosity. I hope you won't think ill of me for it.|なーに、ただの好奇心だよ。気を悪くしないでくれたまえ。
+290||Ace smiled, gave Junpei a friendly pat on the shoulder, and then turned on his heel and left.|一宮は穏やかにくちもとをゆるめ、さっきと同じように淳平の肩をたたいて去っていった。
+291|淳平|...|……………………。
+292||It was a small defeat, but it was a defeat. Junpei had lost the upper hand, and he knew it. He could feel his stomach begin to tense.|なんだか弱みを握られてしまったようで、淳平は胃の奥にキリキリとした痛みを覚えた。
+293|淳平|Damn...|くそっ……。
+294||...|……………………。
+295||...|…………。
+296|淳平|Ugh...|痛っ……。
+297||For no reason he could fathom, Junpei's head began to hurt.|なぜだろう、淳平はふいに頭痛を覚えた。
+298|淳平|What the hell...|なんだ、これ……。
+299|淳平|My head...|頭の中が、チリチリと痛む……。
+300||A sharp...pain, in...his...head...|頭の中が……チリチリと……痛む……。
+301||...|……………………。
+302||...|…………。
+303||How much time passed? He wasn't sure.|それからどれぐらい時間が経っただろう。
+304||But he did notice when Ace strode through the door.|しばらく探索を続けていると、ふたたび一宮が姿を現わした。
+305||His smile was more of a smirk, and he had the air of a man who knew more than his opponent.|彼は意味深な笑みを浮かべて言った。
+306|一宮|Ah, yes. There was something I wanted to...check, if you don't mind.|そうそう、ひとつ確かめておきたいことがあったんだ。
+307|淳平|Yeah? What's that?|なんだよ……？　
+308|一宮|Pardon me...|ちょっと……いいかな？　
+309||With no warning, Ace slipped his hand into the pocket of Junpei's vest.|そう告げるなり、一宮は突然、淳平の着ていたベストのポケットへと手を突っ込んできた。
+310|淳平|H-Hey! What the hell are you doing?!|お、おい！　なにすんだよ！　
+311|淳平|What are you putting your hand in my pocket for?! Stop!|人のポケットの中に手を突っ込むなんて！　おい、やめろって！！　
+312||He reached for Ace's arm--|あわてて一宮の手を引き抜く。
+313||But it was already too late.|だがそのときにはもう遅かった。
+314|淳平|Ah...|あっ……。
+315||In the older man's hand were the pieces of paper Junpei had balled up and hidden in his pocket.|引き抜いた彼の手には、くしゃくしゃに丸められた紙切れが握られていた。
+316|一宮|Just as I thought...|なるほどな、やっぱりか……。
+317|一宮|You switched them didn't you? When we voted.|すり替えたんだな？　例の開票のときに……。
+318|淳平|...|……………………。
+319|一宮|Ah well. I can't say that I care.|まあ、私は別にかまわないんだがね。
+320|一宮|I managed to get through the numbered door I wanted, despite your mischief.|こうして自分の希望するナンバリングドアに入れたわけだし。
+321|淳平|Then...why did you...?|じゃあ……どうして……。
+322|一宮|Oh, simple curiosity. I hope you won't think ill of me for it.|なーに、ただの好奇心だよ。気を悪くしないでくれたまえ。
+323||Ace smiled, gave Junpei a friendly pat on the shoulder, and then turned on his heel and left.|一宮は穏やかにくちもとをゆるめ、ふたたびポンポンと軽く淳平の肩をたたいて去っていった。
+324|淳平|...|……………………。
+325||It was a small defeat, but it was a defeat. Junpei had lost the upper hand, and he knew it. He could feel his stomach begin to tense.|なんだか弱みを握られてしまったようで、淳平は胃の奥にキリキリとした痛みを覚えた。
+326|淳平|Damn...|くそっ……。
+327||...|……………………。
+328||...|…………。

@@ -1,0 +1,329 @@
+0|É o que chamam de "Sidewinder", não é? ^Aquilo que vai preso na asa dos caças e...
+1|Isto não é míssil ar-ar de curto alcance!
+2|São dardos.
+3|São dardos. ^Tem três.
+4|Escute, Sigma. Aqui estão três dardos.
+5|Se fosse um só, quebraria fácil, com um estalo. Mas, quando os três se juntam...
+6|Não, acho que nem um só quebra tão fácil assim, viu?
+8|Grrrrr!! ^Aaaaargh!!
+9|Ei, ei, pisar com o sapato é falta...
+10|São dardos bem resistentes. ^Nem um só quebra. Os três juntos, então, menos ainda.
+11|O cartão de memória azul.
+12|O cartão de memória vermelho.
+13|O cartão de memória verde.
+14|A chave que tava no cofre. ^Com ela, deve dar pra abrir a porta de saída...
+15|É o chão. ^Posso tocar, chutar ou pisar, que não muda nada.
+16|É o chão.
+17|É o chão. ^Posso tocar, chutar, pisar, lamber e até esfregar a bochecha nele, que não muda nada.
+18|S-Sigma... ^O que você está fazendo?
+19|Não, não é nada...
+20|Como não é nada? Você estava...
+22|Instalação... dos dispositivos... concluída.
+23|O-O que foi esse aviso...?
+24|Deve querer dizer que tudo o que estava escondido nas paredes já apareceu.
+25|Então não precisamos mais tocar neste cubo nem nos painéis das paredes.
+26|Parece que tudo o que tava escondido nas paredes já apareceu. ^Não preciso mais examinar este cubo.
+27|Um cubo branco flutuando no ar...
+28|Mas como é que isso funciona...?
+29|Sei lá. ^Não faço ideia de como ele flutua.
+30|Enfim, que tal tocar nele?
+31|Hum... ^Não tô entendendo nada de nada.
+32|Que tal examinar mais uma vez?
+33|Mais uma vez...?
+34|É, este cubo.
+35|É uma mesa.
+36|Os dados estão enfileirados no vão da mesa. ^Acho que não preciso mais mexer.
+37|Sigma, ali à direita está o cartão de memória azul. ^Não vai pegar?
+38|Os dados estão enfileirados no vão da mesa. ^E, acima deles, à direita, tá o cartão de memória azul...
+39|Uma parte da mesa tem um vão. ^Não tem mais nada dentro.
+40|Uma parte da mesa tem um vãozinho, coberto por uma tampa transparente.
+41|O que está dentro dele parece um cartão de memória. Um cartão azul.
+42|Uma parte da mesa tem um vão, e o cartão de memória azul tá guardado nele.
+43|Mas tem uma tampa bem resistente por cima, e não dá pra pegar.
+44|Parece uma estante de livros.
+45|Parece uma estante de livros.
+47|Uma estante de livros.
+48|Sigma, olhe!
+49|No fundo da estante há uma centopeia eletrônica gigante!
+50|É só o desenho dela que é assim, né...?
+51|Aliás, que raio é uma centopeia eletrônica...?
+52|Uma estante de livros.
+53|Tem quatro livros enfileirados.
+54|Quatro livros roxos enfileirados. Mas não tem nada escrito nas páginas.
+55|Há quatro livros roxos enfileirados.
+56|Vamos examinar um por um.
+57|Mas o que é isto...? ^Não há nada escrito.
+59|Estou dizendo que todas as páginas estão em branco.
+60|Os outros livros também?
+61|Vou ver.
+62|Neste também não há nada escrito...
+63|Este também está em branco...
+64|...Hum?
+65|O que foi? ^Há alguma coisa escrita só nesse livro?
+66|Não, este também está em branco. ^Só que...
+67|Só que...?
+68|Na última página... há fotos.
+69|Três fotos...
+70|É o aparelho que surgiu de dentro da parede.
+71|O monitor tá brilhando, todo branco.
+72|Eu sabia...!
+73|Oh, parece que é a senha do cofre!
+74|Conseguimos! ^Digitando isto, deve dar para abrir o cofre!
+75|Hum? O que aparece agora é diferente de antes.
+76|Os símbolos são outros, e as posições também.
+77|Que aparelho enorme é este...?
+78|Há um monitor em uma parte dele. ^Pelo que vejo, só dá para mexer nesse monitor...
+79|Mas a tela tá toda preta, não aparece nada.
+80|No canto de baixo do monitor, à direita, há entradas de cartão.
+81|São iguais às do aparelho de votação das Salas AB.
+82|Então quer dizer que...
+83|É só enfiar um cartão de memória aqui, né?
+84|Isso. Esse aí que você está segurando.
+85|Eu tô com o cartão de memória verde na mão.
+86|Enfiei ele na entrada verde, embaixo do monitor, à direita.
+87|Eu tô com o cartão de memória vermelho na mão.
+88|Enfiei ele na entrada vermelha, embaixo do monitor, à direita.
+89|Eu tô com o cartão de memória azul na mão.
+90|Enfiei ele na entrada azul, embaixo do monitor, à direita.
+91|Oh, o monitor acendeu.
+92|Parece que o aparelho ligou.
+93|Continua sem reação, é...?
+94|Ainda sobrou uma entrada vazia. Então...
+95|Eu sei. Preciso enfiar mais um cartão, né?
+96|O monitor continua em silêncio. ^Parece que preciso enfiar mais um cartão nas entradas de baixo, à direita.
+97|Enfiei o cartão na entrada, mas... ^não mudou nada.
+98|Ainda sobraram duas entradas. ^Você deve ter que pôr cartões nelas também.
+100|O monitor continua em silêncio. ^Parece que preciso enfiar mais dois cartões nas entradas de baixo, à direita.
+101|Não aparece nada no monitor.
+102|Parece que preciso enfiar três cartões de memória nas entradas de baixo, à direita.
+105|Sigma, olhe! Do monitor...!
+106|A Sardako não vai sair da tela, pode ficar tranquila.
+107|Tsc...
+110|É uma estante decorativa, feita de hexágonos e triângulos.
+111|Que estante de formato estranho.
+112|Tem alguma coisa ali no meio, naqueles dois hexágonos.
+113|O da esquerda parece ter um fichário.
+114|E o da direita, o cartão de memória vermelho...
+115|Tão cobertos por uma tampa de vidro, não dá pra pegar.
+116|Sigma, dê um soco! Um soco!
+117|Beleza, lá vou eu!
+118|Pare com isso... ^Este vidro é reforçado. ^Você só vai machucar a mão.
+120|Nos dois hexágonos do meio tem um fichário e o cartão de memória vermelho, mas um vidro reforçado cobre os dois, e não dá pra pegar.
+121|Aliás, eu tenho a impressão de já ter visto esta estante em algum lugar...
+122|Eu também.
+123|A sala que vocês dois exploraram antes foi a tal "sala de controle do motor de aniquilação", não foi?
+124|E lá havia uma estante igual a esta?
+125|Não, naquela sala...
+126|Não havia.
+127|Então onde foi que vocês a viram...?
+134|U-Ué?! ^Voltou pro lugar!
+135|O que isso quer dizer...?
+136|Hum. Talvez exista uma ordem.
+137|Será que não precisamos acionar primeiro o que está escondido em outra parte da parede?
+138|Não importa quantas vezes eu tente, dá na mesma.
+139|Mal aparece, a coisa escondida nesta parede volta na mesma hora pro lugar de antes.
+140|Talvez a Phi tenha razão, e a gente precise acionar primeiro o que tá escondido em outra parte da parede.
+141|Uma tampa de vidro reforçado.
+142|Tem um fichário atrás do vidro.
+143|O cartão de memória vermelho tá atrás do vidro.
+144|Um fichário.
+145|Deixe eu ver...
+146|Dentro dele só há uma folha de papel.
+147|No alto está escrito... "Jogo AB da Sala Q".
+148|Parece um computador de grande porte.
+149|Que máquina grande.
+150|Atrás da tampa transparente dá para ver uma coisa que parece uma placa de circuito.
+151|Talvez seja um computador de grande porte.
+153|É aquele doce de fruta em calda que, quando se come, dói tudo.
+154|Isso aí é compota-dor.
+156|No meio da máquina grande tem um painel. ^Acho que não preciso mais mexer nele.
+157|No meio há um painel com um desenho estranho.
+158|Mas eu toco nele e não acontece nada...
+159|Não será porque ainda falta alguma coisa?
+160|Falta alguma coisa, é...?
+161|No meio da máquina grande tem um painel com um desenho esquisito.
+162|Deve ser algum aparelho de entrada de dados, mas eu toco nele e não acontece nada.
+163|De qualquer forma, este desenho me deixa intrigada...
+164|Tenho a impressão de já ter visto isto antes...
+167|É um alvo de dardos.
+168|É um alvo de dardos.
+169|Eu já vi isto antes...
+170|E existe alguém que nunca tenha visto um alvo de dardos?
+171|Não, não é isso. Eu tenho a impressão de ter visto em algum lugar deste complexo.
+172|Pra começar, este alvo é, sei lá... o desenho dele é diferente dos normais...
+174|Bom, de qualquer jeito... vamos ver no que dá.
+175|Ver no que dá o quê?
+176|Está claro, não está? ^Um alvo de dardos só tem duas utilidades.
+177|Ou se põe embaixo da pizza, ou se atira dardos nele.
+178|Sigma, isso que você está segurando são dardos, não são?
+179|Então, sem demora, use aqui.
+180|Vamos, Sigma. Use neste alvo os dardos que você pegou agora há pouco.
+181|É um alvo de dardos. ^Vou usar os dardos que eu peguei agora há pouco.
+182|É um alvo de dardos. ^Se eu tivesse os dardos, dava até pra começar o jogo agora mesmo...
+183|O placar do jogo de dardos.
+184|Parece o placar do jogo de dardos.
+185|Parece uma vitrine. ^À esquerda tem uns dardos guardados.
+186|Parece uma vitrine. ^À esquerda tem uns dardos guardados e, à direita, o cartão de memória verde.
+187|O cartão tá coberto por uma tampa de vidro, não dá pra pegar.
+190|Agora, todos, repitam comigo.
+191|É dardo que se recebe!
+192|Você queria porque queria falar isso, né...?
+193|He, he, he...
+197|Bom, que eu peguei os dardos, peguei. Mas o que é que eu faço com eles?
+198|Que tal atirar com toda a força no vidro que cobre o cartão de memória da direita?
+199|Não adianta. ^Este vidro é reforçado. ^Não vai quebrar com uma coisa dessas.
+201|Se havia dardos, quer dizer que também há um alvo escondido em algum lugar.
+202|Vamos procurar.
+204|Essas coisas enfileiradas à esquerda... são mísseis?
+205|São dardos!
+206|E, à direita, está...
+207|O cartão de memória verde, pelo visto.
+208|Ele tá coberto por uma tampa de vidro, não dá pra pegar.
+209|Os dardos da esquerda, parece que dá.
+210|Beleza. ^Vou levar alguns.
+211|Hum... ^Então, com a sua licença, levarei este tesouro verde-esmeralda.
+212|Parece um ladrão misterioso.
+213|Será que eu devia ter vindo de collant?
+214|Argh... ^Agora eu imaginei...
+215|Aliás, ladrão misterioso não usa collant. O normal é usar capa.
+216|Isto... ^eu já vi em algum lugar.
+217|É aquilo, não é? Aquele aparelho em que se fica de pé em cima do disco e se torce a cintura de um lado para o outro.
+218|Não, acho que não. ^Não acho que seja um aparelho de ginástica desse tipo.
+219|N-Não precisava responder tão a sério...
+220|Se não me engano, isto é... ^é... ^Hum...
+222|Não dá... ^Não consigo lembrar.
+223|Tem um aparelho misterioso em forma de disco.
+224|Tenho a impressão de já ter visto isto antes, mas não consigo lembrar onde de jeito nenhum.
+225|Um monitor...
+226|Não aparece nada nele...
+227|Eu toco nele, e nada acontece.
+228|Como é que se liga isto...?
+229|Vá saber...
+230|Não há botão, nem lugar para enfiar alguma coisa...
+231|Então não tem o que fazer, é...?
+232|Hum. ^Por enquanto, o jeito é deixar este monitor de lado.
+233|Um monitor. ^Não aparece nada na tela.
+234|Não tem nenhum botão nem lugar pra enfiar alguma coisa, então, por enquanto, o jeito é deixar ele assim.
+235|Opa! Saiu alguma coisa daqui!
+236|Hum, entendi. ^Então é assim que funciona.
+237|Pelo visto, ainda há muito mais coisa escondida.
+238|Vamos continuar examinando as paredes.
+239|A porta por onde a gente entrou.
+240|Sigma, o que está fazendo?!
+241|Abra logo isto!
+242|Uma porta que parece ser a saída. Pra abrir isto...
+243|Uma porta que parece ser a saída. ^Tá trancada, não abre.
+244|O aparelho que destranca a porta. ^Tá escrito "LOCK".
+245|Tenmyouji, Phi, prontos?
+246|Sim, sem problemas.
+247|Conto com você.
+248|Então vamos lá!
+250|2... ^3...!
+251|Não é pra aumentar!
+252|Ai, ai... ^Vamos de novo!
+254|Sigma, espere um pouco!
+255|A sala está mudando...
+257|Sigma, por que está enrolando?!
+258|A chave nós já temos!
+259|Um aparelho com buraco de fechadura, que destranca a porta. ^Eu já tenho uma chave que parece servir aqui.
+260|O aparelho que destranca a porta. ^Tem um buraco de fechadura.
+263|É o cofre de sempre.
+264|E deve abrir do mesmo jeito de sempre.
+265|É só digitar a senha no painel da porta, né?
+266|É. ^Por enquanto, que tal tocar nele?
+267|Conseguiu, Sigma! ^Abriu!
+268|Hum. ^Muito bem, Sigma.
+269|Isso! ^Abriu!
+271|Não dá... ^Não sei.
+274|Não adianta digitar qualquer coisa. ^Vamos procurar uma pista.
+275|E então... ^o que será que tem aqui dentro?
+276|Primeiro, isto aqui...
+277|São os cartões-chave da Estrela... Tem dois!
+278|Com isso, podemos jogar o Jogo AB quantas vezes quisermos.
+279|Esperem. ^Os cartões-chave também são importantes, mas...
+280|Mais importante do que eles são estes dois frascos...
+281|Axe... Axelavir!
+282|O remédio antiviral contra o Radical-6?!
+284|Ah... ^Ah, meu Deus...
+285|Estou tão feliz... que me faltam as palavras...
+286|Com isto, o Quark...
+287|O Quark... vai ficar bom...
+288|Os olhos do Tenmyouji ficaram cheios de lágrimas. Como que pra esconder isso, ele virou as costas pra gente e soltou um pequeno suspiro de alívio.
+290|Beleza, então vamos sair logo daqui!
+291|Vamos levar os remédios pro Quark e pra Alice!
+292|Sim, vamos.
+293|E, com esta chave... que foi a última coisa que ficou...
+294|Certo, vamos!
+295|Beleza, vou tentar!
+296|Aêêê! ^Resolvi!
+297|Grande Sigma. ^Belo trabalho.
+298|Mais importante, olhem. A tampa ali em cima, à direita...
+299|É, parece que abriu.
+300|Hum... ^Não sei.
+301|Que problema... O que é que eu faço, afinal?
+302|Fazer o quê? Antes disso, você nem sabe onde tem que pôr cada dado, sabe?
+303|Hum, é verdade...
+304|Então não há mesmo o que fazer.
+305|Com certeza há uma pista em algum lugar. ^Vamos procurar essa pista primeiro.
+306|Não sei onde tenho que pôr cada dado. ^Vou procurar uma pista.
+307|Não dá... ^Não consigo resolver...
+308|Sigma, aquelas fotos que nós achamos... ^você está olhando para elas enquanto resolve, não está?
+309|Estou falando das três fotos em que aqueles dados aparecem.
+310|Não há dúvida de que elas são a pista para resolver isto.
+311|Não, mais do que uma pista, devem ser a própria resposta.
+312|Em resumo, basta deixar os seis dados na posição e com a face que aparecem nas fotos.
+313|Vamos, tente mais uma vez.
+314|Sigma, os passos para resolver este quebra-cabeça se resumem a três.
+315|1: levar um dado da cor certa até a casa certa, com a face certa para cima.
+316|2: se, quando chegar lá, o dado estiver virado 90 graus para a direita ou para a esquerda, pode considerar que é o dado errado.
+317|Deixe o dado errado em um canto e use o outro da mesma cor. Com ele, repita o passo 1.
+319|3: se o dado estiver virado exatamente para o lado contrário, então ele é o dado certo.
+320|É só girar 180 graus, e pronto.
+321|Entendeu?
+322|O quê? Você não sabe como fazer o 1 e o 3?
+323|Isso eu ensino na próxima oportunidade.
+324|Enfim, tente mais uma vez.
+325|Hum... ^Então você não sabe mesmo como fazer o 1 e o 3.
+326|Não tem jeito. Eu ensino.
+327|Primeiro, sobre o 1...
+328|A Phi me ensinou os seguintes passos.
+329|Vamos, tente mais uma vez.
+330|Entendi. ^Quer que eu ensine como fazer o 3 também...
+331|Certo. ^Escute bem.
+333|Vamos, mais uma vez!
+334|Os passos que a Phi me ensinou são estes.
+335|1: levar um dado da cor certa até a casa certa, com a face certa pra cima.
+336|2: se, quando chegar lá, o dado estiver virado 90 graus pra direita ou pra esquerda, ele é o errado.
+337|Aí é só fazer o passo 1 com o outro dado da mesma cor.
+338|3: se o dado estiver virado exatamente pro lado contrário, girar ele 180 graus.
+339|Beleza, vou tentar mais uma vez!
+340|Ei, Sigma, você ainda não entendeu?!
+341|Ai, ai, não tem jeito mesmo...
+342|Então eu vou ensinar de uma vez o caminho certo.
+343|Primeiro, com tudo na posição do começo, mova assim o dado azul que está com o 6 em cima:
+344|Esquerda, baixo, baixo, baixo, esquerda.
+345|Depois, o dado vermelho que está com o 6 em cima, assim...
+346|Direita, baixo, baixo, baixo, baixo.
+347|O terceiro é o dado verde com o 1 em cima. É deste jeito...
+348|Baixo, direita, direita, direita, baixo.
+349|O quarto é o dado azul com o 2 em cima. Tente mover assim.
+350|Cima, direita, direita, direita, cima.
+351|O quinto é o dado vermelho com o 5 em cima. Mova deste jeito.
+352|Esquerda, esquerda, baixo, direita, direita.
+353|E, por último, o dado verde com o 3 em cima, assim...
+354|Cima, direita, cima, cima, direita.
+355|É, né? ^Eu já sabia.
+356|S-Seu...
+357|A solução que a Phi me ensinou é esta.
+358|Dado azul com o 6 em cima: ¶esquerda, baixo, ^baixo, baixo, esquerda.
+359|Dado vermelho com o 6 em cima: ¶direita, ^baixo, baixo, baixo, baixo.
+360|Dado verde com o 1 em cima: ¶baixo, direita, ^direita, direita, baixo.
+361|Dado azul com o 2 em cima: ¶cima, direita, ^direita, direita, cima.
+46|Hum...
+58|...Hã?
+99|Hum...
+128|Bom, isso...
+173|Hum...
+249|3... ^2... ^1!
+253|3... ^2... ^1!
+272|Hum...

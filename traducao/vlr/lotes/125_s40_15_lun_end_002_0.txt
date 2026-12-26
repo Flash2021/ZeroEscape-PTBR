@@ -1,0 +1,320 @@
+0|nov|At 0 hours, 12 minutes, Dio enters the room.|【０時12分】――ディオ、入室。
+1|Lun|He seemed pretty surprised to find my body.|ディオさんは動かなくなった私の体を見て、しばらくのあいだ茫然としていました。
+2|Sig|Yeah, I bet.|そりゃそうだろうな。
+4|Lun|It didn't take him long to get over it, though.|しかし、さっきも言ったとおり、彼にはやらなければならないことが……。
+5|Sig|Wouldn't imagine it would. What did he do then?|だから何なんだよ、それは……。
+6|Lun|He'd gone there for two reasons.|ディオさんが部屋を訪れた理由はふたつありました。
+7|Lun|One was to get Alice's bracelet, which was a blue solo.|ひとつは【青のソロバン】――アリスさんのバングルを手に入れるためです。
+8|Sig|Right...|なるほど……。
+9|Sig|Without it, Dio and K, the yellow pair, wouldn't be able to get through the secondary door.|それがなければ【黄ペア】のディオとＫは【白の第２扉】を開けない。
+10|Sig|Right?|だからか。
+11|Lun|Yeah.|ええ。
+12|Lun|But he couldn't find it.|ところが室内に【青のソロバン】は見当たりませんでした。
+13|Sig|Of course!|当然だ。
+14|Sig|Phi had already taken it by then.|そのときにはすでに、ファイが回収済みだったからな。
+15|Lun|Yes. But there was something else he wanted to do too.|そこでディオさんは、ふたつめの仕事に取りかかることにしたのです。
+16|Lun|He was there to take the knife.|アリスさんの胸からナイフを抜き取ること――。
+17|Lun|Removing it was...gruesome.|それが、彼があの部屋にやって来たもうひとつの目的になります。
+18|Sig|But why did he want the knife?|どうして奴は……ナイフを？
+19|Sig|Was it because he'd used it to kill the old woman?|老婆を殺したときに使ったナイフだからか？
+20|Lun|No, I don't think so.|いいえ、違うと思います。
+21|Sig|Then what _do_ you think?|だったらどうして……。
+22|Lun|I think he didn't want anyone to see the engraving on the knife's blade.|彼はたぶん、ナイフの刃の部分を、他の人たちに見られたくなかったのでしょう。
+23|Lun|That's why he hid it so well after he killed the old woman.|最初にナイフをＡＢルームのあいだに隠したのも、おそらくそのためです。
+24|Sig|Why wouldn't he want anyone to see that?|刃の部分……？
+25|Lun|Do you remember what it said?|覚えていませんか？
+26|Lun|There was a word engraved on the blade...|そこに……ある名前が刻まれていたのを……。
+27|Sig|"Myrmidons"?|【クレイドールズ】ってやつか。
+29|Sig|What does "Myrmidons" mean?|一体何なんだ、クレイドールズって……。
+30|Lun|It's the name of the organization he belongs to.|彼が所属していた組織の名称のようです。
+31|Sig|Uh... What is it, like a club or something?|組織？
+32|Lun|I don't think so.|はい。
+33|Sig|Well what is it, then?|なんの組織だよ。
+34|Lun|Um... I don't really know.|それが……実はよくわからないのです。
+35|Sig|No idea?|わからない？
+36|Lun|I'm afraid not...|ええ……。
+39|Sig|Wait, wasn't he here to try and stop whatever Zero was doing?|そういえば、奴がこの施設に侵入して来たのは『ゼロの計画を阻止するため』だったよな？
+42|Sig|Hmm...|おい、ちょっと待ってくれ……。
+43|Sig|Wouldn't that mean that he's on our side?|もしかしてディオは、本来俺たちにとって、味方となるべき人物だったってことか？
+44|Lun|Um...|さあ……。
+45|Lun|I don't know about that.|それはどうでしょう……。
+46|Lun|He's killed four people.|彼は４人もの人間を殺してるんですよ？
+47|Lun|I'm not really sure he's on anyone's side...|それでも味方だと言えますか？
+48|Sig|Hm... You've got a point...|確かに……そうだな……。
+49|Sig|Damnit! This is ridiculous!|あー、ややこしいなぁ！
+50|Sig|I guess this enemy of my enemy isn't my friend, huh?|『敵の敵は味方』っていう単純な論理は成り立たないってわけか。
+53|Lun|May I continue?|続けても、よろしいですか？
+54|Sig|Yeah, keep going.|ああ、ひとまず先を聞こう。
+55|nov|After he took the knife, Dio rifled through what few belongings Alice had.|その後、ナイフの回収を終えたディオは、アリスの所持品を調べたらしい。
+56|nov|Luna said he didn't seem to be looking for anything in particular.|特にこれといった目的はないようだったとルナは言った。
+57|nov|He was probably just checking to see if she had anything useful.|単に使えるものがないかどうかを、適当に探ってみただけだったようだ。
+58|nov|That was where he found the key to K's suit.|そこで、彼はＫのボディスーツを脱去するためのプラグを見つけることになる。
+59|nov|He didn't seem to have any particular reason for taking it.|それを持ち去ったことにも、あまり深い意味はなかったらしい。
+60|nov|At least, as far as Luna could tell.|少なくともルナの目には、そう映ったようだった。
+63|nov|At 0 hours, 13 minutes, Dio left the room.|【０時13分】――ディオ、退室。
+64|Lun|He heard K opening the cyan door and ran out.|Ｋさんが【水色の扉】を開く音を聞いて、ディオさんはあわてて部屋を飛び出していきました。
+65|Lun|When he left, he was heading toward the infirmary.|彼が向かった場所は――医務室です。
+66|Lun|My guess is that he was going after Clover.|四葉さんがそこに駆け込んでいくところを見ていたので、彼はそのあとを追ったのでしょう。
+67|Lun|He found her with the AED.|室内にはＡＥＤを抱きかかえた四葉さんがいました。
+68|Lun|She was probably planning to just ignore him and head back, but...|四葉さんはさっきと同じように、黙ってディオさんのかたわらを通り過ぎようとしました。
+69|Lun|Dio didn't let her.|するとディオさんは、その肩をつかんで彼女を引き止め、こう言ったのです。
+70|Dio|Hey, wait.|おい、待てよ。
+71|Dio|Just what are you planning to do with that thing?|そんなもん抱えてどこに行くつもりだ？
+73|Dio|Thinking about trying to resuscitate Luna?|まさかルナを蘇生しに行こうってえんじゃないだろうな？
+75|Dio|And why would you want to do that?|どうしてそんなことをする必要がある？
+77|Dio|You were the one who killed her, weren't you?|ルナを殺したのは――おまえなんだろう？
+78|nov|When Clover tried to push past Dio, Luna said, they began to fight.|ルナの話によると、このあとディオと四葉は激しくもみあいになり……。
+79|Dio|The fuck do you think you're doing?!|ふざけんじゃねえぞ、このアマ！
+80|nov|Dio pulled the knife out of his pocket and pointed it at Clover's throat.|ディオは懐からナイフを取り出すと、その切っ先を四葉の喉笛へと突きつけたらしい。
+82|nov|That was when he showed up.|と……そこに姿を現わしたのが――
+83|Ten|D-Dio... What the hell are you doing?|な――なにをしておるんじゃ……ディオ……。
+84|Dio|None of your goddamn business!|うるせえ！
+85|Dio|Stay out of this, you senile old shit!|ジジイはすっこんでろ！
+86|Ten|Like hell, you son of a bitch!|キ、キ、キ、キサマァ――――ッ！
+87|nov|He let out a yell and leapt toward Dio.|天明寺が燃えるような雄叫びを放ち、ディオに向かって飛びかかっていく。
+88|nov|The younger man dodged him easily, and lashed out with the knife.|ディオはそれをひらりとよけると、ナイフを振りかざして天明寺の眼前へと迫った。
+90|nov|Tenmyouji caught Dio's hand with a grunt, and for a moment the two men struggled.|天明寺がその手首を右手でつかむ。
+91|nov|Then, as the knife edged closer, he wrapped his other hand around the blade and tried to force it away.|そしてもう片方の左手で……彼はナイフの刃を……強く握りしめたのだった。
+92|nov|But Dio was a much younger and stronger man, and the wound Tenmyouji gave himself with the knife didn't do him any favors.|すでに天明寺は手負いの身……。
+93|nov|He put up a valiant fight, but with a roar Dio threw him off...|その後のディオの猛攻を防ぎきることはできなかった。
+94|nov|...and Tenmyouji collapsed to the floor.|/やがて彼は力尽き、床の上にばたりと倒れ伏した。
+95|Dio|*Pant* *Pant* *Pant*|はぁはぁはぁ……。
+96|Clo|What are you going to do...?|どうするつもり……？
+97|Dio|Let's see...|そうだな……。
+98|Dio|How about <S:I>this!|こうしてみるか！
+99|Clo|Aaah!|うっ……うぅぅっ……。
+100|Dio|Heh. How cute.|ふっ、いい眺めだ。
+101|Dio|You two really look great together, you know?|なかなかお似合いだぜ、おまえら。
+102|Clo|Wh-What are you going to do to us!?|な……なんなのよ……これは……。
+103|Dio|Isn't it obvious?|見りゃわかんだろ？
+104|Dio|I'm going to handcuff you to a sink. Actually, I already have.|手錠で拘束したんだよ。
+105|Clo|Are you going to beat us to death or something?|なぶり殺しにでもするっていうの……？
+106|Dio|Ugh. No, nothing so tasteless.|ふんっ、そんな下品な真似はしないさ。
+107|Clo|Wh-What _are_ you going to do, then?|じゃあ……一体……。
+111|Dio|How'd you like to make a bet?|なあ四葉……天明寺……ここでひとつ賭けをしようじゃないか。
+112|Clo|A bet?|賭け……？
+113|Dio|You've got...20-some minutes until the primary white doors open.|【白の第１扉】が開くまで……あと20分とちょっとだ。
+114|Dio|So I'd say you've got 25 minutes until they close, give or take.|閉鎖されるまでだと、25分と少しってことになるかな。
+115|Dio|If somebody happens to come by here before the doors close, then you might live.|いずれにせよ、それまでに誰かがこの部屋を訪れたら、おまえらには助かるチャンスがあることになる。
+116|Dio|But if nobody finds you...well...|だが、もしも誰も来なかったら、そのときには……。
+117|Clo|We'll be...penalized.|【ペナルティ】……。
+119|Dio|So! I suggest you start screaming for help...now.|まあせいぜい叫び声でもあげて、助けを求めるといいさ。
+120|Dio|Unfortunately for you, just about all the rooms in this place are behind at least two nice, thick doors.|もっとも、この建物のすべての扉は二重扉になっているようだから、
+121|Dio|So unless they're pretty close, nobody's gonna hear you scream.|よほど近くに来ないかぎり、声が届くことはないと思うけどな。
+124|Dio|Well, I'm off to the floor B warehouse, okay?|というわけで、俺はひと足先にＢ階の倉庫に行ってるぜ？
+125|Dio|Enjoy your last 25 minutes.|残りの25分……たっぷりと楽しんでくれよ。
+126|Dio|Later!|じゃあな。
+127|Lun|Twenty-five minutes passed, and no one came.|結局……この25分のあいだに、誰かが医務室を訪れることはありませんでした。
+128|Lun|Of course, by then there were only three other people who could have come, apart from Dio.|誰か……と言っても、この時点で残っていたのは、ディオさんを除けば３人しかいなかったのですが。
+129|Sig|You mean me, Phi, and K, right?|俺と、ファイと、Ｋだな。
+131|Lun|You were in the crew quarters at this point.|あのときシグマさんたちは、キャビンの２号室にいましたね？
+133|Sig|K had told us about you.|動かなくなったルナの――当時はまだ死体だと思っていたその体を発見し、Ｋから事情を聞いて……
+134|Sig|We'd also noticed that the knife in Alice's chest had been removed.|さらにアリスの胸からナイフが抜き取られていた件について意見を交わしてたんだ。
+135|Sig|If only we'd known what was happening in the infirmary...|まさかあのときに、すぐ近くの医務室で、そんなことが行なわれていたとは……。
+138|Lun|Unfortunately for Clover and Tenmyouji, their time had come.|とにかく無情にも、ふたりは手錠によって拘束されたまま、制限時間を迎えることになってしまいました。
+139|Lun|Once the primary white door closed...|【白の第１扉】が閉鎖される時刻――。
+140|Lun|Both of their bracelets injected them with Soporil.|ふたりの体には、まず第１段階目の薬剤として、マンドレインが注射されることになりました。
+141|Sig|The anesthetic, right?|マンドレイン――例の麻酔薬だな。
+143|Lun|Almost immediately they started to feel sleepy.|薬はすぐに効き始め、ふたりの意識はおぼろげに……。
+144|Lun|I think that's when Clover realized she was definitely going to die.|そのときになって、四葉さんはいよいよ死を覚悟したのでしょう、
+145|Lun|That was when she decided to leave her message.|ダイイングメッセージを書き残すことにしたのです。
+146|Lun|Just as you said, she wrote on her left thigh with her right hand.|シグマさんがおっしゃったとおり、右手のひとさし指で、左のももに……。
+147|Sig|And the word she wrote was "dio."|天明寺の血を使って――【ｄｉｏ】と記した……。
+151|Lun|As for what happened in the rec room...|最後に、娯楽室で起こった件についてお話ししましょう。
+152|Lun|Well, I guess I don't really need to tell you.|とはいえ、特にお伝えすべきことはないのですが……。
+153|Lun|Your theory was essentially correct.|先ほどのシグマさんの推測で、ほぼ間違いないのです。
+154|Lun|What you said was what happened.|ほとんどそのとおりの出来事が起こったと、そう考えていただければと思います。
+155|Sig|So K sprayed Dio's bracelet with the luminol, and then while his back was turned Dio attacked him with the axe.|まずあの部屋で、Ｋがディオのバングルにルミノールスプレーを噴きかけた。
+157|Sig|Dio mortally wounded him, but didn't kill him, so K turned around and stabbed Dio with the spear.|Ｋは致命傷を負いながらも、振り向きざまに槍を手に取り、ディオの腹部に突き刺した。
+158|Sig|And I guess that's when we found them...|その結果が……あれか……。
+162|Sig|When did K get the luminol?|Ｋはいつ、ルミノールスプレーを手に入れたんだ？
+163|Lun|After they went through the white door, Dio and K found themselves in the director's office.|【白の扉】の先にある部屋――【所長室】を抜けたあとのことになります。
+164|Lun|When they were done there, they headed back to floor A to look for everyone else.|ＫさんとディオさんはＡ階に戻り、他のみんなを探し始めました。
+165|Lun|They went to the crew quarters first, then to the infirmary.|まずはキャビンを捜索し、その次に医務室へ……。
+166|Lun|Of course they found Clover and Tenmyouji's bodies there.|入ると同時に、ふたりは四葉さんと天明寺さんの変わり果てた姿を目にすることになりました。
+167|Lun|Dio expected to find them, of course, but he pretended to be shocked...|もっともディオさんにとっては、驚くべきことではなかったでしょうけれど……。
+168|Lun|Anyway, K checked them over for anything useful...|とにかくそこでＫさんは天明寺さんの所持品を調べ……。
+169|Sig|And that was when he found the luminol.|そのときにルミノールスプレーを見つけたと……。
+173|Lun|That's everything that happened.|これが……この施設で起こったことのすべてです。
+174|Lun|Do you have any questions?|なにか質問はありますか……？
+175|Sig|Well, what do you think?|もちろんある。
+176|Sig|Does a bear shit in the woods?|束ねて売り飛ばしたいぐらいに……。
+177|Lun|Um...?|なんでしょう……？
+178|Sig|Well, the first thing is Quark's bracelet.|まずはクォークのバングルについてだ。
+179|Sig|Why was it in the infirmary?|あれ……どうして医務室にあったんだ？
+180|Lun|Tenmyouji had it.|もともとは天明寺さんが持っていたのです。
+181|Lun|Then when Dio attacked him, it fell out of his pocket...|それが、ディオさんから暴行を受けた拍子にポケットから転がり落ちて……。
+182|Sig|But...why did Tenmyouji have Quark's bracelet?|なんで天明寺が……クォークのバングルを……。
+183|Lun|...I told him where it was.|私が……そのありかを教えたのです。
+184|Sig|When?|いつ？
+185|Lun|Do you remember when you were in the rec room with Phi and Tenmyouji?|シグマさん、娯楽室でファイさんと一緒に天明寺さんと話したときのこと、覚えてますか？
+186|Sig|Yeah. When he sprayed us with the luminol, right?|ああ、ルミノールスプレーを噴きかけられたときのことだろ？
+187|Sig|Sure I remember that.|覚えてるよ。
+188|Lun|Right after then.|そのすぐ後のことになります。
+189|Lun|When he left the rec room he went toward the green door to look for Quark.|娯楽室を出た天明寺さんは、クォークくんの姿を探し求めて【緑の扉】の先へと向かいました。
+190|Lun|I ran into him at the end of the hallway, where the three doors and the switch are.|その通路の突き当たり――扉の開閉装置が設置されたところで、私は天明寺さんと出会ったのです。
+191|Lun|That was when I told him.|私は彼に向かってこう言いました。
+192|Lun|"Look, Tenmyouji.|『天明寺さん、見てください。
+193|Lun|The center door is unlocked."|中央の扉のロックが解除されてるみたいですよ』と……。
+194|Lun|He took off through it without another word.|彼はあわてふためいた様子で、扉の先へと飛び込んでいきました。
+195|Sig|That was the treatment room, right?|確かそこは治療室だったよな？
+197|Sig|Where Quark was sleeping?|クォークが眠ってた場所だ。
+199|Lun|It only took him a moment...|天明寺さんもすぐにそのことに気がついたようです。
+200|Lun|As soon as he saw Quark, he ran to his pod and started crying...|彼はクォークくんが収容されていたポッドにすがりつくと、その場でおいおいと声をあげて泣き崩れました。
+201|Sig|Out of relief, right?|もちろん、安堵の意味で、だよな？
+202|Lun|Yes.|はい……。
+203|Lun|The display on the pod showed Quark's vital signs.|ポッドのモニターには、クォークくんのバイタルサインが表示されていました。
+204|Lun|It was obvious he was alive the moment you looked at it.|それを見れば、クォークくんが生きていることは、一目瞭然だったのです。
+205|Lun|Next to the pod was Quark's bracelet.|そのポッドのすぐわきのところに、クォークくんのバングルはありました。
+206|Lun|That was how Tenmyouji got it.|天明寺さんはそこで、クォークくんのバングルを手に入れたのです。
+207|Sig|Why was Quark's bracelet off?|なんでクォークのバングルは、はずれてたんだ？
+208|Lun|I...took it off.|私が……はずしたのです。
+209|Sig|How?|どうやって？
+210|Lun|Aluminum foil.|アルミホイルを使って。
+211|Sig|...What?|アルミホイル？
+212|Sig|You mean the stuff from the crew quarters?|それって……キャビンにあったやつか？
+213|Lun|Oh, you found it?|よくご存知ですね。
+214|Lun|Did you know that aluminum foil has electromagnetic shielding properties?|では、アルミホイルが電波を通さないことも？
+218|Zero|Here's an exciting fact: Your heart creates a bunch of faint electrical impulses.|心臓には、わずかな電気が流れてるの、知ってるかな？
+221|Sig|Wait, so you're telling me the aluminum foil can block the electromagnetic waves your heart sends out?!|まさか、アルミホイルを使えば、心臓から放たれている電波を遮断できる……と！？
+222|Lun|Yes.|ええ……。
+223|Lun|All you have to do is wrap it around your bracelet...|バングルを覆い尽くすような形で、左の手首に巻きつければ……。
+224|Sig|And the bracelet thinks your heart has stopped?!|そうすれば、擬似的に心停止したのと同じ状況を作り出せるっていうのか！？
+226|Sig|Holy shit...|そんな……。
+227|Sig|It was that easy all along...|そんな単純なことで……。
+230|Lun|Anyway, I used some aluminum foil to get Quark's bracelet off.|とにかく私は、その方法を用いてクォークくんのバングルをはずしました。
+231|Lun|Then I put it next to the pod.|はずしたそれを、ポッドのわきに置いておいたのも……私です。
+233|Sig|Why was Quark in the pod to begin with?|そもそもクォークはどうしてポッドの中にいたんだ？
+234|Lun|Oh, that's easy.|それも同じです。
+235|Lun|I put him there.|彼をポッドの中へと収容したのも、私なんです。
+236|Sig|When did you do that?|一体いつ……。
+237|Lun|Remember when we were first looking for Quark?|最初にクォークくんを捜索していたときのことです。
+238|Lun|I found him unconscious near the entrance to the GAULEM bay.|ゴーレムルームの入口付近に倒れているのを……私が見つけて……。
+239|Sig|So you carried him to the treatment pod?|それで、治療室に運び込んだと……？
+241|Sig|Were you the one who unlocked the treatment center too?|それじゃあ、治療室のロックを解除したのも？
+242|Lun|No.|いいえ。
+243|Lun|I was not.|それは私ではありません。
+244|Lun|I do not have the authority to operate any of this facility's machinery.|私には、この施設の重要な設備を操作する権限は与えられていないので……。
+245|Sig|So...it was Zero Jr.?|ってことは――またしてもゼロ兎か。
+246|Lun|That's right.|そういうことになります。
+247|Sig|He reactivated your body too, right?|おまえのその体、再起動したのもゼロ兎なんだろう？
+250|Sig|Man... I don't get any of this...|ったく、わけがわからんな……。
+251|Sig|Why the hell did he do that?|一体奴はなにを考えて……。
+254|Sig|Hm... I guess it wasn't really _him_ that did it, huh?|というか……違うのか。
+255|Sig|He was just doing what Zero Sr. and the old lady told him to do.|奴は老婆とゼロボスの指示に従って動いていただけ……。
+256|Sig|Everything leads back to them, huh?|だとすると、すべての鍵を握っているのは、あの老婆とゼロボスということになるわけか。
+257|Sig|Heh. Of course it does...|まあ、当然と言えば当然だが……。
+260|Sig|So, are you going to tell me?|なあ、そろそろ聞かせてくれないか？
+261|Lun|Tell you what...?|なにを……ですか？
+262|Sig|Isn't that obvious?|決まってるだろう？
+263|Sig|Tell me what this "project" is.|――【計画】のことだよ。
+266|Sig|Everything that happens in here has something to do with it.|この施設内で起こったすべての出来事は【計画】と関係している。
+267|Sig|So why were we brought here?|たとえば、俺たちがここに閉じ込められたのはなぜだ？
+268|Lun|To play the Nonary Game.|ノナリーゲームをしていただくためです。
+269|Sig|And why were we supposed to play the Nonary Game?|そのノナリーゲームはなんのために？
+270|Lun|That was part of the project.|【計画】のため……ということになります。
+271|Sig|Why did Alice kill herself?|じゃあ、アリスが自ら命を絶った理由は？
+272|Lun|Because she was infected with Radical-6.|【ラジカル６】に感染していたことが原因です。
+273|Sig|How did she get infected?|どうして彼女はそのウイルスに？
+274|Lun|Zero Sr. and the old woman did that.|老婆とゼロボスが感染させたからです。
+275|Sig|Why?|なぜ？
+276|Lun|It was a necessary evil... It had to happen for the project to succeed.|【計画】のために……必要だったから……。
+277|Sig|What would have happened if Alice hadn't committed suicide?|ところで、もしもアリスが自殺しなかったら……どうなっていただろう？
+278|Lun|Clover wouldn't have suspected me, and she wouldn't have accidentally, um, killed me.|私が四葉さんに疑われることはなく、注射銃が誤って打たれることもなかったと思います。
+279|Sig|Then what?|するとどうなる？
+280|Lun|I wouldn't have collapsed, and Dio wouldn't have found my body.|私は倒れず、ディオさんが、その姿を目撃することもなくなり……
+281|Lun|That would have meant the confrontation in the infirmary never took place.|結果的には、医務室での脅迫事件も発生しなかったことになるでしょう。
+282|Sig|In other words, you're saying Clover and Tenmyouji died for this "project."|つまり、四葉と天明寺のふたりが亡くなったのも、
+285|Sig|Well...actually, it was the tubocurarine that killed them.|というか……そもそもふたりの命を奪ったのは【ハイメトリン】という筋弛緩薬だ。
+286|Sig|But they were only injected with it because of their bracelets, and they were only wearing those bracelets because of the Nonary Game.|それがバングルの中に仕込まれていたために、ふたりは息を引き取った。
+288|Sig|If the Nonary Game was part of the project, then that's one more way it killed them.|だとすると、やはりその意味でも、ふたりは『【計画】のために命を失った』と言えるんじゃないか？
+289|Lun|I guess...|ええ……。
+290|Lun|If you want to look at it that way...|そういうことに……なるかと思います。
+291|Sig|Now what about K and Dio.|次はＫとディオの件についてだ。
+292|Sig|Why would they kill each other?|ふたりが刺し違えることになった原因とはなにか？
+293|Lun|Because Dio killed the old woman.|事の発端は……ディオさんが、老婆を殺害したことにあります。
+294|Lun|He was worried about getting caught, so he tried to kill K before he could find out the truth.|この犯行の発覚を恐れたために、ディオさんは先手を打ってＫさんに襲いかかっていったのです。
+295|Sig|Then if Dio hadn't killed the old lady, what happened in the rec room would never have taken place, right?|ということは、ディオがあの老婆を殺しさえしなければ、娯楽室での一件も起こらなかったことになるよな？
+297|Sig|So let me ask you this.|では聞こう。
+298|Sig|Why did Dio kill her?|ディオはどうして老婆を殺したんだ？
+299|Lun|So that he could pose as one of the participants.|プレイヤーのひとりに成り代わるためです。
+300|Sig|And why did he do that?|その目的は？
+301|Lun|To...disrupt the project...|【計画】を……阻止するため……。
+302|Sig|Then why did she let him kill her?|それじゃあ逆に、老婆が自ら進んで命を差し出すような真似をしたのはなぜだ？
+303|Lun|The same reason they did all of this...|それもやはり、答えは同じです。
+304|Lun|It was a necessary evil. The project couldn't be allowed to fail.|【計画】を遂行する上で、必要だったからだと思います。
+307|Sig|Six people died here.|この施設の中で６人もの人間が命を失った。
+308|Sig|Four of them were murdered, one way or another, by Dio.|そのうち４人を殺したのはディオだ。
+309|Sig|At first that makes it look like Dio's the reason they all died... But that's not true, is it?|したがってディオこそが諸悪の根源なのだ……と一見思いがちだが、実はそうじゃない。
+310|Sig|All of them...all six of them... They all died for this "project."|６人は……全員……【計画】のために……死んだんだ。
+311|Sig|That means that the murderer—or, I guess I should say, murderer_s_—were the old lady and Zero Sr., right?|だとすると、
+313|Sig|Please, Luna, tell me...|さあ、教えてくれ、ルナ……。
+314|Sig|What is this project about?|【計画】とは一体なんなのか……。
+315|Sig|Who is the old woman? Who is Zero?|あの老婆は何者で、ゼロボスの正体とは果たして誰だったのか……。
+322|Lun|Would you...hug me?|抱きしめて……もらえますか？
+326|nov|Instead of answering, Luna wrapped her arms around me and buried her face in my chest.|ルナが俺の胸に顔をうずめてくる。
+327|nov|My own arms hovered in the air, confused about where they should go.|俺は突然のことに戸惑うばかりで、なにもしてやることができなかった。
+328|nov|I swallowed hard and tried to rein in my heartbeat, which had suddenly doubled.|所在なく垂れ下がった２本のかいなが、行き場を求めて宙をさまよう。
+330|nov|I was about to speak when I felt something warm on my chest.|ほどなく、胸に熱いしずくの感触を覚えた。
+331|nov|Was Luna...crying?|泣いているのか、ルナ……。
+332|Lun|This feels...nice...|こうしてると……なんだか落ち着くんです……。
+333|nov|Her voice shook as she spoke.|ルナはうるんだ吐息をこぼしながら、そう言った。
+334|nov|I lowered one hand to her head, and began to gently stroke her hair—|俺は彼女の髪にそっと手を添え、優しく慰めるようにそれを撫でた。
+336|Sig|Uh...|――――――。
+337|Sig|H-Hey...Luna...|お……おい……！
+338|Sig|What the hell is going on...?!|どうしたんだよ、ルナ……！
+340|Lun|I'm sorry...|すみません……。
+341|Lun|My ABT is usually held in place by muscle fiber...|この体に外装された【ＡＢＴ】――人工生体組織は、細かい筋繊維によって固定されているのです。
+342|Lun|But after Clover gave me the tubocurarine—|それが、筋弛緩薬を打たれたことで―――
+343|Sig|Okay, okay!|もういい……！
+344|Sig|I get it...|わかった……！
+346|Lun|Does...does it scare you...?|気味が悪い……ですか……？
+348|Lun|This is what I really look like...|これが私の……本当の姿です……。
+350|Lun|I'm a GAULEM.|私はゴーレム。
+351|Lun|Just a...a machine...|ただの泥人形……。
+352|Lun|A jumble of metal and plastic that pretends to be real.|人の手によって生み出された……機械の塊に過ぎないのです。
+355|nov|I wrapped my arms around Luna and hugged her as tight as I could.|俺はなにも告げずにルナの体を抱き寄せた。
+357|Lun|You believed in me this whole time...|シグマさん……最後まで私のこと……信じてくださいましたね。
+359|Lun|Even though I look like...like this...?|こんなふうになっても……まだ……？
+360|Sig|Of course.|当たり前だろう？
+361|Sig|I trust you.|俺は、おまえのことを、信じてるよ。
+364|Lun|Thank you...|ありがとう……。
+365|Lun|Thank you so much...|ありがとう……ございます……。
+368|Lun|I wish I could stay here forever.|ずっとこうしていたいなぁ……。
+369|Lun|You feel so nice...|シグマさんの腕に抱かれたまま、ずっと、ずっと……。
+372|Lun|...But I think my time is up.|でも……そろそろ時間がきてしまったみたいです……。
+373|Sig|What?|時間……？
+374|Lun|I've done things I really shouldn't have.|私はふたつの意味で、重大な罪を犯してしまいました。
+375|Lun|Do you remember what you asked me earlier?|先程シグマさんは、こんなふうにお尋ねになりましたね？
+376|Lun|About if Zero Jr. had re-activated my body?|『おまえのその体、再起動したのもゼロ兎なんだろう？』
+377|Lun|Remember?|って……。
+378|Lun|The truth is... He didn't.|実は……違うんです。
+379|Lun|I did.|私は自らの意思によって、この体に電源を入れたのです。
+380|Lun|I went to the part of the core that controls Zero Jr. and I hacked it.|ゼロ兎の機能を構成するシステム――そこにハッキングを仕掛けて……。
+381|Sig|What?!|奴の中に……潜り込んだっていうのか……！？
+382|Lun|Yes.|そうです。
+383|Lun|That was the first thing.|これがひとつめの罪になります。
+384|Lun|The second...|そしてふたつめは……。
+385|Lun|Do you know what the second one was?|ふたつめは……なんだかわかりますか？
+387|Lun|If I had really wanted to, I could have saved Clover and Tenmyouji.|私はやろうと思えば、四葉さんや天明寺さんを救うことだってできたんです。
+388|Lun|Then K and Dio probably wouldn't have killed each other.|そうすれば、Ｋさんとディオさんが殺しあうこともなかったでしょう。
+389|Lun|That's not all...|さらに言うと、
+390|Lun|I could have stopped Alice from killing herself, and I could have even saved the old woman at the very beginning.|アリスさんの自殺も、すべての発端である老婆の殺害も、全部、なにもかも、阻止できたということになります。
+391|Lun|In other words, I had the ability to disobey my orders.|つまり私には――【計画】を根本的に打倒する能力があったということです。
+393|Lun|But I...I didn't.|けれど私は……それをしなかった……。
+394|Lun|That's the second thing.|これが私の犯した……ふたつめの罪……。
+395|Lun|I broke the first law...|私は３原則の第１条を……破ってしまったのです……。
+397|Lun|I was scared...|怖かったんです……。
+399|Lun|I was afraid to die.|自分の存在が……失われてしまうのが……。
+401|Lun|Obviously hacking the core and taking control of Zero Jr.'s systems is very, very bad.|言うまでもなく、ゼロ兎のシステムを乗っ取ることは重大な規則違反です。
+402|Lun|GAULEMs who don't follow orders can become dangerous, so we're terminated if we disobey.|この命令に背いたゴーレムは、危険な存在として処分されることになります。
+403|Lun|You lose access to your body, of course...|体の操作権限を剥奪されるだけでなく……
+404|Lun|But everything that's stored in the core—your memories, your consciousness—is deleted.|メインコンピューターに格納された記憶も、思考プログラムも、ごっそり丸ごと……消されてしまうのです。
+405|Sig|What...?|まさか……。
+406|Sig|Wait...are you saying...|まさか……それじゃあ……。
+408|Lun|Very soon now I'll be gone.|私の存在は……まもなく削除されます……。
+409|Lun|Zero Jr. is probably recovering himself right now.|ゼロ兎の自己修復プログラムが完了するためです。
+410|Lun|Once he's done, I doubt I'll be around much longer.|そうなったらもう二度と、この意識が再生されることはないでしょう。
+411|Sig|What? Why...?|そんな……。
+412|Lun|I watched six people die and did nothing.|私は６人もの人々を見殺しにしました。
+413|Lun|I deserve this.|これは当然の……報いです。

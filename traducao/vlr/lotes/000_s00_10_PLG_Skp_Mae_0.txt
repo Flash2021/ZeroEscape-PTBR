@@ -1,0 +1,132 @@
+0|PRINT|December 25, 2028|2028年12月25日
+1|Sig|Hnn...|んん……。
+2|Sig|Aagh...|うーん……。
+3|Sig|...Ow...|痛てっ……。
+4|Sig|Ow ow ow ow ow...!|痛ててててててて……。
+5|Sig|Damnit...|くそっ、最悪だな……。
+6|Sig|Feels like my head's gonna explode...|頭が割れそうだぜ……。
+7|Sig|...Wait.|つーか……。
+8|Sig|Where the hell am I?|どこなんだ、ここは……？
+9|Sig|Looks like an elevator, but...|エレベータ……？
+10|Girl|Isn't that obvious?|見ればわかるだろう……？
+11|Sig|Gah! ^...Who the hell are you?!|誰だよ、おまえ……？
+13|Sig|Um...hello?|なあ、聞いてんのか？
+15|Sig|...Right. Okay...|ＯＫ～。
+16|Sig|Let's try a different tack here.|それじゃあ質問を変えよう。
+17|Sig|_Where_ the hell are we?|ここは……どこだ？
+18|Sig|Also, while we're at it, _why_!|どうして俺はこんなところにいる？
+20|Sig|No response?|応答なし、か……。
+21|Sig|You always this friendly, or did I kick you while I was sleeping?|チッ、無愛想なガキだぜ、ったく……。
+22|Sig|Damn...|やれやれ、まいったな……。
+23|Sig|No luck there either, huh...|こっちも反応なしときたか……。
+24|Girl|I'm plenty friendly.|ガキではない。
+25|Sig|What?|え？
+26|Girl|I said I'm plenty friendly.|ガキではないと言ったのだ。
+27|Sig|Hey, looks like you can talk after all.|おお、ようやく電源が入ったみたいだな。
+28|Sig|So! Let's try this again.|それじゃあ、あらためて聞かせてもらおう。
+29|Sig|_Where...are...we_...?|ここは……どこだ？
+30|Girl|Dunno.|知らん。
+31|Sig|Hm.|ふむ。
+32|Sig|Well, could be worse, I guess.|悪くない答えだ。
+33|Sig|You could have said, "Actually, we're stuck in a booby-trapped elevator in the bowels of a top-secret government facility where they conduct grotesque human experiments."|少なくとも『悪の秘密結社が建設した極秘人体実験施設のエレベータの中よ』と言われるよりは遥かにマシだからな。
+35|Sig|...Right. Back to the first question, then.|さて、最初の質問に戻ろうか。
+36|Sig|Who are you?|おまえは誰だ？
+37|Sig|By which I mean, what's your name?|名前を聞かせてくれ。
+40|Girl|Sigma.|【シグマ】……。
+41|Sig|Cute.|ふざけるな。
+42|Sig|That's _my_ name.|それは【俺の】名前だ。
+43|Sig|I'm asking you what—|俺が聞いてるのはおまえの―――
+46|Sig|Wait a second...|って待て……。
+47|Sig|How do you know my name?|どうして俺の名前を知ってる？
+48|Sig|I haven't met you before, have I?|俺はおまえに見覚えなんてないぞ？
+49|Girl|No, you haven't.|私だって……。
+50|Girl|I don't have any idea who you are.|私だって……ないさ。
+51|Girl|But...|おそらくな……。
+52|Sig|But what!?|はあ～？
+53|Sig|How could you know my name if you don't have any idea who I am?!|だったらなんで俺のこと知ってんだよ！
+54|Girl|How the hell am I supposed to know?|知らんわ！
+55|Girl|I just...know it, okay?!|知らないはずだが知っているのだ！
+56|Sig|H-Hey...|お、おい……。
+57|Sig|No need to bite my head off.|なんだよその潔いくらいの開きなおりっぷりは。
+58|Sig|It's just, you're not really making sense here...|全然意味わかんねえし……。
+59|Sig|And you still haven't told me who you are.|説明になってないし……。
+60|Girl|Shut up!|うるさい！
+61|Girl|Just back off, grandpa!|黙れ、くそジジイ！
+62|Sig|G-Grandpa...?|ジ、ジジイ……？
+63|Girl|Look, I just don't know, all right?|とにかく――わからんのだ。
+64|Girl|It's just kind of...there.|わからんのだがわかったのだ。
+65|Girl|Like...I looked at you...|ただ、なんとなく……。
+66|Girl|...And some part of my brain just said, "That's Sigma."|おまえの名前が……【シグマ】なのではないかと……。
+67|Sig|Hold on a second—!|お、おまえなぁ――！
+68|Girl|What do you think this thing is?|そんなことよりもこれ……なんだと思う？
+69|Sig|Huh?|あ？
+70|Girl|This bracelet.|左の手首にはめられた――この腕輪のことだ。
+71|Girl|See? You've got one too.|ほら、おまえの手首にもあるだろう？
+72|Girl|They're pretty much identical...|同じものが……。
+73|Sig|Y-Yeah...|あ、ああ……。
+74|Sig|Yeah, you're right...|確かに……。
+75|Sig|Where'd they come from?|何なんだ、こいつは……。
+76|Girl|It was on already when I woke up.|目覚めたときにはすでにはめられていた。
+77|Girl|Haven't figured out what it's for yet, though.|だが、なんの装置なのかがわからない。
+78|Sig|Well... Doesn't seem like it's a watch, does it?|時計……じゃないよな？
+79|Girl|No.|うむ。
+80|Girl|It's just got a 3 and the word "PAIR."|数字の【３】と【PAIR】という文字しか表示されていないからな。
+81|Sig|Hnnngh...!|うぅぅっ……！
+82|Sig|Gah!|ぐぅぉぉぉ――――っ……！
+83|Girl|What are you doing?|なにをしている？
+84|Sig|Trying to get it off.|いや、どうにかしてはずせないかと思って……。
+85|Girl|Good luck.|無駄だ。
+86|Girl|I spent a while trying to get mine off while you were napping.|おまえが眠っているあいだに私も試してみた。
+87|Girl|It's on pretty tight.|だが、ギッチリと絞めつけるようにはめられていて、どうにも……。
+88|Girl|Doesn't even have a clasp or anything.|留め金のようなものもついていないしな。
+89|Sig|What about these buttons on the sides?|この両側にあるボタンは？
+90|Girl|I pressed 'em, but nothing happened.|適当に押してみたがダメだった。
+91|Girl|Not even a beep.|無反応だ。
+92|Sig|Hmm...|なるほど……。
+93|Sig|Yeah, you're right. Nothing.|確かになんの変化もないな。
+94|Sig|Damnit!|あーっ、くそっ！
+95|Sig|What the hell is going on here?!|うっとうしくてイライラするな！
+96|Sig|Somebody better start explaining, or—|一体誰が、なんのために、こんなものを……！
+97|Girl|Hey, look.|おい、見ろ。
+98|Sig|What?|なんだ……？
+99|Girl|There's something on that screen over there.|モニターに……なにか映っている。
+100|Sig|Wait... What?|モニター……に？
+101|？？？|How're you feeling?|やあ、目覚めの気分はどう？
+102|？？？|I am Zero III! The king of this kingdom.|ぼくの名前は【ゼロ３世】――この国の王様だよ。
+103|Sig|Wha... What the hell is that?|な……何なんだ、こいつは……。
+104|Girl|A rat?|ネズミ……？
+105|Sig|Uh, no. Pretty sure it's a rabbit...|いや、ウサギだろう、どう見ても……。
+106|Zero|I'm sure you've got looooots of questions!|聞きたいことはたくさんあると思う。
+107|Zero|It just seems silly to have a big old chit-chat right now, soooo...|だけどまあ、こんな形で長話をするのもなんだし……。
+108|Zero|I'm gonna give you a game to play!|さっそくだけど、きみたちにはゲームをしてもらおうと思ってる。
+109|Sig|A game?|ゲーム……？
+110|Zero|Yes yes yes! And I'm calling it...|名付けて――
+111|Zero|The <F:B>NONARY GAAAAAAME!|のなりーげぇぇぇむ！
+112|Zero|AMBIDEX EDITIOOOOON!|あんびでっくすえでぃしょん！
+115|Zero|There's more to it! Lots more! But if I told you now, that'd be cheating.|詳しいことは、そこを出たら教えてあげるよ。
+116|Zero|So hurry up and get out! I'll be waaaaiting!|それじゃあ、待ってるからね。
+117|Sig|H-Hey, hold on!|お、おい、ちょっと待てよ！
+118|Sig|Who the hell—|おまえは一体―――
+119|Zero|Oh, right! I forgot to tell you the most. Important. Thing.|ああ、そうそう、大事なこと言い忘れてた。
+120|Zero|This elevator you're in...|今きみたちが乗ってるエレベータ、だけど……。
+121|Zero|It's gonna fall in a few minutes. Waaaaaay down.|しばらくしたら、自動的に墜落するようになってるから。
+122|Sig|F-Fall?!|つ……墜落！？
+123|Zero|Yes indeedy! So you'd better get moving.|まあ、せいぜい急ぐことだね。
+124|Zero|I'll see _you_ later.|ほいじゃあまた後で。
+125|Zero|Have a nice trick!|Have a nice trick～！
+126|Sig|Yeah, yeah, see you next fall.|チッ、ふざけやがって。
+127|Sig|That joke wasn't any funnier in elementary school...|なにが『良きイタズラを』だ。
+128|Girl|Ooh...I get it.|ああ、なるほど……。
+129|Girl|Trip and trick, huh?|トリップとトリックをかけたのか。
+130|Sig|Don't tell me you're _impressed_? Oh for the love of...|感心してる場合かっ！
+133|Sig|Damnit...|あーっ！
+134|Sig|Damnit!|あーっ！
+135|Sig|Goddamnit!|あーっ！
+136|Sig|This is bullshit!|くそっ！
+137|Sig|That stupid rabbit didn't tell us _anything_!|聞きたいことは山ほどある！
+138|Sig|How are we even supposed to get out of here?!|だが話は後だ！
+139|Sig|...Ah well. I guess whining about it isn't going to help anybody. We won't be able to get any answers if we can't get out of here.|とにかく今は一刻も早くここを出ないと……！
+140|Sig|You with me?|いいか！
+141|Sig|C'mon, just nod or something.|わかったな！
+142|Girl|I don't want to die here any more than you.|指図されるまでもない。
+143|Girl|Let's go.|了解だ。

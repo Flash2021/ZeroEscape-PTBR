@@ -1,0 +1,40 @@
+2|Sig|Oh yeah.|ああ、そうか。
+3|Sig|Forgot about this thing.|たぶん、こいつのせいだ。
+4|Phi|Right. Luna's bracelet.|ルナのバングルか。
+5|Sig|Yeah. With her bracelet there's three in this room.|そうだ。
+8|nov|I stepped outside...|俺は一度外に出て……
+9|nov|And set Luna's bracelet down, then headed back into the AB Room.|ルナのバングルをその場に置き……
+12|Sig|All right, I'll go ahead and hit the start button.|とりあえず【START】ボタンを押すぞ。
+13|Sig|You ready?|いいか？
+14|Phi|Yeah, go ahead.|ああ、始めてくれ。
+15|Phi|Wait!|いや――待て！
+16|Phi|Sigma!|シグマ！
+17|Sig|Huh...?|え……？
+18|Sig|Luna...?|ルナ……。
+20|Sig|Wait wait wait wait!|待て待て待て！
+21|Sig|What the hell is going on?!|待ってくれ！
+22|Sig|Why is Luna here?!|どうしてルナは、このタイミングで姿を現わしたんだ！？
+23|Phi|She's probably planning on participating in the game.|もしかしたら、ゲームに参加するつもりなのかもしれん。
+24|Sig|You mean she's gonna take the bracelet and go into one of the other rooms?!|外のバングルを拾って、ＡＢルームに……！？
+26|Sig|How's she going to vote?!|だとしたら、あいつはどっちを選ぶつもりなんだ！？
+27|Phi|"Betray."|【裏切り】だよ。
+28|Phi|I'm sure of it.|間違いなく。
+29|Phi|Why else would she have come here?|そうじゃなければ、わざわざこんなところにやって来たりはしない。
+30|Phi|If she wanted to vote "ally," she could have just waited for the deadline to pass.|未投票のまま締め切り時間を迎えれば、自動的に【協力】に設定されるからだ。
+31|Sig|She's got 7 BP, right?|あいつの現在のＢＰは――【７】だったよな？
+32|Phi|Yeah.|ああ、そうだ。
+33|Phi|Why are you asking, though?|だがそんなことを聞いてどうする？
+34|Phi|Her BP doesn't matter right now.|あいつのＢＰなんて、今は関係ないだろう？
+35|Sig|What?|どうして……。
+36|Phi|Have you totally lost it?|おいおい、なにを寝ぼけたこと言ってるんだ！
+37|Phi|She doesn't have her bracelet on!|あいつは今、バングルをはめていないんだぞ！？
+38|Phi|And besides, she's a GAULEM!|というか、そもそもそれ以前のこととして、あいつの正体はゴーレムなんだ！
+39|Phi|She isn't _trying_ to get out!|外に出ることがあいつの目的じゃない！
+40|Phi|Whether she has 9 BP or not doesn't mean anything to her!|ＢＰが【９以上】になろうがなるまいが、あいつにとってはどうでもいいことなんだよ！
+41|Sig|Then why is she doing this?|だったら、どうしてこのラウンドに参加する必要が……。
+42|Phi|Isn't that obvious?|決まってるだろう？
+43|Phi|She wants to keep our BP below 9.|私たちのＢＰが――【９以上】になるのを阻止するためだよ。
+44|Phi|Say she defaulted to "ally."|ルナがこのラウンドを放棄すれば、
+45|Phi|We could choose whatever we wanted, and we'd still get 9 BP.|私たちは【協力】を選ぼうが【裏切り】を選ぼうが、どのみちＢＰを【９以上】にすることができる。
+46|Phi|She's here to make sure that doesn't happen.|あいつはそれを阻むために――。
+57|Ann|Round three of the Ambidex Game has been completed.|アンビデックスゲーム…第３ラウンド…終了。

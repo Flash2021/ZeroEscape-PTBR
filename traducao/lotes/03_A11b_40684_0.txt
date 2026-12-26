@@ -1,0 +1,209 @@
+0||...decided that door [4] would be fine.|このまま[４]の扉でかまわない。
+1|淳平|I'll go through door [4] with Lotus, Santa, and June.|八代やサンタ、紫と一緒に[４]の扉に入ろう。
+2|淳平|...There's nothing to worry about.|……はじめから悩む必要なんてなかったな。
+3|淳平|I just need to stay by her side.|そうだよ。あいつのそばにいてやれるんだ。
+4||June... Akane Kurashiki.|紫――倉式茜の、そばに。
+5|淳平|This should be fine. It's no problem this way. ^I should see the other 4 off.|それでいいじゃないか。なにも問題なんてない。^このまま、あの４人を見送ろう。
+6||He made no shows of affection, but Junpei saw her as something more than just a friend from his childhood.|淳平は、表にこそ出しはしないが、ただの幼なじみ以上の感情を、彼女に対して抱いていたのだった。
+7|紫|Looks like Ace and the others are going.|一宮さんたち、そろそろ行くみたいですね。
+8||He watched the other 4 walk toward their door...|視線の先には遠ざかっていく４人の後ろ姿……。
+9||Ace, Snake, Clover, and Seven...|一宮、ニルス、四葉、セブン……。
+10|淳平|...|…………。
+11||Junpei said nothing as they left.|淳平はなにも言わずに彼らの背中を見送った。
+12||Before long, they had reached door [5].|ほどなく４人は[５]の扉の前へと達した。
+13||They talked to one another for a few seconds, saying things Junpei couldn't hear, and then laid their hands, one by one, on the scanner panel of the RED.|なにやらふたことみこと言葉を交わし、順番にＲＥ"のスキャナーパネルに手の平をたたきつけていった。
+14|一宮|...Now then.|……さてと。
+15||Ace grabbed the lever.|一宮がレバーを握りしめて振り返る。
+16||His face tight with determination, he turned over his shoulder to look at Junpei and his companions.|さっぱりと洗われたような顔をして、彼は言った。
+17|一宮|Good-bye.|それじゃあな。
+18|八代|...Be careful.|ええ、気をつけて……。
+19||As Ace pulled the lever, the door swung open; the mouth of a great, hungry beast.|一宮がレバーを引くと、扉はエサを待つひな鳥のようにぱっくりと大きなくちを開いた。
+20|セブン|Uh...|うっ……。
+21|四葉|So horrible...|ひどい……。
+22||Beyond the door, Junpei knew, lay the sad remains of the [9th Man]... ^It did not surprise him that Ace, Clover, and Seven hesitated. The body was not a pleasant thing.|その先には無惨に砕け散った[９番の男]の亡骸……。^さすがにためらいを覚えたのか、一宮、四葉、セブンの３人はゲートをくぐる直前で足を止めた。
+23|ニルス|What are you doing? We need to hurry.|なにをしてるんだい？　ほら、早く行くよ。
+24||Snake, had no such problems, as his blindness made him immune to the horror. ^He stepped through the door, his feet making a wet splack" in the pool of blood."|けれど、目の見えないニルスにとってはどこ吹く風……。^彼は臆することなく平然と血だまりの中に踏み込んだ。
+25|四葉|Snake, your shoes--|お兄ちゃん、靴が血で――
+26|ニルス|It's fine, hurry.|いいから、早く。
+27|ニルス|Or are you planning on dying with everyone else...?|それとも、みんなで仲良く死ぬつもりなのかな……？　
+28|ニルス|I assume you haven't forgotten the door only remains open for 9 seconds, have you?|扉が開いている時間は９秒しかないんだよ？　
+29|四葉|S-Sorry, Snake!|ご、ごめん、お兄ちゃんっ。
+30|一宮|Let's go...!|急ごう……！　
+31||The 3 remaining steeled themselves, and stepped through the door.|ニルスの言葉に、他の３人は意を決した様子で、次々とゲートの中に飛び込んでいった。
+33||Door [5] swung shut, closing with the heavy finality of metal upon metal.|[５]の扉が重々しい音を響かせて閉まった。
+34||Junpei and his companions scrambled to the door.|淳平たち４人――扉の前に群がる。
+35|サンタ|H-Hey! How is it over there?|お、おい。向こうの様子は？　
+36|サンタ|Did you find anything? At least say something, will you...|なにかわからないのかよ！　せめて音だけでも……。
+37|淳平|Something's beeping...|なにか鳴ってるな……。
+38|八代|It's just like before...|さっきと同じ電子音ね……。
+39|サンタ|Probably the sound of the detonator on the bracelet...|バングルの、時限起爆送信機の作動音だろう……。
+40|紫|Do you think they're...okay?|大丈夫……でしょうか……。
+41||June's face showed her concern more plainly than her words ever could.|紫が不安げにつぶやく。
+42|八代|...|…………。
+43|サンタ|...|…………。
+44|淳平|...|…………。
+45||Almost as though in response to her question, a voice rang out from the other side of the door.|すると、その不安を拭い去るように、扉の向こうから威勢のいい声が届いた。
+46||It was Seven.|セブンの声だった。
+47|セブン|Hey! There it is!|あった！　あったぞ！　
+48|セブン|That's gotta be that DEAD thing!|たぶんこいつが"ＥＡ"ってヤツだろう！　
+49|セブン|Come on! Get over here! We gotta authenticate!|さあ、早く認証を！　
+50|淳平|The beeping...stopped?|電子音が……やんだ？　
+51||The sighs of relief were audible even through the heavy door.|続けて聞こえてきたのは、安堵の吐息の音だった。
+52|セブン|Phew... Looks like it stopped.|ふーっ……止まったぜ……。
+53||Junpei and his companions leaned away from the door, and breathed a collective sigh of relief of their own.|淳平たち４人は扉から耳を離し、ホッと胸を撫でおろした。
+54|淳平|Hey, guys! Are you doing all right over there?!|なあー！　大丈夫かー！？　
+55||They'd heard Seven's voice, but it wouldn't hurt to be sure.|念のため問いかけてみる。
+56|四葉|Yup! We're fine!|うん！　大丈夫ー！　
+57||Despite the recent danger, Clover's voice was as bubbly as ever.|四葉の弾むような声が返ってきた。
+58|四葉|Oh, hey, I'm gonna tell you about this whole DEAD thing, okay?!|いちおう"ＥＡ"の情報を伝えておくねー！　
+59|四葉|The DEAD is just like the RED, but the color's different.|"ＥＡ"はＲＥ"と同じデザインをしてて……でも色だけが違うのー。
+60|四葉|You know how the RED was red? ^Well, the DEAD is blue!|ＲＥ"は赤い色をしてたじゃなーい？　^だけど"ＥＡ"は青だからー。
+61|四葉|Other than that, it's just like the RED. ^Authenticating is the same too!|あとはＲＥ"となにもかも同じー。^認証の仕方もねー。
+62|淳平|Awesome! Thanks! That helps a lot.|わかった！　ありがとう！　助かるよ！　
+63|一宮|Well, we should probably move on now.|では、我々は先に進むことにしよう。
+64|一宮|You be careful out there.|きみたちも気をつけるんだぞ。
+65|淳平|Roger that.|ああ、了解だ。
+66||Junpei and the others left door [5] and headed toward door [4].|淳平たち４人は[５]の扉を離れ[４]の扉へと向かった。
+67|淳平|Phew... Now it's our turn.|ふぅ……今度はこっちの番だな。
+68|淳平|I'll go first...|それじゃあ、まずは俺から……。
+69||They stood in front of the RED and placed each of their hands upon it.|ＲＥ"の前に立ち、順番に手の平をのせていく。
+70||4 asterisks appeared on the screen.|文字盤に４つ目のアスタリスクが灯った。
+71||Junpei grabbed the lever and turned around.|淳平はレバーを握りしめて言った。
+72|淳平|Okay, we ready?|よし、それじゃあ準備はいいな？　
+73|サンタ|Yeah...|ああ……。
+74|八代|Sure...|ええ……。
+75|紫|Let's go...|行きましょう……。
+76||None of them looked particularly optimistic, but their faces were set.|サンタ、八代、紫の３人が顔をこわばらせて答える。
+77||Junpei nodded to them, and turned back toward the RED.|それを確かめてから、淳平はＲＥ"のほうへと向きなおり……
+78|淳平|All right, let's go!|よし、それじゃあ行こう！　
+79||With strength and determination, he pulled the lever.|なにかを断ち切るようにそう告げて、思い切り、力強く、装置のレバーを押し下げた。
+80|サンタ|Run!|走れ！　
+82||The 4 of them leapt through the door together.|淳平たち４人はもつれあうように、開け放たれた扉の奥へと飛び込んでいった。
+83||The moment they had passed through it, each heard a cold, electronic sound coming from their left wrist.|ゲートをくぐると同時に、左の手首から冷たい電子音が――。
+84|淳平|Damn...!|くっ……！　
+85||In the center of each bracelet, a red skull appeared, and began to flash.|見ると、バングルの中で真っ赤なドクロマークが踊っていた。
+86|淳平|It's counting down...!|カウントダウンが……！　
+87||The detonator's countdown had begun!|時限起爆送信機が作動を始めたのだ！　
+88||In the long moment that each of them spent staring at their wrists...|次の瞬間――
+89||...The numbered door behind them closed, the sound of metal on metal reverberating down the hallway.|ズンッと重い音を響かせて、背後のナンバリングドアが閉まった。
+90|サンタ|We can't go back!|退路も断たれたぞ！　
+91|紫|We need to hurry and find the device...!|早く、例の装置を見つけないと……！　
+92|サンタ|Hey! Where the hell is the DEAD!?|おい！　"ＥＡ"はどこだ！　
+93|八代|How would I know!?|知らないわよ！　
+94|サンタ|Don't gimme that crap! Start looking!|知らないじゃねえだろーが！　探せ！　
+95|八代|I already am!|言われなくても探してるわ！　
+96||They began to run, eyes looking frantically for the device that was the key to their salvation.|４人――必死の形相であたりを見まわす。
+97||The hallway they found themselves running down was a long one--easily 300 feet in length.|そこは長い直線通路になっていた。
+98||On the right side of it stood a series of wooden doors, all nearly identical.|突き当たりまで、ゆうに１００ｍはありそうだ。
+99||If they had taken time to think, they would likely have discerned that the doors lead to cabins.|その右側にズラリと木製のドアが並んでいる。
+101|淳平|Don't tell me the DEAD is in one of those rooms...|まさか……"ＥＡ"はこの部屋のどこかにあるんじゃ……。
+102|紫|Oh no! How many rooms do you think there are?!|そんな――！　なん部屋あると思ってるんですか！　
+103||Junpei was too frightened to count properly, but at his best guess there were 7 or 8 of them.|ざっと見ただけでも７部屋か、８部屋か……。
+104|淳平|Ahhhh fuck!|ああー！　くそっ！　
+105|淳平|We don't have time to count!|いちいち数えている余裕なんてねぇぞ！　
+106||Junpei ran to the nearest door.|淳平は一番近くのドアに飛びかかっていった。
+107|淳平|We just need to open them all!|とにかく開けていくしかねえ！！　
+108||He grabbed the knob and shook it, hard.|ノブをつかみ、前後に揺さぶる。
+109|淳平|I-It won't open...|あ、開かない……。
+110||It didn't feel locked... More like someone had hammered an iron plate over the other side of the door.|施錠されているというよりは、向こう側に鉄板かなにかが打ち付けられているような感触だった。
+111||Junpei turned around to find another door, and saw that his companions had already run to doors of their own. They did not seem to be having any more success than he had.|振り向くと、他の３人も別々のドアにしがみついて格闘していた。
+112||Their own words confirmed his fears.|報告はすぐにもたらされた。
+113|サンタ|Shit! This one's no good.|ダメだ！　
+114|八代|Same here!|こっちもダメ！　
+115|紫|It's not moving!|びくともしません！　
+116||June was the last to speak up.|最後に声をあげたのは紫だった。
+117|淳平|Ah...!|あっ……！　
+118||As Junpei looked in her direction, his eye caught something he hadn't noticed before...|その肩越しに……淳平はふと、あるものを見つけた。
+119||A small, red blinking light.|明滅を繰り返している、小さな赤いシグナル――。
+120|淳平|There it is! At the end of the hallway! Run!!|あった！！　通路の突き当たりだ！　走れ！！　
+121||Even as he yelled, he ran.|大声を張り上げてフロアを蹴った。
+122||He grabbed Santa, Lotus, and June, and pulled them toward the light.|サンタ、八代、紫の肩を順番にたたいて、通路の彼方をめざす。
+123||Santa called out to them as he ran.|走りながらサンタが言った。
+124|サンタ|Hey! How many more seconds do we have!?|おい！　あと何秒だ！　
+125|八代|How would I know!?|知らないわよ！　
+126|紫|Our time limit is 81 seconds!|タイムリミットは８１秒です！　
+127|サンタ|I know that, goddamnit!|んなこたぁ知ってる！　
+128|サンタ|I'm askin' you how many seconds we have ⑳f2.left⑳f0.!|残り何秒かって聞いてんだ！　
+129||In all likelihood, Junpei figured, nearly a minute had already passed, since the door had closed behind them.|ゲートをくぐってから、すでに１分以上は経過しているはずだった。
+130||If that was true...|すると残りは――――。
+131||Urgency foremost in all of their minds, they arrived at the end of the hallway.|考えているあいだに、通路の最果てへと達した。
+132||The DEAD sat on the left wall, blinking almost tauntingly at them.|目的の"ＥＡ"は、左手の壁に設置されている。
+133|淳平|Hurry!|急げ！！　
+134|淳平|It's the DEAD! Get over here!|DEADだ！　飛びつけ！　
+135||Junpei grabbed hold of the machine, his hands slick with sweat, and shaking.|短く叫んで装置に喰らいついた。
+136||He slammed his hand against the scanner panel|スキャナーパネルを手の平でたたく。
+137|淳平|Come on, everyone...!|よし、みんな……！！　
+138||The other 3 quickly followed suit.|続けて他の３人もバタバタと折り重なるように手の平をのせていき……
+139||With a grunt, Santa yanked the lever downward.|最後にサンタがたたきつけるようにレバーを下ろした。
+140|サンタ|*Pant* *Pant* *Pant*|はぁはぁはぁ……。
+141|八代|*Pant*... *Pant*... *Pant*...|はぁ…はぁ…はぁ…。
+142|紫|*Pant*... *Pant*... *Pant*...|はぁ……はぁ……はぁ……。
+143|淳平|Phew... Looks like it's stopped.|ふぅーっ……止まったみたいだな。
+144||His hands beginning to steady, Junpei wiped away some of the sweat that had beaded on his forehead.|淳平はそう言って、ひたいに噴き出した汗を拭った。
+145||As they caught their breath, the 4 companions began to look around.|ひと息ついてから、あらためてあたりを見まわしてみる。
+146|淳平|There's another door at the end of the hallway...|突き当りもまた扉か……。
+147||He could see a heavy-looking set of double doors.|正面には、カシかなにかでできた重厚な両開きのドア。
+148||Set into the walls of the hallway on either side of the larger door were 2 smaller ones.|その左右の壁には１枚ずつ片開きのドアが取り付けられている。
+149|淳平|Let's try this one first...|まずはこっちだな。この両開きのドアは、と……
+150|淳平|...Aaand of course it won't open.|……まあ、開かないよなぁ。
+151||How many times had he come across similar doors, with similar results, he wondered.|もう何度目になるだろう、ガッチリと施錠されたドアは、これまでのそれと同じ反応を返した。
+152||Or perhaps, he corrected himself, more a lack of results...|いや、反応を返さなかったというべきだろうか……。
+153||Whatever the reason, the door remained firm and unyielding, and refused to allow Junpei, or anyone else, passage.|とにかくそれはずっしりとその場にたたずんでいて、淳平たちの行く手をはばんでいた。
+154|淳平|A keyhole...|鍵穴か……。
+155||Above the keyhole was a small symbol, engraved in the brass.|鍵穴のすぐ上のところには独特のマークが刻まれていた。
+156|淳平|What's this mark? ⑳f1.Male⑳f0....??|なんだ、このマーク？　『オス』……？？？　
+157||He wasn't quite sure what to make of it. And stared at it for a moment in confusion.|つぶやいて首をかしげる淳平。
+158||It was June that corrected him.|正したのは紫だった。
+159|紫|No, not exactly. That's probably the symbol of [Mars].|違いますよ。これはたぶん[火星のマーク]だと思います。
+160|紫|Well, technically, they are the same symbol...|確かに『オス』の記号と同じですけどね。
+161|紫|But I saw a number of similar symbols near the main stairway.|でも……ほら、大階段の近くにも、同じようなマークがあったじゃないですか。
+162|紫|The symbols of the solar system...|太陽系の星を示すマークが……。
+163|淳平|Oh, that's right...|ああ、そういえば……。
+164|淳平|The Sun...|太陽――
+165|淳平|Saturn...|土星――
+166|淳平|And... Earth.|それに……地球もあったな。
+167|紫|At least, that's what I'm assuming.|だからこれもたぶん……
+168|淳平|So this isn't the man symbol, it's a symbol for [Mars]?|オスじゃなくて太陽系の――[火星のマーク]ってことか。
+169|紫|I think so, yes.|だと思います。
+170|淳平|I see... ^Wait, where's Santa?|へぇ……。^ん、サンタはどこだ？　
+171||While Junpei and June talked, Santa had disappeared.|そんなやり取りを交わしているあいだに、いつの間にかサンタの姿が消え失せていた。
+172||They turned to find him some distance down the hallway--he had gone to check the other doors.|振り返ると、サンタは来た道をたどりながら、左手にずらりと立ち並んだドアを１枚ずつ順番に調べていた。
+173||Eventually he reached the last of them and jogged back.|やがて向こう側の突き当たりへと到達し、彼は小走りに戻ってきた。
+174||It took him only a moment to catch his breath again.|軽く息を整えてから、サンタは言った。
+175|サンタ|Yeah, so I looked the place over...|おう、あらかた調べてみたんだが……。
+176|サンタ|Here's the deal. None of the other doors open.|ダメだ。他のドアは全部開かねえ。
+177|紫|Then that must mean...|ってことは……
+178|八代|We only have 2 more doors.|残るはこの２枚のドアだけってことね。
+179||Lotus examined the doors on either side of the larger double-door.|八代が左右のドアを交互に眺めて告げる。
+180||Each one had a metal plate attached to it.|そこには金属製のプレートが貼り付けられていた。
+181|紫|Maybe it's the room number?|ルームナンバー、ですかね。
+182|淳平|The door on the left has [B92].|左手のドアは[Ｂ９２]……
+183|淳平|And the one on the right says [B93]...|右手のドアは[Ｂ９３]か……。
+184|淳平|All right. Let's open'em. I'll open [B92].|あけてみよう。俺は[９２号室]の方をやる。
+185|サンタ|Okay. I'll get [B93] then.|ああ。なら俺は[９３号室]だな。
+186||Junpei put his hand on the door knob.|淳平はドアノブに手をかけた。
+187||And Santa moved to the other door.|続けてサンタがドアに張りつく。
+188||They'd made it through the numbered door alive.|ナンバリングドアは無事にくぐり抜けてきたのだ。
+189||There was nothing more to be afraid of.|もはやためらうことはなにもない。
+190||Junpei and Santa looked at each other and nodded.|淳平とサンタは視線を重ねてうなずくと――
+191|淳平|1...2...3!|せーのっ！　
+192||In unison, they pushed against their respective doors.|掛け声とともにドアを一気に押し開けた。
+193||...And promptly found themselves in a new room.|勢いのままに室内へと転がり込む。
+194||June followed Junpei as he threw open his door.|すかさず紫も淳平のあとに続いた。
+195||They turned around, and saw that the door on the other side was open as well.|振り返ると、通路を挟んだ向こうのドアもぽっかりとくちを開けているのが見えた。
+196||Through the door was another person, his mouth agape.|その先に、同じくぽかーんとくちを開けている人物がいた。
+197||It was Santa.|サンタだった。
+198|サンタ|Hey...uh... It opened.|おい……開いたぞ……。
+199|淳平|Yeah... It did...|ああ……開いたな……。
+200||Junpei and Santa looked at each other.|淳平とサンタは顔を見あわせてつぶやいた。
+201|淳平|I...didn't expect that...|なんか……拍子抜けだな……。
+202|サンタ|It was so easy...|こんなにもあっさり開くとはな……。
+203||Lotus's calm voice broke into their thoughts.|そこに落ち着き払った八代の声が……。
+204|八代|Maybe this is all part of Zero's plan?|これもゼロの思惑通りってことなのかしら……？　
+205|八代|I can't say I enjoy being treated like someone's puppet.|なんだかいいように操られてるみたいでシャクにさわるわね。
+206||As she headed for Room 93, Lotus continued.|八代は向かいの部屋（９３号室）に踏み込んでいき、さらにこう続けた。
+207|八代|Well, now we have these 2 rooms. I'm sure there's something in there that will help us get out of here.|とにかくこの２つの部屋、どちらかに先へ進むための手がかりがあるはずよ。
+208|八代|Let's find it.|探しましょう。
+209|八代|Santa and I will search this room, you two take the other one.|私とサンタはこっちの部屋を調べてみるから、淳平くんと紫さんはそっちを頼むわ。
+210|淳平|All right.|ああ、わかった。
+211|紫|Okay!|了解です！　

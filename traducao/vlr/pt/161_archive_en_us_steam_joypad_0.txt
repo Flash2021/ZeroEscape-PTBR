@@ -1,0 +1,90 @@
+2|Aperte o botão BACK para abrir a barra de menu, na parte de baixo da tela. Ela tem vários botões úteis.
+6|Abre o Arquivo, que é a tela que você está vendo agora.
+11|Abre a tela de Notas. Use o botão A e o analógico esquerdo para escrever o que quiser lembrar depois. As anotações ficam lá até você apagar.
+13|[Fluxograma]
+14|Abre o Fluxograma da história.
+15|Nele, você pode escolher qualquer parte que já tenha lido e saltar para aquele ponto.
+37|*Mova o cursor com o analógico esquerdo até o ponto que quiser examinar e aperte A.
+39|O que acontece quando examino alguma coisa?
+40|Uma destas reações:
+41|*Se for algo suspeito, a câmera se aproxima.
+42|*Algumas coisas só dão dicas.
+43|*Outras são recolhidas e vão para os itens ou para os documentos.
+46|Aperte os botões LB e RB.
+48|*Se for importante, a câmera se aproxima sozinha quando você examina.
+49|*Isso se chama "modo zoom".
+50|E como sair do modo zoom?
+51|*É simples.
+52|*Os botões B, LB e RB voltam para a visão normal.
+53|*Pronto!
+59|*Aperte o botão Y.
+61|O que é o ícone de item?
+62|*É o desenho no canto superior esquerdo da tela.
+63|*Parece uma mão segurando um círculo.
+64|*Dentro do círculo aparece o item que está na sua mão.
+65|*Para trocar de item, use a tela de itens ou o analógico direito.
+68|*Deixe o item na mão (ele aparece no ícone de item) e examine o lugar onde quer usá-lo.
+71|*Na tela de itens, passe os itens até o que você quer ficar na frente.
+72|*Para não segurar nada, deixe "VAZIO" na frente.
+74|Tela de itens: como passar os itens?
+75|*Use o direcional para a esquerda e para a direita.
+78|*Deixe o item na frente dos outros e aperte A.
+80|*Para combinar, primeiro deixe um dos itens na frente dos outros. Depois, escolha o botão "Combinar" (ou aperte Y).
+82|*Em seguida, passe os itens até achar o segundo e aperte Y de novo.
+84|*Se a combinação for possível, um novo item será criado. Se não for, aparecerá a mensagem "Não dá para combinar".
+91|*Aperte o direcional para a direita para abrir o Arquivo. Troque de aba com LB e RB até chegar em "DOCS" para ver os documentos obtidos.
+95|*Escolha o botão de dificuldade e mude para "Fácil".
+105|*Se não conseguir resolver um deles de jeito nenhum, escolha o botão "VOLTAR", no canto inferior direito, para sair dele e voltar para a sala.
+106|*Tente várias vezes para receber dicas. Quanto mais você tenta, mais detalhadas elas ficam.
+107|*Mas as dicas _detalhadas_ só aparecem no "Fácil".
+123|*Aperte A. Se segurar A, o texto passa sozinho.
+125|Como fazer uma escolha?
+126|*Escolha com o direcional e aperte A.
+129|*Se estiver em AUTO (ou PULAR), aperte A para mudar para "MANUAL".
+132|*Se estiver em MANUAL, segure X para mudar para "AUTO".
+138|*Se estiver em AUTO, aperte X para mudar para "PULAR". O texto que você já leu vai passar depressa.
+139|§Atenção:§ para pular também o que ainda não leu, ligue "Pular texto não lido" nas Opções.
+143|Escolher/Avançar texto\t: A
+144|Cancelar/Voltar\t: B
+153|Examinar/Avançar texto\t: A
+154|Mover o cursor\t: Analógico esquerdo
+155|Mover o cursor depressa\t: X + analógico esquerdo
+156|Mover a câmera\t: LB e RB
+157|Sair do modo zoom\t: B
+158|Tela de itens\t: Y
+161|Botões da tela de itens:
+162|Combinar itens\t: Y
+167|Avançar texto/Escolher opção\t: A
+169|Mudar para avanço automático\t: X¶\t  (quando estiver em MANUAL)
+170|Mudar para avanço acelerado\t: X¶\t  (quando estiver em AUTO)
+171|Mudar para avanço manual\t: X¶\t  (quando estiver em PULAR)
+174|Trocar de aba\t: LB e RB
+177|Abrir o arquivo escolhido\t: A
+178|Abrir a tela de Notas\t: X
+180|Escrever/Apagar\t: Segurar A
+182|Trocar entre ¶lápis e borracha\t: X
+183|Apagar todas as notas\t: Y
+18|Se quiser parar no meio do jogo, escolha o botão Salvar. Assim, dá para continuar depois a partir do ponto em que você salvou.
+140|Botões
+141|Botões que valem na Fuga e no Romance:
+146|Arquivo\t: Direcional para a direita
+147|Notas\t: Direcional para a esquerda
+148|Fluxograma\t: Direcional para baixo
+149|Salvar\t: Botão START
+150|Histórico\t: Direcional para cima
+151|Botões da Fuga
+152|Botões da parte Fuga:
+159|Trocar de item\t: Analógico direito
+163|Escolher o item\t: Direcional para a esquerda/direita
+164|Girar o item em 3D\t: Analógico esquerdo
+165|Botões do Romance
+166|Botões da parte Romance:
+168|Mover o cursor\t: Direcional
+172|Outros botões
+173|*Botões da tela do Arquivo:
+175|Escolher o arquivo\t: Direcional para cima/baixo
+176|Trocar de página\t: Direcional para a esquerda/direita
+179|*Botões da tela de Notas:
+181|Mover o lápis\t: Analógico esquerdo
+184|*Botões da tela de Histórico:
+185|Subir/Descer\t: Direcional para cima/baixo

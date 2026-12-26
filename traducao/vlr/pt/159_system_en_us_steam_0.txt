@@ -1,0 +1,320 @@
+0|O Jogo Ambidex vai começar agora.¶Para votar, toque no botão "INICIAR" da tela.¶¶Depois que você votar, a porta será trancada automaticamente.¶Ela só voltará a abrir quando o período de votação terminar.
+1|Voto registrado.¶¶Aguarde.
+2|Soquete triangular
+3|Soquete quadrado
+4|Soquete pentagonal
+5|Soquete hexagonal
+6|Chave achada no cofre
+7|Pino do extintor
+8|Cartão de memória azul
+9|Cartão de memória verde
+10|Cartão de memória vermelho
+11|Chave de soquete quadrado
+12|Chave de soquete pentagonal
+13|Chave de soquete hexagonal
+14|Chave de soquete triangular
+15|Cabo de ferramenta (azul)
+16|Cabo de ferramenta (verde)
+17|Cabo de ferramenta (vermelho)
+18|Cabo de ferramenta (amarelo)
+19|Caixa de tampa bronze
+20|Caixa de tampa dourada
+21|Caixa de tampa prateada
+22|Moeda verde
+23|Moeda vermelha
+24|Moeda branca
+25|Moeda amarela
+26|Pepino recém-colhido
+27|Detector de metais
+29|Alavanca
+30|Chave de bronze
+31|Chave dourada
+32|Chave prateada
+33|Faca pequena
+34|Haste de metal
+35|Cebola recém-desenterrada
+36|Pedaço de papel rasgado
+37|Pedaço de papel rasgado dos dois lados
+39|Bilhete rasgado
+41|Papel com pontos
+42|Pá grande
+43|Peça de metal
+44|Tomate recém-colhido
+45|Papel-alumínio (figuras)
+46|Papel-alumínio (listras 1)
+47|Papel-alumínio (listras e diagonais)
+48|Papel-alumínio (listras 2)
+49|Rolo grande de papel-alumínio
+50|Fita cassete pequena
+51|Moeda
+52|Estilete
+54|Pequena peça de metal
+55|Parte de uma chave
+56|Chave pequena
+57|Pequeno pino de metal
+58|Bateria
+60|Romance de aventura histórica
+62|Livro de filosofia
+63|Livro de filosofia
+64|Livro de literatura
+65|Livro de literatura
+66|Conhaque de primeira
+67|Conhaque de primeira
+68|Conhaque barato
+72|Globo terrestre
+74|Elmo
+78|Monitor portátil
+82|Estilingue
+84|Cervo empalhado
+86|Lança curta
+88|Prancheta "TEST"
+89|Prancheta dos números
+90|Compasso
+91|Compasso aberto
+93|Transferidor
+94|Scanner USB
+95|Scanner USB: luz verde
+96|Scanner USB: luz amarela
+97|Alavanca
+98|(Não é um item)
+99|Raiz da árvore arco-íris
+100|Peça em forma de anel
+101|Livro azul
+103|Livro verde
+105|Livro laranja
+107|Livro vermelho
+109|Livro com marcador
+110|Livro com marcador
+111|Cilindro
+112|Cilindro com tinta azul
+115|Dado azul
+117|Dado verde
+119|Dado vermelho
+121|Chave de fenda
+125|Tinta azul
+127|Leão de pelúcia
+128|Leão de pelúcia
+129|Cartão de memória
+131|Caixinha de música
+133|Folha de papel pautado
+134|Folha de papel pautado
+135|Peso de balança
+137|Boneco do Coelho Zero
+138|Coelho Zero com traje de proteção
+139|Coelho Zero com traje de proteção
+147|Emissor de laser (amarelo)
+153|Traje de proteção pequeno
+154|Traje de proteção pequeno
+155|Emissor de laser (roxo)
+159|Frasco com pó branco
+160|Frasco com pó branco
+161|Frasco vazio
+163|Frasco com água
+167|Chave bonita
+169|Peça de metal em forma de estaca
+171|Peça de metal em forma de moeda
+175|Bisturi
+177|Lençol xadrez
+178|Lençol xadrez
+179|Lençol xadrez novo
+180|Lençol xadrez novo
+181|Lençol sujo
+182|Lençol sujo
+183|Chave velha
+185|VAZIO
+186|Mudar a dificuldade para "Fácil"?¶Enquanto estiver jogando esta fase, não dá para voltar para "Difícil".
+187|A dificuldade foi mudada para "Fácil".¶¶Para tentar no "Difícil", entre nesta fase de novo.
+188|Dardos
+190|Cartão de memória (verde)
+191|Cartão de memória (vermelho)
+192|Cartão de memória (azul)
+193|Elevador¶Após a fuga
+194|Sala AB: Passado¶Após a fuga
+195|Sala AB: Passado
+196|Jogo AB¶Rodada 3¶§Cooperar§
+197|Quartel-general¶13 de abril de 2029
+199|Elevador
+200|Jogo AB¶Rodada 1
+201|Jogo AB¶Rodada 1¶§Trair§
+202|Jogo AB¶Rodada 1¶§Cooperar§
+209|Jogo AB¶Rodada 2
+210|Jogo AB¶Rodada 2¶§Trair§
+211|Jogo AB¶Rodada 2¶§Cooperar§
+236|Jogo AB¶Rodada 3
+237|Jogo AB¶Rodada 3¶§Trair§
+242|Alice¶Fim de jogo
+243|Alice¶Final
+244|Sala de arquivos
+245|Biotopo¶Após a fuga
+246|Biotopo
+247|Portas Cromáticas
+248|Porta azul
+251|Alojamento¶Após a fuga
+252|Alojamento
+253|Sala do diretor¶Após a fuga
+254|Sala do diretor
+255|Sala de controle¶Após a fuga
+256|Sala de controle
+257|Sala de arquivos¶Após a fuga
+259|Câmara de descompressão¶Após a fuga
+260|Câmara de descompressão
+261|Dio¶Fim de jogo
+262|Dio¶Final
+263|Enfermaria¶Após a fuga
+264|Enfermaria
+265|Sala Q¶Após a fuga
+266|Sala Q
+267|Sala dos GAULEMs¶Após a fuga
+268|Sala dos GAULEMs
+270|Porta verde
+273|Deserto¶Código para desarmar¶a bomba nº 0
+274|Sala do diretor¶Código para desarmar¶a bomba nº 1
+275|Enfermaria¶Código para desarmar¶a bomba nº 2
+276|Armazém B¶Código para desarmar¶a bomba nº 3
+277|Armazém B¶Se encontrar o leão¶de duas cabeças¶(Chave do Portão 2)
+278|Enfermaria¶Se encontrar o leão¶de duas cabeças¶(Chave do Portão 1)
+279|Enfermaria¶Cartão de ID da idosa
+280|K¶Fim de jogo
+281|K¶Final
+282|Laboratório¶Após a fuga
+283|Laboratório
+284|Enfermaria¶Falta remédio antiviral!¶§Trava nº 04§
+285|Biotopo¶Que número comprido¶é esse?¶§Trava nº 05§
+286|Armazém B¶Como salvar a Phi e o K?¶§Trava nº 01§
+287|Armazém A¶Como impedir a Phi?¶§Trava nº 08§
+288|Enfermaria¶Quem plantou a bomba?¶§Trava nº 09§
+289|Biotopo¶Onde está a bomba¶nº 0?¶§Trava nº 10§
+290|Armazém A¶Só 5 minutos de vida!¶§Trava nº 03§
+291|Lounge¶Onde está a Alice?¶§Trava nº 06§
+292|Enfermaria¶Quem plantou a bomba?¶§Trava nº 07§
+293|Alojamento¶Qual a prova de que não foi¶assassinato?¶§Trava nº 02§
+294|Lounge¶Após a fuga
+295|Lounge
+296|Luna¶Fim de jogo 1
+297|Luna¶Fim de jogo 2
+298|Luna¶Final
+299|Armazém A¶Desarme a bomba nº 0!
+300|Biotopo¶Desarme a bomba nº 1!
+301|Sala de controle¶Desarme a bomba nº 2!
+302|Alojamento¶Desarme a bomba nº 3!
+303|Biotopo¶Decifre o código!
+304|Sala do diretor¶Resolva o mistério do¶leão de duas cabeças!
+305|Sala Q¶Digite o ID e a senha!
+306|Sala de monitoramento¶Após a fuga
+307|Sala de monitoramento
+308|Phi¶Fim de jogo
+309|Phi¶Final
+310|Fim ou Começo
+311|Porta magenta
+313|Quark¶Fim de jogo
+314|Quark¶Final
+315|Sala de jogos¶Após a fuga
+316|Sala de jogos
+318|Porta vermelha
+321|Deseja saltar?
+325|Sigma¶Fim de jogo
+326|Sigma¶Final
+327|Porta ciano
+328|Início
+329|Despensa¶Após a fuga
+331|Tenmyouji¶Fim de jogo 1
+332|Tenmyouji¶Fim de jogo 2
+333|Tenmyouji¶Final
+334|Sala de tratamento¶Após a fuga
+335|Sala de tratamento
+336|Enfermaria¶Alternativa
+337|Alternativa¶Final
+338|Porta amarela
+339|Clover¶Fim de jogo
+340|Clover¶Final
+341|Bateria azul
+343|Bateria vermelha
+345|Bloco em forma de V
+351|Blocos encaixados
+353|Bloco em forma de estrela
+355|Samba-canção com detergente
+357|Frasco de detergente
+363|Manivela
+375|Crachá
+377|Chave mergulhada em óleo
+379|Rádio
+381|Chave enferrujada
+385|Samba-canção
+387|Não dá para combinar.
+388|Cápsula azul
+389|Cápsula verde
+390|Cápsula vermelha
+391|Cápsula amarela
+392|Cápsula vazia
+395|Solução salina
+396|Espécime de rã
+397|Raízes
+398|Semente
+404|Tanque de resíduos líquidos
+405|Garrafa de bebida (SUN)
+406|Garrafa de bebida (MOON)
+407|Garrafa de bebida (ISLAND)
+408|Garrafa de bebida (OCEAN)
+409|Garrafa de bebida (PLANET)
+410|Licor (RED)
+411|Licor (YELLOW)
+412|Licor (WHITE)
+413|Licor (GREEN)
+414|Licor (BLUE)
+415|Copo vazio
+418|Dois ponteiros
+419|Blue Ocean
+420|Blue Planet
+421|Green Sun
+422|Red Moon
+423|Red Planet
+424|White Island
+426|Maquete da Terra
+427|Meia-metade norte
+429|Meia-metade sul
+431|Disco misterioso
+432|Quase o hemisfério norte
+433|Hemisfério norte com disco
+434|Quase o hemisfério sul
+435|Hemisfério sul com disco
+436|As notas desta página serão apagadas.¶Tem certeza?
+439|Ampulheta de areia vermelha
+441|Ampulheta de areia amarela
+443|Garota
+444|Menino
+445|Apresentadora
+446|Idosa
+447|Dio
+448|G-OLM
+449|Clover
+451|Alice
+452|Hata-san
+453|Zero
+454|Tenmyouji
+455|K
+456|Kyle
+457|Akane
+458|Cavalheiro
+459|Yoroshiku-san
+460|Bela mulher
+462|Coelho
+463|Mulher B
+464|Mulher A
+465|Anúncio
+466|Luna
+468|Quark
+469|Sigma
+470|Controlador
+471|Doutor
+472|Membro do partido
+473|Homem Mascarado
+474|Mulher
+475|Detetive
+476|Velho
+477|Phi
+478|Sistema
+479|OPÇÕES
+480|Idioma das vozes
+481|Pular texto não lido
+482|Velocidade do cursor
+483|Volume da música

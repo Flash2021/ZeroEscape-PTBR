@@ -1,0 +1,151 @@
+0|Eu quero... a porta [6].
+1|Junpei virou o papel aberto e o mostrou a todos.
+2|Lá estava escrito: "Junpei: quero a porta [6]".
+3|É claro. ^Tinha sido ele mesmo quem escrevera...
+4|E agora...?
+5|Murmurou June.
+6|Desse jeito, nenhum dos três grupos vai poder entrar na porta que quer.
+7|Eu e a Clover escolhemos a porta [1].
+8|Eu e a Lotus, a porta [2].
+9|Mas, com só duas pessoas, não dá para abrir uma porta numerada.
+10|Pra começar, a raiz digital nem bate.
+11|Com o nosso grupo é a mesma coisa.
+12|Eu, a June e o Junpei queremos a porta [6].
+13|Só que a raiz digital de nós três é (5). Pra abrir a porta, falta (1).
+14|E agora? O que vamos fazer...?
+15|O que a gente faz...?
+16|Junpei cruzou os braços e pensou. ^Os outros também resmungavam, de testa franzida.
+17|...
+18|...
+19|...
+20|O silêncio continuou. ^Quem o quebrou foi Clover.
+21|Por que o Seven e a Lotus não vêm pra porta [1]...? Comigo...
+22|Disse ela, sem emoção, com cara de morta.
+23|...
+24|...
+25|Seven e Lotus se entreolharam...
+26|7 + 8 + 4 = 19
+27|→ 1 + 9 = 10 → 1 + 0 = 1
+28|Então ouviu-se a voz de Ace.
+29|E eu...? O que devo fazer...?
+30|Não é óbvio...?
+31|Não tinha um grupo aí reclamando que faltava (1)...?
+32|Ou seja... devo entrar no grupo do Santa...?
+33|...Isso.
+34|Clover assentiu, com um rosto que tinha perdido todo o calor.
+35|Havia nela algo que não admitia discussão.
+36|Naquele momento, ninguém conseguia contrariá-la.
+37|Pensando no que ela estava passando, era natural.
+38|...
+39|Entendi... Então eu vou para a porta [6].
+40|Fazendo como a Clover disse, todos entram numa porta numerada e ninguém fica de fora...
+41|Não vejo como discordar.
+42|3 + 6 + 5 + 1 = 15 → 1 + 5 = 6
+43|Seven, Lotus, e vocês?
+44|Por mim, tudo bem.
+45|Por mim também...
+46|Então está decidido.
+47|Tá, eu já vou...
+48|Ah, ei, Clover! Não sai andando sozinha!
+49|Eu também vou indo.
+50|Tá. Tomem cuidado.
+51|Então vamos nós também.
+52|...
+53|...
+54|E assim, os sete se dividiram em dois grupos.
+55|Clover, Seven e Lotus foram para o [Convés A], na área da escadaria principal, onde ficava a porta [1].
+56|Já Junpei, Ace, Santa e June pegaram o elevador para o [Convés E]...
+57|Ao saírem dele...
+58|Então este é o Convés E...
+59|A porta fica no fim deste corredor.
+60|Beleza, vamos.
+61|Ao chamado de Santa, eles entraram no longo corredor reto.
+62|E logo chegaram à porta [6].
+63|É aquela? Tão os três aí?
+64|Estamos.
+65|...Vamos nessa.
+66|Um após o outro, puseram a palma da mão no RED ao lado da porta e se autenticaram.
+67|E então...
+68|A porta se abriu...
+69|No mesmo instante, os quatro se lançaram atropelados para dentro.
+70|Achei! Está bem ali!!
+71|Por sorte, logo encontraram o DEAD.
+72|Ficava perto da porta por onde tinham entrado.
+73|Os quatro se amontoaram diante dele, num bolo só.
+75|...
+76|...
+77|...
+78|...
+79|Parou...
+80|É... Parou...
+81|Mesmo assim, o coração continuava aos pulos.
+82|Parecia que ia sair pela boca.
+83|Ufa... Por mais que o tempo passe, não me acostumo com esta sensação.
+84|Eu nem quero me acostumar.
+85|Quero é sair logo deste jogo idiota, antes que eu me acostume.
+86|Também acho. O melhor é acabar logo com isto, sair de férias e esquecer tudo.
+87|Heh... De fato, tem toda a razão.
+88|Com aquela pausa para respirar, a tensão pareceu diminuir um pouquinho.
+89|Bom, vamos lá!
+90|Dizendo isso, Junpei saiu andando.
+91|Desceram correndo a escada no fim do corredor e deram com uma porta.
+92|Que porta mais reforçada...
+93|...Opa, parece que ela se mexe. Vou abrir.
+94|Junpei girou a alavanca 90 graus e empurrou a porta com força.
+95|O que saltou aos olhos foi...
+96|...uma gigantesca estrutura de aço, erguida num espaço que parecia não ter fim.
+97|Ei, ei, que negócio é esse...?
+98|Deixou escapar Santa, pasmo.
+99|Diante daquela cena, os outros tinham perdido a fala.
+100|É enorme... E o teto também é alto pra caramba.
+101|Deve pegar uns dois andares. E olha a largura disso.
+102|Talvez este espaço ocupe toda a largura do navio.
+103|O que será aquela construção enorme? Parece um kamaboko gigante...
+104|Murmurou June, olhando para a imensa estrutura no centro.
+105|Kamaboko...? Bom, até que dá pra entender direitinho.
+106|Eles estavam numa passarela que dava a volta em todo o espaço, ^feita de chapas finas de ferro. ^Não inspirava nenhuma confiança.
+107|Tem uma escada ali. Vamos tentar descer.
+108|É. Esta passarela é tão estreita que me deixa nervoso...
+109|É mesmo...
+110|Ali perto havia uma longa escada de ferro. ^Por ela, desceram ao andar de baixo.
+111|De perto, é tão grande que nem dá pra saber se parece um kamaboko.
+112|Vamos ver do outro lado também?
+113|Contornando a lateral da estrutura, eles foram até o outro lado...
+114|Chegando lá, Ace disse de repente:
+115|Pelo visto, esta é a sala das máquinas a vapor.
+116|Sala das máquinas a vapor...?
+117|Este objeto, que parece um cogumelo cortado ao meio... é a caldeira.
+118|Veem as três portinhas redondas na parte de baixo?
+119|É ali que se queima o carvão para ferver a água.
+120|O mesmo princípio de uma locomotiva a vapor. Só que em tamanho gigante.
+121|Ah, entendi...
+122|Bem, parece que não está funcionando agora.
+123|A caldeira estava em silêncio, como se dormisse.
+124|Então vamos nos dividir e procurar--
+125|De repente, ouviu-se um barulho.
+126|Quando se viraram, June estava de joelhos no chão.
+127|Ei, o que foi?! Você está bem?!
+128|Junpei correu até ela e a segurou.
+129|Ei, June!!
+130|No mesmo instante, percebeu que havia algo errado.
+131|Junpei... kun...
+132|Você... está queimando de febre!
+133|Voltou de novo...?!
+134|É... Parece que sim...
+135|Mas... eu estou bem... Não precisa se preocupar...
+136|É só descansar um pouquinho... que eu melhoro...
+137|Respondeu ela, fraquinha, com um fio de voz.
+138|...Tá. Vem, senta aqui por enquanto.
+139|Junpei a carregou nos braços e a sentou num canto do salão.
+140|De cabeça caída, June respirava com dificuldade.
+141|Bri... gada...
+142|O olhar dela estava vago e perdido... ^Até falar parecia custoso.
+143|Eles ⑳f2.tinham⑳f0. que achar um jeito de sair dali, o mais rápido possível!
+144|Junpei olhou para Ace. ^E depois para Santa.
+145|Ace, Santa!
+146|Certo.
+147|Beleza.
+148|Com o rosto tenso, os dois assentiram devagar.
+149|Certo, então mãos à obra.
+150|Espera aí, June... Eu já te tiro daqui.
+151|Com as costas apoiadas na parede, June fez que sim, de leve.

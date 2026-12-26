@@ -1,0 +1,85 @@
+2|Sig|The gate's been opened?!|ゲートが……開放された！？
+3|Ali|One of the other teams must have done it...|他のチームがＡＢルームの扉を開けたんだわ……。
+4|Clo|But the rest of us aren't even back yet...|まだ私たちは戻ってないのに……。
+5|Sig|Well we can fix that! C'mon, let's get moving!|急いで倉庫に戻ろう！
+6|nov|Just then—|と、そのとき――。
+7|Sig|Whoa...|Ｋ、天明寺……。
+8|Sig|Did you two just get back?|ふたりも、いま戻ってきたのか？
+9|Ten|Yes, we did but—!|あ、ああ、そうじゃが、そんなことよりも――！
+10|Ali|Then the team that opened the AB Gate must have been the ones who went through the blue door.|ってことは、ＡＢゲートを開けたのは【青の扉】の先に進んだチームね。
+11|Clo|That would be Luna, Phi, and Dio.|ルナ、ファイ、それからディオの３人だね。
+13|Sig|Wait...|待てよ。
+14|Sig|You guys went through the green door, didn't you?|Ｋたちのチームは【緑の扉】の先に進んだんだよな？
+15|Sig|Then why the hell did you come out of the blue one?!|なのに、どうして【青の扉】から出て来たんだ？
+16|Ten|There's an explanation for that, I promise.|説明はあとじゃ！
+17|Ten|Just tell me—Have any of you seen Quark?!|それよりもおまえさんたち、クォークを見なかったか！？
+19|Sig|No, we haven't seen him. Did something happen?|見てないが、どうかしたのか？
+20|Ten|He's gone!|いなくなってしまったんじゃ！
+21|Sig|Gone?|いなくなった？
+22|K|On the other side of the green door we found a room called the "Treatment Center."|【緑の扉】の先にあった【治療室】――。
+23|K|We found our key cards and left, but on our way out he just...disappeared.|そこで【カードキー】を見つけて外に出たあと、いつのまにか姿を消してしまって……。
+24|Sig|So you went through the blue door to see if he'd gone in there?|それで【緑の扉】の先じゃなくて【青の扉】の先を探してたのか？
+25|K|No. That's not it.|いえ、そういうわけではなく……。
+26|K|Look at this map.|このマップを見てください。
+27|Sig|Oooh...|なるほど……。
+28|Sig|So you go through the green door and the treatment center...|【緑の扉】の先には【治療室】があり、
+29|Sig|...And eventually you end up at the blue door.|そこを抜けて道なりに進むと、この【青の扉】にたどりつくようになってたってわけか。
+30|Ali|It looks like there's a pretty big room in the middle there.|途中に大きな部屋があるわね。
+31|Ali|What is it?|ここはなに？
+32|Ten|A warehouse similar to the one on floor A.|Ａ階にあったのと同じような倉庫じゃ……。
+33|K|In any event, we've spent some time searching, but have been unable to locate Quark.|とにかく、ずっと探しているのですが、見つからなくて。
+34|Sig|Huh...|そうか……。
+35|Sig|Well, maybe he went back to the other floor already?|もしかしたら先に上の階に戻ってるのかもしれないな。
+36|K|That is a possiblity.|ええ。
+37|K|I will return and see.|私はこのままＡ階の倉庫まで戻ってみます。
+38|Ten|I'm going back through the blue door.|わしは【青の扉】の先を探してみるつもりじゃ。
+39|Ten|Figure I'll take a look at the area Luna and her team were searching.|来た道を引き返すわけではなく、ルナたち３人が進んだと思われるほうを……。
+40|Sig|I'll come with you, then.|それなら、俺も行こう。
+41|Sig|We've got a better chance at finding him with two pairs of eyes.|ふたりで探すほうが見つかる確率は高いと思うし。
+42|Ten|Right. Thanks. Sorry about all this.|そうか、すまんな。
+43|Ali|I guess there's nothing for it.|そういうことなら仕方ないわね。
+44|Ali|I'll help look for him.|私も探すのを手伝うわ。
+45|Clo|Me too!|私も手伝うよ！
+46|Sig|Then we'll leave floor A to you guys.|じゃあ、おまえたちはＡ階を頼む。
+47|Ali|Right.|わかったわ。
+48|Ali|Let's go.|行きましょう。
+49|Ali|C'mon, Clover.|四葉。
+50|Clo|Right behind you!|うん！
+51|nov|Tenmyouji and I headed through the blue door while Alice, Clover, and K climbed into the elevator.|そうして俺と天明寺は【青の扉】へと向かい、アリスと四葉とＫの３人はエレベータへと乗り込んだ。
+52|Sig|What is this place...?|なんだ、ここは……？
+53|Ten|Looks like a bunch of hazmat suits, probably for protection against viral or chemical agents.|並んでおるのは、ウイルスの感染を防ぐための防護服のようじゃな……。
+54|Sig|So these things keep you from getting sick?|ウイルスの感染を……防ぐ？
+55|Ten|Yeah, that's the idea.|おそらくな……。
+56|Ten|We should ask Luna's group about 'em.|ルナたち３人に確かめてみるといい。
+57|Ten|They investigated this room first.|この部屋を探索したのは彼らじゃからな。
+58|Sig|Hey, there's another room underneath.|なあ、下にも部屋があるみたいだぞ。
+59|Ten|Let's have a look, then.|ああ、行ってみよう。
+62|Sig|Damn...|くそっ……。
+63|Sig|He's not here.|いないな……。
+64|Ten|Oh Quark...|ああ、クォーク……。
+65|Ten|Where the hell did you go...?|一体どこに行ってしまったんじゃ……。
+66|Ten|I should have kept a closer eye on him! If I'd just been watching...|わしがもっとちゃんとあいつのことを見ていたら……！
+67|nov|Tenmyouji's face was drawn, and the knuckles of his fists were white.|天明寺は強い自責の念にさいなまれているようだった。
+68|nov|He was an old man, but until then I hadn't realized _how_ old.|顔をしかめて、拳をきつく握りしめている。
+69|nov|Suddenly he looked very, very tired.|その表情には疲労の色が浮かんでいた。
+70|Sig|Don't worry about it.|大丈夫だよ。
+71|Sig|I'm sure we'll find him.|きっと見つかるって……。
+74|Sig|C'mon, let's go try somewhere else.|とにかく、他の場所を探してみよう。
+76|nov|I put a gentle hand on his shoulder and guided him toward the exit.|俺は天明寺の肩を軽くたたくと、そのまま出口のほうへといざなった。
+77|Sig|So this is the floor B warehouse, huh...|ここが、さっき言ってた【Ｂ階の倉庫】か……。
+78|Sig|It looks just like the other one.|たしかにＡ階の倉庫と似てるな……。
+79|Ten|It's pretty close, I'll give you that. Couple differences, though...|ああ、じゃが、決定的に違うところがある。
+80|Ten|Have a look over there.|あそこを見てみろ。
+81|Sig|The doors are...shining?|扉が……光ってる……。
+82|Sig|No way!|まさか……！
+83|Sig|Are these...Chromatic Doors?|これも……例の【ＣＤ】か？
+84|Ten|Yeah, seems like it.|ああ、おそらくな。
+85|Ten|See over here? They've got a box next to 'em just like the ones next to the other doors.|他のＣＤと同じような装置がついておるじゃろう。
+86|Sig|I guess they're all white doors this time...|今度は全部【白の扉】ってことか……。
+87|Sig|We should go tell the—|みんなにも知らせてやらないと――。
+88|Ten|No. First we look for Quark.|いや、今はクォークを探すほうが先じゃ。
+90|Sig|Look, I don't think he's here.|残念ながら、ここにもいないみたいだぜ？
+93|Sig|What do you say we head back to floor A for now?|俺たちも、一度Ａ階に戻ってみないか？
+94|Sig|Maybe somebody else has already found him...|もしかしたら、もう見つかってるかもしれないし……。
+97|Ten|All right.|わかった……。
+98|Ten|Let's go...|そうしよう……。

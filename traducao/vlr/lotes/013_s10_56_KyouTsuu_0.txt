@@ -1,0 +1,320 @@
+0|Sig|Why is this happening to me...?|ああ……。
+2|nov|I spent a few minutes wallowing in misery. I figured I deserved at least a little self-pity.|もう何度目になるだろう、同じ言葉をつぶやいたのは。
+3|nov|But even _I_ knew that brooding and whining wasn't going to get me anywhere.|しかしボヤいていてもなにも始まらない。
+4|nov|Like K had said, we needed to at least try and find another way out.|Ｋが言ったとおり、やれるだけのことはやってみよう。
+5|nov|So I shook my head to clear it, stood up straight, and headed off.|とりあえず俺は、次の場所に向かってみることにした。
+6|Ali|Oh, Sigma...|ああ、シグマ……。
+7|Ali|Perfect timing.|いいところに来てくれたわね。
+8|Dio|You were here earlier, right?|このラウンジを最初に調べたのは、確かシグマたちだったよな？
+9|Sig|Yeah, I was.|ああ、そうだ。
+10|Sig|Phi, Luna, and I were the first into this room...|俺とファイとルナでこの部屋を……。
+11|Ali|Did you find anything suspicious?|そのとき、どこか怪しいところは見つからなかった？
+12|Dio|Like, a secret pathway or something...|秘密の抜け道が隠されてそうな場所とか……。
+13|Sig|You really think that's the kind of detail I would have neglected to mention?|そんなもん、あったらとっくに教えてるよ。
+14|Ali|Anything else, then? Anything out of the ordinary?|じゃあ、他になにか変わったところは……？
+15|Sig|Out of the ordinary...|変わったところ？
+16|Sig|Hm...|変わったところねえ……。
+17|Sig|Well, I mean, everything about this room is out of the ordinary.|この部屋のすべてが変わってると言えば変わってるが。
+18|Ali|How about this?|これは？
+19|Sig|Isn't that obvious?|見ればわかるだろう？
+20|Sig|It's an astronomy magazine.|天文系の雑誌だよ。
+21|Sig|Apparently it's got an article about a lunar eclipse.|月食に関する特集記事が載ってる。
+22|Sig|Says it's going to happen on...December 31st, 2028.|どうやら……【2028年の12月31日】に、それが起こるみたいで……。
+23|Ali|This New Year's Eve, then.|それって今年の大晦日じゃない。
+24|Sig|Yeah.|そうだな。
+25|Sig|Six days from now...|あと６日後のことになる。
+26|Ali|Wait, what did you say?|え……？
+27|Ali|What do you mean "six days"?|６日後……？
+28|Sig|Uh, well, today's Christmas, right?|だって今日はクリスマスだろ？
+29|Sig|So...|だから……。
+30|Dio|W-Wait a minute.|ちょ、ちょっと待ってくれ。
+31|Dio|When were you grabbed?|おまえがさらわれてきたのはいつなんだ？
+32|Sig|Didn't you hear me? On Christmas.|だからクリスマスだよ。
+33|Sig|About...2 or 3 in the morning.|12月25日の未明だ。
+34|Sig|Wait... Did they pick you up on a different day?|おまえらは……違うのか？
+35|Dio|Y-Yeah...|あ、ああ……。
+36|Ali|I was abducted in the middle of the night on December 22nd.|私は12月22日の深夜に……。
+37|Sig|What about you?|ディオは？
+38|Dio|I...|俺は……。
+39|Dio|I think it was...the 20th.|俺は……確か20日だったと思う。
+40|Ali|Then we were all taken on different days.|みんなそれぞれ連れ去られた日は違うのね。
+41|Sig|Does that mean we were just...sleeping until the Nonary Game started?|で、今日までずっと眠らされてたと……。
+42|Dio|Maybe they kept us on a Soporil IV drip or something?|あのマンドレインとかいう麻酔薬を、点滴かなにかで投与され続けてたのかもな。
+43|Ali|In theory, you could have everyone wake up at the same time, if you got the dosage right.|その投与をやめるタイミングさえ計れば、みんな同じ頃に目覚めさせるのは可能よね。
+44|Sig|Then today might not even be the 25th...|ってことは今日は25日じゃないって可能性もあるわけか。
+45|Ali|I think that's likely.|むしろその可能性のほうが高いんじゃない？
+46|Dio|Yeah, some of us were probably abducted after you.|シグマよりも後に拉致られた奴がいるかもしれないしな。
+47|Sig|Oh...|なるほどな……。
+48|Sig|Well, I guess that explains why I feel kinda dizzy.|どうりで足がふらつくわけだ。
+49|Ali|You too?|私も同じ。
+50|Ali|I've felt disoriented since I woke up. My body doesn't feel...right.|なんだか体がぎこちないのよね。
+51|Dio|Maybe it's because we were asleep for so long.|たぶん長いこと眠らされてたせいだろう。
+52|Dio|Your muscles start to atrophy if you don't use them...|筋力が衰えてるんだよ。
+53|Sig|Uh...|それじゃあ……。
+54|Sig|Then...|それじゃあ……。
+55|Sig|What day _is_ today?|今日は一体……何日なんだ……？
+58|Dio|Beats me.|さあ……。
+59|Ali|I have no idea.|わからないわ……。
+62|Sig|Well, what about you guys?|なあ、おまえらのほうはどうなんだよ？
+63|Sig|Was there anything interesting in the crew quarters or the infirmary?|キャビンや医務室になにか変わったところは？
+64|Dio|Naw, nothing in the quarters...|いや、キャビンのほうには特になにも……。
+65|Dio|...Well, there was a book about a cat...|ただ、猫の本が１冊置いてあったぐらいで……。
+66|Ali|...A cat.|猫の本……？
+68|Dio|Something about a cat in a box, and whether it's dead or alive...|『箱の中の猫は生きてるか、死んでるか』とか、そんな感じのことが書いてあったんだ。
+69|Dio|Didn't make any sense to me, though.|俺にはなんのことやらさっぱりわからなかったけどな。
+70|Sig|Hm...|うーむ……。
+71|Sig|Well, it doesn't really sound like something that's going to help us get out of here.|とにかく……その本がなにかの手がかりになるとは思えないな。
+72|Dio|Yeah, I didn't think so either.|まあ、そうだよな……。
+73|Sig|How about the infirmary?|医務室のほうはどうだったんだ、アリス。
+74|Sig|Find anything interesting?|探索してるあいだに、なにか気づいたことは？
+75|Ali|Well... Actually, there was one thing.|えーと……それが、その、実はひとつだけあるのよね。
+76|Dio|What?|なんだ？
+77|Ali|I wasn't trying to hide it.|別に隠そうと思ってたわけじゃないのよ？
+78|Ali|The right moment to mention it just never came up.|ただタイミングがなくて、言いそびれちゃってただけで。
+79|Sig|You don't need to apologize, just tell us what you found.|前置きはいいから要点を聞かせてくれ。
+81|Ali|Well...|これよ……。
+82|Ali|See for yourself.|見て。
+83|Sig|It's a...newspaper article, looks like.|新聞の……切り抜き……？
+84|Ali|Yeah. It was in the safe in the infirmary.|ええ、医務室の金庫に入ってたの。
+85|Dio|Let me see that...|見出しには、こう書いてあるな。
+86|Dio|"Radical-6 Infection Spreads, Cure Continues to Elude Authorities."|【ラジカル６感染拡大いまだ終息のきざし見えず】
+87|Sig|Wh-What the hell?|な、何なんだ？
+88|Sig|What's..."Radical-6"?|【ラジカル６】って……。
+89|Ali|Just read the article.|とにかく記事を読んでみて。
+90|nov|I swallowed and began to read.|俺はごくりと固唾を呑んでうなずくと、記事を声に出して読み上げていった。
+91|Sig|"The Radical-6 virus continues to spread across the globe like wildfire."|『現在世界中で猛威をふるっている【ラジカル６ウイルス】/その感染拡大が止まらない』
+92|Sig|"The WHO has confirmed...|『先頃ＷＨＯ（世界保健機関）は、
+93|Sig|...that the death toll is estimated to have passed 100,000 victims."|このウイルスによるものと見られる死亡者の数が、推定で十万人を超えたと発表した』
+94|Sig|"Immediate quarantine of any infected patients is strongly advised."|『ＷＨＯは各国の政府に対し、感染者の隔離を早急に行なうよう対応を求めている』
+97|Sig|Do...do you think we're _in_ a quarantine facility...?|まさか、ここがその隔離施設ってわけじゃ……。
+98|Dio|You mean you think we got infected with this Radical-6 thing?|俺たちがその【ラジカル６】とやらに感染してるっていうのか？
+99|Dio|C'mon, you gotta be kidding me.|冗談はやめてくれ。
+100|Ali|Well, we don't know anything for sure.|まだそうと決まったわけじゃないわ。
+101|Ali|But...|だって……。
+102|Ali|Look at us. We seem pretty healthy.|だって私たちは健康そのものじゃない。
+103|Ali|Admittedly, I don't know what the symptoms of Radical-6 are...|【ラジカル６】の感染者にどんな症状が表われるのかはわからないけど、
+104|Ali|But if it's killing people worldwide, they must be horrific.|世界中で死者が出てるっていうぐらいだから、よほど凶悪なウイルスであることは間違いないと思うの。
+105|Ali|Now just look at this soft, lustrous skin...|でも、見てよ、この私の艶やかな肌！
+106|Ali|This perfect, shapely face!|みずみずしくうるおいをまとった頬！
+107|Ali|Does this beauty look like something infected with an awful disease?|とても病魔におかされてるとは思えないでしょう？
+108|Ali|You want to touch it, don't you, boy?|さわりたい？
+109|Ali|I can see it in your eyes.|さわりたいんだろ、おら。
+110|Ali|Go on. _Try_.|おらおら。
+113|Sig|Well, I am feeling a little weird...|だがさっきも言ったが、体には妙な違和感があるぞ？
+114|Dio|That could just be from sleeping for a couple of days.|だからそれは長時間眠ってたせいだって。
+115|Dio|Or maybe it's a side effect of that drug.|そうじゃなければ麻酔薬の副作用かなにかだ。
+116|Dio|Besides, if this is where they ship people to quarantine them, don't you think there aren't enough, uh, people?|だいいち、もしここが感染者の隔離施設だったとしたら、閉じ込められた人間があまりにも少なすぎる。
+117|Dio|This thing is killing people all over the world, right?|世界中で猛威をふるってるウイルスなんだろ？
+118|Dio|So why would there only be nine of us here?|なのになんで９人しかいないんだよ。
+119|Sig|Yeah, I guess you do have a point...|まあ、確かにそうだが……。
+120|Ali|Think about it.|それに、考えてみてよ？
+121|Ali|Zero is forcing us to play this "Nonary Game."|私たちは今、ノナリーゲームをさせられてるのよ？
+122|Ali|Why would the government quarantine people, and then make them play a game?|一体どんな理由があって……政府がわざわざ感染者にこんなゲームをさせるっていうの？
+123|Sig|Also a good point...|それもそうだな……。
+124|Ali|Yes it is.|でしょう？
+125|Sig|So you're saying there's no connection between our abductions and this virus?|じゃあ俺たちがさらわれてきた件と、ウイルスのこととは、なにも関係がないと……？
+126|Dio|Probably not.|だろうな。
+127|Sig|Hmm...|ふむ……。
+128|Sig|Well, it's still something we should remember, I suppose.|だがそれにしても気にはなるよな。
+129|Sig|I mean, even if we're safe in here, our friends and families are still out there...|【ラジカル６】のこと……。
+131|Ali|That's true.|ええ、そうね……。
+132|Ali|I hope they're all right...|心配だわ……。
+133|Sig|Wait a minute... When did this virus actually show up?|なあ、そもそもこのウイルスが広まったのはいつなんだ？
+134|Sig|I've never heard of it before.|俺はそんなニュース、一度も耳にしたことはないが……。
+135|Ali|Neither have I.|私だってないわ。
+136|Dio|Me either.|俺もだ。
+137|Sig|So what day _is_ it?|となると、やっぱりさっきの疑問がふたたび持ち上がってくることになるな。
+138|Sig|If this "Radical-6" killed hundreds of thousands of people while we were asleep...|一体今はいつなのか……。
+139|Sig|Just how long have we been here for?|俺たちはどれぐらいのあいだ意識を失っていたのか……。
+142|Ali|I don't think you'll be able to just puzzle that out.|とにかく考えても答えが出るような問題じゃないし。
+143|Ali|If we want the truth, we need to find more information.|手がかりを探しましょう。
+144|Dio|Yeah, well, doesn't look like we're gonna have time for that.|いや、残念だがそんな時間はなさそうだぜ？
+145|Sig|Shit! We're late!|おい、もう集合時間を過ぎちまってるじゃないか！
+146|Dio|Uh, _yeah_.|そういうことだ。
+147|Ali|All right then.|仕方ないわね。
+148|Ali|We should hurry.|急ぎましょう。
+151|Sig|Okay. I think I'll go look around a bit more, then.|それじゃあ俺は別の場所を当たってみるよ。
+152|Sig|I've already spent plenty of time here anyway.|ここはもう調べたしな。
+153|Dio|Alice and I are going to stick around.|俺とアリスは引き続きここを……。
+154|Dio|You know, just in case you missed something.|もしかしたらおまえが見落としてる場所があるかもしれない。
+155|Dio|Don't really feel like I can trust your eyes...|おまえの目は頼りにならなそうだし……。
+156|Sig|Whatever.|言ってろ。
+157|nov|I turned and headed for the exit.|俺はディオの言葉を軽くあしらうと、部屋の出口に向かって足を進めた。
+158|nov|Where to next?|さて、次はどこに行ってみるか……。
+159|nov|There was only one other place I hadn't gone...|といっても、他に調べてないところは１ヶ所しか残ってないが……。
+160|nov|Where to next?|さて、次はどこに行ってみるか……。
+161|Sig|How's it going?|どうだ？
+162|Sig|You guys find anything?|なにか見つかったか？
+163|Qua|Hello Mr. Sigma.|シグマさん。
+164|Phi|Nothing yet.|いや、まだなにも。
+165|Sig|Oh...|そうか……。
+166|K|Well, Alice, Clover and I _did_ go over this room quite thoroughly.|この部屋は、私とアリスさんと四葉さんで徹底的に調べ尽くしましたからね。
+167|K|I doubt you'll find any hidden hallways here.|おそらく、隠し通路のようなものは見つからないと思いますよ。
+168|Sig|Why are you back here, then?|だったら、どうしておまえはこの部屋に……？
+169|K|Ah, well, I was concerned about the lady you found.|いえ、あの女性のことが気になったものですから……。
+170|K|Who would do such a horrible thing...|本当に、誰がこんな酷いことを……。
+171|Phi|Given what we know so far, _you're_ the most likely candidate.|今のところ判明している事実から考えると、Ｋ……おまえが一番怪しいんだけどな。
+172|K|Phi, please.|ファイさん、いい加減にしていただけませんか。
+173|K|Why would I kill this woman?|どうして私が……この方を殺さなければならないと言うのです？
+174|Phi|Hey, don't get me wrong.|勘違いするな。
+175|Phi|I'm just saying the evidence points to you right now.|私はただ『今のところ判明している事実から考えると』という仮定の話をしたまでだ。
+176|Phi|If we find more evidence in the future, that could change.|今後、新たな手がかりが見つかれば、当然推理の内容も変わる。
+179|Sig|We were so busy earlier that I never got to ask, but...do any of you know who she is?|なあ、今までバタバタしてて聞きそびれちまってたが、そもそもあの老婆は一体何者なんだ？
+180|Phi|Beats me.|さあ……。
+181|Phi|I've never seen her before.|見覚えのない顔だな。
+182|Qua|I don't know her either.|ぼくも知らない。
+183|K|Neither do I.|私も心当たりはありません。
+184|K|Well...I suppose I might have known her before I lost my memories, but there's no way to know, is there?|といっても、私は記憶を失っているのでなんとも言えませんが……。
+185|Qua|You still can't remember anything?|まだなにも思い出さないの？
+186|K|No...|ええ……。
+187|K|Not even a little, unfortunately.|残念ながらひとカケラも……。
+188|Sig|You better be telling the truth about this amnesia stuff.|なあＫ……おまえのその記憶喪失ってやつ、本当なんだろうな？
+189|K|Are you suspicious of me too, Sigma?|シグマさんまで、私を疑うのですか？
+190|Sig|Suspicious?|疑うもなにも。
+191|Sig|Have you looked in a mirror lately?|おまえ自分の姿、鏡で見たことあるか？
+192|Sig|You might as well have "suspicious" tattooed across your forehead.|頭の天辺からつま先まで、怪しさ成分で満たされてるぞ？
+193|Phi|If someone ran into you on the street at night, they'd probably pass out from fright.|夜道で出会ったら気を失うレベルだな。
+194|Qua|Or maybe even during the day.|昼道で出会ってもだよ。
+195|K|Oh...|そうですか……。
+196|K|I'm so sorry...|すみません……。
+197|K|I apologize for my frightening appearance.|こんな不気味な出で立ちをしていて。
+198|Sig|Well...it's not really something you need to apologize for.|いや、なにも謝ることはないが……。
+199|Sig|I mean, it's not your fault, right?|だっておまえのせいじゃないんだろ？
+200|K|No, I suppose not.|はい。
+201|K|Well, I assume not.|だと思います。
+202|K|But...|ただ……。
+203|Sig|But what?|ただ……？
+204|K|I'm not sure why, but...none of this feels particularly strange.|なんと言いますか、あまり違和感は覚えないんですよね。
+205|K|The mask and suit, I mean.|このマスクとスーツを身につけていても……。
+206|K|In a way it almost feels...natural.|しっくりと肌になじんでいるというか……。
+207|K|I don't feel as though I was forced into it...|無理に装着されられたのではないような気もして……。
+208|Phi|Are you saying this is how you always look?|おいおい、まさかその格好が、おまえにとっての本来あるべき姿だとでも？
+209|K|No, I don't think that's it...|いえ、そういうわけではないと思いますが……。
+210|Qua|This might be a pretty obvious question, but is there any way for you to take it off?|ねえ、根本的なこと聞くけど、それってどうやっても脱げないの？
+211|K|No.|ええ。
+212|K|I've tried several times, to no avail.|何度も試してみましたが無理でした。
+213|K|I honestly don't even know where to start.|どこをどうすれば脱げるのかさえわからないのです。
+214|K|Ah, but there is something I'd like to ask of you...|むしろ逆におたずねしたい。
+215|K|There are parts of the suit I can't see. Could you have a look, and tell me if perhaps there is a switch or something similar?|私の目の届かないところに、なにか……これをはずすためのスイッチのようなものはありませんか？
+216|nov|With no further warning, he removed his robe and turned his back to us.|そう言って、Ｋは静かにローブを脱ぐと、背面をこちらに向けて見せた。
+217|nov|It took no time at all to find something of interest.|気になる箇所はすぐに見つかった。
+218|Sig|There's a hole here, on the back of your head.|おい、うなじのところ、盆の窪のあたりに穴があるぞ。
+219|K|A...hole?|穴……ですか？
+220|Phi|Yeah, it looks like you insert...something.|ああ、なにかの挿し込み口……スロットのようだ。
+221|Qua|It also says "OPEN," and there's an arrow.|【ＯＰＥＮ】っていう文字と、赤い矢印も書いてあるね。
+222|Sig|Yeah, looks like you...insert something.|ああ、なにかの挿し込み口みたいだ。
+223|Sig|It says "OPEN," so maybe if you put some kind of key in there...|【OPEN】って文字が書いてあるから、ここにプラグかなにかを突っ込んでひねれば……。
+224|Phi|...You could open up the suit and take the mask off.|このマスクとスーツを……はずすことができるのかもしれないな。
+225|K|I see...|なるほど……。
+226|K|That's excellent news.|それは朗報です。
+227|K|We just need to find whatever it is that goes in there, then.|とにかく、そこに刺さるようななにかを見つければいいわけですね。
+228|Sig|Yeah.|たぶんな。
+229|K|Thank you.|ありがとうございます。
+230|K|I feel somewhat relieved.|少しだけホッとしました。
+231|K|I was beginning to fear I might have to spend the rest of my life like this.|一生これを着けたまま、生活しなければならないのかと思っていたので。
+232|Qua|Wait...|あれ？
+233|Qua|A minute ago you said that it felt natural.|だけどさっきは『気にならない』みたいなこと、言ってなかったっけ？
+234|K|It does.|ええ、気にはなりません。
+235|K|But that doesn't mean I want to stay in it forever.|けれど一生脱げないとなると話は別です。
+236|K|Imagine having glasses, for instance.|視力が悪い人にとってのメガネのようなものですよ。
+237|K|Wearing them doesn't feel strange, but you'd hardly want to wear them all the time, forever, would you?|かけていても違和感を覚えることはありませんが、永遠に取れなかったら不愉快でしょう？
+238|K|That's what wearing this suit is like.|そういうことです。
+241|K|Well, I think that's enough about me. Shouldn't we be making our way back to the rendezvous?|さあ、私についての話はこれぐらいにして、そろそろ待ち合わせの場所に移動しませんか？
+242|Sig|Oh shit.|うっ……。
+243|Sig|I totally forgot...|マジかよ。
+244|Sig|Damn, we're already late.|もう集合時間を過ぎちまってるぞ。
+245|K|All the more reason to move along.|であればなおさらです。
+246|Phi|Let's hurry!|急ごう！
+247|Phi|C'mon!|早くエレベータへ！
+248|K|Well, I think that's enough about me. Should we move to the next room now?|さあ、私についての話はこれぐらいにして、そろそろ別の場所に移動しませんか？
+249|Phi|No. There still might be something here.|いや、まだ完全にこの部屋を調べきったわけじゃない。
+250|Phi|I'm staying.|私はここに残るよ。
+251|Qua|Me too.|ぼくも。
+252|K|I see.|そうですか。
+253|K|Well then, I will move ahead and see how our companions are doing.|では私は他の方々の様子をうかがいに……。
+254|K|What do you intend to do?|シグマさんは……？
+255|Sig|Hmmm...|えーと、そうだな……。
+256|Sig|I think I'll be moving along, too.|俺も別の場所に移るよ。
+257|K|Where do you plan to go?|どちらに行かれるおつもりで……？
+258|Sig|I was thinking maybe I'd head to the lounge.|ラウンジに行ってみようと思う。
+259|K|Very well.|わかりました。
+260|K|I shall head for the crew quarters, then.|ならば私はキャビンにでも足を運んでみることにしましょう。
+261|K|Until we meet again.|それではまた後ほど……。
+262|K|Excuse me.|失礼します。
+263|nov|K's robe flowed silently around him as he turned to leave.|Ｋがふわりとローブをはためかせ、部屋を出て行く。
+264|nov|I made my way out of the infirmary behind him.|俺も彼のあとに続いて、医務室をあとにした。
+265|Sig|I was thinking I might go over to the crew quarters.|キャビンに行ってみようと思う。
+267|K|I shall head for the lounge, then.|ならば私はラウンジにでも足を運んでみることにしましょう。
+272|Sig|Huh...|なるほど……。
+273|Sig|So these are the crew quarters, huh...|ここが【キャビン】か……。
+274|Ten|Oh. Sigma.|シグマか……。
+275|Ten|What're you doing here?|なにしに来た……？
+276|Sig|Hey, c'mon man, don't be like that.|おいおい、そんなつれない言い方するなよ。
+277|Sig|We aren't enemies, are we?|俺はあんたの敵でもなんでもないぜ？
+279|Ten|I wonder.|どうだかな。
+280|Sig|What happened to you, Tenmyouji?|なあ天明寺、一体なにがあったっていうんだよ。
+281|Sig|You've been acting weird ever since we found that lady's body.|あの老婆の死体を発見してから、あんたの様子は明らかに変だぞ？
+282|Ten|Ya think so?|そうかのぉ。
+283|Ten|What, you sure it ain't just all in your head?|気のせいではないか？
+286|Sig|Fine.|わかった。
+287|Sig|Let's move on to something else, then.|それじゃあ質問を変えよう。
+288|Sig|You and Quark.|あんたとクォークの関係についてだ。
+289|Sig|Is he your...uh...grandkid?|クォークはあんたの……孫なのか？
+290|Ten|Why do you want to know?|そんなことを聞いてどうする……？
+291|Sig|Why? Well, I mean, why do you think?|どうするもこうするもない。
+292|Sig|He keeps calling you "grandpa." Of course I'm gonna wonder what the deal is.|聞きたくなるのは当然のことじゃないか。
+293|Sig|We all got kidnapped and brought here, apparently for no reason.|俺たちは、わけのわからぬままにさらわれてきて、
+294|Sig|Now they're making us all play some sort of weird game.|わけのわからない場所に閉じ込められ、わけのわからないゲームをさせられてる。
+295|Sig|I'm just trying to find a little meaning in all this nonsense.|この『わけ』を、少しでも『わかる』ようにしたいんだ。
+296|Sig|That's it.|ただそれだけのことだよ。
+299|Sig|So tell me, Tenmyouji.|なあ天明寺、教えてくれ。
+300|Sig|Are you really Quark's grandpa?|クォークはあんたの……孫なんだろ？
+303|Sig|Clover.|四葉。
+304|Sig|Luna.|ルナ。
+305|Clo|Sigma! Where'd you come from?|なんだ、シグマもいたんだ。
+306|Sig|Did you not want me here?|いちゃ悪いのかよ。
+307|Clo|No, it's okay I guess...|別に悪くないけど……。
+308|Clo|I just thought Tenmyouji was the only other person here.|天明寺さんしかいないのかと思ってたから。
+309|Lun|This is the crew quarters. I came here with Clover and Tenmyouji.|このキャビンのある区画には、私と四葉さんと天明寺さんの３人でやってきたんです。
+310|Lun|We decided we'd split up to investigate.|それで、分かれて室内を捜索しようってことになって。
+311|Sig|Huh.|ふむ。
+312|Sig|Makes sense.|なるほどな。
+313|Sig|So...you find anything?|で、収穫は……？
+314|Clo|Zero.|ゼロ。
+315|Sig|What? Which one?|どっちのゼロだ？
+316|Clo|No, I meant I found zero things.|もちろん、なにもないほうの……。
+317|Sig|What about you? Anything suspicious?|ルナのほうも同じか？
+318|Lun|I didn't find anything either.|ええ、特に変わったところは見当たりませんでした。
+319|Lun|Although...I guess you could say this whole facility is suspicious...|まあ、この建物自体が『変わったところ』みたいなものですけど……。
+320|Sig|Yeah, you've got a point there...|確かにそうだな……。
+321|Sig|So why do you think Zero put all these puzzles and stuff all over the place?|なあ、ゼロはどうして、部屋のあちこちにパズルやギミックみたいなもんを仕掛けたんだろう？
+322|Lun|Hmm...|うーん……そうですねぇ……。
+323|Lun|Well, maybe solving all of these puzzles is part of the Nonary Game.|もしかしたら、それらを解くこともふくめて……【ノナリーゲーム】ってことなんじゃないでしょうか。
+324|Sig|Really? I thought the Nonary Game was a couple rounds of the AB Game.|だが【ノナリーゲーム】は【ＡＢゲーム】を複数回行ないさえすれば成立するはずだろ？
+325|Sig|Why would he need the puzzles and stuff, then?|特にパズルやギミックを解く必要なんて、ないと思うんだがな……。
+328|Sig|Well what _is_ the Nonary Game, then?|そもそも【ノナリーゲーム】って一体何なんだ……？
+329|Sig|Why is Zero making us do all this?|ゼロはどうしてこんなゲームを俺たちにさせてる……？
+330|Lun|Um...|えーと……。
+331|Lun|Well, this is just, um, speculation, but...|これも『もしかしたら』の話なんですけど。
+332|Lun|Maybe it's...for entertainment. So rich, powerful people can watch.|たとえば……どこかの大富豪たちの道楽って可能性はないでしょうか。
+333|Sig|Entertainment?|道楽？
+334|Lun|Yes.|そうです。
+335|Lun|They're probably off in an opulent theater, watching us struggle while they drink brandy and eat caviar...|どこかに大金持ちの人たちが集まって、モニターで私たちが右往左往する姿を見ながら楽しんでる、とか……。
+336|Ten|You think so, huh?|ふんっ、なるほど……。
+337|Ten|So some rich bastards killed her off for kicks...|道楽で人がひとり殺されたというわけか。
+338|Ten|What kind of a death is that?|浮かばれんのぉ。
+339|Lun|Well, maybe her dying didn't have anything to do with the rest of the game...|あの女性が亡くなったのは、ゲームとは関係ないかもしれないじゃないですか。
+340|Ten|No.|ありえんな。
+341|Ten|K was right.|Ｋが言っていたとおり、もしも彼女の殺害がイレギュラーな事態だったとするなら、
+342|Ten|If her dying wasn't part of all this, the rabbit would've said something.|ゼロ兎がなんらかのコメントを発しているはずじゃ。
+343|Ten|But what'd we get? Nothing.|しかし奴はその事については一切ふれようとしなかった。
+344|Ten|Just tells us to keeping playing and disappears.|まるで何事もなかったかのようにゲームを淡々と進めていった。
+345|Ten|I can only think of one reason he'd do that.|なぜか……？
+346|Ten|Murdering her was always part of Zero's plans.|彼女の殺害はゼロの計画のうちに含まれていたからじゃ。
+347|Ten|If you can think of another way all this fits, well, I'd love to hear it.|そうとしか考えられん。
+348|Clo|So you're saying that Zero Sr. is the one who murdered the old lady?|つまり、あの老婆を殺したのはゼロボスってこと？
+349|Ten|Well, it sure looks that way.|おそらくな。
+350|Clo|That means there's a seven in one chance anybody could be the murderer.|だとすると、閉じ込められた７人の中に殺人犯がいるってことになるね。
+351|Sig|Wait...|待て……。
+352|Sig|Seven?|なんで『７人』なんだ？
+353|Clo|Well, Alice and I can't be Zero.|だって、私とアリスはゼロじゃないし。

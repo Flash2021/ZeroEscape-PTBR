@@ -1,0 +1,96 @@
+2|Phi|What the hell were you thinking?|シグマ、どういうことだ？
+3|Phi|Did you hear anything I said?|私の言ったこと、聞いてなかったのか？
+4|Sig|Yeah, I was, and yeah, I did.|聞いてたさ。
+5|Sig|That's why I chose "ally."|聞いてたからこそ【協力】を選んだんだ。
+6|Sig|You told me that unless we were sure Alice would choose "ally" we had to vote "betray."|おまえは、こう言っただろう？
+8|Sig|That means that if we _do_ know Alice is going to pick "ally," we can too.|だったら、アリスが【協力】を選ぶという確証があれば【協力】を選択できるということに……。
+9|Phi|So you're sure you know what she voted?|確証があるというのか？
+10|Sig|Yeah. I guarantee Alice chose "ally."|ああ、間違いなくアリスは【協力】を選んでるはずだ。
+11|Phi|How do you know that...?|なぜわかる……？
+14|Sig|I guess you could say I just know.|なんとなく……。
+15|Phi|You making fun of me?|私の真似か……？
+16|Sig|Maybe...|かもしれん……。
+19|Sig|Yeah, I was, and yeah, I did.|もちろん聞いてたさ。
+20|Phi|Then...?|だったら――。
+21|Sig|Well, I...I want to believe in Alice.|聞いてたが……アリスを信じたいんだ。
+22|Phi|That's not really a rational decision.|合理的な意見とは言えんな……。
+23|Sig|I know...|わかってる……。
+30|Phi|We'll find out if you made the right choice.|とにかく結果とやらを聞こうじゃないか。
+31|Sig|All right.|ああ、了解だ。
+41|Sig|Hey! Alice!|おい、アリス！
+42|Sig|What the hell is this?!|これは一体どういうことだ！
+43|Ali|Excuse me?|どういうこともなにもないわ。
+44|Ali|I just made the most rational choice.|私はただ、最も理にかなった選択をしたまでよ。
+45|Ali|The best way to minimize risk and maximize reward in this situation is to choose "betray."|この状況で【裏切り】以外を選ぶなんてありえないでしょう。
+46|Ali|Anyone who thinks otherwise is...well...|頭悪いんじゃないの？
+47|Ali|An idiot.|あなたたち……。
+48|Sig|But last time you chose "ally" for this round!|だが、おまえは前回のこのラウンドで【協力】を選んだじゃないか！
+49|Sig|So...I was sure you'd... That's why I...|だから……だから俺も【協力】を選んだっていうのに。
+50|Sig|No... Why...|なのに……どうして……。
+51|Ali|W-Wait a minute...|ちょ、ちょっと待ってよ……。
+52|Ali|Last time?|前回の……このラウンドって……なに？
+53|Ali|What on Earth are you talking about?|わけわかんないこと言わないでくれる？
+56|Phi|I thought you said you were sure.|シグマ、確証とやらがあったんじゃないのか？
+59|Phi|Thanks to you, now our BP is down to 1.|おまえのおかげで私たちのＢＰは【１】だ。
+62|Ali|I take it Sigma was the one who made the decision?|その言い方からすると、投票したのはシグマってこと？
+64|Ali|Is that so.|そう。
+65|Ali|Well, he must be awfully naive.|よっぽど純情なのね、シグマって……。
+66|Ali|Who bets on a complete stranger like that?|初対面の相手を簡単に信用するなんて……。
+67|Phi|I agree.|ああ、同感だね……。
+68|Sig|Why...|なんでだよ……。
+69|Sig|Why did you do it?|どうして……【裏切り】なんか……。
+70|Ali|I could ask you the same question.|むしろ、私のほうが聞きたいくらいだわ。
+71|Ali|Why did you do something as stupid as choose "ally"?|なんで【協力】なんてバカな手を選んだの？
+72|Sig|Why? Haven't you heard of the prisoner's dilemma?|なんでって――【囚人のジレンマ】を知らないのか？
+73|Sig|The best solution is for all of us to choose "ally"!|このゲームでは、全員で一致団結して【協力】を選ぶのが得策なんだよ！
+74|Ali|Oh really... All of us, huh?|ふーん……全員で一致団結して、ねえ……。
+75|Ali|K and Clover chose "betray" too, you know.|でも、Ｋと四葉のところも【裏切り】を選んでるわよ？
+78|Ali|Yes, I know about the prisoner's dilemma.|確かに私も【囚人のジレンマ】のことは知ってるわ。
+79|Ali|But everyone picking "ally" isn't a reasonable outcome.|だけど、全員で【協力】を選ぶなんて理想論なのよ。
+80|Ali|Just look at the results for this round.|この結果がすべてを物語ってる。
+81|Ali|What do they tell you?|……でしょ？
+82|Ali|You're a pretty tenderhearted guy to trust somebody you've just met.|出会ったばかりの人間をむやみに信じるなんて……よっぽど純粋なのね、あなた。
+83|Ali|Well, maybe "tender-headed" would be a little more appropriate in this case...|まあ、純粋というか、ただの愚か者だけど……。
+84|Sig|What?!|なんだと……！？
+85|Ali|Oh? Was that upsetting?|あら、怒った？
+86|Ali|My apologies.|ごめんなさい。
+87|Ali|I'm only trying to warn you.|いちおう忠告してあげたつもりなんだけどな。
+88|Phi|Alice is right.|アリスの言うとおりだ、シグマ……。
+89|Phi|You made a stupid choice.|おまえは愚かな選択をした。
+90|Phi|And thanks to you, our BP is down to 1 now.|おかげで我々のＢＰは【１】に……。
+94|nov|I set my jaw and stomped away from Alice and Phi.|俺は吐き捨てるようにひと言もらして、アリスとファイのもとを離れた。
+95|nov|My hands had balled themselves into fists, but my throat was tight and my eyes stung. Why?! Why had she done it?!|やり場のない怒りと虚しさが胸の中に広がった。
+96|nov|Quark, Dio, and Luna's group, on the other hand, seemed calm. Almost...happy.|一方、俺たちとは正反対に、和やかな雰囲気のチームがあった。
+98|Lun|Thank you!|ありがとうございます！
+99|Lun|I'm so happy you chose "ally"!|【協力】を選んでくださって。
+100|Dio|N-No problem...|あ、ああ……。
+101|Qua|Well, to tell you the truth, Mr. Dio wanted to pick "betray."|あのね、本当のこと言うと、ディオさんは【裏切り】を選ぼうとしてたんだ。
+102|Lun|...What?|……え？
+103|Dio|H-Hey!|お、おい――！
+104|Qua|Mr. Dio told me to pick "betray" so that we could get three points.|ディオさんは【裏切り】を選んで【３点】をもらって、ふたりで脱出しようって言ったんだよ。
+105|Qua|He said we could escape together!|そうしたら、ぼくたちのＢＰは【６】になって、
+106|Qua|If we betrayed you then we'd have 6 BP, and then if we betrayed someone in the next round we'd have 9.|次のＡＢゲームでも【裏切り】を成功させれば、脱出できるでしょう？
+107|Lun|Oh...|そんな……。
+108|Lun|Dio.|本当ですか？
+109|Lun|Is this true?|ディオさん。
+110|Dio|N-No! That's not what happened at all!|い、いや、違うんだ！
+111|Qua|...Kidding!|……なーんてね。
+112|Qua|I lied.|うそうそ。
+113|Qua|That was a joke!|冗談。
+114|Qua|Mr. Dio would never do something like that.|ディオさんがそんなこと言うわけないじゃーん。
+115|Lun|It was a...joke?|冗談、なんですか……？
+116|Dio|Y-Yeah... Man y-you really had me going there.|あ、ああ、いきなり、なにを言い出すのかと思ったぜ。
+117|Qua|He he he.|えへへ。
+118|Qua|I really surprised you, huh?|びっくりしたでしょ？
+121|Lun|So you really were planning to choose "ally" all along?|じゃあ、やっぱり最初から【協力】を……。
+122|Lun|Thank you. Thank you very much.|本当に、ありがとうございます。
+123|Qua|Don't worry about it.|もういいって……。
+124|Qua|We only did what anybody else would do.|ぼくらは当然の選択をしただけだもん。
+125|Qua|Right Mr. Dio?|ねえ、ディオさん？
+126|Dio|Y-Yeah...|あ、ああ……。
+127|Dio|Exactly.|そうだな……。
+128|Ten|I understand.|とにかく、話はわかった。
+129|Ten|I guess I just haven't had enough time to earn your trust, huh?|わしが短時間のあいだに信頼関係を結べなかったのが敗因ということじゃな？
+130|Clo|Um...I suppose you could say that.|ま、まあ、そういうことに、なるかな。
+131|Clo|I just...didn't really expect you to be so...nice about it.|なんだか、そんなふうに素直に認められちゃうと、拍子抜けしちゃうけど……。
+132|nov|It looked like there had been some sort of argument between K, Clover, and Tenmyouji, although whatever it was seemed to have resolved itself amicably.|Ｋ、四葉のペアと、天明寺のチームでも、ちょっとしたいさかいがあったらしい。

@@ -1,0 +1,92 @@
+754|Sig|He's a rabbit.|ウサギだろう？
+755||There's a sheet sewn into this sheet. ^If I had something sharp, I could probably cut it out.|シーツにシーツが縫いつけられている。なにか刃物のようなものがあれば、切り取ることができそうだ。
+756|Sig|I wonder if I could just tear this off...|このシーツ、無理やり剥ぎ取れないかな？
+757|Phi|Maybe, but it's gonna be tough. ^It's sewn on here pretty good.|不可能ではないと思うが、手間はかかりそうだぞ。丈夫な糸で何重にも渡って縫いつけられているからな。
+758|Sig|How do we get it out, then?|じゃあ、こいつを取っ払うには……。
+759|Phi|Our best bet is probably going to be to just cut it out.|切り取るしかないだろうな。
+760|Phi|Didn't you find a knife earlier?|なあシグマ、さっき手に入れた刃物を使ってみてはどうだろう？
+761|Sig|Oh... Well, it's not technically a _knife_...|刃物って、あれのことか？
+762|Phi|Whatever.|そう、あれのことだ。
+763||There's a sheet sewn into this sheet. ^I think I have something I can cut it out with.|シーツにシーツが縫いつけられている。さっき手に入れたあれを使えば、切り取ることができそうだ。
+765||A bed. ^It looks...bedy.|左側のベッドだ。特に変わったところは見当たらない。
+767||A bed.|左側のベッドだ。
+768|Ten|I sure am tired... ^I wish I could just lay down for a bit.|それにしても疲れたのぉ。少し横になりたいわい。
+769|Ten|How'd you like to sleep next to me, Phi?|ファイ、添い寝してくれんか？
+770|Phi|I think I'll pass.|悪いが断る。
+771|Ten|Is the charm finally gone...?|冷たいのぉ……。
+772|Phi|That's not the problem here!|そういう問題ではない！
+773||The left-most bed. ^It seems perfectly normal.|左側のベッドだ。特に変わったところは見当たらない。
+774|Sig|Man, I feel so sleepy all of a sudden...|しまった、急激な眠気が……。
+775|Phi|This is no time to be slacking off.|サボってるひまはないだろ。
+776||A pillow. ^It seems like a perfectly ordinary pillow.|枕だ。変わったところはないみたいだ。
+777|Phi|Where are you going?|おいシグマ、どこに行くつもりだ？
+778|Phi|That's the door we came through.|それは私たちが入って来た扉……。
+779|Phi|I mean, sure, we could go back out into the hallway, but everything out there is locked up tight.|確かに通路に出ることはできるが、その先にあるのは固くロックされた扉だけだ。
+780|Phi|We can't get back to the warehouse.|倉庫に戻ることはできない。だから―――
+782||This is where we came in. ^There's no real point in going back out.|俺たちが入ってきた扉だ。引き返しても意味がない。
+783|Ten|What are you doing?!|シグマ、なにをしておるんじゃ！
+784|Ten|The door's not going to open until we unlock it!|ロックを解除しなければ扉は開かん！
+785|Ten|Are you an idiot?!|わかっておるじゃろうが……！
+786||This door is probably the exit. ^If we can just get it open...|出口と思しき扉。ここを開くには……。
+787||This door is probably the exit, but it's locked and I can't get it open.|出口と思しき扉。ロックがかかっていて開かない。
+791||The thing that keeps the door locked. ^It says "LOCK."|扉の開錠装置のようだ。【LOCK】と表示されている。
+792|Sig|All right, here we go!|よし、それじゃあいくぞ！
+793|Ten|Okay.|ああ。
+794|Phi|Yup.|了解だ。
+797|Ten|Just do it already! ^You've got the key!|シグマ、早くせんか！鍵はもう持っておるじゃろうが！
+798||The lock. ^I've got a key that looks like it should fit.|鍵穴のついた開錠装置。これに合いそうな鍵を、俺はすでに持っている。
+799|Ten|Well, it says "LOCK," so I figure that means the door's locked.|【LOCK】と表示されておる。扉の開錠装置じゃろう。
+800|Phi|It's got a keyhole. Doesn't take a genius to figure out what this thing is for.|鍵穴もついてるし、間違いなさそうだな。
+801|Sig|So we need to find a key that looks like it fits in there, right?|つまり、この鍵穴に合う鍵を探せばいいわけだな？
+803|Ten|Yeah, I figure we do.|ああ、たぶんな。
+804||A device that could probably be called a lock. ^It has a keyhole.|扉の開錠装置のようだ。鍵穴がついている。
+805||There's nothing left inside.|中にはもうなにもない。
+809|Ten|I saw a safe like this one in the AB Room...|これは……金庫じゃな。おそらくＡＢルームにあったものと同じじゃろう。
+810|Phi|Yeah, Sigma and I saw one just like it.|ああ、私とシグマが閉じ込められていたところにもあったな、同じものが……。
+811|Sig|So do you think it opens the same way?|ってことは、開け方も同じか？
+812|Phi|Try it and find out.|試してみたらどうだ？
+813|Sig|Awesome! ^It opened!|よし！開いたぞ！
+814|Ten|Ha! ^Well done!|ふむ！お手柄じゃ、シグマ！
+815|Phi|Good work.|やるじゃないか。見事だ。
+816|Ten|Oh? ^Looks like it'll open up with that other password too.|ん？もうひとつのパスワードでも開くのか。
+817|Phi|Seems like it.|そのようだな。
+818||The door to the safe is shut tight.|金庫の扉は固く閉ざされている。
+821|Sig|No good... ^I can't get it open.|ダメだ……。わからん。
+824||I don't think I'm going to have any luck punching in random stuff. ^I need to find a clue.|デタラメに入力しても無駄だろう。手がかりを探そう。
+825|Sig|There's a whole bunch of stuff in here.|なんだかごちゃごちゃといろいろ入ってるな。
+827|Sig|...A map?|マップか……？
+828|Ten|It says "FLOOR A"...|左上に【FLOOR-A】――【Ａ階】と書いてあるな。
+829|Sig|Yeah...|うむ……。
+830|Phi|We can take a close look at it later.|じっくりと眺めるのは後でいいだろう。
+831|Phi|There's still more stuff in there. Why don't you get the rest of it first?|金庫の中身はまだある。ひとまず全部出してみないか？
+832|Sig|Right.|了解だ。
+833|Sig|Next we've got...a card.|これは……カードだな。
+834|Sig|Two cards, actually.|同じものが２枚あるが……。
+835|Ten|These must open the AB Rooms.|これは……【ＡＢルームのカードキー】か。
+836|Ten|See? They've got "AMBIDEX ROOM" right there.|表面に【AMBIDEX ROOM】と書いてある。
+837|Phi|Yeah, you're probably right.|確かに、そのようだな。
+839|Ten|Yeah.|うむ……。
+840|Sig|But how are we supposed to get back to the warehouse? That's where all the AB Rooms are.|だが、どうやってＡＢルームがある倉庫まで戻ればいいんだ？
+841|Sig|We can go back the way we came, but that door's locked.|仮に引き返したとしても、倉庫の扉にはロックがかかってるわけで……。
+842|Phi|I think the answer to that is in the safe.|どうやらその答えは金庫の中にありそうだぞ。
+843|Phi|See? Read this note.|１枚のメモがある。読んでみてくれ。
+851|Ten|So it's saying that once we get out of here, we'll be able to head back to the warehouse.|要するにこの部屋を脱け出しさえすれば、倉庫へと引き返すことも可能になる。……そういうことじゃな。
+852|Phi|Yeah.|ああ、そのようだな。
+853|Sig|There's another piece of paper in here...|他にも紙切れはもう１枚あるな。こいつはなんだろう？
+854|Ten|It looks like part of a newspaper.|新聞の切り抜きのように見えるな。
+855|Sig|Why would someone put a newspaper in here...?|新聞の……切り抜き？
+856||"Radical-6 Infection Spreads, Cure Continues to Elude Authorities"|【ラジカル６感染拡大いまだ終息のきざし見えず】
+857||"The Radical-6 virus continues to spread across the globe like wildfire."|『現在、世界中で猛威をふるっている【ラジカル６ウイルス】――その感染拡大が止まらない』
+858||"The WHO has confirmed...|『先頃ＷＨＯ（世界保健機関）は、
+859||...that the death toll is estimated to have passed 100,000 victims."|このウイルスによるものと見られる死亡者の数が、推定で十万人を超えたと発表した』
+860||"Immediate quarantine of any infected patients is strongly advised."|『ＷＨＯは各国の政府に対し、感染者の隔離を早急に行なうよう対応を求めている』
+861|Sig|What the hell?!|おい、こいつは一体どういうことだ！？
+862|Sig|What's "Radical-6"?!|【ラジカル６】ってなんだよ！
+863|Sig|Wait...quarantine? ^No way...|隔離って……まさか……。
+866|Phi|Look, we can talk about this later.|とにかく、考えるのは後まわしだ。
+867|Phi|Right now we need to get out of here as fast as we can.|一刻も早くここを出よう。
+869|Phi|Forget it! ^Just do what I tell you to do!|いいから！私の言ったとおりにするんだ！
+871|Phi|The last thing in the safe is probably the key.|金庫の中に残った最後のもの――おそらくそいつは【鍵】だろう。
+873|Sig|So we can finally get out of here?|出口の扉を……開くことが？
+874||She's nodding.|ファイは黙ってうなずいた。
+875|Phi|Let's go!|さあ、急ごう！

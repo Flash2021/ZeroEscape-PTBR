@@ -1,0 +1,392 @@
+445|É um relógio de bolso...▼
+427|A Clover fala pouco. ^Está de cabeça baixa, com um ar triste.▼
+185|É um relógio de bolso de corda.▼
+456|Os ponteiros pararam mais ou menos em 10h05min39s.▼
+279|Será que está quebrado...?▼
+94|Girei a coroa, mas não senti a corda sendo dada.▼
+375|Mas os ponteiros, pelo menos, parece que dá pra mexer.▼
+168|Um relógio de bolso quebrado. ^Só dá pra mexer os ponteiros.▼
+184|Um relógio de bolso de corda... ^Parece que não está funcionando.▼
+527|Giro a coroa e não sinto resistência alguma.▼
+569|É, deve estar quebrado.▼
+327|Mas os ponteiros, pelo menos, parece que dá para mexer.▼
+100|3h00min10s...▼
+407|E...? ^E daí?▼
+541|É que... hã...▼
+95|...▼
+186|É um relógio de bolso. ^Os ponteiros marcam 3h00min10s.▼
+347|É a mesma hora de chegada ao destino final que aparecia no painel eletrônico.▼
+547|O que está fazendo? ^Agora só falta uma coisa.▼
+399|Vamos, tente.▼
+457|Os ponteiros marcam 7h25min47s...▼
+565|É, o Ace acertou olhando o painel eletrônico da casa do leme.▼
+448|A hora de chegada ao destino final era 7h25min47s, aí...▼
+434|Desculpa... ^Não tô entendendo nada...▼
+311|O que é de lá, resolve por lá, tá?▼
+187|É um relógio de bolso. ^Os ponteiros marcam 7h25min47s.▼
+197|O Ace acertou os ponteiros nessa hora.▼
+305|Isto é... uma carta náutica? ^Tem uma linha traçada no mapa.▼
+304|Acho que essa linha mostra a rota do navio...▼
+484|Tem pontos marcados em vários lugares...▼
+402|É, devem ser os portos. ^A linha liga esses pontos...▼
+495|Essas cartas náuticas... são várias, né?▼
+575|São...▼
+277|Quantas são no total?▼
+349|Não contei direito, mas devem ser umas dez e pouco.▼
+188|Um maço de cartas náuticas. ^Cada folha tem pontos e linhas diferentes.▼
+524|São cartas náuticas, eu diria.▼
+426|Há pontos marcados em terra firme pelo mundo todo, ligados por uma linha.▼
+488|Parece haver várias. ^Estão presas pela borda.▼
+514|É um puxador de alguma coisa...▼
+562|Por que você tá me mostrando isso...?▼
+180|É a manopla do timão.▼
+181|A manopla do timão. ^Será que dá pra encaixar isto em algum lugar?▼
+455|É a manopla que saiu do timão.▼
+271|Uma manopla... ^Manopla, é...?▼
+310|Se eu encaixar isto, talvez aquilo...▼
+357|Junpei-kun, você é bem mais forte do que parece.▼
+583|Arrancar uma manopla resistente como essa com as próprias mãos...▼
+391|Eu não arranquei nada! ^Ela saiu sozinha!▼
+380|Com isto, talvez dê pra mexer aquilo.▼
+182|É uma luminária. ^Está curvada pra baixo, feito uma flor murcha.▼
+171|Uma cadeira...▼
+225|A Clover fala pouco.▼
+533|Pensando no estado dela agora, é natural.▼
+417|Na verdade, já é quase um milagre que ela me responda.▼
+169|É uma cadeira. ^Parece triste, ali sozinha.▼
+343|Tem uma caixa de madeira. ^Parece servir pra guardar cartas ou coisa assim.▼
+265|Ei, Clover, você costuma escrever cartas?▼
+92|Ela não responde.▼
+497|Em cima da mesa, tem uma caixa de madeira. ^Não tem nada de suspeito.▼
+339|Tem uma luminária presa aqui.▼
+532|Falo com a Clover, mas ela não responde.▼
+428|Está completamente distraída... ^É como se o coração dela estivesse em outro lugar.▼
+492|Tem uma luminária presa na parede.▼
+470|A estante está cheia de livros. ^Peguei o livro azul da ponta direita.▼
+508|Na capa, estava escrito:▼
+597|[Diário de bordo]▼
+280|Um diário... ^de bordo?▼
+471|A estante está cheia de livros. ^Parecem ser todos obras técnicas sobre navegação.▼
+393|Nada aqui parece muito útil...▼
+469|A estante está cheia de livros. ^Parecem ser obras técnicas sobre navegação.▼
+447|O [DEAD] está preso na parede.▼
+358|Junpei... ^Você tá tentando abrir essa porta?▼
+252|Se for isso, não adianta... ^Eu já olhei.▼
+336|Ela não abre...▼
+517|É a porta por onde entramos. ^Não dá pra voltar.▼
+346|Está trancada. ^Ou melhor, a maçaneta nem se mexe.▼
+500|Pelo jeito, trancou sozinha.▼
+452|A maçaneta não se mexe.▼
+494|Tem uma placa na porta. ^As letras estão gastas, não dá pra ler.▼
+291|Este armário... também serve de mesa pra ver os mapas, né?▼
+571|É, deviam abrir os mapas aqui e decidir o rumo do navio.▼
+337|É o armário onde as cartas náuticas estavam guardadas.▼
+338|Um armário...▼
+570|Tem um monte de gavetas.▼
+227|A Clover fala pouco. ^Está com uma expressão abatida.▼
+166|É um armário grande. ^Tem um monte de gavetas.▼
+503|Não tem mais nada na gaveta.▼
+506|Tem alguma coisa na gaveta. ^Um mapa...?▼
+226|A Clover fala pouco. ^Os olhos dela estão vazios...▼
+320|Será que está pensando no Snake?▼
+170|Uma cadeira... ^Não vejo nada de estranho.▼
+449|A gaveta do meio. ^Não tem mais nada.▼
+276|Tem alguma coisa na gaveta...▼
+466|A gaveta da direita. ^Abri, mas não tem nada.▼
+467|A gaveta da direita. ^Não tem nada dentro.▼
+290|Tenho a sensação de que aconteceu alguma coisa aqui...▼
+221|Só não lembro o quê. ^Vou continuar a busca.▼
+462|A gaveta da esquerda. ^Abri, mas não tem nada.▼
+463|A gaveta da esquerda. ^Não tem nada dentro.▼
+515|Que mesa mais vazia...▼
+387|A que o meu irmão usava também era assim...▼
+222|Ele não enxerga, então não deixava nada desnecessário em cima...▼
+230|Não consigo dizer nada. ^Sinto um aperto no peito.▼
+235|Em cima da mesa... não tem nada de útil.▼
+206|Tenho a carta náutica com os mesmos pontos dos alfinetes vermelhos.▼
+289|Acho que não preciso mais olhar este mapa.▼
+341|Na parede, tem um mapa-múndi com o oceano Atlântico no centro.▼
+195|Um mapa-múndi com o Atlântico no centro. ^Tem alfinetes vermelhos espetados por toda parte.▼
+548|O que será que esses alfinetes vermelhos querem dizer...?▼
+540|Por outro lado, tenho o maço de cartas náuticas que achei na gaveta.▼
+382|Fui folheando e comparando cada uma com o mapa-múndi da parede.▼
+369|E então...▼
+542|Hm? ^Esta carta náutica tem marcas nos mesmos lugares dos alfinetes!▼
+406|Nela, há uma rota em linhas retas, que liga 7 pontos do mundo...▼
+214|...e 7 palavras em inglês, que devem indicar a velocidade.▼
+183|Tem um mapa na parede. ^É um mapa-múndi com o oceano Atlântico no centro.▼
+266|Ei, Junpei... ^O que será isso aqui, vermelho...?▼
+574|É, tem uma coisa espetada. Parecem alfinetes.▼
+551|Pra quê...?▼
+561|Vai saber...▼
+549|Como assim, "vai saber"...?▼
+229|Vê se pensa a sério um pouco!!▼
+286|E-Eu tô pensando...▼
+418|Alfinetes vermelhos num mapa-múndi... ^O que será que querem dizer?▼
+267|Ei, Junpei...▼
+585|Não tem nenhuma pista nas coisas que você achou agora há pouco...?▼
+404|Boa ideia... ^Vou pegar e comparar...▼
+481|Tem alfinetes vermelhos espetados no mapa-múndi.▼
+383|Talvez eu descubra alguma coisa se comparar com as cartas náuticas.▼
+519|Que formato estranho... ^O que é isso...?▼
+340|É um mapa-múndi, com o oceano Atlântico no centro.▼
+332|Você deve estranhar porque não é o que a gente costuma ver.▼
+196|Um mapa-múndi com o oceano Atlântico no centro. ^Parece que tem alguma coisa espetada nele...▼
+453|É a porta da sala de cartas náuticas. ^A Clover já está na casa do leme.▼
+288|Não devo precisar mais abrir esta porta.▼
+459|Um timão...▼
+544|Também se chama roda do leme. ^É a roda que serve para mover o leme.▼
+523|Este timão não se mexe. ^Parece que está travado no eixo.▼
+557|E de que adiantaria mexer nele?▼
+472|O navio está parado. ^Não adianta virar o leme.▼
+566|É verdade, mas...▼
+458|É um timão. ^Está travado e não se mexe.▼
+172|É uma bússola. ^Parece estar quebrada.▼
+584|Veja, o vidro está todo despedaçado.▼
+167|Uma bússola quebrada. ^Não parece que dá pra usar.▼
+176|Um armário. ^Dentro das gavetas... ^não tem nada.▼
+502|Não tem nada dentro do armário.▼
+90|Ora, ora, que problema...▼
+430|Tantas gavetas, e todas vazias...▼
+177|É um armário. ^Não tem nada dentro das gavetas.▼
+498|Do outro lado do vidro, dá pra ver uma sala.▼
+204|Isso é uma marreta de brinquedo gigante.▼
+510|Serve para bater em grandalhões como o Seven.▼
+93|Hã...?▼
+443|Brincadeira, é claro.▼
+441|Eu sei.▼
+200|Ace... ^você é péssimo pra fazer piada.▼
+444|Fiquei um pouco magoado...▼
+345|É um aparelho igual ao que está à esquerda.▼
+344|Está quebrado, não dá pra usar.▼
+173|Uma bússola. ^Parece que está ligada ao timão.▼
+175|Uma bússola...▼
+216|Para que lado será que aponta o nosso destino...?▼
+298|Tá achando que disse uma coisa bonita, é?▼
+174|É uma bússola. ^A agulha aponta pro norte.▼
+522|Aqui também... ^A janela está coberta por uma chapa de ferro.▼
+260|Além de parafusada, está soldada.▼
+390|Não vai dar pra arrancar de jeito nenhum.▼
+496|Uma chapa grossa de ferro cobre a janela.▼
+342|É uma tábua com um buraco redondo.▼
+482|Embaixo da janela, há várias tábuas.▼
+178|É um painel eletrônico. ^À esquerda, aparecem nomes que devem ser as escalas da rota.▼
+350|Junpei-kun, veja. ^O painel mudou.▼
+573|É mesmo... ^Agora só aparece a metade esquerda.▼
+461|Na última linha, a chegada prevista ao destino final também mudou para 3h00min10s.▼
+273|Hum...▼
+307|Mas por que será que marcam até os segundos?▼
+499|Isso só pode ter algum motivo...▼
+270|Hm...? ^Será que...▼
+564|Dizendo isso, o Ace, de repente...▼
+240|Junpei-kun, com licença.▼
+264|...tomou o relógio de bolso da minha mão.▼
+257|E-Ei! ^O que você tá fazendo?!▼
+363|Fique quieto e espere.▼
+335|Pronto, agora sim.▼
+538|Com um sorriso, o Ace me devolveu o relógio de bolso.▼
+368|Peguei o relógio e olhei pro mostrador. ^E então...▼
+99|3h00min10s...▼
+401|Você acertou os ponteiros na hora de chegada ao destino final...▼
+198|O Ace assentiu em silêncio.▼
+579|E agora você já sabe o que fazer, não sabe?▼
+254|Tente.▼
+403|Então quer dizer que...▼
+299|Entendo. ^É por isso que gosto de você, Junpei-kun. ^Aprende rápido.▼
+581|Acertou os ponteiros do relógio do mesmo jeito que eu fiz antes, não foi?▼
+398|Desta vez, em 3h00min10s...▼
+587|É, isso mesmo.▼
+479|Então, naturalmente, você também já sabe o que fazer agora.▼
+364|Vamos tentar logo.▼
+451|O painel mudou. ^Agora a chegada ao destino final é às 3h00min10s...▼
+476|A hora... A hora, é...?▼
+460|E, na última linha, aparece 3h00min10s...▼
+442|Parece ser a hora prevista de chegada ao destino final.▼
+263|...tomou o relógio de bolso da minha mão.▼
+507|Na parede, tem uma coisa parecida com um painel eletrônico.▼
+483|Só a metade esquerda do painel está cheia de letras.▼
+554|O que é isto...?▼
+509|São nomes de portos do mundo todo.▼
+293|Deve mostrar as escalas da rota do navio.▼
+580|Você sabe, como aqueles que há nos aeroportos.▼
+598|"Partida de tal lugar, companhia tal, voo tal, chegada a tal hora"... ^Algo assim.▼
+400|Entendi... ^Realmente, parecem ser os nomes das escalas.▼
+329|Mas só tem uma coisa que parece hora de chegada.▼
+475|A hora que está na última linha, não é?▼
+98|3h00min10s... ^Pode ser a hora prevista de chegada ao destino final.▼
+209|Um painel eletrônico... A metade esquerda está cheia de letras.▼
+328|3h00min10s parece ser a hora prevista de chegada ao destino final.▼
+219|Mas... por que até os segundos...???▼
+97|3h00min10s... Parece ser a hora prevista de chegada ao destino final.▼
+525|A hora... ^A hora, é...?▼
+103|7h25min47s... Parece ser a hora prevista de chegada ao destino final.▼
+465|O relógio de bolso que tenho também marca a mesma hora.▼
+104|7h25min47s... ^Esta hora me intriga mesmo.▼
+567|É, a mim também.▼
+296|Marcam até os segundos... ^Isso só pode ter algum motivo.▼
+199|Dizendo isso, o Ace, de repente...▼
+306|Peguei o relógio e olhei pro mostrador. ^E então...▼
+105|7h25min47s...▼
+504|O painel preto está todo coberto de letras.▼
+348|São nomes de portos do mundo todo.▼
+218|Mas só tem uma coisa que parece hora de chegada.▼
+205|A hora que está embaixo, no canto direito, não é?▼
+102|7h25min47s... ^Pode ser a hora prevista de chegada ao destino final.▼
+480|O painel eletrônico está cheio de letras.▼
+330|Parece mostrar as escalas da rota e a hora prevista de chegada ao destino final.▼
+474|A hora marcada é 7h25min47s.▼
+563|Por que até os segundos...???▼
+552|O que é isto...? ^Algum tipo de painel?▼
+325|Parece um painel eletrônico. ^Deve ter sido instalado depois.▼
+208|Parece um painel eletrônico. ^Não mostra nada.▼
+367|Girei a maçaneta. ^Empurro, puxo, e nem se mexe.▼
+386|Parece que está trancada.▼
+512|A porta está trancada.▼
+450|O aparelho que controla a tranca. ^Está escrito "OPEN".▼
+331|Pelo visto, a única porta que parece ser a saída é esta.▼
+179|Uma porta. ^Está trancada, não abre.▼
+334|Em letras verdes, está escrito "OPEN".▼
+505|Tem um aparelho quadrado preso na porta.▼
+477|O relógio está encaixado. ^No alto, à esquerda, aparecem letras verdes.▼
+377|Parece ser o aparelho que destranca a porta. ^Tem uma cavidade de formato estranho.▼
+201|E, na minha mão, está o relógio de bolso já acertado...▼
+370|Certo, vou encaixar!▼
+577|Isso!! ^Agora está escrito "OPEN"!!▼
+255|Hum. ^Parece que deu certo.▼
+531|Muito bem, Junpei-kun.▼
+261|Eeeei!! ^Cloveeeer!!▼
+558|O que foi...?▼
+373|Olha, a saída destrancou!!▼
+397|Agora a gente pode sair desta s--▼
+405|Ah, é...?▼
+545|Então... vamos logo...▼
+228|Clover...▼
+295|Já sei que é só encaixar o relógio de bolso nesta cavidade, mas...▼
+202|Encaixei o relógio de bolso ali. ^Mas...▼
+285|Hm...? ^Que estranho... ^Não acontece nada.▼
+411|Será que acertamos a hora errada...?▼
+539|No painel eletrônico, aparecia a hora prevista de chegada ao destino final.▼
+215|E agora o relógio marca essa hora. ^Então...▼
+217|O erro estava no próprio painel. ^É isso, não é?▼
+568|Se for isso...▼
+530|...primeiro a gente tem que fazer o painel mostrar a hora certa.▼
+282|Hm...? ^Este formato... ^Será que...▼
+324|Murmurei isso e encaixei o relógio de bolso. ^Mas...▼
+395|Não mudou nada...▼
+294|Encaixar o relógio de bolso não ⑳f2.parece⑳f0. estar errado...▼
+278|Talvez seja preciso fazer alguma coisa com o relógio antes.▼
+518|O formato desta cavidade... ^Acho que já vi em algum lugar...▼
+513|Uma cavidade de formato estranho... ^Não seria para encaixar algo?▼
+559|Algo como o quê...?▼
+323|Não é óbvio? ^Algo com este mesmo formato.▼
+410|Por exemplo, a cabeça de um homem de rosto redondo e coque de samurai...▼
+555|...Hã?▼
+431|Aliás, esta coisa quadrada... ^Em letras vermelhas, está escrito "LOCK".▼
+537|Se encaixarmos algo na cavidade, a porta destranca...▼
+287|Deve ser isso.▼
+333|Em letras vermelhas, está escrito "LOCK".▼
+210|É o telégrafo de máquinas. ^Mas, agora, tenho outra coisa pra fazer...▼
+207|Certo, vamos tentar de novo!▼
+281|Ué...? ^Que estranho... ^Achei que tinha posto as velocidades certas...▼
+232|Será que errei alguma coisa...?▼
+392|Não, parece que não.▼
+468|Foi como antes. ^O painel eletrônico mudou...▼
+572|É mesmo... ^Vamos lá ver!▼
+374|Veja. ^Houve uma mudança na parede do fundo desta casa do leme.▼
+292|Não faço ideia de qual velocidade tenho que marcar.▼
+520|Isso também deve ser um dos truques do Zero...▼
+379|Foi nesse momento que o Ace disse, de repente:▼
+352|Junpei-kun, veja.▼
+372|A parede do fundo, onde fica a porta da sala de cartas náuticas... ^Há algo acima dela...▼
+272|Hmm... ^Não acontece nada...▼
+439|Veja. ^A parede do fundo, onde fica a porta da sala de cartas náuticas...▼
+446|Que estranho... ^Não acontece nada...▼
+319|O painel também não mudou.▼
+309|Seria bom ter alguma pista de quais velocidades devemos marcar...▼
+351|Mas, Junpei-kun!! ^O que é isso que você está segurando?!▼
+284|Hã? ^Isto? ^É uma carta náutica que achei na outra sala...▼
+553|Francamente, o que você está fazendo?! ^As velocidades estão escritas aí!!▼
+233|Você marcou as velocidades na ordem certa?!▼
+389|O painel ali também não mudou...▼
+582|O painel... ali?▼
+388|Mas, deixando isso de lado, Junpei-kun!! ^O que é isso que você está segurando?!▼
+308|Seria bom ter alguma pista de quais velocidades devemos marcar...▼
+360|Em vez de tentar ao acaso, talvez devêssemos procurar essa pista primeiro.▼
+521|A carta náutica que tenho traz velocidades escritas.▼
+316|Se eu marcar do jeito que está nela, alguma coisa ⑳f2.deve⑳f0. acontecer...▼
+361|Não adianta mexer às cegas. ^Vou procurar alguma pista.▼
+432|Muito bem...▼
+301|Tomara que esta manopla encaixe direito...▼
+576|Isso, encaixou!▼
+239|Hum. ^Agora parece que dá para mover o telégrafo de máquinas.▼
+365|Vou tentar...▼
+355|Junpei-kun, o que está fazendo?▼
+546|Chegando até aqui, só resta uma coisa a fazer.▼
+212|É o telégrafo de máquinas. ^Está sem a alavanca.▼
+314|Se eu encaixar alguma coisa no lugar dela, talvez dê pra mover...▼
+213|Um telégrafo de máquinas. ^É um aparelho para ajustar a velocidade do navio.▼
+371|Seria tipo o acelerador de um carro?▼
+535|Não, é um pouco diferente.▼
+511|Este aparelho não está ligado diretamente ao motor do navio.▼
+318|Em termos simples, é uma espécie de comunicador.▼
+464|O oficial de navegação o usa para indicar a velocidade ao maquinista.▼
+491|Há uma alavanca em cima, não há? Quando ela é movida, a seta de baixo--▼
+275|Espera aí.▼
+283|Hm...?▼
+501|Não tem alavanca nenhuma em cima...▼
+586|É... De fato, não tem...▼
+326|Parece que foi retirada de propósito...▼
+211|É o telégrafo de máquinas. ^Tiraram a alavanca dele.▼
+190|É o timão sem uma manopla. ^Não devo precisar mais mexer nele.▼
+191|É um timão. ^Tem várias manoplas em volta, pra girar.▼
+268|Hm...??? ^Uma manopla...???▼
+493|A janela está coberta por uma chapa de ferro.▼
+194|É uma tábua. ^Não tem nada de suspeito.▼
+189|O timão sem uma manopla. ^Não devo precisar mais mexer nele.▼
+435|O timão... O timão, é...?▼
+315|Girando o timão, a direção muda.▼
+302|Falando nisso, acho que eu tinha alguma coisa com direções escritas...▼
+381|Será que, se eu virar para as direções naquela ordem...▼
+556|Ah...▼
+454|A manopla... saiu...▼
+262|Heh... ^Esse Zero e seus truquezinhos baratos.▼
+394|Não acontece nada...▼
+354|Junpei-kun, isto deve ser um dos truques do Zero.▼
+485|Nesse caso, com certeza há alguma pista para a solução.▼
+259|Você não encontrou nada... em algum lugar?▼
+413|Norte, sul, leste, oeste... Algo com direções escritas...▼
+312|Seria bom ter alguma pista...▼
+440|Q-Que estranho... ^Por que não acontece nada?▼
+356|Junpei-kun, você não está escondendo nada de mim, está?▼
+258|Você já não encontrou algo com direções escritas?▼
+433|Alguma coisa... com direções?▼
+234|Será que ele tá falando daquilo com norte, sul, leste e oeste?▼
+313|Se ⑳f2.for⑳f0. isso, é só virar o timão na ordem que está ali, e com certeza...▼
+353|Junpei-kun, não adianta mexer ao acaso.▼
+516|Isto deve ser um dos truques do Zero...▼
+486|Nesse caso, em algum lugar, com certeza há uma pista para a solução.▼
+412|Vamos começar procurando por ela.▼
+436|Nada de novo...▼
+534|Tenho aqui um papel com direções escritas.▼
+303|Acho que é só virar o timão na ordem que está nele...▼
+300|Acho melhor procurar alguma pista.▼
+359|Junpei-kun...▼
+487|Acho que não adianta girar às cegas...▼
+362|Fica quieto um pouco!▼
+192|Um timão.▼
+366|Toquei nele sem pensar, e o timão começou a girar com um som seco.▼
+376|Este timão se mexe...▼
+429|É, parece que sim...▼
+297|E notei mais uma coisa.▼
+560|O quê...?▼
+543|Quando o timão gira, a bússola ali na frente se move junto.▼
+550|Como assim...?▼
+473|O próprio navio está virando...▼
+91|...É claro que não é isso.▼
+478|Então é só o timão e a bússola que estão ligados um ao outro?▼
+274|Hum... ^Isso não parece ter algum significado?▼
+536|Certo, vou girar mais uma vez.▼
+578|É o timão. ^Também se chama roda do leme.▼
+193|Um timão bem polido. ^Parece que ainda se mexe...▼
+490|Atrás do timão, tem uma bússola.▼
+489|É uma tábua com um buraco redondo.▼

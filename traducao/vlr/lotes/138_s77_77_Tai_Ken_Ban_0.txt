@@ -1,0 +1,66 @@
+0|PRINT|There are two parts to this game:|このゲームは【ノベルパート】と【脱出パート】
+1|PRINT|The Escape, and the Novel.|２つのパートによって構成されています。
+2|PRINT|Selecting "Novel" will take you to the novel section.|【ノベルパート】を選択すると【ノベルパート】を、
+3|PRINT|Selecting "Escape" will take you to the escape section.|【脱出パート】を選択すると【脱出パート】を、
+4|PRINT|This feature only appears in the demo. Relish it.|それぞれ体験することができます。
+19|Phi|I'd guess this is where the people who worked here stayed.|とにかく、この施設で仕事に従事する人間のためのものだろうな。
+28|Phi|I donno about that.|どうだろうな……。
+31|nov|It was early on Christmas morning...|12月25日――クリスマスの未明のことだった。
+32|nov|I'd just climbed into my car when suddenly I found myself engulfed in white smoke. Before I could escape, I passed out.|車に乗り込んだ俺は、突如足もとから噴き出してきた白い煙を吸い込んで意識を失い……。
+34|nov|When I woke up, I found myself in a small elevator.|気がつくと、狭いエレベータの中にいた。
+35|nov|There was a bracelet on my left wrist that I didn't recall putting on.|左の手首には見覚えのない腕輪がはめられていた。
+36|nov|Also in the room with me was a young woman.|さらに室内には――
+37|nov|A young woman I'd never seen before.|やはり見覚えのないひとりの少女の姿があった。
+38|nov|I didn't know who she was, but...|俺は彼女のことを知らなかったが……
+39|nov|She appeared to know _me_.|なぜか彼女のほうは俺のことを知っているようだった。
+40|Sig|Just who the heck are you?!|おい、おまえは一体何者なんだ……！
+43|nov|After a bit of work, we managed to escape from the elevator.|その後、俺たちはエレベータを脱出――。
+44|nov|Phi and I climbed out to find ourselves inside of a huge warehouse with five other people.|広い倉庫の中で５人の男女と出会うことになった。
+45|Sig|Okay, I think I've got it...|なるほど、話はわかった。
+46|Sig|All of you guys were trapped in one of those elevators, right?|ってことは、５人一緒に同じエレベータに閉じ込められてたってことか？
+54|Sig|So...what about the rest of you?|それで、残りの３人は？
+65|nov|They'd barely finished introducing themselves when a strange man dressed entirely in armor appeared.|と、そのとき――。
+67|nov|He was carrying a girl.|彼は胸もとに少女を抱きかかえていた。
+69|nov|Alice cried out and ran to her.|ひと声放つと同時にアリスは少女のもとへと駆け寄った。
+72|nov|Alice and the recently-conscious girl seemed to know one another, but...|どうやらふたりは知り合いのようだった。
+73|nov|The man in the armor was still something of a mystery.|一方……/鋼鉄の仮面にボディスーツを身にまとった例の男は……。
+74|Sig|Who the hell are you?!|おまえは誰だ！
+75|Sig|And why are you dressed like...like that?!|どうしてそんな格好をしてる！
+76|nov|He responded with a polite nod.|俺が激しく詰め寄ると、彼はこう答えた。
+84|nov|That was how nine men and women met in an empty warehouse.|広い倉庫のただ中、かくして９人の男女が顔を合わせることになった。
+85|nov|And then he appeared.|それを見計らっていたかのように、続けて１羽のウサギが姿を見せた。
+86|Rabbit|Hooray! Everybunny's finally here!|やあやあ、やっとそろったみたいだね。
+87|Rabbit|I've been waiting...|待ってたよ。
+88|Sig|Wha... What the hell is that?|な――何なんだ、こいつは……。
+89|Rabbit|I am Zero III! The king of this kingdom.|ぼくの名前は【ゼロ３世】――この国の王様だよ。
+96|nov|The rules were these:|ルールはこうだ。
+97|nov|Matches would be two-on-one.|まず対戦は２対１で行なわれる。
+98|nov|Actually playing was pretty simple.|やることは簡単……。
+99|nov|Everyone entered one of the AB Rooms (some people in pairs) and chose either "ally" or "betray."|それぞれがＡＢルームと呼ばれる部屋に入り、そこに置かれている装置を使って【協力】か【裏切り】かのどちらかを選べばいい。
+100|sem|If both parties selected "ally," then their BP would go up by 2.|互いに【協力】を選べば、ＢＰは２点加算される。
+101|sem|If both parties selected "betray," there would be no change in BP for either party.|逆に互いに【裏切り】を選ぶと、ＢＰは変わらない。
+102|sem|So what if one teams selects "betray" when the other picks "ally"?|では片方が【裏切り】を選び、もう片方が【協力】を選んだ場合はどうなるか？
+103|sem|The team who betrayed would get 3 BP...|その場合は【裏切り】を選んだほうに３点が足され、
+104|sem|And the team who allied would lose 2 points.|【協力】を選んだほうから２点が引かれることになる。
+105|sem|So what were BP?|ところで【ＢＰ】とはなにか……？
+106|nov|The numbers on our bracelets showed how many BP each one of us had.|俺たちの手首に嵌められた腕輪――【バングル】の文字盤に表示された数字のことだ。
+107|nov|BP, of course, stood for "Bracelet Points."|正式名称は【バングルポイント】というらしい。
+108|nov|We all started with 3...|初期値は全員――【３】……。
+110|Sig|What happens if you lose all your BP?|じゃあ、逆にＢＰが減った場合はどうなる？
+112|Zero|I guess I can tell you.|教えてしんぜよぉー。
+123|nov|We all had to participate.|ゲームを拒むことはできなかった。
+124|nov|Anyone who didn't play would be considered to have broken the rules. That would get them penalized.|そんなことをすれば、即座にルール違反と見なされ【ペナルティ】が科せられるからだ。
+125|nov|So the nine of us split up into teams.|そこで俺たち９人は３つのチームに分かれ……
+126|nov|I went with Alice and Phi, and we found ourselves in the crew quarters.|アリスとファイと組むことになった俺はここ……
+137|Sig|All right!|よし……！
+139|Sig|Zero told us that there are key cards we can use to open the AB Rooms.|ゼロはこの付近に【ＡＢルーム】とやらを開くための【カードキー】があると言っていた。
+140|Sig|Without those keys, we can't start the game. So...|その【カードキー】を見つけ出さない限り、ゲームは開始できない。だから……。
+142|Sig|Whatever. Let's just get started.|まあいい。とにかく捜索開始だ！
+143|nov|With a nod, Phi and Alice both moved off to start looking.|俺の掛け声とともに、アリスとファイは動いた。
+144|nov|Phi headed to Room 4, and Alice went to Room 2.|アリスはキャビンの【２号室】へ、ファイは【４号室】へと飛び込んでいった。
+145|sysmes|To advance the story, touch the screen anywhere.¶¶You can also advance manually with the X button.|物語を読み進めるには/スクリーン（タッチスクリーン）のどこか/をタッチしてください。//ボタンを使う場合は○ボタンを押します。
+146|sysmes|Touching the Automatic Advancement button on the right end of the menu bar will switch from "STOP" to "AUTO," and will cause the story to advance automatically (without user input).|【MENUバー】右端の/【自動送りボタン】をタッチすると、/ボタンの表示が/【STOP】から【AUTO】に切り替わり/物語が自動的に進行するようになります。
+147|sysmes|If you touch the Automatic Advancement button while the game is in the "AUTO" state, the button will switch from "AUTO" to "SKIP," and the story will advance very quickly.|【AUTO】の状態で/再度【自動送りボタン】をタッチすると、/ボタンの表示が/【AUTO】から【SKIP】に切り替わり/物語を早送りできるようになります。
+148|sysmes|Touching the Automatic Advancement button while in the "SKIP" state will return the game to "STOP" and allow you to progress manually.¶¶You can also switch through all three states with the square button.|ふたたび手動送りに戻す場合は/【SKIP】の状態で/同じボタンをタッチしてください。/するとボタンの表示が/【SKIP】から【STOP】に切り替わり/物語を手動で進行できるようになります。//これらの操作は□ボタンでも行なえます。
+149||Novel|Novel
+150||Escape|Escape

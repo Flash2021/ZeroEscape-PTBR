@@ -1,0 +1,325 @@
+371|Posso usar este assento? Você dá o seu assentimento?
+372|Não dou, não.
+373|Uma cadeira com encosto. ^Não tem nada de suspeito.
+374|É uma banqueta redonda. Provavelmente é para o paciente se sentar.
+375|Parece que não serve pra nada...
+376|Uma banqueta redonda.
+378|Nesta banqueta não cabe um banquete.
+379|Até você fala essas coisas...?
+380|Tem uma banqueta redonda aqui. ^Parece que não serve pra nada.
+381|A bandeja de cima do carrinho. ^Tem uma bacia nela.
+382|A bandeja de cima do carrinho. ^Tem uma bacia e um bisturi nela.
+384|Ei, Sigma, olhe! Um passarinho!
+385|É um carrinho, né...?
+386|É a bandeja de cima, por isso dei a piada de bandeja.
+387|Você... tá bem da cabeça?
+390|Eu tô com o frasco de remédio na mão.
+391|Resolvi pôr o que tem dentro dele na bacia que tá na minha frente.
+392|Uma bacia encardida. ^Não tem nada dentro.
+393|Aliás, Sigma, você não viu em algum lugar o desenho de uma bacia?
+394|O desenho de uma bacia...?
+395|Uma bacia vazia. ^O Tenmyouji perguntou se eu não tinha visto em algum lugar o desenho de uma bacia...
+396|Ah, falando nisso, no papel que tava preso no fichário...
+397|Hum. Havia o desenho de uma bacia nele, não havia?
+398|E, naquele papel, se não me engano, havia também uma figura dizendo que, misturando uma coisa A com uma coisa B...
+399|...dá para tirar a sujeira da roupa.
+400|Em resumo: "misturando A com B, dá alvejante".
+401|Hum.
+402|Mas o que será essa coisa A e essa coisa B?
+403|Isso não aparecia no monitor da frente da escrivaninha?
+404|No monitor...?
+405|Parece que, pondo a coisa A e a coisa B nesta bacia, dá pra fazer alvejante.
+406|E o que são o A e o B, tá no monitor da frente da escrivaninha...
+407|Uma bacia... ^Não tem nada dentro.
+408|Uma bacia encardida. ^Não tem nada dentro.
+411|Hum... ^Eu ponho aqui a água que peguei, e...
+412|Opa, saiu espuma!
+413|Dentro da bacia tem um pó branco. ^Agora...
+415|Sigma, o que você tem que fazer agora, acho que eu nem preciso dizer.
+416|Isso mesmo: despeje na bacia aquilo que você pegou agora há pouco.
+417|Aí, provavelmente...
+418|Dentro da bacia tem um pó branco. ^Vou pôr aqui aquilo que eu peguei com o frasco vazio.
+421|Sigma, deixe-me conferir uma coisa, por via das dúvidas.
+422|No papel que estava preso naquele fichário...
+423|...havia uma figura dizendo que, misturando A com B, dá alvejante.
+424|E o A nós já temos...
+425|Então só falta o B...
+426|E o que é esse B, eu nem preciso dizer, não é?
+427|É, é aquilo que aparecia no monitor da frente da escrivaninha, né?
+428|Dentro da bacia já tem o A, que é o pó branco.
+429|Parece que, misturando o B, dá pra fazer alvejante.
+430|E o que é esse B, tá no monitor...
+431|Vou pôr o B na bacia. ^¶Com o frasco vazio, com certeza...
+436|Acho que, se eu deixar este lençol sujo de molho aqui...
+437|Hum. Parece que o alvejante ficou pronto.
+438|Pela figura do papel do fichário e pelo que aparecia no monitor, está claro que isto é alvejante.
+440|Então talvez aquele pó branco fosse percarbonato de sódio.
+441|Misturado com água, ele vira um alvejante à base de oxigênio.
+442|Quer dizer que, se eu puser uma coisa suja dentro deste líquido...
+443|É, deve dar para tirar a sujeira dela.
+444|A bacia tá cheia de alvejante. ^Acho que dá pra tirar a sujeira de alguma coisa.
+446|Ei, Sigma, que tal deixar aquilo de molho neste alvejante?
+447|Aquilo...?
+448|Isso, aquilo...
+449|A bacia tá cheia de alvejante. ^Se eu puser aquilo de molho aqui, talvez a sujeira saia.
+451|Um líquido esbranquiçado, soltando umas bolhinhas...
+453|Um líquido esbranquiçado, soltando umas bolhinhas... ^Tenho a impressão de que dá pra limpar alguma coisa suja com ele.
+455|A bacia tá cheia de um líquido preto e turvo. ^Acho que não serve pra mais nada.
+457|A bandeja de baixo do carrinho.
+458|A bandeja de baixo do carrinho. ^Tem uma pistola de injeção e um negócio que parece uma chave.
+459|A bandeja de baixo do carrinho. ^Tem um objeto em forma de pistola e um negócio que parece uma chave.
+463|A chave velha. Tá bem enfiada no buraco da fechadura.
+465|Isto... ^será uma pistola de raio laser?
+466|Não, deve ser uma pistola de injeção.
+467|Como o nome já diz, é uma seringa em forma de pistola.
+468|Levo comigo...?
+469|É melhor não. ^Levar isso para quê? ^Só vai servir para começar uma briga.
+471|E, para começar, parece que essa pistola de injeção está carregada só com soro fisiológico.
+472|Se injetar, não vai fazer nem bem nem mal.
+473|Uma pistola de injeção. ^Vou fazer o que o Tenmyouji falou e deixar ela aqui.
+474|Tem uma pistola de injeção na bandeja de baixo do carrinho. ^Só me resta rezar pra nunca chegar a hora de usar isto.
+475|O armário de remédios.
+478|Tem um monte de remédios na parte de cima. ^São todos de nome difícil, não sei direito pra que servem.
+480|Há muitos frascos de remédio.
+481|Mas eles não têm rótulo, então não faço ideia do que há neles.
+482|Vamos escolher alguns e levar?
+483|Não, é melhor não. É perigoso mexer sem saber o que é.
+484|Senão a gente fica sem remédio?
+487|Que pena. Essa sua piada é que não tem remédio.
+488|Com as piadas dos outros você é bem exigente, hein...?
+489|Tem um monte de frascos de remédio. ^Não dá pra saber o que tem neles.
+492|Este remédio é...
+493|No rótulo está escrito "tubocurarina".
+494|T-Tubocurarina? É aquela...
+495|Sim. ^Uma das drogas que há dentro das pulseiras... ^¶o relaxante muscular.
+497|Um frasco de remédio com "tubocurarina" no rótulo. ^É um veneno perigoso. ^Melhor não mexer.
+498|Um frasco de remédio. ^No rótulo tá escrito "tubocurarina".
+499|No rótulo deste frasco está escrito "Soporil β".
+500|Soporil é...
+501|Isso. O Zero falou dele, lembra? É aquele anestésico forte.
+502|É uma das drogas que há dentro das pulseiras.
+503|Um frasco de remédio. ^No rótulo tá escrito "Soporil β".
+504|Tem um montão de frasquinhos de remédio. ^Não sei direito que remédios são.
+506|O mecanismo daqui eu já resolvi. ^Não preciso resolver de novo.
+507|Não preciso resolver de novo.
+508|Esta gaveta tem três botões.
+509|Como ela não tem puxador, parece que se abre mexendo nesses botões.
+510|E, em cima de cada botão, há uma espécie de contador.
+511|Quer dizer que...
+512|Beleza, vamos tentar!
+513|Isso! ^Consegui destrancar!
+514|Hum? ^A que abriu foi a gaveta da esquerda...
+515|Tem alguma coisa dentro.
+516|Não tem mais nada.
+517|Aêêê! ^Abriu!
+518|Muito bem, Sigma!
+519|Tem alguma coisa dentro...
+520|Não tem mais nada.
+521|Hum, não dá... ^Não sei.
+522|Em cada um dos três botões há o símbolo de um remédio, não há?
+523|Cápsula azul, pó amarelo e líquido vermelho... ^¶Você não se lembra desses três símbolos?
+524|Se eu me lembro...? Hum, deixa eu ver...
+525|Em cada um dos três botões tem um símbolo: cápsula azul, pó amarelo e líquido vermelho.
+526|A Phi perguntou se eu não me lembrava desses três símbolos...
+527|Droga...! ^Qual é a resposta, afinal?!
+528|Falando nisso, nos blocos daquele quadro também havia símbolos de remédio.
+529|Se não me engano, entre eles estavam a cápsula azul, o pó amarelo e o líquido vermelho.
+530|Ei, ei, preste atenção, Sigma.
+531|Nos blocos do quadro havia os mesmos símbolos desses botões, não havia?
+532|A-Ah, falando nisso...
+533|Parece que você finalmente se lembrou. ^Então eu pergunto:
+534|quantos blocos com a cápsula azul havia naquele quadro?
+535|E quantos blocos com o pó amarelo? ¶E com o símbolo do líquido vermelho? Quantos havia?
+537|É só digitar a quantidade de cada um e apertar "CHECK", e a gaveta deve abrir.
+538|Vamos, tente mais uma vez.
+539|Ei, Sigma, já chega, hein?!
+540|Quantos blocos com a cápsula azul havia naquele quadro?!
+541|Se não me engano... ^eram 5...
+542|E quantos blocos com o pó amarelo?!
+543|Eram... 6, eu acho.
+544|E com o líquido vermelho...?!
+545|Eram... 2, eu acho.
+546|Ou seja...?!
+547|Hum, que estranho... ^¶Eu achava que era 5, 6, 2, da esquerda pra direita...
+548|Em cada um dos três botões tem um símbolo: cápsula azul, pó amarelo e líquido vermelho.
+549|O Tenmyouji falou que nos blocos do quadro também tinha símbolos assim...
+550|Ei, o que você está fazendo, Sigma? ^Esse mecanismo você já resolveu.
+551|É, eu sei. Eu sei, mas...
+552|O mecanismo daqui eu já resolvi. Mas, sei lá, tenho a impressão de que existe outra resposta...
+554|Falando nisso, havia mais uma coisa com símbolos de remédio.
+555|Você diz aquele lençol que a gente lavou?
+556|Isso.
+557|Aliás, naquele lençol havia um quadriculado de 5 x 5 casas, não havia?
+558|Igual aos blocos do quadro.
+559|Hum. ^Não parece que uma coisa tem a ver com a outra?
+561|Ei, Sigma, no lençol que lavamos, cada símbolo de remédio tinha um número, não tinha?
+562|Que número tinha a cápsula azul?
+563|1.
+564|E o líquido vermelho?
+565|2...
+566|E o pó amarelo?
+567|Tinha o número 3.
+568|Eu passei o scanner nessa ordem, e depois no 4 e no 5. Foi assim que resolvi aquele mecanismo.
+569|Hum...
+570|Então que tal pôr esses números, na mesma posição das casas, nos blocos do quadro?
+571|Nos blocos?
+572|Isso.
+573|Em resumo, é como encolher aquele lençol cortado e pôr em cima do quadro.
+574|E aí, o que há na posição do 1?
+575|Hum...
+576|A cápsula azul.
+577|E na posição do 2?
+578|Também a cápsula azul...
+579|E no lugar do 3?
+580|O pó amarelo.
+581|E no 4 e no 5...?
+582|Na posição do 4 está o líquido vermelho, e, na do 5, o pó amarelo.
+583|E, pondo tudo em ordem...?
+584|Cápsula azul, cápsula azul, pó amarelo, líquido vermelho, pó amarelo... ^é isso?
+585|Ou seja...?
+586|Cápsula azul = 2, pó amarelo = 2, líquido vermelho = 1. ^¶Esta é a outra resposta que a gente tava procurando!
+587|Hum, que estranho...
+588|Cápsula azul = 2, pó amarelo = 2, líquido vermelho = 1. ¶Não era esta a outra resposta?
+589|O mecanismo daqui eu já resolvi. Mas, sei lá, tenho a impressão de que existe outra resposta...
+590|Uma gaveta. ^Não deve ter mais nada dentro. ^Não preciso abrir.
+591|Uma gaveta. ^Não preciso mais abrir.
+592|Uma gaveta. ^Deve tá trancada, acho que não abre. ^E nem tem puxador...
+593|Uma gaveta. ^Deve tá trancada, acho que não abre.
+594|O que é isto? ^Uma espécie de fichário?
+595|Tem um cartão de memória preso nele.
+596|E tem também um pedaço de papel...
+597|Parece que há uma figura desenhada nele.
+598|O fichário. ^Não tem mais nada preso nele.
+599|Um quadro.
+603|Um quadro. ^Embaixo, à direita e à esquerda, tem uns negócios que parecem buracos de fechadura.
+605|A chave velha tá enfiada no buraco da fechadura.
+607|Beleza, destranquei!
+608|Parece que essa chave não entra.
+609|Há mais um buraco de fechadura. Ela não será daquele?
+610|Parece que esta chave não serve aqui. ^Então...
+611|Um buraco de fechadura...
+612|E buraco de fechadura lembra...?
+613|Chave, né?
+614|Hum... Uma chave que sirva aqui...
+615|Um buraco de fechadura. ^É óbvio, mas acho que dá pra enfiar uma chave aqui.
+618|A chave bonita tá enfiada no buraco da fechadura.
+620|Hum. Parece que deu certo.
+621|Parece que não é essa chave.
+622|Há um buraco de fechadura do outro lado também. ^Não será a chave daquele?
+623|Parece que esta chave não serve aqui. ^Então...
+628|Ei, ei, mas que mecanismo é este...?
+629|A caixa de dentro do quadro saiu para a frente.
+630|Será que não dá para puxar a caixa inteira?
+631|Puxar...?
+632|São 5 x 5 casas, e há um bloco em cada uma.
+633|E, em cada bloco, o símbolo de um remédio...
+634|Dentro do quadro tem blocos com símbolos de remédio.
+636|Há 5 cápsulas azuis, 6 pós amarelos, ¶2 líquidos vermelhos e 12 comprimidos verdes.
+638|São 5 cápsulas azuis, 6 pós amarelos, ¶2 líquidos vermelhos e 12 comprimidos verdes.
+639|Entendi... ^É mesmo, parece que dá pra puxar esta caixa.
+640|Então veja o que há nela.
+641|Pode deixar.
+642|Hunf, isto aqui é moleza!
+643|Bom, até que você foi razoavelmente bem. Meus parabéns.
+644|Isso não me parece nem um pouco um elogio...
+645|Aliás, Sigma, Phi...
+646|Parece que, movendo três blocos nesse quebra-cabeça, você preencheu os espaços que estavam vazios na parte da frente.
+647|A-Ah, é mesmo...
+648|Não dá, não tô entendendo direito...
+649|Então, atrás da caixa que você puxou, havia um quebra-cabeça?
+650|É, parece que sim. Mas como é que se resolve...?
+651|O bloco vermelho vai para a casa vermelha, o verde, para a casa verde, o azul...
+652|...vai pra casa azul, né?
+653|Isso eu sei. Eu sei, mas...
+654|Atrás da caixa que eu puxei tinha um quebra-cabeça.
+655|O bloco vermelho vai pra casa vermelha, o verde, pra casa verde, e o azul, pra casa azul...
+656|Parece que é só mover assim...
+657|Droga...! ^Que irritante!
+658|Ai, ai, apanhar de um quebra-cabeça tão bobo... ^¶Estou com medo do que vem pela frente.
+659|Então resolve você!
+660|Não quero. ^Vai sujar a minha mão.
+661|Grr...
+662|Mas também não vou ficar só olhando, então dou uma dica.
+663|Direita, cima, esquerda, cima, direita, cima... ^O resto, descubra sozinho.
+664|Sigma, já chega! ^Desse jeito, vai anoitecer!
+665|Bom, eu nem sei se agora é dia ou noite...
+666|Enfim, se deixarmos com você, isto não vai acabar nunca.
+667|Agora é a minha vez. Está bem?
+668|N-Não! ^Eu faço! ^Quero resolver com as minhas próprias forças!
+669|Isto não é hora para capricho!
+670|Mas...!
+671|Então mova como eu disser! ^¶Direita, cima, esquerda, cima, direita, cima, esquerda, baixo, direita!
+672|Tsc... ^Parece fácil, mas é bem mais difícil do que eu pensava.
+673|O Tenmyouji falou que a ordem era direita, cima, esquerda, cima, direita, cima, esquerda, baixo, direita...
+674|Dentro do quadro tem uns blocos em forma de cubo.
+675|Embaixo do quadro, à direita e à esquerda, tem uns buraquinhos de fechadura. Um eu já destranquei. Agora falta...
+676|Dentro do quadro há uns blocos em forma de cubo.
+677|Mas estão cobertos por um vidro, não dá para tocar neles...
+678|Só em três lugares não tem bloco, né?
+679|Então são 5 x 5 - 3 = 22 blocos ao todo...
+680|Parece que, nos blocos, há quatro tipos de símbolos de remédio.
+681|Cápsula azul, pó amarelo, líquido vermelho... ¶e o outro é comprimido verde, né?
+682|Olhem. ^Embaixo do quadro, à direita e à esquerda, há uns buracos que parecem de fechadura.
+683|Não sei direito o que é isto, mas, enfim, se a gente não destrancar, não vai sair do lugar.
+684|Dentro do quadro tem uns blocos em forma de cubo. ^Embaixo dele, à direita e à esquerda, tem uns buraquinhos de fechadura.
+687|Uma pia... Parece bem gasta.
+688|Uma pia bem gasta. ^Girando a torneira, sai água.
+689|Há uma torneira. ^Sigma, pode girar?
+690|Uma pia bem gasta. ^Tem torneira, mas será que sai água?
+691|Sigma, você vai lavar esse lençol sujo com água?
+692|Vou.
+693|A sujeira parece teimosa. Acho que não sai só com água...
+694|Só dá pra saber tentando, né?
+695|Droga... ^Não deu mesmo.
+696|Viu só?
+697|Parece que a sujeira do lençol não sai só com água.
+698|Hum. Vai pegar água com esse frasco vazio, não é?
+699|Isso. ^Inteligente, né?
+700|Não chega a ser inteligente. Até uma criança de três anos pensaria nisso.
+701|Tsc...
+702|Pare de enrolar e faça logo.
+703|Tá bom.
+704|O frasco na minha mão tá cheio de água... ^Acho que não cabe mais nada.
+706|Olhe, Sigma! ^Está saindo monóxido de di-hidrogênio da torneira!
+707|Fala "água", que nem todo mundo.
+708|Tá saindo água da torneira. A pia tá bem cheia, talvez porque o ralo esteja meio entupido.
+709|Água, água...
+710|Falando nisso, acho que no monitor da frente da escrivaninha aparecia alguma coisa sobre água...
+711|Tá saindo água da torneira.
+712|Glub, glub, glub...
+713|Hum. ^Até que não é ruim.
+714|Não bebe assim, sem pensar duas vezes! ^¶E se estiver suja?!
+715|Não se preocupe. ^O meu estômago é forte. ^Já está treinado.
+717|Tem um espelho aqui. ^Tá todo manchado de água, não reflete nada.
+719|Espelho, espelho meu, quem é o velhinho mais elegante e bonitão do mundo?
+720|"É claro... que é... o Tenmyouji-san."
+721|Que besta.
+723|A divisória.
+725|A divisória...
+726|E quando o time ganha?
+727|É a vitória.
+728|Tem uma divisória aqui.
+729|A cama da direita. ^Apesar da aparência, até que parece boa de dormir.
+731|A cama da direita.
+732|Ei, há alguma coisa em cima da cama.
+733|A cama da direita. Tem alguma coisa em cima dela.
+734|Um travesseiro...
+735|Pelo visto, você quer se deitar juntinho comigo.
+736|Me poupe...
+737|Um travesseiro. ^Parece que não tem nada de diferente.
+738|A cama do meio. ^Pondo a mão, dá pra sentir que o colchão é macio na medida certa. É gostoso.
+739|Deve ser aquela tal de espuma que afunda devagar.
+740|A cama do meio. ^É bem fofinha.
+741|A cama do meio.
+742|Tem alguma coisa estranha na parte dos pés.
+743|A cama do meio. Na parte dos pés tem...
+744|É um travesseiro com a mesma estampa da cama.
+745|Não deve ter nada de mais.
+746|Um travesseiro. ^Parece que não tem nada de diferente.
+747|Em cima do lençol tem outro lençol costurado, do mesmo tecido.
+748|Com este bisturi, acho que eu consigo...
+749|Há um pano quadrado costurado aqui. ^O tecido é o mesmo do lençol da cama...
+750|Quer dizer que tem um lençol costurado no lençol?
+751|Parece que sim.
+752|Pra que uma coisa tão complicada...?
+753|Vá saber. ^Pergunte àquele rato.

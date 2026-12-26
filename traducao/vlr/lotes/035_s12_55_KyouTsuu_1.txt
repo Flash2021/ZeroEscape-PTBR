@@ -1,0 +1,162 @@
+378|K|Anything else out of the ordinary, perhaps?|では、他になにか変わったところは……？
+380|Sig|Hmm...|変わったところねえ……。
+381|Qua|What's this book?|この本はなに？
+382|Sig|Huh? Oh, that's a book ameowt cats.|ああ、それは……猫の本なんだにゃ。
+383|Qua|..."Ameowt"?|にゃ？
+384|Sig|Oh, sorry...|ああ、すまん……。
+385|Sig|It's just this thing that's happened to me ever since I was a kid.|子どもの頃からの癖なんだよ。
+386|Sig|Whenever I start talking _about_ cats, I start talking _like_ one.|猫の話をすると、どうしても今みたいに猫語になっちまうんだ。
+387|Sig|It doesn't really mean anything, though.|特に意味はないから、気にしないでくれ。
+388|K|O-Okay...|わ、わかりました……。
+389|Qua|Ha ha ha ha... That's weird!|はははっ、変な癖だね……。
+392|Qua|So what's the cat book about?|で、猫の本っていうのは？
+393|Sig|Oh...^ Uh...|ああ……えーと……。
+394|Sig|Well, there's this quantum physics thought expurrrrrriment called "Schrödinger's Cat."|どうやら【シュレディンガーの猫】っていう、量子論に関する有名な思考実験があるらしくてにゃ。
+395|Sig|This book talks ameowt it.|そいつは、それについて書かれた本みたいにゃんだ。
+396|K|Oh, yes, I've heard about that.|ああ、それなら私も知っています。
+397|K|A cat is put in a box with a device that has a random chance to release a poison which will kill the cat.|『ある装置が組み込まれた箱の中に、１匹の猫が閉じ込められている』
+398|K|That means the cat is both alive and dead until someone opens the box.|『その猫は、生きている状態と死んでいる状態が重なり合ったまま共存している』
+399|K|Something like that, right?|確か、そんな内容の話でしたよね？
+400|Sig|Meowby?|そうにゃのか？
+401|K|...What?|……え？
+402|Sig|I don't really know anything ameowt it.|いや、実は俺もよく知らにゃいんだよ。
+403|Sig|I'm just telling you what Phi told me.|さっきのは、ファイから聞いた話の単なる受け売りで。
+404|Qua|So it purrrrobably isn't going to give us any hints, then.|とにかく、にゃにかの手がかりには、にゃりそうもにゃいね。
+405|K|Quark... You're doing it too.|クォークくん……伝染ってますよ？
+406|Qua|Oops...|……あ。
+407|Qua|He he.|えへへへへっ。
+408|Sig|Well, what about you guys?|なあ、おまえらのほうはどうだったんだ？
+409|K|What do you mean?|どう……と言いますと？
+410|Sig|You checked out the lounge with Clover and Tenmyouji, and Quark was in the infirmary with Dio and Luna.|Ｋは四葉や天明寺とともにラウンジを、クォークはディオやルナと一緒に医務室を探索したはず。
+411|Sig|Anything suspicious there?|その２ヶ所に、どこか怪しいところは？
+412|K|Well, this whole facility is pretty suspicious, but...|怪しいと言えば、この建物のすべてが怪しさに満ちていることになりますが……。
+413|K|I suppose that's not what you meant.|まあ、そのことはひとまず置いておくことにして……。
+414|K|Well, the puzzles in the lounge were lunar eclipse-themed.|ラウンジで気になったのは『月食をモチーフにした仕掛けがあったこと』……ぐらいでしょうか。
+415|Sig|Lunar eclipse?|月食？
+416|K|Yes.|ええ。
+417|K|Apparently there's supposed to be a lunar eclipse on December 31st, 2028.|どうやら【2028年の12月31日】に、皆既月食が起こるらしく……。
+418|K|All the puzzles were related to that somehow.|部屋には、そのことに関連した特殊なギミックが設置されていたのです。
+419|Sig|Isn't that this New Year's Eve?|【2028年の12月31日】って……それ、今年の大晦日じゃないか。
+420|K|I suppose it is.|そのようですね。
+421|K|Well, I can't say I know what year, or even what day, it is, but...|私は記憶を失っているので日付はわからないのですが、
+422|K|Clover was saying something to that effect.|四葉さんがそうおっしゃっていたので、おそらくそういうことなのでしょう。
+423|nov|The 31st, huh...|【2028年の12月31日】か……。
+424|nov|I'd been knocked out at dawn on the 25th, so the 31st would be six days after that.|俺が意識を失ったのは25日、クリスマスの未明のことだから、31日っていうと、それから６日後のことになるな。
+426|nov|Lunar eclipse...|月食……。
+427|nov|Lunar eclipse...|月食……。
+429|nov|What did it have to do with...any of this?|だからなんだっていうんだ？
+430|nov|Try as I might, I couldn't think of any way an eclipse could be connected to our abductions.|俺たちが閉じ込められたこととは、まるで関係がないように思えるが……。
+433|K|What about the infirmary, Quark?|クォークくん、医務室のほうは……？
+434|K|Did you find anything there?|探索してるあいだに、なにか気づいたことはありませんでしたか？
+435|Qua|Yeah.|うん。
+436|Qua|We did find something.|あるよ。
+437|Qua|Just one thing, though.|ひとつだけ。
+438|Sig|What was it?|それは……？
+439|Qua|Dio and Luna didn't tell you?|ディオさんやルナさんから、まだなにも聞いてない？
+440|Sig|No...|ああ……。
+441|Qua|Okay.|わかった。
+442|Qua|I've got it right here.|それじゃあ教えてあげる。
+443|Qua|Just a second...|これを見て？
+444|nov|Quark reached into his pocket and pulled out what appeared to be a newspaper clipping.|クォークが取り出したもの……。/それは新聞の切り抜きだった。
+445|nov|My throat began to tighten as I read it.|記事にはこう書かれていた。
+446|nov|"§Radical-6 Infection Spreads, Cure Continues to Elude Authorities§|【ラジカル６感染拡大いまだ終息のきざし見えず】
+447|nov|The Radical-6 virus continues to spread across the globe like wildfire.|現在、世界中で猛威をふるっている【ラジカル６ウイルス】/その感染拡大が止まらない。
+448|nov|The WHO has confirmed that the death toll is estimated to have passed 100,000 victims.|先頃ＷＨＯ（世界保健機関）は、このウイルスによるものと見られる死亡者の数が推定で十万人を超えたと発表した。
+449|nov|Immediate quarantine of any infected patients is strongly advised."|ＷＨＯは各国の政府に対し、感染者の隔離を早急に行なうよう対応を求めている。
+452|Sig|Is this for real?|おい、マジかよ……。
+453|K|It seems a little hard to believe.|にわかには信じがたいですね。
+454|Sig|If it really is some kind of pandemic, though... That sounds like a pretty big deal.|世界中に感染者が出てるって、これ……かなりの大事件だよな？
+455|K|Yes, it does.|だと思います。
+456|Sig|There hasn't been anything on the news, though.|だが俺はそんなニュース、一度も耳にしたことはないぞ？
+457|Sig|This is the first time I've even heard the term "Radical-6."|【ラジカル６】なんて名前も、今初めて聞いたし……。
+460|nov|Was that true, though...?|本当か……？
+461|nov|Was that really the first time I'd heard it?|本当に初めて聞いたのか……？
+463|nov|I couldn't shake the feeling that I'd heard "Radical-6" somewhere before.|よくよく考えてみると、聞き覚えがあるような気がしないでもなかった。
+464|nov|But...where?|だが……どうして……。
+465|nov|And why?|なんで俺は、そんなウイルスのことを知っている……？
+468|K|If it is true, then I worry about what might be happening to the world outside.|とにかく、外の世界のことが気がかりですね。
+469|K|Is there a pandemic raging on the other side of these walls?|一体今、この建物の外ではなにが起こっているのか……。
+473|nov|Clover's voice shattered the silence.|と――そのときだった。
+474|Clo|You guys!|ねえ、ちょっと！
+475|Clo|Hurry, you need to come with me!|みんな一緒に来てくれる！？
+476|K|Has something happened?|なにか……あったんですか？
+477|Clo|Yes!|そう、あったの！
+478|Clo|...I mean, sort of! I mean we found something!|見つかったの！
+479|Qua|What did you find?|なにが……？
+480|Clo|It's horrible! It's really scary!|とんでもないものが！
+481|Sig|...Horrible?|とんでもない……もの？
+482|Clo|Argh! Never mind!|ああ、もうっ、じれったいなぁ！
+483|Clo|Just shut up and follow me!|いいから早く来てよ！
+484|Clo|You'll understand when you see it!|見ればすぐにわかるから！
+485|Sig|Where is it?|場所はどこだ……？
+486|Clo|It's right over here in the next room!|ここのすぐ隣の部屋！
+487|Clo|Just follow me!|キャビンの２号室だよ！
+488|Qua|Well, I don't think there's any reason for us to get all worried about it.|ねえ、だけど心配しててもしょうがないしさ。
+489|Qua|We should just hurry up and try to find out how to get out of here.|早くここから脱出する方法を探そうよ。
+490|K|Quark has a point.|確かに、クォークくんの言うとおりかもしれません。
+491|K|If we want to know what's going on outside, the fastest way to find out is by going outside.|外がどうなっているのかを知るためには、実際にここを出て自分の目で確かめるのが一番手っ取り早いでしょう。
+492|Sig|Yeah, you're right.|そうだな。
+493|Qua|Good! Mr. K and I will keep searching the cabins, then.|じゃあ、ぼくとＫさんは、引き続きこのキャビン区画を調べてみるよ。
+494|Qua|What are you going to do?|シグマさんはどうする？
+495|Sig|I...guess I'll go somewhere else.|俺は……他の場所に行ってみるかな。
+496|Qua|Okay.|わかった。
+497|K|Then we will see you later.|それではまた後ほど。
+498|Sig|Later.|ああ、それじゃあな。
+499|nov|I stepped out of the cabin we'd been in and headed toward the small hallway.|俺はキャビンの１号室を出て、短い通路の突き当たりへと向かった。
+500|nov|Now...|さてと……。
+501|nov|Where to next?|次はどこに行ってみるか。
+503|nov|Where to next?|次はどこに行ってみるか。
+504|nov|K was the first in, followed by me, Phi, Clover, and Luna.|まずはＫが室内に飛び込む。
+506|nov|He said nothing, just pointed under the bed.|Ｋが無言のまま、ベッドの下を指し示す。
+507|nov|The four of us crouched down and followed his finger.|俺たち４人は身を屈めて、その狭い隙間をのぞき込んだ。
+508|nov|There it was.|すると、そこにあったものは――。
+509|Sig|Wh-What the hell is this?|な……なんだよ、これ……。
+510|K|I think it's a bomb.|おそらく、爆弾だと思われます。
+511|Sig|B-Bomb?!|ば――爆弾！？
+512|Sig|No...no way...|そんな……まさか……。
+515|nov|Of course!|そうだ……。
+518|nov|It was the same bomb I'd seen in my...vision!|これはあのときに見た爆弾と同じだ！
+519|nov|Then it hadn't been a hallucination...|だとすると、あれはやはり幻覚でも白昼夢でもなく……。
+523|nov|Had it actually been a premonition?|予知？
+524|Lun|I'll go find everyone else!|と、と、と、とにかく私、他のみんなを呼んで来ます！
+525|K|No, there's no need for that.|いえ、その必要はありません。
+526|K|Quark is already bringing them back.|すでにクォークくんが呼びに行っています。
+527|K|They should arrive soon.|ですから、まもなくやって来るかと……。
+528|K|You see?|ほらね？
+529|Ten|Where is it?!|どこじゃ！
+530|Ten|Where's the bomb?!|爆弾とやらはどこにある！
+531|nov|No sooner were the words out of K's mouth than the rest of our fellow captives appeared.|Ｋの言ったとおり、医務室にいた３人はすぐに室内へと飛び込んできた。
+533|nov|Quark shoved the others aside and pointed at the bomb.|クォークは集まった人々を掻き分けるようにして前に躍り出ると、爆弾のありかを指差して叫んだ。
+534|Qua|See?!|ここだよ！
+535|Qua|There it is! Under the bed!|このベッドの下に貼りつけられてるんだ！
+538|nov|Quark was first into the room, followed quickly by me, Alice, Tenmyouji, and Dio.|まずはクォークが室内に飛び込む。
+540|nov|He said nothing, just pointed under the bed.|クォークが無言のまま、ベッドの下を指し示す。
+544|Qua|A...a bomb.|たぶん……爆弾だと思う。
+545|Qua|At least, that's what Mr. K said.|Ｋさんが……そう言ってたから……。
+557|Dio|We need to get everybody else in here, now!|とにかく、他のみんなにも知らせないと！
+558|Qua|No, it's okay.|ううん、大丈夫。
+559|Qua|Mr. K's already getting them.|Ｋさんがもう呼びに行ってるから。
+560|Qua|They should be here really soon.|そろそろ来るんじゃないかな……？
+561|Qua|See?|ほらね？
+562|Clo|Where is it?!|どこ！？
+563|Clo|You said there was a bomb!|爆弾はどこにあるの！？
+564|nov|Quark had barely closed his mouth when the rest of our fellow captives exploded into the room.|クォークの言ったとおり、ラウンジにいた３人はすぐに室内へと飛び込んできた。
+566|nov|K gently shouldered them aside, and pointed to the bomb.|Ｋは集まった人々を掻き分けるようにして前に躍り出ると、爆弾のありかを指差して叫んだ。
+567|K|There it is.|ここです！
+568|K|You see?|このベッドの下に！
+571|nov|Clover was first into the room, followed quickly by me, K, and Quark.|まずは四葉が室内に飛び込む。
+573|nov|She said nothing, just pointed under the bed.|四葉が無言のまま、ベッドの下を指し示す。
+574|nov|The three of us crouched down and followed her finger.|俺たち３人は身を屈めて、その狭い隙間をのぞき込んだ。
+577|Clo|I-I think it's a...a bomb.|たぶん……爆弾だと思う。
+578|Sig|B-Bomb?!|爆弾――！？
+589|Qua|W-W-We need to tell everybody!|と、と、と、とにかく、他のみんなにも知らせないと！
+590|Clo|No, it's all right.|ううん、大丈夫。
+591|Clo|Luna's out rounding them up.|他のみんなはルナが呼びに行ってるから。
+592|Clo|They should be here in juuust a few seconds...|そろそろ来るんじゃないかな……？
+593|Clo|See?|ほらね？
+594|Dio|Where is it?!|どこだ！
+595|Dio|Where's this bomb!?|爆弾とやらはどこにある！
+596|nov|No sooner had she spoken the words than the rest of our fellow captives appeared.|四葉の言ったとおり、４人はすぐに室内へと飛び込んできた。
+598|nov|Luna pushed through them and pointed at the bomb.|ルナは集まった人々を掻き分けるようにして前に躍り出ると、爆弾のありかを指差して叫んだ。
+599|Lun|There!|ここです！
+600|Lun|You see?|このベッドの下に貼りつけられてるんです！

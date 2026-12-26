@@ -1,0 +1,53 @@
+5|nov|--Option A--|――パターンＡ――
+9|nov|--Option B--|――パターンＢ――
+13|nov|--Option C--|――パターンＣ――
+18|Sig|Okay... So who's going to go where?|さて……どうやって決める？
+19|Ali|I'm not going with K.|私はもうＫと組むのは嫌よ。
+20|Ali|I had enough of that last time, thank you very much.|さっきのＡＢゲームで懲りたわ。
+21|K|Oh dear... Seems I'm not wanted.|おや、嫌われてしまったようですね……。
+22|Dio|I'd like Luna to come with us.|俺は組むんだったら、ルナがいいな。
+23|Lun|Huh? M-Me...?|え……私……ですか？
+24|Phi|Need someone gullible for the next round?|次のＡＢゲームで御しやすい相手ということか。
+25|Dio|Hey. _Shut up_.|そこは黙っとけよ。
+26|Dio|Aren't you my partner?|おまえは俺とペアだろうが。
+27|Phi|Maybe, but I don't want her to think that means I agree with you.|だからといって、味方だと思われるのは心外だ。
+28|Dio|Guh...|チッ……。
+29|Lun|You betrayed me last time, Phi.|ファイさんは先ほど、私に対して【裏切り】を選びましたね？
+30|Lun|And Dio, you betrayed Tenmyouji...|そしてディオさんも、天明寺さんに対して同じく【裏切り】を……。
+31|Dio|Oh, come on! Didn't I tell you?|おいおい、勘違いすんなって！
+32|Dio|It was Quark who—|あれはクォークが勝手に―――
+33|Qua|Dio!|ディオ！
+34|Qua|Stop saying that!|いい加減にしろよ！
+37|Dio|Anyway, Phi and I won't be choosing "betray" this time.|とにかく、俺とファイが次のラウンドで【裏切り】を選ぶことはありえねえよ。
+38|Dio|Your BP's 1 right now, isn't it?|だってルナ、おまえのＢＰは今【１】だろ？
+39|Dio|If you chose "ally" and we chose "betray," what would it be?|もしもおまえが【協力】を選び、俺たちが【裏切り】を選んじまったら、おまえのＢＰは……。
+40|Lun|...-1...|【－１】……。
+41|Lun|I'd die.|つまり、死ぬということになりますね……。
+42|Dio|I didn't want to say it straight out, but...yeah.|言いにくいが、そういうことだ……。
+43|Dio|We're not gonna go that far just to get out of here.|そこまでして俺たちは、先に脱出したいとは思わんよ。
+44|Dio|Right, Phi?|なあ、ファイ？
+45|Phi|...Yeah.|ああ、そうだな……。
+52|Lun|Okay.|わかりました。
+53|Lun|Then I'm going to take a chance on you.|それでは私は、ディオさんとファイさん、おふたりに賭けてみることにします。
+54|Sig|Luna...|ルナ……。
+55|Sig|Are you sure about this?|本当にいいのか？
+56|Lun|Yes.|ええ。
+57|Lun|I've made up my mind.|覚悟を決めました。
+58|Ten|Then that means Quark and I will be going with K.|するとわしとクォークのペアはＫと組むことになるのぉ。
+59|Ten|Since it looks like Alice is pretty determined...|アリスはＫとは組みたくないようじゃから……。
+60|Ali|Yes I am.|ええ、そうね。
+61|Clo|Then I get to go with Alice again.|じゃあ私は、またアリスと組めるんだ。
+62|Clo|I'm totally good with that.|賛成だよ。
+63|Clo|What I did to Alice last time was really bad...|さっきのＡＢゲームで私……アリスにひどいことしちゃったし……。
+64|Clo|I want to try to make up for it.|失われた信頼、取り戻したいから……。
+65|Phi|So we're going with Option C, then?|ならば【パターンＣ】で決まりだな？
+66|Phi|That means each group is going through a complementary door.|同色のペアバンとソロバンが一緒にチームを組むパターンだ。
+67|Phi|Sigma, Alice, and Clover are going through the red door.|シグマとアリスは四葉と組んで【赤の扉】へ……。
+68|Phi|Tenmyouji, Quark, and K are going through the green door.|天明寺とクォークはＫと組んで【緑の扉】へ……。
+69|Phi|And finally, Dio, Luna, and I are going through the blue door.|最後に、私とディオはルナと組んで【青の扉】へ進む。
+70|Phi|Any objections?|なにか異論のある者は……？
+72|nov|If there were any objections, there was no time for them.|異論など、差し挟んでいる余裕はなかった。
+73|Phi|Let's go!|よし、行こう！
+74|nov|The announcer's voice filled the room as we ran for our doors.|俺たち９人はいっせいにそれぞれの扉の奥へと駆け込んでいった。
+78|Ann|Zero.|――０――
+79|Ann|Chromatic Doors closing...|カラードドア……閉鎖……。

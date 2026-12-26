@@ -1,0 +1,311 @@
+0|Eu e a Luna saímos da Sala AB um pouco depois dos outros.
+1|Os três já estavam em frente ao monitor e pareciam não ver a hora de sair o resultado.
+2|Sigma-san, você cooperou, não foi?
+3|Tem certeza?
+4|Tenho, não tem problema nenhum.
+5|A Phi cooperou, sem dúvida nenhuma.
+6|"Sem dúvida nenhuma"... Quanta confiança.
+7|Não é confiança.
+8|É certeza. Eu já sei.
+10|Já sabe... o quê?
+13|Enfim, vamos pra frente do monitor também.
+14|Quando sair o resultado, a gente vai ver se eu tava certo ou não.
+15|Está bem.
+16|Vamos.
+17|Sigma-san, você cooperou, não foi?
+18|Tem certeza?
+19|Tenho.
+20|Fazer o quê, né?
+21|Eu já tinha prometido.
+23|Vai dar tudo certo.
+24|A Phi também deve ter cooperado.
+25|Será...?
+26|Ei, ei, que jeito de falar é esse...?
+27|Por acaso você não confia na Phi?
+28|Não, não é bem isso...
+31|Enfim, vamos pra frente do monitor também.
+32|Quando sair o resultado, a gente vai saber tudo.
+33|Está bem.
+34|Vamos.
+39|Ei, Phi! O que significa isto?!
+41|Por que você traiu?!
+42|Antes você tinha cooperado... Por quê?!
+43|Entendi...
+44|Então você também se lembra?
+45|Do que aconteceu antes... nesta segunda rodada.
+48|...Hã?
+49|Que sensação estranha era aquela...?
+50|Era como se eu tivesse me preparado para uma coisa, e ela não viesse...
+51|E-Espera, espera aí...
+52|Você também... sabe?
+53|Da outra vez, desta segunda rodada... De quando eu traí...
+55|Sim, é claro.
+56|Foi exatamente por isso que eu também traí.
+57|Eu disse, não disse?
+58|"Um dia eu vou fazer você pagar"...
+59|A-Ah... disse... Disse mesmo... E o jeito de me fazer pagar...
+62|...foi isto, é...?
+63|Isso.
+66|Hum?
+67|Hum, hum, hum???
+68|Espera, espera, espera, espera aí... Tem alguma coisa errada!
+70|Isso é estranho!
+71|Pra começar, por que eu... por que nós dois... sabemos o que aconteceu "da outra vez", nesta segunda rodada?
+72|Aliás, que história é essa de "outra vez"?!
+73|Quer dizer, em outra história, diferente desta...? Hã?
+75|No que é que eu estou pensando...?
+76|Outra história? É claro que não existe uma coisa dessas!
+77|E, mesmo que existisse, eu não teria como saber o que aconteceu nela.
+78|...Não devia ter.
+79|...Não devia. Não devia mesmo.
+81|Então... por que eu sei? Por que conheço a história em que eu traí nesta segunda rodada?!
+83|Naquela hora, a Phi com certeza cooperou. E, com um olhar cheio de desprezo, me disse:
+84|Escute bem, Sigma, e guarde isto.
+85|Eu nunca vou esquecer esta humilhação.
+86|Um dia eu vou fazer você pagar, sem falta.
+90|Foi isso que ela disse... Por que será que eu sei de uma coisa dessas...? E não sou só eu.
+92|A própria Phi diz que também se lembra.
+93|O que é que isso significa...???
+96|Pensando bem, já tinha acontecido uma coisa assim antes.
+97|Na primeira rodada do Jogo AB, quando enfrentamos a Alice.
+98|Foi igual.
+99|Eu e a Phi tínhamos traído.
+100|E, mesmo assim, não sei por quê, eu também conhecia a história em que tínhamos cooperado...
+103|Quando dei por mim, havia três pessoas bem ao meu lado.
+104|A Luna, a Clover e o K.
+105|Cada um disse a sua parte:
+106|O que... significa isto?
+107|Phi-san, por que você votou em "trair"?
+108|É, isso mesmo!
+109|Você foi a única que traiu, Phi!
+112|Ei, Phi!
+114|Por que você traiu?!
+115|A gente não tinha prometido? Que ia votar em "cooperar", junto?!
+117|"Junto"?
+118|Não me lembro de ter feito essa promessa.
+119|O-O quê...?
+120|Realmente, você me prometeu.
+121|Que ia cooperar, sem falta...
+122|Mas eu, da minha parte, não disse nada.
+123|Nem que ia cooperar, nem que ia trair...
+124|N-Não pode ser...
+125|Eu disse, não disse?
+126|"Um dia eu vou fazer você pagar"...
+129|...Hã?
+130|Eu não me lembrava de jamais ter ouvido aquela frase.
+131|Foi você que pediu.
+132|A culpa é sua, por ter traído primeiro.
+133|Primeiro...?
+134|Primeiro... tá falando da outra vez, da primeira rodada?
+135|Não.
+136|Desta vez, nesta segunda rodada. Da primeira vez dela.
+139|D-Do que é que você tá falando? Não dá pra entender nada.
+140|Olha direito pro monitor mais uma vez.
+141|Nesta segunda rodada, o meu voto foi "cooperar", e não "trair".
+142|Eu nunca, nem uma vez, traí você até hoje...
+143|Traiu.
+144|Traiu, não traiu?
+145|Não venha me dizer que não se lembra, Sigma.
+146|...Hã?
+147|Não se faça de bobo.
+148|Você já deve saber.
+149|Saber o quê...?
+150|O que é que está acontecendo com você...
+151|O que são, afinal, esses fenômenos inexplicáveis por que você passou até agora...
+154|Por acaso isso é...
+155|"Você tá falando das premonições?"
+156|Quando eu ia dizer isso...
+157|De repente, senti que nos observavam.
+158|Quando me virei, lá estavam a Luna, a Clover e o K.
+159|Do que... vocês estão falando?
+160|Não, não é nada.
+161|Não se preocupem.
+162|Você diz para não nos preocuparmos, mas é impossível.
+163|Afinal, nesta rodada, a única pessoa que traiu foi você, Phi-san.
+164|Será que isso não tem alguma coisa a ver com a conversa de vocês?
+165|Realmente... tem a ver.
+166|Mas, mesmo que eu explicasse, vocês não iam acreditar.
+167|Isso não dá pra saber.
+168|Só se você contar...
+171|A Phi desviou os olhos e franziu o rosto.
+172|Estreitou os olhos, como se olhasse para algum lugar distante...
+173|Até que soltou um suspiro e disse:
+174|Enfim, com isto eu cheguei aos 9 BP.
+175|Sinto muito, mas eu vou embora.
+176|Hã?
+177|Embora... pra onde?!
+178|Não é óbvio?
+179|Para o outro lado da porta de número 9.
+180|E-Ei!
+181|Espera, Phi! Eu falei pra esperar!
+183|Dei a volta, parei na frente da Phi e abri os braços para barrar o caminho dela.
+184|Está me atrapalhando.
+185|Saia.
+186|Não!
+187|Eu não posso deixar você ir!
+190|O que foi que aconteceu com você...?
+191|Largar a gente pra trás e ir embora sozinha... Você... não era assim...
+195|Quando uma pessoa é traída por alguém em quem acreditava, sente um vazio sem fundo.
+196|E você não sabe como é profunda a escuridão desse vazio.
+197|"Alguém em quem acreditava"... Não me diga que...
+200|Chega, saia da frente.
+201|Eu já falei que não!
+202|Entendi...
+203|Então não tem jeito.
+204|A Phi disse isso, dobrou bem os joelhos e, de repente...!
+205|Passou voando por cima da minha cabeça e pousou... em frente ao aparelho que estava atrás de mim.
+206|Era o aparelho que abria a porta de número 9.
+207|V... Você...
+208|Heh, que pena, não é?
+209|A Phi abriu um sorriso no canto da boca. Agarrou a alavanca do aparelho com força e disse:
+210|Plaudite, acta est fabula!
+211|O-O que é isso...?
+212|É latim.
+213|"Aplaudam!
+214|O espetáculo acabou!"
+215|É isso que quer dizer.
+216|L-Latim...?
+217|Então, adeus.
+218|Espera...!
+219|Não faz isso...!
+221|Gritei sem pensar. E as palavras que me saíram da boca foram estas:
+222|Elapsam semel occasionem non ipse potest Juppiter reprehendere!
+223|"Uma oportunidade que já passou, nem Júpiter consegue recuperar."
+226|É isso mesmo que você quer?! Acabar com tudo desse jeito...?!
+228|O Jogo Nonário, o Zero, e também a bomba...
+229|A gente ainda não descobriu a verdade sobre nada disso!
+230|Se você for embora agora, tudo vai acabar sem resposta.
+231|E você não liga pra isso?!
+240|Está bem...
+241|No instante seguinte... um clarão atravessou a minha mente.
+242|Quando dei por mim, a minha consciência tinha deixado o corpo... e flutuava no meio de um vazio sem nada.
+245|A Phi disse só isso e soltou a alavanca do aparelho.
+246|Ufaaa...
+247|Desculpa por aquela hora.
+248|Por eu ter traído você...
+249|Nem eu mesmo sei direito... por que é que eu votei em "trair" daquela vez...
+251|Ah, isso já passou.
+252|Desta vez, você cooperou e eu traí.
+253|Então vamos dizer que estamos quites.
+254|Com licença... Do que é que vocês dois estão falando esse tempo todo?
+255|"Daquela vez"... foi quando?
+256|Será que foi na primeira rodada?
+257|Não.
+258|Não foi isso, foi...
+259|Não adianta.
+260|Deixe para lá.
+261|Mesmo que você conte, eles provavelmente não vão entender.
+262|A-Ah...
+263|É, tem razão...
+267|Não entendi direito, mas...
+268|Enfim, hum... a Phi-san...
+269|...mudou de ideia. É isso, não é?
+270|Sim.
+271|Decidi ficar aqui.
+272|É como o Sigma disse: não posso deixar tudo acabar deste jeito.
+273|* O Jogo AB continua até alguém abrir a porta de número 9.
+274|* Mesmo que alguém chegue a 9 BP ou mais, o jogo prossegue, desde que essa pessoa não abra a porta de número 9.
+275|Ufa... Que bom.
+276|Não nos assuste assim, Phi-san, por favor.
+286|...com os cartões-chave da Estrela, dá para fazer quantos Jogos AB quisermos.
+293|Ah, falando nisso...
+294|O quê...?
+295|O Coelho Zero não falou uma coisa assim?
+299|Pessoal, mostrem as pulseiras.
+301|...solo vermelho.
+303|A minha também é magenta, de dupla...
+304|Então, da próxima vez, eu e a Clover-san vamos ser dupla.
+305|Clover-san, conto com você.
+306|T-Tá...
+307|E a minha dupla, quem é?
+308|A minha é ciano, de dupla...
+309|Parece que não está aqui entre nós.
+310|A minha é amarela, de dupla...
+311|Hum?
+312|Ué? Espera aí...
+314|A Luna e a Clover são dupla magenta...
+315|A Phi é dupla ciano, e o K é dupla amarela...
+316|Então eu, que sou solo vermelho, tenho que formar equipe com a dupla de que cor?
+317|Provavelmente, com a dupla ciano.
+318|Ou seja, com a Phi e mais uma pessoa que a gente ainda não sabe quem é.
+319|Como é que vocês sabem?
+320|Sigma-san... o ciano é a mistura de que cores?
+321|Verde e azul... né?
+322|E, se juntarmos o seu vermelho, que cor dá?
+323|Vermelho, verde e azul... dá branco.
+324|Exatamente.
+325|Ou seja, as próximas portas cromáticas são... brancas?
+326|Sim.
+327|Como você sabe?
+328|Porque eu vi.
+329|Saindo da sala de arquivos e seguindo pelo corredor, há um armazém igual a este...
+330|E lá havia portas brancas...
+331|Bom, para ser exato, portas que brilham em branco...
+332|Ah, essas a gente também viu.
+333|Depois da busca no biotopo...
+334|Do lado das portas tinha aquele aparelho que mostra se tão trancadas, então acho que não tem erro.
+335|Aquelas portas brancas são as próximas portas cromáticas.
+336|Então os quatro que estão na enfermaria também sabem, não é?
+337|Que existem portas brancas...
+338|Sim.
+339|Fora o Quark-kun, que desmaiou durante a busca, provavelmente.
+342|Aliás, de que cor será que são as pulseiras dos outros quatro?
+343|O que falta, por enquanto, é o outro da dupla ciano e o outro da dupla amarela...
+344|E, além disso...
+345|Como o Sigma-san é solo vermelho, os outros dois solos devem ser verde e azul.
+346|Hum...
+347|Enfim, eu vou voltar pra enfermaria.
+348|Tô preocupada com a Alice e o Quark...
+349|Então eu também vou...
+350|Eu também.
+351|Ah, é mesmo!
+352|Esperem aí!
+353|Antes disso, tem uma coisa que eu preciso contar pra todo mundo!
+354|Uma coisa...
+355|...que você precisa...
+356|...contar...?
+357|É... Não teve um bom momento, e eu acabei não falando...
+358|Olhei para a Phi.
+359|Ela fechou os olhos e concordou devagar com a cabeça. Só depois de ver isso, eu disse, em voz baixa:
+361|Na verdade...
+362|Na verdade...
+365|O... O quê?!
+366|Mais uma bomba de antimatéria...
+367|...foi encontrada?!
+368|É...
+369|Onde ela estava?!
+370|No biotopo... no fundo, no meio das plantas...
+371|Não pode ser...
+372|Quando a gente examinou lá, não tinha nada disso!
+373|Vocês não podem ter deixado passar?
+374|Não!
+375|De jeito nenhum!
+376|Eu, o Tenmyouji-san e o Dio examinamos direitinho, cada canto!
+377|Hum...
+378|Aliás, o número escrito na bomba era 01.
+379|A do alojamento era a 03, então...
+380|...a 02... também está em algum lugar...?
+381|Acho que é bem provável.
+384|Enfim, vamos todos nos dividir e procurar.
+385|A bomba 02...
+386|É, vamos.
+387|Mas... se conseguirmos achar, o que fazemos depois?
+388|O que fazer, pensamos depois.
+389|Por enquanto, acho que achá-la vem primeiro...
+390|Sem ver o inimigo, não há como lutar.
+391|Sim, exatamente.
+392|Então eu vou contar isso pros quatro que tão na enfermaria.
+393|Por favor.
+394|Por precaução, vamos combinar uma hora para nos encontrarmos?
+395|Hum... As próximas primeiras portas abrem daqui a...
+396|Ainda falta bastante...
+397|1 hora e 57 minutos, é...?
+398|Então que tal na metade disso, mais ou menos? Quando faltar 1 hora, nos reunimos na enfermaria.
+399|Está bem.
+400|Beleza.
+401|Eu aviso os outros também.
+402|Beleza!
+285|Ou seja...
+298|Ah, é mesmo.
+300|Eu sou...
+403|Então vamos!

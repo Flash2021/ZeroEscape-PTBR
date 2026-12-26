@@ -1,0 +1,168 @@
+0|淳平|Yes! The door's open!|よし、扉が開いたぞ！　
+1||Given the circumstances, Junpei's happiness was certainly understandable.|淳平は思わず歓喜の声をあげた。
+2||Ace seemed to share his excitement.|隣の一宮が屈託のない笑みを浮かべて見せる。
+3|一宮|All right, Junpei. Why don't you go get June now?|さあ、淳平くん。早く紫くんを連れてくるんだ。
+4|一宮|Santa and I will keep an eye on this door.|私とサンタは、ここで扉を見張ってるから……。
+5||Santa snorted.|するとサンタが言った。
+6|サンタ|Why do we need to do that?|別に見張る必要なんてなくね？　
+7|サンタ|Even if it shuts, we know how to solve the puzzle now. We could just open it again.|仮に扉が閉まっちまったとしても、円盤の合わせ方はもうわかってるわけだし。
+8|一宮|Well... I suppose that's true...|まあ……そうだが……。
+9|一宮|Shall all 3 of us go and collect June, then?|だったら３人で、紫くんを迎えに行くかね？　
+10|サンタ|Nah, I'm cool. I'll let Junpei handle it.|いや、俺は遠慮しとくよ。淳平に任せる。
+11||He still seemed irritated by something, however, and sat down on the stairs petulantly.|サンタはめんどくさそうにそう言って、階段の上に腰をおろした。
+12|一宮|So are you only interested in being contrary...?|ったく、きみは本当に天邪鬼な奴だな……。
+13||Ace sighed, with the air of a long-suffering parent.|一宮はあきれたように首を振り、腹の底からため息をついた。
+14|淳平|All right, I'll go get June. I'll be right back.|とにかく、紫を連れてくるよ。待っててくれ。
+15||He gave a quick nod to Ace and Santa, and dashed off down the stairs.|淳平はそう告げて振り向くと、サンタのわきをすり抜けて、階段を駆け下りていった。
+16||Before long, he was back on the 1st floor, next to the conveyor belt, and June.|そしてベルトコンベアーの前へ……。
+17|紫|Oh. Jumpy...|あ、淳平くん……。
+18||As he drew closer, she stood up, slowly.|淳平が近づくと、紫は静かに腰をあげた。
+19|淳平|Are you okay...?|大丈夫か……？　
+20||He did his best to sound calm and nonchalant, but there was no hiding the genuine concern in his voice.|優しく声をかける。
+21|紫|Yes. I'm fine now. I'm sorry I made you worry.|はい。もうすっかり。心配かけてすみませんでした。
+22||June blushed.|紫は頬を赤らめてペコリと頭を下げた。
+23||He wasn't sure if she was embarrassed, or still feverish.|その赤みが、熱によるものなのか、照れによるものなのか、わからない。
+24|淳平|Let me check.|……ちょっと額に触るぞ。
+25||Just to make sure, he reached out and put his hand against her forehead.|確かめるべく、淳平は彼女のひたいにそっと手の平をのせた。
+26|紫|Ah...!|あっ……。
+27|淳平|...Good. You're feeling a lot better.|うん。だいぶ下がったみたいだな。
+28||She was feeling far less warm than she had earlier, but still wasn't down to what seemed normal to him.|とはいえ、まだ平熱とまではいかない。
+30|淳平|Are you sure you're all right?|ほんとに大丈夫なのか……？　
+31||He had to be sure.|念のため、再度たずねる。
+32||June gave him a look.|すると紫はぷっくりと頬をふくらませて……
+33|紫|Oh, you're such a warrior, Jumpy.|もう、じゅんぱいくんはしんぺい症だなぁ～。
+34|紫|Oops! I-I mean...worrier...|あ、間違えた！　淳平くんは心配症だなぁ～。
+35||June giggled.|そう言ってくすくすと笑った。
+36|淳平|...|………………。
+37||He wasn't sure if she'd just made a joke or not, but... ^Seeing her smile again made Junpei feel at ease. ^If she was well enough to smile and laugh, then she really was feeling much better.|今のギャグ^（なのか？）^が面白いかどうかはともかくとして、彼女の笑みは淳平の胸に安らぎを与えた。^このぶんなら平気そうだな。
+38||He gave her a friendly poke on the forehead.|淳平は小さく口元をゆるめて、彼女のひたいを軽く小突いた。
+39|淳平|All right. Let's go.|さあ、行こう。
+40|紫|Go where...?|行く……？　
+41|淳平|Oh, right. I didn't tell you...|ああ、そっか、まだ伝えてなかったな。
+42|淳平|We got the exit open, so--|出口の扉が開いたんだよ。だから――。
+43|紫|Great! Let's go!|わ、わかりました！　行きましょう！　
+44||June clasped her hands and nodded urgently.|紫は両手の拳を握りしめて、力強くうなずいた。
+45||They headed back to the exit, but on their way they found...|紫を連れて出口のほうに戻る。
+46|紫|Oh? It's...|あれ？　あそこに居るのは……。
+47|淳平|Santa...?|サンタ……？　
+48||Santa was sitting on the stairs.|サンタが階段に腰かけていた。
+49||He was, however, holding something in his right hand, and staring at it with a strange expression.|右手に持ったなにかをじっと眺めている。
+50||Junpei and June slowed down, and finally stopped in front of him.|淳平と紫はゆっくりと近づいていき、サンタの前でぴたりと足を止めた。
+51|淳平|What are you looking at?|なにを見てるんだ？　
+52||Santa answered without looking up, his voice quiet.|淳平は問いかけた。
+54|サンタ|It's a photo. It's my sister.|写真だよ……。妹の……。
+55|紫|Sister? Santa, you've got a sister?|妹？　サンタさんには妹がいるんですか？　
+56||Santa simply nodded.|紫がたずねる。
+58|サンタ|Yeah... Kid was as cute as a button...|ああ……。目に入れても痛くないほど、可愛い妹でな。
+59||June cocked her head, confused.|すると紫はすっとぼけた顔をして……
+60|紫|She was only about an inch tall, then?|身長が２ミリぐらいなんですか？　
+62|サンタ|...|……。
+63||Santa glared at her.|サンタがギロリと睨みつける。
+64|紫|A-Ah... Sorry...|あ、ああ……。ごめんなさい。
+65|紫|I-I guess an inch ⑳f2.is⑳f0. a little large for a button... Probably more like...a half-inch?|２ミリじゃ痛いですよね？　０．２ミリぐらいでしょうか。
+66|淳平|...|…………。
+67|サンタ|...|…………。
+68||Santa didn't smile, or laugh.|サンタはくすりとも笑わない。
+69|紫|...Sorry.|……ごめんなさい。
+70|淳平|Why are you looking at it?|それで？　
+71|サンタ|...|……。
+72||He simply turned back to his picture, and spoke.|サンタは写真のほうへと視線を戻し、唐突にこんな言葉をもらした。
+73|サンタ|I was her Santa Claus.|俺はあいつにとってのサンタクロースだったんだよ。
+74|淳平|Wait, what?|サンタクロース？　
+75||This sudden revelation took Junpei by surprise. ^He had no idea what Santa meant.|意味がわからない。^淳平は首をかしげた。
+76||He glanced at June, who shook her head. She didn't know either.|隣の紫も不思議そうな顔をしている。
+77|*|⑳C5│Passed through both B1 and B2⑳C0|⑳C5│B1とB2を通ってきた⑳C0
+78|*|⑳C5│Didn't pass through⑳C0|⑳C5│通ってきていない⑳C0
+79|*|⑳C5│Go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+80|サンタ|We didn't have parents. They bought it in an accident when we were still kids.|俺たちには両親がいなくてな……。小さい頃に事故で亡くしちまったんだ。
+81|サンタ|So I had to be like her dad.|だから、俺はあいつにとっての父親みたいなもんで……。
+82|サンタ|And that meant that I bought her Christmas presents every year.|毎年、クリスマスにプレゼントを贈ってやるのも俺の役目だった。
+83|サンタ|On Christmas Eve, I'd leave the present next to her pillow.|イヴの夜、枕元にこっそりと、そいつを置いといてやるんだ。
+84|サンタ|And the next morning, she'd come running into my room with this big smile...|すると翌朝、あいつは満面の笑みを浮かべて俺の部屋に飛び込んできて――
+85|サンタ|"Look! Look! Santa left me a present! He got me that doll I really wanted!"|『お兄ちゃん見て見て！　サンタさんからのプレゼント！　私がほしかったお人形、サンタさんがくれたんだ！』
+86|サンタ|"I'm so glad he got my letter!"|『あのお手紙、今年もちゃんと届いたんだね！』
+87|サンタ|She was always so excited.|……ってな。
+88|サンタ|I was the one who told her to write those letters.|手紙ってえのは、俺があいつに書かせたもんだ。
+89|サンタ|I'd say... "Write down something you want and mail it to Santa."|『ほしいもんを書いてサンタさんに送ろう』……そう言ってな。
+90|サンタ|The address I gave her was somewhere in Northern Europe that doesn't exist. Anyway, she'd write the letter, and stamp it, and send it out.|宛先は北欧のデタラメな住所。そいつに切手を貼ってポストに投函させる。
+91|サンタ|...And then a few days later, it'd show up back in our mailbox, marked "Address Unknown".|すると何日か経って、宛先不明で自宅の郵便受けに戻ってくるから――
+92|サンタ|I'd open the letters before she figured out they'd been sent back.|俺はそれを、あいつよりも先に手に入れて、開封するんだ。
+93|サンタ|Once I had the letter, I'd go around to a couple stores, with some money I'd saved up over the year, and buy her the stuff she'd asked for.|で、その１年間にたっぷりと貯めた小銭を握りしめて、目的の店へと走る。
+94|サンタ|It took a lot of saving, but I managed to buy her presents every year.|毎年毎年、俺はそうやって、あいつにプレゼントを贈り続けてきたんだ。
+95|淳平|...|…………。
+96||Junpei was silent. He could think of nothing to say.|淳平は黙ってサンタの話に耳を傾けていた。
+97|紫|...|…………。
+98||June looked down, uncomfortable.|かたわらに立つ紫は、気まずそうに視線をうつむけている。
+99||The wall next to him suddenly groaned.|隔壁のきしむ音がミシミシと響いた。
+100||Either he hadn't heard the sound, or didn't care--Santa kept talking.|その音を気にかけることもなく、サンタは淡々と話を続けた。
+101|サンタ|But one year, her letter was different...|ところが、ある年のことだった。手紙の内容にちょっとした変化が……。
+102|サンタ|She didn't write a list of toys she wanted, or anything like that.|その年の手紙には、あいつのほしいものがなにも書いてなかったんだ。
+103|サンタ|Instead, it said...|代わりに書かれていたのは、こんな言葉だった。
+104|サンタ|"I don't want any presents this year."|『今年はプレゼントは要りません』
+105|サンタ|"Instead I want you to make my wish come true."|『その代わり、願いごとをひとつ叶えてください』
+106|サンタ|"My wish is that we'll be happy like this for a really really long time."|『ずっとずっと、こんなふうに幸せな日々が続きますように……』
+107|サンタ|That was it. Nothing else.|……ってな。
+108|サンタ|...But I couldn't make that wish come true.|だが、俺は結局、その願いを叶えてやることができなかった。
+109|サンタ|Some Santa I am...|サンタクロースとしては……失格だ……。
+110||Santa looked...sad. Junpei had never seen him look sad before.|サンタはそう言って、悲しげに瞳を揺らした。
+111||He wasn't sure he liked it. ^Junpei decided it was probably best not to ask Santa any more questions.|その先のことは、聞いてはならないような気がした。
+112||But...|けれど……。
+113|紫|What...happened?|なにか……あったんですか？　
+114||June glanced up at Santa quickly as she spoke.|紫がうわめづかいにたずねる。
+115||He answered, but only with an effort.|サンタは苦悶の表情を浮かべて、重く沈むような声をもらした。
+116|サンタ|She died.|死んじまったんだよ……。
+117|サンタ|She was killed... 9 years ago...|殺されたんだ……。今から９年前に……。
+118|淳平|...|……………………。
+119|紫|...|……………………。
+120||There was nothing Junpei could say. ^His heart felt like a great lump of lead.|なにも言ってやることができない。^胸の底にずしりと重い塊がのしかかる。
+121||June bit her lip and looked away. Her face was pale.|淳平はいたたまれなくなって視線をそらした。
+123|サンタ|Have you ever heard the story of the 2 Santa Clauses?|知ってるか……？　
+124|サンタ|It goes that a long time ago, there were 2 Santas...|昔々大昔、サンタクロースはふたり、いたんだぜ？　
+125|サンタ|One of 'em wore white, and the other one wore black.|ひとりは『白いサンタクロース』、もうひとりは『黒いサンタクロース』……。
+126|サンタ|The white Santa gave presents to good kids.|白いサンタは、良い子のみんなに贈り物を届け、
+127|サンタ|And the black Santa played tricks on bad kids.|黒いサンタは、悪い子どもたちにイタズラを仕掛けた。
+128|サンタ|They went on like that for a while, but eventually the black Santa's tricks started to get worse and worse.|だが、その悪ふざけは年々エスカレートしていくばかり……。
+129|サンタ|Pretty soon, the white Santa couldn't stand it anymore...and he stabbed the black Santa to death.|見るに見かねた白いサンタは、あるときついに、黒いサンタを刺し殺してしまった。
+130|サンタ|When he stabbed the other Santa, the white Santa got blood all over his clothes.|返り血を浴びた白いサンタ……。その服は真っ赤に染まった。
+131|サンタ|And that's why, these days, his clothes are red.|だから……なんだとさ。サンタクロースの服が赤いのは……。
+132|サンタ|You could say that red is all that's left of the black Santa.|つまりあの赤い色は、黒いサンタの血の色だったってわけだ。
+133||Junpei was silent. He could think of nothing to say.|淳平は黙ってサンタの話に耳を傾けていた。
+134||June was staring at Santa, sadness plain on her face.|かたわらに立つ紫は、表情を曇らせて、サンタのことをじっと見ている。
+135||He continued.|やがて……サンタはこう続けた。
+136|サンタ|I wonder...which Santa I am.|俺は一体……どっちのサンタなんだろうな……？　
+137|サンタ|The white Santa or the black Santa...|白いサンタか、黒いサンタか……。
+138|淳平|...|…………。
+139|紫|...|…………。
+140|淳平|...|……………………。
+141|紫|...|……………………。
+142|サンタ|All right. Let's go.|さあ、行こう。
+143||Santa stood up suddenly, his downcast demeanor gone.|なにかを断ち切るようにそう言って、サンタは勢いよく腰をあげた。
+144||He shoved the picture back in his pocket, and headed back up the stairs, taking them 2 at a time.|写真をポケットにしまい、振り返り、階段をトントンと駆けのぼっていく。
+145|淳平|...|……………………。
+146|紫|...|……………………。
+147||Junpei and June looked at one another.|淳平と紫は視線を重ねた。
+148||There was nothing they could think of to say...|沈黙……。^無言……。^重苦しい空気が流れる……。
+149|サンタ|Hey, what're you 2 doing?! ⑳n⑳N|おい、なにやってんだ！　⑳n⑳N
+150|サンタ|Let's get moving! C'mon!|早く行くぞ！　
+151||Santa's voice echoed across the room from above them.|頭上から降り注ぐサンタの声……。
+152|紫|...Let's go.|……行きましょう。
+153|淳平|Yeah.|ああ。
+154||They nodded, and followed him quickly up the stairs.|淳平と紫は小さくうなずき、彼のあとを追いかけた。
+155||Ace was waiting for them at the top.|そこには一宮の姿もあった。
+156||He was leaning against the handrail. ^He looked very tired.|待ちくたびれた様子で、手すりにもたれかかっている。
+157|一宮|You're finally back...|ようやく戻ってきたね……。
+158||The door had shut, but it wasn't cause for concern.|扉は閉まっていた。^だがうろたえることはない。^開き方はすでにわかっているのだ。
+159|淳平|Sorry we took so long.|ああ。すまない。
+160||Junpei quickly solved the disc puzzle a second time, and the door opened once again.|淳平は円盤のパズルを素早く解いて、閉ざされた扉をふたたび開いた。
+161|淳平|Let's go.|行こう。
+162||In single-file, they walked through...|そして中へ……。
+163||After walking for nearly 15 feet, they found themselves in front of a metal door.|ほんの４、５ｍほど進んだところに１枚の鉄扉を見つけた。
+164||It opened easily enough, and they passed through it as well.|それを開き、さらに奥へと踏み込んでいく。
+165||A new room stretched out before them...|するとそこに広がっていたのは――――
+166|淳平|Is this a...warehouse?|倉庫……か？　
+167|一宮|No, I believe this is the cargo room. This must be where they store all of this vessel's freight.|いや、倉庫というよりは貨物室だろう。船の積み荷を保管しておく場所だ。
+168|紫|There are wooden crates everywhere... I wonder how old they are...|木箱がいっぱいありますね……。一体いつの時代のものなんでしょう……？　
+169||Junpei, Ace, and June had stopped unconsciously, pausing to take in their new surroundings.|淳平、一宮、紫の３人……。^きょろきょろとあたりを見まわす。
+170||Santa's voice broke through their momentary trance.|そこにサンタの声が響いた。
+171|サンタ|Well, we probably oughta start with finding the exit, right?|とにかく、出口を探すところから始めよう。
+172|サンタ|Let's get going!|さあ、行動開始だ！　

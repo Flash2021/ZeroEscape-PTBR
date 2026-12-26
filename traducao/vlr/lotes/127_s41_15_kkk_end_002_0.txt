@@ -1,0 +1,289 @@
+0|nov|Phi and I burst into the lounge and ran up to K.|俺とファイはラウンジに転がり込むと、すぐにＫのもとへと駆け寄った。
+2|Sig|Wake up!|起きてくれ！
+3|Sig|Something's happened!|大変なことになったんだ！
+4|nov|When he didn't move, I grabbed him by the shoulders and shook.|彼の肩を両手でつかみ、激しく揺さぶる。
+5|nov|He twitched and quickly sat up.|するとほどなく、Ｋはびくんっと体を震わせてから、きょろきょろとあたりを見まわし立ちあがった。
+6|K|Wh-What is it?|なにか……あったのですか？
+9|nov|We explained about how we'd found Dio dead, and how it looked like he'd died of asphyxiation.|俺たちはディオが死亡していた件についてＫに伝えた。
+11|nov|It appeared that someone had reduced the oxygen level of his pod to zero.|何者かがポッド内の酸素濃度を下げたのであろうと、Ｋに報告したのだ。
+14|K|What...?|そんな……。
+15|K|But...why?|なぜ……。
+16|K|I thought that Dio was the one who killed the old woman, Alice, and Luna...|あの老婆とアリスさんとルナさん……３人を殺害したのはディオさんのはず……。
+17|K|Then who killed him, if he was the murderer?|なのに、その殺人犯であるはずの彼がどうして……。
+18|Sig|The only people who could have done it are Clover and Tenmyouji...|犯人として考えられるのは、四葉と天明寺か……。
+19|Phi|There's also Quark...|あるいはクォークという可能性も……。
+20|Sig|What? No!|そんなバカな！
+21|Sig|That's impossible!|ありえない！
+22|Sig|Are you suggesting Quark woke up, opened his pod _from the inside_, killed Dio, and then went back to sleep?!|あいつがポッドを内側から開いて、隣で眠ってたディオを殺したっていうのか！？
+23|Phi|No, I'm just saying that strictly speaking, it's a possibility.|あくまでも可能性の話だよ。
+24|Phi|So just, you know, take it into consideration.|考えられないこともないと言ったまでだ。
+25|K|Well...|でしたらファイさん……。
+26|K|In that case, Phi, I hate to say it, but doesn't that mean you could have done it?|大変申し上げにくいのですが、あなたにも可能性はあるのでは？
+27|Phi|Me?|私に……？
+29|K|You could have done it any time after Sigma and I left the floor B warehouse.|私とシグマさんがＢ階の倉庫を出て行った後なら、いつでも犯行は可能だったでしょう。
+30|Phi|Don't give me that.|おいおい、冗談はその見てくれだけにしてくれ。
+31|Phi|I was waiting for Clover and Tenmyouji to show up.|私はずっとＢ階の倉庫で、四葉と天明寺が来るのを待っていたんだ。
+32|Phi|They never did, though, so I got impatient and went to find you guys.|だが、いつまで経っても誰も来ないから、しびれを切らしてＡ階へ……。
+33|Phi|Then I bumped into Sigma in front of the lounge...|すると、このラウンジの前で、ばったりとシグマに出くわして……。
+34|nov|She went on to explain about the sound we'd heard.|ファイは続けて物音を聞いたことについてもＫに伝えた。
+36|K|So you heard something...|物音ですか……。
+37|K|Then perhaps it is likely that Clover and Tenmyouji were at fault...|だとしたら、やはり四葉さんと天明寺さんが犯人という可能性が濃厚でしょうか……。
+38|Phi|Were the two of you together the whole time you were investigating?|Ｋとシグマは、ふたりを捜索しているあいだ、ずっと行動をともにしてたのか？
+39|K|Yes, we were.|ええ、そうです。
+40|Phi|You never split up or anything?|片時も離れたことはなかった……？
+41|Sig|Nope.|ああ、ずっと一緒だったよ。
+43|K|In any event, we don't have a great deal of time to discuss it.|いずれにせよ、今はじっくりと考えている時間はなさそうです。
+44|Sig|Oh crap!|おい！
+45|Sig|We've only got 7 minutes until the primary doors open!|【白の第１扉】が開くまで、あと７分しかないじゃないか！
+46|Phi|All right.|やむをえん。
+47|Phi|Let's get back to the floor B warehouse.|Ｂ階の倉庫に向かおう。
+48|Phi|Maybe Clover and Tenmyouji are already there.|もしかしたら四葉と天明寺は、すでにあそこに行っているかもしれないし……。
+49|K|Oh, where is Dio's bracelet?|ところで、ディオさんのバングルは……？
+50|Sig|His what?|ディオの……
+51|Phi|Huh?|バングル……？
+52|K|You didn't take it?|やはり、回収してないんですね。
+53|K|Dio was a green solo.|ディオさんのバングルは【緑のソロバン】――。
+54|K|Phi and I are the magenta pair...|一方、私とファイさんは【紫のペアバン】ですから……。
+55|Phi|Shit. You're right.|そうか、うっかりしていた。
+56|Phi|Without Dio's bracelet we won't be able to open the secondary door.|ディオのバングルがないと、私とＫは【白の第２扉】を開けないんだな？
+57|K|I fear not.|そういうことになります。
+58|Sig|Then we need to hurry!|急ごう！
+59|Sig|We'll drop by the treatment center on the way back and grab the bracelet!|一度治療室に寄ってから、Ｂ階の倉庫へ！
+60|K|All three of us don't need to go.|いえ、なにも３人で行くことはないでしょう。
+61|K|You two go on ahead. I'll get the bracelet.|バングルは私が拾ってきますから、おふたりは先に下の倉庫に向かってください。
+62|Phi|All right.|わかった。
+63|K|Oh, one other thing...|ああ、そうそう。
+64|K|I need to give you these.|その前に、これをお渡ししておかなければ……。
+65|Sig|The yellow pair bracelets...?|【黄色のペアバン】……。
+66|Sig|Were these Alice and Luna's?|アリスとルナのか……？
+68|K|Without these, you would be stuck.|このふたつのバングルがないと【青のソロバン】であるシグマさんは、先に進めなくなってしまいます。
+69|K|So...|ですから……。
+70|K|Here you are.|さあ、どうぞ。
+71|K|Please take them.|受け取ってください。
+72|nov|I grabbed the bracelets and shoved them into my pocket.|俺はそれらふたつのバングルを手に取ると、ポケットの中にねじ込んだ。
+73|Phi|All right, let's get going!|よし、それじゃあ行こう！
+75|Sig|They're not here!|いないじゃねえか、四葉と天明寺のふたり！
+76|Phi|Maybe they did go through the door, like K said...|するとＫが言ったように……やはりふたりで【白の扉】の先へ……。
+77|Sig|With Quark's bracelet?|クォークのバングルを持ってか？
+78|Phi|Or...|あるいは……。
+79|Sig|Or what...?|あるいは……なんだよ……？
+82|Sig|Oh come on, man.|おいおい、やめてくれ……。
+83|Sig|You better not give me that "Maybe they're already dead" crap. I got enough of it from Dio.|まさかディオと同じように『ふたりもすでに亡くなってるんじゃないか』なんて言い出すつもりじゃないだろうな？
+86|Sig|You've gotta be kidding me!|なんで黙ってんだよ！
+87|Sig|This isn't funny, Phi!|冗談じゃねえぞ、そんなもん！
+88|Sig|If you're right, then you, K, Quark, and I are the only people still alive in here!|もしもそんなことになってたとしたら、
+90|Phi|Hey, lay off.|私だって……信じたいさ。
+91|Phi|I want to believe they're alive too...|ふたりは生きていると……。
+93|nov|We heard a noise and turned.|と、そこに……。
+94|K|I apologize for keeping you...|お待たせ……しました……。
+95|Phi|Did you get Dio's bracelet?|ディオのバングルは……？
+96|K|Well...|それが……。
+97|K|Technically, yes, but...|もちろん……回収はしてきたのですが……。
+100|K|Best you just see it.|まあ、見ていただくのが一番早いでしょう。
+101|K|This is what I found in Dio's pod.|これが、ポッドの中に転がっていた……ディオさんのバングルです。
+102|Phi|What?!|っ――！
+103|Sig|What the hell!?|な――なんだよ、それ……！
+104|K|I assume whoever murdered Dio did this.|おそらく、ディオさんを殺害した犯人が壊したものと思われます。
+105|Sig|But _why_?!|どうして！
+106|Sig|There's no point!|なんのために！
+107|K|I can't say for sure...|わかりません……。
+108|K|But if I were to guess...|しかし、推測することなら……。
+111|K|With the bracelet like this, I doubt we can get past the secondary door.|バングルがこの状態では、ＣＤの認証をクリアすることはできないでしょう。
+112|Phi|That means K and I...will...|すると私とＫは、この【白の扉】の先へは進めないということになるな……。
+113|Sig|Oh no...|そんな……。
+114|Sig|Shit...|そんな……。
+115|Sig|You're...you're gonna...|それじゃあ……おまえらふたりは……。
+120|Phi|That's what they wanted.|犯人の狙いはそれか……。
+121|Phi|Whoever killed Dio wanted to use the game to kill me and K.|そいつはこのゲームのルールを利用して、間接的に私とＫを殺そうと……。
+122|Phi|That's why they broke the bracelet...|そのために、ディオのバングルを破壊したんだな……？
+123|K|I think so.|ええ……。
+124|K|It makes the most sense.|そう考えるのが最も自然かと……。
+125|Sig|How can you be so calm?!|な、なにをのん気に分析なんかしてるんだ！
+126|Sig|In 5 minutes you're gonna be...be...|あと５分経ったら、おまえらは……おまえらは！
+131|Phi|Go on ahead, Sigma.|シグマ、おまえは先に進め。
+132|Phi|You have those bracelets K gave you, right?|さっきＫからもらったバングルがあるだろう？
+133|Phi|You should be able to get through the secondary door with those.|あれを持っていれば、おまえだけは第２扉を開くことができる。
+134|Phi|So just—|だから―――
+135|Sig|Fuck that!|ふざけるな！
+136|Sig|You know I can't just ditch you guys like that!|そんなことできるわけないだろ！
+138|K|But if you stay here, you'll—|しかしこの場にとどまっていれば、シグマさんまで……。
+139|Sig|You think I don't know that?!|わかってるよ！
+140|Sig|But what kind of a monster am I if I just leave you here to die?!|わかってるが、できないって言ってるんだ！
+143|Sig|Argh!|ああ――っ！
+144|Sig|Goddamnit!|くそっ！
+145|nov|This was bad.|一体どうすればいいんだ……。
+146|nov|What was I going to do?|どうすれば……どうすれば……。
+147|nov|I needed to calm down...|落ち着け……。
+148|nov|Just...calm down...|落ち着け……。
+149|nov|Calm down and think.|落ち着いて考えろ……。
+150|nov|There had to be a way to save them.|きっとなにか方法があるはずだ……。
+152|nov|There had—|それは――――。
+154|Zero|Your bracelet _also_ has a bunch of needles on the inside.|ルール違反を犯すと、バングルの中から、注射針が飛び出して、
+155|Zero|If you break the rules, those needles hop out and inject you.|このふたつの薬剤を、順番に投与するようになってるんだウサ。
+156|Clo|My brother told me about that.|お兄ちゃんから、聞いたことがあるの！
+157|Clo|Neostigmine is a type of cholinesterase inhibitor!|【ステログミン】は【コリンエステラーゼ阻害薬】――！
+158|Clo|That means it's sort of an...antidote for tubocurarine!|つまり、筋弛緩薬【ハイメトリン】の解毒剤になるんだって！
+162|Sig|Of course...|そうだ……。
+163|Sig|The antidote...|解毒剤……。
+164|Phi|The antidote...?|解毒剤……？
+165|nov|I didn't have time to explain.|答えているひまなどなかった。
+166|nov|I took off running toward the exit.|なにも告げずに、出口に向かって走り出す。
+167|Phi|Sigma!|おい、シグマ！
+169|Sig|Stay here!|おまえらはそこで待ってろ！
+170|Sig|I'll be right back!|すぐに戻る！
+171|nov|I bolted out of the warehouse, toward the treatment room.|それだけ言って、俺はつらぬくようにＢ階の倉庫を飛び出していった。
+172|Sig|I think Dio put it in his pocket!|確かディオはポケットの中に入れてたはずだ……！
+173|Sig|C'mon c'mon c'mon...|あの薬を……！
+174|Sig|Please still have it...|【ハイメトリン】の解毒剤――【ステログミン】を……！
+175|nov|Sweat was pouring down my face, but I didn't bother to wipe it off. There wasn't time.|全身からどっと汗が噴き出してくる。
+176|nov|I dug frantically through Dio's coat until—|それを拭いもせずに、俺は必死になってディオのコートをまさぐった。
+178|Sig|Ah-ha!|あった！
+179|Sig|Found it!|あったぞ！
+180|Sig|...Oh...|だが……。
+183|Sig|There's only one dose.|こいつはどう見ても……１回だけしか打てないよな……。
+184|Sig|The injection gun uses the whole bottle at once...|薬のビンは注射銃に装填されてるし……。
+190|Sig|I can't save both of them...|ファイかＫ、どちらか１人だけしか助けられないっていうのか……。
+192|Sig|O-One minute?!|い――１分！？
+193|Sig|Shit!|まずい！
+195|nov|I spun around and shot out of the treatment center.|俺はくるりときびすを返し、無我夢中で治療室の外へと飛び出していった。
+196|Ann|Three...two...one...|３……２……１……。
+197|Ann|Chromatic Doors closing.|カラードドア……閉鎖……。
+198|Sig|No... You gotta be kidding me...|おい……嘘だろ……。
+199|K|Oh dear...|シグマさん……。
+208|nov|No...|ダメだ……。
+209|nov|I couldn't fall asleep...|眠っちゃダメだ……。
+210|nov|I had to give one of them the antidote before my bracelet injected me with tubocurarine.|第２の薬――ハイメトリンが投与される前に、どちらかに解毒剤を打ってやらないと……。
+211|nov|With every ounce of strength I could muster, I forced my eyes back open.|俺は懸命に意識をつなぎとめ、無理矢理まぶたをこじ開けた。
+212|nov|K and Phi lay limp on the floor in front of me.|すると目の前には、俺と同じように床に倒れたＫとファイの姿があった。
+213|nov|In my right hand I could feel the injector gun, with its precious cargo.|俺の右手には、ステログミンが装填された注射銃――。
+214|nov|I could only pull the trigger once.|トリガーは１度だけしか引けない。
+215|nov|Who was I going to choose?|さあ、どっちに打つ……？
+217|nov|Phi?|ファイか……。
+218|nov|...Or K?|それともＫか……。
+221|nov|No, what was I thinking?|いや、どっちもなにもないじゃないか……。
+222|nov|There was only one answer.|初めから、選択肢はひとつしかなかったんだ。
+223|nov|Phi!|ファイだ……！
+224|nov|I didn't even have a choice!|ファイに打つ以外にない！
+225|nov|After all, K's entire body was covered in impenetrable metal.|なぜならＫの体は……
+228|sem|(I'm sorry, K...)|（すまん、Ｋ……）
+230|nov|I summoned up as much energy as I could, and dragged myself toward Phi.|俺は心の中でつぶやいてからファイのもとへと向かった。
+232|nov|After what felt like an eternity, I was finally within arm's reach.|やがて……。
+233|nov|With no time to waste, I pressed the gun to her arm and pulled the trigger.|ファイのかたわらへとたどりついた俺は、その二の腕に注射銃の先端を押し当てた。
+238|Phi|S-Sigma...|シ、シグマ……。
+239|Phi|What the hell...did you...|おまえ……なにを……。
+240|Sig|I injected you with neostigmine... It's a type of cholinesterase inhibitor...|ステログミン――コリンエステラーゼ阻害薬を……打ったんだ……。
+241|Sig|It's the antidote to the muscle relaxant...|これから投与されるであろう筋弛緩薬の……解毒剤だよ。
+242|Phi|Why did you...pick...me?|どうして……私に……。
+243|Sig|'Cause I can't use the injection gun on K.|Ｋには打てない。
+244|Sig|It'd never get through the metal.|奴はボディスーツを……着てるからな。
+245|Phi|Then...|だったら……。
+246|Phi|Why didn't you...inject...yourself?|だったら自分で打てば……よかっただろうが……。
+248|Sig|Guess you've got a point...|確かに……それもそうだな……。
+249|Sig|Honestly? Didn't even cross my mind...|考えもしなかったよ……。
+250|Phi|You are...the biggest idiot...on the planet...|おまえは……今世紀始まって以来の……大バカ野郎だな。
+251|Sig|Hey, c'mon...|おいおい……。
+252|Sig|Is that any kind of thing to say to somebody who's about to die?|それが……これから死に行く者に対する……はなむけの言葉か……？
+253|Sig|How about something more...tender...?|最期ぐらい……もっと愛想のいいセリフを……聞かせてくれよ……。
+254|Phi|No...|嫌だね……。
+255|Phi|Screw this...|私は……認めないからな……。
+256|Phi|I don't want...to live if it means...being in debt...to you...|おまえに助けられて……生き残るなんて……。
+257|Phi|No...goddamn...way...|そんなこと……。
+258|Phi|I'm not...gonna...|そんなこと……絶対……に……。
+259|nov|Her words slurred and slowed, and her eyes fluttered closed.|その言葉を最後にファイはゆっくりとまぶたを閉ざした。
+260|nov|She wasn't dead, of course.|むろん息を引き取ったわけではない。
+261|nov|I could hear the faint sound of her breathing, and see her chest rise and fall.|彼女の鼻先からは、規則的な呼吸の音がもれていた。
+262|Sig|Good. Phi's gonna be all right.|これで……ファイは大丈夫だ……。
+264|Sig|But...K...|だが……Ｋは……。
+265|nov|I looked over in his direction.|つぶやいて、Ｋのほうを見る。
+269|Sig|"Open"...?|【OPEN】……？
+271|Sig|Yeah, it looks like you insert...something.|なにかの挿し込み口みたいだ。
+274|Sig|Wait...|なぜ……。
+275|Sig|Then he...|なんでだ……。
+276|Sig|But...when could he have...|一体……いつのまに……。
+281|nov|But what if he'd lied?|もしかして、あのときか……。
+282|nov|Could K have taken the key?|あのときＫは、スーツを脱ぐためのプラグを……。
+285|nov|How he'd gotten it didn't really matter anymore—what did matter was that K had been able to remove his armor.|いずれにせよ、今ここで重要なのは【Ｋがスーツを脱げる状態にある】ということだ。
+286|nov|And he _had_...|スーツを脱げる……。
+293|Sig|Then...that would mean...|なんてことだ……。
+294|Sig|Dio's killer is...|もしもそうだとすると……ディオを殺したのは……。
+295|nov|I coaxed as much strength as I could from my increasingly-lethargic body, and crawled toward K.|俺は最後の力を振り絞り、体を引きずるようにしてＫのそばへと近づいていった。
+296|Sig|K!|おいＫ……！
+297|Sig|Wake up!|起きろ……！
+298|Sig|C'mon, talk to me!|起きてくれ……！
+300|nov|I grabbed his shoulder and shook him until he finally shifted and spoke.|肩をつかんで強く揺さぶる。
+302|K|Sigma...|シグマ……さん……。
+303|Sig|I just need to know one thing...|頼む、Ｋ……。
+304|Sig|Did you kill Dio?|最後にひとつだけ……聞かせてくれ……。
+308|Sig|You weren't sleeping, were you?|おまえはあのとき、眠ってたわけじゃなかったんだな？
+309|Sig|After I left, you took off your armor.|俺がラウンジを出た隙を見計らって、おまえはスーツを脱ぎ捨てた。
+310|Sig|You didn't want to go the same way I had, so you took the other door.|そして、俺が出たのとは反対の、倉庫側の扉のほうから、おまえはこっそりと部屋を脱け出したんだ。
+312|Sig|After you went the long way around through the warehouse and the crew quarters, you headed for the elevator.|おまえは倉庫やキャビンを経由しながら、ぐるりと遠まわりをして、エレベータのほうへと向かったんだろう。
+314|Sig|I bumped into Phi, and we went back to the lounge to check on you.|部屋を出た俺はそこでファイと出会い、いくつかやり取りを交わしてからラウンジへと戻ったんだ。
+315|Sig|We saw you...|ソファの上には、確かにおまえの姿があったよ……。
+316|Sig|Or we saw your armor, I guess.|いや、正確に言うと――【おまえの抜け殻の】姿がな。
+317|Sig|By then you would have been out of it.|あのときにはすでに、おまえの体はスーツの中にはなかったんだと思う。
+320|Sig|While we were in the lounge, you went to the treatment room and killed Dio.|その後、おまえは治療室におもむきディオの殺害を実行。
+321|Sig|You must have turned off the oxygen to his pod, although you probably didn't stick around to make sure he died.|ディオが収められたポッドの制御装置を操り、酸素濃度を下げたんだ。
+323|Sig|I'm betting you were in a hurry to get back before Phi and I noticed something was up.|おそらくは、俺とファイがおまえの異変に気づく前にと、急いで引き返したのだと思うが……。
+324|Sig|Once you got back to floor A, you needed us out of the lounge, so you made a noise in the hall to lure us out.|いずれにせよ、とにかくおまえはＡ階へ……。
+327|Sig|Then you ran around and took the long way back to the lounge so you could enter through the rear door.|そこでおまえは、すかさずラウンジのわきのほうへと飛び込んでいき……
+329|Sig|Once you were there, you put your suit on again and waited for us.|それから先は、言うまでもないだろう。
+331|Sig|As soon as we found Dio's body, we did exactly what you'd expected...|やがて、ディオの死体を発見した俺とファイは、あわてておまえのもとへ……。
+332|nov|K!|『おい、Ｋ！
+333|nov|Wake up!|起きてくれ！』
+334|nov|Something's happened!|『大変なことになったんだ！』
+335|Sig|You pretended to wake up, very disoriented and confused.|するとおまえはきょろきょろとあたりを見まわしながら身を起こし、何食わぬ態度を装いながらこう言ったんだ。
+336|nov|Wh-What is it?|『なにか……あったのですか？』
+339|Sig|Come on K...|Ｋ……もう一度聞くぞ……。
+340|Sig|I'm almost out of time.|これが最後だ……。
+341|Sig|Did you kill Dio...?|ディオを殺ったのは……おまえだな……？
+347|K|Your reasoning is correct.|そのとおりです……。
+348|K|I... I killed him.|私が彼を……殺しました……。
+349|Sig|Why?|どうして……。
+350|K|Because I couldn't forgive him...|あの男のことが……許せなかったからです……。
+351|K|He took the life...of someone very important to me...|彼は私の……一番大切な人の命を……奪った……。
+352|K|I couldn't...|だから……どうしても……。
+353|Sig|Who did he kill?|大切な……人って……。
+354|K|The... The old woman...|殺された……あの老婆のことです……。
+355|Sig|Wh-What?!|な――なんだって……！？
+356|K|She was like...a mother to me...|彼女は私にとって……母のような……存在でした……。
+357|K|She showed me how to see... How to see meaning in my life...|私に……生きる意味を教えてくれた……唯一の人……。
+358|Sig|Wait... Are you saying...?|それって……もしかして……。
+360|K|I am.|そうです……。
+361|K|She was the woman who came here...when I was eighteen.|私が18のときに……この施設にやってきた……彼女のことですよ。
+362|Sig|W-Whoa, hold on...|ちょ、ちょっと待て……。
+363|Sig|What do you mean _here_?!|この施設って……どういうことだ……！？
+366|K|Sigma...|シグマさん……。
+367|K|Unfortunately we are...out of time.|残念ですが……もう時間がないようです……。
+368|K|There's...something I have to tell you.|最後にひとつだけ……聞いていただけますか……？
+369|K|I made a promise...|実はある方から……頼まれていたことがあるのです……。
+370|K|That you would hear it...|これから言うことを、必ずあなたに、伝えるようにと。
+371|K|Do you understand?|そう……お願いされていて……。
+372|K|This is...very important...|よろしいですか……？
+373|K|You must pay...attention...|とても……重要なことです……。
+374|K|You cannot...forget...|決して……忘れないでください……。
+375|nov|"Forget"...?|忘れるな……？
+376|nov|He wasn't making sense.|忘れるな、だって……？
+378|nov|I was about to _die_.|俺の脳細胞は、もうまもなく死滅するというのに……。
+379|nov|How on Earth would I be remembering anything for more than a few seconds?|一体どうやってそれを……記憶しろと……？
+381|K|"If you see...a lion with two heads...devouring the sun, remember... Remember these letters..."|『もしも太陽を食らう……双頭の獅子を見たら……この文字列を……思い出せ……』
+382|K|"M I L...K E V...OLI"|『【ＭＩＬ……ＫＥＶ……ＯＬＩ】』
+383|K|"This will open...the second gate..."|『第２の門は……この鍵によって……開かれるだろう』
+384|Sig|Wh-What the hell?!|な……何なんだ、それは……！
+388|Sig|K!|答えろ、Ｋ！
+389|Sig|Who told you to tell me this?!|その伝言を頼んだ奴は誰なんだ！
+391|Sig|No!|いや！
+392|Sig|Who are _you_?!|そもそもおまえ自身は何者なんだ！
+393|Sig|Show me!|正体を――！
+394|Sig|Show me who you really are!|本当の姿を見せろ！
+396|nov|I grabbed ahold of K's mask and tore it off—|俺は猛々しく吠えるように怒鳴り散らすと、Ｋのマスクを両手でつかみ、力任せに剥ぎ取った。
+398|Sig|Wh-What...|そんな……。
+399|Sig|No, that's...|バカな……。
+400|Sig|That's impossible...|これは……。
+401|Sig|That face...|この顔は……。
+404|Sig|It's...it's my face...|俺の……顔……。
+406|nov|I felt a sharp pain in my left wrist, and my body collapsed unceremoniously.|左の手首に強烈な痛み――。
+408|Sig|The second drug...|第２の薬……。
+409|Sig|Tubocurarine...|ハイメトリン……か……。
+410|nov|My vision began to blur, and my head felt unnaturally heavy...|徐々に視界がボヤけていく……。
+414|nov|The world faded away, and my consciousness slipped down into the the cold, dark waters of nothingness.|俺はすべての感覚を失い、自我を失い、なにもない虚空の中へと溶けていった。

@@ -1,0 +1,320 @@
+0|Ann|Results from round two of the Ambidex Game will now be displayed.|アンビデックスゲーム…第２ラウンドノ…結果ヲ…発表シマス。
+1|Ann|Please direct your attention to the results screen.|一同…画面ニ…御注目クダサイ。
+2|Ann|Points have been assigned or subtracted accordingly.|結果ハ…以上ノヨウニ…確定シマシタ。
+3|Ann|Please check your bracelet to see your updated Bracelet Points.|各自…バングルノ数字ヲ…御確認クダサイ。
+4|Lun|Thank you, Sigma.|シグマさん、ありがとうございます。
+5|Sig|No need to thank me.|礼なんか言うなって。
+6|Sig|I just did what I promised I'd do.|約束どおりのことをしたまでだよ。
+7|Sig|Anyway, thank you too.|俺のほうこそ、ありがとな。
+8|Lun|It was nothing...|いえ……。
+9|Lun|I also just did what I promised to do.|私だって、約束どおりのことをしただけです。
+10|Lun|Now we both have 7 BP.|これで私たちのＢＰは【７】――。
+11|Lun|This is the home stretch.|リーチですね。
+12|Sig|Yes it is.|そうだな。
+13|Sig|I hope we'll get to pair up in the next round too.|次の対戦相手もルナになるといいんだが……。
+14|Lun|Because I'll choose "ally"?|私は必ず【協力】を出すから、ですか……？
+15|Sig|Yeah. You're an opponent I can trust.|ああ、信頼できる相手だ。
+16|Lun|If we were partners, you could pick whatever you wanted then, couldn't you?|もしそうなったら、シグマさんは【協力】を選んでも【裏切り】を選んでもアガリですね。
+17|Lun|I mean, you'd get 9 points either way.|【２点】か【３点】は確実に取れますから……。
+18|Sig|Whoa, hold on there.|なに言ってんだよ。
+19|Sig|Why would I suddenly choose "betray"?|俺が【裏切り】を選ぶわけないだろう？
+20|Sig|I've already chosen "ally" twice.|これまで２回連続で【協力】に投票してるんだぞ？
+21|Lun|You're right...|そうですね。
+22|Sig|So let's choose "ally" and get the hell out of here together.|一緒に【協力】を選んで外に出よう。
+23|Sig|Sound good?|……な？
+26|Lun|Okay...|はい……。
+27|Sig|C'mon, why do you look so sad?|おい、どうしたんだよ、浮かない顔して……。
+28|Lun|Well, it's just...|いえ、なんと言うか……。
+29|Lun|There's a part of me that just can't feel genuinely happy about that...|素直に喜べない気持ちも、なきにしもあらずで……。
+32|Sig|Oh... You mean Alice?|アリスのことか……？
+33|Lun|Oh...|え、ええ……。
+34|Lun|Yes...|はい……。
+35|Sig|We still haven't found Quark either, huh...|クォークも、まだ見つかってないしな……。
+36|Lun|That too...|そうですね……。
+37|Sig|Still, Quark's BP is 9 now.|そのクォークの現在のＢＰは【９】――。
+38|Sig|Technically, he's won...|目標値に到達したことになるが……。
+39|Clo|Why did you do that?|どういうこと……？
+40|Clo|What did you tell me all that stuff for...? Were you just lying?|さっき言ってたのは全部デタラメだったの……？
+41|Ten|No.|違う。
+42|Ten|Everything I told you was the truth.|本当のことじゃ。
+43|Ten|You have to trust me.|信じてくれ。
+44|Clo|I did! Look where it got me!|信じた結果がこのザマじゃない！
+45|Clo|How could you do that?!|卑怯だよ！
+46|Clo|You're such a jerk!|ずるいよ！
+47|Clo|How could I betray you after that?! And then you...you...|あんなこと話されたら誰だって……！
+50|Ten|I'm sorry...|すまん……。
+53|Clo|Are you...Zero?|もしかして……あなたがゼロなの？
+54|Ten|What?|なにを言っておる。
+55|Ten|No, of course I'm not Zero.|そんなわけがなかろう。
+56|Clo|Then how could you know all that?!|じゃあどうしてあんなことを知ってたの！？
+57|Clo|Where did you find out about that stuff!?|どっからあんな情報を仕入れたのよ！
+58|Ten|I told you, I—|だからあれは事実じゃと―――
+59|Clo|Don't lie to me!|嘘つかないで！
+60|Ten|I'm not lying.|嘘ではない。
+63|Clo|Forget it.|もういいよ……。
+64|Clo|It was stupid to trust you.|信じた私がバカだったんだ……。
+65|Clo|I mean...there's no way...|そんなこと……ありえるわけないのに……。
+66|Ten|Clover...|四葉……。
+67|Ten|This isn't about me.|わしには守らねばならぬ者がおるんじゃ……。
+68|Ten|I...I made a mistake.|かけがえのない大切な存在……。
+69|Ten|I got someone involved in all this when I shouldn't have.|わしのせいでやつを巻き込んでしまった。
+70|Ten|I...|じゃから……。
+71|Clo|You mean Quark?|クォークのこと……？
+72|Ten|Yeah.|ああ……。
+73|Clo|You did this to get Quark's BP up to 9...?|クォークのＢＰを……【９】にするために……？
+74|Ten|Yes.|そうじゃ。
+75|Clo|But...you've only got 4 points.|でも、あなたのＢＰはたったの【４】じゃない。
+76|Ten|I'm not important.|わしのことはどうでもよい。
+77|Ten|The only thing that matters is that Quark gets out of this nightmare.|クォークさえ助かればそれで……。
+80|Clo|Hey!|ちょっと！
+81|Clo|Where do you think you're going?!|どこ行くのよ！
+82|Ten|Isn't it obvious?|決まっておろうが……。
+83|Ten|I'm going to look for Quark.|クォークを探しに行くんじゃよ。
+84|Clo|Hey! Wait!|待ちなさいよ！
+85|nov|Tenmyouji didn't respond, just turned and walked off toward the magenta door.|呼び止める声も聞かずに、天明寺は黙々と足を進めていった。
+87|nov|Clover started to follow, then pulled up short.|四葉はすぐに彼のあとを追ったが、その途中でふいに足を止め……。
+88|Clo|Oh...|くっ……。
+89|nov|She spun on her heel and headed off toward the cyan door instead.|なにか思いなおしたかのように進路を変えると、そのまま【水色の扉】のほうに向かって駆けていった。
+90|K|What just happened?|一体どういうことでしょう……？
+91|K|I thought Clover had said she didn't trust any of us anymore.|四葉さんは『もう誰も信じられない』と言っていたのに。
+92|Sig|Yeah, I know.|ああ、そうだな。
+93|Sig|But then she chooses "ally"...|にもかかわらず四葉が選んだ手は【協力】だった。
+94|Sig|Tenmyouji must have said something to her before the last round started, but _what_?|おそらくさっきのラウンドが始まる前に、天明寺がなにかを言ったのだとは思うが……。
+97|Sig|Come to think of it, didn't you choose "ally" too?|そういえばＫ、おまえが選んだのも【協力】だったな？
+98|K|Yes, I did.|はい。
+99|K|Phi put herself in a situation where choosing "betray" would be unwise.|ファイさんはあのとき【裏切り】を出しづらい状況にありました。
+100|K|If she had chosen "betray," Dio would have 9 BP now.|【裏切り】を選べば、ディオさんのＢＰが【９】になってしまう可能性がありましたからね。
+101|K|I concluded that her desire to avoid that outcome would be stronger than her desire to protect herself with "betray," and so I voted accordingly.|ですから、ほぼ確実にファイさんは【協力】を選ぶであろうと思っていました。
+102|Lun|That was her guarantee?|ファイさんが言っていた『保証』というやつですね。
+103|K|Yes.|そうです。
+104|Sig|Then why didn't _you_ choose "betray"?|だが、だとしたらどうしておまえは【裏切り】を選ばなかったんだ？
+105|Sig|You could be walking out of here with 9 points right now.|【裏切り】に投票していれば、今頃おまえはあの【９】の扉から外に出られたはずなのに……。
+106|Lun|It's because you promised, right?|約束したから、ですよね？
+107|K|Ha ha ha.|ははっ。
+108|K|Yes, that too, I suppose.|まあ、確かにそれもあります。
+109|Sig|There was another reason?|他にも理由が……？
+111|Lun|What was it?|なんですか……？
+112|K|It's...difficult to explain. I suppose you could say I felt a...connection.|うまく言えないのですが、その……ある種の親近感を覚えたのです。
+113|Sig|What do you mean by _that_?|親近感？
+114|K|Well...|はい。
+115|K|When we were investigating the pantry together, I felt that Phi was somehow...similar to me.|ファイさんと一緒に食料庫を探索していたときに、なんと言うか、こう、自分に近しい存在のような気がして……。
+116|K|Something in me said...|この人を裏切ってはならない。
+117|K|"Don't betray her."|そう思ったのです。
+118|K|You could call it intuition, I suppose.|直観的に……。
+119|Phi|Cut it out.|おい、やめてくれ。
+120|Phi|Gut feelings are bullshit.|そういう非論理的な話は大嫌いだ。
+121|K|Phi...|ファイさん……。
+122|Phi|Besides, you don't get to have a connection with me unless I give you permission, and I don't remember doing that.|それに勝手に親近感なんてものを覚えてもらっても困る。
+123|Phi|You're acting like we're pals or something.|まるで私がおまえの仲間のようじゃないか。
+124|Phi|It kind of skeeves me out, to be honest.|はっきり言って、迷惑なんだ、そういうの……。
+125|Sig|What the hell, man?! He did you a favor and now you're gonna give him shit for it?!|おい、おまえなぁ、せっかくＫが【協力】を選んでくれたっていうのに、そんな言い方はないだろ！
+126|Phi|Hmph.|ふんっ。
+127|Lun|You chose "ally" too.|ファイさんだって【協力】に投票したじゃないですか。
+128|Lun|Didn't you do that because you trusted him?|それって、Ｋさんを信じてたからでしょう？
+129|Phi|Not exactly.|信じてたんじゃない。
+130|Phi|I just made _him_ trust _me_.|信じさせたんだ。
+131|Phi|When we were in the pantry, I stuffed my face like an idiot.|そのために食料庫でバカ食いしたりしてな。
+132|Phi|That got him to lower his guard.|私に対する警戒心を解いたんだよ。
+133|K|What...?|そんな……。
+134|Sig|Did you really think that would be enough to convince him?|だが、たったそれだけのことで、Ｋに決定権を委ねるようなことをするだろうか……。
+135|Sig|I mean, if you were wrong, then he could have escaped and left you behind.|一歩間違えば、Ｋに脱出されちまうかもしれないっていうのに……。
+136|Phi|What are you getting at?|なにが言いたい……？
+137|Sig|Well...|つまり、その……。
+138|Sig|I'm just thinking that maybe you felt some kind of connection to him too...|ファイ、おまえもＫに対して親近感を抱いてたんじゃないかと……。
+139|Phi|Oh come on!|バカなことを言うな！
+140|Phi|How am I supposed to feel a connection for a guy whose face I haven't even seen!?|こんな全身鎧男のどこに親近感を覚えるっていうんだ！
+141|Sig|You tell me.|本当か……？
+144|Phi|...Shut up.|本当……だ。
+145|Lun|Um...|あの……。
+146|Lun|If we could, uh, change the subject... Where did Dio go?|ところでディオさんは……どこに……。
+147|Sig|...Yeah, that's a good question.|そういえば姿が見当たらないな。
+148|Lun|He must have been here for the results...|結果発表のときにはいたはずですけど……。
+149|K|Oh, I saw him leave.|ああ、ディオさんでしたら【黄色の扉】から出て行きましたよ。
+150|K|He checked the results, and then left through the yellow door.|結果を確かめてから、すぐにね。
+151|Sig|So where did he go...|どこ行ったんだ、あいつ……。
+154|nov|Suddenly the warehouse was filled with the groan and clang of metal doors grinding shut.|と、そのとき――あたりに重々しい金属音が響いた。
+156|Ann|Round three of the Ambidex Game will be the Star Round.|アンビデックスゲーム…第３ラウンド…ハ…【星ノ回】…デス。
+157|Ann|Star keys are required to open the gates.|ゲートハ…【星ノマーク】ガ…記サレタ…【カードキー】ニヨリ…開錠…サレマス。
+158|Ann|There is no set limit on usage of the star keys.|ナオ…コノ【カードキー】ノ…使用回数ニ…制限ハ…アリマセン。
+159|Ann|The Ambidex Gates can be opened as many times as the players wish to open them.|コレヲ…用イルコトニヨリ…アンビデックスゲートハ…無限ニ…開放スルコトガ…デキマス。
+160|Sig|As many times as we want, huh?|ゲートを無限に開放できる。
+161|Sig|Then, that means...|ってことはつまり……。
+162|Phi|As long as you have the star keys, you can play the AB Game as many times as you want.|【星のカードキー】を使えば、何度でも【ＡＢゲーム】ができるってことになるな。
+163|K|You probably won't be allowed to play it continuously, however.|ただし立て続けに、というわけにはいかないでしょうね。
+164|K|There's a period of time between when the doors open, and when the polling ends.|ゲートが開放されてから投票が締め切られるまでには時間がありますから。
+165|Lun|Based off the last two rounds, I think it's about 45 minutes long.|これまでの２回によると、45分間に設定されてるみたいですね。
+166|Sig|So you can repeat the game once every 45 minutes or so.|およそ45分ごとに１回ずつ、ゲームを繰り返すことができるってわけか。
+169|Lun|Oh... That's right.|あ、そういえば……。
+171|Lun|Remember what Zero Jr. said?|確か、ゼロ兎が言ってましたよね？
+174|Sig|Oh yeah.|ああ、そうだったな。
+175|Sig|What are your bracelets, guys?|みんなバングルを見せてくれ。
+176|Sig|Looks like I'm...|俺は……
+177|Sig|A magenta pair.|【紫色】の【ペア】だ。
+178|Phi|Me too.|私も同じ……【紫色】の【ペア】だよ。
+179|Phi|Looks like we're pairing up again.|またシグマとコンビを組むわけか……。
+180|Phi|Better than getting stuck with Dio, I guess...|まあ、ディオよりはマシだがな。
+181|Sig|Hey, what's that supposed to mean?|マシってなんだよ。
+182|K|I'm a yellow pair.|私は【黄色】の【ペア】です。
+183|K|What about you, Luna?|ルナさんは……？
+184|Lun|I'm a solo, but I'm...green.|私は【緑】の……【ソロ】ですね。
+185|Sig|Wait...|ん？
+186|Sig|Green?|【緑】……？
+187|Lun|Yes.|はい。
+188|Sig|Hold on a minute.|ちょっと待ってくれ。
+189|Sig|Weren't the colors for the first game red, green, and blue?|最初のバングルの表示色は――【赤・青・緑】の３色だったはず。
+190|Sig|And we used those colors to open the magenta, yellow, and cyan doors, right?|で……あそこにある【紫色・黄色・水色】の第２扉を開いたと……。
+191|Lun|Yes, that's right.|そうですね。
+192|Sig|Then the next round we had magenta, yellow, and cyan bracelets...|次は逆に、バングルの表示色のほうが【紫色・黄色・水色】の３色になり……
+193|Sig|And opened the red, green, and blue doors, right?|その組み合わせによって【赤・青・緑】のＣＤに分かれたんだったよな？
+195|Sig|But this time we've got magenta and yellow pairs, but also a green solo...|だが今回は【紫色・黄色のペアバン】に【緑のソロバン】が混ざってる……。
+196|Sig|What color doors are we supposed to open?|次は一体、何色の扉を開けばいいんだろう……？
+197|Lun|And where are they?|というか、そもそも次のＣＤはどこにあるんでしょうか？
+202|Phi|Well, we need to check the other bracelets before we make any decisions.|とにかく、他のバングルを確かめないことにはなんとも言えんな。
+203|K|That means Dio, Tenmyouji, and Clover...|ディオさん、天明寺さん、四葉さん……。
+204|Sig|And Quark.|それからクォークと……。
+205|Lun|We'll need to check Alice's bracelet too. Anyone could just pick it up, now.|あとは、すでにはずれてはいますが、アリスさんのバングルも、ですね。
+208|K|I will try and find the remaining people and their bracelets.|では私は、居場所のわからない４人を、探すことにしましょう。
+209|K|Quark will be my first priority.|特にクォークくんの捜索を最優先にして……。
+210|Lun|I'll come with you.|私も行きます。
+211|K|Very well.|いいでしょう。
+212|Phi|I'll go check on Alice's bracelet, then.|ならば私はアリスのバングルを確かめに行こう。
+213|K|And don't forget to, um, retrieve it.|回収のほうもお忘れなく……。
+214|K|We'll likely need it to get through the Chromatic Doors.|ＣＤの第２扉を開く際に、必要になるはずですから。
+215|Phi|Right.|わかった。
+216|Phi|Sigma, can you come with me?|シグマも一緒に来てくれるか？
+217|Sig|What?|え……。
+218|Sig|O-Okay...|あ、ああ……。
+220|Sig|Let's go.|わかったよ。
+221|sem|(I'm going to have to see her again...)|（またアリスの姿を目にしなきゃいけないのか……）
+222|sem|(I feel sick just thinking about it.)|（そう思うと胸が痛いが……）
+223|Lun|Shouldn't we decide on a time to meet up, just in case?|念のため、待ち合わせの時刻を決めておきませんか？
+224|Lun|Let's see...when do the doors open...|えーと……次の第１扉が開く時間は……。
+225|Sig|We've still got quite a while.|だいぶあるな……。
+226|Phi|An hour and 21 minutes.|１時間と21分後か……。
+227|K|Then let's take half of that. What do you say we all meet back here in 40 minutes?|では、そのおよそ半分――残り時間が【40分】になったときに、この倉庫に集合ということでいかがでしょうか？
+228|Sig|Sounds good.|ああ、了解だ。
+229|nov|K and Luna stepped through the magenta door and out of the warehouse.|Ｋとルナは【紫色の扉】を開き、倉庫を出て行った。
+232|Sig|Hey... You don't...uh, you don't think K's the killer, do you?|なあ、まさかとは思うが……Ｋが殺人犯ってことはないよな？
+233|Phi|Maybe.|わからん。
+234|Sig|Maybe...?|わからんって……。
+235|Sig|But if he is, then Luna's in danger!|それじゃあルナが危険じゃないか！
+236|Phi|Maybe.|かもな。
+237|Sig|Damnit, Phi!|お、おまえなあ――！
+238|Phi|You're not one to talk. I didn't see you stopping her.|そういうシグマだって、引き止めなかっただろうが。
+239|Sig|Well, yeah, but...|まあ、確かに……。
+240|Sig|I just had this gut feeling that I could trust him...|なんとなくＫは……信用できるんじゃないかと思って。
+241|Phi|A gut feeling, huh?|なんとなく、か……。
+242|Phi|Sure _you're_ not the one who's feeling a connection to our armored friend?|シグマ……おまえのほうが、親近感を抱いてるんじゃないのか？
+243|Phi|I mean, all that plating _is_ pretty flattering to his figure...|Ｋに。
+244|Sig|That's not it.|そんなんじゃない。
+245|Phi|Are you sure?|本当か？
+246|Sig|Yeah...|本当……だ。
+249|Phi|Have you considered that it might be Luna?|ところで、逆にルナのほうが殺人犯だという可能性については考えないのか？
+250|Sig|No, that's not possible.|それはありえない。
+251|Phi|Why not?|どうして？
+252|Sig|Because Luna didn't need a knife to kill Alice.|ルナがアリスを殺すのにナイフは必要ないからだ。
+253|Sig|When we played the last round, Alice's BP was 1.|当時のアリスのＢＰは【１】――。
+254|Sig|Luna was playing against the two of us.|その対戦相手であるところのルナは、
+255|Sig|All she would have had to do is convince us to vote "ally," and she could have killed Alice easily.|俺とアリスのペアに【協力】を出させれば、簡単にアリスを消すことができたはず。
+256|Phi|She would have just had to pick "betray."|自分が【裏切り】を選べばいいってことか。
+257|Sig|Exactly.|そうだ。
+258|Phi|But if she'd done that, do you really think the rest of us would have let her get away with it?|だがそんなことをしたら、私を含めた他の連中が黙ってはいないと思うぞ？
+259|Phi|We'd probably have tied her up, or locked her away, or something.|ルナは人殺し扱いされて、どこかに拘束されるか、監禁されるかするだろう。
+260|Phi|Besides...|それにだ。
+261|Phi|There's no way in hell Alice would have chosen "ally."|そもそもアリスが生きていたら【協力】なんて投票結果が生まれるはずがないだろう。
+262|Phi|The only way to get an ally vote from your pair would have been to physically overpower Alice...|おまえがアリスをねじ伏せるか、
+263|Phi|Or trick her like I did with Dio.|さもなくば私のように、単独でＡＢルームの中に飛び込んで行ったりでもしない限りはな。
+264|Sig|So...what? You're saying Luna's the killer?|じゃあ、ルナが殺人犯だって言うのかよ……？
+265|Phi|No, I'm not.|そうは言ってない。
+266|Phi|I'm just saying the possibility exists.|可能性はないこともないと言ってるんだ。
+267|Phi|Even if she was, I don't think we'd need to worry about K's safety.|もっとも、仮にそうだとしても、Ｋの身を案ずる必要はないと思うが……。
+268|Phi|He's got a full suit of armor.|Ｋは鋼鉄の鎧を身にまとっている。
+269|Phi|I'm betting he's pretty hard to kill with all that on.|あの出で立ちで、そう簡単に殺されるとは思えんからな。
+272|Phi|All right, I think that's enough of that.|さあ、こんなところで長話をしていても仕方がない。
+273|Phi|Let's go check Alice's bracelet.|アリスのところに向かおう。
+274|Sig|Clover!|四葉……。
+275|Sig|Hey, hey! C'mon, don't run away!|おい、逃げるなよ、四葉！
+276|Clo|Run away?|逃げる……？
+277|Sig|Well, it sure looked like you were trying to get away from us.|今俺とファイのわきをすり抜けて、外に出ようとしたじゃないか。
+278|Clo|I wasn't running away, though...|別に……逃げようと思ったわけじゃない。
+279|Clo|I just...don't want to talk to you.|ただ、あなたたちとは話したくなかっただけで……。
+280|Sig|Isn't that pretty much the same thing?|そういうの、逃げるって言わないか？
+282|Sig|Look, running away isn't going to do you any good.|なあ四葉、そんなふうに逃げまわってたって、なにも始まらないぞ？
+283|Sig|Don't you want to find out who killed Alice?|おまえ、アリスを殺した犯人……見つけたいんじゃなかったのかよ。
+285|Sig|Well, you're not gonna be able to figure that out unless you talk to people.|だとしたら、みんなから話を聞くなりなんなりしないと。
+286|Clo|I don't need to.|その必要はないよ。
+288|Clo|I already figured out who did it.|もう犯人……わかっちゃったから。
+291|Sig|Who was it?|誰なんだ、そいつは……。
+292|Clo|I can't tell you.|言えない。
+293|Sig|Why not?|なんでだよ。
+294|Clo|You might be working with them.|だって、犯人の仲間かもしれないじゃん。
+295|Clo|Both of you could be in on it.|あなたたち。
+296|Sig|Oh come on, of course we're not—|そんなわけ――！
+297|Phi|Forget about it.|無駄だ。
+298|Phi|There's no point.|やめておけ。
+299|Phi|It doesn't matter what you tell her, she's never going to believe you.|おそらくなにを言っても信じてはもらえんだろう。
+301|Phi|Just tell us one thing, Clover.|ただ四葉、ひとつだけ聞かせてほしい。
+302|Phi|How did you know who it was?|その犯人がわかったキッカケはなんだ……？
+305|Clo|I noticed something.|気づいたんだよ……。
+306|Phi|And what was that?|なにに？
+307|Clo|Alice figured it out too.|アリスが気づいたことに……。
+308|Clo|Before she...|アリスが気づいたことに、私も気づいたの……。
+309|Phi|What was it?|それは？
+312|Clo|Why don't you figure that out yourselves?|自分たちで考えたらどう……？
+313|Clo|Anyway, I gotta go.|じゃあ、行くから……。
+314|Sig|Hey! Wait! Clover!|おい、待てよ、四葉！
+315|Sig|Well, there she goes...|行っちまったな……。
+318|Sig|...Ah!|あっ！
+319|Sig|Shit!|しまった！
+320|Phi|What's wrong?|どうした？
+321|Sig|I forgot to ask Clover what color her bracelet is now.|四葉のバングルの表示色、聞くのを忘れた……。
+322|Phi|Oh. Really? That's it?|なんだ、そんなことか。
+323|Phi|Calm down.|だったら問題ない。
+324|Phi|She's a cyan pair.|【水色】の……【ペア】だよ。
+325|Sig|You saw it?|見たのか？
+326|Phi|Yeah. Snuck a peek at it when she ran by.|ああ、わきを通り過ぎたときに。
+327|Phi|And it looks like Alice's is a...blue solo.|アリスのバングルは……【青】の【ソロ】だな。
+328|nov|She reached down and casually picked Alice's bracelet up off the floor.|そう言ってファイは、床に転がっていたアリスのバングルを無造作に拾いあげた。
+329|Phi|I'll hold onto this.|これは私が持っておこう。
+330|Sig|Yeah. Good idea.|そうしてくれ。
+331|Sig|I wonder what it was that Clover noticed...|それにしても、四葉が気づいたことって何なんだろうな？
+332|Phi|You mean what _Alice_ noticed.|アリスが気づいたことだろ？
+333|Phi|Were you even listening?|そう言ってたじゃないか。
+334|Sig|Fine. What did _Alice_ notice?|じゃあ、アリスが気づいたことっていうのは……？
+335|nov|Phi didn't answer.|ファイは答えない。
+336|nov|Instead, she knelt down and began to examine Alice's body.|なにやら身をかがめて、アリスの体をまさぐっている。
+337|Sig|What are you doing...?|なにしてんだよ、おまえ……。
+338|Phi|I'm investigating.|だから調べてるんだろうが。
+339|Sig|What are you investigating?|なにを？
+340|Phi|What does it _look_ like I'm investigating?|アリスが気づいたこととはなんなのか。
+341|Phi|I'm looking for any clues to what she figured out before she died...|……それを。
+343|Phi|Ha. Found something already.|って言ってるそばから見つけたみたいだぞ。
+344|Phi|Have a look.|これだ。
+345|nov|Phi held something out.|ファイがつまんで見せたもの……。
+346|nov|It was a handkerchief stained reddish-brown.|それは赤茶けた染みのついた１枚のハンカチだった。
+347|Sig|Is that...blood?|血痕か……？
+348|Phi|Looks like it.|のようだな。
+349|Phi|It's darker than Alice's, so it's probably been on her since before she died.|変色の度合いからすると、どうやらアリスのものではなさそうだが。
+350|Sig|If it's not hers, whose blood is it?|じゃあ、誰の血なんだ……？
+352|Sig|...The old lady?|あの老婆か……？
+353|Phi|Maybe.|かもしれん。
+354|Sig|Do you think Alice...|まさか、アリスが殺したのか？
+355|Sig|Killed her?|あの老婆を……。
+356|Phi|Who knows.|さあ、どうだろう……。
+357|Phi|She could have just found this somewhere, for all we know.|もしかしたらアリスは、どこかでこれを拾っただけかもしれない。
+358|Sig|Hmmm.|なるほど。
+359|Sig|And you think she figured something out from this handkerchief?|それでなにかに気づいたってわけか。
+360|Phi|Can't say for sure, but it's definitely a possibility.|わからんが、その可能性はあるな。
+363|Phi|So...|さてと……。
+364|Phi|Time we moved on.|移動するか。
+365|Phi|We need to figure out what Tenmyouji and Dio's bracelets have changed to.|ディオと天明寺のバングルを確かめなければならないし、それから……。
+366|Sig|And we need to find Quark.|クォークの居場所も突き止めないとな。
+368|Sig|Let's take the blue door, then.|だったら【青の扉】の先に行ってみよう。
+369|Sig|We should be able to get to the room Tenmyouji, Quark, and Clover went to that way.|天明寺、クォーク、四葉のチームが入った部屋に行けるようになってるはずだし。
+370|Phi|Sounds good.|了解だ。
+371|Sig|It says... ^"Rec Room."|【RECREATION ROOM】――【娯楽室】か……。
+372|Sig|This is the only door that's unlocked.|３枚ある扉のうち、ここだけロックがかかってないな。
+374|Phi|So this is where Tenmyouji's team went...|天明寺たちのチームはこの先に進んだのだろう。
+375|Sig|I'm going to open it, all right?|開くぞ？
+376|Phi|How many times do I have to tell you? You don't need to keep asking permission.|だからイチイチ断らなくても良いと言っているだろうが。
+378|Sig|...Tenmyouji.|天明寺……。

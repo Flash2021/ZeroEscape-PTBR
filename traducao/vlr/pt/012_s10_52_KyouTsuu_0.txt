@@ -1,0 +1,327 @@
+0|Zero, quando vai ser a próxima rodada?
+1|Olha só, como você sabe que vai ter outra rodada...?
+2|Você disse "primeira rodada", não disse?
+3|Se tem primeira, é claro que tem segunda.
+4|Além disso, o objetivo do Jogo AB é chegar a 9 BP ou mais.
+5|Sem uma segunda vez... ninguém consegue chegar a esse número.
+6|É, bom, isso é.
+7|É como vocês disseram: vai ter uma segunda rodada, sim.
+8|Quando?
+9|Quando, eu não sei.
+10|Por quê?
+11|Porque a votação só começa quando a porta da Sala AB, o Portão AB, é aberta, nhoc!
+14|Mas já estão abertas...
+15|É mesmo.
+16|Então eu vou fechaaaar!
+17|Portões Ambidex... fechados.
+18|Jogo Ambidex... segunda rodada... será a... Rodada da Lua.
+19|Os portões... serão destrancados... com cartões-chave... que tenham... a marca da Lua.
+20|Marca da Lua...?
+21|Então estes cartões com a marca do Sol não servem mais?
+22|É isso aí...
+23|Agora vocês têm que procurar os que têm a marca da Lua.
+24|E... no total, quantas vezes a gente vai jogar esse Jogo AB?
+25|Vai saber!
+26|Quantas será, hein?
+27|O número eu não sei, mas pretendo continuar até alguém abrir a porta de número 9.
+28|Ou seja, o jogo termina quando alguém chegar a 9 BP ou mais.
+29|Não. Se essa pessoa não abrir a porta de número 9, o jogo continua.
+30|É claro que também continua se virar uma gangorra, com os BP de todo mundo subindo e descendo entre 1 e 8.
+31|Enquanto ninguém chegar a 9 BP, também não dá pra abrir a porta de número 9...
+32|Aí vem a terceira rodada, a quarta rodada, a quinta rodada...
+33|...e pode chegar até a rodada 100, a rodada 200, a rodada 24.494.897, nhoc!
+34|Eu torço, do fundo do coração, pra não chegar a esse ponto...
+37|Ei, posso perguntar uma coisa?
+38|O quê?
+39|A segunda porta cromática tem limite de pessoas, né?
+40|Só dá pra entrar com uma equipe de três.
+41|E daí?
+42|E a porta de número 9, como é que fica...?
+43|Também precisa ser de três...?
+44|Não.
+45|A porta de número 9 não tem limite de pessoas.
+46|Pode ser uma, podem ser duas. Pelas regras, dá até pros nove escaparem juntos, nhoc!
+47|Ah, e outra coisa, Sigma-kun.
+48|Você acha que, pra entrar na segunda porta cromática, tem que formar uma equipe de três, né?
+49|Não é bem assim.
+50|Hã...?
+51|Como assim?
+52|Na verdade, tem um jeito de abrir aquela porta com uma ou duas pessoas, nhoc!
+53|Mas não foi isso que você disse no começo!
+54|Eu só falei daquele jeito pra explicar de um modo mais fácil...
+55|E que jeito é esse...?
+56|É só usar as pulseiras.
+57|As pulseiras...?
+58|Quem verifica se a combinação tá dentro das regras...
+59|...é um scanner que fica entre a primeira e a segunda porta.
+60|Mas aquele aparelho não escaneia o corpo das pessoas, nhoc!
+61|Então ele reconhece... as pulseiras?
+62|Isso mesmo.
+63|Por isso, basta ter as pulseiras na combinação certa que a segunda porta abre...
+64|Seja com uma pessoa, seja com duas.
+65|Mas... espera um pouco.
+66|Pra começar, dá pra tirar esta pulseira?
+67|Dá.
+68|Ela sai, sim.
+69|C-C-C-Como é que tira?!
+70|Tem dois jeitos.
+71|O primeiro é... abrir a porta de número 9 e escapar.
+72|Saiu deste prédio, a trava da pulseira abre sozinha.
+73|E o segundo...?
+76|Ei, responde, Zero!
+77|Qual é o segundo jeito?!
+78|Dio-kun.
+79|Será que você já não sabe qual é?
+80|O-O quê...?
+81|Você quer mesmo tirar essa pulseira?
+82|Claro que eu quero!
+83|Ah, é?
+84|Então é fácil.
+85|Eu ensino.
+86|É só morrer.
+87|No coração, e em outros músculos também, passa um pouquinho de eletricidade, sabia?
+88|Sabe o eletrocardiograma?
+89|É um gráfico de como a corrente elétrica varia no músculo do coração.
+90|E, se tem corrente elétrica passando, é claro que também saem umas ondas fraquinhas dali...
+91|As pulseiras de vocês captam essas ondas o tempo todo.
+92|E, quando essas ondas param...
+93|...a trava da pulseira... se abre, não é?
+94|É isso aí.
+95|Esse é o segundo jeito.
+96|Se o coração da pessoa parar, a pulseira dela sai, nhoc!
+99|Fora esses dois jeitos, não dá pra tirar a pulseira de forma nenhuma.
+100|Se alguém tentar tirar à força ou quebrar, na mesma hora conta como violação das regras.
+101|E o que acontece com quem viola as regras, nem preciso dizer, né?
+102|Ah, é! Com um pouco de sorte, vocês podem ver uma pulseira saindo ao vivo já na próxima rodada.
+103|Ah, desculpa.
+104|Pra quem for o dono dela, é "com um pouco de azar".
+105|Hi, hi, hi, hi, hi...
+106|Próxima rodada...?
+107|É.
+108|O que quer dizer com isso...?
+109|Não deu pra entender?
+110|No próximo Jogo AB, alguém pode acabar morrendo.
+111|É isso que eu tô dizendo.
+112|Bom, se alguém morrer, vai ser ou o Tenmyovô ou a Alice-kun.
+113|Ou será que podem ser os dois?
+114|Hi, hi, hi, hi, hi...
+115|P-Por quê...?
+116|Por que eu tenho que morrer?!
+117|Bom, se alguém morrer, vai ser a Alice-kun, o Sigma-kun, a Phi-kun ou a Luna-kun.
+118|Ou será que podem ser todos?
+119|Hi, hi, hi, hi, hi...
+120|O-O quê...?
+122|P-Por quê?
+123|É mesmo!
+124|Por que eu tenho que morrer?!
+125|Bom, se alguém morrer, vai ser o Tenmyovô, a Phi-kun ou o Sigma-kun.
+128|O-O quê...?
+130|Por quê...?
+131|Bom, se alguém morrer, vai ser o Tenmyovô, a Alice-kun ou a Luna-kun.
+134|O-O quê...?
+138|Muito bem.
+139|Eu vou contaaar!
+140|Quem ficar com 0 BP ou menos leva uma penalidade, igualzinho a quem quebra as regras, nhoc!
+141|E que penalidade é essa, eu já falei antes.
+142|Quer dizer que as agulhas da pulseira disparam... e a pessoa morre, né?
+143|Sigma-kun, acertou!
+144|Eu sabia...
+145|É exatamente o que a Phi tinha dito.
+146|Como ela sabia disso antes de ouvir do Zero?
+147|Entendi...
+148|Eu e a Alice temos 1 BP...
+149|Só nós dois podemos perder 2 pontos na próxima rodada e acabar com 0 ou menos.
+150|Não pode ser...
+151|Entendi...
+152|O Sigma-san, a Phi-san, a Alice-san e eu...
+153|Nós quatro estamos com 1 BP...
+154|Só nós podemos perder 2 pontos na próxima rodada e acabar com 0 ou menos, não é...?
+156|Entendi.
+157|Eu, a Phi e o Sigma temos 1 BP...
+158|Só nós três podemos perder 2 pontos na próxima rodada e acabar com 0 ou menos.
+164|Eu, a Alice e a Luna temos 1 BP...
+169|Que palhaçada é essa?!
+170|Por que não disse uma coisa importante dessas logo no começo?!
+171|Foi maaal!
+172|Não é coisa que se resolva com desculpas!
+173|E você ainda se diz o apresentador deste jogo?!
+174|Bom, mais ou menos...
+175|Então explique as regras direito!
+176|Obrigar as pessoas a jogar sem saber as regras corretas não é justo!
+177|Eu acho justo...
+178|Afinal, ninguém mais sabia...
+179|Né?
+180|Phi-kun.
+181|A-Ah, sim...
+182|É verdade...
+185|Eu organizei a conversa na cabeça.
+186|*O Jogo AB continua até alguém abrir a porta de número 9.
+187|*A porta de número 9 não tem limite de pessoas.
+188|Os nove também podem escapar juntos.
+189|*A segunda porta cromática abre desde que as pulseiras estejam na combinação certa.
+190|*A trava da pulseira só se abre quando a pessoa sai do prédio ou quando o coração dela para.
+191|*Quem fica com 0 BP ou menos morre pelas agulhas escondidas na pulseira.
+192|Pra terminar, só mais uma coisinha.
+193|As próximas portas cromáticas que vocês têm que abrir ficam no andar de baixo.
+194|Já viram, né?
+195|São aquelas três portas: a vermelha, a azul e a verde.
+196|Pra passar por elas, são necessárias pulseiras com letras em ciano, magenta e amarelo...
+197|Só que, na verdade... vocês já têm essas pulseiras.
+198|Deem uma olhada.
+199|A cor das letras mudou, não mudou?
+200|É, mudou mesmo...
+201|De vermelho para ciano.
+202|A minha também... Está ciano.
+203|A minha também...
+204|Ué?
+205|Parece que não foi só a cor que mudou.
+206|O tipo, dupla ou solo, também tá diferente.
+207|Eu passei de solo para dupla, e a Clover, de dupla para solo.
+208|A minha pulseira também mudou de dupla para solo.
+209|A minha foi o contrário.
+210|Passou de solo para dupla.
+211|A minha continua de dupla.
+212|As nossas três parecem ser magenta.
+213|A minha é amarela...
+214|E continua de solo, sem mudança.
+215|A da Phi-san e a do Dio-san também são amarelas, não é?
+216|Sim...
+217|De dupla.
+218|É, mudou mesmo...
+219|De vermelho para magenta.
+220|A minha também... Tá magenta.
+221|A minha também é magenta...
+222|Ué...?
+223|Parece que não foi só a cor que mudou.
+224|O tipo, dupla ou solo, também está diferente.
+225|Eu e a Clover continuamos dupla, mas o Quark virou solo?
+226|A minha está amarela e, ao contrário, passou de solo para dupla.
+227|A minha também está amarela... mas continua de dupla, como antes.
+228|Então quem é o solo amarelo?
+229|Sou eu.
+230|Eu continuo solo, como antes.
+231|Mas a cor... mudou para ciano.
+232|A minha é ciano, de dupla.
+233|A da Phi-san também, não é?
+234|Sim.
+235|Ciano, de dupla.
+236|É, mudou mesmo...
+237|De vermelho para amarelo.
+238|A minha também... Está amarela.
+239|A minha também.
+240|A cor virou amarelo...
+241|Mas parece que não foi só a cor que mudou...
+242|O que mais...?
+243|O tipo, dupla ou solo, também está diferente.
+244|A minha era de solo e agora é de dupla...
+245|Hã?
+246|É mesmo?
+247|A minha continua de solo, igual a antes...
+248|Comigo foi como com a Luna...
+249|Passou de solo para dupla.
+250|A minha é o contrário.
+251|De dupla para solo...
+252|A minha continua de dupla, nada mudou.
+253|Só que ficou magenta.
+254|Tenmyouji, Phi, vocês também... são magenta?
+255|Sim.
+256|Isso.
+257|A minha, a do Quark-kun e a da Clover-san são ciano.
+258|Eu e o K-san somos dupla, e a Clover-san é solo, né?
+259|É, parece que sim.
+260|Quando será que mudou...?
+261|Quando os Portões AB fecharam.
+262|Assim que os Portões AB fecham, as cores das pulseiras são embaralhadas automaticamente, nhoc!
+263|E o tipo também, solo ou dupla.
+264|O sorteio é totalmente aleatório.
+265|Não tem nenhuma lógica por trás, nhoc!
+268|Bom...
+269|Com isso, eu vou sumir de cena.
+270|Pode ser que eu nunca mais veja vocês.
+271|Hã...?
+272|É que o meu papel de apresentador já tá praticamente cumprido.
+273|Daqui pra frente, vocês se viram bem sozinhos, né?
+274|Por isso...
+275|Por isso, com vocês...
+276|Agora, é hora...
+277|...de dizer adeus...
+278|Snif...
+279|Sniiif...
+280|Buá...
+281|Buááá...
+282|Pensaram que eu ia chorar, é?
+283|Seus trouxas, seus trouxas!
+284|É claro que eu não vou chorar, bobões!
+285|Grr...
+286|Seu desgraçado!
+287|Hi, hi, hi, hi, hi, hi, hi...
+288|Bom, enfim, boa sorte aí.
+289|Eu fico de olho em vocês, com uma orelha em pé atrás da moita.
+290|Então até algum dia, em algum lugar...
+291|Boa desgraçagem!
+294|Tsc, aquele Zero maldito...
+295|Se ele existisse de verdade, eu fazia ensopado de coelho e comia.
+296|Deve ser ruim...
+297|Não quero nem imaginar.
+298|Gente, deixem isso pra lá. O que vamos fazer?
+299|Agora...
+300|Ainda falta bastante para a primeira porta cromática abrir...
+301|Mais 42 minutos...
+302|Enfim, vamos procurar para ver se existe outra saída.
+303|Um duto de ventilação, um tubo de lixo...
+304|Pode haver algum lugar que o Zero deixou passar...
+305|Estou de acordo.
+306|Não adianta ficar aqui parado.
+307|Vamos fazer tudo o que pudermos e, se mesmo assim não houver jeito, vamos para aquelas portas...
+308|Então vamos nos dividir para explorar.
+309|Nos reunimos cinco minutos antes de a primeira porta cromática abrir...
+310|O lugar é lá mesmo, na frente da primeira porta cromática.
+311|Todos de acordo?
+312|Ninguém fez objeção.
+313|Os oito se dividiram entre as três portas e se espalharam.
+314|E eu fiquei para trás, sozinho... Olhei para o teto e murmurei:
+316|Ai, ai...
+317|Por que é que isso foi acontecer...?
+318|Por que é que isso...
+319|Por que é que isso...
+321|Eu não tinha a menor ideia do motivo.
+322|Não me lembrava de ninguém que me odiasse, não tinha nenhuma dívida enorme e também não vinha de família rica, daquelas que pagam alguns milhões de dólares de resgate sem piscar.
+323|Nem preciso dizer que não tenho um QI de gênio, nem uma capacidade física fora do comum, nem um gene especial abençoado por Deus, escondido no fundo das minhas células.
+324|Eu acho.
+325|Talvez...
+326|Será que comprei briga com alguma religião nova e suspeita?
+327|Não.
+328|Será que invadi o servidor de algum terrorista?
+330|Será que, por acaso, vi pela janela dos fundos algum figurão ser assassinado?
+331|Não...?
+332|Será que, bêbado, dormi com a amante de algum político importante?
+333|Sim.
+334|Uma única vez.
+335|Mas foi ela que me deu mole...
+336|Enfim, eu sou um universitário normalíssimo, dos mais comuns.
+337|Não havia nada que explicasse eu ter me metido nisso.
+338|Sério, por que será que isso foi acontecer?
+339|Vagamente, eu me lembrei dos momentos antes de perder a consciência.
+342|25 de dezembro de 2028¶Madrugada¶Arredores da Califórnia
+343|Era uma noite de lua bonita.
+344|Eu tinha acabado de escrever o relatório que precisava entregar no dia seguinte e ia do prédio de pesquisa da faculdade para o estacionamento.
+345|Não havia ninguém por perto. O luar banhava de um branco azulado o asfalto gelado.
+347|Passava das duas da manhã... Ou seja, a véspera já tinha acabado, e já era Natal mesmo.
+349|Por que justo num dia desses eu tinha que ficar martelando o teclado de um PC?
+350|Eram três motivos.
+351|Primeiro...
+352|O meu PC tinha parado de funcionar de repente.
+353|Causa desconhecida. Ele nem dava sinal de ligar, então não havia o que analisar.
+355|De todo modo, para escrever o relatório, eu tive que ir à faculdade e desenterrar do fundo do depósito um PC sem bloqueio de segurança.
+356|Segundo...
+357|O professor responsável pelo meu grupo de pesquisa era budista.
+358|Para ele, o nascimento de Cristo não significava nada. Assim, sem dúvida nem hesitação, e também sem consideração nem imaginação, como quem já atingiu o nirvana, ele marcou a entrega do relatório para as dez da manhã de 25 de dezembro.
+359|Terceiro...
+360|Uma semana antes, eu tinha terminado com a minha namorada.
+136|Exatamente!
+127|Hi, hi, hi, hi, hi...
+133|Hi, hi, hi, hi, hi...
+135|P-Por quê?
+155|Não pode ser...
+163|Entendi.
+166|Não pode ser...

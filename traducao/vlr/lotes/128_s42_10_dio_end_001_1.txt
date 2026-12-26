@@ -1,0 +1,27 @@
+386|Dio|LXA QNS GDQ.|【ＬＸＡ・ＱＮＳ・ＧＤＱ】……だ。
+387|nov|Phi tossed the rock off to the side.|ファイが頭上に掲げていた岩石をすっと下ろす。
+389|Phi|You heard that, right Sigma?|シグマ、聞いたか？
+391|Phi|The password.|今のパスワードだよ。
+392|Phi|I'm going to try my best to remember it, but I won't know if I managed to until after I make the jump.|私もなるべく覚えているようにするが、こればかりは飛んでみないことにはなんとも言えない。
+393|Phi|There's a chance I won't remember anything...|もしかしたら、すっかりと忘れてしまっているかも……。
+394|Phi|So you need to memorize it. Just in case.|だから念のため、おまえもよく覚えておくんだ。
+396|nov|I had absolutely no idea what she was talking about, but I was beginning to understand that it was probably pretty important.|ファイの発言は１ビットたりとも理解できなかった。
+398|nov|With that in mind, I repeated the strange series of letters over and over in my head, doing my best to memorize them.|俺はわけもわからぬままに、今の文字列を頭の中で繰り返した。
+399|nov|LXA QNS GDQ.|【ＬＸＡ・ＱＮＳ・ＧＤＱ】……。
+403|Phi|Okay. We're done with you.|とりあえず、用は済んだ。
+405|Sig|Go where?|行くってどこに？
+406|Phi|Not sure, but I think he does.|それは……こいつが知ってるだろう。
+407|Phi|Get up.|さあ、立て。
+408|nov|Phi grabbed Dio's arm and hauled him to his feet.|ファイがディオの片腕をつかんで、無理やり引きずり起こす。
+409|nov|He jerked his arm away petulantly and began to walk.|ディオはその手を払いのけると、なにも言わずに歩き出した。
+410|Sig|Is there a city near here?|なあ、この近くに街があるのか？
+412|Dio|Well, not really a city, I guess. More like a shelter.|街というよりはシェルターに近いけどな。
+413|Dio|Some people who survived the disaster live there.|例の災害を逃れた人々が、そこで暮らしてる。
+414|Sig|Disaster...?|災害……？
+415|Sig|What disaster?!|災害ってなんだよ……！
+416|Dio|Just shut up and follow me.|いいから黙ってついて来い。
+417|Dio|You can see for yourself.|行けばわかる。
+418|nov|I looked up.|夜空には無数の星々が輝いている。
+419|nov|It must have been a clear night, because there were more stars than I'd ever seen before. I thought I could even see the band of the Milky Way.|大気が澄み渡っているせいか、星雲の形までもがはっきりと見てとれた。
+420|nov|And in the middle of that field of stars shone the full moon...|そのただ中に、ぽっかりと浮かんだ丸い月……。
+421|nov|A giant red orb looming in the center of the sky. Had it always been so big...?|赤銅色に染まったその月は、普段見慣れたそれよりもひときわ大きく輝いて見えた。

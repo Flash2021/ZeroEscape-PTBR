@@ -1,0 +1,173 @@
+384|Phi|Then guess.|勘でもいい。
+385|Phi|It's not hard. Alive or dead?|おまえはどっちだと思う？
+386|Sig|Um...|うーんと……そうだにゃぁ……。
+387|Sig|The cat is...paws for dramatic effect...<F:B>alive!|希望の意味も込めて、きっと生きてるんだにゃ！
+388|Phi|Nope.|残念。
+389|Phi|You're wrong.|ハズレだ。
+390|Sig|It's dead?|じゃあ、死んでるのか？
+391|Phi|That's wrong, too.|それもハズレ。
+392|Sig|The world's a harsh place fur a cat.|世の中はそんなにあまくにゃい。
+393|Sig|I have a feline the poor kitty's dead!|かわいそうなことに、きっとお亡くなりになってしまったんだにゃ！
+396|Sig|It's alive?|じゃあ、生きてるのか？
+398|Sig|Then what's the right answer?!|だったら何なんだよ！
+399|Phi|The answer is that it's in a state where it is neither dead nor alive.|正解は『生きている状態でもあり死んでいる状態でもある』だ。
+400|Sig|...What?|はあ～？
+401|Sig|How does that make any sense?|おまえなにを言ってるんだ？
+402|Phi|It's an extrapolation of something we see at the atomic level.|素粒子の世界では、そういうことになるんだよ。
+403|Phi|We don't know if an atom is spinning upward or downward until we measure it.|たとえばある原子が、上向きのスピンをしているのか、下向きのスピンをしているのかは、観測するまでわからない。
+404|Phi|Before it's measured, those two possibilities coexist.|観測される前のその状態は『ふたつの可能性が重なり合ったまま共存している』と解釈されるんだ。
+405|Phi|But as soon as the measurement is taken, obviously only one possibility is the truth.|そしてそれは観測した瞬間――どちらかの状態に決まる。
+406|Phi|That's what's happening with the α particles.|α粒子も同じ……。
+407|Phi|Since we can't know when they were emitted, or where, we only know the probability that they'll impact the jar.|それが放出されたか否かは、確率によってしかうかがい知ることはできない。
+408|Phi|Because we can't observe anything that's happening in the box, that becomes the entire system.|どちらであるかは観測されるまでわからず……
+409|Phi|In other words, the box is like the atom: We don't know how the cat's life-or-death situation has resolved itself until we look at it.|わからないときのその状態は、どちらか一方に確定しているわけではなくて、
+410|Phi|Until we do, it's just a bunch of possibilities.|両者の可能性が、確率の雲のようなものとして共存していると考えられるんだ。
+411|Phi|Do you get it?|したがって……
+412|Phi|If the cat in the box is possibilities...|ふたを開ける前の箱の中の猫は……
+413|Sig|...Then it's both alive and dead.|『生きている状態でもあり、死んでいる状態でもある』ってことになるわけか。
+415|Phi|So let's open the lid...|そして、そのうちのどちらであるかは……
+416|Phi|And when we do, all the possibilities will collapse into a single truth.|こうしてふたを開け、中をのぞき込んだときに初めて確定するんだよ。
+419|Phi|Meooow.|にゃー。
+420|Phi|What a relief, huh?|よかったな。
+421|Phi|Looks like the cat's alive.|猫は生きてるみたいだぞ？
+424|Phi|Anyway, that's Schrödinger's cat.|とにかくこれが【シュレディンガーの猫】の話……。
+425|Phi|The many-worlds interpretation is one theory for explaining that weirdness.|『多世界解釈』とは、その不可解な現象を説明するためのひとつの仮説と言える。
+426|Sig|So there's another world out there where this cat died?|要するに、この猫が死んでしまった世界も、どこかに存在すると……？
+427|Phi|Yeah, that's the idea.|まあ、そういうことだ。
+430|Phi|Looks like that cat tic of yours cleared up.|ところでおまえ、いつのまにか猫語の癖、治ってるじゃないか。
+432|Sig|Well, your story was pretty insane.|あまりにも突拍子もない話を聞いたもんだから、吹っ飛んじまったよ。
+433|Phi|Insane...?|突拍子もない、か……。
+434|Sig|You don't think so?|だってそうだろう？
+435|Sig|Just...the idea of something being alive and dead at the same time...|『生きている状態と死んでいる状態が重なり合ったまま共存している』なんて、普通は理解できないし……。
+436|Sig|And if the moment the lid is opened determines whether or not the cat's dead, then...|ましてやそれがふたを開いた瞬間に確定するなんて……。
+437|Sig|It's almost like events in the future can determine the past.|それじゃあまるで……まるで……
+438|Sig|I mean, the cat doesn't die _when_ you open the lid, so it must have already been dead.|未来の行動が、過去を決めたと言ってるようなものじゃないか。
+439|Phi|Exactly.|ああ、まさにそのとおりなんだよ。
+441|Phi|You've experienced it, haven't you?|おまえは実際に、その現象を体験してるだろう？
+444|Sig|What on Earth are you talking about?|どういう……ことだ……？
+445|Phi|Think back.|思い出してほしい。
+446|Phi|Remember round two of the AB Game?|ＡＢゲームの第２ラウンドを……。
+447|Phi|When you chose "betray," what was my vote?|おまえが【裏切り】を選んだとき、私の投票先はなんだった？
+448|Sig|"Ally."|【協力】だ。
+449|Phi|But what happened this time?|ところが、今のこの歴史では……？
+450|Sig|I chose "ally," and you chose "betray."|俺は【協力】を選び、おまえは【裏切り】を……。
+452|Phi|And both times, I put in my vote a full minute before the deadline.|ちなみに私は、いずれの場合も、締め切り時刻の１分前に投票を済ませている。
+453|Phi|When did you push the button?|おまえがボタンを押したのはいつだ？
+454|Sig|Right before the deadline.|締め切りの直前になってからだよ。
+455|Phi|I see.|そうか。
+456|Phi|Well, that makes this a little easier to explain.|だとしたら、話は早い。
+457|Phi|If you chose "betray," then my vote was "ally."|おまえが【裏切り】を選んだら、私の投票先は【協力】になっていた。
+458|Phi|If you chose "ally," then my vote was "betray."|おまえが【協力】を選んだら、私の投票先は【裏切り】になっていた。
+459|Phi|But I made my choices a whole minute before you made yours.|しかし私がボタンを押したのは、おまえがそれをするよりも１分も前のことだ。
+460|Phi|Don't you think that's strange?|おかしいと思わないか？
+461|Phi|You do see what I'm saying, don't you?|この奇妙な現象……。
+462|Sig|That my choice in the future altered your action in the past?|つまり、未来の俺の選択が、過去のおまえの行動を変えたっていうのか……？
+464|Phi|From your perspective, there's no other way to interpret it.|シグマを基準として考えるなら、そう解釈せざるをえないだろう。
+467|nov|Now that I thought about it, round one had been the same...|そういえば、第１ラウンドも同じだったな……。
+468|nov|When I'd chosen "ally," Alice had chosen "betray."|俺が【協力】を選んだとき、アリスは【裏切り】を選んでいて……。
+469|nov|And when I'd chosen "betray," she'd done the opposite.|逆に【裏切り】のほうに投票したら、今度はアリスは【協力】を……。
+472|Phi|Look at this die.|今、ここにサイコロがある。
+473|Phi|I found it over there.|さっきそこで見つけたものだ。
+474|Phi|Let me give you one last example.|これを使って、最後にもうひとつだけ例を挙げよう。
+475|nov|As she spoke, she tossed the die into the box and quickly shut the lid.|そう言って、ファイはサイコロを無造作に箱の中へと放り込んだ。
+477|Phi|All right, answer this question:|さあ、答えてくれ。
+478|Phi|What number is the die on?|サイコロの目はいくつだと思う？
+479|Sig|...One? Maybe?|【１】……かな？
+480|Sig|Could it be two?|【２】じゃないか？
+481|Sig|I have a feeling it's...three.|【３】……のような気がする。
+482|Sig|Has to be four.|【４】……だと思う。
+483|Sig|Hmm...|【５】だ。
+484|Sig|It's not five...is it?|たぶん……。
+485|Sig|It's probably six.|【６】……かもしれない。
+486|Phi|Okay, I'm going to open the lid...|よし、それじゃあふたを開けるぞ？
+487|Phi|Good job.|見事だな、シグマ。
+488|Phi|You got it right.|当たりだ。
+489|Sig|That was just a fluke.|ただのマグレだよ。
+490|Phi|Was it?|果たしてそうかな……？
+491|Sig|Huh?|？？？
+492|Phi|Let's think about what was going on before I opened the lid.|ここで、ふたを開く前のことを考えてみよう。
+493|Phi|What number was the die on?|そのとき、サイコロの目はいくつになっていたと思う？
+494|Sig|One, of course.|んなもん当然【１】に決まってるだろう。
+495|Sig|Two, of course.|んなもん当然【２】に決まってるだろう。
+496|Sig|Three, of course.|んなもん当然【３】に決まってるだろう。
+497|Sig|Four, of course.|んなもん当然【４】に決まってるだろう。
+498|Sig|Five, of course.|んなもん当然【５】に決まってるだろう。
+499|Sig|Six, of course.|んなもん当然【６】に決まってるだろう。
+500|Phi|Haven't you been paying attention? The die is still a collection of atoms, isn't it?|だが、サイコロだって素粒子の集合体であることに変わりはない。
+501|Phi|I don't think you can reasonably suggest that it was made of some different kind of matter.|量子的な作用が働いていないとは言い切れないと思うが？
+502|Sig|Wait, so you're saying that before you opened the lid...|おいおい、まさかふたを開く前のサイコロも、
+503|Sig|The die was on all the numbers?|『すべての可能性が重なり合ったまま共存していた状態だった』とでも言うのか？
+504|Phi|Uh-huh.|うむ。
+505|Phi|That's one way to look at it, at least.|そう考えられないこともない。
+506|Sig|And then when you opened the lid, it was just one number?|で、ふたを開いた瞬間に、サイコロの目が確定したと？
+507|Phi|Or it might have become that number when you declared which one it was.|あるいは『おまえがサイコロの目を宣言した瞬間に』かもしれないけどな。
+508|Sig|Huh?|は……？
+509|Sig|Wait, what do you mean?|どういうことだよ……？
+510|Phi|Your choice in the "future" has an effect on the "past."|『未来のおまえの選択が、過去を変えたのかもしれない』ってことだよ。
+511|Sig|That's...crazy.|そんなバカな……。
+514|Phi|Anyway, that's all I wanted to say.|さて、私が言いたかったことは以上になる。
+515|Phi|We got a little off-topic there, but I think I made my point.|後半は脈略なく話してしまったが、要点はひとつだ。
+516|Phi|Reality separates off into an infinite number of branches for each and every possibility.|世界は量子的な振る舞いによって、無数に枝分かれしていく。
+517|Phi|You and I seem to be able to jump from branch to branch.|どうやら我々は、その枝から枝へと飛び移ることができるらしい。
+518|Phi|Of course, our bodies aren't doing the jumping.|言うまでもなく、これは肉体を伴わないジャンプだ。
+519|Phi|Our consciousnesses just sort of...dive into other versions of ourselves in other worlds.|どこか別の世界に存在するもうひとりの自分――その脳の中へと【意識のみが】ダイブする。
+520|Sig|Whoa...|そうか……。
+521|Sig|I think I get it now.|そういうことか……。
+523|Sig|That's how you knew my name, right?|だからおまえは、俺の名前を知ってたんだな？
+524|Sig|You'd jumped in from another world.|どこか別の世界からジャンプしてきたから……。
+525|Sig|That's how you knew all those other things you shouldn't have known.|他にも、知り得ないことを知っていたのは、そのせいだったんだ。
+526|Phi|Yeah.|ああ。
+527|Phi|That's the best I can figure out, at least.|そうみたいだな。
+528|Phi|Unfortunately, it seems like we don't retain all our memories when we jump.|ただし残念なことにジャンプを行なったとき、その前の記憶が100％保持されるわけではないようだ。
+529|Phi|Maybe we only remember particularly important things? I'm not sure how it works.|つまり跳躍する前の世界で経験した出来事を、完璧に覚えているわけではないということ。
+530|Phi|But whatever the reason, it seems to be fairly limited.|それはぼんやりと、おぼろげながらにしか、思い出すことができない。
+531|Phi|And often we don't seem to remember jumping at all, things will just sort of pop up.|したがって、なぜ知っているのかと問われても……
+532|Sig|That's why when someone asks us how we know X, all we can think of to say is "I just knew."|『なんとなく』としか答えようがないわけだ。
+533|Phi|Yeah.|うむ……。
+536|Sig|What's causing this, then?|原因はなんだろう？
+537|Sig|I don't remember ever doing this before, so why would it start now?|どうして俺たちは、こんな不可解な現象を経験するようになったんだ？
+538|Phi|If we knew that, I don't think we'd be having so much trouble.|それがわかれば苦労はしない。
+539|Phi|It's just...|ただ……。
+540|Sig|Just what?|ただ……？
+541|Phi|Well, I'm pretty sure it has to do with why we're locked up in here.|我々がここに閉じ込められたことと無関係ではないだろうな。
+542|Phi|There's no way this doesn't have something to do with whatever Zero Sr.'s trying to do.|おそらくゼロボスの真の目的と、なにかつながりがあるに違いない。
+543|Phi|Why would he have left that Schrödinger's Cat book in the crew quarters?|そうでなければキャビンの中に、これ見よがしに【猫の本】を置いておいたりはしないだろう。
+544|Sig|Hm...|なるほど……。
+545|Sig|You aren't kitten, are you?|確かにそうだにゃ。
+546|Sig|Maybe this is some sort of huge Schrödinger's cat expurrriment.|もしかしてこれは、壮大にゃ【シュレディンガーの猫】の実験みたいなものなんじゃにゃいか？
+547|Sig|And all nine of us are locked up inside the box right meow...|俺たち９人は……箱の中に閉じ込められた猫のようにゃもので……。
+548|Phi|What if you've got it backwards?|あるいは、逆かもしれないぞ？
+549|Sig|Backwards?|逆……？
+550|Phi|We're outside of the box, and the rest of the world is inside.|この建物の内部のほうが箱の外側で、外部のほうが箱の内側なのかも……。
+551|Sig|Then the moment we step out of this place...|だとすると、俺たちがここを出て、外の世界を観測した瞬間に――
+552|Phi|Yeah.|ああ、そうだ。
+553|Phi|We might be determining the history of the world outside.|外の世界の歴史が――確定するのかもしれない。
+554|Sig|No way...|そんな……。
+557|nov|I had a thousand other questions, but before I could open my mouth to ask them—|と、そのとき――。
+558|Clo|Oh good!|ああ、よかった！
+559|Clo|There you are!|ここにいたんだ！
+560|Phi|Did something happen?|なにか……あったのか？
+561|Clo|Yes!|うん！
+562|Clo|We found it!|見つかったの！
+563|Sig|Found what?|なにが？
+564|Clo|What do you mean, "what"?! What else _could_ we find?|なにがって、そんなの決まってるじゃん！
+565|Clo|The bomb!|爆弾だよ！
+566|Clo|The other antimatter bomb!|反物質爆弾！
+567|Clo|The number two bomb is in the control room!|【No.02】の爆弾が、制御室にあったんだ！
+568||A:Scratch head|Ａ：頭を掻く
+569||B:Cross arms|Ｂ：腕を組む
+570||C:Put hands on hips|Ｃ：腰に手をあてる
+571||D:Applaud|Ｄ：拍手
+572||Others|その他
+573||E:Cheer|Ｅ：万歳三唱
+574||F:Blow a kiss|Ｆ：投げキッス
+575||G:Tap-dance|Ｇ：タップダンス
+576||H:Moonwalk|Ｈ：ムーンウォーク
+578||It's alive.|生きている
+579||It's dead.|死んでいる
+580||1.0|【１】
+581||2.0|【２】
+582||3.0|【３】
+583||4.0|【４】
+584||5.0|【５】
+585||6.0|【６】

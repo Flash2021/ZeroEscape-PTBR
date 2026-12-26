@@ -1,0 +1,816 @@
+0|Ao longe, soou o sino.
+1|Uma única badalada... ^Era 1 hora da manhã.
+2|Uma hora... Tenho que voltar pra junto do pessoal.
+3|Quando Junpei entrou correndo na enfermaria, seis deles já estavam lá.
+4|Hm?
+5|Ace, Santa, Clover, June, Seven e Lotus.
+6|Estavam amontoados diante da porta [8].
+7|Ou melhor, para ser exato, ⑳f1.diante do RED⑳f0. da porta [8].
+8|O que eles estão fazendo ali, todos juntos...?
+9|Será que alguém achou a placa...? ^Junpei voltou a andar, na direção deles.
+10|O que aconteceu...?!
+11|Perguntou ele, às costas do grupo.
+13|Junpei-kun, olha só...!
+14|O que ela apontava era o RED.
+15|Junpei abriu caminho entre eles e parou bem em frente ao aparelho.
+16|Percebeu a mudança na hora.
+17|[VACANT]... Livre?
+18|Junpei soltou um suspiro.
+19|Pô, gente, quem foi que achou a placa...?
+20|A gente não combinou que quem achasse ia dar um grito?
+21|É que...
+22|June hesitou.
+23|Os outros também estavam calados, com cara de quem não entendia nada.
+24|O que foi...? Por que está todo mundo quieto?
+25|Insistiu Junpei.
+26|Então Lotus franziu a testa e falou:
+27|É que... nós não sabemos.
+28|Não sabem...?
+29|Quando eu voltei para cá, já estava assim...
+30|E não havia ninguém na enfermaria.
+31|Ou seja, eu fui a primeira a chegar...
+32|E, mesmo assim... as placas já...
+33|Hã? Deixa eu ver isso!
+34|Para tirar a dúvida, Junpei espiou a parte de baixo do RED.
+35|A fenda que havia ali antes estava coberta por uma tampa de aço.
+36|É mesmo... Tem alguma coisa encaixada aqui embaixo.
+37|E os outros dois...?
+38|Iguais.
+39|...Vou conferir.
+40|Junpei examinou os dois depressa...
+41|É como a Lotus disse...
+42|E voltou para junto deles.
+43|Escutem, só pra eu ter certeza.
+44|Ninguém aqui faz ideia do que aconteceu, é isso?
+45|Isso...
+46|Não faço ideia...
+47|Ace e June assentiram em silêncio.
+48|Seven ergueu as mãos, como quem diz "não fui eu", e Santa deu de ombros, com cara de desentendido.
+49|...
+50|Só Clover continuou de cabeça baixa, sem reagir a nada...
+51|Ué...? Espera aí...
+52|Só então Junpei percebeu.
+53|Cadê... o Snake...?
+54|Ele correu os olhos por toda a enfermaria, mas não viu Snake em lugar nenhum.
+55|Quer dizer que... foi o Snake que achou as placas...?
+56|Quem sabe? Não há como dizer.
+57|Só perguntando diretamente a ele.
+58|Mas como demora, esse cara... Por onde é que ele anda?
+59|Será que ele se perdeu...?
+60|É, bem capaz. O cara não enxerga, né...
+61|Foi nesse momento...
+62|Isso é impossível!!!
+63|Clover soltou um grito, quase enlouquecida.
+64|O meu irmão não enxerga, mas, só de ouvir os sons, ele sabe onde tá tudo!
+65|Por isso... se perder... uma coisa dessas... ele nunca...
+66|De punhos cerrados, Clover tremia.
+67|...!
+68|Os olhos dela transbordavam de lágrimas.
+70|Eu... vou procurar ele!
+71|E saiu em disparada.
+72|Ei! Espera, Clover! Espera aí!
+73|Junpei tentou detê-la na mesma hora.
+74|Mas ela não deu ouvidos.
+76|Lá se foi...
+77|Que droga... O que a gente faz agora...?
+78|O RED até voltou a ⑳f2.funcionar⑳f0., mas...
+79|A gente não pode deixar os dois pra trás! Vamos procurar também!
+80|Putz, fazer o quê...
+81|Primeiro foi caçar placa, agora é caçar gente... Ô, vida.
+82|De todo modo, vamos. Não podemos perder tempo.
+83|Já restam menos de 5 horas.
+84|Junpei e os outros assentiram e saíram correndo da enfermaria.
+85|...
+86|...
+87|Em frente à escada para o Convés B, os seis se separaram.
+88|Daqui em diante, vamos procurar separados.
+89|Beleza. Então eu olho pra cá.
+90|Então eu irei por ali.
+91|Eu vou por lá.
+92|Bem, até mais tarde.
+93|Num instante, os quatro sumiram de vista.
+94|Só restaram Junpei e June, que ficaram para trás.
+95|Vem, vamos procurar também!
+96|Sim! Vamos!
+97|Mas... por onde a gente começa...?
+98|Pra começar... Deixa eu ver...
+99|O cassino (Convés B)
+100|Vamos pro lado do cassino, no Convés B!
+101|Entendido. Vamos lá.
+102|Junpei e June subiram a escada correndo.
+103|A cabine de 1ª classe (Convés B)
+104|Vamos pro lado da cabine de 1ª classe, no Convés B!
+105|Entendido. Vamos lá.
+106|Junpei e June subiram a escada correndo.
+107|O corredor dos quartos (Convés C)
+108|Vamos praquele corredor reto!
+109|Entendido. Vamos lá.
+110|Junpei e June entraram depressa no corredor da esquerda.
+111|Voltar à enfermaria (Convés C)
+112|Vamos voltar pra enfermaria.
+113|Hã...? Voltar?
+114|É. Pode ser que a gente tenha se desencontrado dele em algum lugar, né?
+115|Ah, faz sentido. Então vamos.
+116|Junpei e June entraram depressa no corredor da direita.
+117|...
+118|Não tem ninguém aqui...
+119|Paciência. Vamos tentar outro lugar.
+120|Logo chegaram ao destino.
+121|Lotus estava lá.
+122|Encostada na parede, ela olhava as unhas com ar de tédio.
+123|Ei, o que você está fazendo aí?
+125|Ela ergueu o rosto, com preguiça...
+126|Não está vendo? Procurando o Snake.
+127|Não é o que parece, viu?
+128|É mesmo? Não será impressão sua?
+129|Não, a questão aqui não é impressão nenhuma...
+130|Aliás, Junpei-kun, June-san...
+131|Tenho uma proposta para vocês dois... Querem ouvir?
+132|Ouvir o que ela tem a dizer
+133|O que é...?
+134|Não gosto de rodeios, então vou direto ao ponto.
+135|Vocês dois... não querem se juntar a mim?
+136|Como assim, se juntar...?
+137|Se juntar, ora.
+138|Estou perguntando se vocês não querem entrar comigo numa porta numerada.
+139|Mesmo que a gente queira... não dá.
+140|Por quê?
+141|O número da pulseira do Junpei-kun é 5, o meu é 6, e o seu é 8.
+142|Então a raiz digital de nós três dá (1).
+143|5 + 6 + 8 = 19
+144|→ 1 + 9 = 10
+145|→ 1 + 0 = 1
+146|Mas na enfermaria não tinha porta [1].
+147|Só tinha a [3], a [7] e a [8]...
+148|É só acrescentar mais uma pessoa.
+149|...Hã?
+150|...Quem?
+151|Não percebeu? ^O Seven.
+152|Entendi. É, juntando o Seven...
+153|5 + 6 + 8 + 7 = 26
+154|A raiz digital de 26 é... 2 + 6 = 8
+155|Os quatro poderiam entrar na porta [8].
+156|Mas...
+157|Espera um pouco.
+158|E o que você pretende fazer com os outros quatro...? ^O Ace, o Snake, o Santa e a Clover...?
+159|Some os números e você vai ver.
+160|Junpei fez a conta.
+161|1 + 2 + 3 + 4 = 10
+162|E 1 + 0 = 1, então...
+163|Peraí, a raiz digital dos quatro dá (1).
+164|Dá, sim.
+165|"Dá, sim"...? Não tem porta [1] naquela enfermaria, sabia?
+166|Sabia.
+167|Não me diga que... você quer deixar eles pra trás?!
+168|Que coisa feia de se dizer.
+169|Quando sairmos deste navio, é só voltarmos com o resgate, não é?
+170|Assim, não estaremos deixando ninguém ⑳f2.para trás⑳f0..
+171|Não minta, por favor. ^Você nem pretende fazer isso...
+172|Ah, é? Por que acha isso?
+173|Você sabe muito bem, né? Faltam menos de 5 horas.
+174|Mesmo que a gente conseguisse escapar agora mesmo...
+175|...voltar com o resgate em 5 horas... é impossível!
+176|Isso só dá para saber tentando.
+177|Não, não, espera, espera... Aliás, antes de mais nada...
+178|Nem juntando o Seven com nós três dá pra escapar deste navio.
+179|Só com a gente, não dá pra abrir a porta [9].
+180|"Embora escondida, há uma saída."
+181|"Procurem a saída... Procurem a porta com o [9]."
+182|Ah... É mesmo, tem isso.
+183|A raiz digital de nós quatro é (8), então, sem o (1) do Ace-san...
+184|É isso aí.
+185|Mesmo que nós quatro sigamos em frente, sem o Ace a gente fica sem saída.
+186|Ao ouvir isso, Lotus coçou atrás da orelha.
+187|Ah, é...? Que problema.
+188|"Que problema"...? Pô, você...
+189|Pelo jeito de falar, aquilo não parecia problema nenhum para ela.
+190|Era como se ela já soubesse, desde o começo, o que Junpei tinha acabado de dizer...
+191|...
+192|Bom, vamos pensar em outro jeito. ^Um jeito de nós 8 escaparmos juntos...
+193|Impossível. Está sonhando acordada?
+194|Só passam, no máximo, 5 pessoas por uma porta numerada, lembra?
+195|Com a porta [9] é a mesma coisa. Três pessoas vão sobrar, sem dúvida nenhuma.
+196|...
+197|É... Faz sentido...
+198|Assim que murmurou isso, um calafrio percorreu a espinha de Junpei.
+199|...Não, espera um pouco. ^Acho que está faltando um detalhe importante nessa história...
+200|Isso mesmo. ^Era ⑳f2.isso⑳f0..
+201|Lotus tinha falado com a maior naturalidade, mas aquilo significava uma coisa terrível.
+202|...Mas tudo bem pra você?
+203|Não é que três pessoas vão "sobrar"... Elas vão morrer, com certeza.
+204|Isso é... Isso não dá...
+205|Lotus franziu a testa.
+206|Escutem, desculpem, mas podem me deixar um pouco sozinha?
+207|Preciso pensar em algumas coisas.
+208|...
+209|...
+210|Junpei e June se afastaram de Lotus.
+211|Que conversa mais amarga, né...?
+212|É...
+213|Junpei sentia um aperto sufocante, como se tivesse uma massa de chumbo no fundo do peito.
+214|Mas... ficar só no pessimismo não levaria a nada.
+215|Bom... é o seguinte.
+216|Para espantar os maus pensamentos, ele forçou um sorriso.
+217|Por enquanto, vamos nos concentrar só em achar o Snake.
+218|É mesmo...
+219|O que vem depois, a gente pensa depois.
+220|É, isso aí.
+221|Junpei assentiu com firmeza.
+222|Bom, e agora, pra onde a gente vai...?
+223|Recusar e sair dali
+224|Não, foi mal, eu passo. ^Vamos, June.
+225|Junpei puxou June pela mão e voltou a passos rápidos para a frente da escada.
+226|Tudo bem não ouvir o que ela tinha pra dizer...?
+227|Deve ser alguma proposta sem pé nem cabeça.
+228|Mais importante que isso é achar o Snake.
+229|...
+230|Bom, e agora, onde a gente procura...?
+231|A cabine de 1ª classe (Convés B)
+232|É aqui pertinho... Vamos pro lado da cabine de 1ª classe.
+233|Junpei e June entraram depressa no corredor da esquerda.
+234|O corredor dos quartos (Convés C)
+235|Vamos descer de novo e olhar aquele corredor cheio de quartos.
+236|Junpei e June desceram a escada correndo.
+237|Voltar à enfermaria (Convés C)
+238|Que tal a gente voltar pra enfermaria?
+239|Pode ser. Vamos voltar.
+240|Junpei e June desceram a escada correndo.
+241|...
+242|Não tem ninguém...
+243|O jeito é tentar outro lugar...
+244|E agora, pra onde a gente vai...?
+245|Clover estava em frente à cabine de 1ª classe, ^de pé, encostada na parede.
+246|Como se a alma tivesse deixado o corpo, ela fitava um ponto qualquer no vazio.
+247|《O que fazer...?》
+248|Falar com ela
+249|Você está bem...?
+250|Perguntou Junpei, com todo o cuidado.
+251|...
+253|Eu entendo que você esteja preocupada, mas... é que...
+254|"Vai ficar tudo bem. Ânimo! Logo ele aparece." ^Palavras assim só soariam vazias.
+255|Junpei não soube como continuar.
+256|Clover devia estar sendo esmagada pelo medo e pela angústia.
+257|Não era para menos.
+259|...em paz...
+260|Uma voz fina como um fio escapou dos lábios dela.
+261|...em paz...
+262|?
+263|...me deixa em paz...
+264|...???
+265|Eu falei ⑳f2.pra me deixar em paz⑳f0.!!!
+266|O grito agudo veio de repente... ^Junpei se encolheu por reflexo.
+267|Que saco! ⑳f2.Some⑳f0. daqui! Me irrita! Só de olhar pra vocês, eu fico irritada!
+268|Não quero que se metam comigo! Vão pra outro lugar! Saiam da minha frente!
+269|Palavras cheias de ódio jorravam uma atrás da outra.
+270|Hã, ah...
+271|Diante daquela fúria, Junpei ficou sem palavras.
+272|Ao lado dele, June também estava acuada, ^com o rosto tenso.
+273|O que é que vocês tão fazendo aí parados?! Não me ouviram?!
+274|...
+275|...
+276|Tá, então deixa. Se vocês não vão embora, eu é que--
+277|Tá, já entendi. Vamos, June.
+278|T-Tá...
+279|Junpei se afastou de Clover, levando June.
+280|...!
+281|Na saída, ele olhou discretamente para trás... e viu Clover enxugando as lágrimas do canto dos olhos.
+282|Deixá-la em paz
+283|Não era um clima em que desse para puxar conversa.
+284|Junpei falou baixinho para June, ao lado dele:
+285|Vamos deixar ela quieta...
+286|Sim... É melhor...
+287|Os dois deram meia-volta e retornaram para a frente da escada.
+288|Aquilo pesava no peito, mas ficar abatido não ia adiantar nada.
+289|A gente precisa achar logo o Snake. Pela Clover também...
+290|Junpei murmurou, tentando se animar.
+291|Onde a gente procura agora...?
+292|O cassino (Convés B)
+293|E pros lados do cassino...?
+294|Vamos lá ver?
+295|Os dois seguiram pelo corredor da direita.
+296|O corredor dos quartos (Convés C)
+297|Que tal a gente voltar pro Convés C?
+298|Vamos olhar aquele corredor cheio de quartos.
+299|Entendido. Vamos lá.
+300|Junpei e June desceram a escada correndo.
+301|Voltar à enfermaria (Convés C)
+302|Vamos voltar pra enfermaria.
+303|Tá bom. Vamos voltar.
+304|Junpei e June desceram a escada correndo.
+305|...
+306|Parece que não tem ninguém...
+307|Como era de se esperar, nem sinal de Snake.
+308|Vamos tentar outro lugar...
+309|Pra onde a gente vai agora...?
+310|Hm... É o Ace.
+311|Mais adiante no corredor, avistaram Ace.
+313|Ei! Snake! Onde está você?!
+314|Se estiver aí, responda!
+315|《O que fazer...?》
+316|Correr até Ace
+317|Vamos, June.
+318|Junpei e June correram até Ace.
+319|Ele deve ter ouvido os passos, pois se virou e disse:
+320|Ah, são vocês...
+321|E o Snake...? Bem, nem preciso perguntar.
+322|Pela cara de vocês, ainda não o encontraram.
+323|É. Pelo jeito, você também não.
+324|Pra onde será que ele foi, o Snake-san...?
+325|Pela Clover também, temos que encontrá-lo logo.
+326|É mesmo...
+327|Ao responder, June parecia meio encantada com ele.
+328|Mas, sabe... será que a Clover e o Snake são irmãos mesmo...?
+329|Hm? Por que você acha isso?
+330|"Por que você acha isso?" ^...foi o que Ace perguntou.
+331|Junpei sentiu algo de estranho naquelas palavras.
+332|Por quê...? Isso nem precisa perguntar, né?
+333|Os dois não se parecem em nada.
+334|Ace demorou um instante para responder.
+335|Bem, agora que você mencionou, é verdade.
+336|"Agora que você mencionou"...?
+337|Mas... irmãos que não se parecem existem aos montes neste mundo.
+338|Não é nada de tão estranho assim.
+339|Por alguma razão, o rosto de Ace pareceu ficar um pouco tenso ao dizer isso.
+340|De todo modo, temos que encontrar o Snake o quanto antes...
+341|O tempo está correndo. Não é hora de jogar conversa fora.
+342|...
+343|Vamos retomar a busca.
+344|Deixem esta parte comigo e procurem em outro lugar, por favor.
+345|Entendido.
+346|Junpei-kun, vamos?
+347|A convite de June, Junpei saiu dali.
+348|Os dois voltaram para a frente da escada.
+349|...Algumas coisas me incomodaram, mas vou deixar pra pensar nisso depois.
+350|Como o Ace disse, primeiro a gente tem que achar o Snake...
+351|Junpei mudou o rumo dos pensamentos.
+352|Bom... O próximo lugar é...
+353|Deixar esta parte com Ace
+354|Que tal a gente deixar aqui com o Ace e olhar em outro lugar?
+355|Por mim, tudo bem...
+356|Mas... que outro lugar?
+357|Bom... Deixa eu ver...
+358|O cassino (Convés B)
+359|Vamos dar uma olhada pros lados do cassino.
+360|Entendido. Vamos.
+361|Junpei e June seguiram para o Convés B.
+362|A cabine de 1ª classe (Convés B)
+363|Vamos procurar pros lados da cabine de 1ª classe.
+364|Entendido. Eu vou com você.
+365|Junpei e June seguiram para o Convés B.
+366|Voltar à enfermaria (Convés C)
+367|Que tal a gente voltar pra enfermaria?
+368|Entendido. Vamos voltar.
+369|Junpei e June seguiram para a enfermaria.
+370|...
+371|Está tudo quieto... Parece que não tem ninguém.
+372|Hmm, e agora...?
+373|Aquele ali é...
+374|Ao entrarem na enfermaria, deram de cara com Santa.
+375|Santa?
+377|Junpei...
+378|《O que fazer...?》
+379|Falar com ele
+380|Junpei e June se aproximaram dele.
+381|O que você está fazendo...?
+382|Não tá vendo? Examinando o RED.
+383|Alguma coisa te incomoda nele...?
+384|Ué, e a você não incomoda, não?
+385|...Hã?
+386|Isto aqui... a placa do RED.
+387|O normal é querer saber quem foi que enfiou ela aí, né?
+388|Ah, s-sim, é mesmo.
+389|É verdade... Eu também quero saber, mas...
+390|Quem você acha que foi?
+391|Perguntou Santa, estreitando os olhos.
+392|June balançou a cabeça, sem saber o que dizer...
+393|Não sei.
+394|E você, Junpei? Quem você acha que pôs as placas?
+395|Snake
+396|Acho que foi o Snake mesmo, não?
+397|Vai ver ele passou a perna em todo mundo e foi na frente sozinho.
+398|Achou as placas em algum lugar e, sozinho, entrou numa porta numerada...
+399|Não, sem chance.
+400|O RED só abre a porta se de três a cinco pessoas fizerem a autenticação.
+401|Sozinho é... impossível, sem discussão.
+402|Ah, é... Tem razão.
+403|Que vacilo...
+404|Levar uma dessas logo do Santa... Junpei estava mesmo perdendo o jeito.
+405|Pelo visto, a cabeça já não girava direito. ^Assim não dá, assim não dá...
+406|Lotus
+407|Junpei balançou a cabeça de leve.
+408|Não foi a Lotus? Dizem que o maior suspeito é quem chega primeiro à cena do crime...
+409|Entendi. É, pode até ser.
+410|Mas, se vai suspeitar dela, tem que suspeitar do resto também, senão é injustiça, né?
+411|Junpei deu umas batidinhas na têmpora.
+412|Zero
+413|Provavelmente foi o Zero.
+414|Por quê?
+415|Não é óbvio? Porque é ele que está por trás deste jogo.
+416|Pois é justamente por isso que ⑳f2.não⑳f0. deve ter sido ele.
+417|Pra começo de conversa, quem foi que tirou as placas?
+418|O Zero, né?
+419|Pois é.
+420|Então por que é que ele ia...
+421|...pôr de volta as placas que ele mesmo tinha tirado?
+422|Pra que ter esse trabalho em dobro...?
+423|...
+424|...
+425|É... Faz sentido...
+426|Então, o que sobra? Quem enfiou as placas nos REDs?
+427|Junpei deu umas batidinhas na têmpora.
+428|Alguém além dos oito
+429|Pode ser que exista mais alguém neste navio, além da gente.
+430|Alguém escondido aqui dentro...?
+431|É. É só uma possibilidade.
+432|E foi esse aí que pôs as placas?
+433|É.
+434|Pra quê...?
+435|Isso... é... eu não sei...
+436|Santa enfiou as mãos nos bolsos da calça e estalou o pescoço.
+437|Acho pouco provável.
+438|Por quê...?
+439|Sei lá, é intuição. Não acho que o Zero ia arranjar um 10º jogador.
+440|O Jogo Nonário, como diz o nome,
+441|é um jogo que gira em torno do número (9).
+442|Não, não estou falando de jogador nem nada disso.
+443|Quero dizer alguém que já vivia neste navio desde o começo,
+444|alguém que se instalou aqui...
+445|Hããã? Aí é que não tem chance mesmo, pô.
+446|Você acha que o Zero ia deixar alguém assim à solta?
+447|Junpei deu umas batidinhas na têmpora.
+448|Então o que você quer dizer é o seguinte...?
+449|Que um de nós... é a pessoa que pôs as placas...
+450|Um sorriso se abriu nos lábios de Santa.
+451|Bingo. Acertou em cheio.
+452|Mas, se for assim...
+453|...essa pessoa está escondendo da gente que pôs as placas, não é?
+454|É.
+455|Mas por quê...?
+456|Vai saber. Deve ter algum problema se a gente descobrir.
+457|Que problema?
+458|Sei lá. Se a pessoa tá escondendo, é justamente pra ninguém saber.
+459|Hum...
+460|Mas quem sabe...
+461|Pode ter alguma coisa a ver com o sumiço do Snake.
+462|Com o sumiço do Snake?
+463|É.
+464|...
+466|Junpei encarou Santa.
+467|Esse aí não era flor que se cheirasse...
+468|No começo, não parecia muito esperto, mas talvez fosse melhor rever essa opinião.
+469|Por fim, Santa disse em voz baixa:
+470|Enfim, neste jogo, quem confia em alguém perde.
+471|É bom vocês também ficarem espertos.
+472|Vai que o traidor é justo a pessoa em quem você mais confia?
+473|Com essas palavras inquietantes, ele foi embora em silêncio.
+474|...E é isso aí.
+475|Ah, ahaha...
+476|Junpei e June se entreolharam, com um sorriso sem jeito.
+477|...
+478|...
+479|Ir embora sem dizer nada
+480|Junpei resolveu ir embora sem dizer nada.
+481|...Bom, conversar com ele não ia render nada de útil mesmo.
+482|Junpei-kun...?
+483|Não, nada. Vamos, June.
+484|Junpei puxou June pela mão e os dois saíram da enfermaria.
+485|《Bom, e agora, para onde ir...?》
+486|O cassino (Convés B)
+487|Vamos dar uma olhada pros lados do cassino.
+488|Tá.
+489|Junpei e June seguiram para o Convés B.
+490|A cabine de 1ª classe (Convés B)
+491|Vamos espiar pros lados da cabine de 1ª classe.
+492|Entendido. Vamos.
+493|Junpei e June seguiram para o Convés B.
+494|O corredor dos quartos (Convés C)
+495|Vamos olhar aquele corredor cheio de quartos.
+496|Eu vou com você aonde for. Vamos.
+497|Junpei e June seguiram em direção à proa.
+498|Encerrar a busca
+499|Depois disso, procuraram em todo lugar aonde dava para ir, mas Snake não estava em parte alguma.
+500|...
+501|...
+502|Procuramos tanto e nada...
+503|Disse Lotus, olhando para os seis ali reunidos.
+504|Não adianta continuar procurando o Snake assim. ^Vamos seguir em frente.
+505|Junpei não teve como discordar.
+506|Tinham procurado por toda parte, e nada de Snake.
+507|Não fazia sentido continuar desperdiçando tempo.
+508|Os outros pareciam pensar a mesma coisa.
+510|Foi então que Seven murmurou:
+511|Não tem jeito... É como a Lotus disse.
+512|Só resta nós 7 aqui seguirmos em frente.
+513|Mas tem um problema.
+514|Quem vai com quem, e em qual porta...
+515|É verdade. Quanto a isso, tenho uma proposta...
+516|Lotus caminhou de um lado para o outro, com os saltos estalando no chão.
+517|Até que parou de repente... e continuou:
+518|Por que não escolhemos uma pessoa... para ser sacrificada?
+519|Sacrificada...?!
+520|Isso, sacrificada.
+521|Vocês todos já perceberam, não é? ^Não dá para todo mundo seguir em frente...
+522|Se nos dividirmos em ⑳f1.4 e 3⑳f0., ⑳f1.3 pessoas⑳f0. ficam para trás.
+523|Se nos dividirmos em ⑳f1.5 e 2⑳f0., ⑳f1.2 pessoas⑳f0. ficam para trás.
+524|Mas, se nos dividirmos em ⑳f1.3, 3 e 1⑳f0., basta sacrificar ⑳f1.1 pessoa⑳f0..
+525|《"Dividindo em 4 e 3, 3 ficam para trás"... Isso é...》
+526|Estranho
+527|Junpei achou aquilo estranho. ^E se intrometeu na hora.
+528|Espera um pouco.
+529|?
+530|Dividindo em ⑳f1.5 e 2⑳f0., ⑳f1.2 pessoas⑳f0. ficam pra trás.
+531|Dividindo em ⑳f1.3, 3 e 1⑳f0., ⑳f1.1 pessoa⑳f0. é sacrificada...
+532|Até aí, eu entendi. Uma ou duas pessoas não conseguem passar por uma porta numerada.
+533|Mas, dividindo em ⑳f1.4 e 3⑳f0., por que ⑳f1.3 pessoas⑳f0. ficariam pra trás?
+534|É só fazer as contas.
+535|Vamos supor que (1456) entrem na porta [7].
+536|Que números sobram?
+537|(378), né?
+538|E qual é a raiz digital deles?
+539|(3 + 7 + 8 = 18), então, somando (1) e (8)... dá (9).
+540|Certo. Mas aqui não existe porta [9], existe?
+541|Então (378) não teriam para onde ir.
+542|Claro que isso é só um exemplo.
+543|Há muitas outras combinações.
+544|Mas, sejam quais forem as 4 pessoas e a porta, o resultado é o mesmo.
+546|Se tiver tempo, faça as contas. Vai ver que é absolutamente impossível.
+547|...
+548|Enfim... é isso.
+549|Como fui interrompida, vou repetir.
+550|Se nos dividirmos em ⑳f1.3, 3 e 1⑳f0., basta sacrificar ⑳f1.1 pessoa⑳f0..
+551|Nada de estranho
+552|Junpei não viu nada de estranho naquilo.
+553|Pensando nas combinações, era evidente que o grupo de três ficaria para trás.
+554|Então Seven falou, espremendo a voz:
+555|Quer dizer que a gente vai... escolher quem... vai ser sacrificado?
+556|Isso mesmo.
+557|Nesta situação, acho que é a escolha mais ética e racional.
+558|Para que seis sobrevivam, uma pessoa vai ter que se sacrificar.
+559|Mas isso... é horrível!
+560|O que tem de horrível nisso?!
+561|Sacrificar uma pessoa... Isso não...
+562|Então o que você quer?!
+563|Prefere que duas pessoas morram em vez de uma, três em vez de duas?!
+564|Não foi isso que eu disse!
+565|É claro que nenhuma é melhor do que uma!
+566|Eu já disse! Isso é impossível!
+567|Pare de sonhar e encare a realidade!
+568|Ei, ei, ei, calma aí, vocês duas.
+569|Santa se meteu para apartar.
+571|Enfim, o que a Lotus tá querendo dizer é:
+572|"Devemos buscar a maior felicidade para o maior número de pessoas." É isso, né?
+573|Exatamente. É o princípio básico da democracia.
+574|Por isso, seguindo esse princípio, acho que devemos escolher por votação quem vai ser sacrificado...
+575|O que acham?
+576|Eu sou contra.
+577|Não perguntei para você! Fique quieta!
+578|E você, Santa?
+579|Eu? Eu... bom... acho que sou a favor.
+580|Um voto. Com o meu, são dois.
+581|E o Seven...?
+582|Não dá pra dizer que eu apoio de coração, mas...
+583|É, não tem outro jeito.
+584|Do jeito que tá, vai ⑳f2.todo mundo⑳f0. pro beleléu...
+585|Que bom que você entende. São três votos.
+586|Com mais um, a proposta está aprovada.
+587|O que você acha, Clover...?
+588|...
+589|Clover estava um pouco afastada do grupo.
+590|Estava sentada em uma das camas, de cabeça baixa.
+591|Escute, Clover.
+592|Lotus foi até ela, pôs a mão de leve em seu ombro e falou, quase num sussurro:
+593|O seu irmão, o Snake, deve estar do outro lado de uma porta numerada.
+594|Procuramos tanto e não o encontramos. Você não acha que é isso?
+595|...
+596|Clover ergueu o rosto devagar.
+597|Vamos procurá-lo juntas...?
+598|Basta sacrificar uma única pessoa para isso ser possível.
+599|Então... ^você... concorda, não é?
+600|...hum.
+601|A cabeça de Clover pendeu uma vez, num sim.
+602|Hihi, então está decidido.
+603|Lotus se virou com um giro.
+605|Bem, então vamos logo à votação...
+606|Isso não será necessário.
+607|Disse Ace, de repente.
+608|Todos os olhares se voltaram para ele de uma vez.
+609|Sem se abalar, ele continuou com toda a calma:
+610|Eu ficarei aqui. Isso resolve, não é?
+611|!
+612|!
+613|!
+614|!
+615|A-Ace-san!! O q-que você está dizendo?!
+616|Não pode!! É claro que não pode!!
+617|Aflita, June tentou fazê-lo mudar de ideia.
+618|As rugas no canto dos olhos de Ace se acentuaram...
+619|June, acho que você entendeu mal.
+620|Eu disse que "ficarei aqui", mas em momento algum disse que "serei sacrificado".
+621|...Hã?
+622|Eu confio em vocês. ^Sei que vão voltar para me buscar.
+623|Ei, ei, ei, ei! Tá falando dormindo, é?
+624|As portas numeradas são de mão única. Dá pra entrar, mas não dá pra sair.
+625|Por isso, se nós seis seguirmos em frente...
+626|...não terão como voltar?
+627|Isso.
+628|Mas, depois que vocês escaparem do navio, a história é outra.
+629|O quê...?
+630|É um pedido meu. Por favor, voltem com o resgate para me buscar.
+631|Antes que se esgote o tempo que o Zero nos deu...
+632|Que loucura! É claro que não dá!
+633|Sem conseguir se conter, Junpei ergueu a voz.
+634|Faltam menos de 5 horas pro fim do tempo!
+635|A gente nem sabe em que ponto do mar está,
+636|como é que vai trazer algum resgate?!
+637|Então...
+638|Então você está dizendo que ficaria no meu lugar?
+639|Ou vai deixar a June para trás...?
+640|Havia autoridade na voz de Ace.
+641|Sem ter o que responder, Junpei engoliu as palavras.
+642|Agora você entendeu, não é?
+643|A conclusão já foi tirada. Não há outra saída.
+644|Podem ir. Não se preocupem comigo...
+645|Vamos, depressa!
+646|Junpei ficou ali, parado, sem poder fazer nada.
+647|...
+648|...
+649|...
+650|Ao lado dele, June mordia o lábio, de cabeça baixa.
+651|Encostado na parede, Santa parecia meditar...
+652|Seven agarrava os cabelos por cima do gorro. ^E Clover olhava fixo para Ace, com uma expressão difícil de decifrar.
+653|Só Lotus estava um pouco diferente...
+654|Tem razão. Então vou aceitar a sua gentileza.
+655|Disse ela, com os olhos brilhando.
+656|Ace respondeu com um sorriso:
+657|Sim, eu agradeço.
+658|Vou aproveitar para descansar um pouco aqui.
+659|Deve ser a idade, mas ando me cansando fácil.
+660|Dizendo isso, Ace se sentou no chão, ao lado de uma cama.
+661|De algum lugar distante, veio o rangido do ferro.
+662|O navio devia estar gritando de dor.
+663|Será que ele aguentaria mesmo até o fim do tempo?
+664|A água já tinha tomado o Convés D...
+665|Em meio ao silêncio, só o lamento do navio ecoava, triste.
+666|E quem quebrou esse silêncio foi, é claro, Lotus.
+667|Ei, pessoal, o que vocês estão fazendo?
+668|É perda de tempo. Vamos logo.
+669|Como se fosse um sinal, os outros começaram a falar, um após o outro.
+670|É, vamos nessa. Agora, é só o que dá pra fazer.
+671|Seven-san...
+672|Também sou a favor. Pra falar a verdade, já tava de saco cheio desse papo comprido.
+673|Até você, Santa-san...
+674|Eu também... tenho que... procurar o meu irmão...
+675|E-Espera, gente! Vamos pensar com calma!
+676|Tem que existir um jeito de todo mundo escapar!
+677|N-Né, Junpei-kun?! ^Fala alguma coisa!
+678|É... é, vamos pensar... ^Tem que ter... um jeito...
+679|"Que resposta mais fraca", pensou ele mesmo.
+680|Ah, é?! Então deixa! Eu mesma dou um jeito!
+681|Decidida, June correu até Ace.
+682|Ele estava sentado no chão, ao lado da cama.
+683|Ace-san!
+685|Vamos, levanta! Ainda é cedo pra desistir!
+686|Vamos pensar todos juntos! Num jeito de salvar todo mundo!
+687|Foi então que...
+688|Ugh...
+689|Ace tombou para a frente.
+690|Sobre o assoalho de madeira... ^o corpo dele ficou dobrado, como um boxeador nocauteado.
+691|Ace-san!
+692|June gritou e se ajoelhou ao lado dele.
+693|Passou o braço por trás do pescoço dele e o ergueu depressa.
+694|Ei! O que foi, Ace-san?! Fala comigo!
+695|Ela o sacudiu com força pelos ombros.
+696|Ace abriu os olhos devagar...
+697|Estou bem...
+698|Disse ele, com um fio de voz.
+699|Bem...? Mas...
+700|Foi isto...
+701|Ace ergueu o braço esquerdo ^e abriu devagar a mão fechada.
+703|Uma seringa...?
+704|Era uma seringa hospitalar, com um frasco-ampola,
+705|um daqueles frasquinhos de vidro em que vem o remédio de injeção.
+707|O conteúdo já tinha sido retirado. Só restavam algumas gotas.
+708|Na lateral do frasco havia um rótulo.
+709|Nele, estava impresso [Soporil-Beta].
+710|Devia ser o nome do remédio, mas Junpei nunca tinha ouvido falar.
+711|[Soporil-Beta]...? O que é isto...?
+713|Você... injetou isto?!
+714|Sim... É só... um anestésico... Não precisa... se preocupar...
+715|Um anestésico...?
+716|Eu o achei... antes de vir para cá...
+717|Quando procurava... nos quartos do corredor...
+718|Pensei que pudesse ser útil algum dia... e o guardei comigo...
+719|Heh... Nunca imaginei que... fosse usá-lo em mim mesmo...
+720|Por que você fez isso...?
+721|Eu não disse...? Que ia descansar um pouco...
+722|Já estou cansado... muito cansado...
+723|Não. ^Não podia ser isso.
+725|Ace tinha injetado o anestésico em si mesmo para calar os protestos de Junpei e June.
+726|Se ele não pudesse se mexer, não haveria mais nada a fazer.
+727|Ele tinha feito aquilo para obrigá-los a deixá-lo para trás...
+728|Ace-san...
+729|Ora...? Ainda precisa... de alguma coisa...?
+730|Eu quero dormir... um pouco... Pode... fazer silêncio...?
+731|Não! Não pode, Ace-san! Não dorme!
+732|Ah... O seu peito é... tão quentinho...
+733|Que sensação... boa...
+734|Acho que vou ter... um belo... sonho...
+735|As pálpebras de Ace foram baixando devagar...
+736|Como as de alguém em seu leito de morte...
+737|Ace-san! ⑳f2.Ace-san⑳f0.!
+738|June o sacudia pelos ombros, ^de novo e de novo...
+739|Mas, depois disso, não houve mais nenhuma reação.
+740|...
+741|Só se ouvia a respiração tranquila de quem dorme.
+742|Isso trouxe um pouco de alívio ao peito de Junpei.
+743|...Vamos deitar ele na cama. Eu ajudo.
+744|Junpei ergueu Ace nos braços e o deitou na cama.
+745|Quando se virou, Lotus o olhava com pena.
+746|Bem, agora não temos mais escolha.
+747|Para não desperdiçar o gesto dele, temos que seguir em frente.
+748|...Não é?
+749|...Como se você pensasse isso mesmo.
+750|Disse alguma coisa?
+751|Não... Nada.
+752|Era amargo, mas não havia como não concordar.
+753|Foi então que Santa falou:
+754|Escolha... a gente ainda tem, sim.
+755|...Hã? ...Como assim?
+756|Ainda não tá decidido em que porta cada um de nós 6 vai entrar, né?
+757|Ah, entendi. É verdade.
+758|Já cansei de conversa fiada. Vamos resolver isso logo.
+760|Primeiro você, Lotus. Em qual porta quer entrar?
+761|Eu... vejamos... na [8], acho.
+762|É o mesmo número da minha pulseira.
+763|Beleza. Porta [8].
+764|Agora você, Seven. Em qual porta?
+765|Eu escolho a [7]. Não me dou com aquela velha ali.
+766|⑳f2.Quêêê⑳f0.?! O que foi que você disse?!
+767|Com cara de demônio, Lotus partiu para cima de Seven.
+768|Na mesma hora, ele ergueu as mãos, rendido...
+769|EU NÃO DISSE NADA, NÃO.
+771|Tsc! Você me paga!
+772|Lotus lançou a ele um olhar cheio de rancor e deu meia-volta.
+773|Bom, e agora, de quem é a vez...?
+774|Santa olhou para os três restantes, um por um.
+775|Seu olhar parou em Junpei.
+776|Junpei, em qual porta você quer entrar...?
+777|Chegou a hora...
+778|Junpei tomou coragem e respondeu.
+779|Escolher a porta [3]
+780|Eu... quero entrar na porta [3].
+781|Não. Não dá.
+782|...Hã? Por que não?
+783|Porque é impossível.
+784|Se a gente se dividir em 3 e 3, nenhum dos grupos pode entrar na porta [3].
+785|Por quê...?
+786|As pulseiras de nós 6 são (345678).
+787|Pra 3 pessoas entrarem na porta [3], só com (345) ou (678).
+788|Só existem essas duas combinações.
+789|Mas não dá pra dois grupos entrarem no mesmo lugar...
+790|Entendi... Um dos grupos ia ficar pra trás...
+791|Isso aí.
+792|E com as portas [7] e [8] isso não acontece?
+793|Não, com elas dá certo. Temos três opções.
+794|Dito isso, Santa explicou:
+795|--Plano A--
+796|⑳Z(358) entram na [7]
+797|e (467) entram na [8].
+798|--Plano B--
+799|⑳Z(457) entram na [7]
+800|e (368) entram na [8].
+801|--Plano C--
+802|⑳Z(367) entram na [7]
+803|e (458) entram na [8].
+804|São só essas três. Não tem outra opção.
+805|Pra nós 6 seguirmos em frente, pelo menos.
+806|Hm...?
+807|Foi aí ^que Junpei percebeu uma coisa.
+808|No Plano A...
+809|(358) e (467) se separam.
+810|No Plano B...
+811|(457) e (368) se separam.
+812|No Plano C...
+813|(367) e (458) se separam.
+814|Quer dizer que...
+815|Isso mesmo...
+816|Em nenhuma combinação (5) e (6) ficam no mesmo grupo...!
+817|Ou seja, pra nós 6 seguirmos em frente, eu tenho que me separar da June...
+818|June era sua amiga de infância... ^De todos ali, era a pessoa em quem ele mais podia confiar.
+819|Se escolhesse a porta [7] ou a [8], teria que se separar dela.
+820|Será que estava certo...? ^Era mesmo... isso que ele queria...?
+821|...
+822|Acabou de pensar?
+823|Bom, a situação é essa, então pensa de novo.
+824|As opções são duas. A [7] ou a [8].
+825|A [3], nem pensar. Você não pode escolher essa.
+826|Se escolher a [3], quem ficar pra trás vai morrer, com certeza.
+827|E aí, o que vai ser...?
+828|A [7] ou a [8]? Qual você escolhe...?
+829|Junpei ficou em dúvida.
+830|《Depois de pensar, pensar e pensar, a conclusão a que ele chegou foi...》
+831|Escolher a porta [7]
+832|Escolher a porta [8]
+833|Mesmo assim, escolher a porta [3]
+834|Escolher a porta [7]
+835|Escolher a porta [8]

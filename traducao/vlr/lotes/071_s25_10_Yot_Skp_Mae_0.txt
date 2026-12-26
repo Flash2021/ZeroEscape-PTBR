@@ -1,0 +1,51 @@
+2|Clo|Well, there're three doors here...|扉が３枚あるみたいだけど……。
+3|Clo|But it looks like they're all locked.|全部ロックされてるみたいだね。
+4|Sig|Hmm...|ふむ……。
+5|Sig|What's this thing? It's got a lever on it...|この装置はなんだ？
+7|Clo|Can you pull the lever?|下げてみれば？
+8|Sig|Come on, my hands are kinda full right now.|おいおい、俺は両手がふさがってるんだぞ？
+9|Clo|Oh yeah...|そっか……。
+10|Clo|I can take Quark then.|じゃあクォークは私があずかっとく。
+11|Sig|You _really_ don't wanna touch that thing, do you?|そんなにレバー下げんのが嫌なのかよ？
+12|Clo|Well, I mean _look_ at it! It looks...suspicious.|だって、見るからに怪しいじゃん。
+13|Clo|Like I'm gonna touch it and WHOOSH a bunch of poison needles fly out of the wall!|壁から毒針が『シュパ――ン！』
+14|Clo|Maybe if I had, like, a piece of wood to move it with or something...|とか、飛んで来たらどうするの？
+15|Sig|I think you might be a _little_ paranoid.|考えすぎだ。
+16|Clo|Then _you_ do it.|じゃあ、シグマが下げてよ。
+17|Sig|Fine...|ったく……。
+18|nov|I shifted Quark over to one shoulder and flipped the switch with my free hand.|俺はクォークを肩に担ぐと、空いたほうの手でレバーを下ろした。
+19|Sig|See?|ほらな？
+20|Sig|No needles. Everything's fine.|大丈夫だっただろう？
+21|Clo|For now.|うん。
+22|Clo|...Only one of the doors opened.|扉が１枚、開いただけだね。
+23|Sig|Did you see the plaque on that door before it opened?|なあ、今開いた扉、なにか表示されてたよな？
+24|Sig|I think it said something like "Treatment Center."|【TREATMENT ROOM】って書いてあったみたいだが。
+25|Clo|Do you think that's some kind of medical thing?|【治療室】ってことかな……？
+26|Sig|First an infirmary, now this...|さっきは医務室、今度は治療室か……。
+27|Sig|Why do I keep ending up in these places?|なんだか俺の入る部屋は医療関係ばっかりだな……。
+28|nov|I glanced over at Quark, asleep on my shoulder.|そうつぶやいて、俺は肩に担いだクォークのほうへと目を向けた。
+29|Sig|Hey...|おい、四葉……。
+30|Sig|You know what, we may have lucked out.|もしかしたら俺たち、ラッキーなクジを引いたのかもしれないぞ。
+31|Clo|Huh?|え？
+33|Sig|Well, if this is where they treat people, maybe they've got something that can cure Quark?|この先が治療室になってるなら、クォークを治すことができるかもしれないじゃないか！
+34|Clo|Oh...|あ、そっか……。
+35|Clo|Yeah!|そうだよね！
+36|Sig|Let's head on in, then.|とにかく中に入ってみよう！
+37|Clo|Okay!|うん！
+38|Sig|What are those...?|なんだ、あの棺みたいな物体は……。
+39|Clo|It says on the side...|側面を見て？
+40|Clo|"Treatment Pod."|【TREATMENT POD】って書いてあるよ。
+41|Sig|So I guess it...treats people?|【治療用のポッド】ってことか！
+42|Sig|Maybe it can help Quark!|だとすると、あれを使えば、もしかしたらクォークを！
+43|Clo|Yeah!|うん！
+44|Sig|...Damn! No good. It's locked.|くそっ……！ダメだ。ロックがかかってる。
+46|Sig|Let's take a look around.|とりあえず室内を調べてみよう。
+47|Sig|Maybe something in here will tell us how to unlock this door.|どこかに、この扉を開くための手がかりが隠されてるかもしれない。
+48|Clo|Okay!|了解！
+49|nov|Clover nodded and bounced off to examine the room.|ひとこと答えて、四葉が俺のもとを去っていく。
+50|nov|I lay Quark down just outside of the door to the treatment center.|俺は万が一のことを考えて、クォークの体を入って来た扉の向こう側へと横たえた。
+51|nov|Clover might have been overly paranoid about the lever, but there was no harm in being cautious.|この部屋になにか危険な仕掛けがないとも限らないからだ。
+52|Sig|Hang on there, little guy.|待っててくれ、クォーク……。
+53|Sig|We'll get you fixed up soon.|すぐに治してやるからな……。
+54|nov|I ruffled his hair gently, then turned and headed back into the room.|髪を軽く撫でてささやきかける。
+55|nov|I had some investigating to do.|そしてすぐさま身をひるがえすと、俺は室内の探索に取りかかっていった。

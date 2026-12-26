@@ -1,0 +1,320 @@
+0|Girl|That's the memory card that came out of the control panel.|操作盤から出てきたメモリーカードだな。
+1|Girl|It's blue.|色は青、か……。
+2||A blue memory card.|青いメモリーカードだ。
+3|Girl|Do you remember seeing anything you might be able to stick this card into?|なあシグマ、そのカード、どこか挿し込めそうなところはなかったか？
+4|Sig|You mean like a card reader?|挿し込めそうなところ？
+5|Sig|Hm...|挿し込めそうなところ、ねえ……。
+6||A blue memory card. ^It probably goes somewhere...|青いメモリーカードだ。このカードを挿し込めそうなところと言えば……。
+7|Girl|That's a memory card. ^It came out of the control panel, remember?|メモリーカード。操作盤から出て来たものだな。
+8|Sig|Yeah. ^It's red.|ああ。赤いメモリーカードだ。
+9||A red memory card.|赤いメモリーカードだ。
+11|Girl|Don't people usually put memory cards in card readers and stuff?|ところで、メモリーカードって、普通はどこかに挿して使うものだよな？
+12||A red memory card. ^Maybe if I can find somewhere to insert it...|赤いメモリーカード。このカードをどこかに挿せば……。
+13|Girl|A green memory card, huh...|緑のメモリーカード、か……。
+14|Sig|Yeah. ^I got it from the maze.|ああ。迷路のパズルからこれが……。
+15||A green memory card.|緑のメモリーカードだ。
+18||Probably the handle for some kind of tool. ^The grip is red.|工具かなにかのハンドルだろうか。グリップの部分が赤い色をしている。
+20|Sig|If this is the handle, do you think maybe we need to put something on the end?|これが工具のハンドル部分だとしたら、先端になにかを取りつけて使うのかな？
+21|Girl|Yeah, seems reasonable.|ああ、そうかもな。
+22||This thing is probably the handle for some kind of tool. ^The grip is red.|工具のハンドルと思しき物体。グリップの部分が赤い。
+23||Probably the handle for some kind of tool. ^The grip is yellow.|工具かなにかのハンドルだろうか。グリップの色は黄色だ。
+25||This thing is probably the handle for some kind of tool. ^The grip is yellow.|工具のハンドルと思しき物体。グリップの色は黄色だ。
+27||Probably the handle for some kind of tool. ^The grip is blue.|工具かなにかのハンドルだろうか。グリップの部分が青い色をしている。
+29||This thing is probably the handle for some kind of tool. ^The grip is blue.|工具のハンドルと思しき物体。グリップの部分が青い。
+31||Probably the handle for some kind of tool. ^The grip is green.|工具かなにかのハンドルだろうか。グリップの色は緑だ。
+35||Looks like the tip of a socket wrench.|レンチのソケットのようだ。
+37|Girl|I think it's part of a socket wrench.|レンチのソケットだと思う。
+38|Girl|It's got a triagular socket.|穴の部分は三角形になってるな。
+39||Part of a socket wrench. ^Has a triangular tip.|レンチのソケット。穴の部分は三角形になっている。
+42|Girl|Looks like the tip for a socket wrench.|レンチのソケットだろう。
+43|Girl|The hole's a square...|穴の部分は四角形か……。
+44||Part of a socket wrench. ^Has a square tip.|レンチのソケット。穴の部分は四角形になっている。
+47|Girl|Well, I'd bet money that this is the tip of a socket wrench.|レンチのソケットと考えて間違いなかろう。
+48|Girl|It's got a pentagonal hole.|穴の部分の形はペンタゴン――五角形だ。
+49||Part of a socket wrench. ^Has a pentagonal tip.|レンチのソケット。穴の部分は五角形になっている。
+52|Girl|I'm sure this is part of a socket wrench.|これは間違いなくレンチのソケットだ。
+53|Girl|The tip is...hexagonal, apparently.|穴の部分の形はヘキサゴン――六角形だ。
+54||Part of a socket wrench. ^Has a hexagonal tip.|レンチのソケット。穴の部分は六角形になっている。
+55||A red socket wrench.|赤いソケットレンチだ。
+59||A yellow socket wrench.|黄色いソケットレンチだ。
+63||A blue socket wrench.|青いソケットレンチだ。
+67||A green socket wrench.|緑のソケットレンチだ。
+71|Girl|That's the fire extinguisher pin.|消火器のピンか……。
+72||The pin from the fire extinguisher.|消火器についていたピンだ。
+73|Girl|What're you wating for, Sigma?|おい、なにをぐずぐずしてるんだ、シグマ。
+74|Girl|C'mon don't tell me you haven't figured out what to do with that pin yet.|まさか、そのピンを使う場所、わからないわけじゃないだろうな？
+76|Girl|Take a good look at it. ^Doesn't it look like a key?|ピンの先端をよく見てみろ。鍵のようになってるだろう？
+77|Girl|Are you going to make me spell it out for you?|あとは……言わなくてもわかるな？
+78||The pin from the fire extinguisher. ^It looks like a key.|消火器についていたピン。先端が鍵のようになっている。
+79|Sig|Hey, it _is_ a key! We found it!|やっぱり鍵だ！鍵が見つかったぞ！
+80|Girl|Awesome!|やったな、シグマ！
+81|Girl|Now hurry up and use it!|さあ、そいつを早くあそこに突き挿してくれ！
+82||The key we found in the safe.|金庫で見つけた鍵だ。
+83||There's only one place where I can use this...|鍵を使うところと言ったら、ここにはもうあそこしか……。
+84|Girl|What're you doing?|おい、なにをしてるんだ、シグマ！
+85|Girl|The keyhole's on the control panel!|早くそいつを、操作盤の鍵穴へ――！
+86||The key we found in the safe. ^It probably goes in the keyhole on the control panel...|金庫で見つけた鍵だ。これを操作盤の鍵穴に挿し込めば、おそらく……。
+87|Sig|I wonder if I can just force it open...|エレベータの扉だな。どうにか力づくで――。
+88|Sig|Damn. No good. ^Stupid thing won't even budge.|って、やっぱりダメか……。びくともしないぜ。
+89|Girl|Trying to force it is pointless. ^We need to find another way out.|強引に開こうとしても無駄だろう。なにか別の方法を探さなければ……。
+90|Sig|Hmm...|別の方法……か……。
+91||The elevator door. ^It's shut tight. I can't get it to move.|エレベータの扉。かたく閉ざされていてびくともしない。
+92|Girl|Opeeeeeeen sesame!|ひらけぇぇぇ～～～っ、ゴマ！
+93|Sig|Pretty sure that's not going to work...|そんな呪文ごときで開くわけないだろう。
+94|Sig|Was that your "another way"...?|つーか、別の方法ってそれかよ……。
+95||The door is shut tight. ^No opening it.|扉はかたく閉ざされている。びくともしない。
+96|Sig|What do you think this means?|これ、なんかのポスターだよな？なにを表わしてるんだろう？
+97|Girl|Hell if I know. ^It's just a bunch of pictures of...babies and old people.|さあな。赤ん坊や老人の絵が描いてあるが……。
+98|Girl|Why don't you see if you can get it off the wall?|とにかく、剥がしてみたらどうだ？
+99||A control panel with a rabbit icon on it.|ウサギのマークがついた操作盤だ。
+103||The control panel. ^There's an icon above the buttons.|エレベータの操作盤。階数ボタンの上にマークがある。
+107||The button is lit.|ボタンに明かりがともっている。
+108|Sig|Huh...? ^Why'd it light up?|ん……？明かりが点いたぞ。
+109|Sig|It didn't do anything earlier.|さっきは反応がなかったのに……。
+110|Girl|Maybe that was because the game hadn't started yet.|ゲームが始まったから……かもな。
+111|Sig|So you think this button does something?|つまり、このボタンになにか仕掛けがあると？
+112|Girl|Dunno. ^Let's take another look at it.|かもしれん。調べてみよう。
+113||Some kind of display. ^There's nothing on it right now.|モニターだ。画面にはなにも映っていない。
+115||There was a rabbit on here earlier.|さっきまでウサギの姿が映し出されていたモニターだ。
+116||Some nutjob calling himself "Zero III."|確か奴は【ゼロ３世】と名乗っていたが……。
+119||A Zero III icon.|ゼロ３世のマークだ。
+120||A Zero III icon.|【ゼロ・３世】のマークだ。
+121||Well, if pushing "0" for the "Zero" in "Zero III" got me this,|【ゼロ・３世】のマークがあることから、とりあえずこの操作盤の【０】のボタンを押してみたわけだが、
+122||what'll I get if I push the "3"?|じゃあ【３】のボタンを押すとどうなるのだろう？
+124||Well, if pushing "3" for the "III" in "Zero III" got me this,|【ゼロ・３世】のマークがあることから、とりあえずこの操作盤の【３】のボタンを押してみたわけだが、
+125||what'll I get if I push the "0"?|じゃあ【０】のボタンを押すとどうなるのだろう？
+126|Girl|This is some kind of mouse icon!|これは――ネズミのマーク！
+127|Sig|It's a rabbit! How many times do I have to tell you?!|だからウサギだって言ってんだろうが！
+128|Girl|You think there might be some kind of connection with that Zero III guy we just saw?|すると、さっきモニターに現われた【ゼロ３世】となにかつながりが……。
+129||A Zero III icon.|【ゼロ３世】のマークだ。
+130|Girl|Rock, paper, scissors—^rock!|♪ジャ～ンケ～ン――グーッ！
+131|Girl|Heh... ^I won.|ふっ……。勝ったぞ。
+132|Sig|That's not scissors. That's a rabbit.|そのマークはチョキじゃない。ウサギだ。
+133||An icon of the rabbit we saw earlier—Zero III.|さっきモニターに現われたウサギ――【ゼロ３世】のマークだ。
+134|Sig|Hmm... ^_Zero_...^the _third_...|うーむ……【ゼロ】……３世か。
+135|Girl|Isn't there something kind of odd about these buttons?|ところで、このマークの下にあるボタン……少し変わってるよな。
+136|Sig|Uh...what?|というと……？
+137|Girl|Well, how many elevators have you seen with a "0" floor?|普通、エレベータのボタンに【０】なんてものはないだろう？
+138|Sig|Oh yeah...|確かに、言われてみるとそうだな。
+139|Girl|Do you think there's some kind of connection between that Zero guy and the "0" button?|【ゼロ】のマークと【０】のボタン、なにか関係がありそうな気がしないか？
+140||An icon of the rabbit we saw earlier—Zero III.|さっきモニターに現われたウサギ――【ゼロ】３世のマークだ。
+141||Let's see what happens if I press the "0" button.|操作盤の【０】のボタンを押してみよう。
+143||Well, I already pushed the "0" button, so I'll just leave it alone for now.|操作盤の【０】のボタンはすでに押してあるので、とりあえずそのままにしておこう。
+144||The card came out of here.|カードが出て来た隙間だ。
+146|Sig|What's the deal with this slit...|スリットだな……。
+147|Girl|You mean "slot," right?|スロットだろう？
+148|Sig|They're the same thing!|どっちだって同じだろうが！
+149|Sig|What does it matter what we call it? It's a hole to put cards into.|とにかく、なにかを挿し込むための隙間だ。
+150|Girl|We don't know things go _into_ it.|いや、あるいは挿し込むのではないのかもしれんぞ。
+152||There's a flat opening in the control panel.|操作盤に細長い隙間がある。
+153|Sig|Right, so I've got all the bolts off now.|ボルトは全部取れたし……。
+154|Sig|Ready? ^I'm gonna open it.|いいか？開くぞ？
+155|Girl|What're you asking _me_ for?|いちいちたずねる必要はない。さっさとやれ。
+156|Sig|Okay, okay, jeez...|へいへい……。
+157|Girl|It's still bolted on, genius.|おい、ボルトはまだ残っているではないか。
+158|Girl|You're not finished.|さっさとはずしてくれ。
+159|Sig|What am I, your servant?|命令すんなよ、ったく……。
+160||I should be able to remove the cover if I take out the remaining bolts.|残りのボルトをはずせば、カバーを取り除くことができそうだ。
+161|Sig|It's covered by this metal grate...|ここ……隙間のあいた鉄のカバーで覆われてるな。
+162|Girl|All of the bolts holding it on aren't really shaped like normal bolts.|四隅が変わった形のボルトでとめられているが……。
+163|Sig|Yeah, that seems kind of...significant, doesn't it?|なにか意味がありそうだな。
+164|Girl|Uh huh.|ああ。
+165|Sig|Can you see anything in there?|隙間から、奥になにがあるか見えないか？
+166|Girl|Nope. Too dark.|いや、暗くてとてもじゃないが……。
+167||A metal grate. ^It's held in place by oddly-shaped bolts at the corners.|隙間のあいた鉄のカバー。四隅が変わった形のボルトでとめられている。
+170|Sig|Excellent! ^That's the red bolt gone!|うし！赤いボルトがはずれたぞ！
+171|Girl|Are you blind?|おいシグマ、おまえの目はふしあなか？
+172|Girl|You can't get that bolt off with that wrench.|そのソケットレンチで、そのボルトがはずせるわけないだろう？
+173|Girl|The handle's a totally different color, and the socket's—|ハンドルの色も違うし、ソケットの形も――。
+174|Sig|I know, I know!|わかってるって！
+175|Sig|Man, you make one little mistake...|ちょっとミスっただけだろうが、うるさい奴だな。
+176||This wrench doesn't match the bolt. ^I need to use a different one.|このボルトにこのソケットレンチは合わない。別のソケットレンチを使わなければ……。
+177||I've got a handle, but a handle does not a wrench make. ^It needs to be wrenchier.|俺は今ハンドルを手に持っている。だがハンドルだけではボルトははずせない。
+178|Girl|The handle you've got there is the same color as that bolt.|シグマ、おまえが今手に持っているハンドル、ボルトと同じ色をしてるな。
+179|Sig|Yeah.|ああ。
+180|Girl|Well, okay, that's good...|それはそれでいいとして……。
+181|Girl|But what are you planning to _do_ with it?|ところでそのハンドルでなにをするつもりなんだ？
+182|Sig|Take the bolt off, of course.|もちろん、ボルトをはずすつもりだが……。
+183|Girl|With just the handle?|ハンドルだけで……？
+185|Girl|Are you sure about this?|ボルトを……？
+187||Okay, so maybe I can't take the bolt off with just the handle.|ハンドルだけではボルトははずせそうもない。なにかハンドルの先端に取りつけるのだろうか？
+189|Girl|That's a handle you've got in your hand, right?|シグマ、おまえは今、ハンドルを手に持ってるな？
+191|Girl|It's not the same color as that bolt. ^You sure about this?|だがそのハンドルとボルトの色は違うぞ？大丈夫なのか？
+192|Sig|Um...what does color have to do with it?|ハンドルと……ボルトの色……？
+193||Unfortunately the handle I've got is a different color than the bolt.|俺が今手にしているハンドルと、このボルトの色は違うようだ。
+194||This socket _should_ fit...|このソケット、ここにはまりそうなんだが……。
+195|Sig|Yes! It fit! ^If the socket fits...|はまった！ソケットがはまったぞ！
+196|Girl|What're you getting so excited about? ^You can't get the bolt off with just the socket.|なにを浮かれている……。ソケットをはめただけでは、ボルトははずせないだろう？
+197|Sig|...What?|……え？
+198|Girl|How do you plan to twist it?|どうやってまわすつもりなんだ？そのソケット。
+199|Sig|Well, I... ^Um...|それは……えーと……。
+200||I guess this thing isn't going to be enough to get the bolt off after all.|ボルトをはずすには、ソケットだけではダメらしい。
+201|Sig|Hmm... ^That's funny...|うーん……おかしいな……。
+202|Girl|What's wrong?|どうしたんだ？
+203|Sig|This thing won't fit the bolt here.|ボルトにソケットがはまらないんだ。
+204|Girl|Well, look at it... ^Isn't the shape different?|形が違うからじゃないのか？ちゃんとよく見ろよ。
+205||I guess I'll need more than just this socket thing to get the bolt off.|今手に持っているソケットでは、このボルトははずせないようだ。
+206|Girl|That's a bolt. It's hexagonal. ^Why am I telling you this? Can't you see it?|ボルトだな。六角形のボルトだ。
+207||The cover is fastened in place by a hexagonal bolt.|鉄のカバーが六角形のボルトでとめられている。
+208|Sig|It's red...|ボルトの色は赤、か……。
+209|Girl|Yes, it is hexagonal and red. Good work.|赤い色をした六角形のボルトだな。
+210||A red, hexagonal bolt.|六角形の赤いボルトだ。
+211|Girl|Hmm. ^Looks like you got it off.|ふむ。取れたな。
+212|Sig|This bolt is square...|四角形のボルトか……。
+213||There's a square bolt holding the cover in place.|鉄のカバーが四角形のボルトでとめられている。
+214|Girl|You don't see square bolts very often.|四角形のボルトなんて珍しいな。
+215|Sig|The color's not right either... How many blue bolts have you seen?|色もだ。青いボルトなんて、あんまり見かけないぞ。
+216||A blue, square bolt.|四角形の青いボルトだ。
+217|Sig|All right! ^That's the green bolt off!|ＯＫ！取れたぞ、緑のボルト！
+218|Girl|Yeah, good job. You're a regular mechanic.|ああ。そのようだな。
+219|Sig|A bolt shaped like a pentagon.|ボルトだな。形は五角形だ。
+220||A pentagonal bolt helps hold the cover in place.|鉄のカバーが五角形のボルトでとめられている。
+221|Girl|Hmmm... A pentagonal bolt, huh?|ふーむ……。五角形のボルト……。
+222|Girl|And it's green...|色は緑、か……。
+223||A green, pentagonal bolt.|五角形の緑色をしたボルトだ。
+224|Sig|All right, let's just give this yellow one a twist...|えーと……これで黄色のボルトをはずして、と……。
+225|Girl|A triangular bolt.|三角形のボルトだな。
+226||The metal cover is held in place by a triangular bolt.|鉄のカバーが三角形のボルトでとめられている。
+227|Sig|That's a weird shape for a bolt.|それにしても妙な形をしてるな……。
+228|Girl|Can you get it off?|はずせそうか……？
+229|Sig|Just leave it to me! ^There's nothing I can't get off!|任せとけ！俺にできないことはない！
+230|Girl|Ooooh, I see your angle. Nice try.|おー！シグマさんかっけー！
+231|Sig|Angle...try... ^Triangle...|さんかっけー。三角形……。
+232|Sig|Ugh...|くだらん……。
+233|Sig|Hey, you know the term "love triangle"?|なあ、突然だが『三角関係』って言葉、あるだろう？
+234|Sig|It just doesn't make sense to me...|あれって、変だと思わないか？
+235|Sig|I mean, the typical love triangle really only connects at a single point, right?|たいていの場合、三角関係のうち２つの頂点は結ばれていないことが多いわけで……。
+236|Sig|I just think maybe they should call it a love lambda...|だから正しくは『Ｖの字関係』と呼ぶべきなんじゃないかと、俺はそう思ってるんだが……。
+237|Girl|What? ^What does that have to do with this bolt?|なあ？それってこのボルトをはずすことと、なにか関係があるのか？
+238|Sig|Uh...^nothing.|いや……。ない。
+239|Girl|Then shut up and figure out how we're going to get these off.|だったらくだらないことを言ってないで、さっさとはずす方法を考えるんだ。
+241||A yellow, triangular bolt.|三角形の黄色いボルトだ。
+243||The maze I just solved.|さっき解いた迷路のパズルだ。
+245|Girl|What are you doing?|シグマ、なにをしている？
+246|Girl|We already figured that one out. You can leave it alone now.|そのパズルはもう用済みだ。触れる必要はないだろう。
+247|Sig|What? Are you sure?|なんでわかるんだよ……？
+248|Girl|What do you mean am I sure? ^We already got a memory card out of it.|なんでって……そのパズルからはすでに１枚のカードが出て来ている。
+249|Girl|I don't think there's going to be anything _else_—|我々はそれを手に入れた。だから―――。
+250|Sig|But how can you be _sure_?|だからって、他に仕掛けがないとは限らないだろう？
+252|Girl|I just am.|限るんだよ、それが……。
+254|Sig|What?|……え？
+255|Girl|Look, you can leave it alone. ^I guarantee there's nothing else in there.|とにかく、そのパズルにはもう触る必要はない。私が保証する。
+256|Sig|How the hell can you "guarantee" that?|保証するって、なにを根拠にそんなことを……。
+257|Girl|Just do what I tell you to.|いいから、私の言ったとおりにするんだ。
+259||A maze. ^If this girl is right, then I don't have any further need for it.|迷路のパズル。少女の話を信じるなら、もうこいつは用済みということになるが……。
+260||It's open.|扉は開いている。
+261||I've got this fire extinguisher pin...|俺は今、消火器のピンを握りしめている。
+262||But it doesn't look like it'll fit into this keyhole.|だがこのピンは、ここの鍵穴には刺さらないようだ。
+263||It probably goes somewhere else.|どこか別の場所で使うのだろう。
+264||I should try that key I just found.|さっき手に入れたあの【鍵】を使ってみよう。
+265||There's a little panel here with a keyhole.|鍵穴のついた小さな扉がある。
+266||The opening in the center is covered with transparent plastic.|中央のくりぬかれた部分には、透明のプラスチック板がはめ込まれている。
+268|Sig|I can see something that looks like a button through the plastic window.|プラスチック板の奥に、赤いボタンらしきものが見えるな。
+269|Girl|It's probably one of those "Press only in case of emergency" buttons.|おそらく非常時以外には押してはいけないボタンだろう。
+270|Sig|Hmm...|ふむ、なるほど。
+271|Sig|Well, I'd say this is an emergency, wouldn't you?|今は非常時だから――押してもかまわないな？
+272|Sig|You ready? I'm gonna push it...|いいか？押すぞ？
+273|Sig|Damn. ^No good.|くそっ……。ダメだ。押せない。
+274|Sig|The plastic is too thick.|内側のほうで固定されてるみたいだ。
+275|Girl|Hmm...|ふむ……。
+276|Sig|Don't they usually make these things so you can break the cover in case of emergency?|こういうのって通常は、プラスチック板ごと押し込めるようになってるもんなんじゃないのか？
+277|Girl|Yeah, but this isn't exactly a usual situation.|まあ、通常はな。今は非常時だから……。
+278|Sig|Urgh... ^That Zero guy probably messed with it.|チッ……。あのゼロとかって奴が固定しやがったんだな。
+279|Girl|There's a keyhole here.|扉には鍵穴がついている。
+280|Girl|We probably have to unlock it before we can press the button.|たぶん、そこに鍵をねじ込んで扉を開かない限り、ボタンは押せないようになってるんだろう。
+281||A small panel with a keyhole in it. ^It looks like we won't be able to push the button inside unless we can unlock the panel.|鍵穴がついた小さな扉。奥のボタンはこの扉を開かない限り押せそうもない。
+282|Sig|You ready? ^I'm gonna put the key in.|いいか？金庫の中に入ってた鍵、ここに挿すぞ？
+283|Girl|You don't need to ask me every time you're going to do something. ^Just hurry it up.|いちいち断る必要はない。早くしろ。
+284|Sig|Right, right, I know. ^Here goes...|わかったよ。それじゃあいくからな。
+285|Girl|Stop talking and do it.|ああ、頼む。
+286|Sig|Yes! ^It unlocked!|よし！ロックが開いたぞ！
+287|Girl|Hmm. ^So now we just have to open this panel...|ふむ。あとはこの小さな扉を開けば……。
+288||This is a keyhole.|鍵穴だ。
+289||A keyhole.|鍵穴……。
+290|Sig|Hmmm. ^What should I do here?|うーむ……。鍵穴か……。
+291|Girl|How is that even a question?|なにを悩む必要がある？
+292|Girl|There's only one thing you do with a keyhole. ^I hope.|鍵穴に挿し込むべきものはひとつしかないだろう？
+293||A keyhole. If I put a key in here...|鍵穴だ。ここになにかを挿し込めば、きっと……。
+295|Sig|Are you ready?|準備はいいか？
+296|Girl|Just do it!|だからさっさと――！
+297|Sig|All right, all right, message received.|はいはい、わかったよ。
+298|Sig|Here we go...|それじゃあ行こう。
+299|Sig|Three...^two...^one...|３……２……１……。
+300|Sig|And _push_!|ポチッとな。
+301|Girl|Oh...|ハッチだ……。
+302|Girl|It opened a...hatch in the ceiling?|天井のハッチが……開いたんだ……。
+303|Sig|What?|ハッチって……。
+304|Sig|Why does an elevator have a ceiling hatch?|どうしてそんなもんが……エレベータに……。
+307||A control panel with an icon of an old person.|老人のマークがついた操作盤だ。
+311||An elevator control panel.|エレベータの操作盤。
+312||There's one a lot like it on the opposite side of the room.|反対側にも、もうひとつ同じものが設置されている。
+313||An elevator control panel.|エレベータの操作盤だ。
+314|Sig|There's a white and blue icon above the buttons.|階数ボタンの上、青地に白抜きのマークがついてるな。
+315|Sig|I wonder if this icon means something...|なにを意味してるんだ、このマークは……。
+316||An elevator control panel. ^There's a strange icon above the buttons.|エレベータの操作盤。奇妙なマークがついている。
+317|Sig|Huh? ^That's weird...|あれ？変だな……。
+318|Sig|I pushed a button but nothing happened.|ボタンを押しても反応がない。
+319|Girl|You think maybe that means we don't need to fiddle with these buttons anymore?|『もうこの操作盤のボタンを押す必要はない』ということではないか？
+320||Nothing happens when I press the buttons on here. ^We're probably done with this panel, then.|ボタンを押しても反応がない。もうこの操作盤に触る必要はないということか。
+321||What about the control panel next to the door?|では扉のわきにある操作盤はどうだろう？
+323||An icon of an old person.|老人のマークだ。
+325|Girl|An old man...|老人……。老人のマーク……。
+326|Girl|Hey, Sigma.|なあ、シグマ、聞きたいことがあるんだが……。
+327|Girl|Do you remember seeing a couple of dried up old farts in here somewhere?|このエレベータのどこかで、ジジイとババアの姿を見かけなかったか？
+328|Sig|That's not very polite. You should just call them...old men or old women or something.|おいおい、くちが悪いな。ちゃんと『おじいさん』『おばあさん』って言えよ。
+329|Girl|Whatever. Do you remember anything?|とにかく、そいつらを見かけた覚えは……？
+330|Sig|Yeah, that poster...|ああ、確か例のポスターに……。
+332|Girl|Well, look at this control panel...|もしかしたらこの操作盤……
+333|Girl|You think it might be connected to how many old turds there are on that poster?|ポスターに描かれていたジジイとババアを足した人数と、なにか関係があるのかもしれん。
+334|Sig|What'd I just say?!|だからぁ――！
+335|Girl|Fine, fine. ^Elderly ladies and gentlemen. ^Better?|わかったよ。おじいさん、おばあさん……だったな。
+336|Sig|Hmph.|ふむ。
+337||An icon of an old person.|老人のマーク――。
+338||There seems to be some kind of connection to the number of old people on the poster.|どうやらこの操作盤と『ポスターに描かれていた老人の人数』に、なにか関係がありそうだが……。
+339|Girl|It's an icon that looks like an old person.|老人のマークだな。
+340|Sig|Hmm...|老人、か……。
+342||An icon of an old person.|老人のマーク……。
+343|Girl|You know, if you tilt your head like this, it looks like a one-eyed guy with a moustache is drooling all over—|なあ、このマーク、首を傾けて見ると、くちひげを生やした片目の紳士がよだれを垂らしてるように―――
+344|Sig|No it doesn't!|見えねえよっ！
+345||It's just an icon of an old person. No matter how you tilt your head.|どこからどう見ても老人のマークだ。
+346||There's a handrail running along the wall.|壁に手すりが取りつけられている。
+348||There's a handrail running along the wall. ^Each end is colored, though.|壁に手すりが設置されている。両端の部分に色がついているようだが……。
+349||There's a handrail running along the wall. ^The ends are a little weird, though...|壁に手すりが設置されている。両端の部分が気になる……。
+350|Sig|Hey, check it out! ^It's the Nyoibou!|おい、見ろ！壁に如意棒が設置されてるぞ！
+351|Girl|What the hell is the "Nyoibou"?|なんだよ、ニョイボウって……。
+352|Sig|You've never heard of it? It's a magical rod that gets bigger or smaller depending on what its owner wants.|なんだ、知らんのか？自分の意思で伸びたり縮んだりする伝説上の棒のことだよ。
+353|Girl|A...rod that gets...bigger or smaller...?|じ……自分の意思で……。/伸びたり……縮んだりする……棒？
+354||She's stumbling over her words. She never does that... ^Why is her face red?|つぶやいて、少女は顔を赤らめた。
+355||I guess she's just embarrassed she's never heard about a magical expanding rod before...|彼女はおそらく知らないのだろう。それが自分の意思とは無関係に、伸びたり縮んだりもするということを……。
+356|Girl|So the ends of this rod—er, handrail, are colored.|なあ、この棒……じゃなくて手すり。両端の部分に色がついてるぞ？
+357|Girl|Doesn't that seem kind of odd to you?|なんだか不自然に見えないか？
+358|Sig|Yeah.|ああ、確かに……。
+360|Sig|So why are these colored like this...|どうして手すりの端に色が……。
+361|Sig|Oh... ^Hey, this end is loose...|って……触ったらなんだかグラグラしてるじゃないか、こいつ……。
+362|Girl|Can you take it off?|取れそうか？
+363|Sig|Let's see...|わかった。やってみよう。
+364|Girl|This looks like a case for a fire extinguisher.|これは消火器のケースのようだな。
+365|Girl|Let me see if I can open it.|開けてみよう。
+366|Girl|...Damn. ^No good.|ダメだ……。開かない。
+367|Sig|Is it locked?|鍵がかかってるのか？
+368|Girl|Looks that way, yeah.|ああ、どうやらそうらしい。
+370|Girl|Wait... ^Sigma, I think you might have what we need to open this.|ってシグマ、おまえもう持ってるじゃないか。これを開くのに使えそうなもの。
+371|Sig|You mean this pin from the fire extinguisher?|それってもしかして、この消火器のピンのことか？
+372|Girl|Yeah.|そうだ。
+373|Girl|I think it might fit in that keyhole...|そいつを鍵穴にねじ込めばきっと……。
+374|Girl|C'mon, give it a try.|さあ、試してみてくれ。
+375|Sig|Sure.|わかった。
+376|Girl|Hey, Sigma, how about you try using it here?|なあシグマ、さっき手に入れたもの……ここに使ってみたらどうだ？
+377|Sig|Using what...?|さっき手に入れたもの……？
+378||A fire extinguisher case with a keyhole.|鍵穴がついた消火器のケース。
+379||She said I should try to use something here...|少女は『さっき手に入れたものを使ってみてはどうか』と言っていたが……。
+380|Sig|How the hell am I supposed to open this?|それにしても、どうやったら開くんだろうな、これ……。
+381|Girl|Well... ^It's got a keyhole...|うーむ……鍵穴がついているが……。
+382||A case for a fire extinguisher. ^It's locked. We can't get it open.|消火器のケース。鍵がかかっていて開かない。
+383|Girl|Don't you think maybe these are instructions for it?|上にある説明書と、なにか関係があるんじゃないか？
+384|Sig|What?|説明書……？
+385|Girl|What, you didn't see them?|さっき見ただろう？
+386|Girl|Well if you do what they say, then maybe you can get it open.|そこに書かれているとおりにしてみたら、あるいは……。
+387||A fire extinguisher case with a keyhole. ^There are some instructions that might help me figure out how to open it.|鍵穴がついた消火器のケース。上にある説明書が、これを開く手がかりになっているようだが……。
+388||There's a case for a fire extinguisher in the corner of the elevator.|エレベータの隅に消火器のケースが置いてある。
+389|Sig|Hm. ^A fire extinguisher case with a keyhole, huh...|うーむ……鍵のかかった消火器のケースか。

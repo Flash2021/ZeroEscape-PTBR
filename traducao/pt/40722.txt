@@ -1,0 +1,65 @@
+0|Do outro lado da porta havia um corredor largo.
+1|Este lugar é...
+2|Junpei, June, Lotus, Santa... Os quatro olharam em volta.
+3|Bem no meio do corredor havia uma grade de ferro.
+4|Sua...! Abre!
+5|Até parece que uma grade de ferro ia sair assim tão fácil.
+6|Droga, não dá...
+7|Eles a agarraram e sacudiram, mas, como já era de se esperar, ela nem se mexeu.
+8|Olhem aqui!
+9|Na direção oposta... no lado do casco, havia dois elevadores.
+10|Elevadores, é? E o botão...
+11|...Eu aperto e nada.
+12|Igual aos da escadaria principal... Será que a energia está mesmo cortada?
+13|Então só sobrou esta porta...
+14|Pelo jeito, vai ter que ser ela.
+15|É.
+16|Tem razão.
+17|Vamos abrir.
+18|Beleza, lá vou eu.
+19|Junpei segurou a maçaneta e abriu a porta sem fazer barulho.
+20|Entrou com passos cautelosos e olhou ao redor.
+21|Os outros três foram atrás dele.
+22|Ah, é uma cozinha...
+23|Santa deixou os ombros caírem.
+24|O que é que você estava esperando?
+25|Precisa perguntar?
+26|A saída, ué. Pra ir lá pra fora...
+27|Heh, até parece que iam deixar a gente sair assim tão fácil.
+28|Eu sei, pô, mas...
+29|Enquanto eles conversavam, Lotus avançou mais para o fundo.
+30|Ela parou diante de uma porta e disse:
+31|Abrindo esta aqui, acho que saímos do outro lado daquela grade.
+32|E a chave...?
+33|É, não dá...
+34|Murmurou Junpei, e Lotus encolheu os ombros.
+35|Bom, vou conferir...
+36|Junpei tirou do bolso o mapa do navio e o abriu por inteiro.
+37|Então...
+38|E-Ei...!
+39|O que é isso?!
+40|Hm? Ah, é, eu ainda não tinha falado.
+41|Achei naquele quarto de antes.
+42|É o mapa deste Convés--⑳n⑳w15.
+43|Antes que ele terminasse, o mapa foi arrancado das suas mãos.
+44|Me dá isso!
+46|Ela o abriu diante de si e balançou a cabeça, satisfeita.
+47|Eu sabia. Olhem só.
+48|O-O que foi, assim de repente...?
+49|Junpei se inclinou para ver o mapa...
+50|Descobriu alguma coisa?
+51|Santa e June também esticaram o pescoço.
+52|Isto aqui é...
+53|Viram? Entrando por aqui e saindo por ali, chegamos ao outro lado da grade...
+54|A ponta do dedo de Lotus percorreu o mapa.
+55|É mesmo, assim dá pra chegar do outro lado.
+56|Pois então. Toma, pode ficar.
+57|Satisfeita, Lotus dobrou o mapa e o empurrou contra o peito de Junpei.
+58|T-Tá...
+59|Junpei o pegou e o guardou de volta no bolso.
+60|Tem um leitor de cartões do lado direito da porta.
+61|Então o [cartão-chave] tá em algum lugar desta cozinha...?
+62|Deve ser isso.
+63|Bom, se é assim, fica mais fácil.
+64|Mãos à obra. Vamos nos dividir e procurar.
+65|Entendido!

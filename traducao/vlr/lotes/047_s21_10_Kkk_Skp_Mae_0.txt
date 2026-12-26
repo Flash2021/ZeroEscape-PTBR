@@ -1,0 +1,60 @@
+1|Sig|K!|Ｋ！
+2|Sig|The blue door!|――【青の扉】だ！
+4|K|We should hurry!|急ぎましょう！
+5|nov|We took off toward the door at a run.|告げるや否や、ふたりは弾かれたように駆け出していき【青の第１扉】を通り抜けた。
+7|nov|I glanced back over my shoulder to see the others heading for their respective doors.|振り返ると、他の６人もふた手に分かれて、それぞれ別々のＣＤへと飛び込んでいくのが見えた。
+8|nov|Phi, Dio, and Clover were headed toward the green door...|ファイ・ ディオ・四葉の３人は【緑の扉】へ――。
+9|nov|While Tenmyouji carried Quark toward the red door, followed by Luna.|天明寺はクォークを抱きかかえながら、ルナとともに【赤の第１扉】をくぐり抜けた。
+14|Sig|Wait...three doors?|扉が……３枚？
+15|K|It appears they are all locked.|すべてロックされているようですね。
+16|Ali|Is this a dead end?|まさか、行き止まりってこと？
+17|Sig|What's that thing over there?|なんだこれ？
+18|Ali|It looks like the thing next to the number nine door...|【９の扉】の横にあったのと似てるみたいだけど……。
+19|K|Does that lever move?|そのレバー、下げられますか？
+20|Sig|Only one way to find out...|やってみよう。
+21|Ali|Well, that was easy enough.|あら、あっさり開いたじゃない。
+22|Sig|It only opened the door on the right, though.|でも、右の扉だけだな。
+23|K|Then we are likely meant to go there.|ここに入れということでしょうか。
+24|Sig|How do we get the other doors to open?|他の扉はどうすれば開くんだ？
+25|K|I have no idea.|さあ……。
+26|K|There do not seem to be any other mechanisms which might cause them to unlock...|他に操作できそうな装置は見当たりませんし。
+27|Ali|I don't think that's really something we should be worrying about right now. We have a door that's open, we should go through it.|とりあえず、進めるほうに進んでみればいいじゃない。
+28|K|You are correct.|そうですね。
+29|K|There is little to be achieved by remaining here.|ここにいても仕方ありません。
+30|Sig|Forward it is, then. Or right, I guess.|よし、行こう。
+31|Sig|What is this place...?|なんだ、この部屋……。
+32|Ali|The rec room, apparently.|【娯楽室】……だそうよ。
+33|Ali|...Oh, you didn't see it?|見なかった？
+34|Ali|There was a plate on the door.|扉にプレートがついてたでしょう？
+35|Ali|It said "Rec Room," as I recall.|【RECREATION ROOM】――そう書いてあったわ。
+36|K|Short for "recreation," one might assume.|娯楽……。
+37|K|How ironic...|なんとも皮肉なものですね……。
+38|K|I doubt recreation is foremost on any of our minds right now.|今の我々の状況からすると、ほど遠い存在だ。
+39|Sig|Okay, the pool and darts I get, but...|しかし、ビリヤードにダーツはわかるが……。
+40|Sig|What's with all the suits of armor?|なんだ、あの甲冑……。
+41|Sig|Seems kinda weird...|あんな風に四体も並んでると、異様だな。
+42|Ali|If you think the armor's weird, check _that_ thing out.|それを言うなら、そこの遊具のほうが異様よ。
+43|K|Is that...a ride?|これは……乗り物ですか？
+44|Ali|Yeah.|そうよ。
+45|Ali|I see them in front of grocery stores all the time. You put a coin in and it kind of rocks around.|コインを入れると動く遊具。
+46|Ali|You must have gone on one at least once when you were a kid.|あなたも子供のころに乗ったことがあるんじゃない？
+47|K|I have no memory of doing so, but...it is possible.|記憶はありませんが……あるかもしれませんね。
+48|Sig|Does this thing mean there were kids here at some point?|こんなものがあるってことは、ここに子供がいたってことなのか……？
+49|Ali|No, I don't think so. I'd guess it's part of someone's collection...|そういうんじゃなくて、ただのコレクション――趣味だと思うけど……。
+50|K|That seems like an exceedingly odd thing to collect.|悪趣味ですね……。
+51|Sig|So this place has a lounge, some sleeping quarters, and now this rec room... It's like we're on some kind of luxury cruise liner.|なんだか、ラウンジといい、キャビンといい、この娯楽室といい、豪華客船みたいだな。
+52|K|Now that you mention it, it does give the impression that people are supposed to stay here for an extended period of time.|そう言われてみれば確かに、長期間の滞在を想定している印象がありますね。
+53|K|They have a small but well-stocked infirmary. Anyone here would be able to treat at least minor injuries and illnesses...|医務室もありますから、少しくらいのケガや病気ならあそこで治療できるでしょうし……。
+54|Ali|So you think this room is to help people keep from going out of their minds with boredom?|娯楽設備も長期間の滞在で退屈しないようにってこと？
+56|K|Relaxation is important in an isolated environment.|閉鎖的な環境には必要な設備です。
+57|Sig|Everything anybody needs to live without leaving...|外に出なくても生活できるように作られた施設か……。
+58|Sig|I guess they're planning to keep us here for a while, huh?|好きなだけここに滞在しろってことか……？
+59|Sig|Well that's not happening!|冗談じゃないぜ。
+60|Ali|I agree.|同感だわ。
+61|Ali|Let's just find those moon card things and get out of here.|さっさと【月のカードキー】とやらを見つけて、外に出ましょう。
+62|K|Ah, there's a door over there.|あ、あそこに扉がありますよ。
+63|Sig|No good.|ダメだ。
+64|Sig|Won't open.|開かない。
+65|Sig|Looks like it's locked up tight.|ロックがかかってる。
+66|K|In other words, the moon cards must be in this room somewhere.|ということは、この部屋に【月のカードキー】が隠されているということになりそうですね。
+67|Sig|Right then, let's find 'em.|よし、探してみよう。

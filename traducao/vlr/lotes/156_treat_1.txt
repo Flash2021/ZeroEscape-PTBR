@@ -1,0 +1,320 @@
+356|Clo|Gah!|もう！
+357|Clo|You got the second one so easily! What's the problem?!|【第２のパス】がわかったのに、なんで【第１のパス】がわかんないわけ！？
+358|Clo|Anyway, I already figured it out.|私はもう解読できちゃったよ。
+359|Clo|The first password is...|【第１のパス】は……。
+361|Clo|The first password is "PAST."|【第１のパス】は【Ｐ・Ａ・Ｓ・Ｔ】――【ＰＡＳＴ】
+362|Clo|I'm sure of it.|これで間違いないと思う。
+363|Clo|Try plugging that in, all right?|さあ、この４文字をあの装置に入力してみて？
+364||Okay, Clover says the first password is "PAST."|『【第１のパス】は【ＰＡＳＴ】』……四葉はそう言っていたが……。
+365|Clo|I was just thinking... Maybe this is some sort of password hint.|ねえ、思ったんだけどさ、これってあのパスワードのヒントなんじゃないかな？
+366|Sig|Huh?|パスワードって、なんの……？
+367|Clo|Come on! ^For the tablet!|そんなの決まってるじゃん！ソファの上に置いてあった、あのハンディモニターのパスワードだよ！
+368|Clo|It had some kind of login screen, right?|ほら、認証画面みたいなやつが表示されたでしょ？
+369|Sig|Yeah. So?|ああ。……それで？
+370|Clo|Well, you need a four-letter password...|あのパスワード、文字数は確か４つだったはず。
+371|Clo|And we've got the numbers 1 through 4 on the left side of this board game-looking thing...|んで、このスゴロクっぽい画面の左側にも【１～４】の数字が……。
+372|Clo|Don't you feel like there's gotta be a connection?|ね？なにか関係がありそうな気がするでしょ？
+374||Clover thinks this might be a hint for the tablet login...|四葉は『ハンディモニターのパスワードのヒントなのではないか』と言っていたが……。
+375|Sig|Ah, I got it. ^This is some sort of code, right?|なるほど、わかった。要するにこいつは暗号みたいなものってことだな？
+376|Clo|Probably.|たぶん。
+377|Sig|So how do we decipher it?|だとしたら、どうやって解けばいい？
+378|Clo|I think those things in the middle are clues.|手がかりになりそうなのは、真ん中に記されてる文字と記号だよね。
+379|Sig|An arrow going clockwise around an "m"...^and an arrow going counterclockwise around an "h"...|【ｍ】の周囲に右まわりの矢印が……【ｈ】の周囲に左まわりの矢印が……。
+380|Sig|Those?|こいつのことだな？
+381|Clo|Yeah. ^I think they're the key to this puzzle.|うん。これがなにを表わしてるのかさえわかれば、解読できると思うんだけど……。
+382|Clo|Hm... ^I can't figure it out.|うーん……ダメだ。わかんないや。
+383|Clo|We need more information.|もっと情報を集めないと……。
+384|Sig|I guess we need to keep looking...|手がかりが足りないってことか……。
+386||I think it's some kind of code, but we don't have enough information to decipher it yet.|おそらく暗号だと思われるが、解読するにはまだ手がかりが足りないようだ。
+387|Sig|So I was thinking...|なあ、真ん中に書いてある【ｍ】と【ｈ】についてだが、
+388|Sig|What if the "m" and "h" in the middle there represent minutes and hours?|もしかしてこれって【分】と【時間】を表わしてるんじゃないか？
+389|Clo|That's it!|そっか！
+390|Clo|That makes sense!|【ｍ】はminuteの【ｍ】で【ｈ】はhourの【ｈ】ってことだね！
+391|Clo|If that's the case...|だとすると矢印はそれぞれ……
+392|Clo|Maybe the arrows mean to count minutes clockwise, and then count hours counterclockwise.|【分の数字だけ時計まわりに進め】【時間の数字だけ反時計まわりに進め】って意味なのかも……。
+393|Sig|So the times we found on the pods are probably what we need to use here.|で、そのときに使うのが、あの３台のポッドに記されていた時刻なんだな、きっと。
+394|Clo|Not just the pods. ^The time on the wall clock is probably part of it too.|ポッドだけじゃないよ。あの壁掛け時計の時間もちゃんと含めないと……。
+395|Sig|Ah... ^So that's why it says "NO.4."|なるほど……。だからあの時計には【NO.4】と書いてあったのか。
+396|Sig|The pods are times number 1, 2, and 3, and the clock is time number 4.|１号ポッド、２号ポッド、３号ポッドの時刻に加えて、あの壁掛け時計の時刻もヒントになっていたと……。
+397|Clo|All right, now that we've solved the mystery of the m and h, the rest should be easy, right?|さあ、これでもう【ｍ】と【ｈ】の謎は解けたし、あとは簡単だよね？
+398|Sig|We just move the pieces like it's a board game, and use the letters they land on.|スゴロクみたいに駒を進めていって、その駒が止まったところの文字を拾っていけばいいんだな？
+399|Sig|So let's see what happens when I do that...|するとどうなるんだ……？
+400|Sig|The password is...^um...|４文字のパスワードは……えーと……。
+402|Clo|Wasn't there some kinda message on the tablet before it went to the login screen?|ねえ、あのハンディモニターだけどさ、パスワードの入力画面に移る前に、なにかメッセージが表示されたよね？
+403|Sig|Yeah. It said... ^"Four pieces for the first password. One piece for the second password."|ああ。確か……【第１のパスは駒が４つ】/【第２のパスは駒が１つ】……だったかな？
+404|Clo|Do you think they were talking about pieces in a board game?|その駒って、スゴロクの駒のことじゃないかな？
+406|Clo|Too subtle for you?|えーと、要するになにが言いたいのかっていうと……
+407|Clo|For the first password you need four pieces, so you have to start from the start all four times...|第１のパスのほうは、駒が４つなわけだから、４回とも/START地点から始めなくちゃいけなくて……
+408|Clo|The second password only needs one piece, so you just continue from where you stopped.|第２のパスのほうは、駒が１つだけだから、止まった地点から継続して駒を進めていけばいいってこと。
+409|Clo|...Uh, did that make sense?|って、今の説明でわかったかなぁ……？
+411|Clo|Okay, why don't you try and figure out the first password?|シグマ、とりあえず、まずは第１のパスのほうから解いていかない？
+412|Clo|What was the time on pod number 1's cover?|１号ポッドのカバーに書かれてた時計……あれって何時何分を指してたっけ？
+413|Sig|Uh, I think it was 7:15.|【７時15分】だったと思ったが……。
+414|Clo|So what space would the piece stop on?|ってことは、駒の停止地点は？
+415|Sig|Okay, first it would move clockwise 15 spaces, then go back 7 spaces.|START地点から15マス進んで、７マス戻ったところになるな。
+416|Sig|That means in total I'd move 15 - 7 spaces, which is 8 spaces from the start.|要するに15－７で、START地点から８マスぶん進んだところってことになる。
+417|Clo|What's the letter there?|そこに記されてる文字は？
+418|Sig|Uh... ^"P."|えーと……【Ｐ】だな。
+419|Clo|Good. Next. ^What was the time on pod 2?|それじゃあ次。２号ポッドの時計は？何時何分を指してたか覚えてる？
+420|Sig|You're talking about what it said on the underside of the cover, right? That was 6:20, I think.|カバーの裏側から見たものが正解だとすると【６時20分】かな？
+421|Clo|So?|ってことは？
+422|Sig|Well, that would be 20 - 6, so...14 squares.|20－６で14マスぶん駒を進めればいいってことになる。
+423|Clo|Starting from where?|どこから始めて？
+424|Sig|The start.|START地点からだ。
+425|Sig|And I'm using the second piece this time...|第１のパスは駒が４つだから、さっきの駒とは別の駒を使わなければならない。
+426|Clo|Where does it stop?|すると停止地点にある文字は？
+427|Sig|On "A."|【Ａ】だな。
+428|Clo|Yeah. ^Now just do the same thing with the third and fourth pieces.|うん。そんな感じで、３番目の駒と４番目の駒も進めていけばいいんだよ。
+429|Sig|They'd use the time on pod 3 and the wall clock, right?|３号ポッドの時刻と、壁掛け時計の時刻を使って、だな？
+430|Clo|Yeah.|そういうこと。
+432|Clo|You _still_ don't get it?|ちょ、ちょっと、まだわかんないの？
+433|Clo|What was the time on the number 3 pod?|３号ポッドのカバーの裏には何時何分って書いてあった？
+434|Sig|After we shone the laser on it, it was 0:15.|赤いレーザー光線の表記と組み合わさって【０時15分】に見えたな。
+435|Clo|So how many pieces do you need to move?|じゃあ３番目の駒は、START地点から始めて、何マスぶん進めればいいの？
+436|Sig|Don't even need math for that one. ^15 spaces.|計算するまでもない。15マスだ。
+437|Clo|And what letters is there?|そこに記されてる文字はなに？
+438|Sig|Looks like "S."|【Ｓ】か……。
+440||All right, I should be able to get the last letter the same way I got the others...|さあ、パスワードの最後の文字はなんだ？これまでと同じようにやってみよう。
+441||The hands on the clock were pointing to 4:05.|【NO.4】と記された壁掛け時計の針は【４時５分】を指し示していた。
+442||So first I've for 5 - 4, which would get me to 1 space off the starting point.|すると５－４で、START地点から始めて１マスぶん進んだところにある文字を拾えばいいということになる。
+443||What's the letter there...?|その文字とはなにか……？
+444||Why am I even narrating this to myself? ^Anyway, it's "T."|いちいち数える必要もない。【Ｔ】に決まっている。
+446||Okay, now I've got all four letters.|さてと……。これで４つの文字が出揃ったことになる。
+447||P, A, S, T.|１文字目は【Ｐ】２文字目は【Ａ】/３文字目は【Ｓ】４文字目は【Ｔ】
+448||"PAST." That's my password.|【ＰＡＳＴ】――これがハンディモニターに入力すべきパスワードだ。
+449||I already know the tablet password.^¶It's "PAST."|ハンディモニターのパスワードはすでに判明している。/【ＰＡＳＴ】だ。
+450||Okay, I should plug these in.|さあ、この４文字をあの装置に入力してみよう。
+451||There's an image here of something that looks kind of like a board game. ^Is this a hint?|画面にスゴロクの盤面のような図が映し出されている。なにかのヒントなのか……？
+452|Sig|There's a button under the screen.|モニターの下にボタンがついてるな。
+453|Clo|Push it then.|シグマ、押してみてよ。
+454|Sig|Right.|わかった。
+455|Sig|Aaaand, there.|ポチッとな。
+456|Sig|Hey, it turned on.|お、モニターが点いたぞ。
+457|Clo|Looks like there's something on it...|なにか表示されてるみたいだけど……。
+458||There are three treatment pods in the pod room.|ポッドルームの中に治療用のポッドが３つ並んでいる。
+459||There are numbers on the end of each one.^¶Reading from the left, they're 1, 2, and 3.|ポッドのお尻のところには番号が……。/左から順に【01】【02】【03】と記されている。
+460||I can see three treatment pods through the windows.|大きなガラスの向こうに３台の治療用ポッドが見える。
+461||From the left they're numbered 1, 2, and 3.|ポッドには、左から順に【01】【02】【03】の番号が振られている。
+463|Clo|Looks like there's a piece of paper in it.|中に紙が１枚挟まってるみたいだよ。
+464|Clo|It says "How to open the pod room door."|【ポッドルーム扉開放の手引き】だってさ。
+465|Sig|Shoot... ^Won't open.|ダメだ……。やっぱり開かん。
+466|Clo|There's a control panel in the middle of it.|この扉の真ん中のところ、操作パネルがついてるね。
+467|Sig|Yeah. ^I think this is how you unlock it.|ああ。どうやらこいつが解錠装置みたいだな。
+468|Sig|I'm not quite sure how it's supposed to work, but I guess I can mess with it a bit...|なんだかよくわからんが、とにかく触ってみるか。
+469|Clo|You did it, Sigma! ^Looks like that was the answer!|やったね、シグマ！正解だったみたいだよ！
+470|Sig|Phew... ^That was lucky...|ふーっ……。どうにかなったか。
+471|Sig|Anyway, it seems to have unlocked.|とにかくこれでロックは解除されたはずだが……。
+472|Sig|Arg... ^This is hard.|むむっ……難しい……。
+474||Damn... ^I'm totally stumped, and I think this is it for clues about this one.|うーむ、弱ったな……。手がかりが必要なパズルってわけでもなさそうだし……。
+475||I'm just going to have to figure it out on my own.|こいつはどうにかして自力で解かないと……。
+476|Clo|How about you try dividing the numbers into three groups?|シグマ、まずは暗証番号に使われてる数字【１～９】を３つの群に分けてみない？
+477|Clo|Like, 1234, 5678, and 9.|【1234】と【5678】と【9】の群に分けてみるの。
+478|Clo|Then you just figure out the HB number for each of those groups.|んで、それぞれの群について【HB数】がいくつになるのかを調べてみるんだ。
+479|Clo|Oh, sorry... HB number means the number of hits and the number of blows.|あ……【HB数】っていうのは【HIT数】と【BLOW数】を合わせた数のことね？
+480|Clo|Okay, give it a shot.|さあ、やってみて？
+481|Clo|Uh, lemme pick up from before, okay?|えーと、さっきの続きね？
+482|Clo|Let's say you got an HB number of 1 for the 1234 group.|もしも仮に【1234群】のHB数が１だったとしたら、
+483|Clo|That means at least one number in that group is in the code.|【1234】の中に、暗証番号に使われてる数字が確実に１つは存在することになるよね？
+484|Clo|So what would it mean if you got an HB number of 3 in the 5678 group?|次に【5678群】のHB数が３だったとしたら？
+485|Sig|That would mean at least three of those numbers are in the code.|【5678】の中に、暗証番号に使われてる数字が確実に３つ存在することになるな。
+486|Clo|Yeah. So you would know for sure that 9 isn't one of the numbers in the code.|するとこれまでの中に、確実に使われてる数字は４つあることになるから、
+487|Clo|Right?|【9】は『確実に使われてない数字』ってことがわかるでしょう？
+488|Sig|Whereas if the HB number for 5678 was 2, then 9 would definitely be one of the numbers.|逆に【5678群】のHB数が２だったとしたら【9】は『確実に使われてる数字』ってことになるわけか。
+489|Clo|Yup!|うんうん。
+490|Clo|Now you just need to narrow down the possibilities.|というわけで、今みたいな感じで、どんどこどんどこ可能性を絞り込んでいけばいいんだ。
+491|Clo|Why don't you give it another try?|さあ、もう一度やってみて？
+492|Clo|Okay, let's keep going from where we left off.|えーと、またまたさっきの続きだよ。
+493|Clo|The HB numbers were 1 for 1234 and 3 for 5678.|【1234群】のHB数が１で【5678群】のHB数が３だったと仮定した場合の話。
+494|Clo|Believe it or not, we can do something with 9!|こんな感じになったら【9】を有効活用してみよう！
+495|Clo|Remember how we figured out that 9 definitely isn't part of the code?|【9】は『確実に使われてない数字』だって、もう判明しちゃってるからね。
+496|Clo|Let's try putting it in the 1234 group.|この子を【1234群】の中に放り込んでみるんだ。
+497|Clo|For starters how about we do 9234.|たとえば【9234】みたいな配列にして、一度チェックをかけてみるの。
+498|Clo|If the HB number is still 1, then we know that 1 isn't used, right?|このときのHB数が１だったら【1】は『確実に使われてない数字』ってことがわかるでしょ？
+499|Clo|And of course if the HB number was 0, then we'd know for sure that 1 _was_ used.|逆にHB数が０だったら【1】は『確実に使われてる数字』ってことになるよね？
+500|Clo|Plus we would have learned that we could discard 2, 3, and 4 as possible numbers.|さらにこの場合は【234】が『確実に使われてない数字』ってこともわかっちゃったりするから、
+501|Clo|Now we just have to rearrange 5, 6, 7, and 8 and run some checks...|あとは適当に【5678群】と組み合わせてチェックをかけていけば、
+502|Clo|And we should be able to figure out which numbers we want really quick!|残り３つの『確実に使われてる数字』もすぐにわかるはずだよー。
+503|Clo|Now, try it again!|さあ、もう一度やってみるのだ！
+504||Okay, I should be able to figure out which four numbers I need now.|これまでの四葉の説明で『確実に使われている４つの数字』の導き出し方はわかった。
+505||All I need to do is get them in the right order...|あとは【HIT数】と【BLOW数】を手がかりにして、４つの数字の並び順を組み替えていけばいいだけだ。
+506||You can do this, Sigma!|さあ、もう一度……！
+507|Sig|Damnit! ^I can't do this!|くそっ……！わからん！
+508||Calm down, just go over what Clover told you, buddy...|俺は四葉から聞いた話を頭の中で反芻した。
+509||I think this is some kind of readout of Quark's vital signs.|モニターにはクォークのバイタルサインと思しきものが表示されている。
+510||Body temperature, pulse rate, blood pressure, respiration frequency... ^They all look normal.|体温、脈拍、血圧、呼吸数……いずれの数値にも異状は見当たらない。
+511||I think this is some kind of readout of Quark's vital signs. ^As far as I can tell, there aren't any abnormalities.|モニターにはクォークのバイタルサインと思しきものが表示されている。特に異状はないようだ。
+512||There's a message on the screen.|モニターにメッセージが表示されている。
+513||"Before use, this system must be initialized. ^Please perform the following tests:"|『本起動ノ前ニ試運転ヲ行ナウ必要ガアリマス。次ノ２ツノ試験ヲ必ズ実施シテ下サイ』
+514||"1: Treat (vegetation)^¶2: Freeze (vegetation)"|【１：植物ノ治療試験】/【２：植物ノ冷凍試験】
+515||"Until tests are complete, pod will not function with human occupant."|『ナオ、コレラノ試験ガ完了スルマデハ、ヒトヲ収容スルコトハデキマセン』
+516|Sig|What the heck is this?|おい、なんだよ、これは……！
+517|Clo|We can't put a person in there until it runs its tests. ^Seems pretty clear to me.|試験が終わるまでは人を入れることはできない。そう書いてあるね。
+518|Sig|Then what about Quark?!|だったらクォークはどうなる！
+519|Clo|Don't worry. ^We just need to run the tests.|大丈夫だよ。ただ書いてある通りに試験をすればいいってだけのことでしょ。
+520|Sig|Something about...treating and freezing a plant?|植物の治療試験と、同じく植物の冷凍試験ってやつか。
+522|Sig|Treating makes sense, these being treatment pods and all, but...|前者のほうは、ポッドが治療用のものであることから、なんとなく理解できないでもないが……
+523|Sig|Freezing?|後者のほうは一体何なんだ？冷凍って……。
+524|Clo|Well, we don't really have a choice, do we? ^We gotta follow the instructions.|うーん、わからないけど……とにかく指示に従うしかないんじゃない？
+526|Clo|Come on, we don't have time to just sit around! ^We gotta do these tests so we can get Quark into one of these pods!|ほら、のんびりしてる時間なんてないよ！クォークのためにも、早く試験を済ませてあげないと！
+527|Sig|Y-Yeah, right. ^Got it.|あ、ああ、そうだな……。わかったよ。
+532||"Maintenance complete. ^Please insert activation chip."|『メンテナンス完了。起動用チップヲ挿入シテ下サイ』
+533|Sig|What does it mean about an "activation chip"?|【起動用チップ】ってなんだ……？
+534|Clo|Well, I'd guess it's a chip we insert to activate the pod.|わからないけど、たぶんそれを挿し込んだら、このポッドを起動させることができるんだと思う。
+535|Sig|You think...?|おいおい、そのまんまだな……。
+536|Clo|Why are you being like that?!|だけど、大事なことでしょ！？
+537|Clo|This is important! We—|だって、このポッドが起動できたら――！
+538|Sig|Okay, okay, I get it.|ああ、わかってるよ。
+539|Sig|We need to get Quark into one of these, right?|クォークを……治療できるって言いたいんだろう？
+541|Sig|Well then we need to find this chip first.|それじゃあまずは【起動用チップ】とやらを……。
+542|Clo|H-Hey, wati!|ちょ、ちょっと待って！
+544|Clo|What are you holding...?|シグマが今、握りしめてるのって……なに？
+545|Sig|This?|ああ、これか……？
+546|Sig|Um...|これは……えーと……。
+550|Clo|Do you think the activation chip is that thing we found earlier?|ねえシグマ……【起動用チップ】ってもしかして、さっき手に入れたアレのことじゃない？
+551|Clo|The green thing in the clock.|ほら、時計の中に入ってた……。
+552||The screen says "Please insert activation chip."|モニターに『起動用チップヲ挿入シテ下サイ』というメッセージが表示されている。
+553||I think I've got the activation chip...|その【起動用チップ】とやらを、俺はすでに持っているような気がする。
+556||All right... Done.|起動用チップが挿入されている。
+557|Clo|Oh, look...|あ、モニターの色が……。
+558|Sig|The color changed.|変わったな……。
+559|Clo|I think it says something too...|なにか文章が表示されてるみたいだけど……。
+560|Sig|This must be where the activation chip goes.|これが【起動用チップ】とやらの挿し込み口か。
+561|Clo|Yeah, looks like it.|そうみたいだね。
+562||This looks like the slot for the activation chip.|【起動用チップ】の挿し込み口のようだ。
+564||"Currently undergoing internal maintenance. ^Please stand by."|『現在メンテナンス中。シバラクオ待チ下サイ』
+565|Sig|I guess we can't use this one.|この左手にあるポッドは使えないってことか。
+566|Clo|Yeah...|そうみたいだね……。
+567||The screen says "Currently undergoing internal maintenance." ^Looks like we can't use this pod.|モニターに『現在メンテナンス中』と表示されている。この左手にあるポッドは使えないようだ。
+568||There's some sort of...slot here. ^The chip I'm holding doesn't seem to fit, though.|なにかの挿し込み口がある。握りしめたチップをそこに挿そうとしたが、上手く嵌らなかった。
+569||I don't think this chip goes here.|このチップはここで使うものではないようだ。
+570||I think this slot is for the activation chip, but the chip I'm holding doesn't seem to fit.|【起動用チップ】の挿し込み口らしきものがある。握りしめたチップをそこに挿そうとしたが、上手く嵌らなかった。
+572||Some kind of...slot.|なにかの挿し込み口がある。
+574|Clo|Looks like there are three pods.|治療用ポッドが３台並んでるね。
+575|Clo|From the left they're pod 1, pod 2, and pod 3.|左から順に【１号ポッド・２号ポッド・３号ポッド】って呼ぶことにしよっか。
+576|Clo|There are numbers on them, you just can't really see them from here...|ここからだとよく見えないけど、お尻のところに番号が書いてあるし……。
+578|Clo|Also they've got...um...handles.|あとは、えーと……ハンドルがついてるよ。
+579|Clo|Maybe they're for opening the pods up?|ポッドのカバーを開くためのものなんじゃないかな？
+580||The cover for pod 1. ^Seems pretty normal to me.|１号ポッドのカバーだ。特に変わったところはない。
+581||Pod 1. Currently contains Quark. ^There's a clock drawn above the handle.|クォークを収容した１号ポッドだ。ハンドルの上部に【時計】のマークが描かれている。
+582||Pod 1. ^There's a clock drawn above the handle.|１号ポッドだ。【ハンドル】の上部に【時計】のマークが描かれている。
+583||Pod 1. Currently contains Quark. ^There's something drawn above the handle.|クォークを収容した１号ポッドだ。ハンドルの上のところに奇妙なマークがある。
+584||Pod 1. ^It has a handle.|１号ポッドだ。カバーに【ハンドル】がついている。
+585|Clo|Did you see this drawing next to the handle?|ねえシグマ、ハンドルの上のところ、なんか不思議なマークが描いてあるよ。
+586|Sig|Yeah, I did...|ああ、確かに……。
+587||Pod 1. There's something drawn above the handle.|１号ポッドだ。【ハンドル】の上のところに奇妙なマークがある。
+588||The cover for pod 2. ^It has a clock drawn on the inside of the glass.|２号ポッドのカバーだ。ガラスの内側に【時計】のマークが描かれている。
+589||The cover for pod 2. ^There's something drawn on the inside of the glass.|２号ポッドのカバーだ。ガラスの内側になにか描いてある。
+590||Pod 2. ^It has a handle.|２号ポッドだ。カバーに【ハンドル】がついている。
+591||The cover for pod 3. ^There's a laser beam shining on it.|３号ポッドのカバーだ。レーザー光線が照射されている。
+592||The cover for pod 3. ^There's a time written on it. Looks like the numbers on a digital clock.|３号ポッドのカバーだ。デジタル式の表記で【時刻】が記されている。
+593||The cover for pod 3. ^There's something written on it.|３号ポッドのカバーだ。なにか描いてある。
+594||Pod 3. ^It has a handle.|３号ポッドだ。カバーに【ハンドル】がついている。
+595||Quark is in this pod, and it's treating him right now. <S:I>I probably shouldn't open it.|ポッドの中にはクォークがいる。現在治療中だ。開けるのはやめておこう。
+596|Clo|This is a clock... ^The hands are pointing to 7:15.|これ……時計のマークだね。針は【７時15分】を指してるみたい。
+597|Sig|Are you sure you're reading it right?|その向きで合ってんのか？
+598|Clo|Yeah. ^See the "12"? That's the top.|間違いないよ。ポッドの頭のほうに位置するところにちっちゃい文字で【12】って刻まれてるもん。
+599||A clock. ^The hands are pointing to 7:15.|時計のマークだ。針は【７時15分】を指している。
+600||There's a drawing of a clock on the underside of the glass.|ガラスの内側に時計のマークが描かれている。
+601|Sig|A clock, huh...|時計のマークか……。
+602|Clo|Did you think it was a nipple with two hairs growing out of it?|もしかして、乳首から２本の毛が生えてるのかと思った？
+603|Sig|Of course not!|思わねえよっ！
+604|Clo|The hands are pointing to 6:20.|針は【６時20分】を指してるね。
+605|Sig|Hm...|ふむ……。【６時20分】か……。
+606||There's a drawing of a clock on the underside of the glass.^¶The needles point to 6:20.|ガラスの内側に時計のマークが描かれている。/針は【６時20分】を指している。
+607|Clo|Look!|見て、シグマ！
+608|Clo|The laser's added stuff to the time!|もともと書いてあったデジタル表記の文字に、レーザーの光でセグメントが足されてる！
+609|Sig|Yeah... ^Looks like it's 0:15 now.|ああ……。【０時15分】と読めるな。
+610||The laser has altered the numbers so now it says 0:15.|カバーの裏側に記されていたデジタル表記の文字。そこにレーザー光線が照射されて【０時15分】と読める。
+611|Clo|This looks like a digital clock...|デジタル式の表記で時刻が書いてあるね。
+612|Sig|11 hours and...^1 minute?|11時……１分か？
+613||Numbers made to look like numbers from a digital clock. ^Does it _really_ mean 11 hours and 1 minute?|デジタル式の表記で時刻が記されている。【11時１分】だろうか？
+614|Clo|Hey, there's something on the screen... ^Shouldn't you check it out?|ねえシグマ、モニターになにか表示されてたよ？確かめなくていいの？
+615||I wonder what the deal is with the screen next to this pod.|モニターのことが激しく気になる。このポッドのわきにある水色のモニターのことだ。
+616||There is a healthy plant lying in the pod.|ポッドの中にハツラツとした植物が横たわっている。
+617||There is a frozen plant lying in the pod.|ポッドの中に凍りついた植物が横たわっている。
+618|Sig|Okay, I put the withered plant down... ^What do we do next?|とりあえず、枯れた植物を置いてみたが……これからどうすればいいんだ？
+619|Clo|Let's try closing the pod.|とにかく、カバーを閉めてみようよ。
+620|Sig|Right. Here goes...|ああ、わかった。
+621|Sig|Okay... ^This time it's the withered plant's turn.|さてと……。今度はこの枯れた植物の番だな。
+622|Clo|I wonder if it'll work...|上手くいくかな……？
+623|Sig|Who knows. ^Let's just close it up.|さあな。とにかくさっきと同じようにカバーを……。
+624|Ann|Identifying subject...done. ^Diagnosing subject...done.^¶Initiating treatment cycle.|自動識別モード…診断モード…作動。/コレヨリ…植物ノ…治療ヲ…開始シマス。
+625|Ann|Treatment completed. ^Pod opening.|治療試験…完了。ポッドヲ…開放シマス。
+626|Sig|Okay, I put the healthy plant down... ^What do we do next?|とりあえず、みずみずしい植物を置いてみたが……これからどうすればいいんだ？
+629|Sig|Okay... ^This time it's the healthy plant's turn.|さてと……。今度はこのみずみずしい植物の番だな。
+632|Ann|Identifying subject...done. ^Diagnosing subject...done.^¶Initiating freeze cycle.|自動識別モード…診断モード…作動。/コレヨリ…植物ノ…冷凍ヲ…開始シマス。
+633|Ann|Freeze test complete. ^Pod opening.|冷凍試験…完了。ポッドヲ…開放シマス。
+634|Sig|All right, we've done the treatment test, so now we need to do the freezing test.|これで治療試験は終わったことになるから、次は冷凍試験だな。
+635|Clo|That was pretty amazing, though...|それにしてもさっきの治療試験、すごかったね。
+636|Clo|Do you think it can make you younger?|この中に入れば、若返ったりとかもできるのかな？
+637|Sig|Why do you want to get younger? You're still a kid.|ガキのおまえが、それ以上若返ってどうする。
+638|Clo|I was talking about you.|私のことじゃないよ。シグマのこと。
+639|Sig|Hey! I'm not that old yet!|ひとをおっさんみたいに言うんじゃない！
+640||We're done with the treatment test. ^Time to move on to the freezing test.|治療試験は終わった。次は冷凍試験だ。
+641|Clo|All right, the freezing test is done. Next up is the treatment test.|これで冷凍試験は終わったことになるから、次は治療試験だね。
+642|Sig|But that plant's destroyed... ^Doesn't that mean the test failed?|だがさっきの植物、ボロボロになっちまったぞ？試験は失敗だったんじゃないのか？
+643|Clo|I don't think so. ^I mean, it froze it, didn't it?|いいんじゃない？とりあえず冷凍機能は正常に働いてるってことがわかったわけだから……。
+644||The freezing test is finished. ^Next is the treatment test.|冷凍試験は終わった。次は治療試験だ。
+645|Clo|Hey, what're you doing?|ねえ、なにしてるの？
+647|Clo|Come on, don't mess around. You know what we need to do next, right?|もうやることはわかってるんでしょ？
+648|Sig|Uh, yeah... It said something about doing treatment and freezing tests, so...|ああ、えーと、モニターには『植物の治療試験と冷凍試験をしろ』って書いてあったから……。
+649|Sig|I just need to put the plant in here?|ここに手に入れた植物を置けばいいんだよな？
+650||A treatment pod. ^I need to put a plant in here.|治療用のポッドだ。ここに植物を……。
+651|Clo|It said we need to do some tests with a plant, right?|モニターには『植物の治療試験と冷凍試験をしろ』って書いてあったよね？
+652|Sig|So you think we need to put a plant in here?|ここに植物を置けばいいってことか？
+653|Clo|Yeah.|たぶん、そうじゃないかなぁ……。
+655|Sig|There's nothing inside...|他にはなにもないな……。
+656||A treatment pod. ^It's empty.|治療用ポッドだ。なにもない。
+657|Clo|Look, there's a plant over here, too!|シグマ、ここにも観葉植物があるよ！
+658|Sig|This one's all withered...|こっちのほうは枯れちまってるな……。
+659|Clo|It has a piece of plastic stuck in it too.|でもプラスチックのカケラが刺さってるのは一緒。
+660|Sig|Hm... Guess this doesn't come out either.|うーん、やっぱり抜けないな。
+661|Sig|Guess I might as well take this one too, pot and all...|こいつも鉢ごと持って行くしかないか……。
+662|Sig|A plant...|観葉植物か……。
+663|Clo|It's all withered up. ^How sad.|枯れちゃってるね。かわいそう……。
+664|Clo|I bet it hasn't been watered...|水あげなかったんだね、きっと……。
+666|Clo|Did you notice there's something stuck in the trunk?|ところでこれ、幹のところになにか刺さってるよ？
+667|Clo|Yeah, looks like...red plastic?|プラスチックの……赤いカケラみたいなものが……。
+668|Sig|Lemme have a look. ^I'll see if I can pull it out...|どれ。ひっこ抜いてみるか。
+669|Sig|Huh? ^It won't budge...|あれ？抜けないぞ、これ……。
+670|Sig|I think it's stuck on something.|奥のほうでなにかに引っかかってるみたいだ。
+671|Clo|Guess we have to take the whole thing, then.|それじゃあ、植木鉢ごと持って行くしかないね。
+673|Clo|Well, that red thing is probably important.|だってこの赤いの、なにか重要なアイテムかもしれないじゃん。
+674|Sig|Yeah... ^You're probably right...|確かに……そうかもしれないが……。
+675|Sig|Maybe we can use this plant in the test.|枯れた観葉植物……。例の試験とやらに使えるかもしれないな。
+676|Clo|There's something stuck in it...|ところでこれ、なにか刺さってるね？
+677|Clo|Looks like a chunk of red plastic...|赤い……プラスチックのカケラみたいなものが……。
+679|Sig|This one's pretty healthy.|こっちのほうは、やたらとみずみずしいな。
+680|Clo|It's got a piece of plastic stuck in it, too.|でもプラスチックのカケラが刺さってるのは一緒。
+681|Sig|Looks like this one won't come out either...|うーん、やっぱり抜けないな。
+682|Sig|Well, guess I'll be carrying around another plant, then.|こいつも鉢ごと持って行くしかないか……。
+684|Clo|Look at these lush green leaves! ^This sturdy, thick shaft! It looks like it's full of energy and stamina!|葉っぱが青々と生い茂ってるね！元気一杯、精力絶倫って感じだぁ！
+685|Sig|How does a plant have stamina...?|後半の意味がよくわからないが……。
+687|Clo|It looks like a piece of green plastic...|緑色をしたプラスチックのカケラみたいなものが……。
+688|Sig|Let me see if I can get it out...|どれ。ひっこ抜いてみるか。
+689|Sig|Huh... ^Looks like it's really in there.|あれ？抜けないぞ、これ……。
+691|Clo|I guess we'll just have to take the whole thing, then.|それじゃあ、植木鉢ごと持って行くしかないね。
+693|Clo|Well, that plastic thing could be important.|だってこの緑のカケラ、なにか重要なアイテムかもしれないじゃん。
+694|Sig|Oh. Yeah, I guess you're right...|確かに……そうかもしれないが……。
+695|Clo|Oh! ^Do you think we could use this plant for one of those tests?|シグマ！この観葉植物、あの試験ってやつに使えるんじゃない！？
+696|Sig|Yeah, I guess we could.|あ、ああ、そうだな。
+697|Sig|There's something green sticking out of the truck...|それはそれとして、幹のところに、緑色のカケラみたいなものが突き刺さってるが……。
+698|Sig|Ah well. ^Might as well take it with me.|まあいいか。とにかく持って行くとしよう。
+699|Clo|H-Hey, what the heck is this?!|ちょ、ちょっとなによ、これ！
+700|Sig|That plant was practically dead a minute ago...|信じられんな……。あんなにも枯れ果ててたものが、見違えるように活き活きとしてる。
+701|Clo|No way... ^No way! That's impossible.|嘘でしょ……。こんなのありえないよ……。
+702|Sig|It's like magic.|まるで魔法にかけられたようだな。
+704|Sig|Well, we won't need this plant anymore.|ところで、この植物にはもう用はないよな。
+705|Sig|He's done a good job.|というわけで、元気になった彼にはご退場いただくことにして、と……。
+706|Sig|Thank you for your service, sir...|よっこいしょと……。
+707|Clo|Huh? ^Hey, it looks like there's something here...|あれ？なにか落ちてるみたいだよ？
+708|Sig|It must be the thing that was stuck in the trunk.|幹に突き刺さってたあのカケラか……。
+709|Sig|Whatever the treatment was much have pushed it out.|治療のときに異物として排出されたのかもしれんな。
+710|Clo|Whoa! ^It's totally frozen stiff!|うわっ！ガチガチに凍っちゃってるよ！
+711|Clo|Probably because of your lame joke!|シグマのつまらないギャグのせいだね、きっと。
+712|Sig|D-Did I say something...?|俺、なにか言ったか……？
+713|Clo|Look, the leaves are all crunchy!|ほら、葉っぱのところとかもパリパリだし……。
+714|Clo|Crunch crunch crunch... ^Crunch crunch crunch...|パリパリ……。パリパリ……。
+715|Clo|Aaah!|きゃっ！
+716|Sig|Oh man... What'd you do, Clover? ^It's all broken now...|おいおい、なにやってんだよ、四葉……。粉々になっちまったじゃねえか……。
+717|Clo|B-But...|だ、だって……。

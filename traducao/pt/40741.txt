@@ -1,0 +1,6 @@
+0|⑳C4Você chegou a um dos finais.
+1|Este jogo tem vários finais.
+3|Para ver todos eles, é preciso jogar mais de uma vez.
+4|Salve o seu progresso agora para manter todas as informações obtidas.
+9|⑳C4A opção Memória da Fuga foi adicionada à tela de título.
+10|Nela, você pode jogar de novo as salas de fuga que já completou.⑳C0

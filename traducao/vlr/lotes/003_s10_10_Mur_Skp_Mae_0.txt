@@ -1,0 +1,46 @@
+0|Sig|I think we'll pair up with Luna and head through the magenta door.|ルナと組んで【紫色の扉】に入ろうと思う。
+1|Sig|Are you guys good with that?|ファイ、ルナ、いいか？
+2|Phi|Sure.|ああ。
+3|Lun|All right.|わかりました。
+4|K|Then Clover and I will go with Alice...|すると私と四葉さんのペアは、アリスさんと組むことになりますが……。
+5|Clo|As long as I get to go with Alice, I'm fine.|アリスと一緒なら……私は別に……。
+6|Ali|I don't have any objections.|私も異議なしよ。
+7|Ali|We'll be going through the yellow door, right?|【黄色の扉】に入ればいいのね。
+8|Ten|That means Dio, Quark, and I are doing the cyan door.|ということは、わしとディオとクォークは【水色の扉】ということになるな。
+9|Dio|Ugh. Stuck with a kid and some old fart...|やれやれ、老いぼれがひとりにちびっ子がひとりとは。
+10|Dio|I can't see how this could _possibly_ go badly.|先が思いやられるぜ。
+11|Ten|Hmph.|ふんっ。
+12|Ten|Well, maybe we'll get lucky and you'll pull your head out of your ass.|おまえさんが一番の足手まといにならないといいがのぉ。
+13|Dio|What'd you just say?!|なんだと～！？
+14|Ann|Ten seconds remain until Chromatic Doors close.|カラードドア…閉鎖マデ…残リ…10秒…デス。
+15|Ann|Nine...|９……。
+16|Ann|Eight...|８……。
+17|Ann|Seven...|７……。
+18|Lun|We need to hurry!|とにかく急ぎましょう！
+19|Sig|All right guys!|さあ行こう！
+20|Sig|Let's get moving!|みんな！
+21|Ann|Three...|３……。
+22|Ann|Two...|２……。
+23|Ann|One...|１……。
+24|Ann|Zero.|０……。
+25|Ann|Chromatic Doors closing.|カラードドア……閉鎖……。
+26|Sig|What is this place...?|何なんだ、ここは……。
+27|Phi|Didn't you see the door?|表のドア、見なかったのか？
+28|Phi|It said this is the lounge.|【ラウンジ】だよ。
+29|Sig|...Lounge?|ラウンジって……。
+30|Sig|Does that mean there's somebody living here?|誰かここに住んでるって言うのか？
+31|Lun|Well, there doesn't seem to be much dust...|埃はさほど積もっていませんし。
+32|Lun|Maybe there is.|そうかもしれませんね。
+33|Sig|Hmm...|うーむ……。
+34|Sig|So you've got a well-used lounge right next to a big empty warehouse...|寂びれた倉庫の先にあったものは、生活感に満ちあふれたラウンジだった。
+35|Sig|What is this building _for_?|一体なんのために作られたものなんだ、この建物は……？
+38|Phi|Beats me.|さあな。
+41|Lun|It looks like there are four doors in here.|扉は部屋に４つありますね。
+42|Phi|Yeah. The one we came in, the one opposite it, and two more on the left and right.|入ってきた扉に、左右の扉、それから奥の扉だな。
+43|Phi|The two on the sides are covered with metal plates, though. Don't think we'll be opening them any time soon.|左右の扉は分厚い鉄板に覆われていて開きそうもないが。
+44|Sig|I guess that just leaves us one option.|すると残るは奥の扉か……。
+45|Sig|...No good.|ダメだ……。
+46|Sig|This one's locked too.|こいつにもロックがかかってる。
+47|Phi|I didn't see any other doors in the hallway we came through...|通ってきた通路に脇道のようなものはなかったし……。
+48|Phi|Maybe we can find one of the keys to the AB Room in here somewhere.|この部屋のどこかに【ＡＢルーム】とやらの【カードキー】があるのかもしれない。
+49|Sig|Well, it's not gonna find itself. Let's go!|よし、とにかく探してみよう！

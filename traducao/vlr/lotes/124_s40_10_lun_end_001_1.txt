@@ -1,0 +1,65 @@
+447|Sig|You were watching through the security cameras...|監視カメラの目を通して……？
+448|Lun|Yes, I was. I could see and hear everything.|『目』だけではなく『耳』も……ですが。
+450|Lun|Anyway, we're at 0 hours, 0 minutes.|とにかく――【０時０分】――
+451|Lun|I was in the hallway on floor A when Clover found me and took me to room 2 in the crew quarters.|私はＡ階の通路で四葉さんに声をかけられ、キャビンの２号室へと導かれることになったのです。
+452|Lun|We entered at about 0 hours, 1 minute.|部屋に入ったのは【０時１分】のことになります。
+453|Lun|She was very...forceful.|四葉さんは私に向かって激しく詰め寄り、こんなことを言ってきました。
+454|Clo|I know you killed Alice.|ルナ、あなたがアリスを殺したのはわかってるの。
+455|Clo|Tell me the truth, and I'll let you live.|正直に白状したらどう？
+456|Clo|Now, fess up! I'm only gonna give you one chance.|もしも本当のことを言ってくれたら、命だけは助けてあげる。
+457|Clo|If you lie, or try and play dumb or something...|でも、いつまでもシラを切り通すようだったら、そのときには――。
+458|Clo|I'll...I'll kill you right in front of her!|そのときには――アリスの目の前で、仇を取らせてもらうから。
+459|Lun|I told her the truth, of course.|もちろん私は本当のことを言いました。
+460|Lun|I explained that I hadn't killed Alice.|アリスさんを殺したのは私じゃない。
+461|Lun|That she'd been infected with Radical-6, and it had caused her to kill herself...|アリスさんはラジカル６というウイルスに感染して自殺したのだと……。
+462|Lun|Clover was never going to believe that, though...|しかしそんなことを言っても、四葉さんが信じてくれるはずもなく……。
+463|Lun|We argued about it for nearly 9 minutes.|その後９分間に渡って、不毛なやり取りが続くことになりました。
+464|Lun|It wasn't just Alice she asked me about.|聞かれたのは、アリスさんのことだけではありません。
+465|Lun|She asked me about the murder of the old woman, and about the AB Room being moved.|老婆が殺された件や、ＡＢルームが移動されていたこと、
+466|Lun|She wasn't very nice about it.|それらについても、四葉さんは執拗に問いただしてきました。
+467|Lun|But I couldn't answer any of her questions.|ですが、いずれの質問に対しても、私は答えることができなかったのです。
+468|Sig|Because of your orders?|例の命令のため、か……。
+470|Lun|Then, at about 0 hours, 10 minutes she must have run out of patience.|そして――【０時10分】――。
+471|Lun|She stuck her hand in her pocket and started moving toward me.|ついにしびれを切らしたのか、四葉さんはポケットに手を忍ばせながら、私に向かってぐんぐんと近づいてきました。
+472|Lun|She backed me up against the wall...|私は追い詰められる形で、背後の壁際へ……。
+473|Lun|And pulled her hand out of her pocket.|そこで彼女はポケットからあるものを取り出しました。
+474|Lun|She was holding the injection gun.|【INJECTION GUN】――【注射銃】です。
+475|Lun|I tried to take it away from her...|私はとっさに彼女の手からそれを奪い取ろうとしました。
+476|Lun|I even screamed for help...|助けを求めて、必死に叫び声をあげながら……。
+477|Lun|She refused to let go, of course.|しかし彼女は当然のごとく、それを手放そうとはせず。
+478|Lun|While we were fighting over it...|そうして激しくもみあっているうちに……。
+485|Sig|Whoa, hold on a minute...|なあ、ちょっと待ってくれ……。
+486|Sig|The trigger got pulled in the fight, I get that part.|ふたりがもみあっているあいだに、注射銃のトリガーが引かれてしまった。
+488|Sig|What I don't understand is why it did anything to you.|だが、そもそもおまえはどうして倒れたりしたんだ？
+489|Lun|You mean...because I'm a GAULEM?|ゴーレムなのに……ですか？
+491|Lun|One of my orders was always to act like I was one of the players—a human.|私は常にプレイヤーのひとりとして――人間として――振る舞うよう指示されていました。
+492|Lun|Any human injected with that amount of tubocurarine would die.|当然、あの量のハイメトリンを投与されては、普通の人間であれば死を免れることなどできないでしょう。
+493|Sig|That's why you...uh, died?|だから……倒れたのか？
+494|Sig|To keep up the facade that you were human?|つまり……人間に見せかけるために……死んだふりを？
+496|Lun|I collapsed because Zero Jr. turned off the power to my body again.|倒れたのは、ゼロ兎によって、ふたたび電源を切られてしまったからです。
+497|Lun|He probably felt he had to.|ゼロ兎はおそらく、私の正体を隠すためには、
+498|Lun|Maintaining the illusion that I was human was probably in his orders too.|本当に死んでいるかのように見せかける必要があると考えたのでしょう。
+499|Lun|So to make it look like I had died, he turned the power off.|そこで、それを忠実に再現するために、彼はこの体の電源を落としたのです。
+502|Lun|Whatever the case, it was an accident.|とにかくあれは……事故だったんですよ。
+503|Lun|I don't think Clover ever intended to actually kill me.|たぶん四葉さんは、私を殺すつもりなどなかったのだと思います。
+504|Lun|She only took the injection gun to try and threaten me.|ただ私を脅迫するためにあの注射銃を取り出しただけで。
+505|Sig|How can you be sure?|どうしてそう言い切れる？
+506|Lun|When I collapsed, she looked terrified.|私が倒れたのを見て……彼女はかなり、取り乱した様子でした。
+507|Lun|She checked for my pulse and listened to see if I was breathing. She also shook my body and called out to me several times.|呼吸を確かめ、脈を取り、私の肩を強く揺さぶりながら、何度も私の名前を呼んだのです。
+508|Lun|If she'd meant to kill me, why do all that?|私を殺そうとしていた人間が、そんなことをするでしょうか？
+509|Lun|After a few moments she ran off to the infirmary to get the AED.|それに、彼女はそのあとすぐに医務室へと向かい、ＡＥＤを取って来ようとしました。
+510|Sig|You mean the defibrillator?|ＡＥＤって……除細動器のことか？
+512|Sig|That uses an electric shock to restart the heart, right?|確か心臓に電気ショックを与えて、蘇生を試みる装置だったよな？
+513|Lun|Correct.|ええ。
+514|Sig|So that was why she left?|それを……四葉が取りに行った？
+517|nov|At 0 hours, 11 minutes, 40 seconds, Clover left the cabin in the crew quarters.|【０時11分40秒】――四葉、退室。
+518|Lun|She ran off toward the infirmary.|四葉さんはキャビンの２号室を飛び出していくと、まっすぐ医務室へと向かいました。
+519|Lun|On the way, she bumped into Dio.|その途中の道で、彼女はディオさんと出会ったのです。
+520|Sig|Dio?|ディオと……？
+522|Lun|I guess she just saw him, really.|出会った……とは言っても、言葉を交わしたわけではありません。
+523|Lun|They didn't talk, she just ran past.|四葉さんはなにも告げずにディオさんのわきをすり抜け、そのまま血相を変えて医務室へと飛び込んでいきました。
+524|Sig|And he just watched her go by?|それをディオは見てたのか？
+526|Lun|I imagine he was curious, of course.|おそらくディオさんは『なにかあったのだろうか？』
+527|Lun|He probably wondered what she was doing.|と、疑問を抱いたでしょうね。
+528|Lun|But he chose not to go after her.|けれど、彼が四葉さんのあとを追うことはありませんでした。
+529|Lun|He had something else to do...|彼には他にやらなければならないことがあったからです。

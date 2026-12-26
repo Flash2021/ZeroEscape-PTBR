@@ -1,0 +1,330 @@
+599|淳平|So if I just stick this metal rod into the handle...▼|この軸を握り手に挿し込めば・・。▼
+450|淳平|If I use this screwdriver on the screw on the center of the handle, maybe I can...▼|取っ手の中央についたネジはドライバーを使えば・・。▼
+689|セブン|There's a bump on the back.▼|裏に何か出っ張りみたいなのがついてるな。▼
+444|淳平|I wonder what it's for.▼|この出っ張り、何の意味があるんだろう。▼
+392|セブン|Hmm... Maybe there's a hole somewhere, and these bumps line up with it an' trigger a hidden switch or something...▼|穴に嵌めたら、隠しスイッチが押されるとか・・。▼
+387|セブン|Hey, we've seen weirder stuff. Doesn't seem that far-fetched.▼|カラクリ屋敷ならありえそうだが。▼
+747|HERO|This drawer has a weird bump on the back of it.▼|裏に妙な出っ張りのついた引き出しだ。▼
+552|HERO|Maybe there's some kind of switch somewhere that these bumps fit. Seems a little...far-fetched, though.▼|カラクリ屋敷なら、どこかの穴に嵌めて隠しスイッチが押されたりするのだろう。▼
+530|八代|Junpei. ^What's that bump behind the drawer?▼|淳平くん。^その引き出しの裏側についた出っ張りは何？▼
+349|淳平|Don't ask me...▼|いや、俺に聞かれてもなぁ・・。▼
+572|八代|Oh. Don't boys love that sort of thing? ^I just figured you'd know...▼|ふーん、男ってこういうカラクリの類が好きそうだから、わかると思ったのに。▼
+748|HERO|This drawer has a weird bump on the back. ^Maybe it fits into something.▼|裏に妙な出っ張りのついた引き出しだ。^何かのカラクリのように見える。▼
+684|セブン|There isn't anywhere in the hallway where we coud use this drawer, huh.▼|廊下には、引き出しを使える場所なんてねえよな。▼
+794|八代|Well, if we're going to "use" it, I imagine we'd do so in a room somewhere.▼|まあ、使うにしても室内よね。▼
+677|八代|There are only so many places you can put a drawer, after all.▼|というか、引き出しを嵌め込めるところなんて限られてるじゃない。▼
+678|HERO|There are really only a couple places you can put a drawer. ^And I'm not gonna find any of those in the hallway.▼|引き出しを嵌め込める場所なんて限られている。^少なくとも廊下ではない。▼
+294|セブン|A drawer with a mirror on the back, huh. ^Where the hell did you find this?▼|裏が鏡になってる引き出しか。^こんなの、どっから持ってきたんだ。▼
+647|セブン|The handle looks all weird too. ^Like...maybe somebody put it with a screw that wasn't supposed to go there?▼|なんか、取っ手の形も変だな。^中央はネジで無理矢理とめてあるのか。▼
+746|HERO|This drawer has a mirror on the back, and the handle's kinda weird.▼|裏側が鏡になっていて、取っ手の部分も変な引き出しだ。▼
+440|HERO|I think somebody attached the handle with a screw.▼|取っ手の中央はネジでとめられている。▼
+610|八代|So, there's a mirror on the other side of this drawer. Interesting.▼|ひっくり返すと裏側が鏡になってる引き出しね。▼
+510|八代|It's kind of an odd shape, and it looks like someone attached the handle with a screw after the fact.▼|取っ手も不自然な形だし、中央をネジで無理矢理とめたみたい。▼
+699|HERO|There's a mirror on the back of this drawer, and the handle is weird.▼|裏側が鏡になっており、取っ手の部分も変な引き出しだ。▼
+479|HERO|It looks like the handle was attached with a screw.▼|取っ手の中央はネジでとめられている。▼
+701|HERO|There's a mirror on the back of this drawer.▼|引き出しは裏側が鏡になっている。▼
+618|淳平|Somebody screwed the handle on, so maybe I can unscrew it.▼|取っ手も間に合わせみたいだし、ネジをはずしたほうがよさそうだな。▼
+604|八代|So the back's a mirror, huh... ^Well, I don't think that's going to be much use in the hallway.▼|裏が鏡の引き出しねえ・・。^廊下で使いそうなところはないわね。▼
+793|セブン|Well, if we can't find anything to do with it here, we'll have to look somewhere else.▼|ここで役に立たねえなら、他の場所で使うしかねえな。▼
+745|HERO|This drawer has a mirror on the back of it. ^I don't think I can use it anywhere in the hallway.▼|裏側が鏡になっている引き出しだ。^廊下での使い道はないようだ。▼
+459|HERO|If you flip the drawer over, there's a mirror on the back of it.▼|引き出しの裏は鏡になっている。▼
+293|セブン|A drawer with a mirror on the back of it, huh. ^Don't think it'll do us any good here.▼|裏が鏡になってる引き出しか。^この部屋で必要とは思えねえな。▼
+816|淳平|Well, you use a mirror to reflect things... Can you think of any other uses for it?▼|鏡といったら映すか反射させるものだけど、それ以外の使い道って何かないか？▼
+796|セブン|Well, if you asked Lotus... ^She'd probably tell you it'd be real shiny and pretty if we broke it.▼|割ったらキラキラしてキレイ！　^・・って八代なら言うだろうな。▼
+702|HERO|There's a mirror on the backside of this drawer. ^I could reflect something with it, and...that's all.▼|引き出しの裏は鏡になっている。^何かを映すか反射させる事しかできない。▼
+389|セブン|Hey... ^There's a mirror on the back of that drawer.▼|ん・・その引き出し。^裏が鏡になってるんだな。▼
+549|セブン|Maybe it's some sorta secret magic mirror... ^Like, maybe my reflection'll be real hot...▼|何か秘密が隠されてそうだな・・。^そう、例えば俺が男前に映る機能とか。▼
+468|淳平|Is that supposed to be a joke?▼|ここは笑うところか？▼
+535|セブン|Laugh all you want, kid. ^Just keep in mind that your face ain't gonna be normal again afterwards.▼|ああ、好きなだけ笑え。^今なら笑い顔が戻らなくなるサービス付きだぜ。▼
+698|HERO|There's a mirror on the back of the drawer.▼|引き出しの裏は鏡になっている。▼
+460|八代|If you take the handle off, it's just a big mirror.▼|取っ手が無くなったら、ただでかいだけの鏡よね。▼
+780|八代|Usually you'd use a mirror to reflect something, but I can't see how that would help us here.▼|鏡って何かを映すか反射させるものだけど、この部屋にそんなものはなさそうよ。▼
+823|淳平|What else can I do with it?▼|他に使い道は？▼
+801|八代|Well, it'd be really pretty if we shatter it!▼|割ったらキラキラしてキレイかも。▼
+700|HERO|There's a mirror on the back of this drawer. ^All I can do with it is reflect stuff.▼|引き出しの裏は鏡になっている。^何かを映すか反射させる事しかできない。▼
+339|八代|Did you look at this drawer? I mean closely. ^...You see? There's a mirror on the back of it.▼|その引き出し・・^よく見たら、裏が鏡になってるのね。▼
+184|八代|...▼|・・。▼
+541|淳平|Lotus, you okay? Did you break?▼|八代、ついに壊れたか？▼
+821|八代|What do you think is going to happen if you put a mirror in front of a woman?▼|女性の前に鏡を差し出したらこうなるのよ。▼
+703|HERO|There's a mirror on the other side of the drawer.▼|引き出しの裏は鏡になっている。▼
+598|淳平|So all I'm gonna be able to use this mirror for is reflecting stuff, right? There's nothing else we can do with it?▼|裏の鏡で何かを映すか反射させる以外に、使い道ってないよな・・。▼
+578|淳平|Other stuff to do with it...? ^You wanna break it?▼|他の使い道・・^割ってみるか？▼
+182|淳平|...I don't think that's a good idea.▼|・・いや、割っちゃダメだろ。▼
+696|HERO|There's a mirror on the back of the drawer. All it's good for is reflecting things.▼|引き出しの裏は鏡になっている。^何かを映すか反射させる事しかできない。▼
+442|淳平|I took the handle off... Do you think I need this anymore?▼|取っ手をはずしたけど・・もうこれは要らない物なのかな？▼
+571|淳平|Oh, wait... There's something on the back... ^It's a mirror.▼|あれ、裏になにか・・^鏡がついてるのか。▼
+418|淳平|I don't suppose it'd do anything to just reflect some light into the door with this, huh?▼|ここで光を反射させてもしょうがないよな。▼
+451|セブン|If it was that easy to open this door, we wouldn't be in this mess.▼|そんなんで出口が開いたら誰も苦労しねえよ。▼
+779|八代|Using the mirror to shine light on things isn't a bad idea, but I don't think that's going to help us here.▼|光ってアイデアは悪くないけど、他の場所で使うべきね。▼
+697|HERO|There's a mirror on the back of the drawer. ^It's only good for reflecting things.▼|引き出しの裏は鏡になっている。^何かを映すか反射させる事しかできない。▼
+536|八代|Look at this drawer... ^There's a mirror on the back of it.▼|その引き出し・・^裏が鏡になってるのね。▼
+383|セブン|Hey, Lotus, you shouldn't spend so much time staring into it.▼|八代、あんまり鏡をのぞかないほうがいいと思うぜ。▼
+836|八代|Why not?▼|なんで？▼
+815|セブン|Well, what if it's some kinda magic mirror, that shows the kind of person you really are?▼|もしもそいつが、真実を映す鏡だったら大変なことになる。▼
+778|八代|True. I'm far too beautiful. It wouldn't be good if the two of you started to fall for me.▼|確かに、美人すぎて、ふたりともほれちゃったらヤバイわね。▼
+532|セブン|Junpei... ^I think I just learned how dangerous a woman can be...▼|淳平・・^俺は今、女ってのは恐ろしい生き物だと痛感したぜ。▼
+842|淳平|Yeah, seriously.▼|ああ、まったくだ。▼
+715|セブン|There's a towel here with a river and a spring drawing on it. ^The spring looks just like this thing on the mirror...▼|川と泉の模様が入ったひざ掛けか。^泉の部分は鏡の模様と一緒だ。▼
+503|HERO|It's a towel with a river and a spring drawn on it. ^Part of it looks just like a design on the mirror.▼|川と泉の模様の入ったひざ掛け。^模様の一部が鏡と一緒だ。▼
+637|セブン|That towel... ^I've seen that design somewhere before...▼|そのひざ掛け・・。^似たような模様をどっかで見かけたな。▼
+511|セブン|It's not exactly the same, but...▼|まんまそれと同じって訳じゃねえんだが・・。▼
+771|HERO|This towel has a river with a spring drawn on it. ^I think we saw this design somewhere around here...▼|川と泉の模様の入ったひざ掛け。^この部屋にも、同じような模様がありそうだ。▼
+303|セブン|A towel. ^These are for old ladies.▼|ひざ掛けかよ。^また婆くせえモン持ってんな。▼
+424|セブン|I feel like I've seen that design somewhere before... Maybe I'm just losin' it.▼|どっかで見た絵柄に思えるが、俺の気のせいか？▼
+505|HERO|It's a towel. ^Have I seen this design somewhere before?▼|ひざ掛けだ。^どこかでこの絵柄を見た覚えが・・。▼
+504|八代|It's a towel with a river and a spring drawn on it. ^The river looks just like the design on this mirror.▼|川と泉の模様の入ったひざ掛けね。^川の部分は鏡の模様と一緒よ。▼
+636|八代|That towel... ^I think I saw that design somewhere...▼|そのひざ掛け・・^何か似たような物をみかけたような気がするわ。▼
+620|八代|Somewhere nearby, I believe...▼|多分この部屋で、見かけたと思うけど・・。▼
+798|八代|Well, it looks like a towel. ^I have to wonder if the design means anything, though.▼|これ、布の厚さからみてひざ掛けね。^絵柄に意味はあるのかしら？▼
+553|八代|Maybe you should consider what the design might be. Perhaps that'll give us a hint?▼|関係しそうなものと照らし合わせてみると、何か分かるかもしれないわね。▼
+772|HERO|This towel has a weird design on it. ^What could it mean? What does the design look like?▼|変な絵柄の入ったひざ掛けだ。^この模様に関係ありそうなものはないだろうか？▼
+300|HERO|A towel with a river and a spring on it. ^I don't think I'll need it here.▼|川と泉の絵柄が入ったひざ掛けだ。^ここでは使わなさそうだ。▼
+683|淳平|There isn't anywhere I can use this towel. ^Why the hell did I bring this thing with me?▼|このひざ掛けを使いそうなところがないな。^持ってきても意味がなかったか。▼
+551|HERO|Maybe the towel might be useful somewhere else.▼|このひざ掛けは他の部屋で使うのかもしれない。▼
+302|セブン|A towel, huh. ^Don't think you're gonna need that in the hallway.▼|ひざ掛けか。^廊下には、そいつに関係しそうな物はねえな。▼
+301|HERO|A towel with weird designs on it.▼|変な絵柄の入ったひざ掛けだ。▼
+630|淳平|Thank God it's the right kind of screwdriver for that screw... ^Awesome. We can totally use this.▼|ネジ穴がぴったり合って助かったな。^使うのに支障はなさそうだ。▼
+335|セブン|Damn, this screwdriver looks like a soldering iron. You think it's some sorta industrial-grade screwdriver?▼|それにしてもハンダゴテみたいなドライバーだぜ、工業用か？▼
+372|セブン|Guess that doesn't really matter... Anyway, so long as we've got this thing, we can unscrew any Phillips screws we run into.▼|ともかく、こいつでプラスのネジならはずせるってわけか。▼
+490|HERO|It's a Phillips-head screwdriver with a long rod. ^Should deal with any Phillips screws we run into.▼|芯の長いドライバーだ。^プラスのネジならはずせるだろう。▼
+306|八代|Ah, so it's a Phillips screwdriver. ^We can tighten or loosen any screw we find, so long as they're Phillips-head screws.▼|プラスドライバーね。^残念だけど、頭のネジには使えないわ。▼
+307|淳平|Ah... Shoot... ^I was hoping we might be able to tighten Seven's screws a bit...▼|そうか、それは残念だ・・^これさえあればセブンも救われると思ったんだが。▼
+439|八代|I think I'll tell him you said that. ^This'll be fun...▼|今の言葉、あとでセブンに伝えておくわ。^楽しみにしててね。▼
+433|HERO|I made a screwdriver by combining the handle and the metal rod.▼|握り手と芯を組み合わせて作った即席のドライバーだ。▼
+774|淳平|This'll do the trick if we come across any Phillips-head screws.▼|プラスのネジならこれを使えばはずせるな。▼
+297|セブン|A screwdriver, huh.▼|ドライバーか。▼
+797|セブン|Well, it guess that'd be useful if we need to unscrew anything, but there's nothin' like that around here.▼|ネジをはずすのに便利だが、廊下にはそんな物は見当たらねえな。▼
+638|八代|That's only going to do you any good if you use it in the right place you know. ^Boys...▼|それを使う場所か、それを使う物を選ばなきゃ意味がないわね。▼
+628|セブン|Take a look at this handle... The inside of the hole's threaded, like you're supposed to screw somethin' in there.▼|この取っ手、よく見たら先端がネジ穴みたいになってるな。▼
+787|セブン|We seen anything that might fit in there?▼|この穴に挿し込めるような物とかねえか？▼
+477|HERO|It looks like something screws into this handle.▼|先端がネジ穴のようになっている取っ手だ。▼
+693|八代|There's a hole in one end of it, isn't there? That probably means something goes in it, wouldn't you say?▼|これ、先端に穴があいてるってことは何か挿し込むのかしら？▼
+318|八代|And the inside of this hole... ^You see? It's threaded, like you're supposed to screw something into it.▼|穴の中がギザギザしていて、まるでネジ穴みたい。▼
+576|HERO|One end of the handle has a small hole in it.▼|先端に小さく細い穴があいた取っ手だ。▼
+789|八代|Well, I imagine it might be useful as a lever if we run into something that's broken...▼|どっかの装置のレバーが壊れてる、とかなら役に立つんでしょうけど・・。▼
+421|セブン|I don't think there's anything you can use that on in the hallway.▼|廊下には、そいつを嵌め込めそうな場所はねえな。▼
+322|セブン|Are you sure you're supposed to be inserting anything at all? ^Maybe you should, I don't know, combine something?▼|そもそも、どこかに嵌め込む物なのか？　^小物同士を組み合わせるとかどうだ？▼
+386|セブン|Hey, this is a screwdriver shaft. ^It's missing a handle, though...▼|これってドライバーの軸じゃねえか。^握り手がついてねえけどな。▼
+353|セブン|Even if we run into a screw it fits, we're gonna have a hard time of it without a handle.▼|ネジ穴に引っ掛けられても、これだけじゃまわらねえだろう。▼
+792|淳平|Well, if we can find a handle, maybe then it'll do us some good.▼|握り手と組み合わせれば、まともに使えそうだな。▼
+296|HERO|A rod from a Phillips-head screwdriver. The other end of it is threaded.▼|後ろにネジがついたプラスドライバーの軸だ。▼
+526|八代|Junpei, you're going to have a hard time trying to unscrew anything with a screwdriver rod.▼|淳平くん、ドライバーの軸だけあってもネジははずせないわよ。▼
+857|八代|You'll need a handle if you want that thing to be useful.▼|握り手と組み合わせれば使えそうだけど・・。▼
+837|淳平|Yeah, I guess this rod is pretty useless by itself.▼|さすがにドライバーの軸だけ持ち歩いても意味はないな。▼
+517|HERO|I'm gonna need to combine it with a handle if I want to do anything useful with it.▼|握り手があれば組み合わせて使うのが一番だろう。▼
+388|セブン|Hey, you thinking you might use that thing to pry stuff upen?▼|おいおい、その軸だけで何かこじ開けようってのかよ。▼
+806|淳平|Well, not exactly... I got a feeling it might come in handy, though.▼|そういうわけじゃないけど・・どこかで使えないかと思って。▼
+673|八代|Then we'd better start looking for the handle, hm?▼|だとしたら、握り手と組み合わせるところから始めるべきでしょう。▼
+382|セブン|Hey! ^Did you break it, Junpei?▼|うお！？　^淳平、おまえ壊したのかよ！▼
+560|淳平|No, dude. ^Seems kinda weird to have a handle on a wooden drawer like this.▼|違うって。^木製の箱にこんな形の取っ手はおかしいだろ。▼
+750|セブン|This handle... It looks like it should be a handle for that faucet.▼|この取っ手・・そこの蛇口のハンドルに似てるぜ。▼
+327|セブン|But the faucet already has a handle. Maybe it goes somewhere else?▼|この部屋には付いてるし、他で使うものじゃねえのか？▼
+489|HERO|It sure looks like this handle goes to the faucet.▼|蛇口のハンドルにしか見えない取っ手だ。▼
+808|八代|Well, that came off easily enough. ^It looks like a faucet handle.▼|ずいぶん簡単にはずれたわね。^蛇口のハンドルみたいだけど。▼
+840|淳平|Yeah, it seemed a little weird to put it on a wooden drawer like this.▼|木製の箱につけるにはおかしい取っ手だと思ってたんだよな。▼
+520|八代|I'm sure they made it look odd on pupose. With a shape like that, there's only one place it could go.▼|わざと仕掛けられたものでしょうし、使う場所はあそこだけよね。▼
+788|淳平|Well, I guess it's pretty cool that I've got this thing now, but the faucet's already got one.▼|分解してハンドルにしたはいいけど、この部屋にはすでに付いてるな。▼
+313|淳平|Am I supposed to use it somewhere else?▼|じゃあ、他の部屋で使えってことか・・？▼
+529|八代|Junpei. ^There's nowhere for you to use this in the hallway.▼|淳平くん。^廊下にハンドルの挿し込み口なんてないわよ。▼
+838|淳平|Yeah, I know. ^I...just wanted to be sure...▼|わかってる。^いちおう確認しにきただけだ。▼
+660|HERO|The red lines on the tile look like they make a (14).▼|パネルの赤い線は（１４）という数字を表しているようだ。▼
+394|セブン|Hmm... ^A tile with 3 lines in it, huh...▼|うーむ・・^３色のラインが刻まれたパネル、か・・。▼
+380|セブン|Hey Junpei, I was thinking...▼|なあ淳平、思ったんだが・・。▼
+659|セブン|The red line on the top...^Doesn't it look like a (14)?▼|一番上に書かれてる赤い線・・。^これって（１４）に見えねえか？▼
+177|淳平|(14), huh... ^Yeah, I guess it kinda does...▼|（１４）か・・。^確かに見えないこともないな・・。▼
+629|セブン|Take a look at this tile here...▼|正方形のパネルだな。▼
+594|セブン|See, if you look real close, the 3 red lines here are on top of the other ones.▼|よく見ると、ここに刻まれた３色のライン、赤い線が一番上になってるんだな。▼
+662|淳平|The red lines...?▼|赤い線が・・？▼
+848|セブン|Yeah.▼|そうだ。▼
+608|セブン|So we've got this tile...▼|正方形のパネルか・・。▼
+316|セブン|And it's got these red, blue, and grey lines...▼|赤、青、灰色・・３つの色でラインが引かれてるが・・。▼
+826|セブン|What the heck does this stuff mean?▼|一体何を意味してるんだ、こいつは・・？▼
+378|淳平|Hell if I know...▼|さあ・・。▼
+686|HERO|There're a bunch of weird lines on this tile thing. ^...I don't get this.▼|正方形のパネルに奇妙な線が描かれている。^意味がわからない。▼
+419|HERO|I don't think I can figure this one out on my own...▼|ひとりで考えるよりも・・。▼
+687|HERO|There're a bunch of weirds lines on this tile thing. ^...I don't get this.▼|正方形のパネルに奇妙な線が描かれている。^意味がわからない。▼
+544|淳平|Maybe Seven or Lotus can help me out...▼|セブンか八代のところにでも行って、聞いてみるか・・。▼
+391|八代|Hm... ^The tile with the 3 colored lines on it, right?▼|うーん・・^３色のラインが刻まれたパネル、ねえ・・。▼
+523|八代|Junpei, did you notice this?▼|ねえ淳平くん、思ったんだけどさ・・。▼
+661|八代|The red lines... ^Don't they look like they form a (14)?▼|一番上に書かれてる赤い線・・。^これって（１４）に見えない？▼
+376|八代|Have you taken a close look at this tile, Junpei?▼|正方形のパネルね。▼
+434|八代|I noticed that the 3 red lines here are actually on top of the other lines.▼|よく見ると、ここに刻まれた３色のライン、赤い線が一番上になってるのね。▼
+852|八代|Yes...▼|ええ・・。▼
+824|八代|What is this tile for...▼|正方形のパネル、かぁ・・。▼
+587|八代|Red, blue, grey... Several lines in each color...▼|赤、青、灰色・・３つの色でラインが引かれてるわね。▼
+822|八代|What does it mean...?▼|一体何を意味してるのかしら、これ・・。▼
+856|淳平|Your guess is as good as mine...▼|さあ・・。▼
+740|淳平|This chair's pretty old. ^If Seven sat on it, it'd probably break.▼|ずいぶんと古い椅子だな。^セブンが座ったら脚が折れちまいそうだ。▼
+406|セブン|Huh? ^You say something?▼|ああ？　^何か言ったか？▼
+563|淳平|Nothing at all.▼|いや、何も。▼
+739|HERO|This chair is totally old.▼|古い椅子だ。▼
+586|HERO|Pulling on the string makes a sound, and it doesn't sound anything like water.▼|紐を引いたら水とは違う音がした。▼
+426|HERO|I get the feeling I shouldn't pull it any more.▼|これ以上はうかつに引かないほうがいいだろう。▼
+685|淳平|There it is again! ^It makes some kinda weird sound when I pull on that string.▼|まただ！　^トイレの紐を引いたら変な音がした。▼
+664|淳平|The same thing happened in the other room. ^That means...▼|向こうの部屋でも同じことがあったんだ。^だとしたら・・。▼
+423|セブン|I dunno... Don't you think it's a little suspicious that the other room gave us a hint to figure this one out?▼|よくわからねえが、この仕掛けのヒントとなった部屋が怪しくねえか？▼
+860|淳平|You're right. ^The room next door's just like this one, so that leaves the dark room...▼|そうだな。^隣もここも変わった様子はないし、あとは暗い部屋か・・。▼
+338|淳平|Did you just hear something?▼|今、変な音がしなかったか？▼
+417|セブン|I did, but it doesn't look like anything's happened here.▼|聞こえたが、室内に変化は見られねえぜ。▼
+399|淳平|Huh. Wonder what that sound was...▼|何の音だったんだろう。▼
+656|HERO|The only thing you can manipulate in this room is that string.▼|このあたりで何か操作できそうなものと言ったら、この紐ぐらいか。▼
+331|HERO|Chances are, they made this puzzle so someone wouldn't trigger it by accident...▼|偶然誰かが引っ張っても、気づかれないようになってるのかも・・。▼
+428|HERO|I guess I should just keep pulling on this thing, then... All right, here goes. Second pull!▼|続けて引けばいんだよな・・これで２回目。▼
+735|HERO|Third pull...▼|３回目・・。▼
+521|HERO|I've taken the handle off, and the string's just hanging there.▼|取っ手をはずした紐だけがぶら下がっている。▼
+385|淳平|Hey, this handle's pretty loose.▼|なんかこの取っ手、ぐらぐらするな。▼
+538|セブン|Loose? ^You think it'll come off if you pull on it?▼|ぐらぐら？　^引っ張っただけではずれそうなのか？▼
+474|セブン|It fell off.▼|はずれたな。▼
+400|セブン|Huh... Look at this... That handle doesn't really fit on the string.▼|ただ、紐の先端とその取っ手の穴の形はちっとばかし違うみてえだ。▼
+547|セブン|Maybe it wasn't meant to be attached to it.▼|そいつはもともと、ここに付けるための取っ手じゃなかったのかもしれねえ。▼
+757|淳平|This looks like...a toilet.▼|トイレ・・みたいだな。▼
+584|セブン|Pretty old-school toilet. ^Guess that makes sense, though. This ship seems pretty old, too.▼|かなり旧式だな。^まあ船の便座なんてそんなもんか。▼
+314|HERO|An old-school toilet.▼|古い形式の便座だ。▼
+336|セブン|Damn, this toilet's pretty nasty to begin with, but the inside's even worse.▼|もともと汚ねえ便器だが、開けるとさらに汚ねえな。▼
+396|淳平|Honestly, I'm amazed you could bring yourself to touch it.▼|っていうか・・よく触れるな。▼
+373|セブン|Hah! ^There's way nastier stuff out there in the world than a gross toilet.▼|ああ？　^世の中にはもっと汚ねえモンもあんだろうが。▼
+858|淳平|You're a real deep thinker, aren't you?▼|深いな・・。▼
+585|HERO|Probably the nastiest toilet I've ever seen. ^Seven didn't think twice about touching it.▼|外見通り薄汚れた便座だ。^セブンは平気で触ってたな。▼
+711|HERO|There's a sun symbol drawn on it.▼|太陽のマークが描かれている。▼
+509|淳平|It's just like the sun symbol we saw in that dark room.▼|あの暗闇の中で見た、太陽のマークと同じだな。▼
+843|セブン|Yeah, that's right. There was some kinda number hint, there too.▼|そういや、何か数字のヒントも見たんだってな。▼
+854|セブン|You think maybe the number was how many times we took a piss? ^No... It's gotta be how many times we flushed.▼|用を足した回数か？　^・・いや、水を流す回数か。▼
+445|HERO|I wonder... Was the sun we saw in the dark room indicating this place? Was the number how many times I need to flush?▼|暗闇の中で見た太陽はここを表し、数字は水を流す回数・・なのだろうか。▼
+855|淳平|You think there's some kinda puzzle here?▼|ということは、ここに何か仕掛けが隠されてるのか？▼
+667|HERO|The symbol on the toilet is the same as the sun symbol we saw in the dark room.▼|便器の模様は、闇の中に浮かんだ太陽のマークと一緒だ。▼
+298|セブン|A symbol on a toilet lid, huh. Seems a little fishy to me.▼|便器のふたにマークなんて、何か意味深だな。▼
+501|淳平|It's a sun symbol, but it doesn't look like the ones on the doors.▼|太陽のマークに見えるけど、扉に刻まれてたマークとは違うみたいだ。▼
+502|HERO|It's a sun symbol.▼|太陽のマークが描かれている。▼
+812|淳平|Well, this part is thinner than the rest.▼|これ、途中から細くなってるな。▼
+464|淳平|In fact...this doesn't really look like it's part of the rest of this thing...▼|っていうか、完全に別のパーツなのか？▼
+764|HERO|This rod feels loose... Maybe if I give it a couple turns...▼|つぶやきながら、わずかにぐらつく支柱をまわし始めた。▼
+379|HERO|Here we go...▼|すると・・・。▼
+299|淳平|A toilet paper tube, huh...▼|トイレットペーパーの芯か・・。▼
+436|淳平|I seriously doubt I'm gonna need this for anything.▼|芯だけじゃ、さすがに要らないよな。▼
+799|HERO|Well, it looks like the rod comes out easily enough, but I don't think the rest of that is going anywhere.▼|支柱ははずれたが、他の部分はしっかりと固定されている。▼
+447|淳平|I...don't think I'm gonna need this tube.▼|芯・・だけじゃ、さすがに要らないよな。▼
+690|HERO|There's a dirty blanket on the bed.▼|汚れた掛け布団がベッドに掛かっている。▼
+542|淳平|Man, this is a mess. ^It's not even a bed anymore.▼|とてつもなくボロボロだな。^もはやベッドと呼べる代物じゃないぞ。▼
+329|セブン|Can't say I'd want to sleep there.▼|ここで寝るのだけは勘弁だな。▼
+736|HERO|This bed is really dirty.▼|とても汚いベッドだ。▼
+602|淳平|So it's trying to show water flowing from the river, and gathering in the spring?▼|川から水が流れて泉にたまる・・ってことか。▼
+830|セブン|What're you going on about? ^Maybe you oughta explain.▼|なんのことだ？　^わかるように説明しやがれ。▼
+366|淳平|Forget about the puzzle we already solved. ^We need to look for new ones.▼|もう解けた仕掛けのことはいいだろ。^他の仕掛けを探そうぜ。▼
+533|HERO|Just like the spring indicated, the sink's full of water.▼|泉のマークが示すように、洗面台には水がたまっている。▼
+645|セブン|The drawing on the mirror looks just like part of the design on the towel.▼|鏡の絵は、ひざ掛けの絵の一部にそっくりだな。▼
+317|セブン|And the design on the towel was a river...and spring, right?▼|ひざ掛けの絵は、川と・・泉か。▼
+453|HERO|If the picture on this mirror is a spring, and it's talking about the water in the sink...▼|この鏡が泉を表し、それが水の溜まった洗面台を指しているのならば・・。▼
+726|HERO|There's some kinda blue design on the mirror over the sink.▼|洗面台の鏡に青色で模様が描かれている。▼
+308|淳平|All right, I let the water run into the sink with the river symbol over it, so for the spring...▼|川のマークの洗面台で水を流したが、泉のほうは・・と。▼
+405|淳平|Huh? ^Something's wrong with the sink...▼|ん？　^洗面台の様子が・・。▼
+729|HERO|There's something wrong with the sink...▼|洗面台の様子が・・。▼
+606|淳平|So there's a spring at the bottom of the river... Yeah, I guess I can see that.▼|川の下にある泉・・そう思うとそれらしく見えてくるな。▼
+323|セブン|Are you talking about that towel you've got? ^Yeah, I guess it does look a little like that thing on the mirror.▼|今、その手に持ってるひざ掛けの話か。^そういや、模様が鏡の落書きに似てるな。▼
+844|淳平|Yeah, the spring on the towel has gotta be indicating the picture on this mirror.▼|ああ・・ひざ掛けの泉は部分は、この鏡の絵を指しているんだと思う。▼
+319|セブン|And the mirror is indicating the sink...right? ^But...the picture looks like a spring with water, and the sink's all dried out.▼|そんで、その鏡は洗面台を指している・・と。^枯れた泉状態だけどな。▼
+650|HERO|The mirror has a spring drawn on it.▼|泉の模様の描かれた鏡だ。▼
+653|セブン|The mirror over this sink has a spring symbol on it.^The sink doesn't look like a spring, though. It's dry as a bone.▼|泉のマークが描かれた鏡だな。^洗面台のほうは泉どころか枯れてるわけだが・・。▼
+665|HERO|The spring symbol on the mirror must be referring to the sink.▼|鏡に描かれた泉のマークは、洗面台を指している。▼
+635|淳平|That picture on the mirror... There's one in the next room too. Maybe I should see how that one relates to the towel...▼|この鏡の絵・・確か隣の部屋では、ひざ掛けと照らし合わせて・・。▼
+550|淳平|Maybe that'll help. Hell, it's not like it can make this situation any worse.▼|実際に照らし合わせてみれば、何か分かるかもしれないな。▼
+612|HERO|So, this picture on the mirror... ^Maybe I should compare it to the towel.▼|鏡に描かれた絵だ。^ひざ掛けと照らし合わせてみよう。▼
+827|セブン|What the hell's this supposed to be? ^Like a drawing of a whirlpool or something?▼|何の絵だ、こりゃあ。^渦巻き・・の落書きか？▼
+791|淳平|Well, if I had to guess, I'd say it's trying to look like water.▼|とりあえず雰囲気からは、水を表すものだっていうのはわかるな。▼
+692|HERO|There's a drawing on the mirror that looks kinda like a spring.▼|鏡には泉のような絵が描かれている。▼
+706|淳平|There's a partition here...▼|トイレを隠すための仕切りだな。▼
+548|セブン|Maybe it's for...privacy?▼|ぷらいばしい・・とやらを守るためのもんか。▼
+763|HERO|This partition closes off part of the bathroom.▼|トイレを隠すための仕切りだ。▼
+670|HERO|The water for this faucet's probably been shut off on purpose.▼|この蛇口は意図的に水が止められていたのだろう。▼
+731|淳平|There's water in this room too...▼|こっちの部屋も水が・・。▼
+634|淳平|That means the faucet probably won't turn on 'cause it's part of the puzzle.▼|ここの蛇口がまわらなかったのは、この仕掛けのためだったのか。▼
+819|セブン|What do you mean "This room too"?▼|『こっちの部屋も』ってのはどういうことだ？▼
+790|淳平|Well, I turned on the faucet in the other room, and it looks like it made the water come up through here.▼|隣の部屋で蛇口をひねったら、こんなふうに水がたまったんだよ。▼
+605|セブン|So the drain in the other room just runs here, and the water from over there pushed out this tile.▼|排水口同士がつながってて、隣の部屋で流した水がパネルを押し流したのか。▼
+398|セブン|Huh. Looks like the water doesn't work.▼|なんだ、水が出ねえな。▼
+347|HERO|Doesn't matter how much Seven turns that thing, no water's coming out.▼|セブンがいくら蛇口をひねっても水は出てこない。▼
+375|HERO|Has the water been shut off from somewhere else?▼|どこかで水がせき止められでもしてるのだろうか？▼
+559|HERO|No water comes out of this faucet, even if you turn the knob.▼|蛇口をひねっても水は流れない。▼
+537|HERO|Looks like the water bubbled up through this drain and pushed the tile out.▼|排水口から水があふれ出し、パネルを押しあげてくれたようだ。▼
+714|HERO|There's a tile stuck in the drain.▼|洗面台の排水口にはパネルが嵌め込まれている。▼
+427|HERO|I get the feeling something happened here...▼|ここで何かが起きたような気がする・・▼
+181|HERO|...Dunno what, though. ^Ah well. Back to the investigation.▼|ただ、何が起きたのかは思い出せない。^探索を続けよう。▼
+694|セブン|There's a little tile in the drain.▼|この排水口・・小さいパネルがぴっちり嵌まってるぜ。▼
+345|淳平|Doesn't look like we're gonna be able to pull it outta there.▼|爪で引っ掻いて・・じゃ、取れないか。▼
+555|セブン|Might have to use our heads on this one. ^All right, let's figure this thing out.▼|使うのは体じゃなくて頭みてえだな。^とにかくこいつを取る手段を考えよう。▼
+713|HERO|There's a tile stuck in the drain. There's no way we're gonna be able to pull it out.▼|パネルは排水口にピッタリと嵌まっていて取れそうにない。▼
+721|淳平|There's nothing in here...▼|中に何もないな・・。▼
+805|セブン|Well, maybe the drawer's what we need.▼|引き出し自体が必要って考えはどうだ？▼
+643|淳平|The drawer, huh...▼|引き出し自体が必要・・か。▼
+312|セブン|All right, let's yank the thing out.▼|とりあえず引っ張り出すぞ。▼
+402|セブン|Huh? What the hell? ^It's not opening.▼|ん、なんだ？　^開かねえぞ。▼
+728|淳平|There's something up with this drawer. ^I don't trust it.▼|細工がされてる引き出しか。^何かありそうだな。▼
+617|HERO|Somebody made sure this drawer wouldn't open.▼|引き出しが開かないよう細工がされている。▼
+409|HERO|I already took the drawer out of this desk.▼|この机の引き出しはもうはずしてしまった。▼
+813|セブン|Well, we can look at the thing all we want, but the only thing we can take is the drawer.▼|いくら眺めても引き出ししか取りようがねえぞ。▼
+847|淳平|Yeah... Looks like the desk is just a desk.▼|ああ・・机自体に仕掛けはなさそうだな。▼
+408|HERO|I already pulled the screws out of the desk.▼|机に刺さったネジはもうはずした。▼
+767|淳平|This thing's really simple... Is it really a desk?▼|えらく質素だけど、机・・と呼んでいいのか？▼
+807|セブン|Well, of course it's gonna be simple. ^I mean, it's probably like that so we don't try and use it as part of the puzzle, right?▼|質素で当たり前だ。^下手に道具にされちゃ都合が悪いんだろ。▼
+853|セブン|You probably use a desk to write letters to your family or something, but this's a boat.▼|普通は家族にあてた手紙なんかを書くもんだが、ここは船上だ。▼
+515|セブン|I'll bet the only thing they used this for was eating off of.▼|こんなもん置いといたって、ちゃぶ台代わりにしかならねえだろうよ。▼
+498|HERO|It's a really simple desk. ^There's only one drawer in it.▼|特徴のない質素な机だ。^引き出しもひとつしかついていない。▼
+626|淳平|Sweet. Got the screws off.▼|よし、ネジがはずれたぞ。▼
+567|セブン|Now we can open the drawer.▼|これで引き出しを開けられるな。▼
+705|HERO|There's a pair of screws screwed into the desk... ^Right on top of the drawer.▼|ちょうど引き出しの上あたりだろうか。^机の上にネジが止められている。▼
+348|淳平|Doesn't matter how old this thing is... We're gonna have a tough time if we just try and break it open.▼|いくら老朽化してるからって、壊すのは無理だろうな。▼
+513|セブン|It's probably gonna be a pain, but I think we need to figure out a way to get those screws off.▼|まどろっこしいが、普通にはずしたほうがいいだろう。▼
+679|HERO|There is a pair of screws holding the drawer in place.▼|引き出しの上にネジが刺さっている。▼
+410|HERO|I already took the screws out of the desk.▼|引き出しをとめていたネジはもうはずした。▼
+756|淳平|This looks like a chair for prisoners. ^It's rusty, but I don't think it's gonna be a lot of help.▼|囚人用の椅子だな。^錆びてて役立ちそうにないな。▼
+472|八代|Isn't that obvious? ^Look, I don't want to...touch anything unless I have to.▼|言わなくても見ればわかるわよ。^余計なところには触りたくもないわ。▼
+540|HERO|Lotus is not having this.▼|八代はそう言うと、嫌悪感をむき出しにするように腕をさすった。▼
+343|HERO|Does she really not want to be in this room that bad?▼|そこまでこの部屋にいるのが嫌なのだろうか？▼
+497|HERO|It's a really old chair.▼|古い椅子だ。▼
+737|淳平|This bed looked even sadder without the pillow.▼|枕がなくなると寂しいベッドになるな。▼
+614|八代|So? It's still a terrible bed. ^I'd never sleep on a bed like that.▼|あってもなくても同じよ。^こんなベッドに寝ようと思わないわ。▼
+491|HERO|It's a bed without a pillow on it. ^That's pretty much it.▼|枕が置いてあったベッドだ。^他に目立つようなものはない。▼
+718|HERO|There's an old piece of cloth on top of the bed.▼|ベッドの上部に奇妙な柄の布がある。▼
+741|八代|This cloth has some sort of design on it... ^Oh, this is pathetic...▼|変わった柄の布ね。^そして・・とてつもなくダサイわ。▼
+717|HERO|There's a weird little piece of cloth where a pillow would usually be.▼|枕を置くべき場所に妙な柄の布がある。▼
+632|淳平|That bed looks cold. ^Pretty sure you'd freeze to death in the winter.▼|寒そうな寝床だな。^冬場なら確実に凍え死ぬぞ。▼
+558|八代|No kidding. ^If I tried to sleep here, my skin would dry out in no time.▼|本当ね。^こんなところに寝たら肌荒れがすごそうだわ。▼
+804|淳平|Well, it's not like you're that young any more. That shouldn't really matt--▼|いや、もう若くないんだし、気にするほどじゃ・・。▼
+557|八代|My my, Junpei. Aren't you lucky... ^It seems you'll die before you have a chance to grow old and hideous.▼|あら、淳平くんは幸せ者ね。^若いうちに死ぬチャンスを得たみたいよ。▼
+519|淳平|I'm sorry, I'm sorry. You're right. Dry skin is a woman's worst enemy.▼|ゴメンナサイ・・肌荒れは全女性の敵でした。▼
+738|HERO|This bed looks cold. ^It's got a single, threadbare blanket, and that's it.▼|寒々しいベッドだ。^薄い毛布が１枚かけられている。▼
+762|淳平|This paper seems to be pretty old.▼|この紙はだいぶ古いものみたいだな。▼
+354|八代|Eww... How the hell can you touch that? ^It's...it's horrible.▼|げぇ・・よくそんな物を触れるわね。^私には無理だわ。▼
+802|淳平|Well, it's not like I've really got a choice, do I? ^It's not like I want to...▼|仕方ないだろ。^この状況で四の五の言ってられるか。▼
+374|HERO|Half-used toilet paper? ^Well, it's old, and it's kinda grossing me out, but there's nothing suspicious about it.▼|使いかけのトイレットロールだ。^古いだけで怪しいところはない。▼
+782|HERO|Wait... What was that noise? How many times did I pull this thing?▼|紐を何回も引いたらどこかから音がした。▼
+183|HERO|...Maybe I shouldn't pull it any more.▼|もう触るのは止めたほうがいいだろう。▼
+730|淳平|There's that sound again! ^It happens whenever I pull that string a couple of times.▼|まただ！　^紐を数回引いたら変な音がした。▼
+528|八代|Junpei. ^Did you hear something from the other room?▼|淳平くん。^壁の向こうから変な音がしなかった？▼
+657|淳平|The other room...you mean from the dark room?▼|壁の向こうっていうと・・隣の暗い部屋か。▼
+403|淳平|Huh? ^Did you hear something?▼|あれ？　^今何か音がしなかったか？▼
+429|八代|I heard a loud flushing noise.▼|ジャージャーとうるさい音はしてたわよ。▼
+562|淳平|No, not that...▼|いや、そうじゃなくてさ・・。▼
+607|HERO|So this is what the moon symbol was pointing to, huh...▼|月のマークと関わりがあって、操作可能なものっていうと、これか？▼
+732|HERO|They probably made it so that someone wouldn't trigger it by accident... If that's the case...▼|偶然誰かが引っ張って、見つかっちゃうようなことはないはず・・ならば。▼
+186|HERO|2nd time.▼|２回目。▼
+315|HERO|And a 3rd time.▼|そして３回目。▼
+187|HERO|4th time.▼|４回目。▼
+188|HERO|5th time.▼|５回目。▼
+752|HERO|This is the 6th consecutive time.▼|これで連続６回目か。▼
+508|淳平|It's just hanging from the wall.▼|天井から垂れてるんだな、これ。▼
+795|八代|Well, if we're pulling the string, then it must be a toilet that flushes.▼|紐を引くってことは、いちおう水洗なのね。▼
+710|HERO|There's a string hanging from the ceiling here. You pull it to flush the toilet.▼|天井から水を流すための紐が垂れ下がっている。▼
+768|八代|This toilet is disgusting. ^You don't expect me to touch that...that ⑳f2.thing⑳f0., do you?▼|きったないトイレね。^こんなのまで調べなくちゃいけないの？▼
+458|淳平|If you don't want to, then I'll do it, all right?▼|嫌なら俺が調べておくよ。▼
+769|HERO|This toilet is vile. ^Unsurprisingly, Lotus refuses to go anywhere near it.▼|汚いトイレだ。^八代は嫌がって調べようとしない。▼
+446|八代|I ⑳f2.refuse⑳f0. to touch this! I ⑳f2.refuse⑳f0.!▼|これにだけは、絶っっっっっっ対に触りたくないわ。▼
+828|淳平|What the hell's wrong with you...▼|何を突然・・。▼
+422|八代|I don't want to touch it! ⑳f2.Ever⑳f0.!▼|触りたくないの、絶対に！！▼
+506|HERO|It's a very, very old toilet. ^Apparently, Lotus ⑳f2.refuses⑳f0. to touch it, ⑳f2.ever⑳f0..▼|かなり古い便器だ。^八代は絶っっっっっっ対に触りたくないらしい。▼
+704|HERO|There's a moon symbol on it.▼|月のマークが描かれている。▼
+514|淳平|It's the same as the moon symbol we saw in that dark room.▼|あの暗闇の中で見た、月のマークと同じだな。▼
+588|八代|Right... There was a number there too, right?▼|そういえば、何か数字のヒントも見たんだって？▼
+568|八代|Number... That's probably how many times you're supposed to flush--ugh. I mean, ah, how many times you pull the string.▼|数字ってことは、水を流す回数・・いや、紐を引く回数かしら？▼
+452|HERO|If the moon we saw in the dark room was talking about this toilet, then the number must be how many times we have to pull the string.▼|暗闇の中で見た月とはここのことで、数字は水を流すための紐を引く回数だろうか。▼
+753|淳平|This is the same as the moon symbol we saw in that dark room, right?▼|暗い部屋で見た月のマークが示すものは、これしかないよな。▼
+810|淳平|Well, there's really only one thing we can do with this toilet.▼|とはいえ、便器にできる仕掛けなんて限られてくるけど・・。▼

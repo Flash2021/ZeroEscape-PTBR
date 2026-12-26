@@ -1,0 +1,12 @@
+0|Sig|What's this place?|ここは……？
+1|Ten|Probably the office of whoever it is that's running this place.|おそらく【所長室】じゃろう。
+2|Qua|It said "Director's Office" on the door.|扉に【ディレクターズ・オフィス】って書いてあったからね。
+3|Sig|So this might be Zero Sr.'s office...|もしかして『ゼロボスの部屋』ってことか？
+4|Ten|Maybe.|そうかもしれん。
+5|Ten|Or maybe not.|あるいは、そうでないのかもしれん。
+6|Sig|Well which is it?|どっちなんだよ。
+7|Ten|Why the hell would I know?|わしに聞かれてもわからん。
+8|Qua|We should look around.|とにかく、室内を調べてみようよ。
+9|Qua|If this really is Zero Sr.'s room, there might be some clues!|ここが本当に『ゼロボスの部屋』なんだとしたら、謎を解くための手がかりがあるかもしれないし。
+10|Sig|Yeah, you got a point.|ああ、そうだな。
+11|Sig|Let's get started, then.|それじゃあさっそくだが、始めるとするか。

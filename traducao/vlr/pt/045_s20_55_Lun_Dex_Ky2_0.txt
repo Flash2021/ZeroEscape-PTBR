@@ -1,0 +1,328 @@
+0|Aqui é...
+1|Parece um armazém.
+2|Então no andar B também tem um armazém.
+3|Bom, desde que eu vi o mapa, já imaginava.
+4|O que é aquilo...?
+5|Não é uma pichação?
+6|No armazém do andar A também tinha uma.
+7|É, tinha mesmo, mas...
+8|Esqueça isso e olhe.
+9|Tem alguém ali.
+10|É o Dio...?
+11|Parece que sim.
+12|Vamos até lá.
+13|Dio, o que você tá fazendo num lugar destes?
+14|Nada...
+15|Nadinha.
+16|Só deixando o tempo passar.
+17|Pelo visto, não pretende procurar o Quark.
+18|Pra que é que eu ia querer achar aquele moleque?
+19|Vai ver ele só tá nanando por aí, né?
+20|Se for isso, é melhor ninguém acordar a criança.
+21|Senão o Quark percebe que já tem 9 BP e pode escapar pela porta de número 9.
+22|Aí já era.
+23|A gente nunca mais sai deste prédio, pra sempre.
+24|Pra sempre...?
+25|É, pra sempre.
+26|Já esqueceu?
+27|O Coelho Zero não falou?
+30|Para sempre...
+31|Até então eu não tinha parado para pensar nisso, mas, se o que o Coelho Zero disse fosse verdade, seria assim mesmo.
+32|Não sairíamos dali até morrer...
+33|Não, talvez nem mortos.
+34|Quando me dei conta disso de novo, foi como se o meu corpo secasse, dos pés para cima.
+35|E aí?
+36|O que vocês vieram fazer aqui?
+37|Phi, você veio aqui pra eu matar você?
+38|O que você disse...?
+39|Não vai me dizer que esqueceu a traição de agora há pouco.
+40|Sorte sua que o tonto do K cooperou...
+41|Senão, a esta hora o seu corpo já tava pendurado naquele guindaste.
+42|Hunf.
+43|Está encurralado e perdeu a cabeça?
+44|Dio.
+45|Falar esse tipo de coisa neste jogo não é muito inteligente.
+46|Quem for seu adversário no Jogo AB nunca vai querer cooperar com você.
+47|Não tô nem aí.
+48|Pelo menos eu já sei que vocês dois não vão ser os meus próximos adversários...
+49|Por quê...?
+50|A minha pulseira é igual à do K: amarela, dupla.
+51|A de vocês é magenta, dupla, né?
+52|Pra abrir a segunda porta cromática, duas duplas nunca ficam juntas.
+53|É por isso.
+54|Como você sabe a cor do K e a nossa...?
+55|O K me contou.
+56|Ele passou aqui agora há pouco.
+57|Aí ele me falou...
+58|Aliás, também vi o Tenmyouji e a Clover.
+59|Eles também passaram aqui.
+60|Por isso eu sei a cor da pulseira dos dois.
+61|O K tava sozinho?
+62|Tava.
+63|E a Luna?
+64|A Luna?
+65|Não vi Luna nenhuma.
+68|Ah, é...?
+69|Enfim, quem vai com a dupla do K e minha não são vocês.
+70|É quem tiver a pulseira azul, de solo.
+71|Azul, solo... É a pulseira da Alice...
+72|Mas como é que você sabe disso...?
+73|Ei, ei, vocês ainda não perceberam?
+74|Estas portas brilhando aí na frente de vocês...
+75|São elas as próximas portas cromáticas.
+76|Então a cor das próximas portas é branca?
+77|É.
+78|Do lado tem aquele aparelho que vocês já conhecem, né?
+79|Acho que não tem erro.
+80|Entendi.
+81|A sua cor e a do K é amarela...
+82|Amarelo é a mistura de vermelho e verde. Somando o azul...
+83|Dá branco.
+84|É isso aí.
+85|Então eu e a Phi, que somos magenta, vamos com a solo verde, a Luna.
+86|Magenta é a mistura de vermelho e azul. Somando o verde, dá branco...
+87|Sim, isso mesmo.
+88|Então a equipe que sobra tem a mesma combinação de antes.
+89|O Tenmyouji, a Clover e o Quark...
+90|A gente sabe que o Tenmyouji é solo vermelho e que a Clover é dupla ciano...
+91|O outro ciano que falta deve ser o Quark.
+92|E não tem nenhuma outra combinação...?
+93|Não.
+94|As equipes já estão definidas.
+95|Agora é só ficar esperando a hora de abrirem as primeiras portas brancas.
+96|Ei, Phi, só faltam cinco minutos pra hora marcada.
+97|A gente tem que voltar pro armazém do andar A...
+98|Foi mal, mas eu vou esperar aqui, tá?
+99|Ficar subindo e descendo toda hora é um saco.
+100|Ninguém chamou você.
+101|...Vamos, Phi!
+102|Sim.
+103|Vamos.
+106|Hum?
+107|O que foi?
+108|Por que parou de repente...?
+109|Não, é só uma coisa...
+110|Tem um relógio em forma de sol ali, não tem?
+112|Ele me fez lembrar de uma coisa de agora há pouco.
+113|De quê...?
+114|Daquela pichação... que estava no armazém do andar B.
+115|Você lembra?
+116|Hum... se não me engano...
+117|Era "MEMENTO MORI, IF THE NINETH LION ATE THE SUN"...
+118|Sabe o que quer dizer?
+119|"MEMENTO MORI" é latim. Se não me engano, quer dizer "lembre-se da morte".
+120|É tipo uma advertência: "um dia todos nós vamos morrer, tenha sempre isso em mente". Ou algo assim...
+123|E a segunda parte?
+124|É o que tá escrito, ué.
+125|"Se o nono leão comesse o sol"...
+126|Ah, saquei.
+127|Foi por isso que o relógio de sol fez você lembrar, né?
+128|Sim.
+129|Mas, olhando aquela frase, você não notou nada?
+130|Notar o quê?
+131|Não, nada de especial...
+132|Heh, você ainda tem muito que aprender, Sigma-kun.
+133|Não está faltando observação?
+135|Eu conto.
+136|Na verdade, tinha um erro de ortografia naquela frase.
+137|A palavra "ninth", "nono" em inglês, estava escrita errado.
+138|Em vez de N, I, N, T, H, estava N, I, N, E, T, H.
+139|Ah...
+140|Agora que você falou, acho que tava mesmo...
+141|Tinha um E sobrando antes do TH, né?
+142|Isso.
+143|Por que será que cometeram um erro tão bobo?
+144|Foi uma criança do primário que escreveu?
+145|Ou então talvez não fosse um simples erro.
+146|Como assim...?
+147|Colocaram o E de propósito.
+148|Pra quê...?
+149|Porque faltava... talvez?
+150|Faltava...???
+155|Enfim, se quem escreveu aquilo foi o Zero, com certeza tem algum significado importante.
+156|"Lembre-se da morte.
+157|Se o nono leão comesse o sol"...
+160|Ei, Sigma.
+161|Estamos mal.
+162|Já passaram dois minutos da hora combinada.
+163|Vamos depressa.
+164|Tá, bora.
+165|Ué?
+166|O K e a Luna ainda não chegaram...?
+167|É, parece que não.
+168|E agora?
+169|Agora só dá para esperar.
+170|Se nos desencontrarmos, vai ser uma chateação.
+171|Ah, é...
+172|É mesmo.
+173|Ei, aonde você vai?
+174|Enquanto esperamos, tem uma coisa que eu quero verificar.
+175|Verificar... o quê? Aqui é...
+177|Foi aqui que vimos a Alice viva pela última vez.
+178|Você lembra, não lembra?
+179|Naquela hora, a Alice estava agachada aqui, olhando fixamente para alguma coisa.
+180|É, tava mesmo...
+181|O que será que ela tava olhando?
+183|Hum...?
+184|O que foi?
+185|Isto aqui... não é sangue?
+186|Oh, muito bem, Sigma!
+187|Não me elogia.
+188|Parece até que você tá acima de mim.
+189|Mas eu estou mesmo, fazer o quê?
+191|Hum...
+192|Sangue...
+193|Sangue...
+198|Não me diga que...
+199|A Phi murmurou só isso e olhou para o teto.
+200|Eu também levantei os olhos, por instinto. Lá em cima havia um guindaste de aço.
+202|Era do tipo que corre por trilhos. Na ponta da parte móvel havia garras para agarrar a carga pelos dois lados.
+203|O que é que tem... aquele guindaste?
+204|Mas, ei...!
+205|Sumiu de novo...
+206|Não sai andando por aí sem avisar!
+207|O que foi agora?
+208|Eu percebi.
+209|O quê?
+210|O que a Clover percebeu que a Alice tinha percebido.
+211|Que confusão...
+212|E o que é...?
+213|Aquelas seis Salas AB.
+214|Junto à parede da sala da ponta direita havia uma marca de sangue.
+215|Quando se fala em sangue, qual é a primeira coisa que vem à sua cabeça?
+216|Chouriço?
+217|Se eu estivesse com fome, talvez.
+218|Isso é hora de brincadeira?
+219|Não é desse sangue que eu estou falando.
+221|É deste aqui.
+222|O do lenço que estava com a Alice.
+223|Ele tem uma mancha de sangue que parece ser da idosa.
+224|Bom, vamos montar uma hipótese.
+225|Suponha que este lenço estivesse caído no chão, junto à Sala AB da ponta direita.
+226|E que a marca de sangue junto à parede tenha vindo dele.
+227|O que isso quer dizer?
+228|Que era pro lenço que a Alice tava olhando naquela hora...?
+230|Se for isso, o que será que ela pensou na hora?
+231|"Por que tem um lenço com sangue num lugar destes?"
+232|...Acho que foi isso, não?
+233|E depois...?
+234|"Será que é o sangue da idosa?
+235|Só pode ser."
+237|"Quem será que botou isto aqui...?"
+238|Não... pode ser que alguém tenha deixado cair ou jogado fora...
+240|Ainda tem mais?
+241|Falta só um passo.
+242|Hum...
+243|"Aliás, desde quando será que este lenço tá aqui?"
+244|...Ela pode ter pensado isso também.
+245|É aí!
+246|Desde quando você acha?
+247|Da primeira vez que eu olhei, ele não tava lá, então...
+248|Espere.
+249|Quando foi essa primeira vez?
+250|A primeira vez, ué.
+251|Foi quando eu e você saímos da Sala AB pela escotilha.
+252|Naquela hora, a gente correu direto pra frente desta porta de número 9 e encontrou os outros cinco, fora o K e a Clover.
+253|Dali, eu olhei pras Salas AB várias vezes.
+254|É, bem deste ângulo aqui. Por isso eu posso garantir.
+256|Naquela hora, junto à parede da Sala AB da ponta direita, não tinha lenço nenhum...
+257|Não tinha... lenço...
+260|U... ué?
+261|Heh.
+262|Parece que você finalmente percebeu.
+263|Não pode ser...
+264|Uma Sala AB mudou de lugar?!
+266|Usaram aquele guindaste pra mudar ela de lugar?!
+267|Provavelmente.
+268|A Sala AB da ponta direita foi levada para a ponta esquerda...
+269|E o que havia na Sala AB da ponta esquerda?
+270|O corpo da idosa...
+271|E quem ficou presa nela no começo?
+272|Se essa Sala AB ficava antes na ponta direita...
+273|A Luna...
+276|Pela terceira vez, a Phi saiu andando sem dizer nada.
+277|Forcei o meu corpo travado a se mexer e fui atrás dela. Até que a Phi parou.
+279|Era o lugar daquela pichação que começava com "TWO MILKMEN..."
+280|O que você acha... que é isto?
+281|Eu achava que fosse a tinta usada na pichação, derramada... mas não deve ser isso, né?
+282|Isto também é sangue da idosa?
+283|Provavelmente.
+284|Ou seja, a Luna matou a idosa aqui e levou o corpo pra Sala AB da ponta direita, onde ela tava antes.
+285|E, depois, pra ninguém suspeitar dela, mudou a sala de lugar...
+286|Mas aí a primeira a sair de uma Sala AB não teria sido a Alice, e sim a Luna...
+290|E aquele lenço com sangue...?
+291|Este aqui, não é?
+292|Olhe bem para esta parte.
+293|Tem uma marca em linha reta, não tem?
+294|Se isto for a marca da arma do crime, é possível que ela estivesse enrolada neste lenço.
+295|A Luna enrolou a arma no lenço...
+296|...e escondeu os dois entre a Sala AB da ponta direita e a sala vizinha. Não teria sido isso?
+298|Só que, quando a sala mudou de lugar, o lenço acabou ficando à vista.
+300|Então a Alice achou o lenço e também a arma...
+301|É bem provável.
+304|Vou repetir: tudo o que eu disse até agora são só possibilidades.
+305|Essa suposição deixa coisas demais sem explicação.
+306|É, ainda tem um monte de mistério.
+307|Por que é que a Luna ia sair da Sala AB, matar a idosa do lado de fora...
+308|...e depois voltar pra mesma sala, carregando o corpo?
+309|Pra esconder o corpo...? Bom, isso até dá pra entender, de certa forma.
+311|Mas por que ela tinha que matar a idosa, isso eu não entendo de jeito nenhum.
+313|Também me intriga o Coelho Zero ter ignorado isso completamente.
+314|O papel dele é fazer o jogo correr conforme o plano.
+315|Então por que é que ele agiu como se nada tivesse acontecido...?
+316|Porque a Luna é o Chefe Zero...?
+317|Mas, mesmo que fosse, o motivo pra matar a idosa continua um mistério.
+318|Dá pra pensar que a idosa era uma intrusa, que ela atrapalhava, e por isso se livraram dela.
+319|Só que aí eu pergunto: não tinha outro lugar pra esconder o corpo?
+320|O Chefe Zero deve conhecer este lugar de ponta a ponta.
+322|E tem mais.
+323|Vamos supor que foi a Luna que mudou a sala de lugar, pra ninguém suspeitar dela.
+324|Se foi isso, por que é que, quando ela mudou a Sala AB da ponta direita de lugar...
+325|...deixou ali o lenço com a arma enrolada?
+326|Aliás... quando e como é que a Luna ia ter mexido naquele guindaste?
+327|Desde que a gente saiu deste armazém até achar o corpo da idosa, ela ficou o tempo todo com a gente.
+328|Eu, você e a Luna passamos pela porta magenta e examinamos o lounge.
+329|Descemos pro andar B com todo mundo e logo voltamos pra este armazém.
+330|Nessa hora, a Sala AB já tinha mudado de lugar...
+331|É, é isso...!
+332|É isso mesmo...!
+333|Quanto à mudança da sala, a Luna tem um álibi perfeito!
+334|E as testemunhas dela somos nós mesmos!
+337|Entendi...
+338|Agora que você falou, é verdade.
+339|Hã...?
+340|Você admite assim, tão fácil...?
+341|Não me faça repetir.
+342|Eu nunca afirmei que a Luna é a culpada.
+344|Mas, de um jeito ou de outro, acho que foi isso que a Alice pensou.
+345|E, provavelmente, a Clover também...
+346|É aquele... "o que a Clover percebeu que a Alice tinha percebido", né?
+347|Isso.
+348|Escuta, Phi...
+349|Hum...?
+350|Você não tá... com um mau pressentimento...?
+351|Já passaram 20 minutos... da hora combinada...
+352|É verdade...
+357|Sigma-san...
+358|Phi-san...
+359|Vocês vieram.
+360|K...
+361|Desculpem...
+362|Tenho uma notícia triste...
+363|A Luna-san...
+364|A Luna-san... morreu...
+365|Foi no quarto 2 do alojamento...
+366|O mesmo onde mataram a Alice-san.
+367|Já era a terceira vez que eu tocava num corpo sem calor...
+369|Mas, por mais que isso se repetisse, eu não me acostumava com aquela sensação.
+370|Não me acostumava nem queria me acostumar.
+371|A palma da minha mão estava úmida de suor. As pontas dos meus dedos tremiam.
+373|O que chegava a elas era, sem dúvida nenhuma, o toque de um cadáver.
+111|Tem.
+239|E...?
+525|Sim...
+229|Isso.
+236|E depois...?
+265|Isso.
+395|Isso.
+410|Sim.

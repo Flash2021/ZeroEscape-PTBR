@@ -1,0 +1,40 @@
+6|Sig|So this is the archives, huh...|ここが……【資料室】か……。
+7|Sig|K, Quark, and Alice searched this room.|Ｋ、クォーク、アリスの３人が探索した場所だ。
+13|nov|I decided to try the garden, where Clover, Tenmyouji, and Dio had gone after passing through their door.|俺は次に、四葉、天明寺、ディオが訪れた場所――【ビオトープ】へと行ってみることにした。
+17|Sig|Just like Clover said.|確かに……四葉の言ったとおりだ。
+19|nov|I walked slowly down the path, still slightly stunned.|ボードウォークの上を道なりに歩いた。
+20|nov|Most of the facility had been cold, dull metal, but this room was positively..._verdant_.|その途中には菜園のようなものまであって、俺は思わず感嘆の声をもらした。
+21|Sig|Man... Hard to believe there's something like this here...|おいおい、こんなものまであるのかよ……。
+22|Sig|What the hell is this even _for_?|本当に……ここは一体……。
+23|nov|As strange as the garden was, Alice needed to be my priority.|だが、今はアリスを探すほうが先だ。
+24|nov|I reined my thoughts back in, and continued down off the path and into the grass.|俺は意識を切り替えて、さらに奥へと足を進めていった。
+25|nov|I'd only gone a few steps when I stopped short.|ボードウォークを降りて、茂みの中へと分け入る。
+34|Phi|When you showed up, I was getting ready to take her to the infirmary.|それで、これから医務室に運ぼうかと……。
+48|Phi|Wait, hold on!|いや、その前に――！
+49|Phi|There's...something I need to tell you.|ひとつだけ、大事なことを伝えておこう。
+50|Phi|Just stay calm.|おまえはまだ、気づいていないようだから……。
+51|Sig|...What?|なんだよ……？
+52|Phi|Look to the right...|右を見ろ、シグマ。
+53|Sig|My right or your right?|右……？
+54|Phi|...Your right.|そう、右だ。
+55|Sig|Wh-What the hell!|な――マジかよ……。
+56|Sig|This...this is a bomb!|これは……これは例の――
+59|Phi|I'm pretty sure someone didn't move it here from the crew quarters.|言うまでもなく、キャビンにあったものを誰かが移し替えたというわけではない。
+60|Phi|In fact, I'm pretty sure it's an entirely different bomb.|両者はまったくの別物だ。
+61|Phi|Look at the number on the side.|見ろ、爆弾に番号が記されている。
+62|Sig|It says "01."|【01】……そう書いてあるな。
+63|Sig|The one in the crew quarters said "03."|キャビンにあったのは【03】だったから……。
+65|Sig|Then there's no question, huh?|これで２個目ってことかよ！
+66|Phi|I've got more good news.|しかも、それだけではなさそうだ。
+67|Phi|Just think about the numbers for a moment...|【03】と【01】が発見されたわけだから、当然……
+68|Sig|You're saying there's a "02" bomb out there somewhere!|【02】もあるって言うのか！
+69|Phi|I can't be sure, but it does seem pretty likely.|断言はできないが、おそらく……。
+70|Sig|Damnit...|なんてこった……。
+71|Sig|That means we're talking about an explosion the size of three tons of TNT.|３つ合わせたら、ＴＮＴ換算で３ｔ分の爆弾ってことになるじゃないか。
+72|Phi|Yeah...|そうだな……。
+73|Sig|Who set it?|仕掛けたのは誰だ？
+74|Phi|Clover, Tenmyouji, and Dio investigated the garden.|このビオトープを探索したのは、四葉、天明寺、ディオの３人だ。
+75|Phi|There's also a chance someone else set it.|だが、他の者たちでも設置するのは可能だっただろう。
+76|Phi|Anyone could have come here after they left, and before we showed up.|私たちが来る前に、ここを訪れた者がいるとしたら……。
+79|Phi|Anyway, we need to move Alice.|とにかく、今はアリスを運ぶほうが先だ。
+80|Phi|Help me out here.|シグマ、手を貸してくれ。

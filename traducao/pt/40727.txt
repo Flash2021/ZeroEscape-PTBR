@@ -1,0 +1,221 @@
+0|⑳C5│Did you try to go in [3] once?⑳C0
+1|⑳C5│In case you directly came to [8]⑳C0
+2|⑳C5│Go with the flow⑳C0
+3|Tá bom... Não tem jeito...
+4|Então eu escolho a porta [8].
+5|Certo... a [8].
+6|É.
+7|Aí, por eliminação, a June tem que ir pra [7]...
+8|...Hã? ...Por quê?
+9|Perguntou June, sem entender.
+10|Com cara de preguiça, Santa olhou para Junpei.
+11|Junpei, você já sacou, né? Explica pra ela.
+12|June, escuta. Pra nós 6 seguirmos em frente...
+13|Escolhendo bem as palavras, Junpei contou a June o que tinha acabado de perceber.
+14|...
+15|Quando ele terminou, June o olhou como se fosse chorar a qualquer momento...
+16|Não...
+17|Então eu vou ficar longe de você, Junpei-kun, daqui pra frente...
+18|Eu...
+19|Eu quero... entrar na porta [8].
+20|Certo... a [8].
+21|É.
+22|Aí, por eliminação, a June tem que ir pra [7]...
+23|...Hã?! ...Por quê?!
+24|Por que isso...?!
+25|Diante da pressão dos dois, Santa respondeu com cara de preguiça:
+26|Pra nós 6 seguirmos em frente todos juntos...
+27|...só tem três jeitos de se dividir.
+28|--Plano A--
+29|(358) entram na [7] e (467) entram na [8].
+30|--Plano B--
+31|(457) entram na [7] e (368) entram na [8].
+32|--Plano C--
+33|Ou então (367) entram na [7] e (458) entram na [8].
+34|Não tem outra opção.
+35|Resumindo: 3 e 4, 5 e 6, 7 e 8 nunca podem entrar na mesma porta.
+36|Entendeu, né...?
+37|Ao ouvir isso, June olhou para Junpei como se fosse chorar a qualquer momento...
+38|Não...
+39|Então eu vou ficar longe de você, Junpei-kun, daqui pra frente...
+40|...
+41|Junpei sentia o mesmo. ^Se pudesse, ficaria ao lado dela.
+42|Mas... não tinha jeito.
+43|Para os seis seguirem em frente, os dois teriam que se separar ali.
+44|Junpei segurou a emoção que subia pelo peito e forçou um sorriso.
+45|Ei, ei, não fala como se a gente nunca mais fosse se ver.
+46|A gente se separa, mas é só por um tempo.
+47|Foi assim nas portas [4] e [5], lembra?
+48|O grupo se dividiu em dois, mas no fim todo mundo se encontrou aqui.
+49|Com as portas [7] e [8] vai ser igual, aposto.
+50|Você acha que elas se ligam em algum lugar lá na frente...?
+51|Acho... Provavelmente.
+52|"Provavelmente"...
+53|A voz de June era de puro desespero.
+54|Foi Seven quem veio em socorro.
+55|Pra mim, elas se ligam, com certeza.
+56|Por que... você acha isso?
+57|Porque, se não se ligarem, nenhum dos dois grupos vai poder entrar na porta [9].
+58|Ou seja, o jogo acabaria aqui mesmo.
+59|O Zero preparou tudo com tanto cuidado até agora. Não acho que ele ia acabar com tudo num ponto destes.
+60|Esse cara quer se divertir com o jogo até o último minuto.
+61|Até que alguém chegue na porta [9].
+62|June não disse nada.
+63|...
+64|Só olhava fixo para Junpei, com os olhos molhados de tristeza.
+65|Junpei retribuiu o olhar e pôs a mão de leve no ombro dela.
+66|Vai dar tudo certo. A gente vai se ver de novo. Com certeza.
+67|June mordeu o lábio e fez que sim com a cabeça...
+68|Tá... Promete...?
+69|Disse ela, num sussurro.
+70|Foi então que Santa se intrometeu...
+71|Uaaah... Até que enfim acabou, hein?
+72|Espreguiçando-se todo, ele continuou:
+73|Bom, com isso, tá quase tudo resolvido.
+74|Eu e a Clover ficamos com o que sobrar.
+75|Deixa eu ver... Eu vou pra [7] e a Clover pra [8], é isso?
+76|Clover, alguma objeção...?
+77|Clover desviou o olhar e pareceu pensar um pouco...
+78|Tanto faz...
+79|Respondeu, seca.
+80|Beleza, então tá decidido.
+81|Vamos nessa!
+82|Ao comando de Santa, os seis se dividiram, cada um para o seu lado.
+83|Santa, Seven e June foram para a porta [7]...
+84|Clover, Lotus e Junpei, para a porta [8].
+85|Pararam diante da porta. ^Com a mão no peito, Lotus perguntou:
+86|Estão prontos?
+87|Estou...
+88|Uhum...
+89|Lá vai, hein?
+90|Abriu...!
+91|Do outro lado, havia um corredor estreito.
+92|Certo...!
+93|Vamos!
+94|Lotus e Clover se lançaram para dentro dele.
+95|Assim que cruzaram a porta, as pulseiras das duas emitiram um som eletrônico.
+96|Os detonadores de tempo dentro delas tinham sido ativados!
+97|Junpei ia correr logo atrás delas...
+98|Mas...
+99|...Ngh!
+101|Ele olhou para a esquerda. ^Para a porta [7]...⑳n⑳w15.
+102|Lá estava June, sozinha.
+103|Ela também tinha parado, bem em frente à porta aberta.
+104|Os olhos dos dois se encontraram.
+105|June...
+106|Junpei-kun...
+107|E eles assentiram.
+108|Tudo isso... durou apenas 1,5 segundo.
+110|O que está fazendo?!
+111|Um puxão fortíssimo no braço, ^e Junpei foi arrastado porta adentro.
+112|Atrás dele, veio o som da porta numerada se fechando.
+113|E, em seguida, da pulseira no pulso esquerdo, um som eletrônico, gelado...
+114|Faltam 81 segundos! Depressa!
+115|Com um grito agudo, Lotus se atirou para o DEAD na parede.
+116|Ngh...!
+117|Junpei e Clover também se agarraram ao DEAD.
+118|Ufa... Parou.
+119|Lotus enxugou o suor que brotava da testa.
+120|Já Clover, ao contrário, tinha o rosto tranquilo...
+121|Que besteira...
+122|Murmurou, sem se abalar, e saiu andando pelo corredor.
+123|Olhando para as costas dela, Lotus resmungou:
+124|Hunf, que garota mais sem graça.
+125|Aposto que ⑳f2.ela⑳f0. não faz sucesso nenhum com os rapazes.
+126|Depois da alfinetada, Lotus foi atrás de Clover.
+127|...Acho que essa combinação foi um erro.
+128|Ai, ai... Bom, vamos lá.
+129|E Junpei seguiu as duas.
+130|...Não tem saída.
+131|Depois de dobrar algumas curvas, o corredor chegava ao fim.
+132|Bem, há uma porta na parede da esquerda...
+133|Os três pararam diante dela.
+134|Na porta havia uma placa em que se lia "Laboratory".
+135|[Laboratory]... Um laboratório?
+136|Que nome desagradável. Não há como ser uma sala normal.
+137|É, mas não tinha outra porta. O jeito é abrir esta aqui.
+138|Junpei-kun.
+139|...Hm?
+140|Você primeiro.
+141|Lotus estendeu a mão, toda cortês...
+142|Tsc... Tá bom.
+143|Com um estalo de língua, Junpei abriu devagar a porta de ferro.
+144|E entrou, sondando o lugar com cautela.
+145|Lotus e Clover entraram logo atrás.
+146|A sala era dividida em duas por uma parede curva, em forma de arco.
+147|Na parede havia uma janela de vidro grosso, por onde se via o outro lado.
+148|Tem outra sala do outro lado da janela...?
+149|Parece uma sala de observação.
+150|Junpei se aproximou do vidro e olhou para o outro lado.
+151|Que negócio é aquele...?
+152|As palavras lhe escaparam da boca.
+153|No centro da sala em forma de leque, um boneco estava deitado em uma mesa. ^Parecia um daqueles de teste de colisão.
+154|Que coisa macabra...
+155|Quando deu por si, Lotus estava ao lado dele.
+157|Aquele boneco... parece um paciente esperando a cirurgia.
+158|Isto é um laboratório, não é? Está mais para cobaia de experimento humano.
+159|Credo...
+160|Bem, de um jeito ou de outro, é macabro.
+161|Ele não vai... se levantar de repente, vai?
+162|Sei lá.
+163|Tem uns cabos espetados nele.
+164|Vai que a gente aperta o botão errado e...
+165|Pare com isso. Só de imaginar, me arrepio toda.
+166|Lotus se abraçou e fingiu tremer.
+167|Hm, falando nisso, e a Clover...?
+168|Quando ele se virou, viu que ela ainda estava perto da entrada.
+169|...
+170|Com o rosto sombrio, continuava ali, distraída.
+171|Ela...
+172|Estava tão sozinha que dava pena.
+174|Junpei parou em silêncio diante dela e perguntou, com cuidado:
+175|Você está bem...?
+176|Sem olhar para ele, Clover respondeu de má vontade:
+177|Por quê...?
+178|Por quê...? Estou preocupado com você, ué.
+179|Faz tempo que você está calada...
+180|Não pode...?
+181|Poder, pode, mas...
+182|Ah, é? Então será que dá pra me deixar em paz?
+183|Também não é assim, né?
+184|Daqui pra frente, a gente vai ter que colaborar...
+185|Clover prendeu a respiração, mordeu o lábio e, de repente...⑳n⑳w15.
+186|Você não entende o que eu tô sentindo, Junpei!!
+187|...gritou com todas as forças.
+188|O meu irmão nunca ia me deixar sozinha e sumir assim!!
+189|Aconteceu alguma coisa, com certeza...
+190|Alguma coisa... ruim...
+191|...
+192|Sem saber o que dizer, Junpei ficou calado.
+193|Foi então que Lotus se aproximou...
+195|O que foi...?
+196|Clover olhou de relance para ela...
+197|Não quero mais saber, me deixem em paz...
+198|E virou as costas para eles.
+199|Saiu andando, a passos rápidos...
+200|Ei! Espera, Clover!
+201|Espera aí! Pra lá é...!
+202|Eu falei pra me deixar em paz!!
+203|Sem dar ouvidos a ninguém, ela continuou andando.
+204|À frente havia uma passagem quadrada, recortada na parede.
+205|Clover passou por ela... ^E no instante seguinte...!
+206|Clover, em cima de você!!
+207|Uma grade de aço despencou do alto, por cima de Clover. ^A passagem foi bloqueada.
+208|E-Ei! O que é isto?!
+209|Clover se agarrou às grades e as sacudiu.
+210|Aguenta aí! Eu já abro isto!
+211|Francamente, viu?!
+212|Junpei foi ajudar. ^E Lotus se juntou a eles.
+213|Os três fizeram força juntos para erguer a grade.
+215|Nnnnngh!!!
+216|Hnnnnngh!!!
+217|Graaaaah!!!
+218|...
+219|Não dá, nem se mexe.
+220|E-Espera aí! Dá pra não desistir tão fácil?!
+221|Ninguém desistiu. Isto deve ser mais uma das armações do Zero.
+222|Se for, tem que haver um jeito de abrir...
+223|Junpei assentiu.
+224|Enfim, vamos procurar.
+225|Eu e a Lotus olhamos deste lado. Clover, você cuida daí.
+226|T-Tá, pode deixar!

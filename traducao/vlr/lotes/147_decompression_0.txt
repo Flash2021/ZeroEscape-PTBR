@@ -1,0 +1,320 @@
+0|Ten|Hmph. ^This thing's pissing me off.|ふんっ……実に忌々しいのぉ。
+1|Sig|Well, I don't like it either, but we don't really have a choice, do we?|忌々しくったって、調べないわけにはいかないだろう？
+2|Sig|If it's here, then it's probably part of one of these puzzles...|あんなところにあったんだから、きっとなにかの手がかりに違いないし……。
+3|Ten|No. That damn thing's not going to help us get outta this room.|いや、そんなヌイグルミ、ここを出るのには役に立たんよ。
+4|Ten|Just leave it. We can come back to it later.|そいつを詳しく調べるのは後まわしじゃ。
+5||A Zero Jr. doll. ^I guess it won't help us get out of here.|ゼロ兎のヌイグルミだ。ここを出るのには役に立ちそうもない。
+6||We should take a closer look at it later.|詳しく調べるのは後にしよう。
+7|Clo|Oh my God, it's so cute!|うわぁー、かわいい！ゼロ兎のヌイグルミだぁ！
+8|Ten|How the hell is this cute?!|こいつのどこがかわいいと言うんじゃ！
+9|Ten|It's hideous!|グロテスクなだけじゃろう！
+10|Clo|You really think so...?|えー、そうかなぁ……？
+11|Sig|Uh, guys... ^Did you look at the stomach?|ところでこれ……お腹のところにカラフルな模様がペイントされてるよな？
+12|Ten|Creepy...|気色悪いのぉ……。
+13|Clo|What do you think it means?|なにか意味があるのかな？
+14||A Zero Jr. doll. ^It has a colorful pattern on its stomach.|ゼロ兎のヌイグルミだ。腹部にカラフルな模様がペイントされている。
+17|Ten|What're you doing with that?|シグマ、そんなものを持ち出して、なにをするつもりじゃ？
+18|Ten|Just leave it alone!|詳しく調べるのは後でかまわんじゃろう。
+19|Ten|We've got bigger problems!|今はそれよりも――！
+20|Sig|Yeah, yeah, we need to get out, I know.|ここを出るほうが先、か……。
+21||A small suit of protective clothing. ^Guess we don't need it right now.|小さな防護服だ。ここを出るのには役に立ちそうもない。
+23|Ten|It's so small...|それにしても小さな防護服じゃな。
+24|Clo|I know! ^Isn't it cute?!|うん。かわいいね。
+25||A small suit of protective clothing.|小さな防護服だ。
+26|Clo|So you think this is just the right size?|ところでこの防護服、サイズ的にぴったりっぽくない？
+27|Sig|For you?|四葉に？
+28|Clo|No, of course not... ^I mean, I know I'm a tiny, delicate flower, but even I wouldn't fit into this.|まさか……。いくら小柄でスリムな私でも、さすがにこれは着れんでしょ。
+29|Sig|Then who _would_ it fit?|じゃあ、なににぴったりだって言うんだよ？
+30|Clo|That doll you found in the decompression chamber.|アレだよ、アレ。減圧室で手に入れたやつ。
+31|Clo|Wouldn't that just be adorable?|アレにこの服を着せてみたらどうかなぁ？
+33||Clover thinks maybe the doll I found in the decompression chamber might fit in it...|四葉は『減圧室で手に入れたアレに着せてみてはどうか？』と言っていたが……。
+35|Ten|Whoa, look at that. ^It's a perfect fit.|おお、ぴったりと収まったな。ジャストフィットじゃ。
+36|Ten|Hey! We're not here to play dolls!|って、着せ替えごっこをして遊んでいる場合か！
+37|Ten|Put that damn thing down and—|今はそれよりも――！
+38|Sig|I know, I know.|わかってるって……。
+39||The Zero Jr. doll, dressed up in the protective suit. ^Doesn't look like it'll help us right now, though.|防護服を着用したゼロ兎のヌイグルミだ。ここを出るのには役に立ちそうもない。
+41|Ten|Huh. ^Did you put that suit on him?|ふむ。ゼロ兎のヌイグルミに防護服を着せたんじゃな。
+42|Ten|Pretty good fit.|サイズはぴったりだったというわけか。
+43|Clo|Hey, isn't there something on the stomach there?|ねえ、これ、お腹のところになにか書いてあるよ？
+44|Sig|It looks like an 8...|数字の８、か……？
+45|Ten|Yeah, like you'd see on a calculator or something.|デジタル表示の書体じゃな。
+46||The Zero Jr. doll, dressed up in the protective suit. ^There's a digital-looking "8" on its stomach.|中にゼロ兎のヌイグルミが入った防護服。腹部にデジタル表示の書体で８と記されている。
+47|Sig|What should we do with it?|ところでこれ、どうすりゃいいんだろうな？
+48|Ten|Doesn't it go over there?|あそこに配置するのではないか？
+49|Sig|Where?|あそこ……？
+50||The Zero Jr. doll, dressed up in the protective suit.|中にゼロ兎のヌイグルミが入った防護服。
+51||Tenmyouji seems to think it goes over there...|天明寺は『あそこに配置するのではないか？』と言っていたが……。
+52|Sig|Have you seen any keyholes around here?|なあ、この部屋のどこかで、鍵穴を見かけなかったか？
+53|Ten|Don't think so.|いや、そんなものはどこにも……。
+55||A small key. ^I don't think it's going to help us get out of here.|小さな鍵だ。ここを出るのには役に立ちそうもない。
+57|Clo|Do you think maybe you're supposed to put it in a keyhole?|小さな鍵だね。どこか鍵穴のついてるところに挿し込むんじゃない？
+58|Sig|What _else_ would I do with a key?|まあ、鍵の使い道と言ったら、それぐらいしかないしな。
+59||A small key. ^Probably goes in a keyho—what am I saying?!|小さな鍵だ。どこかのロックを解除できるのだろう。
+60|Clo|Hey... ^Do you think that's a key for the lockers?|ねえシグマ、もしかしたらそれ……ロッカーの鍵かもよ？
+61|Sig|Huh?|ロッカーの……鍵？
+62|Clo|Don't you remember? The lockers were, uh, locked.|ほら、ガッチリと施錠されてて開かなかったロッカーがあったじゃん。
+63|Clo|Maybe that key opens them.|あそこの鍵なんじゃないかなぁ？
+64||A small key. ^Clover thinks maybe it opens the lockers, but...|小さな鍵だ。四葉は『ロッカーの鍵ではないか？』と言っていたが……。
+65||A small key. ^Probably unlocks something.|小さな鍵だ。どこかのロックを解除できるのだろう。
+66|Ten|Hm... ^You got that off the elevator, right?|ふむ。リフトにあった鍵か……。
+67|Ten|I got a feeling it's not gonna do us much good in this room.|じゃが、この部屋にはそれを使う場所はないと思うぞ。
+70|Ten|Wonder what this key goes to...|小さな鍵じゃな。どこの鍵じゃろうか……。
+72||The only thing we can open is...|これを使って開けそうなところと言えば……。
+77||A tablet. ^Looks like the battery's dead.|小型のハンディモニターだ。電源が切れているため使いようがない。
+78||A tablet. ^Don't think this is going to help us get out of here.|小型のハンディモニターだ。ここを出るのには役に立ちそうもない。
+80|Clo|Hm... ^A tablet, huh...|うーん……小型のハンディモニターかぁ……。
+81|Clo|There's nothing on the screen.|画面にはなにも表示されてないね。
+82|Sig|I don't think the power's on.|電源が入ってないみたいだ。
+83|Clo|Is there a switch or something?|スイッチは？
+84|Sig|Not that I can find.|見当たらない。
+85|Clo|Really...?|なによ、それ……。
+86|Clo|How the heck are we supposed to turn it on, then...|じゃあ、一体どうやって電源を入れるの？
+87|Ten|Take a closer look.|よく見ろ、四葉。
+88|Ten|It doesn't have a switch, but it does have a USB port.|確かにスイッチは見当たらないが、その代わりにUSBポートがついておる。
+89|Ten|Maybe if we plug it in...|じゃから、おそらくここにケーブルを挿し込めば……。
+90|Clo|It'll turn on?|自動的に電源が入る、と……？
+91|Ten|I think so.|たぶんな。
+92||A tablet. ^It has a USB port on it.|小型のハンディモニター。USBポートがついている。
+93||A tablet. ^It has a USB port on it.|小型のハンディモニター。【USBポート】がついている。
+95|Ten|This...this is... ^This is a laser emitter!|こ、これは……エネルギービームの照射パーツ！
+96|Sig|What the hell? That sounds like something from a kid's show.|な、なんだその小学生が喜びそうな名前は……。
+97|Ten|Well what am I supposed to call it? ^That's what it is.|仕方がないではないか。それ以外に呼びようがないのじゃから。
+98|Sig|What does it do?|で、そいつは一体何なんだ？
+99|Ten|Focuses and emits a high-intensity laser. They're usually used to transmit energy.|高出力のレーザー光線を照射する端末じゃよ。
+100|Ten|Didn't think I'd find one of them _here_...|まさか、この施設にこんなものまであるとは……。
+102|Ten|Whatever. ^C'mon, let's hook it up.|まあいい。とにかくこのパーツを取りつけてみよう。
+103|Sig|Hook it up to what?|取りつけるって、どこに……？
+104|Ten|The end of one of these cables.|ケーブルの、ジョイント部分にじゃよ。
+105||A purple laser emitter. ^I can put it on the ends of cables...|紫色のエネルギービーム照射パーツ。ケーブルのジョイント部分に取りつけることが……。
+107||A yellow laser emitter. ^I can put it on the ends of cables...|黄色のエネルギービーム照射パーツ。ケーブルのジョイント部分に取りつけることが……。
+109||This is the key we found in the safe. ^This should open the exit.|金庫に入っていた鍵。たぶんこれを使えば出口の扉を開くことが……。
+113|Sig|This is a locker.|ロッカーだな。
+114|Ten|I sure hope Quark's all right...|それにしても、クォークは大丈夫じゃろうか……。
+115|Sig|Why would you think of that right now?|おい、どうしたんだよ、突然……。
+116|Ten|Those lockers just reminded me of him.|いや、ロッカーを見たら、つい思い出してしまってな。
+117|Ten|He's loved hiding in 'em ever since he was this high...|あいつは小さい頃からロッカーに隠れるのが好きで……。
+119||Some lockers.|ロッカーが並んでいる。
+120|Clo|Huh... ^It won't open.|あれ？ここもダメだ……。
+121|Ten|No keyhole here either.|さっきと同じく、鍵穴は見当たらんな。
+122|Clo|So we can't open it, huh...|開くのは無理ってことか……。
+123|Ten|No good... ^It won't open.|ダメじゃ……。開かん。
+124|Clo|It's locked?|ロックがかかってるの？
+125|Ten|Looks like it, but I don't see a keyhole.|どうやらそのようじゃが、鍵穴は見当たらん。
+126|Clo|There's no keyhole. I don't think we can open it.|鍵穴がないんじゃ、開きようがないね。
+127|Ten|You're right. ^Guess we might as well leave these suckers alone for now.|ああ、そうじゃな。ここを開くのはあきらめたほうがよさそうじゃ。
+128||It won't open...|開かない……。
+129|Clo|Huh... ^It won't open here either...|あれ？ここもダメだ……。
+130|Ten|No keyhole, just like before.|さっきと同じく、鍵穴は見当たらんな。
+138|Sig|One of those protective suits...|ウイルス対策用の防護服……。
+139|Sig|If we put these one, we should be able to get into the decompression chamber.|こいつを着て、下の階の減圧室に入れば……。
+141|Clo|Well, let's do it then!|とにかく、着てみようよ。
+142|Sig|You managed to get it on?|おい、どうだ？着られたか？
+143|Clo|Yeah. ^It's a little big on me, but I think I should be okay.|うん。ぶかぶかだけど、いちおう……。
+144|Ten|I'm ready to go.|こちらも準備完了じゃ。
+145|Clo|Good. ^Should we go then?|それじゃあさっそくだけど、行ってみる？減圧室。
+146|Ten|Yeah, might as well.|ああ、そうじゃな。
+147|Ten|It's a protective suit. Keeps viruses and stuff out. ^Looks like there's a bunch of 'em.|ウイルス対策用の防護服じゃな。何着もあるようじゃ。
+148|Sig|I still can't believe it... ^How can the whole outside world be infected with some virus?|それにしても、とてもじゃないが信じられないな。外の世界がウイルスだらけだなんて……。
+149|Clo|Yeah... ^It's too horrible...|うん……。そんなことありえないよ……。
+150|Clo|I hope it's not true...|絶対に……。
+151|Clo|It...it can't be...|絶対に…………。
+154|Clo|I think Zero Sr. just put these here to mess with us.|たぶんこの防護服は、ゼロボスが私たちをからかうために用意しておいたんだと思う。
+155|Ten|I hope you're right...|そうであれば……いいがのぉ……。
+158||A set of protective clothing to prevent viral infection.|ウイルス対策用の防護服だ。
+160||Trying to guess what's going on in the rest of the world isn't going to do us any good.|外の世界のことについては、憶測を重ねても仕方がない。
+161||Once we get out, we can see for ourselves.|とにかく、自分の目で確かめないことには……。
+162||The lockers are full of suits of protective clothing.|ロッカーの中にウイルス対策用の防護服が入っている。
+163|Sig|Can we take these off now?|もう脱いでもいいよな、この防護服。
+164|Clo|Yeah, I think so.|うん、そうだね。
+165|Clo|I mean, we unlocked the door to the decompression chamber, right?|減圧室の扉のロックは解除したし……。
+166|Ten|Yeah. No point keeping the damn things on now.|ああ、もはや着ている必要はなかろう。
+167|Ten|Off they go.|脱ぐとしよう。
+168|Clo|Aaaaah... ^Feels much better.|ふぅーっ……すっきりしたっと。
+169|Sig|Clover, you're drenched in sweat.|四葉、汗だくだな。
+170|Clo|Hey! You're not thinking...creepy stuff, are you?|あ、今エロいこと考えたでしょ？
+171|Sig|Of course not!|考えてねえよ！
+172|Ten|Just put them back in the locker.|脱いだ防護服は、もとのロッカーに戻しておくんじゃぞ。
+173|Clo|Okay!|はーい。
+174|Clo|You better not, like, smell mine or something, Sigma!|シグマ、私の防護服の匂い、嗅がないでよ？
+175|Sig|I'm offended you would even suggest such a thing!|嗅ぐか、バカ！
+176||Th-This is Clover's suit...!|こ、これは……四葉が着てた防護服……！
+177||Maybe just...just once. Who would it hurt...?|ちょっとだけ……嗅いでみるか……。
+178||No! You idiot! ^What are you thinking?!|バカ！なにを考えてるんだ、俺は！
+179||This isn't the time for that!|こんなときに……不謹慎にもほどがあるだろう！
+180||But...just a little...|でも……ちょっとだけなら……。
+181|Sig|*Sniff* *Sniff* ^*Sniff* *Sniff*|くんかくんか……。くんかくんか……。
+182|Sig|Aaaahhh... Clover's smell...|うわーん、四葉たんの匂いがするよぅ……。
+183|Sig|Wait...why does she smell like...old people and booze...?|雨の日の子犬のような香りだよぅ……。
+185|Clo|Hey! What are you doing, you creep!?|ちょっと！なにやってんのよ、この変態！
+186|Ten|Uh, Sigma...that's... ^That's my suit.|シグマ……それ……わしが着ておった防護服。
+187|Sig|O-Oh my God...|うそ～ん……。
+188||A set of protective clothing to prevent viral infection. ^Don't need to wear it anymore.|ウイルス対策用の防護服だ。もう着る必要はないだろう。
+190|Clo|This is the manual I was telling you about.|これ、さっきのマニュアルだよ。
+191|Clo|Remember I read it to you?|ほら、ここに入って来たときに、私が読み上げたでしょ？
+192|Sig|Oh you mean that thing about how we had to wear the protective suits to enter the decompression chamber?|『減圧室に入るときには、必ず防護服の着用を……』みたいなことが書いてあったやつだな？
+193|Clo|Yeah.|うん。
+194|Clo|Well, there was another piece of paper in there. It has some kind of...drawing on it.|ああ、そう言えば、他にもなにか、図みたいなものが描かれた紙が、挟まってたような……。
+195|Sig|What...?|図みたいなものが……描かれた紙？
+196||A bench.|ベンチだ。
+198|Sig|A bench.|ベンチだな。
+199|Clo|Is that what you use to tighten bolts?|むぎゅ～ってするやつ？
+200|Sig|It's a wrench.|それはペンチだ。
+201|Clo|Ouch! ^ That hurts.|やばい！絶体絶命！
+202|Sig|It's a pinch.|それはピンチだ。
+203||A bench.|ベンチがある。
+204|Sig|This is a chair, right?|これ、椅子だよな？
+205|Ten|I'd call it a bench.|ベンチではないか？
+206|Sig|Same difference. ^You put your butt on it either way.|どっちだって同じだろう。人が座るものであることに変わりはない。
+207|Ten|Huh.|ふむ……。
+208|Ten|Anyway, you see these symbols on the top?|ところでこのベンチ、座面のところに奇妙なマークが描いてあるのぉ。
+209|Sig|Yeah. ^Six of them.|ああ。６つの黄色いマークが……。
+210|Ten|Maybe it's a clue.|なにかのヒントかもしれんな。
+211||There are six symbols on the bench, drawn in yellow.|ベンチに６つの黄色いマークが描かれている。
+212||There are a number of strange symbols drawn on the bench.|ベンチに奇妙なマークが描いてある。
+213|Sig|Looks like we've got a trapezoid, something that looks like a diamond...|台形と、三角形をふたつ並べたもの……。
+214|Ten|An arrow, a star, a cylinder...|それから、矢印と星と円柱……。
+215|Sig|And two triangles pointing at one another, like an hourglass.|最後は、さっきとは逆の向きに三角形を並べたものだな。
+216|Ten|What the hell's all this supposed to mean?|はてさて、どんな意味があるのやら……。
+218||Part of the seat is torn.|シートの一部が破れている。
+220|Clo|Part of the corner's gone.|シートの隅っこのところが破れてるね。
+221|Clo|Did you eat it, Sigma?|シグマ、もしかして食べた？
+222|Sig|No!|食べねえよ！
+224|Ten|Pipes. ^Nothing suspicious here.|パイプじゃな。特にこれといって、怪しいところはないようじゃ。
+225||Pipes.|パイプだ。
+227||A pipe.|パイプがある。
+228|Clo|Give me a "P"!|パ！
+229|Ten|Give me an "I"!|イ！
+230|Sig|What is wrong with you?!|プ！
+231||Just an ordinary pipe.|なんの変哲もないただのパイプだ。
+232||A large machine.|大型の機械が設置されている。
+233||There are several colored squares on the side of it.|装置に色分けされた図形が描かれている。
+234|Sig|Huh... ^I wonder what these are about...|うーん……わけのわからん図形だな。
+235|Clo|Do you think they mean something?|なにを表わしてるんだろうね？
+236||There are colored squares on the side here...|装置に色分けされた不思議な図形が描かれている。
+237|Clo|There are three colors and seven squares.|７つの四角形が３色に塗り分けられてるよ。
+238|Clo|The top and middle rows are green and purple. ¶Read from the left, the bottom row is cyan, green, and purple.|上段と中段は【緑と紫】の配色。下段には左から順に/【水色・緑・紫】の色が並んでる。
+239|Clo|Man, what is this...?|うーん……本当に何なんだろうね、これ……？
+241||The top and middle rows are green and purple. ¶Read from the left, the bottom row is cyan, green, and purple.|上段と中段には【緑と紫】のマスが、/下段には【水色・緑・紫】のマスが並んでいる。
+242||The Zero Jr. doll has been dressed in the small protective suit, and is now...standing on the chair.|椅子の上……【防護服を着たゼロ兎のヌイグルミ】が立っている。
+243||Should I put the dressed-up Zero Jr. doll here...?|こいつを……。この【防護服を着たゼロ兎のヌイグルミ】をここに置けばいいのか……？
+244|Ten|Why don't you try putting him on the stool?|なあシグマ、さっきのアイツを、この椅子の上にのせてみてはどうじゃろう？
+245||A stool.|椅子がある。
+246||Tenmyouji seems to think I should put that doll on here, but...|天明寺は『さっきのアイツをこの椅子の上にのせてみてはどうか？』と言っていたが……。
+247|Ten|This stool is probably what the message was talking about.|モニターのメッセージにあった【所定の位置】とは、おそらくこの椅子のことじゃろう。
+248|Sig|So I should stand up that suit and put it here?|じゃあここに【小型の防護服】を【直立させた状態】でセットすればいいのか？
+251||I guess I need to stand the child-sized suit here, but...|ここに【小型の防護服】を【直立させた状態】で設置すればいいようだが……。
+252|Sig|All right... ^Let's just set him here...|えーと……このヌイグルミをここに置いて、と……。
+256|Sig|Nothing's happening...|特に……なにも起こらないな。
+257|Clo|Yeah...|そ、そうだね……。
+258|Ten|Maybe the doll by itself isn't enough?|このヌイグルミだけでは意味がないのでは？
+259|Sig|What do you mean?|ん？どういうことだ？
+260|Ten|Just pick it back up.|とにかくそいつは回収しておくんじゃ。
+262||A stool. ^We put the doll on it, but nothing happened. ^What should we do next?|椅子がある。ヌイグルミをそのまま置いても特に変化はなかった。ということは……？
+263||Hm... ^Just putting the suit on the stool by itself doesn't seem to do anything.|うーむ……こんなところに防護服を置いてもなぁ……。なにか違うような気がするが……。
+264||A stool. ^I don't think just putting the suit here will do anything.|椅子がある。防護服をそのまま置いても、どうにもならないような気がする。
+265||A stool. ^I think I'm supposed to put something on it, but...|椅子がある。おそらくこの上になにかを配置するのだと思うのだが……。
+266|Clo|Hey... Why don't you try putting it on here?|ねえシグマ、さっき手に入れたアレ……この椅子の上にのせてみたらどうかなぁ？
+268||Clover seems to think I should put something on it, but...|四葉は『さっき手に入れたアレをこの椅子にのせてみてはどうか？』と言っていたが……。
+269|Clo|You think we're supposed to sit on the stool?|椅子があるね。ここに座れってことかな？
+270|Sig|What's going to happen if we do that?|座るとどうなる？
+271|Clo|It'll go round and round and round and you'll get dizzy!|くるくるくる～ってまわって陽気になる。
+273|Clo|I'm just messing with you... ^You see how there's this sort of panel thing here?|冗談はさておき……。この椅子、まわりに囲いみたいなものがついてるでしょ？
+274|Clo|I think this machine is some kind of scanner.|これってたぶん【スキャナ】的なものだと思うんだよね。
+275|Clo|If I'm right, maybe it can tell you if there's anything wrong with your body or something.|もしもそうだとしたら、ここに座ると、体の悪いところを調べることができちゃったりとか。
+276|Sig|Really?|本当か……？
+277|Clo|I dunno.|本当かどうかなんてわからないよ。
+278|Clo|Just seemed like maybe that's what it was.|ただ、そうじゃないかなぁ～って思ったから、言ってみただけ。
+279||A stool. ^...Nope, nothing happens if I sit on it.|椅子がある。座ってみたが、特になにも起こらなかった。
+280||A stool. ^Not for me to sit on, apparently.|椅子がある。座るためのものではなさそうだ。
+281||Does that mean I'm supposed to put something else on it?|だとしたら、別のなにかをのせるのか……？
+283|Ten|Hm. ^Looks like that did the trick.|ふむ。これで検査ができるようになったな。
+284|Ten|Give that tablet another shot, why don't you.|さあ、もう一度モニターに触れてみるんじゃ。
+285||The Zero Jr. doll has been dressed in the small protective suit, and is now standing on the chair. ^I should be able to use the tablet to examine it...|【防護服を着たゼロ兎のヌイグルミ】だ。モニターに触れると、検査とやらができるらしいが……。
+286|Ten|Ah. ^Now we can scan it.|ふむ。これでスキャンができるようになったな。
+287|Sig|Scan?|スキャン？
+288|Ten|I just remember what this thing's for.|思い出したんじゃよ。
+289|Ten|It's used to scan for any holes in the protective suit.|こいつは、防護服に穴があいていないかどうかを調べる機械なんじゃ。
+290|Ten|I ran into one of these babies on the job a while ago.|前に仕事で、これと似たものを修理したことがあってな。
+291|Ten|Anyway, it should be able to give you a good look at the suit that doll's wearing.|とにかくこいつを使えば、ヌイグルミが着ている防護服にスキャンをかけることができる。
+292|Ten|What're you waiting for?|あとは……。
+293||The Zero Jr. doll and his little suit are all ready. ^Time to get to work.|【防護服を着たゼロ兎のヌイグルミ】だ。あとは……。
+294||The main body of the machine. ^The tablet's connected to it.|装置の筐体だ。接続したモニターが置いてある。
+295|Sig|Well, this is...the machine, I guess.|装置の筐体か……。
+296|Clo|I can't find a power button.|電源ボタンは見当たらないね……。
+297|Ten|Me either, but there's a cord coming out of the back. ^See?|その代わり……なのかどうかはわからんが、奥のほうからコードがのびておるな。
+298|Sig|Yeah...|ああ、確かに……。
+299|Clo|That's a USB cable. ^You think we're supposed to plug it into something?|これ、USBケーブルだね。なにか【USBポートのついた装置】でも取りつけるのかな？
+300|Clo|Oh, hey! ^You've already got it!|ってシグマ――それもう持ってるじゃん！
+301|Clo|Hurry up and plug it in!|さっさと接続してよ！
+302||Right. ^Let's just connect these, and...|よし。これをここに取りつけて、と……。
+303|Ten|There's a cable coming out from the back.|装置の筐体じゃ。奥のほうからケーブルがのびておる。
+304|Ten|What're you waiting for, Sigma? Plug it in.|さあシグマ、例のアレをつないでみてくれ。
+305||I think I've got the thing this USB cable is for.|USBケーブルがついた筐体だ。例のアレを接続することができそうだが……。
+306||This appears to be the main...body of whatever this machine is. ^It has a USB cable coming out of the back.|装置の筐体だ。奥のほうからUSBケーブルがのびている。
+308|Sig|It almost looks kind of like a computer...|装置の筐体だな。
+309|Clo|_You_ almost look kind of like a computer.|このたびはご愁傷さまでしたりらりらぁ～ん♪/れろれろれぇ～ん♪
+310|Sig|Knock it off, Clover. ^That's handsome and incredibly clever.|そ、それはもしや――葬儀の狂態！？
+311|Clo|_You're_ handsome and incred—^Hey!|お焼香のやつパクパク。お焼香のやつパクパク。
+314||Maybe I can connect something to that USB cable...|なにか【USBポートのついた装置】を接続できるのかもしれない。
+316|Ten|Looks just like the passwords I found in the AB room and the infirmary.|例のパスワードじゃな。ＡＢルームと、前に探索した医務室で見たものと同じじゃ。
+317|Clo|Yeah!|やったね！
+318|Clo|This oughta open that safe!|これを入力すれば、金庫の扉を開くことが……！
+319|Clo|Huh? ^This one's different...|ん？さっきとは違うパスワードだね。
+320|Clo|You think it'll open the safe too?|これもやっぱり、金庫を開くためのもの？
+321|Sig|Well, no harm in remembering it.|とにかく覚えておこう。
+322|Sig|Okay, let's give this a shot!|よし、とにかくやってみよう！
+323||Well, that's a solution, but it's the same one as before.|いちおうクリアはしたようだが、入力したのはさっきと同じ数字だ。
+324||The screen hasn't changed.|画面に変化はない。
+327|Clo|Good job! ^You deserve a pat on the back!|やったね、シグマ！いい子いい子してあげる！
+328|Sig|Don't patronize me!|えーい、やめい！
+329|Ten|Hey, the color's changed.|ところで、モニターの色が変わっておるぞい。
+330|Clo|You're right...|あ、ほんとだ……。
+331|Sig|Huh? ^Did...^did I solve it?|あれ？解けた……のか？
+332|Clo|Looks like it.|うん、そうみたいだね……。
+333|Clo|I mean, the color changed and everything...|モニターの色、変わってるし……。
+334|Sig|Huh... ^I don't get this.|うーん……わからん。
+335||Damnit... ^What am I supposed to do?|まいったな……。一体どうすれば……。
+336|Clo|Are you okay? ^Do you think you can solve it?|大丈夫、シグマ？解けそう？
+337|Sig|I dunno, I feel like it's making my brain _de_-solve...|ああ、溶けそうだ。脳みそが……。
+338|Clo|Maybe you don't have enough hints?|ねえ、手がかりが足りないんじゃないの？
+339|Sig|You think?|手がかり……？
+340|Clo|Like, maybe if you could find something that shows the order the colors go in or something...|たとえば、なにか色の順番が書いてあるものとか……。
+341|Clo|That might tell you what numbers you should be putting in.|それさえあれば、どんな数字を入力すればいいのか、見えてくると思うんだけど……。
+342|Sig|Hm...|うーん、手がかり……手がかりか……。
+343|Sig|I wonder where I'd find more hints...|一体どこにあるんだろうな、そいつは……。
+344|Clo|What about the lockers downstairs?|たとえば、下の階のロッカーの中とか……。ありそげじゃない？
+345|Sig|Good idea...|下の階の……ロッカー？
+346||I guess I don't have enough hints.|どうやら手がかりが足りないようだ。
+347||Clover suggested the lockers downstairs...|四葉は『下の階のロッカーにありそうだ』みたいなことを言っていたが……。
+348|Clo|Hey, have you looked at that paper with the colors on it?|ねえシグマ、あの【カラフルな図の描かれた紙】ちゃんと見てる？
+350|Clo|You know, the one we found downstairs.|ほら、下の階のロッカーに入ってたやつだよ。
+351|Clo|I think it might help us solve this one.|あれを見れば、解けると思うんだけど……。
+352|Ten|You still haven't figured it out?|シグマ、まだわからんのか？
+353|Ten|Take a good look at that paper with the colors on it.|例の【カラフルな図の描かれた紙】をよく見るんじゃ。
+354|Ten|How're they lined up?|どんな配列で色が並んでおる？
+355|Sig|Uh... ^Well, the top row is cyan, red, blue, yellow, purple, and black.|えーと……まず上段については……/【水・赤・青・黄・紫・黒】の順で色が並んでるな。
+356|Sig|Kinda weird that it's got two shades of blue...|【水】っていうのは【水色】のことだが……。
+357|Ten|Okay, so what are the middle and bottom rows like?|ふむ、よろしい……。では続けて、中段と下段の配色についても読み上げてみてくれ。
+358|Sig|The middle row is cyan, green, black, blue, and yellow...^¶And the bottom row is cyan, green, black, purple, and yellow.|中段は【水・緑・黒・青・黄】……。/下段は【水・緑・黒・紫・黄】だ。
+359|Ten|Okay, so look at the right side of the screen. ^You've got 7 digital segments that make up the "8," right?|ところで、画面の右側にはデジタル表示に用いられる７つのセグメント――断片が表示されておったな？
+360|Ten|What color do you get from each segment? ^I seem to remember each one had a different color...|この各部に触れると、何色が表示された？７つのセグメント、それぞれで色は異なっていたはずじゃが……。
+361|Ten|I think if you match those up with the the arrangement of the colors on the note you've got, you should have your answer.|この配色と、先ほどのメモの配色……両者を照らし合わせれば、自ずと答えは見えてくるじゃろう。
+362|Ten|So go on. Give it a shot.|さあ、もう一度やってみろ。
+363|Ten|Come on. ^Remember that paper with the colors?|シグマ、例の【カラフルな図の描かれた紙】――。
+364|Ten|The top row was cyan, red, blue, yellow, purple, black, right?|その上段には【水・赤・青・黄・紫・黒】の順で、色が並んでおったんじゃよな？
+366|Ten|So answer me this.|では聞こう。
+367|Ten|Which of the 7 segments was cyan?|デジタル表示の７つのセグメントの中で、触れると【水色】が表示されるのはどの部分じゃった？
+368|Sig|The horizontal bar on the top...?|一番上の……横棒だったかな？
+369|Ten|How about red?|【赤】が表示されるのは？
+370|Sig|The top vertical bar on the left.|左側の上のほうの縦棒……。
+371|Ten|Okay, now what about blue, yellow, purple, and black? ^Where did you see those?|続けて【青・黄・紫・黒】についても教えてくれ。それぞれの色が表示されるのはどの部分じゃ？
+372|Sig|The bottom left vertical bar, the bottom horizontal bar, the bottom right vertical bar, and the bar in the middle, respectively.|左下の縦棒、一番下の横棒、右下の縦棒、真ん中の横棒。
+373|Ten|Okay. ^So the top right vertical bar was the only one that wasn't used?|ふむ。ということは、７つのセグメントのうち、右上の縦棒だけが使われていないことになるな。
+375|Ten|Well, that ought to be enough to figure it out, right?|さあ、ここまで言えば、もうわかるじゃろう。
+376|Ten|What number are you going to get when you pull out the top right vertical bar?|デジタル表示の７つのセグメントから、右上の縦棒だけを取り除いたら、どんな数字が現われる？
+377|Sig|A...6?|【６】……？
+378|Ten|Right. ^So now we know the first number.|ああ、そのとおりじゃ。これで最初の数字は判明したことになる。
+379|Ten|You've only got two left. ^Just do the same thing you did for the first number.|残る数字は２つ――。これらについても、今と同じことをやっていけばいいんじゃよ。
+380|Sig|Ah...^¶Cyan, green, black, blue, yellow and cyan, green, black, purple, yellow...|なるほど……。/【水・緑・黒・青・黄】と【水・緑・黒・紫・黄】……。
+381|Sig|I just need to figure out which number I'll get if I use the segments those color represent.|７つのセグメントの中から、これらの色が表示される部分を見つけ出せばいいってわけか。
+382|Clo|Dang it, Sigma!|ちょっとシグマ、いい加減にしてよ！

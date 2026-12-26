@@ -1,0 +1,241 @@
+0|Zero|*Yawn*|ふぁ～あ……。
+1|Zero|Oh, you're finally done?|待ちくたびれちゃったよ。
+2|Zero|You were taking so long I hopped off for a little nap.|ずいぶんと時間がかかったね。
+3|Dio|Oh for...|ふんっ。
+4|Dio|Yawning? Really?|いっちょまえにあくびなんかしやがって……。
+5|Dio|You're just a computer program.|おまえは所詮ただのＡＩ。
+6|Dio|You don't _get_ tired!|眠気なんて感じるはずないだろうが。
+7|Zero|Hey, B.O.|あ、ディオくん。
+8|Zero|My temper's got a hare-trigger, and you're awfully close to pulling it.|きみは今ぼくの逆鱗にふれたよ？
+9|Zero|So, I'd watch my mouth if I were you.|くちを慎んだほうがいいなぁ。
+10|Zero|Otherwise... Well, do you really need me to spell it out?|さもないと……わかるね？
+13|Dio|Forget it...|ケッ……。
+14|Zero|That's a good boy.|いい子なんだウサ。
+15|Zero|Aaaaaaaaall righty! Let's get back to what we were talking about earlier.|それじゃあ、さっき保留にしてた話の続きをしようかな。
+16|Zero|Namely, how do you get more BP?|【ＢＰ＝バングルポイント】を【９以上】にするにはどうすればいいか……。
+17|Sig|We go into the AB Rooms, right?|あそこにある【ＡＢルーム＝アンビデックスルーム】に入ればいいんだろ？
+18|Sig|Look...|そのためのカードキーなら、ほら……
+19|Sig|We've got some keys for them right here.|ここにある。
+20|Sig|K and Quark have two each, so we've got six all together.|Ｋとクォークも２枚ずつ持ってるから合計で６枚だ。
+21|Lun|But...who goes into what room?|でも、誰がどの部屋に入ればいいんでしょう……？
+22|Zero|Uh... That doesn't really matter.|えーと……特に決まってないよ。
+23|Zero|Anybunny can go into any room.|誰がどの部屋に入ってもいいんだウサ。
+24|Ali|But there are only six rooms.|だけど、部屋は６つしかないわよ？
+25|Zero|Didn't I tell you?|だから言ったじゃん。
+26|Zero|The two members of a pair share the same destiny!|『表示が同色のペアバン２名は一心同体、運命共同体だ』って……。
+27|K|Then you mean both members of a pair need to go into the same room?|つまり『ペアバンの２名は一緒に同じ部屋に入る』ということですか？
+28|Zero|Yes yes yes!|そういうこと。
+29|Qua|What do we do after we go into the room?|それで、部屋に入ったらどうすればいいの？
+30|Zero|Play a game.|ゲームをするんだよ。
+31|Zero|Just like it says on the door...|部屋の名前にもあるとおり――
+32|Zero|You play the Ambidex Game!|【ＡＢゲーム＝アンビデックスゲーム】ってやつをね。
+33|Ten|Wait.|待て。
+34|Ten|What's "Ambidex" supposed to mean anyway?|そもそも『アンビデックス』とは一体何なんじゃ？
+35|K|I would guess it's short for "ambidexterous"...|おそらく『ambidexterity』の略ではないかと……。
+36|K|Most use the word to refer to the ability to use both of one's hands, instead of favoring the left or right, but it can also be taken to mean someone who is duplicitous or two-faced.|両利き、二心、二枚舌……転じて、狡猾さや不誠実、裏切りといったニュアンスも含む名詞のことです。
+37|Sig|It's a game of betrayal, then...|要するに『裏切りゲーム』ってことか……。
+38|Zero|Well, yes, I guess you could put it that way.|まあ、簡単に言うとそうなるね。
+39|Qua|Then what's the Nonary Game?|じゃあ、さっき言ってたノナリーゲームっていうのは？
+40|Zero|Ah, _that_ refers to the whole enchilada.|それはこのゲーム全体のことを指した呼び方なんだウサ。
+41|Zero|The Nonary Game is a game where you try to open the number nine door and escape...|【９】の扉を開いて脱出するまでを競うのが――【ノナリーゲーム】……。
+42|Zero|The Ambidex Game is just a minigame you play as part of the larger one.|その中で行われるちっちゃいゲームが――【アンビデックスゲーム】……。
+43|Zero|Make sense?|わかった？
+44|Dio|Like hell. This shit is confusing.|ったく、ややこしいなぁ。
+45|Zero|Is it?|そうかな？
+46|Zero|Or is it that you're just a few carrots short of a bushel?|きみの頭の回転が鈍いだけなんじゃないの？
+47|Zero|What do you think, B.O.?|ディオくん。
+48|Dio|You arrogant little bastard...|チッ、いちいち癇にさわる奴だな。
+49|Zero|Eeehe he he he...|くくくくくっ……。
+50|Zero|Weeeeell, that's just how I am, so you better get. Used. To. It. Now, could I have you all move to the AB Room please?|まあ、とにかくそういうことだから、さっそくだけど、ＡＢルームのほうに移動してもらえるかな？
+51|Zero|I'll give you more specifics once everyone's inside.|詳しい説明は中でしよう。
+52|Zero|I think it'll probably be easier to understand that way...|そのほうがわかりやすいと思うし……。
+53|nov|K, Quark, and myself each gave one card to Luna, Alice, and Tenmyouji.|俺、Ｋ、クォークの３人は、それぞれカードキーのうちの１枚を、ルナ、アリス、天明寺に手渡した。
+54|nov|Then we headed into the AB Rooms.|そしてＡＢルームへ……。
+55|nov|There wasn't really any discussion of who'd go into which door, and Phi and I found ourselves heading into the leftmost room.|『誰がどの部屋に入ってもいい』とのことだったので、俺たちは適当に分かれて扉の前に向かった。
+57|Sig|Looks like everybody else has gone in already.|他の５チームは扉を開いたみたいだな。
+58|Sig|Think we should head in too?|俺たちもいくぞ？
+59|Phi|Why are you asking me?|いちいち断らなくてもいい。
+60|Phi|Just hurry up and get in there.|さっさとやれ。
+61|Sig|Okay, okay...|はいはい……。
+62|Ann|An Ambidex Gate has been opened.|アンビデックスゲートガ…開放…サレマシタ。
+63|Ann|Forty-five minutes remain until Ambidex Game polling closes.|アンビデックスゲーム…投票ノ…締メ切リマデ…残リ…45分…デス。
+64|Sig|What?|なんだよ。
+65|Sig|This game's got a time limit too...?|このゲームにもタイムリミットが……って――。
+66|Sig|...What.|……え？
+67|Sig|...What?|……え？？
+68|Sig|...What!?|……ええっ！？
+69|Sig|What the hell! Who is this?!|おいおいおいおい、誰なんだよ、こいつは！
+70|Phi|Fuck if I know!|知るか！
+71|Phi|Look, it doesn't matter who she is, just get everybody over here!|それよりも早くみんなを！
+72|Sig|Y-Yeah, right!|あ、ああ、わかった！
+74|Sig|Guys! Guys, get over here!|みんな来てくれ！
+75|Sig|We found someone!|人だ！
+76|Sig|There's a...a lady over here!|人がいる！
+77|Sig|She's unconscious!|部屋の中に女がひとり倒れてるんだ！
+78|nov|I didn't wait for a response, just turned around and followed Phi into the room.|みんなが集まるのを待たずに、俺とファイは室内へと踏み込んだ。
+79|nov|We knelt down next to the woman, and turned her over as gently as we could manage.|女性のかたわらに駆け寄り、その体を仰向けに倒す。
+80|nov|All that greeted us was—|すると目に飛び込んできたのは―――
+81|Sig|Blood...|血……。
+82|Sig|She's covered in blood.|血だ……。
+83|nov|I leaned down to listen at her mouth. Nothing. No breath.|あわてて女性のくちもとに耳を添える。
+84|nov|With shaking hands, I felt against her neck for a pulse.|続けて首筋に手をのばして頚動脈を探った。
+85|nov|No movement. Just cold skin.|ひんやりとした感触が指先にしみた。
+86|Dio|What the hell were you yelling—!|おい、何なんだよ、これは……！
+87|Dio|What's going on here?!|一体なにがどうなってるんだ……！？
+88|Qua|Is she...|もしかして……その人……。
+89|Sig|Quark! Don't look!|見るな、クォーク！
+90|Sig|Somebody get Quark out of here!|誰かクォークを連れて行け！
+91|Lun|O-Okay!|は、はい！
+92|Lun|C-C'mon Quark...|わかりました！
+93|K|Then...she's...|ということは……やはり……その……。
+94|Sig|Yeah...|ああ……。
+95|Sig|She's not breathing, and I can't find a pulse.|息もないし、脈もない。
+96|Sig|Her body's already cold, so I'm guessing she was... I'm guessing she was murdered a while ago.|すでに冷たくなってるから、だいぶ前に――殺されたんだろう。
+97|Ali|Murdered!?|殺された……！？
+98|Sig|Does this look like an accident or a suicide to you?|これが自殺や事故死に見えるか？
+99|Phi|Hmm...|ふむ……。
+100|Phi|It looks like she was stabbed.|胸をなにかで突き刺されたようだな。
+101|Phi|Don't see a weapon around here, though.|しかし室内に凶器は見当たらない。
+102|Phi|That means either the killer took it with them, or...it was part of them.|ということは、犯人がそれを持ち去ったか、あるいは……肉体の一部が凶器だったという可能性も……。
+103|Clo|Part of them...?|肉体の……一部……？
+104|Phi|Well, if someone was strong enough, and they had metal hands, then they might be able to stab someone in the heart.|たとえばその人物が怪力の持ち主で、指先が鋼鉄に覆われていたりすれば、胸をつらぬくのも不可能ではなかろう。
+105|K|What are you suggesting?|ファイさん、それは一体どういう意味です……？
+106|Phi|It's just a joke.|ただのジョークだよ。
+107|Phi|Don't take it so seriously.|真に受けないでくれ。
+109|Phi|Whatever. If we examine the wound we'll probably get a better idea of what the weapon was.|まあいずれにせよ、凶器がなんなのかぐらいは傷口をあらためればわかることだ。
+110|Phi|Let's get her to the infirmary.|とりあえず医務室とやらに運ぼう。
+111|Phi|Let's get her to the infirmary.|とりあえず医務室に運ぼう。
+112|Phi|She might be old, but she's still a woman.|いくら年老いているとは言っても女性は女性だからな。
+113|Phi|If we're going to do an autopsy, she should have _some_ privacy.|ここで胸元をさらすわけにもいくまい。
+114|Phi|Come on boys, let's go.|さあ、男性諸君、手伝ってくれたまえ。
+117|nov|Dio, K, and I gingerly lifted the woman up and carried her to the infirmary.|かくして老婆の遺体は、俺、ディオ、Ｋの３人で医務室へと搬送することになった。
+118|nov|Perhaps he just didn't consider himself one of the "boys," or maybe it was something else...|天明寺も『男性諸君』の中に含まれているはずだったが、彼は一切手を貸そうとはしなかった。
+119|nov|But whatever the reason, Tenmyouji only stared.|それどころか遺体に近づこうとさえせず、ただ遠まきに俺たちのことをじっと見ていただけだった。
+120|nov|His whole body was rigid, like a rope pulled almost to its breaking point, but it was his eyes that caught my attention.|そのうわめづかいの瞳はどんよりと濁り、ほのかな熱を帯びていた。
+121|nov|He wasn't staring at us; not quite. It was more like he was staring _toward_ us, a smoldering spark of...something...burning silently behind his gaze.|こちらを睨みつけているようでもあり、しかし同時に俺たちのことなどまるで見ていないようでもあった。
+122|nov|It wasn't until we were almost to the infirmary that I realized Tenmyouji hadn't spoken a single word since the moment we'd found the body.|そういえば天明寺は、死体を発見してからまだ一度もくちを開いていない。
+123|nov|I turned to look back at him.|呼吸さえもしていないのではないかと思うほどだった。
+124|nov|He was following us at a distance, his breathing heavy and labored and his movements slow and shuffling, as if his body was suddenly made of lead.|血の気の失せた顔はとても人のものとは思えず、そのぎこちない足取りは鉄球を引きずる囚人のように重かった。
+125|nov|The old woman's body was surprisingly light.|老婆の体は驚くほど軽かった。
+126|nov|Carrying her felt almost like carrying an old, dry piece of wood.|まるでカラカラに干からびた老木を運んでいるようだった。
+127|nov|We set her down carefully in the infirmary bed, as if we were afraid she might break.|俺たちはその老木が折れてしまわぬよう、そっと優しく医務室のベッドに横たえた。
+128|Sig|She looks so peaceful...|安らかな死に顔だな……。
+129|Sig|Almost like she's just going to wake up any minute now.|今にも起き上がってきそうだ。
+130|Phi|Maybe she didn't suffer much when she died.|あまり苦しまずに亡くなったのかもしれんな。
+131|Sig|Let's hope so...|それだけが唯一の救い、か……。
+132|Phi|Anyway...|さてと……。
+133|Phi|I feel a little bad about doing this, but I think we need to examine her.|申し訳ないが、ご遺体をあらためさせてもらうことにしよう。
+134|Dio|You mean like an autopsy or something?|病理解剖でもすんのかよ。
+135|Phi|I'm just going to have a look at the wound.|ただ傷口を調べるだけだ。
+136|Phi|If we had a coroner, then it'd be a different story, but...|この中に検死医でもいれば、話は別だが……。
+137|Lun|Um...|あの……。
+138|Phi|What?|なんだ……？
+139|Lun|I have a medical license.|私、いちおう医療関係の国家資格を持ってるんですけど。
+140|Qua|You're a nurse?|看護師さんなの？
+141|Lun|No...|いえ……。
+142|Sig|You're a _doctor_?|ってことは医者か？
+143|Lun|Well, I'm not exactly a coroner...|検死医ではありませんが……。
+144|Ali|Interesting. I guess you really can't judge a book by its cover, can you?|へえ～、見かけによらないわね。
+145|Lun|S-Sorry...|すみません……。
+146|Ali|You don't need to apologize...|別に謝ることじゃないけど……。
+147|Clo|Are you really going to perform an autopsy?|まさか本気で解剖するつもりじゃないよね……？
+148|Lun|Oh, um...|もちろん……。
+149|Lun|_I_ won't really be doing it...|そうじゃなくて……。
+150|Lun|I think that machine over there is a medical scanner.|あそこに置いてあるの、たぶん小型の医療用スキャナーだと思うんです。
+151|Lun|It's called an "ADAM."|正式名称は【ADAM】――。
+152|Lun|It uses nuclear magnetic resonance imaging to examine and diagnose people.|核磁気共鳴現象を利用した生体の自動診断解析装置で。
+153|K|Ah yes, I remember.|ああ、そういえばありましたね、そんなものが。
+154|Dio|Oh yeah? And just how the hell do you _remember_ that?!|なんで知ってるんだよ？
+155|K|Because Alice, Clover, and I examined this entire room.|私とアリスさんと四葉さんは、先ほどこの部屋を隅々まで調べましたから。
+156|Sig|So you think you can use it to perform some kind of autopsy?|そいつを使えば検死のようなことも……？
+158|Lun|I think I should be able to manage that.|できると思います。
+161|nov|Luna ran the scanner over the body, then turned back to the terminal.|ルナは手慣れた動作で端末を操り、老婆の全身をスキャンした。
+162|nov|The display filled up with text, most of it rather technical.|結果はまたたく間に表示された。
+164|nov|§Sex:§ Female|性別：女性
+165|nov|§Estimated Age:§ 65-75 years|推定年齢：70歳前後
+166|nov|§Diagnosis:§ Deceased|状態：死亡
+167|nov|§Cause of Death:§ Exsanguination|死因：失血死
+168|nov|§Estimate Time of Death:§ 3-4 hours|死亡推定時刻：３時間～４時間前
+169|nov|§Damage Trajectory:§ Weapon entered through 4th intercostal, piercing heart|損傷箇所：左胸部第４肋間カラ心臓/（左心室内腔）ニカケテ刺創アリ
+170|nov|§Wound Characteristics:§ ¶Wound Margin - Clean, continuous¶Wound Angles - 1 sharp, 1 blunt|創ノ性状：創縁＝整創角＝鋭・鈍
+171|nov|Wound Cavity - 150 mm¶Wound Length - 30 mm¶Wound Width - 3 mm|創洞長＝150mm創口長＝30mm/鈍側創端幅＝3mm
+172|nov|§Conclusion:§  Based on the characteristics described above, there is a 95% chance the wound was caused by a sharp, single-bladed instrument.|所見：上記創ノ性状カラ，/刺創ハ有尖片刃器ニヨルモノト推察サレル
+173|Sig|Huh...|うーん……。
+174|Sig|Yeah, I don't really get it.|いまいちよくわからんな……。
+175|Sig|What's it mean by "instrument"? Was she stabbed with a clarinet or something?|『有尖片刃器』って一体なんだ……？
+176|Lun|It means a tool of some sort.|先の尖った刃物のことです。
+177|Lun|A knife, probably.|ナイフや包丁みたいな……。
+178|Ali|In other words, she was stabbed in the heart, right?|要するに鋭利な刃物で心臓をひと突きされたってことね？
+179|Lun|Yes...|ええ……。
+180|K|Well, I suppose that clears me of suspicion.|これでひとまず、私への嫌疑は晴れたことになりますね。
+181|Phi|Sorry, but no.|いや、悪いがそういうわけにはいかないよ、Ｋ。
+182|K|Why?|なぜです……？
+183|K|Please don't tell me you think my hand can somehow turn into a knife...|まさかこの期に及んでまで、凶器が私のこの手だなんて。
+184|Phi|I told you that was a joke.|あれはジョークだと言っただろう？
+185|K|Then why am I still a suspect?|ならば、どうして……。
+186|Phi|We found the old lady in one of the AB Rooms, specifically the one farthest to the left.|老婆が発見されたのは、６つあるうちの一番左端に位置するＡＢルームだった。
+187|Phi|Before we went in there, only two other people had been in that room...|ここに閉じ込められていたのは言うまでもなく――
+188|Phi|You and Clover.|Ｋと四葉。
+189|Phi|Only one of you was conscious.|だが四葉は外に出るまで意識を失っていたわけだから。
+190|K|Phi, please, stop joking around.|ファイさん、冗談はやめてください。
+191|K|I assure you, there was no one else in that room besides Clover when I woke up.|断言しますが、私と四葉さんがあの部屋にいたときには、彼女はいませんでしたよ。
+192|K|She must have been put there later.|おそらく何者かが、あとで運び込んだのでしょう。
+193|Qua|But the door was locked, right?|でも正面の扉にはロックがかかってたよね？
+194|Qua|I don't think anyone could've gotten in without the key...|カードキーがなければ開かなかったはずだけど……。
+195|K|Perhaps, but...|確かに……そうかもしれませんが……。
+196|K|There was a hatch on the ceiling, remember?|しかしほら、ＡＢルームの天井にはハッチがあったではありませんか。
+197|Lun|Yes, there was...|ハッチ、ですか……。
+198|Lun|But Zero said he'd locked all the hatches.|それだったらゼロが『もう開くことはできない』って。
+199|Sig|Well, if he was telling the truth, nobody could have gotten in there after you two left...|だとすると、死体を室内に運び込むのは不可能……。
+200|Sig|Which means...|ってことは……。
+201|Dio|You fucking bastard!|テ、テメエ！
+202|Dio|Why'd you kill her, K?!|やっぱりおまえが殺したんだな、Ｋ！
+203|Dio|I knew it! You're him, aren't you! You're the real Zero!|【本当のゼロ】ってえのも、俺の予想どおりおまえで！
+204|K|Wait a minute, please.|ちょっと待ってください、ディオさん。
+205|K|Just calm down.|少し落ち着いていただけませんか？
+206|K|You aren't making sense.|あなたは今、ものすごく支離滅裂なことをおっしゃっていますよ？
+207|K|Let's suppose I _am_ Zero. Why would I do something that would obviously cast suspicion on me?|仮に私がゼロだったとしたら、どうして自分が怪しまれるような真似をするというんですか。
+208|Dio|Uh...well...because...|それは……その……なんだ。
+209|Dio|Because you figured we'd think that! And you would throw us off the trail by doing the exact opposite!|裏の裏をかいてだなぁ……。
+210|K|That's not a logical argument.|説明になっていませんよ。
+211|K|...Still, you do have at least half a point.|いや、しかしディオさんが今おっしゃったことは、ある意味で言えば重要かもしれません。
+212|K|Your argument doesn't confirm my guilt...|そう、そうなんですよ。
+213|K|But it does show us where we should be looking: the real Zero.|ここで疑うべきなのは――【本当のゼロ】――。
+214|K|The person who brought us here is likely the person who murdered that woman.|私たちをさらってきた人物こそが、あの老婆を殺害した犯人である……。
+215|K|Doesn't that seem like the most reasonable answer?|そう考えるのが最も自然ではないでしょうか。
+216|Clo|I guess...|そうだね……。
+217|Clo|Yeah, that makes sense.|言われてみれば確かにそうかも……。
+218|Clo|If Zero was the murderer, then they could open anything they wanted to.|もしもゼロが犯人だとしたら、ハッチだろうと正面の扉だろうと、いくらでも開きようがあると思うし……。
+219|Clo|I mean, didn't Zero say something about that?|実際に【ＡＩのほうのゼロ】も、そんなようなことを言ってたよね？
+222|K|Exactly.|そのとおりです、四葉さん。
+223|K|Also, consider this: If the murderer _isn't_ Zero...|だいいち、もしもゼロ以外の誰かが犯人だとするなら、
+224|K|Why would the AI Zero stay silent?|どうして【ＡＩのほうのゼロ＝ゼロ兎】は、私たちになにも言ってこないのでしょう？
+225|K|He told us that his job was to make sure the game ran smoothly.|彼はこのゲームを円滑に進めるのが自分の役割だと言っていました。
+226|K|But now the unexpected has happened, and he says nothing.|にもかかわらず、こんな不測の事態が発生したというのに、彼は沈黙を続けている。
+227|K|Why would he do that?|なぜでしょう……？
+228|K|If he can see everything we do...|私たちの動向を常に監視しているであろう彼ならば、
+229|K|Then he must know who killed the old woman.|あの老婆を殺害したのが誰なのかも当然知っているはずですが……。
+232|K|So why has he kept his silence? The answer is simple.|答えは簡単です。
+233|K|The murderer is Zero, or rather Zero...senior, I suppose you could say.|犯人は【本当のゼロ＝ゼロボス】だからですよ。
+234|K|He likely ordered Zero Jr., the AI, to keep his identity hidden.|おそらくゼロ兎はゼロボスから、自分の正体を隠すよう命じられているのでしょう。
+235|K|If Zero Jr. told us about the murder, then Zero Sr.'s identity would be compromised.|私たちに事件の真相を告げれば、おのずとそれが明らかとなってしまう。
+236|K|There is something else to consider as well...|だから彼は黙っているのです。
+237|K|Perhaps this murder was _not_ unexpected.|加えて言うと、もしかしたらこの出来事は、ゼロ兎にとっては不測の事態でもなんでもなかったのかもしれません。
+238|K|Zero Sr. murdered her.|老婆の殺害は、はじめから彼の計画のうちに組み込まれていた……。
+239|K|Just as planned. Death is only another part of the game.|つまりこれは、起こるべくして起こった、ゲーム内のイベントだったということです。
+240|Sig|Killing someone is just part of a game to him...?|ただのイベントで……人を殺したっていうのか……？
+241|K|Well, there's no way to know for sure, but I would assume so.|断言はできませんが、おそらく……。
+244|Ann|Ten minutes remain until Ambidex Game polling closes.|アンビデックスゲーム…投票ノ…締メ切リマデ…残リ…10分…デス。
+245|Ann|All players please enter your votes.|プレイヤーハ…スミヤカニ…投票ヲ…済マセテクダサイ。
+246|Ann|If no vote is recorded before the deadline has passed, any non-voting parties will automatically ally.|所定ノ…時刻マデニ…投票ヲ…行ナワナカッタ…場合…未投票者ノ…選択ハ…【協力】ニ…設定…サレマス。
+247|Sig|Whoa, what was that?|おい、なんだ、今の放送は……。
+248|Clo|I dunno.|さっぱり意味がわからないね……。
+249|Ali|Well, one thing's for sure.|でも、ひとつだけ確かなことがあるわ。
+250|Sig|And that is...?|なんだ……？
+251|Ali|If we don't go "vote," something bad's going to happen.|10分以内に『投票』とやらを済ませないと、なにかヤバい状況になりそうだってこと。
+252|K|You see? Just as I said.|ほらね、私の言ったとおりでしょう？
+253|K|Zero Jr. ensures the game continues, even though someone has died.|こんな事態になってもなお、ゼロ兎は淡々とゲームを進めようとしている……。
+254|K|All of this is part of Zero Sr.'s plan.|すべて計画どおりということですよ。
+256|Phi|Let's get back to the warehouse.|とにかく倉庫に戻ろう。
+257|Phi|If we all head to the AB Rooms, maybe we'll see Zero Jr.|全員でＡＢルームに入れば、ゼロに会えるかもしれない。
+258|Phi|After all, he told us he'd give us specifics once we'd gone in.|奴は部屋の中でルールの詳しい説明をすると言っていたからな。

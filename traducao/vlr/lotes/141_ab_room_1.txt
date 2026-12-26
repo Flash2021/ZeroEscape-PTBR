@@ -1,0 +1,263 @@
+390|Sig|Maybe if we just throw it at the wall _really_ hard...|なあ、こいつを思いっきり壁に投げつけてみたら……。
+391|Girl|Don't. ^What if there's a bomb or a vial of poison or something in there?|やめとけ。中に危険物が入っていたらどうするつもりなんだ。
+392|Sig|Oh... Yeah...|確かに……。
+393||A case for a fire extinguisher. ^It has a keyhole.|鍵穴がついた消火器のケースだ。どうすれば開くことができるのだろう？
+394|Sig|All right...|さてと……。
+395|Sig|Let's see if this pin can open the lock...|消火器から引っこ抜いてきたこのピンを使って、と……。
+396|Girl|Hm. ^Looks like it worked.|ふむ。どうやらロックが解除されたようだな。
+397|Sig|Excellent.|ああ、成功だ。
+398|Girl|Okay, time to see what's inside...|では開けてみてくれ。そのケース……。
+399|Girl|There's a keyhole.|鍵穴がついてるな。
+400|Sig|Yeah, I see it.|ああ……。
+401|Girl|You know Sigma...|ところでシグマ――。
+402|Girl|I think you've probably already got the thing that goes in here...|この鍵穴に挿し込むべきもの……おまえはすでに持ってるんじゃないのか？
+403|Sig|Huh? ^What are you talking about?|……え？それって、もしかして……。
+404||A keyhole.|鍵穴だ。
+405||I think she's probably right about me already having what I need to open it.|少女の言ったとおり、ここに挿し込むべき物体を、俺はすでに所持しているような気がする。
+407||A keyhole. Maybe it'll open if I put the right thing in?|鍵穴だ。ここになにかを挿し込めば、ケースは開くのだろうか？
+408|Sig|All right, let's see if we can find a key that fits.|とにかく、ここに合う鍵を探してみよう。
+409|Girl|Good idea.|ああ、そうだな。
+410||A keyhole. ^I need to find a matching key.|鍵穴だ。ここに合う鍵を探そう。
+411||There's something on the wall here that looks like instructions.|壁に説明書のようなものが貼りつけられている。
+413|Sig|These look like instructions for using a fire extinguisher...|消火器の取り扱い説明書か……。
+414|Girl|Yeah, but what it actually says seems...weird.|だが、書いてある内容が変だぞ？
+415|Sig|Yeah...|うむ……。確かに……。
+416||Something that..._appears_ to be instructions for a fire extinguisher.|壁に消火器の説明書……らしきものが貼ってある。
+417|Girl|Hey, doesn't this explain how to open the fire extinguisher case?|なあシグマ、これって消火器ケースの開き方について書いてあるんじゃないのか？
+418|Sig|Really?|消火器ケースの……開き方？
+420|Girl|I'm pretty sure it's saying something like...|『消火器のピンを引っこ抜いて、鍵穴に挿せ』
+421|Girl|"Pull out the fire extinguisher pin and put it into the keyhole."|おそらくそういう意味だと思うんだが……。
+422||These instructions aren't about how to use a fire extinguisher. They're about how to open the fire extinguisher case.|壁に消火器の説明書……ではなく、消火器ケースの開き方について書かれたものが貼ってある。
+423||Apparently they tell you to put the fire extinguisher pin into the keyhole.|『消火器のピンを引っこ抜いて、鍵穴に挿せ』という意味のようだ。
+424|Sig|What's this...?|なんだ、こりゃ……？
+425|Sig|Polyurethane packaging...?|ウレタンの緩衝材……か？
+426|Girl|There are a few pieces of metal in here.|その中に小さな金属製の部品が収まってるな。
+427|Girl|Four of them... ^They look like sockets for socket wrenches.|数は４つ……。レンチのソケットのようだ。
+428|Sig|Each one has a different shape, though.|ソケットの形、それぞれ違うみたいだな。
+429|Girl|Yeah.|ああ。
+430|Sig|Well, we might as well take them.|とにかく４つとも、全部回収させてもらうことにしよう。
+431|Sig|What the heck is this...?|なんだ、こりゃ……？
+432|Girl|Maybe it's some kind of password.|なにかのパスワード……かもな。
+433|Sig|A password?|パスワード……？
+434|Girl|You got a notepad or something?|シグマ、メモ帳みたいなもの、持ってないか？
+435|Sig|Huh? Uh, no, not really.|いや、そんなものはなにも……。
+436|Girl|Then you'll just have to remember this.|だったら覚えるんだ、このパスワードを……。
+437|Girl|You think you can handle that?|できるか？
+438|Sig|Y-Yeah, of course! ^I'm always remembering shit!|あ、ああ、任せろ！記憶力には自信があるんだ！
+439|Sig|Huh? ^This isn't what it showed us last time.|あれ……？画面の表示、さっきとは違うな。
+440|Girl|Hmm... ^A different password...|もうひとつの……別のパスワード、か……。
+441||The screen is glowing with a strange light.|装置のモニターが妖しげな光を放っている。
+444||There a three slots to the right of the screen. ^They all have cards in them.|モニターの右側にある３つのスロット。そのすべてにカードが刺さっている。
+445||I don't think I can get any more cards in there.|もうこれ以上カードを挿すことはできないだろう。
+447||All three card slots are full.|モニターの右側にある３つのカードスロットは、すべて埋まっている。
+449||There are cards in two of the slots.|モニターの右側にあるスロットには、カードが２枚刺さっている。
+450||I can probably insert a third...|スロットは全部で３つあるから、カードはもう１枚挿すことができると思うのだが……。
+462|Girl|What are you doing?|なにをしている、シグマ……？
+463|Girl|There are still two open slots.|カードの挿し込み口――スロットはまだ２つ余っている。だから……。
+464|Sig|Yeah, I know.|ああ、わかってるよ。
+465|Sig|I just need to put in more cards, right?|残りのスロットにもカードを挿せばいいんだろう？
+466|Girl|Exactly. ^Hopefully that'll make something happen.|そうだ。そうしたら、きっとなにかが……。
+468||There's a card in one of the slots.|モニターの右側にあるスロットには、カードが１枚刺さっている。
+469||There are some slots to the right of the monitor...|モニターの右側にカードスロットがある。
+470||Maybe I can put the memory card I just found into one of them?|もしかしてさっき手に入れたカード、ここに挿し込むことができるんじゃ……。
+471|Sig|What the hell is this stupid thing? It's huge...|なんだ、このバカデカイ装置は……。
+472|Girl|Is it an ATM?|銀行のＡＴＭじゃないか？
+473|Sig|Hmm. ^I see.|ふんっ。なるほど。
+474|Sig|Then do you think the safe down here is stuffed with cash?|だったらこの下にある金庫には、大量の札束が詰まってるとでも？
+475|Girl|That would be nice.|だといいな。
+476|Sig|No it wouldn't! ^We have bigger problems than money right now!|よくねえよ！今は金のことなんかどうでもいい！
+477|Sig|Like, I dunno, _getting the hell out of here_!|とにかく一刻も早くここを脱け出すほうが大事だ！
+478|Girl|Well you don't have to yell about it.|まあ、確かにそうだが……。
+479||There is a strange, mysterious device on the far side of the elevator.|エレベータの奥の壁際……正体不明の謎の装置が鎮座している。
+480|Sig|There's nothing on this screen.|この装置、モニターにはなにも表示されてないな。
+481|Girl|Yeah. ^Maybe it'll turn on if we do something.|ああ。なにかをしたら、起動するようになってるんじゃないのか？
+482|Sig|And what would "something" be?|なにかってなんだよ？
+483|Girl|Who knows.|さあな。
+484||A strange, mysterious device. ^It doesn't appear to be on.|正体不明の謎の装置。起動していないようだ。
+485||The bottom of the device. ^It looks heavy.|装置の土台だ。ずっしりとした重々しいたたずまいをしている。
+486||It also appears to be bolted to the floor. I doubt I'll be moving it.|根元の部分も床にしっかりと固定されているから、動かすのは不可能だろう。
+487||This is the bottom of the device.|装置の土台だ。
+488||I've got a red memory card in my hand.|俺は今、赤いメモリーカードを手に持っている。
+489||Let's see what happens when I put it in...|それをモニターの右側にある赤いスロットに挿し込んでみた。
+490||I've got a blue memory card in my hand.|俺は今、青いメモリーカードを手に持っている。
+491||Let's see what happens when I put it in...|それをモニターの右側にある青いスロットに挿し込んでみた。
+492||I've got a green memory card in my hand.|俺は今、緑のメモリーカードを手に持っている。
+493||Let's see what happens when I put it in...|それをモニターの右側にある緑のスロットに挿し込んでみた。
+494|Sig|Hey, it turned on!|お、モニターが点いたぞ！
+495|Girl|Looks like this thing is working now.|装置が起動したようだな。
+496|Girl|Are you thinking about pulling that card out?|おいシグマ、カードを引き抜くつもりか？
+497|Girl|Just leave it alone.|そんなことをしても意味がない。やめておけ。
+498|Sig|Hmm...|ふむ……。
+499||There are cards in all three slots. ^I probably don't need to mess with them anymore.|３つのスロット、すべてにカードが刺さっている。もう用はなさそうだ。
+500||You can put a memory card in here. ^It's a card slot.|メモリーカードの挿し込み口――カードスロットだ。
+502||This is a card slot.|これはカードスロット……。
+503||Maybe I can put the memory card I just found in here...|もしかしてさっき手に入れたカード、ここに挿し込むことができるんじゃ……。
+504|Girl|I think you can put things into these.|なにかの挿し込み口――スロットだな。
+505|Girl|There are three of them...|数は３つ。
+506|Girl|I think they're probably for memory cards of some sort.|見たところ、カードスロットのようだが……。
+507||There are three holes here that look like card slots.|カードスロットらしきものが３つ並んでいる。
+508|Sig|Hmm...|うーむ……カードスロットか……。
+509|Sig|I wonder why they're three different colors?|色が３つに分かれてるのはなぜだろう？
+510|Girl|Well, I imagine you're supposed to put in cards that match, right?|３色それぞれのカードを、そこに挿し込むんじゃないか？
+511|Sig|So we need three cards in three different colors.|色違いのカードが必要ってことか。
+512||Each card slot is a different color. ^Hopefully there are three cards around here that I can put into them.|３色のカードスロットだ。ここに挿し込めそうなカードを探してみよう。
+513|Sig|I wonder if we could bash this door down with the fire extinguisher.|なあ、この消火器でドアをぶち破れないかな？
+514|Girl|I think I'll let you try that.|試してみたらどうだ？
+515|Girl|It's probably full of explosives. The only thing that's going to get extinguished is you.|中に爆発物が詰まってたら、おまえはこっぱみじんに砕け散るだろう。
+516|Sig|H-Hey, come on now, that's scary...|おいおい、怖いこと言うなよ……。
+518||A fire extinguisher. ^Unless a fire breaks out in here, I don't think I'm going to have a lot of use for it.|消火器だ。ここで火災でも発生しない限り、使う必要はないだろう。
+519||A fire extinguisher.|消火器だ。
+520|Girl|Hey, speaking of fire extinguishers...|なあ、消火器と言えば、シグマ……。
+521|Girl|You saw that thing that looked like instructions for it, right?|さっきこいつに関連した説明書みたいなもの、壁に貼ってあるのを見たよな？
+522|Sig|Yeah. ^What about it?|ああ。それで？
+523|Girl|Come on, do I need to do _everything_?|あとは、言わなくてもわかるだろう？
+524|Sig|You mean I should pull the pin out of this fire extinguisher?|この消火器のピンをひっこ抜け、と……？
+525|Girl|Yes.|そうだ。やってみてくれ。
+526|Sig|A fire extinguisher? ^What's something like this doing in an elevator?|消火器か……。どうしてエレベータの中に消火器が……。
+527|Girl|Isn't that obvious?|そんなもの、決まってるだろう？
+528|Girl|It's here in case there's a fire.|火災の発生に備えて、だよ。
+529|Sig|Whoa, you're saying that there's some sort of thing in here that'll start a fire?|おいおい、このエレベータのどこかに火を噴くような仕掛けでも施されてるっていうのか？
+530|Girl|It's not out of the question.|可能性は……ないこともない。
+531|Sig|C'mon, don't do that. ^I won't be able to do anything if I think there's something in here that'll set us on fire.|よしてくれ。そんなこと言われたら、どこにも触れなくなっちまうだろうが……。
+532||A fire extinguisher. ^If only it could extinguish my fear that there will _be_ a fire.|消火器だ……。これを使う機会が訪れないことを願うばかりだ。
+533|Sig|You never really get to use fire extinguishers much, do you?|ところで、消火器って実際には滅多に使わないよな。
+534|Girl|I guess, but do you really want to be in a situation where you have to?|使わないほうが幸せだろう？
+535|Sig|Hm... Yeah, I guess you're right. ^Only you can prevent forest fires!|まあ、それもそうだな。平和バンザイ！
+536||There's a fire extinguisher over in the corner.|エレベータの片隅に消火器が設置されている。
+537||You know, I don't think I actually know how to _use_ a fire extinguisher...|ところで消火器ってどうやって使うんだっけ？
+538||A control panel with a baby icon.|赤ん坊のマークがついた操作盤だ。
+542||A baby icon.|赤ん坊のマークだ。
+544|Girl|It's...a baby...|赤ん坊……。赤ん坊のマーク……。
+545|Girl|Hey, have you seen a baby in here?|なあシグマ、このエレベータのどこかで、赤ん坊の姿を見かけなかったか？
+546|Sig|Goo-goo.|バブバブー。
+547|Girl|Sorry, _another_ baby.|おまえじゃないことだけは確かだ。
+548|Girl|Stop screwing around and think.|ふざけてないで、よく思い出してみてくれ。
+549|Girl|Don't you remember seeing some babies?|何人かの赤ん坊の姿……見ただろう？
+550|Sig|Hmm...|うーん、赤ん坊……。赤ん坊、か……。
+552|Girl|Look at this panel...|もしかしたらこの操作盤……
+553|Girl|Do you think the number of babies on the poster might have something to do with it?|ポスターに描かれていた赤ん坊の人数と、なにか関係があるのかもしれん。
+554||A baby icon.|赤ん坊のマーク――。
+555||Apparently the number of babies on the poster has something to do with this control panel.|どうやらこの操作盤と『ポスターに描かれていた赤ん坊の人数』に、なにか関係がありそうだが……。
+556|Sig|A baby, huh.|赤ん坊のマークか。
+557|Girl|Yeah, looks like it.|ああ、そのようだな。
+559||A baby icon...^I think.|赤ん坊のマーク……だと思う。
+560||It looks like...a baby.|赤ん坊のマーク……のようだ。
+561||A...baby.|赤ん坊の……マーク……。
+562|Girl|*Sigh* ^A baby, huh...|はぁ……。赤ん坊か……。
+563|Girl|I wish I had one...|私も欲しいな……。赤ん坊……。
+564|Sig|Wh-Whoa, what're you talking about?|ど、どうしたんだよ、突然……。
+565|Girl|It's just... Looking at this thing made me think about babies. I mean, it _is_ a picture of a baby.|いや、なんとなく……。/このマークを見ていたら、ついな……。
+566|Sig|You like kids?|好きなのか？子ども。
+567|Girl|Yeah, I guess so.|ああ、まあな。
+568|Sig|There some guy you're planning to make some with?|付き合ってる奴は？
+569|Girl|H-Hey! ^No, there is <F:B>_not_!|バ、バカ！そんなもんいるわけないだろう！
+570|Sig|I see...|そうか……。
+571|Sig|You wanna make one here, then?|だったらここで作るか？
+572|Girl|Make one what?|なにを？
+573|Sig|A baby.|赤ん坊。
+575|Sig|O-Ow...|い、痛い……。
+576|Girl|You stay away from me, all right!?|いいか！間違っても妙な気を起こすなよ！？
+577|Girl|Don't even _think_ about doing _anything_!|少しでも怪しげな動きを見せたら、そのときは！
+578|Girl|If any part of you touches me, even by accident, I will _break it off_! We clear?!|おまえの脳天をかち割ってやるからな！
+579|Sig|Y-Yeah, of course. ^I was just joking...|わ、わかってるよ……。冗談に決まってるだろう？
+580||A baby icon.|オムツをはいた赤ん坊のマーク。
+581||I want to keep all my parts, so I think I'll keep my distance from her for now.|オツムをかち割られたくないので、妙な気を起こすのはやめておこう。
+583||There's a box inside the pedestal.|台座の部分に箱がある。
+584||It's empty now.|中にはもうなにもない。
+588|Girl|A square metal box. ^Looks like a safe.|鉄製の四角い箱――金庫か。
+589|Sig|Yeah. ^I wonder what's inside...|ああ。中になにが入ってるんだろう？
+590|Girl|Something someone wants to keep safe. ^What else would you put in a safe?|金庫の中に入れるぐらいだ。なにか大事なものであることは間違いないだろうな。
+591|Sig|Well what do you think it could be?|たとえば？
+592|Girl|A cracker.|ナマコとか。
+593|Sig|What the hell's so important about a cracker?!|それのどこが大事なんだよ！
+594|Girl|Okay... ^How about a tie deposit box?|じゃあ……生首とか。
+595|Sig|A...a _what_? What does that even _mean_?!|よせよ……。想像しちまったじゃねえか……。
+596|Girl|Let's just try and open it.|とにかく、開いてみよう。
+597|Sig|How?|どうやって？
+598|Girl|Well, there's some kind of pad on the front with a three-by-three grid, right?|扉の中央に３×３マスの入力装置みたいなもんがついてるだろう？
+599|Girl|I'm guessing that's how you open it.|おそらく、そいつをいじれば……。
+601|Sig|Right. ^Let's give it a shot, then...|わかった。やってみよう。
+602|Sig|Ha! ^That's it!|うっしゃー！開いたぞ！
+603|Girl|You did it! ^Good job!|でかしたぞ、シグマ！お手柄だ！
+604|Sig|Heh... ^Piece of cake.|ふっ……。こんなもん楽勝だぜ。
+605|Sig|Huh? ^That's odd... It opened with this password too...|あれ？なんでだ？こっちのパスワードでも開いたぞ？
+606|Girl|Hm. Maybe it has two types of passwords.|ふむ。おそらくこの金庫には２種類のパスワードが設定されているのだろう。
+607|Girl|Look...|そんなことよりも見ろ。
+608|Girl|It has different stuff in it now.|さっき開いたときとは、金庫の中身が変わっている。
+609|Sig|Y-Yeah, you're right...|あ、ああ、確かに……。
+610|Girl|It's got a false back.|たぶんこの金庫は、二重底ならぬ二重壁の構造になっているんだ。
+611|Girl|See? It can just flip around.|中央に仕切り板があり、それが円形の床とともにくるりと回転する仕組みになっている。
+612|Girl|Kind of like those hidden passages in mansions and stuff.|さながら忍者屋敷のどんでん返しのようにな。
+613|Sig|So if you put in a different password, you get different stuff.|つまり入力したパスワードによって、奥の物体と手前の物体が入れ替わるようになってるってことか。
+614|Girl|I think so.|だと思う。
+616|Girl|Right, well, that's enough of that.|まあ、そんなことはどうでもいいな。
+617|Girl|Grab the stuff.|とにかく、さっさと中身を回収して……。
+618|Sig|Yeah. Let's just get out of here!|ああ、そうだな。一刻も早くここを出よう！
+619|Sig|Damn... ^No luck.|くそっ……。ダメか。
+620|Girl|Well of course not.|まあ、そりゃそうだろうな。
+621|Girl|You're not going to get far just guessing.|やみくもに入力しても、そう上手くはいくまい。
+622|Girl|We need to find a clue.|なにか手がかりを探さなければ……。
+623|Sig|Shoot... Nothing.|チッ……。やっぱりハズレか。
+624|Sig|This is a waste of time.|こいつはデタラメに入力しても無駄だな。
+625|Sig|I guess I should go try and find a clue.|あきらめて手がかりを探そう。
+626|Girl|Good plan.|うむ。賢明な判断だな。
+627||The safe door is locked up tight.|金庫の扉はかたく閉ざされている。
+628||I'm not going to get anywhere if I just keep guessing randomly. ^I need to go find some clues.|デタラメに入力しても無駄だろう。手がかりを探そう。
+629|Sig|Is this...^a key?|鍵……か？
+630|Girl|Hey, Sigma...|なあシグマ……。
+631|Girl|Did you just hear a noise?|今、どこかから音が聞こえてこなかったか？
+632|Sig|What noise?|どこかって、どこだよ？
+633|Girl|Um...I think it was over here somewhere...|えーと……確か……そのへんから。
+634|Girl|There it is again!|シグマ！またあの音だ！
+635|Girl|It's right here!|さっきと同じところから――！
+636|Sig|What's this...?|なんだ、これは……？
+637|Girl|It looks like some kind of maze.|迷路のパズルのようだな。
+638|Sig|Do you think we're supposed to solve this?|こいつを解けってことか？
+639|Girl|Probably.|おそらく……。
+640|Sig|All right! ^I'm on it!|うし！やってやろうじゃねえか！
+641||Okay, let's give this one more shot!|よし、もう一度やってみよう！
+642|Sig|Sweet! ^I did it!|よし、ＯＫだ！クリアできたぞ！
+643|Girl|You're pretty good.|なかなかやるじゃないか、シグマ。
+644|Sig|Hmph. ^This is kid stuff. I could do it with my eyes closed.|ふんっ。こんな子どもだまし、目をつむってでも解けるぜ。
+645|Girl|Oh, look at this...|ところでシグマ。
+646|Sig|Hm?|ん？
+647|Girl|Something came out of the box.|箱の中から、なにか出て来たみたいだぞ。
+648|Sig|Oh yeah... ^Is this a...memory card?|ああ、確かに……。これは……メモリーカード、か？
+649|Sig|Arg... ^Damnit, this is hard.|くそっ、ダメだ……。上手くいかない。
+650|Girl|Man, you're an idiot. ^I'm pretty sure that's an elementary school-level maze...|ったく、鈍い奴だな。そんなパズル、小３だって解けそうなもんだが……。
+651|Sig|If it's so easy, you do it!|うるせー！だったらおまえがやってみろよ！
+652|Girl|Can I...?|やっても……いいのか？
+654|Sig|No! ^I can do this! I'll show you!|ダメだ！自分でやる！絶対に自力で解いてみせる！
+655|Girl|*Sigh* ^All right, fine.|はぁ……。やれやれ……。
+656|Sig|Ugh... This is tough...|う、うーん……。意外と難しいな……。
+658|Sig|Man, I just can't figure this out...|弱ったな……。かなり手強いぞ、このパズル。
+659|Girl|You need to get the green block to the bottom there by moving the red blocks out of the way.|隙間に赤いブロックを埋めながら、緑のブロックを進めていくんだ。
+660|Girl|Sometimes you just have to stop and backtrack, you know?|ときには立ち止まったり、後戻りしたりすることも必要だぞ？
+661|Girl|It's kinda like life.|人生と同じだな。
+662|Sig|Yeah, 'cause _you've_ obviously got life all figured out...|チッ……。生意気なこと言いやがって。
+663|Sig|Damnit... ^I have no idea what I'm doing.|ダメだ……。まったくわからん。
+664|Girl|*Sigh* ^Fine, you've forced my hand.|はぁ……やれやれ……。仕方ないな。
+665|Girl|Right, up, right, down, left, down...|右・上・右・下・左・下……。
+666|Girl|You should be able to figure out the rest.|あとは自分で考えろ。
+667|Sig|H-Hey, come on, why don't you just tell me the whole thing?|お、おい、そこまで言ったんだったら、最後まで教えてくれたっていいだろう！
+668|Girl|Oh, I don't think so. ^I like watching you squirm.|ふっ、悪いな。おまえみたいな男が困ってるところを見るのが好きなんだ。
+669|Sig|Fine, but my safe word is "stop."|お、おまえ……根っからのＳだろ？
+670||Right, up, right, down, left, down... ^Okay, I got this.|右・上・右・下・左・下、か……。
+671|Sig|Arg! Fucking mazes, how do they work?!|チッ、難しいな……。
+672|Girl|God you're hopeless. ^I'm gonna give you a huge, huge, huge, huge, _huge_ hint, all right?|ったく、しょうがないな。大大大大大ヒントだぞ？
+673|Girl|Right, up, right, down, left, down, ^right, down, left, up, left, up.|右・上・右・下・左・下、右・下・左・上・左・上。
+674|Girl|That's pretty much the whole thing.|ここまでいけばもう解いたようなもんだ。覚えたか？
+675|Sig|Right, up, right, down, left, down, ^right, down, left, up, left, up...right?|右・上・右・下・左・下、右・下・左・上・左・上だな？
+676|Girl|Correct.|そうだ。
+677||Right, up, right, down, left, down, ^right, down, left, up, left, up...|右・上・右・下・左・下、右・下・左・上・左・上か。
+678|Girl|You have _got_ to be kidding me.|お、おまえ……ふざけてるのか？
+679|Girl|This is seriously a kid's puzzle, you know that, right?|こんな簡単なパズルが解けないとは……。
+680|Sig|S-Sorry...|す、すまん……。
+681|Girl|Fine. ^Face the box, and do _exactly_ what I tell you to do.|仕方ないな。私の言ったとおりに箱を傾けてみろ。
+682|Girl|If you can't do it after this... ^Well, then I'll just kill myself right now to get this ordeal over with. ^Ready?|そうすれば必ず解けるから……。いいな？
+683|Sig|Y-Yeah...|あ、ああ、頼む……。
+685|Girl|Once, you've done that, it's just left, up, right. ^Then the green block goes to the bottom right.|そして最後に、左・上・右だ。これで緑のブロックは右下に来ることになる。
+686|Sig|Right, up, right, down, left, down, ^right, down, left, up, left, up.|右・上・右・下・左・下、右・下・左・上・左・上。
+687|Sig|Left, up, right... ^Okay, I think I got it! Thanks!|左・上・右……か……。ありがとう、了解だ！
+688||Right, up, right, down, left, down, ^right, down, left, up left, up...|『右・上・右・下・左・下、右・下・左・上・左・上』
+689||Then left, up, right... ^This should be easy now.|で、最後に『左・上・右』と……確か少女はそう言っていたはずだが……。

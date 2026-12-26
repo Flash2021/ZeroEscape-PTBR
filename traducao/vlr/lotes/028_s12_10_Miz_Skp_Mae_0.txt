@@ -1,0 +1,59 @@
+0|Sig|I'm thinking I'd like to go with Alice and take the cyan door.|アリスと組んで【水色の扉】に入ろうと思う。
+1|Sig|Is that okay with you guys?|ファイ、アリス、いいか？
+3|Ali|Sure.|了解よ。
+4|Dio|That means Quark and I are getting paired with Luna.|ってことは、俺とクォークのペアはルナと組むことになるな。
+5|Qua|I don't have a problem with that.|ぼくは異議なしだよ。
+6|Qua|Ms. Luna's nice.|ルナさんなら安心だし……。
+7|Lun|That's fine with me too.|私も問題ありません。
+8|Lun|We'll take the yellow door then, right?|【黄色の扉】に入ればいいんですね？
+9|K|That means Clover and I will take the purple door with Tenmyouji.|すると、私と四葉さんは、天明寺さんと組んで【紫色の扉】に……。
+10|Clo|Aw... I wanted to go with Alice...|アリスと一緒じゃ……ないんだ。
+11|Ten|Something wrong with me?|わしでは不満かね？
+12|Clo|Well, no, not wrong...|不満というよりは……不安かな。
+13|Ten|What is it then?|なぜじゃ？
+14|Clo|Well... You're really gonna make me say it?|決まってるでしょ？
+15|Clo|You're..._old_.|あなたが……老いぼれだからだよ。
+16|Ten|Wh-What?! Why you—!|バ、バカもん！
+17|Ten|I'll have you know I'm as spry as I was when I was twenty!|こう見えてもわしはじゃなあ――！
+22|Sig|We don't have time for this!|おい、時間がないぞ！
+23|Sig|We need to _go_!|行こう！
+24|Ten|Grrr...|くっ……。
+25|Ten|You're getting an earful later, young lady.|四葉、あとでたっぷりと聞かせてやるからな、わしの武勇伝を……。
+26|Clo|Yeah, yeah, whatever.|はいはい……。
+32|Sig|Is this just a...hallway?|ただの……通路か？
+33|Phi|The door said "Crew Quarters."|扉には【CABIN AREA】と書いてあった。
+34|Phi|People probably stayed here.|読んで字のごとく『キャビンのある区画』という意味だろう。
+35|Ali|There are numbers on each of the doors...|両わきの扉、番号が振られてるわね。
+36|Ali|So they're Room 1, Room 2, Room 3, et cetera...|これってキャビンの【１号室・２号室・３号室・４号室】ってことなんじゃないかしら？
+37|Sig|Hm...|ふむ……。
+38|Sig|I guess we might as well start by opening one of them.|とりあえず、ひとつ開いてみるか。
+39|Phi|Looks like we were right.|やはり、そのようだな。
+40|Phi|This place really says "someone lives here."|見るからに、キャビンと呼ぶにふさわしい部屋だ。
+41|Sig|Yeah, there's a bed and everything.|誰かが寝泊まりするための場所ってことか。
+42|Phi|Yup.|ああ……。
+43|Ali|But...who would be spending the night in a place like this?|でも……誰かって……誰よ？
+44|Phi|It looks too plain to be a guest room.|この粗末な作りからすると、客室とは思えんし……。
+45|Phi|This room probably belonged to a laborer, or some kind of blue-collar worker.|従業員とか、作業員とか、労働者とか……。
+46|Phi|Guess this is where the people who worked here stayed.|とにかく、この施設で仕事に従事する人間のためのものだろうな。
+47|Sig|But what were they working on?|仕事って、なんの仕事だよ？
+48|Phi|Beats me.|知らん。
+49|Phi|Why would I know that anyway?|私に聞くな。
+50|Phi|I don't know what this place is any more than you do.|そもそもこの施設の存在理由がわからないんだ。
+51|Phi|Your guess is as good as mine.|一体なんのために作られたのか……。
+52|Ali|Do you think it might be a coal mine?|炭鉱かなにかかしら……。
+53|Phi|Hmm...|うーん……。
+54|Ali|Or maybe they're drilling for oil or something...|それとも、石油採掘プラントとか……。
+55|Phi|I dunno about that.|どうだろうな……。
+58|Sig|What do you think this hall leads to?|この通路の先はどうなってるんだろう？
+59|Ali|You want to go have a look?|行ってみる？
+60|Sig|Yeah.|ああ。
+62|Sig|Looks like it's locked.|ロックがかかってる。
+63|Ali|No getting out of the hallway until we can unlock it then, I guess.|ここを開く方法を見つけない限り、先には進めないのね。
+64|Phi|Looks that way.|おそらく……。
+67|Sig|All right!|よし！
+68|Sig|Let's split up and have a look at these cabins!|とにかく４つのキャビンを手分けして調べてみよう！
+69|Sig|Zero told us that there are key cards we can use to open the AB Rooms.|ゼロはＣＤの先に【ＡＢルーム】とやらを開くための【カードキー】があると言っていた。
+70|Sig|Maybe there's one hidden in here somewhere.|もしかしたら、この４部屋のどこかにそれが隠されてるのかもしれない。
+71|Sig|So...let's get started!|さあ――始めよう！
+72|nov|With a nod, Phi and Alice both moved off to start looking.|俺の掛け声とともに、ファイとアリスは動いた。
+73|nov|Phi headed to Room 4, and Alice went to Room 2.|ファイはキャビンの【４号室】へ、アリスは【２号室】へと飛び込んでいった。

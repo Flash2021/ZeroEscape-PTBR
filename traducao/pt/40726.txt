@@ -1,0 +1,107 @@
+0|Parece que a caixa chegou lá embaixo.
+1|É.
+2|Junpei esticou o pescoço para fora da passarela e olhou para baixo.
+3|A caixa que estava pendurada tinha chegado ao chão.
+4|Perto da entrada do túnel que cobria a esteira.
+5|É... bem onde a June está.
+6|Ela continuava sentada, largada contra a parede.
+7|Mesmo lá de cima, dava para ver muito bem como ela estava sofrendo.
+8|Era como se o calor subisse do corpo dela, ondulando no ar.
+9|Parece que ela ainda não melhorou.
+10|Murmurou Ace, olhando para June lá embaixo.
+11|É claro que não ia melhorar assim tão fácil.
+12|Disse Junpei.
+13|Qual será a causa? ...Um resfriado?
+14|Não, deve ser cansaço.
+15|Quem respondeu foi Santa.
+16|Ser jogado do nada num lugar esquisito destes e ter que jogar um jogo ridículo destes...
+17|Estranho é quem não fica cansado.
+18|Ou seja, os anormais somos nós...?
+19|É.
+20|Olha só. A gente tá aqui, resolvendo cada mecanismo desta sala como se não fosse nada.
+21|Sem questionar, como se fosse normal... Não é anormal?
+22|Parecemos até cobaias.
+23|Santa deu de ombros, farto.
+24|Cobaias... De experimento...
+25|Quer dizer que estão usando a gente em algum tipo de experimento...
+26|É isso que você está dizendo?
+27|Sei lá.
+28|Mas, bom... não dá pra descartar a possibilidade.
+29|⑳C5│（Passed through B1）+（Passed through B2）⑳C0
+30|⑳C5│（Didn't pass B1）or（Didn't pass B2）⑳C0
+31|⑳C5│Go with the flow⑳C0
+32|Dizendo isso, Santa se afastou do guincho.
+33|Junpei e Ace foram atrás dele.
+34|Falando em experimento, lembrei de uma coisa. Vocês conhecem esta história?
+35|Santa parou de repente e continuou.
+36|Parece que um pesquisador fez o seguinte experimento com ratos...
+37|Primeiro, ele preparou um tanque em forma de C, com água até a metade.
+38|Esse tanque tem duas saídas.
+39|A da ponta de cima é a (A), e a da ponta de baixo é a (B).
+40|A (A) fica num breu total. Nem um rato consegue enxergar nada lá.
+41|Já na (B) passa uma corrente elétrica. Na verdade, por ali não dá pra sair...
+42|Então: se a gente puser um rato bem no meio desse tanque, o que acontece?
+43|Por qual das saídas o rato vai tentar escapar, a (A) ou a (B)...?
+44|Ace respondeu:
+45|Pela (B), é claro. O rato não teria como saber da corrente elétrica.
+46|Isso aí... O rato vai pra (B).
+47|Só que, como eu falei, na (B) passa uma corrente elétrica.
+48|Por ali, ele não consegue sair.
+49|Aí, depois de tentar e errar muitas e muitas vezes,
+50|o rato finalmente descobre o caminho (A).
+51|Hum... Nada de mais. É um simples experimento de aprendizagem.
+52|Não, não é. A parte interessante vem agora.
+53|...?
+54|O pesquisador usou dezenas, centenas de ratos
+55|e repetiu esse mesmo experimento várias e várias vezes, por dezenas de gerações.
+56|E deu num resultado espantoso.
+57|A cada geração, o tempo que os ratos levavam pra achar a saída certa, a (A), ia ficando mais curto.
+58|No fim, dizem que apareceu até rato que escapava pela (A) de primeira...
+59|E a história não acaba aí.
+60|Repetiram o experimento em outro laboratório, muito longe do primeiro, e deu o mesmo resultado.
+61|Não, não foi só o mesmo.
+62|Logo na primeira tentativa, os ratos já foram batendo os recordes de tempo, um atrás do outro.
+63|E olha que eles não tinham nenhum parentesco com os ratos do primeiro experimento...
+64|Todos eles saíram pela (A), a certa, como se tivessem combinado.
+65|O que será que isso quer dizer...?
+66|Telepatia... talvez?
+67|Estariam passando informações uns aos outros por algum meio invisível...?
+68|Diante da pergunta desconfiada de Ace, Santa ergueu as mãos.
+69|Sei lá. Quem sabe?
+70|Se isso existe mesmo ou não, eu não sei...
+71|Bom, é só pra dizer que o mundo tem dessas histórias esquisitas.
+72|...
+73|Vamos, bora continuar procurando.
+74|Temos que sair logo daqui, antes que a June bata as botas.
+75|Dizendo isso, Santa saiu andando...
+76|Junpei o chamou na mesma hora.
+77|Ei, espera. Eu queria perguntar uma coisa.
+78|O quê?
+79|Santa parou e se virou.
+81|Por que será que usaram um ⑳f1.tanque de água⑳f0. nesse experimento?
+82|...Hã?
+83|É que dava pra fazer o experimento sem água nenhuma, não dava?
+84|Era só usar um corredor normal, seco.
+85|Se fosse pra dar vontade de escapar,
+86|era só pôr comida ou alguma coisa do outro lado da (B), a da corrente elétrica.
+87|Então por que precisava afogar...? Os ratos.
+88|Santa abriu um sorriso e disse:
+89|[O que emerge nasce da emergência].
+90|Já ouviu essa frase?
+91|???
+92|[Emergência] você sabe o que é, né? Uma situação de perigo, urgente.
+93|Já [emergir] é surgir, vir à tona...
+94|E, num sentido mais amplo, também se fala isso do ⑳f1.lampejo⑳f0..
+95|Lampejo...?
+96|É.
+97|É quando aquela massa confusa dentro da cabeça ganha forma e aparece.
+98|Ou seja, [o lampejo nasce de uma emergência]... É isso?
+99|É.
+100|Por isso é que os ratos tinham que se afogar. Pra ter um lampejo.
+101|...
+102|Junpei sentiu um certo pavor.
+103|Algo parecia arder na nuca dele.
+104|...
+105|...
+106|Dizendo isso, Santa se afastou do guincho.
+107|Junpei e Ace foram atrás dele.

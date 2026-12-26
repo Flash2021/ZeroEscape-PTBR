@@ -1,0 +1,76 @@
+535|一宮|There's nothing in the drawer.▼|引き出しの中には・・^もう何もないな。▼
+426|淳平|Nuh-uh. There's air.▼|いや、空気はあるぞ。▼
+294|一宮|How old are you?! 9?!▼|きみは小学生かっ！▼
+539|HERO|There's something in the drawer.▼|引き出しの中に何かある。▼
+537|HERO|There's nothing on the table anymore.▼|テーブル上にはもう何もない。▼
+522|HERO|There's a wooden case with something in it on the table.▼|テーブルの上に、木製のケースに入った何かが置いてある。▼
+503|HERO|There are some cables on the desk.▼|ケーブルが机の上を這っている。▼
+551|HERO|This is a really long cable... ^The tip is hooked onto one of the desk's drawers.▼|やけに長いケーブルだ。^先端は机の引き出しに接続されている。▼
+515|HERO|There's a pair of headphones on the desk.▼|机の上にヘッドホンが無造作に転がっている。▼
+228|一宮|An early telecommunications device. ^Most likely used to transmit a radio signal of some sort.▼|通信機だ。^おそらく信号を受信する際に使うものだろう。▼
+307|一宮|I experimented with it earlier, but to no avail.▼|さっきいろいろといじってみたが、うんともすんとも言わなかった。▼
+314|一宮|I imagine it's broken.▼|おそらく壊れているのだろう。▼
+311|HERO|I guess people used this to communicate back in the day? ^Whatever it is, it doesn't work.▼|通信機のようだ。^壊れていて使い物にならない。▼
+517|HERO|There's a piece of paper in the drawer.▼|引き出しの中に１枚の紙切れが入っている。▼
+286|淳平|Hey... What is this?▼|なんだろう・・？　^メモ用紙か・・？▼
+372|HERO|It's blank... There's nothing written on it.▼|見たところ何も書かれていないようだが・・。▼
+532|HERO|There's nothing else in there.▼|中にはもう何もない。▼
+511|HERO|There's a key in the drawer. ^I guess it was hidden under the red file?▼|引き出しの中に鍵がある。^赤いファイルの下に隠れていたらしい。▼
+540|HERO|There's something inside that looks like a file or something.▼|中にファイルらしきものがある。▼
+352|一宮|It looks as though that drawer is the only thing that's locked.▼|この引き出しだけ、鍵がかかっているようだ。▼
+302|淳平|I don't see a keyhole, though...▼|だが鍵穴は見当たらないな・・。▼
+229|一宮|An electric lock, perhaps?▼|電子ロックがかかっているんじゃないかね？▼
+466|一宮|Take a look at the left side of the drawer...▼|ほら、引き出しの左端に・・。▼
+604|淳平|Yeah, there's some cables over there.▼|ああ、ケーブルが接続されてるな・・。▼
+470|HERO|That must mean...▼|ということは・・？▼
+487|HERO|The drawer won't budge. ^I think it's got some kind of electronic lock.▼|引き出しは開かない。^電子ロックがかけられているようだ。▼
+501|HERO|There are a couple of cables on the desk.▼|ケーブルが机の上を這っている。▼
+474|HERO|The cable that comes out of this thing is connected to the desk.▼|装置からのびたケーブルの先が、机の左端に接続されている。▼
+586|HERO|What does that mean...?▼|どういうことだろう・・？▼
+473|HERO|The cable that comes out of this thing is connect to the desk.▼|装置からのびたケーブルの先が、机の左端に接続されている。▼
+276|HERO|Headphones for listening to radio transmissions...I think.▼|電信を聞くためのヘッドホンだ。▼
+203|一宮|A pair of headphones.▼|ヘッドホンだな。▼
+299|一宮|I can't hear anything... ^Guess whatever they were connected to doesn't work anymore.▼|何も聞こえん・・。^大もとの装置が壊れているのだろう。▼
+204|HERO|A pair of heaphones, for listening to radio transmissions.▼|電信を聞くためのヘッドホンのようだ。▼
+279|淳平|Hey, Ace, look! ^It's a model of a steam train!▼|おい一宮、見ろ！　^蒸気機関車の模型があるぞ！▼
+295|一宮|How on Earth did you arrive at that conclusion?▼|どこからどう見たらそう見えるのかね・・？▼
+561|HERO|To be honest, I have no goddamn idea what this thing really is.▼|実際のところ、なんの装置なのかはよくわからない。▼
+377|HERO|It's probably some kind of radio transmitter...▼|通信機の一部だとは思うが・・。▼
+376|HERO|It's probably part of some kind of radio transmitter.▼|おそらく通信機の一部だろう。▼
+280|淳平|Hey, Ace, look! ^It's a monkey with glasses!▼|おい一宮、見ろ！　^メガネ猿がいるぞ！▼
+348|HERO|It also kinda looks like someone who's been watching too much TV...▼|目の大きな人が一点を凝視しながらヨダレを垂らしているようにも見える。▼
+394|HERO|Just a normal light. ^Well, it won't turn on, so maybe not ⑳f2.that⑳f0. normal.▼|何の変哲もないライトだ。^明かりは点かない。▼
+212|HERO|A telegraph key. ^No need to mess around with it anymore.▼|電鍵。^もう操作する必要はなさそうだ。▼
+223|HERO|All right, I've got the Morse code I'm supposed to enter...▼|手元には、モールス信号の符号が記された紙切れがある。▼
+338|HERO|If I do this right... Something will happen. ^I hope.▼|このとおりに打電すれば、きっと何かが・・。▼
+222|淳平|All right! Let's give this a shot!▼|よし、とりあえずやってみよう！▼
+385|一宮|Junpei, do you know how to operate this device?▼|淳平くん、ひょっとして操作の仕方がわからないのではないかね？▼
+611|一宮|You operate it by pressing this button.▼|これは、どうやらボタンで操作するタイプの電鍵のようだ。▼
+486|一宮|The dot, which is read as "dit", is the result of a light tap on the button.▼|『トン（・）』すなわち短点を打つときには、ボタンを一瞬だけ押せばいい。▼
+479|一宮|The dash, which is read as "dah", is what you will get if you hold the button down.▼|逆に『ツー（――）』長点を入力するときには、ボタンを長く押すんだ。▼
+226|HERO|All right... So I press it once, quickly, for a dot...▼|『トン（・）』のときには、ボタンを一瞬だけ押し、▼
+108|HERO|...And I hold it down for a dash.▼|『ツー（――）』のときには、ボタンを長く押し続ければいいんだな。▼
+430|淳平|Okay, I'm gonna give it a shot.▼|よし、やってみよう。▼
+431|淳平|Okay, one more time!▼|よし、もう一度だ！▼
+472|HERO|That's the last one, and... ^Yes!▼|信号を打ち込み終わると、すぐ下のほうでカチリと音がした。▼
+259|一宮|Excellent work, Junpei! Good job!▼|すごいじゃないか、淳平くん！▼
+612|一宮|You seem to have figured it out!▼|どうやら正解のようだ！▼
+617|一宮|You've unlocked the drawer!▼|引き出しのロックが解除されたみたいだぞ！▼
+381|HERO|I'm not gonna get anywhere if I just keep guessing like this.▼|デタラメに入力しても無駄だ。▼
+320|HERO|I need to look for some clues.▼|何か手がかりになるものを探そう。▼
+281|一宮|Hey, Junpei... What's the matter? You can do better than that!▼|おいおい、淳平くんともあろう者がどうしたんだね？▼
+406|淳平|M-My hand slipped!▼|ちょ、ちょっと手元が狂っただけだ！▼
+379|淳平|I'll get it right next time!▼|次こそは絶対――！▼
+366|一宮|It's a telegraph key. A machine for transmitting Morse code.▼|電鍵――モールス信号を打つための器械だ。▼
+331|一宮|I tried sending an SOS earlier, but... ^I doubt that did anything.▼|さっき『ＳＯＳ』と打電してみたが・・^まあ、無駄だろうな。▼
+618|一宮|Zero would never make it that easy.▼|そんな装置を、ゼロが生かしておくわけがない。▼
+462|淳平|So you think it's broken?▼|ってことは・・壊れてるってことか？▼
+420|一宮|No, it works...▼|いや、電鍵としての機能は生きているようだ。▼
+380|一宮|I'm just not sure if it actually transmits anything outside of the ship.▼|ただ何を入力しても、外部へは送信されないというだけで・・。▼
+211|HERO|A telegraph key. ^Ace says you use it to send messages in Morse code.▼|電鍵だ。^モールス信号を打つときに使うらしい。▼
+368|HERO|It's an electronic key.▼|電鍵の台だ。▼
+277|淳平|Hey Ace, look! ^There's a big-ass rat trap over here!▼|おい一宮、見ろ！　^こんなところにでっかいネズミ取りがあるぞ！▼
+330|一宮|I told you, that's a telegraph key!▼|だからそれは電鍵だと言っただろうが！▼
+350|一宮|It is a device that transmits messages through Morse code.▼|モールス信号を打電するための装置だよ！▼
+213|HERO|A telegraph key. ^There's no cheese on it, unfortunately.▼|電鍵の台だ。^チーズの切れ端はない。▼
+214|HERO|A telegraph key.▼|電鍵の台だ。▼

@@ -1,0 +1,9 @@
+2|Sig|Huh?!|あ！？
+3|Sig|What's going on?!|どういうことだ！？
+4|Lun|Maybe someone from another team opened one of them.|もしかしたら、別のチームが開いてしまったのかもしれません。
+5|Lun|They must have found a moon card...|【月のカードキー】を使って、ＡＢゲートを……。
+6|Sig|Well why the hell would they just go and open one of the doors on their own?!|な、なんでそんな勝手なことを――！
+7|Phi|We should get back upstairs.|とにかく上の階に戻ってみよう。
+8|Phi|Whoever jumped the gun is probably in the warehouse.|先走ったチームは、例の倉庫にいるはずだ。
+9|Sig|Right!|ああ、わかった！
+10|Sig|Okay, let's go!|行こう！

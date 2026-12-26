@@ -1,0 +1,63 @@
+1|K!
+2|É a porta azul!
+4|Vamos depressa!
+5|Mal o K acabou de falar, ele e a Alice saíram em disparada e passaram pela primeira porta azul. Eu fui logo atrás.
+7|Quando me virei, vi os outros seis se dividindo em dois grupos e correndo para dentro das outras portas cromáticas.
+8|A Phi, o Dio e a Clover, na porta verde...
+9|O Tenmyouji, com o Quark nos braços, passou com a Luna pela primeira porta vermelha.
+14|Três... portas?
+15|Parece que estão todas trancadas.
+16|Não me digam que é um beco sem saída.
+17|O que é isto?
+18|Parece com aquele que ficava ao lado da porta 9...
+19|Dá para baixar essa alavanca?
+20|Vou tentar.
+21|Ora, abriu fácil.
+22|Mas só a porta da direita.
+23|Será que é para entrarmos aqui?
+24|E como se abrem as outras portas?
+25|Não sei...
+26|Não vejo nenhum outro aparelho que possamos usar.
+27|Por enquanto, é só ir por onde dá, não é?
+28|É verdade.
+29|Não adianta ficar aqui.
+30|Beleza, vamos.
+31|Que sala é esta...?
+32|A sala de jogos... ao que parece.
+33|Você não viu?
+34|Tinha uma placa na porta.
+35|Estava escrito "RECREATION ROOM".
+36|Jogos...
+37|Que ironia...
+38|Na nossa situação, diversão é o que não temos.
+39|Bilhar e dardos eu até entendo...
+40|Mas o que são aquelas armaduras...?
+41|Quatro delas enfileiradas assim... é bem esquisito.
+42|Mais esquisito ainda é aquele brinquedo ali.
+43|Isto é... para montar?
+44|É.
+45|É daqueles que se mexem quando você põe uma moeda.
+46|Você também não andava num desses quando era criança?
+47|Não me lembro... mas talvez tenha andado.
+48|Se tem uma coisa destas aqui, quer dizer que tinha criança neste lugar...?
+49|Não é isso, acho que é só uma coleção... um passatempo de alguém.
+50|Que mau gosto...
+51|Com o lounge, o alojamento e esta sala de jogos, isto aqui parece até um transatlântico de luxo.
+52|Agora que você falou, realmente dá a impressão de que foi feito para longas estadias.
+53|Também há a enfermaria, onde dá para tratar um ferimento ou uma doença leve...
+54|E os jogos seriam para ninguém ficar entediado nessa longa estadia?
+56|Num ambiente fechado, isso é necessário.
+57|Um lugar feito pra pessoa viver sem precisar sair...
+58|Tão dizendo pra gente ficar aqui o quanto quiser...?
+59|Tá de brincadeira.
+60|Concordo.
+61|Vamos achar logo os tais cartões-chave da Lua e sair daqui.
+62|Ah, há uma porta ali.
+63|Nada.
+64|Não abre.
+65|Tá trancada.
+66|Então os cartões-chave da Lua devem estar escondidos nesta sala.
+67|Beleza, vamos procurar.
+0|Alice!
+3|Entendido!
+55|Sim.

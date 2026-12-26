@@ -1,0 +1,336 @@
+0|A Akane tá... aqui embaixo mesmo?
+1|Provavelmente.
+2|Mas como é que se faz?
+3|Todo mundo ajuda a cavar?
+4|Não, acho que não precisa.
+5|Olha, tem um buraco de fechadura na lápide, não tem?
+6|Aqui...
+7|É só enfiar isto que com certeza...
+8|Disse isso, arranquei a chave que estava amarrada no meu tornozelo e a enfiei na fechadura.
+10|Girei para a direita, e soou o estalo gostoso da trava se abrindo.
+11|Em seguida, algo aconteceu ao lado da lápide...
+12|O-O que é isto...?
+13|Caixão é que não parece...
+14|Sim.
+15|É uma cápsula de tratamento.
+16|Uma cápsula...
+17|...de tratamento?
+18|O vidro da tampa estava todo branco, talvez coberto de gelo.
+19|Não dava para ver lá dentro. Nem para saber se havia alguém ali.
+21|Enfim, vamos abrir.
+22|A Phi segurou a alavanca que ficava na lateral da cápsula. Mas...
+24|Não adiantou.
+25|Parece que está travada.
+26|Hã...?
+27|Cápsula de tratamento TP-00... preparação para o descongelamento... concluída.
+28|Tempo necessário... 10 minutos.
+29|Ao final do descongelamento... a trava... se abrirá... automaticamente.
+30|Sono criogênico, né...?
+31|Hã...?
+32|Esta cápsula de tratamento também serve pra sono criogênico.
+33|Ela usa um sistema chamado congelamento CAS, que dá pra congelar e conservar o corpo humano sem destruir as células.
+34|Então a Akane-san, que tá aí dentro, tá congelada, durinha?
+35|Acho que tá.
+36|E nós temos que esperar até ela derreter.
+37|É.
+38|Então, enquanto esperamos, vamos ouvir os tais detalhes que o K ficou de contar.
+39|Como é que você conhecia a Akane?
+40|Fale.
+43|Eu me lembrei.
+44|Do quê...?
+45|De tudo...
+46|Eu nasci e cresci neste lugar... o Rizoma 9.
+47|"Rizoma" é uma espécie de raiz que se espalha por baixo da terra.
+48|O que acham?
+49|Não se parece com a estrutura deste prédio?
+50|Ouvi dizer que o nome veio daí.
+51|Já o "9", como se imagina, é o número deste lugar.
+52|Existem 54 Rizomas nesta Lua, e aqui é o nono deles.
+53|Bem, o lugar em si não vem ao caso.
+54|Enfim, é por isso que eu conheço a Akane-san e o Chefe Zero, que moram aqui.
+55|E também, é claro... o Projeto AB...
+56|Projeto AB...?
+57|Em poucas palavras, é um projeto cujo objetivo é lançar ao passado a consciência do Sigma-san e da Phi-san.
+58|Ao passado de 45 anos atrás... né?
+59|Sim.
+60|E assim nos fazer mudar a história. É essa a intenção?
+61|Impedir que o Radical-6 vaze e evitar a explosão dos reatores de antimatéria.
+62|Está dizendo que essa é a missão que nos deram...?
+63|Não, não é bem isso.
+64|Não é...?
+65|É verdade que o objetivo final do projeto é impedir que o Radical-6 vaze.
+66|Mas, mesmo que vocês voltem ao passado, provavelmente não vão poder fazer nada.
+67|Porque, a essa altura, já vai ser tarde demais.
+68|Tarde demais...?
+69|Como assim...?
+70|Vou explicar desde o começo, na ordem.
+71|Primeiro, vocês devem achar que quem planejou este projeto foram o Chefe Zero e a Akane-san...
+72|...mas, a rigor, não foi exatamente assim.
+73|Eles só... refizeram os passos da história que já tinham vivido no passado.
+74|Para salvar a humanidade da ruína...
+75|Para isso, era preciso que o Sigma-san e a Phi-san...
+76|...saltassem entre os mundos com as lembranças intactas.
+77|As regras do Jogo AB e das portas cromáticas foram preparadas para isso.
+78|Ramificar a história de propósito e, assim, fazer vocês dois saltarem várias vezes.
+79|A ideia era que, com isso, a memória de vocês se fortalecesse.
+80|Os vários enigmas espalhados pelas salas... também foram postos lá por causa do projeto.
+81|Dizem que o estalo que temos ao resolver um enigma aumenta a influência sobre a quarta dimensão.
+82|Foi para isso que fizeram vocês dois resolverem todos eles.
+83|A infecção pelo Radical-6 também era indispensável ao projeto.
+84|Reduzindo a velocidade de processamento do cérebro, o potencial da consciência vai se acumulando até o limite.
+85|Então, nesse estado, um perigo que põe vocês à beira da morte lança a consciência para a quarta dimensão.
+86|Como a pedra que um estilingue dispara.
+89|Espere.
+90|Espere um pouco.
+91|Desde que começou, você só fala do Sigma e da Phi.
+92|E os outros...?
+93|Para que nós fomos trazidos a este lugar...?
+94|É simples.
+95|É porque, na história anterior, vocês também estavam aqui, no Rizoma 9.
+96|Para reproduzir aquela história tal e qual, a presença de vocês era indispensável...
+99|...Mas só com isso vocês não devem ficar convencidos, não é?
+100|De fato, não há dúvida de que refazer a história era o mais importante...
+103|Bem, não há outro jeito.
+104|Está bem.
+105|Vou explicar de um modo que convença vocês.
+106|Primeiro, a Alice-san e a Clover-san.
+107|As duas foram sequestradas em 22 de dezembro de 2028, há uns 45 anos e um mês.
+108|Na Terra, é claro.
+109|Em Los Angeles, nos Estados Unidos.
+110|Foi isso, não foi?
+111|S-Sim...
+112|Foi...
+113|Depois, levaram as duas para o esconderijo da organização que a Akane-san comanda.
+114|Lá, elas foram postas em cápsulas de tratamento e entraram logo em sono criogênico.
+115|As duas só foram trazidas para este lugar uns quatro meses depois.
+116|No dia 14 de abril de 2029...
+117|Ainda congeladas, foram levadas para dentro de uma nave espacial.
+118|Uma nave com motor de aniquilação.
+119|E então, junto com as cápsulas de tratamento, vieram para cá...
+120|Não me diga que, desde aquele dia, passamos 45 anos dormindo na mesma cápsula?!
+121|Isso.
+122|Para chegar ao dia de hoje.
+123|Por quê...?
+124|Por que fizeram isso com a gente...?
+125|Clover-san, você tem a habilidade, não tem?
+126|Tem o poder de acessar a quarta dimensão.
+127|Estou enganado?
+128|Foi a Akane... que contou?
+129|Bem, sim...
+130|Como já disse várias vezes, o objetivo deste projeto era lançar ao passado a consciência do Sigma-san e da Phi-san.
+131|Se há por perto alguém com a habilidade, uma força entra em ressonância com a outra, e fica mais fácil isso acontecer.
+132|É por isso.
+133|Foi por isso, Clover-san, que trouxeram você para este lugar.
+136|E eu...?
+137|Você, Alice-san, era necessária para desarmar as bombas que o Dio plantou.
+138|Hã...?
+139|Mas eu... não fiz nada...
+140|Fez, sim.
+141|Em outra história.
+142|Você fatorou em primos, num instante, o número de 25 algarismos que o Dio deixou.
+143|Ninguém além de você conseguiria fazer isso.
+144|Graças a isso, descobriu-se que o culpado de plantar as bombas era o Dio...
+145|...e, quando ele foi pressionado, revelou-se também a senha da bomba 03.
+146|Isso, de volta em volta, acabou ajudando a desarmar as bombas nesta história...
+147|Se não fosse por você, Alice-san, a esta altura nós já teríamos virado poeira no espaço.
+148|Ou seja, foi porque você existia que esta história pôde nascer.
+151|Agora vou falar do Tenmyouji-san e do Quark-kun.
+152|Primeiro, o Tenmyouji-san...
+153|O motivo de o senhor ser necessário ao projeto é o mesmo da Clover-san.
+154|O senhor também tem o poder de influir na quarta dimensão.
+155|Há mais ou menos meio século, usou esse poder para salvar uma menina, não foi?
+156|Sim, é verdade...
+157|Então, para causar a ressonância, como com a Clover-san, o senhor também foi trazido para cá.
+158|Mandaram um mensageiro até o senhor...
+159|"Não quer encontrar a Akane?
+160|Se quiser, venha comigo."
+161|Eu me deixei levar por esse convite e...
+162|O Quark-kun veio para cá como seu acompanhante...
+163|Porque foi o próprio Tenmyouji-san quem disse que queria trazer o Quark-kun...
+164|É, eu sei.
+165|O vovô ficou preocupado de me deixar lá.
+166|Ele falou: "Não posso largar o Quark e ir sozinho para a Lua"...
+167|Desculpe, Quark...
+168|Por causa do meu egoísmo, você passou por tanto perigo...
+169|Eu nem imaginava que ia dar nisso...
+170|Me perdoe...
+171|Não, tudo bem.
+172|Eu também concordei, né?
+173|Achei que ir para uma base na Lua era melhor do que ficar na Terra, toda destruída...
+174|Por isso eu entrei na nave.
+175|O mensageiro se despediu de nós antes de embarcarmos.
+176|A nave veio até esta Lua no piloto automático...
+177|Foi nessa hora que o Zero me proibiu de falar.
+178|O que houve depois do pouso, eu não sei direito.
+179|É que nós respiramos uma fumaça branca e desmaiamos.
+180|Quando eu vi, já estava dentro da Sala AB.
+183|Bem, agora é a vez do Dio.
+184|O verdadeiro nome do Dio é Left... Ele é o líder do grupo terrorista Myrmidons.
+185|Foi mandado para este lugar por ordem dos seus superiores.
+186|Quem deu a ordem foi o chefe da Free the Soul, a organização que deu origem aos Myrmidons... o Brother.
+187|O vazamento do vírus, há 45 anos, também foi o Brother quem tramou e executou.
+188|Aliás, como a Phi-san disse há pouco...
+189|...o objetivo final do Projeto AB era mudar a história e impedir que o Radical-6 vazasse.
+190|Portanto, se o Projeto AB desse certo, seria péssimo para o Brother e a organização dele.
+191|Porque o mundo ideal que eles sonham nunca iria se realizar.
+192|Então o Brother mandou o Left, o seu homem de confiança, se infiltrar neste lugar.
+193|Para impedir o Projeto AB...
+194|A missão do Dio, em termos concretos, tinha duas partes.
+195|A primeira era eliminar a Akane, a mentora do Projeto AB.
+196|E a segunda era participar do Jogo AB e vencer.
+197|Se o Dio vencesse o jogo, pelo menos na continuação daquela história, o Projeto AB não se completaria.
+198|Ou seja, dentro do mundo que contém essa história, o projeto seria impedido.
+199|Além disso, ele tinha recebido uma ordem para casos extremos.
+200|"Se não conseguir matar a Akane e ficar claro que também não vai vencer o jogo...
+201|...você pode, a seu critério, destruir o Rizoma 9 inteiro."
+202|Foi por isso que o Dio plantou as bombas.
+205|Escute, posso perguntar uma coisa?
+206|O que seria...?
+207|Como o Brother sabia do Projeto AB?
+208|Porque ele também tinha a habilidade.
+211|Bem, por ora, deixemos o Brother de lado.
+212|Eu gostaria de continuar. Posso?
+213|Talvez curiosos para ouvir o resto, ninguém se opôs.
+214|Calados, fizemos que sim com a cabeça.
+215|Se bem que já expliquei cinco pessoas.
+216|Fora o Sigma-san e a Phi-san, faltam duas...
+217|Só a Luna-san e eu.
+218|Mas, quanto à Luna-san, acredito que o Sigma-san e a Phi-san já saibam...
+219|E, além disso... não me sinto à vontade para falar dela.
+220|Por isso, quem não souber poderia ouvir a história depois, da própria Luna-san?
+221|Não se importa, não é?
+222|Luna-san.
+223|N-Não...
+224|Tudo bem...
+225|Então, agora, sobre mim...
+226|Como disse há pouco, eu nasci e cresci neste lugar.
+227|Em resumo, ninguém me trouxe para cá. Eu já estava aqui desde o começo.
+228|Portanto, sou uma pessoa próxima dos mentores do projeto, o Chefe Zero e a Akane-san.
+229|Escuta, desde aquela hora eu estou com uma dúvida.
+230|No fim... quem é o Chefe Zero?
+231|O Sigma-san já se encontrou com ele, não é?
+232|Em outra história...
+233|É...
+234|Se bem que era uma imagem de holograma.
+235|Mas eu não sei quem ele é de verdade. Falando sério... ^quem é aquele cara...?
+237|Cápsula de tratamento TP-00... descongelamento... concluído.
+238|A trava... será liberada.
+239|Pelo visto, está tudo pronto.
+240|Que tal abrirmos a cápsula primeiro?
+241|É, tem razão. Vamos lá.
+243|Nós nos reunimos em volta da cápsula.
+244|O gelo continuava grudado por dentro da tampa, e não dava para ver direito.
+245|Muito bem...
+246|Então vamos logo a esse encontro emocionante.
+247|Estão... prontos?
+248|A Phi perguntou isso, segurando a alavanca.
+249|Engoli em seco e respondi:
+250|Tô, quando você quiser.
+251|Certo.
+252|Então vou abrir.
+253|3...
+254|2...
+255|1...
+256|O... O que... é isto...?
+257|Num instante, uma lembrança me voltou à cabeça. Eu me lembrei... de outra história...
+259|Naquela vez também eu tinha passado por algo parecido.
+260|O armazém do andar B...
+261|Em frente às portas brancas...
+262|Quando tirei a máscara do K, caído na minha frente,¶o que apareceu foi...
+263|...o meu rosto.
+264|Quem era ele, eu ainda não sabia.
+265|Por que, dentro do traje do K, havia uma pessoa com o mesmo rosto que o meu...?
+266|Não sei... Eu não sabia.
+268|Depois daquilo, injetaram tubocurarina no meu corpo...
+269|Não, espera...
+270|O que quer dizer isto...? Se a pessoa que está dentro desta cápsula é a mesma daquela vez... Se é assim...
+273|...então quem é que está vestindo agora o traje do K?
+274|Finalmente percebeu, não é, Sigma-san?
+275|Eu não disse?
+276|"Eu estou bem perto de vocês"...
+277|"Bem perto... e sempre olhando por vocês"...
+278|Não...
+279|Não me diga... que você é...
+280|Sim, é o que está pensando.
+281|Eu sou...
+282|...Kurashiki Akane.
+283|Então você... é a Akane...
+284|A Akane que eu conheço... a June... 46 anos... depois...
+285|Sim, isso mesmo.
+286|Há quanto tempo, Clover-san.
+287|E você também... Junpei-kun.
+288|Jun... Junpei?!
+289|Akane...
+290|Há quanto tempo...
+291|A conversa deles nem chegava aos meus ouvidos.
+292|Da minha boca também não saía uma palavra.
+293|Fiquei ali parado, como se tivessem me pregado no chão com uma estaca.
+294|Desde quando... você está aí dentro...?
+295|Sigma-san, Phi-san, no armazém do andar A vocês dois me salvaram, não foi?
+296|Depois daquilo, vocês perderam a consciência e voltaram para o futuro.
+297|Então eu levei os corpos de vocês para a Sala AB 3 e, em seguida, o do Dio para a Sala AB 5. E aí...
+298|...entrei eu mesma na Sala AB 1 e tomei emprestado o traje que o K vestia.
+299|Então, quando você saiu de lá com a Clover nos braços, já era...
+300|Sim.
+301|Não, espera...
+302|Não faz sentido.
+303|Porque, em outra história, o Dio matou você.
+304|E a Luna levou o corpo pra dentro da Sala AB 6.
+305|Então não tinha como ser você dentro do traje do K naquela hora.
+306|Não, era eu.
+307|Nesta história, sim.
+308|Nesta história, o Dio-san não me matou.
+309|Porque vocês dois me salvaram.
+310|É o gato de Schrödinger.
+311|As ações e as escolhas de vocês no futuro decidiram quem estava dentro do traje, embora isso já fosse passado.
+312|Que absurdo... não pode ser...
+313|Então, e na outra história... naquela em que não conseguimos salvar você, como fica?
+314|Nessa história, quem é que vestia o traje do K?
+315|Vou lhes dizer.
+316|É ele... que está bem na frente de vocês.
+317|Este aqui...?
+318|Isso.
+319|Na outra história, era ele quem vestia o traje...
+322|E a perda de memória...?
+323|No meu caso, desculpem, era mentira.
+324|Mas é verdade que ele tinha perdido a memória.
+325|Eu apliquei Soporil nele, e a dose excessiva teve como efeito colateral uma amnésia global...
+328|E... quem é esta pessoa, afinal?
+329|Você não o reconhece?
+330|Não...
+331|E os outros?
+332|Não conheço esse rosto.
+333|Eu também não o reconheço.
+334|Nem eu...
+335|Também é a primeira vez que vejo esse rosto.
+336|E-Ei, do que é que vocês tão falando...?
+337|Ele tá... bem aqui...
+338|Um rosto igualzinho a esse...
+343|S-Sigma-san... você está bem...?
+344|Não bateu a cabeça em algum lugar...?
+345|...Hã?
+346|HÃ?!
+347|Eu não estava entendendo mais nada.
+348|Era como se revirassem a minha cabeça por dentro, e eu não conseguia juntar as ideias.
+349|Sigma-san, a sua consciência consegue atravessar o tempo.
+350|Ela pode entrar no seu corpo do passado... e, dependendo do caso, também no seu corpo do futuro...
+351|O-O que é que você quer dizer...?
+352|Não entende?
+353|A sua consciência... veio parar no futuro.
+354|Veio do passado... de 45 anos atrás...
+355|Não me diga que...!
+356|Olhei depressa em volta.
+357|Um pequeno lago saltou aos meus olhos.
+358|Corri para lá.
+359|De quatro no chão, feito um bicho, apoiei as mãos na beira do lago.
+360|O meu coração não parava de bater com força.
+361|Um suor frio brotava sem parar e me escorria pelo rosto.
+362|Calma...
+363|Calma...
+364|Fica calmo...
+365|Repeti aquilo, como quem tenta convencer a si mesmo...
+366|...e então eu...
+367|...devagar...
+368|...olhei para a superfície da água, à minha frente... E ali...
+371|É mentira...
+372|É mentira, né...?

@@ -1,0 +1,114 @@
+0|Sig|So... How should we pair up?|えーと……それで、今回の組み合わせはどうなるんだ？
+1|Phi|We're almost out of time.|時間がない。
+2|Phi|I'll just explain it as fast as I can.|前と同じように私から説明しよう。
+3|Phi|Just like before, there are only three possible combinations.|考えられうる組み合わせの数は前回と同じく３つになる。
+4|nov|The options Phi laid out for us were the following:|そう言ってファイは、次の３通りのパターンについて教えてくれた。
+5|nov|--Option A--|――パターンＡ――
+6|nov|Alice and I (cyan) would pair up with Luna (yellow) and go through the green door.|【水ペアの『俺』・ アリス 】と【黄ソロのルナ】が組んで【緑の扉】を開く。
+7|nov|Tenmyouji and Quark (magenta) would pair up with Clover (cyan) and open the blue door.|【紫ペアの天明寺・クォーク】と【水ソロの四葉】が組んで【青の扉】を開く。
+8|nov|Phi and Dio (yellow) would pair up with K (magenta) and open the red door.|【黄ペアのファイ・ ディオ 】と【紫ソロの Ｋ 】が組んで【赤の扉】を開く。
+9|nov|--Option B--|――パターンＢ――
+10|nov|Alice and I (cyan) would pair up with K (magenta) and go through the blue door.|【水ペアの『俺』・ アリス 】と【紫ソロの Ｋ 】が組んで【青の扉】を開く。
+11|nov|Tenmyouji and Quark (magenta) would pair up with Luna (yellow) and open the red door.|【紫ペアの天明寺・クォーク】と【黄ソロのルナ】が組んで【赤の扉】を開く。
+12|nov|Phi and Dio (yellow) would pair up with Clover (cyan) and open the green door.|【黄ペアのファイ・ ディオ 】と【水ソロの四葉】が組んで【緑の扉】を開く。
+13|nov|--Option C--|――パターンＣ――
+14|nov|Alice and I (cyan) and Clover (cyan) would pair up and go through the red door.|【水ペアの『俺』・ アリス 】と【水ソロの四葉】が組んで【赤の扉】を開く。
+15|nov|Tenmyouji and Quark (magenta) would pair up with K (magenta) and open the green door.|【紫ペアの天明寺・クォーク】と【紫ソロの Ｋ 】が組んで【緑の扉】を開く。
+16|nov|Phi and Dio (yellow) would pair up with Luna (yellow) and open the blue door.|【黄ペアのファイ・ ディオ 】と【黄ソロのルナ】が組んで【青の扉】を開く。
+18|Sig|All right...|さてと……。
+19|Sig|So what are we doing?|どうするか……。
+20|Ten|I'm not pairing up with K.|わしはＫとは組みたくないのぉ。
+21|K|Oh? Why not?|なぜです？
+22|Ten|We'd end up playing against each other in the next AB Game.|次のＡＢゲームは、同じ扉に入った者が対戦相手となる。
+23|Ten|Last time, you betrayed Clover.|おまえさんはさっきのラウンドで、四葉とともに【裏切り】を選んだじゃろ？
+24|Ten|How'm I supposed to know you won't do the same to me?|だからじゃ。
+25|Ten|You can't be trusted.|あまり信用できる相手とは思えん。
+26|K|How unfortunate.|心外ですね。
+27|K|To be honest, however, I would rather not go with you either.|しかし天明寺さん、実は私も……あなたとは組みたくないと思っていたのですよ。
+28|Ten|Yeah?|ほぅ……。
+29|Ten|Why's that?|なぜじゃ？
+30|K|Well, you only have 1 BP left.|あなたの現在のＢＰは【１】――。
+31|K|I very much doubt you'll choose to ally in the next round.|どう考えても、あなたが次のラウンドで【協力】を選ぶとは思えません。
+32|K|Even if you promised me you would choose to ally, I'd be in an undesirable situation.|仮に『【協力】を選ぶ』とあなたが宣言したとしても、やはり私にとっては都合が悪い。
+33|K|You see, I wouldn't able to choose to betray.|なぜなら私は【裏切り】を選ぶことができないからです。
+34|K|If I did, and you were true to your word and allied, then...|もしも私が【裏切り】を選び、あなたが本当に【協力】を選択してしまったとしたら、私は……。
+35|K|I would...kill you.|私はあなたを……殺すことになってしまいます。
+38|K|So there you are.|だからです……。
+39|K|That is why I do not wish to be paired with Tenmyouji.|だから私は天明寺さんとは組みたくないのです。
+40|K|Of course, for the same reason I would rather not be paired with Alice.|むろん、同様の理由から、アリスさんとも、ですが。
+41|Ali|That's not a problem.|ご心配には及ばないわ。
+42|Ali|Sigma and I will be taking Clover.|私とシグマのペアは四葉と組むから。
+43|Ali|I trust her more than any of the rest of you.|一番信頼できる相手だもの。
+44|Clo|Yup.|うん。
+45|Clo|I want to go with Alice too.|私もアリスと同じとこに入りたい。
+46|Sig|H-Hey! Wait a minute!|ちょ、ちょっと待てよ！
+47|Sig|Don't I get a say in this?|勝手に決めないでくれ！
+48|Lun|I would like to go with Sigma or Phi.|私はシグマさんかファイさんと組みたいです。
+49|Lun|They chose "ally" last time.|先ほど【協力】を選んでくれましたから。
+50|Dio|Oooh, I like the sound of that.|おお、いいじゃねえか、ルナ。
+51|Dio|I'm Phi's partner.|ファイのペアは俺だ。
+52|Dio|You should pair up with us.|俺たちと組もう。
+53|Dio|Sound good?|な？
+54|Ten|No.|ダメじゃ。
+55|K|I am also opposed to that choice.|同じく反対です。
+56|Ten|If Alice and Clover pair up and Luna and Dio pair up, the rest of us don't have a choice.|アリスと四葉が組み、ルナとディオが組むということは、
+57|Ten|We'll be stuck with Phi's Option C.|それは必然的に【パターンＣ】の組み合わせになることを表わしておる。
+58|K|I believe I mentioned before that I do not wish to be paired with Tenmyouji.|しかし先ほども申し上げましたように、私は天明寺さんとは組みたくありません。
+59|Ten|And I don't want to go with K either.|わしもＫと組むのはごめんじゃ。
+60|Sig|Then what the hell are we supposed to do?|じゃあ、一体どうすりゃいいんだよ……。
+62|Sig|Wh-What's wrong Quark?!|ど……どうしたんだ、クォーク！
+63|Qua|It's all over...|もうダメだ……。
+64|Qua|This is it.|もう終わりだよ……。
+65|Qua|We're all going to die...|どうせみんな死んじゃうんだ……。
+66|Ali|Are you all right?|な、なによ、いきなり……。
+67|Qua|No...|ううん、違う……。
+68|Qua|No, that's not it...|違うんだ……。
+69|Qua|Don't you get it?|死んじゃうんじゃない……。
+70|Qua|We aren't _going_ to die...|死んじゃうんじゃなくて……。
+71|Qua|We _have_ to die...|死ななきゃいけないんだ……。
+72|Qua|We have to die here...|ここで……。
+73|Qua|All of us...|みんな……。
+74|Ten|Wh-What the hell...?!|な、なにをバカなことを言っておる！
+75|Ten|Snap out of it, kid!|しっかりしろ、クォーク！
+76|Ten|C'mon Quark, talk to me!|目を覚ませ！
+77|Qua|No, I'm fine...|ぼくは正気だよ……。
+78|Qua|You're the crazy ones.|おかしいのはみんなのほうじゃないかな？
+79|Qua|Getting so...serious...about this stupid game...|こんなくだらないゲームに……真剣になっちゃったりしてさ……。
+80|Qua|We should just stop...|もうやめようよ……。
+81|Qua|End this...|もう終わりにしよう……。
+82|Qua|End all of it...|全部……。
+83|Qua|End everything...|なにもかも……。
+84|Lun|A-Ah—!|とにかく――！
+85|Lun|W-We need to get him to the infirmary!|とにかく医務室へ！
+86|Phi|No.|無理だ。
+87|Phi|We don't have time.|そんな時間はない。
+88|Ann|Thirty seconds remain until Chromatic Doors close.|カラードドア…閉鎖マデ…残リ…30秒…デス。
+89|Ten|We don't have a choice.|やむをえん。
+90|Ten|Quark's with me.|幸いなことにわしとクォークはペアじゃ。
+91|Ten|I'll carry him through.|わしがクォークを抱きかかえて、ＣＤの先に進もう。
+92|Dio|But...we still haven't figured out who's going where.|だが……まだ扉が決まってないぜ？
+93|Ten|I can't afford to be picky anymore.|もはや贅沢は言わん。
+94|Ten|Someone just choose, I don't care who.|どの扉でもかまわんから、誰か選んでくれ。
+95|Lun|Sigma!|シグマさん！
+96|Lun|You have to choose!|お願いします！
+97|Sig|Wh-What?! Why me!?|な――なんで、また俺が……。
+98|Lun|Please, just do it!|いいから早く！
+99|Lun|We don't have any time left!|時間がないんです！
+103|nov|I swallowed.|俺はごくりと固唾を飲んで言った。
+104|Sig|I...|俺は……。
+105|Sig|Alice and I will...|俺とアリスのペアは……。
+106|Sig|Alice and I will take Clover and go through the red door.|四葉と組んで【赤の扉】へ――！
+107|K|No.|ダメです。
+108|K|I cannot allow you to do that.|それは私が許しません。
+109|Sig|Goddamnit K!|お、おまえなあ！
+110|Sig|We don't have time for this!|四の五の言ってる場合じゃねえだろ！
+111|K|Choose a different door.|とにかく他の扉を選んでください。
+112|K|Please.|お願いします。
+113|nov|He stood in front of the red door, solid and immovable in his metal armor.|赤の扉の前――鋼鉄のスーツを身にまとった男が立ちはだかっている。
+114|nov|I didn't think I could force my way past him, and I knew I didn't have the time to try.|とてもじゃないが、強引に突破することはできそうもなかった。
+115|Sig|Shit!|くそっ……！
+116|nov|There were two doors left for me to choose from.|残る扉は２枚――。
+117|nov|But which one...?|どっちを選ぶ！？
+118||Go through the green door with Luna.|ルナと組んで【緑の扉】に入る
+119||Go through the blue door with K.|Ｋと組んで【青の扉】に入る
+120||Go through the red door with Clover.|四葉と組んで【赤の扉】に入る

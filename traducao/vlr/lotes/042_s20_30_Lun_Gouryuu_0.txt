@@ -1,0 +1,317 @@
+0|nov|We pushed through the magenta door and ran into the warehouse.|紫色の扉を開き、倉庫へと駆け込む。
+1|nov|There stood Phi, Dio, and K.|するとそこにはファイ、ディオ、Ｋの３人の姿があった。
+3|Sig|What the hell, guys?!|一体どういうつもりだ！
+4|Ali|Why did you open the AB Gate before everyone got back!?|なんでみんながそろう前にＡＢゲートを開けたのよ！
+5|K|I apologize...|すみません……。
+6|K|We only turned away for a moment.|ちょっと目を離した隙に……。
+7|Phi|Dio opened it.|ディオが……。
+8|Dio|Hmph.|ふんっ。
+9|Dio|You got a problem with that?|悪いか？
+10|Lun|Of course we do!|悪いに決まってるじゃないですか！
+11|Dio|Why?|どうして？
+12|Dio|I don't remember us all promising we wouldn't open the thing until everyone showed up.|『みんなが集まらないとゲートを開けちゃいけない』なんて約束、俺はした覚えはないぜ？
+13|Sig|This isn't about promises!|約束うんぬんの問題じゃないだろう！
+14|Sig|Are you stupid, or just an asshole!?|常識的に考えればわかることだ！
+15|Ali|Probably both!|そうよ！
+16|Ali|We were able to get back here in time, but what about the others?|私たちはすぐに駆けつけられたからいいものの、
+17|Ali|Tenmyouji, Quark, and Clover are still out there somewhere!|天明寺さん、クォーク、四葉の３人は、まだどこかの部屋の中にいるかもしれないのよ！？
+18|Ali|What were you planning to do if they didn't get back in time?!|もしも彼らが、投票時刻に間に合わなかったらどうするつもり！？
+19|Dio|Nothing.|別に。
+20|Dio|Why would I have to do anything?|どうもしやしないさ。
+21|Dio|Didn't you hear the voice? Anybody who doesn't get back in time to vote just gets their vote automatically set to "ally."|『締め切り時刻までに投票を行なわなかった場合、未投票者の選択は【協力】に設定される』
+22|Dio|Seems pretty straightforward to me.|医務室で聞いたアナウンスはそう言っていた。
+23|Dio|So what if they don't get back in time?|すると、このままあいつらが間に合わなければ、
+24|Dio|They'll all get set to "ally," and all three of 'em will get 2 BP.|全員の選択は自動的に【協力】となり、３人とも【２点】を獲得できることになる。
+25|Dio|Sounds like a sweet deal to me.|万々歳じゃないか。
+26|Dio|Tenmyouji's only got 1 BP; I figure he'll be pretty happy to get 2 more.|特にＢＰが【１点】の天明寺にとってはな。
+27|Dio|And that'll put Quark and Clover up close to 9, so that's not too bad for them either.|クォークと四葉だって【９点】に近づくわけだから、それはそれで悪くないだろう。
+28|Dio|In other words, they oughta be thanking me.|つまり、俺は奴らに感謝されることはあっても、恨まれることはないってわけだ。
+29|Sig|Um...|ディオ……。
+30|Sig|Didn't you guys find a note?|それからファイ、Ｋ……。
+32|Dio|What?|あ？
+33|Dio|What is this?|なんだよ、これ……。
+34|Sig|We found it in our safe.|俺たちが入った部屋の金庫にしまわれていたものだ。
+35|Sig|Read it.|読んでみてくれ。
+36|Dio|"Hare are some more AB game rules for you!"|『【ルールの補足～ＡＢゲーム編～】……なんだウサ』
+37|Dio|"Not voting is not an hoption.|『ＡＢゲームのあるラウンドにおいて、
+38|Dio|If both parties refuse to vote,|対戦相手となるペアバン・ソロバンの双方が【未投票】のまま締め切り時刻を迎えてしまった場合、
+39|Dio|then _everybunny_ gets penalized!"|その双方には【ペナルティ】が科せられちゃうんだウサ』
+40|Dio|"In other words,|『言い換えると、ペアバン・ソロバンの両者のうち
+41|Dio|one person out of every color group of three _has_ to vote."|【少なくともどちらか一方は、必ず投票を行なわなければならない】ってことになるんだウサ』
+42|Dio|What the hell, man. This wasn't in our room!|おい、こんなもん俺たちのほうにはなかったぞ！
+43|Dio|Back me up here, guys.|なあ？
+44|Phi|He's right.|ああ。
+45|K|There was no such note in our safe.|ありませんでした。
+46|Dio|Well damn, that's a bummer.|いや～、しかしまいったな。
+47|Dio|I'd never have opened the gate if I'd known about this...|このメモに書いてあることを知ってりゃあ、ゲートなんて開けることはなかったのに……。
+48|Sig|...Really?|おまえ……本当か……？
+49|Dio|Of course!|本当だとも！
+52|Lun|I'm worried about the others...|とにかく、３人のことが気がかりですね。
+53|Lun|If time runs out, they'll...|もしもこのまま締め切り時間になってしまったら、あの３人は……。
+54|K|They'll be penalized, yes.|【ペナルティ】ですか……。
+55|Lun|I know...|ええ……。
+56|Phi|Quark is part of that team.|３人の中にはクォークもいる。
+57|Phi|Maybe something happened with him.|もしかしたらそのせいで、なにかトラブってるのかもしれんな。
+58|Sig|He seemed a little...off before we headed into the Chromatic Doors.|ＣＤに入る前のクォーク、様子がおかしかったからな。
+59|Lun|This is bad...|心配ですね……。
+62|sem|(Hey...|（ん……？
+63|sem|Wait a minute...|あれ……？
+64|sem|Where's Alice?)|アリスはどこだ……？）
+65|sem|(She was here just a minute ago...)|（ついさっきまで、そこにいたはずだが……）
+66|nov|It took me only a moment to spot her.|いた。
+68|nov|She was several yards away, and kneeling down to look at something on the floor.|右端に設置されたＡＢルームの壁際……。
+69|nov|What she was looking at, I couldn't tell.|そこに片ひざをついて身をかがめ、なにやら床の一点を凝視している。
+70|nov|I was about to head over and see what was going on, when—|なにやってんだ、あいつ……。
+73|Clo|*Pant* *Pant* *Pant*|はぁはぁはぁ……。
+74|Sig|Whoa... Hey guys.|天明寺、四葉……。
+75|Ten|Quark!|クォークは！
+76|Ten|Has Quark been here?!|クォークはここに来ておらんか！
+77|Phi|Did something happen to him?|クォークが……どうかしたのか？
+78|Clo|He disappeared!|急にいなくなっちゃったの！
+79|Sig|Disappeared? What do you mean?|いなくなったって……どういうことだ？
+80|Clo|I mean he's gone! We can't find him anywhere!|だから！行方不明になっちゃったんだよ！
+81|Lun|When was the last time you saw him?|行方……不明？
+82|Ten|We were heading back here.|この倉庫へと向かっていた途中のことじゃ。
+83|Clo|Tenmyouji and I went into the lounge, but Quark didn't follow us.|私と天明寺さんはラウンジに入ったんだけど、クォークだけがついて来なくて……。
+84|Ten|We turned around and started calling for him, but...|すぐに呼びかけたんじゃが、返事がなくてな。
+85|Clo|When he didn't respond, we ran back the way we'd come.|あわてて通路に引き返したんだけど、そのときにはもう。
+86|K|And you couldn't find him?|クォークくんの姿は、見当たらなかったと……。
+87|Ten|Right...|そうじゃ……。
+88|Clo|We thought maybe he just hadn't seen us go into the lounge...|もしかしたら私たちがラウンジに入ったのを気づかずに、扉の前を通り過ぎちゃったのかもしれない……。
+89|Ten|So we checked the crew quarters and the infirmary.|そう思ったわしらは、医務室やキャビンのほうを探してみたんじゃ。
+90|Clo|But...he wasn't there either.|でも……結局見つからなくて……。
+94|Phi|We need to split up.|とにかく手分けして探してみよう。
+95|Phi|If we can't find him in any of the floor A rooms, we'll move to floor B.|もう一度このＡ階の各部屋をひと通りさらってみて、それでも見つからなければＢ階へ……。
+96|Lun|Okay.|了解です！
+97|Clo|I need to go tell Alice!|それじゃあ私はアリスに報告してくる！
+98|Clo|You guys go on ahead.|みんなは先に行ってて！
+99|Sig|Right, you do that.|ああ、頼んだぞ。
+101|Sig|Quark!|クォーク！
+102|Sig|Quaaaark!|クォーク！
+103|Sig|He's not here.|ダメだ……。
+104|Sig|I checked both rooms.|こっちのふた部屋にはいない。
+105|Phi|He's not in the other two either.|向こうのふた部屋も同じ。
+106|Phi|There's no one here.|もぬけの殻だ。
+107|Sig|Tenmyouji and K are in the lounge, and Dio and Luna should be checking the infirmary...|ラウンジのほうは天明寺とＫが、医務室のほうはディオとルナが探してるはずだから……。
+108|Phi|Right.|ああ、そうだな。
+109|Phi|Okay, let's leave that to them and head to floor B.|そっちのほうは４人に任せて、私たちはＢ階に下りてみよう。
+110|Sig|You went through the red door with Dio and K, right?|なあファイ、確かおまえとディオとＫの３人は【赤の扉】に入ったんだったよな？
+111|Phi|Yeah. So?|そうだが？
+112|Sig|What was on the other side of that door?|その先にはなにがあったんだ？
+113|Phi|You want to see it?|見てみるか？
+115|Sig|Maybe Quark went there...|もしかしたらそっちのほうにクォークが行ってるかもしれないし……。
+117|Phi|Follow me.|ついてこい。
+118|Sig|This is...|ここは……。
+119|Phi|The pantry.|食料庫だ。
+120|Sig|Pantry?|食料庫？
+121|Phi|That drawer over there is stuffed with processed food.|あの棚の中に、パック詰めになった加工食品がぎっしりと詰め込まれてるんだ。
+122|Phi|Wasn't half bad, actually.|味はまあ、悪くなかったよ。
+123|Sig|You _ate_ it?!|食ったのか！？
+125|Phi|There was some paella, nasi goreng, schnitzel, yukgaejang, borscht, and tom kha gai.|パエリアと、ナシゴレンと、シュニッツェルと、/ユッケジャンと、ボルシチと、トムカーガイと、
+126|Phi|Oh, and I ate the chef's pasta too.|シェフの気まぐれパスタをな。
+127|Sig|That's a lot of food!|食い過ぎだろっ！
+128|Phi|Can't help it.|仕方ないだろう？
+129|Phi|I'm a growing girl.|育ち盛りなんだから。
+130|Sig|How old are you?|おまえ、いくつなんだよ？
+131|Phi|Twenty, I think.|たぶん20歳だ。
+132|Sig|Whoa whoa whoa. Just...just stop.|おいおいおいおい、待ってくれ。
+133|Sig|I don't even know where to start here...|今の短い発言の中にツッコミどころが３つもあるぞ？
+134|Sig|One.|１つ。
+135|Sig|By the time you hit twenty, you're done growing.|20歳は育ち盛りじゃない。
+136|Sig|Two.|２つ。
+137|Sig|"You think"?|『たぶん』ってなんだよ。
+138|Sig|You should be old enough to know how old you are.|自分の年齢ぐらい断定しろよ。
+139|Sig|Three.|３つ。
+140|Sig|How on Earth are you _twenty_? You look like you're thirteen if you're a day.|そもそも20歳っていうのはなにかの悪い冗談か？
+141|Sig|I can't believe you're only two years younger than me...|俺とふたつしか違わないなんて信じられん……。
+142|Phi|Ha! Now _that's_ funny.|はははっ、それこそなにかの冗談だろう？
+143|Phi|You must've done a lot of drugs to look like that at twenty-two.|22歳にしては老けすぎだ。
+144|Sig|Oh gimmie a break you little punk!|言ってろ、このくそガキが！
+145|Phi|Don't call me little!|ガキって言うな！
+146|Phi|I'm an adult, you dried-up asshole!|このくそジジイ！
+150|Sig|Fine. Whatever.|まあいい。
+151|Sig|So this place has enough food to keep people alive for a few years, huh?|とにかく、ここには何年も食っていけるだけの十分な食料があると……。
+152|Sig|Looks like this stuff isn't going to expire anytime soon.|パック詰めになってるなら、消費期限のほうも問題ないんだろうし。
+153|Phi|Yeah, the "use by" date is about a hundred years from now.|ああ、百年先の日付が記されてたよ。
+154|Sig|How about water?|水は？
+155|Phi|There's a tank over there.|向こうに貯水タンクがある。
+156|Phi|It looks like they're pulling it out of some kind of well.|どうやら地下から水を汲み上げてるらしい。
+157|Sig|Is it...safe?|飲めるのか？
+158|Phi|Well, since Dio isn't rolling around on the floor in agonizing pain, I'm going to go ahead and assume it's okay.|ディオが、腹を抱えてのたうちまわっていないところを見ると、おそらく大丈夫なんだろう。
+159|Sig|You made him drink it to make sure it was safe?|毒見させたのかよ……。
+160|Phi|I guess you could say that.|まあな。
+161|Sig|So you ate all the food without a second thought, but the water struck you as possibly dangerous?|食料のほうはバクバクと躊躇なく食いやがったくせに、水のほうは慎重なんだな？
+162|Phi|No. I was careful with the food too.|食料も同じだ。
+163|Phi|Dio had some of it first, and it seemed fine so I—|先に手をつけたのはディオで、問題なさそうだったから私も――。
+164|Phi|Oh!|あっ！
+165|Phi|I almost forgot!|思い出した！
+166|Sig|What?|なにをだ……？
+167|Phi|I ate something else!|もうひとつ食べたものがあったんだよ！
+168|Phi|Twice-cooked pork!|ホイコウロウだ！
+169|Sig|Oh for God's sake!|やかましいっ！
+170|Sig|Why the hell are you shouting about that?!|そんなどーでもいいことを大声を出して言うな！
+173|Sig|Wait a minute...|いや、待てよ……。
+174|Sig|Twice-cooked pork?|ホイコウロウ？
+175|Phi|What is it?|どうしたんだ？
+176|Sig|Well, that just...reminded me of something.|ああ……。実はホイコウロウと聞いて思い出したことがあってな。
+177|Phi|Reminded you of _what_?|なんだ？
+178|Sig|This might seem hard to believe at—|聞いて驚くなよ？
+179|Phi|Bullshit.|なんだってー！？
+180|Sig|Oh come on, at least let me tell you first!|聞かなくても驚くなよ？
+182|Sig|All right...|実はな……。
+185|nov|I explained how we'd found a room called the GAULEM Bay on the other side of the green door, and how we'd met a robot there named G-OLM who told a _very_ interesting story.|俺は【緑の扉】の先に【ゴーレムルーム】と呼ばれる部屋があったこと、そこには複数台のロボットが保管されていて、そのうちの１体（５０６）から興味深い話を聞いたこと、/それらについてファイに伝えた。
+188|Phi|I see...|なるほどな……。
+189|Phi|So the G-OLM guy was turned off just when he was about to tell you something...|で、その【５０６】とやらは、なにかを言いかけて止められたと……。
+191|Phi|So the last thing he said was, "See, right in the middle of—"?|最後の言葉は『ちゅうか、実際に――』だったんだよな？
+192|Sig|Yeah.|そうだ。
+193|Phi|Right in the middle...|『ちゅうか、実際に――』
+194|Phi|"Middle" could be from "Middle Kingdom," which is another name for China...|『ちゅうか』→『中華』→『ホイコウロウ』
+195|Sig|Well, this was utterly pointless.|いや、その連想のラインはまったく関係ないと思うぞ？
+196|Phi|Really?|そうか？
+197|Phi|I don't think so.|必ずしもそうとは限らないんじゃないか？
+198|Sig|Please, explain.|は……？
+199|Phi|Well, maybe he was trying to say that this game is like the Chinese Room.|もしかしたら５０６は、このゲーム自体が【中国語の部屋】だと言いたかったのかもしれん。
+200|Phi|In other words—|つまり―――
+201|Lun|Sigma! Phi!|シグマさん、ファイさん！
+202|Lun|There you are! I've been looking all over for you!|こんなところにいたんですか、探したんですよ！？
+203|Sig|What's going on?|どうしたんだ……？
+204|Lun|Something bad! Something really bad!|大変なんです！
+205|Sig|Well come on, spill it.|だからなにが！
+206|Lun|Alice...|アリスさんが……。
+207|Lun|Alice is...|アリスさんが……。
+210|Lun|Just come with me!|とにかく一緒に来てください！
+211|Lun|She's in the crew quarters!|Ａ階の――キャビンです！
+212|Sig|What...|そんな……。
+213|Sig|No...this isn't real...|嘘だろ……。
+214|nov|All I could hear were Zero's words echoing in my ears:|『心臓が止まれば、その人のバングルははずれるようになってるんだウサ』
+215|nov|"Your heart stops, your bracelet comes off."|ゼロの言葉がよみがえる。
+216|nov|If you've never been in turbulence, it's hard to explain.|冷たい感触がぞわぞわと、皮膚の裏側を這うように広がっていった。
+217|nov|You feel the sudden, alien weightlessness of a long fall, and for just a moment you're painfully aware of the fact that you are thousands of feet above the Earth, in a flimsy machine made by fallible men, kept aloft by a scientific principle that nobody actually understands.|足に力が入らず、ふらりとよろめく。
+218|nov|If you've never seen a friend dead, it's hard to explain, but it's a little like that.|どうにか体勢を立てなおしながらも、一歩、また一歩と、俺は彼女のそばに向かって近づいていった。
+219|nov|I knelt down beside Alice's body and pressed a shaking hand to her throat.|かたわらにひざをついて脈を取る。
+220|nov|No pulse.|指先に伝わってくるものはなにもなかった。
+221|nov|Her skin had already turned pale.|そこに転がっていたのはただの肉塊……。
+222|nov|The thing in front of me looked like a human being, but it wasn't being a human any longer.|もう動くことのない人の形をしたなにかだった。
+223|nov|Why had this happened?|どうして……。
+225|nov|I knelt there for several long moments, staring blankly ahead.|声にならない虚しい嘆きが、頭の中を駆け抜けていく。
+226|nov|My throat burned and my chest was tight, but I forced myself to take three progressively calmer breaths, then stood.|胸の底がキリキリと痛んだ。
+228|nov|I clenched my fist, took one last breath, and turned.|俺は拳を握りしめて立ち上がると、大きく息を吐いて振り返った。
+229|Sig|Who found her first?|最初に見つけたのは誰だ……。
+230|Dio|Me.|俺だよ。
+231|Dio|I was looking for Quark on floor B and couldn't find him.|下のＢ階でクォークを探してたんだが見つからなくてな。
+232|Dio|So I came back here, and...|それでこの階に戻ってきたら……。
+233|Dio|Well, you know the rest.|ご覧のとおりだ。
+236|Dio|Hey, what's that look supposed to mean?|おい、なんだよ、その目は……。
+237|Dio|You better not be thinking _I_ did it.|もしかしておまえ、俺のこと疑ってんのか？
+238|K|Well, suspicion often falls on the first to discover a crime.|『第一発見者が最も怪しい』とはよく聞く話です。
+239|Dio|Fuck that!|ふざけんな！
+240|Dio|She'd already been murdered when I got here!|俺が来たときにはすでに殺されてたんだよ！
+241|Phi|How do you know she was murdered?|殺されたのだと、どうしてわかる？
+242|Dio|What...?|あ……？
+243|Dio|C'mon, it's obvious.|そんなもん、あの死体を見りゃあ一目瞭然じゃねえか。
+244|Dio|She's got a knife sticking out of her chest.|胸にナイフが突き刺さってんだぞ？
+245|Dio|Does that look like an accident or a suicide to you?|自殺や事故死で、あんな状態になるかよ。
+246|Phi|How do you know the weapon was a knife?|凶器がナイフだとわかったのはなぜだ？
+247|Dio|What...?|え……？
+248|Phi|All you can see from here is the handle.|あそこに見えているのはグリップの部分だけだ。
+249|Phi|For all you know, it could have been an ice pick or some kind of tool.|もしかしたらアイスピックかもしれないし、なにかの工具かもしれない。
+250|Dio|W-Well, yeah, I guess that's true...|ま、まあ、確かにそうだが……。
+251|Dio|But, I mean, c'mon... Who _wouldn't_ look at that and assume it's a knife?|でも、死体の胸になにかが突き刺さってるのを見りゃあ、普通はナイフだと思うだろうが。
+252|Dio|And it's not fair to suspect someone just because they _happened_ to be the first one to find the body!|だいたい『第一発見者だから』なんてバカげた理由で人を疑うなんておかしいだろう！
+253|Dio|If you wanna be like that, then the last person to see Alice is the person you should be looking at!|そんなことを言うなら、最後にアリスと一緒にいた奴のほうがもっと怪しいじゃねえか！
+254|Lun|Who was the last person to see her?|最後に……アリスさんと……？
+257|Clo|Alice...|アリス……。
+258|Clo|Why...?|なんでだよ……。
+259|Clo|This wasn't supposed to happen...|どうしてこんなことに……。
+260|Clo|You promised me we'd catch them together...|一緒にあいつらを捕まえようって約束したじゃん……。
+261|Clo|Don't do this...|なのに……どうして……。
+262|Sig|Clover...|四葉……。
+263|Clo|I can't trust them anymore.|もう誰も信じられない……。
+264|Clo|It could have been any one of them.|誰も……。
+265|Clo|They killed you, Alice.|誰も……。
+266|Clo|I can't forgive them for that.|許せない……。
+267|Clo|I'm going to get revenge...|絶対にカタキを取ってやる……。
+268|Clo|I'll find out who killed you, and I'll...I'll...|犯人を見つけ出して……この手で……必ず……。
+269|Sig|Hey, Clover.|なあ、四葉……。
+270|Clo|Shut up!|うるさい！
+271|Clo|Don't you talk to me!|私に話しかけないで！
+272|Clo|I'm sorry, Alice...|アリス……ごめん……。
+273|nov|Her voice shook as she spoke. Before anyone could say anything, she turned and ran out of the room.|ひと言かすれた声をもらして、四葉は部屋を飛び出していった。
+274|Ten|Wait!|待て！
+275|Ten|Clover! Come back!|待つんじゃ、四葉！
+276|nov|Tenmyouji took off in pursuit, and I made to follow when—|すかさず天明寺がその後を追う。
+278|K|It's pointless.|無駄ですよ。
+279|K|Even if you caught up to her, she'd never tell you anything.|追いかけても、なにも答えてはくれないでしょう。
+281|K|Think it through. There are two possibilities.|可能性はふたつあります。
+282|K|Either Clover killed her, or she didn't.|ひとつは四葉さんが犯人だった場合、もうひとつはそうではない場合です。
+283|K|If the former is true, then I doubt she would confess. If the latter is true, then I imagine she'll be just as reticent.|前者の場合は自らの犯行を自供するとは思えませんし、後者の場合はさらに寡黙になっていることが予想されます。
+284|K|After all, Alice and Clover seemed to know each other.|なにしろアリスさんは四葉さんの知り合いですからね。
+285|K|In fact, they seemed quite close.|それもかなり親しい間柄にあったようですし……。
+286|K|It seems safe to assume that Clover is currently very suspicious of all of us.|今、四葉さんの胸のうちは、疑心暗鬼の塊で覆い尽くされているはずです。
+287|K|I doubt she would open up to anyone right now.|そう簡単に心を開いてくれるとは思えません。
+288|Dio|You seem pretty calm...|やけに冷静だな、Ｋ……。
+289|Dio|Did you do it?|おまえが殺ったんじゃねえのか？
+290|K|Not again...|またですか……。
+291|K|Well, if you really want to suspect me, please, go ahead.|まあ、疑うならご自由に……。
+292|K|I'm beginning to feel rather accustomed to it.|もう慣れてしまいましたからね。
+293|K|I would ask you to consider my motive for killing Alice—specifically, the fact that I have none.|しかし私には、アリスさんを殺害する理由などひとつもありませんよ。
+294|Lun|Well, yes, but none of us do.|それを言ったら、みんな同じじゃないですか。
+295|Lun|None of us have ever met Alice before, right? So why would we want to kill her?|アリスさんとはほとんど初対面みたいなものですし、動機のある人なんていないと思います。
+296|K|You are correct.|確かにおっしゃるとおりです。
+297|K|But only if the murder had a motive beyond, well, murder.|しかし快楽殺人となれば話は別です。
+298|Sig|What do you mean?|快楽殺人……？
+299|K|Do you remember when we found the old woman?|あの老婆が殺されたときから……言っていたではありませんか。
+300|K|It seemed clear that her killer was Zero Sr., and that they were one of us.|犯人は、私たちの中にまぎれ込んでいる本当のゼロ――ゼロボスだとね。
+301|K|There is every reason to think the same person murdered Alice.|アリスさんを殺害したのも同一人物である可能性が高い。
+302|K|Perhaps this person plans to kill us one by one.|その人物は、これからひとりずつ、順番に、私たちを始末していくつもりなのかもしれません。
+303|K|Perhaps the entire Nonary Game is just window dressing.|ノナリーゲームというのはただの口実、舞台装置のようなもので、
+304|K|Perhaps the only reason we are here is so that Zero Sr. can kill us at his leisure, in a world of his own creation.|ゼロボスの本当の目的は、その舞台装置の中で、私たちを殺していくことにあるのではないでしょうか。
+305|Lun|Wh-Why would anyone do such a horrible thing...?|な、なんのために……そんなことを……。
+306|K|Presumably because they enjoy killing.|ですから――『快楽のため』ですよ。
+307|K|Zero Sr. seems to be rather...disturbed.|そういう常軌を逸した趣味を持っているということです、ゼロボスは。
+308|Sig|Hold on a minute.|ちょっと待ってくれ。
+309|Sig|That doesn't mean they're one of us.|そいつが俺たちの中にいるとは限らないだろう？
+310|Sig|There could be a tenth person hiding out somewhere—|この建物のどこかに10番目の人物が隠れ潜んでいる可能性だって―――
+311|Phi|No.|ないな。
+312|Sig|Well why not?|なんでだよ。
+313|Phi|There's no way Zero Jr. wouldn't notice that.|そんな異分子がまぎれ込んでいるとしたら、あのゼロ兎が気づかないわけがない。
+314|Phi|And if he _did_ notice?|そしてゼロ兎が気づいているとするなら、
+315|Phi|I really don't think he'd just let something like that slide.|ゲームの進行を妨げるような存在を、そのまま野放しにしておくとは思えない。
+316|Lun|But isn't Zero Jr. just an AI without a body? What could he do?|でも、ゼロ兎は実体のないＡＩですよ……？
+317|Phi|Maybe, but Zero Sr. has a body.|ゼロボスには実体があるじゃないか。
+318|Phi|Do you think they'd really just let a tenth, unwanted participant just run around, murdering people?|奴が10番目の招かれざる客を放置しておくと思うか？
+319|Sig|Well, what if the tenth person _is_ Zero Sr.?|その10番目の客がゼロボスである可能性は……？
+320|K|Not possible.|ありませんね。
+321|K|At least not so long as we assume Zero Jr.'s statement to be the truth.|ゼロ兎の言っていたことを信じるなら。
+322|K|Do you remember?|だって彼は断言したでしょう？
+323|K|He made it quite clear that the real Zero was one of us.|私たちの中に本当のゼロがいるって……。
+326|nov|I thought about what K had said.|俺は考えた……。
+327|nov|If the killer was Zero Sr., then...who could be the killer?|【殺人犯＝ゼロボス】だとするなら、それは一体誰なのか……？
+330|nov|K, perhaps?|Ｋか……。
+331|nov|Or maybe Clover?|四葉か……。
+332|nov|There was always Tenmyouji...|天明寺か……。
+333|nov|Phi, maybe?|それともファイか……。
+334|nov|No, it couldn't be her.|いや、ファイはありえないな。
+335|nov|I had been with Phi the whole time we were looking for Quark.|クォークを捜索しているあいだ、俺はずっとファイと一緒にいた。
+336|nov|There was no way she could have slipped away to stab Alice in the chest.|ファイがアリスを殺害できるタイミングはなかったはずだ。
+337|nov|...Wait a minute...|ん？
+339|nov|There was one person I'd forgotten...|そういえば、もうひとりいるじゃないか……。
+340|nov|Quark.|クォーク……。
+341|nov|It seemed like a bit of a stretch to think a kid could kill someone of Alice's size, though.|だがあんな小さな子どもが人を殺すとはとても思えない。
+342|nov|That meant there were five real suspects...|するとやはり容疑者は５人に絞られるわけか……。
+343|nov|Dio, Luna, K, Clover, and Tenmyouji...|ディオ、ルナ、Ｋ、四葉、天明寺……。
+344|nov|Hmmm.|うーん……。
+345|nov|Where _had_ Quark gone?|それにしても……。/一体どこに消えちまったんだろう、クォークは……。
+351|K|Apparently Zero doesn't feel like this is worth stopping the game for.|どうやらゼロはゲームを続ける気のようですね。
+352|K|A blunt but effective way to make the point.|このことがすべてを物語っているような気がしますが。
+353|Sig|What do you mean?|…………。
+354|K|We should get to the warehouse.|とにかく倉庫へと向かいましょう。
+355|K|It seems clear he feels no compunction about killing us, should we disobey the rules.|奴は本気で我々を殺すつもりですよ。
+356|K|As such, I recommend we follow them.|ルール違反を犯したらね。
+357|nov|The others filed out of the room.|Ｋ、ディオ、ルナ、ファイ……４人がぞろぞろと部屋を出て行く。
+358|nov|I turned to face Alice.|その背中を見送ってから、俺はアリスのほうへと向きなおった。
+359|Sig|Alice...|アリス……。
+360|Sig|I'll find out who did this to you.|必ず犯人を捕まえてやるからな。
+361|Sig|I promise.|待っててくれ。
+362|nov|I felt my stomach settle back into its normal configuration, and the fire in my chest melted the icy hand from my spine.|熱い想いがふつふつと込み上げてくる。
+363|nov|I stood up straight, gave Alice one last nod, and walked after the others, leaving my regrets lying on the cold floor.|俺は未練を断ち切るように振り返ると、力強い足取りで４人のあとを追った。

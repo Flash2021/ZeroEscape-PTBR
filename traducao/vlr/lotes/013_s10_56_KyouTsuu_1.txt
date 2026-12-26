@@ -1,0 +1,126 @@
+354|Sig|Okaaaay...|ふむ。
+355|Sig|I'll let the "I" part go, but...|とりあえず『私』のほうはいいとしよう。
+356|Sig|You're gonna have to give me a little to convince me Alice can't be Zero.|問題は『アリス』だ。
+359|Clo|What? Come on.|どうしてって……知ってるでしょ？
+360|Clo|Alice and I know each other.|私とアリスが知り合いなの。
+361|Lun|Well, um, _how_ do you know each other?|ふたりはどんな関係なんですか？
+362|Clo|Uh, I guess you could say we're...co-workers?|仲間……かな？
+363|Sig|And where do you co-work?|なんの仲間だ。
+364|Clo|An...organization.|とある組織の。
+365|Lun|That's kind of vague... What kind of...organization?|そ、組織って一体なんですか？
+366|Clo|Um...that's...|それは……その……。
+370|Clo|I can't tell you.|言えないの。
+371|Sig|What?!|あ～！？
+372|Sig|What do you mean you can't tell us!?|言えないってなんだよ！
+373|Clo|I mean I can't tell you!|言えないは言えないだよ。
+374|Clo|Just forget about it, okay?|教えることができないってこと。
+375|Lun|Why can't you tell us?|どうしてですか……？
+376|Clo|Because.|どうしても。
+377|Clo|It's...confidential.|機密事項なの。
+378|Clo|I promised I wouldn't tell.|だから、絶対に、くちが裂けても、言えないんだ。
+379|Sig|Oh come on, don't give me that!|おいおいおいおい、ふざけるんじゃないぞ、四葉！
+380|Sig|Look around you, Clover!|今のこの状況を考えてみろ……！
+381|Sig|You really think this is the time for playing it close to the chest?|機密事項だのなんだのって言ってる場合じゃないだろ！
+382|Lun|Y-Yeah!|そ、そうですよ、四葉さん！
+383|Lun|Wh-What if the people you work for have something to do with what's going on here?|もしかしたら、その組織っていうのと今回の一件には、なにか関係があるのかもしれないじゃないですか！
+384|Clo|...Yeah...|うん。
+385|Clo|You're right.|そうだね。
+386|Clo|Maybe I should tell you...|私もそう思う。
+387|Sig|Finally—|だったら――！
+388|Ten|Hey.|おまえさんがた。
+389|Ten|Sorry to butt in, but it's time to go.|お取り込み中のところすまんがのぉ、そろそろ行かねばならぬ時刻のようじゃぞ？
+390|Sig|What...?|時刻……。
+391|Sig|Time to...|時刻って、もしかして……。
+392|Sig|Oh.|うっ……。
+393|Sig|Oh! Oh shit!|マジかよ！
+394|Sig|It's _past_ time! We gotta go!|もう集合時間、過ぎちまってるじゃないか！
+395|Ten|Ya think?|そういうことじゃ。
+396|Lun|Oh...|仕方ないですね……。
+397|Lun|I guess we'll just have to continue this later. We need to get back to the doors!|さっきの話はいったん保留にして、待ち合わせ場所に急ぎましょう！
+398|Sig|Shit...|チッ……。
+399|Sig|I guess you're right.|やむをえん。
+400|Sig|Let's go!|行こう！
+401|Clo|Sorry, but I just don't really trust you guys.|悪いんだけど私、あなたたちのこと信じてるわけじゃないから。
+402|Clo|I mean, what if one of you is Zero?|もしかしたらあなたたちの中に、ゼロがいるかもしれないでしょ？
+403|Clo|It could be any of you!|だから言えないの。
+404|Clo|Sorry...|どうしても……。
+408|Clo|Anyway, I think that's enough about me and Alice.|とにかく、私とアリスの話はこれでおしまい。
+409|Clo|I just don't really feel like I can trust you guys.|私があなたたちのことを本気で信じてもいいって思えるようになったら……。
+410|Clo|Maybe if that changes...|そうなったら教えてあげるよ。
+411|Clo|Then I can tell you.|私が知ってること、全部。
+414|Clo|So...|さてと……。
+415|Clo|I guess I'll go now.|それじゃあそろそろ私は行こうかな。
+416|Lun|Go?|行く？
+417|Lun|Where are you going?|行くってどこに……。
+418|Clo|I don't know.|さあね。
+419|Clo|I haven't really figured it out yet.|特に決めてないけど。
+420|Lun|Then I'll be going, too.|だったら私も行きます。
+421|Clo|Fine.|勝手にすれば？
+422|Sig|There she goes...|行っちまったな……。
+423|Sig|So, Tenmyouji—|なあ、天明寺――。
+424|Ten|Save it.|わしも四葉と同じじゃ。
+425|Ten|I don't trust you any more than she does.|おまえさんのことを信じているわけではない。
+426|Sig|In other words, you aren't gonna tell me anything, are you?|なにを聞いても無駄ってことか……。
+427|Ten|Sorry.|すまんな。
+430|nov|I left Tenmyouji and headed back to the hallway.|俺は天明寺を部屋に残し、通路の先へと向かった。
+431|nov|There were so many questions I wanted answers to, but it was looking like I'd have to suffer in ignorance for a while longer.|なんだか胸の奥にはもやもやとした塊が渦巻いていたが、いつまでも気にしていたって仕方がない。
+432|nov|Besides, there were plenty of more immediate problems that needed my attention.|考えるべきことやなすべきことは、他にもたくさんあるのだ。
+433|nov|I sighed, and filed my questions away to be dealt with later. I needed to focus.|俺は気持ちを切り替えて、次の部屋に向かうことにした。
+434|nov|There was only one room I hadn't visited yet...|といっても、他に調べてないところは１ヶ所しか残ってないが……。
+438|Phi|You're late!|遅い！
+439|Phi|What the hell were you doing?!|一体なにをしていたんだ！
+440|Sig|S-Sorry.|す、すまん……。
+441|Phi|That's not good enough!|謝って済む問題じゃないだろう！
+442|Phi|You realize we could _die_ here, right?!|人の命がかかってるんだぞ！
+443|Dio|H-Hey... Whoa, calm down there, girl. I made it in time.|まあ、間に合ったんだからいいじゃねえか。
+444|Phi|Barely!|よくない！
+445|Phi|We've only got five minutes left!|よくないぞ、ディオ！
+446|Phi|You're a yellow pair!|おまえは【黄色のペアバン】だ！
+447|Phi|Who do you think your partner is?!|パートナーは一体誰だと思う！？
+448|Dio|Gee.|さあ～？
+449|Dio|I wonder...|誰だっけ？
+450|Phi|Urgh...|くっ……。
+451|Phi|You son of a—|キサマ……。
+452|K|Come now, Phi, please calm down.|まあまあファイさん、ひとまず落ち着いて下さい。
+453|K|Fighting now helps no one.|今は争っているときではありません。
+454|Clo|He's right, you know.|そうだね。
+455|Clo|The doors have already opened.|ＣＤの第１扉はすでに開放されちゃってるし。
+456|Clo|We need to hurry up and figure out our teams.|早く誰と誰が組んで、どの扉に入るのかを決めなくちゃ。
+457|Phi|Guh...|チッ……。
+458|Phi|What'd I do to deserve this asshole?|忌々しいパートナーと組んでしまったものだ。
+459|Dio|What the hell?! You're late!|ったく遅せぇんだよ！
+460|Dio|What, you just thought you'd take your fucking time getting back?|一体なにしてたんだ！
+461|Phi|S-Sorry.|す、すまん……。
+462|Dio|Sorry's not gonna cut it!|謝って済む問題じゃねえだろ！
+463|Dio|Did you forget how this works?|おまえのパートナーはこの俺なんだぞ！
+464|Dio|I'm your partner! Any later and you'd have killed us both, especially me!|あともう少し来るのが遅かったら、この俺まで道連れになって死ぬところだったんだからな！
+465|Ali|You should remember that too, Sigma.|シグマもよ。
+466|Ali|I can't go through without you.|あなたのパートナーはこの私。
+467|Ali|You got back in time, but you need to be more careful.|まあ、今回は間に合ったからいいけど、気をつけてもらわないと……。
+468|Sig|Okay.|ああ、悪かったよ。
+469|Lun|Please, stop fighting. This isn't the time for that.|とにかく今はそんなことを言ってる場合ではありません。
+470|Clo|She's right, you know.|そうだね。
+473|Ali|Argh! You're late!|もう、遅いじゃない！
+474|Ali|What were you doing?|一体なにしてたのよ！
+475|Sig|S-Sorry.|わ、悪い……。
+476|Ali|An apology is not going to cut it!|謝って済む問題じゃないでしょう！？
+477|Ali|I can't go through that door without you!|あなたのパートナーはこの私なのよ！？
+478|Ali|Zero said we'd get penalized if we didn't go through the primary door before it closed.|『第１扉が閉鎖される前にその先に進まなければペナルティが科せられる』……ゼロはそう言ってたわ。
+479|Ali|Are you trying to kill me?|あなた、私のこと殺すつもりだったの？
+480|Sig|N-No! Of course not.|まさか……。
+481|Sig|I thought you didn't need a partner to get through the primary doors, though...|っていうか、そもそも第１扉をくぐるだけなら、ペアバンのパートナーは必要ないんじゃ……。
+482|Ali|Are you kidding me?!|あるわよ！
+483|Ali|Think it through, Sigma!|あるに決まってるじゃない！
+484|Ali|Yes, you can go through the primary door by yourself.|第１扉をくぐる。
+485|Ali|Now you're standing in front of the secondary door.|第２扉の前に立つ。
+486|Ali|The time limit comes, and the primary door shuts.|タイムリミットが訪れて第１扉が閉鎖される。
+487|Ali|Now what?!|で、そのあとは！？
+488|Ali|Now you're stuck is what!|そのあとどうすればいいっていうの！？
+489|Ali|Without the right number of bracelets, the secondary door won't open!|あなたのバングルがなければ、第２扉は開かないのよ！
+490|Ali|Do you understand?!|わかってる！？
+491|Dio|There'd be no way to open either door, huh?|つまり、第１扉と第２扉のあいだに閉じ込められたまま、永遠に出られないことになるわけか。
+492|Dio|Man, that sounds even worse than getting your lungs turned off...|それはそれで呼吸筋をマヒさせられるよりもおぞましいな……。
+493|Ten|Sorry for worrying you, Quark.|クォーク、心配させてすまなかったな。
+496|K|In any event, now is hardly the time to be fighting like this.|とにかく、今は余計なやり取りをしている場合ではありません。
+497|K|As you can see, the primary doors have already opened.|ご覧のとおり、ＣＤの第１扉はすでに開放されています。
+498|K|We must hurry and decide who will be going through which door, and with whom.|早く誰と誰が組んで、どの扉に入るのかを決めなければ。

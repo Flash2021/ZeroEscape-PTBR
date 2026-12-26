@@ -1,0 +1,320 @@
+0|Dio|Open this fucking thing!|おい、開けろ！
+1|Dio|I said _open it_, goddamnit!|開けやがれ、テメエ！
+2|Sig|I don't think so.|しばらくそこでおとなしくしてろ。
+3|Dio|Rraaagh!|くそっ！
+4|Dio|You're gonna pay for this!|覚えてろよ、キサマら！
+5|Dio|When I get out of here I am going to fucking _end you_!|ここから出たら、ただじゃおかないからな！
+8|Sig|So...|さてと……。
+9|Sig|I guess we've figured out who the murderer was.|ひとまずこれで殺人事件の犯人探しにはケリがついたな。
+10|Sig|And we found Quark...|クォークも見つかったことだし……。
+12|Phi|Now all that's left to do is find Clover and Tenmyouji.|四葉と天明寺を探すだけだな。
+14|K|Why don't we head back to the warehouse and start from there?|とりあえず、この階の倉庫に戻ってみませんか？
+15|K|They may have already returned.|もしかしたらふたりは、すでに集合場所であるあの倉庫に到着しているかもしれません。
+16|Sig|Good point.|ああ、そうだな。
+17|Phi|Let's go.|行ってみよう。
+18|Sig|Huh...|なんだよ……。
+19|Sig|Looks like they aren't back yet.|まだ来てないのか……？
+20|K|Perhaps they went to look for us...|あるいは、私たちを探しに行ってしまったのかも……。
+21|Sig|Aw man...|おいおい、勘弁してくれ……。
+22|Sig|Now _we've_ gotta go look for _them_.|だったら今度は、四葉と天明寺を探しに行かなきゃいけないことになるじゃないか。
+23|Phi|How much time until the white doors open?|【白の扉】が開くまで、あと何分だ……？
+24|Sig|Fifty minutes.|50分だな。
+25|Phi|Then I don't think we really need to hurry yet.|それだけあるなら、まだあせる必要はないだろう。
+26|Phi|Why don't we wait a little longer?|もう少しここで待ってみないか？
+27|Phi|For all we know they're on their way back right now.|行き違いになってもなんだし……。
+28|nov|K and I nodded.|俺とＫは黙ってうなずいた。
+29|Phi|By the way... There was something I wanted to ask you guys about.|ところでシグマ、Ｋ、待っているあいだにひとつ聞いておきたいことがあるんだが……。
+30|Sig|Oh yeah?|なんだ……？
+31|Phi|Yeah. ...Quark's bracelet.|クォークの……バングルの件についてだ。
+32|Phi|When we found him in the pod, he wasn't wearing it.|さっきポッドの中のあいつを見たとき、左の手首にバングルははめられていなかった。
+33|Phi|Why?|あれは……なぜだ？
+34|Sig|How should I know?|さあ……わからん……。
+35|K|Presumably it had been taken off before we found him.|見つけたときには、すでにはずれていたのです。
+36|Phi|So we have no idea where it is.|では、そのありかもわからないと……？
+37|Sig|Pretty much...|ああ……。
+39|Phi|That's not good.|そいつは弱ったな……。
+40|Phi|Without that bracelet, we won't be able to continue the game.|クォークのバングルがなければ、ゲームを続けられなくなってしまう……。
+42|Phi|We need three bracelets to open the secondary door.|ＣＤの第２扉を開くには、バングルは３つ必要だ。
+43|Phi|If we lose one...|それがひとつなくなってしまったら……。
+44|Sig|Oh no!|そうか！
+45|Sig|We wouldn't be able to go through the secondary door!|あの【白の扉】の先には進めなくなっちまうんだな！
+47|Sig|Who would be pairing up with Quark?!|次にクォークとチームを組むのは、誰と誰だ！
+48|K|Quark's bracelet should be a red solo.|クォークくんのバングルは【赤のソロ】のはずですから、
+49|K|That would mean he'd be with the cyan pair.|【水色のペアバン】をはめた２名ということになるでしょう。
+50|Sig|Who's the cyan pair?|【水色のペア】って、確か……。
+51|Phi|Clover and Tenmyouji.|四葉と天明寺だ。
+52|K|The two people who are missing.|まだお見えになっていないふたりですね。
+53|Phi|Quark's bracelet is gone, and his two teammates have disappeared.|クォークのバングルは消え、同じチームのペア２名もいまだ姿を現わさない……。
+54|Sig|Wh-What's going on?|ど、どういうことだ……？
+55|Sig|Does that mean Clover and Tenmyouji took the bracelet?|四葉と天明寺がバングルを持って行ったってことか？
+56|Phi|Well, if they found Quark before you did, yeah, there's a good chance they did.|ふたりがおまえらよりも先にクォークを見つけていれば、その可能性はあるだろう。
+57|Sig|Then...why aren't they back yet?|だが……だったらどうして俺たちのところに戻ってこないんだよ？
+58|K|Perhaps they've already gone through the white door...|【白の扉】の先に……進んでしまったとか……。
+59|Sig|What?|バカな……。
+60|Sig|No, that's not possible!|ありえない！
+61|Sig|The primary doors haven't even opened yet!|まだ第１扉は開放されてないんだぞ！
+62|K|Perhaps someone opened one of them.|もしかしたら、何者かが開いたのかも……。
+64|K|I don't know.|方法はわかりません。
+65|K|But it's happened before.|しかし前例はあります。
+66|K|Remember the three doors on the other side of the green door?|ほら【緑の扉】の先に、３枚の扉があったでしょう？
+67|K|Someone made one of them open.|あのうちの１枚は、何者かによって【OPEN】の状態にされていた。
+68|K|Perhaps this is the same thing.|あれと同じことですよ。
+69|Sig|But...|そんな……。
+70|Sig|But that's against the rules!|そんなのはルール違反だろう！
+71|K|Yes, I know.|ええ、わかっています。
+72|K|But if the person opening the doors is Zero Sr., do you really think the rules matter?|ですが、扉を開いたのがゼロボスだったとしたら、ルールもへったくれもないのではありませんか？
+73|K|Zero Sr. controls the entire game.|このゲームにおいてはゼロボスこそが、ゲームマスターのようなものですからね。
+74|Phi|So are you saying Clover or Tenmyouji is Zero Sr.?|つまり四葉か天明寺のうちのいずれかが、ゼロボスだと？
+75|K|It is a possibility.|可能性はあります。
+76|K|It would explain why they still haven't shown up...|そう考えれば、ふたりが姿を現わさない理由も説明できるかと……。
+77|Phi|Could they really have taken Quark's bracelet and gone through one of the white doors?|ふたりはクォークのバングルを持って【白の扉】の先に進んだ……。
+78|Sig|If they did, we won't know where they went until the doors open for the rest of us.|もしもそうだとしたら……
+80|K|So I would assume.|そうなるでしょうね……。
+81|Sig|This is still all just speculation, though.|だが……まだ決まったわけじゃないんだし……。
+82|Sig|Maybe we should go look for them again.|やっぱり四葉と天明寺を探してみないか？
+83|Sig|One of us can stay behind, so that we don't miss them if they come back.|行き違いにならないように、ひとりだけここに残って。
+85|Phi|I'll stay.|それでは私がここにとどまろう。
+86|K|Sigma and I will go see if we can find them, then.|では、私とシグマさんで、ふたりの捜索を……。
+87|Phi|Make sure you get back 5 minutes before the door opens, all right?|ＣＤが開放される５分前には戻って来いよ？
+88|Phi|Oh, and don't forget to bring Dio with you.|ああ、そうそう……ディオを連れて来るのを忘れないようにな。
+89|Sig|Of course.|了解だ。
+90|Sig|This is the pantry...?|ここは……食料庫か？
+91|K|So it would appear.|そのようですね……。
+92|Sig|Well, looks like they're not here.|いないな……。
+94|K|When we started looking for Quark, they were sent off to search everything beyond the red door...|クォークくん捜索時のふたりの担当箇所は――【赤の扉】の先――
+95|K|...Which would have meant this room.|すなわちこの部屋のはずですが……。
+98|Sig|Not gonna do us any good to hang around here, though.|仕方がない。
+99|Sig|Let's head upstairs.|上の階に行ってみよう。
+101|Sig|No one here either, huh?|ここにも人影はなし、か……。
+102|Sig|Tenmyouji loves scotch so much, I thought we might find him here drinking some...|天明寺のことだから、スコッチでもすすってるのかと思ったんだが……。
+105|nov|It was around that time that I noticed K was acting strangely.|ふと、Ｋの様子がおかしいことに気づいた。
+106|nov|He was staring at the shelf of alcohol in a way that I probably would have described as "blankly" if I could have actually seen his eyes.|酒ビンの置かれた棚のほうをじっと見つめている。
+107|Sig|Hey, what's up?|どうした……？
+108|Sig|You want a drink?|もしかして、飲みたいのか？
+109|K|Oh. No...|あ、いえ……。
+110|K|Well, I would enjoy a drink, but this mask...|飲みたいのは山々ですが私にはこの仮面がありますので。
+111|Sig|Right...|そうか……。
+112|Sig|Sorry, that sucks.|不便だな……。
+113|Sig|Honestly I'd gotten so used to the suit I'd kinda forgotten you were wearing it...|そのボディスーツの存在、なんだか当たり前みたいになっちまってて気にもとめないでいたが……。
+114|Sig|Why the heck did they make you wear that thing anyway?|一体……なんでそんなもんを着せられてるんだろうな、おまえ……。
+115|Sig|You still don't remember anything?|なにか思い出したことはないのか……？
+120|K|Well...actually...|実は……その……。
+121|K|I...I did remember a little...|徐々に……。
+122|Sig|Really?!|……え？
+125|Sig|What did you remember?|なにを思い出したんだ！
+126|K|My...father.|父のことです。
+127|Sig|When dad you remember that? Did it just pop up out of nowhere?|ミルクのほうの……？
+128|K|Please, don't joke.|ふざけないでください。
+129|K|This is serious.|私は真面目に言ってるんですよ？
+130|Sig|S-Sorry...|す、すまん……。
+131|Sig|So, you remembered who your father was?|ファザーのほうの……父親のことだな？
+132|K|Yes...|ええ……。
+133|Sig|What about your mom?|マザーのほうは……？
+134|K|I...don't seem to have one...|どうやら……いないようです……。
+135|K|I...|私には……母が……。
+137|Sig|So your dad raised you?|それじゃあおまえ、親父さんに育てられたのか？
+138|K|Well...|ええ、まあ……。
+139|nov|K stopped for a moment, then calmly folded his hands in front of him.|Ｋはそこで言葉を切った。
+141|K|I was raised in the facility where my father worked.|私は、父が働く研究施設の中で育てられました。
+142|K|He was the only person who worked there, which meant he was the only person I saw until I was older.|その施設で働いているのは父ひとりだけだったので、私は成長するまで父以外の人間を見たことがありませんでした。
+143|K|That had been the situation for as long as I could remember though, so I never thought it odd.|しかし、なにしろ生まれたときからその状況ですから、それを不審に思うことさえありませんでした。
+144|nov|He wouldn't allow me to go near him while he was working, but the only times he wasn't working were the times when he was sleeping.|父は仕事をしているあいだ、私が近づくことを許しませんでしたが、父が仕事をしていないときは寝ているときだけでした。
+145|nov|As such, the only communication I had was with the education software he'd given me.|私にとっては父から与えられた教育ソフトだけが、唯一の話し相手でした。
+146|nov|I suppose I was a fairly expressionless child then.|今考えると、あの頃の私はずいぶんと表情の乏しい子供だったように思えます。
+147|nov|We develop body language to communicate with others, and with no one else to communicate with I suppose it makes sense.|『表情』というのは誰かとコミュニケーションを取ることによって生まれるものですから、当然と言えば当然ですね。
+148|nov|Once I learned to read and write, I began to realize that my situation was not...normal.|それでも文字を覚え、書物が読めるようになると、私は自分を取り巻く環境が異常だということに気づき始めました。
+149|nov|Many of my books mentioned a "mother" as part of a family, and in several the mother, father, and children would eat meals together and talk to one another.|家族というものは父と母がいて、一緒に食事をしたり、会話をしたりするものだということを知ったのです。
+150|nov|Soon I found myself longing for a mother of my own.|いつしか私は書物の中に出てくる母親というものにあこがれるようになりました。
+151|nov|Someone who would always be with me, who would scold me if I did something wrong. At night they would read to me before bedtime. If only I had a mother like that, I thought, I would be so happy.|いつも自分と一緒にいてくれて、ときには叱りつけながらも、夜には優しく本を読み聞かせてくれる、そんな母親というものが自分のそばにいてくれたら、どんなにいいだろうかと思いました。
+152|nov|So, for the first time in my life, I asked my father for something.|私はそのとき初めて、父にねだりました。
+153|nov|He had finished working and, as usual, was making his way toward his bedroom when I stopped him and asked for a mother.|仕事が終わり、いつものように疲れきった表情で寝室に向かう父を呼び止め、母が欲しいと頼んだのです。
+154|nov|He looked at me silently for a long moment before finally responding: "Okay."|父は少し沈黙した後、わかったとひとこと答えました。
+155|nov|I remember to this day how happy I was at that moment.|そのときの喜びは今でもよく覚えています。
+156|nov|A few months later, he called me into his laboratory.|数ヵ月後、父が私を呼びつけました。
+157|nov|It was the first time he'd ever done anything like that.|仕事中に父が私を呼ぶのは初めてのことです。
+158|nov|My heart was beating quickly as I stepped inside.|私は緊張しながら父の研究室に入りました。
+159|nov|Standing next to him was a young woman, and my hopes soared.|父の隣には若い女の人が立っていました。
+161|nov|But when he said her name—or rather, her ID number—they were dashed.|しかし、父がその名前――型番を告げたとき、急速にその気持ちがしぼんでいくのがわかりました。
+162|nov|He had given me a robot to play the part of a mother.|父は母親代わりのロボットを、私に与えたのです。
+163|nov|I didn't want a mother that was just a machine who did what a human told her to.|私が欲しかったのは人間に忠実なロボットの母親ではありません。
+164|nov|When I told my father that, he looked surprised for the first time in my life.|それを父に訴えると、父は驚いたような顔をしました。
+166|nov|Then he frowned, coughed, and admonished me for being "a whiner."|父の表情はそれから気まずそうにゆがみ、わがままを言うなと私を叱りました。
+167|nov|He'd never scolded me for anything before. At first I was surprised, then angry. Hot tears streamed down my face.|父に初めて叱られた私は、まず驚いて、それから猛烈な怒りを感じ、そしてただただ涙をこぼしました。
+168|nov|My father ordered the robot to take care of me, and shooed us out of his lab.|父はそのロボットに私の世話を命じると、私たちを研究室から追い出しました。
+169|nov|The robot was very convincing, and she smiled and spoke as if she was a real person, but I refused to answer her and locked myself in my room.|ロボットはとてもよくできていて、まるで普通の女の人のように微笑みかけてきましたが、私は声をかけることもなく、自室に閉じこもりました。
+170|nov|You can talk to a robot, and it will respond...|ロボットでも、話しかければ普通に受け答えをします。
+171|nov|But in the end you're still talking to a machine, not a person.|しかし時が経つと、やがてその答えがどこか空々しいことに気づいてしまうのです。
+172|nov|If that was what I'd wanted, I still had the education software my father had given me.|そんなものは教育ソフトだけで十分でした。
+173|nov|When I ignored the robot as it tried to take care of me, it looked sad. It couldn't really be sad, of course: It was only programmed to look that way.|あれこれ世話を焼こうとするロボットを無視すると、ロボットは悲しそうな顔をしましたが、それもただ人間的な表現の一種としてプログラムされているだけのものです。
+174|nov|A robot's facade of sadness didn't mean anything to me.|私の心が痛むことはありませんでした。
+175|nov|After that, I stopped expecting anything from my father.|その一件以来……私は父になにかを期待することをやめました。
+176|nov|We'd never really spoken to begin with, so it was easy enough for me to make sure we never saw one another.|もともと会話などありませんでしたから、顔を見ないようにすることも簡単でした。
+177|nov|I lived my life as if he didn't even exist.|私は父の存在などなかったものとして暮らしました。
+178|nov|Perhaps it seems strange to you that I continued to live with him.|それでも一緒に暮らし続けたということを、不思議に思われるかもしれません。
+179|nov|But I never considered leaving.|しかし、私は施設を出ることなど考えもしなかったのです。
+180|nov|Perhaps in the hidden depths of my heart, I longed for a relationship with my father.|心のどこかで父とのつながりを求めていたのかもしれません。
+181|nov|Everything changed when I was eighteen.|そんな父との関係に転機が訪れたのは、私が18歳になったときのことです。
+182|nov|I left my room one morning to find a woman standing outside of it.|ある日、ひとりの女性が私の部屋の前に立っていました。
+183|nov|She was the first human I'd ever seen, apart from my father, and I was understandably surprised.|父以外の人間が研究施設の中にいるのは初めてだったので、私はひどく驚きました。
+184|nov|For a moment I thought my father had created a new robot, but when I told her that she laughed and explained that she had come to help him.|また父が新しいロボットを作ったのかと思いましたが、彼女はそれを聞いて笑い、父の研究を助けるためにこの施設に来たのだと言いました。
+185|nov|As it turned out, she was a very mysterious person.|彼女は不思議な人でした。
+186|nov|She was much older than I was, but something about the way she behaved was almost girlish. She would tell me stories about the world outside in such a way that I was never sure if she was telling the truth or making up fantastic lies.|私よりもはるかに年上なのに少女のようで、本当か嘘かわからないような口調で、私が知らない世界の話をするのです。
+187|nov|Ultimately though, the truth didn't matter: I loved her stories.|私は彼女の話に夢中になりました。
+188|nov|She wasn't helping my father directly with his research, so I spent most of my days with her.|彼女が実際に父の研究を手伝うことはなかったので、私は一日の大半を彼女と過ごしました。
+189|nov|Before long I discovered she'd known my father when he was young.|また、彼女は若いころの父のことも知っていました。
+190|nov|She told me stories of how he'd fallen in love as a younger man, and I began to imagine that the person he'd fallen in love with had been her, and that she was, in fact, secretly my mother.|私は初めて耳にする父の恋人の話などを聞きながら、いつしか彼女がその恋人だったとしたら、そして自分の母親だったとしたらと、夢想するようになりました。
+191|nov|After she settled in with us, our long-established routine began to change drastically.|彼女が施設に現れて以来、私たちの生活は大きく変わりました。
+192|nov|First, we started to eat together.|まず、私たちは毎日、みんなでそろって食事をするようになりました。
+193|nov|Before then, I had never shared a meal with anyone in eighteen years.|私にとって、これは18年生きてきて初めてのことです。
+194|nov|She scolded me for my table manners—or more accurately the lack thereof. If I was going to eat with others, she said, I would need to be more polite.|食事のマナーが悪いと、一緒に食事をする人のためになおすよう、彼女に叱られました。
+195|nov|Having eaten alone for my entire life, manners had never been something I'd even thought about.|今まではひとりで食べていたため、そんなものが必要だとは考えもしませんでした。
+196|nov|My father got in trouble too, when he made the mistake of reading through research papers during dinner.|父も食事中に黙り込んで研究資料を読んでいると、叱られていました。
+197|nov|The look of surprise and embarrassment on his face made me burst into laughter.|私は、そのときの父のバツが悪そうな顔を見て、思わず笑ってしまったのを覚えています。
+198|nov|I couldn't remember the last time I'd shared a laugh with my father.|父と顔を合わせて笑い声をあげるなんて……何年ぶりのことだったでしょう。
+199|nov|It might have been the _first_ time.|もしかしたらそれも、生まれて初めてのことだったかもしれません。
+200|nov|The room we considered our living room changed too. Before it had just been another room, but she made it...comfortable.|リビング代わりに使っていた部屋は、彼女がよくそこにいるというだけで、なぜか以前とは違う居心地の良さが感じられるようになりました。
+201|nov|After we finished our dinner, I would sit on the sofa and relax with her and my father. Those times were the ones I cherished the most.|私は食事の後にその部屋のソファに座って、彼女と父と３人でくつろぐ時間がなによりも大好きでした。
+202|nov|For a little while every day I got the family I'd longed for ever since I was a child.|それは、私が幼い頃から願ってやまない、普通の家族のように思えたからです。
+203|nov|At her suggestion, I started to help with my father's research.|それから、私は彼女の勧めで父の研究を手伝うことにしました。
+204|nov|He specialized in genetic engineering, and I discovered I had an interest in it as well. Time faded away as I lost myself in research.|父の専門は遺伝子工学で、研究を助けるためという名目で勉強を始めると、時間が経つのも忘れてのめりこむようになりました。
+205|nov|Now that we were working and studying together, my father and I had a great deal to talk about.|父は研究や学問の話になると、饒舌になります。
+206|nov|For the first time in my life, we began to speak with one another like a father and son.|私と父は、研究を通じて、普通の親子のような会話をするようになりました。
+207|nov|Whenever I impressed him with something I'd learned I felt a surge of happiness, and it drove me to study even harder.|父に感心してもらえることが嬉しくて、私はますます学問に傾倒していきました。
+208|nov|My days felt full, right, and meaningful, but most importantly I was happy.|毎日が充実していて、とても幸せでした。
+209|nov|Four years passed in the blink of an eye, until one day I happened to overhear my father and the woman speaking in the laboratory.|それから４年後のある日のこと、父と彼女が研究室で話している声が聞こえてきました。
+210|nov|Their tone was serious, so I listened closer, curious to know what they were talking about. That was when I heard her say that she planned to give her life to achieve their goals.|いつになく真剣な声でしたので気になって聞いてみると、彼女が研究のために命を捧げると言いました。
+211|nov|It was clear that she wasn't being metaphorical.|比喩などではありません。
+212|nov|She would have to die.|研究のために彼女は死ななければならなかったのです。
+213|nov|I was in shock.|私は衝撃を受けました。
+214|nov|The research I had thrown myself into would lead to her death?|今まで自分が関わってきた研究が、彼女を死なせるものだったとは、夢にも思いませんでしたから。
+215|nov|I asked my father to stop his research immediately.|私はすぐに研究を中止するよう父に訴えました。
+216|nov|He refused to listen.|しかし父は聞き入れてはくれませんでした。
+217|nov|She agreed with him.|そして、他ならぬ彼女自身も、中止に反対しました。
+218|nov|She told me that she had been prepared for what she had to do since the day she came to our facility.|彼女はこの研究施設を訪れたときから、覚悟をしていたと言うのです。
+219|nov|My father had known about it from the beginning as well.|もちろん父も最初からそれを知っていたのです。
+220|nov|Angry and disappointed, I began to investigate what exactly the research I'd been helping with was working toward.|私は、あらためて自分が関わってきた研究のことを調べ始めました。
+221|nov|Perhaps, I thought, I could figure out a way to keep her alive.|彼女が死なずに済む方法を探すためです。
+222|nov|I discovered much more than I'd bargained for. To begin with, I learned that the ultimate success of my father's research would require a good deal of sacrifice.|その過程で、私はこの研究があらゆる犠牲の上に成り立っている事実を知りました。
+223|nov|And I also learned that my own existence was just another part of his project.|そもそも私自身の存在さえも、研究の一部に過ぎませんでした。
+224|nov|I had been created to function as my father's spare.|私は父のスペア、代替品としての役割を持って生まれてきたのです。
+225|nov|If he died during his research, I was intended to continue it in his place.|父が志半ばで死亡したとき、代わりに研究を進めるために……。
+226|nov|I was stunned.|それを知った瞬間、自分の足もとががらがらと音をたてて崩れていくような気がしました。
+227|nov|I was furious with my father, and with her, and even with the research I'd poured myself into for four years.|私は、父を、彼女を、そしてなによりも自らの手で完成させてしまった研究を憎みました。
+228|nov|There was only one thing to do: Destroy the facility and end my father's horrible research once and for all.|もはや研究を止めるためには、施設自体を破壊するしか方法がありません。
+229|nov|I made plans to destroy the main reactor and with it the entire facility.|私は施設の動力部を爆破することを考えました。
+230|nov|But she saw right through me...|ところが、その目論見はなぜか彼女に見破られてしまい……。
+231|nov|My father was livid, and locked me in my room until his research was complete.|私は父にひどく叱られて、研究が完成するまで自室に閉じ込められることになりました。
+232|nov|All I could think of was how I might stop him.|それでも私はどうすれば研究を止めることができるかということばかり考えていました。
+233|nov|She did her best to convince me that I'd misunderstood, that everything would be fine...|彼女はそんな私を根気強く諭しました。
+234|nov|As much as I wanted to believe her, I remembered in the back of my mind that she had been the one who pushed me to become involved in my father's research. Had that been an earnest desire to give me something to do with my life, or...|彼女が私を研究に参加するように導いたことは、まぎれもない事実です。
+235|nov|Still, I couldn't bring myself to hate her.|しかし、私は彼女を憎み切ることができませんでした。
+236|nov|She had given me a reason to live.|私にとって彼女は、生きる意味を教えてくれた唯一の人です。
+237|nov|Even if she had conspired with my father to mold me into his replacement, the warmth she'd shown me had been real. She'd made me feel as if I had a real family, and that was something I wouldn't have given up for the world.|その目的がたとえ、父のスペアとして育てることにあったとしても、彼女が与えてくれた家庭の温もりは、なににも代えがたいものだったのです。
+238|nov|I pleaded with her to leave, but she quietly shook her head.|施設を離れてほしいと懇願した私に向かって、彼女は静かに首を振り、昔の話を始めました。
+239|nov|There was someone very special to her, she told me. He had saved her life once, and she felt her death would help to repay that favor.|自分にはとても大切な人がいて、その人に命を救われたことがある、だから、その人のために死にたいのだと、彼女は言いました。
+240|nov|She would have liked nothing more than to marry him and live a happy, normal life together, but she couldn't. For his sake, she said, and for the sake of the future she had wanted, she was determined to see my father's research succeed.|その人と結婚して普通の幸せを手に入れたかったのだけれど、できなかった、だからこの夢だけは叶えたいのだと……。
+241|nov|I realized then that although she was the most important person in my life, there was someone more important than me in hers.|私にとって誰よりも大切なのは彼女でしたが、彼女にとって一番大切なのは私ではなかったのです。
+242|nov|She tried to explain that beyond what we could see was a future where no one would have to die, but I refused to listen.|彼女は取り乱す私をなぐさめるように、遠いどこかに誰も死なない未来があると告げました。
+243|nov|What good was a potential future to me? It was what I had now that I wanted.|ですが、私にとっては目の前にある今だけが真実です。
+244|nov|I couldn't stand to think that she would give her life for a man I'd never even seen...|彼女が見も知らぬ男のために死ぬという現実だけが……。
+245|nov|So I shut myself off from the world.|私はそのとき、私を取り巻くすべてのものから心を閉ざしました。
+246|nov|Perhaps that is why I lost my memory.|もしかしたら私が記憶を失ってしまったのも、そのときのことが原因なのかもしれません。
+249|nov|K let out a deep, tired sigh.|Ｋは話し疲れたように深くため息をついた。
+250|K|I'm sorry.|すみません。
+251|K|I lost track of time.|すっかりと長話をしてしまいました。
+252|Sig|It's okay...|いや……。
+253|K|Not having any memories is less than desirable, but it could be argued that regaining them is almost more taxing.|記憶というのは、ないと不便ですが、戻れば戻ったで面倒なものですね。
+254|Sig|So you remember almost everything...?|もう、ほとんど思い出したのか……？
+255|K|No. The details are still...indistinct.|いえ、細かいところは、まだ不明のままです。
+256|K|Especially more recent events...|特に、ここ最近のことはなにも……。
+257|Sig|Huh...|そうか……。
+260|K|Um...Sigma, I'm sorry, but...|あの……申し訳ありませんが、シグマさん……。
+261|K|Would it be all right if I laid down for a bit?|少し……横になってもいいですか……？
+263|K|I don't feel very well...|具合が悪いのです……。
+264|K|It must be because I remembered so much so quickly...|あまりにもいっぺんに、昔のことを思い出したせいでしょうか……。
+265|K|My...head feels like it's...going to explode...|頭が……割れるように痛んで……。
+266|Sig|Are you okay?|大丈夫なのか……？
+268|K|I think I just need to rest.|しばらく休めば、すぐによくなると思います。
+270|Sig|Take as long as you need.|じゃあ、遠慮なく休んでくれ。
+271|Sig|I'll go look for Clover and Tenmyouji myself.|俺は引き続き、四葉と天明寺の捜索を続けるから……。
+272|K|I'm sorry...|すみません……。
+273|K|Thank you.|よろしくお願いします。
+274|nov|K lowered himself heavily onto the red sofa in the corner of the room.|Ｋはそう言って、部屋の隅に置かれた赤いソファに横たわった。
+275|Sig|Well...|さてと……。
+276|Sig|Guess I'd better get moving, then.|それじゃあ俺は行くとするかな。
+277|nov|I stepped out of the room and nearly ran into Phi.|部屋を出ると、そこにはファイの姿があった。
+278|Sig|What're you doing?|ファイ、おまえ、なにやってるんだよ？
+279|Sig|You're supposed to be waiting back in the warehouse.|おまえはＢ階の倉庫で待機してなきゃダメじゃないか。
+280|Phi|Yeah, I know.|わかってる。
+281|Phi|I just decided to go check on you guys.|ちょっと様子を見に来ただけだよ。
+282|Phi|I waited a long time and nobody showed up.|待てど暮らせど、誰もやって来る気配がなかったから。
+284|Phi|Judging by your face, you haven't found them either.|その感じだと、まだ見つかってないみたいだな？
+285|Phi|Damn...|四葉と天明寺……。
+287|Phi|Where's K?|Ｋは……？
+288|Sig|He's in the lounge.|ラウンジにいる。
+289|Phi|You decided to split up?|分かれることにしたのか？
+290|Sig|Well...not quite...|いや……というよりは……。
+291|nov|Instead of waiting for my answer, she opened the door to the lounge and walked in.|言い終わる前に、ファイはラウンジの扉を開き、中へと入っていった。
+292|Phi|What's up with him?|おい、どうしたんだ、Ｋの奴……。
+293|Sig|I guess he's not feeling too well.|具合が悪いらしくてな。
+294|Sig|He said he wanted to rest for a bit...|少し休ませてほしいって……。
+295|Phi|Is he all right?|大丈夫なのか？
+297|Sig|We should leave him alone right now, though.|しばらくそっとしといてやろう。
+298|Sig|Remember, there's a real person inside that suit.|こんな見てくれをしてても、中に入ってるのは、生身の人間なんだ。
+299|Sig|I'm sure he's just tired.|きっと疲れが出たんだろう。
+300|Phi|Tired, huh...|疲れ、か……。
+301|Phi|How're _you_ feeling?|シグマ、おまえのほうはどうなんだ？
+303|Phi|I feel tired just looking at you.|顔に疲労感がにじみ出てるぞ。
+304|Phi|Your face is like a week-old sock.|三日三晩履き続けた靴下みたいになってる。
+305|Sig|Really...?|そうか……？
+306|Sig|Well, I guess I'd be lying if I said I wasn't a little exhausted.|まあ、疲れていないと言えば、嘘になるだろうな。
+307|Sig|I mean, all of a sudden I wake up trapped in some weird-ass game, and then dead bodies start turning up...|突然こんなところに閉じ込められて、いくつもの死体を目の当たりにして……。
+308|Sig|Honestly I'm amazed I've managed to hold onto my sanity for this long.|今まで正気を保っていられたことのほうが、奇跡のように思えるよ。
+309|Sig|Just about everything here makes absolutely zero sense.|それに、わけのわからないことだらけだしな。
+310|Sig|The more I try and figure any of it out, the more I feel like my brain's just going to melt and run out my ears.|考えれば考えるほど、脳細胞がすり切れて発火しそうになる。
+311|Sig|You know what I'm talking about, right?|だってそうだろう？
+312|Sig|We managed to figure out who the killer was, but there's still a hundred other questions we have no idea about...|とりあえず殺人犯を突き止めることだけはできたが、それ以外はいまだ謎に包まれたままで……。
+313|Sig|Where the hell are we?|一体ここはどこなのか……？
+314|Sig|Why are we even _here_?|どうして俺たちは、こんなところに閉じ込められなければならなかったのか……？
+315|Sig|What's this whole Nonary Game thing for?|ノナリーゲームの本当の目的は……？
+316|Sig|And what is Zero Sr. up to?|ゼロボスはなにをたくらんでる……？
+317|Sig|Hell, how about who Zero Sr. is?|というか……そもそもゼロボスって誰なんだよ……？
+318|Sig|The rabbit said he was one of us, but...|ゼロ兎は『俺たちプレイヤーの中に隠れ潜んでる』みたいなことを言ってたが……。
+321|Sig|Do you think it's Dio?|やっぱり……ディオなのかな？
+322|Phi|Who knows...|さあ、どうだろう……。
+323|Sig|Besides, we still don't know why Dio killed them.|そういえば、ディオが３人を殺した理由についても不明のままだよな。
+324|Sig|He said he was ordered to do it, but...|奴は命令されただけだとかなんとかって主張してたが。
+327|Sig|And there's more, too.|それから……謎はまだあるぞ。
+328|Sig|What about the old lady?|殺されたあの老婆のことについてだ。
+329|Sig|Who is she?|彼女は一体何者なんだろう……？
+330|Sig|What's her deal?|その正体は……？
+331|Sig|Hell, what are _any_ of our deals?|いや、正体のことについて言うなら他のみんなも同じだ。
+332|Sig|I don't know jack shit about anybody here.|俺は一緒に閉じ込められた８人のことを、ほとんどなにも知らない。
+333|Sig|I don't even know anything about _you_, Phi.|もちろんファイ――
+337|Phi|Are you serious?|おい、よせよ……。
+338|Phi|You can't honestly suspect me, can you?|私のことを疑ってるのか？
+339|Sig|No, that's not it.|そういうわけじゃないが……。
+340|Phi|I'm just like you.|私はおまえと同じように、わけもわからぬままにこの施設にさらわれてきただけだ。
+341|Phi|I was kidnapped on December 25th and brought here too...|12月の……25日に……。
+342|nov|She trailed off.|と、そのとき――。
+345|Sig|You heard that, right?|今……なにか聞こえなかったか？
+346|Phi|Yeah.|ああ、確かに聞こえた。
+347|Phi|It came from the hallway.|通路のほうからだ。
+348|Sig|Let's go have a look.|行ってみよう！
+349|Phi|There's nobody here...|誰も……いないな……。
+350|Sig|Maybe they got on the elevator?|エレベータに乗ったんじゃないか？
+351|Phi|Let's try hitting the button.|ボタンを押してみよう。
+352|Phi|If the door doesn't open immediately, then we'll know the elevator's downstairs.|扉がすぐに開かなかったら、エレベータは今、下の階にあることになる。
+353|Phi|...Thought so.|やっぱりだ。
+354|Sig|Let's go.|下りてみよう。
+355|Sig|Which way?|どっちだ？
+356|Sig|Where do you think they went?|どっちに行った？
+357|Phi|Let's just head for the green door.|とりあえず【緑の扉】のほうに行ってみよう。
+358|Sig|Why?|なんでだよ……？
+359|Phi|Because the treatment center's there.|この扉の先には治療室がある。
+360|Phi|That's where Dio and Quark are.|そして、あの部屋のポッドの中にはクォークとディオが。
+361|Sig|Uh...so?|だから……何なんだよ……？
+362|Phi|You aren't worried?|気になるだろう？
+363|Phi|I just want to make sure they're safe.|ふたりが無事かどうか確認しておきたいんだ。
+364|Sig|They're fine.|無事に決まってるだろうが。
+365|Sig|Tenmyouji or Clover probably made that noise.|物音を立てたのは、四葉か天明寺のうちのいずれかだ。

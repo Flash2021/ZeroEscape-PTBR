@@ -1,0 +1,2 @@
+0|主観|⑳C4It is now possible to use the map screen.⑳C0|⑳C4map画面の機能が使用可能になりました。⑳C0
+1|主観|⑳C4New material has been added to the file screen.⑳C0|⑳C4file画面に新しい資料が追加されました。⑳C0

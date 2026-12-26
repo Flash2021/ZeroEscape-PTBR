@@ -1,0 +1,307 @@
+0|Peraí, ô!
+3|Foi você que falou agora, Luna?
+4|Não...
+5|Então foi você, Alice...?
+6|Acha que uma voz rouca daquelas sairia desta minha linda garganta?
+7|Então quem foi que...
+8|Eu, pô, eu.
+9|Sou eu aqui.
+10|S-Sigma-san, olhe!
+11|Ali...!
+12|Aaaaaaaaaai... que dor nas costas.
+13|Caraca, as minhas costas tão doendo à beça...
+14|O robô...
+15|...falou...
+16|E com um sotaque bem carregado...
+17|Fazer o quê, né?
+18|Eu também não falo assim porque eu quero, não.
+19|E outra coisa, dona Alice.
+20|A senhora falou que a minha voz é rouca, né?
+21|Mas que falta de educação, hein...?
+22|Também não fui eu que pedi essa voz, não, tá?
+23|É que cada um de nós vem com uma tal de "personalidade" configurada.
+24|No meu caso, calhou de botarem um programa mandando falar com essa voz e desse jeito.
+25|Mó sacanagem, na moral...
+29|E... quem é você, afinal?
+30|Um afogado.
+31|Só sei que afogado você não é.
+32|He, he, he...
+33|É mesmo.
+34|Como vocês tão vendo, eu sou um robô.
+35|Bom, se bem que por aqui chamam a gente de "GAULEM".
+36|Golem...?
+37|É aquele boneco ritual da tradição de uma religião do Oriente Médio.
+38|Um boneco de barro que se move sozinho e, dizem, obedece fielmente às ordens do mestre que o criou...
+39|Caraca, a senhora manja, hein, dona Alice?
+40|É isso aí mesmo.
+41|O golem da lenda é um boneco de barro que se mexe sozinho.
+42|Só que se escreve diferente.
+43|O golem original é G, O, L, E, M. A gente é G, A, U, L, E, M...
+44|É a sigla de "máquina eletrônica autônoma de trabalho de uso geral", em inglês.
+45|Bom, devem ter forçado a barra pra dar esse nome, já que a gente também se mexe sozinho e obedece ao mestre.
+46|Hum...
+47|Então...
+48|Enfim, é só chamar você de "GAULEM", né?
+49|Hum, sei não, hein?
+50|É que a galera aqui é toda GAULEM.
+51|Ia ser a mesma coisa que eu chamar vocês de "humano", "humano"...
+52|Então como devemos chamar você?
+53|Cada um de nós tem um código de produto próprio.
+54|Se der, me chamem por ele.
+55|E qual é esse código?
+56|GTM-CM-G-OLM.
+57|É muito comprido!
+58|Quem é que vai decorar uma coisa dessas?!
+59|Ah, é?
+60|Então deixa quieto.
+61|Pega só o finalzinho, G-OLM, e dá um jeito de ler isso aí que tá beleza.
+62|G-OLM...
+63|Go... lem.
+64|Ei, no fim deu na mesma!
+65|Ih, é mesmo!
+66|Nem eu tinha reparado nisso!
+67|Caraca, que coincidência, né não?
+71|Falando nisso, G-OLM, você chamou a Alice de "dona Alice", né?
+72|Bom, a gente acabou de se conhecer, né? Tem que ter um mínimo de respeito.
+73|Não, o "dona" tanto faz.
+74|Eu tô falando do "Alice".
+75|Como você sabia o nome dela?
+76|He, he.
+77|Não é só a dona Alice que eu conheço, não.
+78|Conheço o senhor, seu Sigma, conheço a dona Luna...
+79|E os outros seis também.
+80|Por quê...?
+81|Vocês não sabiam?
+82|Tem câmera de vigilância espalhada por este lugar todo.
+83|Se bem que a lente só tem uns milímetros de diâmetro.
+84|E o corpo fica embutido na parede, então é normal vocês não terem reparado.
+85|Aí, a imagem que essas câmeras pegam...
+86|...vai em tempo real pro computador principal daqui.
+87|Eu entro lá e fico de olho no que vocês tão fazendo. É isso.
+88|Quer dizer que...
+89|Será que...
+90|...você é... o Coelho Zero...?
+91|Nada, nada, nada, nada, nado borboleta!
+92|Eu, o Zero? Nem pensar.
+93|O Zero é a IA que comanda tudo que é função eletrônica deste lugar.
+94|Já eu e a galera ali somos tipo uns terminais, que funcionam num cantinho emprestado do computador principal.
+95|Ou seja, os GAULEMs são tipo os servos do Coelho Zero.
+96|Hum... servos, é...?
+97|Acho que tá mais pra braços e pernas do que pra servos.
+98|Os braços e as pernas de vocês não têm cérebro, né?
+99|É claro que não.
+100|Pois é.
+101|Já pensou, miolo dentro do cotovelo e do tornozelo? Que nojo.
+102|Com a gente é igual.
+103|O centro de pensamento dos GAULEMs não fica na cabeça.
+104|Não fica em lugar nenhum do corpo.
+105|Aí vocês perguntam: então onde é que a gente pensa?
+106|Será que é... no computador principal?
+107|Acertou!
+108|O meu "eu" tá dentro do computador principal.
+109|A informação que este corpo pega vai primeiro pra lá.
+110|Lá dentro rola a decisão certa, e ela vira um monte de ordens diferentes.
+111|Aí essas ordens vêm por onda de rádio e entram na minha cabeça, vuuuuum...
+112|E no fim viram ação e mexem este corpo aqui, de cima a baixo.
+113|Foi por isso que eu falei "terminal".
+114|Este corpo é só um dispositivo de saída.
+115|Num PC, seria tipo o monitor.
+116|Hã...?
+117|Espere um pouco.
+118|Então, no fim das contas, você não é uma parte do Coelho Zero?
+119|Bom, de certo ponto de vista, até dá pra dizer isso.
+120|No sentido de que a gente divide o computador principal.
+121|Só que eu não sei nada do jogo, não.
+122|Essa parte tá trancada a sete chaves, a gente não consegue acessar.
+123|Eu sou um "eu" independente.
+124|Funciono sem ter nada a ver com a vontade do Zero.
+125|Lembra que eu falei agora há pouco?
+126|"Autônoma".
+127|Hum...
+128|Mas, se for assim, aquele exemplo dos braços e pernas não tá errado?
+129|Os meus braços e pernas não são autônomos.
+130|Eles não saem se mexendo sozinhos, sem a minha vontade.
+131|Mal acabou de falar, seu Sigma, e já cruzou os braços com vontade.
+132|Hã...?
+133|Olha aí, tá piscando e franzindo a testa também.
+134|Isso aí tem alguma coisa a ver com a sua vontade?
+135|"Beleza, agora eu vou cruzar os braços!"
+136|O senhor pensou isso antes de cruzar?
+137|"Vou piscar os olhos com toda a força!
+138|Vou espremer bem o meio das sobrancelhas!"
+139|Foi pensando assim que o senhor piscou e franziu a testa?
+140|Não foi, né?
+141|Cruzou os braços e piscou sem nem se dar conta.
+142|"Beleza, agora eu vou balançar a perna!"
+143|Ninguém pensa isso antes de balançar a perna.
+144|"Beleza, agora eu vou coçar onde tá coçando!"
+145|Ninguém pensa isso antes de se coçar também.
+146|Quando a gente estica a mão pra xícara de café.
+147|Quando vira a página do livro.
+148|Quando se lava no banho e também quando o olho vai sozinho pro decote daquela garota.
+149|Se for dar exemplo, não acaba mais.
+150|Quase tudo isso a gente faz sem se dar conta.
+151|Nessa hora, quem dá a ordem é o cérebro, isso é verdade.
+152|Mas o ego, que é o dono da casa, não se mete em cada uma dessas ordens.
+153|Se fosse ligar pra cada detalhe desses, o ego entrava em pânico.
+154|Entre o Zero e os GAULEMs, a relação é parecida.
+155|Ou seja...
+156|O Coelho Zero é o "eu" do computador principal, e os GAULEMs são os braços e as pernas dele, não é?
+157|É isso aí.
+160|Ufa...
+161|Falei de coisa difícil, fiquei até com o ombro duro.
+162|Robô fica... com o ombro duro?
+163|Há pouco você também disse que estava com dor nas costas.
+164|Ah, é.
+165|As costas também tão doendo à beça.
+166|É que me largaram aqui no meio da manutenção.
+167|Faz anos que eu tô deitado nesta maca.
+168|Aí o óleo da junta das costas secou...
+169|Tá rangendo toda, é um sufoco danado.
+170|Mas... por que você começou a funcionar de repente?
+171|Que papo é esse?
+172|Foram vocês que ligaram este corpo.
+173|Ah, foi quando a gente apertou o botão em cima do cofre...
+174|Isso.
+175|Então você pode vir conosco?
+176|Queria que os outros também conhecessem você...
+177|Dona Alice... é uma pena, mas essa aí não vai dar.
+178|Eu só consigo me mexer até onde este cabo de força alcança.
+179|É que a bateria do corpo pifou.
+180|Era por isso que eu tava em manutenção.
+181|E o resto da galera tá igual.
+182|Sem bateria e sem cabo de força ligado, não dá pra se mexer nem um pouquinho.
+183|Saquei...
+184|E... aquela minha pergunta, não vai responder?
+185|Hã?
+186|Qual era mesmo?
+187|Eu perguntei se robô fica com o ombro duro...
+188|Ah, lembrei.
+189|Mas essa pergunta é tão importante assim?
+190|Bom, importante não é...
+191|É só curiosidade, acho.
+192|Curiosidade...
+193|Que palavra bonita.
+194|Uma expressão vibrante, que aquece o peito de um robô.
+195|Beleza, fechou.
+196|Então eu explico.
+197|Será que robô fica com o ombro duro...?
+198|O que será a dor pra um robô...?
+199|Vocês conhecem o quarto chinês, aquele experimento mental?
+200|E, então, o G-OLM nos contou a seguinte história:
+201|Digamos que uma inglesa absurdamente linda, a "Miss I", esteja presa num quartinho.
+202|Na porta há uma fenda. Por ela, uns chineses do lado de fora enfiam pedaços de papel com perguntas.
+203|As perguntas estão escritas em chinês, com ideogramas. Infelizmente, a Miss I não faz a menor ideia do que está escrito ali.
+204|E não é para menos.
+205|Ela nunca estudou chinês. No máximo, viu uns filmes de kung fu de Hong Kong. É claro que não sabe ler ideogramas.
+206|Para a Miss I, aquelas perguntas são só uma fileira de símbolos.
+207|Só que a absurdamente linda Miss I tem uma obrigação.
+208|"Escreva uma resposta adequada para a pergunta do papel e devolva pela fenda da porta, tá bom?"
+209|A Miss I fica sem saber o que fazer.
+210|"Buááá, eu não sei ler isso...
+211|O que é que eu faço?"
+212|Nisso, os olhos dela param numa estante na parede.
+213|A estante está abarrotada de fichários grossos. As páginas são uma espécie de manual de perguntas e respostas: "se chegar uma pergunta formada por estes caracteres, escreva este, este e este caractere e devolva".
+214|"Será que... é para eu usar isto?"
+215|As perguntas chegaram muitas vezes.
+216|Muitas, muitas, muitas, muitas vezes...
+217|Cada vez, a Miss I folheava os fichários com todo o empenho, achava a resposta para a pergunta e copiava no papel a forma dos caracteres.
+218|"Como você está?"
+219|"Péssima. Me tirem logo daqui, por favor."
+220|"Não está com fome?"
+221|"Estou. Não como nada desde de manhã."
+222|(Nisso, enfiam um porco xadrez pela fenda.)
+223|"Ficou satisfeita?"
+224|"Sim. Mas agora estou com o estômago pesado."
+225|"Você tem namorado?"
+226|"Namoro um dançarino de reggae."
+227|"Quando foi o seu primeiro beijo?"
+228|"Aos 14 anos. Com um veterano da escola."
+229|"Qual é a cor da calcinha que você está usando?"
+230|"Preta."
+231|"Qual é a primeira coisa que você quer fazer quando sair daí?"
+232|"Dar uma surra em vocês, que escreveram estas perguntas, com a panela do porco xadrez."
+233|Vou repetir: todas as perguntas foram escritas em ideogramas.
+234|As respostas também.
+235|A Miss I só copiou com exatidão os caracteres dos fichários. Ela não entendia o significado das frases.
+236|(Aliás, a Miss I não tinha nenhum namorado dançarino de reggae, nunca tinha beijado ninguém, e a calcinha dela era branca.
+237|Bom, isso não vem ao caso...)
+239|Qual foi?
+240|A Miss I precisa mesmo ser absurdamente linda?
+241|Não.
+242|É só o meu gosto.
+243|Sei lá, assim dá mais asas à imaginação, né não?
+244|Isso é verdade!
+245|Hã?
+246|Hã?
+249|Bom, enfim, o que eu queria dizer é o seguinte.
+250|Se os chineses lá de fora não souberem dos fichários do quarto, com certeza vão pensar assim:
+251|"Tem alguém aí dentro que entende chinês!"
+252|Sacou?
+253|A conversa tá funcionando direitinho, então é natural pensar isso, né?
+256|Hum... e o que isso tem a ver com a dor de um robô?
+257|Não sacou, não?
+258|Eu sinto dor quando dá algum problema neste corpo.
+259|"Desse jeito não dá.
+260|Não consigo funcionar direito.
+261|No pior dos casos, posso até quebrar de vez..."
+262|Nessas horas, o computador principal decide que a situação não é boa.
+263|E eu percebo isso como uma coisa desagradável, ou seja, como dor.
+264|Resumindo, tá tudo programado, de forma mecânica: "nesta situação, reaja assim".
+265|Viu? É igual.
+266|À história do quarto chinês...
+267|Então, no fim, a dor de um robô é completamente diferente da dor de um ser humano.
+268|Que nada!
+269|De onde a senhora tirou isso?
+270|O ser humano sente dor quando acontece alguma coisa ruim pra manutenção do corpo, né?
+271|É igualzinho a nós, os robôs.
+273|E digo mais: talvez o ego do robô e o ego do ser humano não sejam tão diferentes assim.
+274|Pulando a parte dos circuitos complicados, nós, os GAULEMs, somos tipo a Miss I, presa no quartinho.
+275|Mas vai que o ser humano também é assim, né?
+276|Quando ele ouve a pergunta de alguém...
+277|...vai que ele só tá puxando a resposta certa do banco de dados que tem na cabeça.
+278|Não tem como provar... e, pra começar, nem precisa provar.
+279|Porque, pra pessoa viver a vida dela, normal, no dia a dia...
+280|...tanto faz se o outro tem ego ou não tem.
+281|O importante é só uma coisa: se quem tá do lado parece humano.
+282|Se parece humano, age como humano e conversa como humano, já tá mais do que bom.
+283|Pelo menos pra quem só quer tocar a vida.
+284|Escuta, G-OLM, posso perguntar uma coisa?
+285|Manda.
+286|Pra que foi que você chamou a gente?
+287|Ah, é mesmo.
+288|Já ia esquecendo o principal.
+289|Fazia tempo que eu não conversava com gente, aí me empolguei e falei demais...
+290|Tudo bem, diga logo o que é.
+291|Hum.
+292|É que eu queria contar uma parada pra vocês.
+293|Queria nos contar...?
+294|É, isso.
+295|Vocês tão me vendo nesta aparência horrorosa, mas esta não é a minha forma completa, não.
+296|A galera ali é a mesma coisa.
+297|Tá todo mundo enfileirado com o esqueleto de fora, mas, quando a gente trabalhava direitinho, ninguém tinha essa cara.
+298|Existe um tecido vivo artificial especial, chamado ABT.
+299|O GAULEM, do jeito que tem que ser, é com isso por cima do esqueleto.
+300|Com o ABT por cima, o GAULEM fica com uma aparência quase igual à de um ser humano.
+301|Tem até textura de pele, poros, uns pelinhos e marca de espinha.
+302|Nem olhando de perto dá pra perceber a diferença.
+303|Quer dizer, na verdade...
+304|Violação de ordens... detectada.
+305|GAULEM... fora de controle... confirmado.
+306|Código de produto... GTM-CM-G-OLM.
+307|Executando... parada de emergência.
+308|G-OLM... silenciado.
+309|Nenhuma anormalidade... nos demais GAULEMs.
+310|Retornando... ao modo de vigilância normal.
+311|O Zero... desligou ele...?
+312|Parece que sim...
+313|Droga!
+316|Mas o que será que o G-OLM ia dizer?
+317|"Quer dizer, na verdade..."
+318|"Na verdade"... o quê?
+324|Ei, por quê...?!
+325|Alguma outra equipe se adiantou!
+326|Tsc, fazendo o que dá na telha...
+327|Enfim, vamos voltar para aquele armazém!
+328|Tá, vamos!
+238|Com licença...

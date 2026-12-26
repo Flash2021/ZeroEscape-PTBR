@@ -1,0 +1,81 @@
+0|Sig|So how are we gonna do this?|さて、どうやって組む？
+1|Ten|I won't go with Sigma.|わしは絶対にシグマとは組まんぞ。
+2|Ten|He betrayed me last time.|さっきのＡＢゲームで裏切られておるからな。
+3|Sig|What about Phi?|ファイはいいのかよ……？
+4|Ten|You hit the button, right Sigma?|投票したのはシグマ、おまえさんじゃろう？
+5|Sig|Well, yes, but...|確かにそうだが……。
+6|Ali|I don't want to go with Dio.|私はディオとだけは組みたくないわ。
+7|Ali|Same reason.|理由は天明寺さんと同じ。
+8|Ali|I can't trust that he won't betray me again.|さっき裏切られてるから。
+9|Dio|Arg...|チッ……。
+10|Dio|Thanks a lot, Quark. You've single-handedly torpedoed my reputation...|クォークのせいで信用ガタ落ちだな。
+11|Phi|Well, that leaves us with Option B...|では、天明寺とアリスの希望を聞き入れると【パターンＢ】ということになるが……。
+12|Ten|No.|いや、待て。
+13|Ten|We can't do Option B.|それもダメじゃ。
+14|Lun|Why not?|どうしてですか？
+15|Ten|I'm sorry Luna, but I can't trust you or Phi either.|悪いが、ファイ、ルナ、おまえさんたちのことは信用ならんのじゃよ。
+16|Ten|The way he is right now, someone's going to have to carry Quark.|クォークがああなってしまった以上、誰かが運んで行かなければならないのは明らかじゃが、
+17|Ten|I just can't afford to give him to someone I don't trust.|おまえさんたちふたりに、あいつの身をゆだねるわけにはいかんのじゃ。
+18|Sig|I thought you trusted Phi.|ファイのことは信用してるんじゃなかったのかよ？
+19|Ten|Not enough for this.|この状況では、誰のことも信じることなどできんわ。
+20|K|Then what do you intend to do?|では、どうするのです？
+21|nov|Quark shifted silently in K's arms.|Ｋがクォークを胸に抱いたまま続ける。
+22|K|Quark is a solo, as are you, Tenmyouji.|クォークくんはソロバン、天明寺さんも同じくソロバン。
+23|K|Solos can't pair with one another. You _do_ remember that?|ソロバン同士が組むことはできないのですよ？
+24|Ten|Yeah, of course I do.|そんなことはわかっておる。
+25|Ten|I didn't say there wasn't _anyone_ I trusted. There's one person...|わしは今『誰のことも』と言ったが、実はひとりだけ、信頼できる人間がおるんじゃ。
+26|Sig|Who _do_ you trust, then?|それは……？
+27|Ten|Clover.|四葉じゃよ。
+28|Clo|Wh-What?|え……？
+29|Clo|...Me?|私……？
+30|Ten|Yeah, that's what I said.|ああ、そうじゃ。
+31|Clo|Why...?|どうして……私なの……？
+32|Ten|I can't tell you.|理由は聞くな。
+33|Ten|I just know that you'll keep him safe.|とにかくおまえさんならば、クォークを安心して任せることができる。
+34|Clo|Um... Well, that's nice of you to say, but...|えーと……うんと……そう言ってもらえるのはありがたいんだけど……。
+35|Clo|My partner is Sigma.|私のパートナーはシグマだよ？
+36|Clo|Are you sure you want me to take him?|それでもいいの？
+37|Ten|It's fine.|かまわん……。
+38|Ten|Clover, you just vote by yourself.|投票は四葉、おまえさんがひとりで行なうんじゃ。
+39|Ten|Make Sigma wait outside the AB Room.|シグマにはＡＢルームの外で待機してもらって……。
+40|Ali|No.|私は反対よ。
+41|Ali|If Clover takes Quark, then we have to go with Option C, right?|クォークを四葉たちが連れて行くってことは、必然的に【パターンＣ】の組み合わせになるでしょう？
+42|Ali|That means I'll be stuck with Dio.|そうしたら、私はディオと組まなきゃいけないことに。
+43|Ali|There's no way in hell I'm going to let that happen.|そんなの絶対に受け入れられないわ。
+44|Dio|Who _do_ you want to pair up with, then?|んじゃあアリス、おまえは誰と組みたいんだよ？
+45|Ali|Isn't it obvious?|決まってるじゃない。
+46|Ali|Quark.|クォークよ。
+47|Ali|Remember what the announcement said?|放送で言ってたでしょう？
+48|Ali|Something about how the system will automatically vote "ally" for anyone who doesn't enter their own vote in time.|『所定の時刻までに投票を行なわなかった場合、未投票者の選択は【協力】に設定される』って……。
+49|Ali|If Quark doesn't wake up by then...|ってことは、このまま麻酔が切れずにクォークが眠り続けてたら……。
+50|Ten|No!|ダメじゃ！
+51|Ten|This is exactly why I can't trust any of you!|そういう邪まな考えをする奴がおるから、信用できんと言っておるのじゃよ！
+53|Phi|We don't have time to argue this.|時間がない。
+54|Phi|Let's take a vote.|それでは多数決で決めよう。
+55|Phi|Those opposed to C?|【パターンＣ】に反対の者は……？
+56|nov|Alice and Dio's hands went up.|ファイが問いかけると、アリスとディオの手が挙がった。
+57|Phi|What? Why don't you want C, Dio?|なんだ、ディオも反対なのか？
+58|Dio|Well, if she's got that much of a hate-on for me, that hardly plays into my hands, does it?|これだけ相手に嫌われてちゃあ、やりにくくって仕方ねえからな。
+59|Phi|Hm.|ふむ……。
+60|Phi|Fine. Whatever.|まあいい。
+61|Phi|I assume anyone who didn't raise their hand is all right with Option C, then?|とにかく今、挙手を行なわなかった者は【パターンＣ】に賛成と考えてかまわないんだな？
+62|nov|No one objected.|異論は出なかった。
+63|nov|I kept my mouth shut too.|もちろん俺も黙っていた。
+64|nov|Just as Alice had said, there was an excellent chance that Quark would default to "ally."|アリスが言ったとおり、クォークの投票先は【協力】に設定される可能性が高い。
+65|nov|If that happened, he'd make a great opponent.|ならば、クォークと組むというＣ案を拒む必要はないと思った。
+66|nov|I'd choose "ally," of course, but it would be good to not have to worry about him choosing betray...|もちろんそれは邪まな考えに基づいたものではなく、こちらも【協力】を選んで、確実に【２点】を取っていくためのもので……。
+69|Phi|All right. Six to two in favor.|よし、それでは６対２で、決まりだな。
+70|Ali|Wait!|待ってよ！
+71|Ali|What about me?!|納得いかないわ！
+72|Phi|Stay here if you don't like it.|だったらここに残るといい。
+73|Phi|I imagine your partner might have something to say about that, though.|もっとも、おまえのパートナーであるＫが、それを許してはくれないと思うが……。
+74|nov|K handed Quark to me gently, then crossed his arms and turned to face Alice.|Ｋは俺にクォークの体をあずけると、アリスの前に立ちはだかって腕を組んだ。
+75|nov|Her jaw clenched as she stared up at him, and I could see the gears turning inside her head.|その威圧的なたたずまいにひるんだのか、アリスはコメカミのあたりを引きつらせて言った。
+76|Ali|F-Fine.|わ、わかったわよ……。
+78|Sig|Hurry Clover!|さあ急げ、四葉！
+80|Clo|R-Right!|わ、わかった！
+81|Ten|Hey!|シグマ、四葉！
+82|Ten|Take care of Quark!|クォークのこと、くれぐれも頼んだぞ！
+83|Sig|Don't worry about it!|任せておけ！
+84|nov|I got a good grip on Quark, nodded to Tenmyouji, and took off for the door.|俺はクォークを抱きかかえたまま振り返り、天明寺に向かって強くうなずいて見せた。
+85|nov|Our feet slapped against the metal floor as we ran. The empty voice of the announcer echoed in my ears...|そして四葉とともに【緑の扉】へ――！

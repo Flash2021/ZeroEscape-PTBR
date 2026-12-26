@@ -1,0 +1,330 @@
+0|淳平|Actually... Before we get started, I was hoping you could do something for me.|さて……。話を始める前に、ひとつだけ、頼みがある。
+1||Junpei stopped in front of door [3] and turned around.|淳平は[３]の扉の前で足を止めると、静かに振り向いて言った。
+2|淳平|Ace, Seven, and Lotus... Could you please place your palms on the RED?|一宮、セブン、八代……。そこのＲＥ"に手の平をのせてくれないか？　
+3|一宮|...Um?|……ん？　
+4|セブン|...Huh?|……あ？　
+5|八代|...Why?|……え？　どうして？　
+6|八代|If we need to get to the shower room, why don't we just--|シャワー室に入るのなら、向こうの『数字の書かれてない扉』のほうから――
+7|淳平|No, we're not going inside.|違うんだ。中に入るわけじゃないんだよ。
+8|淳平|Once you've authenticated, step away from the door.|だから認証をすませたら、すぐに扉から離れてほしい。
+9|セブン|Why...?|なんでだよ……。
+10|淳平|Please, just do it.|いいから黙って言うことを聞いてくれ。
+11|淳平|...Or perhaps you don't want to know who killed Snake and Clover?|ニルスと四葉を殺した犯人――知りたくないのか？　
+12||Junpei's implication was clear, and Seven understood perfectly.|淳平が思わせぶりにそう告げると、セブンはしぶしぶといった感じでうなずいて見せた。
+13|セブン|Ugh... Fine.|チッ……。わかったよ。
+14|淳平|What about you, Ace? Lotus?|一宮と八代は……？　
+15|一宮|Very well.|いいだろう。
+16|八代|Sure.|わかったわ。
+17||Quickly, they pressed their palms onto the RED.|認証はすみやかに行なわれた。
+18||Once they had finished, they stepped away from the door, as Junpei had instructed.|それを終えると、３人は淳平の指示通り[３]の扉からゆっくりと離れていった。
+19||3 asterisks shone from the RED's display panel.|今、ＲＥ"の表示板には３つのアスタリスクが灯っている。
+20|淳平|I have this idea...|もしもだ……
+21|淳平|I don't think this device responds to a hand placed on it...|もしも、この装置が手の平をのせて反応する装置ではなく……
+22|淳平|It instead reacts to a bracelet being brought close...|バングルが近づいたかで反応する装置だというのなら……
+23|淳平|You don't actually need a hand...|直接手を触れなくても……
+24||Junpei approached it, and held his bracelet over the scanner.|４つめのそれを灯すべく、淳平はスキャナーパネルにバングルをかざした。
+25||He made quite sure he didn't ⑳f1.place his palm on it⑳f0., and instead only brought his ⑳f1.bracelet near it⑳f0..|『手の平をのせた』のではなく、ただ『バングルだけを近づけた』のだ。
+27||The fourth asterisk appeared.|表示板に４つめのアスタリスクが浮かんだ。
+28|淳平|I knew it...|やっぱりか……。
+29||Just as Junpei had expected. ^It was possible to authenticate without placing one's palm on the RED, so long as the bracelet was brought near it.|ＲＥ"への認証は、手の平を触れなくても、バングルさえ近づければ行なうことができるらしい。
+30||Junpei pulled the lever down.|それを確かめてから、淳平は続けてレバーを下げた。
+31||Door [3] opened, like a hungry mouth.|[３]の扉がぱっくりと大きなくちをあけた。
+32||9 long seconds passed...|その９秒後……。
+33||And the door shut, unfed.|扉はうなりをあげてバシャリと閉まった。
+34||Junpei walked slowly back to the others, who were waiting some distance from the door, talking to one another.|淳平は距離を取っていた一同のもとへと足を運んだ。
+35||Santa and June had joined them as well.|そこにはサンタと紫の姿もあった。
+36|サンタ|...|…………。
+37|紫|...?|…………？　
+38||It looked as though they hadn't found a chance to break into the conversation yet.|くちを挟む余地がなかったのか、ふたりはじっと押し黙っていた。
+39||As Junpei approached, they turned to look at him, curiosity plain on their faces.|不思議そうな顔をして、淳平のことを見ている。
+40||Before long, the other 3 did as well.|他の３人も同じだった。
+41|セブン|What was that about?|なにがしたかったんだ？　
+42|八代|How should I know...|さあ……。
+43||Clearly, they were all expecting some answers.|とまどいの表情を浮かべて、しきりに首をかしげている。
+45|淳平|Thanks. I appreciate your cooperation.|ありがとう。ご協力感謝するよ。
+46||Clearly, they'd hoped for something more forthcoming.|彼らの首はますます傾いた。
+47||He continued.|かまわずに続ける。
+48|淳平|By the way, Ace... Would you mind if I asked you something?|ときに一宮……。ひとつ聞きたいことがあるんだが……いいかな？　
+49|一宮|What is it?|なんだね？　
+50|淳平|Do you know...who I am?|俺が誰だか……わかるか？　
+51|一宮|Wh-What!? What kind of question--|な、なにを突然――
+52|淳平|Just answer it, please. Who am I?|いいから答えてくれ。俺は誰だ？　
+53|一宮|You're...Junpei. Of course. Who else would you be?|そんなの決まってるじゃないか……。淳平くんだよ。
+54|淳平|Unfortunately, that's the wrong answer. ⑳N|残念。ハズレだ。⑳N
+55|淳平|Actually... I'm Santa.|俺は――サンタだよ。
+56|一宮|Wha--... ⑳f2.What?!⑳f0.|な――なんだと！？　
+57||Ace's voice was full of surprise, but it was also tinged with confusion, and fear.|一宮が取り乱して叫ぶ。
+58||Everyone else looked nearly as surprised.|他の者たちも呆気に取られている様子だった。
+59|サンタ|!?|……っ！？　
+60||Santa looked especially shocked to discover he was actually someone else.|特に名前を出されたサンタの動揺は、ひときわ激しく……。
+61||If he spoke, however, the trap would be exposed.|だが、ここで余計な横槍が入れば、すべてが台無しになってしまう。
+62||Junpei quickly continued.|淳平は間髪いれずに続けた。
+63|淳平|The clothes I'm wearing, I borrowed from Junpei.|いま俺が着てるこの服はな、淳平に借りたものなんだよ。
+64|淳平|And the clothes he's wearing are mine. We had a little swap.|で、淳平が着てるのが俺の服……。つまり俺たちは服を交換したってわけだ。
+65|一宮|That's ridiculous! Impossible!|そんなバカな！　ありえない！　
+66|淳平|So, you're saying I'm not Santa...?|俺はサンタじゃないと……？　
+67|一宮|Of course you aren't!|当然じゃないか！　
+68|淳平|Why? What makes you so sure I'm not Santa?|なんでだよ。どうしてサンタじゃないって思うんだ？　
+69|一宮|If you were Santa, then door [3] wouldn't have opened for us just now!|もしもきみがサンタなら、さっきの４人では[３]の扉は開けないはずだ！　
+70|一宮|1 + 7 + 8 + 3 = 19!|１＋７＋８＋３＝１９！　
+71|一宮|1 plus 9 would be 10! The digital root would be (1)!|１と９を足して１０！　数字根は（１）になってしまう！　
+72|一宮|But the 4 of us just opened door [3]!|にもかかわらず、我々４人の認証によって[３]の扉は開いた！　
+73|一宮|You can't possibly be Santa! Your bracelet number isn't (3)--|なぜか！　それはきみのバングルナンバーが（３）などではなく――――
+74|淳平|It's (5). Right?|（５）だから……か？　
+75|一宮|!|……！　
+76|一宮|...|………………。
+77||Only then, when it was too late, did Ace realize his mistake.|まくし立てるような放言のさなか、一宮はようやく自分の失態に気づいたようだった。
+78||He set his jaw and glared at Junpei.|ギリギリと奥歯を噛みしめて、淳平のことを睨みつけている。
+79|淳平|You're exactly right. My bracelet number is (5).|その通り――。俺のバングルナンバーは（５）だ。
+80||As he spoke, Junpei lifted his wrist up to show everyone the bright red (5) on his wrist.|淳平はそう言って、左の手首を掲げて見せた。
+82|淳平|Sorry, Ace... I tricked you.|悪いな、一宮……。カマをかけさせてもらったんだよ。
+83|淳平|Of course, I'm not really Santa. I'm Junpei.|言うまでもなく、俺はサンタなんかじゃない。――淳平だ。
+84|淳平|Who could possibly think I was? It's obvious I'm not. To think I was... Ridiculous.|当然のことだ。バカバカしいぐらいに当たり前の事実……。
+85|淳平|But I guess you couldn't see just how ⑳f1.obvious⑳f0. it was.|ところが、その『バカバカしいぐらいに当たり前の事実』が、あんたにはわからなかったらしい。
+86|一宮|...|………………。
+87|淳平|I asked you before, didn't I?|俺はあんたにこう聞いたよな？　
+88|淳平|"What makes you so sure I'm not Santa?"|『どうしてサンタじゃないって思うんだ？』
+89|淳平|And you answered...|するとあんたはこう答えた。
+90|淳平|"If you were Santa, then door [3] wouldn't have opened for us just now!"|『もしもきみがサンタなら[３]の扉は開けないはずだ』……ってな。
+91|淳平|Most people wouldn't say something like that.|普通なら、そんなことは言わない。
+92|淳平|The first thing that would come to anyone else's mind wouldn't be the bracelet number.|俺がサンタじゃないことの根拠として、まず真っ先にバングルナンバーの件を挙げたりはしないんだ。
+93|淳平|There'd only be one thing they'd say.|普通は……こう答えるだろう。
+94|淳平|One sentence... ^"You don't have his face."|たったひとことだけ――^『顔が違う』ってな……。
+95|一宮|...|………………。
+96|淳平|Ace... You have prosopagnosia. Am I right?|一宮……。あんたは相貌失認症を患ってる。そうだろ？　
+97||Junpei's voice was quiet and calm. He knew the truth. So did Ace.|淳平はひっそりとたずねた。
+98|紫|Prosopagnosia?|相貌失認症？　
+99||The others looked confused.|他の者たちがざわめき出す。
+100|セブン|What's that?|なんだ、そいつは。
+101|サンタ|No clue...|さあな……。
+102|八代|Prosopagnosia is...|相貌失認症っていうのは…………。
+103||He heard Lotus begin to explain it to them.|それを知っている八代が、彼らに小声で説明を始めた。
+104||Ace glanced at them, then turned back toward Junpei and sighed.|そんな彼らの様子を一瞥し、一宮は深くため息をついた。
+105|一宮|*Sigh* Very well. I confess.|はぁ……。わかったよ……。認めよう。
+106|一宮|I have prosopagnosia. I cannot differentiate human faces.|私は確かに相貌失認症だ。人間の顔を識別することができない。
+107|一宮|Is that what this was about?|だが……。だからなんだと言うんだね？　
+108|一宮|You want to mock me for my disorder?|きみはひとの障害を笑って楽しいのか？　
+109|淳平|No, no, not at all.|勘違いしないでくれ。
+110|淳平|I'm not making fun of you at all. In fact, I feel kinda bad for you.|笑うつもりなんかさらさらない。むしろ気の毒に思うぐらいだ。
+111|淳平|No, the reason I brought this up...|だが、俺の推測が正しければ、
+112|淳平|Is that there's an excellent chance the person who killed Snake has prosopagnosia.|ニルスを殺した犯人は、相貌失認症である可能性が高いんだよ。
+113||Ace's face tightened. His eyes narrowed.|一宮の表情が険しくなる。^彼は糸のように目を細めてたずねた。
+114|一宮|What do you mean?|なにが言いたい……？　
+115||Junpei leaned casually against the iron piping of one of the beds.|淳平はベッドの鉄パイプをさらりと指先でなぞり、答えた。
+116|淳平|I'll just come right out with it.|ずばり言おう。
+117|淳平|I think it was you, Ace. You killed him.|一宮――。俺はあんたが犯人なんじゃないかって、そう思ってるんだ。
+118||Junpei was suddenly very aware of 5 pairs of eyes on him.|他の者たちがいっせいに淳平のほうを向いた。
+119||He had their undivided attention now.|刺すような視線を感じる。
+120||The room had grown very, very quiet. ^Junpei took a deep breath.|ひっそりと静まり返った室内……。^彼らの息を呑む音がはっきりと聞こえた。
+121|一宮|That's ridiculous. What possible evidence do you--|ふんっ、バカバカしい。なにを根拠にそんなことを……。
+122|淳平|I have 3 pieces of evidence.|根拠は３つある。
+123|淳平|The 1st. Think back to a few hours ago...|まずは……今から数時間前のことだ。
+124|淳平|You made us argue over the 3 doors here in the big hospital room.|この大病室にある３つの扉を前にして、あのとき俺たちは議論を戦わせた。
+125|淳平|There was no way all 7 people could go through them.|その場にいた７人全員では、決して先に進むことはできない。
+126|淳平|Lotus suggested that we sacrifice 1 of us.|そこで、犠牲となる１人を決めるべきだと、八代が言い出して……。
+127|八代|...|…………。
+128||Lotus looked away awkwardly.|八代が気まずそうに視線をそらす。
+129||Junpei glanced at her and continued.|それをちらりと横目で眺めて、淳平はさらに続けた。
+130|淳平|Then you, Ace, said... "I'll stay here."|あのとき一宮はこう言ったよな。『自分がここに残る』と……。
+131|淳平|Why would you say something like that? It's pretty simple, really.|どうしてそんなことを言い出したのか……？　簡単なことだ。
+132|淳平|You didn't want us to see the dead body in the shower room.|一宮はシャワー室に転がっている死体を、俺たちに見られたくなかったんだよ。
+133|一宮|...|…………。
+134|淳平|You see, if Ace stayed behind, there were only 2 doors the rest of us could go through...|一宮がひとりでここに残れば、
+135|淳平|Doors [7] and [8].|残った６人は必ず[７]か[８]の扉、いずれかに入らざるをえなくなる。
+136|淳平|There was no way we could get through door [3]--the shower room.|全員で先に進むとしたら[３]の扉――シャワー室には絶対に入れない。
+137|淳平|You knew that, didn't you Ace?|そのことを、一宮、あんたは知ってたんだ。
+138|淳平|That's why you volunteered to stay behind.|だから『自分がここに残る』なんてことを……。
+139|一宮|Come on now, I think that's going a bit far...|おいおい、よしてくれ……。
+140|一宮|I can understand if you're jealous of my bravery, but...|きみが私の勇敢な行為に対して、嫉妬したくなる気持ちもわからないでもないが
+141|一宮|Please, don't devalue my actions.|だからといって、私の美談までも貶めることはないだろう。
+142|一宮|I only wanted to save the rest of you. Surely you can understand my altruism...|私はただ、自己犠牲の精神をもって、きみたちの命を救おうとしたまでだ。
+143|淳平|Altruism, huh...|自己犠牲の精神……ねぇ……。
+144||Junpei stared off into the darkness at something very interesting and lazily began to dig a persistant bit of wax out of his ear.|淳平は小指の先で、耳の穴をぐりぐりとほじった。
+145|淳平|You already knew, didn't you?|あんたは知ってたんじゃないのか？　
+146|淳平|You knew that whichever doors we took, eventually we'd end up back in the big hospital room...|どの扉を通っても、最終的にはこの大病室に戻ってくることになるって……。
+147|一宮|What on Earth are you saying?! Of course I didn't know that! How could I have?!|な、なにを言ってる……！　知ってるわけがないだろう！　
+148|淳平|Really...?|そうかな……？　
+149|一宮|Yes! Yes!|そうとも……！　
+150||Pleading was not something they'd heard from Ace before.|一宮が拳を握りしめて強く訴える。
+151|淳平|Heh...|へっ……。
+152||Junpei pulled the piece of wax from his ear, glanced at it, and flicked it off into the darkness.|淳平は耳の穴から小指を引き抜き、その先端にふっと軽く息を吹きかけた。
+153|淳平|Ah well. That's cool.|まあ、いいだろう。
+154|淳平|I've still got 2 more pieces of evidence that say you're the killer.|根拠はあと２つある。俺があんたを殺人犯だと考えている根拠だ。
+155|淳平|The 2nd is that, as I said earlier, you have prosopagnosia.|その２つめは、さっきも言ったとおり、あんたが相貌失認症を患ってるからだ。
+156|一宮|Then you mean to imply that a person who can't distinguish human faces must be a bad person...?|『人の顔を識別できないような奴は、悪人に決まっている』か……？　
+157|一宮|Junpei, they call that prejudice.|それは偏見というものだよ、淳平くん。
+158|淳平|No. I'm not that stupid.|違う。俺はそんなくだらない理由で人を疑ったりはしない。
+159|一宮|Then why?|それじゃあ、なぜ……。
+160|淳平|Well, before I explain, I suppose there's something I should tell you.|説明の前に、ひとつ重要な事実を伝えておこう。
+161|淳平|The corpse in the shower room...|シャワー室に転がってる爆死体な……。
+162|淳平|It's not Snake's.|あれ……ニルスじゃないから。
+163|一宮|Wha--... ⑳f2.What?!⑳f0.|な――なんだと！？　
+164||Ace's face went pale.|一宮の顔がみるみるうちに青ざめていく。
+165||The others looked confused as well. If the body wasn't Snake's...|他の者たちも動転している様子。^取り乱した気配がピリピリと伝わってくるようだった。
+166|淳平|I didn't put it together right away, but there was something Clover told me... She said that Snake's left arm was prosthetic. He'd lost his real arm in an accident.|四葉から聞いたんだ。ニルスの左腕は人工的に作られたものらしい。
+167|淳平|But the body we saw in the shower room--let's call him "Guy X"...|ところが、シャワー室の爆死体――仮に['男]とでもしておこうか……。
+168|淳平|Guy X's left arm was definitely flesh and blood.|その'男の左腕は、間違いなく生身の人間のそれだった。
+169|淳平|In other words, Guy X couldn't possibly have been Snake.|ゆえに、'男はニルスではない。
+170|一宮|Oh God... No... That's impossible...|そんな……。そんなバカな……。
+171||Ace had started muttering deliriously to himself, shaking his head back and forth.|一宮がうわ言のようにつぶやきながら、何度も何度も首を振る。
+172||Junpei was long past caring.|そんなことなどかまいもせずに、淳平は淡々と続けた。
+173|淳平|Let's say, hypothetically, that the killer didn't have prosopagnosia.|ところで、いま仮に、犯人が相貌失認症ではなかったと仮定してみよう。
+174|淳平|If that were the case, he would immediately realize that ⑳f1.Guy X wasn't Snake⑳f0..|その場合、犯人は『'男はニルスではない』ということにすぐに気づいたはず。
+175|淳平|Even if the clothes were the same as Snake's, their faces would be completely different. It would have been obvious they were different people.|着ている服はニルスのものと同じでも、顔が違うからな。一発でわかるだろう。
+176|淳平|And yet, they still killed him.|ところがどういうわけか、犯人はそいつを殺してしまった。
+177|淳平|Why?|なぜ……？　どうして……？　
+178|淳平|Why would they kill a stranger who'd only just shown up?|突如現れた見ず知らずの他人を、どうしていきなり殺害する必要がある？　
+179|一宮|...|……………………。
+180|淳平|On the other hand, if the killer ⑳f2.did⑳f0. have prosopagnosia, it makes sense.|一方、犯人が相貌失認症だとすれば、説明がつく。
+181|淳平|They thought Guy X was Snake and killed him.|そいつは'男をニルスだと誤認し、殺害に及んだ。
+182|一宮|Wait. Wait just a moment.|待て。待ちたまえ。
+183|一宮|Let's say you're right, and I mistook Guy X for Snake.|百歩ゆずって、私がその'男とやらをニルスだと勘違いしたとしよう。
+184|一宮|Even if I did, I would have had no motive to kill him!|だが、もしも仮にそうだったとしても、私には動機がない。
+185|一宮|Why would I want to kill Snake?|なんで私が、ニルスを殺さなければならないんだ……。
+186|淳平|I can think of at least 2 motives.|理由は２つある。
+187|淳平|One, Snake knew about your past.|ひとつは、ニルスがあんたの過去を知っていたからだ。
+188|淳平|If he ever revealed what he knew, that would've been really bad for you. You really didn't want that to happen.|そのことをみんなにバラされてしまうのはマズい。色々と面倒なことになる。
+189|淳平|So, to make sure Snake's mouth stayed shut, you killed him.|そこで口封じのために、あんたはニルスを始末することにした。
+190|一宮|...|…………。
+191|淳平|Two.|ふたつめ――。
+192|淳平|Snake had a grudge against you.|さらにニルスは、あんたに対して、おそらく怨みを持っていたはず……。
+193|淳平|You knew that, or at least you could have easily assumed he did.|あんたはもちろん、そのことを知っていた。
+194|淳平|Even without exposing your identity, he was a threat to you.|それはあんたにとっては、脅威以外の何ものでもなかっただろう。
+195|淳平|You never knew when you might be attacked.|いつ襲いかかってこられるかもわからない……。
+196|淳平|You couldn't ever let your guard down. Every moment was a moment he might try something.|そう思うと気が気じゃなかった。あんたは戦々恐々としていた。
+197|淳平|You didn't want that kind of danger hanging over you, so you--|だから、一刻も早くその脅威を払拭すべく、あんたはニルスを―――
+198|サンタ|Hey, hold on a minute.|なあ、ちょっと待ってくれ……。
+199||For the first time since the beginning of Junpei's explanation, someone besides Ace spoke.|サンタが唐突にくちを挟む。
+200|サンタ|What's the past that Ace wouldn't want us to know?|一宮の過去って……一体なにがあったんだ？　
+201|サンタ|Why did Snake have a grudge against him?|どうしてニルスは一宮に対して怨みを……？　
+202|淳平|Look at this.|これだよ。
+203||He handed Santa a small piece of paper.|淳平はそう言って、１枚の紙切れをサンタに手渡した。
+204|サンタ|What's this piece of paper?|なんだ、この紙切れは。
+205||Santa squinted at the paper and began to read.|サンタは眉間にしわを寄せて、そこに書かれた文面を読み上げていった。
+206|サンタ|"The Nonary Game was played once before 9 years ago."|『ノナリーゲームは今から９年前にも行なわれたことがある』
+207|サンタ|"The person with the number (2) bracelet attended the game 9 years ago."|『バングルナンバー（２）番の者は、当時のゲームにも参加している』
+208|サンタ|"It was planned by the following 4 people: Cradle Pharmaceuticals CEO [Gentarou Hongou]..."|『それを画策したのは……クレイドル製薬ＣＥＯ[本郷源太郎]』
+209|サンタ|What...is this...?|なんだよ……。これ……。
+210||Slowly, Santa looked up from the paper.|ゆっくりと顔をあげ、サンタが問いかけてくる。
+211||His eyes met Junpei's.|淳平は答えた。
+212|淳平|It's the message from Zero. It was in the safe in the 1st class cabin.|ゼロからのメッセージだよ。１等船室の金庫の中に入ってたんだ。
+213||Then, suddenly--|すると突如――
+214|一宮|Give me a break!⑳n⑳w30.|いい加減にしたまえ！　⑳n⑳w30.
+215||Ace's face was red and shaking, and his voice was full of fury tinged with desperation.|一宮が声を荒げた。^顔を真っ赤にして怒りの表情を浮かべている。
+216|一宮|That paper is a lie!|そんなものはでっち上げに決まってるだろう！　
+217|一宮|Someone is trying to frame me!|誰かが私をおとしいれようとしてるんだ！　
+218|淳平|"Me"... You said "me" right?|『私を』……。『私を』って……今そう言ったな？　
+219||Junpei's eyes narrowed, and the trap began to close.|目を細めてたずねる淳平。
+220|一宮|!|……っ！　
+221||Ace inhaled sharply. His eyes flicked off of Junpei to something--anything--else.|一宮はハッと息を呑み、視線をさまよわせた。
+222|淳平|Wouldn't that mean...|今の発言によって、
+223|淳平|...You're admitting you're [Hongou], the CEO of Cradle Pharmaceuticals?|あんたは自分がクレイドル製薬のＣＥＯ[本郷]であると認めたことになる。
+224|淳平|Or am I mistaken?|間違いないな？　
+225||It was as though a switch had been flipped.|まるでリトマス試験紙のようだった。
+226||The color drained from Ace's face, and as he realized what he'd done, his eyes went wide.|一宮の顔はたちまちにして、酸性の色からアルカリ性のそれへと変わっていった。
+227|一宮|Very well. I admit that much.|ああ、そうとも、認めよう……。
+228|一宮|I am certainly the CEO of Cradle Pharmaceuticals, Gentarou Hongou.|私は確かにクレイドル製薬のＣＥＯ――本郷源太郎だ。
+229|一宮|So what if I am?|だが……だからなんだと言うんだね？　
+230|一宮|I don't know anything about this Nonary Game that supposedly took place 9 years ago.|私は９年前に行なわれたノナリーゲームなんてものはまったく知らない。
+231|一宮|Everything on that scrap of paper is bullshit.|その紙切れに書いてあることは全部デタラメだ。
+232|一宮|Someone is trying to set me up, you see!|誰かが私を罠にはめるためにそんなものを……。
+233|一宮|First of all-- First of all...|というか、そもそも――。そもそもだなあ――。
+234||Ace stammered as he tried desperately to work himself to a more tenable position.|反論を封じるためか、あるいは話題をそらすためか、一宮はたたみかけるように続けた。
+235|一宮|Junpei, you're claiming I did all this by myself.|淳平くん、きみはさっきから、私が単独犯であるかのように主張し続けているが
+236|一宮|Think that over, all right?|ここで今一度、よくよく考えてもらいたい。
+237|一宮|How could I have killed Snake all by myself?|一体どうすれば、私はたったひとりで、ニルスを殺せたりするのかな……？　
+238|淳平|Not Snake. It was Guy X.|ニルスじゃない。'男だ。
+239|一宮|I don't care who it was!|そんなものはどっちでもかまわん！　
+240|一宮|You said the killer put this other man into door [3], right!?|とにかく犯人は、そいつを[３]の扉の奥へとぶち込んだんだろう！？　
+241|淳平|Yeah, maybe.|ああ、おそらくな。
+242|一宮|Then I couldn't have possibly done that alone.|だったら、私ひとりだけでは犯行は不可能だ。
+243|一宮|I couldn't have opened door [3] with only myself and Guy X.|その'男とやらと、私だけでは――[３]の扉は開けないんだからな。
+244|淳平|Nope. You could have.|いや、開けるんだな……。開けちまうんだよ、これが。
+245|サンタ|!?|―――！！？　
+246|紫|!?|―――！！？　
+247|セブン|!?|―――！！？　
+248|八代|!?|―――！！？　
+249|一宮|Wha...what?|な……なんだと……？　
+250||Ace's face was tight, and his teeth were clenched.|一宮が目を血走らせて、惑乱の声をもらす。
+251||Junpei fixed him with a level stare. ^The trap was about to close.|そんな一宮の姿をまっすぐ見つめながら、淳平は平然と告げた。
+252|淳平|Actually, Ace...|一宮、実はな……。
+253|淳平|When you were unconscious, I took something from you.|おまえが意識を失っているあいだに、抜き取らせてもらったものがあるんだよ。
+254|淳平|Remember when you were injected with that anesthetic and fell asleep in the big hospital room?|ほら、この大病室で、麻酔薬を注射して、眠りに落ちたことがあっただろ？　
+255|淳平|Yeah, back then. I...took this--|あのときのことだ。あのとき……俺はおまえの懐から……これを――――。
+256||Junpei put his hand into his pocket.|言いながら、ポケットの中へと手を差し入れる。
+258|一宮|No! You couldn't have--|ま――まさか！！　
+259||Ace's right hand moved.|一宮の右手が動いた。
+260||Junpei smiled.|それを見て、淳平はニヤリとくちもとをゆるめた。
+261|淳平|I got you, Ace. Your right hand there tells me all I needed to know.|ふっ、かかったな、一宮……。その右手の動きがなによりの証拠だ。
+262|淳平|You wanna tell me what you were so worried about? What's in your pocket?|当ててやろうか？　コートの内ポケットになにが入ってるのか……。
+263|一宮|...|………………。
+264|淳平|It's the number 9 bracelet, isn't it?|９番の――バングルだ。……そうだろう？　
+265|一宮|...|………………。
+266|淳平|Ace, Guy X, and the 9th Man's bracelet.|一宮、'男、９番のバングル……。
+267|淳平|That was all you needed to open door [3].|これら３者で認証を行なえば[３]の扉を開くことができる。
+268||1 + 2 + 9 = 12 → 1 + 2 = 3|１＋２＋９＝１２　→　１＋２＝３
+269|淳平|That's how you killed Guy X all by yourself, Ace!|つまり'男の殺害は、一宮、あんたひとりだけでも十分に可能ってことだよ！　
+270|淳平|All you needed was the number 9 bracelet in your chest pocket!|その懐に収められた９番の――バングルさえあればな！　
+271||Ace lowered his hand from where it had stopped, half-way to his pocket.|一宮は右手をすっと下ろした。
+272|一宮|...|…………。
+273||He looked down at the floor, his face hidden from Junpei.|深くうなだれている。^表情は見えない。
+274||All he could see was the corner of Ace's mouth, twitching like a dying fish.|ただくちびるの端がひくひくと、無様に引きつっているのがわかった。
+275|淳平|If you wanna play innocent, that's fine by me.|しらを切るならそれでもいい。
+276|淳平|Go ahead, tell me "I don't have the bracelet" if that's what you want to do.|『バングルなんて持っていない』……強弁したければ、そうすればいいさ。
+277|淳平|But if you could take off your coat and hand it to me, I'd really appreciate it.|だが、そのコートだけは脱いでもらおう。
+278|淳平|Otherwise, we'll have to take it from you by force. Right, Seven?|それが嫌なら、力ずくでも脱がせるまでだ。……なあ、セブン？　
+279|セブン|Yeah. It'd be my pleasure.|お、おう！　任せろ！　
+280||Seven cracked his knuckles with a sound like gunfire.|セブンはそう言って、握りしめた拳でドンッと強く胸元をたたいた。
+282|一宮|Eh heh heh heh heh... Ha ha ha ha ha... ⑳N|ふふっ……。ふふっ……。⑳N
+283|一宮|⑳f2.HyahahahahaHAHAHAHAHA!⑳f0.|ふははははははははっ！！　
+284||Ace roared with laughter.|突如、一宮が高笑いをしはじめた。
+285||He threw his arms wide and his head back and laughed, filling the room with a sound that scarcely belonged there.|両腕を広げ、天井を仰ぎ見ながら、乾いた笑い声を響かせる。
+286|一宮|Ha...hahaha....|は……ははは……。
+287||Then it stopped.|やがて……その哄笑がぴたりとやんだ。
+288|一宮|...|……………………。
+289||His arms came down, and his head dropped to look straight ahead, at Junpei.|やんだあとに見せた彼の表情からは一切の色が失われていた。
+290||His face was flat and cold, devoid of any emotion.|感情を根こそぎ剥ぎ取られてしまったかのように、彼は空虚な顔つきをして言った。
+291|一宮|Well done, Junpei.|お見事だよ、淳平くん。
+292|一宮|As you so correctly deduced...I have the number 9 bracelet.|確かにきみの言ったとおり、私は今……９番のバングルを持っている。
+293|一宮|I retrieved it while we were searching for the missing hardware for the RED.|入手したのは、抜き取られたＲＥ"の基盤を全員で捜索していたときだ。
+294|一宮|I left the room I was supposed to search...|あのとき、担当していた個室から、こっそりと脱け出してね。
+295|一宮|...And headed to the 1st class cabin on B Deck.|で、Ｂデッキの１等船室へと、私は向かったんだ。
+296||His voice showed no emotion, no sense of remorse or interest. It was almost...bored, as though he were reciting an especially dull corporate letter.|一宮は無表情のまま語り続けた。^滔々とした語り口で、よどみなく、あたかも事務的な書類でも読み上げるように……。
+297|一宮|My purpose was to obtain the number 9 bracelet.|目的はもちろん９番のバングルを回収することにあった。
+298|一宮|(9) is a potent ally in the Nonary Game.|このノナリーゲームにおいて（９）はオールマイティな存在。
+299|一宮|Adding (9) to any set of numbers won't alter the digital root.|どんな数字に（９）を足しても、最初の数字根は変わらない。
+300||1 + 9 = 10　→　1 + 0 = 1|１＋９＝１０　→　１＋０＝１
+301||2 + 9 = 11　→　1 + 1 = 2|２＋９＝１１　→　１＋１＝２
+302||3 + 9 = 12　→　1 + 2 = 3|３＋９＝１２　→　１＋２＝３
+303||...|…………。
+304|一宮|As you can see, (9) is a very useful number here.|つまり（９）は、とても使い勝手のいい数字ということだ。
+305|一宮|With it, one can go anywhere, with anyone.|その番号が割り振られたバングルを持っているだけで、
+306|一宮|It is, I suppose you could say, a game changer.|このゲームをかなり有利に展開することができる。
+307|一宮|So I made for the 1st class cabin to obtain it.|だから私は、それを手に入れるために１等船室へ向かったんだ。
+308|一宮|In mere moments...|そして…………。
+309|一宮|I successfully acquired the number 9 bracelet.|私は９番のバングルの回収に成功した――。
+310|一宮|There was also an unexpected bonus--|さらに、そこで思いがけぬ収穫があってね。
+311|一宮|The ⑳f1.knife⑳f0. the 9th Man had used.|そう、あの男が所持していた[ナイフ]。あれを手に入れることができたんだよ。
+312|一宮|I quickly pocketed both of them and left.|私はそれらを回収し、すみやかに１等船室をあとにした。
+313|一宮|I made my way back to where I was expected to be...|そして階段を下りて担当の個室へ……。
+314|一宮|That's when I ran into Snake...|戻りかけたそのとき、私はニルスの――
+315|一宮|Well, this Guy X actually. I spotted him ahead of me.|いや、実際には別人らしいが。その男の後ろ姿を見つけた。
+316|一宮|He was heading for the large hospital room and hadn't noticed me.|どうやら大病室のほうへと向かっているらしいと気づいた私は、その男のあとを追った。
+317|一宮|The man wearing Snake's clothes arrived at door [3].|ニルスの服を着たその男は[３]の扉の前にたたずんでいた。
+318|一宮|When he stopped, I walked up behind him and called out...|私は彼のもとへと歩み寄り、その背中に向かって声をかけた。
+319|一宮|"Snake..."|ニルス……とね。
+320|一宮|He turned around.|男は振り返った。
+321|一宮|He said nothing. His mouth simply hung half-open.|呆けたように開かれたくちからは、いかなる言葉もこぼれてはこなかった。
+322|一宮|He seemed dazed, somehow. Almost like a man half asleep.|意識が朦朧としているらしい。まるで夢遊病患者のようだった。
+323|一宮|Perhaps he had been drugged? It wasn't important.|なにか睡眠薬のようなものでも飲んだのだろうか？　
+324|一宮|...I tend to gloss over little things like that.|……その程度の疑問は浮かんだが、すぐに消えてしまった。
+325|一宮|I was certain that man was Snake.|その男のことを完全にニルスだと思い込んでしまっていた私は、こう考えた。
+326|一宮|I knew Snake had taken part in the Nonary Game 9 years ago.|こいつは９年前のノナリーゲームのプレイヤーだ。
+327|一宮|Being blind, it made sense that he didn't recognize me immediately upon our first meeting.|もちろん顔なんて覚えてはいないが、目が見えないという特徴を考えれば、そのことは自明だろう。
+328|一宮|But why, then, hadn't Snake said anything to me later?|だとすると、こいつは私のことを怨んでいるに違いない。
+329|一宮|Surely he hadn't forgotten what had happened to him in the Nonary Game.|にもかかわらず、どうしてこいつは今まで、私になにも言ってこなかったのだろう？　
+330|一宮|But not once did he attempt to confront me.|接触を試みるような素振りさえ見せていない。
+331|一宮|Did his lack of sight prevent him from fully recognizing who I was?|目が見えないから、私のことに気づいていないのだろうか……？　
+332|一宮|Or perhaps Snake had conspired with Zero to deceive me...|あるいはこいつはゼロの仲間かなにかで、私のことをたばかろうとしているのだろうか？　
+333|一宮|Regardless, he was a threat, and it was better to deal with him sooner rather than later.|いずれにせよ、私の過去を知っている人間がいるのは脅威だ。
+334|一宮|I had to get rid of him before he took action.|こいつがなにか仕掛けてくる前に、処分しておいたほうが無難だろう。

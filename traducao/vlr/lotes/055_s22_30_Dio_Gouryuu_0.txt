@@ -1,0 +1,142 @@
+0|Dio|Hmm?|ん……？
+1|Sig|Dio!|ディオ！
+2|Dio|Oh, it's just you.|なんだ、おまえらか。
+3|Dio|I'm guessing you haven't found Quark?|ふたりだけってことは、クォークは見つからなかったんだな。
+4|Dio|I ran into Clover and Alice in the warehouse up on floor A.|さっきＡ階の倉庫で、四葉とアリスから聞いたんだよ。
+5|Dio|They told me about Quark and how you're all looking for him.|クォークが行方不明になって、みんなで探してるってさ。
+6|Ten|So he hasn't come back to the warehouse?|ということは、こっちの倉庫にも戻っておらんのか？
+7|Dio|Nope.|ああ。
+8|Dio|Maybe he just went off to ruminate on a solution to this game.|どっかで道草でも食ってんじゃねえのか？
+9|Dio|Chewing his cud, so to speak.|タンポポとか、菜の花とか……。
+10|Sig|Wh-What...?|な、なんだそれは……。
+11|Dio|Well, that's what ruminants do, isn't it?|道に生えてる、食べられそうな草のことだよ。
+12|Sig|Hey!|おまえ！
+13|Sig|This is no time for jokes!|冗談言ってる場合じゃないだろう！
+14|Sig|You should be out there looking for him too!|おまえも真剣に探せよな！
+15|Dio|Uh...|はあ～？
+16|Dio|Why would I do _that_?|なんで俺がそんなことしなくちゃなんねえんだよ。
+17|Dio|Sounds so boring...|めんどくせえ……。
+18|Sig|Aren't you worried about him!?|心配じゃないのかよ！？
+19|Dio|Why the hell would I be worried about some kid I've never even seen before?|さっき初めて出会ったガキの心配なんか、するわけねえだろ。
+20|Ten|Wh-What?!|な……なんじゃと！？
+21|Dio|For all I know, he's Zero Sr.|だいたい、あのガキがゼロボスだったらどうすんだ？
+22|Dio|He could be hiding in some swank little cubby-hole, swirling a glass of brandy and gloating.|今頃どっかでふんぞり返って、ブランデーグラスをくるくるとまわしてるかもしれないぜ？
+23|Dio|"Look at all those fools running around! Mwa ha ha ha ha!"|俺たちが右往左往する姿を眺めながらな。
+24|Ten|That's insane!|バカな！
+25|Sig|Yeah, there's—|そうだ、そんなわけ―――
+26|Dio|What, there's no way? Are you sure?|ない、なんて言いきれるか？
+27|Dio|Nobody knows what Zero looks like.|ゼロがどんな姿をしてるか、誰にもわからないんだ。
+28|Dio|He could totally be a kid.|子供でもおかしくはないだろう。
+29|Dio|I warned you, Tenmyouji. I told you it was a bad idea to just swallow everything that little bastard told you.|あのガキをあまり信用しないほうがいいって、天明寺にも警告してやったじゃないか。
+30|Ten|I trust Quark!|わしはクォークを信じとる！
+31|Dio|Heh. Suit yourself, just don't come crying to me when it bites you in the ass.|ケッ、バカを見ないようにせいぜい気をつけろよ。
+34|nov|The air grew thick with tension, but before their tempers managed to set it alight, Phi burst into the room.|と、そこにやって来たのは……。
+35|Phi|Sigma!|シグマ！
+36|Phi|Good, you've got Tenmyouji and Dio with you!|天明時とディオも一緒か！
+37|Phi|We found something!|ちょうどよかった！
+38|Phi|C'mon, all of you!|３人ともすぐに来てくれ！
+39|Sig|Did something happen?|どうかしたのか、ファイ？
+40|Phi|Just... You'll understand when you get there, all right?|来ればわかる！
+41|Phi|Now come _on_!|早くしろ！
+42|Sig|Uh, where are we going?|行くって、どこにだよ？
+43|Phi|The crew quarters!|キャビンだ！
+44|Dio|N-No...|そ、そんな……。
+45|Ten|What in the world...|なんということじゃ……。
+51|nov|Her skin was still warm, but the only pulse I felt was my own.|温もりは残っているのに……脈はなかった。
+52|nov|Luna was the same.|そして、ルナもまた……。
+55|Sig|They're...they're dead. Both of them.|ふたりとも……死んでる……。
+56|nov|By then everyone had arrived, cramming themselves into the small cabin.|その場には全員が集まっていた。
+58|nov|Nobody spoke.|しかし、誰もなにも言わなかった。
+59|nov|Silence filled the room, flowing into my ears and throat like cold, brackish water.|室内には氷のように冷たい静寂が満ちていた。
+60|nov|A chill shuddered its way through my body. I stood there, frozen, staring at them.|俺もただ、その場に立ち尽くすしかなかった。
+61|nov|I'd seen a corpse before—when we'd discovered the old woman—but this was different. The old woman had always been dead, at least to me, but Alice and Luna I had _known_. They'd been living, breathing people less than an hour ago.|死体を見るのはこれで２度目だったが、知らない人間のそれと、ついさっきまで自分と話していた人間のそれとでは、まるで重みが違う。
+62|nov|Reality settled around my shoulders like a thick lead blanket, and my chest felt suddenly hollow.|その衝撃は有刺鉄線のごとく俺の心臓に絡みつき、息を吐くのも苦しくなるほど胸の底を絞めつけていた。
+63|Sig|Who...who found them?|最初に……見つけたのは……？
+64|nov|My throat felt dry as I spoke.|やっとの思いで言葉を吐き、まわりのみんなにたずねる。
+65|nov|It was a full minute before someone answered.|答えたのはファイだった。
+66|Phi|Clover, I think.|おそらく、四葉だと思う。
+67|Phi|When K and I ran over, she was just kind of standing there next to the bodies.|私とＫが駆けつけたとき、四葉は今と同じように、アリスの死体のそばにたたずんでいた。
+68|Phi|It was pretty clear they were both dead...|そのときにはすでにふたりとも息絶えていて……。
+69|Dio|I think Clover killed them.|四葉が殺ったんじゃねえのか？
+70|Clo|Me?|殺った……？
+71|Clo|Kill them...?|私が……？
+72|Dio|You got into a fight with Alice after the AB Game, didn't you?|ＡＢゲームのあと、アリスともめてたじゃねえか。
+75|Dio|It looked like you two knew each other before you ended up here, so maybe you were trying to get her killed.|もともと知り合いだったみたいだし、本当はずっと死ねばいいって思ってたんじゃねえのか？
+76|Dio|None of us had any connection to her, which means you're the most likely to have a motive for murder.|面識のない俺たちよりも動機がある可能性は高いだろう。
+79|Dio|It's easy to see why she would have killed Luna too.|ルナもそうだ。
+80|Dio|She probably caught you offing Alice, so you did her in too, so she wouldn't rat you out.|アリスを殺すところを見られて、口封じに殺したんじゃ……。
+81|Sig|Stop it, Dio.|やめろよ、ディオ。
+82|Ten|The AB Game is a motive too.|動機という意味では、ＡＢゲームが動機になる可能性もある。
+83|Sig|What do you mean?|どういう意味だ？
+84|Ten|Once someone's dead they can't vote anymore. That means they'll automatically ally.|相手が死んで、投票不可能になれば自動的に【協力】が選ばれる。
+85|Ten|If your opponent's guaranteed to ally, then that's an easy 3 points.|すると自分が【裏切り】を選べば、簡単に【３点】が加算されることに……。
+86|Sig|Who was Luna's opponent?|ルナの対戦相手は誰だ……？
+87|Phi|Me and Dio.|私と、ディオだ。
+88|K|Then that would mean Dio had a motive as well.|でしたら、ディオさんにも四葉さんと同様、動機があるかもしれないということですね。
+89|Ten|Yup.|うむ。
+90|Ten|Alice saw him killing Luna, so he had to shut her up.|ルナを殺すところを見られて、アリスまで……。
+91|Dio|Why the hell would I do something like that?!|なんで俺がそんなことしなくちゃなんねえんだよ！
+92|Ten|Pay attention next time.|それは今言ったじゃろう。
+93|Ten|You'd do it to get an advantage in the next round of the AB Game.|次のＡＢゲームで有利になるためじゃよ。
+94|Dio|What kind of cold-hearted bastard kills a lady for a few points?!|そんなことぐらいで、人殺しなんかするわけねえだろ！
+95|Phi|I'm more interested in Alice's condition than in her killer's motives.|私は動機よりもアリスの状態が気になるな。
+96|K|I am as well.|私も気になっていました。
+97|Sig|What do you mean by her condition?|アリスの状態？
+98|Phi|Her clothes are barely disturbed.|アリスの死体は、着衣の乱れがほとんどない。
+99|K|If it weren't for the knife and, ah, blood, she would look as if she was sleeping.|ナイフさえなければ、眠っているかのようです。
+100|Sig|Yeah...you're right...|確かに……そうだな。
+101|Dio|Well, maybe she was just killed while she was sleeping?|眠ってるところを殺したんじゃないのか？
+102|K|If she wanted to take a nap, why sit on the floor when there's a bed nearby?|ベッドがあるのに、わざわざ床に座った状態で眠るでしょうか？
+103|Phi|That is a little strange.|考えにくいな。
+104|Phi|But a better question is: Would she really be sleeping right now anyway? Hardly seems like a time for a nap.|そもそも、こんな状況で仮眠を取るというのも不自然だ。
+105|Dio|She was probably _put_ to sleep, then.|だから、眠らせたんだろ？
+106|Sig|What?|眠らせた？
+107|Sig|How?|どうやって？
+108|Dio|Oh come on... How did Zero Sr. knock all of _us_ out?|おいおい……ゼロボスはどうやって俺たちを連れて来たんだ？
+109|Sig|Oh...|なるほど……。
+110|Sig|Yeah... That white gas....|あの白い煙か……。
+111|K|So you're suggesting that Zero Sr. knocked them out with the white gas, then killed them both?|つまりゼロボスが、例の煙を吸わせた上で、アリスさんとルナさんのふたりを殺害したと……。
+112|Dio|Yeah.|ふむ……。
+113|Dio|However it happened, one of the people in this room did it.|まあどっちにしろ、犯人は『この中の誰か』ってことになるわけだが……。
+114|Dio|...Well, maybe not one of the people _in this room_.|おっと『この中』じゃねえな。
+115|Dio|I forgot about somebody, didn't I?|ひとり、要注意人物を忘れてた。
+116|Ten|Are you talking about Quark?|まさか……クォークのことを言っとるのか？
+117|Dio|He disappears and then suddenly there's a murder? I dunno about you, but that seems preeeeetty suspicious to me.|行方をくらました直後に殺人事件……なんて怪しすぎるだろ？
+118|Ten|That's crazy! Quark couldn't have done this!|クォークにできるはずがなかろう！
+119|Dio|All right, then why did he disappear?|だったら、なんでいなくなったんだよ？
+120|Ten|There...must have been some kind of accident...|それは……なにか不測の事態が……。
+121|Dio|Then I might have it backwards.|んじゃあ、逆なのかもな。
+122|Dio|If he wasn't the murderer, maybe he was one of the murdered.|殺ったほうじゃないなら、殺られたほうなのかもしれん。
+123|Dio|That would explain his sudden disappearance, right?|だから突然消えちまったんじゃねえか？
+124|Ten|Y-You son of a bitch!|キ、キサマ……！
+125|Sig|Dio! Knock it off!|ディオ、今の発言を取り消せ！
+126|Sig|That's going too far!|いくらなんでもひどすぎるだろう！
+127|Dio|Whoa whoa... Calm down there, big guy.|なんだよ、なんだよ……。
+128|Dio|Don't tell me it never crossed your mind. I just said what you were all thinking.|おまえらだって、考えなかったわけじゃないだろう？
+138|Dio|All right, time to head for the AB Rooms, guys.|さて、ＡＢゲームの時間だとよ。
+139|Sig|Come on, we've got more important things to worry about.|今はそれどころじゃ……。
+140|Dio|Oh, so you're gonna abstain, huh?|だったら、おまえは投票を棄権するんだな？
+141|Dio|That's some good luck for you, Clover.|よかったじゃねえか、四葉。
+142|Dio|Sigma was paired with Alice.|シグマのペアはアリス。
+143|Dio|Sadly, it looks like she won't be able to vote during this round.|そのアリスは、あの様子だと投票できなさそうだから……。
+144|Dio|If Sigma abstains, then you'll have no one voting against you.|シグマが棄権すりゃあ、対戦相手である四葉は不戦勝だ。
+147|Dio|Hey, c'mon, cheer up!|おいおい、しっかりしろよ。
+148|Dio|This is your chance to escape.|まんまと脱出できるってえのに……。
+149|Clo|Escape?|脱出……？
+150|Dio|That's right.|そうだよ。
+151|Dio|Right now your BP's at 6.|今の四葉のＢＰは【６】――。
+152|Dio|Sigma's saying he won't vote, so if you choose "betray"...|シグマは投票しないって言ってんだから、四葉が【裏切り】さえ選べば……。
+153|K|Clover would get 3 points, bringing her to 9.|四葉さんのＢＰには【３点】が加算されて【９点】になりますね。
+154|Sig|Whoa, hold on there.|おい、待てよ。
+155|Sig|I didn't say anything about not voting.|俺はなにも『投票しない』なんて言ってないぞ？
+156|Dio|Oh, so you _are_ going to vote?|だったらするのか？
+159|Dio|Well? You are, right?|するんだよな？
+162|Dio|How exciting.|ふっ、こいつは見物だぜ。
+163|Dio|Sigma should have 6 BP, just like Clover.|シグマの現在のＢＰも、四葉と同じく【６点】だったはずだからな。
+164|Dio|That means this next round is a one on one fight.|次のラウンドは【６点】対【６点】の一騎打ち――。
+165|Dio|If one of them can trick the other one, they'll have enough BP to get out of here.|どちらかが相手を出し抜けば、ＢＰは見事目標値に達し、ここから脱出できることになる。
+166|Dio|Can't wait to see who wins...|はてさて、どちらが勝つのやら……。
+171|Dio|Ha!|はは！
+172|Dio|Oh, this is definitely getting interesting!|面白くなってきたじゃねえか！
+175|Phi|Right. We should get to the floor A warehouse, guys.|とにかく、Ａ階の倉庫に移動しよう。
+176|Phi|C'mon.|さあ、行くぞ、みんな。

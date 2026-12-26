@@ -1,0 +1,12 @@
+2||Press the SHARE button or Touch pad to open a menu bar along the bottom of the screen with several useful buttons.|『SHAREボタン』か『タッチパッドボタン』で
+3||From left to right, they are as follows...|画面下部の【MENUバー】を開くと、
+51||*Don't panic!|・「×ボタン」を押すと
+52||*Pressing the circle button, L1 or R1 buttons will also return you to the normal view.|ZOOM状態から戻ることができます。
+53||*Whew.|また「Ｌ１ボタン・Ｒ１ボタン」を押しても、
+91||*Press the right directional button to visit "Arch." This is your Archive. Use the L1 and R1 buttons to toggle between tabs. You can view files you've collected from the "File" tab.|・『方向キー右』で
+123||*Just press the X button, or hold down the X button to auto-scroll the text!|・『○ボタン』で物語を読み進めることができます。
+126||*Just use the directional buttons to select an answer and confirm it by pressing the X button.|
+143||Select/Advance text\t: X button|決定／メッセージ送り：○ボタン
+144||Cancel/Return\t\t\t: Circle button|キャンセル／戻る：×ボタン
+153||Examine/Advance text\t: X button|調べる／メッセージ送り：○ボタン
+167||Advance text/Select option\t\t\t\t: X button|メッセージ送り／選択肢決定：○ボタン

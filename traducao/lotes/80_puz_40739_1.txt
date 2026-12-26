@@ -1,0 +1,161 @@
+260|HERO|And back down she goes...▼|そう言って四葉は再びしゃがみ込むと・・▼
+258|四葉|All right. ^Unplugged. ^I'll hand it to you over at the bars, okay?▼|ＯＫ。^はずれたよ。^鉄格子のところから渡すね。▼
+278|HERO|Clover is holding the 2-prong plug.▼|四葉の手にはふた又プラグが握られている。▼
+144|HERO|...But she's just wandering around the table. I think she's forgotten about the plug...▼|しかし、今はその存在を忘れているのか、台の周りをいったりきたりしている。▼
+677|HERO|We should be able to get it from her over by the bars.▼|鉄格子のところから受け取ることができそうだ。▼
+633|HERO|This is the monitor. ^There are a whole lot of cables under this table.▼|モニター装置だ。^その下にはたくさんのケーブルがのびている。▼
+389|四葉|I think this thing is a monitor for whatever experiment they were running here. ^There's a bunch of stuff on here like resistance value and voltage.▼|実験のモニター装置みたい。^抵抗値とか電圧とか、色々書いてある。▼
+586|四葉|The power's off, so there's nothing on it right now.▼|電源が入ってないから、数値とかは表示されてないけどね。▼
+447|四葉|Junpei! ^It's so hot in here! ^Help me!▼|淳平！　^熱いよぉ！　^早く助けて！▼
+378|HERO|I have to save Clover!▼|四葉を助けなければ！▼
+424|四葉|It's a rack. ^There are a bunch of cables on it.▼|ワゴンだよ。^上にのっかってるのはなんかのケーブル。▼
+550|四葉|Somebody cut the outer stuff off the cables... I can see the wires inside.▼|ケーブルの両端は切断されてて、中の銅線が剥き出しになってる。▼
+425|HERO|It's a rack. ^There are some cables on top with copper wire exposed.▼|ワゴンだ。^上にあるのは両端が千切れたケーブルらしい。▼
+649|四葉|Those are the stairs I just came down. ^The bars and the gate are just above me...▼|私が下りてきた階段。^上には鉄格子が・・。▼
+236|HERO|A short flight of stairs.▼|短い階段だ。▼
+443|HERO|I've got the scribblings from the table already.▼|あの台に書かれた落書きは既に受け取った。▼
+396|四葉|I wonder what this is...?▼|なんだろう、これ・・。▼
+598|四葉|There are a bunch of numbers in some kind of grid...▼|マス目に数字が書いてあるみたい・・。▼
+365|淳平|I can't see it from here...▼|ここからじゃよく見えないな。▼
+290|淳平|Clover, you've got a pen and a notebook, right?▼|あ、そういえば四葉も、手帳とペンを持ってたよな。▼
+295|淳平|Could you write those numbers down and then hand them to me through the bars?▼|それに書いて、鉄格子のとこから渡してくれないか？▼
+509|四葉|Okay. ^Roger.▼|わかった。^了解。▼
+589|HERO|The stuff on the table seems like it's some kind of hint.▼|台の上に何かのヒントらしきものが記されているらしい。▼
+549|四葉|Soak the cloth in ethanol, and...▼|布にエタノールをしみこませて、と・・。▼
+448|四葉|Junpei! ^It's working! It's wiping the permanent ink off!▼|淳平！　^イイ感じに汚れが落ちてくよ！▼
+357|四葉|Huh? ^There's some kinda weird drawing under all the permanent ink...▼|あれ？　^汚れの下から変な落書きが・・。▼
+714|HERO|What's the deal with that drawing Clover found? ^Maybe I should ask her to take another look at the table.▼|四葉が見つけた落書きというのが気になる。^あの台をもう一度調べてもらうか。▼
+287|淳平|Clover, can you use the cloth on the table?▼|四葉、台の上にある布切れみたいなやつ、使えないか？▼
+663|四葉|Use...huh?▼|使うって・・何に？▼
+548|淳平|Soak it in ethanol, and then use it to wash off all the stuff from the permanent marker, okay?▼|エタノールを染み込ませて、油性ペンの落書きを消すんだろ？▼
+527|四葉|Right, okay, so I gotta soak the cloth with ethanol.▼|そっか、それなら服にエタノールを染み込ませなくてよくなるね。▼
+689|HERO|Well, she's got the cloth, but she seems to be having a little trouble with the bottle of ethanol...▼|布を手にした四葉だが、今度はエタノールのビンと格闘しているようだ。▼
+717|HERO|When she's ready, I should ask her to get to work on that stuff on the table.▼|準備ができたら、あの台の落書きを消してもらおう。▼
+518|HERO|Part of the table's been colored over in black with a permanent marker.▼|台の一部が油性ペンで塗りつぶされている。▼
+400|HERO|If I could find something that could get rid of that ink, I could hand it over to Clover through the bars...▼|油性ペンの落書きを消せるものがあれば、鉄格子から四葉に渡せそうだが・・。▼
+371|四葉|I dunno what kind of table this is, but part of it's all black.▼|何の台なのかわからないけど、一部が真っ黒に塗り潰されてる。▼
+610|四葉|There's a pen lying over here... I think someone probably used it to make the table black.▼|近くにペンが転がってるから・・これで塗ったのかもね。▼
+354|淳平|Hmm... Well, if they only used the pen on one part of it, there's probably something underneath all that pen. ^Clover, do you think you can erase it?▼|塗ったってことは、その下に何かが隠れてる訳か。^四葉、それ消せないか？▼
+725|四葉|Yeah, sure-- ^Oh. This is a permanent marker.▼|うん、やってみる・・^って、これ油性ペンだ。▼
+456|四葉|Junpei, do you know how to erase ink from a permanent marker?▼|淳平、油性ペンで書いた落書きを消す方法って何か知らない？▼
+313|淳平|Erase ink from a permanent marker, huh... ^Gimme just a minute, Clover. I'll be right back.▼|油性ペンの落書きを消す方法か。^四葉、ちょっとだけ待っててくれ。▼
+517|HERO|Part of the table has been colored over with a permanent marker.▼|台の一部が油性ペンで塗りつぶされている。▼
+399|HERO|If I can find something that'll erase that, then I could hand it to Clover through the bars...▼|油性ペンの落書きを消せるものがあれば、鉄格子から四葉に渡せそうだが・・。▼
+452|四葉|Junpei! ^This thing in here is on now!▼|淳平！　^この装置、電源が入ったみたい！▼
+726|淳平|Yeah, that's 'cause we activated the power over on this side.▼|ああ、こっちのほうで分電盤を起動させたからだろう。▼
+296|淳平|Could you, like, play with it a little?▼|ちょっと軽くいじってみてくれないか？▼
+510|四葉|Okay. ^Yeah. ^I'll turn this dial here...▼|うん。^わかった。^それじゃあダイヤルをひねってみるね。▼
+138|四葉|*Turn* *Turn* *Turn*▼|ぐりぐりぐりっと・・。▼
+654|四葉|Uh, I don't think it's working. ^Nothing happened.▼|うーん、ダメみたい。^特に何も変わらないよ。▼
+688|HERO|Well, maybe she missed something... ^I should ask her to look around the room again.▼|四葉の調べ方が足りないのかもしれない。^もう一度調べてもらうよう頼んでみるか。▼
+472|八代|Maybe if you increase the voltage?▼|もうちょっと電圧をあげてみたらどう？▼
+528|四葉|Roger. ^Will do.▼|了解。^やってみる。▼
+500|四葉|Okay, I'm gonna go all the way to max voltage!▼|それじゃあマックスにしてみるね！▼
+470|淳平|Ma-Max voltage!? ^Hey--! ^Wait, Clover!▼|マ、マックス！？　^――おい！　^ちょっと待て四葉！▼
+272|HERO|Awww shit...▼|と言ったときには、すでに四葉の手首は大きくひねられていた。▼
+695|四葉|Wha...what? ^Um... I think...uh...▼|あ・・あれ？　^なんか様子が・・。▼
+511|四葉|Omigod!▼|きゃっ！▼
+553|四葉|Th-The mannequin's...head!▼|に・・人形が・・人形の頭が・・！！！▼
+493|HERO|Oh man, that sounds like a fire alarm--▼|けたたましく鳴り響く警報――。▼
+333|HERO|Gah! What the hell--?!▼|と同時に、天井からアナウンスの声が聞こえてきた。▼
+750|HERO|"Fire detected! Fire detected!"▼|『火災発生、火災発生』▼
+753|HERO|"The emergency system will be activated."▼|『緊急システムを作動します』▼
+749|HERO|"Evacuate the room immediately."▼|『室内にいる者は、すみやかに退避してください』▼
+339|四葉|He-Hey, Junpei! ^Do something!▼|ちょ、ちょっと淳平！　^なんとかしなさいよ！▼
+636|四葉|This is your fault!▼|全部あんたのせいなんだからね！▼
+476|HERO|My fault? ^...Is it?▼|（　俺のせい・・^か？）▼
+246|四葉|Agh! It's hot in here! ^And smokey and stinky!▼|熱い！　^煙い！　^臭い！▼
+439|四葉|I'm gonna die!▼|このままじゃ死んじゃう！！！▼
+451|四葉|Junpei! ^This really isn't funny anymore!▼|淳平！　^もうほんとにシャレになんなくなってきたから！▼
+704|四葉|What should I do?! ^Please! Help me!▼|どうすればいいの！？　^助けて！▼
+445|四葉|Junpei! ^Do something!▼|淳平！　^なんとかしてよ！▼
+646|四葉|This thing here looks like a voltmeter...▼|電圧計みたいなメーターと、▼
+261|四葉|And is this the control for that...? ^Gosh, there's so many dials...▼|それを調節するのかな？　^ダイヤルみたいなやつがいっぱい付いてる。▼
+721|淳平|Why don't you try turning one of them?▼|そのダイヤルをひねってみたらどうだ・・？▼
+657|四葉|Uh... Nope. Nothing. ^There's no power here, guys.▼|うーん・・・・ダメ。^電気が来てないみたい。▼
+391|四葉|I turned the dial a whole bunch, but...▼|ダイヤルをひねっても無反応だし、▼
+317|四葉|Even if I turn all the switches on, nothing happens.▼|他のスイッチを入れても、うんともすんとも言わないもん。▼
+408|淳平|Is there anything unusual on that machine?▼|その装置、他に変わったところはないか？▼
+692|四葉|Well...hmm... I dunno, you know?▼|あとは・・そうだなぁ・・▼
+596|四葉|There are a bunch of cords hanging from the bottom of it.▼|装置の下のほうからデロデロデロ～ッとコードが垂れ下がってるね。▼
+334|四葉|Geez, this is a lot of cords. ^It looks like they all go over here into the mannequin's head.▼|何本ものコード。^その先は・・人形の頭に刺さってる。▼
+544|HERO|So the device and the mannequin are connected...▼|装置と人形は繋がっているということか・・。▼
+708|HERO|What the hell were they doing in there?▼|それにしても、一体この部屋で何が行なわれていたというのだろう。▼
+494|HERO|Oh man... Back when this laboratory was active, that wasn't a mannequin in there, I bet...▼|まさか、かつては人形ではなく、▼
+419|HERO|It was a real live human on that table... I wonder what--▼|本物の人間が台の上に横たわっていた・・なんてことはないだろうな。▼
+482|HERO|No. I don't wanna think about that.▼|考えたくない光景だ。▼
+244|HERO|According to Clover, it's some kind of device that can regulate voltage.▼|四葉の話によると、電圧を調節する機械のようだ。▼
+615|HERO|There's no power going to it, though.▼|だが電気が来ていないらしい。▼
+394|四葉|I wonder what they washed here...▼|ここで何を洗ってたんだろう・・。▼
+599|四葉|There are these weird-colored stains all over the sink...▼|変な色の染みがついてる・・。▼
+429|HERO|It's a wash-basin, more commonly known as a sink.▼|洗面台のようだ。▼
+374|四葉|I guess this drain is for water, huh. ^Well, there's nothing here.▼|水を流すための溝かな。^何もないみたい。▼
+230|HERO|A drain, for water. ^It hasn't been used in a long time, so it's completely dried up.▼|排水溝だ。^長く使われていないのか乾き切っている。▼
+341|四葉|Here you go. ^The 2-prong plug.▼|はい。^ふた又プラグ。▼
+554|淳平|Thanks.▼|さんきゅーな。▼
+460|四葉|Junpei. ^What do I do next?▼|淳平。^次はどうすれば？▼
+329|淳平|For now, just have a look around.▼|とりあえず、適当に調べててくれ。▼
+438|淳平|I'm definitely gonna save you, so you just hang on a little longer.▼|絶対に助け出してやるから、それまでの辛抱だ。▼
+507|四葉|Okay. ^I'm counting on you.▼|わかった。^頼んだからね。▼
+377|HERO|I have to get Clover out of here, now!▼|早く四葉をここから出してやらないと・・。▼
+379|四葉|I hope those numbers are gonna be helpful.▼|さっきの数字のメモ、役に立つといいんだけど・・。▼
+342|四葉|Here, Junpei. ^I wrote down all the numbers from the desk on here.▼|はい、淳平。^机に書いてあった数字のメモ。▼
+352|淳平|Hm? ^I've seen something like this before...▼|あれ？　^これに似たもの・・見たことがあるな。▼
+232|淳平|A grid divided into 9 cells, with 4 numbers...▼|９つに分けられた目と、４つの数字・・。▼
+473|淳平|Maybe this is a hint for the computer puzzle?▼|もしかしてパソコンで出た問題の解答例か？▼
+655|四葉|Uh... Are you gonna need this?▼|もしかして・・もういらない物？▼
+661|淳平|Um... Yeah, maybe. ^I'll take it, just in case.▼|ああ・・うん、ごめん。^でも、いちおうもらっておくよ。▼
+516|HERO|Paper with numbers on it acquired.▼|俺はそのメモを受け取った。▼
+265|淳平|Anyway, could you wipe off that permanent ink?▼|とりあえず、あの黒いシミみたいなのをなんとか落としてくれ。▼
+466|淳平|Look, Clover...▼|いいか四葉・・。▼
+526|淳平|Right now, at this moment, you're the only person we can depend on. I'm trusting you with this.▼|いま、このとき、この場所で、最も頼りになるのはおまえなんだ。▼
+137|四葉|*Giggle* You trust me. ^I feel kinda special.▼|ふふ、信頼してくれてるんだね。^ちょっとだけ元気でた。▼
+348|淳平|Hey, Clover.▼|おーい、四葉。▼
+139|HERO|...Aaaand she's just wandering around the table. ^I don't think she even knows we're calling her...▼|四葉は台のあたりでウロウロしている。^こちらの呼びかけに気づかないようだ。▼
+289|淳平|Clover, use this ethanol.▼|四葉、このエタノールを使ってみてくれ。▼
+736|淳平|You should be able to wipe off that permanent ink with it.▼|たぶんそいつを使えば、油性ペンで塗り潰されたところが消えるはずだ。▼
+698|四葉|What am I gonna wipe with...?▼|拭くものは・・？▼
+499|淳平|Oh, well, your clothes, of course.▼|四葉の服。▼
+146|淳平|...Ha ha ha! Kidding! Just kidding! ^Please don't look at me like that. You're scaring me.▼|ははっ、冗談だよ、冗談。^そんな目で睨むなって。▼
+461|四葉|Junpei... ^Thank you so much... For everything...▼|淳平。^私のために・・いろいろありがとう。▼
+720|淳平|Whoa, what's this all about?▼|なに言ってんだよ。▼
+263|四葉|And...and also... I'm sorry I messed up.▼|それから・・どじっちゃってごめんなさい。▼
+349|淳平|Hey, we can talk about this when we get you out, okay?▼|そういうのは無事に出てからにしようぜ。▼
+462|淳平|Just hang on, Clover! I'm gonna get you out of there right away!▼|待ってろ、すぐに出してやるからな、四葉！▼
+723|四葉|Yay!▼|うん！▼
+388|HERO|I think this is the first time I've actually seen a genuine smile out of this chick.▼|四葉の子どもみたいな笑顔、初めて見た気がする。▼
+440|HERO|I'm gonna get Clover out of there!▼|早く四葉を出してやろう。▼
+343|四葉|Here. ^The 2-prong plug.▼|はい。^ふた又プラグ。▼
+444|四葉|Junpei! ^Do something! Please!▼|淳平！　^早くなんとかしてよ！▼
+524|四葉|Quick! ^Figure out how I'm gonna get out of here!▼|早く！　^どうやったら出られるか考えて！▼
+363|四葉|I can't move this gate at all.▼|この鉄格子、かよわい私の力じゃびくともしない。▼
+398|淳平|I...I can't do that either...▼|俺だって無理だよ・・そんなの。▼
+269|四葉|Aren't you supposed to be a man, Junpei? ^Do something!▼|淳平、男でしょ？　^早く何とかしてよ！▼
+231|HERO|A gate made of metal bars. ^Doesn't matter how hard I shake it, the damn things's as steady as a rock.▼|鉄格子だ。^揺すってもびくともしない。▼
+453|四葉|Junpei! ⑳w30.We don't have time for looking at stuff! We gotta get out of here!▼|淳平！　⑳w30.そんなもの見てないで早く逃げないと！▼
+292|HERO|Clover's right. ^We need to get out of here, now.▼|四葉の言うとおりだ。^早く部屋から逃げ出さなければ。▼
+674|HERO|We have to leave this room as fast as possible!▼|早く部屋から逃げ出さなければ。▼
+653|淳平|Typing on this keyboard isn't doing squat.▼|このキーボード、叩いても何も反応しないな。▼
+574|HERO|The keyboard! It does nothing!▼|キーボードを叩いても反応はない。▼
+627|八代|This is a really old type of keyboard...▼|このキーボード、ずいぶん古いタイプね。▼
+639|HERO|This keyboard is pretty old-fashioned.▼|古ぼけたキーボードだ。▼
+344|八代|Hey! ^The screen is all red.▼|ちょっと！　^画面が真っ赤よ！▼
+751|八代|"Malfunction has been detected... Experiment discontinued..."▼|『異常発生・・実験中止・・』▼
+418|八代|It says "The emergency system has been activated".▼|『緊急システム作動開始』って出てるわ。▼
+266|HERO|Apparently the emergency system has been activated. ^...Whatever that means.▼|緊急システムとやらが作動したらしい。▼
+433|八代|It's showing some kind of...warning...▼|画面に何か・・注意書きが出てるわ。▼
+752|八代|"Power restored to experimental device."▼|『実験装置への送電開始』▼
+748|八代|"Emergency system will activate in the event of abnormal subject behavior."▼|『被験者の身に異常が発生した場合は、緊急システムが作動します』▼
+151|八代|...Okaaaay....▼|・・だって。▼
+417|HERO|It says "Power restored to experimental device."▼|『実験装置への送電開始』と表示されている。▼
+390|淳平|I think this thing's supposed to power that machine in the other room.▼|これは電源の制御機器だな。^室内の装置に電気を流してるんだ。▼
+686|八代|Well, it doesn't appear to be doing that. ^I wonder how we're supposed to turn it on?▼|今は停止してる状態ね。^動かすにはどうすればいいのかしら。▼
+584|HERO|The power distribution board and the control panel. ^They're not working at the moment.▼|分電盤とその制御パネルだ。^今は動いていない。▼
+693|HERO|We've already inserted the key and activated this machine.▼|鍵は挿入済み。^装置はすでに稼動している。▼
+638|淳平|This key... ⑳w30.The shape sure makes it seem like it goes to this machine.▼|この鍵・・⑳w30.形状からしてこの機械の鍵みたいだな。▼
+251|淳平|All right, I'm turning it on.▼|まわすぞ！▼
+504|淳平|Okay, the monitor is on now.▼|よし、モニターが点いたぞ！▼
+140|淳平|...And it's full of letters...▼|何かたくさん文字が出てきたな。▼
+637|淳平|This is...a keyhole.▼|これは・・鍵穴だな。▼
+640|八代|This looks like a keyhole for the activation key.▼|起動キーを挿し込む鍵穴みたいね。▼
+233|HERO|A keyhole. ^I might be able to activate this thing if I put in the right key.▼|鍵穴だ。^鍵を挿せば、この装置を起動できるかもしれない。▼

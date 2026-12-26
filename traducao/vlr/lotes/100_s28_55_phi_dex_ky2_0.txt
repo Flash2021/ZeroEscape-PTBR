@@ -1,0 +1,320 @@
+0|Sig|So these are the white doors that K and Clover were talking about...|これが……Ｋや四葉の言っていた【白い扉】か……。
+1|Sig|Yeah, there's the lock thing.|確かに、わきにロックの状態を示す装置がついてるな。
+2|Sig|No question these are Chromatic Doors, I guess.|どうやら間違いなさそうだ。
+4|Phi|So it seems.|ああ、そのようだな。
+6|Sig|Aaaaah!|っておい！
+7|Sig|What?! When did you—!?|おまえいつのまに――！
+8|Phi|I've been here the whooooole time.|さっきから、ずーっとおまえのそばにいたが？
+9|Sig|S-Seriously?|マ、マジかよ……。
+10|Sig|I didn't notice you at all.|全然気づかなかったぞ？
+11|Phi|Oh...|そうか。
+12|Phi|I guess your hearing's starting to go.|感覚器官が衰えてるんだな。
+13|Phi|How sad...|かわいそうに……。
+14|sem|(Rrrggh...)|（ムカッ……）
+17|Sig|So, what do you want?|で、何なんだよ？
+18|Sig|Why are you stalking me?|どうして俺のあとを尾けてきたりしたんだ？
+19|Phi|I'm not stalking you.|別に尾けてきたわけではない。
+20|Phi|I just followed you here.|ついてきただけだ。
+21|Sig|That's pretty much the same thing.|ほとんど同じ意味じゃないか……。
+22|Sig|But...how did you do it? You were totally silent...|それにしても、足音ひとつ響かせないとは……。
+23|Sig|Are you...Batman?|さてはおぬし、忍びの者だな？
+24|Phi|I already told you I'm not.|だから、それについては否定しただろうが。
+25|Phi|Remember? Back in the AB Room when we met.|最初に、ＡＢルームの中で……。
+26|Sig|Yeah. Actually...|ああ、そういえば、あのときも……。
+27|Sig|You also jumped super high, all the way up to the ceiling.|あのときもおまえ、ＡＢルームの天井のハッチを軽々と飛び越えてたな。
+30|Phi|Right. Aren't you curious about that graffiti?|なあ、そんなことよりもシグマ、あの落書きのこと……気にならないか？
+31|Sig|Graffiti?|落書き……？
+32|Sig|Oh, yeah, that.|ああ、確かに……。
+33|Sig|"MEMENTO MORI IF THE NINETH LION ATE THE SUN"|【MEMENTO MORI, IF THE NINETH LION ATE THE SUN.】か……。
+34|Sig|Did a kid write that or what?|書いたのは小学生か？
+35|Phi|Why do you say that?|どうして？
+36|Sig|Well, they managed to spell "ninth" wrong.|【NINETH】のスペルが間違ってる。
+37|Sig|Who puts an "e" in there?|【TH】の前の【E】が余計だ。
+38|Phi|You're right...|ああ、そうだな。
+39|Sig|Then again, maybe it means something.|それとも、なにか隠された意図でもあるのかな？
+40|Phi|Hmm...|さあ～、どうだろう……。
+43|Phi|Do you know what it means?|ところで、文章の意味はわかるか？
+44|Phi|The Latin part.|前半はラテン語なんだが……。
+45|Sig|Hey now, give me a _little_ credit.|おいおい、バカにするなよ。
+46|Sig|Even _I_ know what "memento mori" means.|ラテン語にうとい俺でも、さすがに【MEMENTO MORI（メメント・モリ）】ぐらいはわかるぞ。
+47|Sig|You see it all over the place...|有名な言葉だからな。
+48|Sig|As far as I know, it translates to something like "be aware of death," or "remember your mortality."|確か……【死を記憶せよ】【死を思い出せ】って意味だったはずだ。
+49|Sig|"Never forget that we all die some day."|『我々はいつか必ず死ぬ。
+51|Sig|I guess it's a sort of cautionary thing?|そんな戒めの意味が込められているとかなんとか……。
+52|Phi|What about the other part?|じゃあ、後半のほうは？
+53|Sig|It's exactly what it says on the tin, right?|そのまんまの意味だろう。
+54|Sig|Some sort of conditional about lions and suns.|【もしも第９の獅子が太陽を食べたら】……だ。
+58|Sig|Anything come to mind?|なにか思い当たることでも？
+59|Phi|No, nothing.|いや、ない。
+60|Phi|Nothing at all.|まったく。
+61|Phi|What about you?|シグマのほうこそ、どうなんだよ？
+62|Sig|Me?|俺……？
+63|Sig|Huh.|俺か……？
+64|Sig|Well, let's see...|えーと……そうだな……。
+65|nov|Memento mori, if the nineth lion ate the sun...|MEMENTO MORI,/ IF THE NINETH LION ATE THE SUN...
+66|nov|Memento mori...if the nineth lion ate the sun...|MEMENTO MORI,/ IF THE NINETH LION ATE THE SUN...
+67|nov|I repeated the words over and over in my head, but...nothing.|頭の中で、念仏を唱えるように繰り返してみたが……/無駄だった。
+68|nov|Whatever they meant, it was beyond me.|さっぱりわけがわからない。
+70|nov|But perhaps Phi...|ただ……。
+71|Sig|Latin...|ラテン語……。
+72|Phi|Huh?|……え？
+73|Sig|Don't you know Latin?|おまえ、ラテン語に詳しかったよな？
+74|Sig|Maybe you can figure more of it out.|そこからなにか導き出せるんじゃないか？
+75|Phi|Well, I know a little.|別に詳しいわけではない。
+76|Phi|More than most people I guess, but I'm not an expert.|人よりは少しだけ、知識があるという程度だ。
+77|Sig|Then how'd you know that phrase?|じゃあ、なんで知ってたんだよ、あんな言葉……。
+78|Sig|Elapsam semel occasionem non ipse potest Iuppiter reprehendere.|Elapsam semel occasionem non ipse potest Juppiter/reprehendere.
+80|Phi|Oh. That.|ああ、あれか……。
+81|Phi|That's from...um...this.|あれは……えーと……これだよ。
+82|nov|She unpinned the brooch from her chest as she spoke, and held it out to me.|ファイはそう言って、胸元のブローチを取りはずし、俺のほうに向かって差し出した。
+83|nov|I hesitated for a moment, then took it.|俺はそれを受け取った。
+84|Phi|Look at the back.|裏を見てくれ。
+85|nov|I turned it over...|言われたとおり、裏返してみる。
+88|Sig|So I guess the "I" is pronounced like a "J" in Latin, huh?|同じだな。
+91|Sig|What is this?|何なんだ、これは……？
+92|Phi|A memento of my late mother.|亡くなった母の……形見なんだよ。
+93|Phi|...Well, I guess it's something _like_ a memento.|いや、正確には、形見『らしきもの』と言うべきかな。
+94|Sig|What does that mean?|『らしきもの』……？
+95|Phi|She died right after I was born.|母は私を生んでからすぐに亡くなってしまったんだ。
+96|Phi|I was raised by foster parents, and they told me where the brooch had come from.|その後、私は養父母のもとで育てられることになったんだが、そのふたりから、聞いたんだよ。
+97|Phi|Apparently it was the only thing my mother had left behind...|『そのブローチが、母の残した唯一の形見だ』って……。
+100|Sig|What about your father?|父親は……？
+101|Phi|Don't have one.|いない。
+102|Phi|I guess you could say I was a bastard.|非嫡出子ってやつだ。
+103|Phi|I never saw his face, and I don't know his name.|顔もわからなければ、名前も知らない。
+104|Phi|I don't even know if he's alive...|生きているのかどうかさえも……。
+105|Sig|O-Oh...|そ、そうか……。
+106|nov|I couldn't think of anything else to say, so I just handed her back the brooch.|それ以上、なにも言ってやることができなかった。
+108|Phi|That phrase got to be almost like a prayer for me.|私にとっては呪文のような言葉だったんだ。
+109|Phi|Whenever I had to make a tough decision, I'd say it to myself.|小さい頃から、なにか決断に迫られたときには、いつでもあの言葉を唱えるようにしていた。
+110|Phi|Sometimes I'd just repeat it, over and over, like a chant.|繰り返し、何度も何度も……。
+111|Phi|Before long I had it memorized.|そのうちにすっかりと覚えてしまって……。
+112|Phi|It got me interested in Latin, and I started studying the language...|ラテン語にも興味を持つようになって、それで勉強を……。
+116|Phi|"Not even Jupiter can find a lost opportunity."|『一度過ぎ去ってしまった機会は、ユピテルでさえも取り戻すことはできない』
+117|Phi|Sounds nice, doesn't it?|いい言葉だろう？
+118|Phi|But...|だが……。
+121|Phi|It seems kind of funny now.|どうやら我々はそのユピテルを超えてしまったようだな。
+122|Phi|I mean, look at us... We've done what Jupiter can't.|だってそうだろう？
+123|Phi|We can find our lost opportunities.|我々は『一度過ぎ去ってしまった機会』を、取り戻すことができるんだから……。
+128|Phi|That's why I followed you here.|それが、おまえを追ってきた理由だ。
+129|Phi|I thought it would be a good idea to talk to you about all this. Alone.|この件について、一度じっくりとふたりで話しあったほうがいいと、そう思ってな。
+130|Sig|Yeah.|ああ……。
+131|Sig|I agree.|確かに……そうだな……。
+132|Phi|There's something else we need to do too, though.|とはいえ、我々には他にもやらなければならないことがある。
+133|Sig|Find the number two bomb.|爆弾【02】を、見つけ出すことか……。
+135|Phi|So we should get going.|というわけでシグマ、移動しよう。
+136|Phi|I'm pretty sure the bomb isn't in here.|この倉庫に爆弾はなさそうだ。
+137|Phi|There's nowhere to hide it.|隠せそうなところも見当たらない。
+138|Phi|So...|だから……。
+139|Sig|You're saying we should go somewhere else?|別の場所に……？
+143|Phi|Well come on, don't just stand there.|ほら、なにをボケッとしてる。
+144|Phi|We need to get a move on.|さっさと行くぞ。
+145|nov|Without waiting for a reply, she turned and started toward one of the exits.|ファイはそう言って、出口に向かって歩き始めた。
+146|nov|I followed.|俺はなにも言わずに、彼女のあとを追った。
+147|Sig|The archives...|資料室か……。
+148|Sig|Good place to hide a bomb.|爆弾を隠すにはうってつけの場所だな。
+149|Sig|Now where the hell do we start looking...|一体どこから手をつけていいのやら……。
+150|Phi|I doubt it really matters. If it's here, we'll find it eventually.|とにかく、手当たりしだいに調べていくしかないだろう。
+151|Sig|So what about that Jupiter stuff?|ユピテルの話は……？
+152|Phi|We can talk while we look.|探しながらでもできる。
+153|Phi|Now get started.|手を止めずに聞いてくれ。
+154|nov|I turned to a corner of the room and began to look while Phi spoke.|かくして、爆弾【02】の捜索が始まった。
+156|Phi|I'll start with the conclusion I've come to.|結論から言おう。
+157|Phi|Our consciousnesses seem to be able to jump through time.|どうやら我々の意識は、時間を飛び越えることができるらしい。
+158|Phi|...No, sorry, "through time" isn't really accurate.|いや『時間を』というのは正確な表現ではないな。
+159|Phi|It's more like we move through _worlds_.|正しくは――『世界を』だ。
+160|Sig|Worlds?|『世界を』……？
+162|Phi|I don't mean physical planets in this case.|この場合の『世界』とは、言うまでもなく、地理的なものを意味しているわけではない。
+163|Phi|I'm talking about a whole different universe, really. Parallel worlds.|今とは違う、別の歴史によって構成された世界――『パラレルワールド』のことだ。
+164|Sig|Wh-What...?|ど、どういうことだ……？
+165|Phi|Do you know about the many-worlds interpretation?|『多世界解釈』って、聞いたことないか？
+166|Sig|Well...kind of...|あ、ああ……なんとなく……。
+167|Sig|I think I've heard of it once or twice...|言葉だけなら……。
+168|Phi|Hmm...|なんとなく、か……。
+169|Phi|Oh well.|まあいい。
+170|Phi|I'll just explain it.|いちおう説明しておこう。
+171|Phi|Let's say... Hm...|たとえば……えーと……そうだな……。
+174|Phi|I don't care what it is, but could you...move?|シグマ、なんでもいいからなにか動作をしてくれないか？
+175|Sig|Uh...?|動作……？
+176|Phi|Scratch your head, cross your arms, put your hands on your hips, anything.|頭を掻くとか、腕を組むとか、腰に手をあててみるとか。
+177|nov|I had no idea what this was supposed to explain, but I did as she'd asked.|わけがわからなかったが、とりあえず俺は、次の動作を行なってみることにした。
+178|Sig|*Scratch* *Scratch*|ポリポリポリと……。
+179|Phi|Hm...|ふむ……。
+180|Phi|You scratched your head just now, right?|おまえは今、頭を掻いたな？
+181|Phi|But you could have chosen to cross your arms, or put your hands on your hips.|だが、おまえの決断しだいによっては、腕を組むことも、腰に手をあてることもできたはずだ。
+182|Sig|Uh huh...|うーむ……。
+184|Phi|You crossed your arms just now, right?|おまえは今、腕を組んだな？
+185|Phi|But you could have chosen to put your hands on your hips, or clap.|だが、おまえの決断しだいによっては、腰に手をあてることも、拍手をすることもできたはずだ。
+186|Sig|Um... How about this?|えーと、どうだ？
+187|Sig|Is this okay?|こんな感じで……。
+188|Phi|That's fine.|いいだろう。
+189|Phi|You put your hands on your hips just now, right?|おまえは今、腰に手をあてたな？
+190|Phi|But you could have chosen to clap your hands, or cheer.|だが、おまえの決断しだいによっては、拍手をすることも、万歳三唱をすることもできたはずだ。
+191|Phi|Interesting choice...|なるほど、そうきたか……。
+192|Phi|You clapped your hands, right?|おまえは今、拍手をしたな？
+193|Phi|But you could have chosen to cheer, or blow a kiss, right?|だが、おまえの決断しだいによっては、万歳三唱をすることも、投げキッスをすることもできたはずだ。
+194|Sig|Blow a kiss?|な、投げキッス……？
+195|Sig|I wouldn't do—|そんなもん俺は―――
+196|Sig|Hip, hip, hooray!|バンザーイ！
+197|Sig|Hip, hip, hooray!|バンザーイ！
+198|Sig|Hip, hip, hooraaaaaaay!|バンザーイ！
+199|Phi|Did something good just happen?|なにかいいことでもあったのか？
+200|Sig|Well, no...|いや、別に……。
+201|Sig|You just told me to do something, so...|おまえがなにかしろって言うから……。
+204|Phi|Whatever.|まあいい。
+205|Phi|Anyway, you just cheered, right?|とにかくおまえは今、万歳三唱をしたな？
+206|Phi|But you could have chosen to blow a kiss, or tap-dance.|だが、おまえの決断しだいによっては、投げキッスをすることも、タップダンスをすることもできたはずだ。
+207|Sig|B-Blow a kiss?|な、投げキッス……？
+208|Sig|Tap-dance...?|タップダンス……？
+209|Sig|Mwaah!|ちゅゎゎゎゎ～。
+210|Sig|Mwaaah!|ちゅゎゎゎゎ～。
+211|sem|(Go, feelings! Touch her heart!)|（届け！俺の想い！）
+212|Phi|Hnn...!|サッ……！
+213|Phi|Haah...hah...!|ササッ……！
+214|sem|(She dodged them! That's cold!)|（あっ、よけられた！さりげなくよけられた、くそっ！）
+215|Phi|You did something gross just now, didn't you?|おまえは今、気持ち悪いことをしたな？
+216|Phi|But you could have chosen to tap-dance, or moonwalk.|だが、おまえの決断しだいによっては、タップダンスをすることも、ムーンウォークをすることもできたはずだ。
+217|Sig|T-Tap-dance...?|タ、タップダンス……？
+218|Sig|_Moonwalk_...?|ムーンウォーク……？
+219|Sig|Yah-da-dah-da-dah...|タラッタタラリラルッタンタン、と……。
+220|Phi|Wh-What the hell was that?|な……なんだ、それは……。
+221|Sig|Wasn't it obvious?|見ればわかるだろう？
+222|Sig|I was tap-dancing.|タップダンスだよ。
+223|Phi|A-Ah... Oh.|そ、そうか……。
+224|Phi|I thought you were trying to kill a roach or something...|死にかけのゴキブリがもがいてるのかと思った……。
+226|Phi|Never mind.|いや、なんでもない。
+227|Phi|Anyway, you wanted to show me your incredible moves, right?|とにかくおまえは今、華麗なステップを刻んで見せてくれたわけだよな？
+228|Sig|Y-Yeah... Exactly.|あ、ああ……そうだ。
+229|Phi|But you could have chosen to moonwalk, or scratch your head.|だが、おまえの決断しだいによっては、ムーンウォークをすることも、頭を掻くこともできたはずだ。
+230|Sig|Aren't moonwalking and scratching your head kind of...different?|ムーンウォークと、頭を掻くって、なんかかけ離れてないか？
+231|Sig|*Slide* *Slide* *Slide*|スィ――ッ、スィ――ッ、スィ――ッ、と……。
+232|Phi|W-Was that supposed to be...moonwalking?|も、もしかしてそれは……ムーンウォークのつもりか？
+234|Sig|I'm pretty good, huh?|上手いだろう？
+235|Phi|Uh...yeah...sure...|あ、ああ……そうだな……。
+236|Phi|But you might want to try going _backward_ next time, not forward.|前じゃなくて、後ろに向かって進んでたら、もっとよかったかもしれない。
+237|Sig|Were you even looking?|おいおい、おまえ、どこを見てたんだよ？
+238|Sig|I _was_ going backward.|ちゃんと後ろに向かって進んでただろうが。
+239|Sig|Watch...|ほら……。
+243|Phi|I'm...just going to pretend I didn't see that...|えーと……見なかったことにして、と……。
+244|Phi|_Anyway_ you just did the moonwalk, right?|とにかくおまえは今、ムーンウォークをしたわけだよな？
+245|Sig|Right.|うむ。
+246|Phi|But you could have chosen to scratch your head, or cross your arms.|だが、おまえの決断しだいによっては、頭を掻くことも、腕を組むこともできたはずだ。
+247|Phi|The details don't matter.|いちいち細かいことを気にするな。
+248|Phi|Just talking about possibilities here.|あくまでも可能性の話だよ。
+251|Phi|Now maybe there are other Sigmas, in other worlds, who did all of those things.|もしかしたら、そうして別の動作を行なったシグマも、どこか他の世界に存在しているのかもしれない。
+252|Phi|All of these worlds and realities are branching off from one another.|要するに、歴史が、世界が、枝分かれしたということだ。
+253|Phi|The choices you could have made branched off from the moment you decided what you were going to do just now.|おまえが今、その動作を行なった刹那に……。
+256|Phi|Every moment you make a decision, another universe branches off, on and on into infinity.|瞬間瞬間の人々の決断、行動――それらによって、歴史は無数に枝分かれしていく。
+257|Phi|Each of those branches is an alternate world.|その枝のひとつひとつにそれぞれ異なった世界が存在し、
+258|Phi|A world where a version of you did something different.|その世界のひとつひとつに、それぞれ異なった自分が存在する。
+261|Phi|Haven't you ever thought about what life would have been like if you'd made different choices?|たとえば、こんなことを考えたことはないか？
+262|Phi|What if you'd gone to _this_ high school instead of _that_ one?|もしも自分が、Ａという高校ではなく、Ｂという高校に通っていたとしたら、どうなっていただろうと……。
+263|Phi|What if you hadn't started a study group?|もしもあのとき、あのクラブに入らなかったとしたら？
+264|Phi|What if you hadn't told that girl you liked her?|もしもあのとき、大好きなあの子に、告白しなかったとしたら？
+265|Phi|What if?|もしもあのとき……。
+266|Phi|What if...?|もしもあのとき……。
+267|Phi|But are those "what if"s really just "what if"s?|その『もしも』は果たして本当に『もしも』なのだろうか？
+268|Phi|Or are there other worlds out there where you did those things?|あるいはどこか別の宇宙に、その『もしもの世界』が存在するのではないか……？
+269|Phi|Anyway, that's the many-worlds interpretation in a nutshell.|というのが『多世界解釈』のざっくりとしたあらましだ。
+270|Phi|I've simplified it a lot.|ものすごく簡単に言うとな。
+273|Phi|It doesn't have to be human actions, though.|ところで、私は今、わかりやすいように人間の行動を例に取って説明したが、
+274|Phi|I just used your actions to make the explanation easier to grasp.|世界が枝分かれしていく原因となるものは、なにもそれだけに限ったものではない。
+275|Phi|The actions of a cat, the flight of a bee, the movement of a microorganism, even fluctuations in air temperature...all these can change history.|動物の行動や、昆虫の営み、微生物の動きや、大気の揺らぎによっても、歴史は変わっていく。
+276|Sig|Whoa whoa whoa...|微生物の動きや、大気の揺らぎ……？
+277|Sig|Hold on a second here.|ちょっと待ってくれ。
+278|Sig|I'll let microorganisms slide, but there's no way that _air_ is conscious of anything.|百歩譲って微生物のほうはわかるとしても、大気には意思なんてないだろう？
+279|Phi|Can you say for sure that _you_ are?|では、おまえには意思があると言えるのか？
+281|Phi|All of your actions are caused by the cells in your brain.|おまえの決断や行動のすべては、脳細胞の働きによって支配されている。
+282|Phi|If we go down a little further, then you could say all of your actions are the result of atoms, or electrons, or smaller particles we haven't even discovered yet.|さらにそれを細かく分解していくと、やがては素粒子に行き当たることになる。
+283|Phi|Are those atoms and electrons still _you_ making a decision?|それら素粒子のひとつひとつの振る舞いが、おまえの決断や行動に影響を与えていないとは言い切れない。
+284|Phi|At that level, how different are you from the air?|だとすると……同じだろう？
+285|Phi|I'd say not much.|大気の揺らぎも、おまえという人間の生命活動も……。
+288|Phi|Human existence is just one part of reality.|そもそも人間の存在とは、自然界の現象のうちのひとつに過ぎないんだよ。
+289|Phi|Falling in love is like a tulip blossoming.|おまえが恋をすることと、チューリップが花を咲かせることとは同義であり、
+290|Phi|A tulip blossoming is like a tornado forming in South America.|チューリップが花を咲かせることと、南米で竜巻が起こることも同じなんだ。
+291|Phi|See what I'm saying?|大きなくくりで言えば……。
+292|Phi|The only thing that really matters is the action of the most elementary particles of matter.|すべては素粒子の振る舞いによって変化していく。
+293|Phi|That's where history happens. That's where universes branch out.|そのひとつひとつがどう動くかによって、歴史は変わり、世界は枝分かれしていくことになるんだ。
+296|Phi|Hey, you stopped.|おい、手が止まってるぞ……？
+297|Phi|Are you done with that shelf?|その箱の中はもう調べたのか？
+298|Sig|Oh. Uh... No, not yet.|あ、ああ……まだだ。
+299|Phi|Well keep looking while I talk.|引き続き、捜索を行ないながら聞いてくれ。
+300|Phi|How familiar are you with quantum physics?|『多世界解釈』の話だ。
+301|Phi|Never mind, don't answer that.|実はこれ、もともとは量子論の研究から導き出された仮説なんだ。
+302|Phi|I'll try and keep it simple for you.|難しい話は抜きにして、端的に説明しよう。
+303|Phi|Hmm... Let's see...|うーんと……そうだな……。
+306|Phi|Hey.|ああ、シグマ。
+307|Phi|Hand me that box, will you?|おまえが持ってるその箱、ちょっと貸してくれないか？
+308|Sig|This one?|これか？
+309|Sig|Sure...|いいけど……。
+310|nov|I handed the box I'd been examining over to her.|言いながら、手元の箱をファイに向かって差し出す。
+311|nov|She set it down on the desk and opened the top.|ファイはそれを受け取ると、机の上にのせてふたを開いた。
+312|Phi|Also...hmm...|あとは……えーと……。
+313|Phi|Ah, there's a stuffed lion over there.|おお、あんなところにライオンのヌイグルミがあるじゃないか。
+314|Phi|Perfect.|ちょうどいい。
+315|Phi|He's part of felidae too.|同じ猫科の動物ってことで、あいつを使わせてもらうことにしよう。
+316|nov|With that she grabbed the lion and tossed it unceremoniously into the box.|ファイはそう言って、ライオンのヌイグルミをつかみ取り、さっきの箱の中へと放り込んだ。
+317|nov|She also took a weight and an ink jar, and put them in next to the lion.|さらに机の上にあった分銅とインクビンを手に取ると、それも同じく箱の中へ……。
+318|Phi|All right.|よし。
+319|Phi|Everything's ready.|これで準備完了と。
+320|Sig|Ready...?|なんの準備だよ……？
+321|Phi|Remember that book in the crew quarters about Schrödinger's cat?|キャビンに【シュレディンガーの猫】について書かれた本があっただろう？
+322|Phi|It relates to all this stuff I've been talking about.|これから、あの話をしようと思う。
+323|Phi|Anyway, come look at the box.|とりあえず箱の中を見てくれ。
+324|Sig|What about looking for the—|爆弾の捜索は……。
+325|Phi|This'll only take a minute.|話はすぐに終わるよ。
+326|Phi|Now look.|いいから頼む。
+327|nov|I shrugged, and peered into the box.|俺は肩をすくめて見せてから、ひょいと箱の中をのぞき込んだ。
+328|Phi|What do you see?|なにがある？
+329|Sig|Well, there's a stuffed lion.|まずは、ライオンのヌイグルミがあるな。
+330|Phi|From now on that's a cat.|それは今から猫だ。
+331|Phi|A living cat.|生きた猫。
+332|Phi|This is important.|そういうことにしてくれ。
+333|Phi|Got it?|いいな？
+334|Sig|Yeah, it's a cat meow.|ああ、わかったにゃ。
+335|Phi|Oh man...|やれやれ……。
+336|Phi|This again?|またあの癖か……。
+337|Sig|Sorry...|すまん……。
+338|Sig|I cat help it.|気にしないでほしいんだにゃ。
+339|Phi|I find that hard to believe...|気にするなと言われても、気にならないわけがないが。
+340|Phi|Ugh. Fine.|まあ、わかったよ……。
+341|Phi|Maybe I can just ignore it.|努めて意識しないようにしよう。
+342|Sig|Fur what it's worth, I'm sorry...|悪いにゃ……。
+345|Phi|All right, what else do you see?|で、他にはなにがある？
+346|Sig|A weight that's not even a paw-nd, and a jar of ink.|分銅と、インクのビンがあるにゃ。
+347|Phi|Right.|ふむ。
+348|Phi|Now, the weight is going to be radioactive material.|分銅のほうは、放射性物質だ。
+349|Phi|And the jar of ink is full of poisonous gas.|一方、インクのビンのほうには、たんまりと毒ガスが詰まっている。
+350|Sig|What?! I'm kitten out of here!|そ、そうにゃのか！？
+351|Phi|Idiot.|バカ。
+352|Phi|It's not _really_ full of gas.|仮の話だよ。
+353|Phi|This is just hypothetical.|真に受けるんじゃない。
+354|Phi|_Imagine_ that it's full of gas.|想像力を駆使して、イメージするんだ。
+356|Phi|So, what's the weight?|分銅は……？
+357|Sig|Radioactive material.|放射性物質。
+358|Phi|And the jar of ink?|インクのビンには……？
+359|Sig|It's full of poison gas.|毒ガスが詰まってる。
+360|Phi|Exactly.|そうだ。
+361|Phi|Good work.|イメージできたみたいだな。
+362|Phi|Now, there's one other thing you need to know about the jar.|ところで、毒ガスの詰まったビンのほうだが、これには特殊な性質がある。
+363|Phi|If it's struck by any of the α particles the radioactive material emits, it'll break.|放射性物質からα粒子が放出されると、その途端にパリーンと割れてしまうんだ。
+364|Phi|These particles are emitted randomly, but there is a fifty percent chance that one of them will come into contact with the jar over the course of an hour.|１時間以内にそれが放出される確率は２分の１――50％ということにしておこうか。
+365|Phi|So let's close the lid...|さて、この状態でふたを閉め……
+366|Phi|And pretend an hour has passed.|それから１時間が経過したとする。
+367|Phi|Here's the question:|ここで問題――。
+368|Phi|Is the cat inside of the box alive or dead?|箱の中の猫は生きているだろうか、死んでいるだろうか？
+369|Phi|You can't open the box to check.|今はひとまず、ふたを開けない状態で考えてみてほしい。
+370|Phi|And you can't hit the box.|箱をたたくのは禁止だ。
+371|Phi|Obviously you can't shake it either.|揺するのもダメ。
+372|Phi|It's also been soundproofed, so the cat could be howling up a storm in there and you'd never know.|さらにこの箱には完全な防音処置が施されているから、猫の鳴き声や動く音なども一切聞こえてこないものとする。
+373|Phi|Basically, you have no idea what's going on inside the box.|その前提で、考えてみてくれないか。
+374|Phi|Do you remember what happens if the α particles hit the jar?|もしもα粒子が放出されていたとしたら、どうなる？
+375|Sig|It breaks, gas fills the box, the cat inhales it, and death will whisker away.|ビンが割れ、毒ガスが充満し、箱の中の猫は死んでいることになるだろうにゃ。
+376|Phi|And what if the jar doesn't break?|じゃあ逆に、放出されていなかったとしたら？
+377|Sig|The cat lives to tell the tail.|当然、生きていることににゃるだろう。
+378|Phi|Ha ha... And what are the chances of either of those things happening?|それぞれの確率は……？
+379|Sig|About fifty purrrrcent.|２分の１――50％とおまえは言ったにゃ。
+380|Phi|Uh-huh.|ふむ……。
+381|Phi|So what's your answer?|では答えてくれ。
+382|Phi|Is the cat alive or dead?|箱の中の猫は、生きているか、死んでいるか。
+383|Sig|I can't purrssibly know—|そんなもん、わかるわけ―――

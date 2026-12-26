@@ -1,0 +1,143 @@
+0|nov|I stepped into the warehouse to find all the other teams already there.|Ａ階の倉庫に駆け込むと、そこには別チームの５人の姿があった。
+1|nov|K and Luna...|Ｋとルナ……。
+2|nov|Phi and Clover...|ファイと四葉……。
+3|nov|And Dio.|それからディオ……。
+4|nov|The moment Dio spotted me, he dashed over to the rightmost AB Room and slid his card through the reader.|ディオは俺の姿を見つけるや否や、すぐに右端のＡＢルームへと駆け寄り……
+8|nov|As he turned to look at me, I swore I saw a flash of a smug grin.|戻って来たディオは悪びれる様子もなくこう言った。
+9|Dio|There. Happy?|別にかまわねえだろう？
+10|Dio|This time I waited for you to get back before I opened it.|今回は、シグマが戻って来たのをちゃんと見届けてからゲートを開いたんだ。
+11|Dio|You see? I can be considerate.|勝手な真似とは言わせないぜ？
+12|Sig|But Tenmyouji and Quark aren't here...|だが、天明寺とクォークはまだ……。
+13|Phi|Yeah, where are they?|そういえば、ふたりはどうしたんだ？
+14|Sig|I guess they forgot something back in the room we found.|忘れ物をしたらしくてな。
+15|Sig|They ran back to grab it real quick.|そいつを取りに戻ってる。
+16|Dio|Then they'll be here in a few minutes.|だったらすぐにやって来るだろう。
+17|Dio|No big deal.|なんの問題もない。
+20|nov|While we waited, we exchanged information about the rooms we'd investigated.|その後、俺たちは直前に調べた部屋についての情報交換を行なった。
+21|nov|Unfortunately, none of it seemed very useful. None of us had found anything, and we were no closer to unraveling any of the increasing number of mysteries we were faced with.|けれど、彼らのほうからは実りある情報は一切得られず、俺のほうからも、なにか手がかりになりそうな有意義な情報はなにひとつ提供することができなかった。
+22|nov|With that discussion exhausted, we sat down to wait.|俺たちはただただ途方に暮れるばかりだった。
+26|nov|Before long, twenty minutes had passed since Dio opened the door, and Tenmyouji and Quark were nowhere in sight.|ディオがＡＢゲートを開放してから、かれこれ20分ほどは経っただろうか。
+28|Phi|Don't you think they're taking a little long?|なあ、いくらなんでも遅すぎるんじゃないか？
+29|Lun|Yes. I'm getting worried...|心配ですね……。
+30|Lun|What if something happened to them?|なにかあったんでしょうか……。
+31|Sig|I'll go have a look.|俺、ちょっと様子を見て来るよ。
+32|K|Then I shall accompany you.|では、私もお供しましょう。
+33|Sig|Nah, I'll be fine by myself. It's not that far away.|いや、俺ひとりだけで十分だ。
+34|Clo|Just don't look into the abyss too long, or you might become a monster.|ミイラ取りがミイラにならないようにね。
+35|Sig|That's... I don't think... Okay.|そんな大袈裟なことじゃない。
+36|Sig|Look, I'm just going to the director's office. I'll be right back. No big deal.|所長室に行って、すぐに戻って来るだけだ。
+38|Sig|Right, see you guys later.|じゃあ、また後でな。
+39|nov|I gave a quick goodbye wave, and stepped out of the warehouse.|俺はそう告げて、倉庫を飛び出していった。
+41|Sig|That's odd...|変だな……。
+42|Sig|There's nobody here...|誰もいないぞ……。
+43|Sig|The picture's gone, though...|写真は……なくなってるな。
+44|Sig|Tenmyouji and Quark must have been here, then.|とすると、天明寺とクォークは確かにここへと引き返してきたことになるが……。
+45|nov|I laid out the floor B map.|つぶやいて、Ｂ階のマップを広げてみる。
+46|Sig|Hm...|そうか。
+47|Sig|They must've taken the door that faces the warehouse.|あいつらは倉庫側の扉から出て行ったんだな。
+48|Sig|After that they probably went through the warehouse and out the blue door to the elevator.|で、倉庫を経由して【青の扉】からエレベータの前へ。
+49|Sig|...Yeah, that's a much shorter route.|確かにそのルートのほうが、移動距離は断然短い。
+50|Sig|On the other hand, I came through the red door, which is kind of the long way around...|一方俺は【赤の扉】のほうから、遠まわりをしてこの所長室に来ちまったから……。
+51|Sig|Huh.|なるほど……。
+52|Sig|Looks like we managed to miss each other perfectly.|見事に行き違いになったってわけだ。
+53|Sig|Ugh...|チッ……。
+54|Sig|Well, this was a huge waste of time.|完全に無駄足だったな。
+55|Sig|Shoot.|仕方がない。
+56|Sig|Might as well head back, I suppose.|引き返そう。
+57|nov|I'd packed up the map and was headed toward the door, when...|そうもらして、倉庫側の出口へと……。
+59|Sig|Huh?|ん？
+60|nov|There was a light on where there hadn't been a light before.|視界の片隅に奇妙な輝きが映った。
+61|Sig|What...?|なんでだ……？
+62|Sig|Why's that thing on?|あの装置、電源が入ってるぞ……？
+63|Sig|We messed with it earlier, but nothing seemed to work...|俺たちがここを探索したときには、どうがんばっても動かなかったのに……。
+64|nov|I felt a sudden wave of inexplicable, nauseating dread.|ふと……なにか言葉にならない不穏な予感が脳裏をよぎった。
+65|nov|The light stared at me.|激しい胸騒ぎを覚える。
+66|nov|I swallowed, and edged cautiously toward it.|俺はごくりと固唾を呑んで、恐る恐る装置の前へと近づいていった。
+67|nov|The machine was in arm's reach now.|その正面で足を止める。
+68|nov|I stretched my hand out toward it, slowly...slowly—|光のありかを求めて、そっと手をのばした。
+70|Old Man|So, you've finally made it.|どうやらようやくここまでたどりついたようだね。
+71|Sig|N-No... You're...|ま、まさか……おまえは……。
+72|Zero|I am Zero.|我が名は【ゼロ】――。
+73|Zero|I was the one who brought you here.|きみたちを閉じ込めたのは、他でもない、この私だ。
+74|Zero|You undoubtedly have as many questions for me as there are stars in the sky.|聞きたいことは星の数ほどあるだろう。
+75|Zero|As you can see, however, this is only a recording.|だが見てのとおり、私のこの姿は事前に記録されたホログラムの映像だ。
+76|Zero|I will therefore be unable to directly answer any questions.|したがって、残念ながら、きみの質問には答えることができない。
+77|Zero|Ask if you wish, but I cannot respond.|あらかじめ、このことを心得ておいてもらいたい。
+78|Sig|Urgh...|くっ……。
+79|nov|I considered taking a swing at him, but decided that was spectacularly futile and kept my balled fist at my side.|俺は殴りかかっていきたい衝動をぐっとこらえて、握りしめた拳を静かに下ろした。
+80|Zero|Now, where to begin...|さて、なにから伝えるべきか……。
+81|Zero|There are many things I wish to tell you...|私も、きみに話して聞かせたいことは数え切れないほどあるんだ。
+82|Zero|But unfortunately our time is limited.|だが、時間は限られている。
+83|Zero|As such, the information I can provide is also limited.|そのすべてを話すわけにもいくまい。
+84|Zero|I have chosen two things of great importance to tell you.|そこで重要なことをふたつだけ選んで、きみに伝えることにしよう。
+87|Zero|First, I will tell you about termites.|まずは――『白蟻』の話からだ。
+88|Zero|Hm. In retrospect, I supposed that's a rather odd thing to say.|と、突然こんなことを言っても、呆気に取られるばかりだろうね。
+89|Zero|I imagine you look rather bewildered right now.|きみのきょとんとした顔つき……目に浮かんでくるようだよ。
+90|Zero|Perfectly understandable.|まあ、それもそのはず……。
+91|Zero|The person who kidnapped you and threatened you with death is lecturing you about insects.|きみたちに命がけのゲームを強要した犯人が、突然『白蟻』の話を始めようというのだからね。
+92|Zero|I suspect it hardly seems fair.|拍子抜けするのも無理はなかろう。
+93|Zero|Nonetheless, this is very important. In a way, it will determine your fate.|だが、これはきみの人生を左右するほどの極めて重要な話だ。
+94|Zero|So I ask that you listen carefully.|心して聞いてもらいたい。
+97|Zero|Have you ever seen a termite mound?|きみは白蟻たちの作った蟻塚を見たことがあるかね？
+98|Zero|They are splendid structures. Some might even call them works of art.|ひとつの芸術と言ってもいいぐらいの見事な建造物だよ。
+99|Zero|Termites are natural architects, and their mounds are both structurally sound and make excellent use of space.|非常に整然としていて、秩序だっている。
+100|Zero|So are they following some sort of plan as they build? Are there termite blueprints, detailing which room goes where?|ところで白蟻たちは、あの建造物を、なにかの設計図に基づいて構築しているのだろうか？
+101|Zero|No. Of course not.|むろんそんなわけがない。
+102|Zero|Each termite is simply an oblivious cog in a tremendous machine programmed by millions of years of termite DNA.|彼らは遺伝子に刻み込まれたプログラムに則って、ただ単調な作業を継続しているだけだ。
+103|Zero|It is doubtful an individual termite has any idea what its contributions are helping to create.|おそらくその１匹１匹は、自分たちがなにを作っているのかさえもわかっていないだろう。
+104|Zero|But a human does.|しかし、それを観察している人間たちは知っている。
+105|Zero|We can appreciate the elegant forms of their alien cathedrals...|その蟻塚のエレガントなたたずまいを……。
+106|Zero|We can see the simple beauty of their perfect functionality...|機能美を。
+107|Zero|We can understand the splendid planning of their structure...|見事に計算され尽くした構造を……。
+108|Zero|In other words, only an intelligence of a higher order can understand the beauty of what the termite builds.|つまり蟻よりも高次な知性を持った存在にしか、その構造体の美しさは理解できないということだ。
+111|Zero|Now consider humans.|さて、ここで我々人類について考えてみよう。
+112|Zero|Why are we alive?|我々はどうして生きている？
+113|Zero|Why do we love, and give birth? Why do we create? From where do our cultures spring?|なんのために恋をし、なんのために子どもを生み、なんのために物を生産し、なんのために文化を育んでいる？
+114|Zero|There are many theories, but no one knows the truth.|目的は誰にもわからない。
+115|Zero|We are oblivious cogs in a tremendous machine programmed by millions of years of human DNA.|我々はただ遺伝子に刻み込まれたプログラムに則って、単調な毎日を繰り返しているだけだ。
+118|Zero|No doubt you see now what this analogy is supposed to illustrate.|さあ、ここまで言えば、もうわかってもらえるだろう。
+119|Zero|Yes, I mean to say humans are not different from termites.|そう、要するに私が言いたいのは、白蟻も人類も同じなのではないかと言うことだ。
+122|Zero|We trudge through our lives with no greater understanding of our ultimate goal.|我々は日々の営みを繰り返しながらも、その究極の目的についてはまったく理解していない。
+123|Zero|You might say we don't understand what we're building.|つまり我々は、なにを作っているのか、知らないのだ。
+124|Zero|Only an intelligence of a higher order than ours can understand what we're doing.|それを認識できるのは、我々人類よりも高次な知性を持った存在のみ……。
+125|Zero|Imagine how we might look to such an intelligence...|あるいはその存在から見れば、
+126|Zero|We may be building some structure so perfect and elegant we can't even perceive it.|我々人類は、なにかとんでもなく秩序だったエレガントな構造体を作っているのかもしれない。
+127|Zero|Whatever it is, we've likely been building it on a dimension just above the ones we know since time immemorial.|我々人類が悠久の時の中で構築し続けてきたその【なにか】は、
+128|Zero|If we are like the termites, then what we've created is almost certainly something of tremendous beauty.|もう１次元高いレベルから見るならば、おそろしく感動的な【なにか】である可能性も否定できないのだ。
+131|Zero|And _you_ are about to catch a glimpse of it.|そして今、きみはその片鱗を知ろうとしている。
+132|Zero|Or have you already...?|違うかね……？
+134|Zero|Well, that's enough on that subject, I think.|いずれにせよ、これでひとつめの話は終わりになる。
+135|Zero|Consider what I've said.|これが、私の伝えたかった重要なことのうちのひとつだ。
+136|Zero|Now, let's move on to the second topic.|では、続けてふたつめの話に移ろう。
+137|Zero|It is somewhat more immediately meaningful to your life, and, in fact, the lives of several billion other people.|これはきみの人生を、いや、数十億という人々の命を、つなぎとめるためのものだ。
+138|Zero|I realize this is rather sudden, but I have a password for you.|いささか唐突ではあるが、これから私は、あるひとつのパスワードについて教える。
+139|Zero|It is the password to disarm the bomb numbered "one."|爆弾【01】を……解除するためのパスワードだ。
+140|Sig|B-Bomb?!|ば、爆弾……！？
+141|Zero|Are you ready?|いいかね？
+142|Zero|I will only say this once, so pay close attention.|一度しか言わないからよく聞くといい。
+143|Zero|The password to disarm the number one bomb is...|【01】の解除用パスワードは――
+144|Zero|BQZ RGJ DXR|【ＢＱＺ・ＲＧＪ・ＤＸＲ】だ。
+145|nov|I had no idea what he was talking about.|なんのことなのかさっぱりわけがわからない。
+146|nov|What bomb?!|爆弾ってなんだよ……！
+147|nov|Was he saying there were _bombs_ too?!|もしかしてこの施設に、そんなもんが仕掛けられてるっていうのか！？
+148|nov|If he'd guessed at my future confusion, he showed no sign of it.|激しく混乱する俺をよそに、ゼロは淡々と続けた。
+149|Zero|That is the last of the information this message was meant to convey.|さて、以上をもって、私からの話はすべて終了となる。
+150|Zero|Before I go, however, I have a warning.|最後にひとつだけ、忠告しておこう。
+151|Zero|You cannot tell any of your companions what you heard or saw here.|今ここで聞いたこと、見たことについては、決して他の者たちに話してはならない。
+152|Zero|If you do, you will be penalized. Immediately.|もしも話せば、その時点できみには【ペナルティ】が科せられることになる。
+155|Zero|I hope we will meet again someday.|では、またいつか、どこかで会おう。
+156|Zero|We would have much to discuss.|そのときを楽しみにしている。
+157|Sig|Wait!|おい、待てよ！
+158|Sig|Goddamnit you can't just spout all that crap and disappear!|一方的に話すだけ話して消えるなんて卑怯だぞ！
+159|nov|I found myself yelling at empty air.|思わず怒鳴り声をあげたが、その言葉がゼロの耳になど届くはずもなく……。
+160|nov|The hologram had disappeared.|まもなくホログラムの映像は、あたりの大気へと吸い込まれるように消えていった。
+163|Sig|Rrgh...|チッ……。
+164|Sig|What kind of an idiot does he take me for?!|バカにしやがって！
+165|Sig|Termites?!|なにが白蟻だ！
+166|Sig|Other dimensions?!|蟻塚だ！
+167|Sig|How could that have anything to do with _kidnapping us_?!|そんなもんは、俺たちがさらわれてきたこととはなにひとつ関係がないじゃないか！
+169|nov|I kicked out at a nearby shelf.|俺はいらだちまぎれに、近くの棚を蹴飛ばした。
+173|Sig|Aw crap...|まずいな……。
+174|Sig|I need to get back.|そろそろＡ階の倉庫に戻らないと……。
+175|Sig|Not like there's any point staying here...|どっちにしろ、ここにとどまっていても意味がないし。
+177|nov|I spun around and ran out of the room, toward the warehouse.|俺は素早く身をひるがえすと、倉庫側の出口に向かって飛び込んでいった。

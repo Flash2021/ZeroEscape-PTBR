@@ -1,0 +1,223 @@
+835|É. Igual aos que havia na Sala AB e na enfermaria.
+836|É só digitar a senha no painel que ele abre...
+837|Parece que funciona do mesmo jeito.
+838|Pronto! ^Abriu!
+839|Hunf... Essa foi moleza.
+843|Não dá... ^Não sei.
+844|Hum...
+845|A porta do cofre tá bem trancada.
+847|E aí, o que será que tem dentro...?
+848|Hum... Isto é...
+849|Um mapa.
+850|Em cima, à esquerda, tá escrito "FLOOR-B", andar B.
+851|No mapa que pegamos na enfermaria estava escrito¶"FLOOR-A", andar A.
+852|No do lounge também.
+853|Então quer dizer que o andar de cima é o A, e o de baixo é o B?
+854|É que a gente pegou o elevador e desceu pra este andar...
+855|É. Parece que é isso mesmo.
+856|Vamos continuar. ^Ainda tem mais coisas dentro.
+857|Isto deve ser...
+858|São cartões-chave... né?
+859|Têm a marca da Lua. Então quer dizer que...
+860|São os tais cartões-chave da Lua, de que o aviso falou.
+861|São dois cartões, igual aos do Sol.
+862|Clover... fica com um.
+863|Hã? Por quê...?
+864|Você é solo, né? ^A Alice e eu ficamos com um, e você fica com o outro...
+865|Ah, é. ^Tá bom.
+866|E, assim, a última coisa que ficou é...
+867|...a chave...
+868|Será que é a chave da saída?!
+869|É, não tenho dúvida.
+870|Com ela, provavelmente, aquela porta...
+871|Vamos, não temos por que ficar aqui! ^Vamos embora!
+872|Beleza! ^Vou tentar!
+873|Uooooooh!!
+874|Resolvi, resolvi! Resolviiiii!!
+875|E-Ei, você não tá feliz demais, não...?
+876|É... Dá até um pouco de medo...
+877|Ei, deixa isso pra lá e olha. O monitor...
+878|Hum... ^Não sei.
+879|Se concentra, Sigma...
+880|Não dá... ^Como é que se resolve isto, afinal...?
+881|Ei, isto aqui é difícil pra morrer!
+882|Força, Sigma!
+883|Ugh...
+884|Sigma, você está comparando com os documentos?
+885|A tabela de nutrição da equipe e a de equilíbrio nutricional...¶Se não olhar as duas, ^acho que nunca vai resolver.
+886|A tabela de nutrição e a de equilíbrio, é...?
+887|Sigma... ^por acaso você não sabe ler os gráficos?
+889|Não tem jeito. ^Primeiro, vou explicar a tabela de equilíbrio.
+890|Nela há desenhos de carne, peixe, salada, macarrão e sopa, não há?
+891|Do lado há desenhos de um pão, um pedaço de carne e uma manteiga, de onde saem barras laranja, vermelhas e amarelas.
+892|São os três nutrientes principais. O pão são os carboidratos; a carne, as proteínas; e a manteiga, as gorduras.
+893|Em resumo, um prato de carne, por exemplo...
+894|...é formado por estes nutrientes: 1 de carboidratos, 3 de proteínas e 3 de gorduras.
+895|Só que falar em carboidratos, proteínas e gorduras complica. Daqui em diante, vou chamar de laranja, vermelho e amarelo, certo?
+897|Quer dizer que você vai usar as cores do gráfico, né?
+898|Isso mesmo.
+899|Agora, pode olhar a tabela de nutrição?
+900|Nela também há barras das mesmas três cores, não há?
+901|É o gráfico dos três nutrientes principais que as pessoas, de A a E, precisam consumir em cinco dias.
+902|A pessoa B, por exemplo, precisa de¶7 de laranja, 9 de vermelho e 4 de amarelo.
+903|Então é só encher a tabela da pessoa B com¶carne, peixe, salada, salada e sopa?
+904|Não. ^De fato, com essa combinação, o laranja dá 7 e bate com a tabela de nutrição...
+905|Mas o vermelho dá 10, e o amarelo, 6. Passam dos valores que eu disse agora há pouco, não é?
+906|Hum...
+907|Trocar as refeições de cada pessoa até o laranja, o vermelho e o amarelo baterem com a tabela de nutrição.
+908|Esse é o objetivo do quebra-cabeça.
+909|Vamos, tente mais uma vez.
+910|Hum... ^Que difícil...
+911|Você não consegue mesmo?
+912|Não, eu me rendo.
+913|Está bem. ^Então vou dar a resposta.
+914|...Hã?
+915|As caixas de refeição da pessoa B são...¶peixe, salada, salada, sopa e sopa.
+916|As da pessoa C são...¶carne, carne, salada, macarrão e sopa.
+917|E as da pessoa D são...¶carne, peixe, peixe, salada e macarrão.
+918|A pessoa A já está com o sinal de OK...
+919|...e a E deve ficar certa sozinha, quando você trocar as refeições das outras três como eu disse.
+920|E-Espera aí... ^Isso que você falou é mesmo a resposta?
+921|É.
+922|Sério...? ^Não achei que você fosse dar a resposta assim, na lata...
+923|É que eu também quero sair logo daqui...
+925|Se você fizer questão de saber como se resolve, clique na tela e aperte o botão "VOLTAR" mais uma vez.
+926|Aí eu explico o método.
+928|A resposta que a Alice me deu é a seguinte.
+929|As caixas de refeição da pessoa B são...¶peixe, salada, salada, sopa e sopa.
+930|As da pessoa C são...¶carne, carne, salada, macarrão e sopa.
+931|E as da pessoa D são...¶carne, peixe, peixe, salada e macarrão.
+932|Por que essa é a resposta? Se eu fizer questão de saber como se resolve, é só apertar o botão "VOLTAR" de novo que ela explica.
+933|Beleza, vou tentar mais uma vez!
+934|Hum, então você quer mesmo saber como se resolve.
+935|Quero. Só ouvir a resposta não me convence.
+936|Está bem. ^Então eu explico.
+937|Primeiro, sobre os números de laranja, vermelho e amarelo da tabela de equilíbrio...
+938|Isso parece difícil porque você pensa nos três separados.
+939|Para simplificar, é só somar tudo.
+940|Por exemplo, qual é o total de nutrientes da carne?
+941|É 7.
+942|E o do peixe?
+943|É 6.
+944|E os da salada, do macarrão e da sopa?
+945|Os totais são 3, 6 e 4.
+946|Agora, olhe a tabela de nutrição.
+947|Quanto dá a soma do laranja, do vermelho e do amarelo da pessoa B?
+948|7 + 9 + 4 = 20.
+949|Então a soma dos totais de cinco refeições¶tem que dar 20, não é?
+950|Em resumo, com 7, 6, 4 e 3...
+951|...você soma cinco números, usando só esses quatro,¶e o resultado tem que ser 20.
+952|O peixe e o macarrão têm o mesmo total, 6. Por isso os números que dá pra usar são quatro, é...?
+953|É.
+954|Então, para a soma de cinco números dar 20...
+955|...só pode ser 7 + 4 + 3 + 3 + 3 ou 6 + 4 + 4 + 3 + 3. Percebe?
+956|Quer dizer que...¶ou é I: ^carne, sopa, salada, salada e salada...
+957|...ou é II: macarrão, sopa, sopa, salada e salada...¶...ou é III: peixe, sopa, sopa, salada e salada.
+958|As combinações possíveis se resumem a essas três.
+959|Isso mesmo.
+960|Mas quanto dá o vermelho na I e na II?
+961|Na I dá 8, e na II dá 7.
+962|E de quanto vermelho a pessoa B precisa?
+963|De 9.
+964|Falta nas duas, não falta?
+965|Falta.
+966|E isso quer dizer que...?
+967|A I e a II tão descartadas.
+968|E se for a III?
+969|O vermelho dá 9. ^É a quantidade de que a pessoa B precisa. ^E, fazendo a conta, o laranja e o amarelo também batem direitinho.
+970|É. ^Portanto, as cinco caixas de refeição da pessoa B são...
+971|...as da III: peixe, sopa, sopa, salada e salada. ^Entendeu?
+972|Hum...
+973|Aí é só fazer o mesmo com as pessoas C e D.
+974|Em resumo, primeiro eu reduzo as possibilidades pelo total de nutrientes e depois olho cada cor separada, é...?
+975|As caixas de refeição de cada pessoa, segundo a Alice, são as seguintes.
+976|B: peixe, salada, salada, sopa e sopa.¶C: ^carne, carne, salada, macarrão e sopa.
+977|D: carne, peixe, peixe, salada e macarrão.¶Beleza, ^vou tentar mais uma vez!
+978|Não dá... ^Desse jeito, por mais que eu tente, acho que não vou resolver. ^Será que preciso de algum documento...?
+979|Oh, o monitor se acendeu.
+980|Então ele liga quando a gente toca na tela.
+981|Parece que é pra digitar alguma coisa.
+982|É...
+983|Beleza, vou tentar!
+984|Isso! ^Será que foi...?!
+985|Sigma, olhe a estante da esquerda!
+986|A estante...?
+987|É, uma gaveta...!
+988|Sigma, de novo!
+989|Parece que vai sair outra gaveta!
+990|Beleza! ^Vem, gaveta!
+991|A quarta também foi!
+992|A próxima parece que vai sair daquele lado...
+993|Isso, deu certo. Com esta, são cinco.
+994|Vamos, apareça, gaveta!
+995|Olhem, a tela ficou azul.
+996|Será que isso é o que eu tô pensando que é?
+997|É, é sim. ^Provavelmente a senha do cofre...
+998|A senha do cofre...?
+999|Só que tem um problema...
+1000|Esta tela se apaga sozinha depois de um tempo. Então...
+1001|A-Ah, não! ^Então a gente tem que ver logo!
+1002|Deixa comigo! ^Eu confio na minha memória! ^Um instante já basta!
+1003|E aí, Sigma? ^Decorou?
+1004|Fica tranquila. ^Tá tudo aqui.
+1005|Ufa... ^Que bom.
+1006|Parece que estava certo, mas a resposta é a mesma que eu já tinha digitado antes. ^Não mudou nada.
+1008|Ué? ^Que estranho... ^Era só fazer a mesma coisa de antes...
+1009|É só passar as datas das folhas de calendário pro formato da estante, né?
+1010|Por exemplo, 13 de janeiro é do trimestre de janeiro a março,¶quinta-feira = E, e fica na semana 3. É assim.
+1011|Hum... ^Não sei.
+1012|Que problema... ^O que é que eu faço?
+1013|Sigma, tem alguma coisa colada do lado esquerdo do aparelho.
+1014|Talvez seja uma pista dos números e das letras que é preciso digitar aqui.
+1015|Não dá... ^Não consigo. ^Será que o que tá colado do lado esquerdo do aparelho é uma pista?
+1016|Hum, opções até que tem, mas eu não sei qual escolher...
+1017|Não tem alguma coisa a ver com a estante aqui do lado?
+1018|A estante?
+1019|Aquela com a parede inteira de gavetas, ^uma do lado da outra. ^Que tal olhar ela mais um pouco?
+1020|Droga... ^Não sei.
+1021|A Clover falou "que tal olhar mais um pouco a estante das gavetas?"...
+1022|Ei, será que isto não tem alguma relação com o calendário?
+1023|Com o calendário?
+1024|É. Se tiver, talvez aquelas datas coladas ali sejam a pista...
+1025|Tsc... ^Não dá certo...
+1026|A Alice falou "talvez aquelas datas coladas ali sejam a pista"...
+1027|Ei, eu tava aqui pensando...
+1028|Não é só digitar aqui as datas daquelas folhas de calendário que tavam coladas?
+1029|Tavam no aparelho em cima do carrinho, lembra?¶As cinco folhas de calendário...
+1030|É, tavam mesmo.
+1031|Lembra de todas as datas?
+1032|Hum, acho que eram... ^13 de janeiro, 27 de março, 7 de maio,¶30 de julho e 11 de novembro... ^As cinco são essas, né?
+1033|Então tenta digitar essas cinco datas.¶Aí, com certeza...
+1034|Aaah, não sei!
+1035|O que é que você não sabe, afinal? ^A gente já descobriu que datas é pra digitar...
+1036|E você por acaso sabe?
+1037|Sei!
+1038|Então me explica.
+1039|As primeiras opções... "1 2 3", "4 5 6", "7 8 9" e¶"10 11 12". O que é isso, afinal?
+1040|São os meses, é óbvio! ^Igual às partes daquela estante!
+1041|Foi você mesmo que falou, Sigma!
+1042|"Quer dizer que isto é um calendário dividido em trimestres, é...?"
+1044|Então, por exemplo, pra digitar 7 de maio, primeiro é só apertar o "4 5 6"!
+1045|Fácil, né?!
+1046|Então as letras que aparecem depois são os dias da semana?
+1047|A é domingo, B é segunda, C é terça...¶Cada letra corresponde a um dia...
+1048|Isso. ^Então o que é o último, de 1 a 14?
+1049|A semana. Mostra em que semana do trimestre a data tá.
+1050|Isso mesmo.
+1051|Pronto, se entendeu, faz logo!
+1052|Ei, Sigma, você tá olhando direito o calendário do ano?
+1053|Que calendário?
+1054|Aquele que tava colado aqui do lado e que você tirou, lembra?
+1055|É só olhar nele que dá pra saber na hora em que dia da semana¶e em que semana do trimestre cai cada data...
+1056|Ah, que coisa irritante!
+1057|13 de janeiro é quinta-feira^¶e fica na semana 3 do trimestre de janeiro a março!
+1058|27 de março é segunda-feira!^¶Semana 14 do trimestre de janeiro a março!
+1059|7 de maio é domingo!^¶Semana 7 do trimestre de abril a junho!
+1060|30 de julho também é domingo,^¶na semana 6 do trimestre de julho a setembro!
+1061|E a última! ^11 de novembro é sábado!¶Fica na semana 6 do trimestre de outubro a dezembro!
+1062|Entendeu?! ^Se entendeu, é só trocar os dias da semana pelas letras!
+1063|Vamos, tenta!
+1064|Trocando as cinco datas, ^fica assim:¶13 de janeiro: "1 2 3", E, 3.
+1065|27 de março: "1 2 3", B, ^14.¶7 de maio: "4 5 6", A, 7.
+1066|30 de julho: "7 8 9", A, ^6.¶11 de novembro: "10 11 12", G, 6.
+1067|Beleza, vou tentar mais uma vez!

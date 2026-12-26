@@ -1,0 +1,67 @@
+0|Tem três portas...
+1|Por qual a gente vai?
+2|"Por qual"...?
+3|Tão todas trancadas, acho que nenhuma abre.
+4|Aqui há um aparelho com uma alavanca. Será que...
+5|Tenmyouji-san, você pode baixar?
+6|Sim.
+7|Opa, abriu uma porta.
+8|Mas foi só uma.
+9|A do meio...
+10|Quer dizer que é para seguirmos por ela.
+11|Enfim, vamos lá.
+12|Então esta é a saída desta sala...
+13|Nada...
+14|Tá trancada, não mexe nem um pouco.
+17|Aliás, que sala é esta?
+18|É a câmara de descompressão.
+19|Quando entramos, estava escrito na porta, não estava?
+20|Descompressão...? Pra que é que tem uma coisa dessas aqui...?
+21|Ah, espera aí.
+22|Aqui tem uma espécie de manual...
+23|Parece que explica a sala...
+24|Lê pra gente.
+25|Tá.
+26|"O ar deste local é mantido em alta pressão, sempre acima da pressão atmosférica externa."
+27|"O objetivo é impedir que o ar de fora, contaminado... por vírus..."
+28|O... O quê...?
+29|Vamos, por enquanto continue lendo.
+30|T-Tá bom...
+31|"O objetivo é impedir que o ar de fora, contaminado por vírus, entre neste local."
+32|"Portanto, para sair, é preciso primeiro entrar na câmara de descompressão e esperar até a pressão ficar igual à do lado de fora."
+33|"Ao entrar na câmara, vista sempre o traje de proteção contra vírus."
+34|"Quem não estiver com o traje não poderá entrar na câmara de descompressão."
+37|Ei, como assim...?!
+38|Tá dizendo que lá fora tá cheio de um vírus que ninguém sabe qual é?!
+39|Qual é... nós sabemos, não sabemos...?
+40|É o Radical-6, com certeza...
+41|Não pode ser...
+42|Então o que tava naquele jornal era verdade mesmo...
+45|Depois disso, o silêncio durou um bom tempo.
+46|A Clover e o Tenmyouji, com uma expressão grave, não se mexiam nem um pouco. Estavam parados ali, como se tivessem congelado.
+48|Até que a Clover abriu um armário junto à parede e murmurou:
+49|O tal "traje de proteção contra vírus"... será que é este?
+50|Sim, provavelmente...
+51|Então, sem vestir isto, não dá pra entrar na tal câmara.
+52|E, sem entrar nela e baixar a pressão, não dá pra sair daqui...
+53|E cadê a câmara?
+54|Olhe.
+55|Ali há uma espécie de elevador.
+56|Um elevador...
+57|Então esta sala tem dois andares, um em cima e outro embaixo.
+58|A gente tava em cima e agora tá embaixo.
+59|Pelo visto, a câmara de descompressão em si é esta aqui.
+60|Nada...
+61|Esta também está trancada.
+62|Não abre...?
+63|Não...
+64|Escuta, desculpa insistir, mas eu quero confirmar mais uma vez.
+65|Se a gente vestir o traje que tá lá em cima e entrar nesta câmara, talvez dê pra...
+66|Talvez dê... pra sair daqui, né?
+67|Pela estrutura da sala, em princípio, é isso.
+68|Mas não sei se vai ser tão simples...
+69|Acho difícil o Chefe Zero deixar outra saída além da porta de número 9...
+72|De qualquer jeito, vamos examinar a sala.
+73|Talvez a gente ache alguma informação sobre o vírus.
+74|É, tem razão.
+75|Então vamos começar logo a busca.

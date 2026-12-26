@@ -1,0 +1,320 @@
+0||Just need to roll this across the paper...|インクつきのシリンダーを紙の上に転がした。
+1||And there we go. Pattern transcribed.|するとシリンダーの模様がレポート用紙に転写され……。
+2|Clo|Hey, there's something written on the back cover of this book!|あれ？本の裏表紙になにか書いてあるよ！
+3|Clo|...And this one too!|シグマ、この本の裏表紙にもなにか書いてあるみたい。
+4|Clo|It says something on the back cover of this one too.|こっちもだね。本の裏表紙になにか書いてあるよ。
+5|Clo|Huh... ^It says something on the back of this book, just like the others.|これもだ。本の裏表紙になにか書いてある……。
+6|Sig|Nice blue hardcover book... ^¶I guess the title is "The Stairway"?|青色のハードカバーで覆われた本だ。/タイトルは【THE STAIRWAY】か。
+7|Lun|The back of the book says "Go Up A-05-02."|この本、裏表紙に【GO UP】【A-05-02】って書いてありますね。
+8||A book with the title "The Stairway."^¶On the back it says "Go Up A-05-02."|【THE STAIRWAY】というタイトルの本だ。/裏に【GO UP】【A-05-02】と書かれている。
+10|Lun|This one's called "The Stairway," right?|この本のタイトルって【THE STAIRWAY】ですよね？
+11|Sig|Yeah, seems like it.|ああ、そうだな。
+12|Lun|It says "Go Up" on the back... Didn't we find a book called that?|裏側に【GO UP】って記されてますけど、それと同じ名前の本ってありませんでしたっけ？
+14||There's also a book here called "Go Up." I wonder if that means anything...|【GO UP】というタイトルの本は他に存在しているが、これはどういうことだろう？
+15|Lun|It says "Go Up A-05-02" on the back of this book. Do you think they got mixed up somehow?|裏表紙の【GO UP】【A-05-02】という表記ですけど、その本と入れ違いになってしまったのでしょうか。
+16|Sig|Do you think it was supposed to say "Go Up"?|本当は【GO UP】という本に記されるはずだった文字……ってことか？
+17|Lun|Yes.|はい。
+18|Lun|I think maybe "A-05-02" was supposed to be on "Go Up"...|本来【A-05-02】という表記は【GO UP】という本に記されるべき文字だったのではないかと……。
+19||A book with the title "The Stairway."|【THE STAIRWAY】というタイトルの本だ。
+20||Luna thinks it might have gotten mixed up with the book called "Go Up."|裏表紙には【GO UP】という本と間違えたのか、
+21||In any event, it says "Go Up A-05-02" on the back.|【GO UP】【A-05-02】という文字が記されている。
+23|Lun|You know how it says "Go Up A-05-02" on the back on this book?|シグマさん、裏表紙の【GO UP】【A-05-02】という文字ですけど……
+24|Lun|I think that was supposed to be written on the book called "Go Up."|本当は【GO UP】という本に記されるはずだった文字なんですよね？
+25|Lun|If that was the case, then wouldn't it mean that "Go Up" has something to do with shelf A-05-02?|だとしたら【GO UP】という本が【A-05-02】という棚に関係するってことになりませんか？
+26|Sig|So you're saying that I should put the book "Go Up" on shelf A-05?|つまり【GO UP】という本を【A-05】の棚に収めろってことか。
+28||The text on the back is apparently a mistake, but it means that I should put the book "Go Up" on shelf A-05.|間違えて書かれた裏表紙の文字は『【GO UP】という本を【A-05】の棚に収めろ』という意味のようだ。
+29|Sig|A book with a red cover.^¶Its title is "Go Up."|赤色のハードカバーで覆われた本だ。/タイトルは【GO UP】か。
+30|Lun|On the back it says "The Stairway B-06-30."|この本、裏表紙に【THE STAIRWAY】【B-06-30】って書いてありますね。
+31||A book with the title "Go Up."|【GO UP】というタイトルの本だ。
+32||On the back it says "The Stairway B-06-30."|裏に【THE STAIRWAY】【B-06-30】と記されている。
+35|Lun|This book is called "Go Up," right?|この本のタイトルは【GO UP】ですよね？
+36|Sig|Yeah. ^Well that's what it says on the cover, at least.|ああ、表紙には【GO UP】って書いてあるな。
+37|Lun|But it says "The Stairway" on the back. Wasn't there another book called that?|裏側に【THE STAIRWAY】って書いてありますけど、それと同じ名前の本ってありませんでしたっけ？
+40||I think there's another book called "The Stairway" though. I wonder if that means anything...|【THE STAIRWAY】というタイトルの本は他に存在しているが、これはどういうことだろう？
+41|Lun|Do you think the text on the back of this book means they got it mixed up somehow?|裏表紙の【THE STAIRWAY】【B-06-30】という表記ですけど、その本と入れ違いになってしまったのでしょうか。
+42|Sig|So you're saying this stuff was supposed to go on "The Stairway"?|本当は【THE STAIRWAY】という本に記されるはずだった文字ってことか？
+44|Lun|I think maybe "B-06-30" was meant for "The Stairway."|本来【B-06-30】という表記は【THE STAIRWAY】という本に記されるべき文字だったのではないかと……。
+46||Luna thinks it might have gotten mixed up with the book called "The Stairway."|裏表紙には【THE STAIRWAY】という本と間違えたのだろうか、
+47||In any event, it says "The Stairway B-06-30" on the back.|【THE STAIRWAY】【B-06-30】という文字が記されている。
+49|Lun|You know how it says "The Stairway B-06-30" on the back on this book?|シグマさん、裏表紙の【THE STAIRWAY】【B-06-30】という文字ですけど……
+50|Lun|I think that was supposed to be written on the book called "The Stairway."|本当は【THE STAIRWAY】という本に記されるはずだった文字なんですよね？
+51|Lun|If that was the case, then wouldn't it mean that "The Stairway"  has something to do with shelf B-06-30?|だとしたら【THE STAIRWAY】という本が【B-06-30】という棚に関係するってことになりませんか？
+52|Sig|So you're saying that I should put the book "The Stairway" on shelf B-06?|つまり【THE STAIRWAY】という本を【B-06】の棚に収めろってことか。
+54||The text on the back is apparently a mistake, but it means that I should put the book "The Stairway" on shelf B-06.|間違えて書かれた裏表紙の文字は『【THE STAIRWAY】という本を【B-06】の棚に収めろ』という意味のようだ。
+55|Sig|A book with an orange cover.^¶Its title is "And Lion."|オレンジ色のハードカバーで覆われた本だ。/タイトルは【AND LION】か。
+56|Lun|On the back it says "To The Sun C-05-18."|この本、裏表紙に【TO THE SUN】【C-05-18】って書いてありますね。
+57||A book with the title "And Lion."^¶On the back it says "To The Sun C-05-18."|【AND LION】というタイトルの本だ。/裏に【TO THE SUN】【C-05-18】と記されている。
+59|Lun|This book is "And Lion," right?|この本のタイトルは【AND LION】ですよね？
+60|Sig|That's what it says, yeah.|ああ、表紙には【AND LION】って書いてあるな。
+61|Lun|Well, did you see here on the back where it says "To The Sun"? I feel like there was another book called that...|裏側に【TO THE SUN】って書いてありますけど、それと同じ名前の本ってありませんでしたっけ？
+63||I think there's another book called "To The Sun" though. I wonder if that means anything...|【TO THE SUN】というタイトルの本は他に存在しているが、これはどういうことだろう？
+64|Lun|Do you think the text on the back of this book means they got it mixed up somehow?|裏表紙の【TO THE SUN】【C-05-18】という表記ですけど、その本と入れ違いになってしまったのでしょうか。
+65|Sig|So you're saying this stuff was supposed to go on "To The Sun"?|本当は【TO THE SUN】という本に記されるはずだった文字……ってことか？
+67|Lun|I think maybe "C-05-18" was meant for "To The Sun."|本来【C-05-18】という表記は【TO THE SUN】という本に記されるべき文字だったのではないかと……。
+68||A book with the title "And Lion."|【AND LION】というタイトルの本だ。
+69||Luna thinks it might have gotten mixed up with the book called "To The Sun."|裏表紙には【TO THE SUN】という本と間違えたのか、
+70||In any event, it says "To The Sun C-05-18" on the back.|【TO THE SUN】【C-05-18】という文字が、書き記されている。
+72|Lun|You know how it says "To The Sun C-05-182" on the back on this book?|シグマさん、裏表紙の【TO THE SUN】【C-05-18】という文字ですけど……
+73|Lun|I think that was supposed to be written on the book called "To The Sun."|本当は【TO THE SUN】という本に記されるはずだった文字なんですよね？
+74|Lun|If that was the case, then wouldn't it mean that "To The Sun"  has something to do with shelf C-05-18?|だとしたら【TO THE SUN】という本が【C-05-18】という棚に関係するってことになりませんか？
+75|Sig|So you're saying that I should put the book "To The Sun" on shelf C-05?|つまり【TO THE SUN】という本を【C-05】の棚に収めろってことか。
+77||The text on the back is apparently a mistake, but it means that I should put the book "To The Sun" on shelf C-05.|間違えて書かれた裏表紙の文字は『【TO THE SUN】という本を【C-05】の棚に収めろ』という意味のようだ。
+78|Sig|A book with a green cover.^¶Its title is "To The Sun."|緑色のハードカバーで覆われた本だ。/タイトルは【TO THE SUN】か。
+79|Lun|On the back it says "And Lion D-07-03."|この本、裏表紙に【AND LION】【D-07-03】って書いてありますね。
+80||A book with the title "To The Sun."^¶On the back it says "And Lion D-07-03."|【TO THE SUN】というタイトルの本だ。/裏に【AND LION】【D-07-03】と記されている。
+82|Lun|This book is "To The Sun," right?|この本のタイトルは【TO THE SUN】ですよね？
+83|Sig|It looks that way.|ああ、表紙には【TO THE SUN】って書いてあるな。
+84|Lun|Well, did you see here on the back where it says "And Lion"? Wasn't there another book called that?|裏側に【AND LION】って書いてありますけど、それと同じ名前の本ってありませんでしたっけ？
+86||I think there's another book called "And Lion" though. I wonder if that means anything...|【AND LION】というタイトルの本は他に存在しているが、これはどういうことだろう？
+87|Lun|Do you think the text on the back of this book means they got it mixed up somehow?|裏表紙の【AND LION】【D-07-03】という表記ですけどその本と入れ違いになってしまったのでしょうか。
+88|Sig|So you're saying this stuff was supposed to go on "And Lion"?|本当は【AND LION】という本に記されるはずだった文字/ってことか？
+90|Lun|I think maybe "D-07-03" was meant for "And Lion."|本来【D-07-03】という表記は【AND LION】という本に記されるべき文字だったのではないかと……。
+91||A book with the title "To The Sun."|【TO THE SUN】というタイトルの本だ。
+92||Luna thinks it might have gotten mixed up with the book called "And Lion."|裏表紙には【AND LION】という本と間違えたのか、
+93||In any event, it says "And Lion D-07-03" on the back.|【AND LION】【D-07-03】という文字が、書き記されている。
+95|Lun|You know how it says "And Lion D-07-03" on the back on this book?|シグマさん、裏表紙の【AND LION】【D-07-03】という文字ですけど……
+96|Lun|I think that was supposed to be written on the book called "And Lion."|本当は【AND LION】という本に記されるはずだった文字なんですよね？
+97|Lun|If that was the case, then wouldn't it mean that "And Lion"  has something to do with shelf D-07-03?|だとしたら【AND LION】という本が【D-07-03】という棚に関係するってことになりませんか？
+98|Sig|So you're saying that I should put the book "And Lion" on shelf D-07?|つまり【AND LION】という本を【D-07】の棚に収めろってことか。
+100||The text on the back is apparently a mistake, but it means that I should put the book "And Lion" on shelf D-07.|間違えて書かれた裏表紙の文字は『【AND LION】という本を【D-07】の棚に収めろ』という意味のようだ。
+101|Clo|He he he... That's a funny-looking dog.|あはは、変な犬の人形だね。
+102|Sig|Dog...?|犬……？
+103|Lun|I'm...pretty sure that's a lion.|ライオン……だと思いますけど。
+104|Clo|This is a lion? ^It doesn't really look like one...|これがライオン？だってどう見ても……。
+105|Sig|Nah, it's a lion.|ライオンだろ。
+106|Lun|Oh, hold on... ^There's a zipper on its back.|あ、ちょっと待ってください。そのライオン、背中にファスナーがついてますよ？
+107|Clo|Let's see what's inside!|開けてみよっか！
+108|Clo|Here you go. This was inside of the lion.|ぬいぐるみから出てきたメモリーカードだね。
+109||We found this memory card in the lion.|ぬいぐるみから出てきたメモリーカードだ。
+111|Clo|You think we're supposed to stick it into something?|メモリーカードってことは、どこかに挿して使うのかな？
+112||Where should we insert this memory card?|このメモリーカードをどこかに挿せば……。
+113|Sig|There's no music coming from this music box. ^I guess it's just a...box.|シリンダー型のオルゴールか。でも音が鳴らないぞ？
+114|Lun|I don't see a spring... ^Maybe we should check the movement...|ゼンマイが見当たりませんね。中のムーブメントを調べてみますか？
+115|Sig|The movement...?|ムーブメント？
+116|Lun|Sorry, "movement" means the internal pieces that actually make it work. Like the cylinder here.|シリンダーを含む、オルゴールの機械部のことです。
+117|Lun|Unfortunately it looks like it's been fixed in place with a Phillips screw.|でもプラスのネジで箱に固定されていて、このままでははずせませんね。
+118||A music box that doesn't produce music. ^The cylinder has been fixed in place with a Phillips screw.|音の鳴らないシリンダーオルゴールだ。ムーブメントはプラスのネジによって固定されている。
+119|Sig|So this screw is all that's keeping us from taking a better look at this thing?|このオルゴールのムーブメントは、プラスのネジで固定されてるんだよな？
+120|Lun|Yes... ^Maybe if we could unscrew it?|そうですね……。なんとかプラスのネジをはずせないでしょうか？
+121|Lun|With the right tool you might be able to get the screw off.|プラスのネジに使えそうな工具を【組み合わせれば】はずせると思うのですが……。
+122||A music box that uses a rotating cylinder. It's silent.|音の鳴らないシリンダーオルゴールだ。
+123||Combining it with the right tool should allow me to remove the Phillips screw.|プラスのネジに使えそうな工具を【組み合わせれば】分解できそうだ。
+124|Clo|Hey, a Phillips-head screwdriver.|プラスドライバーだね。
+125|Sig|Why would you have a screwdriver in a room full of books?|本だらけの部屋で、ドライバーなんてなにに使うんだ？
+126|Clo|Maybe it's useful if you're reading some deconstructionist literature?|難しい本を読んでわぁーってなったときにわぁーってするために使うんじゃない？
+127|Sig|...What?|ぜんぜん意味わかんねえよ……。
+128||A Phillips-head screwdriver.|プラスドライバーだ。
+129|Clo|You use a screwdriver on screws, right?|ドライバーって、普通はネジをまわすのに使うよね？
+130|Sig|That's why they call it a _screw_driver, yes.|ああ。
+131|Clo|Well there are screws on all sorts of stuff, like toys and machines, right?|ネジがあるところって、機械とか玩具とか限られてくるじゃん？
+132|Sig|Hmm... ^Yeah, I guess you do have screws on toys and stuff, don't you?|そうか。大型の機械だけじゃなく、手に収まりそうな玩具にも使えたりするのか。
+133|Clo|Well, if you find something like that then maybe you can combine it with the screwdriver.|だから、もしもそういうものがあったらプラスドライバーと【組み合わせて】あげればいいんだよ。
+134||A Phillips-head screwdriver. ^There's gotta be something I can use this with...|プラスドライバーだ。これが使えそうなものと【組み合わせて】あげればよさそうだ。
+135|Sig|So I took off the screw, but all I got was the cylinder.|ネジをはずしても、取り出せたものはシリンダーだけだったぞ。
+136|Lun|Then maybe the cylinder is what's important.|するとこのシリンダーになにか意味があるということになりそうですね。
+137||I took this cylinder out of the music box.|オルゴールから取りはずしたシリンダーだ。
+138|Lun|So... ^What should we do with the cylinder?|それにしてもこのシリンダー……どう使えばいいんでしょうか？
+139|Clo|Hm... ^I don't think it's gonna do anything by itself. Maybe we can combine it with something?|うーん……これ単体じゃ役に立たないから、なにかと組み合わせて使うんじゃないかなぁ？
+140||I took this cylinder out of the music box. ^I guess I need to find something to combine it with.|オルゴールから取りはずしたシリンダー。これに使えそうなものを見つける必要がありそうだ。
+141|Sig|Any ideas what I can use this cylinder with?|さて、このシリンダー、どう使うんだと思う？
+142|Clo|Why don't you try putting some ink on it?|インクを塗ってみたら？
+143|Sig|...Ink?|インクを……塗る？
+144|Clo|Just do it.|いいからいいから、やってみてよ。
+145|Sig|I hope you know what you're doing...|なにか考えがあるのか？
+146|Clo|Of course! ^More. Put more on. ^Slather it on.|うん。だからインクをたっぷりとかけちゃってよ。
+147||I took this cylinder off the music box. ^Clover has convinced me to put ink on it...|オルゴールから取りはずしたシリンダーだ。四葉はこれにインクをかけろと言っていたが……。
+148|Sig|All right, now I have a metal cylinder covered in ink. Wonderful.|インクを塗ったシリンダーだ。
+149|Lun|What are you going to do with it?|それ、どうするんですか？
+151||A cylinder covered in ink. I really should have thought this through.|インクをたっぷりと塗りたくったオルゴールのシリンダーだ。
+152|Sig|Uh, Clover? What am I supposed to do with it now?|なあ四葉、これ、どうすればいいんだ？
+153|Clo|Well, nothing right now. ^You need some paper first.|実はそのシリンダーだけあっても意味がないんだよね。なにか紙みたいなものがなくちゃ。
+154|Sig|Paper? ^But I don't have any.|紙？紙なんて持ってないぞ。
+155|Clo|Then let's go look for some. ^Not, like, a book, though. We need paper you can write on.|じゃあ探しに行こうよ。本とかじゃなくて、メモができる紙を……。
+156||A cylinder covered in ink. ^Clover says I need paper.|インクが塗られたシリンダー。四葉が言うには、これの他に紙が必要なようだ。
+157|Sig|All right, I've got paper and I've got a cylinder covered in ink. ^What do I do now, Clover?|んで、四葉……このインクをたっぷりと塗りたくったシリンダー、どうすればいいんだ？
+158|Clo|You're gonna roll the cylinder across the paper. ^Make sure you press down!|紙の上で転がすんだよ。ころころ～ってさ。
+159|Sig|What the hell is that going to accomplish?|そんなことしてなにになるんだ？
+160|Clo|The ink on the sticky-outy bits will get pressed onto the paper, right? We can see what the pattern is.|インクがついてるんだから、突起部分の模様が写るはずでしょ？
+161|Sig|Sticky-outy...?|突起部分の……模様？
+162|Clo|Just do it!|いいからやってみてって！
+163||A cylinder covered in ink.|青いインクをたっぷりと塗りたくった、オルゴールのシリンダーだ。
+164||Might as well do what Clover says and roll it across the paper.|とりあえず四葉の言葉に従って【レポート用紙】の上にでも転がしてみるか。
+165|Sig|"Ink"... ^Well, I guess the Mystery of the Dark Blue Liquid was easier to solve than I thought.|ＩＮＫ……このビンに入ってる青黒い液体はインクか。
+166|Lun|This looks like the sort of ink you'd use with a dip pen, but... ^I don't remember seeing anything like that.|インクといったら万年筆だと思いますけど……この部屋でみかけた覚えはないですね。
+167|Lun|Then again, I suppose you could use it for a lot of different things.|まあ、インクの使い道も万年筆につけるだけではないと思いますが……。
+168||A bottle of ink. I found it on the desk.|机の上に置かれていたインクのビンだ。
+171|Lun|There are some faint lines on this paper...|紙ですね。うっすらと横線が入ってます。
+172|Sig|Oh, must be notebook paper.|レポート用紙か。
+173|Lun|I don't see any notes on it, though...|うーん、なにも書かれていませんね。
+174||A blank piece of notebook paper.|なにも書かれていないレポート用紙だ。
+177|Lun|All right, you rolled the cylinder across the paper...|インクを塗ったシリンダーを紙の上で転がしたんですね。
+178|Sig|Yeah. Now we've got this pattern...|青い模様は、オルゴールの突起についたインクが転写されたものだ。
+179||There's some sort of blue pattern on the paper...|レポート用紙に青い模様が……。
+182|Lun|Well, this die looks perfectly ordinary.|赤いサイコロですね。見た目はごく普通のサイコロです。
+183||A red die.|赤いサイコロだ。
+186|Clo|A green die. ^Nothing up my sleeve...|緑色のサイコロだね。タネも仕掛けもないみたい。
+187|Sig|You're not making it sound any less suspicious.|そのフレーズって、逆に怪しく聞こえるよな。
+188|Clo|Well it's perfectly ordinary.|でも本当になにもない普通のサイコロなんだよね。
+189||A green die.|緑色のサイコロだ。
+192|Sig|A normal blue die.|ごく普通の青いサイコロだな。
+193||A blue die.|青いサイコロだ。
+196|Sig|Says...50 g. I guess this is a weight?|50ｇと書かれた分銅だ。
+197|Lun|Yes. I think you usually use weights like this to weigh things, but I suppose you could do other things with it.|天秤で重さを量るときに使いますよね。それ以外に用途があるのか知りませんが。
+198|Sig|If you put it in a snowball, you could get a little extra oomph.|雪合戦で、雪の中心に入れたら凶器になるぞ。
+199|Lun|That's not what I meant!|そんなことに使うのはシグマさんぐらいです！
+200||A weight that says "50 g" on it. ^I can use it to weigh things.|50ｇと書かれた分銅だ。天秤で重さを量るときに使えそうだ。
+203|Clo|Nothing on the cover... ^I wonder what kind of book this is.|表紙にはなにも書いてないね。なんの本なんだろう？
+204|Sig|Let's open it up.|中を見てみよう。
+205|Clo|I...I can't read it...|よ、読めない……。
+206|Clo|I think this is Latin.|ラテン語みたいだけど……。
+207|Sig|Looks that way.|うむ……。
+208|Clo|Well, it's not a total loss. There's a bookmark at least.|あとはもう、しおりくらいしか調べるものはないよ？
+209|Sig|Hm... ^Maybe we should take that.|しおりか……。引き抜いてみよう。
+210|Sig|This is the bookmark we found.|本のあいだに挟まっていたしおりだ。
+211|Clo|It's got a weird pattern on it. ^All these colored squares...|変な模様が描かれてるね。赤・青・緑……３色の四角形を並べたようなもの。
+212||There are three colors of squares on the bookmark: red, blue, and green.|しおりには赤・青・緑……３色の四角形を並べたような模様が描かれている。
+215||This is the key we found in the safe. ^We should be able to open the door with this.|金庫に入っていた鍵。たぶんこれを使えば出口の扉を開くことが……。
+216|Sig|Huh. One of these things is not like the others...|なんだろう、１冊だけ違和感が……。
+217|Lun|You're right, it's a different color.|他の本と違いますね。
+218|Sig|Let's have a look at it.|この本を少し調べてみるか。
+219|Sig|This book is different too.|これもまわりにある本から浮いてるな。
+220|Lun|Maybe we should take it with us.|持っていきましょう。
+221|Sig|Here's another book that doesn't match...|また１冊だけ変わった本が……。
+222|Lun|That makes three.|これで３冊目ですね……。
+223|Sig|Is this the last odd book out?|異様に目立つ本はこれで最後か？
+224|Lun|I think so. I double-checked all the shelves.|まわりをぐるっと見ても、気になる本はもうなさそうですね。
+225|Sig|Wh-What was that...?|な、なんの音だ……？
+226|Clo|I think it came from the other side of the wall.|今の音、壁の向こうから聞こえたよね？
+227|Lun|No, that wasn't the wall... I think it came from the bookshelf.|壁というか、正面の本棚からです。
+228|Clo|Wh-What's happening...?|な、なにが起きるの……？
+229|Sig|It...sunk?|本棚が……地下に沈んだ？
+230|Clo|I guess it was one of those trick bookshelves, where if you put the right thing in the right place it does stuff.|本を正しい場所に配置すると、本棚が動く仕掛けになってたんだ。
+231|Lun|It's like a staircase...|段々になってますね。階段みたいに……。
+232|Sig|Well, if they were nice enough to give us stairs, I guess we should climb them.|階段ってことは、この上にのぼっていくことが……。
+233|Lun|These are the stairs the bookshelf turned into.|本棚が降下してますね。
+234|Sig|There's nothing up there anymore, though. ^We don't have any reason to climb them.|棚の上にはなにもないし……。もうのぼる必要はなさそうだな。
+235||The bookshelf stairs. ^No need to go up them, though.|本棚が降下している。もうのぼる必要はなさそうだ。
+236|Clo|The top is a lot more narrow than I thought...|本棚の上って、思ったより狭いね。
+237|Lun|Should I go?|私がいきましょうか？
+238|Clo|Well, with a big skirt like that it might get kind of dangerous...|そのひらひらした格好じゃ、身動きが取れなくて危険じゃない？
+239|Lun|Oh. If I just hike it up, I think I should be—|でもスカートをたくし上げればなんとか……。
+240|Clo|And, uh, I think there's somebody down on all fours, trying to not to look like he's staring up toward the bookshelf...|それに約１名……よつんばいになって棚を見上げてるヤカラがいるし……。
+241|Lun|S-Sigma...?|シ、シグマさん……？
+242|Clo|What are you doing?|なにしてるの？
+243|Sig|I, uh...lost a contact...|コ、コンタクトを落としたんだ。
+244|Clo|You don't wear any!|コンタクトなんてつけてないでしょ！
+245|Sig|Ow!|いだっ！
+246|Clo|You climb.|シグマ、のぼって。
+247|Sig|Okay...|はい……。
+248|Sig|Uh... ^A doll?|これは……ぬいぐるみか？
+249|Sig|Okay... That's the only thing that's up here.|他に怪しいものは見当たらないし……。
+250|Sig|Guess I might as well take it.|これを持って行くしかないな。
+251|Sig|Huh.|さて……。
+252|Sig|Can't really go any further... This is a dead end.|このまま先に進んでも行き止まりになってるから……。
+253|Clo|Are you done yet?|ねえシグマ、まだなの？
+254|Lun|Was there anything up there?|なにか怪しいものはありましたか？
+255|Sig|Yeah. I'm heading back down now.|ああ、いま降りる。
+256|Clo|So? ^Did you find anything?|どう？棚の上になにかあった？
+257|Sig|No puzzles or anything like that.|ボタンや仕掛けみたいなものは見当たらなかったな。
+258|Lun|Just that stuffed animal?|じゃあ見つかったのは、シグマさんが小脇に抱えているそのぬいぐるみぐらいですか？
+259|Sig|Yeah.|ああ、そうだ。
+260||Some of the books here are written in Latin.|棚にはラテン語で書かれた本が並んでいる。
+262|Lun|It looks like these books are in Latin.|本棚に並んでいるのは、どれもラテン語で書かれた本のようですね。
+263|Sig|Can you read it?|ルナ、読めるか？
+264|Lun|No... ^I'm sorry.|いえ……。すみません……。
+265|Sig|You, uh, don't need to apologize for that...|別に謝ることはないが……。
+266|Sig|What about you, Clover?|四葉は？
+267|Clo|Of course not.|読めるわけないでしょ。
+268||Some books written in Latin. ^None of us can read them.|ラテン語で書かれた本が並んでいる。なにが書いてあるのかまったくわからない。
+269|Lun|So many books... ^They're everywhere...|本、本、本……上も下も本だらけですね。
+270|Clo|There's one book that stands out, though.|でもさ、この棚に１冊だけ目立つ本があるよね。
+271|Clo|Maybe we should go take a look at it?|あの目立つ本、とりあえず調べてみない？
+272|Clo|Oh, hey, there's another weird book over here.|こっちの本棚にも、やけに目立つ本があるね。
+273|Clo|And one over here...|この棚にもあるよ、目立つ本……。
+274|Clo|Gosh, another one. ^There's a weird book on this shelf too.|まただ。この棚にも１冊だけ目立つ本が……。
+275||Hm, one of these books doesn't seem like it belongs here.|本棚をざっと眺めてみると、やけに目立つ本があることに気づく。
+276||The first row of the leftmost column of shelves on the management chart.|管理表の左端にあたる本棚の１段目だ。
+278|Sig|This is the first row of bookshelf A. ^That would make it shelf A-01.|本棚Ａの１段目。【A-01】の棚だな。
+279||Shelf A-01.|【A-01】の棚だ。
+280||The second row of the leftmost column of shelves on the management chart.|管理表の左端にあたる本棚の２段目だ。
+282|Sig|This is the second row of bookshelf A. ^That would make it shelf A-02.|本棚Ａの２段目。【A-02】の棚だな。
+283||Shelf A-02.|【A-02】の棚だ。
+284||The third row of the leftmost column of shelves on the management chart.|管理表の左端にあたる本棚の３段目だ。
+286|Sig|This is the third row of bookshelf A. ^That would make it shelf A-03.|本棚Ａの３段目。【A-03】の棚だな。
+287||Shelf A-03.|【A-03】の棚だ。
+288||The fourth row of the leftmost column of shelves on the management chart.|管理表の左端にあたる本棚の４段目だ。
+290|Sig|This is the fourth row of bookshelf A. ^That would make it shelf A-04.|本棚Ａの４段目。【A-04】の棚だな。
+291||Shelf A-04.|【A-04】の棚だ。
+292||The fifth row of the leftmost column of shelves on the management chart.|管理表の左端にあたる本棚の５段目だ。
+294|Sig|This is the fifth row of bookshelf A. ^That would make it shelf A-05.|本棚Ａの５段目。【A-05】の棚だな。
+295||Shelf A-05.|【A-05】の棚だ。
+296||The sixth row of the leftmost column of shelves on the management chart.|管理表の左端にあたる本棚の６段目だ。
+298|Sig|This is the sixth row of bookshelf A. ^That would make it shelf A-06.|本棚Ａの６段目。【A-06】の棚だな。
+299||Shelf A-06.|【A-06】の棚だ。
+300||The seventh row of the leftmost column of shelves on the management chart.|管理表の左端にあたる本棚の７段目だ。
+302|Sig|This is the seventh row of bookshelf A. ^That would make it shelf A-07.|本棚Ａの７段目。【A-07】の棚だな。
+303||Shelf A-07.|【A-07】の棚だ。
+304||The eighth row of the leftmost column of shelves on the management chart.|管理表の左端にあたる本棚の８段目だ。
+306|Sig|This is the eighth row of bookshelf A. ^That would make it shelf A-08.|本棚Ａの８段目。【A-08】の棚だな。
+307||Shelf A-08.|【A-08】の棚だ。
+308||The first row of the second leftmost column of shelves on the management chart.|管理表で左から２つめにあたる本棚の１段目だ。
+310|Lun|This is the first row of bookshelf B. ^That would make it shelf B-01.|Ｂの本棚の１段目。【B-01】の棚ですね。
+311||Shelf B-01.|【B-01】の棚だ。
+312||The second row of the second leftmost column of shelves on the management chart.|管理表で左から２つめにあたる本棚の２段目だ。
+314|Lun|This is the second row of bookshelf B. ^That would make it shelf B-02.|Ｂの本棚の２段目。【B-02】の棚ですね。
+315||Shelf B-02.|【B-02】の棚だ。
+316||The third row of the second leftmost column of shelves on the management chart.|管理表で左から２つめにあたる本棚の３段目だ。
+318|Lun|This is the third row of bookshelf B. ^That would make it shelf B-03.|Ｂの本棚の３段目。【B-03】の棚ですね。
+319||Shelf B-03.|【B-03】の棚だ。
+320||The fourth row of the second leftmost column of shelves on the management chart.|管理表で左から２つめにあたる本棚の４段目だ。
+322|Lun|This is the fourth row of bookshelf B. ^That would make it shelf B-04.|Ｂの本棚の４段目。【B-04】の棚ですね。
+323||Shelf B-04.|【B-04】の棚だ。
+324||The fifth row of the second leftmost column of shelves on the management chart.|管理表で左から２つめにあたる本棚の５段目だ。
+326|Lun|This is the fifth row of bookshelf B. ^That would make it shelf B-05.|Ｂの本棚の５段目。【B-05】の棚ですね。
+327||Shelf B-05.|【B-05】の棚だ。
+328||The sixth row of the second leftmost column of shelves on the management chart.|管理表で左から２つめにあたる本棚の６段目だ。
+330|Lun|This is the sixth row of bookshelf B. ^That would make it shelf B-06.|Ｂの本棚の６段目。【B-06】の棚ですね。
+331||Shelf B-06.|【B-06】の棚だ。
+332||The seventh row of the second leftmost column of shelves on the management chart.|管理表で左から２つめにあたる本棚の７段目だ。
+334|Lun|This is the seventh row of bookshelf B. ^That would make it shelf B-07.|Ｂの本棚の７段目。【B-07】の棚ですね。
+335||Shelf B-07.|【B-07】の棚だ。
+336||The eighth row of the second leftmost column of shelves on the management chart.|管理表で左から２つめにあたる本棚の８段目だ。
+338|Lun|This is the eighth row of bookshelf B. ^That would make it shelf B-08.|Ｂの本棚の８段目。【B-08】の棚ですね。
+339||Shelf B-08.|【B-08】の棚だ。
+340||The first row of the third leftmost column of shelves on the management chart.|管理表で左から３つめにあたる本棚の１段目だ。
+342|Sig|This is the first row of bookshelf C. ^That would make it shelf C-01.|Ｃの本棚の１段目。【C-01】の棚だな。
+343||Shelf C-01.|【C-01】の棚だ。
+344||The second row of the third leftmost column of shelves on the management chart.|管理表で左から３つめにあたる本棚の２段目だ。
+346|Sig|This is the second row of bookshelf C. ^That would make it shelf C-02.|Ｃの本棚の２段目。【C-02】の棚だな。
+347||Shelf C-02.|【C-02】の棚だ。
+348||The third row of the third leftmost column of shelves on the management chart.|管理表で左から３つめにあたる本棚の３段目だ。
+350|Sig|This is the third row of bookshelf C. ^That would make it shelf C-03.|Ｃの本棚の３段目。【C-03】の棚だな。
+351||Shelf C-03.|【C-03】の棚だ。
+352||The fourth row of the third leftmost column of shelves on the management chart.|管理表で左から３つめにあたる本棚の４段目だ。
+354|Sig|This is the fourth row of bookshelf C. ^That would make it shelf C-04.|Ｃの本棚の４段目。【C-04】の棚だな。
+355||Shelf C-04.|【C-04】の棚だ。
+356||The fifth row of the third leftmost column of shelves on the management chart.|管理表で左から３つめにあたる本棚の５段目だ。
+358|Sig|This is the fifth row of bookshelf C. ^That would make it shelf C-05.|Ｃの本棚の５段目。【C-05】の棚だな。
+359||Shelf C-05.|【C-05】の棚だ。
+360||The sixth row of the third leftmost column of shelves on the management chart.|管理表で左から３つめにあたる本棚の６段目だ。
+362|Sig|This is the sixth row of bookshelf C. ^That would make it shelf C-06.|Ｃの本棚の６段目。【C-06】の棚だな。
+363||Shelf C-06.|【C-06】の棚だ。
+364||The seventh row of the third leftmost column of shelves on the management chart.|管理表で左から３つめにあたる本棚の７段目だ。
+366|Sig|This is the seventh row of bookshelf C. ^That would make it shelf C-07.|Ｃの本棚の７段目。【C-07】の棚だな。
+367||Shelf C-07.|【C-07】の棚だ。
+368||The eighth row of the third leftmost column of shelves on the management chart.|管理表で左から３つめにあたる本棚の８段目だ。
+370|Sig|This is the eighth row of bookshelf C. ^That would make it shelf C-08.|Ｃの本棚の８段目。【C-08】の棚だな。
+371||Shelf C-08.|【C-08】の棚だ。
+372||The first row of the rightmost column of shelves on the management chart.|管理表の右端にあたる本棚の１段目だ。
+374|Lun|This is the first row of bookshelf D. ^That would make it shelf D-01.|Ｄの本棚の１段目。【D-01】の棚ですね。
+375||Shelf D-01.|【D-01】の棚だ。
+376||The second row of the rightmost column of shelves on the management chart.|管理表の右端にあたる本棚の２段目だ。
+378|Lun|This is the second row of bookshelf D. ^That would make it shelf D-02.|Ｄの本棚の２段目。【D-02】の棚ですね。
+379||Shelf D-02.|【D-02】の棚だ。
+380||The third row of the rightmost column of shelves on the management chart.|管理表の右端にあたる本棚の３段目だ。
+382|Lun|This is the third row of bookshelf D. ^That would make it shelf D-03.|Ｄの本棚の３段目。【D-03】の棚ですね。
+383||Shelf D-03.|【D-03】の棚だ。
+384||The fourth row of the rightmost column of shelves on the management chart.|管理表の右端にあたる本棚の４段目だ。
+386|Lun|This is the fourth row of bookshelf D. ^That would make it shelf D-04.|Ｄの本棚の４段目。【D-04】の棚ですね。
+387||Shelf D-04.|【D-04】の棚だ。
+388||The fifth row of the rightmost column of shelves on the management chart.|管理表の右端にあたる本棚の５段目だ。

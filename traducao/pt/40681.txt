@@ -1,0 +1,527 @@
+0|Vamos voltar?
+1|É, vamos.
+2|Clover saiu da sala.
+3|Junpei ia fazer o mesmo e já se dirigia para a porta, quando...
+4|Hm...?
+6|Ei, o que foi, Seven?
+7|Hm... Ah, não é nada de mais.
+8|Seven tinha alguma coisa marrom na mão.
+10|Isso aí... é um frasco de remédio?
+11|Fiquei meio encucado com isto... Toma aí.
+12|Diante da pergunta, Seven jogou o frasco marrom de leve para ele.
+13|Junpei o agarrou no ar e olhou o rótulo colado na lateral.
+14|Ethylenediamine Tartrate???
+15|EDT... É o tartrato de etilenodiamina.
+16|É remédio pra quê?
+17|Não é remédio. Se não me engano, é um purificante industrial, ou coisa assim.
+18|O que um negócio desses está fazendo aqui...?
+19|Deve ser pra purificar alguma coisa.
+20|Purificar ⑳f2.o quê⑳f0.?
+21|Sei lá, porra. Mas pelo menos...
+22|a minha cabeça parece que ele purificou um pouquinho.
+23|Junpei ergueu o rosto devagar.
+24|Você se lembrou de alguma coisa?
+25|Lembrei.
+26|Seven assentiu em silêncio e começou a contar.
+27|O que eu lembrei foi uma história sobre o EDT.
+28|Aconteceu há mais de meio século.
+29|Uma fábrica nos Estados Unidos produzia cristais gigantes de EDT.
+30|Era pra vender como purificante industrial, como eu falei.
+31|Só que...
+32|um belo dia, um ano depois que a fábrica começou a funcionar...
+33|os cristais que eles produziam nos tanques começaram a apresentar uma coisa estranha.
+34|Uma única molécula de água se grudava no EDT, e o que se formava era um cristal do tipo que chamam de hidrato.
+35|Desse jeito, ele não serve mais como purificante. ^A fábrica teve que jogar fora todos os cristais.
+36|Mas... a história não para por aí.
+37|A partir daquele dia, o mesmo fenômeno começou a acontecer em outras fábricas, bem longe dali.
+38|Mesmo produzindo com o mesmo processo de sempre, os mesmos materiais e no mesmo ambiente,
+39|o que saía era tudo cristal hidratado...
+40|E, desde então, nenhuma fábrica do mundo inteiro conseguiu mais fazer cristais puros de EDT.
+41|Até ali, contando o tempo de pesquisa, isso nunca tinha acontecido, nem uma vez...
+42|Mas, assim que surgiu na primeira fábrica... foi como se...
+43|Como se... como é que se diz...?
+44|⑳C5│You heard the ice-9 story⑳C0
+45|⑳C5│Didn't hear the ice-9 story⑳C0
+46|⑳C5│Go with the flow⑳C0
+47|"Como se as substâncias cochichassem umas com as outras..."
+48|"Como se transmitissem a informação entre si por alguma coisa que não se pode ver..."
+49|"Num piscar de olhos, o fenômeno se espalhou pelo mundo inteiro." Acertei?
+50|Arriscou Junpei.
+51|Seven ficou olhando para ele, pasmo...
+52|Isso. É exatamente isso.
+53|Mas... como é que você sabe?
+54|É que eu já ouvi uma história parecida.
+55|Onde?
+56|Na câmara frigorífica.
+57|Hã? Na câmara frigorífica?
+58|É. Foi a June que me contou lá...
+59|Junpei repetiu para Seven a história que tinha ouvido de June na câmara frigorífica da cozinha.
+60|A de como, a partir de certo dia, a glicerina do mundo inteiro passou a cristalizar...
+61|E outra, relacionada a ela... a do ⑳f1.gelo que não derrete em temperatura ambiente⑳f0..
+63|Hmm...
+64|Quando Junpei terminou, Seven falou, alisando a cicatriz do queixo:
+65|Gelo que não derrete em temperatura ambiente...
+66|Isso te lembra alguma coisa...?
+67|Lembra, espera aí, tá quase me vindo à cabeça...
+68|Seven fez uma careta.
+69|Com o olhar perdido, parecia seguir com esforço o fio da memória.
+70|Por acaso...
+71|...isso te lembra alguma coisa?
+72|...isso te lembra alguma coisa?
+73|Lembra, já falei que lembra! Fica quieto um pouco!
+74|Era... Se não me engano...
+75|Por algum tempo, Seven gemeu e grunhiu, com cara de sofrimento...
+76|Até que deu um estalo de língua bem alto.
+77|Tsc! Que droga!
+78|Você fica perguntando besteira, e eu perco a lembrança bem quando ia agarrar ela pelo rabo!
+79|...
+80|...
+81|F-Foi mal...
+82|Foi nesse momento...
+83|A voz de Clover veio do outro lado da porta.
+84|Ei! O que é que vocês dois tão fazendo?!
+85|Parem de ficar de papo aí e saiam logo!
+86|Tá, tá, já entendi, já vamos.
+87|Que saco!
+88|Seven se virou para Junpei...
+89|Enfim, se eu lembrar de mais alguma coisa, te conto.
+90|Agora, primeiro a gente tem que sair desta sala. Vamos.
+91|E, dizendo isso, foi embora.
+92|Ainda com a história na cabeça, Junpei foi atrás dele, a contragosto.
+93|...você conhece o Ice-9?
+94|Você conhece o Ice-9?
+95|Ice-9...?
+96|Ice-9... Ice-9...
+97|Ice... Ice... Ice...
+98|No instante seguinte...
+100|É isso! Lembrei! Aquela garota tá neste navio!
+101|Aquela garota...?
+102|A Alice!
+103|Quem é Alice...?
+104|Já falei! A garota congelada... que não derrete nem em temperatura ambiente!
+105|???
+106|Junpei franziu a testa e inclinou a cabeça.
+107|Seven esfregou o rosto com a mão, respirou fundo e começou a contar.
+108|Na madrugada de 15 de abril de 1912... o Titanic afundou. Isso você sabe, né?
+109|Sei. Mais de 1.500 mortos. O pior desastre marítimo da história.
+110|O que é que tem...?
+111|E do navio que recolheu os corpos, você sabe?
+112|Não foi o Carpathia...?
+113|Acho que era um navio de passageiros britânico, como o Titanic...
+114|Não. Esse foi o que resgatou os sobreviventes.
+115|O navio que recolheu os corpos se chamava ⑳f1.Mackay-Bennett⑳f0..
+116|O Mackay-Bennett zarpou em 17 de abril, dois dias depois do desastre,
+117|do porto de Halifax, no Canadá, e recolheu 306 corpos no local.
+118|Aquilo lá era um mar gelado, cheio de icebergs...
+119|É claro que os corpos que tiraram da água tavam duros de tão congelados.
+120|Não é uma história muito agradável. ...E aí?
+121|O Mackay-Bennett não recolheu só corpos.
+122|Dizem que também recolheu muitos pertences que boiavam no mar.
+123|No meio deles, havia um caixão.
+124|Um caixão...?
+125|Isso... um caixão. De madeira.
+126|Deve ter sido feito por um artesão de mão cheia.
+127|O caixão era todo de peças encaixadas, feito marchetaria.
+128|⑳f2.Nem um prego⑳f0. tinha sido usado e, mesmo assim, ele era vedado por completo, sem uma única fresta.
+129|Os marinheiros ficaram curiosos e resolveram abrir o caixão.
+130|Enfiaram cunhas nele e abriram à força.
+131|E o que havia lá dentro era...
+132|o corpo... de uma garota.
+133|Cabelos negros e brilhantes, pele morena, cheia de viço.
+134|Dizem que o rosto dela, cheio de nobreza, era lindo como o de uma deusa.
+135|Tava morta como quem dorme.
+136|A pele era tão corada e viçosa que ela parecia prestes a se levantar.
+137|...Mas ela não acordou.
+138|Como as outras vítimas, o corpo dela tava congelado.
+139|Encerradas as buscas, o Mackay-Bennett voltou ao porto de Halifax.
+140|Os 306 corpos foram sendo desembarcados, um por um...
+141|A essa altura, com o sol suave da primavera, os corpos congelados já tavam derretendo.
+142|Dizem que alguns já começavam a feder...
+143|Mas um único corpo continuava intacto, congelado.
+144|Era...
+145|o da garota do caixão...
+146|Isso.
+147|No começo, todo mundo achou que, em dois ou três dias, o corpo dela também ia apodrecer.
+148|Mas passou uma semana, passaram duas, e ela continuava igualzinha.
+149|Passou um mês, passaram dois, e já era verão...
+150|Mesmo assim, ela seguia congelada, e as pessoas começaram a chamar aquilo de ⑳f1.milagre⑳f0..
+151|Os boatos correram e, num piscar de olhos,
+152|uma multidão foi parar no porto de Halifax só pra ver a garota milagrosa.
+153|E então, ninguém sabe quem começou, passaram a chamar ela de "⑳f1.All-Ice⑳f1.", "toda gelo"...
+154|⑳f1.Alice⑳f0..
+155|Mas os boatos não duraram muito.
+156|Por quê...?
+157|Porque a Alice sumiu. Do nada.
+158|Parece que alguém entrou escondido no armazém e levou o corpo.
+159|Sumiu o corpo, sumiram os boatos.
+160|Aos poucos, as pessoas foram se esquecendo dela...
+161|e hoje só resta algum vestígio nos jornais da época.
+162|Espera. Você disse agora há pouco que ela está neste navio...
+163|Disse. A Alice tem que estar em algum lugar deste navio.
+164|Por quê...?
+165|Porque eu sei.
+166|Sabe o quê...?
+167|O que aconteceu com a Alice depois.
+168|Junpei engoliu em seco.
+169|Então me conta. O que aconteceu com a Alice...?
+170|Seven assentiu devagar e continuou.
+171|Dizem que, naquela época, havia em Nova York um mercado negro que reunia milionários do mundo inteiro.
+172|A Alice foi a leilão lá.
+173|E o nome de quem arrematou foi... ^[Lorde Dashiell Gordain].
+174|Esse nome você já ouviu, né?
+175|Lorde Gordain...
+176|O homem que comprou o navio irmão do Titanic, o Gigantic...
+177|Isso mesmo. ...Se bem que, pela ordem, é o contrário.
+178|Como assim...?
+179|Lorde Gordain pegou a Alice em 1912 e só comprou o Gigantic quatro anos depois, em 1916.
+180|E escondeu a Alice em algum lugar do Gigantic.
+181|Onde, eu não sei.
+182|Ele morreu em 1931.
+183|Bateu as botas sem contar pra ninguém onde tinha escondido a Alice.
+184|Só que...
+185|Só que... o quê?
+186|Parece que um homem de confiança dele perguntou uma única vez:
+187|"Onde está a Alice...?"
+188|E dizem que ele respondeu assim:
+189|"Abaixo do umbigo do Gigantic, na saleta além da floresta do saber, dorme Alice."
+190|Que negócio é esse? Um código?
+191|Vai saber.
+192|Seven ergueu as mãos, dando-se por vencido.
+193|Enfim, é por isso que eu tenho certeza.
+194|Em algum lugar do Gigantic... ^ou seja, em algum lugar deste navio, a garota de gelo tá escondida.
+195|Hmm...
+196|Junpei cruzou os braços e soltou um grunhido.
+197|Foi nesse momento...
+198|A voz de Clover veio do outro lado da porta.
+199|Ei! O que é que vocês dois tão fazendo?!
+200|Parem de ficar de papo aí e saiam logo!
+201|Tá, tá, já entendi, já vamos.
+202|Que saco!
+203|Seven se virou para Junpei...
+204|Bom, é isso aí.
+205|O que eu contei pode ser útil algum dia. Não vai esquecer, hein?
+206|Com essas palavras, ele desapareceu do outro lado da porta.
+207|...Alice, é...?
+208|Sozinho na sala, Junpei ficou pensando.
+209|O que lhe voltou à mente foram as palavras de June.
+210|É que a múmia da princesa não era uma múmia comum.
+211|Parece que ela... estava congelada.
+212|Desde que foi descoberta até ser embarcada no Titanic, o tempo todo...
+213|Dizem que aquele corpo congelado nunca derreteu, nem quando foi carregado pelo deserto.
+214|...Então a princesa do Egito é a Alice?
+215|Os 60% de água do corpo dela eram todos de Ice-9?
+216|...
+217|...
+218|Que besteira...
+219|É claro que não existe gente assim.
+220|Junpei balançou a cabeça e foi para a sala de cirurgia, onde Clover e os outros esperavam.
+221|Como se tivessem pegado um vírus?
+222|Arriscou Junpei.
+224|Não, não é isso. Com vírus é meio diferente.
+225|O fenômeno se espalhou num piscar de olhos pelo mundo inteiro. Dizem que apareceu até em laboratórios isolados,
+226|até dentro de recipientes lacrados.
+227|Por isso, não dá pra pensar que foi ação de alguma substância.
+228|Então...
+229|Se for pra dar um nome... acho que é ⑳f1.informação⑳f0..
+230|Foi se espalhando pelo mundo como uma ⑳f1.informação⑳f0. que passa adiante.
+231|E que ⑳f1.informação⑳f0. é essa...?
+232|O jeito de fazer o novo cristal.
+233|Alguém ensinou, às escondidas.
+234|Foi lá e cochichou... bem no ouvidinho do EDT dentro do tanque.
+235|"Olha, fazendo assim, dá pra absorver as moléculas de água."
+236|Que absurdo... E quem seria esse "alguém", pra começar...?
+237|Alguém que não se pode ver.
+238|E que tá em toda parte, em todos os cantos do mundo.
+239|Está falando de Deus...?
+240|Ou então... do diabo.
+241|Dito isso, Seven abriu um sorriso torto.
+242|Foi nesse momento...
+243|A voz de Clover veio do outro lado da porta.
+244|Ei! O que é que vocês dois tão fazendo?!
+245|Parem de ficar de papo aí e saiam logo!
+246|Tá, tá, já entendi, já vamos.
+247|Que saco!
+248|Seven se virou para Junpei...
+249|Bom, é isso aí.
+250|O que eu contei pode ser útil algum dia. Não vai esquecer, hein?
+251|Com essas palavras, ele desapareceu do outro lado da porta.
+252|Sozinho na sala, Junpei ficou pensando.
+253|Como uma informação que passa adiante...
+254|Será que um fenômeno desses existe mesmo...?
+255|...
+256|...
+257|Bom, não adianta ficar pensando nisso.
+258|Agora, o mais importante é continuar a busca.
+259|Murmurou Junpei, indo atrás de Seven.
+260|Ei, espera aí.
+261|Junpei ia pôr a chave na fechadura quando Seven falou.
+262|O que foi?
+263|Cadê a Clover?
+264|...Hã?
+265|Ele se virou. De fato, Clover não estava ali.
+266|Pô, o que é que ela está fazendo...?
+267|Seven, espera um pouco. Vou buscar ela.
+268|Tá, beleza.
+269|Junpei deixou Seven ali e voltou para a sala de cirurgia.
+270|Clover estava de pé ao lado da mesa de cirurgia.
+271|Olhava, distraída, para o boneco deitado à sua frente.
+272|Ei, o que foi, Clover? Vamos logo.
+273|...
+274|Nenhuma resposta.
+275|Ela continuava parada, como se a alma tivesse deixado o corpo, sem mover um dedo.
+276|Ei, o que você está fazendo?
+277|Está com tanta pena assim de se separar do John?
+278|Disse ele, em tom de brincadeira.
+279|Mas Clover não deu nem um risinho.
+280|Pálida, continuava ali, de pé, como um fantasma.
+281|Ei, Clover, está me ouvindo?
+282|Foi nesse momento...
+283|Dos lábios secos de Clover saiu uma voz rouca:
+284|O meu irmão... pode ser que tenham matado ele...
+285|...
+286|...
+287|...Hã?
+288|Deve ser por isso que ele sumiu de repente...
+289|E se for isso... se for isso, então...
+290|...acho que a próxima... sou eu...
+291|Junpei parou de respirar. ^Um frio lhe atravessou o peito.
+293|O q-que você está dizendo...?
+294|O que deu em você, assim do nada...?
+295|A muito custo, ele conseguiu dizer isso.
+296|...
+297|Mas Clover não respondeu.
+299|⑳C5│Accepted clover⑳C0
+300|⑳C5│Didn't accept clover⑳C0
+301|⑳C5│Go with the flow⑳C0
+302|Junpei...
+303|《O que fazer...?》
+304|...chamá-la para saírem dali.
+305|...dar a ela o trevo de quatro folhas.
+306|Ah, é mesmo...
+307|De repente, ele teve uma ideia.
+308|Se não me engano, está no bolso... Ah, achei.
+309|Junpei remexeu no bolso e tirou uma coisa.
+310|Um ⑳f1.trevo de quatro folhas⑳f0....
+311|Santa tinha dado aquilo a ele quando procuravam na cabine de 2ª classe.
+312|Junpei estendeu o trevo para Clover.
+313|Você sabia?
+314|Cada folha do trevo de quatro folhas tem um significado.
+315|⑳f1.Hope⑳f0., ⑳f1.Faith⑳f0., ⑳f1.Love⑳f0. e ⑳f1.Luck⑳f0....
+316|"Esperança, fé, amor e sorte".
+317|É seu. É um amuleto. Fica com ele.
+318|E Junpei pôs o trevo na mão dela.
+319|Escuta, Clover.
+320|Sempre, aconteça o que acontecer, a gente não pode perder a ⑳f1.esperança⑳f0.. ^O importante é ter ⑳f1.fé⑳f0.... e ter ⑳f1.amor⑳f0..
+321|Quando as três coisas se juntam, aí é que vem a ⑳f1.sorte⑳f0....
+322|...
+323|O seu irmão... o Snake... ninguém matou ele.
+324|Ele está vivo em algum lugar, com certeza. Acredita nisso, com toda a força...
+325|...!
+326|Clover olhava fixo para o trevo na palma da mão.
+327|Com os olhos cheios de lágrimas...
+328|Obrigada...
+329|Ao murmurar isso, uma lágrima grossa lhe escapou dos olhos.
+330|Talvez para escondê-la, Clover baixou ainda mais o rosto.
+331|Com a manga folgada do moletom, enxugou os olhos de novo e de novo.
+332|Mesmo assim, as lágrimas não paravam.
+333|No piso de azulejo, foram se desenhando manchas irregulares.
+334|Obrigada...
+335|Disse ela, mais uma vez.
+336|Quando ergueu o rosto, havia um pouco mais de luz em sua expressão.
+337|Com as bochechas todas molhadas... ela se esforçava para sorrir.
+338|Junpei enxugou o rosto dela com o polegar e falou baixinho, quase num sussurro:
+339|Vem, vamos. O Seven está esperando na saída.
+340|Mas Clover não se mexeu...
+341|Espera. Antes, tem uma coisa que eu quero perguntar.
+342|...O quê?
+343|Se eu disser "⑳f1.experimento⑳f0.", isso te lembra alguma coisa...?
+344|Por um instante... o cérebro dele travou.
+345|Quando destravou, só restava um enorme ponto de interrogação.
+346|...Hã?
+347|Ah... É, né...?
+348|Então foi só coincidência mesmo.
+349|Você saber daquilo do trevo de quatro folhas...
+350|F-Foi mal... Eu não estou entendendo nada.
+351|Não, não é nada, não. Esquece.
+352|Quando falam "esquece", aí é que ninguém esquece, né?
+353|Vai, me conta. Que experimento é esse...?
+354|Clover baixou os olhos.
+355|Na palma da mão, o trevo de quatro folhas.
+356|Ela olhou fixo para ele mais uma vez e disse:
+357|Jura que não conta pra ninguém, nunca?
+358|Juro.
+359|De verdade?
+360|De verdade.
+361|Posso ter... ⑳f1.fé⑳f0. em você, né?
+362|É claro que pode.
+363|Clover guardou o trevo no bolso do moletom.
+364|Depois ergueu o rosto e olhou para Junpei, com os olhos úmidos.
+365|Tá, então eu vou contar.
+366|O que fizeram neste navio, há 9 anos...
+367|Peraí, peraí, peraí! ...Neste navio?!
+368|É, neste navio...
+369|Junpei não estava entendendo absolutamente nada.
+370|Mas, sem ouvir a história até o fim, não chegaria a lugar nenhum.
+372|O experimento era pra testar um tipo especial de fenômeno psíquico.
+373|Uma ressonância que acontece por meio de campos que a gente não consegue ver...
+374|Campos... que a gente não consegue ver???
+375|Aquilo soava familiar...
+376|Clover assentiu e continuou.
+377|Tipo assim, olha isto aqui.
+378|Ela apontou para a mesa de cirurgia.
+379|Em cima dela estava deitado o boneco grotesco, com as peças trocadas.
+380|O John...
+381|Mas será que este é mesmo o John?
+382|Hã?
+383|Aquilo não fazia sentido. ^Junpei fez uma careta.
+384|Não parece a história das ⑳f1.meias de Locke⑳f0.?
+385|Ou então a do ⑳f1.navio de Teseu⑳f0....
+386|Ééé...?
+387|Ele entendia cada vez menos.
+388|O rosto dele se contorceu ainda mais, de agonia.
+389|Não conhece? São paradoxos...
+390|Não conheço, não...
+391|Junpei balançou a cabeça...
+392|Ah, tá.
+393|Clover deu um sorrisinho e começou a contar.
+394|A história das ⑳f1.meias de Locke⑳f0. é assim.
+395|Imagina que você tem uma meia preferida, tá?
+396|Aí ela fica com um furo enorme.
+397|O que você faria, Junpei?
+398|Remendar
+399|Acho que o jeito é remendar.
+400|Arrumar um pedaço de pano em algum lugar e costurar em cima do furo.
+401|Jogar fora sem pensar duas vezes
+402|Eu... jogaria fora, sem pensar duas vezes.
+403|Mesmo sendo a sua meia do coração?
+404|Quem é que tem uma meia do coração...?
+405|Tanto faz! Faz de conta que você tem!
+406|Hmm...
+407|Bom, aí acho que eu consertaria, com um remendo, sei lá.
+408|E se abrir um furo em outro lugar...?
+409|Remendo de novo.
+410|E se depois abrir mais um furo em outro lugar...?
+411|Mais um remendo...
+412|Então, imagina que você vai remendando, remendando, um monte de vezes,
+413|até que não sobra mais nada do tecido original...
+414|Aí...
+415|Dá pra dizer que ela ainda é a mesma meia preferida de antes?
+416|H-Hmm... Que pergunta difícil...
+417|Murmurou Junpei, cruzando os braços.
+418|Essa é a tal história das ⑳f1.meias de Locke⑳f0.?
+419|É. A do ⑳f1.navio de Teseu⑳f0. é parecida.
+421|O ⑳f1.navio de Teseu⑳f0....
+422|As partes estragadas dele foram sendo consertadas aos pouquinhos,
+423|até que, no fim, não sobrou nenhuma das peças que ele tinha no começo.
+424|Mesmo assim, dá pra dizer que aquele é o navio de Teseu...?
+425|E se alguém pegasse as peças velhas que tiraram do navio e montasse tudo de novo em outro lugar?
+426|Aí, qual dos dois seria o verdadeiro ⑳f1.navio de Teseu⑳f0.?
+427|O que foi consertado? Ou o que foi montado com as peças velhas?
+428|Hmm...
+429|De braços cruzados, Junpei grunhiu de novo.
+430|Vendo aquilo, Clover perguntou:
+431|Viu? Não acha que é a mesma coisa?
+432|O quê...?
+433|Este boneco. ^Será que ele é o John? Ou será que é a Lucy?
+434|Junpei olhou mais uma vez para a mesa de cirurgia.
+435|...
+436|Ali estava o boneco, todo remendado...
+437|Era mesmo como as ⑳f1.meias de Locke⑳f0. e o ⑳f1.navio de Teseu⑳f0..
+438|O que mais importa para a identidade de uma pessoa deve ser a cabeça. ^Ou, pelos valores de antigamente, talvez fosse o coração.
+439|E, ali, os dois estavam presentes.
+440|A cabeça e o coração... são do John.
+441|Mas, tirando isso e um dos braços, quase todo o resto do corpo é feito de peças da Lucy...
+442|Mesmo assim, será que dava para dizer que aquele boneco era John...?
+443|Nós somos iguais a este boneco.
+444|Continuou Clover.
+445|É verdade, não é?
+446|Até as células do nosso corpo são trocadas todo dia...
+447|Um pedaço do meu braço esquerdo pode ser feito da proteína de um peixe.
+448|Um pedaço da sua perna direita pode ser feito da proteína de um boi.
+449|E, indo mais pra trás,
+450|a proteína do peixe e do boi também é feita de outra coisa, né?
+451|É assim que todo mundo tá ligado.
+452|Por meio de ⑳f1.campos que a gente não consegue ver⑳f0....
+453|Foi nesse momento...
+454|Que demora! O que é que vocês tão fazendo?!
+455|Seven apareceu de repente.
+456|Com uma veia saltada na têmpora, não escondia a irritação.
+457|Até quando vão me deixar esperando?!
+458|A gente não tem tempo! Vocês sabem disso, pô!
+459|...
+460|...
+461|Junpei e Clover se entreolharam.
+462|Ela o olhava como se quisesse lhe dizer alguma coisa.
+463|E balançou de leve a cabeça.
+464|"Na frente do Seven, não dá pra falar"... Pelo visto, era isso.
+465|Talvez por ter percebido, Seven estreitou os olhos, desconfiado...
+466|Ué, o que é ⑳f2.isso⑳f0.? Tavam de segredinho pelas minhas costas?
+467|Não. Não é nada disso.
+468|A gente só tava...
+469|Só tavam...?
+470|...brincando de boneca.
+471|Hã? De boneca?
+472|Vamos, Junpei.
+473|Dito isso, Clover foi a passos rápidos para a saída.
+474|Vendo-a se afastar, Seven murmurou:
+475|Brincando de boneca...?
+476|Junpei, não sabia que você curtia essas coisas...
+477|...
+478|...
+479|Vai à merda.
+480|Respondeu Junpei, seco, e foi atrás de Clover.
+481|Pouco depois, ouviu os passos de Seven vindo logo atrás.
+482|Os três pararam diante da porta.
+483|Junpei pegou a chave de Júpiter e a encostou na fechadura.
+484|Enfim... Enfim, vamos sair daqui.
+485|A gente já achou a chave da saída... Né?
+486|...Uhum.
+487|Clover assentiu de leve.
+488|Só de ver uma reação, Junpei ficou um pouco mais aliviado.
+489|Ufa... Vem, vamos.
+490|Com a mão no ombro dela, ele a conduziu até a sala de preparo.
+491|Ao chegar à porta, Clover parou de repente.
+492|Desculpa...
+493|Agora, um pedido de desculpas, do nada. ^O que será que ela tinha?
+494|Talvez o sumiço do irmão a tivesse deixado abalada.
+495|Desculpa mesmo...
+496|Pode esquecer tudo que eu falei, tá?
+497|Não liga pra isso... É sério...
+498|Era impossível não ligar para uma coisa daquelas.
+499|Mesmo assim, ele achou que não era a hora de fazer perguntas.
+500|Por isso, Junpei disse, ^com um sorriso tranquilo:
+501|Tá, pode deixar.
+502|Obrigada.
+503|O sorriso fraco que ela lhe devolveu era triste de tão sofrido.
+504|Pô, que demora. O que é que vocês tavam fazendo?
+505|Assim que os dois entraram na sala, Seven falou, irritado.
+506|Brincando de médico, é?
+507|É, pois é. Está com inveja?
+508|Respondeu Junpei, sem dar muita bola, indo até a saída.
+509|Os três pararam diante da porta.
+510|Junpei pegou a chave de Júpiter e a encostou na fechadura.
+511|Bom, vou abrir, tá?
+512|Não precisa perguntar toda hora. Ou abre logo, ou passa essa chave pra cá.
+513|Tsc, tá bom.
+514|Ele pôs a chave na fechadura e girou.
+515|Com um estalo gostoso, sentiu a tranca ceder.
+516|A porta se abriu com um som triste.
+517|...
+518|Do outro lado, havia um corredor sem graça, de paredes brancas.
+519|Não tocou nenhuma fanfarra, nem choveu papel picado.
+520|E, é claro, ninguém estava ali para recebê-los com aplausos.
+521|Depois de tanto esforço para escapar... o desfecho foi bem sem emoção.
+522|Bom, vamos indo...
+523|Ei, ei, que jeito é esse?
+524|Parece um velhinho saindo pra passear.
+525|Não tem nada melhor, não? Um grito, sei lá, pra gente comemorar junto.
+526|...
+527|...
+528|Não.
+529|Foi só o que Junpei disse, antes de dar mais um passo.
+530|...
+531|"O meu irmão... pode ser que tenham matado ele..."
+532|"...acho que a próxima... sou eu..."
+533|Fazia só alguns minutos ^que ele tinha ouvido aquelas palavras.
+534|...Não dá, né?
+535|Como é que eu vou gritar de alegria depois disso?

@@ -1,0 +1,321 @@
+0|É uma haste de metal. ^Parece que tem um buraco octogonal na ponta.
+1|Também parece uma chave de boca.
+2|Uma haste de metal com um buraco octogonal.
+3|Alguma coisa deve se encaixar direitinho no buraco da ponta.
+4|Será que não é para combinar com alguma coisa que nós achamos?
+5|Combinar, é...?
+6|Uma haste de metal com um buraco octogonal. ^Talvez dê pra combinar com alguma coisa.
+7|É uma pá prateada. ^Deve ser por ter ficado guardada no galpão que não enferrujou nada.
+8|Não consigo pensar em nenhum uso pra isto além de cavar a terra.
+9|Uma pá grande.
+10|Uma pá grande. ^Parece boa pra cavar a terra.
+11|Uma pá grande. ^Parece boa pra cavar a terra.
+12|Isto é um detector de metais... ^Como o nome já diz, é uma máquina para procurar metal.
+13|A que distância uma coisa dessas consegue achar o metal?
+14|Isso depende do tamanho do objeto. ^Se for grande, ele acha até a alguns metros debaixo da terra...
+15|Que incrível!
+16|Mas e se for do tamanho de um anel ou de um parafuso?
+17|Aí, infelizmente... ^com uns 50 cm de terra por cima, ele já não acha mais nada.
+18|Entendi. ^Então só funciona se chegarmos bem perto do que queremos examinar.
+19|Um detector de metais. ^Só funciona se eu usar bem em cima do lugar que quero examinar.
+22|A moeda vermelha que tava escondida no tomate.
+25|A moeda vermelha que tava escondida no tomate.
+26|A moeda branca que tava escondida na cebola.
+30|Por ser colorida, eu tinha certeza de que era de plástico, mas esta moeda é de metal.
+31|É que existem muitas moedas de liga metálica com cor forte, como a de 5 ienes, de latão, e a de 10 ienes, de bronze.
+32|Naqueles programas de caça ao tesouro, eles usam detector de metais para procurar moedas.
+33|Hum, então moeda faz o detector de metais apitar.
+34|Uma moeda amarela, de metal.
+35|Uma moeda amarela, de metal. ^Pelo jeito, o detector de metais reage a ela.
+37|A moeda verde que tava escondida no pepino.
+41|Uma chavinha de bronze. ^Não parece servir pra nada além de abrir uma fechadura.
+45|Uma chavinha prateada. ^Não parece servir pra nada além de abrir uma fechadura.
+49|Uma chavinha dourada. ^Não parece servir pra nada além de abrir uma fechadura.
+53|É uma faca de lâmina pequena... Parece uma faca de legumes.
+54|Faca de legumes?
+55|O normal é usar para descascar e aparar legumes, mas também serve para cortar qualquer coisa.
+56|Que beleza...
+57|Hã?
+58|Você é tão prendada, Luna. Que beleza. ^Já a Alice, em vez de faca, deve cortar tudo com um golpe de caratê.
+59|Então é melhor eu também mostrar o meu lado prendado?
+60|Vou começar cozinhando você, Sigma!
+61|D-Desculpa...
+62|Uma faca de legumes, de lâmina pequena.
+63|Uma faca de legumes, de lâmina pequena. ^Parece boa pra cortar legumes e coisas assim.
+65|Parece uma peça de metal. ^A ponta mais grossa tem uma forma que lembra uma borboleta.
+66|É verdade, até que parecem as asas de uma borboleta.
+67|A ponta do outro lado parece ser octogonal.
+68|Uma peça de metal. ^Uma ponta tem forma de borboleta, e a outra é octogonal.
+69|As duas pontas desta peça de metal têm um formato bem peculiar, não têm?
+70|Será que não são assim para encaixar em alguma coisa especial?
+71|Então que tal irmos testando em tudo que tiver o mesmo formato das pontas?
+72|É mesmo. ^E não só encaixar em algum lugar, mas também combinar com o que nós já temos.
+74|Será que dá pra encaixar num buraco do mesmo formato da ponta, ou combinar com alguma coisa?
+75|O que eu fiz combinando peças de metal. ^Tem a forma de uma alavanca.
+76|Parece até uma maçaneta arrancada da porta.
+77|A haste redonda é o cabo, e a ponta em forma de borboleta é a parte que se encaixa em algum lugar.
+78|Uma alavanca de metal. ^A ponta tem a forma de uma borboleta.
+79|É uma alavanca.
+80|A haste redonda é o cabo, e parece que dá para encaixar a ponta em forma de borboleta em algum lugar.
+81|Então deve haver, em algum lugar, um buraco com o formato igualzinho ao dessa ponta.
+82|Com uma alavanca deste tamanho, não deve ser em nada pequeno, que caiba na mão, não é?
+83|É verdade. ^Acho que é para encaixar numa parede ou em alguma coisa grande, que chame a atenção.
+84|Uma alavanca grande. ^Parece que encaixa num buraco em forma de borboleta...
+85|Foi neste tomate que o detector de metais apitou, né?
+86|Quer dizer que tem metal dentro dele.
+87|O tomate que fez o detector de metais apitar.
+90|Foi nesta cebola que o detector de metais apitou, né?
+91|Quer dizer que tem metal dentro dela.
+92|A cebola que fez o detector de metais apitar.
+95|Foi neste pepino que o detector de metais apitou, né?
+96|Quer dizer que tem metal dentro dele.
+97|O pepino que fez o detector de metais apitar.
+100|O pedaço de papel que tava na caixa de tampa bronze. ^Parece a ponta de um papel rasgado.
+101|Um pedaço de papel rasgado.
+104|O pedaço de papel que tava na caixa de tampa prateada. ^Parece que rasgaram dos dois lados...
+105|Um pedaço de papel rasgado dos dois lados.
+106|Por que guardaram um troço destes numa caixa, com tanto cuidado?
+107|Com certeza é porque é importante.
+108|Assim não dá para saber o que é, mas, se juntarmos com outro pedaço de papel rasgado...
+109|Um pedaço de papel rasgado dos dois lados... ^Se der pra combinar com outro papel rasgado do mesmo jeito...
+110|O pedaço de papel que tava na caixa de tampa dourada. ^Parece a ponta de um papel rasgado.
+114|É o bilhete que eu montei juntando dois pedaços de papel.
+115|Mas ainda tem uma parte rasgada.
+116|Dois pedaços de papel combinados. ^Ainda tem uma parte rasgada.
+117|Se os dois pedaços se juntaram, não deve haver mais algum que se encaixe?
+118|É mesmo.
+120|Um papel com sete pontos vermelhos e uma seta vermelha.
+121|Será que é para olhar este bilhete com a seta na vertical?
+122|Assim, os pontos vermelhos parecem divididos entre esquerda, centro e direita.
+124|Pelo jeito, o certo é olhar com a seta na vertical.
+126|Com a seta na vertical, parece que há pontos vermelhos espalhados em três colunas: esquerda, centro e direita.
+127|Pontos vermelhos na esquerda, no centro e na direita...
+128|Tenho a impressão de já ter visto isso em algum lugar...
+129|É o painel de controle na frente da cachoeira. Lá havia três botões vermelhos, um ao lado do outro.
+130|Então é só virar este bilhete na vertical e apertar os botões vermelhos na ordem da seta?
+131|Isso mesmo.
+132|Mais uma coisa sobre a posição deste bilhete.
+133|Sigma, quando você lê um livro, começa pela linha de cima ou pela de baixo?
+134|Pela de cima, é claro.
+135|Isso, um livro se lê a partir da linha de cima.
+136|E eu disse que este bilhete se olha com a seta na vertical.
+137|Então a seta deve apontar para cima ou para baixo?
+138|Pra baixo?
+139|Isso. ^A seta tem que apontar para baixo, para dar para ler o bilhete de cima para baixo.
+140|Se você virar a seta ao contrário, os botões da esquerda e da direita ficam trocados.
+141|É só olhar com a seta vermelha apontando pra baixo, né?
+142|Isso. ^E aí, como fica a ordem dos pontos vermelhos?
+143|Esquerda, direita, direita, esquerda, centro, centro, direita.
+144|Essa é a resposta do painel na frente da cachoeira. É a ordem em que se apertam os botões vermelhos.
+145|Parece que este bilhete é a pista pro painel de controle na frente da cachoeira.
+146|É só apertar os três botões vermelhos nesta ordem: esquerda, direita, direita, esquerda, centro, centro, direita.
+148|Ainda não vi nada que pareça ter a ver com isto. ^O que será que representa?
+151|A chave que tava no cofre. ^Com ela, deve dar pra abrir a porta de saída...
+155|Uma caixa de tampa bronze, é? ^Parece que a tampa não abre.
+156|Uma caixa de tampa bronze. ^Tá trancada, não abre.
+159|Uma caixa de tampa prateada, é? ^Parece que a tampa não abre.
+160|Uma caixa de tampa prateada. ^Tá trancada, não abre.
+163|Uma caixa de tampa dourada, é? ^Parece que a tampa não abre.
+164|Uma caixa de tampa dourada. ^Tá trancada, não abre.
+167|Uma zelkova enorme.
+169|Será uma zelkova? ^Ela passa dos 20 metros quando cresce, então acho que esta ainda é nova.
+170|Quer dizer que um dia ela pode furar o teto?
+171|Então, se a gente esperar bastante, todo mundo pode escapar pelo buraco que ela abrir...!
+172|É mesmo, que ideia genial!
+173|...E quantos anos você acha que isso vai levar?! Você é idiota?
+175|Uma zelkova nova. ^As folhas são bem verdes e cheias.
+176|Quando vira noite, o céu fica escuro, né?
+177|Podia ser como num planetário...
+178|É verdade. ^Ia ser perfeito pra falar de amor.
+179|De amor... Realmente, é bem romântico.
+180|Lá na Via Láctea, o casal de estrelas, Orihime e Hikoboshi, com certeza tá olhando pela gente com carinho.
+181|S-Sigma-san, não tem nenhuma estrela no céu...
+182|Mesmo assim, agora a gente tá sozinho aqui, só nós dois.
+183|Vem, chega mais perto...
+184|Eu também estou aqui!
+185|Deve ser pra representar a noite. ^O céu tá escuro.
+186|Tem um céu... aqui dentro?
+187|Parece que cobriram o teto de monitores hexagonais e passam imagens neles.
+188|Então estas nuvens são só imagem. Aqui não chove, e ninguém precisa ter medo de trovão.
+189|Mas devem ter criado um ambiente confortável para as plantas daqui viverem.
+190|Que jeito mais sem graça de viver...
+191|Os monitores hexagonais que cobrem o teto mostram a imagem de um céu.
+192|A alavanca que eu tinha na mão encaixou direitinho no buraco da chapa de ferro.
+193|Agora gire, por favor.
+194|Será que não dá pra encaixar aqui esta peça que eu tô segurando?
+195|O formato é mesmo igualzinho, mas o que você vai fazer depois de encaixar?
+196|Empurrar, girar, puxar pra baixo...
+197|Para empurrar, bastaria uma vareta fina, e isso não parece ser de puxar para baixo.
+198|E, para girar, a mão ia escorregar...
+199|Seria bom se desse para combinar com alguma coisa que servisse de cabo...
+200|Não adianta nada encaixar a peça que eu tô segurando no buraco assim, do jeito que ela tá.
+201|Essa haste que você está segurando não entra nesse buraco, Sigma.
+202|Para encaixar, precisa de uma ponta com o mesmo formato do buraco.
+203|Ah, é... O tamanho parecia quase o mesmo.
+204|A haste de metal que eu tô segurando só tem um buraco octogonal.
+205|Já a chapa de ferro tem um buraco em forma de borboleta. ^Não dá pra encaixar a haste aqui.
+206|Tem um sulco redondo no meio desta espécie de chapa de ferro.
+207|E nele há dois buracos em forma de leque.
+208|Olhe bem. ^Parece que os dois buracos em forma de leque se ligam.
+209|Lembra a forma de uma borboleta.
+210|No meio da chapa de ferro tem um buraco em forma de borboleta.
+211|Que formato terá a coisa que se encaixa neste buraco? E para que será que ela serve?
+212|O formato eu não sei, mas deve ser para prender alguma coisa e girar.
+214|Será que é pra encaixar um tipo de manivela e girar?
+215|Quando eu voltei a alavanca, a sala toda clareou.
+216|A luz que tinha descido quando ficou noite agora subiu.
+217|O sol nasceu, e a noite virou dia.
+218|Quando eu mexi na alavanca, ficou tudo escuro em volta.
+219|Parece que a luz que estava pendurada desceu.
+220|Será que essa luz faz o papel do sol?
+221|Então, em vez de dizer que escureceu, o certo aqui seria dizer que anoiteceu.
+222|Um biotopo também precisa de noite.
+223|É verdade.
+224|Ou então trocar o dia pela noite faz parte do mecanismo e tem algum significado...
+225|Enfim, vamos ver se alguma coisa mudou agora que escureceu.
+226|Se quisermos voltar para o dia, é só mexer na alavanca, não é?
+227|Escutem, vocês duas tão exaustas, né? ^Que tal descansar um pouquinho neste banco?
+228|Este banco não está molhado com os respingos da cachoeira?
+229|Se nos sentarmos aqui... hum... não vamos molhar o bumbum?
+230|Droga... ^Vocês perceberam.
+231|Um banco de madeira. ^Tá úmido com os respingos da cachoeira.
+232|Tem alguma coisa em cima do banco.
+234|Luna, é aqui que moram os pais do Sigma!
+235|É verdade, Sigma-san? ^A casa dos seus pais é um galpão destes? Deve ter sido uma vida difícil...
+237|Um galpão construído perto da cachoeira.
+238|Hum...? ^O que é isso caído no meu pé...?
+239|Pelo jeito, este painel servia pra controlar a água da cachoeira. ^Não preciso mais mexer nele.
+240|Acho que não preciso mais mexer neste painel.
+241|É um painel de controle com três botões vermelhos.
+242|Aliás, Sigma-san, você não estava com alguma coisa que parecia ser uma pista para isto?
+243|Um painel com três botões vermelhos. ^Se não me engano, eu tinha alguma coisa que parecia ser a pista...
+246|Se for preciso apertar estes botões... numa certa ordem...
+247|Será que essa ordem está escrita em algum lugar?
+248|Um painel com três botões vermelhos. ^Primeiro tenho que achar a pista da ordem em que se apertam...
+251|No painel tem três botões vermelhos, um do lado do outro.
+252|Aperto os botões e não acontece nada.
+253|Será que está quebrado?
+254|Ou então só funciona se apertarmos numa certa ordem...
+255|A cachoeira... parou.
+256|O painel servia para fechar a água que cai da cachoeira.
+257|A porta que fica na rocha já tá aberta.
+258|A chapa de ferro presa na rocha tem quatro encaixes pra moedas.
+259|Aliás, não deve adiantar colocar as moedas aqui de qualquer jeito, não é?
+260|Está vendo os sinais de "menor que" entre elas? ^Parece que temos que pôr as moedas na ordem certa, de acordo com eles.
+261|Mas as moedas que juntamos têm todas o mesmo formato e o mesmo tamanho. ^O que vamos comparar?
+262|O peso.
+263|O peso...?
+264|Se não me engano, tinha uma balança em algum lugar. ^Não dá para comparar o peso com ela?
+265|Parece que tenho que pôr as moedas na ordem certa, pra que o peso delas combine com os sinais de "menor que".
+266|Tinha uma balança em algum lugar. Acho que dá pra comparar o peso das moedas com ela.
+267|Parece que as moedas de metal se encaixam aqui.
+268|São quatro encaixes... ^Mas você não tem quatro moedas, tem, Sigma-san?
+269|Então primeiro eu tenho que achar as quatro moedas...
+270|São quatro encaixes pra moedas. ^Mas as que eu tenho não bastam.
+271|Preciso juntar quatro moedas...
+272|Parece que alguma coisa pequena, em forma de disco, se encaixa nesta chapa de ferro.
+273|Sigma-san, você não tem nada que pareça caber aqui?
+274|Uma coisa pequena, em forma de disco...
+275|A chapa de ferro presa na rocha tem quatro encaixes.
+276|Parece que neles vai alguma coisa pequena, em forma de disco.
+278|A gente ainda não achou nada que pareça servir nestes encaixes.
+281|Isto é uma chapa de ferro? ^Parece que tá presa na rocha...
+282|Ela tem quatro encaixes.
+283|Será que é pra ir botando alguma coisa neles?
+284|Q-Que barulho foi esse?!
+285|Pareceu uma trava se abrindo...
+286|Hum? ^Isto é...
+287|É a senha do cofre!
+288|O que é isto? ^Está mostrando uma coisa diferente de antes.
+289|Não era uma chapa de ferro, era uma porta.
+290|O que está brilhando lá dentro parece ser um monitor.
+291|Tem nove estrelas enfileiradas.
+292|O que será que temos que fazer com estas estrelas?
+293|Que tal ir tocando nelas de qualquer jeito, por enquanto?
+294|Consegui! ^Acho que resolvi!
+295|Muito bem, Sigma-san!
+296|Mais importante: olhem só. O que tá aparecendo no monitor...
+297|Heh, eu já sabia...
+298|Você conseguiu, Sigma-san!
+299|Mais importante: olhem só. O que tá aparecendo no monitor...
+300|Bom, parece que deu certo, mas a ordem que eu usei foi a mesma de antes.
+301|Nada mudou na tela.
+304|Hum... ^Não entendo.
+305|Hum? ^O que foi, Sigma-san?
+306|Nós já não resolvemos isto aqui?
+307|É, já, mas... tenho a impressão de que existe um outro jeito de resolver...
+308|Isto aqui eu já resolvi. Mas tenho a impressão de que existe um outro jeito...
+309|Vai ver tem a ver com o tamanho das estrelas, por exemplo...
+310|Hum... ^Não consigo resolver.
+311|Vamos, Sigma-san, força!
+312|Parece fácil, mas é mais difícil do que eu pensava...
+313|Parece que não dá para apertar a mesma estrela duas vezes.
+314|E, depois de apertar cinco, começa tudo de novo. ^Ou seja...
+315|Ou seja?
+316|Acho que é preciso apertar cinco estrelas!
+317|A-Ah... ^É. ^É mesmo...
+318|O que temos que fazer eu entendi, mas não sei quais botões apertar nem em que ordem.
+319|Sigma-san, você não viu em algum lugar alguma coisa que parecesse uma pista para isto?
+320|Não, nada de especial...
+321|Então talvez ainda falte alguma informação que não conhecemos.
+322|Quer dizer que primeiro a gente tem que achar isso...
+323|Parece que ainda faltam pistas pra resolver isto.
+324|Só dá para apertar as estrelas até cinco vezes, não é?
+325|É, e não dá pra apertar a mesma estrela duas vezes.
+326|Então, das nove estrelas coloridas, temos que apertar cinco, na ordem certa.
+327|Só que não sabemos quais são essas cinco, entre as nove cores...
+328|Então é só achar tudo que pareça ser uma pista dessas cinco estrelas, né?
+329|Sim, acho melhor procurarmos isso primeiro.
+330|Vou procurar as estrelas de cinco cores. ^Falando em estrela colorida, acho que vi umas no rio, de noite...
+331|Sigma-san, aqui é só apertar os botões de cinco estrelas, na ordem certa.
+332|Falando em cinco estrelas, as que nós achamos no rio, à noite, também eram cinco ao todo.
+333|E cada uma das cinco estrelas do rio era de uma cor diferente.
+334|Você lembra de que cores eram essas cinco estrelas?
+335|Se não me engano, eram vermelha, amarela, azul, verde e roxa.
+336|Vermelha, amarela, azul, verde e roxa... ^Agora só falta a ordem.
+337|Sigma-san... ^é só apertar as estrelas vermelha, amarela, azul, verde e roxa na ordem certa.
+338|Mas é a ordem que eu não sei...
+339|Uma pista da ordem das estrelas... ^Bem que podia ter uma seta desenhada no rio, mostrando a ordem...
+340|É claro que, num rio, a água corre da nascente para a foz, não é?
+342|É isso! ^A água corre rio abaixo!
+343|É só conferir as cores das estrelas seguindo a correnteza daquele rio!
+344|Sigma-san, é só apertar as cinco estrelas do rio, vermelha, amarela, azul, verde e roxa, começando rio acima!
+345|Ai, ai... ^Sigma-san... ^Vamos ver as cinco estrelas juntos.
+346|Hã?
+347|Desse jeito não vamos sair do lugar. ^Vamos deixar a sala de noite e ver a ordem das estrelas, começando rio acima.
+348|A Alice-san já está esperando perto da alavanca, então logo vai ficar de noite.
+349|Parece que a Alice-san também já está pronta. Quando escurecer, nós vamos.
+350|Ufa... Finalmente a gente voltou.
+351|Entendeu? ^A ordem é roxa, azul, amarela, verde e vermelha.
+352|Tá, entendi direitinho.
+353|É só ir seguindo as estrelas, começando rio acima. ^Sigma-san, vamos ver mais uma vez.
+354|Entendeu? ^A ordem é roxa, azul, amarela, verde e vermelha.
+355|"BIOTOPE MAP". Ou seja, é um mapa deste biotopo visto de cima?
+356|O que é isso do lado direito? ^Desenharam umas coisas que parecem caixas...
+357|Parecem... baús do tesouro.
+358|Pelo jeito, cada baú faz par com o desenho que tá em cima dele.
+359|A gente já juntou todos os baús deste mapa, né?
+360|Sim, é verdade. ^Se este mapa só mostra onde estão os baús, não precisamos mais dele.
+361|Já juntei todos os baús que tão no mapa. ^Acho que ele não serve pra mais nada.
+362|A última é a pista do baú dourado.
+363|Isto parece uma flor... ^Uma flor branca, envolta numa folha verde...
+364|Então vamos procurar essa tal flor branca.
+365|A pista do baú dourado é uma flor branca envolta numa folha verde.
+366|Esta flor branca... ^Pensando bem, eu já a vi em algum lugar.
+367|Se não me engano, vi um monte delas quando descia pela beira do rio.
+368|Rio abaixo... Então, se a cachoeira fica rio acima...
+369|Isso, a cachoeira fica rio acima, então é do lado oposto a ela.
+370|A flor que é a pista do baú dourado cresce rio abaixo, do lado oposto à cachoeira.
+371|Hum, a pista de onde está o baú prateado é um morango... não é, né?
+372|É um cogumelo vermelho de bolinhas.
+373|O lugar onde nasce o cogumelo, é? Vamos procurar por lá.
+374|O baú prateado deve tá enterrado perto do cogumelo vermelho de bolinhas.
+375|Pra um homem, cogumelo é uma coisa bem familiar, mas o normal é não ser tão venenoso assim, né?
+376|Sigma-san, do que você está falando?
+377|Luna, esquece o que você acabou de ouvir.
+378|Hã? Mas, Sigma-san, sobre o cogumelo vermelho de bolinhas...
+379|Acho que vi de relance alguma coisa vermelha lá para o lado da entrada.
+380|Um lugar perto da entrada, é...?
+381|A pista do baú prateado é um cogumelo vermelho de bolinhas.
+382|A Luna falou que viu alguma coisa "lá para o lado da entrada"...
+341|...Hã?

@@ -1,0 +1,252 @@
+679|ニルス２|Hurgh... This is...it, Ace...|ふっ……。一宮……。これで……終わりだな……。
+680|ニルス２|We're going to...burn to death...together.|ぼくとともに……地獄の業火に……焼かれるといい……。
+681|一宮|W-What?!|な――なんだと！？　
+682|放送|Incineration will begin in...|Incineration will start in...
+683|放送|...2 minutes.|――２ minutes.
+684|一宮|Aaahh! Damnit! Damn ⑳f2.you⑳f0.!|ああぁぁ――っ！！！　くそっ！！！　くそっ！！！　
+685|一宮|Get off! Let me go, you monster!|放せ！！！　放すんだ！！！　このケダモノめ！！！　
+686|一宮|Okay, okay okay... Look. Think about it this way.|ああ、わかった、わかった、それじゃあこうしよう。
+687|一宮|My company owns a wonderful hospital. It has excellent doctors.|私の会社の傘下にある病院。そこに優秀な医者がいる。
+688|一宮|Y-You're not wounded too seriously. I'm sure they can fix you up easily.|この程度の傷なら、おそらく簡単に治してもらえるはずだ。
+689|一宮|You don't have to die. You can be saved! Just...let me go.|きみは死なない。きっと助かる。だから……な？　
+690|ニルス２|Haha... Hahahaha...|ははっ……。ははははっ……。
+691|ニルス２|Pathetic. Begging for your...life...|哀れだな……。この期に及んで……命乞いとは……。
+692||Then Seven and Lotus began to speak.|すると――セブンと八代がくちを開いた。
+693||Junpei could hear tears in their voices, and their words were strained...|ふたり……涙声で訴える。
+695|セブン|Snake! That's enough! You can stop now!|ニルス……！　もういい……！　もう十分だ……！　
+696|八代|Yes! He's right, Snake! You've done enough!|ええ……！　そうよ、ニルス……！　もうわかったわ……！　
+697|セブン|C'mon Snake, let's go! Let's get outta here!|さあ、行こう、ニルス……！　ここを出るんだ……！　
+698|八代|You have to come with us! We have to leave together!|一緒に行きましょう……！　みんなで脱出するの……！　
+699||Snake turned toward them. ^He coughed, and blood splattered across the floor.|ニルスが答える。
+700||Then he smiled a sad sort of smile.|がぶがぶと、がぶがぶと、真っ赤な血を吐きながら……。
+701|ニルス２|I apologize, but I'm afraid I...can't...do that.|悪いけど……それは……できないよ。
+702|ニルス２|You'd best...forget about me. You...need to leave soon...|ぼくにかまわず……きみたちは……早く……脱出を……。
+703|ニルス２|I'm going to...take him...with me...|ぼくはこいつを……道連れにして……。
+704|一宮|Shut up! Be quiet!|うるさい！！！　黙れ！！！　
+705|ニルス２|I couldn't...save Clover... My sister died...because of me...|ぼくは……四葉を……。妹を……守れなかった……。
+706|ニルス２|Perhaps this will...begin to...atone for that...|これは……せめてもの……罪滅ぼしさ……。
+707|ニルス２|Perhaps in...the afterlife... She can...forgive me.|あの世で……あいつに……許してもらう……ために……。
+708|ニルス２|Now go! Go now!|さあ――！！　だから早く――！！　
+709|ニルス２|You have to...go!|行け――！！　行くんだ――！！　
+710|放送|Incineration will begin in...|Incineration will start in...
+711|放送|...1 minute.|――１ minute.
+712|セブン|Goddamnit! Shit! We're outta time!|くそっ！　ダメだ！　もう時間がない！　
+713|セブン|We gotta go!|行くぞ！　淳平！　八代！　
+714|八代|...!|…………っ。
+715||Seven ran toward the exit. ^ Lotus followed him.|セブンが出口に向かって駆けていく。^八代もそのあとに続いた。
+716||But Junpei... Junpei couldn't move.|だが淳平は……。^淳平は……。^動くことが……できずにいた……。
+717|淳平|...|………………。
+718||There were white lines down Snake's cheeks where his tears had washed the blood away. ^He was broken, body and soul, and Junpei felt as though half of his own heart had been torn out. His eyes stung, and he tried desperately to swallow to clear the lump in his throat.|目の前にはズタボロになったニルスの姿……。^それがあまりにも悲しくて……。^悲しくて……。^心臓がえぐられるようで……。^胸が張り裂けてしまいそうで……。
+719|ニルス２|Junpei! What are you doing?! You have to...get out of here... Now!|淳平くん……！　なにをやってる……！　早く行け……！　
+720||Junpei's chest tightened, pulled taut by anger, misery, and a cold feeling of emptiness...|灼熱の塊が込み上げてくる。^怒り、憎しみ、悲しみ、虚しさ……。
+721||Pure emotion surged through his heart, alongside the torrent of blood.|すべての想いがぐちゃぐちゃになって、胸の底で渦巻いていた。
+722||He could feel it building, a tremendous wave growing taller and taller and taller...|感情の荒波が押し寄せてくる。
+723||And then it broke, crashing down with thunderous force onto his shaken, unprepared mind.|それは激流となってほとばしり、淳平の頭の中でまばゆく弾けた。
+724|淳平|Snake...!|ニルス……！　
+725|淳平|⑳f2.Snake⑳f0.!|ニルス――！！！　
+726||Junpei's rational mind was gone.|もはや淳平の中に理性はなかった。
+727||He was driven by instinct now, and he launched himself across the floor at Snake and Ace.|本能のおもむくままに床を蹴り、ニルスに向かって駆け寄ろうとした。
+728||...Or he tried to.|だが、次の瞬間――！　
+729|セブン|Wait! Don't be an idiot, Junpei!|待て！　よせ！　バカな真似はやめろ！　
+730||He felt a hand grab him from behind.|背中に喰らいついてきた者があった。
+731||It was Seven. ^Before he had time to react, the larger man had pinned Junpei's arms to his sides, and was hauling him bodily back toward the door.|セブンだった。^セブンの手によって、淳平は羽交い絞めにされてしまったのだ。
+732|淳平|No! ⑳N|嫌だ！！　⑳N
+733|淳平|No! I have to help Snake! ⑳N|嫌だ！！　ニルスを助けるんだ！！　⑳N
+734|淳平|Snake! Snake!|ニルスを！！　ニルスを！！　
+735|淳平|Get ⑳f2.off⑳f0. of me! ⑳N|放せぇぇぇ―――っ！！！　⑳N
+736|淳平|Let me go!|放せぇぇぇ―――っ！！！　
+737|放送|Incineration will begin in...|Incineration will start in...
+738|放送|...10 seconds.|――１０ seconds.
+739|淳平|Ughhhh! Nnghh!|うわぁああああぁああぁあぁぁ！！！！　
+740|淳平|Hrrrrrrrrrrrrrrrrgh!|ぐあぁぁぁああぁぁあぁぁぁぁ！！！！　
+741|放送|7... ⑳w60.6... ⑳w60.⑳n|SEVEN...⑳w60. SIX...⑳w60.⑳n
+742|セブン|Damnit! I don't got a choice, kid! Don't blame me for this, all right?!|くそっ！　仕方ねえ！　悪く思うなよ？　
+743|淳平|Ugh... Uuugh...|うっ……。ううぅぅっ……。
+744|淳平|Aghhhh...|ああぁぁぅっ…………。
+745|放送|5... ⑳w60.4... ⑳w60.⑳n|FIVE...⑳w60. FOUR...⑳w60.⑳n
+746|放送|3... ⑳w60.2... ⑳w60.⑳n|THREE...⑳w60. TWO...⑳w60.⑳n
+747|セブン|Uuurgh! ⑳w30.⑳n|どあらぁぁぁ―――っ！！！　⑳w30.⑳n
+748|淳平|!?|――！？　
+749|放送|1... ⑳w60.0... ⑳w90.⑳n|ONE...⑳w60. ZERO...⑳w90.⑳n
+750|放送|Gates 2 and 3 are locked down.|Gate-2 and Gate-3 lock down complete.
+751|放送|Beginning incineration.|Engaging incineration.
+752||Junpei felt Seven's fist bury itself deep in his stomach, and then his legs turned to mush.|セブンによってミゾオチを殴りつけられた淳平。
+753||Seven scooped him up in the same motion, and leapt through the door.|ギリギリのところで、扉の外へと放り出された。
+754||It slammed shut behind them.|もちろんセブンも焼却炉を脱出。
+755||Junpei struggled to shaky feet. He glanced over to see Lotus only a short distance away.|さらに、よろよろと起き上がった淳平のかたわらには、八代の姿もあった。
+756||Junpei ran to the door.|焼却炉の扉は閉鎖されていた。
+757|淳平|*Pant* *Pant* He's...|はぁ……はぁ……あいつは……。
+759||There was a small window cut into it.|扉には窓がついている。^小さな窓だ。
+760||Inside, he could see Ace and...Snake...|のぞき込んでみると、ドームの中の様子が見えた。
+761|一宮|Shit! ⑳N|くそぉぉぉ―――っ！！！　⑳N
+762|一宮|Damn you all!|くそぉぉぉ―――っ！！！　
+763|一宮|Why! ⑳N|なぜだぁぁぁ！！！　⑳N
+764|一宮|Why!?|なんでだぁぁぁ！！！　
+765|一宮|Why me! ⑳N|どうして私がぁぁぁ！！！　⑳N
+766|一宮|⑳f2.I don't⑳f0.|こんな目にぃぃぃ！！！　
+767|一宮|⑳f2.deserve⑳f0. ⑳N|あわなければぁぁぁ！！！　⑳N
+768|一宮|⑳f2.this⑳f0.!|ならないぃぃぃ！！！　
+769|一宮|Answer me! ⑳N|答えろぉぉぉ！！！　⑳N
+770|一宮|Answer me, Zero!|ゼロォォォ！！！　
+771|一宮|⑳f2.WHYYYYYYYY⑳f0.?!|どうしてぇぇぇ―――っ！！！　
+772|一宮|⑳f2.WHYYYYYYYY⑳f0.?!|どうしてぇぇぇ―――っ！！！　
+773|一宮|Zero! ⑳N|ゼロォォォ―――ッ！！！　⑳N
+774|一宮|⑳f2.Zero!⑳f0.|ゼロォォォ―――ッ！！！　
+775|一宮|⑳f2.ZEEEEEROOOOOOOOO!⑳f0. ⑳n|ゼロォォォォォォォォ！！！！！！！！　⑳n
+776||...|………………………………。
+777||...|……………………。
+778||...|…………。
+779|淳平|...|…………。
+780||He didn't know how much time passed.|それからどれぐらい時間が経っただろう。
+781||He didn't know how long he stood there, in front of the incinerator.|淳平は焼却炉の前に茫然と立ち尽くしていた。
+782|八代|...|…………。
+783|セブン|...|…………。
+784||He looked to the side. ^Lotus's face was ashen, and if not for the hand she'd put against the wall, Junpei didn't think she could have stood. ^Seven looked old, and tired, and used. His eyes stared at the floor, seeing nothing.|八代は鉛色の顔をしてぼんやりとたたずみ、セブンはどんよりと濁った瞳で床の一点を見つめていた。
+785|淳平|...|………………。
+786||Junpei said nothing, he simply began to walk toward the open door, and the hallway they'd come down earlier.|淳平はなにも告げずに振り返り、ドアを開き、さっき通ってきた通路へと入っていった。
+787|セブン|H-Hey! Wait! Junpei!|おい！　待て、淳平！　
+788|八代|Junpei! Where are you going?!|淳平くん！　どこに行くの！？　
+789||He blinked when their voices broke the silence. ^He stopped.|背中に届くふたりの声……。^淳平は足を止めて答えた。
+790|淳平|You stay here. I'll go get Santa and June.|待っててくれ。紫とサンタを連れてくる。
+791|セブン|You're gonna bring them here...|連れてくるって……
+792|八代|How...?|どうやって……？　
+793|淳平|Don't worry about that. Just stay here and wait. All right?|いいから、おまえらは黙って、そこで待ってればいいんだよ。――わかったな？　
+794|セブン|...|…………。
+795|八代|...|…………。
+796||He began to walk again.|淳平はふたたび足を動かし始めた。
+797||He looked over his shoulder and watched Seven and Lotus grow smaller and smaller.|振り返ると、徐々に小さくなっていくふたりの姿が見えた。
+798||They stared back, not moving. He wasn't sure if they could.|こちらを見つめたまま、まるで塩の柱のように立ち尽くしている。
+799|淳平|...|………………。
+800||He turned around again.|視線をもとに戻し、さらに歩き続けた。
+801||He knew where he was going.|目的地はすでに決まっていた。
+802|淳平|I saw an elevator on the way here...|さっきここを通ったとき、わき道の奥に見えたエレベータ……
+803|淳平|If I can get it to work, then maybe...|あれを動かすことさえできれば、もしかしたら……。
+804||...|……………………。
+805||Before long, Junpei found himself in front of the elevator.|ほどなく……その前に達した。
+806||Next to the door was a button with a triangle on it.|ドアのわきに三角形のボタンが付いている。
+807|淳平|Please work...|うごいてくれよ……。
+808||He pushed it, and the door opened.|それを押すと、ドアは油圧の音を響かせながら左右に開いた。
+809|淳平|Yes!|……よし。
+811||Junpei was in the large hospital room.|ついた場所は大病室だった。
+812|淳平|June! Santa!|紫――っ！　サンタ――っ！　
+813||He kept calling, and walked to the center of the room.|呼びかけながら、部屋の中央へと向かう。
+815||...But try as he might, he couldn't find them.|あたりを見まわしてみたが、ふたりの姿はなかった。
+816|淳平|Urgh... Damnit!|チッ……。くそっ……！　
+817|淳平|Where did they go?!|どこ行っちまったんだ、あいつら……！　
+818||Increasingly frustrated, and increasingly worried, Junpei left the large hospital room.|淳平は大病室を出た。
+819||He had no choice. ^He would have to look for them.|仕方がない……。^ふたりを探そう……。
+820||Junpei's heart was heavy.|胸の中には、いまだ暗澹たる想いが渦巻いていた。
+821||He couldn't shake the feeling, but there was a part of him that felt it would be wrong to, even if he could.|それを振り払うこともできず……。
+822||With every step he took, his legs felt more and more like lead.|淳平は鉛の塊を引きずるように、次のひと足を踏み出した。
+823||...|……………………。
+824||...|…………。
+825||Some time later, Junpei found himself at the chapel.|やがてたどりついた場所は――礼拝堂。
+826||He stepped inside, expecting to find nothing.|踏み込むと同時に、その姿を見つけた。
+827||But there, on the red carpet in the center of the room...|中央に敷かれた真紅のカーペット……。
+829||June!|紫――！！　
+830||No, codenames didn't matter any longer!|いや、もはやそんな呼び名はどうでもいい！！　
+831||She was Kanny...|茜……。^茜……。^茜……。
+832|淳平|Kanny!|茜――っ！！！　
+833||Junpei cried her name, and ran.|淳平は強く叫んでフロアを蹴った。
+834||Like lightning he ran, across the room, toward her.|弾丸のごとき素早さで、茜のもとへと駆け寄っていく。
+835|淳平|K...Kanny...|あ……茜……。
+836||He stumbled to a stop.|その前で足を止めた。
+837||As he looked down at her body, lying so still on the floor, he felt the icy grip of fear upon his heart.|刹那――ひやりとしたものが胸の内壁を撫でた。
+838||She was still... So very still...|ふと、最悪の可能性が脳裏をよぎったのだ。
+839|淳平|No... No, it can't be. It's impossible...|まさか……。そんなわけ……ないよな……。
+840||Slowly, Junpei bent down toward her. His hands shook, and he felt very cold and very hot at the same time.|恐る恐る近づいていく。
+841||He forced himself to look. ^Her back...her back was moving. Slowly, it rose and fell.|その背中を見下ろすと、かすかに肩が上下しているのがわかった。
+842||Relief washed over him.|それを確かめるなり、淳平は動いた。
+843|淳平|Kanny!|茜！！　
+844||Junpei reached down and gently, very gently, lifted her up.|鋭く声を放ち、彼女を抱き起こす。
+845|淳平|Kanny! Kanny! Are you all right?!|茜！！　茜！！　しっかりしろ！！　
+846|茜|Jumpy...|淳平……くん……。
+847||Her face was pale, and her lips were dry and cracked.|血の気の失せた顔……。^カラカラに干からびたくちびる……。
+848||Her eyes were blank and cloudy. They stared straight at Junpei, but saw nothing.|虚ろな瞳はどんよりと濁り、それは淳平のことを見ているようでいて、しかしどこも見てはいなかった。
+849||Trembling, Junpei wrapped his arm around her back.|淳平は彼女の背中に手をまわした。
+850|茜|...|…………。
+851||She was cold... ^Very cold.|冷たい――。^彼女はガチガチに凍えていた。
+853||Junpei tried to convince himself that it was only his imagination, but she felt as though she were fading away.|心なしか、その姿が薄れていくようにも見える……。
+854||He could feel his heart pounding frantically in his chest.|わき起こる不安が、淳平の胸を激しく掻き乱した。
+855|淳平|Oh man... Kanny...|ああ……。茜……。茜……。
+856|淳平|What the hell happened to you...?|一体なにがあったっていうんだ……。
+857|淳平|You...you feel...|どうしておまえ……こんなことに……。
+858|茜|Jumpy... I'm sorry....|淳平くん……。ごめんなさい……。
+859||Her voice was very faint.|糸のようにかぼそい声がこぼれる。
+860|茜|I...I might not make it.|私……もう……ダメかも……。
+861|淳平|N-No way! No way am I gonna let you die! I'm gonna save you, I promise!|なに言ってるんだ！　絶対に死なせるもんか！　必ず助けてやる！　
+862|茜|Thank you, Jumpy...|ありがとう……。淳平くん……。
+863|茜|Thank you so much... For everything...|今まで……本当に……ありがとう……。
+864|茜|I was...really happy...|私……幸せでした……。
+865|茜|...To see you again, Jumpy...|もう一度……淳平くんに……会えて……。
+866|茜|...Really...happy...|本当に……。本当に……嬉しかった……。
+867|淳平|Don't gimme that "I was" crap! You're gonna see me again lots more times!|バカ野郎！　一度どころか、二度でも三度でも、何回だって会ってやるよ！　
+868|淳平|You've... You've just gotta hang on, all right Kanny!?|だから……。頼む、しっかりしてくれ、茜！　
+869|茜|Jumpy, did you know...|淳平くん……知ってました……？　
+870|茜|You...meant a lot to me...when we were kids...|私……淳平くんのこと……。
+871|茜|I've liked you...for a long time, Junpei... A really...long...time...|小学校の頃から……。ずっと……。ずっとずっと……。
+872||Junpei's vision had gone blurry. It took him a moment to realize his eyes were filled with tears.|目頭が熱くなる。^たまらなくなって、淳平は涙をこぼした。
+873||He could feel a piercing point of heat deep in his heart, like a white-hot flame.|胸の中も熱い。^燃えるようだ。^灼熱の塊に焼き尽くされてしまいそうだった。
+874||He looked down at Akane...|と、そのとき――。
+875|ゼロ|Game over.|GameOverだ。
+876||There was a crack of static from above his head, and a voice spoke.|突如――頭上から声が降り注いできた。
+878|淳平|Zero!|ゼロ――！　
+879|淳平|Y-You son of a bitch! Where are you hiding?!|テ、テメエ――！　どこに隠れてやがる！　
+880||Junpei frantically scanned the ceiling for the source of the voice.|淳平は天井に向かって高らかに吠えた。
+881|ゼロ|I am right here. I've always been close to you.|ここだよ。ここだ。私は常にきみのそばにいた。
+882|淳平|What the hell are you talking about?!|わけわかんねえこと言ってんじゃねえよ！　
+883|ゼロ|No matter. I will tell you again.|とにかく……もう一度だけ言っておこう。
+884|ゼロ|Game over. This game has ended.|GameOverだ。このゲームは終わったんだよ。
+885|淳平|No! No, it hasn't! I'm not gonna let it end yet!|いや、まだだ！！　まだ終わらせない！！　
+886|淳平|I'm gonna get out of here with Kanny!|俺は茜を連れて、ここから脱出するんだ！！　
+887|ゼロ|You can't. That is impossible.|無理だよ。不可能だ。
+888|淳平|Why?!|どうして……！　
+889|ゼロ|Because you chose the wrong path.|きみは道を誤ったんだ。
+890|淳平|The wrong path...?|道……？　
+891|ゼロ|That is correct.|そう、道だ。
+892|ゼロ|Your path was inevitable, however. Admit defeat.|しかし、それは決して避けては通れぬ道だった。あきらめたまえ。
+893|ゼロ|Where there is shadow, there is light. Where there is the absence of light, there is no shadow. So it goes.|光あるところに影あり。影なきところに光なし。……そういうことだよ。
+894|淳平|W-What are you talking about?!|お、おまえ……さっきから一体なにを言ってるんだ！？　
+895|ゼロ|It matters not. The loser has been decided.|いずれにせよ、これで敗者は決まったことになる。
+896|淳平|I told you, I'm not gonna lose!|だから、俺はまだ負けてなんか――！　
+897|ゼロ|No. You misunderstand.|違う。勘違いするな。
+898|ゼロ|You haven't lost.|負けたのはきみじゃない。
+899|ゼロ|I...have lost.|この…………私だ。
+900|淳平|W-What...?!|な、なんだと……！？　
+901||Junpei didn't have time to ponder what that meant before--|直後――。
+902||He heard the door slam shut behind him.|背後でドアが閉まる音がした。
+903||He spun around. ^There was no one there.|振り返る。^誰もいない。
+904||Was it...Zero?|まさか――ゼロか！？　
+905|淳平|Kanny, wait here! I'll be right back, I promise!|茜、待っててくれ！　すぐ戻る！　
+906|茜|...|…………。
+907||She managed a single nod.|こくり……。^うなずく茜。
+908||Junpei laid her back down gently, and leapt for the door.|淳平は彼女をその場に残し、ドアのほうへと走った。
+909||He yanked it open and shot outside.|それを開き、表に出る。
+910||No one. ^The hall was empty.|あたりを見まわしてみた。^人影はない。
+911||There was nothing moving anywhere.|通路の先にも後ろにも、動くものは一切なかった。
+912|淳平|Damnit! Where are you?!|くそっ――！　どこ行きやがったんだ！！　
+913|淳平|It doesn't matter. I need to get Kanny out first--|こうなったら、ひとまず茜を――
+914||He didn't want to leave Kanny alone any longer than he had to, so Junpei turned around and headed back to the chapel.|あきらめて、礼拝堂へと引き返す。
+916||...|――――――――。
+917||...|――――。
+918|淳平|Kuh...Kanny...?|あ……茜……？　
+919||She wasn't there. ^She wasn't anywhere.|いない……。^茜の姿が見当たらなかった。
+920||She'd been lying there, on the floor, just moments before...|ついさっきまで、そこに横たわっていたはずなのに……。
+921||And now she was gone.|彼女は忽然と姿を消してしまったのだ。
+922|淳平|Oh God...|そ、そんな……。
+923|淳平|No... No...|なぜだ……。どうして……。
+924|淳平|Where is she...|一体どこに……。
+925|淳平|Kanny... ⑳N|茜……。⑳N
+926|淳平|Kanny... ⑳N|茜……。⑳N
+927|淳平|Kanny...|茜……。
+928|淳平|Kaaaannyyyyyy!|茜――――――っ！！！！！　
+929||His cry split the heavens themselves.|淳平は天をつらぬくように咆哮をあげた。
+930||He screamed until his voice gave out. ^Then he screamed some more.|喉から血を吐くように烈々と叫んだ。
+931||But there was nothing. ^No answer.|だが……。^返事は戻ってこない……。
+932||His voice faded away, and all that remained was cold, unfeeling silence.|高々と放たれた絶叫は、冷たい静寂の中へと吸い込まれるように消えていった。
+933|淳平|...?|…………？　
+934||That was when he noticed it.|そのときふと、淳平の鼻先に匂いが届いた。
+935||A strange smell, one he'd smelled before...|それはかつて嗅いだことのある禍々しい匂いだった。
+936|淳平|Wait... This...is...|これ……は……。
+937|淳平|White...smoke...|……白い煙の……匂い……。
+939||9 seconds later, Junpei's mind winked out.|淳平の意識は深い深いぬかるみの底へと落ちていった。

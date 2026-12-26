@@ -1,0 +1,330 @@
+445|四葉|That's a pocket watch...▼|懐中時計だね・・。▼
+427|HERO|She sure hasn't been saying much... ^And she just keeps looking at the floor. She seems kinda sad...▼|四葉の言葉は少ない。^寂しげにうなだれている。▼
+185|HERO|A pocket watch. An old one too... The kind you have to wind.▼|ゼンマイ式の懐中時計だ。▼
+456|HERO|The hands have stopped at 5 minutes, 39 seconds past 10 o'clock.▼|針は１０時５分３９秒のあたりを示したまま止まっている。▼
+279|HERO|Huh... I wonder if it's broken...▼|壊れているのか、▼
+94|HERO|...Yeah, I don't feel anything moving when I fiddle with the dial here.▼|リューズの部分をひねっても、ゼンマイが巻かれるような感触はなかった。▼
+375|HERO|Looks like I could move the hands manually, though.▼|だが針だけなら、動かすことができそうだ。▼
+168|HERO|A broken pocket watch. ^I can only move the hands manually... The knob doesn't work.▼|壊れた懐中時計。^針だけなら動かすことができる。▼
+184|一宮|A mechanical pocket watch with a spring... ^It doesn't appear to be working.▼|ゼンマイ式の懐中時計か・・。^動いていないようだね。▼
+527|一宮|Turning the knob does nothing...▼|リューズの部分をひねっても、まるで手ごたえがないな。▼
+569|淳平|Yeah, it's probably broken.▼|ああ、たぶん壊れてるんだろう。▼
+327|一宮|It looks as though you could move the hands, however.▼|だが、どうやら針だけなら、動かすことができそうだ。▼
+100|四葉|10 seconds past...3 o'clock...▼|３時０分１０秒・・か・・。▼
+407|四葉|Okay...? ^What about it?▼|で・・？　^だからなんなの？▼
+541|淳平|Well, uh...▼|いや、その・・・・。▼
+95|四葉|...▼|・・・・・・。▼
+186|HERO|A pocket watch. ^The hands show 10 seconds past 3 o'clock.▼|懐中時計だ。^針は３時０分１０秒を指している。▼
+347|HERO|It's set to the same time as the estimated arrival time at the final destination.▼|電光掲示板に表示されていた最終目的地への予定到着時刻と同じ。▼
+547|一宮|What are you doing? ^There's only one thing for you to do, you know.▼|何をしている？　^あとはやるべきことはひとつだろう。▼
+399|一宮|Now, give it a try.▼|さあ、試してみてくれ。▼
+457|四葉|The hands stopped at 7:25 and 47 seconds...▼|針が７時２５分４７秒を指してるけど・・。▼
+565|淳平|Yeah, Ace set it to that after looking at the arrival board in the wheelhouse.▼|ああ、一宮が、操舵室にある電光掲示板を見ながら合わせたんだ。▼
+448|淳平|The arrival time at the final destination was 25 minutes and 47 seconds after 7 o'clock.▼|最終目的地への到着時刻が７時２５分４７秒になってて・・。▼
+434|四葉|Sorry... ^I don't have any idea what you're talking about.▼|ごめん・・。^意味がわからないんだけど・・。▼
+311|四葉|If it's got something to do with the other room, talk to the person in the other room about it, okay?▼|向こうのことは、向こうで解決してくれない？▼
+187|HERO|A pocket watch. ^The hands show 47 seconds and 25 minutes past 7 o'clock.▼|懐中時計だ。^針は７時２５分４７秒を指している。▼
+197|HERO|Ace changed it so they match.▼|一宮がその時刻に針を合わせたのだ。▼
+305|淳平|I think this is a... nautical chart? ^There's this line on it...here.▼|これ・・航海図っていうのかな？　^海図の上に線が引いてある。▼
+304|淳平|I think the line is the route the ship is supposed to take.▼|たぶんこの線は、船の航路を示してると思うんだが・・。▼
+484|四葉|There are these dots all over the map...▼|いろんなところに点が打ってあるね・・。▼
+402|淳平|Oh, those are probably ports. Like, for a boat to stop at. ^It looks like the lines connect the dots...▼|ああ、これはおそらく港のある地点だろう。^その点を結ぶように線が・・。▼
+495|四葉|There's a stack of charts like that one...▼|その航海図・・束になってるね。▼
+575|淳平|Yeah...▼|ああ・・。▼
+277|四葉|How many are there?▼|全部で何枚あるの？▼
+349|淳平|I'm not really sure, but I'd say somewhere in the ballpark of 10 or so?▼|ちゃんと数えたわけじゃないが、十数枚ってところかな。▼
+188|HERO|A stack of nautical charts. ^Each page has different lines on it.▼|航海図の束。^１枚１枚にそれぞれ異なった点と線が描かれている。▼
+524|一宮|Those are nautical charts.▼|航海図とでもいうのかな。▼
+426|一宮|Several points on a map, connected by a line, yes?▼|世界各地の陸地に点が打ってあり、それらを結ぶように線が引いてあるな。▼
+488|一宮|There seem to be several maps there. ^They're clipped together on one side.▼|図は複数あるようだね。^端のところでまとめられている。▼
+514|四葉|This is a handle for something...▼|何かのグリップだね・・。▼
+562|四葉|Why are you showing me this...?▼|そんなものを私に見せて、一体どうしろっていうの・・？▼
+180|HERO|A handle from the steering wheel.▼|舵輪の取っ手だ。▼
+181|HERO|A handle. ^I wonder... Is there somewhere I could put this?▼|舵輪の取っ手。^どこかにこれを嵌められそうな所はないだろうか？▼
+455|HERO|The handle that came off the steering wheel.▼|舵輪からとれた取っ手だ。▼
+271|淳平|Hmm... ^A handle...▼|取っ手・・。^取っ手か・・。▼
+310|淳平|If I put this in here... Then maybe....▼|もしかしたら、これを挿し込めば、アレを・・。▼
+357|一宮|Junpei, you're stronger than you look.▼|淳平くん、見かけによらず、すごい怪力だな。▼
+583|一宮|You pulled that handle off the wheel with your bare hands...▼|頑丈な取っ手を、素手でもぎとってしまうとは・・。▼
+391|淳平|No, I didn't! ^It just fell off!▼|もぎとったんじゃねえよっ！　^勝手にとれたんだ！▼
+380|HERO|Maybe I could use it to move something else...▼|これを使えばアレを動かすことができるかもしれない。▼
+182|HERO|A light. ^It looks kind of like a wilted flower.▼|ライトだ。^しおれた花のように垂れ下がっている。▼
+171|淳平|A chair...▼|椅子だな・・。▼
+225|HERO|Clover isn't talking much.▼|四葉の言葉は少ない。▼
+533|HERO|Well, I guess that's understandable... I mean, she's been through a lot.▼|今の彼女の精神状況を考えれば、それは当然のことだった。▼
+417|HERO|Really, it's more surprising that she's still together enough to talk at all...▼|むしろ言葉を返してくれることのほうが奇跡のように思えた。▼
+169|HERO|A chair. ^It seems solemn, somehow, and melancholy.▼|椅子だ。^ポツンと寂しげに置いてある。▼
+343|HERO|It's a wooden box. ^Maybe a case for letters?▼|木でできた箱が置いてある。^手紙か何かを入れるケースのようだ。▼
+265|淳平|Hey, Clover... You ever write letters?▼|なあ、四葉は手紙とかって書くのか？▼
+92|HERO|...Nothing.▼|返事がない。▼
+497|HERO|There's a wooden box on the desk. ^Doesn't look very suspicious.▼|机の上に木製のケースがある。^怪しい物は特にない。▼
+339|淳平|It's a light.▼|ライトが取り付けられてるな。▼
+532|HERO|Well, I guess she doesn't really feel like talking.▼|四葉に語りかけてみるが、返事がない。▼
+428|HERO|She's not really paying attention to anything, is she? ^Her mind must be somewhere else.▼|完全にうわの空・・。^心ここにあらずといった感じだ。▼
+492|HERO|There's a light bolted to the wall.▼|壁にライトが取り付けられている。▼
+470|HERO|The shelves are lined with books. ^Let's see what's in this blue one...▼|本棚に本が並んでいる。^一番右端の青い本を手に取ってみた。▼
+508|HERO|There's something written on it...▼|すると、表紙のところにこうあった。▼
+597|HERO|[Ship's Log]▼|[ＤＩＡＲＹ]▼
+280|淳平|Huh... ^Ship's log, huh...▼|航海日誌・・^か？▼
+471|HERO|The shelves are lined with books. ^Looks like they all have something to do with sailing.▼|本棚に本が並んでいる。^いずれも航海に関する専門書のようだった。▼
+393|淳平|None of these look very useful...▼|特に役に立ちそうもないな・・。▼
+469|HERO|The shelves are lined with books. ^All sailing books, apparently.▼|本棚に本が並んでいる。^航海に関する専門書のようだ。▼
+447|HERO|The DEAD is bolted to the wall here.▼|壁にＤＥＡＤが取り付けられている。▼
+358|四葉|Junpei... ^Are you trying to open that door?▼|淳平・・。^もしかして、そのドアを開けようとしてる？▼
+252|四葉|Forget it... It's pointless... ^I tried it earlier.▼|だとしたら、無理だよ・・。^さっき調べたの。▼
+336|四葉|It won't open.▼|ドアは開かないから・・。▼
+517|HERO|This is the door we came in through. ^We can't go back.▼|入ってきたドアだ。^後戻りはできない。▼
+346|HERO|It's locked. ^Well, actually, the handle just won't move.▼|鍵がかかっている。^というか、取っ手そのものが動かなかった。▼
+500|HERO|There's gotta be some sort of locking mechanism at work here, though...▼|オートロックになっていたらしい。▼
+452|HERO|The door handle won't move.▼|ドアの取っ手は動かない。▼
+494|HERO|There's a plate on the door. ^The letters are too scratched... I can't tell what it says.▼|ドアにプレートが貼り付けられている。^文字がかすれていて読めない。▼
+291|四葉|I guess this is probably for reading maps...or something...▼|この棚・・海図を見るための台の役割も兼ねてるんだね。▼
+571|淳平|Yeah, they probably spread the map out here and there to decide on the route.▼|ああ、ここに海図を広げて、船の針路を決めたりするんだろう。▼
+337|HERO|It's a cabinet where they store nautical maps, apparently.▼|海図が収められていた棚だ。▼
+338|四葉|It's a cabinet...▼|棚だね・・。▼
+570|淳平|Yeah, there sure are a lot of drawers here.▼|引き出しがたくさん付いてるな。▼
+227|HERO|Clover isn't very talkative. ^She looks kinda upset.▼|四葉の言葉は少ない。^沈むような顔をしている。▼
+166|HERO|A big cabinet. ^It has a bunch of drawers.▼|大きな棚だ。^引き出しがたくさん付いている。▼
+503|HERO|There's nothing left in the drawer.▼|引き出しにはもう何もない。▼
+506|HERO|There's something in this drawer... ^Is this...a map?▼|引き出しの中に何かある。^海図か・・？▼
+226|HERO|Clover isn't very talkative. ^She looks kinda out of it...▼|四葉の言葉は少ない。^ぼんやりと虚ろな瞳・・。▼
+320|HERO|Is she thinking about Snake?▼|やはりニルスのことを考えているのだろうか。▼
+170|HERO|A chair... ^There's nothing special about it.▼|椅子だ・・。^特に変わったところは見当たらない。▼
+449|HERO|The center drawer. ^Nothing in here anymore.▼|中央の引き出し。^もう何もない。▼
+276|HERO|Hold up, there's something in this one...▼|引き出しの中に何かある・・。▼
+466|HERO|The right drawer. ^Let's have a look... Nothing.▼|右側の引き出し。^開いてみたが何もない。▼
+467|HERO|The right drawer. ^Nothing in here.▼|右側の引き出し。^中には何もない。▼
+290|HERO|I feel like something happened here...▼|ここで何かが起きたような気がする・・▼
+221|HERO|Can't remember what, though. ^Whatever. Back to searching...▼|ただ、何が起きたのかは思い出せない。^探索を続けよう。▼
+462|HERO|The left drawer. ^Let's have a look... Nothing.▼|左側の引き出し。^開いてみたが何もない。▼
+463|HERO|The left drawer. ^Nothing in here.▼|左側の引き出し。^中には何もない。▼
+515|淳平|This is a pretty empty desk...▼|がらんとした机だな・・。▼
+387|四葉|My brother's desk looked a lot like this...▼|お兄ちゃんが使ってたのも、こんな感じだった・・。▼
+222|四葉|Cause he couldn't see, he never put stuff on it that he didn't need...▼|目が見えないから、余計な物は何も置いてなくて・・。▼
+230|HERO|Damn, that's... ^What am I supposed to say to that? Poor kid...▼|何も言ってやることができない。^胸が絞めつけられるようだ。▼
+235|HERO|Doesn't look like there's anything useful on the desk.▼|机の上・・使えそうな物は何もない。▼
+206|HERO|All right, I've got the nautical chart that matches up to these pins.▼|手元には、赤いピンと同じ位置を示した航海図がある。▼
+289|HERO|I don't think I need to spend any more time with this map.▼|もうこの地図は見なくてよさそうだ。▼
+341|HERO|It's a map of the world, with the Atlantic ocean in the middle.▼|壁に大西洋を中心にした世界地図が貼りつけられている。▼
+195|HERO|A world map with the Atlantic Ocean in the center. ^There are a number of red pins in several locations.▼|大西洋を中心にした世界地図。^各地に点々と赤いピンが刺さっている。▼
+548|HERO|What do these red pins mean...?▼|この赤いピンにはどんな意味が・・？▼
+540|HERO|Well, the nautical charts I picked up earlier have a map like this one...▼|一方手元には、さっき棚の引き出しから見つけた航海図の束がある。▼
+382|HERO|Maybe one of them matches up to the pins or something...▼|それを１枚ずつめくりながら、壁に貼り付けられた世界地図と見比べてみた。▼
+369|HERO|Let's see...▼|すると・・。▼
+542|淳平|Well, what do you know... Looks like this one's a match to the pins.▼|ん？　^赤いピンと同じ位置に印の付けられた航海図があるぞ。▼
+406|HERO|Okay, so we've got 7 locations, connected by straight lines...▼|そこには、世界各地の７ヶ所を結ぶ直線的な航路と、▼
+214|HERO|And each one has a word next to it. That's probably the speed...▼|おそらく速度を示しているのであろう、７つの英単語が記されていた。▼
+183|HERO|A map. ^It's got the Atlantic Ocean in the middle.▼|壁に地図が貼り付けられている。^大西洋を中心にした世界地図だ。▼
+266|四葉|Hey, Junpei... ^What do you think these red things are...?▼|ねえ淳平・・。^なんだろう、この赤いの・・。▼
+574|淳平|Yeah... They look like pins...▼|ああ、何かピンみたいなものが刺してあるな。▼
+551|四葉|What do you think they're for?▼|なんのために・・？▼
+561|淳平|Who knows?▼|さあ～？▼
+549|四葉|What do you mean "who knows?"▼|『さあ～』って・・。▼
+229|四葉|Come on! Be serious!▼|少しはまじめに考えてよ！！▼
+286|淳平|I am...▼|か、考えてるよ・・。▼
+418|四葉|Red pins on a map of the world... ^I wonder what they mean...▼|世界地図に刺さった赤いピン・・。^どんな意味があるんだろう？▼
+267|四葉|Hey, Junpei...?▼|ねえ淳平・・。▼
+585|四葉|You sure you don't have any, like, hints or clues or something?▼|さっき手に入れた物に、何か手がかりがあるんじゃないの・・？▼
+404|淳平|Oh... Hmm...yeah... ^Lemme see if they match up...▼|なるほど・・。^手に持って、見比べてみるか・・。▼
+481|HERO|There are a bunch of red pins on this map.▼|世界地図に赤いピンが刺してある。▼
+383|HERO|Maybe they match up to one of those other maps I found...▼|海図と見比べてみれば、何かわかるかもしれない。▼
+519|四葉|This map looks weird... ^What is it?▼|変な形・・。^何これ・・。▼
+340|淳平|It's a map of the world, but with the Atlantic Ocean in the middle.▼|世界地図だよ、大西洋を中心にした。▼
+332|淳平|It probably looks weird 'cause you're not used to seeing it that way.▼|普段見慣れてないから、違和感を覚えるんだろう。▼
+196|HERO|A world map with the Atlantic Ocean in the center. ^There's something on it...▼|大西洋を中心にした世界地図だ。^何か刺さっているようだが・・。▼
+453|HERO|The door to the chart room. ^Clover is over in the wheelhouse already.▼|海図室のドアだ。^四葉はすでに操舵室にいる。▼
+288|HERO|I don't need to open this door anymore.▼|もうこのドアを開く必要はないだろう。▼
+459|淳平|The helm...▼|舵輪か・・。▼
+544|一宮|Well, "steering wheel" might be a more appropriate term.▼|正確には操舵輪という。^舵を操るための輪っかだな。▼
+523|淳平|This thing won't budge. ^Feels like there's something keeping it in place...▼|この舵輪、動かないな。^軸のところで固定されてるみたいだ。▼
+557|一宮|What would be the point of moving it?▼|動かして、どうしようと言うんだい？▼
+472|一宮|The ship is stopped. ^What would be the use of steering it?▼|船は今、止まっている。^舵を切っても意味がないよ。▼
+566|淳平|Yeah, I know. Still...▼|まあ、そうだけど・・。▼
+458|HERO|The helm. ^It won't move.▼|舵輪だ。^固定されていて動かない。▼
+172|一宮|A compass. ^...It appears to be broken, however.▼|羅針盤だな。^どうやら壊れているようだ。▼
+584|一宮|You see? The glass cover has been smashed to pieces.▼|見たまえ、ガラスの部分が滅茶苦茶に破壊されている。▼
+167|HERO|A broken compass. ^Doesn't look like it'll be very useful.▼|壊れた羅針盤だ。^使えそうもない。▼
+176|淳平|A desk. ^Anything in the drawers...? ^Nope.▼|棚だ。^引き出しの中には・・^何もないな。▼
+502|HERO|There's nothing in the desk.▼|棚の中には何もない。▼
+90|一宮|*Sigh* This isn't good.▼|やれやれ、まいったな・・。▼
+430|一宮|So many drawers, but nothing inside of them...▼|これだけ引き出しがあって、すべて空とはね。▼
+177|HERO|A desk. ^There's nothing in the drawers.▼|棚だ。^引き出しの中には何もない。▼
+498|HERO|There's another room on the other side of the window.▼|窓ガラスの向こう側に部屋が見える。▼
+204|一宮|Ah, a human hammer.▼|それは巨大なピコピコハンマーだよ。▼
+510|一宮|They're often used to subdue large men like Seven.▼|セブンのような大男をぶん殴るときに使う。▼
+93|淳平|...What?▼|は・・？▼
+443|一宮|That was a joke, of course.▼|いや、もちろん冗談だよ。▼
+441|淳平|Thank you, Captain Obvious.▼|わかってる。▼
+200|淳平|Ace... ^You really kinda suck at making jokes...▼|一宮って・・^ものすごく冗談が下手だな。▼
+444|一宮|That was rather cruel...▼|ちょっと傷ついたぞ・・。▼
+345|HERO|It's just like the one on their left.▼|左手に立っているものと同じ装置がある。▼
+344|HERO|It's broken, though. Can't really use something that's broken.▼|壊れていて、使い物にはならない。▼
+173|HERO|A compass. ^Looks like it's connected to the helm.▼|羅針盤。^どうやら舵輪と連動しているようだ。▼
+175|淳平|A compass...▼|羅針盤だな・・。▼
+216|一宮|And what destiny does it point us to...?▼|果たして、我々の運命の行方はどっちだ・・？▼
+298|淳平|I really hope you don't think that sounded cool.▼|もしかして、ちょっと上手いこと言ったな、とか思ってる？▼
+174|HERO|A compass. ^The needle is pointing north.▼|羅針盤だ。^針は北を指している。▼
+522|一宮|This room is just like the other one... ^Metal plates bolted over the windows.▼|ここも同じか・・。^窓に鉄板が打ち付けられてるな。▼
+260|HERO|Heck, not just bolted... It looks like they've been welded on.▼|ボルトで固定されている上に溶接までされている。▼
+390|HERO|No way in hell are we going to get those off any time soon.▼|とてもじゃないが、引き剥がせそうもない。▼
+496|HERO|There's a thick iron plate covering the window.▼|分厚い鉄の板が窓を覆っている。▼
+342|HERO|It's a wooden board with a circular hole in it.▼|丸い穴がうがたれた木の板がある。▼
+482|HERO|There are a bunch of wooden planks piled up underneath the window.▼|窓の下に木の板が並んでいる。▼
+178|HERO|A digital scoreboard...or something like that. ^On the left side, it's got the names of the ports the ship will stop at along its route.▼|電光掲示板だ。^左側に航路の経由地と思しき地名が表示されている。▼
+350|一宮|Junpei take a look. ^The display panel looks different.▼|淳平くん、見たまえ。^さっきと表示が変わってるぞ。▼
+573|淳平|Yeah, you're right... ^Only the left half of it's on, though.▼|ああ、ほんとだ・・。^表示が左側半分だけになってるな。▼
+461|一宮|The last line... It says that the estimated arrival time at the final destination is 10 seconds past 3 o'clock.▼|最後の行――最終目的地への予定到着時刻も３時０分１０秒になっている。▼
+273|淳平|Hmm...▼|うむ・・。▼
+307|淳平|I wonder why they have seconds in there... Seems a little too specific.▼|それにしても、どうして秒まで指定してあるんだろうな？▼
+499|淳平|There's gotta be a reason for that...▼|何か意味があるとしか思えないんだが・・。▼
+270|一宮|Hm...? ^Oh...perhaps...▼|ん・・？　^もしかしたら・・。▼
+564|HERO|Woah! What's he doing--▼|そう言って一宮は、突然――▼
+240|一宮|Excuse me, Junpei.▼|淳平くん、ちょっと失礼。▼
+264|HERO|Hey! He took my pocket watch!▼|俺の手元から、懐中時計を奪い取った。▼
+257|淳平|H-Hey! ^ What the hell are you doing!?▼|お、おい！　^何するんだよ！▼
+363|一宮|Just trust me.▼|いいから黙っててくれ。▼
+335|一宮|It should be fine now.▼|さあ、これでＯＫだ。▼
+538|HERO|Well, thanks for giving me the pocket watch back, but you don't need to look so smug about it.▼|笑みを浮かべて、懐中時計を差し出してくる一宮。▼
+368|HERO|Let's see what he... ^Oh. He moved the hands...▼|俺はそれを受け取り、文字盤の部分に視線を落とした。^すると・・。▼
+99|淳平|10 seconds past 3 o'clock...▼|３時０分１０秒・・。▼
+401|淳平|Oh, so you changed it to match the final arrival time...▼|針を合わせたのか、最終目的地への予定到着時刻に・・。▼
+198|HERO|Ace nodded slowly.▼|一宮は静かにうなずいた。▼
+579|一宮|You know what to do next, right?▼|さあ、あとは何をすればいいのか、わかるだろう？▼
+254|一宮|Give it a shot.▼|試してみてくれ。▼
+403|淳平|Oh. Then, you mean...▼|ってことは、もしかして・・。▼
+299|一宮|I see. ^Good work, Junpei. ^You're a sharp one.▼|なるほど。^さすが淳平くんだ。^呑み込みが早い。▼
+581|一宮|You matched up the hands on the watch like I did earlier, didn't you?▼|さっき私がしたのと同じように、時計の針を合わせたんだね？▼
+398|一宮|Now you've set it to 10 seconds past 3 o'clock.▼|今度は３時０分１０秒に・・。▼
+587|淳平|Yup.▼|ああ、そうだ。▼
+479|一宮|Then surely you know what need to happen next.▼|では、次に何をなすべきかも、当然わかっているのだろう。▼
+364|一宮|Let's give a shot, shall we?▼|さあ、さっそく試してみようじゃないか。▼
+451|HERO|The display's changed. ^Now it's showing an estimated time of arrival of 10 seconds past 3 o'clock...▼|さっきと表示が変わっている。^最終目的地への到着時刻が３時０分１０秒に・・。▼
+476|HERO|The time.... Time...▼|時刻・・。時刻、か・・。▼
+460|HERO|The last line says 10 seconds past 3 o'clock...▼|さらに最後の行には３時０分１０秒という表示が・・。▼
+442|HERO|That must be the estimated time of arrival at the final port.▼|どうやら最終目的地への予定到着時刻のようだ。▼
+263|HERO|Hey! He just took my pocket watch!▼|俺の手元から、懐中時計を奪い取った。▼
+507|HERO|There's something on the wall that looks kind of like an arrival board.▼|壁に電光掲示板のようなものがある。▼
+483|HERO|There are a whole bunch of words on the left side of the display.▼|表示部分の左側半分にだけ、びっしりと文字が浮かんでいる。▼
+554|淳平|What the hell is this...?▼|なんだ、こりゃ・・？▼
+509|一宮|They're names of ports across the world.▼|世界各地の港の名前だよ。▼
+293|一宮|I imagine it's showing us the ship's route.▼|おそらく、船の航路の経由地を示しているのだろう。▼
+580|一宮|You know, just like the ones you might see at an airport.▼|ほら、空港とかによくあるじゃないか。▼
+598|一宮|"Departing XX Carrier XX Flight XX at XX:00"... ^ Like that.▼|『どこそこ発　何々航空　何便　何時到着』^・・あれと似たようなものだ。▼
+400|淳平|Oh, I get it. ^It does look like those are the names of all the ports along the ship's route.▼|なるほど・・。^確かに経由地の名前らしきものが並んでるな。▼
+329|淳平|It looks like only one of those has a time on it, though...▼|だが、到着時刻と思しきものは、たったひとつしか表示されてないぞ。▼
+475|一宮|The time on the last line, right?▼|最後の行にある時刻だな。▼
+98|一宮|10 seconds past 3 o'clock... ^Perhaps that's the arrival time?▼|３時０分１０秒、か・・。^最終目的地への予定到着時刻かもしれないな。▼
+209|HERO|An arrival board... The left side is filled with words.▼|電光掲示板――その左側半分にずらりと文字が並んでいる。▼
+328|HERO|It looks like 10 seconds past 3 o'clock is the arrival time for the final destination.▼|３時０分１０秒というのは、最終目的地への予定到着時刻を示しているらしい。▼
+219|淳平|But... Why are they showing even to the seconds...?▼|だが・・なんで秒まで・・？？？▼
+97|HERO|10 seconds past 3 o'clock... So that's when the ship arrives at the final destination.▼|３時０分１０秒――どうやら最終目的地への予定到着時刻のようだ。▼
+525|HERO|Time... ^The time...▼|時刻・・。^時刻、か・・。▼
+103|HERO|47 seconds and 25 minutes past 7 o'clock... I guess that's when the ship arrives at her final destination.▼|７時２５分４７秒――どうやら最終目的地への予定到着時刻のようだ。▼
+465|HERO|The needle of the pocket watch is pointing to the same time as well.▼|所持している懐中時計の針も、同じ時刻を示している。▼
+104|一宮|47 seconds and 25 minutes past 7 o'clock... ^ This time is suspicious.▼|７時２５分４７秒・・。^やはりこの時刻が気になるな。▼
+567|淳平|Yeah, I know.▼|ああ、そうだな。▼
+296|淳平|I mean it's set even to the last second.^ There has to be meaning behind it.▼|秒まで指定してあるし・・。^何か意味があるとしか思えない。▼
+199|HERO|Ace suddenly went up to Junpei....▼|そう言って一宮は、突然――▼
+306|HERO|I took it and looked at the needle.^ Then...▼|俺はそれを受け取り、文字盤の部分に視線を落とした。^すると・・。▼
+105|淳平|47 seconds and 25 minutes past 7 o'clock...▼|７時２５分４７秒・・。▼
+504|HERO|There's only stuff displayed on the left side.▼|黒い表示部分を埋め尽くすように、びっしりと文字が浮かんでいる。▼
+348|一宮|It's the name of the ports in the world.▼|これは世界各地の港の名前だよ。▼
+218|淳平|But there's only one line that shows the arrival time...▼|だが、到着時刻と思しきものは、たったひとつしか表示されてないぞ。▼
+205|一宮|Ah, the time on the bottom, right?▼|右端の最下段にある時刻だな。▼
+102|一宮|47 seconds and 25 minutes past 7 o'clock. ^Perhaps that's the arrival time?▼|７時２５分４７秒、か・・。^最終目的地への予定到着時刻かもしれないな。▼
+480|HERO|There a whole bunch of words on the arrival board.▼|電光掲示板にずらりと文字が並んでいる。▼
+330|HERO|It looks like they're showing the different stops on the ship's route, and the time it's expected to arrive at the final destination.▼|航路の経由地と、最終目的地への予定到着時刻を示しているらしい。▼
+474|HERO|The time is set to 25 minutes and 47 seconds past 7 o'clock.▼|その時刻は７時２５分４７秒になっている。▼
+563|淳平|Why would they specify seconds...?▼|なんで秒まで・・？？？▼
+552|淳平|What is this...some kind of display?▼|なんだよ、これ・・。^何かの表示板か？▼
+325|一宮|It looks a little like an electronic scoreboard. ^I imagine it was added recently.▼|電光掲示板のように見えるな。^おそらく後から取り付けられたものだろう。▼
+208|HERO|An arrival board, like at an airport. ^There's nothing on it right now, though.▼|電光掲示板のようだ。^何も表示されていない。▼
+367|HERO|Let's see if this'll open... ^No dice.▼|ドアノブをひねってみた。^押しても引いてもびくともしない。▼
+386|HERO|Must be locked.▼|鍵がかかっているようだ。▼
+512|HERO|This door is locked.▼|ドアには鍵がかかっている。▼
+450|淳平|The control for the lock. ^It says "OPEN".▼|ロックの制御装置。^『ＯＰＥＮ』と表示されている。▼
+331|一宮|It looks like this is the only exit.▼|見たところ、出口と思しきドアはここしかなさそうだね。▼
+179|HERO|A door. ^It's locked.▼|ドアがある。^鍵がかかっていて開かない。▼
+334|HERO|It says "OPEN" in bright green letters.▼|緑色の文字で『ＯＰＥＮ』と表示されている。▼
+505|HERO|There's some sort of square device embedded in this door.▼|ドアに四角い装置が取り付けられている。▼
+477|HERO|The watch is stuck in the hole. ^It says "OPEN" in green on the left.▼|時計が嵌まっている。^左上に緑色の文字が浮かんでいる。▼
+377|HERO|Looks like this is some sort of lock. ^It's got a weird-shaped indentation on it.▼|ロックの解除装置のようだ。^不思議な形をした窪みがある。▼
+201|HERO|Actually, it's shaped just like this pocket watch I've got...▼|一方、手元には、針を合わせた懐中時計が・・。▼
+370|淳平|Let's try putting this in there!▼|よし、嵌めてみよう！▼
+577|淳平|Yes! ^It says "OPEN" now!▼|よし！！　^表示が『ＯＰＥＮ』に変わったぞ！！▼
+255|一宮|Good work. ^It seems you were successful.▼|うむ。^どうやら上手くいったようだな。▼
+531|一宮|Well done, Junpei.▼|やるじゃないか、淳平くん。▼
+261|淳平|Heeeey! ^Clover!▼|おぉ――い！！　^四葉ぁ――っ！！▼
+558|四葉|What...?▼|なに・・？▼
+373|淳平|Look! We unlocked the door!▼|見ろよ、出口のロックが解除されたんだ！！▼
+397|淳平|Now we can get out of this roo--...▼|これでこの部屋を出ることが・・！！▼
+405|四葉|Oh...▼|そう・・。▼
+545|四葉|Well... Let's go then...▼|それじゃあ・・早く行こうよ・・。▼
+228|淳平|Clover...▼|四葉・・。▼
+295|HERO|I know that I'm supposed to put the pocket watch in this hole, but...▼|この窪みに懐中時計を嵌めればいいということはわかっているのだが・・。▼
+202|HERO|Actually, maybe the pocket watch would fit in there...▼|そこに懐中時計を嵌めてみた。^しかし・・。▼
+285|一宮|Huh? ^That's strange... ^Nothing's happening.▼|ん・・？　^妙だな・・。^なんの反応もないぞ。▼
+411|一宮|Perhaps we set it to the wrong time?▼|合わせた時刻が間違ってたのか・・？▼
+539|淳平|Well, the arrival board had the time for the final destination...▼|電光掲示板には、最終目的地への予定到着時刻が表示されていた。▼
+215|淳平|And we set the hands on the watch to that time, so...▼|時計の針は今、その時刻を示している。^ってことは・・。▼
+217|一宮|Are you saying that the arrival board has the wrong time?▼|掲示板の表示そのものに誤りがあった。^そういうことか。▼
+568|淳平|Yeah, I think it might.▼|だとすると・・▼
+530|淳平|We need to figure out how to get it to show the right one.▼|まずは掲示板の表示を正しくするところから始める必要がありそうだな。▼
+282|淳平|Huh...? ^This shape... ^ Maybe...▼|ん・・？　^この形・・。^もしかして・・。▼
+324|HERO|It does look like the pocket watch would fit here...▼|つぶやきながら、懐中時計を嵌めてみた。^しかし・・。▼
+395|淳平|Nothing.▼|何の変化もなし、か・・。▼
+294|一宮|I imagine the pocket watch ⑳f2.is⑳f0. intended to go in there.▼|『懐中時計を嵌める』という行為については、間違いではなさそうだが。▼
+278|一宮|However, we may need to do something with the watch first.▼|もしかしたら、時計に何らかの操作を施さないといけないのかもしれないな。▼
+518|淳平|This looks familiar... ^I saw something earlier that's the same shape as this hole, I know it...▼|この窪みの形・・。^どこかで見たような・・。▼
+513|一宮|This indentation has a rather unique shape. ^Perhaps we're supposed to put something in it?▼|不思議な形をした窪みがあるな。^何かを嵌め込むんじゃないか？▼
+559|淳平|What?▼|何かって、何を・・？▼
+323|一宮|Isn't it obvious? ^Something that's shaped the same.▼|決まってるだろう？　^これと同じ形をした物を、だよ。▼
+410|一宮|Perhaps the head of a person with a round face and a bun?▼|たとえば、チョンマゲを結った丸顔の人・・とかな。▼
+555|淳平|What the hell...▼|・・は？▼
+431|淳平|So, this square thing... ^It says "LOCK" here. That doesn't sound good.▼|ところでこの四角い物体・・。^赤い文字で『ＬＯＣＫ』って表示されてるな。▼
+537|一宮|Well, perhaps if we put something in that indentation, it will unlock?▼|窪みの部分に何かを嵌めれば、ロックが解除される・・▼
+287|一宮|I can't imagine what else it could be...▼|そういうことだろう。▼
+333|HERO|It says "LOCK" in bright red letters.▼|赤い文字で『ＬＯＣＫ』と表示されている。▼
+210|HERO|An engine order telegraph. ^I don't really think I need to be messing with that right now...▼|テレグラフだ。^今はそれよりも・・。▼
+207|淳平|All right, let's give this another shot!▼|よし、もう一度やってみよう！▼
+281|淳平|Huh...? ^That's weird... ^I thought I put in the right speed...▼|あれ・・？　^変だな・・。^正しい速度を入力したはずなんだが・・。▼
+232|淳平|Did I mess up?▼|何か間違ったかな・・？▼
+392|一宮|No, I don't think so.▼|いや、そんなことはないみたいだぞ。▼
+468|一宮|The same thing happened earlier, remember? ^There's been a change to the arrival board.▼|さっきと同じだ。^電光掲示板のほうに変化が・・。▼
+572|淳平|Yeah, you're right... ^Let's check it out!▼|ああ、ほんとだ・・。^行ってみよう！▼
+374|一宮|Look. ^Something's happened on the back wall of the wheelhouse.▼|見てくれ。^この操舵室の奥の壁に、ちゃんと変化は表れている。▼
+292|淳平|I have no idea what speed I'm supposed to set this to.▼|どの速度に合わせればいいのか、まったくわからないな。▼
+520|淳平|This must be another one of Zero's puzzles.▼|これもおそらくゼロの仕掛けてきたギミックだと思うんだが・・。▼
+379|HERO|Man, I have no idea what I'm supposed to--▼|そのときだった。^ふいに一宮が言った。▼
+352|一宮|Junpei, take a look at this.▼|淳平くん、見たまえ。▼
+372|一宮|Look at the door to the chart room... ^There's something up above it...▼|海図室の扉がある奥の壁・・。^その上のところに何かが・・。▼
+272|淳平|Hmm... ^Nothing's happening...▼|うーん・・。^何も起こらない、か・・。▼
+439|一宮|Take a look. ^Over there, above the door to the chart room...▼|見たまえ。^海図室の扉がある奥の壁・・。▼
+446|淳平|That's weird... ^Nothing happened...▼|おかしいな・・。^なんの反応もない・・。▼
+319|一宮|Indeed, and it appears there had been no change to the arrival board either.▼|掲示板にも変化はないな。▼
+309|一宮|Ideally, there ought to be a clue somewhere that might suggest what speed we need to input.▼|何か、入力すべき速度を知るための手がかりがあるといいんだが・・。▼
+351|一宮|Junpei! ^What's that you have there?!▼|って、淳平くん！！　^きみが持ってるそれはなんだね！？▼
+284|淳平|Huh? ^Oh, this? ^It's a nautical chart or something, I think. I found it in the chart room.▼|あ？　^これか？　^海図室で見つけた航海図だけど・・。▼
+553|一宮|What on Earth are you doing?! ^The speed is written right there!▼|ったく、きみは一体何をやってるんだ！！　^そこに速度が示されてるじゃないか！！▼
+233|一宮|Did you put in the speed it shows on the chart?!▼|ちゃんと、その速度の順番通りに入力したのかね！？▼
+389|一宮|No change in the arrival board either...▼|向こうの掲示板にも、変化はないな・・。▼
+582|淳平|You mean that arrival board over there...?▼|向こうの・・掲示板？▼
+388|一宮|Nevermind that, Junpei! ^What is that you're holding?▼|って――そんなことよりも淳平くん！！　^きみが持ってるそれはなんだね！？▼
+308|一宮|Ideally, there is a clue somewhere that might suggest what speed we ought to input.▼|何か、入力すべき速度を知るための手がかりがあるといいんだが・・。▼
+360|一宮|Just guessing won't get us far. We'd do better to look for clues, wouldn't you say?▼|デタラメにやるよりも、まずはそれを探すべきかもしれないな。▼
+521|HERO|This nautical chart has a number of differen speeds written on it.▼|所持している航海図には速度が記されている。▼
+316|HERO|If we put them in the way they're written here... Something ⑳f2.should⑳f0. happen. ^I hope...▼|たぶんその通りに入力すれば、何かが起こると思うのだが・・。▼
+361|HERO|Just putting in random stuff isn't going to get me anywhere. ^I need to find some clues.▼|やみくもに操作しても無駄だ。^何か手がかりを探そう。▼
+432|淳平|So...▼|さてと・・。▼
+301|淳平|I sure hope this handle fits...▼|この取っ手・・上手く嵌まってくれるといいんだが・・。▼
+576|淳平|Yes! It fits!▼|よし、嵌まったぞ！▼
+239|一宮|Excellent. ^That should allow us to operate the engine order telegraph.▼|うむ。^それならテレグラフを動かせそうだな。▼
+365|淳平|Let's give it a shot.▼|やってみるか・・。▼
+355|一宮|Junpei, what are you doing?▼|淳平くん、何をしてる？▼
+546|一宮|We're almost finished. There's only one thing left to do.▼|ここまで来たら、やることはひとつだろう。▼
+212|HERO|An engine order telegraph. ^There's no handle.▼|テレグラフだ。^ハンドルがない。▼
+314|HERO|If we can find a replacement handle I could probably get it to move.▼|何か代わりになるものを挿し込めば、動かすことができそうだが・・。▼
+213|一宮|An engine order telegraph. ^They used this on old ships to adjust the speed of the ship.▼|テレグラフだな。^船の速度を調節するための装置だ。▼
+371|淳平|Like the gear-shift in a car?▼|車でいうと、アクセルみたいなもんか。▼
+535|一宮|Well, it's a little different.▼|この装置は、船の動力機関と直接連動しているわけではないんだ。▼
+511|一宮|This device doesn't connect directly to the engine.▼|簡単に言ってしまうと、通信機みたいなもので・・。▼

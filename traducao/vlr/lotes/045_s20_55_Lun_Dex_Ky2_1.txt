@@ -1,0 +1,192 @@
+374|nov|Luna was dead.|ルナはすでに事切れていた。
+375|nov|Her eyes were flat and empty, the pupils dilated in what could have been terror.|呼吸はなく、脈もなく、瞳孔は不気味なほど散大していて、吸い込まれそうなほどに黒かった。
+376|nov|It felt...surreal.|現実味の失せた光景……。
+377|nov|Like I might blink, and then she would sit up again.|しばし我を忘れる。
+378|nov|She would smile and blush and look away nervously, and everything would be all right.|ついさっきまで彼女は笑っていたのに……。
+380|nov|I blinked. She lay there; still, dead, and pale.|もう彼女が動くことはなく、あのあまい声音を聞くこともできないのだ。
+382|nov|Grief cracked open like an egg and rage clambered out, hot and angry and screaming.|やり場のない怒りが込み上げてくる。
+383|nov|It clawed at the inside of my chest and pounded at the back of my eyes.|熱い血潮が逆巻くように全身を駆けめぐり、四肢の神経をチリチリと焦がした。
+384|nov|I squeezed them shut and ground my teeth. My hands balled into fists so tight they hurt.|俺はきつくまぶたを閉ざした。
+385|nov|I took a deep breath and opened my eyes again. Another breath. I stood up, and realized K was talking.|大きく息を吸い込んで立ち上がり、深々と重いため息を吐いて振り向いた。
+386|K|I believe she was...poisoned.|おそらく……毒殺されたのでしょう。
+387|K|See here...?|見てください。
+388|K|This device is some sort of syringe.|ルナさんのかたわらに注射器が転がっています。
+389|Phi|I think it's called an injection gun.|正確に言うと【INJECTION GUN】――【注射銃】だな。
+390|Phi|You can just put whatever you want in one of those vials, and then pull the trigger.|射出口を体に押しつけてトリガーを引くことにより、装填されたバイアルの薬液が注入される仕組みになっている。
+391|Phi|It's kind of like the needles in these bracelets.|要はこのバングルに仕込まれた注射装置と、同じようなものだ。
+392|K|The drug they used is the same as well.|薬液の種類まで一緒です。
+393|K|The label on the vial says tubocurarine.|バイアル――薬ビンのラベルには【ハイメトリン】と表記されています。
+394|Sig|The muscle relaxant.|例の筋弛緩薬か……。
+396|K|Since it's empty, I can only assume Luna was injected with it.|中身はなくなっていますから、ルナさんはたぶんこれを打ち込まれて……。
+397|K|You see the mark on her neck?|ほら、顎関節の下のあたりに円形の赤い充血痕があるでしょう？
+398|K|I believe it is safe to assume that is where her attacker injected the drug.|これは注射銃の先端部分が、陰圧によって皮膚を吸い上げた際にできたものと考えられます。
+399|K|Perhaps they chose the neck for the carotid artery?|さらにその中心部分には、針を刺したような痕跡も……。
+400|Phi|Then your guess is probably correct.|どうやら間違いなさそうだな。
+401|Phi|Luna was injected with tubocurarine, and it killed her.|ルナは、ここにある注射銃によってハイメトリンを投与されて殺されたと……。
+404|Sig|What about the others?|他のみんなは……？
+405|K|Should I go get them?|呼んできましょうか？
+406|Sig|No, never mind.|いや、いい。
+407|Sig|I want to get your story first.|まずはＫ、おまえから話を聞きたい。
+408|K|What do you mean?|なんでしょう？
+409|Sig|When you left us, you and Luna went off together, right?|おまえ、この階の倉庫で俺たちと別れたときに、ルナと一緒に出て行ったよな？
+411|Sig|But when we talked to Dio downstairs, he said he'd only seen you, not Luna.|だが、下の倉庫でディオと会ったときには、おまえはひとりだったそうじゃないか。
+412|Sig|Why is that?|なぜだ……？
+413|K|Luna and I split up as soon as we got to floor B.|ルナさんとはＢ階に下りてからすぐに別れたのです。
+414|K|We determined it would be more efficient.|そのほうが効率的ですからね。
+415|K|Two of us working separately could cover more ground in less time.|クォークくんや他の皆さんを探すには……。
+416|Phi|All right, so why were you late?|じゃあ、遅れた理由はなんだ……？
+417|K|What?|……え？
+418|Phi|You didn't show up till 20 minutes past the time we were supposed to meet.|おまえは約束の時間になっても姿を現わさず、およそ20分も遅れてＡ階の倉庫にやってきた。
+419|Phi|Sigma's asking you what you were doing.|それまで一体なにをしていたんだ……？
+420|K|I was...resuscitating.|それは……その……蘇生処置を……。
+421|Sig|Uh...resuscitating?|蘇生処置？
+422|K|Let me explain how I found her.|その前に、ルナさんを発見した経緯についてご説明しましょう。
+423|K|I had gone to the warehouse 5 minutes before our meeting time.|実は私は、集合時間の５分ほど前にあの倉庫に着いていたのです。
+424|K|You had yet to show up, as had Luna.|そこで私は、あなた方や、ルナさんが来るのを待っていました。
+425|K|I believe I was standing between the yellow and cyan doors.|ちょうど【黄色の扉】と【水色の扉】のあいだの付近だったと思います。
+426|K|Some minutes later I heard something.|それから数分後のことだったでしょうか。
+427|K|It came from behind the cyan door, and sounded like a woman's scream.|【水色の扉】のほうから、女性の叫び声が聞こえてきたのです。
+428|K|...Well, it was actually quite faint.|叫び声とは言っても、何枚もの扉をへだてて届けられたものだったので、
+429|K|It was several doors away, after all.|音量としてはとても弱々しく微かなものでしたが……。
+430|K|And as such, I couldn't quite make out what was being said.|ですから、なんと叫んでいたのかまではわかりません。
+431|K|Or even if I had heard it at all.|もしかしたら空耳かもしれない。
+432|K|It seemed entirely possible that I'd imagined it.|最初はそう思いました。
+433|K|I heard no other sounds for a few minutes following the scream.|事実それ以降は一切、声が聞こえてくることはなかったのです。
+434|K|Eventually the silence made me uncomfortable.|しかし時が経つにつれ、その不気味な静寂がむしろ、私に強い胸騒ぎを覚えさせました。
+435|K|Perhaps something _had_ happened.|やはり、なにかあったのではないか……。
+436|K|So I made my way to the crew quarters.|そう思った私はようやく意を決して、このキャビン区画へと向かうことにしたのです。
+437|K|As I entered the hallway, I noticed that the door to room 2 was slightly ajar.|通路に入ると、２号室の扉がわずかに開いていることに気づきました。
+438|K|That was when I first suspected something was amiss.|要するにこの部屋のことです。
+439|K|You can imagine the rest, I'm sure.|あとは……お察しのとおりになります。
+440|K|I ran into the room and found Luna on the floor.|私は室内へと飛び込んでいき、倒れたルナさんを発見したというわけです。
+441|Sig|So you're saying you spent a good 20 minutes trying to resuscitate her?|それから20分ものあいだ、蘇生処置を行なっていたと？
+442|K|Yes.|はい。
+443|K|I deduced that she had been injected with tubocurarine.|現場の状況から、ルナさんにハイメトリンが投与されたことは明らかでした。
+444|K|Her heart had stopped, so I attempted CPR.|そこで心臓マッサージと肺への圧迫を繰り返して……。
+445|K|To the best of my abilities, at least. With this mask, I was obviously unable to provide artificial respiration.|このマスクさえなければ、人工呼吸もできたのですがね。
+446|Sig|Why didn't you tell us?|どうしてすぐに知らせなかった……？
+447|K|Because I had no reason to believe you would be in the warehouse.|倉庫に、あなた方が来ているという確証はなかったからですよ。
+448|K|If you weren't, I would have wasted precious time.|もしもシグマさんとファイさんが遅刻していたら、
+449|K|I chose instead to begin resuscitation immediately.|誰もいない倉庫へと足を運んだ分、大幅なタイムロスになります。
+450|K|As you know, even a short time without oxygen can cause serious brain damage.|ご存知のとおり、蘇生処置は１分１秒を争うものです。
+451|K|I felt time was of the essence.|ですから、むやみに動きまわるよりは、そのまま処置を続けていたほうが得策だろうと考えたのです。
+452|K|But...|しかし……。
+455|Phi|Hey...|なあＫ……。
+456|Phi|How much time passed between when you heard the scream and when you came in here and found her?|おまえが叫び声を聞いてから、このキャビンへと駆けつけるまでの時間は、だいたいどれぐらいだったんだ？
+457|K|I'm afraid I can't say exactly, but I would hazard a guess that it was around 3 minutes.|情けないことに、ためらっていた時間がありますから、おそらく３分程度はかかったのではないかと……。
+458|Phi|Did you see the killer?|そのときに犯人は？
+459|K|No, I did not.|いいえ、見かけませんでした。
+460|Sig|Then they had 3 minutes to escape.|その３分のあいだに行方をくらましたってわけか。
+461|K|That would have been plenty of time.|３分もあれば十分でしょう。
+462|K|When you leave this room, immediately to your left is a door that connects to the hallway.|この部屋を出たら、すぐ左手に通路へとつながった扉があります。
+463|K|I assume they left that way.|そこから出て行ったのではないでしょうか。
+464|Phi|Is there any chance they hid in this room somewhere?|この部屋のどこかに隠れ潜んでいたという可能性は？
+465|K|No.|それはありません。
+466|K|I examined the room thoroughly before I left to find you.|シグマさんとファイさんを呼びに行くときに、念のため室内を調べましたから。
+467|K|Um...|あの……。
+468|K|May I say something?|よろしいでしょうか……？
+469|Phi|Yeah, sure.|なんだ？
+470|K|I'm not sure if this has anything to do with Luna, but there was something I wanted to point out.|ルナさんの件と関係あるのかどうかはわからないのですが、実はひとつ、お伝えしておきたいことがあるのです。
+471|K|Look at Alice.|アリスさんの姿を見てください。
+472|K|Do you notice anything?|なにか気づきませんか？
+477|Phi|The weapon...|凶器が……
+478|Sig|It's gone!|なくなってる……！？
+479|K|Indeed.|そうです。
+480|K|The wound suggests a knife, but I doubt we'll know now.|おそらくナイフと思われますが、とにかく胸に突き刺さっていたはずの例の物体が、消え失せているのです。
+481|Sig|Then did the killer take it?|犯人が抜き取ったのか？
+482|Phi|How would I know?|わからん。
+483|Sig|Maybe they took it before Luna was murdered...|ルナが殺される前に？
+484|Phi|Why are you asking me?|わからん。
+485|Sig|If they had it, why not use it to kill Luna?|だとしたら、どうして犯人は、手元にあるその凶器を使わなかったんだろう？
+486|Phi|Hmm...|ふむ。
+487|Phi|Yeah...that would make sense...|それなら……わからんこともないな。
+488|Sig|What?|……？
+489|Phi|Sigma, if you were going to kill someone, which of these two methods would you use?|シグマ……もしもおまえが人を殺すとしたら、注射銃と刃物と、どっちを使う？
+490|Sig|I wouldn't kill anyone.|俺は人は殺さん。
+491|Phi|This is hypothetical.|もしもの話だよ。
+492|K|I would choose the injection gun.|私なら、迷うことなく注射銃のほうを使いますね。
+493|Phi|Right?|だよな。
+494|Phi|Most people would choose that.|それが人の心理というものだ。
+495|Phi|The more you can divorce yourself from the actual _killing,_ the easier it is to kill someone. There's a big difference between stabbing someone and injecting them with poison.|あいだに間接的な工程が挟まれば挟まるほど、人を殺すときの抵抗感は低くなる。
+496|Sig|So you're saying they took the knife before they killed her?|じゃあ、やっぱりルナが殺される前に……。
+497|Phi|No. I don't know either way.|だから、それについてはわからんと言ってるだろうが。
+498|Phi|They could have taken it afterwards. There's no way for us to know.|抜き取ったのは、ルナを殺した後かもしれん。
+499|Sig|Could they have done that in the 3 minutes before K got here?|Ｋが駆けつけるまでの３分のあいだに、か？
+500|Phi|It's not impossible.|不可能ではないだろう。
+501|Phi|Three minutes is longer than you think.|３分というのは、思っているよりも長いもんだぞ？
+503|Phi|Anyway, what I was trying to say is that I don't know when they took the knife, or whatever it was.|とにかく、私が言いたいのは『どのタイミングで凶器が抜き取られたのかはわからない』ということだ。
+504|Phi|We came here to get Alice's bracelet, and then K came by later...|私とシグマがこの部屋でアリスのバングルを回収してから、Ｋが駆けつけるまでのあいだ――。
+505|Phi|There was probably about a 30 minute window.|およそ30分ほどになるかな。
+506|Phi|Anyone could have taken it.|その間ならば、誰でも凶器を手に入れることができたはずだ。
+507|Phi|They might not even have been the same person who killed Luna.|もしかしたらそれは、ルナを殺した犯人とはまったく別の人物かもしれない。
+508|Phi|Or it could be.|あるいは同じ人物かもしれない。
+509|Phi|There really isn't any way to know.|わからない。
+510|Phi|And if we don't know, we really shouldn't try and draw conclusions.|わからないことは考えないほうが身のためだ。
+511|Phi|That could color our reasoning, and that's not good.|推理をする上で、妙な先入観を抱くことほど危険なものはない。
+512|Phi|Conclusions without any evidence are useless.|根拠のない情報などただのゴミ――。
+513|Phi|So just forget any conclusions you might have come up with. Save that brain space for something more useful.|そんなものはバッサリと切り捨てて、むしろ脳内メモリに空きを作ったほうが賢明だ。
+514|Phi|Well, I think that about covers it.|それが、今のこの状況で私が言えることのすべてになる。
+515|Phi|We clear?|わかったか？
+518|Sig|Yeah...|わかったよ……。
+519|Phi|Good.|よろしい。
+522|Phi|Anyway.|さてと……。
+523|Phi|We should tell the others.|他の連中にも……伝えないとな……。
+524|K|About Luna, you mean?|ルナさんのこと……ですね……。
+526|K|We should go to the white doors, then.|では【白の扉】の前へと向かうことにしましょう。
+527|K|Dio should still be there. Hopefully Tenmyouji and Clover will be there as well.|ディオさんはあそこにいるはずですし、おそらく天明寺さんと四葉さんも……。
+528|Sig|Yeah, good point.|ああ、そうだな……。
+529|Sig|Once it's time to open that door, I'm sure they'll show up.|第１扉の開放時刻になればやって来るだろう。
+530|nov|K nodded, and picked up Luna's bracelet.|俺がそう告げると、Ｋは静かにルナのそばへと歩み寄り、そこに転がっていた彼女のバングルを拾い上げた。
+531|K|Please, take this with you.|さあ、これを持っていってください。
+532|nov|He held it out to me.|Ｋがバングルを差し出す。
+533|nov|I stared down at the bracelet.|だが素直に受け取る気にはなれなかった。
+534|nov|It felt wrong to just _take_ it...|なんだかルナに悪いような気がして……。
+535|nov|Like we were just using and abandoning her...|まるで彼女を犠牲にして、俺たちだけが先に進んでしまうようで……。
+536|K|Is something the matter?|どうしたんですか、シグマさん。
+537|K|You and Phi are the magenta pair.|シグマさんとファイさんは【紫色のペアバン】――。
+538|K|Without the green solo bracelet, you won't be able to open the secondary door.|この【緑のソロバン】がなければ【白の第２扉】を開くことができないのですよ？
+539|Sig|I know.|わかってるよ。
+540|Sig|It's just...|わかってるが……。
+541|K|Then...|だったら……。
+542|nov|He pressed the bracelet gently into my hand.|Ｋはそう言って俺の手を取ると、そこに無理やりバングルを押しつけてきた。
+543|K|If you don't wish Luna's death to be meaningless, then you must survive.|生き残るのも、ルナさんのためですよ……？
+544|K|Or do you intend to die without catching her killer?|それとも、彼女を殺した犯人を捕まえずに無駄死にするつもりですか？
+547|Sig|Right. Yes.|わかったよ。
+548|nov|I sighed and closed my hand around the cold metal.|俺は深く沈むような吐息をこぼし、手の平のバングルを握りしめた。
+549|K|Good. Shall we go?|さあ、行きましょう。
+550|Phi|Wait...|待て……。
+553|Phi|Shit...|まずいぞ……。
+554|Sig|Did something happen?|なにか……あったのか……？
+555|Phi|No...|あったんじゃない……。
+556|Phi|Well...|あるんだ……。
+557|Phi|Not yet.|これから……。
+558|Phi|We might be looking at a worst-case scenario.|場合によっては、最悪の事態になるかもしれん……。
+559|K|Ah...excuse me?|最悪の……事態？
+560|Phi|God...|そうだ。
+561|Phi|What the hell is wrong with me?|私としたことが、どうかしていた。
+562|Phi|How did I miss this...|よりにもよってこんな大事なことに気づかなかったとは。
+563|Phi|I'm sorry.|すまん……。
+564|Phi|This is my fault.|私のせいだ……。
+565|Phi|It's just...there was so much going on. I wasn't thinking...|あまりにもいろんなことがありすぎて、そこまで意識がまわらなかったんだよ。
+566|Sig|What is it, goddamnit!|だから何なんだよ！
+567|Sig|What did you miss!?|一体なにに気づいたっていうんだ！
+571|Phi|Quark.|クォークの……ことだ。
+572|Sig|Quark...?|クォーク……？
+573|Sig|...Oh!|そうか！
+574|Sig|Oh shit!|わかったぞ！
+575|Sig|Tenmyouji is a red solo.|天明寺は【赤のソロバン】――。
+576|Sig|Clover's a cyan pair.|四葉は【水色のペアバン】――。
+577|Sig|Quark's the other cyan pair. If he's not with them, they can't get through the secondary door!|もうひとりの【水ペア】であるクォークがいないと【白の第２扉】を開くことができないんだな！？
+578|Phi|Yeah.|ああ……。
+579|Phi|Exactly.|そうだ……。
+580|K|Oh dear...|なるほど……。
+581|K|This _is_ bad.|それは非常にまずいですね……。
+582|K|And if they haven't gotten in by the time the primary door shuts, they'll be penalized.|第１扉が閉鎖されるまでに中に入らなければ【ペナルティ】が科せられることになります。
+583|K|If we haven't found Quark by then...|つまり、それまでにクォークくんを見つけることができなければ、３人とも……。
+584|Sig|Time!|残り時間は……！
+585|Sig|How much time do we have left?|あと何分だ……！
+586|Sig|Aw no...|そんな……。
+589|K|Let's just go to the warehouse on floor B.|とにかく、Ｂ階の倉庫に向かいましょう。
+590|K|Perhaps Quark has already been found.|もしかしたら、クォークくんはすでに見つかっているかもしれません。
+591|Sig|I sure hope so.|ああ、その望みにかけるしかないな。
+592|Sig|Let's move!|――行こう！

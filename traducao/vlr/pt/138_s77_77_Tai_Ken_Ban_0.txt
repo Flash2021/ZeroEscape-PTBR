@@ -1,0 +1,103 @@
+0|Este jogo é formado por duas partes:
+1|a Fuga e o Romance.
+2|Se escolher "Romance", você joga a parte Romance.
+3|Se escolher "Fuga", você joga a parte Fuga.
+4|Escolha a que quiser experimentar.
+19|Enfim, deve ser para quem trabalha neste lugar.
+28|Não sei...
+31|Foi na madrugada do Natal, 25 de dezembro.
+32|Entrei no carro, respirei a fumaça branca que de repente jorrou junto aos meus pés e perdi a consciência...
+34|Quando dei por mim, estava dentro de um elevador apertado.
+35|No meu pulso esquerdo havia uma pulseira que eu nunca tinha visto.
+36|E, ali dentro...
+37|...estava também uma garota que eu nunca tinha visto.
+38|Eu não a conhecia, mas...
+39|...não sei por quê, ela parecia me conhecer.
+40|Ei, quem é você, afinal...?!
+43|Depois disso, escapamos do elevador...
+44|...e, num armazém enorme, encontramos cinco pessoas.
+45|Entendi, já saquei.
+46|Quer dizer que os cinco tavam presos no mesmo elevador?
+54|E os outros três?
+65|E, nesse momento... apareceu um homem com um traje que ninguém sabia o que era.
+67|Ele trazia uma garota nos braços.
+69|Assim que deu esse grito, a Alice correu até a garota.
+72|Pelo visto, as duas se conheciam.
+73|Já...¶o homem de traje e máscara de aço...
+74|Quem é você?!
+75|Por que é que você tá vestido assim?!
+76|Quando o pressionei, ele respondeu:
+84|E foi assim que, naquele armazém enorme, nove pessoas ficaram frente a frente.
+85|Em seguida, como se estivesse esperando por isso, um coelho apareceu.
+86|Oi, oi! Finalmente tá todo mundo aqui, né?
+87|Eu tava esperando.
+88|O... O que é esse troço...?
+89|O meu nome é Zero III... Eu sou o rei deste país!
+96|As regras eram as seguintes.
+97|Primeiro, cada disputa era de dois contra um.
+98|O que cada lado tinha que fazer era simples...
+99|Entrar numa sala chamada Sala AB e escolher, no aparelho que havia lá dentro, entre "cooperar" e "trair".
+100|Se os dois lados cooperarem, cada um ganha 2 BP.
+101|Já se os dois lados traírem, os BP não mudam.
+102|E se um lado trair e o outro cooperar?
+103|Nesse caso, quem traiu ganha 3 BP...
+104|...e quem cooperou perde 2 BP.
+105|Aliás, o que são esses BP...?
+106|É o número que aparece no visor da pulseira que puseram no nosso pulso.
+107|Parece que o nome oficial é "Bracelet Points", os pontos da pulseira.
+108|Todos começam com... 3...
+110|E o que é que acontece se os BP diminuírem?
+112|Eu vou contaaar!
+123|Não dava para recusar o jogo.
+124|Se alguém fizesse isso, seria quebra das regras, e a penalidade viria na hora.
+125|Então nós nove nos dividimos em três equipes...
+126|Eu fiquei com a Alice e a Phi, e viemos para cá... para a área do alojamento.
+137|Certo...!
+139|O Zero falou que, por aqui, tem um cartão-chave que abre as tais Salas AB.
+140|Enquanto a gente não achar esse cartão-chave, não dá pra começar o jogo. Por isso...
+142|Bom, tudo bem. Vamos começar a busca!
+143|Quando eu disse isso, a Alice e a Phi se mexeram.
+144|A Alice entrou correndo no quarto 2 do alojamento, e a Phi, no quarto 4.
+145|Para avançar a história,¶toque em qualquer ponto da tela.¶¶Também dá para avançar com o botão X.
+146|Se tocar no botão de avanço, na ponta direita da barra de menu, ele muda de "MANUAL" para "AUTO", e a história passa a avançar sozinha.
+147|Se tocar no botão de avanço quando ele estiver em "AUTO", ele muda para "PULAR", e a história passa depressa.
+148|Se tocar no botão de avanço quando ele estiver em "PULAR", ele volta para "MANUAL", e você avança no seu ritmo.¶¶O botão quadrado faz a mesma coisa.
+149|Romance
+150|Fuga
+5|Aqui é...
+10|Hum...
+12|É isso mesmo.
+15|Sim...
+16|Mas... "alguém"... quem?
+21|Não sei.
+22|Não pergunte para mim.
+25|Será uma mina de carvão...?
+26|Hum...
+41|O meu nome é Phi.
+47|Não.
+49|Peraí.
+51|Sou eu.
+53|Oi, prazer!
+56|...Né?
+57|É, isso mesmo.
+59|Em pessoa.
+61|Alice sou eu.
+62|E esta é a Luna...
+63|M-M-M-Muito prazer!
+64|Conto com vocês!
+68|Clover!
+70|Ali...ce...
+71|Que lugar... é este...?
+77|Eu sou...
+79|Eu não me lembro.
+80|De nada...
+93|E o nome dele é...
+94|JOGO NONÁÁÁÁÁÁRIO!
+111|Muito bem.
+115|Resumindo...
+129|Vamos ver?
+130|Vamos.
+131|Não dá...
+132|Tá trancada.
+134|Provavelmente...
+23|Para começar, não sei nem para que serve este lugar.

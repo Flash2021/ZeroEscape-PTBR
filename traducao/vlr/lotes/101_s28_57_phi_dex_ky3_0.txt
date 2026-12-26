@@ -1,0 +1,209 @@
+0|Sig|Is this it?|ここか……？
+2|Phi|This is one of them, all right.|確かに……例の爆弾だな。
+3|Sig|And it's number two, apparently.|番号は【02】――。
+4|Sig|Well, at least we've found them all now...|これで３つすべての爆弾が見つかったことになるわけか。
+5|Phi|No. There could be more.|いや、そうとは限らないだろう。
+6|Phi|Like K said, there might be a number four bomb out there. We have no way to know.|Ｋが言っていたとおり【04】以上がどこかに存在する可能性も……。
+9|Sig|Did you tell anyone else about this, Clover?|四葉、他のみんなには知らせたのか？
+10|Clo|Well, um, not really, but...uh...|知らせたっていうか、えーと……うんと……。
+11|Clo|I wasn't the first person to find it.|そもそも最初にこれを見つけたのは、私じゃないの。
+12|Phi|Who was?|じゃあ、誰が……？
+13|Clo|K and Luna.|Ｋとルナ。
+14|Clo|After they found it, they came to the infirmary and told the rest of us.|ふたりが爆弾を見つけて、それで医務室に知らせにきて。
+15|Sig|Who was in the infirmary?|そのとき医務室には誰がいたんだ？
+16|Clo|Everyone.|みんないたよ。
+17|Clo|Tenmyouji and Dio were there.|天明寺さんとディオ。
+18|Clo|So were Alice and Quark of course...|それからもちろんアリスとクォークも……。
+19|Clo|Although they were still asleep.|ただアリスとクォークは、マンドレインのせいで眠ったままだったけど……。
+20|Phi|So everyone who wasn't asleep knows about the bomb.|では、そのふたりを除けば、全員が知っていることになるわけだな。
+21|Phi|I see.|この爆弾の存在を……。
+23|Sig|There's nobody else here, though.|だが、姿が見当たらないぞ？
+24|Sig|Where'd they all go?|他のみんなはどこに行ったんだ？
+25|Clo|Right after we came here to look at the bomb, they all left.|シグマとファイを探しに行ったんだよ。
+26|Clo|They were going to go look for you two.|一度ここに来て、爆弾があることを確かめてからね。
+27|Sig|What about Alice and Quark?|アリスとクォークの様子はどうだった？
+28|Clo|They're the same...|小康状態っていうのかな……？
+29|Clo|Still sleeping.|ふたりとも、すやすやと安らかな寝息を立てて眠ってて……。
+30|Clo|We checked them out just to be sure, but they seemed fine.|念のため、バイタルサインも確認したけど、特に異常はないみたいだったよ。
+31|Sig|That's good.|そうか……。
+32|nov|Phi and I looked at one another and let out a small sigh of relief.|俺とファイは顔を見あわせ……/ホッと安堵の吐息をもらした。
+33|Clo|Oh, right...|あ、そうだ……。
+34|Clo|I checked everybody's bracelets when we were in the infirmary.|医務室にいた４人のバングル……。
+35|Clo|Did you want to know what they were?|いちおう色を確かめておいたから、教えとくね。
+36|nov|It took her only a moment to explain.|四葉の話によると……
+37|nov|Alice was a green solo...|まずアリスのバングルは【緑】の【ソロ】になっていたという。
+39|nov|...And Quark was a blue solo.|彼のバングルは【青】の【ソロ】に変わっていたらしい。
+40|nov|Dio's bracelet made him a yellow pair...|続けてディオのバングルだが、その表示は【黄色】の/【ペア】になっていて……
+41|nov|...And Tenmyouji was a cyan pair.|最後に残った【水色】の【ペア】は、天明寺の左腕に示されていたようだ。
+42|Sig|So...what are our options for groups?|すると……次回の組み合わせはどうなる？
+43|Phi|The next set of doors to open are going to be the white doors.|次に開くことになるＣＤは【白の扉】だ。
+44|Phi|That means we'll have to mix our colors so that we get white.|したがって、合成色が【白】になる組み合わせを考えればいいことになる。
+45|nov|Phi laid out what that would mean.|そう言ってファイは、次の組み合わせについて教えてくれた。
+47|nov|Phi and Tenmyouji (cyan) would pair with me (red).|【水ペアのファイ・天明寺】と/【赤ソロの 『俺』 】が組んで【白の扉】を開く。
+48|nov|K and Dio (yellow) would pair with Quark (blue).|【黄ペアのＫ・ディオ】と/【青ソロのクォーク】が組んで【白の扉】を開く。
+49|nov|Clover and Luna (magenta) would pair with Alice (green).|【紫ペアの 四葉 ・ ルナ 】と/【緑ソロの アリス 】が組んで【白の扉】を開く。
+50|Clo|Huh?|え……？
+51|Clo|There's only one option?|次は【パターンＡ】だけなの？
+53|Phi|Any other combinations don't make white.|【白の第２扉】を開くには、この組み合わせ以外はありえない。
+54|Sig|What about Alice and Quark?|アリスとクォークはどうする？
+55|Sig|Luna said it's going to be a while until they wake up.|しばらく目覚めないとルナは言ってたが……。
+56|Phi|We'll just have to carry them.|どうするもなにも、抱えていくしかないだろう。
+57|Phi|The secondary doors won't open without three bracelets.|第２扉は３つのバングルがなければ開かないんだからな。
+58|Phi|And if we can't open them...|もしも開くことができなければ……。
+59|Sig|Yeah. We'll get penalized.|例の【ペナルティ】か……。
+61|Clo|Don't worry about Alice.|アリスのことなら、心配要らないよ。
+62|Clo|I'm on her team.|私、同じチームだし……。
+63|Sig|Are you saying you can carry her?|抱いていくっていうのか？
+65|Clo|Well, I can get Luna to help me...|ルナにも手伝ってもらって……。
+66|Phi|True, I'm sure she'd be happy to help.|確かに、ルナなら進んで手を貸してくれるだろうな。
+67|Sig|What about Quark?|クォークのほうは……？
+68|Phi|He's on K's team.|同じチームにＫがいる。
+69|Phi|There shouldn't be any issues there.|あいつに任せておけば、大丈夫だろう。
+72|Sig|Well, we still need to figure out what we're going to do about this bomb.|それにしても、一体どうすりゃいいんだ、この爆弾……。
+73|Sig|Alice said we should be safe as long as it's not triggered with the remote...|アリスは『リモコンのスイッチが押されない限りは安全だ』みたいなことを言ってたが……。
+74|Clo|Maybe, but we can't just leave them here forever.|だからって、ずっとこのままにはしておけないよね。
+75|Clo|I mean, if they go off then everything in, like, a couple hundred kilometers is gonna get fried...|最悪の場合は、半径数百kmの圏内が、熱線で焼き尽くされちゃうかもしれないっていうのに……。
+77|Sig|A couple hundred kilometers?|半径……数百km！？
+78|Sig|What are you talking about?|おい、どういうことだ、四葉……。
+79|Sig|That bomb should only have about as much explosive power as a ton of TNT.|ここに設置されてるのは、ＴＮＴ換算で１ｔクラスの爆弾だったはず。
+80|Sig|...Which is nothing to sniff at, but that's nowhere near the kind of yield you're talking about—|確かにそれでも脅威的であることに違いはないが、さすがに半径数百kmを焼き尽くすほどの威力は―――
+81|Clo|It could be.|あるかもしれないんだよ、それが。
+82|Clo|What if these bombs are just, like, the detonator?|場合によっては……。
+84|Sig|Oh..._oh_!|ああ、そうか、そういうことか……！
+85|Sig|You mean there might be a bunch more anti-hydrogen around here somewhere!|もしかしたらこの施設の中には、もっと大量の反水素原子が保管されてるかもしれないんだな！？
+86|Phi|I get it...|そうか……。
+87|Phi|So that's what you're talking about.|そういうことか……。
+88|Phi|There's more anti-hydrogen around here, isn't there?|もしかしたらこの施設の中には、もっと大量の反水素原子が保管されてるかもしれないんだな？
+89|Phi|Yeah. Right over there...|あそこに見える……
+90|Sig|Yep. Right over there.|あそこに見える……
+91|Phi|The reactor.|対消滅反応炉で使用するために……。
+92|Clo|Yeah.|そういうこと。
+93|Clo|There are supposed to only be eighteen antimatter reactors in the whole world.|いま世界には、合計で【18基】の対消滅反応炉が存在してるって言われてるんだけど……
+94|Clo|If that's one of them...|もしもあれが、そのうちのひとつだったとしたら……
+95|Clo|Then there's a _lot_ of anti-hydrogen.|ここに保管されてる反水素原子の量は……たぶん……
+96|Sig|How much is a lot?|たぶん……？
+97|Clo|Three and a half kilograms.|【3.5kg】――。
+98|Sig|Th-Three and a half?!|さ――【3.5kg】！？
+99|Sig|That's like 10,000 times more than Alice's 350 mg!|それっておまえ、アリスが例に挙げた【350mg】の１万倍の量じゃないか！
+100|Clo|If there really is that much...|そうなるね……。
+101|Clo|And if it does explode...|だから、もしもそのすべてが誘爆とかしちゃったりしたら……
+102|Phi|Then we would be looking at an explosion roughly 10,000 times more powerful than the bomb dropped on Hiroshima.|広島に投下された原子爆弾の、１万倍のエネルギーが放出されることになるな。
+104|Sig|That's...that's insane...|１万倍の……エネルギーって……。
+107|Phi|Wait, Clover, how did you know that?|ところで四葉、どうしておまえがそんなことを知ってる？
+108|Clo|K-Know what?|そ、そんなことって……？
+109|Phi|That stuff about antimatter reactors.|対消滅反応炉の件についてだよ。
+110|Clo|Um...well...that's, uh...during my training, they—|えーと……それは……その……研修のときに……。
+111|Sig|Training for what?|なんの研修だ……？
+112|Clo|Um, my job...?|仕事の……。
+113|Sig|Ah, of course.|なるほど。
+114|Sig|I didn't realize waiters these days needed to memorize how many operational antimatter reactors there were worldwide.|最近のカフェバーでは、店長が対消滅反応炉の数について教えてくれるってわけか。
+115|Sig|Or how much fuel each one of those reactors might be storing.|しかもご丁寧にそこに保管されてる反水素原子の量まで。
+118|Sig|You don't work at a cafe, do you?|カフェバーで働いてるっていうのは、嘘だな？
+119|Clo|Did you hear about that from Alice?|カフェバーのこと、アリスから聞いたの……？
+121|Clo|Oh...|そっか……。
+122|Clo|Well, um, she's right then.|じゃあ、ほんとだよ。
+123|Sig|And why are you using _antimatter reactors_ at a cafe?!|じゃあってなんだよ、じゃあって！
+124|Clo|That's, uh...what we call the...coffee machines...|お米を炊く機械のこと。
+125|Sig|W-What...? Are you fucking with me?|お、おまえ……ふざけてるのか？
+126|Clo|I'm telling you the truth! I work at a cafe!|とにかく、カフェバーで働いてるのは事実なんだってば！
+127|Clo|It just might, um, be a kind of fake job to divert attention? I think they call it a cover...|ただそれは、世を忍ぶ仮の姿だったりもするんだけど……。
+128|Sig|What?|は……？
+129|Phi|Then what's your real job?|だったら、本当の仕事は何なんだ……？
+132|Clo|I'm sorry...|ごめん……。
+133|Clo|I really can't tell you anything else.|これ以上、詳しいことは言えないの。
+135|Clo|It's classified.|機密事項だから。
+136|Sig|Classified by who?|なんの、機密事項なんだ？
+137|Clo|The government...|国家の……。
+138|Phi|The government?|国家……？
+139|Sig|That's right...|ああ、そういや、アリスも言ってたな。
+140|Sig|Alice said it was her job to eliminate enemies of the state, or something.|『国家の敵を排除するのが仕事だ』って……。
+141|Sig|So you two _do_ work together.|おまえらやっぱり、同じ組織で働いてるんだな？
+145|Clo|Ah!|あっ！
+146|Clo|Oh no!|大変！
+147|Clo|Check your bracelets! How much time do we have left?|バングルの残り時間、確かめてみて！？
+148|Sig|What are you talking about?|残り時間？
+149|Clo|How long until the doors open!|ＣＤの第１扉が開くまでの時間のこと！
+150|Clo|Come on, quickly!|ほら、早く！
+151|Sig|Damn...|うっ……。
+152|Sig|We were supposed to have met up five minutes ago!|約束の時間……５分も過ぎてるじゃないか！
+153|Clo|I'm heading back then!|というわけだから、私はひと足先に行ってるね！
+154|Clo|Remember, we're supposed to meet at the infirmary!|集合場所の医務室に！
+155|Clo|You guys hurry back, okay?|ふたりも早く来てよ！？
+156|Clo|Bye!|それじゃあ――またあとで！
+158|Sig|You haven't— ^...Damnit.|ちょっと待てよ、四……葉……。
+160|Sig|And she's gone.|行っちまったな……。
+163|Sig|Fine.|仕方ない。
+164|Sig|She's right, you know. We need to get going.|俺たちも後を追うとするか。
+165|Phi|Hold on.|いや、待ってくれ。
+166|Phi|I need to check something really quick.|その前に、確かめておきたいことがある。
+167|Sig|Uh...what?|確かめて……おきたいこと……？
+170|Lun|Oh, there you are.|ああ、シグマさん、ファイさん……遅かったじゃないですか。
+171|Lun|You're late. What were you doing?|なにをしてたんです？
+172|Phi|Nothing.|ああ、ちょっとな。
+173|nov|When we arrived everyone else was already back.|医務室にはすでに全員が集まっていた。
+177|nov|Quark and Alice hadn't left, of course.|クォークの姿もあった。
+178|nov|They were both sleeping soundly, any traces of the madness we'd seen earlier long gone.|ふたりとも、安らかな寝息を立てて眠っている。
+180|K|Clover told us.|四葉さんから話はうかがいました。
+181|K|You've seen the bomb in the control room?|制御室にあった爆弾【02】――おふたりもご覧になったようですね。
+182|Sig|Yeah, with our own eyes.|ああ、しっかりとこの目で確かめたよ。
+183|Dio|So what the hell should we do?|一体、どうすりゃいいんだ……？
+184|Dio|That makes three bombs...|爆弾はこれで３つ発見されたことになるわけだが……。
+185|Ten|Well, we have to do _something_.|無論、あのまま放置しておくわけにはいかんじゃろうな。
+186|Ten|They're bombs for God's sake.|なにか対策を講じなければ……。
+187|Phi|There is a quick and simple solution.|だったら、手っ取り早い方法がある。
+188|Clo|Really...?|手っ取り早い……方法？
+189|Phi|Remember what Alice said?|まずはアリスが言っていたことを思い出してくれ。
+192|Ali|You see it? Right here. There's a port.|側面のところにコネクタがついてるでしょ？
+195|K|So if we have the password, we can deactivate them?|つまり……そのパスワードさえわかれば、すべては解決すると……？
+196|Dio|Whoa whoa, hold on a second.|いや、ちょっと待ってくれ。
+197|Dio|That's great and all, but we need that password input device she was talking about.|その前に、パスワードを入力するには【専用の端末】が必要だったはず。
+198|Dio|Without that, we're still boned even if we did have the password.|そいつがなければ、どうすることもできないんじゃないのか？
+199|Phi|Not a problem.|ご心配なく。
+200|Phi|We've resolved that issue.|その件については、すでに解決済みだ。
+201|Dio|Huh?|……え？
+202|Phi|Show them.|シグマ、見せてやってくれ。
+203|nov|I nodded, and pulled it out of my pocket.|俺は深くうなずくと、ポケットからひとつの装置を取り出し一同の前に披露した。
+204|Lun|That was in the safe in the control room.|これって、制御室の金庫にあったものじゃないですか。
+205|Sig|Exactly.|ああ、そのとおりだ。
+206|Sig|We didn't have any idea what it was at first, but Phi figured it out.|あのときは、なにに使うものなのかさっぱりわからなかったが、ついさっき……ファイが気づいてな。
+207|Sig|After Clover left, we tested it.|それで、ふたりで確かめてみることにしたんだよ。
+210|Phi|Turned out I was right.|装置のプラグは見事にはまったんだ。
+211|Phi|It fit perfectly.|爆弾のコネクタに。
+212|Sig|Couldn't get it to do anything, though.|挙動確認もすでに終えている。
+213|Sig|We plugged in a couple random characters, but all we got was an error.|適当に文字を入力してみたら、反応が返ってきたんだ。
+217|Phi|Still, I'm sure this is the thing Alice was talking about. We just didn't have the right password.|というわけで、アリスが言っていた【専用の端末】については、もう探す必要はないんだよ。
+218|Ten|But...why was it in the control room?|じゃが……どうしてそんなものが、制御室に……。
+219|Clo|Do you think Zero Sr. put it here for us?|ゼロボスが……用意してたってこと？
+220|K|That would suggest it was also Zero Sr. who set up the bombs.|だとすると、爆弾を仕掛けたのも、ゼロボスということになりそうですが……。
+221|Lun|Doesn't that seem odd, though?|でも……それってなんか、おかしくないですか？
+222|Lun|Zero Sr. wants us to play the Nonary Game, right?|ゼロボスの目的は、私たちにノナリーゲームをさせることにあるわけでしょう？
+223|Lun|So why would he set bombs?|だとしたら、どうして爆弾なんてものを……。
+224|Dio|Maybe he wants to blow this whole place up if someone commits some crazy violation of the rules?|誰かがとんでもないルール違反を犯したら、この施設もろとも吹っ飛ばすつもりでいるんじゃないのか？
+225|Lun|That doesn't make sense.|そんなの変ですよ。
+226|Lun|Our bracelets already have poison in them.|だって、私たちがはめているバングルには【ハイメトリン】という毒薬が仕込まれてるんですよ？
+227|Lun|If someone breaks a rule, all he has to do is activate their bracelet.|もしも誰かがルール違反を犯したら、それを注入すればいいだけのことじゃないですか。
+228|Sig|Yeah... You're right.|確かに……それもそうだな……。
+233|Phi|Well, whatever the case is, there's one thing we can be sure of.|いずれにせよ、ひとつだけ確かなことがある。
+234|Phi|The person who set these bombs is one of us.|爆弾を仕掛けた犯人は、確実にこの中に存在するということだ。
+235|Phi|Whether or not that person is _also_ Zero Sr. isn't particularly relevant at the moment.|そいつがゼロボスなのかどうかはともかくとして……。
+236|Phi|But what _is_ relevant is that they know the deactivation password.|当然のごとく、そいつは緊急解除用のパスワードを知っているはず。
+237|Phi|If we can figure out who that person is, and question them...|だとしたら、その犯人を突き止めて追及すれば……。
+238|Ten|...We can get the password and turn the bombs off.|爆弾の機能を停止させることができる、と……。
+240|Phi|That would be my quick and easy method.|それが、私の言った『最も手っ取り早い方法』になる。
+243|Phi|So fess up.|さあ、正直に名乗り出てくれ。
+244|Phi|Which one of you set the bombs?|爆弾を仕掛けたのは、誰なんだ……？
+245|Phi|...Not that I expect you to do that.|と言ったところで『はい、それは私です』なんて素直に白状してくれるわけがないよな。
+246|Phi|So we're going to be checking everyone.|そこでこれから、ボディチェックを行おうと思う。
+247|K|Checking us...?|ボディ……チェック？
+248|Phi|Yes.|ああ、そうだ。
+249|Phi|Once they're set, the bombs are controlled by a remote.|設置された爆弾は遠隔操作式――。
+250|Phi|It stands to reason that whoever set them has that remote.|したがって犯人は、それを起爆させるためのリモコンのようなものを所持していると考えられる。
+251|Dio|So you're going to search us for it?|そいつをこれから……見つけようっていうのか？
+252|Phi|Yes.|そのとおり。
+254|Phi|No buts.|『でも』はなしだ。
+255|Phi|If you refuse, that implicates you.|もしも拒否したら、即座にそいつを犯人と見なす。
+256|Phi|Do what I say, and you'll be fine, assuming you _are_ actually innocent.|疑われたくなかったら、素直に従うことだ。
+257|Phi|Understand?|……いいな？
+260|Phi|No reason to wait. Let's get started.|さてと、それではさっそくだが、始めさせてもらうことにしよう。
+261|Phi|Anyone want to volunteer to go first? No?|まず最初にチェックを受けてもらうのは……。
+262|Phi|All right. Let's see...|えーと……そうだな……。

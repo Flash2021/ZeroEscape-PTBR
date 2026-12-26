@@ -1,0 +1,320 @@
+0|Clo|I think this is called a...dimple key?|白い鍵だね。ディンプルキーって言うのかな？
+1|Clo|It's pretty thick, too.|ボコボコとした穴があって、厚みも結構あるよ。
+2||A white key.|白い鍵だ。
+3|Clo|Could this go to the clock...?|これってもしかして、あの時計の……。
+4|Sig|Huh?|え？
+5|Clo|Oh, nothing...|ううん、なんでもない……。
+6||A white key. ^Impressive girth.|白い鍵だ。結構な厚みがある。
+7|Clo|This just looks like a...normal key.|銀色の……普通の鍵だね。
+8|Clo|Have you seen any keyholes that look like they might fit it?|この鍵が合いそうな鍵穴、どこかで見かけなかった？
+9||A silver key.|銀色の鍵だ。
+10|Clo|*Sniff* ^*Sniff*|くんかくんか……。くんかくんか……。
+11|Clo|Does this kinda smell like seawater?|なんかこれ、海の匂いがするよ？
+12|Sig|What are you, a dog...?|犬かおまえは……。
+13|Clo|Woof!|わん！
+14||A silver key. ^It smells like the ocean.|銀色の鍵だ。海の匂いがするらしい。
+15|Clo|This is Ellen. She's a mysterious intelligent life form from the outer reaches of space.|宇宙の彼方からやって来た、謎の知的生命体クラリスちゃんだよ。
+16|Sig|Don't give it a name!|勝手に名前をつけるな！
+17|Sig|Here. ^Here, take it.|ほれ。ほれほれ。
+18|Clo|H-Hey! Stop it!|ちょ、ちょっとやめてよ！
+19|Clo|What if it grabs onto my face and lay eggs in me or something!|顔面にペタッとはりついて、卵とか産みつけられちゃったらどうするの！
+20|Sig|Ha! ^Come on, it just wants to give you a hug.|ふっ、大丈夫だ。こいつは知的生命体なんかじゃない。
+21|Sig|Besides, it's not even alive.|ついでに言っておくと、生命体ですらない。
+22|Sig|It's a _thing_. Man-made. Like a toy or something.|こいつはただの作り物――人工クラゲだよ。
+23|Clo|But it's digesting a chunk of meat!|でも、中に消化中の肉片が……。
+24|Sig|That's not meat!|だから肉片なんかじゃないって言ってんだろ！
+25|Clo|Then what is it?|じゃあなに？
+26|Sig|Hold on. ^I'll pull it out now.|待ってろ。今取り出してやるから。
+27|Clo|It's human flesh!|霊長類の肉片だね。
+28|Sig|No it's not! ^It's a ceramic tile!|違う！セラミックで出来たただのパネルだ！
+29|Clo|Oh, well, yeah I guess it is only red on one side.|あ、よく見たら、赤いのは片面だけなんだ。
+30||A circular tile that's red on one side.|片面が赤く塗られた円形のパネルだ。
+31|Clo|I wonder if this is part of something...|これ、なにかの一部なのかなぁ？
+32|Clo|It seems kinda weird that the red coloring doesn't go all the way to the edges, right?|ふちのところの彩色が、なんか不自然に途切れてるように見えるんだよね。
+33|Clo|Maybe we need to put it somewhere...circular...|もしかしたらどこかに嵌めるのかも……。丸い穴みたいなところに……。
+34||A circular tile that's red on one side.|片面が赤く塗られた円形のパネル。
+35||Clover thinks maybe we should put it in a circular hole...|四葉は『丸い穴のようなところに嵌めるのではないか』と言っていたが……。
+36||A chip with a green light on it. ^Not sure what it does.|緑の発光体が埋め込まれた謎のチップだ。
+38|Clo|I wonder what this thing is...|それにしても、何なんだろうね、これ……。
+39|Clo|What do you think "ZO—" is supposed to mean?|端っこに【ZO－】って書いてあるけど……。
+40|Sig|That's actually "NO," not "ZO." ^It probably stands for "number."|【NO1（ナンバーワン）】だろ、どう考えても。
+41|Clo|Oh, so it means "number 1"?|１番ってこと？
+42|Sig|Yeah, I think so.|１番ってことだ。
+43|Clo|Then we just have to use it on the first of something.|じゃあ【１番】のところに使うのかもね。
+44||A chip with a green light on it. ^Not sure what it does. ^"NO1" is written on one side of it.|緑の発光体が埋め込まれた謎のチップ。【NO1】と記されている。
+45||A withered plant.|枯れ果てた観葉植物だ。
+46||There's a bit of red plastic sticking out of the trunk.|幹のところに、赤いプラスチックのカケラが突き刺さっているが、
+47||It's in there real good, though. I can't pull it out.|奥のほうでなにかに引っかかっているらしく、抜き取ることができない。
+48||A withered plant. ^There's a bit of red plastic sticking out of the trunk.|枯れ果てた観葉植物だ。幹のところに赤いプラスチックのカケラが突き刺さっている。
+49||A withered plant. ^If I put this in the number 1 pod...|枯れ果てた観葉植物だ。おそらくこいつを１号ポッドの中に入れれば……。
+51||A healthy plant.|みずみずしい観葉植物だ。
+52||There's a bit of green plastic sticking out of the trunk.|幹のところに緑色をしたプラスチックのカケラが突き刺さっているが、
+54||A healthy plant. ^There's a bit of green plastic sticking out of the trunk.|みずみずしい観葉植物だ。幹のところに緑色をしたプラスチックのカケラが突き刺さっている。
+55|Clo|What're you doing?! ^Hurry up and put it in!|シグマ、なにやってるの！？早く試験を……！
+56||A healthy plant. ^This should work for the pod.|みずみずしい観葉植物。例の試験とやらに使えそうだ。
+57|Clo|I wonder what this is...|なんだろう、これ……。
+58|Clo|A memory card, maybe? It's got those metal pin things on it...|メモリーカードかなぁ？金属製の端子みたいなやつがついてるし……。
+59||A memory card. ^It's red.|メモリーカードのようだ。赤い色をしている。
+60||A memory card. ^It's green.|メモリーカードのようだ。緑色をしている。
+61|Sig|Huh? ^This is...|ん？これは……。
+62|Clo|It's a password for the safe!|金庫のパスワードだ！
+63|Clo|Huh? ^This one is different...|あれ？さっきとは表示が変わってるね。
+64|Clo|All the symbols are in different spots...|違う記号、違う配列になってるみたい……。
+65|Clo|A tablet.|ハンディモニターだね。
+66|Sig|There's a message on it...|画面にメッセージが表示されてるな。
+67||"Four pieces for the first password. ^One piece for the second password."|【第１のパスは駒が４つ】【第２のパスは駒が１つ】
+68|Sig|What the hell is that supposed to mean?|なんじゃ、こりゃ……？
+69||If I touch it, the screen changes.|続けてモニターに触れると、画面に変化が……。
+70||A tablet. ^The screen says the following:|ハンディモニターだ。画面には次のようなメッセージが表示されている。
+72||If I touch it, the screen changes.|続けてモニターに触れると、画面が切り替わり……。
+73|Clo|Good job!|やったね、シグマ！
+74|Clo|You logged in!|認証をクリアできたみたいだよ！
+75|Sig|Yeah, but look at the screen...|それよりも見ろ。モニターの表示が……。
+76|Sig|Heh. Thought so...|ふっ、やっぱりか……。
+77|Clo|Nice work, Sigma!|すごいじゃん、シグマ！よくわかったね！
+78|Sig|Yeah, I guess.|まあな。
+79|Clo|Oh, wait... ^Look...|あ、待って。モニターの表示が……。
+80||Well, I solved it, but I just used the same letters as before.|いちおうクリアはしたようだが、入力したのはさっきと同じ文字列だ。
+84||I've found the first password, but what about the second one?|第１のパスは解けたようだが第２のほうは……？
+85||I've found the second password, but what about the first one?|第２のパスは解けたようだが第１のほうがわからない。
+86||I should have another look at that board game.|例のスゴロク画面をもう一度確かめてみるか。
+87|Clo|Um... ^Do you think maybe "pieces" could mean, like, the pieces in the board game?|ねえシグマ……【駒】ってもしかして、スゴロクの【駒】のことじゃないかな？
+88|Sig|"Pieces"?|【駒】？
+89|Clo|Don't you remember what it said on the tablet before the password screen popped up?|ほら、パスワードの入力画面の前にメッセージが表示されてたでしょ？
+90|Clo|Like... "Four pieces for the first password. One piece for the second password."^¶Those pieces.|【第１のパスは駒が４つ】【第２のパスは駒が１つ】……/その【駒】のこと。
+91|Sig|Uh...^okay, but what board game are you talking about?|それで……スゴロクっていうのは？
+92|Clo|You already forgot?!|え！？忘れちゃったの！？
+93||This is pointless. ^I don't know what password I'm supposed to put in here.|ダメだ。入力すべき４文字のパスワードがわからない。
+94||Clover said it might have something to do with a board game...|四葉は『スゴロクと関係があるのではないか』と言っていたが……。
+95||I should go have another look at that game I guess.|例のスゴロクの画面、もう一度確かめてみるか……。
+96|Sig|Damn... ^I'm stumped.|うーん……わけがわからんな。
+97|Sig|I know I need a four-letter password, but...that's about it.|４文字のパスワードを入力すればいいってことだけはわかったが……。
+98|Clo|Wasn't there a message on the tablet before it got to the password screen?|確か、入力画面の前にメッセージが表示されてたよね？
+99|Sig|You mean the one that said something about "Four pieces for the first password. One piece for the second password"?|【第１のパスは駒が４つ】【第２のパスは駒が１つ】……/ってやつか？
+100|Clo|Yeah. ^I think that's supposed to be your hint.|うん。たぶんあれがパスワードのヒントになってると思うんだけど……。
+101|Sig|Maybe, but it doesn't really seem like enough...|って言っても、それだけじゃな……。
+102||I don't think I have enough information to solve this one. ^I should probably look around the room a little more.|どうやら手がかりが足りないようだ。もう少し室内を調べてみよう。
+103||We found this key in the safe. ^It should open the exit…|金庫に入っていた鍵。たぶんこれを使えば出口の扉を開くことが……。
+106|Clo|It's a mi-re-do.|ミレドだね。
+107|Sig|It's a sofa!|ソファだよ！
+108||A greyish sofa tucked into the corner of the room.|部屋の隅に灰色のソファが置いてある。
+109|Sig|A wall clock. Nothing strange here.|なんの変哲もないただの壁掛け時計だな。
+110|Clo|What?! ^Are you serious!? ^Are we even looking at the same clock!? _Everything about it_ is abnormal!|はあ～？なに言っちゃってるの？どっからどう見ても変哲ありまくりでしょーが！
+111|Sig|Really? ^Totally looks like a regular clock to me.|そうか？俺には普通の時計に見えるが……。
+112|Clo|Oh my gosh...|ったくもう……。
+113|Clo|Okay, abnormality number one! ^No hands!|変哲ナンバーその１！この時計には針がない。
+114|Sig|Oh yeah, I guess it doesn't have any...|あ、ああ、確かに……言われてみれば……。
+115|Clo|What do you mean, you guess! ^How could you miss that?!|『言われてみれば』じゃないよ、もう！こんなのパッと見れば、すぐに気づくことじゃん！
+117|Clo|_Anyway_. ^Abnormality number two! ^There's some weird green glowy thing.|次――変哲ナンバーその２！文字盤の６のところに、緑色に発光する奇妙な物体がある。
+118|Sig|Oh, yeah, there is... ^What is that?|お、ほんとだ……。こいつは一体なんだ？
+119|Sig|I guess there's no way to know without taking it out...|手に取ってみないと、よくわからんな……。
+120|Clo|But there's a cover, right? You can't get to it.|でも、文字盤はカバーに覆われちゃってるよ？
+121|Sig|Yeah, and it won't open. ^Shoot.|ダメだ……。開かん。
+122|Clo|Well duh. ^There's no way it's gonna be that easy.|だよね。そう簡単にいくはずがないもん。
+123|Sig|So if we want this...green...thing, we have to figure out a way to get that cover open.|要するにここにある緑色の発光物体を手に入れるためには、まずはこのカバーを開く必要があると……。
+124|Clo|Yup.|そうなるね。
+125|Clo|Abnormality number three is the hole on the bottom left corner.|というわけで次――変哲ナンバーその３は、時計の左下にあいてる穴について。
+126|Sig|Huh... ^I wonder what it is.|ふむ……。なんだろうな、この穴……。
+127|Clo|I think it's probably a keyhole.|たぶん鍵穴だと思うけど……。
+128|Sig|Oh ho! ^Then that means—|鍵穴か……。だとしたら……！
+129|Clo|Wait! ^We can think later. ^I've got two more points of abnormality.|待って！考えるのは後にしようよ。他にも変哲ポイントは２つもあるんだからさ。
+131|Clo|Number four! ^Turn your attention to the other side of the clock! ^Specifically the bottom right corner.|その４！今度は逆側に注目してみて？時計の右下のところ。
+132|Clo|What do you think these are?|これ、なんだと思う？
+133|Sig|Well, they're two slots, painted red and green...|赤と緑に塗り分けられた溝がふたつ……。
+134|Sig|Do you think they're for memory cards?|カードスロットか？
+135|Clo|They sure look like they are.|そうみたいだね。
+136|Clo|And I've saved the best for last.|さて、長くなっちゃったけど、いよいよ最後だよ。
+137|Clo|Abnormality number five is about number four.|変哲ナンバーその５はナンバー４について。
+139|Clo|Look, see where it says "NO.4" on the clock face?|ほら、文字盤の真ん中らへんのところに【NO.4】って書いてあるでしょ？
+140|Clo|That "NO.4" is the fifth abnormality.|この【NO.4】って文字が、第５番目の変哲ポイントってこと。
+141|Sig|Ah yes. I see. It is rather odd.|なるほど、確かに意味がわからんな。
+142|Sig|Does that mean this is the fourth clock?|４番目の時計ってことか……？
+144|Clo|Anyway, those are the five weird things about this clock.|以上、この時計には怪しげなところが５つもあるんだよ。
+145|Clo|Where were you looking, anyway?|シグマ、一体どこに目つけてるの？
+146|Sig|Uh...at the clock?|いちおう眉毛の下に……。
+147|Clo|Then your eyes must be worse than I thought.|そう、だったら壊れてるんじゃない？その目。
+148|Clo|Although...|あ……でもごめん。
+149|Clo|You know, I think we might actually be able to clear up one of those five points right now...|今挙げた５つの変哲ポイントのうち、１つはすぐに解決されちゃうかもね。
+151|Clo|What, I have to explain everything? ^Look at your hand.|わからないの？自分の手の平を見てみてよ。
+152|Clo|Please tell me you know what to do with that.|今握りしめてるものを使えば……ね？
+153|Sig|Ha ha! ^It's open!|よし！開いたぞ！
+154||A handless clock underneath a glass cover. ^The bottom left corner has something that looks like a keyhole.|カバーに覆われた針のない時計。左下に鍵穴らしきものがついている。
+155|Sig|Huh? ^That's strange...|あれ？変だな……。
+156|Clo|What is it?|どうしたの？
+157|Sig|The key doesn't fit.|鍵が合わないみたいなんだ。
+158|Clo|Hm. ^You think maybe this key goes somewhere else, then?|そう。だったらその鍵は別の場所で使うんじゃない？
+159|Sig|Like where?|別の場所……？
+160||A handless clock underneath a glass cover. ^There's something that looks like a keyhole, but the key I've got right now doesn't fit.|カバーに覆われた針のない時計。左下に鍵穴らしきものがあるが、俺が今握りしめている鍵は合わないようだ。
+162|Clo|Hey, this is probably where it goes...|ねえシグマ、さっき手に入れたもの、使ってみたらどう？
+163|Sig|Where _what_ goes?|さっき手に入れたもの……？
+165||Clover seems to think I have something that goes here...|四葉は『さっき手に入れたものを使ってみてはどうか？』と言っていたが……。
+166||A clock with no hands.|針のない時計だ。
+167||It says "NO.4" on that face, and below that is a strange object that glows with green light.|文字盤の中央付近に【NO.4】と記されていて、そのすぐ下のところには緑色に発光する奇妙な物体がある。
+168||The cover is preventing me from getting...whatever it is...out.|文字盤はカバーに覆われているため、その物体を取り出すことはできない。
+169||There's also what looks like a keyhole on the bottom left corner of the clock, and two holes that looks like they're card slots on the bottom right.|また、時計の左下には鍵穴が、右下にはカードスロットのようなものがついている。
+174|Sig|Argh! ^There's too much going on here! I'm getting confused!|あーっ！情報量が多すぎて混乱する！
+175|Clo|H-Hey, calm down...|ちょ、ちょっと落ち着いてよ、シグマ……。
+176|Clo|How about trying to find the key first? ^We need one that looks like it'd fit in this keyhole...|だったら、まずは鍵を探さない……？この鍵穴に合いそうな鍵を……。
+177||A handless clock underneath a glass cover. ^I need to find a key to open it.|カバーに覆われた針のない時計。まずは鍵を探そう。
+178|Sig|Hm... ^Well, I guess I'll grab this thing first.|えーと……まずはこの謎の物体を……。
+179|Clo|Four o'clock...|４時……
+180|Sig|Five minutes past...|５分だな……。
+181||The hands on the clock are poing to 4:05.|時計の針が【４時５分】を指している。
+182||The clock with "NO.4" written on it. ^The hands are pointing to 4:05.|【NO.4】と書かれた時計だ。針は【４時５分】を指し示している。
+183||There's an hour hand on the face now. ^It's pointing to the 4.|文字盤に短針が表示されている。針は【４時】のところを指している。
+184||There's a minute hand on the face now. ^It's pointing to five past.|文字盤に長針が表示されている。針は【５分】のところを指している。
+185|Clo|I wonder why this clock doesn't have any hands...|それにしても、なんで針がないんだろう、この時計……。
+186|Sig|Dunno why it says "NO.4" either.|【NO.4】って文字についても謎のままだな。
+187|Clo|What do you think those two slots are for?|右下のカードスロットと、なにか関係があるのかな？
+188|Sig|Well, maybe we get a clue or something if we put some memory cards in them?|ここにメモリーカードみたいなものを突き挿せば、なにか手がかりが得られると……？
+189|Clo|I'm not sure... ^Hey, wait.|わからないけど……。あ、待って。
+190|Clo|Don't you have a memory card?|メモリーカードって、もしかして……。
+192||A handless clock. ^It has two slots. One is red and one is green.|針のない壁掛け時計だ。右下にカードスロットらしきものがついている。
+193||There is a card in each slot.|２つのカードスロットに赤と緑のメモリーカードが刺さっている。
+194|Clo|It did it again! ^There's another hand!|まただ！針がもう１本表示されたよ！
+195|Sig|Looks like an hour hand... ^It's pointing to 4:00.|今度は短針か……。【４時】のところを指してるぞ。
+196|Clo|Look! There's a hand on the face now!|見て、シグマ！文字盤に針が……！
+197|Sig|Is this an...hour hand?|これは……短針か……？
+198|Sig|It's pointing to 4:00.|【４時】のところを指してるな……。
+200|Sig|A minute hand this time... ^Looks like it's pointing to 5 past.|今度は長針か……。【５分】のところを指してるぞ。
+202|Sig|Is this a...minute hand?|これは……長針か……？
+203|Sig|It's pointing to 5 past...|【５分】のところを指してるな……。
+204||I've already inserted the red card. ^Now I just need to put the green one in...|赤のメモリーカードが刺さっている。あとは緑のメモリーカードを挿せば……。
+205||I've already inserted the green card. ^All I need to do is put the red memory card in...|緑のメモリーカードが刺さっている。あとは赤のメモリーカードを挿せば……。
+206|Clo|What are you doing?|ちょっとシグマ、なにやってるの？
+208|Clo|I'm saying you've got what you need to solve this one. ^Get on with it!|さっきのアレのことだよ。ここに使うんじゃないの？
+209||Two different colored slots.|２色に塗り分けられたカードスロットだ。
+210||Clover seems to think I have what I need to solve this...|四葉は『さっきのアレをここに使うんじゃないか』と言っていたが……。
+211||These look like card slots. ^There's a red one and a green one.|カードスロットのようだ。赤のスロットと緑のスロットがある。
+212|Sig|These are card slots, right?|やっぱりこれ、カードスロットだよな？
+213|Clo|There's a red one and a green one.|赤いやつと緑のやつがあるね。
+214|Clo|Think you're supposed to put a red card in the red slot, and a green card in the green one?|赤いほうには赤いカードを、緑のほうには緑のカードを挿すのかな？
+215||Two different-colored card slots. ^The cards probably match the colors of their slots.|２色に塗り分けられたカードスロット。赤いほうには赤いカードを、緑のほうには緑のカードを挿すのだろう。
+216||There are two jellyfish floating lazily in the tank.|水槽の中、２匹のクラゲがぷかぷかと漂っている。
+217|Clo|Oh my gosh! ^Aliens!|こ、これは！宇宙からやって来た謎の知的生命体！
+218|Sig|Pretty sure they're just jellyfish...|ただのクラゲだと思うが……。
+219|Clo|Aliens.|３人いるね。
+220|Sig|There are three _jellyfish_. ^Two yellow ones, and a purple one.|３匹な。黄色いのが２匹に、紫色のが１匹だ。
+221|Clo|What's that inside the purple one? ^Is it digesting human flesh?|紫色の中にあるのはなんだろう？消化中の人肉かな？
+222|Sig|Wh-Why would you even _think_ something like that?|こ、怖いこと言うなよ……。
+223|Sig|I don't think it's meat anyway.|そもそもあのピンクの物体、質感的に肉って感じじゃなさそうだぞ？
+224|Sig|Look at it... ^It's too solid. I think it's a tile of some sort...|もっと硬質な……円形のパネルみたいだ。
+225|Clo|Hm...|うーん、パネルかぁ……。
+226|Sig|I wonder if we can get it out...|どうにかして取り出せないもんかな……。
+227||There's a circular tile inside the purple jellyfish.|紫色のクラゲの中に、円形のパネルのようなものがある。
+228||If I can get the tank open, maybe I can get it out.|【水槽のふた】を開けば、取り出すことができるかもしれない。
+229||The lid to the tank.|水槽のふただ。
+230|Sig|What the hell... ^There's a second lid.|おいおい、なんだよ……。水槽の上にもう１枚、別のふたがついてるじゃないか。
+231|Clo|Yeah, but it's got a hole in the middle.|でも、真ん中に丸い穴があいてるよ？
+232|Clo|If you stick your hand in there, maybe you can grab that one with the meat in it.|ここに手を突っ込めば、桃色の肉片、ゲットできるんじゃない？
+233|Sig|It's not meat!|だから円形のパネルだって言ってんだろうが！
+234|Sig|...Whatever. ^Let's give it a shot.|まあいい。やってみよう。
+235|Sig|Ah! Hot!|熱っっっつ！！
+236|Sig|Shit, this water's really hot!|おい！これ熱湯じゃないか！
+237|Clo|Really?|そうなの？
+238|Sig|Really.|ああ。
+239|Clo|Then these bubbles...|じゃあ、このコポコポと立ち昇ってる気泡は……。
+240|Sig|Yeah. It's boiling.|たぶん水蒸気の泡だろう。つまり沸騰してるってことだ。
+241|Clo|No way... ^No jellyfish could survive in boiling water!|そんな……。沸騰したお湯の中で生きていられるクラゲなんている！？
+243|Clo|They _are_ aliens!|やっぱりこれ、宇宙からやって来た謎の……。
+244|Sig|Yeah... ^We should try and get the purple one to rise up to the top somehow...|とにかく、どうにかしてこの紫色のクラゲを水面まで浮上させよう。
+245|Sig|If we can get it right under the hole in the lid, I think I can grab it.|ふたにあいた丸い穴。その真下のところまで誘導できれば、なんとかつかみ取ることができそうだ。
+246|Sig|Okay, let's do this!|よし、やってみよう！
+247|Sig|Gotta grab it jellyfast!|よっしゃー！クラゲットォォォ！
+248|Clo|What the heck?|なにそれ……？
+249|Sig|"Jellyfish" and "fast"... 'Cause the water is hot...|クラゲ・ゲットでクラゲットだが……？
+251|Sig|Huh. ^This is pretty hard...|う、うーん……意外と難しいな……。
+252||The yellow ones are in the way. ^How do I do this?|黄色のクラゲが邪魔だな……。一体どうすれば……。
+253|Clo|Slow and steady wins the race.|シグマ、急がばまわれだよ。
+255|Clo|You have to get all three jellyfish together in the bottom right corner.|一度３匹のクラゲたちを、右下に集めてみるんだ。
+256|Clo|If you can do that...|そうすれば、きっと……。
+257||I guess I should give Clover's suggestion a shot. ^All three to the bottom right, I think it was...|四葉の言ったとおりにやってみるか……。確か３匹のクラゲを一度右下に集めるんだったな。
+258|Sig|There's a lid on the tanks...|水槽にふたがついてるが……。
+259|Clo|You can't open it?|開かないの？
+260|Sig|Nope. Looks like it's locked.|ああ、ロックがかかってるみたいだ。
+261|Clo|Well, it's got a keyhole...|真ん中に鍵穴がついてるね。
+262|Sig|Then I guess we need to unlock it if we want to open it.|うむ……。ここを開くにはまず、このロックを解除する必要がありそうだな。
+263|Clo|Uh, Sigma...|ところでシグマ……？
+265|Clo|I think you can unlock it right now.|今、右手に握りしめてるものってなに？
+266|Sig|Oh... ^Yeah...|ああ、これは……えーと……。
+267|Sig|There we go!|よし、解錠成功！
+268|Sig|Now I should be able to open this thing...|これでふたは開くようになったはずだが……。
+269||There's a keyhole in the center of the lid.|ふたの中央に鍵穴がついている。
+270|Sig|Damnit... ^Is this the wrong key?|くそっ、ダメだ……。この鍵じゃないのか？
+271||There's a keyhole in the center of the lid. ^The key I've got doesn't seem to fit, though.|中央に鍵穴がついた水槽のふた。俺が今握りしめている鍵は合わないようだ。
+272|Clo|Didn't you just get a key?|ねえシグマ、さっき手に入れたアレ、この鍵穴に挿してみてよ。
+273|Clo|I think it might go here.|もしかしたらバッチリ合うかもしれないし……。
+274||There's a keyhole in the center of the lid. ^I think I've got a key for it...|中央に鍵穴がついた水槽のふた。さっき手に入れたアレを使えば……。
+275||There's a keyhole in the center of the lid. ^I need to find a key that fits it.|ふたの中央に鍵穴がついている。まずはここに合う鍵を探そう。
+276||A picture of a lion. ^Apparently it slides down to reveal a hidden cavity in the wall.|ライオンの絵だ。下にスライドする仕組みになっていたらしい。
+277|Sig|Nice lion...|ライオンの絵か……。
+278|Clo|That's a pretty realistic painting.|やけにリアルな絵だね。
+279|Clo|♪ It's a really, really, really real liiiiiiiion!|♪リアルなリアルなリアルなリアルなラ～イ～オ～ンだぁ～。
+280|Sig|Don't sing in a whisper like that! ^It's creepy...|小声でこっそり歌うな！
+281|Clo|It looks kinda like he's coughing up a hairball...|ところでこのライオン、毛玉吐いてるみたいだけど……。
+282|Sig|I think he's trying to eat something, not cough it up.|吐いてるんじゃなくて、食おうとしてるんだろう。
+283|Clo|He's trying to eat a hairball?|毛玉を？
+284|Sig|Uh, probably something else.|毛玉以外のなにかを。
+285|Clo|What?|なにかってなに？
+286|Sig|I...^don't know. ^There's just a hole there.|それは……わからんが……。ぽっかりと穴があいちまってるからな。
+287|Clo|So we need to put something into the hole?|つまりこの穴に、なにかを嵌めればいいってこと？
+288|Sig|Yeah, I think so.|だと思う。
+289|Clo|Wait! ^I think you've already got what you need to fill the hole!|っていうかシグマ！この穴に嵌りそうなもの、もう持ってるじゃん！
+291|Clo|Yup. ^Fits perfectly.|うん。ぴったり嵌ったね。
+292|Sig|Yeah. ^I don't think it did anything th—|ああ。だが嵌めたところで特に変化は……。
+293|Clo|Look!|待って！額縁が――！
+294|Sig|Huh...?|額縁……？
+295|Sig|Wh-What the heck is this?|な――なんだ、これは……。
+296|Clo|A...laser?|レーザー……光線？
+299|Clo|All right, let's feed the lion!|よし、それじゃあこのライオンちゃんに餌をあげよう！
+300|Sig|What...?|餌……？
+301|Clo|Give it that piece of meat you just got.|さっき手に入れた霊長類の肉片のことだよ。
+302|Sig|It's not meat! It's a tile—|だからただのパネルだって何度も――！
+303|Clo|Whatever. That's fine too.|じゃあ、それでもいいや。
+304|Clo|Just put it in the hole!|とにかくそれをこの穴に嵌めてみるのだ！
+305||A picture of a lion. ^There's a circular hole between his jaws.^¶Yeah, I think that panel might fit here...|ライオンの絵だ。くちのところに丸い穴があいている。/確かにあのパネル、ちょうどこの穴に嵌りそうだが……。
+306||A picture of a lion. ^There's a circular hole between his jaws.|ライオンの絵だ。くちのところに丸い穴があいている。
+307||A picture of a lion. ^There's a circular hole between his jaws.^¶I probably need to put something there...|ライオンの絵だ。くちのところに丸い穴があいている。/ここになにかを嵌めるのだろうか……？
+308|Clo|Gosh, I didn't think there'd be something like _this_ behind that picture...|それにしても、額の裏にこんな装置が隠されてたとはね。
+309|Sig|A laser...|レーザーの照射装置か……。
+310||This thing is shining a laser beam across the room.|窪みの奥に設置された装置から、赤いレーザー光線が放たれている。
+312|Clo|Hey, this laser is hitting the wall just above the number 3 pod, right?|ねえ、このレーザー光線って、ちょうど３号ポッドの真上を通過してるよね？
+313|Clo|So if we open up the cover on the number 3 pod...|ってことは、３号ポッドのカバーを開けば……。
+315||The beam is hitting the wall just over the number 3 pod.|光線は３号ポッドの真上を通過している。
+316|Sig|Where's this thing pointing?|ところでこのレーザー、どこに向かってのびてるんだ？
+317|Clo|Come on, have you even _looked_? ^It goes into the pod room.|そんなの、たどっていけば一目瞭然じゃん。ポッドルームの中だよ。
+318|Clo|It's hitting the wall above the pod on the right.|一番右端にあるポッド、その真上を通過して奥の壁にぶつかってる。
+319|Sig|Huh... ^Interesting...|ふむ……。ってことは……。
+320|Clo|We should go have a good look at that area.|あの周辺を徹底的に調べたほうがいいかもね。
+322||The beam is hitting the wall just over the pod on the right.|光線は、ポッドルーム内に設置された一番右端のポッド、その真上を通過して奥の壁にぶつかっている。
+323||The screen's power button. ^I don't think I need to push it again.|モニターの電源ボタンだ。押す必要はないだろう。
+324||I don't need to look at this anymore.|もうこの画面を見る必要はないだろう。
+326|Clo|It says "START" in the corner there... Maybe it's a board game?|左上に【START】って書いてあるから、スゴロクみたいなもんじゃない？
+327|Sig|Hm...|スゴロク……。スゴロクか……。
+328||The screen is displaying an image of something that looks kind of like a board game.|画面にスゴロクの盤面のような図が映し出されている。
+329||It seems pretty clear that it has something to do with the message we saw on the tablet.|これがハンディモニターの認証画面と関係していることは明らかだ。
+330||I've already figured out the first password...|ところで……俺はすでに【第１のパス】の解読に成功している。
+331||But the second one's still a mystery.|だが依然として【第２のパス】は不明のままだ。
+332||The only hint I've got is "One piece for the second password"...|手がかりは、ハンディモニターに表示された【第２のパスは駒が１つ】というヒント。
+333||What does "one piece" mean...?|駒が１つということは……。
+334||What is "One piece for the second password" supposed to mean?|【第２のパスは駒が１つ】……ということは？
+335|Clo|Looks like you got into the tablet, but...|ねえシグマ、ハンディモニターの認証、ひとまずはクリアできたみたいだけどさ、
+336|Clo|I think that was the second password.|あれって【第２のパス】ってやつだよね、きっと。
+337|Clo|Since the first password uses four pieces, you have to start from the start for each letter.|【第１のパスは駒が４つ】だから、１回ずつリセットして、START地点から始めなきゃいけないんだよ。
+338||Clover says I need to start from the start for each letter...|四葉はこう言っていた。
+340||What does she mean by that?|一体どういう意味だろう……？
+341|Clo|Well, you found the second password, right?|シグマ……【第２のパス】がわかったってことは、
+342|Clo|So you must know how this thing works, and what the four pieces are.|この図の見方や、４つの時刻がヒントになってるって事も、もうわかってるんだよね？
+343|Clo|It should be pretty easy to get the first password, but...|だったら【第１のパス】だって簡単に導き出せると思うんだけど……。
+344|Clo|The first letter you get should be the one that's 8 steps from the start... ^So, "P."|まず１番目の文字は、START地点から始めて８マスぶん進んだところにある文字――【Ｐ】で正解。
+345|Clo|You don't count from there to get the second letter.|でも２番目の文字はね、そこから数え始めるわけじゃないんだよ。
+346|Clo|You have to count from the start. ^Got it?|START地点に戻って数えるの。わかった？
+347|Clo|Do you remember what time was written on the pod?|シグマ、２号ポッドに記されてた時計、何時何分を指してたか覚えてるよね？
+348|Sig|6:20.|【６時20分】だ。
+349|Clo|That's the second letter, right?|だとすると、２番目の文字は、
+350|Clo|You just need to move 20 spaces clockwise, then 6 spaces counterclockwise.|この図を時計まわりに20マス進んで、６文字戻ったところにある文字を拾えばいいってことになるよね？
+351|Clo|But remember, you have to start at the _start_.|ただしSTART地点から始めて、だけど……。
+352|Clo|What letter do you get?|そこに書いてある文字はなに？
+353|Sig|An "A."|【Ａ】だな。
+354|Clo|See?|だよね？
+355|Clo|Just do the same thing for the third and fourth letters.|３番目と４番目の文字も、同じようにSTART地点から数えればいいんだよ。

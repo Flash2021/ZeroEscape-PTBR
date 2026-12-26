@@ -1,0 +1,31 @@
+0|K|Interesting...|ここは……。
+1|Sig|What is this place?|なんだ……？
+2|Sig|A warehouse...?|倉庫か……？
+3|Ali|Hey, look over there.|ねえ、見て、あそこ。
+4|Sig|Those doors are...white.|扉が……白く光ってるな……。
+5|K|Shall we have a look, then?|行ってみましょう！
+6|Sig|Are these Chromatic Doors too?|これも【ＣＤ】なのか？
+7|Ali|They're all the same, though.|でも、３つとも同じ色よ？
+8|Sig|...Well, this one's locked.|とりあえず、ロックがかかっていることは確かだ。
+9|Ali|This one won't open either.|こっちも開かないわ。
+10|Sig|No luck here.|これもダメだな。
+11|Ali|It looks like they have the same locking mechanism as the other Chromatic Doors.|このロックの装置を見る限り、やっぱりＣＤって考えるのが自然かしら。
+12|Sig|So these will be the next doors to open...|次はここが開くってことか……。
+13|Sig|We should go let the others know.|急いでみんなに知らせよう。
+14|Ali|Right.|そうね。
+15|nov|Alice and I turned to go, but K stayed put.|そのときふと、Ｋがあたりを見まわしながら首をひねっているのに気がついた。
+16|Sig|Is something wrong?|Ｋ、どうかしたのか？
+17|K|No...|いえ……。
+18|K|I just feel as if I've seen this warehouse before.|なんだか以前、この倉庫を見たことがあるような気がして……。
+19|Sig|Wait, you've been here before?!|まさか、ここに来たことがあるのか！？
+20|K|I don't know.|わかりません。
+21|K|Perhaps I haven't been here, only somewhere very similar.|似たような場所だったのかも……。
+22|Ali|You mean the floor A warehouse?|だったらＡ階の倉庫じゃない？
+23|K|Perhaps.|そうかもしれません。
+28|Sig|What the hell!?|おい、どういうことだ――！？
+29|K|Someone else must have opened one of the AB Gates.|他のチームが、ＡＢゲートを開けてしまったのかも……。
+30|Ali|Before we got back!?|まだ私たちが戻ってないのに！？
+31|K|I imagine they don't care what happens to the rest of us.|他の人間のことなどどうでもいい。
+32|K|That would be the most logical explanation.|そういうことでは？
+37|K|In any event, we should return quickly.|さあ、私たちも急いで戻りましょう。
+39|Sig|Let's get going, guys!|Ａ階の倉庫に戻ろう！

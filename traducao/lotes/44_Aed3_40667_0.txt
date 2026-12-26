@@ -1,0 +1,186 @@
+0||"Are you...okay?"|「大丈夫……ですか？」
+1||"Aw c'mon. This's nothing."|「なに言ってんだよ。このぐらいへっちゃらさ」
+2||"Really...?"|「本当に……？」
+3||"Yeah."|「ああ」
+4||"You don't look okay..."|「でも、全然そんなふうには見えないんですけど……」
+5||It was just before the end of elementary school.|小学校を卒業する少し前のことだった。
+6||Jumpy and I were sitting next to each other on a small hill, looking down at the town as the sun slowly set.|私と淳平くんは小高い丘の上に並んで腰をおろし、遠い街並みの果てに沈みゆく夕陽を、ぼんやりと静かに眺めていた。
+7||"How does it look then?"|「だったら、どんなふうに見えるんだよ？」
+8||He was half-serious and half-joking.|淳平くんがたずねてくる。
+9||I thought about it for a minute first.|私は少しだけ考えてから、こう答えた。
+10||"Um...well... Let's see. ^It looks like you kissed a toad and got warts but then they just kept growing and growing and growing..."|「えーと、そうですねぇ……。^タコ焼き星人にタコ焼きビームを浴びせられて、全身がくまなくタコ焼きみたいになっちゃった人……に見えます」
+11||"Heh... What does that even mean?"|「くくっ……なんだよ、それ」
+12||Junpei grinned and-- ^"Ow! Oowowowowowow!"|淳平くんは、ふわりと頬をほころばせ、続けて――^「痛てっ！　痛てててててててて……！」^　つらそうに顔の半分をゆがめた。
+13||"See? I told you you're not okay. You're too reckless. ^You can't beat 5 8th-graders Jumpy. That's crazy!"|「ほら、やっぱり大丈夫じゃないでしょう？　無茶するからですよ。^５人の中学生を相手に向かっていくなんて、どうかしてます」
+14||"Yeah but I couldn't just stand there! I mean...don't you think so? I had to do ⑳f2.something⑳f0.!"|「んなこと言ったって、しょうがないだろ？　あのまま放っておくわけにはいかなかったし……」
+15|主観|Look at the Nevada desert go past...|車はネバダの荒野を切り裂くように疾駆していた。
+16|主観|For an SUV, this thing has a pretty smooth ride.|大型の'ＵＶ――。^実験棟のわきに停められていたものだ。
+17|主観|Sure was nice of someone to leave it for us outside the building, keys in the ignition and gas in the tank...|鍵はハンドルの脇に突き刺さったままで、ガスゲージはＦＵＬＬを示していた。
+18|主観|Almost like it was a present, you know?|どうぞお使いくださいとでも言わんばかりの準備のされ方だった。
+19|主観|Anyway, we jumped in, and now here we are, screamin' across the desert...|かくして、俺たちはその'ＵＶに乗り込み、そして今、
+21|主観|Lotus is over there in the passenger seat.|助手席に陣取っていたのは八代だった。
+22|主観|Snake and Seven and I are all squeezed into the backseat here.|後部座席には左から順に、ニルス、セブン、俺が腰をおろしている。
+23|主観|I still can't believe we let her drive...|つまり、ハンドルを握っているのは…………
+24|四葉|♪Woohooo! ♪This is sooo fun!|ひゃっほ～い♪　た～のしぃ～い♪
+25|四葉|This is so awesome! Driving is so great when there's nothing around! And there's no speed limit!|こんな何もないところを突っ走ることができるなんて――もう最高！　
+26|淳平|H-Hey, Clover... Watch those bumps, all right?|お、おい、四葉、あんまり荒っぽい運転しないでもらえるかな？　
+27|淳平|This car jumps even a little, and I think I'm gonna get crushed to death.|ちょっと車がふらつくだけで、圧死しそうになる。
+28|セブン|Hey, shut it. I can't help it if I'm big, all right? Suck it up.|うるせえ。好きでデカくなったわけじゃねえんだよ。我慢しろ。
+29|ニルス２|Why don't you drive, Seven?|セブンが運転すればいいじゃないか。
+30|セブン|I'm a cop. I ain't gonna break the law.|俺は警察官だ。法を犯すわけにはいかねえ。
+31|四葉|He doesn't have an international license!|国際免許、持ってないんだってさ。
+32|淳平|Yeah, but you could've sat in the passenger seat...|じゃあ、せめて助手席に……。
+33|八代|Oh hell no. There's no way I'm giving this seat up.|却下よ。この席は死んでもゆずらないわ。
+34|淳平|...|………………。
+35|八代|And Clover? There's no need to slow down.|それから四葉、アクセルもゆるめなくていいからね？　
+36|八代|The car Santa and June are in should be somewhere down this road ahead of us.|あのふたり――サンタと紫を乗せた車は、このわだちの先を走ってるはず。
+37|セブン|Yeah. I saw some fresh tire tracks goin' out.|車が停められてたところのすぐわきに、若いタイヤ痕があったからな。
+38|セブン|There's no doubt about it.|間違いないだろう。
+39|八代|Then we've got to hurry if we want to catch them, don't we?|急がないと、ふたりに追いつけなくなっちゃうわ。だから――。
+40|四葉|Sure thing!|了解っ！！　
+41|主観|Ooooooooh shiiiiit!|そのひと言とともに、
+42|主観|Goddamnit she doesn't have to drive so fast!|俺の体はぐんっと吸い寄せられるように、シートの背もたれに押しつけられた。
+43|主観|Man, I didn't even think a car like this could go this fast...|車はさらに速度をあげて、乾いた大地を駆け抜けていく。
+44|主観|We're sure throwin' up a lotta dust...|その後ろには褐色の土埃が、もくもくとわきあがるようにたなびいていた。
+45||It was a couple hours after we'd run into the junior high students.|その中学生たちの凶行を見かけたのは、ほんの数時間前のことだった。
+46||They'd been hiding in the bushes on the back of one of the hills, drenching a kitten in gasoline.|丘の裏手にある公園の、その茂みの奥で、彼らは１匹の仔猫に可燃性のオイルを振りかけていたのだ。
+47||The moment we saw what they were doing, Jumpy ran up to them, furious.|それを見つけるなり、淳平くんは――
+48||"Hey! What the hell are you doing?" ^Then he jumped on them.|『おい！　なにやってるんだ！　やめろ！』^……鋭く叫んで、彼らに向かって飛びかかっていった。
+49||He quickly scooped up the kitten and tossed it to me.|素早く仔猫を拾い上げた淳平くん。^私に向かってふわりとそれを投げてきた。
+50||I caught it, and ran for the police station as fast as I could...|受け取った私はすぐに近くの交番へと駆け込み――
+51||"Help me! Officer please! You have to come with me!"|『大変です！　おまわりさん！　きてください！』
+52||The policeman and I headed back to the hill...|そして、警官を連れて戻ってみると……
+53||All we found was Jumpy, sprawled on the ground with a face covered in big, swelling lumps.|タコ焼きみたいになった淳平くんが、その場に横たわっていたのだった。
+54||"You couldn't run away after you threw the kitty to me?" I asked him.|「途中で逃げられなかったんですか？」
+56||He stuck his tongue out through the hole in his mouth where a tooth had fallen out.|淳平くんは欠けた前歯の隙間からチロチロと舌をのぞかせて言った。
+57||"Yeah I guess I could'a..."|「んや、逃げられたよ」
+58||"Then...why didn't you?"|「じゃあ、どうして……」
+59||"I didn't want to. I wanted to beat 'em up. Beat 'em up real good."|「逃げたくなかったんだ。全員ぶっ飛ばしてやらないと気がすまなかった」
+60||"Because of what they were doing to the kitty?"|「仔猫のことが許せなかったから？」
+61||"Yeah that too but... I think they were the ones behind those murders our 1st semester...remember?"|「それもあるけど……。１学期の終業式の件、あいつらの仕業だったみたいなんだ」
+62||"Oh... You mean the bunnies?"|「それって……もしかして……」
+63||"Yeah... The bunnies."|「ああ、例のウサギたちのことだよ」
+64||He plucked some grass from the ground and tossed it into the wind.|淳平くんは足もとの草をむしり、それをハラハラと風に流して続けた。
+65||"They asked me what elementary school I was from so I told 'em. Then they said they'd do the same thing to you that they did to the rabbits. ^I couldn't forgive 'em for that. So... I..."|「小学校の名前、聞かれたから、答えたんだ。そしたら『あのウサギたちみたいにしてやるよ』って……。^俺、許せなくてさ。だから……。それで……」
+66|淳平|Hey, there's still some stuff I don't get...|なあ、いくつかわからないことがあるんだが、聞いてもいいか？　
+67|主観|Course, they probably don't know any more than I do...|俺は車内の４人に向かってたずねた。
+68|淳平|Like Ace...|まずは一宮が――
+69|淳平|Well, I guess I should say Gentarou Hongou. Why did he create the Nonary Project?|本郷源太郎が、ノナリープロジェクトをくわだてた動機についてだ。
+70|淳平|Anybody? Any ideas?|誰か知ってる者は……？　
+71|セブン|Hmph. Why don'tcha ask him yourself.|んなもん、本人に直接聞けばいいだろうが。
+72|主観|Well, yeah, I guess I could...|セブンが言った。^さらにニルスが続ける。
+73|ニルス２|He's still in the trunk, I assume?|トランクにいるんだろう？　彼。
+74|主観|Yeah, he is.|そう、実はそうなのだった。
+75|主観|Still tied up, I'm assuming, with his mouth taped shut.|この車のトランクには、一宮が、本郷が放り込まれていたのだ。
+77|主観|...His eyes just look...empty. No emotion.|俺は振り返り、シートの背もたれから身を乗り出すようにして、本郷の顔をのぞき込んだ。
+78|主観|He looks like he's just given up. I wonder if he even cares what happens to him anymore...|彼の目は虚ろだった。^表情全体にも覇気がない。
+80|淳平|Hey, were you listening to us?|なあ、今の話、聞いてたか？　
+81|主観|Yeah, go ahead and try to pretend you weren't, you old bastard.|たずねる。^本郷は顔を背けた。
+82|主観|Let's get that tape off your mouth.|俺は彼のくちもとからベリッと粘着テープを剥がし……
+83|淳平|C'mon, I know you were. Answer me.|聞いてたんだろ？　答えろよ。
+84|主観|You could at least look at me when you talk, man...|再度問いかけた。
+86|本郷|I...I only wanted to see the faces. Human faces.|私はただ……顔が見たかっただけだよ。人間の顔が……。
+87|本郷|I thought... I thought if I could gain the ability to access the morphic fieldset, then perhaps I could see faces...|形成場にアクセスする能力が手に入れば、それが可能になる、そう思ったんだ。
+88|本郷|By peering into people's minds, you could understand how they were processing the expressions of others.|他人の頭の中をのぞき込むことによって、その人物がどんなふうに人間の顔を認識しているのか、知ることができる。
+89|淳平|That's it?|ただ……それだけのために？　
+90|本郷|Yes, if you want to put it simply.|簡単に言えば……そうだ。
+91|本郷|But if you are looking for a more philosophical answer, I can supply that as well.|もっと哲学的な答えをお望みなら、聞かせてやってもいいがね。
+92|本郷|You see, the human collective consciousness--|そもそも人間の意識とはなんなのか、とか……。
+93|主観|I think that's enough out of you, pal. ^Time for the tape to go back on.|俺はなにも言わずに、本郷のくちをふたたび粘着テープで塞いだ。
+95|四葉|All right, so what's your second question?|で、ふたつめは……？　
+96|八代|You said there were some ⑳f2.things⑳f0. you didn't get, didn't you?|『いくつかわからないことがある』……そう言ってたわよね？　
+97|主観|Well, somebody's a little nosy.|体勢をもとに戻すと同時に、前のふたりがたずねてきた。
+99|淳平|Well, my next question doesn't really have anything to do with you 2.|いや、次の質問は、おまえらには関係のないことなんだ。
+100|淳平|This's for you, Seven. It's about the whole [Alice] thing.|セブン――おまえに聞きたい。[アリス]の件についてだ。
+101|淳平|What's the deal with that?|あれって……結局なんだったんだ？　
+102|セブン|Well...|なにって言われてもなぁ……。
+103|セブン|See, 9 years ago, after I escaped from the Gigantic...|９年前――
+104|セブン|I kept goin' after Hongou on my own, hopin' I'd catch him when he finally slipped up.|俺はギガントを脱出してからも、本郷の悪事について独自に捜査を進めていた。
+105|セブン|During the course of my investigations...|で、いろいろと調べていくあいだに、
+106|セブン|I learned a lot more about the Gigantic.|自然とギガントの歴史についても詳しくなっていき……。
+107|セブン|I also found out about Gordain and Alice.|その中で、ゴルダイン卿のことや、アリスのことについて、知ったんだよ。
+108|淳平|You're not really answering my question...|答えになってない。俺が知りたいのは――
+109|淳平|Was there actually a girl who wouldn't melt at room temperature?|常温でも溶けない体を持った少女なんてものが、実在するのかどうかだ。
+111|本郷|Mmmm! Mmmm...mmmm!|んーんーんー。
+112|主観|Sounds like Hongou has something to say...|背後から本郷の声……。
+113|主観|All right, fine, I'll let you talk, but you gotta behave.|俺はふたたび振り返り、本郷のくちから粘着テープをひっぺがした。
+114|淳平|What?|なんだ……？　
+115|本郷|Alice doesn't exist.|アリスなんてものは存在しない。
+117|本郷|9 years ago, I found Alice's coffin behind the library on the bottom deck.|今から９年前、私はボトムデッキの書庫の奥でアリスの棺を見つけた。
+118|本郷|There was nothing in it but the root of a peculiar plant.|しかし中に収められていたのは、ただの植物の根……だけだったんだ。
+119|本郷|My research determined that it was a member of the genus Mandragora, of the family Solanaceae.|調べてみると、それはナス科の植物マンドラゴラの亜種であることがわかった。
+120|本郷|I was able to extract a particular alkaloid from it...|さらに抽出した成分からは、アルカロイドの一種が……。
+121|本郷|I used that extract to create ⑳f1.Soporil⑳f0..|それをもとにして、私は麻酔薬『マンドレイン』の開発に成功したのだ。
+122|本郷|Its creation was a tremendous boon to my firm, and we grew rapidly--|その後、我が社の業績はめざましく発展し…………
+123|主観|Shit, this is gonna go on forever.|なんだか長くなりそうだった。
+124|主観|Tape's going back on, Hongou.|俺はぞんざいな手つきで、みたび本郷のくちを塞いだ。
+126|主観|The rest of my questions can wait a bit.|車はなおも走り続ける。
+127|主観|For now, I think I'll just enjoy the ride...|遥かなる地平線の彼方を目指して……。
+128||"Here... This is for you..."|「これ、やるよ……」
+129||"What's this...?"|「なんですか？　これ……」
+130||"This is a For-You doll. His name is J-Junpei."|
+131||Jumpy pulled something out of his pocket and shoved out his arm toward me. ^In his hand was a doll made of yarn small enough to fit in his palm.|淳平くんがふいに差し出してきたもの。^それは手の平に収まるぐらいの大きさの、毛糸でできた人形だった。
+132||"Jumpy... Are you sure it's a...uh...'For-You' doll...?"|
+133||"H-Huh? Yeah the lady at the shop said so. Th-That means it's for you...right?"|
+134||"I...um... Are you sure it's not a 'voodoo doll'?"|「もしかして……『ヴードゥー人形』と間違えてません？」
+135||"..."|「…………」
+136||"..."|「…………」
+137||"Wh-What?! That's...oh man... Oh man!"|
+138||"He he... Well it sure looks like a voodoo doll. I mean... You ⑳f2.do⑳f0. know what a voodoo doll is used for...right?"|
+139||"Y-Yeah... I guess calling it 'Junpei' isn't a very good idea then..."|
+140||"Why are you giving me this anyway? It just seems really sudden..."|「それよりも、どうしたんですか？　いきなり……」
+141||"U-Uh, well...um... Y-You know how after June, we aren't gonna get to see each other too much? ^I mean, we're gonna be in different schools...and..."|
+142||"I just thought I'd...uh...you know... Um..."|
+143||"Oh... Okay well... How about we call it 'June' then?"|
+144||"O-Okay..."|
+145||"S-So I wanted to...give you...this..."|「だから、これ、やる」
+146||"He he... You sound like some sort of tribal chief in a bad movie..."|「ふふふっ……。その言い方、なんだかどこかの部族の頭領みたい」
+147||"Yes... I...head of tribe. ^This doll...traditional charm of...tribe..."|「ソウ…オレ…トウリョウ。^コレ…ブゾクニ…ツタワル…デンセツノ…オマモリ…」
+148||"Ahahahahaha!"|「あははははっ」
+149||"So I...give this... ^It me... ^So we always...together..."|「ダカラ…コレ…オマエニ…ヤル。^オレノ…カワリダト…オモエ。^ソウスレバ…オレタチ…ズット…イッショ」
+150||"Oh Jumpy...."|「淳平くん……」
+151||"If something...bad... Then hold and pray. ^I go...wherever you are. ^So here...take..."|「ナニカ…コマッタトキ…コレ…ニギリシメテ…イノレ。^オレ…イツデモ…ドコデモ…カケツケル。^ダカラ…ホラ…モッテイケ」
+152||I reached my hand out and picked up the doll gently.|私はそれを受け取ると、手の平で優しく握りしめた。
+153||"Thank you... Thank you so much Jumpy..."|「ありがとう……。ありがとう……淳平くん……」
+154||Before I knew it, I was crying. ^Tears streamed down my face, and fell onto June's tiny yarn body.|いつしか私の瞳からは涙……。^それはポロポロとポロポロとしたたり落ちていき、グレープくんの体の中へとしみこんでいった。
+155||"Oh Jumpy I'll never forget you... ^I promise..."|「私……淳平くんのこと……忘れないから……。^絶対に……忘れないから……」
+156||Jumpy looked straight into my eyes, and said just 5 words...|淳平くんが答える。^まっすぐ前を向いたまま、たったひと言だけ……。
+157||"..."|「…………」
+158||"..."|「…………」
+159||"I'll never forget you either."|「俺もだ……」
+160||The sky was a beautiful crimson red as it melted down toward the horizon...|空はとろけるような茜色に染まり、みずみずしく潤いをまとって艶めいていた。^今にもしたたり落ちてきそうな空だった。
+161||The last golden rays of sunlight stretched out across the city and painted themselves across the hills.|その空の下、目に沁みるような夕映えの景色が広がっていた。
+162||We sat, bathed in the warm light of evening. ^Just the 2 of us, leaning gently against one another, shoulder-to-shoulder...|私たちはいつまでもその景色を眺め続けた。^ふたり、寄り添うように肩を並べて……。
+163||The sun set, and we still didn't leave. ^We watched in silence as the darkness deepened, and one by one, the lights of the town began to flicker on.|とっぷりと日が暮れてもなお、私たちはその場を動かなかった。^街並みにぽつぽつと明かりが灯りゆくさまを、ただ黙って静かに見つめていた。
+164||...|……………………。
+165||...|…………。
+166|主観|There's still one thing I don't get...|わからないことは、もうひとつあった。
+167|主観|To be honest, it's the biggest mystery as far as I'm concerned, and also the only one that's really important...|それは俺にとって、最も重大かつ最も深刻かつ最も難解な謎だった。
+168|主観|It has to do with [June and Akane].|[紫＝茜]の正体についてだ。
+169|主観|9 years ago, she died in the incinerator on the Gigantic.|彼女は９年前、ギガントの焼却炉の中で命を失った。
+170|主観|But...she's still alive now, as June.|にもかかわらず、今、彼女は紫として存在している。
+171|主観|But how? ^Was it because I tapped into the morphic fieldset and saved her 9 years ago?|なぜか……？　^俺が形成場にアクセスして、９年前の彼女を救ったからだ。
+172|主観|Hmmm... ^All right, let's say that makes some kind of insane sense...|ふむ……。^なるほど……。^まあ、それはいいだろう。
+173|主観|If I did that, then...|だが、だとしたら――
+174|主観|How do I make sense of what Seven remembers?|セブンの中に刻まれている記憶はどう解釈すればいいのか……。
+175|主観|Snake makes sense. He's blind.|ニルスはいい。^目が見えないからだ。
+176|主観|He couldn't have seen her body anyway.|彼は実際に、変わり果てた茜の姿を目撃したわけではない。
+177|主観|But Seven... ^He said he was sure he saw it.|しかし――セブンは違う。^彼は確かにそれを見たと証言しているのだ。
+178|主観|Does that mean there's some kind of...historical discrepancy?|これは一体どういうことか……？　^歴史的な矛盾が生じている……？　
+179|主観|Or...wait. ^Maybe that's not it at all...|いや、もしかしたら、そうじゃないのかもしれない……。
+180|主観|There is one other logical explanation...|たったひとつだけ……あるのだ……。^合理的な解が……。
+182|主観|Was what you told me the truth, Seven?|俺はちらりとセブンの横顔を盗み見た。
+183|主観|You look...satisfied.|彼はどこか、満足げな表情を浮かべているように見えた。
+184|主観|No. ^No way...|まさか……。^そんな……。
+185|主観|...|……………………。
+186|主観|He couldn't--|と、そのとき――。^ふいに四葉が言った。
+187|四葉|Hey, look! Over there... There's somebody next to the road.|ねえ、見て、あれ……。誰か道の端に立ってるみたい……。
+188|八代|Huh?|え……？　
+189|セブン|Wha...?|あ……？　
+190|ニルス２|Mm?|ん……？　
+191||The burning gaze of the Nevada sun pounded down on her head.|頭上にはまばゆく光り輝く太陽……。
+192||The desert around her rippled with heat.|燦々と降り注ぐ日の光にあぶられ、大地はゆらゆらとほのかな陽炎を昇らせていた。
+193||Standing there, on that shimmering plain, was a woman, her arm out and her thumb up.|その揺らめく視界のただなか、ひとりの女性が親指を立ててたたずんでいた。
+194||It would not be long before Junpei realized who she was.|淳平が彼女の正体について知ることになるのは、^まだだいぶ……^先のことだ。
+195||...|……………………。
+196||...|…………。

@@ -1,0 +1,185 @@
+470|ニルス|Junpei, how long to you intend to abuse that chair?▼|淳平くん、いつまでその椅子で遊んでるつもりだい？▼
+382|ニルス|I suggest you finish soon. ^Otherwise, I may be forced to teach you a lesson in physical pain.▼|いい加減にしないと――^しばくよ？▼
+345|HERO|His face might look calm, but there's a monster under there.▼|その表情とは裏腹に、言葉には殺気がこもっていた。▼
+322|HERO|Gotta admit, I'm a little scared...▼|怖い・・。▼
+372|HERO|I don't wanna get my ass kicked by a blind guy, so I think I'm gonna leave the chair alone. ^...For now.▼|しばかれたくないので、これ以上椅子をふにゃっとするのはやめておこう。▼
+451|HERO|It's a white desk. ^Not that interesting, though...▼|白い机がある。^そんなことよりも・・。▼
+453|HERO|It's a white desk. ^Snake's...rubbing it.▼|白い机がある。^ニルスがその表面をさらりと撫でて言った。▼
+349|ニルス|Hmm... This is a high-quality desk.▼|うーん・・いい素材を使っているね。▼
+580|ニルス|Teak...or perhaps mahogany.▼|チークかマホガニーといったところかな。▼
+707|淳平|Wow... How can you tell?▼|そんなことまで・・よくわかるな？▼
+529|ニルス|Oh, I have my ways.▼|まあね。▼
+452|HERO|It's a white desk. ^Seems a little fancy to me.▼|白い机がある。^なんだかちょっとファンシーだ。▼
+652|HERO|This door goes to the living room. ^I don't have any reason to go out there.▼|リビングへと続くドアだ。^もうリビングに行く必要はないだろう。▼
+702|淳平|What's this...?^ This...isn't a score...▼|なんだ、こりゃ・・？　^楽譜・・じゃないな・・。▼
+409|淳平|Is this...a map of the ship?!▼|船内の構造を表わした・・マップか！？▼
+222|ニルス|A map?! ^There's a map of the ship here!?▼|マップ！？　^船のマップがそこにあるのかい！？▼
+612|ニルス|Then I imagine it will prove very helpful. ^You'd best hold onto it, Junpei.▼|それはかなり役に立ちそうだ。^淳平くん・・持っていってくれ。▼
+532|淳平|Okay.▼|了解だ。▼
+748|HERO|⑳C4[Map Screen]▼|⑳C4[map画面]▼
+603|HERO|The map screen can only be viewed during the story sections.▼|map画面はノベルパート中のみ使用することができる機能で、▼
+704|HERO|While on the map screen, you can examine a map of the ship's floor plan, which you will acquire over the course of the story.▼|脱出パート中のトップビュー画面とは別の機能になります。▼
+285|HERO|Clicking the green parts of the floor plan will allow you to see a bird's-eye view for that room.⑳C0▼|map画面では、物語中に入手した船内マップを見ることができます。▼
+543|HERO|Pressing ⑳TSTICKL@ and ⑳TA@ will allow you to see a bird's-eye view for that room.⑳C0▼|船内マップの緑色の部分をクリックすると、各部屋の上面図を見ることができます。⑳C0▼
+664|HERO|Touching the green parts of the floor plan will allow you to see a bird's-eye view for that room.⑳C0▼|船内マップの緑色の部分をカーソルで調べると、各部屋の上面図を見ることができます。⑳C0▼
+544|HERO|Pressing ⑳TSTICKL@ and ⑳TCROSS@ will allow you to see a bird's-eye view for that room.⑳C0▼|船内マップの緑色の部分をカーソルで調べると、各部屋の上面図を見ることができます。⑳C0▼
+637|HERO|There's no reason to mess with the piano.▼|ノベルパート中に⑳TTRIANGLE@[menu]をタッチし、menuを開きます。▼
+267|ニルス|An upright piano...▼|アップライトのピアノか・・。▼
+316|ニルス|From the feel of the wood, it must be quite old.▼|木の質感からいって、相当年代の古いもののようだね。▼
+577|HERO|Sure don't see pianos like this much nowadays...▼|時代を感じさせるデザインのアップライトピアノだ。▼
+605|HERO|The piano keyboard. ^I don't need to play the piano anymore.▼|鍵盤だ。^もうピアノを弾く必要はないだろう。▼
+726|ニルス|You're going to try again, Junpei?▼|淳平くん、もう一度挑戦するつもりだね？▼
+636|ニルス|There's no point to just guessing.▼|でも、適当にやっても上手くいかないよ？▼
+724|ニルス|You need to know which keys correspond to which sound.▼|どのキーがどの音を奏でるのか、きちんと把握しておかないとね。▼
+378|淳平|I know! ^Just...lemme do it, all right?▼|わかってるって！　^任せとけ！▼
+721|ニルス|You didn't do so well the last time, Junpei.▼|淳平くん、さっきも失敗したよね・・？▼
+272|ニルス|Are you quite sure you've got it this time?▼|今度こそ、大丈夫なんだろうね・・？▼
+743|ニルス|"Ahh, so this note matches the xth note from the top..."▼|『ああ、この音符は、先頭から何番目のものと同じだな』・・▼
+751|ニルス|⑳f2.That⑳f0. is how you should approach this problem.▼|そんなふうに考えていけば、きっと上手くいくはずだよ。▼
+523|ニルス|Now, how about another attempt?▼|さあ、もう一度やってごらん？▼
+747|HERO|"This note matches the xth note from the top..."▼|『この音符は、先頭から何番目のものと同じ』・・▼
+683|HERO|Well, if Snake says that's the way to go...▼|そう考えていけば上手くいくと、ニルスは言っていたが・・。▼
+252|淳平|All right! Let's give this another shot!▼|よし、もう一度だ！！▼
+114|HERO|...And we're done. Music is not my forte--wait! What was that noise...?▼|曲を弾き終えると、背後から小さな音が聞こえてきた。▼
+468|ニルス|Junpei! ^We did it! ^Looks like it worked!▼|淳平くん！！　^やったな！！　^どうやら成功したみたいだぞ！！▼
+376|ニルス|I heard something unlock over by the exit...▼|出口のほうから、ロックの解除される音が聞こえてきた！！▼
+482|ニルス|Let's go!▼|さあ、行ってみよう！！▼
+320|HERO|Good plan--▼|すると・・・。▼
+572|セブン|Stand! ^Bow! ^Be seated!▼|起立！　^礼！　^着席！▼
+126|HERO|...Well, I guess he hasn't forgotten that.▼|ふいにセブンが姿を現わして、そんなことを言った。▼
+276|HERO|At least Snake thinks it's funny...▼|その言葉に、ニルスは笑みをこぼして・・▼
+326|ニルス|Hahaha. ^Yes, I suppose that was the classroom bell, wasn't it.▼|はははっ。^確かに学校のチャイムの音と同じだったね。▼
+371|ニルス|I don't imagine that's what Zero was thinking of, however.▼|だけど、ゼロの意図としては、▼
+512|ニルス|No, no, Zero almost certainly meant to suggest Westminster, not middle school.▼|ウェストミンスターのほうを想定していたんじゃないかな？▼
+693|セブン|Westminster?▼|ウェストミンスター？▼
+604|ニルス|The palace in London that plays host these days to the Houses of Parliament.▼|今は国会議事堂として使われている、ロンドンの宮殿のことさ。▼
+727|ニルス|You've heard of Big Ben, the famous clocktower, yes?▼|ビッグベンっていう有名な時計台があるだろう？▼
+277|ニルス|Big Ben plays that very collection of notes on the hour...▼|今の音階は、その時計台の鐘の音と同じなのさ。▼
+487|セブン|London... ^The capital of England, huh...▼|ロンドン・・。^イギリスの首都か・・。▼
+275|ニルス|At any rate, the door is now unlocked.▼|まあ、とにかく、出口のロックは開いたんだ。▼
+485|ニルス|Let's leave this place, immediately!▼|早くこの部屋を出よう！▼
+598|HERO|The keys on here are all messed up.▼|キーがデタラメになった鍵盤だ。▼
+384|HERO|I think if I play a specific tune, then...something...will happen.▼|ある特定の曲を弾けば、何かが起こりそうな気がする。▼
+462|HERO|I'm gonna need a score to play the song, though.▼|だが譜面を見ながらじゃないと、曲は弾けない。▼
+395|HERO|If I'm gonna play the song, I need...▼|曲を弾くには譜面を・・。▼
+394|HERO|If I'm gonna play the song, I gotta put the glass plates on top of something...▼|曲を弾くには譜面を・・譜面台の上に・・。▼
+649|HERO|These keys are all messed up.▼|キーがデタラメになった鍵盤。▼
+528|HERO|Oh yeah, that's right... I got that score plate earlier...▼|そういえば、さっき譜面のプレートを手に入れたが・・。▼
+229|HERO|A piano keyboard.▼|ピアノの鍵盤だ。▼
+127|HERO|...What is Snake doing? He can't play, can he...?▼|ニルスがその上に指をのせ、軽くキーをたたく。▼
+658|ニルス|This piano... There's something amiss with the keys.▼|このピアノ・・キーがデタラメだね。▼
+722|淳平|You mean it's out of tune or something?▼|チューニングされてないってことか？▼
+513|ニルス|No, no, not that. It's properly tuned, just...▼|いや、そういう次元の問題じゃない。▼
+690|ニルス|Well, the sounds are clearly purposefully different.▼|意図的に鳴る音が組み換えられてるんだ。▼
+611|ニルス|The ⑳f1.C⑳f0. key doesn't yield a ⑳f1.C⑳f0., but rather a different note entirely.▼|『ド』のキーは『ド』の音ではなく、別の音階の音を・・▼
+606|ニルス|The same goes for the ⑳f1.D⑳f0. keys...▼|『レ』のキーも、▼
+650|ニルス|They play...some other note.▼|やはり『レ』の音ではなく、別の音階の音を奏でるようになってる。▼
+356|淳平|Huh. Why do you think it's like that?▼|なんでそんなふうになってるんだろう・・？▼
+412|ニルス|Isn't it painfully obvious? ^Zero modified it in some way.▼|決まってるじゃないか。^ゼロがそう仕組んだからだよ。▼
+657|ニルス|This piano, you see...▼|要するにこのピアノは、▼
+119|ニルス|...Is part of one of the puzzles Zero has set for us.▼|ゼロの仕掛けてきたギミックのうちのひとつってことさ。▼
+538|ニルス|Perhaps if we play the keys in the correct order...▼|もしかしたら、ある特定のキーを順番どおりにたたくことによって、▼
+122|ニルス|...Something will happen.▼|何かが起こるような仕組みになってるのかもしれない。▼
+400|淳平|In other words, we need to play a song on the piano.▼|つまりこのピアノで、何か特定の曲を弾く必要があるってことか。▼
+364|ニルス|I believe so.▼|たぶんね・・。▼
+351|淳平|Hmm...▼|うーん・・。▼
+256|HERO|All right, I've put all the plates on the music stand.▼|譜面台の上に、重ねた譜面が置いてある。▼
+660|淳平|This song... It only uses 4 notes... ⑳f1.C, D, G, and A⑳f0..▼|この曲・・『ド・ファ・ソ・ラ』の４つの音符だけしか使われてないんだな。▼
+584|ニルス|That means we need only play those 4 notes.▼|だとしたら、４つの白鍵以外は、たたく必要がないということになるね。▼
+607|HERO|The song uses only 4 notes...⑳f1.C, D, G, and A⑳f0..▼|曲は『ド・ファ・ソ・ラ』の４つの音符だけで構成されているようだ。▼
+228|HERO|A music stand.▼|譜面台だ。▼
+439|HERO|It's a music stand. ^There are a number of pieces of sheet music on top of it.▼|譜面台だ。^重ねた譜面が置いてある。▼
+379|HERO|I need to go to the keyboard if I want to play the piano.▼|ピアノを弾くには鍵盤を・・・・。▼
+224|HERO|A music stand. ^Seems as good a place as any to put this music we found.▼|譜面台だ。^手に入れた譜面をこの上にのせてみよう。▼
+476|HERO|Just gotta put the ceramic plate on the bottom...▼|陶器で出来た白い譜面を下敷きにして、▼
+111|HERO|...And then stack the glass plates on top of it.▼|その上にガラス製の透き通った譜面を重ねていく。▼
+262|HERO|All right...good.▼|すると・・・。▼
+578|淳平|Sweet. ^Now I can play the music.▼|ふむ。^これなら曲が弾けそうだ。▼
+472|ニルス|Junpei, would you be so kind as to play the piano? I am unable to, you see.▼|では淳平くん、その譜面のとおりにピアノを弾いてみてくれないか？▼
+464|ニルス|I'm sure I needn't tell you, but...▼|ただし・・。^言うまでもないとは思うが・・▼
+599|ニルス|The keys on this piano are...not what you might expect them to be.▼|このピアノはキーがデタラメになっているからね。▼
+749|ニルス|⑳f1.C⑳f0. won't be ⑳f1.C⑳f0., ⑳f1.D⑳f0. won't be ⑳f1.D⑳f0., and so forth.▼|『ド』のキーは『ド』の音を奏でないし『レ』のキーは『レ』の音を奏でない。▼
+723|ニルス|You must listen carefully to determine which keys to strike. ^Do you understand?▼|注意深く耳をすませて、音を聞き分けるんだ。^・・いいね？▼
+712|淳平|Yeah. ^All right, let's give this a shot.▼|わかった。^とにかくやってみよう。▼
+502|HERO|Might as well put the music I've found on it.▼|手に入れた譜面を、この上にのせてみるか。▼
+461|淳平|I'll put the ceramic plate on the bottom...▼|陶器で出来た白い譜面を下敷きにして、▼
+110|淳平|...And the glass plates on to--▼|その上にガラス製の透き通った譜面を重ねれば―――▼
+674|淳平|Wait a minute...▼|って、あれ？▼
+703|ニルス|What's wrong?▼|どうしたんだい？▼
+680|淳平|Well, I put them all on top of each other, but they look...odd.▼|譜面を重ねてみたんだが、どうも様子がおかしいんだ。▼
+414|淳平|It doesn't really look like a song.▼|音符をたどっていっても、ちゃんとした曲になってないみたいで・・。▼
+613|ニルス|Then in all likelihood we haven't found them all.▼|ということは、まだ足りない譜面があるのかもしれないね。▼
+677|ニルス|We need to find more glass plates.▼|ガラス製の譜面を、さらに重ねる必要があるんだよ、きっと。▼
+306|HERO|Even if we put all the glass plates we've got together, its pretty clear that this isn't a song.▼|手に入れた譜面を重ねても、ちゃんとした曲にならない。▼
+620|HERO|There must be more of them hidden somewhere...▼|まだ他にも、どこかに譜面が隠されているようだ。▼
+688|淳平|Well, might as well put this glass plate on it...▼|さっき手に入れた譜面・・この上にのせてみるか。▼
+121|淳平|...Oh. Hm...▼|いや・・でもなぁ・・。▼
+403|ニルス|Is something wrong?▼|どうかしたのかい・・？▼
+458|淳平|It's kinda hard to see the notes.▼|このガラス製の譜面・・透き通ってて音符が見づらいんだよ。▼
+498|淳平|Maybe if I put something under them...?▼|何か下敷きになるようなものがあるといいんだけど・・。▼
+352|ニルス|Hmmm... ^A background for the notes...▼|ふむ・・。^下敷きになるようなもの、か・・。▼
+370|HERO|I can't see the notes very well, with the glass being so transparent.▼|ガラス製の譜面だけでは音符が見えない。▼
+391|HERO|If I just had something to slide underneath...▼|どこかに下敷きになるものがあるといいんだが・・。▼
+227|HERO|A music stand... ^Maybe this where the music goes.▼|譜面台だ・・。^この上に譜面をのせるのか・・？▼
+120|HERO|...I've only got this ceramic thing, though...▼|とはいえ、手元にあるのは陶器で出来た白い譜面のみ・・。▼
+268|HERO|And all it's got is a staff.▼|五線譜の上には、何も書かれていない。▼
+383|HERO|I think I'm missing something...▼|まだ何かが足りないような気が・・。▼
+225|HERO|A music stand. ^Seems like something's missing, though.▼|譜面台だ。^まだ何かが足りないような気がする。▼
+226|HERO|A music stand. ^There's nothing on it.▼|譜面台だ。^何も置いてない。▼
+696|淳平|What the hell is this...? ^Music? No...that's not it.▼|なんだ、こりゃ・・？　^楽譜・・じゃないな・・。▼
+527|淳平|Oh snap! Is this a map of the ship?!▼|船内の構造を表わした・・マップか！？▼
+713|淳平|Yeah... The sign's green now.▼|確かに・・サインが緑に変わってるな。▼
+389|ニルス|I would imagine that means it is now unlocked.▼|ロックが解除されたという印だろうね。▼
+615|セブン|Then what the hell are we sitting around here for?! ^Let's get outta here!▼|さあ、ぐずぐずすんな！！　^さっさと行くぞ！！▼
+454|HERO|It's already unlocked.▼|ロックはすでに解除されている。▼
+563|淳平|So, this is the locking...thing... ^It's flashing red. That's usually not a good sign.▼|ロックの装置だな。^赤いサインが点灯してる。▼
+404|淳平|Is that...a microphone?▼|その先にあるのは・・マイクか？▼
+419|淳平|It looks like a satellite dish...▼|パラボラアンテナみたいな形をしてるが・・。▼
+481|ニルス|Let me see... ^Hmm...▼|どれどれ・・。^ふむ・・。▼
+686|ニルス|Well, judging by the feel of it...▼|この感触からすると、集音マイクのようだね。▼
+388|ニルス|I would guess that we are meant to produce some sort of sound...▼|どこかで鳴らした音に反応して、ロックが解除される・・。▼
+113|ニルス|...And this device will sense it, and unlock.▼|もしかしたら、そういう仕組みになっているのかもしれない。▼
+565|HERO|Some sort of lock, apparently. ^It's connected to a microphone.▼|ロックをかけている装置だ。^集音マイクと繋がっている。▼
+253|淳平|All right! ^Let's go!▼|よし！！　^行こう！！▼
+299|淳平|Doesn't look like there's a keyhole in this door.▼|ドアに鍵穴は見当たらないな。▼
+665|ニルス|True, but there's some strange device in lieu of one.▼|代わりに奇妙な物体が設置されているようだね。▼
+595|HERO|The exit. ^It's locked tight. We can't get it open.▼|出口のドアだ。^ロックがかかっていて開かない。▼
+203|淳平|A bed with a canopy...▼|天蓋付きのベッドか・・。▼
+467|淳平|I've seen things like this in movies and stuff, but never in real life.▼|映画やテレビでなら見たことがあるが、実際に目にしたのは初めてだな。▼
+666|ニルス|True. You don't see too many these days.▼|確かに珍しいね。▼
+369|ニルス|I can't see the details, obviously, but...▼|ぼくには見えないから、細かいところまではわからないけれど・・▼
+377|ニルス|I imagine it's one of those princess beds Clover is so fond of.▼|おそらく四葉が喜びそうな、お姫様チックなデザインなんだろうね。▼
+286|淳平|Clover...wants one of these?▼|四葉が・・喜ぶ？▼
+718|ニルス|Yes.▼|ああ。▼
+560|淳平|She wants a princess bed.▼|お姫様チックなデザインを？▼
+296|ニルス|Didn't I say that? ^You think it doesn't suit her?▼|そうだ。^意外かい？▼
+667|淳平|Uh, yeah, I guess you could say that.▼|まあ、ちょっとな。▼
+251|ニルス|Ah, Junpei. Judge her by appearances, will you?▼|淳平くん、きみはもう少し心の目を磨いたほうがいいようだね。▼
+269|ニルス|And well you should not.▼|あの子の本質も見抜けないとは・・。▼
+218|HERO|A large bed with a canopy. ^Man, this makes me miss my own bed... And sleep...▼|天蓋付きの豪華なベッドだ。^早く家に帰って眠りたい・・。▼
+375|HERO|I get the feeling something important happened here...▼|ここで何かが起きたような気がする・・▼
+117|HERO|...Can't remember what, though. ^Whatever. Back to searching...▼|ただ、何が起きたのかは思い出せない。^探索を続けよう。▼
+642|HERO|There's nothing under the pillow.▼|枕の下にはもう何もない。▼
+271|HERO|Anything under the pillow...?▼|枕をどかしてみた。^すると・・。▼
+212|HERO|A closet door.▼|クローゼットのドアだ。▼
+220|HERO|A leather suitcase.▼|革張りのスーツケースだ。▼
+641|ニルス|There's nothing inside.▼|中には何も入っていないようだね。▼
+366|ニルス|I can tell by the weight, and it makes no noise when shaken.▼|重量感と、振ったときの音でわかるのさ。▼
+219|HERO|A leather suitcase. ^There's nothing inside.▼|革張りのスーツケースだ。^中には何もない。▼
+670|ニルス|Unfortunately, there's nothing inside.▼|残念ながら、空っぽだよ。▼
+659|ニルス|This safe is locked.▼|この金庫・・ロックがかかってるね。▼
+459|セブン|It's one'a those dial locks.▼|ダイヤル式のロックだな。▼
+413|セブン|It doesn't have a key. We just need to get the dials in the right place, and it'll open.▼|鍵穴は付いてねえから、ダイヤルさえ合わせりゃ開くと思うが・・。▼
+295|淳平|Did you find anything, Seven?▼|セブン、どこかに手がかりになりそうなもの・・なかったか？▼
+516|セブン|Nope. ^How 'bout you, Snake?▼|いや、俺は見かけてねえな。^ニルスはどうだ？▼
+362|ニルス|I also found nothing.▼|ぼくも、それらしきものには触れてないよ。▼
+233|セブン|A safe...▼|金庫だな・・。▼
+443|ニルス|It's a safe...▼|金庫だね・・。▼
+232|淳平|A safe, huh...▼|金庫・・か・・。▼
+596|セブン|The exit's open...▼|出口のロックは開いたみてえだ・・。▼
+715|ニルス|Yes, strange that we didn't need to open this to achieve our goal.▼|だが、結局最後まで、この金庫は開かなかった。▼
+297|淳平|Do you think it's important? ^I wonder what's in there...▼|どういうことだろう・・？　^一体、中に何が入ってるんだ、これ・・。▼
+442|HERO|It's a safe with a dial lock on it. ^We won't be able to open it until we know the right numbers.▼|ダイヤル式の金庫だ。^番号がわからない限り、開きようがない。▼
+323|HERO|Guess we'll just leave it alone for now, and move on.▼|とりあえず、この金庫のことは放っといて、先に進もう。▼
+639|HERO|There's nothing in here.▼|中にはもう何もない。▼
+647|HERO|There's something in here...▼|中に何かある・・。▼

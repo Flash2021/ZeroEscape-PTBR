@@ -1,0 +1,645 @@
+0|Uma... foto?
+1|Dentro da gaveta havia uma única fotografia...
+2|Junpei a pegou para olhar.
+3|Nela apareciam quatro homens.
+4|O quê...!?
+5|Assim que viu, Junpei percebeu.
+6|Ele conhecia três daqueles quatro homens.
+7|Mas o que é isto...?
+8|Este homem de bigode, na ponta direita...
+9|É o que estava morto na cabine do capitão...
+10|Aquele com a pulseira (0) no pulso esquerdo.
+11|E o segundo da esquerda, de óculos e jaleco...
+12|Não tenho dúvida, é o [9º homem]... O da pulseira (9)...
+13|O que entrou sozinho pela porta [5] e foi feito em pedaços...
+14|E, principalmente, este na ponta esquerda, de terno listrado...
+15|É o Ace...
+16|É o que parece...
+17|Não tem dúvida...
+18|Seven e Clover falaram, espiando a foto por cima do ombro de Junpei.
+19|Como assim...? O que uma foto do Ace está fazendo num lugar destes...?
+20|E não só ele. O [9º homem] e o Capitão também...
+21|O que mais chamava a atenção era a expressão deles.
+22|Pelo sorriso nos lábios, estava claro que eram próximos.
+23|Por que eles estão rindo assim, feito velhos amigos?
+24|Por quê...? Como...?
+25|Qual é a relação entre esses quatro...?
+26|Enquanto Junpei pensava, Snake perguntou, um pouco depois dos outros.
+27|O Ace está na foto...?
+28|Está. Mas não parece ser recente.
+29|O Ace, o [9º homem] e o Capitão parecem uns 10 anos mais novos.
+30|O [9º homem] e o que foi morto na cabine do capitão também estão?
+31|Estão.
+32|E mais alguém...? São só esses três?
+33|Não, tem mais um.
+34|Um homem de cabelo comprido, com um olhar inteligente, meio frio.
+35|Só este aqui eu não conheço...
+36|Hmm...
+37|Snake pensou um pouco e continuou.
+38|Há alguma data na foto?
+39|Não.
+40|Você olhou no verso?
+41|No verso...?
+42|Sim, no verso.
+43|Junpei fez o que ele sugeriu e virou a foto.
+44|Ah...
+45|Bingo...
+46|Não havia data, mas havia palavras com praticamente o mesmo significado.
+47|Junpei leu em voz alta, para que Snake também soubesse.
+48|"Pelo sucesso do Projeto Nonário"
+49|"Com Nijisaki, Kubota e Musashidou..."
+50|Projeto Nonário... ^Nijisaki... ^Kubota... ^Musashidou...
+51|...!
+52|Junpei virou depressa a foto de volta.
+53|Então os quatro desta foto são os que tramaram o plano de 9 anos atrás...
+54|O nome de Hongou não aparecia, com certeza, porque foi ele quem escreveu no verso.
+55|Ou seja, o Ace, o [9º homem] e o Capitão eram os líderes do Projeto Nonário...
+56|Mas...
+57|...
+58|Por que será? Isso não me surpreendeu tanto quanto devia...
+59|É como se fosse a coisa mais óbvia do mundo...
+60|E sentir que aquilo era óbvio... ^era justamente o que mais assustava Junpei.
+61|Por quê...? Por que não estou surpreso...?
+62|Acabei de descobrir que o Ace era o líder do Projeto Nonário!
+63|E mesmo assim... como é que eu consigo ficar tão calmo...?
+64|Parece até que eu já sabia desde o começo...
+65|Ah, então era isso mesmo...
+66|Enquanto Junpei se debatia na confusão, Snake continuou, com o rosto amargo.
+67|O Ace era o CEO da Farmacêutica Cradle...
+68|O mentor do experimento de 9 anos atrás... Ele era [Hongou Gentarou].
+69|O Ace é... o Hongou?
+70|Mesmo perguntando, Junpei continuava achando aquilo óbvio.
+71|"O Ace é o Hongou. Isso. Exatamente. É óbvio"... Alguém sussurrava dentro da sua cabeça.
+72|Na verdade, eu já desconfiava desde o início.
+73|As vozes eram idênticas... A do Ace e a do Hongou de 9 anos atrás...
+74|Não há como esquecer aquela voz de demônio...
+75|Mas eu não tenho como ver o rosto dele.
+76|Por isso, não podia ter certeza absoluta.
+77|Se bem que, mesmo que tivesse certeza, eu não teria contado a vocês.
+78|Afinal, havia aquela ameaça do Zero.
+79|Irmão!
+80|...Hm?
+81|Eu também não sabia disso! Que o Ace era o Hongou...!
+82|Ah, é verdade.
+83|Nove anos atrás, você estava na réplica de Nevada, o Prédio Q.
+84|Já o Hongou estava comigo, dentro do Gigantic...
+85|Pois é. Por isso eu não conheço o rosto do Hongou.
+86|Mas... por quê? Por que você não me contou?
+87|Poxa, pra sua própria irmã você podia ter contado.
+88|Desculpe. Errei com você.
+89|Mas, se eu contasse, você espalharia para todos na mesma hora, não é?
+90|E aí eu seria obrigado a falar do que aconteceu 9 anos atrás.
+91|Era a única coisa que eu queria evitar a todo custo.
+92|...
+93|A conversa dos dois entrava por um ouvido de Junpei e saía pelo outro...
+94|Sua mente continuava atolada na confusão.
+95|E foi então... ^que Seven falou, de repente.
+96|Ei, Junpei... Me empresta essa foto um instante?
+97|...Tá.
+98|Não havia motivo para negar. ^Junpei entregou a foto a Seven.
+99|...
+100|Seven a pegou e começou a murmurar os quatro nomes, como quem reza.
+101|Hongou... Kubota... Nijisaki... Musashidou...
+102|Tinha a testa franzida e o rosto contorcido de angústia.
+103|Hongou... Kubota... Nijisaki... Musashidou...
+104|Andava de um lado para o outro, sempre murmurando os nomes.
+105|Hongou... Kubota... Nijisaki... Musashidou...
+106|Seven não deveria conhecer aqueles nomes.
+107|Ele não estava por perto quando Snake contou tudo, na biblioteca ao lado.
+108|E, ainda assim, pelo jeito de falar... ^parecia que ele ⑳f2.sabia⑳f0. de alguma coisa...
+109|Ei, Seven... Será que você--
+110|Ah, quieto! Cala a boca!
+111|Seven gritou, com os olhos injetados.
+112|Tá ⑳f2.quase⑳f0. voltando! ⑳n⑳N⑳w45.
+113|Quase...! Quase...!
+114|O suor escorria por todo o seu rosto.
+117|Hongou... Kubota... Nijisaki... Musashidou...
+118|Farmacêutica Cradle... Projeto Nonário...
+119|...
+120|De repente... a voz parou.
+121|Seven baixou a foto e olhou para a luz vermelha aos seus pés.
+122|Seus olhos se estreitaram até virar uma linha.
+123|E então, pouco a pouco, foram se arregalando...
+125|Fodeu...
+126|O quê...?
+127|O que foi...?
+128|Fodeu, gente... Isso é muito sério...
+129|Mas o que foi...?
+130|Eu lembrei...
+131|Lembrou do quê...?
+132|De tudo...
+133|De tudo...?
+134|É, isso aí... ⑳w45.De tudo...!
+135|De tudo o que aconteceu antes de me sequestrarem!
+136|Eu me lembrei de tudinho, do começo ao fim!!!
+137|Seven foi levantando a voz até terminar num rugido.
+138|O q...
+139|Impressionado com aquele rugido, Junpei não conseguia se mexer.
+140|...
+141|...
+143|Vou contar pra vocês.
+144|Seven limpou o canto da boca e começou.
+145|O Ace é o Hongou, como o Snake disse.
+146|Os outros três, da direita pra esquerda, são o Musashidou, o Nijisaki e o Kubota.
+147|O Musashidou era o investidor que bancava o Projeto Nonário.
+148|O Nijisaki era o braço direito do Hongou, e o Kubota, o pesquisador que comandava o experimento.
+149|Junpei ergueu o rosto devagar e perguntou.
+150|Como é que você sabe disso...?
+151|Já falei, não falei? Eu me lembrei de tudo.
+152|Isso não é resposta. O que eu quero saber é...
+153|...por que é que esses quatro estavam nas memórias que você recuperou.
+154|Seven passou a mão na cicatriz do queixo.
+155|Quer mesmo saber...?
+156|É claro!
+157|Eu também quero!
+158|Clover entrou na conversa.
+159|...
+160|Só Snake continuou calado, ^como se deixasse a correnteza levar...
+161|É uma longa história, viu? Nem em 3 dias e 3 noites eu consigo contar tudo.
+162|Aí não dá. Você sabe que a gente tá sem tempo, né?
+163|Resume o máximo que puder.
+164|Resumir, é...?
+165|Seven tirou o gorro e coçou a cabeça.
+166|Depois falou, com uma careta de má vontade.
+167|Tá bom... Vou tentar.
+168|Em silêncio, Junpei e Clover assentiram e prestaram atenção.
+169|...
+170|...
+171|Eu sou policial. Detetive.
+172|Não fica bem eu mesmo dizer isso, mas sou do tipo que põe aquilo em que acredita na frente das regras.
+173|O que chamam de tira lobo solitário.
+174|Por isso, naquele dia também, segui o que eu acreditava e fui sozinho, de noite, até o cais.
+175|Isso foi 9 anos atrás. ^O porto tava um breu só.
+176|Na época, eu investigava o desaparecimento em série das crianças.
+177|As vítimas só tinham uma coisa em comum... Todas tinham se tratado no mesmo hospital.
+178|O dono do hospital era uma empresa do grupo da Farmacêutica Cradle.
+179|Fui seguindo essa ligação e descobri que gente do alto escalão da Cradle tava metida no caso.
+180|E consegui arrancar informações de alguém lá de dentro...
+181|Esse informante me disse o seguinte...
+182|"Hoje à noite, um barco sai do Cais X. Ele vai levar as crianças até um grande navio ancorado ao largo."
+183|...E foi assim que eu fui parar naquele cais.
+184|Escondido nas sombras, vi que tinha um barco suspeito encostado no atracadouro.
+185|Dava pra ver uns vultos no barco e em volta dele.
+186|Parecia que uns homens de terno preto tavam carregando uns sacos grandes, cheios de alguma coisa, pra dentro do barco.
+187|Pelo peso, pelo jeito como os sacos vergavam, eu entendi.
+188|Não tinha dúvida. O que eles tavam carregando era gente.
+189|Quando percebi, meu corpo já tinha se mexido.
+190|Saí das sombras num pulo e apontei a arma.
+191|"Não se mexa."
+192|Mas, no instante seguinte, um metal duro tava encostado na minha nuca.
+193|"Largue a arma."
+194|"Se eu matar você aqui, não me fará a menor falta."
+195|"Com uma âncora no tornozelo, você levaria uma semana para boiar. ^Que tal? Quer virar comida de peixe?"
+196|O som do cão sendo armado ecoou direto no meu crânio.
+197|"Tsc..."
+198|Deu raiva, mas não tinha jeito. Obedeci e pus a arma no chão, devagar.
+199|Logo depois...
+200|...senti uma dor aguda no pescoço. Tinham me espetado com uma agulha ou coisa assim.
+201|"Uma... injeção...?"
+202|Caí de bruços ali mesmo.
+203|Senti o concreto frio no rosto. Foi a última coisa, antes de apagar.
+204|...
+205|...
+206|"U-Ugh..."
+207|Acordei num chão duro.
+208|"...Droga, minha cabeça tá explodindo..."
+209|Só levantei um pouco a cabeça e olhei em volta.
+210|"Que lugar é este...?"
+211|Uma cama vagabunda... Uma pia encardida...
+212|Uma privada à vista de todo mundo, sem porta...
+213|Era um tipo de lugar que eu, como policial, conhecia muito bem.
+214|"Uma solitária...?"
+215|Na parede em frente à privada, tinha uma porta.
+216|Eu me levantei cambaleando e fui até ela.
+217|Encostei a mão e forcei pra todos os lados. Mas...
+218|"Não abre..."
+219|É claro. Ninguém joga um sujeito na solitária sem trancar a porta.
+220|Até me joguei contra a porta umas vezes, mas não adiantou.
+221|"É, né...?"
+222|Murmurei sozinho e me larguei no chão.
+224|...
+225|...
+226|Não sei quanto tempo passou depois disso...
+227|De repente, uma voz fraquinha chegou nos meus ouvidos.
+228|"...ali! ...ó! É a... nove...!"
+229|Vinha de longe. Não dava pra entender o que dizia.
+230|Mas eu ⑳f2.tava⑳f0. ouvindo, com certeza.
+231|Era uma voz aguda, de quem ainda não mudou de voz... Isso, voz de criança.
+232|"...!"
+233|"......pido! ......qui!" "...pe...! ......tá!"
+234|E não era uma só. Eram várias, umas por cima das outras.
+235|"São várias. Cinco, seis... Não, mais..."
+236|"Onde?! De onde é que tá vindo?!"
+237|Olhei pra todo lado e encostei o ouvido na parede.
+238|"Não...! Não é aqui!"
+239|"Mas... o que... gora...?"
+240|"Na esquerda...? Debaixo da cama...?"
+241|Agarrei a armação de aço e virei a cama com toda a força.
+242|Achei. Vi na hora.
+243|Na parte de baixo da parede, onde a cama ficava... tinha uma saída de ar, coberta por uma tela de arame.
+244|Deitei de bruços e espiei lá dentro, mas tava escuro, não dava pra ver nada.
+245|Só que as vozes vinham de lá. Disso eu não tinha dúvida.
+246|"Como assim...? O que essas crianças estão fazendo aqui...?"
+247|Aí eu lembrei do que o informante da Farmacêutica Cradle tinha dito.
+248|"Hoje à noite, um barco sai do Cais X. Ele vai levar as crianças até um grande navio ancorado ao largo."
+249|"Ei, ei, ei, não me diga que eu ⑳f2.tô⑳f0. dentro desse 'grande navio de passageiros'...?"
+250|...
+251|Enfim, fiquei pensando num jeito de chegar até as crianças.
+252|O que me chamou a atenção foi a tela de arame.
+253|"Será que dá...?"
+254|Dobrei os dedos que nem gancho e agarrei firme na tela.
+255|E então...
+256|"Hhhhggh!"⑳N
+257|"Hrrrrnnngh!"⑳N
+258|"UuuuurrrrrrrRRRRGGGHHH!"⑳n⑳N
+259|"Hrrraaaah!"⑳n
+260|"Arf... arf... arf... Isso! Toma essa, sua desgraçada!"
+261|Na minha frente tava a entrada do duto, escancarada.
+262|Enxuguei o suor da testa e me enfiei lá dentro.
+263|Fui me contorcendo feito uma larva, sempre pra frente.
+264|Um pouco adiante, o duto ficava mais largo, e até eu conseguia andar de quatro.
+265|Foi como passar de larva pra inseto adulto. Segui em frente, agitando braços e pernas feito uma barata.
+266|E foi então que...
+267|Um som pesado veio do outro lado do duto. Parecia um portão grosso de ferro se fechando.
+268|E, logo depois, o que eu ouvi foi...
+269|"Alerta de emergência."
+270|"Alerta de emergência."
+271|"Comando de incineração de emergência confirmado."
+272|"A incineração automática terá início em... 18 minutos."
+273|"Evacuem o incinerador imediatamente."
+274|"Repetindo..."
+275|"Comando de incineração de emergência confirmado."
+276|"O-O que é isso...?!"
+277|Não entendi direito o que aquilo queria dizer, mas uma coisa eu saquei: era encrenca da grossa.
+278|E, como se fosse pra confirmar, vieram gritos de criança.
+279|"Nãããããão!!!"
+280|"⑳f2.Socorroooo⑳f0.!!!"
+281|Eram gritos de puro desespero. Várias vozes misturadas, tudo embolado.
+282|"Merda! Que diabos está acontecendo?!"
+283|Saí correndo, de quatro mesmo.
+284|Disparei feito um bicho por aquele duto apertado.
+285|Até que, na curva do duto, achei uma porta de ferro à esquerda.
+286|Os gritos das crianças vinham logo do outro lado.
+287|É aqui! Agarrei a alça e abri a porta com tudo.
+288|"Peraí... Que lugar é este...?"
+289|Escapou da minha boca.
+290|Era um espaço enorme em forma de cúpula, com o piso de nove lados.
+291|O teto ia se estreitando pra cima, igual a um funil de cabeça pra baixo.
+292|Parecia... uma chaminé.
+293|E, lá embaixo...⑳N
+294|...tavam as crianças que eu tanto tinha procurado.
+295|Elas me olhavam lá de baixo, com o rosto travado.
+296|Mais do que surpresas com a minha aparição, elas pareciam apavoradas.
+297|"Também, com esta minha cara, não é pra menos..."
+298|Ri de mim mesmo e falei pras crianças lá embaixo.
+299|"Fiquem tranquilos! Eu não sou inimigo!"
+300|Mesmo assim, elas não relaxaram. Pareciam usar máscaras.
+301|No meio delas, só um me respondeu.⑳N
+302|Um garoto de uniforme escolar.
+303|"Quem... é você, afinal?"
+304|Ele deu um passo à frente e falou, me olhando desconfiado.
+305|"Sou da polícia. Vim salvar vocês."
+306|Quando eu disse isso, o rosto das crianças se aliviou só um pouquinho.
+307|"Salvar... como?"
+308|"Cadê a saída...?"
+309|"Não dá. As 2 portas por onde a gente entrou não abrem, e aquela porta [9] ali..."
+310|O garoto parou por aí e depois continuou.
+311|"Não dá e pronto! Não dá pra sair todo mundo! Desse jeito, a gente vai morrer queimado!"
+312|"Morrer queimado...?"
+313|"A gente está dentro de um incinerador! Esse alarme está avisando que ele vai ligar...!"
+314|"Por isso...! Por isso...!"
+315|Aí o aviso ecoou de novo.
+316|"A incineração terá início em..."
+317|"...15 minutos."
+318|Faltavam só 15 minutos.
+319|Olhei de novo lá pra baixo.
+320|"Uns 7, 8 metros até o chão..."
+321|Por mais que eu esticasse o braço, não dava pra puxar as crianças.
+322|Então o que fazer...? ^Na mesma hora, tive uma ideia.
+323|"Esperem aí! Eu já volto!"
+324|"O quêêê?!" ^"Aonde você vai?!" ^"Vai abandonar a gente?!"
+325|...As crianças se agitaram, assustadas.
+326|Eu não levo jeito pra isso, mas abri o melhor sorriso que consegui e falei.
+327|"Não se preocupem. Eu volto, juro. Então fiquem quietinhos e esperem aí. Tá?"
+328|E voltei correndo pelo duto.
+329|Corri...! Corri...! Corri...!
+330|De quatro, feito um bicho, disparei por aquele duto.
+331|E cheguei... sim, à cela.
+332|Eu tinha voltado pra buscar uma coisa...
+333|Terminei os preparativos e me enfiei de novo no duto.
+334|E então...
+335|"Demorei, mas voltei."
+336|De volta ao incinerador, fui descendo a corda que eu tinha levado.
+337|Eu tinha rasgado os lençóis da cama, amarrado e trançado as tiras pra fazer aquela corda.
+338|"Vai, amarra isso no corpo! Vou puxar vocês, um de cada vez!"
+339|"Tá!"
+340|"...Hã? Pera lá..."
+341|Olhei pra todos os cantos lá embaixo.
+342|"Vocês estão em menos gente! Cadê os outros?!"
+343|O garoto de uniforme respondeu.
+344|"Eles foram na frente! A gente abriu a porta [9], e eles saíram!"
+345|"Hããã?! Como assim?! Aquela porta com o [9] abriu?!"
+346|"É o que eu estou dizendo!"
+347|"Então por que vocês ficaram?! Era só ir junto, pô!"
+348|"Não dava!"
+349|"Por quê...?!"
+350|"É que só quem pode passar pela porta numerada--"
+351|O garoto ia explicar, mas aí...
+352|"A incineração terá início em..."
+353|"...5 minutos."
+354|Aquele aviso ecoou, enchendo a cúpula toda.
+355|"Enfim, depois eu explico direito! Puxa a gente!"
+356|"T-Tá... beleza!"
+357|Apertei com força a corda de lençol.
+358|Primeiro puxei uma garota de rabo de cavalo. Depois, uma menina de gravata vermelha.
+359|O 3º era um garoto alto, de jaqueta. Disse que subia sozinho, então só segurei firme a corda.
+360|E, por último... o garoto de uniforme.
+361|Ele também veio subindo na força do próprio braço.
+362|Era magrinho, mas tinha uma força que não dava nem pra imaginar. Foi chegando num instante.
+363|Faltava só um pouquinho pra ele me alcançar, quando...
+364|Alguém bateu na porta. Eu olhei na hora.
+365|A porta tinha uma janela quadrada, de vidro grosso.
+366|Do outro lado, tinha alguém grudado no vidro, espiando aqui dentro.
+367|"Aah...! Aaah...!! Aaaaah...!!!"
+368|"Por quê?! Por que não tem ninguém?! Onde é que esses pirralhos se meteram?! Merda!!!"
+369|A porta se abriu, e um homem entrou voando, com uma cara de louco.
+370|Eu conhecia aquele rosto. Já tinha visto nos arquivos da investigação.
+371|O nome dele era...⑳n⑳N
+372|...[Hongou Gentarou]. O CEO da Farmacêutica Cradle.
+373|Assim que Hongou viu o garoto na corda...
+374|"⑳f2.NNNNGAAAAAAAAAH⑳f0.!!!"
+375|Ele urrou feito um bicho e partiu pra cima da corda.
+376|"Rápido!"
+377|"Eu sei!"
+378|O garoto voltou a mexer os braços e foi subindo, cada vez mais rápido.
+379|"SEU MOLEQUE DE MERDA!!! VOLTA AQUI, DESGRAÇADO!!!"
+380|Faltavam 3 metros... 2... Quando chegou a 1 metro, agarrei com tudo o braço do garoto.
+381|E puxei ele pra dentro do duto, como quem fisga um peixe.
+382|"⑳f2.GAAAAAAAAAAAAAAAH!!!⑳f0. ⑳f2.NÃÃÃÃÃÃÃÃÃÃÃO!!!⑳f0."
+383|Os gritos do Hongou já nem eram mais palavras.
+384|Nem o rosto parecia de gente. Era um demônio, um monstro, ou um réptil feroz mostrando os dentes.
+385|Puxei a corda depressa e joguei no fundo do duto, pra ele não poder subir.
+386|"Vocês me pagam!! Vocês me pagam!! Como ousam atrapalhar o meu sublime experimento?!"
+387|"Experimento...? Que experimento...?"
+388|"A incineração terá início em..."
+389|"...1 minuto."
+390|"Ei! Tio! O que você está fazendo?! Anda logo!"
+391|Era o garoto de uniforme, me dando tapas nas costas.
+392|Bati continência pro Hongou e fechei a porta de ferro com um estrondo.
+393|Não adiantava voltar pra cela. Fomos pro outro lado.
+394|Nem 10 metros depois, apareceu um desvio à esquerda do duto.
+395|Esse desvio era uma descida bem íngreme.
+396|Eu e as 4 crianças escorregamos por ali.
+397|Fomos parar num corredor curto e largo.
+398|Tinha uma porta em cada ponta.
+399|A da esquerda era uma porta dupla comum...
+400|E a da direita era uma porta pesada de ferro, que me parecia familiar.
+401|Ela tinha listras amarelas e pretas em volta e, do lado, um aparelho com um formato esquisito.
+402|Em cima da porta, tinha uma placa. Nela estava escrito "INCINERATOR".
+403|"Incinerator?"
+404|"Quer dizer incinerador."
+405|Quem respondeu foi a menina da gravata vermelha.
+406|"Então... aí dentro está..."
+407|"É... O Hongou pode estar aí. Parece que a incineração foi interrompida..."
+408|"E você fala isso com essa calma toda?! A gente está ferrado!"
+409|"Sim! Acho que estamos ferrados!"
+410|"Tsc...!"
+411|Estalei a língua e continuei.
+412|"Pro outro lado! Vão pra outra porta! Rápido, rápido!"
+413|As 4 crianças saíram correndo, e eu fui atrás.
+414|Atrás da porta, tinha uma escada em caracol.
+415|"Corram!"
+416|Foi eu gritar, e as crianças se lançaram na escada.
+417|Subimos... Subimos... Subimos...!
+418|Mexendo pernas e braços, sem pensar em mais nada.
+419|Subimos girando, girando e girando, só querendo chegar lá em cima.
+420|...
+421|E continuamos subindo...
+422|Já tínhamos passado por alguns patamares, quando o garoto de uniforme falou, sem parar de correr.
+423|"Haa, haa, haa... Que estranho... A gente não alcança a Akane nunca..."
+424|"Akane...?"
+425|"Minha irmã. Aquela de gravata vermelha."
+426|"Akane... Akane... Que esquisito..."
+427|"Não tinha nenhuma menina com esse nome entre as 16 crianças desaparecidas..."
+428|"Eeei! Akaneee!"
+429|O garoto gritou pra cima.
+430|... ^Ninguém respondeu.
+431|"Vai ver a gente passou dela..."
+432|Dizendo isso, ele freou de repente.
+433|Parei também, no susto. O garoto de jaqueta e a menina de rabo de cavalo fizeram o mesmo.
+434|"Passou dela... quando?"
+435|"Sabe aqueles patamares que davam pra outros conveses? Ela pode ter parado pra descansar em algum."
+436|"Não é possível..."
+437|"Tio, foi mal, mas vai na frente! Eu vou procurar lá embaixo!"
+438|O garoto deu meia-volta...
+439|"Ei! Espera aí, moleque! Eu disse ⑳f2.espera⑳f0.!"
+440|Ele nem me ouviu e desceu a escada correndo.
+441|"Merda!"
+442|Depois de xingar, me virei pro garoto de jaqueta e pra menina de rabo de cavalo.
+443|"Eu vou atrás dele! Vocês vão na frente! Entenderam?!"
+444|A menina concordou e subiu correndo. Já o garoto...
+445|"Eu vou com você."
+446|"..."
+447|Não dava tempo de discutir. Fiz que sim e desci correndo. Ele veio atrás.
+448|Chegamos ao andar mais baixo sem ver nem sinal da tal Akane.
+449|"Por quê?! Aonde é que ela foi?!"
+450|O garoto não conseguia esconder o nervosismo.
+451|E, no instante seguinte...
+452|"Irmão!! Irmão!! Socorro!!"
+453|A gente ouviu a voz de uma menina.
+454|"Akane!!"
+455|O garoto escancarou a porta e se jogou no corredor do incinerador.
+456|Eu e o garoto de jaqueta fomos atrás.
+457|E, assim que entrei, vi uma cena inacreditável.
+458|O Hongou tava puxando a Akane pelo braço, querendo levar ela à força pro incinerador.
+459|"Vamos! Venha ⑳f2.cá⑳f0.!"
+460|"Não! Não! Me solta! Eu falei pra soltar!"
+461|Ela fincava os pés no chão e puxava o braço, tentando de tudo pra escapar das mãos dele.
+462|"Akane!!"
+463|O garoto gritou e partiu pra cima do Hongou, furioso.
+464|"Irmão!!"
+465|"Hah, tarde demais, seu idiota!"
+466|O Hongou puxou a Akane pelo braço e jogou ela dentro do incinerador, como se fosse lixo.
+467|"Aah!"
+468|E ele também entrou...
+469|Logo depois...⑳n⑳N
+470|...a porta se fechou com um baque pesado.
+471|A gente correu até a porta.
+472|Se agarrou nela e tentou abrir de tudo quanto é jeito.
+473|Mas...
+474|"Nnnngh!!! Merda! Não dá! Não mexe nem um milímetro!"
+475|O garoto começou a esmurrar a porta.
+476|Batia com tanta força que parecia que ia quebrar os punhos.
+477|"Akane! Akane! Você está bem, Akane?!"
+478|"Irmão!"
+479|A voz veio do outro lado da porta, quase um grito.
+480|"Irmão, o que eu faço?! Acho que fiquei presa aqui!"
+481|"E o Hongou?!"
+482|"Saiu pela porta do outro lado!"
+483|"O-O quê...?!"
+484|"Alerta de emergência."
+485|"Alerta de emergência."
+486|"Comando de incineração de emergência confirmado."
+487|"A incineração automática terá início em... 18 minutos."
+488|"Evacuem o incinerador imediatamente."
+489|"Repetindo..."
+490|"Comando de incineração de emergência confirmado."
+491|"Ei... Tá de sacanagem..."
+492|"É o mesmo aviso de antes..."
+493|"Irmão!!!"
+494|"Espera aí! Eu já vou te salvar!"
+495|O rosto dele tava branco feito papel, mas ele se esforçava pra responder com calma.
+496|"A incineração terá início em..."
+497|"...17 minutos."
+498|"Irmão...! Irmão...!"
+499|"Que medo...! Que medo...! Eu não quero morrer... Não quero morrer... Não quero morrer..."
+500|"Vai ficar tudo bem!! Eu vou dar um jeito, juro!! Eu juro!! Eu juro!!"
+501|Do outro lado da porta, dava pra ouvir ela soluçando.
+502|O garoto apertava os punhos, segurando o choro com todas as forças.
+503|...
+504|...
+505|...
+506|No silêncio, só se ouvia, frio, o ranger do casco do navio.
+507|Por mais que esperassem, Seven não continuava a história.
+508|Ei, e o que aconteceu depois...?
+509|Junpei não aguentou mais esperar.
+510|Seven respondeu de cabeça baixa.
+511|Não pergunta como se fosse fácil... Se põe no meu lugar...
+512|Então...
+513|É... Foi isso mesmo...
+514|Se era pra lembrar disso, era melhor não ter lembrado...
+515|De cabeça baixa, Seven balançou a cabeça.
+516|Mas Junpei insistiu.
+517|Escuta... Você... tem certeza?
+518|...Hã?
+519|Eu também não queria perguntar isso, de verdade...
+520|Mas é que tem uma coisa... que eu não consigo entender...
+521|...
+522|Então, por favor... me conta...
+523|Essa menina, a Akane... ela realmente...
+524|Seven ergueu o rosto e falou, com o olhar perdido ao longe.
+525|É, não tem erro... Tenho certeza...
+526|No fim, não pudemos fazer nada, e o tempo acabou...
+527|Do outro lado da porta, veio um rugido, como de alguma coisa queimando...
+528|E aí...
+529|O barulho parou, mas nenhum de nós três conseguia sair dali.
+530|Eu e o garoto de jaqueta ficamos parados, e o de uniforme desabou na porta, feito marionete sem fio.
+531|Daí, um tempo depois...
+532|De repente, sem aviso nenhum, a porta se abriu.
+533|O garoto de uniforme se atirou lá pra dentro...
+534|Eu e o de jaqueta fomos atrás.
+535|O ar dentro do incinerador tava fervendo.
+536|A cada respiração, parecia que os meus pulmões iam queimando por dentro.
+537|O ar tremia de calor por todo lado.
+538|E, bem no meio daquele tremor...⑳N
+539|...ela tava lá, caída.
+540|O garoto foi chegando perto. Cambaleando... como se tivesse perdido a alma.
+541|Quando enfim chegou na frente dela...⑳N
+542|...caiu de joelhos, sem força nenhuma...
+543|E então...
+544|"⑳f2.AAAAAAAAAAAAAAAAAAAAAH⑳f0.!!!"⑳w120.⑳n
+545|Uma inquietação insuportável tomou conta de Junpei.
+546|A angústia virou uma torrente e se debatia pelo seu corpo inteiro.
+547|...
+548|Junpei engoliu em seco. ^Com a mão no peito, perguntou baixinho.
+549|Ei... Posso perguntar só uma coisa...?
+550|O quê...?
+551|Essa menina... a Akane... Qual era o sobrenome dela...?
+552|Pra que você quer saber...?
+553|Só me fala... Por favor.
+554|Seven estreitou os olhos, desconfiado, mas passou a língua nos lábios e respondeu.
+555|Kurashiki. ^"Kurashiki Akane"... Era esse o nome da menina que morreu.
+556|...!!
+557|Foi o golpe final. ^Alguma coisa estourou dentro da sua cabeça.
+558|...
+559|Sem palavras, sem consciência de si, Junpei virou um mero pedaço de carne, parado ali, atônito.
+560|Alheio a isso, Seven continuou, sem mudar o tom.
+561|Snake... Você tava lá naquele dia, não tava?
+562|O garoto alto, de jaqueta... Era você. Não era?
+563|Era. Exatamente, senhor detetive.
+564|Junpei não conseguia pensar em nada.
+565|Apenas ouvia, calado, a conversa dos dois.
+566|Mas, por favor, não me entenda mal.
+567|Só me calei porque, como já disse, o Zero estava me ameaçando.
+568|Eu não podia falar do que aconteceu 9 anos atrás.
+569|Ou seja, você não era cúmplice do Zero, é isso?
+570|É claro que não.
+571|E você, Clover...? O que me diz...?
+572|E-Ei, para com isso... Tá achando que eu sou parceira do Zero?
+573|Eu já falei, eu tava na réplica de Nevada, no Prédio Q!
+574|Meu irmão me contou que um detetive tinha ido salvar as crianças, mas...
+575|Nunca imaginei que fosse você, Seven...
+576|Nos olhos de Clover, havia uma surpresa sincera.
+577|Vendo isso, Seven esfregou o queixo...
+578|Entendi. Bom, vou acreditar em você.
+579|Clover assentiu.
+580|Então me responde só mais uma coisa.
+581|Com as mãos nos bolsos, Seven deu alguns passos para o lado.
+582|Depois parou, se virou e falou.
+583|O nome verdadeiro do Santa é... [Kurashiki Aoi].
+584|Ele é o irmão da Akane, a menina que morreu no incinerador.
+585|Você sabia disso...?
+586|...
+587|...
+588|N-Não acredito...! É verdade, irmão?!
+589|Sim... Ao que tudo indica... é isso mesmo...
+590|Se bem que, é claro, eu não sabia desde o início...
+591|Nove anos atrás, o Aoi estava mudando de voz. Era totalmente diferente da de hoje.
+592|Por melhor que seja a minha audição, não chego a reconhecer impressões vocais.
+593|Por isso, nem me passou pela cabeça que o Santa fosse o Aoi.
+594|Quando foi que você percebeu...?
+595|Quando a Clover me contou que o Santa podia ser um dos companheiros de 9 anos atrás.
+596|Foi há pouco, quando estávamos indo para a biblioteca aqui ao lado.
+597|Ao ouvir aquilo, tive essa impressão...
+598|O Santa é o Aoi...?! ^O irmão da Kurashiki Akane... da June?!
+599|A consciência de Junpei, espalhada feito névoa, começou aos poucos a se juntar.
+600|Por fim, ela virou uma coisa só e formou uma imagem nítida em sua mente.
+601|Junpei finalmente voltou a si... ^e ergueu o rosto de repente.
+602|Tem uma montanha de coisas que eu não entendo.
+603|É ⑳f2.tanta⑳f0. coisa que chega a sufocar...
+604|Mas... uma coisa eu ⑳f2.entendi⑳f0..
+605|O quê...?
+606|O cadáver da sala dos chuveiros...
+607|O homem que foi morto e disfarçado de Snake provavelmente era o [Nijisaki].
+608|O quê...?
+609|Ei, você não tinha percebido?
+610|Como é que eu ia perceber? Faz só um instante que a minha memória voltou, pô.
+611|Hum...
+612|Enfim, pensando assim, dá pra explicar os 3 assassinatos, não dá?
+613|Isso, assassinatos... Vamos contar também o do [Kubota], o primeiro, que morreu na explosão.
+614|Por que esses assassinatos foram cometidos...?
+615|Se o cadáver dos chuveiros era mesmo o Nijisaki, como disse o Junpei-kun...
+616|...então todos os mortos eram dirigentes do Projeto Nonário.
+617|O pesquisador que comandava o experimento... [Kubota].
+618|O estrategista que auxiliava o Hongou... [Nijisaki].
+619|O investidor que financiava o projeto... [Musashidou].
+620|Então tudo isso foi feito por vingança...?
+621|O Santa é o Zero... E é o irmão da Akane, que morreu...
+622|Aí, por ódio, ele matou os três...
+623|Não, acho que não foi o Santa quem matou com as próprias mãos.
+624|Junpei não ⑳f2.achava⑳f0.. ^Por alguma razão, ele ⑳f2.sabia⑳f0..
+625|Era mais uma daquelas percepções inexplicáveis.
+626|Talvez já estivesse anestesiado, pois nem se abalou. Simplesmente aceitou aquele fato.
+627|Enfim, se for isso mesmo, já dá pra saber quem é o próximo alvo.
+628|Nem preciso dizer quem é, né...?
+629|Sim...
+630|É...
+631|Pois é...
+632|Snake, Clover e Seven assentiram devagar.
+633|O próximo alvo é... Hongou Gentarou.
+634|O líder, quem criou o Projeto Nonário.
+635|Ou seja...⑳n⑳N⑳w15.
+636|...o ⑳f1.Ace⑳f0....
+637|E foi nesse instante...
+638|O-O que é isso...?!
+639|De repente, a sala começou a balançar com violência.
+640|De algum lugar distante, vinha o som de uma torrente de água.
+641|Ei, ei, que tremedeira é essa...?!
+642|Devem ser 6 da manhã. O tempo se esgotou.
+643|Tsc! Merda!
+644|Depressa! Temos que sair logo daqui!
+645|Sair... como?!
+646|Na gaveta aberta da mesa, havia um cartão-chave.
+648|Junpei o agarrou depressa...
+649|A saída deve abrir com isto!
+650|Venham! Vamos!

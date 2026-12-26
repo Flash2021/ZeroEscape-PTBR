@@ -1,0 +1,28 @@
+0|Sig|Another elevator, huh...|エレベータ、か……。
+1|Lun|Do you think it works?|動きそうですか……？
+2|Sig|Dunno.|わからん。
+3|Sig|Only one way to find out, though...|スイッチを押してみないと……。
+4|Phi|Hey.|おい。
+5|Phi|Someone's coming.|通路の向こうから……誰か来るぞ。
+6|Sig|Looks like Alice, Clover, K...|アリス、四葉、Ｋ……！
+7|Lun|And Dio, Quark, and Tenmyouji!|それから、ディオさんと、クォークくんと、天明寺さんもいますね！
+8|Ali|*Pant* *Pant* *Pant*|はぁはぁはぁ……。
+9|Dio|*Pant* *Pant* *Pant*|はぁはぁはぁ……。
+10|Sig|What's going on here?|どういうことだ……？
+11|Ali|We ran into them a little bit ago.|すぐそこで会ったのよ。
+12|Ali|Well, not literally, of course.|ばったりと……。
+13|Dio|I dunno, with a prow like that I imagine you run into a lot of things.|運命的な再会ってやつ……じゃあなさそうだが。
+14|Phi|Lemme see the map.|シグマ、さっきのマップ、もう一度見せてもらえないか？
+15|Sig|Oh...sure.|あ、ああ……。
+16|Sig|...Ah, I get it.|なるほど……。
+17|Sig|All three routes end up here.|３つのルートに分かれて進んでも、結局はここで合流するようになってたってわけか。
+18|K|That's the same as the map we found in the infirmary.|そのマップ、医務室にあったものと同じですね。
+19|Sig|Infirmary?|医務室……？
+20|Qua|Oh, we found a map like that too.|あ、それだったらぼくたちも見つけたよ。
+21|Qua|Ours was in the crew quarters.|キャビンで。
+22|Sig|That so....|そっちはキャビンか……。
+23|Sig|We found ours in the lounge.|俺たちが入ったところはラウンジだったが……。
+24|Ten|Hmm...|ふむ。
+25|Ten|Maybe we should sit down for a bit and exchange information.|どうやら情報交換をする必要がありそうじゃな。
+26|Phi|No.|待て。
+27|Phi|There's plenty of time for that _after_ we check out this elevator.|そこのエレベータを調べてからでも……遅くはあるまい。

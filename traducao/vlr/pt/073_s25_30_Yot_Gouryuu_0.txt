@@ -1,0 +1,111 @@
+1|Que bom, vocês voltaram!
+2|Voltamos!
+3|A gente foi o último?
+4|Sim, foi.
+5|Ei, o que aconteceu com o Quark?!
+6|O Tenmyouji perguntou, pálido.
+7|Parecia que ele ia me agarrar a qualquer momento. Depressa, ergui a palma da mão para detê-lo e expliquei a situação.
+10|Mas essa tal cápsula de tratamento é mesmo confiável?
+11|Eu acho que é.
+12|Você "acha"?!
+13|Não, é, sim, com certeza.
+14|Ele vai ficar bem.
+15|Afinal, é ou não é?!
+18|De todo modo, estou preocupado com o Quark.
+19|Clover, me leve até essa sala de tratamento.
+20|Hã? Mas...
+21|Não há problema.
+22|Ainda faltam uns 20 minutos para o fim da votação.
+23|Dá tempo de sobra para ir e voltar.
+26|Tá bom.
+27|Então vem comigo.
+28|Dizendo isso, a Clover correu para a porta magenta.
+29|O Tenmyouji foi atrás dela, e logo os dois sumiram do outro lado da porta.
+33|E aí, o que significa isso...?
+34|Isso o quê...?
+35|Vocês abriram os Portões AB antes de eu e a Clover voltarmos, não foi?
+36|Eu quero saber por que fizeram isso sem avisar.
+37|Sigma, olhe direito.
+38|A Phi apontou para a fileira de Salas AB.
+39|Só uma porta estava aberta.
+40|Não fomos todos nós que abrimos.
+41|Então quem se adiantou foi só um solo ou só uma dupla?
+42|Isso.
+43|E quem foi?
+44|Fui eu que abri...
+45|O Dio...
+46|Bom, eu já desconfiava...
+47|Não tem problema nenhum, né?
+48|Abrir antes de vocês voltarem.
+49|Tem problema, sim, e muito.
+51|Mesmo que não desse tempo de votar, vocês só iam ficar com "cooperar", automaticamente...
+52|Só, não. Não é só isso.
+54|Não tinha um destes na sala em que vocês entraram?
+55|Este bilhete.
+56|O que é isso...?
+57|A gente achou na sala de tratamento.
+58|Na nossa sala, a câmara de descompressão, não havia nenhum.
+59|Na despensa, que foi a nossa, também não.
+60|Entendi.
+61|Bom, tudo bem.
+62|Enfim, leiam o que tá escrito.
+63|"Regras extras: Jogo AB... nhoc!"
+64|"Numa rodada com Jogo AB...
+65|...se o fim da votação chegar e nem a dupla nem o solo que se enfrentam tiverem votado...
+66|...os dois lados levam uma penalidade, nhoc!"
+67|"Em outras palavras, entre a dupla e o solo...
+68|...pelo menos um dos lados tem que votar, sem falta, nhoc!"
+69|Entendeu?
+70|Por pouco, eu, a Clover e o Quark não morremos.
+71|E você ainda...
+72|Tá bom, tá bom.
+73|Foi mal.
+74|Mas eu não sabia mesmo, então o que é que eu ia fazer?
+75|Se soubesse... não ia ter aberto o portão?
+76|É claro que não.
+77|Que pergunta é essa?
+80|Aliás, Sigma, a sala que vocês examinaram era uma sala de tratamento, não era?
+81|Era, por quê...?
+82|Quando se fala em sala de tratamento, eu imagino um lugar com muitos remédios guardados.
+83|Não havia lá o antiviral do Radical-6, o Axelavir?
+84|Não, não tinha...
+85|É uma sala de tratamento, mas só tem três cápsulas lá. Não tinha nenhum armário de remédios.
+86|E, pra começar, se tivesse o antiviral, a gente não ia precisar botar o Quark na cápsula...
+87|Entendi.
+88|Então a cápsula é capaz de curar a infecção pelo Radical-6...
+89|Não, infelizmente, isso...
+90|Não dá?
+91|Não.
+92|O monitor da cápsula dizia:
+93|"Não é possível tratar a infecção pelo Radical-6. Os sintomas podem ser aliviados por um tempo, mas não há cura."
+94|Mas é melhor do que não fazer nada, né? Por isso a gente botou o Quark lá.
+99|Ah, é mesmo, tem mais uma coisa sobre as cápsulas que eu preciso contar...
+100|Contei a todos sobre o sono criogênico.
+103|Sono... criogênico...?
+104|Ou seja, é possível que três de nós estivessem congelados?
+105|Se os registros não forem inventados, é isso.
+106|E quem são esses três...?
+107|Já falei que não dá pra saber.
+108|Também não dá pra saber quando o sono criogênico começou...
+111|Escute, me deixe confirmar uma coisa.
+112|Esse sono criogênico serve para conservar o corpo humano congelado, não é?
+113|Ou seja, não é como a hibernação de um urso ou de um sapo. O corpo congela de verdade, fica duro...
+114|É, parece que é isso.
+115|Então o que acontece com o coração?
+116|O-O coração...?
+117|Durante o sono criogênico, ele não fica parado?
+119|Saquei!
+120|Se a gente entrar na cápsula e ficar em sono criogênico, dá pra tirar esta maldita pulseira!
+121|E aí é só descongelar logo em seguida!
+122|Vocês disseram que são três cápsulas, não foi?!
+123|Então, mesmo que os nove façam isso, bastam três vezes!
+124|Sim.
+125|Mas vocês podem fazer isso. Já eu...
+126|A armadura...
+131|Ah, daremos um jeito.
+132|Enfim, vamos até lá.
+133|Depois nós conversamos.
+134|E-Está bem...
+0|Clover!
+50|Por quê?
+96|Hum...

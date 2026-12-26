@@ -1,0 +1,62 @@
+318|一宮|In short, it's a transmitter.▼|航海士が機関士に対して、船の速度を指示するときに使うんだよ。▼
+464|一宮|The navigation officer uses it to set the speed of the ship, and it sends a signal to the engine.▼|ほら、上にハンドルが付いてるだろう？▼
+491|一宮|There's a handle on top of it, which can be moved back and forth to--▼|それを前後に動かすことによって、下の部分の矢印が――▼
+275|淳平|Hold on...▼|ちょっと待て。▼
+283|一宮|Huh...?▼|ん・・？▼
+501|淳平|There's no handle...▼|上にハンドルなんて・・付いてないぞ？▼
+586|一宮|You're right... There isn't...▼|ああ・・確かに、付いてないな・・。▼
+326|一宮|It looks as though it was deliberately removed.▼|どうも意図的にはずされたように見えるが・・。▼
+211|HERO|An engine order telegraph. ^The handle's been taken off.▼|テレグラフだ。^ハンドルの部分がはずされている。▼
+190|HERO|A steering wheel that's missing one of its handles. ^I've already done all I need to do with it.▼|取っ手の外れた舵輪だ。^もう触る必要はないだろう。▼
+191|HERO|A steering wheel. ^There are handles placed at regular intervals, so that it's easy to turn. ^Old school.▼|舵輪だ。^まわすための取っ手がたくさん付いている。▼
+268|淳平|Hey... ^A handle...?▼|ん・・？？？　^取っ手・・？？？▼
+493|HERO|There's a metal plate bolted over the window.▼|窓には鉄板が打ち付けられている。▼
+194|HERO|A wooden board. ^Nothing suspicious here.▼|木の板だ。^特に怪しいところはない。▼
+189|HERO|A steering wheel that's missing one of its handles. ^Don't need to mess with that thing anymore.▼|取っ手の外れた舵輪。^もう操作する必要はなさそうだ。▼
+435|淳平|Steering wheel... Steering wheel...▼|舵輪・・。舵輪か・・。▼
+315|HERO|If we move it, then the direction changes...▼|舵輪をまわせば、方位が変わる。▼
+302|HERO|I swear I saw something that had directions on it...▼|そういえば、方位の記されたものを、持っていたような気が・・。▼
+381|淳平|Maybe if I entered directions in that order...▼|もしかして、あの順番で方位を合わせれば・・。▼
+556|淳平|What the...▼|あ・・・・。▼
+454|淳平|The handle came off...▼|取っ手が・・取れた・・。▼
+262|一宮|Heh... ^Stooping so low, are you, Zero?▼|ふっ・・。^ゼロの奴、つまらん小細工をしおって。▼
+394|一宮|Nothing is happening...▼|何も起きない、か・・。▼
+354|一宮|Junpei, this is almost certainly one of Zero's puzzles.▼|淳平くん、これはおそらくゼロの仕掛けてきたギミックだ。▼
+485|一宮|There must be a clue here, somewhere, that will help us solve it.▼|だとしたら、解くための手がかりが必ずあるはず。▼
+259|一宮|Have you...found anything?▼|どこかで何か・・見つけなかったかね？▼
+413|一宮|Perhaps... Something with the points of the compass on it?▼|東西南北・・方位の記された何かを・・。▼
+312|一宮|If only we had a clue of some sort...▼|何か手がかりがあるといいんだが・・。▼
+440|淳平|Th-That's weird. ^Why isn't anything happening?▼|お、おかしいな・・。^なんで何も起きないんだ？▼
+356|一宮|Junpei, you aren't hiding anything, are you?▼|淳平くん、きみは何か、私に隠し事をしていないか？▼
+258|一宮|Have you already found something with directions on it?▼|きみはすでに、方位の記された何かを入手しているんじゃないかね？▼
+433|淳平|Something with directions...?▼|方位の記された・・何か？▼
+234|HERO|Does he mean something with compass points on it?▼|それってもしかして、東西南北が記されたアレのことか？▼
+313|HERO|If that ⑳f2.is⑳f0. what he means, then maybe it would show the order that I'm supposed to enter this stuff in...▼|だとしたら、そこにある順番の通りに舵を切れば、きっと・・。▼
+353|一宮|Junpei, there's no point to simply guessing.▼|淳平くん、デタラメに操作しても無駄だよ。▼
+516|一宮|This is almost certainly one of Zero's puzzles.▼|これはおそらくゼロの仕掛けてきたギミック・・。▼
+486|一宮|There must be a clue or a hint around here somewhere.▼|だとしたら、どこかに必ず解くための手がかりがあるはずだ。▼
+412|一宮|Perhaps you should look for that first...?▼|まずはそれを探すところから始めようじゃないか。▼
+436|淳平|Still no response...▼|また無反応か・・。▼
+534|HERO|Well, I've got this paper with some directions written on it...▼|手元には、方位の記された資料がある。▼
+303|HERO|I think I'm supposed to move the wheel in the same order...▼|そこにある順番の通りに、舵を切ればいいと思うのだが・・。▼
+300|HERO|I should probably be looking for clues.▼|何か手がかりを探したほうがよさそうだな。▼
+359|一宮|Junpei...▼|淳平くん・・。▼
+487|一宮|There no point to simply guessing like that...▼|やみくもにまわしても無駄だと思うが・・？▼
+362|淳平|Just shut up for a second!▼|いいから黙っててくれ！▼
+192|HERO|A steering wheel.▼|舵輪がある。▼
+366|HERO|Let's see if it--woah!▼|何気なく手をかけると、舵輪はカラカラと乾いた音を立ててまわり始めた。▼
+376|淳平|Looks like the steering wheel moves...▼|この舵輪、動くな・・。▼
+429|一宮|So it would seem.▼|ああ、そのようだな・・。▼
+297|一宮|I noticed something else as well...▼|加えて、もうひとつ気づいたことがある。▼
+560|淳平|What's that?▼|なんだ・・？▼
+543|一宮|Well, when you move this wheel, the compass also moves.▼|舵輪をまわすと、前にある羅針盤も合わせて動く仕組みになっているらしい。▼
+550|淳平|What do you mean?▼|どういうことだ・・？▼
+473|一宮|The ship...it's moving...▼|船そのものが回頭している――▼
+91|一宮|...Ha! ^Tricked you, didn't I?▼|というわけでは、もちろんないだろう。▼
+478|淳平|The wheel and the compass must be connected to one another somehow...▼|単に舵輪と羅針盤が連動してるだけってことか。▼
+274|一宮|Hmmm... Do you think that's important?▼|うむ・・。^何か意味がありそうだと思わないかね？▼
+536|淳平|Well, let's try turning it again...▼|よし、もう一度まわしてみよう。▼
+578|一宮|Yes, I suppose you could call it a helm. ^"Steering wheel" might be more accurate, however.▼|舵輪だな。^正確には操舵輪という。▼
+193|HERO|A well-polished steering wheel. ^Looks like it still moves...▼|よく磨き込まれた舵輪だ。^まだ動きそうだが・・。▼
+490|HERO|There's a compass behind the helm.▼|舵輪の向こうに羅針盤がある。▼
+489|HERO|There's a circular hole cut into this board.▼|丸い穴がうがたれた木の板だ。▼

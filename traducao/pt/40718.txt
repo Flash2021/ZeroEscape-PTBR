@@ -1,0 +1,122 @@
+75|⑳S0.　　　　　　Esta é uma obra de ficção.⑳n
+76|⑳S0.　　　　　　Sem relação com pessoas, locais ou grupos reais.⑳n
+82|⑳S0.O jogo tem 2 modos: NOVEL e ADV.⑳n
+83|⑳S0.Você joga alternando entre os dois.⑳n
+84|Um estrondo ensurdecedor fez Junpei arregalar os olhos.
+85|O-O que foi isso...?!
+86|Ele se ergueu por reflexo. O teto estava numa altura diferente da de sempre.⑳n
+87|Ai!
+88|Bateu a cabeça com toda a força.
+89|Contorceu o corpo e tentou se apoiar com a mão, mas não havia nada ali.
+90|Quê... Uaaah!?
+91|Junpei perdeu o equilíbrio e despencou rumo ao chão cinzento.
+92|AAAAI, que dor! Merda!
+93|De cara fechada, ele encarou o que havia lá em cima.
+94|Só então entendeu de onde tinha caído.
+95|Uma cama...?
+96|Um beliche de três andares. ^Pelo jeito, ele tinha caído do mais alto.
+97|Eu caí lá de cima...?
+98|Droga... Que dor.
+99|Ombro, joelho, quadril... O corpo inteiro latejava.
+100|A cabeça, que tinha batido no teto, também.
+101|Droga, está tudo girando... Será que bati a cabeça de mau jeito?
+102|Não, espera. Não é isso...
+103|O tremor vinha direto do chão. ^Ele percebeu que o quarto inteiro estava balançando.
+104|Um terremoto...? Mas o tremor é miudinho demais pra isso.
+105|Se não era um terremoto, Junpei não fazia a menor ideia do que poderia ser.
+106|Bom, mais importante que isso...
+107|Esfregando o corpo dolorido, Junpei se levantou devagar.
+108|Olhou ao redor.
+109|E murmurou:
+110|Que lugar...
+111|...é este?
+112|Diante daquele quarto desconhecido, Junpei até se esqueceu da dor e ficou um tempo parado, atônito.
+113|Pouco depois...
+114|O tremor foi sumindo, como se nada tivesse acontecido.
+115|Parou...?
+116|Um silêncio gelado foi se arrastando até preencher cada canto do quarto.
+117|De algum lugar distante, veio um som de metal rangendo.
+118|Que barulho é esse...? Dá arrepios.
+119|Ele examinou o quarto outra vez.
+120|Um aquecedor antigo, com cara de peça de antiquário.
+121|Um beliche simples de três andares, coberto apenas por colchões finos.
+122|Do outro lado havia um beliche igual e, na parede em diagonal a ele, uma porta de ferro encardida se erguia como uma lápide.
+123|Aquilo é...?
+124|A primeira coisa que chamou sua atenção foi o que estava rabiscado nela.
+125|Na superfície da porta, em letras enormes e tinta vermelho-viva, estava escrito:
+126|――[5]――
+127|[5]...?
+128|O que quer dizer esse [5]...?
+129|Desconfiado, ele foi se aproximando, como se algo o atraísse.
+130|Parou diante da porta. ^Agarrou a maçaneta em forma de L e a sacudiu para a frente e para trás.
+131|Não abre...
+132|Empurrou, puxou, e ela nem se mexeu.
+133|Ao lado da porta havia um aparelho tosco que parecia um leitor de cartões.
+134|O que é isto...? Será que é este aparelho que controla a tranca da porta?
+135|Junpei cerrou o punho direito e bateu com força na porta de ferro.
+136|Ei! Alguém! Tem alguém aí?!
+137|Abre a porta!
+138|Ninguém respondeu...
+139|...
+140|Ele ergueu também o punho esquerdo.
+141|Foi então que notou algo estranho.
+142|...Hã?
+143|Mas o que é isto...?
+144|As palavras escaparam sem querer.
+145|Em seu pulso esquerdo havia uma pulseira que ele nunca tinha visto.
+146|No centro dela, um mostrador digital.
+147|Um relógio...? Não, não parece.
+148|(5)...
+149|É igual ao número da porta...
+150|Mas ele não fazia ideia do que aquilo significava.
+151|Mesmo intrigado, Junpei decidiu tirar a pulseira.
+152|Virou a palma da mão para cima, como quem tira um relógio.
+153|Quê...? Como é que se tira isto?
+154|Mas, na parte de baixo, não havia fecho, fivela nem nada parecido.
+155|Ele desistiu e desvirou o pulso. Foi quando notou duas saliências, uma de cada lado do mostrador, parecidas com pinos de relógio.
+156|Será que é só apertar estas coisas aqui do lado...?
+157|Apertou de qualquer jeito, mas nada aconteceu.
+158|Ao contrário dos pinos de um relógio, aqueles não giravam nem podiam ser puxados.
+159|Droga, nada... O jeito é arrancar do braço à força.
+160|Junpei puxou a pulseira com toda a força que tinha.
+161|Mas...
+162|Grrrrrr!
+163|Merda! Não dá! Não sai de jeito nenhum!
+164|O aro de aço que saía do mostrador apertava tanto o pulso de Junpei que chegava a afundar na pele.
+165|Que diabos é esta pulseira?!
+166|Ele berrou, descontando a irritação.
+167|Era tanta coisa sem explicação que sua cabeça parecia prestes a explodir.
+168|Onde é que eu estou?!
+169|O que é que eu estou fazendo aqui?!
+170|Por quê?! Por quê?!
+171|O que foi que aconteceu comigo?!⑳n
+172|Ugh... Minha cabeça...
+173|Uma pontada de dor. Ele ergueu o rosto, tentando afastá-la.
+174|Ah...
+175|De repente... ele viu uma janela na parede oposta à porta.
+176|Esta janela...
+177|Era uma janela redonda, como as que se veem em navios.
+178|Peraí... Será que eu estou dentro de um navio?
+179|Ele caminhou devagar até a janela.
+180|Lá fora, uma escuridão total, sem profundidade nenhuma...
+181|Está escuro, não dá pra ver nada...
+182|Se ao menos desse pra ver como é lá fora...
+183|Ele apertou os olhos, tentando enxergar além das trevas.
+184|E, no instante seguinte...
+185|Hã? ⑳n
+186|E-Ei... Só pode ser brincadeira...!
+187|Mas o que é isto...?!
+188|O vidro da janela estourou em pedaços.
+189|No mesmo instante, uma enorme massa de água invadiu o quarto com fúria.
+190|QUE MERDA É ESSA?! DROGA!!!
+191|Junpei gritou e girou o corpo.
+192|Então se atirou com tudo contra a porta de ferro.
+193|Ei!! Alguém!! Tem alguém aí?!
+194|Se tiver, responde!!
+195|Ninguém respondeu, como antes.
+196|Enquanto isso, o nível da água subia a olhos vistos...
+197|Já havia engolido seus tornozelos e estava quase chegando aos joelhos.
+198|A-A água... Já chegou até aqui...
+199|Isso é ruim... Muito ruim...
+200|Tenho que dar um jeito de sair deste quarto...!
+201|Junpei enxugou o suor que brotava da testa e correu os olhos pelo quarto.

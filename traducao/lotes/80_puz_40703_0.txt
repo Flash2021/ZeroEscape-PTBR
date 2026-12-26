@@ -1,0 +1,330 @@
+623|HERO|Well, the screwdriver got those screws off easily enough... And here's the picture.▼|
+412|HERO|It's totally a picture of a ship. ^An old cruise liner, by the looks of it.▼|
+133|HERO|1⑳K23., 2⑳K20., 3⑳K21., 4⑳K22., 5⑳K24. ▼|
+136|HERO|6⑳K28., 7⑳K25., 8⑳K26., 9⑳K27., 0⑳K29. ▼|
+490|HERO|So someone wrote a bunch of numbers and symbols on the back of the picture, huh.▼|
+533|HERO|There are a bunch of numbers and symbols written on the back of this photo...▼|
+132|HERO|1 through 5 are empty, and 6 through 9, as well as 0, are colored in.▼|『ア，　イ，　ウ＝１１，　１２，　１３』^　　　　　　　　　　　『ア，　カ，　サ＝１１，　２１，　３１』▼
+441|HERO|Maybe this has something to do with the relationship between the symbols and the numbers.▼|『ア，　イ，　ウ＝１１，　１２，　１３』^　　　　　　　　　　　『ア，　カ，　サ＝１１，　２１，　３１』▼
+227|HERO|A normal [screwdriver].▼|『ア，　イ，　ウ＝１１，　１２，　１３』^　　　　　　　　　　　『ア，　カ，　サ＝１１，　２１，　３１』▼
+301|HERO|Doesn't seem to be anything special about it.▼|これは一体何を意味するのだろう？▼
+434|HERO|Maybe I can use the [screwdriver] to get these [screws] off.▼|『ア，　イ，　ウ＝１１，　１２，　１３』▼
+263|HERO|An old picture frame. ^There's a picture of a ship in it.▼|もしかしたらこれは・・▼
+570|HERO|There's [screws] keeping the back on.▼|『ア＝１１』『イ＝１２』『ウ＝１３』という意味なのかもしれない。▼
+569|HERO|There's [screws] keeping the back of the picture frame on.▼|だとすると『オ』はいくつに・・？▼
+585|HERO|This key's pretty small... ^Definitely not for a door.▼|『ア，　イ，　ウ＝１１，　１２，　１３』^　　　　　　　　　　　『ア，　カ，　サ＝１１，　２１，　３１』▼
+630|HERO|What's it for, then?▼|ごく普通の[ドライバー]だ。▼
+584|HERO|This key's blue... ^Is it supposed to open something else blue?▼|特に変わったところはない。▼
+232|HERO|A small [blue key]. ^Maybe it's supposed to open something blue?▼|この[ドライバー]を使えば、何かの[ネジ]をはずせるかも・・。▼
+234|HERO|A small [red key].▼|古ぼけたフォトフレーム。^中には船の写真が収まっている。▼
+233|HERO|A small [red key]... ^Maybe I'm supposed to use it to open something red?▼|裏側は[ネジ]で留められているようだ。▼
+429|HERO|Looks like some [key cards].▼|フォトフレームの裏側は[ネジ]で留められている。▼
+545|HERO|There's a number written on each card.▼|やけに小さい鍵だ。^少なくとも扉の鍵には見えない。▼
+117|HERO|(6) (7) (8)...▼|とすると、なんの鍵だろう・・？▼
+292|HERO|Does that mean something...?▼|色は青い。^これを使って青い何かを開くのだろうか？▼
+661|HERO|[Key cards] with the numbers 6 through 8 on them.▼|小さな[青い鍵]。^青い何かと関係しているのかもしれない。▼
+522|HERO|The note's got ⑳K9.⑳K0. in blue and ⑳K16.⑳K14. in red.▼|小さな[赤い鍵]だ。▼
+345|HERO|I don't think I'll need this any more.▼|小さな[赤い鍵]・・。^赤い何かを開けるために使うのか？▼
+634|HERO|Why are there different colors?▼|１枚ごとに数字が書いてある。▼
+635|HERO|Why not just pick one color and use that?▼|（６）（７）（８）か・・。▼
+531|HERO|The ⑳f1.left side⑳f0. has ⑳K9.⑳K0. in blue, and ⑳K16.⑳K14. in red on the ⑳f1.right side⑳f0..▼|何か意味があるのだろうか・・？▼
+683|HERO|⑳f1.Blue⑳f0. and ⑳f1.red⑳f0.... ^Why did they use two different colors?▼|（６）（７）（８）と数字が書かれた[カードキー]だ。▼
+440|HERO|Maybe the colors means this refers to two different things. Does that mean these are two separate hints?▼|メモ用紙には『青い』文字で『アカ』と記されている。▼
+519|HERO|The note has ⑳K9.⑳K0. on the ⑳f1.left side⑳f0. in blue and ⑳K16.⑳K14. on the ⑳f1.right side⑳f0. in red.▼|これはもう必要ないだろう。▼
+558|HERO|There's an arrow that goes all the way across the paper. It's red under the red symbols and blue under the blue ones.▼|なんでカタカナ表記なんだ？▼
+572|HERO|These look like [key cards].▼|『青い』文字で『アカ』か・・。▼
+544|HERO|There's a number on each one...▼|ふたつ折りになった用紙に『青い』文字が印刷されている。▼
+115|HERO|(1) (2) (3)...▼|『青い』文字で『アカ』か・・。▼
+660|HERO|[Key cards] with the numbers 1 through 3 on them.▼|何か『青い』物体に『アカ』という文字が関係している？▼
+588|HERO|This note says ⑳K15.⑳K12. in red and ⑳K8.⑳K1. in blue.▼|見たところ[カードキー]のようだ。▼
+347|HERO|I don't think I'm gonna need this again.▼|１枚ごとに数字が書いてある。▼
+333|HERO|Huh... Is there a reason it's folded like a mountain?▼|（１）（２）（３）と数字が書かれた[カードキー]だ。▼
+404|HERO|It's got ⑳K15.⑳K12. in red on the ⑳f1.left side⑳f0., and ⑳K8.⑳K1. in blue on the right side.▼|メモ用紙には『赤い』文字で『アオ』と記されている。▼
+527|HERO|The part of the arrow on ⑳f1.left side⑳f0. of the fold is red, and the right half is blue.▼|これはもう必要ないだろう。▼
+528|HERO|The symbols and the arrow are only red on the ⑳f1.left side⑳f0.. Why is that?▼|メモ用紙には『赤い』文字で『アオ』と記されている。▼
+365|HERO|I need ⑳f1.4 numbers⑳f0. for the red briefcase's security code...▼|メモ用紙には『赤い』文字で『アオ』と記されている。▼
+268|HERO|But there are only ⑳f1.2⑳f0. red numbers on that note...▼|アオって青のことだよな？　^なのに、なんで赤い字で書かれてるんだ？▼
+375|HERO|If I had something where the ⑳f1.left side⑳f0. was red, then I would have 4 red symbols... That might give me the answer.▼|『アオ』という文字と『赤い』色・・。▼
+521|HERO|The note's got ⑳K15.⑳K12. in red on the ⑳f1.left side⑳f0. and ⑳K8.⑳K1. in blue on the ⑳f1.right side⑳f0..▼|何か『赤い』物体に『アオ』という文字が関係してるのかもしれない。▼
+520|HERO|The note's got ⑳K15.⑳K12. in red and ⑳K8.⑳K1. in blue.▼|メモ用紙には『赤い』文字で『アオ』と記されている。▼
+505|HERO|That's a table. ^Water is pouring onto it, like a little waterfall.▼|テーブルがある。^水が滝のように流れ落ちている。▼
+344|HERO|I don't see anything useful there.▼|使えそうなものは何もない。▼
+398|HERO|It's a pipe.▼|パイプだ。▼
+360|淳平|I know! ^I'll crawl into the pipe and find a way out!▼|よし、そうだ！　^このパイプの中をくぐって脱出しよう！▼
+129|HERO|...▼|・・・・。▼
+563|HERO|There's nobody here to make fun of my lame jokes... ^Man, this sucks.▼|突っ込んでくれる者は誰もいない。^むなしい・・。▼
+504|HERO|That pipe's not very big. ^There's no way I could fit into it, even if it does lead out of here.▼|細いパイプだ。^とてもじゃないが中には潜り込めそうもない。▼
+546|HERO|There's a pair of simple chairs next to the table.▼|テーブルの両脇に簡素な椅子が並んでいる。▼
+530|HERO|The water's already up to the chair!▼|もう、水がこんなところにまで・・！▼
+506|HERO|That's totally a chair. ^What am I thinking?! I don't have time to sit down and relax!▼|椅子だ。^のん気に腰かけている場合ではない！！▼
+297|HERO|Doesn't look like the water's going to stop any time soon.▼|浸水は止まりそうにない。▼
+614|HERO|Water just keeps pouring through the window.▼|窓からは絶え間なく水が流れ込んでいる。▼
+405|HERO|It's like a waterfall.▼|まるで滝のようだ。▼
+349|HERO|I don't think shoving something into the window is gonna stop the water.▼|窓に何かを突っ込んだところで、この浸水を止められるとは思えない。▼
+387|HERO|In other words, if I don't wanna die, I need to find a way out of this room.▼|つまり、助かるためには、この部屋を出るしかないってことだ。▼
+356|HERO|I have to figure this out!▼|どうにかしてその方法を探さなければ！！▼
+296|HERO|Doesn't look like that water's going to stop any time soon. ^I have to find a way out!▼|浸水は止まりそうもない。^この部屋を出る方法を探そう！！▼
+682|HERO|⑳C4[Operations during an escape]▼|⑳C4[脱出パートについて]▼
+302|HERO|During an escape, you are restricted to an area. Your goal: Search around to uncover how to unlock the door.▼|脱出パートでは、閉じ込められた部屋の中を探索し、出口を塞ぐ仕掛けを解いて、部屋からの脱出を目指します。▼
+534|HERO|There are items and hints in the room that will help you escape.▼|部屋の中には脱出に必要なアイテムやヒントが散りばめられています。▼
+273|HERO|Click on a location you find suspicious to search the room.▼|画面上の怪しい所をクリックして調べていきましょう。▼
+609|HERO|Use ⑳TQ@ or ⑳TE@ to move around the room.⑳C0▼|部屋の中は⑳TQ@や⑳TE@で歩きまわることができます。⑳C0▼
+605|HERO|Use the cursor to select a location you find suspicious to search the room.▼|脱出パート中に左スティックを動かすと、画面にカーソルが現れます。▼
+607|HERO|Use ⑳TLB@ or ⑳TRB@ to walk around the room.⑳C0▼|⑳TX@で加速し、⑳TB@でカーソルの指す場所を調べることができます。⑳C0▼
+680|HERO|⑳C4[Left stick controls]▼|画面上（タッチスクリーン）の怪しい所をタッチして調べていきましょう。▼
+445|HERO|Move the left stick during an escape to use the cursor.▼|部屋の中は⑳TL@や⑳TR@で歩きまわることができます。⑳C0▼
+472|HERO|Press ⑳TX@ to speed up the movement. Press ⑳TA@ to search where the cursor is placed.⑳C0▼|⑳C4[左スティックでの操作]▼
+596|HERO|Touch a location you find suspicious to search the room.▼|部屋の中は⑳TLO@や⑳TRO@で歩きまわることができます。⑳C0▼
+606|HERO|Use ⑳TL@ or ⑳TR@ to walk around the room.⑳C0▼|⑳C4[左スティックでの操作]▼
+470|HERO|Press ⑳TSQUARE@ to speed up the movement. Press ⑳TCROSS@ to search where the cursor is placed.⑳C0▼|下から見上げても最上段のベッドは裏側しか見えない。▼
+608|HERO|Use ⑳TLO@ or ⑳TRO@ to walk around the room.⑳C0▼|
+244|HERO|All I can see from down here is the underside of the top bunk.▼|
+411|HERO|It's pretty high up there.▼|
+495|HERO|So, this is the top bunk of the right bed.▼|
+332|HERO|Hmm... Well, I can reach this bunk. ^Might as well look through it.▼|
+336|HERO|Huh...▼|
+281|淳平|Damn. ^Nothing here...▼|チッ！　^何もないか・・。▼
+517|HERO|The middle bunk is within my reach. ^...Nothing useful on it, though.▼|右側のベッドの中段。^役に立ちそうなものは何もない。▼
+541|HERO|There's a ladder that goes from the floor to the ceiling so that you can get into all 3 bunks.▼|ベッドにのぼるためのハシゴが天井と床を繋いでいる。▼
+625|HERO|Well, worst case scenario, I can just climb up there! ^...Yeah right. Like that's gonna work.▼|いざとなったら上の段に避難！　^・・ってわけにはいかなそうだ。▼
+586|HERO|This ladder goes up to the top bunk.▼|ベッドには上にのぼるためのハシゴがかけられている。▼
+432|HERO|Man, this is a pretty poor excuse for a bed.▼|それにしても非人道的なベッドだな。▼
+560|HERO|There's barely any space between the bed and the ceiling. I don't think I'd even have enough space to turn over.▼|天井とあまり間隔のない、寝返りすら打てなそうな狭いベッド。▼
+413|HERO|I'd bet money this was for poorer passengers, or maybe the ship's crew.▼|これを見るだけで、貧しい乗客か、下っ端の従業員の部屋だとわかる。▼
+419|淳平|I've gotta die someday, but I sure as hell don't want it to be here!▼|こんなところで水死なんて――冗談じゃないぜ！▼
+529|HERO|The top bunk of the left bed, I see.▼|左側のベッドの最上段だ。▼
+418|HERO|I've got it! ^If I pull off these sheets and shove them into the window, maybe that'll stop the water!▼|そうだ！　^窓の穴に布団をねじ込めば、浸水が止まるかも！▼
+250|HERO|All right window, let's see how you like this.▼|そう思って振り返ってみたが・・。▼
+487|HERO|Shoot... That's not gonna happen. ^There's way too much water coming through there...▼|無理だ・・。^あの水の勢い・・。▼
+447|HERO|No way these sheets are going to be enough to plug up that window.▼|とてもじゃないが浸水を食い止めることはできそうもなかった。▼
+355|HERO|I guess there's only one way I'm going to live through this...▼|生き延びる方法はたったひとつ――。▼
+122|HERO|...And that's by getting the hell out of this room! ^After all, there's not really anything else I ⑳f2.can⑳f0. do.▼|この部屋を出ること！　^それしかないのだ！▼
+328|HERO|Here's the middle bunk for the bed on the left.▼|左側のベッドの中段だ。▼
+620|HERO|Well, looks like we've got a light here. ^...And electricity.▼|壁にライトが付いている。^電力は生きているらしい。▼
+561|HERO|There's light filling the room. ^Guess the electricity is working.▼|ライトが部屋を照らしている。^電力は生きているようだ。▼
+554|HERO|There's a [blue briefcase] on top of the bed.▼|ベッドの上に[青いトランク]がある。▼
+548|HERO|There's a pipe at the other end of the bed. ^There's nothing up top.▼|ベッドの裏側にパイプが並んでいる。^上には何もない。▼
+536|HERO|There are some pipes down at the other end of the bed.▼|ベッドの裏側にパイプが並んでいる。▼
+338|HERO|I can keep looking 'til the cows come home. All I'm gonna find up here is that pillow.▼|どれだけ凝視しようと、ベッドの上には枕しか置いてない。▼
+282|淳平|Damnit! ^Isn't there anything else I can use!?▼|くそっ！　^もっと使えそうなもんはないのかよ！▼
+327|HERO|Here we are at the middle bunk. ^There's nothing useful here.▼|ベッドの中段だ。^使えそうなものはない。▼
+340|HERO|I can't see the bottom of the ladder!▼|ハシゴの足もとは見えない。▼
+454|HERO|Oh man, the water's already up to the bottom of the bed!▼|もう一番下のベッドのあたりまで浸水してきている！▼
+420|HERO|I've gotta hurry this up!▼|急がなければ！▼
+578|HERO|This is the ladder that goes up to the top bunk.▼|ベッドのハシゴだ。▼
+494|HERO|So, ladder, we meet again.▼|ベッドのハシゴ・・。▼
+460|HERO|Once again, I gaze upon this stately ladder.▼|ベッドのハシゴ。▼
+665|淳平|"Ladder? ^I don't even know her!"▼|『う～い、もう一軒いくぞぉ～！　^ひっく』▼
+444|HERO|Most. Original. Joke. Ever.▼|それは飲み屋のハシゴだ！▼
+265|HERO|As I gaze into the ladder, the ladder gazes into me.▼|ベッドのハシゴ。▼
+664|淳平|"Hey, so did you hear what that shopkeeper said after his ladder got stolen?"▼|『う～い、次いくぞ、次ぃ～！　^ひっく』▼
+666|淳平|"No, what'd he say?"▼|「先輩、もうそのぐらいでやめておいたほうが・・」▼
+663|淳平|"Further steps will be taken."▼|『うるせぇー！　^文句あんのか、この野郎！』▼
+123|HERO|...And that's why I have no friends.▼|それは飲み屋のハシゴ（三軒目）だ。▼
+515|HERO|The ladder watches me. I sense that it finds me...wanting.▼|ベッドのハシゴ。▼
+668|淳平|"So this friend of mine fell all the way down a 15-foot ladder."▼|『う～い、三軒目いくぞぉ～！　^ひっく』▼
+672|淳平|"Wow, that's pretty bad. How's he doing?"▼|「先輩、次は四軒目ですよ」▼
+667|淳平|"Oh, he's all right, but he's feeling pretty rung out by the whole experience."▼|『あ？　そうか？　^ひっく。^それじゃあ四軒目いくぞぉ～い！』▼
+367|HERO|I should be writing these down... They're comedy ⑳f2.gold⑳f0.!▼|それは飲み屋のハシゴのしすぎで酒に呑まれちゃった人だ。▼
+370|HERO|I think the ladder is following me.▼|ベッドのハシゴ。▼
+669|淳平|"Trying to keep up with all the latest stiles has me all rung out..."▼|『・・うっ・・。^うぅっ・・』▼
+670|淳平|"Well, if it's a choice between being a step for someone else, and being a real social climber, I'll take the ladder!"▼|「せ、先輩！　^どうしたんですか！」▼
+671|淳平|"What do you call a secondary ladder covered in people?"▼|『ゲロゲロゲロゲロゲロゲロゲロ・・！』▼
+662|淳平|"A full B-ladder!"▼|「うわー！　^先輩！　^ありえねえっすー！」▼
+456|HERO|Okay, I need to stop doing these before I hurt myself...▼|それはハシゴ酒のしすぎで吐いちゃった人だ。▼
+266|HERO|Beside, this is no time to be making jokes!▼|――と、くだらないことを言っている場合ではない！▼
+363|HERO|I need to get out of here, now!▼|一刻も早くこの部屋を脱出しなければ！▼
+225|HERO|A ladder. It appears to have something to do with the bed.▼|ベッドのハシゴだ。▼
+222|HERO|A bulletin board. ^There's nothing on it.▼|コルクボードだ。^もう何も貼り付けられていない。▼
+221|HERO|A bulletin board. ^ Looks like someone put a note on it.▼|コルクボードだ。^何かメモのようなものが貼り付けられている。▼
+552|HERO|There's a towel next to the sink.▼|洗面台のわきにタオルがかけられている。▼
+675|HERO|⑳C4[About items]▼|⑳C4[アイテム画面について]▼
+461|HERO|Once you've obtained an item, you'll be able to go to the item screen.▼|アイテムを入手すると、item画面を開くことができるようになります。▼
+276|HERO|Clicking [item] on the top left will take you to the item screen.⑳C0▼|item画面は左上にある[item]をクリックすると開くことができます。▼
+475|HERO|Pressing ⑳TY@ will take you to the item screen.⑳C0▼|アイテムは⑳TUP@で簡単に切り替えることができます。⑳C0▼
+600|HERO|Touching [item] on the top left will take you to the item screen.⑳C0▼|item画面は⑳TTRIANGLE@で開くことができます。⑳C0▼
+474|HERO|Pressing ⑳TTRIANGLE@ will take you to the item screen.⑳C0▼|左下に表示されているアイコンは、手に持っているアイテムを表します。▼
+679|HERO|⑳C4[Investigate with an item]▼|これはitem画面を閉じる時に選んでいたアイテムです。▼
+514|HERO|The item visible in the lower left is the item currently in-hand.▼|アイテムを手に持って怪しい所を調べると、反応に変化が現れます。▼
+632|HERO|When you close the item screen, the last selected item will be in-hand.▼|アイテムを次々と持ち替えて、気になる所を調べてみてください。▼
+385|HERO|If you hold an item while investigating the room, you may trigger a reaction.▼|アイテムはアイコンをクリックするか、⑳TV@で簡単に切り替えることができます。⑳C0▼
+603|HERO|Try switching out items in-hand and search different places.▼|アイテムは⑳TUP@で簡単に切り替えることができます。⑳C0▼
+274|HERO|Click the item icon or press ⑳TV@ to quickly change between items.⑳C0▼|アイテムはアイコンをタッチするか、⑳TUP@で簡単に切り替えることができます。⑳C0▼
+471|HERO|Press ⑳TUP@ to quickly change between items.⑳C0▼|アイテムを手に入れたら、[組み合せ]ができないかどんどん試してみましょう。⑳C0▼
+597|HERO|Touch the item icon or press ⑳TUP@ to quickly change between items.⑳C0▼|アイテムを入手すると、item画面を開くことができるようになります。▼
+677|HERO|⑳C4[Combining items]▼|item画面は⑳TTRIANGLE@で開くことができます。⑳C0▼
+481|HERO|Select [Combine] on the item screen to combine 2 items.▼|アイテムは⑳TUP@で簡単に切り替えることができます。⑳C0▼
+379|HERO|If the 2 items can be combined, you will receive a new item.▼|⑳C4[アイテムを使って探索する]▼
+382|HERO|If they cannot, then nothing will happen.▼|左下に表示されているアイコンは、手に持っているアイテムを表します。▼
+602|HERO|Try out different combinations of items you find in your search.⑳C0▼|これはitem画面を閉じる時に選んでいたアイテムです。▼
+580|HERO|This is the middle bunk.▼|アイテムを手に持って怪しい所を調べると、反応に変化が現れます。▼
+226|HERO|A middle bunk. Sweet.▼|アイテムを次々と持ち替えて、気になる所を調べてみてください。▼
+583|HERO|This is, as far as I can tell, a pole that is attached to the bed.▼|アイテムはアイコンをクリックするか、⑳TV@で簡単に切り替えることができます。⑳C0▼
+590|HERO|This pole is part of the bed.▼|アイテムは⑳TUP@で簡単に切り替えることができます。⑳C0▼
+300|HERO|Doesn't seem like there's anything hidden on the sink.▼|
+581|HERO|This is the only drain in this room...▼|
+591|HERO|This sink is a piece of junk. ^Well, I won't be draining any water here, I guess.▼|
+568|HERO|There's nothing on top of the shelf.▼|
+556|HERO|There's a [picture frame] sitting on top of the shelf.▼|
+587|HERO|This lock is unlocked. Awesome.▼|
+659|淳平|[5]... ^[5], huh...▼|[５]・・。^[５]か・・。▼
+628|HERO|What does that mean?▼|
+498|HERO|Somebody's painted a big, red [5] on the door.▼|
+343|HERO|I don't need to screw around with that thing anymore! ^I need to get out of this room, fast!▼|
+373|HERO|If I can get the [digital root] of 3 of these cards to equal [5]...▼|この数字には一体どんな意味が・・。▼
+362|HERO|I need to get a [digital root] of [5], then pull that lever.▼|扉には真っ赤な塗料で[５]と書き殴られている。▼
+342|HERO|I do that, and it should unlock...▼|もう装置に触る必要はない！　^早く部屋を出よう！▼
+673|HERO|⑳C4Operating Instructions▼|３枚のカードを使って、数字根を[５]にすれば、きっと・・。▼
+272|HERO|Click 3 cards to select them.▼|数字根を[５]にして、最後にレバーを下ろす。▼
+512|HERO|The digital root of the selected cards will be displayed.▼|そうすればロックは解除されると思うのだが・・。▼
+277|HERO|Clicking "reset" will de-select all currently selected cards.▼|⑳C4操作方法の説明。▼
+239|HERO|After you've selected 3 cards, click on the device.⑳C0▼|赤と青６枚のカードの中から、３枚を選んでクリックします。▼
+610|HERO|Use ⑳TSTICKL@ and ⑳TA@ to select 3 cards.▼|リセットをクリックすると、選んだカードを取り消すことができます。▼
+482|HERO|Selecting "reset" will de-select all currently selected cards.▼|⑳TSTICKL@と⑳TB@で、赤と青６枚のカードの中から３枚を選びます。▼
+241|HERO|After you've selected 3 cards, use ⑳TSTICKL@ and ⑳TA@ to select the device.⑳C0▼|すると選んだカードの数字根がいくつになるかが画面に表示されます。▼
+595|HERO|Touch 3 cards to select them.▼|３枚のカードを選んだら、⑳TB@で装置に触って下さい。⑳C0▼
+511|HERO|The digital root of the selected cards will be displayed on the touchscreen.▼|赤と青６枚のカードの中から、３枚を選んでタッチします。▼
+601|HERO|Touching "reset" will de-select all currently selected cards.▼|すると選んだカードの数字根がいくつになるかが画面(スクリーン)に表示されます。▼
+240|HERO|After you've selected 3 cards, touch the device.⑳C0▼|リセットにタッチすると、選んだカードを取り消すことができます。▼
+611|HERO|Use ⑳TSTICKL@ and ⑳TCROSS@ to select 3 cards.▼|⑳TSTICKL@と⑳TCIRCLE@で、赤と青６枚のカードの中から３枚を選びます。▼
+242|HERO|After you've selected 3 cards, use ⑳TSTICKL@ and ⑳TCROSS@ to select the device.⑳C0▼|３枚のカードを選んだら、⑳TCIRCLE@で装置に触って下さい。⑳C0▼
+251|HERO|All right, I think this is gonna work... There we go! That's a new noise!▼|確信を持ってレバーを倒すと、これまでと違う音が室内に響いた。▼
+334|HERO|Huh... ^Did it just unlock!?▼|今の音は・・！！　^もしかしてロックが解けたのか！？▼
+621|HERO|Well, that light was red, and now it's blue. ^No doubt about it...▼|赤かったランプは青に切り替わっている。^間違いなさそうだ。▼
+565|HERO|There's nothing keeping me in here now! ^Time to go!▼|これでもう障害はない！！　^早くここから逃げないと！！▼
+604|淳平|Ugh...! ^It's not working...▼|チッ・・！　^失敗か・・。▼
+262|HERO|All right... I just need to pick the cards that have the [digital root] of [5].▼|[数字根]が[５]になるような組み合わせで、▼
+532|HERO|Then I show them to this thing, and the lock should open...▼|カードを認証させれば、ロックは解除されると思うのだが・・。▼
+452|HERO|Now, to get a [digital root]...▼|確か、数字根を求めるには――▼
+357|HERO|I have to keep adding the numbers together until I've got a single digit.▼|最終的に１桁になるまで、各桁の数字を足していけばいいんだったよな。▼
+489|HERO|So let's say I've got (678)...▼|たとえば（６７８）の場合――▼
+116|HERO|(6 + 7 + 8) = 21. Then add 2 and 1, and my [digital root] is [3]. ▼|（６＋７＋８）＝２１　だから　２と１を足して数字根は[３]になる。▼
+463|HERO|Or how about (823)...▼|たとえば（８２３）の場合――▼
+118|HERO|(8 + 2 + 3) = 13. I add 1 and 3, and my [digital root] is [4].▼|（８＋２＋３）＝１３　だから　１と３を足して数字根は[４]になる。▼
+491|淳平|So which numbers do I need to make a [digital root] of [5]...?▼|じゃあ、数字根を[５]にするには、どうすれば・・。▼
+284|淳平|Damnit! ^It's still not working!▼|くそっ・・！！　^またしても不正解か！！▼
+633|HERO|Which 3 cards make the [digital root][5]!?▼|３枚のカードを使って[数字根]を[５]にするには、どうすればいいんだ！！▼
+574|HERO|The[digital root] for (763) is...▼|（７６３）の数字根は――▼
+138|HERO|7 + 6 + 3 = 16 → 1 + 6 = [7]▼|７＋６＋３＝１６　→　１＋６＝[７]▼
+573|HERO|The[digital root] for (762) is...▼|（７６２）の数字根は――▼
+137|HERO|7 + 6 + 2 = 15 → 1 + 5 = [6]▼|７＋６＋２＝１５　→　１＋５＝[６]▼
+492|淳平|So, if I want the [digital root]to be[5]...▼|ってことは、数字根を[５]にするには・・。▼
+458|HERO|Once I get the [digital root][5], all I've gotta do is pull that lever...▼|数字根を[５]にしたら、最後にレバーを下げればいいみたいだが・・。▼
+285|淳平|Damnit! ^Not again!▼|くそっ！！　^またエラーか！！▼
+537|HERO|There aren't any more cards in here...▼|部屋には他にカードはなさそうだが・・。▼
+421|HERO|I've only got one other hint...▼|それ以外の手がかりと言えば―――▼
+453|淳平|Of course! ^The files!▼|そうだ！　^例のファイル！▼
+502|HERO|That file said something about a "[digital root]"...▼|あのファイルには[数字根]について書かれた紙が挟んであった。▼
+235|淳平|A ⑳f1.digital root⑳f0.... ^The ⑳f1.digital root⑳f0. huh...▼|『数字根』・・。^『数字根』か・・。▼
+627|HERO|What am I supposed to do with--▼|と、そのときだった。▼
+553|HERO|There's a [5] on that door.▼|扉に書かれた――[５]――という数字が目にとまった。▼
+290|淳平|Do I have to get a [digital root] of [5]?▼|もしかして[数字根]が[５]になるように、カードを認証させればいいのか？▼
+417|HERO|I'm not really sure about this...▼|この推測が正しいのかどうかはわからない。▼
+243|HERO|Ah, whatever. It's worth a shot.▼|だが試してみる価値はありそうだ。▼
+427|淳平|Let's see if this works...▼|うし、やってみるか。▼
+414|淳平|I'll just slide the cards that give me the [digital root] of [5] through the reader.▼|[数字根]が[５]になるように、カードをすべらせてみよう。▼
+280|HERO|Damn. No matter how many times I try this, it won't do squat with just blue cards.▼|何度読み込ませようと青いカードだけでは反応しない。▼
+378|HERO|If I'm gonna make this work, I need some different cards.▼|認証を通すには、他にもカードキーが必要なのかもしれない。▼
+486|HERO|Shoot. I can't get it to do anything with just these red cards.▼|何度読み込ませようと、赤いカードだけではロックを解除できない。▼
+368|HERO|I think I'm gonna need some other colors if I'm gonna get anything out of this thing.▼|認証をクリアするには、他にもカードキーが必要なのかもしれない。▼
+393|HERO|It looks like just one color of card isn't going to do the trick.▼|どうやら片方のカードだけでは効果はないようだ。▼
+438|HERO|Maybe if I use some of the other cards...▼|もう片方のカードキーを通せば装置を解除できるのか？▼
+626|HERO|What am I doing wrong? ^Do I have the wrong cards?▼|なんでだよ？　^手持ちのカードキーじゃダメなのか？▼
+295|HERO|Doesn't look like I've got enough cards to unlock the door.▼|手持ちのカードだけではロックは解除できないようだ。▼
+571|HERO|These cards with numbers on them... ^I'm pretty sure this is where I'm supposed to use them.▼|数字の書かれたカード――。^ここで使うのは間違いなさそうだ。▼
+258|淳平|All right, let's slide these cards and see if they work.▼|よし、装置の溝の部分にカードをすべらせてみよう。▼
+237|HERO|Aaaaaand...▼|すると・・・・。▼
+335|淳平|Huh...? ^It's not working? ^Why!? ^Damnit!▼|は・・？　^エラー？　^なんでだよ！　^くそっ！▼
+448|HERO|No...no, that's right! ^I still have cards I haven't used!▼|いや・・まだだ。^まだ通してないカードがあるじゃないか！！▼
+291|HERO|Do I need some other cards to get this to work?!▼|もしかして、他にもカードが必要ってことか！？▼
+485|HERO|Shit, I need to find more cards, ⑳f2.now⑳f0.!▼|だったら一刻も早く見つけ出さないと！▼
+550|HERO|There's a sort of little slot on the side of this thing.▼|装置の脇に、細い溝のついた部分がある。▼
+331|HERO|Hmm... It looks like it's about the same width as those cards I found earlier.▼|さっき手に入れたあのカード――▼
+433|HERO|Maybe I can slide them through here?▼|この溝の部分に、あのカードをすべらせるのだろうか？▼
+435|HERO|Maybe I can use those cards I found earlier with this thing...▼|さっき手に入れたカードが使えそうな気がするが・・。▼
+354|HERO|I guess that's a lever, huh.▼|装置にはレバーがついている。▼
+437|HERO|Maybe if I pull it...!▼|ひょっとして、こいつを下ろせば・・！▼
+127|HERO|...Well, it looks like pulling on the lever just makes a weird noise. Great.▼|勢いに任せてレバーを下げてみるが、妙な音がするだけだった。▼
+516|HERO|The light's still red, and the display hasn't changed.▼|ランプも赤いままだし、表示板にも変化がない。▼
+287|淳平|Damnit! ^Why the hell isn't this thing opening?!▼|くそっ！！　^なんで開かないんだよっ！！▼
+513|HERO|The groove on the side of this thing looks like it's made to have a key card swiped through it or something like that.▼|装置の脇についた溝――。^カードスロットのようだ。▼
+436|HERO|Maybe if I can find a card, I can unlock this thing.▼|ここに通せるようなカードを探せば、ロックを解除できるのかもしれない。▼
+397|HERO|It's a mysterious device with a lever on it. ^It's got what looks like a card reader on the side, but it's the weirdest card reader I've ever seen.▼|レバーの付いた装置。^脇にはカードスロットらしきものが・・。▼
+526|HERO|The only door in and out of this room is right next to the weird device.▼|装置の隣には、この部屋唯一の扉がある。▼
+339|HERO|I can't bring myself to call this a bed. It feels like a board with a sheet on it.▼|お世辞にも柔らかいとは言いがたいベッドだ。▼
+410|HERO|It's pretty flat.▼|煎餅布団ってやつか・・。▼
+501|HERO|That doesn't look very comfortable.▼|寝心地の悪そうなベッドだ。▼
+403|HERO|It's got light blue and white stripes. ^Kinda reminds me of the Argentinian soccer team.▼|水色と白のストライプ。^アルゼンチン代表のユニフォームみたいだ。▼
+576|HERO|This is a bed. No doubt about it.▼|ベッドだ。▼
+564|HERO|There's nothing else under the pillow.▼|⑳C4[アイテムを使って探索する]▼
+547|HERO|There's a piece of paper under the pillow...▼|左下に表示されているアイコンは、手に持っているアイテムを表します。▼
+518|HERO|The middle bunk. There's a thin mattress on it.▼|これはitem画面を閉じる時に選んでいたアイテムです。▼
+589|HERO|This pipe supports the bed.▼|アイテムを手に持って怪しい所を調べると、反応に変化が現れます。▼
+567|HERO|There's nothing left on the mirror.▼|アイテムを次々と持ち替えて、気になる所を調べてみてください。▼
+391|HERO|It feels like something happened here...▼|item画面は⑳TTRIANGLE@で開くことができます。⑳C0▼
+128|HERO|...Whatever it was, I can't remember it. ^Ah well, back to my search.▼|アイテムは⑳TUP@で簡単に切り替えることができます。⑳C0▼
+510|HERO|The curtain is already open.▼|
+224|HERO|A closet. ^There's a red briefcase in it.▼|
+396|HERO|It's a closet.▼|
+223|HERO|A closet. Nothing much here.▼|
+535|HERO|There are some hangers on the pole.▼|
+557|HERO|There's a [red briefcase] on top of the shelf.▼|
+566|HERO|There's nothing left in the briefcase.▼|
+551|HERO|There's a stack of [red key cards] in the briefcase.▼|
+409|HERO|It's opening...▼|
+592|HERO|This's just like the blue briefcase.▼|
+641|HERO|Yup, there's a lock on this one too, and it's not opening.▼|
+542|HERO|There's a lock on this briefcase. It won't budge.▼|
+426|HERO|Let's see if there's anything in the keyhole...▼|
+253|淳平|All right, let's give this another shot!▼|よし、もう一度やってみよう！▼
+260|淳平|All right, one more time!▼|よし、もう一度やってみよう！！▼
+681|HERO|⑳C4[Minigames]▼|
+303|HERO|During an escape, your investigation may trigger one of several minigames.▼|
+245|HERO|All operations for the minigames are done by clicking the screen.▼|
+497|HERO|Some minigames will require you to manipulate something,▼|⑳C4[ミニゲームについて]▼
+653|HERO|while others will only require you to apply the right object or click the right thing.⑳C0▼|脱出パート中、探索を進めていくと、ミニゲームが始まることがあります。▼
+247|HERO|All operations for the minigames are done by using⑳U0⑳TSTICKL@and ⑳TA@.▼|条件を満たしたときに自動的に正解を判定するものの２種類が存在します。⑳C0▼
+654|HERO|while others will only require you to apply the right object or press the right thing.⑳C0▼|ミニゲームには、特定の箇所を調べて正解を判定するものと、▼
+246|HERO|All operations for the minigames are done by touching the touchscreen.▼|ミニゲームには、特定の箇所をタッチして正解を判定するものと、▼
+655|HERO|while others will only require you to apply the right object or touch the right thing.⑳C0▼|ミニゲームの操作は、⑳TSTICKL@と⑳TCIRCLE@で行ないます。▼
+248|HERO|All operations for the minigames are done by using⑳U0⑳TSTICKL@and ⑳TCROSS@.▼|⑳C4操作方法の説明。▼
+674|HERO|⑳C4Operation Instructions▼|その番号が正解なら、ロックを解除することができます。⑳C0▼
+275|HERO|Clicking the dial will cause it to move to the next number.▼|⑳TSTICKL@と⑳TB@でダイヤルを調べると、ダイヤルの目が１ずつ変わります。▼
+307|HERO|Enter 4 numbers this way, and then click the key.▼|４つの番号を合わせたら、⑳TSTICKL@と⑳TB@で鍵を調べて下さい。▼
+380|HERO|If the numbers are correct, it will unlock.⑳C0▼|その番号が正解なら、ロックを解除することができます。⑳C0▼
+473|HERO|Pressing the dial will cause it to move to the next number.▼|ダイヤルにタッチすると、ダイヤルの目が１ずつ変わります。▼
+308|HERO|Enter 4 numbers this way, and then press the key.▼|４つの番号を合わせたら、鍵にタッチして下さい。▼
+599|HERO|Touching the dial will cause it to move to the next number.▼|⑳TSTICKL@と⑳TCIRCLE@でダイヤルを調べると、ダイヤルの目が１ずつ変わります。▼
+309|HERO|Enter 4 numbers this way, and then touch the key.▼|４つの番号を合わせたら、⑳TSTICKL@と⑳TCIRCLE@で鍵を調べて下さい。▼
+638|淳平|Yes! ^I unlocked it!▼|よし！　^ロックが解除されたぞ！▼
+283|淳平|Damnit! ^It's not opening!▼|くそっ！　^開かない！▼
+372|HERO|I wonder if anything I've got might have a hint...▼|所持品の中に、何か手がかりになりそうなものはないだろうか。▼
+369|HERO|I think it should open if I put in the right numbers and turn the key.▼|おそらく数字を合わせて、鍵をひねれば、開くと思うのだが。▼
+124|淳平|...It's not opening! ^What am I gonna do?!▼|開かない・・！　^どうすりゃいいんだ・・！？▼
+415|HERO|I'm just standing around, and the water's still rising.▼|こうしているあいだにも、水位はぐんぐんと上がっていく。▼
+562|HERO|There's no point to just guessing randomly...▼|やみくもにやっても無駄かもしれない。▼
+361|HERO|I need to find some sort of hint!▼|何か手がかりになるものを探さなければ！！▼
+422|HERO|Just guessing isn't going to get me anywhere. ^I need to find a hint, a clue, anything!▼|やみくもにやっても無駄だ。^何か手がかりを探さなければ！▼
+230|淳平|A red briefcase...^ Red...^Maybe...▼|赤いトランク・・。^赤い色・・。^もしかして・・。▼
+613|HERO|Wait... What about that note on the bulletin board?▼|その刹那、コルクボードで見つけたメモのことが脳裏をよぎった。▼
+538|HERO|There were a couple of ⑳f1.symbols⑳f0. on it that were red...▼|もしかして『赤い字』で書かれた『アオ』っていうのは――▼
+499|HERO|Someone drew those symbols on the back of the picture, along with some numbers.▼|これの暗証番号と、何か関係があるんじゃないのか・・？▼
+279|HERO|Could those symbols have something to do with the code I need to get this briefcase open?▼|それともうひとつ――。^写真の裏に書いてあった謎の数字。▼
+406|HERO|It's not opening. ^I got a feeling the numbers on the back of that picture are the key to this, somehow...▼|確か『ア，　イ，　ウ＝？？？』って、数字が書いてあったような・・。▼
+376|HERO|If I put in the right numbers and turn the key, then it should open.▼|開かない。^写真の裏の数字と関係があるような気が・・。▼
+408|淳平|It's not opening...▼|開かないな・・。▼
+289|HERO|Do I have anything that might give me some kind of hint?▼|⑳C4操作方法の説明。▼
+364|HERO|I need to look for hints. Just guessing is going to get me nowhere fast.▼|４つの番号を合わせたら、鍵をクリックして下さい。▼
+255|HERO|All right, let's see if these numbers work... A turn of the key, and...hey, looks like it's working!▼|番号を合わせて鍵をひねると、カチリとロックの解除される音が響いた。▼
+637|淳平|Yes! ^All right, let's open it up!▼|よし！　^開けてみよう！▼
+286|淳平|Damnit! ^Open, you stupid thing!▼|くそっ！！　^さっさと開けよ！！▼
+348|HERO|I don't think it's gonna open if I whack it on the wall a couple times. ^Might make me feel better...▼|思わずトランクを壁に向かって投げつけようとした。▼
+449|HERO|Not gonna help, though.▼|が・・そんなことをしたって無駄だ。▼
+249|HERO|All right Junpei, don't freak out. ^Keep it cool, and look around for some more clues.▼|あせるな。^ここは落ち着いて手がかりを探してみよう。▼
+341|HERO|I could sit here putting in random numbers all day... I think it's going to be faster to just look for clues.▼|デタラメにやるより、手がかりを探したほうが早そうだ。▼
+374|HERO|If I can just get the right numbers and turn this key... ^This thing should pop open.▼|番号を合わせて鍵をひねる。^そうすればトランクは開くだろう。▼
+267|淳平|Blue briefcase... ^Blue... ^Blue...▼|青いトランク・・。^青・・。^青・・。▼
+326|HERO|Have I got anything blue...?▼|つぶやいて、何気なく所持品に目を向けた。▼
+624|HERO|Well, there was that note with the red and blue symbols...▼|すると『青い』文字で『アカ』と書かれたメモ紙が・・。▼
+439|HERO|Maybe the blue symbols are some kind of hint?▼|もしかして、この『アカ』という文字が、何かヒントになっているのでは？▼
+455|HERO|Oh yeah... There's something written on the back of the photo of that ship, isn't there?▼|そういえば、船の写真の裏にも、何か書いてあったような気が・・。▼

@@ -1,0 +1,320 @@
+391|Lun|You can do it, Sigma!|お願いしますよ、シグマさん。
+392|Sig|Man... ^This is hard.|うーん……難しいな。
+393|Phi|What's taking so long? I'm pretty sure a preschooler could solve this one.|おいおい、こんな小学生でも解けそうな問題になにを手こずってるんだ。
+394|Sig|Oh, give me a break. If I can't figure it out, I can't figure it out. What do you want me to do?|そんなこと言ったって、わからないものはわからないんだから、しょうがないだろう？
+395|Phi|*Sigh* ^Fine. I'll give you a hint.|やれやれ……。仕方がない。ヒントをやろう。
+396|Sig|If you know how to do it why the hell am I wasting my time? You solve it!|ヒントじゃなくて、答えを教えてくれよ、わかってるんだったら……。
+397|Phi|Hell no.|嫌だね。
+398|Sig|Why not?|どうして？
+399|Phi|Because watching you sweat is _way_ more fun.|おまえが悶々としている様を見るのが楽しいからだ。
+400|Sig|You're a monster...|真性のドＳだな、キサマ……。
+401|Phi|I'm sorry, did you say something?|なにか言ったか？
+402|Sig|Oh, nothing. Nothing at all.|いや、なにも……。
+403|Phi|Good.|そうか。
+404|Phi|I'll start with the rightmost tube, then.|それじゃあまずは一番右端のパイプの末端について解説してやろう。
+405|Phi|How much liquid needs to go in there?|ここに注ぐべき液体の量は？
+406|Sig|Well, there are two questions marks, so... ^Something with two digits.|【？】が２つだから……【２桁】の量ってことになるだろうな。
+407|Phi|And Luna told us that it only flows from top to bottom, right?|ところでルナは『この液体は下から上に向かって逆行することはない』と言っていたよな？
+409|Phi|So that means the rightmost pipe is only ever going to get liquid from 240.|すると、この右端のパイプの末端には、右上の【240】からしか液体は流れて来ないことがわかるだろう。
+410|Sig|Mm-hm.|うむ。
+411|Phi|So how many levers are there between it and 240?|その途中にレバーはいくつある？
+412|Sig|Two.|２つだ。
+413|Phi|Then that means you can get 240, 120, or 60.|ということは、ここには【240】か【120】か【60】の液体しか流入して来ないことになる。
+414|Sig|Oh! I get it!|あ、なるほど、そういうことか！
+415|Sig|The only two-digit numbers is 60, so that means I'll have to halve 240 twice.|そのうち【２桁】なのは【60】しかないから【240】を半分の半分にするしかないわけだ。
+416|Phi|Which means...?|つまり……？
+417|Sig|The top rightmost and bottom rightmost levers will both have to be in the middle.|上段右端のレバーと下段右端のレバーは、ともに【真ん中】で決まりってことだな。
+418|Phi|Get with the program, Sigma.|おいシグマ、いい加減にしろよ。
+419|Sig|Sorry... ^Do you think you could give me another hint?|す、すまん……。もう少しだけヒントをくれないか？
+420|Phi|Ugh. Fine.|ったく、しょうがない奴だな……。
+421|Phi|Take a look at the second one from the right.|それじゃあ次は、右から２番目の末端についてだ。
+422|Phi|We know that the two levers to the right of it have to be in the middle.|右側にある２つのレバーの向きについては、すでに【真ん中】で確定している。
+423|Phi|So how much liquid are you going to have from that?|ということは、この右から２番目の末端に注ぎ込まれる液体の量は、少なくともいくつになる？
+424|Sig|Well, with 120 and 60, you'll get 180...|【120】と【60】で【180】……。
+425|Phi|But that's not what you need here, right?|だが【180】だけでは正解にはならないよな？
+426|Sig|Yeah. ^The final number here needs to have a 4 in the tens place.|そうだな。ここに注ぐべき液体の量の【十の位】は【４】じゃなければならないわけで……。
+427|Phi|So what do we need to do?|だったら、どうすればいい？
+428|Sig|We'll need to bring some liquid over from the 320.|【320】のところから、液体を引っぱって来るしかなさそうだ。
+429|Sig|Not all of it, though.|とはいえ【320】を全部注ぎこむわけにはいかない。
+430|Sig|320 added to 180 wouldn't get you a 4 in the tens place, after all.|右手から流れて来る【180】と足しても【十の位】は【４】にはならないからな。
+431|Phi|So that means...?|ということは……？
+432|Sig|We'll have to take half of 320, which is 160.|【320】を半分の【160】にするしかないだろう。
+433|Sig|If you add that to 180 you get 340, which meets our condition.|これなら【180】と足せば【340】で【十の位】は【４】になる。
+434|Phi|What do you do with the 320 lever, then?|とすると【320】の真下にあるレバーは？
+435|Sig|I guess it goes in the middle too.|こいつも【真ん中】で確定ってわけか……。
+436|Phi|Are you just screwing around now?|お、おまえ、ふざけてるのか？
+437|Sig|Well, actually I was trying pretty hard...|これでも真剣にやってるつもりなんだが……。
+438|Phi|You already know three of the lever positions. ^You only have five more to figure out.|８本のレバーのうち、３つの向きはすでに確定している。残るは５つ……。
+439|Phi|A first-grader could figure this out.|小１だって解けそうなもんだ。
+440|Sig|No, I don't think so.|い、いや、さすがに小１じゃあ無理だろう……。
+441|Phi|Really?|そうかな？
+442|Phi|Well, at least they'd be able to figure out how to get the right amount of liquid to the single question mark.|だが少なくとも、右から３番目の末端にある【？】に、どんな数字が入るのかぐらいはわかるだろう。
+444|Phi|The source for this one is going to be 320. Even if you halve that twice, you're only going to get as low as 80.|ここには【320】を源とする液体しか流れて来ない。それを半分の半分にしても【80】止まりだ。
+445|Phi|So what does that mean?|ということは……？
+446|Sig|Then it has to be 0! ^We have to keep any liquid from getting to that one!|この【？】に入るのは【０】か！ここには一切液体は流しちゃいけないんだな！
+447|Sig|And to do that, I need to turn the left lever all the way to the left!|つまり、ここの左上にあるレバーは【左にひねる】が正解になるんだ！
+448|Lun|I was planning to let you figure it out on your own, but I can't just keep quiet any longer.|シグマさん、これまで黙って見ていましたが、もうガマンの限界です。
+449|Sig|Not you too, Luna...|ル、ルナまで、そんな冷たいこと言わないでくれよ……。
+450|Lun|Then show us you can solve it on your own!|だったら自力で解いてみせてください！
+451|Sig|I-I'm doing the best I can...|それができないから困ってるんじゃないか……。
+452|Lun|*Sigh* ^Very well. ^I suppose I can give you a few hints.|はぁ……。仕方がないですね。それじゃあ私からも、少しだけヒントを差し上げます。
+453|Lun|Look at the number on the far left.|一番左端の末端に設定されている数字についてです。
+454|Lun|You can only get liquid from 240 and 210, but there are a lot of levers in-between.|ここには、左上の【240】と、その隣の【210】を源とした液体しか流れて来ることはありません。
+455|Lun|Do you know how many possible combinations you have?|その量のパターンは、何通りあるかわかりますか？
+456|Sig|Um... ^Seven, I think?|えーと……７通りかな？答えに小数点が含まれることはありえないはずだから、それを除いて……。
+457|Lun|And what would those seven be?|その７通りの内訳は？
+458|Sig|450, 345, 285, 240, 225, 180, and 120. ^...I think.|【450】【345】【285】【240】【225】【180】/【120】……だと思う。
+459|Lun|If you already know all that, the answer should be easy.|シグマさん、そこまでわかってるんだったら、もう答えは簡単じゃないですか。
+460|Lun|You need an amount of liquid somewhere between 300 and 399...|ここに注ぐべき液体の量は【300～399】と決まってるわけですから……。
+461|Sig|Of course! ^345! ^That's the number I need for the leftmost box!|なるほど！【345】――それが左端の末端に設定された数字ってわけか！
+462|Lun|Sigma, I'm starting to get mad!|シグマさん、本当に怒りますよ！
+463|Lun|Think about it! If the bottom left number is 345 then you have to add half of 210 to 240, right?|左下の末端の数字が【345】なんだとしたら、
+465|Lun|But now you have 105 left over. Where is that going to go?!|では、残ったもう半分の液体――【105】はどこに割り振ればいいと思いますか！？
+466|Lun|It has to go to the second spot from the left!|その場所は、左から２番目の末端以外にはありえないんですよ！
+467|Lun|That's the only number set that is a three-digit number ending with a 5!|なぜなら、そこに設定された数字は『末尾が【５】となる３桁の数字』と決まっているからです！
+468|Lun|You can't halve 105, and if you add 0 to that second spot you won't get the number you need!|【０】でもないし【105】の半分である【52.5】でもありません！
+469|Lun|That means the _only_ way you can flip that lever is to the left!|【105】は、この左から２番目のパイプの末端に注ぐしかないんです！
+470|Lun|Do you understand?! ^This is important!|わかりましたか！？もう一度言いますよ！
+471|Lun|The spot on the left needs to be 345, and the one to the right of it needs to be 105!|左端の末端に注ぐべき液体の量は【345】！/その右隣に注ぐべき液体の量は【105】です！
+472|Lun|Now do it!|さあ、もう一度！やってみてください！
+473|Lun|*Sigh* ^All right...|はぁ……。わかりました……。
+474|Lun|Forget it. ^I've had enough.|もういいです……。もう十分です……。
+475|Lun|You're tired. ^Maybe you should go lay down for a while.|シグマさん、きっと疲れてるんでしょう。少し休んだらどうですか？
+476|Lun|I'll do the rest myself.|あとは私がやっておきますから……。
+477|Sig|Really...?|やっておく……？
+478|Lun|Yes.|ええ……。
+479|Lun|I'm going to turn the bottom leftmost lever, the one to the right of it, and the one to the right of _that_ all to the left.|下段左端のレバーと、その右隣のレバーと、もうひとつ右隣にあるレバーを、すべて左にひねっておきます。
+480|Lun|All you'll need to do is pull the power lever.|その状態で、シマ模様のレバーを下げれば、きっとこの問題は解けるはずですから……。
+481||Luna says I can solve this by just turning three levers to the left.|ルナの話によると、この問題は３本のレバーを左に向けるだけで解けてしまうらしい。
+482||Specifically, the bottom leftmost lever, the one to the right of it, and the one to the right of _that_.|それは【下段左端のレバー、その右隣のレバー、さらにもうひとつ右隣のレバー】の３本のようだ。
+483||I don't think we'll be needing this anymore.|もうこの紙に用はなさそうだ。
+484|Phi|Interesting. ^So you used the compass to make a circle.|ふむ。紙の上にコンパスで円を描いたわけだな。
+485|Lun|And now the circle touches specific words.|いくつかの文字を、円が通過していますね。
+486|Lun|Maybe those words are a clue?|この円周上にある【ON】の文字と【OFF】の文字が、なにかの手がかりになっているのかもしれません。
+487||I drew a circle with the compass. It passed through some of the words on the sheet of paper.|コンパスで描いた円が、いくつかの文字を通過している。
+488||The words it passes through might give me the information I need.|この円周上にある【ON】の文字と【OFF】の文字が、なにかの手がかりになっているのかもしれない。
+489|Phi|What do you get if you read off all the words on that circle in order?|なあシグマ、円周上にある文字を順番に拾っていくと、どうなる？
+490|Sig|In order? What order?^¶Where should I start?|順番にって言ったって、そもそも始点はどこなんだよ？/どこから拾い始めればいい？
+491|Phi|Well, you see how there's a vertical line in the center?|中央に縦のラインが１本、引いてあるだろう？
+492|Phi|Start from where the line and the circle intersect, and then go clockwise from there.|そのラインと円の接点から始めて、時計まわりに読んでいけばいいんだと思う。
+493|Sig|Okay, that would give me... ^ON, ^OFF, ^ON, ^OFF, ^OFF, ^OFF. ^Right?|だとすると……【ON・OFF・ON・OFF・OFF・OFF】になるかな。
+494|Lun|The third "ON" is white with a black border, but none of the others are...^¶I wonder if that means anything.|３番目の【ON】だけが、中抜きの白い文字ですね……。/なにか意味があるんでしょうか？
+495||ON, OFF, ON, OFF, OFF, OFF. ^Hm...|【ON・OFF・ON・OFF・OFF・OFF】か……。
+496||That's probably the order for...something...|なにか【ON】と【OFF】で切り替える装置のヒントになっているのかもしれない。
+497||This sheet has "On" and "Off" written on it a bunch of times.|壁に貼りつけられた紙に【ON】という文字と【OFF】という文字が不規則に散りばめられている。
+498||There's a tiny hole in the middle of the paper that looks like it was made with a needle.|紙の中央には【針】で突き刺したような小さな穴が開いている。
+499|Sig|So...|えーと……。
+500|Sig|I just put the compass needle in here...|この穴に、コンパスの【針】を突き刺して、と……。
+501||There's a small hole in it that looks like it was made with a needle.|壁に貼りつけられた紙の中央に【針】で突き刺したような小さな穴が開いている。
+502|Lun|Do you think this is where it goes?|シグマさん、さっきのアレ……ここに刺してみてはどうでしょう？
+503|Sig|Where what goes?|さっきの……アレ？
+505||Luna seemed to think I should put something in it, but...|ルナは『さっきのアレを刺してみてはどうか』と言っていたが……。
+507|Phi|Were you thinking about putting the compass needle in that hole?|もしかしてシグマ、コンパスの針を、その穴に突き刺してみるつもりか？
+509|Phi|The compass isn't spread, though. ^I don't think you can draw a circle like that.|だが、コンパスの足は開いているわけではない。そのままの状態では、円は描けないと思うぞ？
+510|Sig|Oh...|円を……描く？
+511||Phi seems to think I need to open the compass before I can draw a circle with it.|ファイの話によると【このままの状態で】コンパスを刺しても無意味らしい。だとすると……。
+513|Lun|What are you doing with that protractor?|シグマさん、分度器なんか握りしめてどうしたんですか？
+514|Sig|Oh, I was thinking of measuring the angle.|いや、なんとなく、角度を計ってみようかと……。
+515|Lun|The angle of what?|なんの角度を、ですか？
+516|Sig|Um...|それは……。
+518||I don't think this paper and the protractor have anything to do with one another. ^Maybe I should combine it with something else.|この紙と分度器は関係ないようだ。分度器はなにかと組み合わせて使うものなのかもしれない。
+519|Sig|ON, OFF, ON, ON, ON, OFF, OFF, OFF, OFF, OFF, ON, ON, OFF, OFF, OFF, ON, OFF, OFF, ON, OFF, huh...|オフオフオンオンオンオフオフオフオフオフオンオンオフオフオフオンオフオフオンオフ、か……。
+520|Lun|Y-You didn't have to read the whole thing out loud...|な、なにも律儀に全部読まなくても……。
+521|Phi|Look, there's a hole in the middle of it.|ところでこの紙、中央に小さな穴が開いてるな。
+522|Sig|Oh yeah...|ああ、確かに……。
+524||There's a tiny hole in the middle of the paper that looks like it was made with a needle.|紙の中央には、針で突き刺したような小さな穴が開いている。
+525|Lun|I wonder what this hole is for...|それにしても、何なんでしょうか、この穴……。
+526|Lun|It looks like it was made with a needle.|針で刺したような小さな穴ですが……。
+527|Sig|Hmm...|針……。針か……。
+528|Lun|Have you seen anything with a needle on it?|どこかで針のついたもの、見かけませんでしたか？
+529|Lun|If you do find something like that, maybe you can use it on this paper.|それをこの穴に突き刺してみたら、もしかしたらなにかわかるかも……。
+530||This sheet has "ON" and "OFF" written on it a bunch of times.|壁に貼りつけられた紙に【ON】という文字と【OFF】という文字が不規則に散りばめられている。
+532||We can leave this thing alone now.|巨大な装置がある。もう操作する必要はないだろう。
+533|Sig|Okay, what should I do?|それで、どうすりゃいいんだ？
+534|Lun|Phi already explained it.|ファイさんが言ってたじゃないですか。
+535|Lun|We're supposed to use the screen on the left to operate this thing.|たぶん左側にあるモニターを使って、この装置を操作するんだと思います。
+536||Apparently the screen on the left controls...whatever this is.|この装置の操作は、左側にあるモニターで行なうようだ。
+537|Sig|What is this thing? It's huge.|なんだ、このバカデカイ装置は……。
+538|Lun|I would guess it's used to analyze things.|見たところ、なにかの解析装置のようですが……。
+539|Lun|It looks like it's missing a part, though.|どうやら部品が足りていないようですね。
+540|Lun|Wait! ^Sigma, I think you've got the missing part right there!|ってシグマさん！小脇に抱えているその物体は！
+541|Sig|This?|ああ、これのことか……？
+542|Sig|Huh. ^Looks like it would fit...|うむ。このリング状の物体、ここに取りつけることができそうだ。
+543|Sig|Here we go...|こうやって……と。
+544|Sig|Hm...|えーと……。
+545|Sig|I think I could put that rainbow-colored root here...|この虹色の根っこみたいな物体、たぶんここに設置できると思うんだが……。
+546|Lun|Perfect. ^Now that we attached the missing part, it should work.|うん、バッチリです。足りなかったものを取りつけたので、装置は完成形になりました。
+547|Lun|Wait... ^Something's not right.|あれ？でも、おかしいですね……。
+549|Lun|I pressed the power button, but nothing's happening.|スイッチを押してみたんですが、反応がないんです。
+550|Lun|Maybe it doesn't have enough power...|もしかしたら、電力が足りていないのかも……。
+551|Sig|It's always something.|今度は電力、か……。
+552||A big machine of some sort. ^If I want to do anything with it, it looks like I'll have to power it up somehow.|巨大な装置がある。動かすには電力を供給する必要がありそうだ。
+553|Lun|Hmm... ^This doesn't feel right.|うーん、なんだかしっくりきませんね……。
+554|Lun|I think like we're missing something...|まだ足りないものがあるような気が……。
+555||We still seem to be missing something.|この装置を動かすには、まだなにかが足りないようだ。
+556|Lun|It's got power, but...|うーん、電力は供給されてるみたいですけど……。
+557|Lun|I think we're missing a part. Without that...|部品を取りつけないことには、どうにも……。
+558||We've powered it up, but it seems to be missing a part.|巨大な装置がある。電力は供給されているが、部品が足りないようだ。
+559||I think this machine is supposed to analyze stuff, but it's missing a part.|巨大な装置がある。なにかの解析装置と思われるが、部品が足りていないようだ。
+561|Phi|Awesome, can't wait to play some basketball.|すみませーん！網、替えてくださーい！
+562|Sig|Phi, this isn't a basketball hoop.|ファイ、それは焼肉用のコンロじゃないぞ？
+563|Phi|Wh-What?!|な、なんだって！？
+565|Phi|Look.|見ろ。
+569|Sig|Um... ^Nothing's happening.|あ、あれ？なにも起こらないな……。
+570|Phi|Hold on. ^It's...|いや、待て。装置の様子が……。
+571|Lun|It's moving!|う、動きました……！
+572|Phi|Looks like it's finally ready.|どうやらこれで、準備万端ということのようだな。
+573|Sig|But ready for what?|準備って、なんの準備だよ？
+574|Phi|Well...|おそらく……。
+575|Phi|Ready for you to use this, I'm guessing.|こいつを使って、なにかするんだろう。
+576|Sig|This screen?|このモニターを……？
+577|Phi|Yeah. ^I think.|そうだ。たぶんな。
+578||Part of a machine. It's shaped like a ring. ^The light in the middle is flashing.|リング型の機械部品だ。中央のランプが点灯している。
+582||Part of a machine. It's shaped like a ring. ^The light in the middle is off.|リング型の機械部品だ。中央のランプは消えている。
+586||The root.|装置に取りつけた樹木の根っこ。
+587|Phi|Look at that thing...|妖しげに光り輝いてるな。
+588|Lun|I know... Isn't it beautiful?|ええ、きれいですね。なんだかうっとりしちゃいます。
+589|Phi|Are you kidding? ^It's gross.|そうか？私にはグロテスクにしか見えないが。
+591||The root. ^It's shining with all the colors of the rainbow.|装置に取りつけた樹木の根っこ。虹色に光り輝いている。
+594||A rainbow-colored root. ^We put it on the machine. What do we do now?|虹色に染まった樹木の根っこ。とりあえず装置に取りつけてはみたものの、次はどうすればいいんだろう？
+598|Sig|This is...|これは……。
+599|Phi|I knew it. ^You've seen a password like this before, haven't you, Luna?|やっぱりか。毎度おなじみのパスワードだな。ルナも見たことがあるだろう……？
+600|Lun|Yes. ^In the AB Room and the infirmary...|はい。ＡＢルームと、前に探索した医務室で……。
+601|Lun|It'll open the safe, right?|金庫を開くためのものですよね？
+602|Phi|Yeah.|そうだ。
+603||A tall screen.|縦長のモニターがある。
+604|Phi|It seems to be powered, but...|電力は供給されているようだが……。
+605|Sig|Nothing happens when I touch it.|触っても、なんの反応もないな。
+606||A tall screen. ^It should be working now, but it doesn't respond when we touch it.|縦長のモニター。起動はしているようだが、触っても変化はない。
+607|Lun|That's a tall screen.|縦長のモニターですね。
+608|Sig|I don't think it's turned on.|なにも映ってないな……。
+609|Lun|Maybe it can't get power for some reason.|電源が切れてるんじゃないでしょうか？
+610||A tall screen. ^There's nothing on it.|縦長のモニターがある。画面にはなにも映っていない。
+611||A tall screen. ^The power appears to have been turned off.|縦長のモニターがある。電源が切れているようだ。
+613|Lun|I think I've got it.|シグマさん、ファイさん、わかりました。
+614|Lun|This machine is a CT scanner.|右側にある巨大な機械は、たぶんＣＴの装置なんだと思います。
+615|Sig|You mean like from a hospital?|ＣＴって、病院とかに置いてある……あの？
+616|Lun|Yes.|ええ。
+617|Sig|One of those things that can take pictures of cross-section of your brain and organs and stuff?|確か人体を傷つけることなく、脳や内臓の断面図を撮影できる機械だったよな？
+619|Lun|It can image things other than the human body, too.|もちろん断面図を撮ることができるのは、人体だけとは限りません。
+620|Lun|Like this root, for instance.|たとえば、木の根っこだって……。
+621|Phi|Hm...|なるほど……。
+622|Phi|So what we're seeing on the left is a slice of that root?|つまり、この画面の左側に表示されているのは、
+624|Lun|I think so.|だと思います。
+625|Sig|What are we supposed to do then?|それで……一体なにをどうすればいいんだ？
+626|Phi|I think trial and error is going to be the best way to figure this one out. ^Just start messing with it, and we'll see what happens.|習うより慣れろだ、シグマ。まずは適当にさわってみろ。
+627|Sig|All right...|適当に、か……。
+628|Sig|Here goes nothing...|まあいい。とにかくやってみよう。
+629|Sig|Huh... ^Looks like I got it.|ふーっ……。成功したみたいだ。
+630|Lun|You sure did! ^That's amazing!|やりましたね、シグマさん！すごいです！
+631|Phi|Good work.|シグマ。お手柄だ。
+632|Sig|Well would you look at that...|お、画面の色が……。
+633|Lun|The color changed!|変わりましたね！
+634|Phi|Hmm... I wonder...|この色はもしや……。
+635|Phi|Have a look, Sigma.|シグマ、調べてみてくれ。
+636|Sig|Damn... ^I can't figure it out.|うーん……わからん。
+637|Lun|Just calm down and think.|シグマさん、落ち着いていきましょう。
+638|Lun|If you concentrate, I'm sure you'll find the answer.|じっくりと考えれば、きっと解けるはずです。
+639|Sig|Damnit. ^This is harder than I thought.|ダメだ……。意外と難しいな……。
+640|Phi|This thing has three cross sections of the root that we can look at.|シグマ、こいつは木の根っこを３つの階層に分けて輪切りにしたものだ。
+641|Phi|I really don't think all the numbers are just random.|それぞれの数字は、関連性のないデタラメなものとは思えん。
+642|Phi|They might look that way, but there's a pattern.|バラバラになっているように見えて……実はひとつにつながってるんだよ。
+643|Sig|So?|だから……なんだ？
+644|Phi|Don't you get it?|わからないか？
+645|Phi|Think of the first layer as the top, and work down.|上から順に第１階層、第２階層、第３階層とするなら、
+646|Phi|The total of the numbers in layer three adds up to the number on layer one. ^Do you get what I'm saying?|第３階層の数字の合計は、第１階層の数字と等しくなるはず……ってことだよ。
+647|Phi|Fine, let's start on layer two.|シグマ、まずはわかりやすくするために第２階層から考えていくことにしよう。
+648|Phi|It's got three fractions, right?|第２階層には３つの分数が表示されていたな？
+649|Phi|Note that they aren't _inside_ the circles.|だがそれらは円の中に収まっているわけではなかった。すべて外側に表示されていた。
+650|Phi|Outside of the yellow circle it says "4/16." Outside of the red one it says "3/15," and outside of the green one, "6/20."|黄色の円の外側には【4/16】と、赤の円の外側には/【3/15】と、緑の円の外側には【6/20】と、
+652|Sig|Right...|ああ……。
+653|Phi|So answer me this:^¶What do you think those three fractions represent?|では聞こう。/これら３つの分数はなにを示していると思う？
+654|Sig|Hm... ^Let me see...|えーと……そうだな……。
+655|Sig|Well, the circle on the first layer is the trunk.|第１階層の円は１本の太い幹……。
+656|Sig|So the circles on the second layer are the four initial branches of the root.|第２階層の円は、それが４つに枝分かれしていった根っこの部分と考えられるから……。
+657|Sig|I guess we could assume the fractions represent what fraction of the tree as a whole each root represents?|分数は、各根っこが『どれぐらいの割り合いで幹から枝分かれしていったのか』を表わしてるんじゃないか？
+658|Phi|If that's the case, then what number would go with the yellow circle?|だとすると、黄色の円の中には一体どんな数字が入る？
+659|Sig|Well, 4/16 is 1/4, and 1/4 of 100 is...25?|【100】を【4/16＝1/4】にしたもの――【25】かな？
+660|Phi|And the red circle?|では赤い円の中には？
+661|Sig|3/15 is 1/5, and 1/5 of 100 would be 20.|【100】を【3/15＝1/5】にしたもの――【20】が入るのでは？
+662|Phi|How about the green circle?|緑の円はどうだろう。なにが入る？
+663|Sig|That would be 3/10 of 100, since 6/20 simplifies to 3/10, and that'd give you 30.|【100】を【6/20＝3/10】にしたもの――【30】が。
+664|Phi|So what's the total?|それらの合計は？
+665|Sig|75.|【75】だ。
+666|Phi|That means we're short, right?|足りないよな？
+667|Sig|Yeah. ^The total should be 100.|ああ、足りない。各根っこの数字を合計したものは【100】になるはずだから……。
+668|Phi|So what's the blue circle?|すると青の円の中にはなにが……？
+669|Sig|The same as the yellow circle, right? 25.|黄色の円と同じ――【25】が入るのか……。
+670|Phi|You still don't get it?|シグマ、まだわからないのか？
+671|Phi|It's the same thing.|やることはさっきと同じだ。
+672|Phi|Remember how we used the first layer to figure out what went in the circles on the second layer?|第１階層の円の数から第２階層の円の数を導いたように、
+673|Phi|Well, you need to use the second layer to figure out what goes in the circles on the third layer.|第２階層の円の数から第３階層の円の数を推測すればいいんだよ。
+675|Phi|So that number goes with the yellow circle on the second layer?|第２階層の黄色の円――中にはどんな数字が入るんだったっけ？
+676|Sig|25.|【25】だ。
+677|Phi|That means that the numbers below that circle have to add up to 25 too, right?|すると、第３階層にある黄色の円の数字を足したものも、同じく【25】になるはずだよな？
+679|Phi|If you look, one of them is already filled in.|ところで、第３階層にある２つの黄色の円のうち、ひとつにはすでに数字が書き込まれていた。
+680|Phi|Do you remember what number it had?|いくつだったか、覚えてるか？
+681|Sig|Um...^19, I think.|確か……【19】だったと……。
+682|Phi|So how much do you need to add to that to get 25?|それにいくつを足すと【25】になる？
+683|Sig|6, of course.|【６】……か。
+684|Phi|Right. ^So the number you put in that other circle is 6.|ふむ。つまり黄色の円に埋めるべき数字は【６】ってことだよ。
+685|Phi|I don't need to explain the rest, do I?|あとはもう、言わなくてもわかるよな？
+686|Phi|You just need to use that same principle to figure out the other circles.|赤、緑、青、それぞれの円についても同じことをすればいいんだ。
+687|Phi|Should be smooth sailing. ^Good luck.|さあ、もうひと踏ん張りだ。がんばってくれ。
+688|Phi|Goddamnit, Sigma!|シグマ、テメエ！
+689|Phi|All I've done is be patient and understanding, and you can't have the common decency to not screw it up!|いつまでも下手に出てりゃあ、いい気になりやがって！
+690|Sig|When have you ever been patient and understanding...?|お、おまえ、いつから下手に出てたんだよ……。
+691|Lun|Please, Phi, calm down. ^I can take it from here.|まあまあファイさん、落ち着いてください。ここから先は私が引き受けますから……。
+692|Phi|Hmph.|ケッ……。
+693|Lun|What do the red circles on the third layer have to add up to?|シグマさん、第３階層にある赤い円の数字を足したものは、いくつになる必要がありますか？
+694|Sig|20. ^The red circle on the second layer was 20.|【20】だ。第２階層の赤い円の数字が【20】だからな。
+695|Lun|One of the red circles on the third layer is already filled in, right?|ところで、第３階層にある２つの赤い円のうち、一方に書き込まれている数字はすでに判明してますよね？
+696|Lun|Do you remember what the number was?|いくつだったか、覚えてますか？
+697|Sig|I think it was 12...|確か……【12】だったと……。
+698|Lun|So what do you need to add to make 20?|それにいくつを足すと【20】になるでしょう？
+699|Sig|8, right?|【８】……か。
+700|Lun|Yes. ^That means the other red circle needs to have an 8 in it.|そうです。したがって赤い円に埋めるべき数字は【８】ということになります。
+702|Lun|Now, let's calculate the green circle. It should be just like the others.|同じように、緑の円についても計算していきましょう。
+703|Lun|The green circle on the second layer is 30.|第２階層の緑の円には【30】が入ります。
+704|Lun|One of the green circles on the third layer says 21.|一方、第３階層にある２つの緑の円のうち、/片方には【21】と記されていました。
+705|Lun|What should go in the other one?|ということは、空欄になった、もうひとつの緑の円に入るのは……？
+706|Sig|9.|【９】だな。
+707|Lun|Last but not least, the blue circle.|では最後に青い円についてです。
+708|Lun|On the second layer, the blue circle was 25.|第２階層の青い円には【25】が入ります。
+709|Lun|One of the blue circles on the third layer says 15.|一方、第３階層にある２つの青い円のうち、/片方には【15】と記されていました。
+710|Lun|So what should go in the other one?|ということは、空欄になった、もうひとつの青い円に入るのは……？
+711|Sig|10?|【10】……？
+712|Lun|Good. Now, why don't you give it another try?|さあ、もう一度やってみてください。
+713||The yellow circle on on the third layer should have 6. The red circle should have 8. The green circle should have 9, and the blue one should have 10.|第３階層の、黄色の円に【６】を、赤い円に【８】を、/緑の円に【９】を、青い円に【10】を、
+714||Now I just need to enter those numbers.|それぞれ埋めていけばいいみたいなんだが……。
+715||Some folded cardboard boxes.|折りたたまれたダンボールの束だ。
+719|Lun|These are the boxes we saw on the laptop screen...|このダンボールですね……。ノートパソコンの画面に映っていたのは……。
+720|Sig|Okay, let's try moving them.|よし、動かしてみよう。
+721||A blue clock. ^It says "510min" on the face. That's a long time.|青い時計だ。文字盤に【510min】と書いてある。
+724|Phi|Looks like the hands stopped at midnight.|青い時計だな。針は０時のところを指したまま、止まっているようだ。
+725|Sig|That means 510 minutes, right?|【510min】って【510分】ってことだよな？
+726|Phi|I would assume so.|だろうな。
+727|Lun|Do you think this one is like the red clock?|あの、シグマさん。これって、さっきの赤い時計と同じことを示してるんじゃないでしょうか？
+728|Sig|You mean the time I want is 510 minutes past midnight?|要するに０時の【510分後】を計算すればいいと……？
+729|Lun|Yes. ^What time would that be?|はい。その時間は何時何分になるでしょう？
+730|Sig|Um...|えーと……。
+731|Sig|Hmm... I wonder what the 510 minutes is supposed to be about...|うーん……【510分】か……。一体どんな意味があるんだろう？
+732|Phi|Well, the clock doesn't seem to be working, and the hands are pointed to midnight.|針は０時のところを指したまま止まっている。
+733|Phi|So maybe it's suggesting that the time we're supposed to get from it is 510 minutes past midnight.|もしかしたら、その【510分後】のことを表わしているのかもしれん。
+734|Sig|Oh. ^Hm...|０時の【510分後】？
+735|Phi|What time would that be?|そうだ。その時間は何時何分になる？
+737||A blue clock. ^510 minutes after midnight would be 8:30.|青い時計だ。０時の510分後は【８時30分】になる。
+738||A red clock. ^It says "11400sec" on the face. Not sure why.|赤い時計だ。文字盤に【11400sec】と書いてある。
+741|Lun|The hands aren't moving... ^Do you think it's broken?|赤い時計ですね。壊れてるんでしょうか？動いてないみたいですけど……。
+742|Sig|Looks like it. They seem to have stopped at midnight.|ああ。針は０時のところを指したまま、止まってるな。
+743|Lun|That means 11400 seconds, right?|【11400sec】って【11400秒】のことですよね？/だとすると……。
+744|Phi|I think this might be like the blue clock.|なあシグマ、こいつはさっきの青い時計と同じことを示してるんじゃないか？
+745|Sig|You're saying I need to calculate what 11400 seconds after midnight is?|要するに０時の【11400秒後】を計算すればいいと？
+746|Phi|Yeah. ^So?|ふむ。その時間は何時何分になる？
+748|Sig|Hm... ^114000 seconds...|うーん……【11400秒】か……。一体どんな意味があるんだろう？
+749|Lun|If the hands stopped at midnight...|針は０時のところを指したまま止まっています。
+750|Lun|Maybe it wants us to figure out what 11400 seconds after midnight is...|もしかしたら、その【11400秒後】のことを表わしているのかもしれません。
+751|Sig|Oh. ^Hm...|０時の【11400秒後】？
+752|Lun|So what would that be?|そうです。その時間は何時何分になりますか？
+754||A red clock. ^11400 seconds after midnight would be 3:10.|赤い時計だ。０時の11400秒後は【３時10分】になる。
+755||This locker looks like the ones in the crew quarters.|キャビンにあったものと同じタイプのロッカーのようだ。

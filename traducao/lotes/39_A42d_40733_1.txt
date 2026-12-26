@@ -1,0 +1,315 @@
+335|セブン|"Sorry to keep you waiting guys."|『待たせたな』
+336|セブン|I tipped out the doorway and dropped down the rope I brought with me.|焼却炉に戻った俺は、持ってきたロープをするすると下ろしていった。
+337|セブン|Back in the cell, I'd torn the bed sheets into strips, and tied them together to make a rope. It was sloppy, but it got the job done.|それはベッドのシーツを切り裂いて結び、縄のようによりあわせて作ったものだった。
+338|セブン|"All right just tie that around yourself okay?! I'll pull you up one at a time."|『さあ、そいつを体に巻きつけるんだ！　ひとりずつ順番に引き上げてやる！』
+339|学ラン|"Right!"|『わかった！』
+340|セブン|"...Huh? Wait a sec..."|『ん？　あれ？　ちょっと待てよ……』
+341|セブン|Something was off.|俺はフロアの隅々を見わたして続けた。
+342|セブン|"There were more'a you before! Where'd the rest of you go?!"|『人数が減ってるじゃねえか！　他の連中はどうしたんだ！？』
+343|セブン|The boy in the uniform answered.|学ランが答える。
+344|学ラン|"I let them go on ahead! We opened the number [9] door and they left!"|『先に行かせたんだ！　[９]の扉を開いてその向こうへ！』
+345|セブン|"What?! You're tellin' me you opened that door?!"|『あ～！？　どういうことだ！？　そこにある[９]って書かれた扉が開いたっていうのか！？』
+346|学ラン|"That's what I said!"|『だからそう言ってるだろ！』
+347|セブン|"Then what the hell are you doing here?!"|『だったらなんでおまえらは残ってる！？　一緒に行けばよかったじゃねえか！』
+348|学ラン|"We couldn't go with them!"|『無理なんだよ！』
+349|セブン|"Why not?!"|『どうして……！』
+350|学ラン|"Look the only people who can go through the numbered door--"|『ナンバリングドアの先に進めるのは――』
+351|セブン|He was in the middle of explaining when--|学ランが言いかけたそのとき――
+352|警報|"Incineration will begin in..."|『Incineration will start in...』
+353|警報|"...5 minutes."|『――５ minutes.』
+354|セブン|The walls shook a bit from the voice bouncin' around.|例のアナウンスがドームを包み込むように響いた。
+355|学ラン|"Look that can wait all right?! Just get us out of here!"|『とにかく、詳しいことはあとで説明する！　引き上げてくれ！』
+356|セブン|"R-Right!"|『あ、ああ……わかった！』
+357|セブン|I grabbed onto the rope.|俺はそう答えて、シーツで作ったロープを強く握りなおした。
+358|セブン|The first one I pulled up was a girl with a ponytail. Next was a girl with a red necktie.|まずはポニーテールの少女を引き上げる。次に赤いネクタイをした少女の体をたぐり寄せた。
+359|セブン|A boy in a jacket came after. Said he'd climb up on his own.|３番目はジャケットを羽織った背の高い少年。こいつは自力でのぼると言ったんで、俺はロープをしっかりと支えた。
+360|セブン|The boy in the uniform was the last up.|そして最後に……学ランの少年。
+361|セブン|Like the other kid, he climbed up the rope himself.|そいつも同じく自分の力でするするとロープをのぼってきた。
+362|セブン|He'd looked pretty scrawny, but I guess he was stronger than he looked.|その細い体つきからは想像もつかないほどの腕力で、そいつはみるみるうちに距離をつめてきた。
+363|セブン|He moved fast, but when he was almost to me--|あとわずかで俺のところまで届くかという、そのとき――。
+364|セブン|We heard some knocking. Everyone looked at the door.|扉をたたく音が響いた。吸い寄せられるように俺はそっちを向いた。
+365|セブン|It had a thick, square window set into it.|扉には四角くて分厚い窓ガラスがついていた。
+366|セブン|On the other side, an angry face was staring in.|その向こう側にへばりつくようにして、何者かが室内の様子をのぞき込んでいる。
+367|？？？|"Goddamnit! What's going on here?!"|『ああっ……！　ああっ……！！　ああっ……！！！』
+368|？？？|"Why is the room empty! Where the hell are those fucking kids!?"|『なぜだ！！！　なぜ誰もいない！！！　ガキどもは一体どこに消えちまったんだ！！！！　――くそっ！！！』
+369|セブン|The door opened, and a man stepped in, looking half mad with fury.|扉が開いた。と同時に狂気じみた形相を浮かべて、ひとりの男が飛び込んできた。
+370|セブン|I recognized his face. I saw him many times in photos during my investigation.|俺はその顔を知っていた。捜査資料の中で見たんだ。
+371|セブン|The man's name... ⑳n⑳N|その男の名は――⑳n⑳N
+372|セブン|...Was [Gentarou Hongou]. The CEO of Cradle Pharmaceuticals.|[本郷源太郎]……。クレイドル製薬のＣＥＯだ。
+373|セブン|Hongou saw the boy hanging from the rope.|本郷は学ランの姿を見つけるなり……
+374|本郷|"⑳f2.GrrrrrraaaaaaaaGGGGHHHHHH⑳f0.!"|『ぬがああああああああ――――っ！！！』
+375|セブン|It was like he was an animal. He lunged for the rope.|獣じみた雄叫びをあげ、ロープのもとへと突進してきた。
+376|セブン|"Hurry!"|『急げ！』
+377|学ラン|"I know!"|『わかってる！』
+378|セブン|The boy in the uniform booked it up the rope.|学ランは止めていた腕をふたたび動かして、ぐんぐんとぐんぐんとこちらに向かってのぼってきた。
+379|本郷|"You son of a bitch! Get back here you little shit!"|『このくそガキがあああ―――っ！！！　待てやゴラァァァ―――ッ！！！』
+380|セブン|15 feet...10... The second I could reach the kid, I grabbed 'im.|残り３ｍ……。２ｍ……。１ｍに達したところで、俺はガッシリと学ランの腕をつかんだ。
+381|セブン|I hauled him up and tossed him into the duct behind me.|そのまま釣り上げるようにして、ダクトの中へと引きずり込む。
+382|本郷|"⑳f2.GAAAAAAAAAAAAAAAAAAAAAAAAAAH!⑳f0. ⑳f2.NOOOOOOOOOOOOOOO!⑳f0."|『ぐあああぁぁああああぁああ！！！　ぎぼゎああぁあぁぁぁあああ！！！』
+383|セブン|Hongou had lost it.|もはや本郷の叫び声は、言葉になってもいなかった。
+384|セブン|His face didn't even look human. It was like the bastard pulled off his fake face and he was really a terrifyin' devil, or some kind of damn monster.|顔も人間のものとは思えない。悪魔か、怪物か、あるいは牙を剥いて威嚇する獰猛な爬虫類のように見えた。
+385|セブン|I quickly reeled in the rope, leaving a furious Hongou yellin' at me from the floor.|俺は本郷がのぼって来られないように、ロープを素早くたぐり寄せてダクトの奥へと放り込んだ。
+386|本郷|"You fucking bastard! You won't get away with this! How dare you compromise this experiment?!"|『許さん！！　許さんぞ！！　私の崇高な実験を邪魔しおって！！』
+387|セブン|"Experiment...? What experiment?"|『実験……？　実験ってなんだ……？』
+388|警報|"Incineration will begin in..."|『Incineration will start in...』
+389|警報|"...1 minute."|『――１ minute.』
+390|学ラン|"Hey, old man! What the hell are you doing?! Hurry up!"|『おい！　おっさん！　なにやってんだよ！　早くしろ！』
+391|セブン|The boy in the uniform was trying to get my attention.|背中をたたく学ランの声――。
+392|セブン|I may have thrown a salute in the ragin' asshole's face before I closed the door behind me.|俺は本郷に向かって敬礼し、鉄の扉をガシャリと閉めた。
+393|セブン|No point to goin' back to the cell, so we went down the other direction instead.|独房に戻っても意味がねぇ。それとは逆方向に進路を取った。
+394|セブン|After about 30 feet, we came across another duct on the left.|するとほんの１０ｍほど進んだところで、ダクトの左手に脇道が現われた。
+395|セブン|This one was heading down.|その脇道は傾斜の急な下り坂になっていた。
+396|セブン|Everyone nodded and took turns sliding down it.|俺は４人の子どもたちとともに、その傾斜を滑り降りていった。
+397|セブン|The duct emptied us out into a narrow hallway.|降り立った場所は太くて短い通路だった。
+398|セブン|There was a door on either side.|通路の両端にはそれぞれ１枚ずつ扉がついている。
+399|セブン|The one on the left was a normal double door.|左手にあるのは、両開きの普通のドアで……
+400|セブン|...But the one on the right was familiar.|右手にあるのは、どこか見覚えのある重厚な鉄の扉だった。
+401|セブン|It had black and yellow stripes. And a device next to it on the wall.|扉は黄色と黒のしま模様で縁取られていて、そのわきには奇妙な形をしたなにかのデバイスらしきものが設置されていた。
+402|セブン|A plate on it read "INCINERATOR".|扉の上にはプレートが取り付けられている。そこには[INCINERATOR]と記されていた。
+403|セブン|"Incinerator...?"|『インシネレイター？』
+404|少女|"Yeah, that's where we were."|『焼却炉のことですよ』
+405|セブン|It was the girl with the red tie who answered me.|俺のつぶやきに答えたのは、赤いネクタイをした少女だった。
+406|セブン|"We were inside an incinerator?"|『ってことは……この先には……』
+407|少女|"Yeah... Hongou might still be there. It looks like it's been shut off though..."|『ええ……。本郷がいるかもしれませんね。焼却システムは止められたみたいですし……』
+408|セブン|"Wait what?! If he's still in there--"|『なにをのん気に言ってんだ！　やべえじゃねえか！』
+409|少女|"Yeah, that's not good!"|『はい！　やばいと思います！』
+410|セブン|"Ugh..."|『チッ……！』
+411|セブン|That meant we'd better--|俺は舌打ちをして続けた。
+412|セブン|"We gotta get outta here! Go to the other door! Hurry!"|『逆だ、逆！　向こうの扉へ行くんだ！　さあ、早く！』
+413|セブン|The kids started runnin', and I was close on their heels.|４人の子どもたちが走り出す。最後に俺もそのあとを追った。
+414|セブン|On the other side of the door was a large spiral staircase.|扉を開くと、そこには螺旋階段が――。
+415|セブン|"Run!"|『走れ！』
+416|セブン|Didn't need to tell them twice.|俺の声を合図に、子どもたちはいっせいに階段に向かって飛び込んでいった。
+417|セブン|We went up and up and up...!|のぼれ――。のぼれ――。のぼれ――！　
+418|セブン|Our feet pounded the steps, our arms pumping fast.|足を振り上げ、腕を掻き、一心不乱に駆けのぼる。
+419|セブン|We went round and round and round like the devil was on our tail.|ぐるぐるぐるぐるのぼっていく――。ただ上を目指して、がむしゃらに。
+420|セブン|...|……………………。
+421|セブン|The stairway kept going...|そうしてのぼり続け……。
+422|セブン|We passed a couple'a landings when the boy in the uniform suddenly spoke.|いくつかの踊り場を通り過ぎたところで、ふいに学ランが言った。足を止めずに走りながら……
+423|学ラン|"*Pant* *Pant* *Pant* ...Something's up... Akane's not catching up to us."|『はぁはぁはぁ……。おかしい……。いつまで経っても茜に追いつかない』
+424|セブン|"Akane...?"|『アカネ……？』
+425|学ラン|"My kid sister. The girl with the red necktie."|『妹のことだよ。赤いネクタイをしたあいつのことだ』
+426|セブン|"Akane... Akane... That's strange..."|『アカネ……。アカネ……。変だな……。』
+427|セブン|I didn't remember seeing that name on the list of missing kids...|『そんな名前の少女は、行方不明になった１６人の中にはいなかったはずだが……。』
+428|学ラン|"Hey! Akane!"|『お――い！　茜――っ！』
+429|セブン|He cupped his hands around his mouth and yelled.|学ランは上に向かって呼びかけた。
+430|セブン|Nobody answered him.|…………。^返事はない。
+431|学ラン|"Maybe we out-ran her..."|『もしかしたら、追い抜いちまったのかも……』
+432|セブン|The boy in the uniform skidded to a stop.|そう言って学ランは急制動をかけた。
+433|セブン|I stopped too, and so did the other 2 kids.|あわてて俺も立ち止まる。ジャケットの少年とポニーテールの少女も足を止めた。
+434|セブン|"When did we do that?"|『追い抜いたって……いつだ？』
+435|学ラン|"Well we passed a couple big rooms on the way here. Maybe she took a rest in one of 'em?"|『ほら、別のデッキにつながったところが途中にいくつかあっただろ？　あの踊り場のところで休んでたのかもしれない』
+436|セブン|"No that's impossible..."|『そんなバカなこと……』
+437|学ラン|"Sorry grandpa, you keep going. I gotta go look for her downstairs!"|『おっさん、悪いけど先に行っててくれ！　俺は下を見てくるから！』
+438|セブン|He turned to go--|くるりときびすを返す学ラン――。
+439|セブン|"Hey! Kid! Wait! Goddamnit, I said ⑳f2.wait⑳f0.!"|『おい！　ちょっと待てよ、ボーズ！　待てって！』
+440|セブン|I don't think the kid even heard me.|引き止める声も聞かずに、学ランは階段を駆け下りていった。
+441|セブン|"Fuck!"|『くそっ！』
+442|セブン|I spun around to the boy in the jacket and the girl with the ponytail.|軽く悪態をついてから、俺はジャケットの少年とポニーテールの少女に向かって言った。
+443|セブン|"I'm goin' after him! You 2 keep going all right? You got it!?"|『俺はあいつの後を追う！　おまえらは先に行け！　わかったな！？』
+444|セブン|The girl nodded and ran up the stairs. But the boy...|少女がうなずいて階段を駆け上っていく。ところが少年のほうは……
+445|少年|"I'm going with you."|『ぼくも一緒に行くよ』
+446|セブン|"..."|『…………』
+447|セブン|I didn't have time to argue. I just nodded and took off down the stairs. I could hear him followin' me.|時間がない。俺はうなずいて階段を駆け下りていった。ジャケットの少年もその後に続く。
+448|セブン|We ran all the way to the bottom floor, calling for her. Akane was nowhere to be found.|結局、最下層のフロアに達するまで『茜』とかいう少女の姿は見当たらなかった。
+449|学ラン|"Goddamnit! Where the hell did she go?!"|『なんでだよ！　どこ行っちまったんだ、あいつは！』
+450|セブン|I could tell the kid was frustrated.|学ランはいらだちを隠し切れない様子で、熱い言葉を吐いた。
+451|セブン|And then suddenly--|と――次の瞬間――。
+452|少女|"Help me! Somebody, help me!"|『お兄ちゃん！！　お兄ちゃん！！　助けて！！』
+453|セブン|We heard a girl's voice.|少女の声が聞こえてきた。
+454|学ラン|"Akane!"|『茜！！』
+455|セブン|The boy in the uniform threw open the door, and leapt into the hallway by the incinerator.|学ランは力任せに扉を開け放つと、焼却炉に面した通路の中へと飛び込んでいった。
+456|セブン|We rushed in after him.|俺はジャケットの少年とともにその後を追う。
+457|セブン|I couldn't for the life of me believe what we were seeing.|そこに踏み込んだとたん、俺は信じがたい光景を目にすることになった。
+458|セブン|That bastard Hongou had Akane by the arm, and was forcin' her into the incinerator.|本郷が茜と呼ばれた少女の手を引いて、無理やり焼却炉の中に連れ込もうとしていたんだ。
+459|本郷|"Come ⑳f2.on⑳f0., goddamnit! Move!"|『さあ！　こっちにくるんだ！』
+460|少女|"No, I don't want to! Let me go! Please, let go of me!"|『いや！　いや！　放して！　放してってば！』
+461|セブン|She'd planted her feet squarely on the floor and was strugglin' to get away, but Hongou was bigger and stronger. She wasn't gonna win.|茜は両足を踏ん張ってグイグイと腕を引き、懸命に本郷の手から逃れようとしていた。
+462|学ラン|"Akane!"|『茜！！』
+463|セブン|Her brother roared with anger, and charged toward Hongou.|学ランが叫び、本郷に向かって猛々しく突進していった。
+464|茜|"Help me!"|『お兄ちゃん！！』
+465|本郷|"Ha! You're too late idiot!"|『ふっ、遅いんだよ、まぬけが！』
+466|セブン|Hongou lifted Akane bodily into the air and threw her, still fighting him, into the incinerator.|本郷は茜の腕をたぐり寄せると、そのまま投げ捨てるように焼却炉の中へと放り込んだ。
+467|茜|"Aaaaaah!"|『キャッ！』
+468|セブン|Before we could even blink, Hongou'd leapt through the door after her.|そして自分もドームの中へ……。
+469|セブン|We saw him land inside--⑳n⑳N|直後――⑳n⑳N
+470|セブン|And then the door slammed shut.|扉がズシリと閉まった。
+471|セブン|We ran to the door.|俺たちは扉の前へと駆け寄った。
+472|セブン|We did everything we could think of to get the thing to open.|そこに喰らいつき、どうにかして扉をこじ開けようとした。
+473|セブン|But...|だが……。
+474|学ラン|"GrrrrrrrraaaaaaaaaAAAAAAA! Fuck! It's no use! The goddamn thing won't move an inch!"|『ぐぉぉぉ――――っ！！！　くっそ！　ダメだ！　１ミリも動かねえ！』
+475|セブン|He started slamming his fists against the door.|学ランが扉をたたく。
+476|セブン|He was close to shatterin' his knuckles with how hard he pounded on it.|拳が砕けてしまうんじゃねぇかってくらいに強く強く……。
+477|学ラン|"Akane! Akane! Are you okay?!"|『茜！　茜！　大丈夫か、茜！』
+478|茜|"You came back!"|『お兄ちゃん！』
+479|セブン|Her voice was muffled, but all'a us could hear the sheer terror in it.|扉の向こうから悲鳴のような声が響いた。
+480|茜|"What should I do?! I-I think I'm trapped in here!"|『ねえ、お兄ちゃん、どうすればいいの！？　閉じ込められたみたい！』
+481|学ラン|"Where's Hongou?!"|『本郷は――！？』
+482|茜|"He went out the other door!"|『反対側のドアから外に――！』
+483|学ラン|"Wh-What!?"|『な、なんだって……！？』
+484|警報|"Warning."|『Emergency Alert.』
+485|警報|"Warning."|『Emergency Alert.』
+486|警報|"Emergency incineration command has been acknowledged."|『Emergency incineration command has been confirmed.』
+487|警報|"Automatic incineration will take place in... 18 minutes."|『Automatic incineration will take action in…１８ minutes.』
+488|警報|"Please evacuate the incinerator immediately."|『Please evacuate the incinerator immediately.』
+489|警報|"Repeat..."|『Repeat，』
+490|警報|"Emergency incineration command has been acknowledged."|『Emergency incineration command has been confirmed...』
+491|セブン|"Are you fucking kidding me..."|『おい……マジかよ……』
+492|セブン|"It's the same damn thing..."|『さっきと同じアナウンスじゃねえか……』
+493|茜|"Are you there?!"|『お兄ちゃん！！！』
+494|学ラン|"Yeah we're here! Just hang on all right! We're gonna figure out a way to save you!"|『待ってろ！　すぐに助けてやるからな！』
+495|セブン|His words woulda seemed like a sick joke to her if she'd been able to see how white and bloodless his face was right then.|学ランは血の気の失せた顔を見せながらも、努めて冷静に振る舞うように答えた。
+496|警報|"Incineration will begin in..."|『Incineration will start in...』
+497|警報|"...17 minutes."|『――１７ minutes.』
+498|茜|"Please! Please help me!"|『お兄ちゃん……！　お兄ちゃん……！』
+499|茜|"I'm really really scared! I don't want to die! Please, I don't want to die! I don't want to die..."|『怖いよぅ……！　怖いよぅ……！　死にたくない……。死にたくない……。死にたくない……』
+500|学ラン|"It's gonna be all right! I'll figure something out, I promise! I promise, okay? You hear me? I promise!"|『大丈夫だ！！　必ずなんとかしてやるから！！　必ず！！　必ず！！』
+501|セブン|It was torture listenin' to her sobbing on the other side of the door.|扉の向こうからすすり泣く声が聞こえてきた。
+502|セブン|Her brother was nearly crying himself. He could only stand there, fists clenched so tight his knuckles were white.|学ランは拳を握りしめて、懸命に涙をこらえているみてぇだった。
+503||...|……………………。
+504||...|…………。
+505|セブン|...|……。
+506||It was silent. ^All they could hear was the creaking of the boat as it shifted in the water.|静寂の中、船体のきしむ音が冷たく響いていた。
+507||They waited. ^And waited. ^But Seven didn't continue.|待てど暮らせど、セブンは話の続きを語ろうとはしなかった。
+508|淳平|Uh... What happened then...?|なあ、それからどうなったんだ……？　
+509||Junpei couldn't wait any longer. He had to know.|しびれを切らして淳平がたずねる。
+510||Seven looked at the floor.|セブンは視線をうつむけて答えた。
+511|セブン|C'mon man... Put yourself in my shoes. It doesn't end good. You think I wanna remember that?|簡単に聞いてくれるなよ……。話すこっちの身にもなってくれ……。
+512|淳平|Then...|それじゃあ……。
+513|セブン|Yeah.|ああ、そういうことだよ……。
+514|セブン|Shit... If I'd known it was gonna be like this... I almost wish I hadn't remembered...|こんな記憶なら、思い出さないほうがマシだったぜ……。
+515||Seven shook his head.|セブンがうなだれたまま首を振る。
+516||But there was something Junpei had to know.|淳平はさらに問いかけた。
+517|淳平|Hey...um... Are you...sure?|なあ……。それって……確かなのか？　
+518|セブン|Huh?|……あ？　
+519|淳平|Look, I don't wanna ask this either, but...|俺だって、本当は聞きたくないんだ、こんなこと……。
+520|淳平|There's...there's something I don't get...|だけどどうしても……わからないことがあって……。
+521|セブン|...|…………。
+522|淳平|So if you could just...tell me...|だから頼む……。教えてくれ……。
+523|淳平|Did that girl Akane really...|本当にその『茜』って子は………………。
+524||Seven stared straight ahead at nothing.|セブンは顔をあげ、どこか遠くのほうをぼんやりと見つめながら言った。
+525|セブン|Yeah. I'm sure.|ああ、間違いねえ……。確かだよ……。
+526|セブン|There wasn't anything we could do... After a while, the countdown ended...|結局、どうすることもできずにタイムリミットが訪れてな……。
+527|セブン|And we heard something...burning...|扉の向こうから、なにかが燃え盛るような轟音が……。
+528|セブン|We...|そして………………。
+529|セブン|The...fire stopped, but we still didn't move.|音が止んでからも、俺たち３人はその場を動くことができずにいた。
+530|セブン|Me and the jacket kid were frozen. The boy in the uniform'd collapsed, as if he couldn't hold himself up anymore.|俺とジャケットの少年はぼんやりとその場に立ち尽くし、学ランは糸の切れた操り人形みてえに扉の前にくずおれていた。
+531|セブン|A few minutes passed.|それから、しばらくして……。
+532|セブン|The door opened.|ふいに、なんの前触れもなく扉が開いた。
+533|セブン|The boy in the uniform tripped over his own feet runnin' in.|学ランは弾かれたように扉の中へ――。
+534|セブン|We followed, too numb to speak.|俺とジャケットの少年もそのあとを追った。
+535|セブン|The air in the incinerator was hot.|焼却炉の中は灼熱の空気に覆われていた。
+536|セブン|Every breath made my lungs feel like they were on fire.|息を吸い込むたびに、肺胞のひとつひとつがじりじりと焼け焦げていくみてぇだった。
+537|セブン|It was like standin' on hot asphalt. The air was wavering.|あたり一面からゆらゆらと陽炎が立ち昇っている。
+538|セブン|And in the middle of the room... ⑳N|その揺らめきのただ中に……⑳N
+539|セブン|There it lay.|それは横たわっていた。
+540|セブン|The kid's legs were shaking so bad, I don't know how he managed to walk. I couldn't see his face, but his body somehow looked empty.|学ランがそこに向かって近づいていく。ふらふらと……魂が抜けたような足取りで……。
+541|セブン|Finally he reached it. ⑳N|やがてあいつはその前に着くと、⑳N
+542|セブン|He fell to his knees as his legs gave out on him.|力をなくしたようにひざをつき―――
+543|セブン|And then...|そして―――。
+544|学ラン|"⑳f2.AAAAAAAAAAAAAAAAHHHHHHHHHHHHH⑳f0.!"⑳w120.⑳n|『うあああああああああぁぁぁぁぁぁぁぁぁ―――――――――っ！！！！！！』⑳w200.⑳n
+545||Junpei felt a cold lump form in the pit of his stomach.|淳平は駆り立てられるような胸騒ぎを覚えた。
+546||A feeling of sickening anticipation washed over him. He could feel his body shivering.|焦燥感が激流となって、全身を暴れるように駆けめぐっていた。
+547|淳平|...|………………。
+548||He desperately did not want to know the answer he feared he knew already, but he had to ask. ^He had to know for sure.|ごくり……唾を呑む。^淳平は胸に手の平を添え、静かにたずねた。
+549|淳平|Um... Can I ask you one more thing?|なあ……ひとつだけ聞かせてくれないか……。
+550|セブン|What's that?|なんだ……？　
+551|淳平|The girl... Akane... What was her last name?|その……『茜』って子の苗字は……なんていうんだ……？　
+552|セブン|What does it matter to you?|そんなこと聞いてどうする……？　
+553|淳平|Just...just tell me, okay? Please...|いいから教えてくれ……。頼む。
+554||Seven looked at Junpei curiously, and ran his tongue quickly over his dry lips.|セブンは訝るように目を細めながらも、くちびるをさらりと舐めて答えた。
+555|セブン|Kurashiki. ^Her name was Akane Kurashiki.|『倉式』だよ。^『倉式茜』――。それが亡くなった少女の名前だ。
+556|淳平|...!|…………っ！！　
+557||Something inside of Junpei stopped.|それが決め手となった。^頭の中でなにかが弾け飛んだ。
+558|淳平|...|………………。
+559||He had no more words left. He had no more Junpei left. He was just a shell of flesh and bone.|淳平は言葉を失い、自我を失い、ひとつの肉の塊となって、ただ茫然とその場に立ち尽くしていた。
+560||Seven turned to Snake.|そんな淳平をよそに、セブンは淡々と続けた。
+561|セブン|You were there that day, weren't you?|ニルス……おまえはあのときあの場所にいたな？　
+562|セブン|The tall kid in the jacket... That was you, wasn't it?|ジャケットを着た背の高い少年――。あいつがおまえだ。……そうだろう？　
+563|ニルス２|Yes, it was. You are correct, detective.|ああ。そのとおりだよ、刑事さん。
+564||Junpei's mind was blank, withdrawn from the world.|淳平はなにも考えることができなかった。
+565||Somewhere far away, he could hear Seven and Snake talking.|ただ黙って、ふたりのやり取りに耳を傾けていた。
+566|ニルス２|Don't misunderstand me.|だけど、誤解しないでほしい。
+567|ニルス２|I told you before how Zero threatened me. There was nothing I could do.|ぼくがそのことを黙ってたのは、さっきも言ったとおり、ゼロに脅迫されてたからなんだ。
+568|ニルス２|I couldn't say anything about what happened 9 years ago.|９年前のことをくちにするわけにはいかなかったんだよ。
+569|セブン|So you're saying you're not workin' for Zero, right?|つまり、ゼロに加担してたわけじゃねえってことだな？　
+570|ニルス２|Of course not.|もちろんだ。
+571|セブン|Clover...? What about you...?|四葉のほうは……？　どうなんだ……？　
+572|四葉|H-Hey... C'mon! You really think I'm working with Zero?!|ちょ、ちょっとやめてよ……。私がゼロの仲間だっていうの？　
+573|四葉|I told you before, you idiot! I was in Nevada, in Building Q!|さっきも言ったけど、私はネバダの模擬実験棟――Ｑ棟のほうにいたんだよ。
+574|四葉|I did hear that a detective rescued the kids on the boat, but...|お兄ちゃんから『ひとりの刑事が助けにきてくれた』って話は聞いてたけど……
+575|四葉|I didn't know it was you...|まさかそれがセブンだったなんて……。
+576||Her surprise seemed to be genuine.|四葉の目には確かに驚きの色が浮かんでいた。
+577||Seven regarded Clover for a moment, and rubbed his chin thoughtfully.|それを見て、セブンはあごのまわりを撫でまわし……
+578|セブン|Hm. Well, I guess I believe you.|なるほどな。まあ、信じてやることにするか。
+579||Clover nodded.|四葉がうなずく。
+580|セブン|All right, lemme ask you another question.|それじゃあ、もうひとつ聞かせてくれ。
+581||He stuck his hands into his pockets and took a few steps.|セブンはポケットに手を突っ込み、かたわらに向かって何歩か足を運んだ。
+582||Then he stopped, and turned to face them again.|その足を止め、くるりと振り返って告げる。
+583|セブン|Santa's real name is [Aoi Kurashiki].|サンタの本名は――[倉式葵（アオイ）]
+584|セブン|He's Akane's brother.|あいつは焼却炉で亡くなった少女――茜の兄貴だ。
+585|セブン|You know that?|そのことについては……？　
+586||...|……………………。
+587||...|…………。
+588|四葉|N-No! No, I didn't! Did you?!|そ、そんな……！　そうなの！？　お兄ちゃん！？　
+589|ニルス２|Well... Yes, I know Aoi Kurashiki was her brother.|ああ……。どうやらそういうことに……なるみたいだね……。
+590|ニルス２|But I didn't know he was Santa, at least not from the beginning.|といっても、もちろん最初からわかってたわけじゃないけれど……。
+591|ニルス２|9 years ago, he was in the middle of puberty. His voice is entirely different now.|９年前の葵は変声期の真っ最中――。今とは全然違う声をしてたんだ。
+592|ニルス２|I'm ashamed to say that even my exceptional hearing wasn't able to make that connection.|いくらぼくが聴覚に優れているとはいえ、さすがに声紋までは把握できない。
+593|ニルス２|As such, I had no reason to think Santa was Aoi...|だから、まさかサンタが葵だなんて、思いもよらなかったんだ。
+594|セブン|When did you figure it out?|気づいたのはいつだ……？　
+595|ニルス２|Clover told me that Santa might have been one of the subjects of the initial experiment.|四葉から『サンタは９年前の仲間かもしれない』って話を聞いてね。
+596|ニルス２|It was only a short while ago, while we were leaving the library...|隣の部屋……書庫へと移動する途中のことだ。
+597|ニルス２|When she told me that, I had a...feeling.|それを聞いて、なんとなくそうじゃないかと……。
+598|淳平|Santa is Aoi!? ^Akane Kurashiki--June's brother!?|サンタが葵……！？　^倉式茜の――紫の兄だって……！？　
+599||That spark caught flame in Junpei's leaden mind, and the fog began to clear.|霧のように拡散していた淳平の意識が、徐々にまとまりを帯び始めた。
+600||Like an engine beginning to turn, images and thoughts began to coalesce in his mind, coming faster and faster, forming bigger images; bigger thoughts--|やがてそれはひとつの塊となり、淳平の頭の中で鮮明な像を結んだ。
+601||Junpei blinked. ^He was back.|ようやく我を取り戻した淳平――。^ハッと顔をあげて言った。
+602|淳平|There's still a lot we don't know.|わからないことは山ほどある。
+603|淳平|I mean, like, a ⑳f2.lot⑳f0. a lot.|それこそ窒息してしまいそうなぐらいに山ほど……。
+604|淳平|But...there is one thing I think we ⑳f2.can⑳f0. say we know.|だが……ひとつだけわかったことがある。
+605|セブン|What's that?|なんだ……？　
+606|淳平|The body we found in the shower room...|シャワー室の死体――。
+607|淳平|It had to be [Nijisaki], dressed up to look like Snake.|ニルスに偽装されて殺されたあの男は、おそらく[虹崎]だったんだろう。
+608|セブン|What...?|なんだって……？　
+609|淳平|C'mon man... What kind of a detective are you? You didn't figure that out already?|おいおい、気づいてなかったのかよ。
+610|セブン|Hey, go easy on me, man. I just got my memory back, all right...? Cut me some slack...|気づくもなにも……。俺が記憶を取り戻したのは、ついさっきのことなんだぜ？　
+611|淳平|Hmm...|ふむ……。
+612|淳平|Well, if he is, the 3 murders make sense then, don't they?|だが、とにかくそう考えれば、３つの殺人事件について説明がつくだろ？　
+613|淳平|Yeah, that's right. Murder. [Kubota] blew himself up, but that was murder too.|そう、殺人事件――。最初に爆死した[窪田]の件も含めてそう呼ぼう。
+614|淳平|So why did these murders take place...|これらの殺人はなぜ行なわれたのか……。
+615|ニルス２|If Junpei is correct, and the body in the shower room was Nijisaki's...|淳平くんの言った通り、シャワー室の死体が虹崎だったとするなら、
+616|ニルス２|That means all of the people who were murdered were involved with the creation of the Nonary Project.|殺されたのは全員、ノナリープロジェクトの幹部たちってことになるね……。
+617|ニルス２|[Kubota] - The person who conducted the actual experiments.|実験を指揮していた研究者――[窪田]
+618|ニルス２|[Nijisaki] - Hongou's assistant.|本郷を補佐していた参謀――[虹崎]
+619|ニルス２|[Musashidou] - The man who financed the project.|プロジェクトに出資していた投資家の男――[武蔵堂]
+620|四葉|You mean this was all just revenge?|それじゃあ、すべては復讐のために行なわれたってこと……？　
+621|四葉|Santa is Zero... He's getting revenge for the death of his sister...|サンタはゼロで……。亡くなった茜のお兄さんで……。
+622|四葉|That's why he killed them...|だから……その怨みのために３人を殺したと……。
+623|淳平|No, I don't think Santa actually murdered anyone.|いや、直接手を下したのはサンタじゃないだろう。
+624||In fact, Junpei didn't ⑳f2.think⑳f0.--he ⑳f2.knew⑳f0..|淳平はそのことを知っていた。^なぜか、どういうわけか、知っていたのだ。
+625||He couldn't explain why, or how, but he had no doubt that Santa had killed no one.|それはまたしても訪れた不可解な知覚だった。
+626||Perhaps the madness of the last several hours was finally driving him insane, but Junpei had ceased to be surprised at his sudden knowledge, and had even begun to accept it.|感覚が麻痺してしまったのか、もはやうろたえることもなく、淳平はその事実を受け入れていた。
+627|淳平|If I'm right, then it's not hard to figure out who the next victim's gonna be, is it?|とにかく、もしもそうだとすると、次に狙われる人物はおのずと決まってくる。
+628|淳平|I'm pretty sure I don't have to tell you...|言わなくてもわかるよな……？　
+629|ニルス２|Yes...|ああ……。
+630|四葉|Yup...|うん……。
+631|セブン|Right...|そうだな……。
+632||Snake, Clover, and Seven all nodded.|ニルス、四葉、セブン……３人はゆっくりとうなずいて言った。
+633|ニルス２|The next target will be Gentarou Hongou.|次に狙われるのは――本郷源太郎。
+634|四葉|The person who planned the Nonary Project.|ノナリープロジェクトを立案した首謀者。
+635|セブン|In other words...⑳n⑳N⑳w15.|つまり……⑳n⑳N⑳w15.
+636|セブン|⑳f1.Ace⑳f0....|『一宮』ってことだな……。
+637||There was a moment of silence--|と――そのときだった。
+638|淳平|Wh-What?!|な、なんだ……！？　
+639||And then the room shook.|突如、部屋が激しく揺れ始めた。
+640||From far away, they heard the sudden rush of water.|どこか遠くのほうから、濁流のほとばしる音が聞こえてくる。
+641|セブン|Whoa! What the hell's going on here?!|おいおい、何なんだよ、この揺れは……！　
+642|ニルス２|It must be 6 a.m. Our time is up.|たぶん午前６時――タイムリミットに達したんだろう。
+643|セブン|Shit!|チッ！　くそっ！　
+644|淳平|C'mon! We need to get outta here!|急げ！　早くここを出るんだ！　
+645|四葉|How?!|出るって……どうやって！？　
+646||In the drawer that had held the picture was a key card.|開いた机の引き出し――。
+648||Junpei grabbed it.|淳平はそれを素早くつかみ取ると……
+649|淳平|I'm betting this sucker opens the exit!|きっとこいつで出口が開くはずだ！　
+650|淳平|C'mon! Let's go!|さあ！　行こう！　

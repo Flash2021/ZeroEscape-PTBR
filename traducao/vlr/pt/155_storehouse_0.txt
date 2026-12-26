@@ -1,0 +1,353 @@
+0|O que será isto? Uma peça de alguma coisa?
+1|Tem um pino de metal.
+2|E, do outro lado, tem uma rosca em espiral.
+3|É o que chamam de rosca macho, né?
+4|Talvez seja pra juntar com alguma outra coisa.
+5|Parece uma peça de metal. ^Tem uma rosca macho.
+6|Rosca macho e rosca fêmea... Não soa meio safado?
+7|Por quê?
+8|É macho e fêmea, ora. ^Não tem como não ser safado.
+9|Você parece um menino da quinta série, Sigma...
+11|Talvez dê pra juntar com alguma coisa que tenha uma rosca fêmea.
+12|O que será isto...? ^O botão de alguma máquina?
+13|Parece que sim.
+14|O lado côncavo tem uma rosca em espiral.
+15|É o que chamam de rosca fêmea, né?
+16|Talvez se use junto com alguma outra coisa.
+17|Parece a peça de um botão. ^O lado côncavo tem uma rosca fêmea.
+19|Hum, uma rosca fêmea, é...?
+21|Talvez dê pra juntar com alguma coisa que tenha uma rosca macho.
+22|O botão ficou pronto. ^Acho que é o botão de algum aparelho...
+23|Ei, vocês não viram em algum lugar onde dê para encaixar isto?
+24|Um botão. ^Deve ser de algum aparelho.
+25|Aliás, este botão tem um pino de metal, né?
+26|É.
+27|Então não é pra enfiar esse pino num buraco de algum aparelho?
+28|Enfiar o pino... no buraco?
+29|Isso.
+30|Quer dizer que a gente junta o macho com a fêmea e, ainda por cima, enfia o pino deles em outro buraco?!
+31|Mas que pouca-vergonha!
+32|O que é que você tá imaginando, afinal...?
+33|Um botão. ^Deve ser de algum aparelho.
+34|Pelo pino, acho que é pra enfiar em algum buraco.
+35|É um cubo de gelo.
+36|E o que tá preso dentro dele é... hum...
+37|Um cartão... ^Um cartão do tamanho de um cartão de crédito.
+38|Como é que a gente tira?
+39|E se a gente jogar na parede pra quebrar o gelo?
+40|Não... O cartão de dentro pode estragar.
+41|Então vamos esperar derreter?
+42|Seria bom se houvesse outro jeito...
+43|Um cubo de gelo. ^Tem um cartão preso dentro.
+44|Ei, e se a gente esquentar esse cubo de gelo?
+45|Eu fico abraçado com ele, igual galinha chocando ovo?
+46|Vai ficar com dor de barriga, viu?
+47|Não é isso!
+48|Você tem, não tem, Sigma?! ^Uma coisa bem quentinha!
+49|Tem um cartão preso dentro do cubo de gelo. ^A Clover¶falou "e se a gente esquentar?"...
+50|Opa, o que é isto?! ^Esta gaveta tá quente!
+51|Que absurdo... ^Não existe gaveta quen...
+52|Não acredito! Está quente mesmo!
+53|O que é que isso quer dizer...?
+54|Esta gaveta saiu do aparelho que estava em cima do carrinho, não foi?
+55|Foi.
+56|Então talvez ela sirva para aquecer comida.
+57|Ele devia estar aquecendo até há pouco tempo, e por isso ela ainda está quente.
+58|A gaveta que saiu do aparelho do carrinho. ^Tá bem quente.
+60|Se eu estiver certa, dá para descongelar as coisas: é só pôr aqui e devolver a gaveta ao aparelho.
+61|Descongelar, é...?
+62|A gaveta bem quentinha que saiu do aparelho do carrinho.
+63|Parece que, se eu puser uma coisa congelada aqui e devolver a gaveta ao aparelho, dá pra descongelar.
+64|Você pôs o cubo de gelo na gaveta quentinha, né?
+65|É... ^Mesmo se eu deixar assim, uma hora o gelo derrete, mas...
+66|Mas é perda de tempo. ^Ponha logo no aparelho para descongelar.
+67|O cubo de gelo tá dentro da gaveta.
+68|O cubo de gelo tá dentro da gaveta. ^Se eu devolver ela ao aparelho, acho que dá pra derreter o gelo.
+70|Um reagente de pH.
+71|Pingando na água do béquer, ela ganha uma cor, conforme o grau de acidez ou de alcalinidade.
+72|Isto é um reagente de pH.
+73|Reagente de pH?
+74|É um produto que mostra se uma coisa é ácida ou alcalina.
+75|Você não usou no colégio, na aula de ciências?
+76|Pingando isto na água do béquer, ela ganha uma cor.
+77|Um reagente de pH. ^Parece que, pingando num líquido, dá pra saber se ele é ácido ou alcalino.
+78|Um produto que mostra se uma coisa é ÁCIDA ou ALCALINA.¶É o reagente de pH.
+79|A Clover falou que, pingando isto na água do béquer, ela ganha uma cor...
+81|A Clover falou que, pingando isto na água do béquer, ela ganha uma cor...
+82|Um béquer vazio. ^Dá pra pôr água nele.
+83|É um béquer. ^Não tem nada dentro.
+84|Um béquer vazio.
+85|Aliás, o que é que normalmente se põe em um béquer?
+86|Um peixinho dourado.
+87|Isso não é normal!
+88|Ah, será que não...?
+89|Bom, deixe para lá.
+90|De qualquer forma, até para pôr um peixinho dourado, você também põe algum líquido, não põe?
+91|Não tinha algum lugar nesta sala que parecesse dar para pegar um líquido...?
+92|Um béquer vazio. ^Parece que dá pra pôr algum líquido nele.
+93|Tem água no béquer.
+94|É água.
+95|É. ^Por qualquer lado que se olhe, é só água.
+97|Falando nisso, o aparelho de onde eu tirei esta água tinha uns botões com números...
+98|Oh, a água ganhou uma cor.
+99|O reagente de pH reagiu!
+100|A cor da água é azul-escura...
+101|Comparando com o documento do reagente de pH, que pegamos agora há pouco, parece que o pH é 9.
+102|Hum...
+103|Aliás, Sigma, essa água você pegou apertando o botão +3, né?
+104|Foi.
+105|A água do botão +3 tem pH 9.^¶Então quer dizer que...
+106|...a do botão 0 deve ter pH 6?
+107|É, pode ser.
+108|A cor da água está entre o azul e o verde.
+109|Comparando com o documento do reagente de pH, que pegamos agora há pouco, parece que o pH é 8.
+110|Hum...
+111|Aliás, Sigma, essa água você pegou apertando o botão +2, né?
+112|Foi.
+113|A água do botão +2 tem pH 8.^¶Então quer dizer que...
+114|...a do botão 0 deve ter pH 6?
+116|A cor da água é verde...
+117|Comparando com o documento do reagente de pH, que pegamos agora há pouco, parece que o pH é 7.
+118|Hum...
+119|Aliás, Sigma, essa água você pegou apertando o botão +1, né?
+120|Foi.
+121|A água do botão +1 tem pH 7.^¶Então quer dizer que...
+122|...a do botão 0 deve ter pH 6?
+124|A cor da água é verde-amarelada...
+125|Comparando com o documento do reagente de pH, que pegamos agora há pouco, parece que o pH é 6.
+126|Hum...
+127|Aliás, Sigma, essa água você pegou apertando o botão 0, né?
+128|Foi.
+129|A água do botão 0 tem pH 6.^¶Então quer dizer que...
+130|...a do botão +1... deve ter pH 7?
+132|A cor da água é amarela...
+133|Comparando com o documento do reagente de pH, que pegamos agora há pouco, parece que o pH é 5.
+134|Hum...
+135|Aliás, Sigma, essa água você pegou apertando o botão -1, né?
+136|Foi.
+137|A água do botão -1 tem pH 5.^¶Então quer dizer que...
+138|...a do botão 0 deve ter pH 6?
+140|A cor da água é laranja...
+141|Comparando com o documento do reagente de pH, que pegamos agora há pouco, parece que o pH é 4.
+142|Hum...
+143|Aliás, Sigma, essa água você pegou apertando o botão -2, né?
+144|Foi.
+145|A água do botão -2 tem pH 4.^¶Então quer dizer que...
+146|...a do botão 0 deve ter pH 6?
+148|A cor da água é bem vermelha...
+149|Essa cor não aparece no documento do reagente de pH, que pegamos agora há pouco.
+150|Pela ordem das cores, o pH deve ser 3...
+151|Hum...
+152|Aliás, Sigma, essa água você pegou apertando o botão -3, né?
+153|Foi.
+154|A água do botão -3 tem pH 3.^¶Então quer dizer que...
+155|...a do botão 0 deve ter pH 6?
+157|No béquer tem a água que eu peguei apertando o botão +3.
+158|Quando eu pinguei o reagente de pH, ela ficou azul-escura.
+159|Então parece que esta é a água de pH 9: água alcalina ionizada.
+160|No béquer tem a água que eu peguei apertando o botão +2.
+161|Quando eu pinguei o reagente de pH, ela ficou entre o azul e o verde.
+162|Então parece que esta é a água de pH 8.
+163|No béquer tem a água que eu peguei apertando o botão +1.
+164|Quando eu pinguei o reagente de pH, ela ficou verde.
+165|Então parece que esta é a água de pH 7: água potável.
+166|No béquer tem a água que eu peguei apertando o botão 0.
+167|Quando eu pinguei o reagente de pH, ela ficou verde-amarelada.
+168|Então parece que esta é a água de pH 6.
+169|No béquer tem a água que eu peguei apertando o botão -1.
+170|Quando eu pinguei o reagente de pH, ela ficou amarela.
+171|Então parece que esta é a água de pH 5.
+172|No béquer tem a água que eu peguei apertando o botão -2.
+173|Quando eu pinguei o reagente de pH, ela ficou laranja.
+174|Então parece que esta é a água de pH 4: a que também serve de loção de beleza.
+175|No béquer tem a água que eu peguei apertando o botão -3.
+176|Quando eu pinguei o reagente de pH, ela ficou bem vermelha.
+177|Então parece que esta é a água de pH 3.
+178|É um galão vazio.
+179|Tá escrito "ALKALINE WATER": água alcalina.
+180|Quer dizer que é pra pôr água alcalina aqui?
+181|Um galão vazio. ^Tá escrito "ALKALINE WATER": água alcalina.
+182|Hum... ^Água alcalina, é...?
+183|A gente ouve muito falar em água alcalina ionizada. Será que é a mesma coisa?
+184|Água alcalina ionizada, é...?
+185|O galão da água alcalina, "ALKALINE WATER". ^Será que¶é só pôr ÁGUA ALCALINA IONIZADA aqui dentro?
+186|É um galão.
+187|Tá escrito "NATURAL WATER", então deve ser pra pôr água natural, né?
+188|Não, Clover. ^Olhe bem as letras.
+189|Não é "NATURAL"...
+190|É "NEUTRAL". Neutra.
+191|Ih, é mesmo! Tá escrito "NEUTRAL"!
+192|Em resumo, é água neutra, que não é nem ácida nem alcalina.
+193|Um galão vazio. Tá escrito "NEUTRAL WATER": água neutra.
+194|Água neutra é a mesma coisa que a água normal, que a gente bebe todo dia, né?
+195|É.
+196|Então é água potável, é...? Será que é só pôr ela neste galão?
+197|O galão da água neutra, "NEUTRAL WATER". ^Será que¶é só pôr ÁGUA POTÁVEL aqui dentro?
+198|Este galão... tem um símbolo que parece dizer "não beba", né?
+199|Está escrito "SLIGHT ACID WATER". De fato, não dá para dizer que seja boa para beber.
+200|Se bem que ele está vazio, então nem há o que beber...
+201|"SLIGHT ACID WATER" é água levemente ácida, né?
+202|É. ^Também é usada como loção de beleza.
+203|Um galão vazio. ^Tá escrito "SLIGHT ACID WATER": água levemente ácida.
+204|Ei, qual será mais ou menos o pH da água levemente ácida que se usa como loção de beleza?
+205|Deixe eu ver... ^Se não me engano, era mais ou menos 4.
+206|4? ^Não é baixo demais?
+207|Não. Dizem que o pH da pele e do cabelo humanos é mais ou menos 5.
+208|Para usar como loção de beleza, o ideal é ser um pouquinho mais ácida do que isso:¶um pH de mais ou menos 4.
+209|Puxa, é mesmo?
+210|O galão da água levemente ácida, "SLIGHT ACID WATER". ^Parece que essa água também é usada como loção de beleza.
+211|No galão tem a água que eu peguei apertando o botão +3.
+212|O que tem aí dentro... é a água do botão +3, não é?
+213|O pH é 9. Segundo o documento, essa é a água alcalina ionizada.
+214|No galão tem água alcalina ionizada.
+217|No galão tem a água que eu peguei apertando o botão +2.
+218|O que tem aí dentro é a água do botão +2, né?
+219|Então o pH é 8?
+220|No galão tem a água de pH 8.
+223|No galão tem a água que eu peguei apertando o botão +1.
+224|O que tem no galão é a água do botão +1.
+225|O pH é 7. Quer dizer que é água neutra, nem ácida nem alcalina.
+226|No galão tem água neutra.
+229|No galão tem a água que eu peguei apertando o botão 0.
+230|Tem água no galão. Se não me engano, é a do botão 0, né?
+231|É.
+232|Então o pH é 6. Quer dizer que ela é só um pouquinho ácida.
+233|O botão é 0, mas não é por isso que sai água neutra, né?
+234|Falando nisso, aquele coelho, o Zero III... tem um humor bem ácido, né?
+235|Ah, entendi... ^Por isso que, quando se aperta o zero,¶sai água ácida...
+236|No galão tem a água de pH 6.
+239|No galão tem a água que eu peguei apertando o botão -1.
+240|O que tem no galão é a água do botão -1.
+241|O pH é 5. ^Quer dizer que ela é um pouco ácida.
+242|No galão tem a água de pH 5.
+245|No galão tem a água que eu peguei apertando o botão -2.
+246|No galão tem a água do botão -2.
+247|O pH é 4. É a água levemente ácida, que também serve de loção de beleza.
+248|No galão tem água levemente ácida.
+251|No galão tem a água que eu peguei apertando o botão -3.
+252|Tem água no galão. Esta é a do botão -3, né?
+253|É, isso mesmo.
+254|Então o pH é 3. ^Não aparece no documento, mas com certeza é uma água bem ácida.
+255|No galão tem a água de pH 3.
+258|O que será esta caixa de metal...?
+259|Tem um desenho de carne...
+260|Acho que isto é uma ração.
+261|Ração?
+262|É uma espécie de comida em conserva que distribuem no exército e em lugares assim.
+263|Como ela vem em uma caixa, talvez seja melhor dizer "caixa de refeição"...
+264|Quer dizer que aqui dentro tem um prato de carne preparado pra virar conserva...
+265|Acho que sim.
+266|Ei, aliás, a gente não viu umas coisas iguais a esta em algum lugar?
+267|Falando nisso, no aparelho em cima do carrinho...
+268|Será que isto não é para pôr na parte de cima daquele aparelho?
+269|A CAIXA DE REFEIÇÃO com o desenho de CARNE.
+270|A Alice falou "será que não é para pôr no aparelho em cima do carrinho?"...
+272|Tem um desenho de peixe...
+277|Quer dizer que aqui dentro tem um prato de peixe preparado pra virar conserva...
+282|A CAIXA DE REFEIÇÃO com o desenho de PEIXE.
+285|Tem um desenho de salada...
+290|Quer dizer que aqui dentro tem uma salada preparada pra virar conserva...
+295|A CAIXA DE REFEIÇÃO com o desenho de SALADA.
+298|Tem um desenho de sopa...
+303|Quer dizer que aqui dentro tem uma sopa preparada pra virar conserva...
+308|A CAIXA DE REFEIÇÃO com o desenho de SOPA.
+311|Tem um desenho de macarrão...
+316|Quer dizer que aqui dentro tem um macarrão preparado pra virar conserva...
+321|A CAIXA DE REFEIÇÃO com o desenho de MACARRÃO.
+323|Mas, afinal, do que é este cartão?
+324|Tá escrito "VISITOR ID", então não é uma espécie de cartão de identificação de visitante?
+325|Com ele, talvez dê para ligar alguma coisa.
+326|Um cartão de identificação. ^Com ele, talvez dê pra ligar algum aparelho.
+328|Um cartão de identificação. ^Será que não tinha algum lugar onde desse pra enfiar ele?
+333|Mas que estante enorme. ^Ela está cheia de pacotes de comida.
+334|Também tem café solúvel e calcinhas de chá.
+335|Não é "calcinhas", é "saquinhos"... né?
+336|Ah, que droga!
+337|Uma estante enorme. ^Tem um monte de pacotes de comida e outras coisas guardados nela.
+338|Hum... A estante tá cheia de comida, mas é tanta que até tira a vontade.
+339|Só de olhar, eu já fico embrulhada.
+340|Hã? Quer se embrulhar nisso?
+341|Não dá. Por mais que você tente, comida não serve de roupa.
+342|Cala a boca!
+343|A estante cheia de comida...
+344|Na parede do fundo também tem um armário COM RODAS. ^Parece que dá pra mover...
+345|Uma estante enorme. ^Tá abarrotada de comidas de todo tipo.
+346|O que é isto...?
+347|Tem uma torneira.
+348|Parece que é ligada ao tanque de água lá em cima...
+349|Quer dizer que é um lugar de pegar água?
+350|E parece que também dá para jogar água fora.
+351|É, no meio tem uma coisa que parece um ralo.
+352|Aliás, Sigma...
+353|Isso que você tá segurando... não dá pra usar aqui?
+354|Então era uma máquina que muda o pH da água.
+355|Parece que, apertando os botões da esquerda, dá pra pegar água ácida ou alcalina.
+356|Cada botão tem um número, e o grau de acidez ou de alcalinidade muda de acordo com ele.
+357|Se não me engano, o pH da água do botão 0... é 6, não sei por quê, né?
+358|A máquina que serve água ácida ou alcalina.
+359|Apertando o botão 0, sai água de pH 6.
+360|Ei, no documento que a gente pegou, tinha uma figura mostrando que a água neutra tem pH 7, né?
+361|Então por que será que o botão 0 dá água de pH 6... água levemente ácida?
+362|Não estará quebrada?
+363|Quebrada?
+364|Ou então, neste lugar, o normal é a água ter pH 6...
+365|Hum...
+366|Enfim...
+367|Para nós, basta saber que o botão 0 corresponde ao pH 6. O resto não importa.
+368|Se quisermos água neutra, de pH 7, é só apertar o botão +1.
+369|Então, pra pegar água de pH 8, é só apertar o botão +2...
+370|...e, pra pegar água de pH 9, o botão +3, né?
+372|Com o botão +1, sai água de pH 7...¶Com o botão +2, água de pH 8...
+373|E, com o botão +3, água de pH 9... É assim que ela funciona.
+374|Tem uns botões do lado esquerdo.
+375|+3, +2, +1...
+376|0...
+377|-1, -2, -3...
+378|São sete botões ao todo, é...?
+379|Será que cada número tem alguma coisa a ver com a água que sai?
+380|Uma máquina de servir água.
+381|Do lado esquerdo tem sete botões, com os números de -3 a +3.
+383|Será que, apertando os botões da esquerda, muda alguma coisa na água que sai?
+386|Enchi o galão de água.
+387|Troquei a água do galão.
+388|Enchi o béquer de água.
+389|Troquei a água do béquer.
+390|A torneira. ^Dá pra pegar água.
+391|Aliás, Sigma, e aquilo de agora há pouco...?
+392|Aquilo o quê?
+393|Acho que, com aquilo, dá para pegar água...
+394|A torneira do aparelho. ^Parece que dá pra pegar água.
+395|Joguei a água do galão no ralo.
+396|Joguei a água do béquer no ralo.
+397|O ralo. ^Dá pra jogar água fora.
+398|O ralo do aparelho. ^Parece que dá pra jogar água fora.
+399|Isto... ^é um aparelho de quê? ^Tá em cima de um carrinho...
+400|São cinco fileiras de cinco buracos quadrados, com caixas de metal dentro.
+401|Mas só os cinco da fileira de cima tão vazios.
+402|É. ^Será que se põe alguma coisa aí?
+403|Bom, se for, devem ser caixas de metal, iguais às de baixo...
+405|Aliás, Sigma, por que está aí parado, com essa cara de bobo?
+406|Não, é que eu queria pôr este galão com água ali embaixo...
+407|Ah, era isso? ^Eu estava no caminho, desculpe.
+408|Pronto, vá em frente. Pode pôr o galão.
+409|Quer dizer... ^Hum... ^É que...
+410|Essa caixa que você tá carregando, Sigma...
+413|Não, é que eu queria devolver esta gaveta com o gelo pro lugar dela...
+415|Pronto, vá em frente. ^Pode pôr a gaveta.
+416|O aparelho em cima do carrinho. As coisas que a gente juntou até aqui já tão no lugar.
+417|Olha! O monitor...!
+418|É... Isto é...
+419|Hum...
+420|Eu devolvo a gaveta com o gelo pro lugar dela, e...
+421|Oh, começou a fazer um barulho.
+422|Com certeza é o aquecimento que começou.
+423|Vamos esperar um pouquinho...
+424|E aí, como será que ficou?
+274|Ração?
+278|Acho que sim.
+287|Ração?
+291|Acho que sim.
+300|Ração?
+304|Acho que sim.
+313|Ração?
+317|Acho que sim.

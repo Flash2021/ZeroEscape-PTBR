@@ -1,0 +1,122 @@
+2|Ei, as primeiras portas já abriram!
+3|Temos que decidir logo quem entra em qual porta...!
+4|Hum... como ficam as combinações desta vez?
+5|Não temos tempo.
+6|Eu explico, como da outra vez.
+7|As combinações possíveis são três, igual à última vez.
+8|A Phi nos mostrou, então, estas três opções:
+10|A dupla amarela (eu e a Luna) vai com a solo ciano, a Clover, e abre a porta verde.
+11|A dupla magenta (Tenmyouji e Dio) vai com a solo amarela, a Alice, e abre a porta vermelha.
+12|A dupla ciano (K e Quark) vai com a solo magenta, a Phi, e abre a porta azul.
+14|A dupla amarela (eu e a Luna) vai com a solo magenta, a Phi, e abre a porta vermelha.
+15|A dupla magenta (Tenmyouji e Dio) vai com a solo ciano, a Clover, e abre a porta azul.
+16|A dupla ciano (K e Quark) vai com a solo amarela, a Alice, e abre a porta verde.
+18|A dupla amarela (eu e a Luna) vai com a solo amarela, a Alice, e abre a porta azul.
+19|A dupla magenta (Tenmyouji e Dio) vai com a solo magenta, a Phi, e abre a porta verde.
+20|A dupla ciano (K e Quark) vai com a solo ciano, a Clover, e abre a porta vermelha.
+23|E agora...?
+24|Nas primeiras portas cromáticas, foi o Sigma quem escolheu, não foi?
+25|A-Ah, foi...
+26|Então, desta vez, posso escolher eu?
+27|P-Por que é que você...
+28|Acho que tenho esse direito.
+29|Afinal, eu estou com 1 BP...
+30|Nessas horas, quem está em maior desvantagem é que devia ter prioridade para escolher.
+31|Vocês não acham?
+34|Então o vovô também tem esse direito.
+35|O vovô também está com 1 BP...
+36|Hum, isso é verdade.
+37|Mas primeiro vamos ouvir o que a Alice quer.
+38|Alice, em qual porta você quer entrar?
+39|Na verde.
+40|Com o K e o Quark, a dupla ciano...
+41|Entendo...
+42|Então seria a opção B.
+43|O Tenmyouji-san e o Dio-san iriam com a Clover-san pela porta azul...
+44|O que acha, Tenmyouji-san?
+45|Ah, por mim, pode ser.
+46|P-Por quê...?
+47|Você vai me enfrentar no próximo Jogo AB também, viu?
+48|Mesmo assim, tudo bem?
+49|É justamente por isso.
+50|Clover, você disse agora há pouco que jamais confiaria em mim, não disse?
+51|Pois eu quero muito limpar essa má fama.
+52|Aproveitando a ocasião.
+53|Tenmyouji-san...
+54|Se bem que, na verdade, eu também não me importaria de ir com a Alice.
+55|Tenho um assunto particular para falar com ela também.
+56|Q-Que assunto é esse...?
+57|Bom, isso fica para mais adiante...
+60|Enfim, a primeira opção da Alice-san é a B, certo?
+61|S-Sim, isso...
+62|E os outros?
+63|Algum problema?
+64|Eu pensei.
+65|Na opção B, eu e a Luna entraríamos na porta vermelha com a Phi...
+66|Quanto a ir com a opção B, eu...
+67|Tá, por mim também tudo bem.
+68|Por mim também.
+69|Não dá.
+70|Eu sou contra.
+71|Por quê?!
+72|Porque sim.
+73|Ora...
+74|Que situação...
+75|Então em qual porta o Sigma-san quer entrar?
+76|Sobram a opção A e a opção C...
+77|Pensei mais uma vez.
+78|Na opção A, eu e a Luna entraríamos na porta verde com a Clover.
+79|Já na opção C, iríamos com a Alice pela porta azul...
+80|Qual das duas...? Em qual porta era melhor entrar...?
+82|A que eu escolhi foi...
+83|A opção A.
+84|Quero ir com a Clover pela porta verde.
+85|Não decida por conta própria!
+86|A opção C.
+87|Quero ir com a Alice pela porta azul.
+88|Você é idiota?!
+89|Acha que eu vou aceitar uma coisa dessas?!
+91|Eu não quero!
+92|De jeito nenhum!
+93|Você acabou de me trair no último Jogo AB!
+94|Eu é que não vou de novo com uma pessoa dessas!
+96|Hum... bem... o que fazemos?
+97|O tempo está acabando...
+98|Sigma-san, sinto muito, mas não poderia pensar melhor?
+101|Não tinha jeito.
+102|Eu também não podia arrastar a Alice à força.
+103|Tá bom...
+104|Então eu...
+105|Mudo pra opção A.
+106|Vou com a Clover pela porta verde...
+108|Pensando bem, mudo pra opção B.
+109|Vou com a Phi pela porta vermelha...
+110|Sábia escolha.
+111|Não tenho nada contra.
+112|Por mim, não tem problema.
+113|Como falei agora há pouco, tenho um assunto para tratar com a Alice.
+114|Mas que assunto é esse, afinal...?
+115|Aqui não posso dizer.
+116|Depois eu falo.
+117|Ah, francamente!
+118|Dizendo isso, você me deixa curiosa!
+119|Então a Alice-san também concorda?
+120|Com a opção A.
+121|Hunf, façam como quiserem.
+122|Mais alguém tem alguma objeção?
+125|Então está decidido.
+126|Vamos!
+131|Concordamos com a cabeça e nos separamos em três direções.
+132|O Tenmyouji, o Dio e a Alice, para a porta vermelha... O K, o Quark e a Phi, para a porta azul...
+134|E eu, a Luna e a Clover corremos para dentro da primeira porta verde.
+139|Os outros também não se mostraram contra.
+140|Então está decidido.
+147|O K, o Quark e a Alice, para a porta verde... O Tenmyouji, o Dio e a Clover, para a porta azul...
+149|E eu, a Luna e a Phi corremos para dentro da primeira porta vermelha.
+154|Aceitar
+155|Recusar
+156|Entrar na porta verde com a Clover
+157|Entrar na porta azul com a Alice
+159|Entrar na porta vermelha com a Phi
+22|Bom...
+141|Vamos!

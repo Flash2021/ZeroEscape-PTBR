@@ -1,0 +1,320 @@
+5|nov|So I shook my head to clear it, stood up straight, and headed off.|とりあえず俺は、次の場所に向かってみることにした。
+6|Phi|Oh. Hey, Sigma.|ああ、シグマか……。
+7|Lun|Can I get you a seat?|いらっしゃいませ。
+8|Sig|Are you some kind of waitress?|なんだよ、その店員みたいな挨拶は。
+9|Clo|What do _you_ want?|なにしに来たの？
+10|Sig|What do you mean, what do I want? I just came here to check up on you guys.|なにしにって……様子を見に来たんだよ。
+11|Sig|So...|なるほど。
+12|Sig|This is the lounge, huh...|ここが【ラウンジ】か……。
+13|Sig|A bar...|バーカウンターに……。
+14|Sig|A sofa...|赤いソファ……。
+15|Sig|And three ladies...|それから女性が３人と……。
+16|Sig|I feel like I'm in the VIP room.|なんだか本当に、妙な店に迷い込んだ気分だぜ。
+17|Clo|Can I get you a drink?|一杯飲んでく？
+18|Sig|You better not be underage.|おまえ、未成年じゃないだろうな？
+19|Clo|I turned 21 just the other day.|ついこないだ20歳になったばっか。
+20|Sig|I see...|そうか。
+21|Sig|Well, I guess we could probably have a drink or two, then.|それじゃあ安心して盃を酌み交わせそうだな。
+22|Sig|...Unfortunately, as much fun as that sounds like, I don't think it's a very good idea.|……と言いたいところだが、やっぱりやめておこう。
+24|Sig|This isn't really a good time to be getting wasted.|こんな状況で、飲んだくれてる場合じゃないだろ。
+25|Clo|Really?|こんな状況だからこそ、飲まずにはやってられないんじゃないの？
+26|Clo|It seems like this sort of thing is exactly what makes people want to drink in the first place.|普通は。
+27|Sig|Hmmm...|ふむ……。
+28|Sig|You've got a point.|確かに一理ある。
+29|Lun|Sigma...|シグマさん……。
+30|Sig|I'm just kidding.|冗談だよ。
+31|Sig|Besides, I've got a headache.|それに、頭もガンガンするしな。
+32|Sig|Drinking is...probably not the best plan.|酒は控えておいたほうがよさそうだ。
+33|Phi|It hasn't gone away yet?|頭痛、まだ治ってなかったのか？
+34|Sig|Well, it was fine for a while, but now I guess the bastard's back.|ついさっきまでなんともなかったんだが、またぶり返してきたらしい。
+35|Lun|Are you all right?|大丈夫ですか？
+36|Sig|Yeah, I'm sure if I just leave it alone it'll go away in a bit.|ああ、ほっとけばそのうち治るだろう。
+37|Sig|That's how it went before, anyway.|さっきも、その前もそうだったし。
+40|Sig|Has this been happening to anyone else?|なあ、これって俺だけの症状なのかな？
+41|Phi|What? The headaches?|頭痛のことか？
+42|Sig|Uh-huh.|そうだ。
+43|Phi|Now that you mention it, yeah, I did get one a bit ago.|確かに私も、軽い痛みを覚えたことはあるな。
+44|Phi|I feel fine now, though.|今はなんともないが……。
+45|Sig|What about you, Luna?|ルナは？
+46|Lun|Um...|そうですね……。
+47|Lun|You know, I think I did have a bit of a headache earlier...|言われてみれば、私も……。
+48|Clo|Not me. No headaches here.|私は特に、頭痛とかは感じないけどな。
+49|Clo|Well...|ただ……。
+50|Sig|Well what?|ただ……？
+51|Clo|It's...hard to explain. I just feel kinda...weird.|なんていうか、こう、変な違和感みたいなものは、あったりするんだよね。
+52|Lun|Your head feels weird?|頭に、ですか？
+54|Clo|My body feels weird.|体に。
+55|Clo|Like, my _whole_ body.|全身に。
+56|Sig|Do you feel kind of...numb?|それってもしかして、麻痺みたいな感覚のことか？
+57|Sig|I think I've got the same thing.|だとしたら俺も、ずっと同じような違和感を覚えてて。
+58|Sig|It's kind of like... Hmm...|たとえるなら……そうだな……。
+59|Sig|Like when you fall asleep on top of one of your arms...|夜眠ってるときに、うっかりと片腕を枕にしちまって……
+60|Sig|And then when you wake up, that arm kind of feels like it's not really yours anymore?|それで、目が覚めたらその片腕が、まるで自分のものじゃないような感じになっちまってて……。
+61|Sig|It's not just my arm, though...|そういう経験って、あるだろう？
+62|Sig|My whole body feels kind of...numb and foreign...|それの全身版みたいな感覚だ。
+64|Clo|Hmm... I dunno.|うーん、どうだろう……。
+65|Clo|I guess it's kinda like that, but...|近いような気もするけど……。
+66|Phi|Oh, if that's what you're talking about then, yeah, I know what you mean.|ああ、それなら私も、感じないこともないぞ。
+67|Sig|Really?|ファイもか？
+68|Phi|It's kind of like my body isn't really mine...|まるで自分の体が自分のものではないような……。
+69|Phi|I'm sort of...floating. Like that?|ふわふわと宙を舞っているような……そんな感覚だろう？
+70|Sig|Yeah!|そう！
+71|Sig|Exactly!|それだよ、それ！
+72|Lun|Maybe it's because of the anesthetic gas.|もしかしたら、麻酔ガスのせいかもしれませんね。
+73|Sig|The what now?|麻酔ガス……？
+74|Lun|It might have looked like white smoke... The stuff they used when they abducted you.|ここに運び込まれる前に吸わされた、例の白い煙のことです。
+75|Sig|Oh, yeah. Right...|ああ、あれのことか……。
+76|Lun|It seems like we were unconscious for a long time, so it must have been pretty powerful stuff.|かなり長いこと眠らされていたようですし、よほど強力な麻酔だったのではないでしょうか。
+77|Sig|You think this might be some kind of side effect?|じゃあこの体の違和感は、その副作用みたいなもんってわけか。
+78|Lun|Well, it could be a side effect, or it could be that it just hasn't worn off completely yet.|副作用なのか、単に効き目が切れていないだけなのか、そのへんはよくわかりませんが……。
+82|nov|A voice broke the silence.|と――そのときだった。
+83|K|Something horrible has happened!|大変です！
+84|K|Please, you all have to come with me!|みなさん、一緒に来てください！
+85|Phi|What is it?|どうしたんだ……？
+86|K|I found something horrible in room 2 in the crew quarters!|キャビンの２号室で、とんでもないものを見つけたのです！
+87|Lun|Something...?|とんでもない……
+88|Clo|...Horrible?|もの……？
+89|K|Never mind!|いいから早く！
+90|K|You'll understand when you see it!|見ていただければ、すぐにわかっていただけると思います！
+91|Phi|Whatever. That's not important. Right now we need to figure out how to get out of here.|とにかく、今はそんなことよりも、この建物から抜け出す方法を見つけるほうが先だ。
+92|Sig|All right. I'll go have a look somewhere else, then.|それじゃあ、俺は別の場所を当たってみるかな。
+93|Sig|You guys going to stick around here?|おまえらは、引き続きここを……？
+94|Phi|Yeah.|ああ、そうだな。
+95|Phi|I haven't really taken a good look at everything yet.|まだ調べ尽くしたわけではないし。
+97|Sig|Catch you later then.|また後でな。
+98|nov|I waved goodbye and headed toward the exit.|俺は軽く片手を上げて、部屋の出口へと向かった。
+100|nov|There was only one other place I hadn't gone...|といっても、まだ訪れていないところは１ヶ所しか残ってないが……。
+101|Sig|So...^ This is the infirmary, huh?|ほぅ……ここが【医務室】か。
+102|Ali|Oh, Sigma.|あら、シグマも来たのね。
+103|Sig|Alice.|アリスか……。
+104|Ali|What's up with your face? You look like you just saw a roach.|なによ、そのゴキブリでも見つけたみたいな顔。
+105|Ali|Are you still angry?|まだ怒ってるの？
+106|Sig|Of course!|当たり前だろ。
+107|Sig|I'm teetering on the brink of the abyss thanks to you!|おまえのおかげで俺の命は風前の灯だ。
+108|Ali|I didn't have a choice.|しょうがないじゃない。
+109|Ali|I'm just trying to get out of here, like we all are.|確実に脱出するためだもの。
+110|Sig|And that's enough to justify screwing someone else over?|だから、他人がどうなろうとかまわないってことか。
+111|Ali|That's not what I meant and you know it.|そこまでは言ってないでしょ？
+112|Ali|If I'd known for sure that you were going to choose "ally," then I would have chosen "ally" too.|私だって、あなたたちが確実に【協力】を選ぶってわかっていれば【協力】に投票したわよ。
+113|Dio|Heh. Easy for you to say that now.|ま、今ならなんとでも言えるよな。
+114|Ali|What?|なによ？
+115|Ali|Am I such a horrible person for wanting to get out of here!?|ここから確実に出たいって思うことが、そんなに悪い！？
+116|Ali|I _have_ to get out of here!|私は、絶対にここから出なくちゃいけないの！
+117|Ali|Ugh. What are _you_ doing here?|ふんっ、なにしに来たのよ。
+118|Sig|Still mad, huh?|まだ怒ってるのか……。
+119|Ali|Obviously!|当たり前じゃない！
+120|Dio|Ah, come on now, you don't have to get your panties in a bunch.|まあまあ、そうカリカリすんなって。
+121|Ali|That's easy for you to say, Dio!|ディオはいいわよね！
+122|Ali|You're sitting pretty at 5 BP!|ＢＰが【５】もあるんだから！
+123|Ali|Tenmyouji and I only have 1!|私と、そこにいる天明寺さんは【１】しかないのよ！？
+124|Ali|You _do_ understand what that means, don't you?!|わかってる！？
+125|Ten|That's no reason to take your anger out on people.|だからといって、まわりに当たり散らしても仕方がなかろう。
+126|Ten|You won't get your BP back by being a jerk to him.|そんなことをしても、ＢＰは戻ってこんのじゃからな。
+127|Ali|What's this?|何なのよ、それ……。
+128|Ali|You're going to take his side?|あなたまで私のこと批判するっていうの？
+129|Ali|I thought you of all people would agree with me.|あなただけは私の気持ち、わかってくれると思ったのに。
+130|Ten|I do.|わかっておるとも。
+131|Ali|No, you don't!|わかってないじゃない！
+132|Ali|You don't get it!|ちっとも！
+133|Ali|Why would you care? You've got what, maybe five years left? Maybe less?|あなたは老い先短いから、そんな悠長なこと言ってられるのよ！
+134|Ali|I'm not like you!|私は違うの！
+135|Ali|I'm still young! I want to live a long life!|もっと長生きしたいの！
+136|Ali|There's so many things I still want to do!|やり残したことだってたくさんあるんだから！
+137|Dio|Like what?|やり残したことって？
+138|Ali|Well, let's see...|たとえば……そうね……。
+139|Ali|I want to wear lots of gorgeous clothes...|もっとたくさんきれいな服を着たいし、
+140|Ali|I want to eat tons of delicious food, and fall in love...|もっとたくさん美味しいものも食べたいし、もっとたくさん素敵な恋もしたいし……。
+141|Ten|What an idiot.|ふんっ、くだらんな。
+142|Ali|Excuse me?!|なんですって！？
+143|Ten|I was going to take your side, but after that load of horseshit you're on your own.|おまえさんの味方をしてやろうと思ったんじゃが、今の発言を聞いてげんなりじゃよ。
+144|Ali|Urgh...|くっ……。
+145|Ali|Look, let me try this again.|誤解しないでよ。
+146|Ali|I'm...frustrated.|今のはただ、勢いに任せて言っただけで……。
+147|Ali|But there really is something important I have to do.|本当はもっと、大事なことがあるんだから。
+148|Sig|Which is?|それは……？
+152|Ali|Avenge my father's murder.|殺された父の……仇を取ること。
+153|Ali|_That's_ what I have to do.|それが私の、やり残したことよ。
+156|Sig|What happened to him...?|一体……なにがあったんだ……？
+157|Sig|Could you...elaborate on that?|差し障りなければ、事情を聞かせてもらいたいんだが。
+158|Ali|No, I couldn't.|差し障り、ありまくりなんですけど。
+159|Ali|This isn't the kind of thing I should be telling people I don't even know.|初対面のあなたたちにベラベラと話すようなことじゃないわ。
+160|Sig|Fine.|わかったよ……。
+161|Sig|Just tell me one thing.|じゃあ、これだけは聞かせてくれ。
+162|Sig|Does your father's murder have anything to do with us being trapped here?|親父さんが殺された件と、今回俺たちが閉じ込められたこと、このふたつにはなにか関係が？
+163|Ali|I have no idea.|さあ……。
+164|Ali|As to why you're here, your guess is as good as mine.|あなたたちのことは、よくわからないわ。
+165|Ali|But it's possible that his death is connected to my abduction.|でも、私がさらわれて来たこととは、もしかしたら関係があるのかも。
+166|Sig|Meaning...?|というと……？
+167|Ali|I was on their trail.|追ってたのよ、私……。
+168|Ali|I was tracking down the people who killed him.|父を殺した犯人たちを……。
+169|Dio|How close were you?|追ってた……？
+170|Ali|I can't say.|捕まえようとしてたってこと。
+171|Ali|But it's possible that I was getting close enough that they decided something had to be done with me.|だから、その報復として拉致されてきたって可能性は、考えられないこともないわ。
+172|Sig|Are you a detective?|おまえ、刑事なのか？
+173|Ali|Well...|そうね。
+174|Ali|I wouldn't really say I'm a _detective_...|当たらずとも遠からずってところかしら。
+175|Ali|Not a bad guess, though.|『国家の敵を排除するのが仕事』という意味では、同じと言えないこともないわ。
+179|Ali|Wh-Why are you guys looking at me like that?|な、なんなのよ、その目は……。
+180|Sig|Well...I mean, you don't really have the...detective...look.|いや、とても刑事には見えないな、と思って……。
+181|Ali|I didn't say I was a detective!|だから刑事じゃないって言ってるでしょ！
+182|Sig|Then what are you?|じゃあ、何なんだよ。
+183|Sig|CIA?|ＣＩＡか？
+184|Ali|No.|違うわ。
+185|Sig|Fine. Well, whatever you are, you don't look like one.|いずれにせよ、そっち系の職業には全然見えないぜ。
+186|Ali|That's fine.|見えなくていいのよ。
+187|Ali|In my line of work, the less I look like what I am the better.|むしろ一発で見抜かれたらなにかと不都合になる。
+188|Ali|Better I keep 'em guessing.|そういう仕事なんだから。
+191|Dio|Hey, what's the deal with you and Clover?|なあ、四葉とはどういう関係なんだ？
+192|Ali|Wh-What's she got to do with anything?|な、なんで突然、四葉の話が出て来るのよ。
+193|Dio|Well, you know each other, right?|だっておまえら、知り合いなんだろ？
+194|Dio|I was thinking maybe you were related or worked together or something.|もしかして、その怪しい仕事つながりなんじゃ……。
+195|Ali|No.|違うわよ。
+196|Ali|She has nothing to do with my work.|彼女は仕事とは関係ない。
+197|Ali|She's just a friend that I...met...somewhere.|ある場所で偶然出会った……ただの友達。
+198|Sig|Where's somewhere?|ある場所って？
+199|Ali|The middle of a desert.|砂漠のど真ん中。
+200|Sig|A desert?|砂漠？？？
+201|Ali|Yes.|そう。
+202|Ali|But that's an awfully long story...|でもこのことは話すと長くなるから……。
+205|Ali|Wait, hold on, why am _I_ the only person getting the third degree?|ねえ、そんなことよりもなんで私にばっかり質問するの？
+206|Ali|That doesn't seem fair to me.|こんなのフェアじゃないわ。
+207|Ali|How about you guys give up a little personal information too?|あなたたちのことも、聞かせてもらわないと……。
+211|Ali|We'll start with you, Tenmyouji.|まずは天明寺さんから。
+212|Ali|Who are you?|あなたは一体何者？
+213|Ten|Just a garbage collector.|ただの廃品回収業者じゃよ。
+214|Ali|Any ties to Zero?|ゼロに心当たりは？
+215|Ten|None.|ないな。
+216|Ali|What's your relationship with Quark?|クォークとはどんな関係なの？
+219|Ali|You two know each other, right?|あなたとクォークも、知り合いなんでしょ？
+222|Ten|Do I have to answer that?|そこまで答えなければならんかね？
+223|Ali|Well, if you really don't want to, it's not like I can force you.|どうしても教えたくないっていうなら、仕方ないけど。
+224|Ten|Oh.|そうか。
+225|Ten|Then I apologize, but I don't have anything to say about that subject.|ではすまんが、その件についてはノーコメントとさせてもらうことにしよう。
+226|Ten|I mean, it's not like you told us everything either.|アリスだって、すべてを話してくれたわけではないしな。
+227|Ali|I see...|そう……。
+228|Ali|Very well then.|わかったわ。
+229|Ali|Dio, it's your turn.|それじゃあ次はディオね。
+230|Ali|What's your profession?|あなたの職業はなに？
+231|Dio|Well, you're probably gonna think I'm full of shit, but...|たいていこの話をするとびっくりされるんだが……。
+232|Dio|I'm a circus ringleader.|実はサーカスの……団長をしてるんだ。
+233|Sig|A ringleader?!|サーカスの――
+234|Ten|You're kidding!|団長！？
+235|Dio|Nope. I'm the real deal.|ああ。
+236|Dio|I lead a company of about fifty people. We travel all over the world.|50人ほどのキャラバンを率いて、各地を転々と巡業してまわってる。
+237|Dio|It was my grandfather's grandfather who founded it, but...|もともとは、俺の爺さんの爺さんが起ち上げたサーカスなんだが、
+238|Dio|My father died at a young age. I'm a fifth generation ringleader.|親父が若くして亡くなっちまったせいで、俺が５代目の団長として後を継ぐことになったんだ。
+239|Dio|My old man was a trapeze artist.|親父は空中ブランコ乗りでな。
+240|Dio|He tried to do this quadruple flip and...missed...|それまで誰もやったことのなかった４回転に挑戦し、失敗して真っ逆さまに落ちちまったんだよ。
+241|Dio|Well, I guess he wasn't really _young_... He was about forty. Still...|若くして、とは言ったが、そのときにはもうすでに40代の半ばを越えていた。
+242|Dio|He was pretty reckless for a guy that age.|年甲斐もなくってやつだな。
+243|Dio|Always talking about how he couldn't let the kids show him up... Guess he just took it too far.|『若い者には負けてられん』とか言って無茶するから、あんなことに……。
+244|Ali|I see...|そう……。
+245|Ali|You lost your father too, then...|あなたもお父さんを……亡くしてるのね……。
+246|Dio|Yeah...|ああ……。
+247|Dio|Shit, guess I got a little sappy there.|なんだかしみったれた話になっちまったな。
+248|Dio|Anyway, point is, I don't have any damn idea how I'm connected to Zero.|とにかく俺も、ゼロに心当たりはないよ。
+249|Dio|I got grabbed on the last night of one of our tour stops.|さらわれたのは、千秋楽を終えて、夜の街に繰り出したときのことだった。
+250|Dio|I'd gone out to a couple bars and gotten shitfaced.|べろんべろんに酔っ払って、寝床であるキャンピングカーに戻る途中……。
+251|Dio|On my way back to the caravan, this black van pulls up. Somebody grabs me and throws me inside.|そこでいきなり、何者かに襲われて、黒いバンの中へと引きずり込まれたんだ。
+252|Dio|Before I can even get a good look at 'em, they hit me with that gas and I'm out like a light.|で、その直後に白い煙を吸わされて……。
+253|Dio|Next thing I know I'm waking up in the AB Room.|気がついたら例の箱、ＡＢルームの中だったってわけさ。
+257|Dio|Anyway, enough about me.|さあ、俺の話はもう十分だろう。
+258|Dio|We still haven't heard your story, Sigma.|最後はシグマだな？
+259|Dio|Who're you?|おまえは一体何者なんだ？
+260|Sig|I told you guys the first time we met.|俺のことは、出会ったときに話したじゃないか。
+261|Sig|Don't you remember? I was on my way home from school, and when I got into my car this white gas started pouring out of everywhere...|『深夜、大学から帰ろうと思って車に乗り込んだら、足元から白い煙が……』そう言っただろう？
+262|Ali|Are you some kind of doctor?|あなた、ドクターかなにかなの？
+263|Sig|Huh? No, I'm still working on my degree.|いや、その卵みたいなもんだ。
+264|Sig|I'm shooting for a PhD, but I'm not quite there yet.|Ph.D――博士号はまだ取れてない。
+265|Ali|I guess you've been working on that for quite a while, huh?|苦労してるのね。
+266|Sig|Yeah, I guess I have.|まあな。
+267|Ten|Can you think of anything that might connect you to any of this?|今回の件について、なにか思い当たることは？
+268|Sig|Believe me, I've thought about it, but I just keep drawing a blank.|考えてみたんだが、爪の先ほどの手がかりさえ見つからなかったよ。
+269|Ali|What about Zero?|それじゃあ、ゼロについても？
+270|Sig|No idea.|皆目見当がつかないな。
+271|Dio|Do any of the people here look familiar to you?|他のメンバーに、面識がある奴は？
+272|Sig|Nope.|いない。
+273|Sig|You're all strangers.|ひとりも……。
+274|Sig|...Well, I guess I can't really say for sure about K, since I haven't seen his face. I suppose it's possible he's someone I know.|とはいえ、Ｋだけは素顔を見てみないことにはなんとも言えないが……。
+277|Ten|Just who is he, anyway?|一体、何者なんじゃろうな、あいつは……。
+278|Sig|Until that amnesia clears up, I don't think we've got any way of knowing.|記憶を取り戻さない限り、正体は不明のままだろうな。
+279|Dio|Oh, come on! You know he's full of shit!|おいおい、記憶喪失なんて、デタラメに決まってんだろうが！
+280|Ali|You still don't believe him?|まだ疑ってるの？
+281|Dio|Of course not!|当然だ！
+282|Sig|Okay, well, K is a bit of a mystery, but... What about some of the others?|Ｋのことも確かに謎だが……他の４人についてはどうなんだ？
+283|Sig|Clover, for instance.|たとえば四葉……。
+284|Sig|What does she do?|あいつは普段なにをしてるんだろう？
+285|Ali|I think she's a student.|昼は学生。
+286|Ali|At night she's a waitress or a bartender or something.|夜はカフェバーで働いてるみたいよ。
+288|Sig|What about Quark?|それじゃあクォークは？
+289|Sig|Well, I guess he probably doesn't really have a job, huh.|って、聞くまでもないか。
+290|Sig|He's still in elementary school, right?|当然小学生だよな。
+291|Ten|Heh...|ふっ……。
+292|Sig|Why's that funny?|なにがおかしい？
+293|Ten|It's nothing.|いや、なんでもない。
+294|Ten|Just forget about it.|気にするな。
+296|Ten|Yeah, you're right.|そうじゃな。
+297|Ten|Boy his age would be in elementary school.|確かにあの年齢じゃと、小学校に通っているのが普通ということになる。
+298|Ali|You don't really know much, do you?|そんなに詳しくは知らないのね？
+299|Ali|About Quark, I mean.|クォークのこと。
+300|Ten|If it makes you feel better, sure.|まあ、そういうことになるかのぉ。
+302|Dio|Well, I know a little about Luna.|ルナのことなら、俺が知ってるぜ？
+303|Dio|I got her talking when we were in the infirmary.|さっき医務室を探索したときに聞いたんだ。
+304|Dio|She says she's got some sort of medical license or something.|なんでも、医療関係の国家資格を持ってるとか……。
+305|Ali|She's a nurse?|ナースなの？
+306|Ten|It could mean she's a doctor.|あるいは女医かもしれんぞ？
+307|Dio|I don't know, she didn't say.|どっちなのかはわからない。
+308|Dio|Just going by how she looks, though, I'd guess nurse...|まあ、見た目からすると、ナースの可能性のほうが高いと思うが……。
+312|Ali|That leaves us with Phi.|残るはひとり、ファイね。
+313|Ali|She's the most mysterious to me.|私からすると、彼女が最もミステリアスな存在に思えるわ。
+314|Ali|What does a girl like that do?|普段はなにをしてるのかしら、彼女……。
+315|Ten|You've been around her the most, Sigma.|シグマ、この中では一番、おまえさんが彼女と長い時間を過ごしておる。
+316|Ten|She told you anything?|なにか聞いておらんか、ファイから……。
+319|Phi|Look, I just don't know, all right?|とにかく――わからんのだ。
+320|Phi|It's just kind of...there.|わからんのだが、わかったのだ。
+321|Phi|Like...I looked at you...|ただ、なんとなく……。
+322|Phi|...And some part of my brain just said, "That's Sigma."|おまえの名前が……【シグマ】なのではないかと……。
+325|Sig|No, nothing in particular.|いや、特になにも……。
+326|Ten|You sure?|本当か？
+328|Sig|She's a real mystery all right.|ファイについてはとにかく謎だらけだ。
+329|Sig|I honestly know about as much as you do.|俺はなにも知らないんだよ……。
+330|Sig|So...basically nothing.|あいつのことを……本当になにも……。
+331|nov|I hadn't really realized it until I said it.|最後の発言については事実だった。
+332|nov|I'd spent hours with Phi, and yet I knew nothing about her except her name, and I only had her word that even _that_ was the truth.|これまで何時間も行動をともにしてきたというのに、俺はファイに関する情報をなにひとつ得てはいなかったのだ。
+333|nov|Who was she, really?|本当にあいつは何者なんだろう？
+334|nov|The more I thought about it, the more suspicious she seemed.|あらためて彼女の存在が、うろんなものに思えてきた。
+335|Sig|A fake detective, a waitress...|刑事モドキに、カフェバーの店員……。
+336|Sig|A garbage collector, an elementary school kid, a nurse, and a circus ringleader.|廃品回収業者と、小学生、ナース、サーカスの団長……。
+337|Sig|Plus two total mysteries.|それから得体の知れぬ人物がふたりか……。
+338|Sig|What do we all have in common?|一体俺たちの共通点は、何なんだろうな……？
+339|Sig|I don't think Zero would just grab a bunch of people randomly...|ゼロが無作為に、適当な人間をさらってきたとは思えないんだが……。
+343|nov|Suddenly—|と――そのときだった。
+344|Qua|There you are!|大変だ！
+345|Qua|You have to come with me!|みんな一緒に来て！
+346|Ali|What's wrong?|どうしたの……？
+347|Qua|We found something really bad in the crew quarters!|キャビンの２号室に――とんでもないものがあったんだ！
+348|Ten|Something...|とんでもない……
+349|Dio|Bad...?|もの……？
+350|Qua|Just hurry!|いいから早く！
+351|Qua|It'll make sense when you see it!|見ればすぐにわかるから！
+352|Ali|There's no point to talking about this.|とにかく、考えても答えが出るような問題じゃないし。
+353|Ali|We should just focus on getting out of here.|今はひとまず、脱出の手段を見つけ出すことに集中しましょう。
+354|Ten|I agree.|ああ、そうじゃな。
+355|Sig|I'm gonna go check on the others, then.|それじゃあ俺は、他の連中の様子を見てくるよ。
+356|Dio|Where do you plan on going?|どこに行くつもりなんだ？
+357|Sig|Uh...|えーと……そうだな……。
+358|Sig|I was thinking maybe the lounge?|ラウンジに行ってみようと思う。
+359|Dio|I see.|そうか。
+360|Dio|Right.|了解だ。
+361|Dio|Later, bro.|また後でな。
+362|Sig|Okay.|ああ。
+363|nov|I headed out of the infirmary.|俺はひと言だけそう答えて、医務室をあとにした。
+364|Sig|I think I'll head to the crew quarters.|キャビンに行ってみようと思う。
+370|K|Oh, Sigma.|ああ、シグマさん。
+371|K|Perfect timing.|ちょうどいいところに来てくださいました。
+372|Qua|You were in the crew quarters before, weren't you?|このキャビンがある区画って、確かシグマさんたちが調べたんだったよね？
+373|Sig|Yeah, I was.|ああ、そうだ。
+374|Sig|Phi, Alice, and I went through all the rooms.|俺とファイとアリスで、１号室から４号室を……。
+375|K|Did you find anything...suspicious?|そのとき……どこか不自然な箇所は見当たりませんでしたか？
+376|Qua|Like a secret door or something?|たとえば、隠し通路がありそうなところとか……。
+377|Sig|If I had, you really think I wouldn't have told you?|そんなもん、あったらとっくに教えてるよ。

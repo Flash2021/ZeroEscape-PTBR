@@ -1,0 +1,339 @@
+0|Bom...
+1|E agora?
+2|Primeiro, ligue o aparelho de digitar a senha...
+3|Tá, beleza.
+4|Liguei.
+5|Quantos minutos faltam?
+6|É o mesmo tempo que falta pras próximas primeiras portas abrirem...
+7|21 minutos.
+8|Então, pelas contas, precisamos desarmar cada bomba em até 7 minutos.
+9|E isso já contando o tempo para ir de uma até a outra.
+10|A bomba 02 tá na sala de controle, no andar B...
+11|A 01 tava no biotopo, que também fica no andar B...
+12|Ah... hum... Bom, que se dane!
+13|Resumindo, a gente tem que correr, né?!
+14|Sim...
+15|E aí, o que é que eu faço?
+16|Você tem alguma ideia, não tem?
+17|Bom, não é que eu não tenha.
+18|Então para de fazer suspense e conta logo!
+19|O que é que eu tenho que fazer?!
+24|Saltar.
+25|S-Saltar?
+26|Isso.
+27|Para outro mundo, para outra história...
+28|N-Não pode ser...
+29|Há pouco, você acertou que era o Dio quem tinha plantado as bombas, não foi?
+30|Foi porque você se lembrou do que aconteceu em outra história, não foi?
+31|F-Foi...
+32|Foi isso mesmo... mas...
+33|Então é só fazer a mesma coisa.
+34|Quer dizer que... você tá me mandando pular pra outra história e arrancar a senha do Dio?
+35|Ou então pode ser nesta mesma história.
+36|Você volta para o passado e interroga o Dio.
+37|Só que, nesse caso, vai nascer uma história diferente da de agora.
+38|Portanto, não adianta nada desarmar as bombas naquela história.
+39|Você tem que voltar para esta história de agora, sem falta...
+40|Aaah!
+41|Droga!
+42|Que coisa complicada!
+43|Enfim, deixe as partes difíceis para pensar depois.
+44|Não temos tempo.
+45|Salte de uma vez.
+46|Tá, entendi.
+47|Então eu vou ali e já volto.
+48|Ah, tá de brincadeira?!
+49|Isso não é igual a pular uma pedrinha no chão, não! Não dá pra saltar de uma história pra outra fácil assim!
+51|E, pra começar, por que é que tudo depende só de mim?!
+52|Você também devia ter essa mesma habilidade!
+53|Eu não consigo controlar essa habilidade como quero.
+54|O momento do salto chega de repente, não importa a minha vontade.
+55|Mas comigo é igualzinho!
+56|Ah, é...?
+57|Aí fica difícil.
+58|Então, não dá para pensar numa outra possibilidade?
+59|A de que a nossa consciência já tenha saltado de outra história para esta...
+60|Mas nós não guardamos com perfeição as lembranças da história anterior.
+61|Aliás, esquecemos quase tudo o que aconteceu lá.
+62|Na verdade... nós devíamos nos lembrar...
+63|Se for assim... Vamos supor que seja.
+64|Tá dizendo que talvez a gente já saiba?
+65|A senha...
+66|Sim...
+67|De algum modo, tenho essa impressão...
+70|E então...?
+71|Não consegue se lembrar, Sigma...?
+72|A senha da bomba 03...
+73|Você não se lembra de tê-la ouvido em algum outro mundo...?
+74|O aparelho estava caído aos meus pés... Olhando para ele, distraído, eu pensei.
+76|A senha...
+77|A senha...
+78|A senha... da bomba 03...
+79|Pensando bem... tinha a impressão... de já ter ouvido em algum lugar...
+80|Muito bem, Sigma!
+81|Você conseguiu desarmar!
+82|Ufaaa...
+83|Soltei o ar com força e enxuguei o suor que tinha brotado na minha testa.
+84|Você sabia mesmo, não é?
+85|A senha.
+86|É, parece que sim...
+87|Descobriu em outra história?
+88|É...
+89|O que foi que aconteceu nessa história...?
+90|Ah, não é hora de perguntar isso.
+91|Quanto falta...?
+92|18 minutos.
+93|Certo, ainda dá tempo.
+94|Vamos depressa, Sigma!
+95|A próxima!
+96|Agora vamos parar a bomba 02!
+97|Então é na sala de controle, né?
+98|Isso.
+99|Vamos!
+100|Ah, não esqueça o aparelho!
+101|A Phi disse isso e saiu correndo da sala.
+102|Desliguei o aparelho da bomba e corri atrás dela.
+103|Puf, puf, puf...
+104|Puf, puf, puf...
+105|E o aparelho...?
+106|Tá, tá aqui...
+107|Ligue na bomba...
+108|Beleza...
+109|Tudo pronto.
+110|Certo.
+111|Então comece agora mesmo.
+112|Digite a mesma senha de antes.
+113|Tá, beleza.
+114|E-Ei!
+115|Por que não vai?!
+116|Calma.
+117|Você não digitou errado?
+118|Não, não é possível...
+119|Enfim, tente mais uma vez.
+120|Não dá mesmo...
+121|Ela não aceita a sequência de antes.
+122|Quer dizer que a senha é outra...
+123|Ou seja, cada uma das três bombas tem uma senha diferente...
+124|É, parece que sim.
+125|Droga!
+126|Coisa rara, a Phi mostrou o que sentia e deu um chute num armário ali perto.
+127|Que situação...
+128|O que é que nós fazemos...?
+131|Sigma, tente se lembrar bem, mais uma vez.
+132|Numa outra história, diferente da de antes, você não viu nem ouviu nada que parecesse uma senha?
+133|Numa outra história... diferente da de antes...?
+134|Isso.
+135|Pode ser que, na verdade, você já tenha conseguido a resposta lá...
+136|...e só não esteja conseguindo se lembrar direito agora.
+137|É a mesma coisa que aconteceu com a 03.
+138|Se for assim, esta 02 também...
+141|Outra história...
+142|Outra história...
+143|A senha...
+144|Será que eu... sabia...?
+145|Será que eu sabia...?
+146|De verdade...?
+147|O-Ora, seu...
+148|Você sabia a senha, afinal.
+149|É... parece que sim.
+150|Ai, ai... Não me dê esses sustos...
+151|Eu não tava escondendo nada, não, viu?
+152|No começo não me vinha nada, mas, de repente... brotou.
+153|Não, acho que o certo é dizer que caiu do céu...
+154|Tanto faz.
+155|Seja como for, com isso a 02 está desarmada.
+156|Grande feito.
+157|Não parece nem um pouco que você tá me elogiando...
+158|Bom...
+159|A próxima é a última bomba, a 01.
+160|O lugar é... hum...
+161|O biotopo.
+162|Sim.
+163|Nesse ritmo, vamos acabar logo com a próxima também.
+164|Tsc...
+165|Falar é fácil, né...?
+166|Vamos, não enrole!
+167|Vamos lá!
+168|A Phi se virou de uma vez e saiu correndo.
+169|Apertei o aparelho na mão e corri atrás das costas dela.
+170|Puf, puf, puf...
+171|Puf, puf, puf...
+172|Finalmente, a última...
+173|É...
+174|Quantos minutos faltam...?
+175|Menos de 10...
+176|Está tudo bem.
+177|Ainda dá tempo.
+178|Vamos com calma.
+179|E o aparelho...?
+180|OK.
+181|Já liguei.
+182|Então... pode começar.
+183|C-Começar...?
+184|Já é a terceira vez, sabia?
+185|Não me faça repetir toda hora.
+186|Tá falando pra eu me lembrar da senha?
+187|Isso.
+188|O que mais poderia ser...?
+189|Mas...
+190|Vai dar certo.
+191|Você já conseguiu duas vezes.
+192|Na próxima, com certeza também vai conseguir.
+193|Afinal, como diz o ditado, "a paciência de Buda vai até a terceira vez", não é?
+194|Acho que você tá usando errado, hein...?
+195|Aí o certo não seria "não há duas sem três"?
+196|Não, não está errado.
+197|Dá para interpretar também como "até a terceira vez, Buda ajuda".
+198|Tudo depende do jeito de falar, né...?
+199|Chega, comece de uma vez.
+200|Agora só posso contar com você.
+201|E você...?
+202|Eu já falei: você também tem a habilidade de saltar entre os mundos, não tem?
+203|Eu...
+204|Eu não consigo me lembrar com tanta facilidade quanto você.
+205|Não parece, mas eu estou me esforçando, sabia?
+206|Estou tentando, de todo jeito, puxar a lembrança onde a resposta ficou gravada.
+207|Mas... por algum motivo, não consigo.
+208|Talvez eu salte para mundos diferentes dos seus.
+211|Enfim...
+212|Tá bom.
+213|Vou tentar.
+214|Conto com você.
+215|A senha...
+216|A senha...
+217|A senha...
+218|Lembra...
+219|Você tem que se lembrar, Sigma...
+220|"Não há duas sem três"... É isso!
+221|É isso mesmo!
+222|Não deu certo agora há pouco? E antes também?!
+223|Então, com certeza... desta vez também...
+224|Vamos, lembra, Sigma!
+225|Arromba a porta... da memória!
+226|Uhuuuuuuuu!
+227|Bem feito, seu desgraçado do Dio!
+228|Hahahahahahahahaha!
+231|Aaah, que coisa revigorante.
+232|É uma sensação gostosa, de plenitude.
+233|Como se o meu cérebro inteiro tivesse mergulhado numa banheira de endorfina, digamos assim.
+234|Parece que os meus neurônios vão derreter todinhos e sair pingando pelo nariz e pelos ouvidos.
+235|Ah, é verdade, eu tô me sentindo nas nuvens, nas nuvens mesmo.
+236|É como se uma brisa fresca de primavera soprasse dentro do meu peito.
+237|Se é pra sentir um prazer destes, eu até faria tudo de novo.
+238|Né, Phi...?
+241|Phizinha...?
+244|Ei, o que foi, Phi?
+245|Que cara feia é essa?
+246|Pelo menos numa hora destas, que tal dar um sorriso?
+249|E eu ainda nem ouvi um agradecimento, hein?
+250|"Obrigada, Sigma!
+251|Você é demais!
+252|Que gato!
+253|Como prometi, vou aparecer de maiô escolar pra você, tá? *"
+254|Não dá pra dizer pelo menos uma coisa simpática assim, não?
+257|Ei, Phi, tá me ouvindo?
+258|Estou...
+259|Você acabou de dizer que até faria tudo de novo, não disse?
+260|D-Disse, e daí...?
+261|Então pode comemorar.
+262|Pelo visto, o seu desejo vai se realizar.
+263|D-Do que é que você tá falando...?
+264|Eu também me lembrei...
+265|De uma outra história...
+266|Naquela hora, o Dio disse isto, com certeza.
+267|Na frente de todos.
+268|Isso mesmo.
+269|No total, eu plantei quatro bombas.
+270|Além da 03, da 02 e da 01, tem mais uma.
+271|A bomba... 00.
+272|Nesse instante, um arrepio percorreu a minha espinha.
+273|Eu também me lembrei... Daquela hora... Das palavras do Dio...
+276|Eu tinha ouvido exatamente aquela mesma fala, no armazém do andar B.
+277|N-Não pode ser...
+278|Que coisa horrível...
+279|Pelo seu jeito... parece que você também se lembrou.
+280|A-Ah, lembrei...
+281|Quanto falta...?
+282|Argh...!
+283|Só faltam 4 minutos!
+284|Depressa, Sigma!
+285|Vamos para onde está a 00!
+286|T-Tá, vamos!
+287|Desliguei o aparelho num instante e ia correr atrás da Phi...
+290|Ei, o que é que você tá fazendo aí parada?!
+291|Me leva logo até lá!
+292|H-Hãã?!
+293|Mas você... não sabe onde ela está?!
+294|A quarta bomba!
+295|É claro que eu não sei!
+296|Quer dizer que... nem você?
+297|A Phi mordeu os lábios, completamente secos, e fez que não com a cabeça, bem devagar.
+298|Tsc...!
+299|O que é que a gente faz agora...?!
+300|Se a gente não sabe onde ela tá, não tem como desarmar!
+301|Calma, calma...
+302|Pense, pense, Sigma...
+303|Deve haver alguma pista...
+304|Se o Dio fosse colocar uma bomba, onde seria...?
+305|Em que lugar ele esconderia uma coisa importante...?
+306|Esconderia... uma coisa importante...?
+307|Isso...
+308|Esconderia...
+309|Esconderia... Esconderia...
+311|Se o Dio... fosse esconder... uma coisa importante...
+312|Seria...
+313|Ei, espere, Sigma!
+314|Aonde você vai?!
+315|Você não vem!
+316|Vai ficar com os outros!
+317|Seu idiota!
+318|Eu não posso fazer isso!
+319|Ouvi os passos da Phi, que corria atrás de mim. Já não havia tempo para ficar discutindo.
+321|Sem parar as pernas nem olhar para trás, continuei correndo para onde eu queria chegar.
+322|Puf, puf, puf...
+323|Puf, puf, puf...
+324|É aqui...?
+325|É...
+326|Acho que... tá aqui, no meio destas Salas AB...
+327|Tá mesmo... como eu pensei.
+328|Quanto falta...?!
+329|1 minuto!
+330|Droga...!
+331|Depressa, Sigma!
+332|Eu sei!
+333|Estava tudo pronto.
+334|Agora só faltava digitar a senha nela...
+335|Que senha era essa...? A sequência de letras que era a resposta...
+337|"A paciência de Buda vai até a terceira vez"... As palavras malditas passaram pela minha cabeça.
+338|Balancei a cabeça para espantá-las, e então...
+339|O fim foi tão rápido que nem parecia o fim.
+340|Sem trocar uma palavra com a Phi, sem poder proteger aquele corpo pequeno, eu... no instante seguinte...
+341|...quando dei por mim, eu flutuava no meio de um vazio sem nada.
+342|Naquele instante eu conheci a eternidade e me tornei um zero infinito.
+347|Pa... rou...
+348|Parece que sim...
+349|Eu e a Phi perdemos as forças e caímos sentados ali mesmo.
+350|Como é que você sabia?
+351|Que a bomba estava aqui...
+352|É uma longa história.
+353|Mas, resumindo... é que eu me lembrei de que, em outra história, o Dio escondeu uma coisa aqui.
+355|Aí pensei que, quem sabe, a bomba também... E então...
+357|...acertou em cheio.
+358|É, foi isso.
+361|Enfim, quero agradecer.
+362|Obrigada.
+363|Não precisa agradecer.
+364|Só que...
+365|Só que...?
+366|E o maiô escolar... que você prometeu...?
+367|Hã???
+368|Maiô escolar???
+375|Essa não, Sigma!
+376|Parece que as portas brancas já abriram!
+377|Precisamos correr!
+378|Todos devem estar esperando no armazém do andar B!
+379|Hã... mas... e o maiô escolar?
+380|Que coisa sem pé nem cabeça é essa que você está falando desde agora há pouco?
+383|Vamos logo!
+384|A Phi disse isso e correu para a porta magenta.
+385|Dei um pequeno suspiro e corri atrás dela. Depois disso...

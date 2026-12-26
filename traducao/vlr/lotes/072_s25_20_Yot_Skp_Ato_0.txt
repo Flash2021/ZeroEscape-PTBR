@@ -1,0 +1,157 @@
+2|Sig|What the hell?!|おい、どういうことだ！？
+3|Clo|Somebody else must have opened one of the AB Rooms!|別のチームの誰かが、ＡＢルームの扉を開けたんだ！
+4|Sig|Wh-Why would they do that?!|な、なんでそんな勝手なことを……。
+7|Sig|...Whatever. We should be heading back anyway.|とにかく、急いで倉庫に戻ろう！
+8|nov|I headed for the door—|そう告げて、扉をくぐり抜けようとしたそのとき――
+9|Clo|Wait!|あ、ちょっと待って！
+10|nov|Clover's voice stopped me.|背中に四葉の声が届いた。
+11|Sig|What is it?|どうしたんだ？
+12|nov|I turned to see her pointing toward the wall with the treatment pods.|振り返ると四葉はポッドの置かれた壁のほうを指差していた。
+13|Clo|The screen... It changed...|表示が……変わってる……。
+14|Sig|What...?|表示……？
+15|Clo|The screen on the pod's monitor thingie!|ポッドのモニターの表示だよ！
+16|Sig|Oh yeah...|確かに……変わってるな……。
+17|Sig|It says "Recent Operational Records"...|頭のところには『最近ノ稼動記録』とあるが……。
+18|nov|I stepped closer and began to read.|さらに詳しく見てみる。
+19|nov|What it said was...interesting.|タイトルの下にはこうあった。
+20|nov|[Currently treating: 1 subject]|【現在ヒト１名ヲ治療中...】
+21|nov|That "1 subject" had to mean Quark.|この【ヒト１名】というのはクォークのことだろう。
+22|nov|This was the pod we'd put him into, after all.|これは俺たちがクォークを入れたポッドだからだ。
+23|nov|I read on.|続けて、下の行、下の行へと目を転じていく。
+25|nov|[-07:48 — 1 subject released]|【07時間48分前――収容者１名ヲ搬出】
+26|nov|[-08:06 — 1 subject successfully restored]|【08時間06分前――収容者１名ノ解凍完了】
+27|nov|[-08:16 — Cold Sleep mode disengaged|【08時間16分前――コールドスリープ機能停止。
+28|nov|— Beginning restoration of 1 subject]|収容者１名ノ解凍開始】
+29|nov|[ (All prior records have been erased — Authorization: admin) ]|【（コレ以前ノ記録ハ管理者ニヨリ削除サレマシタ...）】
+30|nov|I checked the other pods.|さらに、他の２台のポッドも確かめてみた。
+31|nov|They were all the same...|するといずれのモニターにも、同じタイトルのデータが表示されていることがわかった。
+36|nov|[ (All prior records have been erased — Authorization: admin) ]|【（コレ以前ノ記録ハ管理者ニヨリ削除サレマシタ...）】
+39|Sig|Whoa, what is all this...|おいおい、どういうことだ、これは……。
+40|Clo|I think it's saying that about 8 hours ago somebody in this pod woke up from cold sleep.|およそ８時間前まで、このポッドの中でコールドスリープにかけられてた人間がいる。
+41|Clo|Well, three people actually.|そういうことみたいね。
+42|Clo|One for each pod.|しかも……３人。
+43|Clo|They all say the same thing, see?|３台のポッド、全部に同じ記録があるから……。
+44|Sig|That's before we all woke up, huh...|８時間前っていうと、俺たちが目覚める前のことになるよな。
+45|Sig|I mean, it hasn't been eight hours yet.|意識を取り戻してからまだ８時間も経ってないはずだし。
+47|Sig|So the three pod people could be three of us.|するとその３人は、閉じ込められた９人のうちの誰かかもしれないわけだ。
+48|Sig|They could have been captured earlier...dunno how _much_ earlier...|いつからかはわからないが、３人はこの中で氷漬けにされていて、
+49|Sig|Then they were thawed out 8 hours ago, and carried into the AB Rooms...|およそ８時間前に解凍され、ＡＢルームの中に運び込まれたと……。
+50|Clo|Yeah, that seems reasonable.|そう考えるのが自然だろうね。
+51|Clo|I really don't think there'd be anyone else in here besides the nine of us.|この施設の中に、ゲームの参加者以外の誰かがいるっていうのは考えにくいし……。
+52|Clo|...Well, I guess it's actually the ten of us, huh?|ただ、正確に言うと『９人のうちの……』じゃなくて『10人のうちの……』だと思うけど……。
+53|Sig|Yeah...|ああ、そうか。
+54|Sig|If you count the old woman we found, then it would be ten, wouldn't it?|殺されたあの老婆も含めれば、確かにそうなるな。
+57|Sig|So who were the three pod people?|で、その３人っていうのは誰なんだ？
+58|Clo|Don't ask me!|私に聞かないでくれる？
+59|Clo|How am I supposed to know that?|そんなのわからないって……。
+60|Clo|All it says is "subject."|記録には『収容者』としか書いてないんだから……。
+61|Clo|A) That's creepy...|性別も年齢も一切不明……。
+62|Clo|B) It doesn't tell us anything about who they might have been.|こんなんじゃ推理のしようがないよ。
+64|Sig|It doesn't say when they were put into cold sleep either.|いつからコールドスリープにかけられてたのかも、わからないしな。
+65|Clo|And this bit... Where it says "All prior records have been erased — Authorization: admin"... That seems pretty suspicious to me.|『記録ハ管理者ニヨリ削除サレマシタ』って、なんか思いっきり怪しげな作為を感じるんだけど……。
+66|Sig|I wonder why they wouldn't just write the time, though...|時間の表記が、絶対時間じゃなくて、相対時間になってるのも怪しいな。
+67|Clo|What?|相対時間？
+68|Sig|Well, you said it yourself: The log says "8 hours ago," not, like, "9:15 am." Those minus signs have to mean "this far in the past."|ほら『午前や午後の何時何分に』って書き方じゃなくて『今から何時間何分前に』って表記になってるだろ？
+69|Sig|Who would ever write the time like that?|普通は、こんな書き方はしないはずだ。
+70|Clo|Yeah, that _is_ weird...|なんでだろう？
+71|Sig|Maybe Zero Sr. doesn't want us to know what the actual time is...|もしかしたらゼロボスは、俺たちに正確な時間を知られたくないのかもな。
+72|Clo|Why not?|どうして……？
+73|Sig|Hell if I know.|どうしてかはわからない。
+74|Clo|Hmm...|うーん……。
+75|Sig|Speaking of things I don't know...|わからないと言えば、もうひとつ――
+76|Sig|Why did this stuff suddenly show up?|このポッドの稼動記録が、なんで突然表示されたのかも謎だ。
+77|Sig|It seems like whatever it was that triggered this activated as soon as we opened the door to leave.|こいつが表示されたのは、出口の扉を開いた後のことだと思うが……。
+78|Clo|Wouldn't that mean Zero Sr. set it up to work that way?|ゼロボスが、前もってそういう仕掛けを施しておいたんじゃない？
+79|Sig|Yeah, but why? That's what I'm asking...|だから、その理由がわからないんだよ。
+80|Sig|What reason would he have to do that?|ゼロボスはどうしてそんな仕掛けを……？
+81|Clo|Maybe he wanted us to see the records?|私たちにポッドの稼動記録を見せたかったから、かな？
+82|Sig|Perhaps, but he deleted a bunch of the data.|そのわりには、奴はデータの肝心な部分を削除している。
+83|Sig|Why?|……なぜだ？
+88|Clo|Could it all be a trick?|もしかして、全部ハッタリとか……。
+89|Sig|A trick?|ハッタリ……？
+90|Clo|All of these records are fake. Zero Sr. just set it up to mess with us.|モニターの記録は全部デタラメで、ゼロボスは私たちをからかうためにこんな仕掛けを……。
+91|Sig|So you're saying this was just a...joke?|つまり、ゼロボスの冗談……イタズラだっていうのか？
+92|Clo|Well, I can't say for sure, but it seems possible.|断言はできないけど『そうなんじゃない？』
+93|Clo|Right?|って言ってるの。
+94|Sig|Hmm...|うーむ……。
+95|Sig|No, it doesn't make sense...|どうも腑に落ちんな……。
+96|Clo|Well, let's ask somebody else.|とにかく、他のみんなにも聞いてみよう？
+97|Clo|Maybe they can think of something.|なにか思い当たることがないかどうか……。
+99|Sig|If the AB Gates have opened, we need to be heading back to the warehouse anyway.|ＡＢゲートは開放されちまったみたいだし、ひとまず倉庫に戻らないと……。
+100|Clo|Yeah, and we need to tell everyone what happened with Quark.|それから、クォークのことも報告しないとね。
+101|nov|We double-checked that Quark was all right in his pod, then hurried out of the treatment center.|俺たちは念のためポッドの中のクォークに異常がないことを確かめてから、急いで治療室を飛び出していった。
+102|Sig|Is this another warehouse...?|ここは……倉庫か？
+103|Clo|It looks just like the other one.|なんか上の階――Ａ階の倉庫と似た感じの作りだね。
+106|Clo|Hey, could you show me that map?|ねえ、治療室で手に入れたマップ、見せてもらえる？
+107|Clo|...Yeah, I thought so.|やっぱりそうだ。
+108|Clo|This one is right under the floor A warehouse.|この倉庫、Ａ階の倉庫の真下にあるんだよ。
+109|Sig|Huh. So it is.|ああ、そうみたいだな。
+110|Clo|Oh...?|ん……？
+111|Clo|Are those...|あれって……もしかして……。
+112|Sig|Those doors are...white.|扉が……白く光ってるな。
+113|Clo|And there are three of them.|３枚あるね。
+114|Sig|Okay, let's go take a closer look.|よし、行ってみよう。
+115|Clo|I _knew_ it.|やっぱりそうだ。
+116|Clo|These are Chromatic Doors.|これ――カラードドアだよ。
+117|Clo|See?|ほら、見て？
+118|Clo|They've got a little box right next to them, just like the others.|わきにいつもの装置がついてるし……。
+119|Sig|So these are the third-round Chromatic Doors, huh...|【紫色・黄色・水色】【赤・青・緑】に続く３番目のＣＤってことか……。
+120|Sig|I guess we'll be coming back here pretty soon.|つまり、次はこの先に進むことになるわけだな。
+121|Clo|Yeah...|うん……。
+122|Clo|Well...we might not have to.|でも……もうその必要はないかも。
+124|Clo|We both have 6 BP right now.|だって、私もシグマも、今のＢＰは【６】じゃん。
+127|Sig|Yeah, that's true.|確かに……そうだな。
+128|Sig|So?|……で？
+129|Clo|We're a pair, right?|私たちはペアバン同士でしょ？
+131|Clo|And who's our opponent?|その対戦相手は誰？
+132|Sig|Quark.|ソロバンである――クォークだ。
+133|Clo|Exactly.|だよね。
+134|Clo|But he's in the pod right now, so...|でもクォークは今、治療用ポッドの中にいるから……。
+136|Sig|You aren't saying we should pick "betray," are you?|おい、まさかおまえ、次のＡＢゲームで【裏切り】を選ぼうって言うのか？
+137|Clo|Weren't you planning to?|シグマだって、そのつもりだったんじゃないの？
+138|Clo|I thought that was why you were okay with Option C when we were making the groups...|だから【パターンＣ】――今のこの組み合わせでいくことについて反対しなかったんじゃ……。
+139|Sig|No, no, that's not...|いや、違う……。
+140|Sig|I just...I thought that, with Quark's...condition...I'd be able to choose "ally" and not worry about getting betrayed.|俺はただ……クォークがあんな状態だったし、安心して【協力】を選ぶことができるだろうと思って……。
+141|Clo|Oh c'mon, you don't need to lie to me.|いいって、嘘つかなくても。
+142|Clo|We're partners, that means we share the same destiny!|私たちはパートナー、運命共同体なんだよ？
+143|Clo|So let's not hide anything from each other, okay?|隠し事はやめようよ。
+144|Sig|I'm not hiding anything.|別に隠し事をしてるわけじゃ……。
+145|Clo|Wait...you're serious?|じゃあ、本気で言ってるの？
+146|Clo|You were really going to pick "ally"?|【協力】を選ぶべきだって。
+149|Clo|Whoa, hold on a second there.|ちょっと、やめてよ。
+150|Clo|We might not get another chance like this.|こんなチャンス、二度とないかもしれないんだよ？
+151|Clo|Let's say we ally and get up to 8 points. We don't know if we'll be able to get any points next round.|次のラウンドでＢＰを【８】にすることができたとしても、その次で加点できるかどうかはわからないじゃん。
+152|Clo|For all we know, there might not even _be_ a next round.|ううん、それ以前のこととして、３回目のＡＢゲームが確実に行なわれるっていう保証もないし……。
+153|Clo|There are three other people with 6 BP, right?|今、ＢＰが【６】の人は３人いるでしょ？
+154|Clo|Dio, K, and Phi.|ディオ、Ｋ、ファイの３人。
+155|Clo|What do you think's going to happen if one of them gets 9 points this round?|この３人のうちの誰かが、次のラウンドで【９点】になっちゃったらどうするの？
+156|Sig|That's not going to happen.|それは……ないだろう。
+158|Sig|Phi and Luna are playing against Tenmyouji.|ファイとルナのペア。
+160|Sig|He's only got 1 BP left, though. I really don't think they'd pick "betray."|だが天明寺のＢＰは【１】だから、ファイたちが【裏切り】を選ぶとは思えない。
+161|Sig|If Tenmyouji picked "ally," they'd kill him.|もしも天明寺が【協力】に投票してしまったら、ファイたちは天明寺を殺すことになってしまうからだ。
+164|Sig|The same goes for Dio.|ディオについても、同じことが言える。
+165|Sig|He's playing against Alice and K, and Alice's BP—|ソロバンであるディオの対戦相手は、アリスとＫのペアだが、アリスのＢＰは今―――
+166|Clo|No!|ダメ！
+167|Clo|Don't even _think_ about that!|そんなの絶対にダメだよ！
+168|Sig|I agree.|だろう？
+169|Sig|But her BP is the same as Tenmyouji's, so unless Dio's willing to kill someone he won't be able to get his BP to 9.|アリスのＢＰは天明寺と同じく【１】だから、
+171|Clo|Then Alice has to vote "betray."|じゃあ、アリスたちの投票先は【裏切り】で決まりだね。
+172|Sig|Yeah, that is generally the best defensive choice.|それはふたりのディオに対する信頼度によるが、まあ、普通に防御策を講じるなら、そうなるだろうな。
+173|Clo|But if Dio chooses "ally"...|だけど、もしもディオが【協力】を選んだら……？
+174|Sig|Then...|そうしたら……。
+175|Clo|Then K would have 9 BP!|ＫのＢＰは【９】になるじゃん！
+176|Sig|Yeah.|だな……。
+177|Clo|Jeez...|なんだ。
+178|Clo|Well, it's just like I said, then.|だったらやっぱり私の言ったとおりじゃない。
+179|Clo|If K gets 9 BP, then there won't _be_ a third AB Game.|ＫのＢＰが【９】になったら、３回目のＡＢゲームは行なわれないわけで……。
+180|Sig|Well, that's not necessarily the case.|そうとは限らないだろう。
+183|Clo|So you think that K will stay here, even if he gets enough points to leave?|要するにＫは目標値に達してもここにとどまり続けると？
+184|Sig|I dunno, but it's possible.|わからないが、可能性はないこともない。
+185|Clo|No it's not!|そんなのありえないって！
+186|Sig|Well, we can think about how we're going to vote later.|とにかく、投票先をどうするかについては後で考えよう。
+187|Sig|For now we need to get back to the others.|それよりも今は、みんなと合流するほうが先だ。
+188|Sig|There's a couple things I've gotta do when we get back.|報告したり、確認したりしなきゃいけないことが、いくつもあるからな。
+194|Sig|Okay, back to floor A, then.|よし、それじゃあ上の階――Ａ階の倉庫に戻るぞ。
+195|Sig|Let's move.|行こう。
+196|nov|I turned and headed for the exit.|俺はそう告げて、出口に向かって駆け出した。
+197|nov|After a few moments, I heard Clover's footsteps following behind me.|それからすぐに、追い駆けて来る四葉の足音が背中に届いた。

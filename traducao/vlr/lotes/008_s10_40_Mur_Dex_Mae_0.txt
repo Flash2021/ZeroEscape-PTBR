@@ -1,0 +1,41 @@
+0|Sig|We're really going in there?|この中に入るのか……。
+1|Sig|I...kinda don't want to.|なんだか気が引けるな。
+2|Sig|I mean, there was a dead lady in there just a few minutes ago...|ついさっきまで死体が横たわってた場所だし……。
+3|Sig|Huh? Wait...|って、あれ……？
+4|Sig|Phi? Where'd you go?|ファイはどこだ？
+5|Phi|Up here.|上だよ。
+6|Sig|Up...?|上……？
+7|Sig|Whoa!|屋根の上か！
+8|Sig|What the hell is she doing?|くそっ、なにやってんだ、あいつ……。
+9|Sig|You must be really desperate to get high.|おいおい……『バカとなんとかは高いところが好き』ってやつか？
+10|Phi|Seriously? That's the best you can do?|伏せるほうが違うな。
+11|Phi|I was expecting something about how I jump at the first sign of trouble.|『煙となんとか』……だろ？
+12|Sig|Whatever.|どっちでもいい。
+13|Sig|What're you up to up here anyway?|それよりこんなところでなにをしてる？
+14|Sig|Everybody's already gone into the AB Rooms.|他のみんなはとっくにＡＢルームに入っちまったぞ？
+15|Phi|Yeah, well...|うん、ちょっとな。
+16|Phi|There was something I wanted to check out.|いちおう確かめておこうと思って。
+17|Sig|And that is?|なにを……？
+18|Phi|This thing.|これだよ。
+19|Phi|Remember it?|これ。
+20|Sig|The...hatch?|ハッチ……か……。
+21|Phi|Try opening it.|開いてみてくれ。
+22|Sig|...No luck.|ダメだ……。
+23|Sig|It won't budge.|びくともしない。
+25|Phi|Then that means this AB Room is locked down tight. No one could get in.|ということは、やはりこのＡＢルームは密室になってたわけだ。
+26|Sig|You're talking about whoever killed that old lady, aren't you?|老婆が発見されたときのことか？
+27|Phi|Yeah.|ああ。
+28|Sig|You still think it's K, huh.|どうやらまだＫの犯行説にこだわってるようだな。
+29|Sig|Well, like Clover said...|だが四葉が言ってたように、
+30|Sig|If Zero Sr. _is_ the killer, then it wouldn't matter if we could open this hatch or not.|もしもゼロボスが犯人だとするなら、このハッチが開こうが開くまいが関係ないことになるぞ？
+31|Phi|I know.|わかってる。
+32|Phi|I just wanted to be sure.|念のため確認したまでだよ。
+34|Ann|Five minutes remain until Ambidex Game polling closes.|アンビデックスゲーム…投票ノ…締メ切リマデ…残リ…５分…デス。
+35|Phi|Let's go.|行こう。
+36|Phi|I imagine Algernon's waiting for us.|おそらくネズミの王様とやらが待っているだろうから。
+37|Sig|Uh... He's a _rabbit_...|ウサギ……だけどな……。
+40|Phi|Look.|見ろ。
+41|Phi|There's something on the screen.|奥のモニターになにか表示されてるぞ。
+42|Sig|Yeah, you're right...|ああ、確かに……。
+43|Sig|Well, looks like there's no going back now.|扉が……。
+44|Phi|Astute observation.|閉まったな。

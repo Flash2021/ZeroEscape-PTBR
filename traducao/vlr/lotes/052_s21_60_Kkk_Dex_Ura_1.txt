@@ -1,0 +1,216 @@
+383|K|I imagine Tenmyouji in particular will be pleased.|特に天明寺さんには、真っ先に知らせてあげないと……。
+384|Sig|Yeah, I bet. Do you think you can carry him, or...|だったら、クォーク自身を連れて行けば早い。
+385|K|No, I believe it would be best to leave Quark here.|いえ、それはやめておいたほうが賢明かと思います。
+386|K|As I mentioned, there is a chance he has fallen ill.|先ほども申し上げましたように、クォークくんは今、なんらかの病いを患っている可能性があります。
+387|K|If so, then removing him from the pod would be dangerous.|もしもそうだとしたら、ポッドの外に出すのは危険です。
+388|K|The treatment he is currently undergoing could be compromised.|彼は今、治療中なのですから……。
+390|K|I'll close the pod's cover, then.|さあ、ポッドのカバーを閉じますよ。
+391|K|Is that all right?|いいですね？
+393|Sig|Sure.|わかった。
+394|Sig|...Wait, um, I just thought of something... Are you sure he's going to be all right?|って、なんとなく安易に返事しちまったが……本当にいいのか？
+395|K|What do you mean?|と言いますと……？
+396|Sig|Well, what happens if he wakes up?|もしもクォークが目を覚ましたらどうなる？
+397|Sig|Can he open that thing on his own?|このカバー、自分で開けられるのか？
+398|K|He'll be fine.|大丈夫ですよ。
+399|K|I noticed a lever inside that can be used to open the cover.|内側にカバーを開閉するためのレバーが取りつけられていました。
+400|K|So long as no one locks the pod, he should be able to leave whenever he wants.|ですから、外からロックをかけない限りは……。
+401|Sig|But if someone locks him in, he's screwed?|逆に言うと、ロックをかけたら、内側からは開かないってことか？
+402|K|Yes, that _is_ what I said.|そうなりますね。
+403|K|But you needn't worry.|しかし、ほら……。
+404|K|You see? I have not engaged the lock.|ロックはかけていませんから、ご安心を。
+407|K|Now, we should return to the floor B warehouse.|さあ、とにかくＢ階の倉庫へ向かいましょう！
+408|K|I imagine the others are already there.|他のみなさんはもう到着しているかもしれません。
+409|Sig|Right, yeah.|わかった。
+410|Sig|Okay, let's go.|行こう。
+411|Dio|You're late.|遅えぞ、おまえら。
+412|Phi|You're one to talk. _How_ much earlier did you get back again? I'd be surprised if you searched at all.|ひとりで先に来て休んでたくせに、よく言うよな……。
+413|Sig|This is it?|おまえたちだけか？
+414|Phi|Yeah, Clover and Tenmyouji still aren't back.|ああ、四葉と天明寺はまだ来ていない。
+415|Dio|So...find anything?|それで……なんか見つかったか？
+416|Sig|Yeah, we sure did.|ああ、いろいろとな。
+417|Phi|Yeah?|いろいろ？
+418|Phi|Well, go on. Spill it.|なにを見つけたんだ？
+419|nov|I explained to them how we'd found Quark in the treatment center.|俺はまず、治療室でクォークを見つけたことについてふたりに報告した。
+420|Phi|I see...|そうか……。
+421|Phi|Well, that's good to hear.|それはよかった……。
+422|Dio|Little jerk, making us all worried...|ったく、心配させやがって、あのくそガキめ……。
+423|K|There is more.|ですが……。
+424|Phi|And that is?|ですが……？
+425|K|There is still some cause for concern.|完全に安心できるという状態でもなさそうで……。
+426|Dio|Just spit it out.|どういうことだ……？
+427|K|Quark may have contracted an illness of some sort.|クォークくんは、なにかの病気にかかっているかもしれないのです。
+428|K|As such he has been left in the treatment pod...|それで、治療用ポッドの中に……。
+429|Phi|Will he be all right?|大丈夫なのか？
+430|Sig|Yeah, he'll probably—|ああ、たぶんな。
+431|Phi|"Probably?" Do you even—|たぶんって、おまえ――。
+432|Dio|Whatever, at least we found him.|まっ、いいじゃねえか。
+433|Dio|Pretty lucky he's alive, too.|生きてただけめっけもんだろ。
+434|K|What do you mean by that?|それはどういう意味ですか、ディオさん。
+435|Dio|I mean what I said, genius.|殺されてなかっただけよかっただろう？
+436|Dio|I'm glad he's not dead. Aren't you?|そういう意味だよ。
+437|K|As equivocal as ever, I see.|相変わらずくちの減らない人ですね。
+438|Dio|How kind of you to say so.|どうもありがとさん。
+439|Phi|So was Quark all you found?|それで、見つけたというのはクォークのことだけか？
+440|Phi|The way you were talking made it sound like there was something else.|さっきは『いろいろ』と言っていたが……。
+441|Sig|Yeah, I'll explain that after Tenmyouji and Clover get back.|ああ、それは天明寺たちが帰ってきたら話す。
+442|Sig|There's something I wanted to ask you about first, though.|それより、ひとつ確認しておきたいことがあるんだ。
+443|Sig|When you went through the green door, did you search two different rooms?|おまえたちが【緑の扉】の先に進んだとき、ふたつの部屋を調べたか？
+444|Phi|Two?|ふたつ？
+445|Dio|No, just the treatment center.|いや、治療室だけだが……？
+447|Sig|Then what was the other one...?|じゃあ、あの扉はどうして……。
+448|Phi|What do you mean, the other one?|『あの扉』というのは……？
+449|Sig|You know where there's that intersection with three doors?|ほら【緑の扉】の先に、３枚の扉が設置された場所があっただろう？
+450|Sig|Well, when K and I went there, two of the doors were unlocked.|そのうちの２枚が【OPEN】の状態になってて……。
+451|Sig|You guys unlocked the one that went to the treatment center when you went through the green door.|１枚はわかるんだ。
+453|Sig|But the other one...|だが、もう１枚のほうは……。
+454|K|Who could have opened it?|誰が開いたのでしょう……？
+455|Dio|Don't look at me.|俺たちじゃないぜ？
+456|Dio|I told you, we only opened the one that went to the treatment center.|さっきも言ったとおり、俺たちが開いたのは治療室の扉だけだからな。
+457|Phi|Could it have been Zero Sr.?|ということは……ゼロボスか？
+458|Sig|I don't know...|わからん……。
+462|Phi|So did you and K go through the other door?|ところで、そのもう１枚の扉のほうにも、シグマとＫは入ったのか？
+464|Phi|What was in there?|中にはなにが……？
+465|Sig|Nothing, really.|いや、特になにも……。
+466|K|It appeared to be some sort of room for servicing...something.|なにかを整備するための部屋のようでしたが……。
+467|Dio|That doesn't make any sense!|ったく、わけがわからねえな。
+468|Dio|So what the hell was whoever opened that door looking for?|そのもう１枚の扉を開いた奴は……一体なにがしたかったんだ？
+469|Sig|Who knows...|さあ……なんだろう……。
+474|K|Tenmyouji and Clover are running rather late.|それにしても、天明寺さんと四葉さん……遅いですね。
+475|K|Should we go and look for them?|探しに行きましょうか……？
+476|Sig|No, there's something I want to check first.|いや、その前に――調べておきたいことがある。
+477|Phi|It's never easy with you, is it.|調べて……
+478|Dio|Well, let's get it over with.|おきたいこと……？
+481|Dio|Huh...|ここは……。
+482|Phi|This is the rec room.|娯楽室だな。
+483|Phi|Dio and I came here earlier when we were looking for Quark.|さっきクォークを捜索してたときに、私とディオのふたりで訪れた場所だ。
+484|Dio|So why are we here?|だが、どうしてこんなところに……？
+485|Phi|Was there something here you needed to see?|さっきは『調べておきたいことがある』とか言ってたが。
+486|nov|I said nothing, and instead made my way over toward the cabinet.|俺は答えずに棚のほうへと近づいた。
+487|nov|Inside was the luminol. I reached in and pulled it out, then headed to the light switch and flipped it.|そこに置かれていた【ルミノール試薬】を手に取り、続けて壁際の照明スイッチのほうへと向かう。
+489|nov|The room went dark, and I headed back to where the others were still standing.|そしてふたたびもとの場所へ……。
+490|Dio|Whoa, whoa, what is it?|おいおい、なんだよ……。
+491|Dio|You gonna start telling ghost stories or something?|怪談話でもおっぱじめようってえのか？
+492|Sig|Why, you scared of ghosts?|怖いのか？
+493|Dio|Ha! You're kidding me, right?|ふっ、冗談だろう？
+494|Sig|Then show me how brave you are.|だったら、勇気のあるところを見せてくれ。
+495|Sig|Stick out your bracelet.|俺の前にバングルを差し出すんだ。
+496|Sig|You too, Phi. Please.|ファイも……頼む。
+497|Phi|Our bracelets?|バングルを……？
+498|Sig|Yeah.|そうだ。
+499|Sig|I wanna see the underside of them.|内側のほうを向けてな。
+500|Dio|What do you mean by that?|内側って、どういうことだよ……？
+501|Sig|I mean the side on the bottom.|内側は内側だよ。
+502|Sig|The side that doesn't have the display on it. Come on, you really gonna make me explain this?|文字盤があるほうではなく、その逆のほうという意味だ。
+503|Dio|I know what you mean.|そんなことはわかってる。
+504|Dio|What I'm asking is what the hell you think you're—|一体おまえ、なにをたくらんで―――
+505|Sig|Just do it!|いいから！
+506|Sig|It's not hard!|俺の言うとおりにしてくれ！
+507|K|Should I also participate?|私も……ですか？
+508|Sig|No, you're fine K.|いや、Ｋ、おまえはいい。
+509|Sig|Your bracelet is a little different from ours.|おまえのバングルは、俺たちとはちょっと違うからな。
+510|Sig|But I'll join in just to make it fair.|その代わり、公平を期すために俺も参加しよう。
+513|nov|There was a brief moment of hesitation before Dio and Phi stuck out their arms.|しばしの逡巡ののち、ディオとファイはほぼ同時に左手を突き出した。
+514|nov|I held mine out as well, wrist pointed upward.|そこに俺も加わって、手首の内側を上に向ける。
+515|Phi|This okay?|これでいいか？
+517|Sig|Just hold it like that for a moment.|そのままじっとしててくれ。
+518|nov|As fast as I could, I pulled the luminol from my pocket and sprayed it across all three of our wrists.|俺はポケットからルミノール試薬を取り出すと、すかさず全員の手首にそれを噴きつけた。
+519|Dio|Gaah!|うっ……！
+520|Dio|Cold!|冷てえ！
+521|Dio|What the hell, man?!|なにしやがんだ、テメエ！
+522|nov|Dio jerked his arm back with a shout.|弾けるような声を放ち、ディオがひとりだけ手を引く。
+523|Sig|Don't see anything glowing...|光って……ないな。
+524|Sig|Phi's bracelet is clean...|ファイのバングルに反応は見られない。
+525|Sig|So's mine, of course.|もちろん俺も……。
+526|K|That leaves only Dio.|残るはディオさんだけですね。
+527|Phi|Wait...|待て……。
+528|Phi|What are you talking about...?|反応って一体……。
+529|Sig|I'll explain in a minute.|説明はあとだ！
+530|Sig|Just show me your bracelet.|ディオ、バングルを見せろ！
+533|Sig|Is something wrong?|どうした？
+534|Sig|Just show it to me.|なにを固まってる……。
+535|Sig|C'mon Dio, we don't have time for this!|さっさとバングルを見せるんだ！
+536|Dio|Why do I have to do what you tell me to?!|なんでそんなことをしなきゃならない！
+537|Sig|Because I'm trying to prove your innocence!|おまえの身の潔白を証明するためだよ！
+538|Dio|L-Like hell you are!|そ、そんなもん、証明する必要なんてない！
+539|Dio|I don't know what you're looking for, but you're not going to find it on me!|反応だかなんだか知らねえが、そんなもんを見るまでもなく、俺は……俺は……。
+540|Sig|Then just show me your arm!|だったら素直に応じたらどうだ！
+541|Dio|No!|嫌だね！
+542|Dio|You don't get to order me around! I have rights!|こんな茶番に付き合ってられるかよ！
+543|nov|As he spoke, Dio made a break for the exit.|そう告げるなり、ディオは突然駆け出した。
+544|nov|He didn't get far.|出口のほうに向かってまっすぐ突き進んでいく。
+546|K|I'm afraid I can't let you do that, Dio.|そうはさせませんよ、ディオさん。
+547|Dio|Guh!|くっ……！
+548|nov|He spun around, toward the other exit—|行き場を失ったディオが振り返る。
+550|Sig|Stop him!|取り押さえろ！
+551|K|Right!|わかりました！
+552|Phi|Dunno what you're talking about, but okay!|なんだかよくわからんが、了解だ。
+553|nov|All three of us leapt at Dio—|俺たち３人――いっせいにディオの背中に向かって飛びかかっていく。
+557|Sig|I knew it!|やっぱりか……。
+558|Sig|His bracelet's glowing.|バングルの内側が光ってる。
+559|Sig|Then that means...|ということは……。
+560|Dio|Let me _go_!|放せ！
+561|Dio|Get off of me, you fuckers!|放せ、この野郎！
+562|Sig|Dio...|ディオ……。
+563|Sig|You killed the old lady.|おまえが、あの老婆を殺した犯人だったんだな……。
+564|Dio|No!|違う！
+565|Dio|You don't understand!|誤解だ！
+566|Dio|This is all some kind of...a mistake!|これはなにかの間違いだ！
+567|Dio|Shit!|くそっ！
+568|Phi|What's going on here?|なあ、どういうことなんだ、シグマ……？
+569|Phi|I think it's about time you gave us the full story.|詳しく説明してくれ。
+570|nov|As quickly as I could, I explained to Phi what K and I had noticed on the old woman's wrist.|俺は老婆の左手首の件について、ファイに伝えた。
+573|Phi|So the person with a bloody bracelet would have to be the person who killed her...|つまり、血液の付着したバングルをはめている人物こそが、老婆を殺した犯人だと……。
+574|Sig|Yeah, exactly.|ああ、そうだ。
+575|Sig|Even if they'd wiped it off, I figured the luminol would still react to the blood.|だからルミノール試薬を噴きかけて、反応を調べてみたんだよ。
+576|Sig|Looks like I was right...|そうしたら……。
+579|Sig|We've got you, Dio.|さあ、いい加減白状しろ。
+580|Sig|You might as well confess.|犯人はおまえなんだろ？
+581|Sig|Well?|ディオ……。
+586|Dio|Urgh...|チッ……。
+587|Dio|All right, fine.|ああ、そうだよ！
+588|Dio|You caught me. I did it!|認めてやるよ！
+589|Dio|I killed the old bitch and took her bracelet!|俺があのババアを殺してバングルを奪ったんだ！
+590|Sig|Why?!|な――なんのために……？
+591|Phi|Are you Zero?!|まさかおまえが……ゼロボスなのか？
+592|Dio|No!|違う！
+593|Dio|I was under orders! I was sent here to—to do...something.|ある目的のために、そうしろと命令されたんだ！
+594|Sig|To do _what_?!|目的ってなんだ！
+595|K|Who gave you this order?|命令したのは誰なんです……？
+596|Dio|I'll die before I tell you.|そいつは死んでも言えねえな。
+597|Sig|So your orders were more important than Alice and Luna's lives?|その目的のために……アリスやルナも……。
+598|Dio|Whoa whoa, let's not get ahead of ourselves!|おい、勘違いすんなよ。
+599|Dio|I killed the old lady, but that's _it_.|俺は『ババアを殺した件』については認めるが、他は知らねえ。
+600|Dio|I don't know anything about what happened to Alice and Luna.|アリスとルナを殺ったのは、別の誰かだ。
+601|Sig|That wasn't you?|おまえじゃ……ない？
+602|K|Tread carefully, Sigma.|シグマさん、だまされてはいけませんよ。
+603|K|This man is not to be trusted. He has already shown he is willing to lie and kill.|こんな奴の言うことを信用できるわけがない。
+604|Dio|C'mon, I'm telling the truth!|ほんとだって！
+605|Dio|You gotta believe me!|信じてくれ！
+606|Phi|Even if we do believe you, you're still a killer.|仮に信じたとしても危険人物であることに変わりはない。
+607|Phi|You just haven't killed as many people.|少なくとも、人をひとり殺しているわけだからな。
+608|K|Exactly.|そのとおりです。
+609|K|He should be restrained somehow.|どこかに閉じ込めておくべきでしょう。
+610|K|If we leave him be, he may well kill again.|野放しにすれば、また誰かが死ぬことになるかもしれません。
+611|Sig|But where would we put him?|だが、閉じ込めるって言っても……どこにだ？
+612|Phi|Is there a room we can lock or anything?|鍵をかけられるようなところ、どこかになかったか？
+613|K|Ah... Perhaps we could put him in one of the treatment pods.|でしたら、治療用のポッドはどうでしょう？
+614|K|Once we've locked it, he should be unable to escape.|外側からロックをかけてしまえば、中からは開かないはずですから……。
+615|Sig|Oh yeah...|ああ、あれか……。
+616|Dio|H-Hey, wait!|お、おい、待ってくれよ！
+617|Dio|I'll be good, I promise!|おとなしくしてるって！
+618|Sig|Yeah, I think you're onto something, K. Let's go with that.|よし、そうしよう。
+619|Dio|Come on, please! Hey, listen to me!|なあ、頼むよ、おい！
+620|Sig|We'll let you out when the white doors open.|【白の扉】が開く頃には出してやるよ。
+621|Sig|Someone's going to need your bracelet to open the secondary door.|おまえのバングルがないと、第２扉を開けないからな。
+622|Dio|Don't fuck with me you guys!|ふざけんな！
+623|Dio|There is no way in _hell_ I'm going in that thing!|俺はそんなところには入らねえぞ！
+624|Dio|Let go!|放せ！
+625|Dio|Let me _go_!|放せ！
+626|Dio|Goddamnit!|くそっ！
+627|Dio|I told you assholes to let me go!|放せって言ってんだろうが！
+628|Dio|You can't do this!|チキショーッ！
+629|Dio|Stop!|やめろ！
+630|Dio|Stop!|やめろ！
+631|Dio|Please, stop!|やめてくれ！
+632|Dio|Please, no! You can't—!|やめてくれ――――っ！
+633|Dio|EYAAAAAAAAAAAAAGHHH!|うわぁあぁああぁあぁぁぁああぁぁあぁあああぁぁあぁぁぁ――――――――――――――っ！！！

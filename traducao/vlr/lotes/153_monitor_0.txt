@@ -1,0 +1,320 @@
+0|Sig|An hourglass... ^Looks like the sand inside is red.|砂時計……。砂の色が赤いな。
+1|Phi|Something's engraved on the top...|シグマ、この砂時計……頭のところになにか刻印されてるみたいだぞ？
+2|Phi|Looks like a number 4.|どうやら数字の【４】と刻まれてるみたいだ。
+3|Sig|Four? ^What the heck does that mean?|【４】？【４】ってなんだよ……？
+4|Phi|Well, given the purpose of most hourglasses, I'd guess it means this is a 4-second clock.|砂の落ち具合から考えて【４秒計】ということではないだろうか。
+5|Phi|In other words, it'll take four seconds for all the sand to run through it after you flip it.|『ひっくり返してから【４秒】で、砂が落ち切る砂時計』ということだ。
+6||An hourglass full of red sand. ^Apparently it's calibrated for 4 seconds.|赤い砂の入った砂時計。４秒を計ることができるようだ。
+7||An hourglass full of red sand. ^Apparently it's calibrated for 4 seconds.|【赤い砂】の入った砂時計。【４秒】を計ることができるようだ。
+9||An hourglass full of yellow sand. ^It has "11" carved onto its top.|黄色い砂の入った砂時計。頭のところに【11】と刻まれている。
+17||The lion on the wall has a button with the sun on it in its mouth.|壁に取りつけられたライオンが太陽のボタンをくわえている。
+18|Sig|I'm gonna turn the lights on, okay?|明かりをつけるぞ？
+19|Phi|Yeah, do it.|ああ、頼む。
+20|Sig|Is this a lion...? ^What's it got in its mouth?|ライオン、か……？くわえてるのはなんだろう？
+21|Phi|It's some kind of button, right? ^It looks like you can push it.|なにかのボタンじゃないか？押し込めるようになってるみたいだ。
+22|Sig|I can barely make it out, but I think there's something carved on the surface...|表面に、うっすらとだが、なにかが刻まれてるな。/これは……。
+23|Phi|...A sun?|太陽の……マーク……。
+24|Sig|Wait...so is this lion eating the sun?|おい、それじゃあこのライオンは『太陽をくわえてる』って言うのか……？
+25|Phi|Yeah...|ああ……。
+28|Phi|Whatever. ^Right now we need to focus on getting out of here.|まあいい。今はそれよりもここを出るほうが先だ。
+29|Phi|I'm gonna push that button. ^That okay?|この太陽のボタン、押してみるぞ。いいな？
+30|Sig|Y-Yeah, sure.|あ、ああ、わかった……。
+31|Sig|Whoa! ^The lights turned off.|な、なんだ……？明かりが消えたぞ。
+32|Phi|I guess it's a light switch.|どうやら照明のスイッチだったようだな。
+33|Sig|Looks like we've got...^nine switches.|スイッチが……９個あるな。
+34|Phi|There's a little thunderbolt icon up here. ^My guess is these are a bunch of power switches.|上に雷のようなマークがついている。おそらく分電盤かなにかだろう。
+35|Sig|Hm... ^They're all red. ^Does that mean they're all off?|ふむ……。色は全部【赤】だから、今は【ＯＦＦ】状態ってことか……。
+36|Phi|How about you try and flip some of them?|とりあえず、どれか適当に上げてみたらどうだ？
+37|Phi|Did you hear something?|なあ、今なにか聞こえなかったか……？
+38|Sig|Yeah, I did... ^Kind of a...starting-up sound.|ああ、確かに……。なにかが起動した感じの音が……。
+41|Phi|I don't think right now is the time to be messing with this.|シグマ……、ブレーカーをいじってる時間などないぞ。
+42|Sig|I'm just taking a break. ^Don't you wanna see what'll happen?|息抜きだよ。どうなるか、試して見たいだろ。
+43|Phi|Just look at those nine screens.|いいから、９面モニターを見てみろ。
+44|Phi|What are you doing?|何をしている……
+45|Sig|Okay, fine. ^You wanted me to look at the screens, right?|わかったよ。９面モニターを見ろ、だったな。
+46||A strange-looking set of shelves.|変わったデザインの棚がある。
+47||A strange-looking set of shelves. ^What is that in the middle there...|変わったデザインの棚がある。中段の棚に置いてある物体が気になる……。
+48|Sig|There's a set on this side too. They look just like the other ones.|こっち側にも、さっきと同じデザインの棚が……。
+49|Phi|Yeah. ^I wonder if it means something.|ああ。なにか意味があるのかな？
+50||A strange-looking set of shelves made up of eight hexagons and ten triangles.|変わったデザインの棚だ。８個の六角形と10個の三角形で構成されている。
+51||A strange-looking set of shelves. ^What is that in the middle there...|変わったデザインの棚だ。中段の棚に置いてある物体が気になる……。
+52|Sig|Hm... ^Do you think this does something?|なんだろう、これ……。なにかの装置か？
+53|Phi|It looks weird, but I'm pretty sure they're just shelves.|いや、変わった作りをしているが、ただの棚だろう。
+54|Sig|A set of shelves made up of eight hexagons.|８個の六角形で構成された棚か……。
+55|Phi|There are triangles wedged in between the hexagons.|六角形と六角形のあいだには三角形が挟まってるな。
+67||A strange-looking set of shelves. ^They're all lit up now. Maybe they're connected to the light switch somehow?|変わったデザインの棚……。照明のスイッチと連動していたのか、明かりが灯っている。
+68|Phi|Hmm... Do you recognize these colors and shapes? ^I feel like maybe we saw them somewhere else...|なあ、この棚の形、それから色……どこかで見たことがないか？
+69||You know, I think Phi's right... I think I _have_ seen something like this before.|棚が赤と緑の色に発光している。そういえば、これと似たものをどこかで……。
+70|Sig|Oh, right.|ああ、思い出したぞ。
+71|Sig|The puzzle on the console looked just like this.|あのコンソールの画面に表示されたパズル――あれと同じ形なんだ。
+72|Phi|Mm-hm. ^The colors are the same too.|ふむ。それから使われている色もな。赤と緑で同じだ。
+73|Sig|So that would mean...|ってことは……。
+74|Phi|Yeah. I think this might be the answer.|ああ、おそらくこいつが答えになってるんだろう。
+75|Phi|You need to get the hexagons and triangles in the puzzle to match these colors.|パズルの六角形と三角形の色を、それぞれこの棚の配色と同じにすればいいんだと思う。
+77||It's glowing red and green.|棚が赤と緑の色に発光している。
+78||The colors of the triangles and hexagons here are apparently the answer to the puzzle I found on the console.|この棚の配色が、例のコンソールに表示されたパズルの答えになっているようだ。
+80|Sig|Hey, check it out. ^It's all lit up.|おい、見ろ。棚に明かりが灯ってるぞ。
+81|Phi|Yeah... Pretty colorful.|ああ、六角形の部分と、三角形の部分で色が違うな。
+82|Sig|Do you think it's a hint?|なにかのヒントか……？
+83|Phi|Maybe...|かもしれん……。
+84||The shelves are all lit up. ^Different shapes are different colors.|棚に明かりが灯っている。六角形の部分と、三角形の部分では、光の色が違うようだ。
+85||Apparently it lights up red and green when the lights are turned off.|棚だ……。室内の照明を落とすと、赤と緑の色に発光するらしい。
+87||When the room lights are turned off, the lights on here turn on.|棚だ。室内の照明を落とすと、赤と緑の色に発光する。
+88||The arrangement of color looks like it's an answer to the puzzle on the console.|そのときの棚の配色が、例のコンソールに表示されたパズルの答えになっているようだ。
+89||I've recently determined that these lights come on when the room lights are turned off.|棚だ。室内の照明を落とすと発光することはわかった。
+90||I think I should have another look at it when it's lit up...|だが、なんとなくもう一度、発光したところを調べてみたほうがいいような気がする。
+91||A strange-looking set of shelves made up of hexagons and triangles.|変わったデザインの棚だ……。六角形と三角形で構成されている。
+93|Phi|Have you taken a close look at this thing? I think maybe these shapes are supposed to light up.|なあ、よく見ると、この六角形と三角形の部分、なんだか光りそうじゃないか？
+94|Sig|Really?|光る……？
+95|Phi|Yeah. ^It's got some sort of luminescent paneling...|ああ。特殊な発光パネルが組み込まれているように見えるんだが……。
+96||A set of shelves made up of hexagons and triangles. ^I wonder if it lights up...|六角形と三角形で構成された棚……。もしもこれが光るとしたら……。
+97||A set of shelves made up of hexagons and triangles. ^They light up when you turn off the room lights.|六角形と三角形で構成された棚。室内の照明を落とすと発光するらしい。
+99||A set of shelves made up of hexagons and triangles. ^They apparently light up red and green when the lights are turned off.|六角形と三角形で構成された棚。室内の照明を落とすと、赤と緑の光が点くようだ。
+101||Darkness makes the red chair indistinct...|闇の中にぼんやりと赤い椅子が……。
+102|Sig|It's a chair.|椅子があるな。
+103|Phi|Yup. And it's red.|うむ。赤い椅子だな。
+104||It's red. It's a chair.|赤い椅子だ。
+105||A red chair...|赤い椅子……。
+106|Phi|Let me chair a—|椅子に座っても―――
+107|Sig|No!|ダメっす！
+108||It's red. It's a chair.|赤い椅子がある。
+109||A green chair, sitting there all alone in the darkness...|闇の中にぼんやりと緑色の椅子が……。
+110|Phi|A chair...|椅子か……。
+111|Sig|Yes, and a green one at that.|ああ、色は緑だな。
+112||A green chair.|緑色の椅子だ。
+113||A green chair...|緑色の椅子……。
+114|Phi|Aaaahh...|よっこいしょ。
+115|Sig|Stop sitting around!|座るな！
+116||It's a green chair.|緑色の椅子がある。
+117||Floating in the darkness, a yellow chair simply _exists_...|闇の中にぼんやりと黄色の椅子が……。
+118||A yellow chair sits before me.|黄色の椅子がある。
+119||It's a chair. It's yellow.|黄色の椅子だ。
+120||A yellow chair.|黄色の椅子……。
+121|Phi|How do you make sure poor families can eat dinner together?|イスはイスでも食べられるイスはなーんだ？
+122|Sig|Uh, I dunno... Food drives?|えーと……アイス？あるいはライスか。
+123|Phi|Bzzzt! Wrong! ^The correct answer is: Chair table donations.|ブブーッ。正解はウグイスでした。
+124|Sig|No! Bad!|食うなよ！
+125||A yellow chair.|黄色い椅子がある。
+126||A console. ^There's a screen in the middle of it.|コンソールだ。中央にモニターが設置されている。
+127||A curved console. ^There's a screen set in the middle of it.|湾曲したコンソールだ。中央にモニターが設置されている。
+133||A long console. ^There's a screen in the middle of it.|横長の制御卓――コンソールだ。中央にモニターが設置されている。
+134||This is probably the main console.|おそらくここはメインのコンソールだろう。
+135||The main console. ^It has a screen embedded in the center.|メインコンソールだ。中央にモニターが設置されている。
+136||There are a pair of icons on the screen.|画面に２つのアイコンが表示されている。
+138||There's a weird-looking icon in the upper left corner of the screen.|画面の左上に奇妙な模様のアイコンが表示されている。
+140||There's a password input field in the center of the screen.|画面の中央にパスワードの入力ウィンドウが表示されている。
+144||There's an odd-looking icon in the upper left corner of the screen.|画面の左上に不思議な模様のアイコンが表示されている。
+150||There's an icon of an hourglass in the upper left corner of the screen.|画面の左上に砂時計のアイコンが表示されている。
+154|Sig|Damnit... ^I don't get it.|ダメだ……。わからん。
+155|Phi|This console has a red chair that goes with it, right?|このコンソールには赤い椅子が設置されてるな？
+156|Sig|Yeah. So?|だから、なんだ……？
+157|Phi|Nothing, it just caught my eye.|いや、なんとなく気になっただけだよ。
+158||I wonder what the password for this console is...|このコンソールのパスワードはなんだろう？
+159||I mean, Phi's right, the red chair _is_ eye-catching, but...|ファイが言ったように、赤い椅子が気にならないこともないが……。
+160|Phi|Hm... This console has a red chair, right?|なあ、このコンソールに設置された椅子の色は【赤】だよな？
+162|Phi|Well, have you thought that maybe it's connected to something else red in the room, then?|だとしたら、この部屋にある【赤いもの】と、なにか関係があるんじゃないかな？
+163|Phi|Like, maybe if you could find something red and some letters, that might be the password...|たとえば【赤いところに記されたなにか】が、パスワードになってるとか……。
+164|Sig|Hm... You might be on to something.|【赤いところに記された……なにか】か……。
+166||Phi thinks it might be around something red...|ファイは『赤いところに記されたなにかがパスワードになっているのでは？』みたいなことを言っていたが……。
+167|Sig|Damnit... ^What the hell is the password?!|くそっ……。パスワードは一体何なんだ。
+168|Phi|A green chair, huh...|緑色の椅子……。
+172||Phi was saying something about the chair and how it was green...|ファイは『緑色の椅子』とつぶやいていたが……。
+173||This console has a green chair.|このコンソールに設置された椅子の色は【緑】……。
+174||Green... ^Green...|【緑】……。【緑】……。
+175||Maybe the password is connected to something that's green?|もしかして、ここのパスワードは【緑色】のなにかと関係があるのでは……？
+176||Like maybe there's some green next to it or something...|たとえば『緑色のところに記されたなにかがパスワードになっている』とか……。
+178||I get the feeling it's connected to the color green somehow...|【緑色】となにか関係があるような気がするのだが……。
+179|Sig|Argh... ^What's the password...?|うーん、パスワードか……。まいったな。
+180|Phi|Let's look around a little more. ^Maybe we can find some kind of clue.|もう少しいろいろと調べてみよう。なにか手がかりが見つかるかもしれないし。
+182||No good. ^I don't know what the password is.|ダメだ……。パスワードがわからない。
+183||I sit in the yellow chair and cradle my head in my hands.|俺は黄色い椅子に座って頭を抱えた。
+185||I sit in the yellow chair and cradle my head in my hands.|俺は【黄色い】椅子に座って頭を抱えた。
+188||Now that I've solved the puzzle, it doesn't do anything when I touch it.|クリアしたせいだろうか。タッチしても反応がない。
+189|Phi|I've seen this icon before.|このアイコン、見覚えがあるな。
+190|Sig|It's just like the one on the other side...|向かい側のマシンと同じか……。
+192|Sig|I wonder what this icon means...|これ、なんのアイコンだろう……？
+193|Phi|Well, there's only one way to find out, right?|タッチしてみれば、わかるんじゃないか？
+194|Sig|Very true.|ああ、わかった。
+195|Sig|Ha! ^How do like you _that_, puzzle?!|うっしゃー！解けたぜ！
+196|Phi|It's too early to celebrate. Check your screen. ^You've got a new icon.|喜ぶのはまだ早い。新しいアイコンのお出ましだ。
+203|Sig|Okay, on it.|ああ、わかった。
+204|Phi|Oh, you figured it out. ^Not bad.|ほう、解けたのか。なかなかやるじゃないか。
+205|Sig|And my reward?|ご褒美は？
+206|Phi|Ha. ^Nice try.|ふっ……。残念だが私からはなにもない。
+207|Phi|Looks like Zero's got something for you, though...|その代わり、ゼロのほうからはあるみたいだぞ？プレゼントが……。
+208|Sig|You mean this new icon?|画面に表示された、この新しいアイコンのことか。
+209|Phi|Right.|そうだ。
+211||Nothing's happening. ^What's the deal with the screen up there, I wonder...|無反応だ。頭上のモニターが気になる。
+213|Phi|What're you doing?|おい、シグマ、なにをしている？
+214|Phi|This is just like the other one. ^Look up.|さっきと同じだよ。上だ。上を見るんだ。
+215|Sig|Hm? ^What was that noise?|あれ？なんだ、今の音……。
+216|Sig|Nothing happened on the screen...|これといって画面に変化はないようだが……。
+217|Phi|Look up. ^The one over your head.|上だ。頭上のモニターだよ。
+218|Sig|Huh...?|頭上の……？
+228|Sig|What the hell's that? It's not even a sentence...|なんだ、この中途半端な文章は……。
+229|Phi|"Will be me..."|【WILL BE ME.】……か。
+231||It says "Will be me" on the screen.|モニターに【WILL BE ME.】と表示されている。
+232|Sig|It's blank.|なにも映ってないな。
+233|Phi|Yeah, nothing at all.|ああ、画面は真っ暗だ。
+234||That's a pretty big screen, but there's nothing on it.|大きなモニターがある。なにも映っていない。
+235|Sig|That's not much of a sentence.|短い文章が表示されてるな。
+236|Sig|It just says "I was you."|【I WAS YOU】……だとさ。
+237|Phi|Hm...|ふむ……。
+238||It says "I was you" on the screen.|モニターに【I WAS YOU】と表示されている。
+239|Phi|That's a big screen.|大きなモニターだな。
+240|Phi|Blank, though.|なにも表示されていないが……。
+241|Sig|I don't think the power's on.|電源が入ってないみたいだな。
+243||Nothing happens when I touch it, probably because I finished the hourglass puzzle.|砂時計のパズルをクリアしたせいか、タッチしても反応がない。
+244|Sig|Is this icon supposed to be an hourglass?|これは……砂時計のアイコンか？
+245|Phi|Touch it and find out.|タッチしてみてくれ。
+246|Sig|Right.|了解。
+247|Sig|Ha! ^Got it!|うし！成功だ！
+248|Phi|Hm. ^Not bad.|ふむ。なかなかやるな。上出来だ。
+249|Sig|There's another icon on the screen now...|画面に新しいアイコンが……。
+250|Phi|Yes there is.|ああ、そのようだな。
+251|Sig|Damnit... ^I can't figure this out.|くそっ……。わからん。
+252|Phi|What are you talking about? ^This is a cakewalk.|なにを言っている。簡単なパズルじゃないか。
+253|Phi|You just have to see how many seconds each of those hourglasses counts, and enter those numbers at the bottom of the screen.|画面に表示された５つの砂時計、それぞれの秒数を求めて、下の空欄に入力すればいい。
+254|Phi|Make sense?|ただそれだけのことだろう？
+255|Sig|I know that, I just...|そんなことはわかってる。わかってるが……。
+256|Sig|Man, this is tough.|うーむ、難しいな……。
+257|Sig|Shoot. ^I can't solve it...|ダメだ……。解けん。
+258|Phi|Oh for goodness sake...|やれやれ……。
+259|Phi|We already have two hourglasses. ^A red one and a yellow one.|我々はすでに２つの砂時計を手に入れている。【赤】の砂時計と【黄色】の砂時計だ。
+260|Phi|How many seconds are the two we have? ^You should be able to use that to figure out the rest.|これら２つの砂時計は何秒計だ？それさえわかれば、あとは簡単じゃないか。
+263|Phi|You know what they say—the devil's in the details. Keep thinking about it.|とにかく七転八倒だ。何度も挑戦すれば、自ずと答えは見えてくるだろう。
+264|Sig|What about "don't sweat the small stuff"?|それを言うなら『七転び八起き』……だろ？
+265|Phi|Give me a break. ^You still don't get it?|おいおい、いい加減にしてくれ。まだわからないのか？
+267|Phi|How many seconds is the red hourglass?|【赤】の砂時計は何秒計だった？
+268|Sig|4 seconds.|【４秒計】だ。
+269|Phi|And the yellow one?|【黄色】の砂時計は……？
+270|Sig|11 seconds.|【11秒計】……。
+271|Phi|With those two we can also measure 7 or 15 seconds, right?|それじゃあ、その２つを使えば、まずは【７秒】と【15秒】が計れることになるよな？
+272|Sig|Yeah. 11 - 4 = 7 and 11 + 4 = 15.|11－４＝【７】11＋４＝【15】ってことか。
+273|Phi|Argh! A kid could do this! What is wrong with you?!|えーい、イライラする！このままでは百万回砂時計をひっくり返しても解けないだろう。
+275|Phi|Fine. ^I'll show you how to do it, just _pay attention_. ^The blue hourglass is the key.|仕方がない。ひとつだけ解き方を教えてやる。左から２番目にある【青】の砂時計についてだ。
+276|Phi|First, flip the yellow and blue hourglasses, and measure them together.|まず【黄色】の砂時計と【青】の砂時計をひっくり返して、同時に計測を始める。
+277|Phi|Since the blue one is obviously smaller, it'll stop and there'll be quite a bit of sand left in the yellow one.|すると【青】の方が明らかに砂の量は少ないから【黄色】の砂の落下は、いくらかを残して止まることになるだろう。
+278|Phi|Now you need to figure out how many seconds of sand are left in the yellow hourglass.|そうしたら次に、この残った【黄色】の砂が、何秒に相当するのかを調べればいい。
+279|Phi|You can do this by measuring it against the red hourglass.|【赤】の砂と同時に落下させて、計測してみるんだ。
+280|Phi|If they finish at the same time, then you've got your answer.|もしもこのとき、同じタイミングで砂の落下が完了したならば……。
+281|Sig|Yellow minus red would equal blue...right?|【黄色】の秒数－【赤】の秒数＝【青】の秒数……になるわけだな？
+282|Phi|Exactly.|そういうことだ。
+283|Phi|You're just _trying_ to piss me off now, aren't you?|シグマ、ふざけてるのか？本当に勘弁してくれ。
+285|Phi|Here's how you measure the pink one.|一番右端の砂時計――【桃色】の計り方はこうだ。
+286|Phi|First, flip the yellow and pink hourglasses.|まず【黄色】の砂時計と【桃色】の砂時計をひっくり返して、同時に計測を始める。
+287|Phi|Since the yellow one is obviously smaller, it'll finish when there's still sand left in the pink one.|すると【黄色】の方が明らかに砂の量は少ないから【桃色】の砂の落下はいくらかを残して止まることになるだろう。
+288|Phi|Now you just need to figure out how much sand is left in the pink hourglass.|そうしたら次に、この残った【桃色】の砂が、何秒に相当するのかを調べればいい。
+289|Phi|Measuring it against the red hourglass should give you your answer.|【赤】の砂と同時に落下させて、計測してみるんだ。
+290|Phi|You get it? If the sand finishes falling at the same time...|もしもこのとき、同じタイミングで砂の落下が完了したならば……。
+291|Sig|Yellow plus red equals pink, right?|【黄色】の秒数＋【赤】の秒数＝【桃色】の秒数……になるわけか。
+292|Phi|Yes. Now, try it again.|さあ、もう一度やってみるんだ。
+293|Phi|*Sigh* ^I can't believe I'm going to have to walk you through the whole thing...|はぁ……。やれやれ……。まいったな。結局、最後の最後まで教えてやらなければならないとは……。
+295|Phi|Listen carefully, okay? ^I'll show you how to measure the green one.|いいか、よく聞け。真ん中にある【緑】の砂時計の計り方はこうだ。
+296|Phi|...First, though, I need to make sure you know how many seconds the blue hourglass is.|と、その前に……【青】の砂時計は何秒計なのか、念のため確認しておこうか。
+297|Phi|You _do_ remember that, right?|もちろん知ってるよな？
+298|Sig|Well, the amount of time it takes for the blue hourglass to run out is the same as yellow minus red.|【青】の砂が落ち切るまでの時間は【黄色】の秒数から/【赤】の秒数を引いたものに等しい。
+299|Sig|So 7 seconds, in other words.|ゆえに【青】の砂時計は【７秒計】だ。
+300|Phi|Right. ^Keep that in mind for the next part.|ふむ。ではそれを踏まえた上で聞いてほしい。【緑】の砂時計の計り方は次の通りだ。
+301|Phi|Flip the red, blue, and green hourglasses.|まず【赤・青・緑】――３つの砂時計をひっくり返して、同時に計測を始める。
+302|Phi|When the red sand stops, the green and blue should pause.|すると【赤】の砂が落ち切ったところで【青】と【緑】の砂も止まるだろう。
+303|Phi|Just to make sure we're on the right track... ^How many seconds has it been?|さて、ここで問題……。今何秒経過した？
+304|Sig|The red hourglass is 4 seconds so...4 seconds.|【赤】の砂時計は【４秒計】だから【４秒】だ。
+305|Phi|And how much sand is left in the blue hourglass?|では【青】の砂時計に残っている砂の量は？
+306|Sig|7 - 4 = 3 seconds.|７－４＝【３秒ぶん】ってことになるだろうな。
+307|Phi|Good. ^Now flip the red one over and start measuring again.|よろしい。ではもう一度【赤】をひっくり返して、計測を再開することにしよう。
+308|Phi|Don't touch the blue or green ones, though. ^Got it?|ただしこのとき【青】と【緑】に触れてはならない。【青】と【緑】はそのままにしておくんだ。いいな？
+309|Sig|Got it.|了解だ。
+310|Phi|So how many seconds will it take for the sand to finish falling?|すると次に砂の落下が停止するのは何秒後のことになる？
+311|Sig|The blue will stop next so...3 seconds.|【青】の砂が落ち切ったときだから……【３秒後】か。
+312|Phi|And what do you get if you add that to the previous time?|さっきの時間と足すと……？
+313|Sig|Well, that would be 4 + 3 = 7 seconds.|４＋３＝【７秒】になるな。
+314|Phi|And how much sand in seconds is left in the red hourglass?|このとき【赤】の砂時計には何秒ぶんの砂が残ってる？
+315|Sig|4 - 3 = 1 second's worth.|４－３＝【１秒ぶん】
+316|Phi|All right. Now let's flip the blue hourglass and start our third measurement.|では、落ち切った【青】の砂時計を反転させて３度目の計測に取りかかろう。
+317|Phi|When will the sand stop falling this time?|次に砂の落下が止まるのは？
+318|Sig|When the red sand finishes, so...1 second.|残った【赤】の砂が落ち切ったとき……【１秒後】だ。
+319|Phi|And how much time is that in total?|これまでの経過時間は？
+320|Sig|7 + 1 = 8 seconds.|７＋１＝【８秒】
+321|Phi|So at this point how many seconds of sand are in the bottom of the blue hourglass?|ところでこのとき【青】の砂時計の『下のほうに』たまっている砂の量は、何秒ぶんになるだろう？
+322|Sig|1 second's passed since I flipped it, so that's 1 second's worth.|ひっくり返して初期状態に戻してから【１秒】経ったわけだから、当然のごとく【１秒ぶん】になるだろうな。
+323|Phi|So what does it mean if the green runs out in the same time it takes for that blue to accumulate?|じゃあ、その１秒ぶんの【青】の砂と、残った【緑】の砂の落ち切るタイミングが同じだったとしたら……？
+324|Sig|8 + 1 = 9 seconds.|８＋１＝【９秒】……。それが【緑】の砂の落下時間ということに……。
+325||So, the time it takes for the blue sand to finish falling is equal to the value of the yellow hourglass minus the red hourglass.|【青】の砂が落ち切るまでの時間は【黄色】の秒数から/【赤】の秒数を引いたものと同じみたいだ。
+326||The pink sand's time equal is to the yellow plus the red.|次に【桃色】の砂が落ち切るまでの時間だが、
+328||Lastly, the green sand is equal to twice the red sand's time, plus 1 second.|最後に【緑】の砂が落ち切るまでの時間――。
+330||Okay, let's give this another shot.|さあ、もう一度やってみよう。
+331|Phi|All right Sigma, you're done. ^You did the best you could. ^Why don't you lie down for a little while? You must be tired.|シグマ、わかったよ……。もういい。もう十分だ。おまえは精一杯がんばった。少し休むといい。疲れてるんだろう。
+332|Sig|No, I can do it. ^I can still—|いや、大丈夫だ。俺はまだ―――
+333|Phi|Then get serious!|だったら本気を出してくれ！
+334|Phi|If you screw this up again, I'm turning you in a human hourglass!|次でクリアできなかったら、おまえの胃袋に砂を突っ込んで人間砂時計にしてやるからな！
+336|Phi|Look, I'm just gonna tell you the answers, so _pay attention_!|いいか！？答えを教えてやるからよく聞け！
+337|Phi|The red hourglass is 4 seconds!|【赤】の砂時計は【４秒計】！
+338|Phi|Blue is 7! ^Green is 9!^¶Yellow is 11! ^Pink is 15!|【青】は【７秒計】！【緑】は【９秒計】！/【黄色】は【11秒計】で――【桃色】は【15秒計】だ！
+339||If Phi is right, then I just need to fill in the following numbers...|ファイの言った答えが正しいとするなら、
+340||04, 07, 09, 11, and 15.|空欄に埋めるべき数字は、左から順に……/【04・07・09・11・15】になるはずだが……。
+341||What are the numbers for the red and yellow hourglasses I found...?|手に入れた【赤】の砂時計と【黄色】の砂時計は、それぞれ何秒計だっただろう？
+342||I should check them again, just to be sure.|もう一度、念入りに調べてみたほうがいいかもしれないな。
+343||I don't think I can do much with just one hourglass.|基準となる砂時計は、もうひとつあったほうがいいような気がする。
+344|Sig|Huh... I don't get it.|うーん、わからんな……。
+345|Phi|We won't get anywhere here without some point of reference.|秒数がひとつもわからないんじゃあ、どうにもならないな。
+346|Sig|Yeah. If we had a couple of hourglasses we could use to measure against the others...|ああ、基準となる砂時計がない限り、他の砂時計が何秒計なのかは計りようがないわけで……。
+347|Phi|Anyway, let's keep looking.|とりあえず手がかりを探そう。
+349||I need a hourglass to use for reference before I can solve this puzzle. ^I should try and find one.|このパズルを解くためには基準となる砂時計が必要だ。まずはそれを探そう。
+350|Phi|Hey, hold on a minute there. ^Aren't you curious about these screens up here?|なあ、そのアイコンに触れる前に……上の９面モニターが気にならないか？
+351|Sig|Huh...?|上の……９面モニター？
+352||I wonder what the deal is with those nine screens...|上の９面モニターが気になる……。
+353||I can come back to the icon. Maybe I should check them out first...|このアイコンにタッチするのは、それを調べてからにしたほうがよさそうだ。
+354|Phi|You still screwing around with that thing?|おい、もう一度そのアイコンに触れるつもりか？
+355|Phi|I can't stop you I guess, but you really should check out those screens up there.|まあ、止めはしないがその前に、上の９面モニターを調べておいたほうがいいんじゃないか？
+357|Phi|Hey, look, there's something going on up here. ^Don't you think you should have a look?|なあ、上の９面モニターになにか表示されてるぞ。確認しておいたほうがいいんじゃないのか？
+359||Probably don't need to mess with this icon anymore.|もうこのアイコンに触る必要はないだろう。
+360|Phi|Hey! Look!|おい、見ろ！
+361|Phi|The screens changed!|上の９面モニターになにか表示されたぞ！
+363|Sig|What the heck is this?|なんだ、こいつは……。
+364|Phi|There's a different word on each one.|９つの画面のそれぞれに異なった単語が表示されている。
+365|Phi|I'd guess we're supposed to shuffle them around until they make a sentence.|どうやら『並べ替えて文章を作れ』ということのようだな。
+366|Sig|How?|並べ替える？どうやって……。
+367|Phi|Well, look at the screen underneath them.|もう一度下の画面――メインコンソールの画面を見るんだ。
+368|Phi|It's got the same words in nine squares.|９つのマス目に同じ文字が表示されているのがわかるだろう。
+369|Sig|So I'm supposed to use that console to move the words around?|つまり下の画面のほうを操って、なにか特定の文章を完成させればいいってわけか。
+370|Phi|That would be my guess.|たぶんな。
+371|Sig|Okay. ^Let's give this a shot, then.|わかった。とにかくやってみよう。
+372||...Well, I guess solving it again with the same sentence doesn't do much.|とりあえずクリアはしたが、作成した文章はさっきと同じ。
+373||Shoot.|あまり意味はなかったようだ。
+374|Phi|Ooh, nice work!|おお、すごいじゃないか、シグマ！
+375|Phi|Look! ^The screens changed!|見ろ！上の９面モニターの表示が……！
+376|Sig|Yeah. It's a different password this time.|ああ、変わったみたいだな。さっきとは別のパスワードが表示されてる。
+377|Sig|Ha! Just as I thought!|やっぱりか、思ったとおりだ！
+378|Phi|Yeah, looks like you got it. ^Good work.|うむ、正解したようだな。見事だ。
+379|Sig|Nothing's changed, though.|だが、この画面にはなんの変化もないな……。
+380|Sig|Well, at least not here.|ってことは……。
+381|Phi|Yeah. ^Take a look at the screens up on the wall.|そう、上だ。上の９面モニターだよ。
+382|Sig|Huh. I don't get it...|うーん、わからんな……。
+383|Phi|What? ^What's there not to get?|は？一体なにがわからないって言うんだ。
+384|Phi|You did it. You made the sentence.|文章の組み換えには、すでに成功してるじゃないか。
+385|Sig|Yeah, I know, but I feel like there might be another answer...|確かにそうなんだが、なんとなく、もうひとつの別の答えもあるような気がして……。
+386||Damn. No good...|うーん、ダメだ……。
+387||I feel like there's another solution, though...|なんとなく、別の答えもあるような気がするんだが……。
+388|Phi|Hey, you said you thought there might be another answer, right?|なあ、おまえはさっき『別の答えもあるような気がする』って言ってたよな？
+390|Phi|Well, how about just inverting the one you've got?|だったら思い切って、逆にしてみたらどうだ？
+391|Sig|Inverting...?|逆に……？
+392|Phi|Take out the words you used, and use the ones you hid.|さっき表示した単語のほうを消し去って、逆に消したほうの単語を残してみるんだよ。
+393|Sig|So try and make a sentence from the words I didn't use last time?|つまり、さっき消去した３つの単語を使って文章を作ってみるってことか。
+395||I should see if I can make a sentence out of the words I didn't use earlier.|さっき消去した３つの単語を使って文章を組み立ててみよう。
+397|Sig|Damnit. ^No dice.|くそっ……。わからないな……。
+398|Phi|Get a hold of yourself.|おいおい、しっかりしてくれ。
+399|Phi|I'm discounting on you.|これでも頼りにしてないんだからな。
+400|Sig|Hey! What's that supposed to mean?!|してないなら言うなよ！
+401|Sig|Huh... ^Why won't it work?|おかしいな……。なんでダメなんだ？
+402|Phi|Maybe you don't need some of these words.|不必要な単語があるからじゃないか？
+403|Sig|Hm... You think?|不必要な……単語？
+404||No good. ^I can't get it to work.|ダメだ……。上手くいかない。
+405||Phi seems to think maybe some of these words aren't necessary...|ファイは『不必要な単語があるからじゃないか？』と言っていたが……。
+406|Sig|Damnit...|うーん、まいったな……。
+407|Sig|What's the sentence supposed to be?!|一体どんな文章を作れば正解になるんだ？
+408|Phi|Maybe we don't have enough clues.|手がかりが足りないのかもしれんな。
+409|Phi|We should look around a bit more.|もう少し室内を調べてみよう。
+410|Sig|I don't have any idea what to do here...|うーん、弱ったな……。
+411|Phi|Don't be like that. ^You know what sentence you need to make, right?|なにを弱る必要がある。作るべき文章はもうわかってるんだろう？
+412|Sig|Yeah, sorta...|まあ、なんとなく……。

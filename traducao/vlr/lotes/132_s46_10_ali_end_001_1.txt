@@ -1,0 +1,209 @@
+367|Dio|You see this? You know what it is, don't you?|俺がいま持ってる装置……なんだかわからねえのか？
+368|Ali|O-Oh my God... Is that... Is that the detonator?|ま――まさか……起爆装置……。
+369|Dio|Exactly.|ご名答。
+370|Dio|Then I assume you know what happens if I press this button?|んじゃあ、このスイッチを押したらどうなるかも、わかるな？
+371|Ali|Yes, I think I do...|この施設には少なくとも２つの反物質爆弾が仕掛けられている……。
+372|Ali|I'm guessing it'll set off both of the bombs?|それらが爆発するのね……？
+373|Dio|Mmm, well, I wouldn't say "both"...|まあ、２つじゃないけどな。
+374|K|You mean there's still a number one bomb we haven't found.|【01】の爆弾も、どこかに設置されているのですね？
+375|Dio|Correct.|そうだ。
+376|Dio|And there's one more too...|それに加えてもうひとつ……。
+377|Clo|No... There're four bombs?!|４つもあるって言うの！？
+382|Dio|Add all that up, and you're looking at about four tons of explosive power.|合計すると、ＴＮＴ換算で４ｔ分の爆弾ってことになる。
+383|Dio|Those go off, and it's all over.|それが炸裂すりゃあ、おまえらは一巻の終わりだ。
+384|Dio|That's enough oomph to turn this whole place into a smoking crater.|この建物もろとも吹っ飛ばされて、跡形もなく消え失せることになるだろう。
+385|Ten|Aren't you forgetting something?|それはおまえとて同じじゃろうが……。
+386|Phi|That'd kill you too.|ディオ、おまえも死ぬことになるぞ……。
+387|Dio|So? I'm ready for that.|もとより覚悟の上だ。
+388|Dio|I've got spares.|俺にはスペアもいるから問題はない。
+389|K|Spares...? Is that what Sigma was talking about?|スペアというのは先ほどシグマさんが言っていた、あの？
+390|Dio|Yeah, clones.|そう、クローンのことだ。
+391|nov|I heard Alice whisper something to Clover.|と、そのとき……。
+392|Ali|Let's go, Clover.|四葉、いくわよ……。
+393|Ali|Show him all that training wasn't for nothing.|訓練の成果を見せてやりなさい。
+394|Clo|Huh? Oh, yeah. Right.|え、あ、うん……わかった。
+395|nov|Before I had a chance to ask them what was going on, they moved.|ふたりのささやき声が耳に届いた。
+397|Ali|Die you bastard!|ふざけんじゃないわよ、この青二才がぁ―――っ！
+398|Ali|Yeaaaaaaaaa!|ドゥリャァァァ――――ッ！
+399|nov|She roared and leapt toward Dio, Clover following just behind.|アリスが猛り狂ったような咆哮を放ち、ディオに向かって突進していく。
+401|nov|Alice threw a punch at Dio's face, and as he dodged Clover spun out from behind her.|アリスの拳がディオの眼前へと迫ると同時に、彼女は軽やかなステップを刻んで、アリスの背後から躍り出た。
+403|nov|Dio grunted and turned to focus on Alice, but Clover darted in and snatched the detonator from his hand.|ディオがアリスに気を取られている隙に、四葉はディオの手元から起爆装置を奪い取った。
+406|Ali|Clover, get him!|四葉、確保！
+407|Clo|Right!|了解！
+408|Clo|Sigma! Catch!|シグマ、持ってて！
+410|nov|Before I could respond, Clover had thrown the detonator at me.|答える間もなく、四葉は起爆装置をふわりと投げて寄こした。
+411|nov|I scrambled to grab it out of the air, and held it to my chest.|俺はあわててそれを胸元でキャッチ――。
+413|Dio|Damnit!|くそっ……！
+414|Dio|Stop...!|やめろ！
+415|Dio|Let me _go_!|放せ！
+416|Dio|I said let go of me, you asshole!|放せって言ってんだろうが、このくそアマ！
+417|nov|Yelling didn't do him any good, and Dio found himself subdued by the skillful teamwork of Alice and Clover.|抵抗も虚しく、ディオは女性ふたりの華麗な柔術によって、あっという間に組み伏せられてしまった。
+418|nov|Strangely, though, once they had ahold of him he stopped struggling.|ところがなぜかそれ以降、ディオは一切あらがう素振りを見せなかった。
+419|nov|I was reminded of a gazelle with its neck in the mouth of a lion....|ライオンに首を噛まれたトムソンガゼルのようにおとなしくなっている。
+420|nov|Had he surrendered?|観念したのか……？
+421|nov|Or did he have some trick up his sleeve?|それともなにかたくらみが……？
+422|nov|It didn't feel right.|あまりのディオの豹変ぶりに俺は不気味な予感を抱いた。
+423|nov|I didn't have to wait long for my misgivings to prove true.|その予感が的中したらしいとわかったのは、それからまもなくのことだった。
+424|nov|The detonator in my hand suddenly began to flash.|突如、手元にあった起爆装置のランプが点灯したのだ。
+425|Sig|Wh-What!?|な――なんだ……？
+426|Dio|Ha!|ぬはっ！
+427|Dio|Serves you right!|ぐはっ！
+428|Dio|Ah ha ha ha ha ha hahahahaha!|どぅははははははははっ……！
+429|Ali|What are you laughing at?!|なにがおかしいのよ！
+430|Dio|You! Her! All of you! God you're stupid.|いや～、おまえらのマヌケっぷりがあまりにも滑稽でな。
+431|Clo|What? Why?|どういうこと……？
+432|Dio|See that detonator you threw to Sigma?|今、シグマが持ってる起爆装置――。
+433|Dio|You activated it.|そいつはな、俺の体から１ｍ以上離れると、
+434|Dio|If it gets more than a meter away from me, it sets itself off.|爆弾に向かってタイマーを作動させるよう、命令を発信する仕組みになってるんだよ。
+435|Dio|We figured someone might try and take it away, so we put in a little...safeguard.|誰かに奪われた場合のことを想定して、そういう仕掛けが施されてるんだ。
+436|Dio|Since you two were kind enough to take it away from me...|要するに、アリスと四葉が余計なことをしてくれたおかげで、
+437|Dio|The bombs have gone from "remote control" to "countdown timer."|爆弾は『遠隔操作式』から『時限式』へと変わったってことだ。
+438|Dio|Go ahead and destroy the detonator if you want. Won't make any difference now.|したがって、もはや起爆装置を破壊しても無駄ってことになる。
+439|Dio|The bombs are going to go off no matter what.|爆弾に内蔵されたタイマーは、すでに作動しちまってるからな。
+440|Sig|How long do we have?!|タイムリミットは……！？
+443|Dio|About 30 minutes.|30分後だよ。
+444|Phi|Thirty minutes...|30分……。
+445|Ten|Oh no...|たったの……30分しかないと言うのか……。
+446|Dio|My condolences.|ご愁傷様。
+447|K|What can we do to stop them?!|どうすれば止められるんですか！？
+448|Ali|I told you that already.|それは話したでしょう？
+449|Ali|First we need the device that allows us to input information...|まずはパスワードの入力装置が必要……。
+450|Ali|Then we plug it into each bomb and enter the codes.|次にその装置を爆弾に接続して、緊急解除用のパスワードを入力すれば……。
+451|Dio|Hey, Alice, who the hell are you?|なあ、アリス、おまえ一体何者なんだよ……？
+452|Dio|How do you know all this?|どうしてそんなことを知ってる……？
+453|Ali|None of your damn business.|答える義理はないわ。
+454|Ali|Just tell me where the input device is.|それよりも、入力装置がどこにあるのか教えなさい。
+455|Dio|Ha. Well, _that's_ none of _your_ damn business.|ケッ、それこそ答える義理はないね。
+456|Dio|Yeagh! Fuck! Stop! You're gonna break it!|痛い！バカ！やめろ！腕が折れる！
+457|Ali|Of course.|そりゃそうよ。
+458|Ali|That's the plan.|折ろうとしてるんだもの。
+459|Dio|Please! Stop!|頼む！やめてくれ！
+460|Ali|Just tell me what I want to know.|入力装置のありかを教えたらね。
+463|Dio|Eyaaaaaaarrrrrgh!|うぉぉおおぉぉおぉぉおおぉぉおぉぉおおぉおぉぉおぉぉ――――――――――――――っ！！！！
+464|Dio|Okay! Okay, I'll tell you!|わかった！わかった、言うよ！
+465|Dio|It's in my coat! The right-hand pocket!|コートの――右のポケットの中だ！
+466|Ali|Clover, check it out.|四葉、調べて。
+467|Clo|Right.|うん。
+468|nov|She nodded, and started digging through his pockets.|四葉はうなずくと、ディオのポケットを探り始めた。
+469|nov|After a few minutes...|しかし……。
+470|Clo|It's no use!|ダメ！
+471|Clo|There's nothing here!|なにも入ってないよ！
+472|Ali|Did you lie to me?!|もしかして、嘘を教えたの？
+473|Dio|No!|嘘じゃねえって！
+474|Dio|I swear! Keep looking!|もう一度ちゃんとよく調べてくれ！
+475|Clo|Oh...wait...|あ……待って……。
+476|Clo|There _is_ something in here.|なにかあるみたい……。
+477|nov|Clover pulled her hand from his pocket and held it out.|つぶやいて、四葉が握りしめた手の平をポケットから引き抜く。
+480|Sig|Is that a...pill? Like for medicine?|薬の……カプセルか……？
+481|Clo|Hey, what is this?|ねえ、なんなのよ、これ……？
+483|Dio|I can't see it.|よく見えねえな。
+484|Dio|Bring it over here.|もっと顔の前に近づけてくれよ。
+485|nov|Clover frowned and moved closer to Dio, holding the pill out toward him—|言われるがままに、四葉がカプセルをディオの前に差し出して見せる。
+487|nov|Suddenly he moved, his right hand snaking out to grab the pill from Clover's hand.|ディオは空いていた右手を使って、四葉の手から素早くカプセルを奪い取った。
+488|nov|Before anyone could react, he shoved it into his mouth.|それをすかさずくちの中へと放り込む。
+489|nov|I heard a tiny "crack" as he bit down on it.|カプセルを噛み砕く音が……響いた。
+490|nov|Almost immediately he grimaced in pain.|ディオの顔に変化が表われたのは、それから数秒後のことだった。
+491|Dio|Urgh...|ぐっ……。
+492|Dio|Hnnngh...|ううぅぅぅ……。
+493|Dio|Hurk...|ぐはぁぁぁ……。
+494|Ali|Shit!|し、しまった――！
+495|Ten|Wh-What?!|な、なんじゃ！
+496|Ten|What was that?!|なにを飲んだんじゃ！
+497|Phi|Poison, I'd guess.|おそらく――毒薬だ。
+498|Clo|Wh-What?!|そ、そんな……。
+499|Ali|Damn...|くっ……！
+500|Ali|How could I be so stupid...|私としたことが、うかつだったわ……。
+501|Dio|Hurrrrkkk...|うぐっ……。
+502|Dio|Urrrgghh...|うぉぉぉ……。
+503|Dio|Arrrgh...!|あぁぁ……。
+504|nov|His eyes rolled up into his head, and flecks of spittle began to trickle out from the corners of his mouth.|ディオは白目を剥いて、くちから泡を吹き出している。
+505|nov|I grabbed him by the hair and shook.|俺はその髪をつかむと、首を持ち上げて叫んだ。
+506|Sig|What the hell are you doing?!|テメエ！
+508|Sig|Where's the input device?!|入力装置はどこにあるんだ！
+511|Dio|Lost it...in my couch...back home...|うちの玄関に……忘れてきた……。
+512|Sig|Don't screw with me!|ふざけんなよ、この野郎！
+513|Dio|Unnnngh...|うぅぅ……。
+514|Dio|Aaah...|あぁぁ……。
+516|Phi|Don't tell us.|それじゃあ解除用のパスワードだけでもいい。
+517|Phi|How about you give us the deactivation codes instead?|教えてくれ。
+518|Dio|Deactivation...?|解除用の……パスワード？
+519|Dio|Ha... You guys are persistent.|ったく……しつこい奴らだな……。
+520|Dio|Fine...|わかったよ……。
+521|Dio|Not gonna do you...much good anyway...|どっちにしろ……入力装置がなけりゃあ……どうにもならねえんだしな……。
+522|Dio|I'll tell you...|教えてやろう……。
+523|Dio|But you only get...one...|ただし……ひとつだけだ……。
+524|Dio|This is the deactivation code...for bomb...three...|【03】の……パスワードだけを……教えてやる……。
+525|Dio|Ready...?|その文字列は――
+526|Dio|L X Q...L H C...N M R...|【ＢＫＺ……ＸＣＮ……ＫＫＲ】……だ。
+527|Sig|What about the other three?!|他の３つは――！
+528|Sig|Tell us the other three!|残りの３つのパスワードは何なんだ！
+529|nov|He didn't even seem to hear me.|ディオは質問には答えずに、こう言った。
+530|Dio|My body will...be a part of the foundation of a...bright future...|俺は……新たなる人類の未来の……礎となるんだ……。
+531|nov|His voice was weak, and more foam was dribbling out of his mouth.|泡にまみれたくちもとから、かすれた声がこぼれる。
+532|Dio|Such a...beautiful...world...|ああ、新世界の光明――
+533|Dio|May Brother live...in everlasting...glory...|ブラザーに……永久の……栄えあれ――。
+534|nov|Those were the last words Dio spoke.|それがディオの残した最期の言葉となった。
+535|nov|He died with a strange, happy smile.|彼は去り際に恍惚の表情を浮かべて、まもなく息を引き取った。
+538|Sig|Damn...|くそっ……。
+539|Clo|He only gave us the password for one of the bombs.|結局、爆弾【03】のパスワードしかわからなかったね。
+540|Clo|This is bad...|どうするの？
+541|Clo|What are we going to do?|これから……。
+542|Sig|I don't know...|どうするって言ったって……。
+543|Phi|How much time have we got?|爆発まで、あと何分だ……？
+544|K|Twenty-five minutes.|25分です。
+545|Phi|Are you sure?|それは確かな数字か？
+547|K|When he told us the time, I checked my bracelet.|実はディオさんからタイムリミットを聞いたときに、バングルの時刻を確かめておいたのです。
+548|K|It said exactly thirty minutes.|そのときの表示は、ちょうど30分でした。
+549|Ten|You mean the bombs are gonna go off the same time the next set of doors opens?|つまり、次の第１扉が開くまでの残り時間と、爆弾が爆発するまでの残り時間は同じというわけじゃな？
+551|K|The time on your bracelet is the time we have left.|ところで、現在の残り時間はというと……。
+552|Sig|Oooooh...|なるほど……。
+553|Sig|So...25 minutes.|25分か……。
+554|Ali|This isn't good...|まずいわね……。
+555|Ali|I was hoping that we might be able to escape through the white doors, but...|最悪の場合は【白の扉】の先へと逃げ込めば、もしかしたらなんとかなるかもしれないって思ってたけど……。
+556|Clo|It takes five minutes for the primary door to open and close.|第１扉が開放されてから閉鎖されるまでには５分かかる。
+557|Clo|So...|だから……。
+558|Ali|Yes, I know.|ええ、そう……。
+559|Ali|There's no way we can get through them before the explosion happens.|爆発の前に先に進むのは不可能ってことになるわ……。
+564|Phi|Well, there's no point just standing around.|とにかく、じっとしていても仕方がない。
+565|Phi|We should start looking.|捜索を開始しよう。
+566|Phi|We need three things.|探さなければならないものは３つある。
+567|Phi|The password input device...|パスワードの入力装置と……
+568|Sig|And the remaining two bombs, right?|残りの爆弾、２つだな？
+570|Clo|We also need passwords for all the bombs other than number three.|あとは【03】以外のパスワードも見つけ出さないと……。
+571|Phi|Exactly.|確かに……。
+572|Sig|Maybe Dio has a note or something?|ディオの奴、なにかメモみたいなものは持ってないか？
+573|Ali|Hold on.|待って。
+574|Ali|Let me check.|調べてみるわ。
+575|nov|She knelt down and quickly checked his pockets and sleeves, then sat back on her heels, frustrated.|アリスは身を屈めて、ディオの体を隅々まで調べると……
+576|Ali|Damn...|ダメ……。
+577|Ali|He's clean.|なにも持ってないみたい……。
+578|nov|She looked pale.|そう言って、血の気の失せた頬を引きつらせた。
+579|Phi|Then we'll just have to hope we find it somewhere.|ならば、どこかに隠されていることを祈って、探索するしかあるまい。
+580|Phi|Tenmyouji can you go tell Luna what's happened?|天明寺、このことをルナに伝えておいてくれないか？
+581|Ten|Right.|わかった。
+582|Ten|I'm on it.|了解じゃ。
+583|Phi|Good. The rest of you, let's move out!|よし、それでは行こう！
+584|Phi|We can do this.|各自健闘を祈る。
+585|Phi|Let's go!|――散開！
+586|nov|We all took off at a run, heading to different parts of the building.|ファイの号令に従って、俺たちはいっせいに倉庫を飛び出していった。
+587|nov|But...|だが……。
+588|nov|All of our searching turned up nothing.|必死の捜索にもかかわらず、発見されたものはなにひとつなく……。
+589|nov|And as we searched...|ただ……。
+590|nov|The clock kept ticking.|無情にも時間だけが、刻々と過ぎ去っていき……。
+599|nov|Then at last, the Chromatic Doors opened.|そしてついに……。
+602|nov|Our time had run out.|俺たちは終わりの時を迎えることとなった。
+603|nov|We watched the white doors open...|目の前には開け放たれた【白の扉】――。
+604|nov|Were they doors to heaven...?|それは天国への扉なのか……？
+605|nov|Or to hell?|あるいは地獄への……？
+606|nov|The thought barely had time to flutter through my mind before everything went white.|などと考えているあいだに――
+608|nov|We didn't even have time to say goodbye.|別れの言葉を交わしている余裕さえなかった。
+609|nov|A thousand emotions flooded my brain in those last moments.|俺は自分の無力さを嘆いた。
+610|nov|Why?|なぜ……。
+611|nov|How?|どうして……。
+612|nov|How had we ended up this way?|なんでこんなことに……。
+614|nov|Then a blistering wave of heat, like the surface of the sun itself, wiped out any lingering thoughts.|しかしその疑問符も、直後に襲ってきた猛烈な熱風によって吹き飛ばされ……。
+615|nov|My consciousness slipped away into a bottomless pool of darkness.|次の瞬間には、俺の意識は底なしの闇の中へと呑み込まれていた。
+616|nov|Neither heaven nor hell...only the void.|そこは天国でも地獄でもない、完全なる虚無に支配された世界だった。
+617|sysmes|Decode the password using 198449351.¶You will have six chances to succeed.¶Fail, and the game is over.|【198449351】を手がかりにして/暗号を解読してください。/【６回】連続で解読に失敗すると/入力画面を抜けます。
+618|sysmes|The code sheet won't be displayed when you input your answer, so it would be wise to solve it now. The key is 198449351.|なお入力時は、暗号文は表示されないため/今ここで解読しておく事をお勧めします。/キーナンバーは【198449351】です。
+619|sysmes|Remember, the key is 198449351.¶Closing this window will take you to the input screen.|キーナンバーは【198449351】――。/このメッセージウィンドウを閉じると/入力画面に突入します。

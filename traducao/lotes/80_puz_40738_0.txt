@@ -1,0 +1,330 @@
+480|淳平|I know.▼|そうだ。▼
+503|淳平|If I use these matches to light the candle...▼|このマッチでロウソクに火を点ければ・・。▼
+517|紫|Is that a shower curtain? ^It looks like it's probably waterproof.▼|シャワーカーテンでしょうか。^水を弾くように加工されてるみたいです。▼
+795|紫|There are some metal rings along this edge, probably so you can hang it off a pole with some hooks on it.▼|端の所に金具が付いてるので、レールにフックがあれば掛けられそうですね。▼
+870|淳平|This thing's pretty big...▼|広げてみると、結構デカイな。▼
+460|紫|Huh? ^Hey...▼|ん・・？　^あれ・・？▼
+622|紫|Look, Jumpy. ^There's hole in the curtain, like a bug chewed through it or something.▼|淳平くん。^そのカーテン、虫食いみたいな穴が開いてますよ。▼
+557|HERO|It's a shower curtain. ^It has a hole in it.▼|シャワーカーテンだ。^一部に虫食いのような穴が開いている。▼
+299|サンタ|A curtain, huh.▼|カーテンか。▼
+903|サンタ|Well, it's got all these metal rings, probably so you could hang it from something, you know?▼|端の所に金具が付いてるから、レールにフックがあれば掛けられそうだな。▼
+960|八代|Yes, but it doesn't look like a normal curtain.▼|でも、ただのカーテンじゃなさそうね。▼
+780|八代|The way it feels... I think it's probably waterproof.▼|この質感・・防水加工が施されてるみたい。▼
+928|八代|Which would make this a shower curtain.▼|もしかしたら、シャワーカーテンじゃないかしら？▼
+319|淳平|A shower curtain, huh...▼|シャワーカーテン、か・・。▼
+544|サンタ|It's a folded-up shower curtain.▼|折りたたまれたシャワーカーテンだ。▼
+390|サンタ|Damn, that thing's big, if you open it up.▼|広げてみると、かなりデカイな。▼
+683|八代|Oh, there's a hole... Like a bug ate through it, or something.▼|ねえ、それ、虫食いみたいな穴が開いてない？▼
+676|サンタ|Oh you're right. ^Think maybe it was a peeping tom?▼|ああ、ほんとだ。^出歯亀野郎があけたのか？▼
+584|HERO|I'll bet Lotus would sure make the perv hurt.▼|（ちなみに出歯亀とは、のぞき見趣味のある変態野郎のことだ）▼
+501|八代|If I catch him, you won't hear a peep out of the jerk--I'll knock him into tom-morrow.▼|『上にまいりま～す』▼
+751|サンタ|That's tom much.▼|それは出歯亀じゃなくて、ただのデパガだ。▼
+559|HERO|It's a shower curtain.▼|シャワーカーテンだ。▼
+763|HERO|The jury's still out on whether or not it was the work of a pervert, but there's a hole in it.▼|エロイ人があけたのか、一部に穴があいている。▼
+558|HERO|It's a shower curtain. ^There's a hole in it.▼|シャワーカーテンだ。^一部に穴があいている。▼
+318|HERO|A shower curtain with a hole in it.▼|穴のあいたシャワーカーテン・・。▼
+934|淳平|Why am I holding this...?▼|なんでこんなもの、持って来ちまったんだ・・？▼
+337|HERO|Ah well. I'll just throw it away later.▼|あとでどこかに捨てておこう。▼
+556|HERO|It's a shower curtain with a hole in it. ^I'll throw it away later.▼|穴のあいたシャワーカーテン。^あとでどこかに捨てておこう。▼
+307|紫|A key... ^Do you think it's the key to the dresser?▼|鍵・・ですね。^ドレッサーの鍵でしょうか。▼
+546|HERO|It's a key we found in the dresser.▼|ドレッサーの中に入っていた小さな鍵。▼
+637|HERO|Maybe I can use it on another, similar dresser?▼|同じタイプのドレッサーに使えるかもしれない。▼
+605|八代|Junpei. ^Did you find this key in the other room?▼|淳平くん。^この鍵って向こうのドレッサーで見つけたのよね？▼
+953|淳平|Yeah.▼|ああ。▼
+785|サンタ|Then maybe that means...▼|ってことは、もしかしたら・・。▼
+562|HERO|It's a small key I found in a dresser.▼|ドレッサーの中に入っていた小さな鍵。▼
+473|HERO|I found it in the other room, but maybe...▼|向かいの部屋で見つけたものだが、もしかしたら・・。▼
+532|紫|It looks like some kind of tile. ^Probably ceramic, by the feel of it.▼|何かのプレートみたいですね。^材質は陶器みたいです。▼
+781|紫|The way the design on it cuts off is kind of weird, though... I think maybe it's supposed to match up with other plates.▼|模様の切れ目が不自然なので、他のプレートと合わせるのかも・・。▼
+324|HERO|A tile with a black and white pattern on it.▼|白黒模様のプレートだ。▼
+747|八代|That's a strange design... ^Is it ceramic?▼|変わった模様のプレートね。^材質はセラミックかしら？▼
+524|八代|It doesn't look like there are any puzzles in it...▼|特に仕掛けはないようだけど・・。▼
+536|紫|It's a black and white tile...▼|白黒模様のプレートですね・・。▼
+450|紫|Hmm... I...I think I've seen that pattern somewhere before...▼|うーん、その模様、どこかで見たことがあるような・・。▼
+438|八代|Hey, don't you think the pattern on that tile looks like something?▼|ねえ、そのプレートの模様、何かに似てると思わない？▼
+951|サンタ|Yeah... I think I saw it somewhere...▼|ああ、そういや、見覚えが・・。▼
+647|八代|Maybe we need to put that tile in the frame...▼|もしかしたらそのプレート、あそこに嵌め込むんじゃないかしら？▼
+649|サンタ|Maybe...▼|かもな・・。▼
+565|HERO|It's a tile with a black and white pattern on it. ^I think I'm supposed to insert it somewhere.▼|白黒模様のプレートだ。^おそらくこれを嵌める場所は・・。▼
+930|紫|Who would have thought this would be hidden in the bathroom, huh?▼|バスルームにこんなものが隠されてたなんて・・。▼
+962|紫|You did a good job finding it.▼|それにしても、よく見つけられましたね。▼
+199|淳平|...▼|・・・・。▼
+724|紫|So one side has a design like the rest of the bathroom tiles...▼|片側はバスルームのタイルの模様に、▼
+188|紫|...And the other side has the black and white design.▼|その裏側は、白黒の模様になってるみたいですね。▼
+491|紫|I think I've seen that pattern somewhere before...▼|なんかその模様、どこかで見たことがあるような・・。▼
+858|HERO|This is the tile I pulled off the bathroom wall. ^It looks like one of the bathroom titles on one side, and has that black and white pattern on the other side.▼|浴室の壁から取りはずしたプレート。^片側は白黒模様になっている。▼
+606|八代|Junpei. ^Where did you find this?▼|淳平くん。^こんなもの、どこで見つけてきたの？▼
+534|淳平|It was on the wall in the other bathroom.▼|向かいの部屋のバスルーム、そこの壁に嵌め込まれてたんだ。▼
+426|サンタ|Heh. Good job.▼|ほぅ～、なかなかやるじゃねえか。▼
+474|八代|I get it... One side has the same pattern as the rest of the bathroom tiles...▼|よく見ると、片側はバスルームのタイルの模様になってるのね。▼
+942|サンタ|Yeah, and the other side has that black and white pattern.▼|その裏側は、白黒の模様になってるみてえだな。▼
+859|HERO|This is the tile I took from the bathroom wall. ^The side that doesn't match the other tiles has that black and white pattern on it.▼|浴室の壁から取りはずしたプレート。^片側は白黒模様になっている。▼
+539|紫|It's a box of matches. ^There are matches inside, obviously.▼|マッチ箱ですね。^中には当然マッチが入ってます。▼
+437|淳平|Hey, do you think we could burn down that door at the end of the hallway with these matches?▼|なあ、このマッチで、通路の突き当たりの扉を燃やせないかな？▼
+664|淳平|Not gonna work, huh...▼|無理・・だよな・・。▼
+952|紫|Yeah...▼|ですね・・。▼
+845|HERO|They're matches. ^I could probably light something small on fire with them.▼|マッチだ。^何か小さな物になら火を点けられそうだ。▼
+846|八代|They're matches.▼|マッチね。▼
+844|八代|They won't be enough to set fire to anything very big.▼|本数があまりないから、大きなものは燃やせそうもないわ。▼
+455|淳平|How about that door at the end of the hallway?▼|じゃあ、通路の突き当たりの扉を燃やすっていうのは・・。▼
+660|八代|No. Are you an idiot?▼|無理に決まってるでしょう？▼
+904|サンタ|Well, maybe there's a way...▼|いや、そうとは限らないぜ？▼
+895|サンタ|We might be able to use Junpei's clothes to build a bigger fire...▼|淳平の着てる服を燃やして、炎を大きくすれば・・。▼
+878|淳平|U-Um... No.▼|お、おまえなぁ・・。▼
+932|サンタ|Whoa! ^This is one of those Mars symbols!▼|うおっ！！　^このマーク、火星のマークじゃねえか！！▼
+758|八代|The door at the end of the hallway!▼|通路の突き当たりにあったドア――▼
+528|八代|It has the same symbol engraved on the keyhole!▼|そこの鍵穴のところに記されてたのと同じマークね！▼
+789|サンタ|Then...that's gotta mean...▼|ってことは・・！▼
+956|八代|Yes! We can use this key to get through that door!▼|その鍵を使えば、たぶん先に進むことができるはずよ！▼
+304|HERO|A key with a Mars symbol on it.▼|火星のマークが刻まれた鍵。▼
+897|HERO|We should be able to use this to open the door at the end of the hallway.▼|これを使えば、通路の突き当たりのドアを開けそうだ。▼
+945|サンタ|Yeah, that's the key with the Mars symbol on it.▼|火星のマークが刻まれた鍵だな。▼
+964|サンタ|You know what that means, right?▼|って、そんなこと、今さら言うまでもなくわかってんだろ？▼
+899|サンタ|We used that thing to open the door, and now we're out here.▼|その鍵が見つかったから、こうして通路に出てきたんじゃねえか。▼
+740|八代|That key will open this door!▼|その鍵を使えば、すぐそこにあるドアを開けるわ。▼
+379|八代|Come on! What are you waiting for?!▼|さあ、行きましょう！▼
+547|HERO|It's a key with a Mars symbol on it.▼|火星のマークが刻まれた鍵。▼
+867|HERO|This should open the door at the end of the hallway.▼|これを使えば、通路の突き当たりのドアを開けそうだ。▼
+851|紫|This is a candle on a candlestick.▼|鉄の燭台に刺さったロウソクですね。▼
+553|紫|It's a pretty big one. If we light it, it should burn really bright.▼|芯が太いので、火を点けたらかなり明るくなりそうですけど・・。▼
+294|HERO|A candle on a candle stick.▼|燭台に刺さったロウソク。▼
+509|HERO|If we light this, it'll give us some, uh, light.▼|火を点ければ照明の代わりになるかもしれない。▼
+540|八代|It's a candle, Junpei. ^It's on an iron candlestick.▼|ロウソクね。^鉄の燭台に刺さってるわ。▼
+745|サンタ|That's a pretty big candle.▼|ずいぶん太いロウソクだな。▼
+508|サンタ|If we light it, it'll probably get really bright.▼|火を点けたら、かなり明るくなりそうだ。▼
+295|HERO|A candle on a candlestick.▼|燭台に刺さったロウソク。▼
+777|紫|The tip of that candlestick looks like a key, doesn't it?▼|燭台の芯のところが鍵みたいになってますね。▼
+497|紫|I wonder if you might be able to use it somewhere...▼|どこに使う鍵でしょう・・？▼
+467|紫|I don't see any keyholes around here that would fit it, though.▼|この部屋には、合いそうな鍵穴はないと思いますが・・。▼
+523|HERO|It appears that part of the candlestick is a key.▼|燭台の芯の部分が鍵になっているようだ。▼
+658|HERO|No keyhole that'll fit it in this room, though.▼|この部屋には、適合しそうな鍵穴は見当たらない。▼
+769|八代|The part of the candlestick where the candle goes looks like a key.▼|その燭台、ロウソクを刺す部分が鍵みたいになってるわ。▼
+305|サンタ|A key, huh...▼|鍵・・。^鍵か・・。▼
+488|サンタ|I think I ran into a lock I couldn't open earlier...▼|そういや、鍵がかかって開かないところがあったような・・。▼
+697|HERO|Part of the candlestick is a key, apparently. ^Guess I'd better try and find the lock it goes to.▼|燭台の芯の部分が鍵になっている。^適合する鍵穴を探してみるか。▼
+597|紫|Jumpy, you lit the candle.▼|淳平くん、ロウソクに火を点けたんですね。▼
+950|淳平|Yeah. ^You want me to light your heart on fire?▼|ああ。^おまえの心にも火を点けてやろうか？▼
+598|紫|Jumpy... ^Don't quit your day job, okay?▼|淳平くん・・。^寒いです。▼
+310|HERO|A lit candle. ^Should give us some light.▼|火の点いたロウソクだ。^照明の代わりになりそうだが・・。▼
+726|サンタ|So, you lit the candle.▼|なるほど、ロウソクに火を点けたのか。▼
+592|八代|I'm sure it'll be a light in dark places, when all other lights go out.▼|それを使えば、暗闇の中も照らせそうね。▼
+308|HERO|A lit candle. ^I can feel the heat it's putting out...▼|火の点いたロウソク。^グリップの部分に熱が伝わってくる。▼
+335|HERO|Actually it's...pretty hot... ^I'd kinda like to set it down...▼|熱い・・。^できればどこかに置きたいのだが・・。▼
+309|HERO|A lit candle. ^It's hot, and I don't want to hold it any more.▼|火の点いたロウソク。^熱いので早くどこかに置きたい。▼
+377|紫|Come on Jumpy, let's go!▼|さあ、行きましょう、淳平くん！！▼
+348|淳平|All right. Let's go!▼|よし、行こう！！▼
+959|淳平|Yes! ^It unlocked!▼|うしっ！！　^鍵が開いたぜ！！▼
+418|八代|Good job, Junpei!▼|やったわね、淳平くん！▼
+419|サンタ|Good, now we can get going.▼|これで先に進むことができるな。▼
+387|サンタ|C'mon, what're you guys standing around for?! Let's get outta here!▼|さあ、ぐずぐずしてねえで、さっさと行こう！▼
+805|HERO|There's a Mars symbol engraved on the keyhole.▼|鍵穴の上に火星のマークが刻まれている。▼
+424|紫|H-Hey, Jumpy! ^Where are you going!?▼|ちょ、ちょっと淳平くん！　^どこに行くつもりですか！？▼
+684|淳平|Oh, uh... I was gonna go get you...▼|あ、いや、おまえを呼びに行こうと思ったんだが・・。▼
+478|紫|I know, Santa told me.▼|サンタさんが声をかけてくれたんです。▼
+381|紫|Come on. Let's go!▼|さあ、行きましょう！▼
+833|HERO|There's nothing left in this room. ^I wanna get out of here, and back into the hallway.▼|もうこの部屋に用はない。^早く通路の先に進もう。▼
+892|八代|We don't have any reason to go back there, Junpei.▼|淳平くん、戻る必要なんてないでしょう？▼
+380|八代|Come on!▼|早く先に進みましょう！▼
+743|紫|That vase looks expensive!▼|高そうな壺ですね！▼
+496|紫|I wonder how much we could get for it...▼|売りさばいたらいくらくらいになるんでしょう！？▼
+356|淳平|Are you gonna steal it?!▼|盗む気かっ！▼
+428|紫|Hehehe...▼|えへへへへっ・・。▼
+625|HERO|Looks like a valuable vase. ^Empty though.▼|高そうな壺が飾ってある。^中は空っぽだ。▼
+533|HERO|It looks like there's a room to the [right of the vase]...▼|[壺の右側にも]部屋があるようだが・・。▼
+823|HERO|There's a room to the [right of the vase]...▼|[壺の右側にも]部屋が・・。▼
+596|紫|Jumpy, where are you going?▼|どこに行くんですか、淳平くん。▼
+884|淳平|Um, I was thinking of going over to Lotus's room...▼|いや、八代たちのいる部屋に・・。▼
+399|紫|Do you think maybe you could look around here a little more before you go?▼|だったら、もう少し調べてからにしてください。▼
+819|紫|There's a lot for me to do here all by myself...▼|私ひとりで全部見るのは・・ちょっと・・。▼
+725|紫|So you think you could help me look around a little more before you go?▼|向かいの部屋に行くなら、もう少し調べてからにしてもらえないですか？▼
+382|紫|Could you help me look around a little more before you go?▼|向かいの部屋へ行くのは、もう少し調べてからにしてください。▼
+594|紫|Jumpy, wait.▼|淳平くん、待ってください。▼
+396|紫|Did you look at the area around the bed?▼|ベッドの近くとかも、ちゃんと調べてくれましたか？▼
+936|紫|Why...?▼|どうして・・？▼
+920|淳平|What do you mean "why"? I'm just gonna go check up on them.▼|どうしてって・・ちょっと様子を見に行くだけだよ。▼
+520|淳平|Is there something wrong with that?▼|いけないか？▼
+905|紫|Well, no...▼|いけなくはないですけど・・。▼
+376|紫|Come back soon!▼|すぐに戻って来てくださいね！▼
+735|淳平|Sure thing.▼|ああ、わかったよ。▼
+587|淳平|I'll leave the rest to you.▼|じゃあ、あとは任せたぞ。▼
+736|紫|Sure. ^Leave it to me.▼|はい。^任されました。▼
+345|HERO|All right, off to the other room...▼|そして向かいの部屋へ・・。▼
+761|HERO|The exit.▼|部屋の出入口だ。▼
+631|HERO|Lotus and Santa are in the room on the other side.▼|通路を挟んだ向かい側に、八代たちのいる部屋がある。▼
+590|淳平|I'm gonna go check up on them...▼|行ってみるか・・。▼
+339|淳平|Ahhh.▼|よっこいしょ。▼
+595|紫|Jumpy, what are you doing?!▼|淳平くん、何やってるんですか！▼
+894|紫|We don't have the time to be relaxing on a sofa!▼|ソファなんかに座ってる場合じゃないでしょう！？▼
+563|HERO|It's a sofa.▼|ソファだ。▼
+638|HERO|Maybe I shouldn't sit on it. ^June'll get mad again...▼|座るのはやめておこう。^紫に叱られる。▼
+323|HERO|A sofa.▼|ソファだ。▼
+311|HERO|A mi-re-do.▼|ミレドだ。▼
+673|HERO|Oh no...my mistake. It's a so-fa.▼|いや、違う、ソファだ。▼
+322|HERO|A sofa. The color is a soothing light blue.▼|水色のソファだ。▼
+636|淳平|Matches...▼|マッチか・・。▼
+472|HERO|I feel like something happened here...▼|ここで何かが起きたような気がする・・▼
+371|HERO|Can't remember what, though. ^Whatever. Back to searching...▼|ただ、何が起きたのかは思い出せない。^探索を続けるか。▼
+555|HERO|It's a round, wooden table.▼|木製の丸いテーブルだ。▼
+564|淳平|It's a table made of wood.▼|木でできたテーブルだな。▼
+445|紫|Hey... ^There's something here.▼|ん・・？　^上に何かのってますね。▼
+624|淳平|Looks like a box of matches.▼|マッチ、みたいだな。▼
+315|HERO|A round wooden table. ^There are matches on it.▼|木製の丸いテーブルだ。^上にマッチがのっている。▼
+848|淳平|This display case isn't like the one in the other room.▼|この飾り棚、向こうの部屋と違うな。▼
+768|紫|The other room? You mean the one where Santa is?▼|向こうって、サンタさんたちがいる方ですか？▼
+949|淳平|Yeah. ^There are a whole bunch of plates and stuff in the display case over there.▼|ああ。^あっちの部屋には皿がギッシリ飾ってあった。▼
+364|淳平|But in this one...nothin'.▼|だがこっちはご覧のとおり・・もぬけの殻だ。▼
+525|紫|It doesn't look like there's anything hidden here.▼|特に何か隠されてるようにも見えませんし・・▼
+471|紫|I don't think we really need to worry about it.▼|気にする必要はないんじゃないですか？▼
+830|HERO|There's nothing in the display case. ^The drawers are empty too.▼|ガラスの内側には何もない。^引き出しの中も空っぽだ。▼
+542|淳平|It's a display case.▼|飾り棚だな。▼
+365|淳平|But there's nothing being displayed. How sad...▼|その名前とは裏腹に、何も飾られてないが・・。▼
+628|紫|Looks like the drawers are empty, too.▼|引き出しの中も空っぽですね。▼
+574|紫|It's light.▼|ライトですね。▼
+406|淳平|Even if it's heavy?▼|左にあっても？▼
+748|紫|That's light!▼|ライトです！▼
+552|HERO|It's a light. ^Thanks to it, we can see.▼|ライトだ。^部屋を明るく照らしている。▼
+832|HERO|There's nothing left in the frame.▼|額縁の中にはもう何もない。▼
+860|淳平|This isn't a painting. ^Is it a...map?▼|これ、絵画じゃないな。^・・地図か？▼
+531|紫|It looks like a map of the ship's interior.▼|船内マップみたいですね。▼
+677|淳平|Oh! This is a great find!▼|おお、こいつはかなり大きな収穫だ！▼
+492|淳平|I think it'll be really useful... Let's take it with us!▼|先々役に立ちそうだし・・持って行こう！▼
+990|HERO|⑳C4[Map Screen]▼|⑳C4[map画面]▼
+765|HERO|The map screen can only be viewed during the story sections.▼|map画面はノベルパート中のみ使用することができる機能で、▼
+929|HERO|While on the map screen, you can examine a map of the ship's floor plan, which you will acquire over the course of the story.▼|脱出パート中のトップビュー画面とは別の機能になります。▼
+375|HERO|Clicking the green parts of the floor plan will allow you to see a bird's-eye view for that room.⑳C0▼|map画面では、物語中に入手した船内マップを見ることができます。▼
+702|HERO|Pressing ⑳TSTICKL@ and ⑳TA@ will allow you to see a bird's-eye view for that room.⑳C0▼|船内マップの緑色の部分をクリックすると、各部屋の上面図を見ることができます。⑳C0▼
+877|HERO|Touching the green parts of the floor plan will allow you to see a bird's-eye view for that room.⑳C0▼|船内マップの緑色の部分をカーソルで調べると、各部屋の上面図を見ることができます。⑳C0▼
+703|HERO|Pressing ⑳TSTICKL@ and ⑳TCROSS@ will allow you to see a bird's-eye view for that room.⑳C0▼|船内マップの緑色の部分をカーソルで調べると、各部屋の上面図を見ることができます。⑳C0▼
+330|紫|A wooden cupboard. ^There are cups inside, surprising no one.▼|木製の戸棚ですね。^中にはコップとかが入ってます。▼
+331|HERO|A wooden cupboard. ^There's nothing useful in there.▼|木製の戸棚だ。^中をのぞいてみたが、使えそうな物は特にない。▼
+538|紫|It's a bottle with water in it.▼|水の入ったボトルですね。▼
+850|紫|This is a bedroom...▼|ここはベッドルーム・・。▼
+843|紫|They probably have it here 'cause your throat always feels dry when you wake up, you know?▼|起きぬけは喉が渇くから、それで置いてあるんだと思います。▼
+656|淳平|My throat's dry, but I think that's 'cause I'm a little nervous right now.▼|こっちは緊張感で、喉がカラカラだけどな。▼
+909|紫|Well, we did run a lot, so we're kinda sweaty.▼|たくさん走って汗もかいちゃいましたしね。▼
+430|紫|Hey Jumpy, did you want to take a shower together?▼|ねえ淳平くん、一緒にシャワー、浴びましょうか？▼
+991|淳平|⑳f2.Whoa!⑳f0.▼|ぶほっ――！！▼
+183|紫|*Giggle* Just kidding.▼|ふふふっ、冗談ですよ。▼
+876|HERO|Too late to take it back... ^My brain's already working out the picture.▼|ちょっとだけ・・^想像してしまった。▼
+655|HERO|My throat was dry already... This sure isn't helping.▼|渇いた喉が、さらにカピカピになった。▼
+537|HERO|It's a bottle with some water in it. ^I doubt it'll be that useful.▼|水の入ったボトル。^特に役に立つとは思えない。▼
+756|HERO|The chair that goes with the dresser. ^There's nothing particularly interesting about it.▼|ドレッサーの椅子だ。^特に変わったところはない。▼
+719|淳平|Shower curtains, huh...▼|シャワーカーテンだな。▼
+619|紫|Let's try closing it.▼|閉めてみましょう。▼
+666|HERO|Now I can see the full expanse of the shower curtain, in all its waterproof glory.▼|シャワーカーテンが視界を覆っている。▼
+839|淳平|There's nothing...▼|変わったところは・・▼
+197|紫|...suspicious.▼|特にないですね。▼
+572|紫|It's just a normal old shower curtain.▼|無地のシャワーカーテンです。▼
+312|HERO|A narrow shower...▼|狭いシャワー室の中・・。▼
+352|HERO|And I'm standing in it with June...▼|紫とふたりきり・・。▼
+852|HERO|This is awkward.▼|気まずい空気が流れる。▼
+873|HERO|Time to open the curtain!▼|俺はあわててカーテンを開いた。▼
+560|紫|It's a shower head.▼|シャワーヘッドですね。▼
+527|紫|It feels dry, too. That probably means no one has used it in a long time.▼|長いこと使われてないんでしょうか、乾いてます。▼
+302|HERO|A dry shower head.▼|乾いたシャワーヘッドだ。▼
+668|淳平|Now let's check the toilet...▼|トイレの中には・・っと。▼
+837|紫|There's nothing there. The tank's empty, too.▼|何もないですね。タンクの中も空っぽです。▼
+799|紫|There isn't even any water in it.▼|水さえも入ってません。▼
+326|HERO|A toilet. ^It's completely dry.▼|トイレだ。^カラカラに乾いている。▼
+297|紫|A collection of full and partially-depleted rolls of toilet paper. Someone was well-prepared...▼|未使用と使用中のトイレットペーパーが並んでますね。▼
+838|紫|There's nothing too suspicious about it.▼|怪しいところは、特になさそうです。▼
+883|淳平|Uh...yeah. ^Why don't we go back to the living room?▼|さてと・・。^リビングに戻るか。▼
+690|紫|Okay. ^Let's go back.▼|はい。^戻りましょう。▼
+593|紫|Jumpy, do you think there might be something on the shower curtain?▼|淳平くん、シャワーカーテンが気になるんですか？▼
+449|淳平|Hm? ^Uh...well...maybe...?▼|ん？　^うーん、まあ、ちょっと・・。▼
+970|紫|You wanna try closing it?▼|閉めてみましょうか。▼
+798|紫|There doesn't seem to be anything here...▼|これといって、特に変わったところはなさそうですね。▼
+948|淳平|Yeah, you're right... ^Let's put it back.▼|ああ、そうだな・・。^もとに戻しておこう。▼
+750|紫|That's the shower knob.▼|シャワーハンドルですね。▼
+615|紫|Let's see if anything happens when we turn it...▼|ひねっても・・▼
+192|紫|...No water's coming out...▼|水は出ないみたいです。▼
+561|HERO|It's a shower knob. ^There's no water coming out of the shower.▼|シャワーハンドル。^まわしても水は出ない。▼
+573|HERO|It's just a shower head. There's nothing special about it.▼|シャワーヘッドだ。特に異状はない。▼
+429|淳平|Here it is!▼|ここだ！！▼
+196|HERO|...Yes, this one's loose!▼|目的の場所を軽く叩くと、タイルがグラついているのがわかった。▼
+487|HERO|I think I can get under this with my nails, and...yes!▼|隙間に爪をかけ、引き寄せてみる。▼
+616|HERO|Let's see if there's anything--▼|すると・・。▼
+457|HERO|Huh? This one's a little loose...▼|壁をペタペタとさわっていると、▼
+453|淳平|Hmmm...▼|ん・・？？？▼
+818|HERO|There's a little blue platform protruding from the shower wall next to the knobs. ^It's for putting soap on. I used a shower once, so I know.▼|シャワーハンドルの隣に青い出っぱり。^石鹸を置く台のようだ。▼
+321|HERO|A soap holder.▼|石鹸を置く台だ。▼
+328|HERO|A wall, covered in tiles.▼|タイルの貼られた壁。▼
+775|HERO|The tile 5th down from the top and 3rd in from the right has been torn off.▼|上から５行目、右から３列目のタイルが剥がれている。▼
+513|HERO|In the bathroom in Lotus's room...▼|八代たちがいる部屋のバスルーム・・。▼
+486|HERO|I saw a particular tile when I looked through the hole in the shower curtain.▼|シャワーカーテンの穴をのぞくと１枚のタイルが見えた。▼
+640|HERO|Maybe if I look in the same place over here...▼|もしかしたら、あのタイルと同じ場所に何かが・・。▼
+349|淳平|All right...now where was it...▼|えーと、確か・・▼
+987|淳平|[5th one from the top, 3rd one from the right]...▼|[上から５行目、右から３列目のタイル]だったよな。▼
+918|紫|What are you mumbling about, Jumpy?▼|淳平くん、何をぶつぶつ言ってるんですか？▼
+682|淳平|Oh, sorry...▼|あー、すまん。▼
+881|淳平|Uh, could you be quiet for a minute? I don't wanna forget this...▼|忘れちまうから、ちょっと黙っててくれないか？▼
+185|紫|...?▼|・・？？？▼
+689|淳平|Okay, so the tile [5th one from the top and 3rd one from the right] is...▼|えーと[上から５行目、右から３列目のタイル]は、と・・。▼
+749|紫|That's the bathroom wall.▼|バスルームの壁です。▼
+797|紫|There are square tiles all over it.▼|壁一面に、正方形のタイルが貼られてますね。▼
+779|HERO|The wall's covered with square tiles. ^They've all got geometric shapes on them.▼|正方形のタイルが貼りつけられた壁。^幾何学的な模様が並んでいる。▼
+571|HERO|It's got a weird picture on it.▼|不思議な絵が飾られている。▼
+476|HERO|I get it...▼|なるほど・・。▼
+500|HERO|If I can make this one look like the one in the other room...▼|向こうの部屋の絵も、これと同じようにすればきっと・・。▼
+475|淳平|I get it... Yes...yes...▼|なるほどな、うむうむ・・。▼
+919|紫|What are you mumbling about? Did you figure something out?▼|どうしたんですか、ひとりでうなずいたりして・・。▼
+681|淳平|Oh, nothing. ^Don't worry about it.▼|いや、なんでもない。^気にするな。▼
+548|HERO|It's a kinda weird-looking picture. ^It's some sort of weird black and white design.▼|額に収められた奇妙な絵。^白黒の模様が不規則に描かれている。▼
+629|HERO|Looks like there's a room [on the right side of this picture].▼|ところで[この絵の右側にも]部屋があるようだが・・。▼
+350|HERO|An odd-looking picture with a black and white pattern. ^Looks like there's a room on [the right side of the picture]...▼|白黒の模様が描かれた不思議な絵。^[絵の右側にも]部屋が・・。▼
+853|紫|This is kind of a weird-looking picture. ^Do you think it's an abstract painting or something?▼|不思議な絵ですね。^抽象画ってやつでしょうか。▼
+529|紫|It looks kind of like...a demon...with an elephant-like nose...▼|なんだか、象みたいな鼻をした悪魔が、▼
+195|紫|...Sucking on a human being's brain...▼|人間の脳みそをちゅーちゅーとすすってるように見えます。▼
+927|HERO|Where the hell did that come from?▼|一体どこからどう見たら、そんなふうに見えるのだろう？▼
+923|HERO|What's her brain made of...▼|こいつの脳みそは一体どうなってるんだ？▼
+372|HERO|Can't say I'd mind finding out a little more about what goes on in there...▼|いっぺんちゅーちゅーとすすってみたくなった。▼
+351|HERO|An odd-looking picture with black and white pattern. ^Looks like there's a room on [the right side of the picture]...▼|白黒の模様が描かれた不思議な絵。^[絵の右側にも]部屋が・・。▼
+291|紫|A bed frame.▼|ベッドの囲いですね。▼
+670|紫|Now we don't have to worry about falling off.▼|これなら安心して寝返りが打てそうです。▼
+499|紫|I...toss and turn when I sleep...▼|私・・寝相が悪いので・・。▼
+715|HERO|She's blushing again... ^What the hell is she thinking about?▼|紫の顔がなぜか赤い。^何を想像してるんだ、こいつは。▼
+549|HERO|It's a light blue blanket with some designs on it.▼|水色に青い模様の入った布団。▼
+731|HERO|Someone's made the bed, or at least never un-made it.▼|きれいにベッドメイキングされている。▼
+840|HERO|There's only bedsheets under the blanket. Nothing exciting.▼|めくってみたが、布団の下にはシーツが敷かれているだけだった。▼
+292|HERO|A blanket.▼|布団だ。▼
+718|淳平|Should we take another look at this blanket?▼|布団が・・？▼
+659|紫|No, I think we've covered it pretty well.▼|ふっ・・ふっ飛んだ？▼
+627|HERO|Looks like that one was lame enough to get her to blush a little.▼|あまりのくだらなさに、紫は顔を真っ赤にしている。▼
+578|HERO|It's so well made that it for sure won't fly off.▼|ふっ飛びそうもないぐらいぴっちりと整えられている。▼
+623|淳平|Look, there's 2 pillows right next to each other.▼|枕が２つ、寄り添うように並んでるな。▼
+422|淳平|Guess it's a double...▼|ダブルベッドってことか・・。▼
+458|淳平|Huh? What's up? ^You're turning red...▼|って、どうしたんだ？　^顔が真っ赤だぞ？▼
+672|HERO|Oh man... Is her fever back?▼|もしかして、また熱がぶり返したのか・・？▼
+435|淳平|Hey, are you all right?▼|おいおい、大丈夫かよ。▼
+398|淳平|Do you need to lay down for a minute?▼|なんならここで休んでいくか？▼
+498|紫|I-I'm fine!▼|け、結構です！！▼
+493|紫|I think it's still a little early for that...▼|まだ、そういうのは、早いんじゃないかなぁ・・と。▼
+456|淳平|Huh...?▼|は・・？？？▼
+439|淳平|Hey, seriously...are you really okay?▼|おまえ・・本当に大丈夫か？？？▼
+790|HERO|There are 2 pillows next to each other.▼|枕が２つ、寄り添うように並んでいる。▼
+831|HERO|There's nothing inside.▼|もう何も入っていないようだ。▼
+857|紫|This is the mirror for the dresser.▼|ドレッサーの鏡ですね。▼
+187|HERO|...And now she's playing with her hair. Does she even realize she's doing that?▼|そう言って紫は、ふいに前髪を整え始めた。▼
+444|淳平|Hey. ^We don't have time for that.▼|おいおい。^そんなことしてる場合じゃないだろ。▼
+386|淳平|C'mon, it's not like there's anyone here you need to impress.▼|誰がいるってわけでもないんだし。▼
+954|紫|Yes there is.▼|いるじゃないですか。▼
+931|淳平|Who...?▼|誰が・・？▼
+921|淳平|What? Why are you so quiet all of a sudden?▼|なんで黙ってるんだ？▼
+879|紫|Ugh! Forget it, Jumpy!▼|もう、淳平くんのバカ！▼
+329|HERO|A well-polished mirror.▼|きれいに磨き上げられた鏡だ。▼
+543|紫|It's a dresser.▼|ドレッサー、日本語でいうと鏡台です。▼
+836|紫|There's nothing on top...▼|上には・・何もないですね。▼
+301|HERO|A dresser.^ There's nothing on top.▼|ドレッサーだ。^上には何もない。▼
+801|HERO|There seems to be a room on the [left side of the vase].▼|[壺の左側にも]部屋があるようだが・・。▼
+822|HERO|There's a room to the [left of the vase]...▼|[壺の左側にも]部屋が・・。▼
+341|サンタ|All right! ^Let's go to the hallway!▼|うしっ！　^通路に出よう！▼
+586|サンタ|I'll go get June. You guys head to the door!▼|紫は俺が呼んでくるから、おまえらは先に扉の前へ！▼
+691|八代|Okay.▼|わかったわ。▼
+706|淳平|Roger that.▼|了解だ。▼
+925|サンタ|What's up? ^You're going back already?▼|なんだ？　^もうあっちの部屋に行くのか？▼
+900|淳平|Well, I can't just leave June there by herself.▼|あまり紫をひとりにしておけないしな。▼
+454|サンタ|Hmph. What, you think you're her knight or her protector or something?▼|ふんっ、お姫さまを守るナイト気取りってか。▼
+971|サンタ|You're creepin' me out.▼|おぉ、寒むっ。▼
+922|淳平|Whatever, man. ^I'm going.▼|なんとでも言え。^とにかく俺は行くからな。▼
+609|八代|Junpei...▼|淳平くん・・。▼
+511|八代|If you miss her so much, you don't have to keep coming back here.▼|そんなに彼女が恋しいなら、いちいちこっちに来なくてもいいわよ？▼

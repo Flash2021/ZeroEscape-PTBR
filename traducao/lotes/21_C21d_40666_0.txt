@@ -1,0 +1,129 @@
+0||The thermometer was screwed onto the wall.|温度計がネジで壁に取り付けられている。
+1||That meant that Junpei needed to take the screws out with the screwdriver.|淳平はドライバーを使って、そのネジをはずしにかかった。
+2||While he was so engaged, Santa suddenly spoke.|それをくるくるとまわしていると、ふいにサンタが言った。
+3|サンタ|Hey, Junpei...|なあ淳平……。
+4|サンタ|You know why thermometers only go up to 107 degrees Farenheit?|体温計の目盛りって、なんで４２度までしかないか知ってるか？　
+5||Junpei answered without taking his eyes off the screw.|淳平は手を動かしながら答えた。
+6|淳平|No, can't say I ever thought about that.|さあ、考えたこともないな。
+7|サンタ|At 107 degrees, the cells in the human body start to die, and the organs begin to shut down. The proteins in your cells start to harden.|人の体を作ってるタンパク質は４２度を超すと固まっちまうんだ。
+8|サンタ|It's like when you hard-boil an egg. Even if you cool it down afterwards, it won't go back to being a raw egg.|ゆで卵と同じさ。ゆで卵をいくら冷やしても生卵には戻らないだろ。
+9|サンタ|In other words, it's dead.|要するに死んじまうってことだ。
+10|サンタ|That's why thermometers don't go past 107. There's no point.|だから体温計には４２度以上の目盛りは必要ないんだよ。
+11||Why had Santa brought that up, Junpei wondered.|どうしてサンタは突然そんな話をし始めたのだろう……？　
+13|淳平|Oh yeah?|へぇー、そうなんだ。
+14||He continued to work at the screw.|当たり障りのない受け答えをしながら、さらにくるくるとネジをまわし続けた。
+15|サンタ|But it's pretty rare for a fever to get that high.|だが、よほどのことがない限り、そんな熱が出ることはない。
+16|サンタ|Even viruses and stuff don't usually drive the body temperature up to 107.|どんなウイルスに感染しようと４２度を超えるのは極めて稀れだ。
+17|サンタ|Of course, there are other, external things that could...|まあ、それ以外の原因があれば、話は別だが……。
+18|淳平|...Like what?|それ以外の原因……？　
+19|サンタ|Well, let's see... Something like getting locked in a sauna...|そうだな……。たとえば……サウナに閉じ込められるとか……。
+20|サンタ|Or getting thrown into an incinerator and burnt to death...|あるいは、焼却炉に放り込まれて、生きたまま体を焼かれるとか……。
+21|淳平|Ha! Yeah, I guess that would get a little hotter than 107 degrees Fahrenheit.|ははっ、なるほど、そりゃあ確かに４２度を超えるだろうな。
+22||Junpei gave a short, barking laugh.|淳平は笑いながらそう言った。
+23||A moment later, the screw fell off.|直後、ネジがぽとりと落ちた。
+24||With a small tug, Junpei pulled the thermometer from the wall.|淳平は温度計を壁から取り外した。
+25|淳平|All right! I got it!|うしっ、取れたぜ。
+26||He looked up and saw Santa, glaring at a blank section of wall.|振り向くと、サンタが鋭い形相を浮かべて壁の一点を睨みつけていた。
+27|淳平|H-Huh? What's up...?|な、なんだ……？　どうしたんだ……？　
+28|サンタ|...|……………………。
+29|淳平|...|……………………。
+30|サンタ|Nothing. Forget about it.|いや、なんでもない。気にするな。
+31||Santa spun around and walked off, away from Junpei.|サンタはぶっきらぼうにそう答えて、淳平のもとを去っていった。
+32|淳平|What was all that about...?|なんだったんだ……？　
+33||But as Junpei watched him go, he didn't look angry... ^He looked very, very sad.|その後ろ姿はどこか寂しげに見えた。
+34||Junpei reached for the broom, and as he grabbed it, he heard a soft voice from behind him.|淳平は１本の長いホウキに手をのばした。
+35||It was June.|それをつかみ取ると、ふいにかたわらから声が届いた。
+37|紫|The rabbit hutch...|ウサギ小屋……。
+38|淳平|...Huh?|……え？　
+39||He turned around. ⑳N|淳平は振り向いた。⑳N
+40||June still looked sadly pale, but there was a smile on her face.|紫は青ざめた顔に小さな笑みを浮かべて言った。
+41|紫|Oh, you just reminded me of it.|その組み合わせを見たら、なんだか思い出しちゃったんです。
+42|紫|The rabbit hutch, I mean.|ウサギ小屋のこと……。
+43|淳平|How did I remind you of something like that...?|組み合わせって……？　
+44|紫|Jumpy and the broom.|淳平くんと、そのホウキのことですよ。
+45|紫|You were always playing around with the broom in front of the rabbit hutch.|よく振りまわして遊んでたじゃないですか、あの小屋の前で……。
+46|淳平|I was...?|そうだったっけ……？　
+47|紫|Don't you remember?|忘れちゃったんですか？　
+48||Junpei stared at the broom in his hand.|淳平は手元のホウキをじっと見つめた。
+49|紫|You mean...you don't remember that summer either?|じゃあ、もしかして、あの夏休みのことも……？　
+50||She looked very sad. ^He shook his head.|紫が悲しげに問いかけてくる。^淳平は首を振って答えた。
+51|淳平|Of course I remember. How could I forget something like that?|いや、それは覚えてるよ。忘れるわけないだろ。
+52|淳平|It was terrible...|あんな強烈な出来事……。
+53||They were in the 6th grade.|小学６年生のときだった。
+54||Junpei and June had been assigned to take care of the classroom pets--the rabbits.|淳平と紫はクラスで飼育係を担当していた。
+55||Their chief duty was to clean the hutches every morning.|主な仕事はウサギの世話で、毎朝、飼育小屋を掃除しなければならなかった。
+56||On the final day of school before summer vacation began, Junpei overslept.|１学期の終業式の朝、淳平は少し寝坊してしまった。
+57||He rushed to school, and found June standing in front of the rabbit hutches.|あわてて学校に行くと、飼育小屋の前に紫がたたずんでいた。
+58||No sooner had Junpei arrived than June began to cry.|淳平が声をかけるなり、紫はその場に泣き崩れた。
+59||He had no idea why until he looked behind her, into the rabbit hutch.|なにが起きたのかわからず、淳平は小屋の中をのぞいた。
+60||The first thing he saw was blood.|真っ先に目に飛び込んだのは大量の赤い血だった。
+61||The hutch was filled with the dead bodies of the rabbits.|飼育小屋の中はウサギの死体で埋め尽くされていた。
+62||Even after their teachers and friends came to see what the commotion was, June couldn't stop crying.|教師や友だちがやってきても、紫が泣きやむことはなかった。
+63|紫|I just kept crying and crying, until you came over.|私がいつまでも泣きやまずにいると、
+64|紫|You held my hand and you looked very serious and you said...|淳平くんがそばにきて……こう言ってくれましたよね。
+65|紫|"Don't cry. I'm gonna catch the person who did this."|もう泣くな。犯人は必ず捕まえてやるって。
+66|紫|After you told me that, I finally stopped crying.|その言葉で、私、ようやく泣きやんで……。
+67|淳平|Well, the ⑳f2.real⑳f0. fun started after you quit crying.|泣きやんでからが大変だったんだよな。
+68|淳平|You told me we were gonna catch the killer together.|一緒に犯人を捕まえるとか言い出して。
+69|紫|*Giggle*|ふふっ……。
+70||June smiled, and a little of the flush of life returned to her cheeks.|紫は血の気の失せた頬をほんの少しだけゆるめた。
+71|紫|Then we decided that we'd ambush them.|それで、ふたりで犯人を待ち伏せすることにしたんですよね。
+72|淳平|Yeah, I remember.|ああ、そうだったな。
+73||The school also kept roosters and guinea pigs.|学校では鶏やモルモットも飼っていた。
+74||Junpei and June had decided the murderer would likely return to finish off the rest of the animals.|犯人がまた現れる可能性は高い。
+75||They would ambush the killer at night.|そこで淳平と紫は、夜の学校で犯人を待ち伏せることにしたのだった。
+76||Junpei and June hid behind the hutch at dusk and waited.|飼育小屋の裏に身を隠し、静かにじっと息をひそめる。
+77||It was a warm summer night.|夏の夜。
+79||The quiet sound of crickets whispered through the air.|スズムシの声。
+81||As the sun went down, the stars began to wink at them from the sky.|夜空に浮かぶ星々。
+83||And June's...^Akane Kurashiki's face...|そして紫の……^倉式茜の横顔。
+84||That night was something Junpei knew he would never forget, as long as he lived.|どの光景も、淳平の脳裏に焼き付いて今も離れない。
+85|淳平|But the murderer never showed up.|だけど、結局犯人は現れなかったんだよな。あのときは……。
+86|淳平|We waited for them all summer vacation, and they never showed up.|夏休みの間中、張り込んだのにさ。
+87|紫|Yeah, but the animals didn't get attacked either.|でも、あれから動物たちは襲われなくなりました。
+88|紫|I think all that work amounted to something, you know?|私はあの張り込みは、無駄じゃなかったと思ってます。
+89||He'd felt the same way, but it was good to hear her say it.|紫にそう言われると少しは気が楽になる。
+90|淳平|Although you know, if you think about it, we were probably taking on a lot more than we could handle.|まあ、今考えると、結構無茶したよな。
+91|紫|...? What do you mean?|無茶、ですか？　
+92||She looked up at him, confused.|紫はきょとんとした顔をした。
+93|淳平|Well, c'mon... We were just kids.|だってそうだろ。あのころ俺たち小学生だぜ。
+94|淳平|If whoever'd killed the rabbits had actually showed up, ^they probably would've had a knife or something.|もし本当に犯人がやってきたら……。^きっと相手は刃物とか持ってただろうし。
+95|淳平|I mean, you must've been pretty worried, right?|おまえも本当は不安だっただろ？　
+96|紫|I...I wasn't worried...|私は……不安じゃなかったです。
+97|紫|Because you were...|だって淳平くんが……
+98|紫|...Because you were there with me.|……淳平くんが……そばにいてくれたから。
+99||She blushed furiously.|そこまで言うと紫は顔を赤くした。
+100|紫|You know, no one else wanted to take care of the animals.|そういえば飼育係って、誰もやりたがらなかったですよね。
+101||Clearly embarrassed, she tried desperately to change the subject.|恥ずかしそうに話題を変えてきた。
+102|紫|I was the only one who asked to do it, at first.|立候補したのも、初めは私だけでした。
+103|淳平|Yeah, boys don't really wanna bother with taking care of animals, you know?|特に男子は、動物の世話とか面倒くさがるからな。
+104|紫|Well, yeah, but you asked to do it after I did, didn't you?|でも、あとから淳平くんが立候補してきて……。
+105|淳平|Ehhh... If it wasn't the rabbits, they were gonna make me do something else. You know how that school was.|どうせなにか係をやらなきゃいけなかったんだ。
+106|淳平|I figured it'd be better if I was working with somebody who wasn't too much of a loud-mouth, right?|だったらパートナーはおとなしい奴のほうがいい。
+107|淳平|Somebody who wasn't gonna tell on me if I felt like blowing it off...|サボっても、担任にチクッたりしないような奴が……。
+108|紫|Really? That's why you volunteered?|え？　そんな理由で立候補したんですか？　
+109|淳平|Yeah, yeah it is.|ああ、そうだ。
+110||He nodded quickly and much too earnestly and then quickly looked away at something very important.|淳平はとぼけてそっぽを向いた。
+111|紫|Really...?|ほんとうに？　
+112|淳平|Of course.|…………もちろん。
+113||That hadn't been the reason, of course.|もちろん、本当の理由は違う。
+114||He had asked to take care of the rabbits so that he could be near June.|わざわざ飼育係に立候補をしたのは、紫と２人きりになれると思ったからだ。
+115||But it had been so long ago... He couldn't bring himself to tell her how he'd felt back then. ^It would be...embarrassing.|しかし今さら、当時の気持ちを正直に言うのも照れくさい。
+116||He took a quick breath to clear his head, tossed the broom up, and then snatched it out of the air.|淳平はホウキを軽く投げ上げると、それを空中でパシッとつかんで言った。
+117|淳平|Well, we don't really have time to be walking down memory lane like this, you know?|さてと、想い出話をしてる場合じゃないよな。
+118|淳平|We've gotta figure out a way out of this room. Otherwise...|早く脱出する方法を探さないと……。
+119|紫|Yes.|はい。
+120|紫|I'm going to look over there.|それじゃあ、私は向こうを調べてきますね。
+121||June nodded curtly, then turned and walked away.|紫は短く答えて、淳平のもとを去って行った。
+122|淳平|I should get back to it myself...|さて、それじゃあ俺もそろそろ……
+123|淳平|Ah...!?|うわっ……！？　
+124|淳平|That's right. The pool of blood...|って、さっきの血だまりか……。
+125||Junpei turned around and looked at the room. ^At Snake's body.|振り返るとそこにはニルスの死体があった。
+126||Chunks of flesh and organs still lay on the floor.|無惨に砕け散った肉の塊が転がっていた。
+127|淳平|Going on and on about old times right next to a corpse... What were we doing...|死体の隣で昔話なんて……こんな時に何やってんだろうな……。
+128|淳平|Well, maybe it was ⑳f2.because⑳f0. we're in this mess...|いや、こんなときだからこそ……か。
+129||Despite such a situation--or perhaps because of it--the mind turned to the farthest thing from ⑳f1.death⑳f0. that it could find.|こんなときだからこそ『死』の対極にある存在のことを想うのだ。
+130||Still, Junpei couldn't help but feel a twinge of guilt at wanting so desperately to live when Snake lay dead before him.|不謹慎であることは重々承知の上で、淳平は胸の底に熱く焦がれるものを感じていた。
+131|淳平|I have to survive... No matter the cost.|生き延びないとな……なんとしてでも。
+132|淳平|I need to make sure she gets out too.|……あいつと一緒に。
+133||As he stared at the clumps of blackened flesh, all Junpei could think of was how much he wanted to live.|飛び散った赤黒い肉片を見つめながら、淳平は強くそう思った。

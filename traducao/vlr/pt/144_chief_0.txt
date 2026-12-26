@@ -1,0 +1,326 @@
+0|Melhor não conferir aqui o que eu peguei. ^Vou examinar depois que voltar pra outra sala.
+1|Hunf, aquele Chefe Zero... Deixar aqui uma porcaria de conhaque barato destes...
+2|É tão ruim assim?
+5|Bom, talvez seja engano meu. ^É só provar um pouco que eu descubro na hora.
+6|E é por isso que...
+7|Não pode, vovô!
+8|Ahhh...
+9|Segundo o Tenmyouji, é um conhaque barato.
+10|Aliás, Sigma-san...
+11|Será que esta garrafa de conhaque não ficava ali antes?
+12|Ali?
+13|É, ali, ali.
+14|Uma garrafa de conhaque barato. ^Onde será o tal "ali" de que o Quark falou?
+15|Oh, este é o lendário conhaque de primeira! ^Um Fierre Perrin de 200 anos!
+16|Isso você já falou agora há pouco...
+17|Falei, é...?
+18|Mas 200 anos não é incrível?
+19|Ah, é, sim.
+20|Depois de tantos anos, talvez todo o álcool já tenha evaporado.
+21|Ou seja, é praticamente água.
+22|E é por isso que...
+23|Não pode, vovô!
+24|Ahhh...
+25|Parece um conhaque de primeira. ^Uma parte da garrafa tá pintada com uma tinta vermelha.
+26|Escute, Sigma-san, esta garrafa está pintada com uma tinta vermelha, né?
+27|E, olhando pela sala, tem vários lugares pintados de vermelho, do mesmo jeito...
+28|Será que uma coisa não tem a ver com a outra?
+29|Por exemplo, talvez as partes vermelhas se juntem se a gente puser esta garrafa em algum lugar...
+31|O Quark falou que as partes vermelhas talvez se juntassem se eu pusesse esta garrafa em algum lugar...
+32|Isto é um romance de aventura histórica. ^São três volumes ao todo.
+33|Um romance de aventura histórica em três volumes.
+34|Um romance de aventura histórica em três volumes.
+36|Isto parece livro de filosofia. ^Tem um monte de coisa complicada escrita.
+37|Só de você ter percebido que é complicada já é incrível. ^Eu quase desmaiei quando abri a página.
+38|Um livro de filosofia em três volumes.
+39|Aliás, Sigma-san, esses livros de filosofia não são pesados? ^Um só já deve ser bem pesado, e são três.
+40|Acho que nem precisa ficar carregando isso por aí. ^Que tal pôr de volta no lugar?
+41|Um livro de filosofia em três volumes. ^Como o Quark falou, talvez seja melhor pôr de volta no lugar.
+42|Parece que é uma obra sobre literatura em geral.
+43|Será que o que está escrito aí é a pista para sair daqui?
+44|Se for, estamos perdidos.
+45|É uma obra em quatro volumes, desta grossura... Vamos morrer de fome antes de terminar de ler.
+46|Um livro de literatura em quatro volumes.
+47|Aliás, Sigma, não é melhor você pôr esses livros grossos de literatura de volta na estante?
+48|É que achei que devia ser um sufoco ficar carregando isso por aí.
+49|Um livro de literatura em quatro volumes. ^Como o Tenmyouji falou, talvez seja melhor pôr de volta na estante.
+50|Hum, um globo terrestre.
+51|Escute, a superfície deste globo não está meio estranha?
+52|Parece que tem um papel grudado nela...
+53|Beleza, vou arrancar pra ver.
+54|É um cervo empalhado... ^Dá um pouco de pena dele.
+55|Não, olhando bem, parece que isto é uma réplica.
+56|Quer dizer que é de mentira?
+57|É, isso mesmo.
+58|Ah, então tudo bem. ^Que bom.
+59|Aliás, o pescoço deste cervo tá pintado com uma tinta vermelha.
+60|Atrás tem dois pinos. ^Acho que encaixa em algum lugar.
+61|Um cervo empalhado pintado com tinta vermelha. ^Atrás dele tem dois pinos.
+62|Cervo empalhado assim costuma ficar pendurado no alto da parede, né?
+63|Não tinha nenhum lugar no alto onde desse para encaixar estes pinos de trás?
+65|Será que não tinha nenhum lugar no alto da parede onde desse pra encaixar estes dois pinos?
+66|Um "slingshot"... Talvez seja mais fácil de entender se eu disser estilingue.
+67|É uma arma primitiva, que lança o projétil com a força do elástico.
+68|Um "slingshot"... ou seja, um estilingue.
+70|Quando eu seguro um negócio destes, me dá uma vontade danada de atirar em alguma coisa. Será que isso é da natureza do homem?
+71|Um "slingshot"... ^ou seja, um estilingue. ^Será que tem alguma coisa que sirva de alvo...?
+72|Isto não é espada, é uma lança, né? ^Só que curtinha...
+73|Olhando a ponta de cima, ela tem a forma de um losango.
+74|Um losango... Losango, é...?
+75|Uma lança curta. ^Olhando a ponta de cima, ^dá pra ver que ela tem a forma de um losango.
+76|Sigma, que tal enfiar essa lança curta ali?
+77|Tenho a impressão de que encaixa direitinho...
+78|Uma lança curta. ^Olhando a ponta de cima, dá pra ver que ela tem a forma de um losango.
+79|O Tenmyouji falou pra eu enfiar ela "ali"...
+80|É a chave que liga o aparelho de reconhecimento facial.
+81|Uma chave pequena. ^A ponta é redonda.
+82|Sigma, você não viu em algum lugar um buraco de fechadura que combine com esta chave?
+83|Uma chave pequena. A ponta é redonda.
+84|Hum... Uma chave de ponta redonda...
+85|Falando nisso, o buraco de fechadura daquele aparelho também...
+86|Hã?
+87|Nada, não. ^Só estava falando sozinho.
+88|Uma chave pequena de ponta redonda.
+89|Ele falou baixo e eu não ouvi direito, mas acho que o Quark resmungou: "O buraco de fechadura daquele aparelho também..."
+90|A cabeça de uma armadura... ^um elmo. ^Uma parte tá pintada com tinta vermelha.
+92|S-Sigma-san, ponha logo isso de volta nele...
+93|Ficar sem cabeça é muito triste, coitado...
+94|Um elmo com uma parte pintada de vermelho... ^Vou devolver pro dono.
+95|Sigma, você não sabe o que é isso?
+96|Tá escrito nela, então até eu sei.
+97|É uma bateria, né? ^Daquelas fininhas...
+98|Talvez seja para pôr em algum aparelho eletrônico fino.
+99|Uma bateria achatada. ^Será que vai em algum aparelho eletrônico fino?
+102|É um monitor portátil. ^Ele não liga?
+103|Não. ^Tem um espaço vazio na parte de trás...
+104|Está sem bateria?
+105|Parece que sim.
+106|Então, se a gente puser uma bateria...
+107|Talvez ele ligue.
+108|Um monitor portátil. ^Parece que tá sem bateria, por isso não liga.
+109|Um monitor portátil. ^Talvez ele ligue se eu puser uma bateria.
+111|Hum? ^Isto é...
+112|Oh, parece a senha do cofre.
+113|Oba! ^Com ela, dá para abrir o cofre pequeno!
+114|Ué? ^Está mostrando uma coisa diferente de antes.
+115|Parece que os símbolos e as posições mudaram...
+116|O monitor portátil... Parece que ligou.
+117|Olhem! ^Apareceu alguma coisa na tela!
+118|Obaaa! Parece que deu certo, Sigma-san!
+119|Hum. ^Meus parabéns, Sigma.
+120|Ei, isso não importa, olhem aqui. O monitor tá mostrando...
+121|Ufa... ^Parece que passei pela autenticação.
+122|Nada mau, hein, Sigma?
+123|Você é demais, Sigma-san!
+124|Aliás, o que aparece no monitor mudou...
+125|Parece que passei, mas o que eu digitei foi a mesma palavra de antes.
+126|A tela não mudou.
+129|Não dá... ^Não sei.
+130|Hum... ^Uma senha de quatro letras...
+131|Sigma-san, no que você viu daquela cadeira, não tinha nada que parecesse uma pista da senha?
+132|Por exemplo, alguma letra...
+133|Sigma-san, na verdade, eu... sentei naquela cadeira agora há pouco.
+134|Aí deu para ver um H na estante, um E no cervo...
+135|...e um L na armadura.
+136|Será que não são três das quatro letras da senha?
+137|Só que, mesmo se forem, eu não sei qual é a última letra.
+138|Sigma-san, você não faz ideia de qual seja?
+139|O Quark falou que as três letras que dá pra ver daquela cadeira podiam fazer parte da senha.
+140|Então qual será a letra que falta? ^Será que é aquela que tava escrita na parede da sala secreta...?
+141|Sigma, você não acha suspeita aquela cadeira que apareceu quando a parede girou?
+142|Se uma cadeira apareceu num lugar daqueles, com certeza é por algum motivo importante.
+143|Falando nisso, Sigma, você se sentou naquela cadeira, não sentou?
+144|No que você viu de lá, não havia nenhuma pista da senha de quatro letras?
+145|Ah, agora que você falou, é verdade...
+146|Então sente-se mais uma vez naquela cadeira e olhe bem para tudo em volta.
+147|A sua vista deve ser muito melhor do que a minha. Conto com você, Sigma.
+148|Que senha de quatro letras será essa?
+149|O Tenmyouji falou pra eu sentar mais uma vez naquela cadeira e olhar bem pra tudo em volta...
+150|Sigma, não adianta digitar às cegas.
+151|Não é melhor procurar uma pista?
+152|A senha de quatro letras com certeza tá escondida em algum lugar desta sala. ^Vamos procurar uma pista.
+153|A chave que tava no cofre. ^Com ela, deve dar pra abrir a porta de saída...
+154|Uma prateleira grande de madeira.
+155|Uma prateleira.
+156|Tem um raio laser saindo do lado esquerdo da prateleira.
+157|Sigma-san, olhe! ^O raio laser está fazendo uma forma estranha dentro da garrafa!
+158|É, tá formando um paralelogramo...
+159|Hum... ^Pus a garrafa de conhaque de primeira no porta-copos, mas não mudou nada.
+160|O raio laser só atravessou a garrafa, direto.
+161|Ei, você aí! O que está fazendo?!
+162|Se bater luz de laser nisso, o gosto vai estragar!
+163|Vamos, tire já daí!
+164|Isto é um porta-copos, né? ^É igual ao que a gente viu na estante.
+165|Então...
+166|Um porta-copos verde. ^Na estante também tinha um igual...
+167|Escute, Sigma-san, tem uma marca redonda no meio deste porta-copos, né?
+168|Será que não é a marca de alguma coisa que ficava em cima dele?
+169|Se for, é só pôr essa coisa de volta e...
+170|Um porta-copos verde. ^Será que é pra pôr alguma coisa aqui?
+171|É um porta-copos verde. ^Tem uma marca redonda, como se alguma coisa ficasse em cima dele.
+172|Um porta-copos verde. ^Tem uma marca no meio, como se alguma coisa ficasse em cima dele.
+173|O raio laser que bate na garrafa forma um paralelogramo.
+174|Hum. ^É conhaque barato.
+175|Uma bebida ruim destas não pode existir neste mundo.
+176|Portanto, para dentro do meu estômago...
+177|Não pode. Ela fica comigo.
+178|Grrr...
+179|Um conhaque de primeira. A garrafa tem uma pintura vermelha...
+180|A parte vermelha desta garrafa parece ter a ver com a parte vermelha da parede do fundo, né?
+181|Será que não forma alguma letra...?
+182|Mesmo que forme, daqui não dá pra ler.
+183|Talvez, olhando de outro ângulo, dê pra descobrir alguma coisa...
+184|A parte pintada da garrafa parece ter a ver com a parte vermelha da parede do fundo.
+185|Mas, deste ângulo, não dá pra saber direito o que uma tem a ver com a outra.
+186|Oh, este é o lendário conhaque de primeira! ^Um Fierre Perrin de 200 anos!
+187|Você sabe só de olhar?
+188|Pelo cheiro.
+189|Que faro incrível...
+190|Vejamos... Só um golinho para provar...
+191|Não pode. Ela fica comigo.
+192|Mas que crueldade...
+193|O lado direito da prateleira. ^Não tem nada dentro.
+194|O lado direito da prateleira. ^Tem uma garrafa com um líquido cor de âmbar.
+195|No monitor aparece "IILP".
+196|Tem um monitor embutido na parte de baixo da prateleira.
+197|Parece que está mostrando alguma coisa.
+198|É um quebra-cabeça de silhuetas, chamado tangram.
+199|Não tô entendendo direito, mas vamos tentar!
+200|Ué? ^O que aparece aqui mudou, nem vi quando!
+201|Está mostrando um tipo de quebra-cabeça.
+202|É um quebra-cabeça de silhuetas, chamado tangram.
+203|Não tô entendendo direito, mas vamos tentar!
+204|Aêêêêê!!!
+205|Incrível, incrível, Sigma-san! ^Você resolveu um quebra-cabeça difícil destes!
+206|Nada mau, hein, Sigma? ^Fiquei admirado.
+207|E aí, qual é o prêmio?
+208|Olhem! ^Apareceu alguma coisa no monitor!
+209|"IILP"? ^O que é isto...?
+210|Ei, este quebra-cabeça é tão difícil que o meu cérebro tá fervendo!
+211|Força, Sigma-san!
+212|Falar "força" não ajuda muito...
+213|Hum... ^O que é que eu faço...?
+214|Sigma, a forma que você tem que montar já está clara, não está?
+215|Tá, acho que é um paralelogramo.
+216|Quando eu pus a garrafa de conhaque do lado esquerdo desta prateleira, foi essa a forma que o raio laser desenhou.
+217|Então é só trocar de lugar os triângulos e quadriláteros deste quebra-cabeça...
+218|...e montar um paralelogramo igual ao que apareceu naquela garrafa, eu acho...
+219|Então só resta ir tentando, até acertar.
+220|Escute, Sigma-san, a forma que tem que montar neste quebra-cabeça é aquele paralelogramo que o raio laser desenhou, né?
+221|Então que tal começar pondo os dois triângulos maiores, um na esquerda e o outro na direita?
+222|O lado maior do triângulo da esquerda fica virado para cima e para a esquerda, e o do triângulo da direita, para baixo e para a direita.
+223|Aí, entre os dois triângulos, você põe um quadrado feito com as cinco peças que sobraram.
+224|Vai, tente!
+225|Sigma, como o Quark disse agora há pouco, o lugar dos dois triângulos maiores já está decidido.
+226|Então basta pensar em como fazer um quadrado com as outras cinco peças.
+227|Para isso, faça primeiro um trapézio com um triângulo pequeno e o quadrado.
+228|Depois, faça outro trapézio igual, só que invertido, com o outro triângulo pequeno e o paralelogramo.
+229|São dois trapézios... O que acontece se você juntar os dois pela base menor?
+230|Vai dar uma figura parecida com um M, como um quadrado com um pedaço em V recortado.
+231|Agora é só encaixar o triângulo médio, que sobrou, bem nesse V...
+232|Vamos, tente.
+233|Juntando o que o Quark e o Tenmyouji falaram, fica assim:
+234|1: Fazer um trapézio com um triângulo pequeno e o quadrado.
+235|2: Com o outro triângulo pequeno e o paralelogramo, fazer um trapézio igual ao do passo 1, só que invertido.
+236|3: Juntar os trapézios dos passos 1 e 2 pela base menor.
+237|4: Aí forma um quadrado com um pedaço em V recortado. É só encaixar o triângulo médio nesse V.
+238|5: Pôr os dois triângulos grandes dos lados desse quadrado, um de cada lado.
+239|Assim deve dar um paralelogramo igual ao que o raio laser desenhou...
+240|Não dá... ^Não sei.
+241|Aliás... ^para começar, a gente nem sabe que forma é para montar, né?
+242|Quer dizer que faltam pistas.
+243|Parece que faltam pistas. ^Primeiro eu tenho que saber que forma é pra montar...
+244|Tem um monitor embutido na parte de baixo da prateleira.
+245|Parece que está mostrando alguma coisa.
+246|"Inicializando. ^Aguarde."
+247|O que será que ele tá inicializando?
+248|Não sei...
+249|Enfim... quer dizer que, por enquanto, não adianta mexer.
+250|Não é melhor deixar isto para lá e procurar em outro lugar?
+251|No monitor aparece: "Inicializando. Aguarde."
+252|Por enquanto, acho que não preciso me preocupar com isto.
+253|Tem um cofre em cima da prateleira.
+254|Tem um cofre e um globo terrestre em cima da prateleira.
+255|É o aparelho de reconhecimento facial. ^A foto que tava com o Tenmyouji tá encostada na frente da lente.
+256|O que é isto...? ^Um aparelho de ginástica daqueles que vendem na TV?
+257|Isto deve ser um "Facial Recognition Device"... um aparelho de reconhecimento facial.
+258|Reconhecimento facial?
+259|A pessoa segura firme nestas alças dos dois lados e chega o rosto perto da lente redonda.
+260|Então ele identifica se aquele rosto é ou não de uma determinada pessoa registrada no banco de dados.
+261|Ah... ^Entendi.
+262|Mas, Tenmyouji, como é que você sabe disso...?
+263|Eu trabalho com sucata. ^De vez em quando, uma máquina deste tipo vem parar na minha mão.
+264|Aliás, parece que este aparelho está desligado.
+265|É, eu chego o rosto perto da lente e não acontece nada.
+266|À direita da lente tem uma coisa que parece um buraco de fechadura redondo. ^Se enfiarmos uma chave ali...
+267|...dá pra ligar isto aqui, né...?
+268|Provavelmente.
+269|Ei, Sigma-san! Você já está com uma que parece servir!
+270|Vai, enfie logo no buraco da fechadura!
+271|Opa, acendeu uma luz em cima, à esquerda.
+272|Hum. Parece que o aparelho ligou.
+273|Sigma... que tal usar aqui aquilo que você achou agora há pouco?
+274|Olhe, à direita da lente tem uma coisa que parece um buraco de fechadura, não tem? Tente enfiar aquilo ali.
+275|Parece que é um tal de aparelho de reconhecimento facial. ^Tá desligado, mas, com aquilo que eu achei agora há pouco...
+276|Parece que é um tal de aparelho de reconhecimento facial. ^À direita da lente tem uma coisa que parece um buraco de fechadura redondo.
+277|Bom, ligar, ligou. E agora, o que a gente faz?
+278|Por enquanto, só nos resta fazer o reconhecimento facial.
+279|Com o nosso rosto?
+280|Isso.
+281|E foi assim que nós três chegamos o rosto perto da lente, um de cada vez.
+282|Só que a resposta foi sempre a mesma...
+283|"Falha... na autenticação. ^Gênero... incompatível."
+284|Como assim, gênero incompatível?
+285|Não quer dizer que tem que ser o rosto de uma mulher?
+286|Mas só nós três estamos aqui. E nem preciso dizer que somos todos homens.
+287|Quark... ^e se você se vestisse de mulher? Será que não dá um jeito?
+288|E-Eu não!
+289|Então se vista você, Sigma-san!
+290|Parem com isso. ^Só de imaginar, me embrulha o estômago.
+291|Aliás, nesta sala não tem nem peruca nem maquiagem... ^Como é que alguém ia se vestir de mulher?
+292|Olha só, você tá bem animado com a ideia.
+293|N-Não é isso...
+297|Hum? ^Espere... ^Quem sabe...
+298|O que foi?
+299|Teve alguma boa ideia?
+300|Bom, não temos nada a perder. ^Vale a pena tentar.
+301|Dizendo isso, o Tenmyouji tirou um pedaço de papel do bolso.
+302|Não, não era um pedaço de papel... Era uma foto.
+303|Devia ser aquela foto que ele tava olhando na enfermaria.
+304|Ele encostou a foto na frente da lente do aparelho. E aí...
+305|I-Isto... é...!
+306|U-Uma... casa de ninja...?!
+307|Hum... ^Quem diria que uma parte da parede girava...
+308|Enfim, quer dizer que a autenticação deu certo...
+309|É-É, parece que sim...
+310|E então... ^que foto é essa...?
+311|Ei! ^Pare com isso!
+312|Uma menina...? ^É a sua neta?
+313|Não.
+314|Então quem é?
+315|Grr... ^Já que você viu, não tem mais jeito.
+316|O nome dela é Kurashiki Akane...
+317|Eu estou à procura dela... há muito, muito tempo.
+318|Por quê?
+319|Porque ela é o primeiro amor... do vovô.
+320|N-Não é! ^Não é nada disso...!
+321|Mas, vovô, você vive andando com esta foto. ^Não larga dela nunca...
+322|E, quando não tem ninguém olhando, até conversa com ela escondido. ^Eu sei, viu?
+323|Grrr...
+324|Entendi. ^Que surpresa. ^Quem diria que você era tão romântico...
+325|Eu já disse que não tem nada a ver com amor, nem com amora, nem com coisa nenhuma!
+326|Tá bom, tá bom. ^Então vamos fazer de conta que é isso mesmo.
+328|Tem uma foto encostada na frente da lente. ^Parece que a menina que aparece nela é o primeiro amor do Tenmyouji.
+329|Se não me engano, o nome dela é...
+330|Kurashiki Akane... Acho que era isso.
+331|Não é à toa que o Tenmyouji se apaixonou quando era criança. ^É uma menina muito graciosa.
+332|Tem uma foto encostada na frente da lente.
+333|Kurashiki Akane...
+334|Uma mesa com gavetas. ^Em cima tem um PC antigo e uma pasta.
+335|Beleza, vamos conferir a parte de trás dos cartões de visita.
+336|Estava escrito "BOOK 334", né?
+337|O que será que quer dizer...?
+338|Não é "livro 334"?
+339|Isso é só traduzir ao pé da letra, pô...
+340|Atrás dos cartões de visita tava escrito "BOOK 334", livro 334. ^O que será que quer dizer?
+100|Uma bateria achatada. ^Será que vai em algum aparelho eletrônico fino?

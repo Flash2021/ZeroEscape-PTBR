@@ -1,0 +1,406 @@
+224|Certo, vou desmontar a caixinha de música com esta chave de fenda.▼
+563|Hã...▼
+310|Passo tinta neste cilindro e...▼
+425|...rolo o cilindro em cima do papel.▼
+231|Se eu estiver certo, a tinta deve...▼
+185|É um vidro de tinta.▼
+576|Se tivesse uma caneta-tinteiro, até dava pra usar. Só isso não adianta nada.▼
+463|É tinta preta.▼
+373|O vidro está bem cheio de tinta...▼
+428|É uma caixinha de música de manivela. ^Vou girar.▼
+597|Que som é esse...? ^Tá quebrada?▼
+492|Os pinos do cilindro têm um formato estranho.▼
+306|Alguns nem parecem pinos, parecem mais umas plaquinhas.▼
+328|Pra examinar melhor, acho que vai ter que desmontar...▼
+201|É uma caixinha de música. ^Os pinos do cilindro parecem suspeitos.▼
+578|Pra examinar melhor, acho que preciso desmontar.▼
+202|Uma caixinha de música de manivela...▼
+599|Junpei-kun, poderia girar a manivela?▼
+357|Que som estranho...▼
+288|Hm? ^Os pinos do cilindro têm um formato curioso.▼
+344|Alguns nem parecem pinos, e sim pequenas placas.▼
+579|Para examinar melhor, parece que será preciso desmontá-la...▼
+365|É um papel com sinais de código Morse.▼
+588|O que é isso...? ^Tem uns pontos e traços no papel...▼
+321|Passei tinta no cilindro da caixinha de música e rolei no papel.▼
+497|Aí ficou esta marca...▼
+345|É algum código secreto...?▼
+323|Não, acho que é só código Morse.▼
+429|Hmm... ^Código Morse...▼
+396|Então deu certo. ^Há ⑳f1.pontos⑳f0. e ⑳f1.traços⑳f0. no papel.▼
+313|Isso deve ser código Morse.▼
+543|São os pontos e os traços de cada sinal.▼
+388|Junpei-kun, o que está fazendo?▼
+568|Já temos o papel com o código Morse.▼
+242|Você sabe o que fazer agora, não sabe?▼
+194|É um cilindro.▼
+550|Numa caixinha de música normal, os pinos do cilindro...▼
+571|...batem nos dentes do pente e fazem o som, né?▼
+354|Mas aqui tem umas coisas que não são pinos. Por que será?▼
+605|São plaquinhas em forma de leque, presas de pé no cilindro.▼
+193|O cilindro da caixinha de música.▼
+349|Nele, há pinos e umas plaquinhas em forma de leque.▼
+309|Parece que isto quer dizer alguma coisa...▼
+356|É o cilindro da caixinha de música.▼
+502|Há pinos e umas plaquinhas em forma de leque...▼
+389|Junpei-kun, algo me ocorreu...▼
+544|Esses pinos e plaquinhas... vistos em duas dimensões, não lembram alguma coisa?▼
+583|Em duas dimensões...?▼
+590|Visto em corte, o que é um pino?▼
+217|Um... ⑳f1.ponto⑳f0....?▼
+235|E uma plaquinha?▼
+549|Vira uma espécie de ⑳f1.traço⑳f0..▼
+258|Exatamente... ^Aliás, Junpei-kun...▼
+248|Você não conhece um código formado por ⑳f1.pontos⑳f0. e ⑳f1.traços⑳f0.?▼
+191|Um código formado por... ⑳f1.pontos⑳f0. e ⑳f1.traços⑳f0....?▼
+632|⑳f1.Pontos⑳f0. e ⑳f1.traços⑳f0....▼
+408|Será que, se eu passar tinta neste cilindro e rolar em cima de alguma coisa...▼
+192|É o cilindro, todo sujo de tinta.▼
+298|Hm? ^Você passou tinta no cilindro da caixinha de música?▼
+607|Passei.▼
+596|Pra que isso...?▼
+383|É que... tive uma ideia.▼
+409|Se eu rolar isto em cima de um papel, com certeza...▼
+220|Entendo, você passou tinta no cilindro.▼
+606|É...▼
+339|Se eu rolar isto num papel, ficam as marcas dos pinos e das plaquinhas, né?▼
+493|Os pinos viram ⑳f1.pontos⑳f0., e as plaquinhas viram ⑳f1.traços⑳f0..▼
+221|Então que tal testar logo?▼
+367|É um papel branco.▼
+216|É um papel branco. ^Não tem nada escrito, nem na frente nem atrás.▼
+521|Tem um monte de chaves de fenda pequenininhas.▼
+326|Acho que dá pra desmontar algum aparelho pequeno, né?▼
+207|Um jogo de chaves de precisão. ^Parece útil pra tirar parafusos pequenos.▼
+289|Hum... ^Um jogo de chaves de precisão.▼
+443|Talvez dê para desmontar algum aparelho pequeno.▼
+587|O que é isso...? ^Uma chave...?▼
+452|Parece que é...▼
+495|A ponta dela é quadrada...▼
+250|Será que não é pra usar naquele lugar?▼
+206|É uma chave de formato especial. ^A ponta é quadrada.▼
+197|Uma chave com capa de couro...▼
+351|O material não é metal. ^Parece ser cerâmica.▼
+386|Junpei-kun, você não viu, em algum lugar, um buraco onde ela servisse?▼
+184|Uma cama...▼
+533|Debaixo do cobertor... ^não tem nada.▼
+183|É uma cama. ^Não vejo nada de suspeito.▼
+546|Parecem baterias. ^Os cabos estão ligados aos monitores.▼
+188|Uma cadeira...▼
+187|É uma cadeira. ^Parece triste, ali sozinha.▼
+483|É a porta da sala de comunicação. ^Não devo precisar mais voltar lá.▼
+392|Junpei... aonde você vai...?▼
+332|Ah, dar um pulo na sala de comunicação, onde está o Ace...▼
+615|E vai me largar sozinha num quarto destes...?▼
+116|...▼
+609|Bem que você podia ficar comigo mais um pouquinho...▼
+504|Ainda tem lugar que a gente não olhou...▼
+393|Ei, Junpei... você entende de máquina?▼
+542|Tem um aparelho estranho em cima da mesa. Vem dar uma olhada.▼
+484|É a porta da sala de comunicação.▼
+407|Quando toquei na maçaneta, a Clover disse, com os olhos marejados:▼
+391|Junpei... ^Por favor...▼
+482|É a porta da sala de comunicação. ^Antes de ir...▼
+325|Parece que, antes, isto era uma porta...▼
+422|...mas está coberta por uma chapa de ferro, não abre.▼
+572|Mesmo sem a chapa, a mesa atrapalha e não dá pra passar.▼
+520|A porta está bloqueada por uma chapa grossa de ferro.▼
+369|Parece um aparelho de telégrafo. ^Não sei direito como funciona.▼
+370|Parece um aparelho de telégrafo. ^Não tem nada de suspeito.▼
+402|Um gancho para roupas. ^E que belo gancho para puxar assunto...▼
+467|N-Não foi um trocadilho, hein?!▼
+316|Tá, já sei...▼
+361|É um gancho pra pendurar roupas.▼
+199|Uma luminária, hein? ^Parece um girassol no fim do verão.▼
+200|É uma luminária.▼
+189|É uma cadeira.▼
+360|Uma cadeira...▼
+340|Posso sentar, mano?!▼
+421|Não.▼
+237|Buááá...▼
+359|É uma cadeira. ^Não vejo nada de estranho.▼
+190|É um relógio de parede.▼
+490|Os ponteiros estão parados. ^E a hora está totalmente errada.▼
+233|Atrás dele... ^também não parece haver nada.▼
+395|Um relógio de parede comum. ^Os ponteiros estão parados.▼
+390|Junpei-kun, o que está fazendo...?▼
+580|Já examinamos a casa do leme de ponta a ponta. ^Não adianta voltar.▼
+343|Em vez disso, esta sala de comunicação e a cabine do capitão, ao lado...▼
+327|Não acha que é mais vantajoso examinar as duas?▼
+471|É a porta por onde entramos.▼
+508|Do outro lado, tem um corredor curto e, depois dele, a casa do leme.▼
+468|É a porta que leva à casa do leme.▼
+567|Por enquanto, em vez de voltar, vou pensar em seguir em frente.▼
+208|É uma mesinha de cabeceira. ^Não tem mais nada em cima.▼
+541|Em cima da mesinha, tem um objeto de metal.▼
+285|Ué... é uma caixinha de música, né?▼
+573|Vou chegar perto pra ver...▼
+514|Em cima da mesinha, tem uma pequena caixinha de música.▼
+319|Levantei a colcha, e embaixo da cama tem um bom espaço.▼
+464|Dá até pra uma pessoa se esconder.▼
+498|Então também dá pra esconder coisas...▼
+297|Esconder...? ^Tá falando deste... corpo aqui no chão?▼
+601|É... ^Mas o culpado não fez isso. ^...Por quê?▼
+577|Hã... deixa eu ver... ^Tem quatro possibilidades.▼
+547|Ou ele não percebeu o espaço embaixo da cama...▼
+438|...ou nem pensou em esconder o corpo...▼
+437|...ou estava com tanta pressa que não deu tempo... ^ou então...▼
+440|E a quarta...?▼
+412|Vai ver, ele nem ⑳f2.queria⑳f0. esconder.▼
+413|Também pode ter deixado aí de propósito, pra servir de exemplo.▼
+291|Hmm...▼
+538|Embaixo da cama, tem um bom espaço.▼
+528|Tem sangue na cadeira...▼
+251|Será que é... do homem que tá caído aqui...?▼
+602|É, deve ser.▼
+527|Uma cadeira manchada de sangue. ^Não é nada agradável de olhar.▼
+209|É uma mesinha de cabeceira.▼
+513|Em cima da mesinha, tem um abajur e mais alguma coisa.▼
+232|Um pequeno aparelho de metal...▼
+404|Parece... ^uma caixinha de música...▼
+512|Em cima da mesinha, tem um abajur e uma caixinha de música.▼
+358|É uma cama. ^Não tem nada debaixo do cobertor.▼
+363|Um abajur...▼
+110|Não... ^acende.▼
+305|Não vejo nada de estranho...▼
+198|Um abajur. ^Não tem nada de estranho.▼
+398|Segurei a maçaneta e sacudi.▼
+113|Não dá. ^Nem se mexe.▼
+518|Tem uma placa na porta. ^Mas não tem nada escrito.▼
+215|Tem uma câmera de vídeo num tripé.▼
+475|A câmera está filmando a porta da saída.▼
+334|Mas por que será que esta câmera tá filmando uma porta?▼
+574|A imagem aparece nos monitores atrás de mim.▼
+374|Será que isso quer dizer alguma coisa...?▼
+355|Pelo jeito, a imagem desta câmera...▼
+114|...aparece nos monitores atrás de mim...▼
+603|Pra testar, pus a palma da mão na frente da lente.▼
+112|Quando me virei, ela aparecia no monitor do meio, na fileira de cima.▼
+616|Junpei, a sua linha da vida é curta...▼
+278|Cuida da sua vida!!▼
+186|Uma câmera de vídeo...▼
+353|A lente está virada pra porta.▼
+575|Ela tá ligada...▼
+595|Pra que alguém ia querer filmar uma porta?▼
+324|Ela grava em HD, é...?▼
+238|Mas não tem nada gravado.▼
+584|Como assim...?▼
+375|Que ela só tá... filmando.▼
+585|Filmando o quê?▼
+485|A porta...▼
+460|A saída é aqui, é...?▼
+253|Só de olhar, já dá pra ver que está trancada...▼
+315|Eu sabia...▼
+488|É a porta da saída. ^Está trancada, não abre.▼
+378|Está destrancada.▼
+121|São 8 dígitos, é...?▼
+433|Depois de digitar os 8 números, aperto o botão [E].▼
+230|E, se eu errar, é só apertar o botão [C].▼
+225|Certo, vou tentar.▼
+434|Certo, mais uma vez!▼
+608|Isso!! ^Deu certo!!▼
+273|Mandou bem, Junpei!!▼
+260|Eu ouvi. ^Parece que destrancou.▼
+274|Muito bem, Junpei-kun!!▼
+227|Então... ^vamos!!▼
+292|Hmm... qual será a senha...?▼
+300|Não faço a menor ideia...▼
+529|Com certeza tem uma pista escondida em algum lugar deste quarto...▼
+318|Até agora sempre foi assim, né...?▼
+397|Vamos procurar isso primeiro...▼
+196|Uma pista... ^Uma pista, é...?▼
+491|A senha tem 8 dígitos... Não adianta digitar qualquer coisa.▼
+384|Primeiro, vou procurar uma pista.▼
+296|Hmm... qual será a senha?▼
+382|Acho que já examinei este quarto inteiro...▼
+455|Droga...! ^Errei de novo!▼
+282|Ei, Junpei...▼
+247|Você não achou uma espécie de tabela com ⑳f1.números e letras⑳f0.?▼
+254|Será que ela não é a dica...?▼
+111|Tabela...?▼
+245|Tsc...! ^Por que não dá certo?!▼
+401|Você não acha estranhas as letras que aparecem nos monitores ali atrás...?▼
+613|Será que elas não têm a ver com aquela tabela...?▼
+218|AAAAAAAAH!!! ^NÃO ENTENDO NADAAAA!!!▼
+589|O que é que eu tenho que fazer, afinal?!!▼
+469|Aquela tabela tem a ver com bases numéricas, né?▼
+600|A-Ah... parece que sim...▼
+591|O "a" da base 16 é quanto na base 10?▼
+118|É 10...▼
+582|E o "b"?▼
+119|11...▼
+236|E o "c"?▼
+120|12...▼
+459|Então dá pra transformar letra em número de 2 dígitos, né?▼
+312|É, dá...▼
+569|Será que essa regra não tem a ver com aquilo lá?▼
+107|Ahh... ^Já era... ^Não dá...▼
+531|Não tem como descobrir isso...▼
+610|E se as letras que aparecem nos monitores ali atrás...▼
+410|...virarem a senha quando a gente transformar em números?▼
+432|Vamos imaginar que existe uma base 36, tá?▼
+592|O "a" dessa base 36 é quanto na base 10?▼
+439|E o "c"?▼
+293|E o "z"? ^E o "e"? ^E o "r"? ^E o "o"?▼
+427|Ah, então é isso...!▼
+456|Se for "a=10", "b=11", "c=12" e assim por diante...▼
+593|...quanto será "z e r o"?▼
+337|Se eu digitar esses 8 números, provavelmente...▼
+419|Não adianta... ^Aperto qualquer botão, e nada responde.▼
+304|Acho que não tá ligado...▼
+507|São os botões do aparelho. ^Aperto, e nada responde.▼
+362|É um buraco de chave. ^Não preciso mais enfiar a chave.▼
+478|É o controle da tranca eletrônica. ^Embaixo, à direita, tem uma espécie de buraco de chave.▼
+411|Com a chave que achei, com certeza...▼
+115|Enfiei a chave de formato estranho, e o controle da tranca eletrônica ligou.▼
+387|Olha, Junpei...! ^Apareceram uns sinais de menos no visor!▼
+505|São 8. ^Então são 8 números pra digitar?▼
+252|Será que você descobre...?▼
+564|Hmm...▼
+364|É um buraco de chave retangular. ^Se eu enfiar uma chave aqui, com certeza...▼
+477|É o controle da tranca eletrônica. ^Está ligado.▼
+476|O controle da tranca eletrônica... ^Parece ser do tipo que precisa de senha.▼
+303|Mas acho que não é só digitar os números, né?▼
+510|Embaixo, à direita, tem um buraco retangular...▼
+329|Acho que tem que enfiar uma chave aqui.▼
+509|Embaixo, à direita, tem uma espécie de buraco de chave.▼
+481|No visor, está escrito "LOCK-OPEN".▼
+500|No visor, há 8 tracinhos. ^Parece que tenho que digitar 8 números.▼
+480|O visor está todo preto. ^Parece que está desligado.▼
+552|É o aparelho que troca a imagem dos monitores.▼
+399|Apertei uns botões ao acaso.▼
+423|Mas nada respondeu.▼
+403|Parece que a imagem não muda mais.▼
+435|O aparelho que troca as imagens. ^Aperto qualquer botão, e nada responde.▼
+506|Tem um monte de botões que não sei pra que servem.▼
+548|Deve ser um aparelho pra trocar a imagem dos monitores...▼
+249|Você sabe mexer nisso...?▼
+562|Hã... ^Por enquanto, vou apertar qualquer um.▼
+400|Aperta aqui e... clique!▼
+570|E então...▼
+581|O-O que é isto...?▼
+371|É um monitor de tubo antigo. ^Só mostra chuvisco.▼
+536|Este monitor não mostra nada. ^Só chuvisco.▼
+559|Este monitor mostra a escadaria principal do Convés B.▼
+556|O monitor mostra a porta da saída.▼
+335|Por que será que este monitor mostra a porta da saída?▼
+317|É que os 4 de baixo mostram letras, né...?▼
+489|A porta da saída...▼
+234|E quatro letras...▼
+415|Será que...▼
+555|Este monitor mostra a porta da saída. ▼
+322|Acho que tem a ver com as 4 letras de baixo...▼
+283|A porta deste monitor... não é a que está atrás da gente?▼
+614|É mesmo... É ela...▼
+461|Então a imagem vem pra este monitor em tempo real...▼
+333|Será que isso quer dizer alguma coisa...?▼
+554|Este monitor mostra a porta vermelha que está atrás da gente.▼
+558|Este monitor mostra uma sala pequena.▼
+494|Este monitor mostra um quarto luxuoso.▼
+523|No monitor, aparece "z".▼
+631|"z, e, r, o", é...?▼
+284|Neste monitor, tá escrito "z".▼
+598|Juntando com os 3 da direita, dá "zero"...▼
+336|Mas por que será que só aparece uma letra em cada monitor?▼
+341|Se fosse só pra mostrar a palavra "zero", bastava um monitor.▼
+239|Então por quê...?▼
+290|Hmm... ^Será que...▼
+519|Será que não tem um motivo pras 4 letras estarem separadas?▼
+458|Ou seja, não é "zero", é "z, e, r, o"...?▼
+308|Tenho a sensação de que aconteceu alguma coisa aqui...▼
+241|Só não lembro o quê. ^Vou continuar a busca.▼
+530|Este monitor mostra um corredor em algum lugar.▼
+524|No monitor, aparece "e".▼
+457|Juntando com os outros 3, dá "zero"...▼
+557|Este monitor mostra a enfermaria grande.▼
+526|No monitor, aparece "r".▼
+553|Este monitor mostra a escadaria principal do Convés C.▼
+525|No monitor, aparece "o".▼
+301|Este monitor mostra uma sala que nunca vi.▼
+195|É uma gaveta. ^Não tem nada dentro.▼
+205|É um papel com números e letras.▼
+496|Pelo jeito, tem a ver com ⑳f1.bases numéricas⑳f0....▼
+417|Vou levar, por via das dúvidas...▼
+594|O que é este papel...? ^Algum código?▼
+499|São 4 linhas formadas por números e letras.▼
+545|Todas começam em "0" e terminam em "8", "f", "n" e "v".▼
+414|Será que... tem a ver com ⑳f1.bases numéricas⑳f0.???▼
+210|É uma escrivaninha sólida e imponente.▼
+516|Dentro da gaveta, tem um papel com uma lista de letras.▼
+109|Fora aquele papel, parece que não tem mais nada.▼
+534|Não tem mais nada na gaveta.▼
+535|Na gaveta... ^não há mais nada.▼
+426|Tem, sim. Tem ar.▼
+294|Você está no primário, por acaso?!▼
+539|Tem alguma coisa dentro da gaveta.▼
+537|Não tem mais nada em cima da mesa.▼
+522|Em cima da mesa, tem alguma coisa num estojo de madeira.▼
+503|Há cabos espalhados pela mesa.▼
+551|É um cabo bem comprido. ^A ponta está ligada a uma gaveta da mesa.▼
+515|Tem um fone de ouvido largado em cima da mesa.▼
+228|É um rádio de comunicação. ^Deve servir para receber sinais.▼
+307|Tentei mexer nele agora há pouco, mas não deu sinal de vida.▼
+314|Deve estar quebrado.▼
+311|Parece um rádio de comunicação. ^Está quebrado, não dá pra usar.▼
+517|Dentro da gaveta, tem um pedaço de papel.▼
+286|O que será isto...? ^Papel de anotação...?▼
+372|Pelo que vejo, não tem nada escrito...▼
+532|Não tem mais nada dentro.▼
+511|Tem uma chave na gaveta. ^Parece que estava escondida embaixo do arquivo vermelho.▼
+540|Dentro, tem uma espécie de arquivo.▼
+352|Parece que só esta gaveta está trancada.▼
+302|Mas não vejo nenhum buraco de chave...▼
+229|Não seria uma tranca eletrônica?▼
+466|Veja, do lado esquerdo da gaveta...▼
+604|É, tem um cabo ligado ali...▼
+470|Então quer dizer...?▼
+487|A gaveta não abre. ^Parece que tem uma tranca eletrônica.▼
+501|Há cabos espalhados pela mesa.▼
+474|O cabo que sai do aparelho está ligado ao lado esquerdo da mesa.▼
+586|O que será que isso quer dizer...?▼
+473|O cabo que sai do aparelho está ligado ao lado esquerdo da mesa.▼
+276|É um fone pra ouvir telégrafo.▼
+203|É um fone de ouvido.▼
+299|Não ouço nada... ^O aparelho a que ele está ligado deve estar quebrado.▼
+204|Parece um fone pra ouvir telégrafo.▼
+279|Olha, Ace! ^Uma miniatura de maria-fumaça!▼
+295|De que ângulo isso parece uma maria-fumaça...?▼
+561|Pra falar a verdade, não sei bem que aparelho é este.▼
+377|Acho que faz parte do rádio de comunicação...▼
+376|Deve fazer parte do rádio de comunicação.▼
+280|Olha, Ace! ^Um macaco de óculos!▼
+348|Também parece alguém de olhos arregalados, babando com o olhar fixo num ponto.▼
+394|É uma luminária ⑳f2.bem⑳f0. comum. ^Não acende.▼
+212|É o manipulador do telégrafo. ^Não devo precisar mais mexer nele.▼
+223|Tenho aqui um papel com sinais de código Morse.▼
+338|Se eu transmitir do jeito que está aqui, com certeza...▼
+222|Certo, vou tentar!▼
+385|Junpei-kun, por acaso você não sabe como usar isso?▼
+611|Pelo visto, este manipulador funciona com um botão.▼
+486|Para o ponto, o "ti", basta apertar o botão por um instante.▼
+479|Já para o traço, o "tá", é preciso segurar o botão.▼
+226|Pro ponto, o "ti", aperto só por um instante...▼
+108|...e, pro traço, o "tá", seguro o botão, né?▼
+430|Certo, vou tentar.▼
+431|Certo, mais uma vez!▼
+472|Quando terminei de transmitir, ouvi um clique logo abaixo.▼
+259|Que maravilha, Junpei-kun!▼
+612|Parece que está certo!▼
+617|Parece que a gaveta destrancou!▼
+381|Não adianta transmitir qualquer coisa.▼
+320|Vou procurar alguma pista.▼
+281|Ora, ora, o que houve, Junpei-kun? Isso não é do seu feitio.▼
+406|É-É que a minha mão escorregou!▼
+379|Na próxima, eu acerto, custe o que custar!▼
+366|É um manipulador de telégrafo, um aparelho para transmitir código Morse.▼
+331|Tentei transmitir um "SOS" agora há pouco, mas... ^deve ter sido inútil.▼
+618|O Zero jamais deixaria um aparelho desses funcionando.▼
+462|Então... está quebrado?▼
+420|Não, o manipulador em si parece funcionar.▼
+380|Só que nada do que se transmite chega ao lado de fora...▼
+211|É o manipulador do telégrafo. ^Parece que serve pra transmitir código Morse.▼
+368|É a base do manipulador do telégrafo.▼
+277|Olha, Ace! ^Uma ratoeira enorme num lugar destes!▼
+330|Eu já disse que isso é um manipulador de telégrafo!▼
+350|É um aparelho para transmitir código Morse!▼
+213|É a base do manipulador do telégrafo. ^Não tem nenhum pedaço de queijo.▼
+214|É a base do manipulador do telégrafo.▼

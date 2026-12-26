@@ -1,0 +1,320 @@
+0|Ten|It's a worn-out key.|古ぼけた鍵じゃな。
+1|Ten|Probably a lock that fits it somewhere.|どこかにその鍵で開くものがあるのかもしれん。
+2||A worn-out key.|古ぼけた鍵だ。
+3||A worn-out key. ^I need to find a keyhole that matches it.|古ぼけた鍵だ。この鍵に合いそうな鍵穴を探そう。
+5|Sig|What's this thing?|なんだ、この小さな杭みたいな物体は……。
+6|Sig|There's a little notch on it here. ^...Feels like it's made of metal, too.|金属製で、一部に凹凸がついてるが……。
+7|Phi|Maybe it's part of something else.|なにかの部品ではないか？
+8|Phi|Like, we won't be able to use it until we find the other pieces.|別の物体と組み合わせて使うものかもしれん。
+9|Sig|Hmm...|別の……物体と？
+10||A piece of metal. ^Phi thinks it's part of something else.|金属製の部品と思われる。杭のような形をしている。
+11||A piece of metal. Probably part of something. ^But _what_?|金属製の部品のようだ。別のなにかと組み合わせるのか？
+13|Sig|What's this? ^A coin?|これはなんだ？コインか？
+14|Ten|Never seen a coin with a bump like that one it before.|いや、妙な突起がついておるから違うじゃろう。
+15|Ten|Think maybe it's part of something else?|なにかの部品ではないか？
+16|Ten|The bump might plug into something, or hook into a notch.|突起の部分が、別のなにかと合体するようになっておるのかもしれん。
+17||A piece of metal shaped like a coin. ^Tenmyouji thinks it's part of something else.|金属製の部品と思われる。コインのような形をしている。
+18||A piece of metal. ^Probably part of something else.|金属製の部品らしい。別のなにかと組み合わせるのかもしれない。
+20|Ten|Hm... ^Looks like they fit together just right.|ふむ……。金属製のふたつの部品、見事に噛み合ったようじゃな。
+21|Phi|And now we've got a key.|で、鍵が出来たというわけか。
+22|Ten|A nice clean key. ^Just look at that shine.|きれいな鍵じゃな。黄金色に輝いておる。
+23||Polished to sparkling perfection, this is the key all other keys want to be.|ぴかぴかに磨かれたきれいな鍵だ。
+24||A clean key. ^Now, is there a keyhole that matches it...|きれいな鍵だ。この鍵に合いそうな鍵穴は……。
+26|Ten|Looks like a memory card.|メモリーカードのようじゃな。
+27|Sig|I wonder what's on it?|ああ、なにが記録されてるんだろう？
+28|Ten|See anything around here that might be able to read it?|どこかに、こいつの中身を読み取れそうな装置はなかったか？
+29||A memory card. ^If I want to see what's on it...|メモリーカードのようだ。データを読み取るには……。
+30|Ten|Most people have a reader for cards like this, you know.|メモリーカードと言えば、通常はカードスロットに挿してデータを読み取るものじゃ。
+31|Ten|Sure would be nice if we could find something like that around here...|そのカードスロットがどこかにあるといいんじゃが……。
+32|Sig|A card reader, huh...|カードスロット、か……。
+33||Apparently a memory card.|メモリーカードのようだ。
+34||Maybe if I can find a reader for it, I can see what's on it.|カードスロットに挿し込めば、記録されたデータを読み取ることができるかもしれない。
+35|Phi|A medicine jar... ^It's full of a white powder.|薬のビンか……。白い粉が入ってるな。
+36||A medicine jar full of white powder.|薬のビンだ。白い粉が入っている。
+38|Sig|I wonder what this white stuff is.|この白い粉、一体何なんだろうな？
+39|Ten|Maybe it's cheese powder.|タッピーパウダーではないか？
+40|Sig|...Cheese powder?|タッピーパウダー？
+41|Ten|Yeah, you know. Like on Cheetos. This is probably white cheddar.|タッピーハーンという日本のお菓子にまぶされている粉のことじゃ。
+42|Ten|Ah man, that takes me back...|これが病みつきになるほど美味くてな……。
+44||A medicine jar full of white powder. ^I'm pretty sure it's not cheese powder.|薬のビンだ。白い粉が入っているが、おそらくタッピーパウダーではないだろう。
+46||I poured the powder into the basin.|白い粉は洗面器の中に注いでしまった。
+47||Now I've got an empty jar.|したがって今、このビンの中にはなにも入っていないことになる。
+48||An empty medicine jar.|空になった薬のビンだ。
+49|Sig|It's a jar. ^There's nothing in it.|薬のビンだ。中にはなにも入ってない。
+50|Phi|There's air.|空気は入ってるぞ。
+51|Sig|Sounds just like your head.|おまえは小３かっ！
+52|Phi|Hey... ^You think maybe you could put something in this jar?|なあシグマ……。その空きビン、なにかが汲めそうじゃないか？
+53|Sig|Like what?|汲めそう……？
+54|Phi|I dunno. Maybe some kinda liquid?|『なにか液体のようなものを注ぎ込むことができるんじゃないか』と言ってるんだよ。
+55|Sig|Hmm...|液体……。液体か……。
+56||An empty jar. ^Phi seems to think I could put something in it...|空になった薬のビン。なにかを汲めそうだが……。
+57||An empty jar.|空になった薬のビンだ。
+58||The jar is filled with water.|ビンの中に水がたっぷりと入っている。
+60||The jar is filled with water. ^If I pour this in...|ビンの中に水がたっぷりと入っている。たぶんこれをあの中に注げば……。
+62|Ten|That's a dangerous thing you got there.|メスか……。物騒なもんを手に入れたな。
+63|Ten|You know the whole point of that thing is to cut through flesh?|刃の部分は怖いぐらいに鋭く研ぎ澄まされておる。
+64|Ten|Just...be careful with it.|扱いに気をつけるんじゃぞ、シグマ。
+65||A scalpel. ^The blade is very sharp.|メスだ。刃の部分は鋭く研ぎ澄まされている。
+66|Phi|It's a scalper.|オスだな。
+67|Sig|It's a scalpel!|メスだよ！
+68|Sig|Although I guess both of them can hurt if you're not careful...|確かに『人体に突き刺すもの』という意味では、オスっぽいような気もしないでもないが……。
+69||A scalpel. ^I could cut things with it!|メスだ。これを使えば、なにかが切れそうだが……。
+70|Sig|What the hell...? ^This thing is filthy.|なんだ、これは……。ひどい汚れっぷりだな。
+71|Ten|It looks like something's been written on it, but we can't read it like this.|格子柄になにかが書かれておるようじゃが、これでは読めんな。
+72||A square of heavily stained fabric. ^Something seems to be written on it, but it's too dirty to tell what.|正方形の汚れたシーツ。格子柄になにかが記されているようだが、汚れがひどすぎてよくわからない。
+73||I need to get rid of these stains...|この汚れを落とすには……。
+74|Phi|That thing is disgusting. ^You better not touch me with the hand you used to pick that thing up.|しかし汚いシーツだな……。それを持った手で私にさわるなよ？
+75|Sig|So can I touch you with the other hand?|じゃあ持ってなければ、さわってもいいのか？
+77|Ten|What do you think's written on here?|それにしても、このシーツには一体なにが記されておるんじゃろうな。
+78|Ten|If we can get this stain off, maybe we could read it...|この汚れさえ落とすことができれば、読み取れるようになると思うんじゃが……。
+79|Phi|This is an oil stain, though.|だが、こいつはたぶん油汚れだぞ？
+80|Phi|I don't think we can get this off unless we've got some bleach.|漂白剤でも使わない限り、落とせないんじゃないか？
+81|Sig|Bleach, huh...|漂白剤……。漂白剤、か……。
+82||A square of filthy fabric. ^The stain isn't likely to come off without bleach.|正方形の汚れたシーツ。漂白剤でも使わない限り、この汚れは落とせないだろう。
+83|Phi|It's nice and clean.|きれいになったな。
+84|Ten|Looks completely different...|うむ、見違えるようじゃ。
+85||A square of fabric that I've cleaned with bleach.|漂白剤に浸けて汚れを落とした正方形のシーツ。
+86||There are three marks and two numbers on it.|格子柄のマス目に【３つのマーク】と【２つの数字】が記されている。
+87|Phi|Hey... Isn't this the right size and shape to fit in that hole?|ところでそのシーツ、形といい、大きさといい、例の場所にぴったりと合いそうじゃないか？
+88|Sig|What hole?|例の場所……？
+91||Phi says it should fit a hole somewhere.|ファイはこのシーツが『例の場所にぴったりと合いそうだ』と言っていたが……。
+92||A brand-new square sheet. ^The numbers one through five are written on it.|正方形の真新しいシーツ。格子柄のマス目に１番～５番までの番号が記されている。
+93|Sig|Wait...|これって、もしかして……。
+96||It looks like it fits into the cut-out on the bed perfectly...|診療台のシーツが切り取られた部分にぴったりと合いそうだが……。
+99||We found this key in the safe. ^It should open the exit...|金庫に入っていた鍵。たぶんこれを使えば出口の扉を開くことが……。
+103|Sig|What the heck is this? ^It says "AED"...|なんだ、これ？【ＡＥＤ】って書いてあるが……。
+104|Ten|It's an AED, just like it says.|文字どおり、中に【ＡＥＤ】が入っておるということじゃろう。
+105|Sig|Okay, what's an AED?|【ＡＥＤ】って？
+106|Ten|It stands for "Adult Erotic Doctor."|【Adult Erotic Doctoress】の略じゃ。
+108|Ten|I'm kidding.|嘘じゃ。
+109|Ten|It stands for "Automated External Defibrillator."|正式名称は【Automated External Defibrillator】――/【自動体外式除細動器】という。
+110|Ten|You use it to try and restart somebody's heart if they go into cardiac arrest. It uses electricity.|心停止した者の心臓に電気ショックを与え、救命を試みるための装置じゃ。
+111|Sig|Hm... ^Do you think we could take it out?|ふむ……。取りはずせそうか？
+112|Ten|Probably, but what good's it gonna do ya?|ああ。じゃがはずしてどうする？使い道はなかろう。
+113|Ten|If your heart stopped, sure, it might be useful, but right now? Don't think so.|おまえさんの心臓が止まっているというのなら、話は別じゃがな。
+115||A defibrillator. ^You can use it to restart a stopped heart, but we don't have any of those right now.|【ＡＥＤ】――除細動器がある。止まった心臓をふたたび動かすためのものだが、今は必要ないだろう。
+116||Not, in fact, an Adult Erotic Doctor.|【ＡＥＤ】がある。『えっちな大人の女医さん』のことではない。
+118||A hospital bed. ^The piece of fabric I found earlier is fitted nicely into the hole in the sheet.|診療台だ。切り取られた部分にさっきのシーツがのっている。
+119||The head of the bed is next to the scanner and its attendant hardware.|ところで、診療台の枕元のほうにはハンディスキャナのようなものがあるが……。
+120||A hospital bed. ^A square has been cut out of the sheet.|診療台だ。シーツが正方形に切り取られている。
+121|Ten|Interesting...|なるほど……。
+122|Ten|You're gonna put that fabric we bleached into the hole on the bed.|漂白したそのシーツ、診療台の切り取られた部分にのせてみるというわけか。
+123|Sig|Yeah. ^It looks like it's exactly the right size.|ああ。形も大きさもぴったり合いそうだろ？/だから……。
+124|Ten|Give it a shot, then.|ふむ。では頼む。やってみてくれ。
+125|Sig|Will do.|了解だ。
+127||Let's just set this in here, then...|俺はその切り取られた部分に、真新しいシーツをのせてみた。
+129|Phi|Hold on.|待て、シグマ。
+130|Phi|You're planning to put that nasty sheet on the bed?|おまえが今手にしているその汚れたシーツ、診療台の切り取られた部分にのせてみるつもりか？
+131|Sig|W-Well, yeah. ^I mean, it looks like it's the right size and everything...|あ、ああ……。だってほら、形も大きさもぴったり合いそうだろ？
+132|Phi|Hm. ^Yes, that's true I guess.|ふむ。確かにな。
+133|Phi|But don't you think we should...look at it a little more first?|だがその前に、その汚れたシーツ、もう少しよく調べてみないか？
+134|Phi|I just feel like it's not gonna do us much to try and put them together right now.|今の状態のまま配置しても、なにも進展はないような気がするんだ。
+136||A hospital bed. ^I think the stained piece of fabric would fit in that hole perfectly, but...|診療台だ。切り取られた部分に、汚れたシーツはぴったりと合いそうだが……。
+137||A hospital bed. ^The hole is exactly the same shape and size as the piece of fabric I've got.|診療台だ。切り取られた部分は、手に入れたシーツのサイズとぴったりだ。
+138|Ten|Huh. ^Looks like someone cut a square out of the sheet.|診療台か……。シーツが正方形に切り取られておるのぉ。
+139|Ten|What do you think it means?|一体どんな意味があるのか……。
+142|Phi|Maybe we need to put something there.|もしかして『ここになにかを貼りつけろ』ということかな。
+143|Sig|Like what?|なにかって、なにを……？
+144|Phi|Something that fits, obviously.|もちろん『同じ形をしたなにかを』だよ。
+146||Phi seems to think we need to put something there...|ファイは『同じ形をしたなにかを貼りつけるのではないか』と言っていたが……。
+147||A pillow.|枕だ。
+149|Sig|It's got a handrail. ^This should make it easier for you to get in and out, Tenmyouji.|手すりか……。これなら天明寺が横たわることになっても安心だな。
+150|Ten|Bah. ^I don't need you worrying about me.|ふん。おまえさんに心配されたくないわい。
+151||A handrail.|手すりが取りつけられている。
+152||The piece of medical equipment has been turned on. ^The thing on top seems like some kind of hand-held scanner.|電源が入った医療機器。上部にのっているのは小型のハンディスキャナのようだ。
+154|Sig|What the heck is this huge thing?|なんだろう、このバカデカイ装置は……。
+155|Ten|It says "ADAM"...|【ADAM】と記されておるな。
+156|Ten|Since it's right next to the bed here, I'd guess it's some kind of medical equipment.|診療台の近くにあることから、なんらかの医療機器であることは間違いないと思うが……。
+157|Sig|Doesn't look like it's turned on.|電源は……入ってないみたいだな。
+158|Ten|True, but I think I can see a button...|ふむ。じゃが電源ボタンと思しきものならあるぞぃ。
+159||We're not quite sure what this thing is, but Tenmyouji found the power button.|詳しいことはよくわからないが医療機器のようだ。電源ボタンがついている。
+160|Ten|Huh? ^Wait a minute...|ん？これは……。
+161|Phi|You've seen it too?|見覚えがあるのか、天明寺も……？
+162|Ten|Yeah. ^There was something like this in the AB Room.|ああ……。アンビデックスルーム――例のＡＢルームで見たんじゃ。
+163|Ten|The symbols are all different, though.|といっても記号や配列は違うがな。
+164|Ten|I take it you two saw one?|おまえさんたちも？
+166|Sig|We used a password like this to open the safe in our AB Room.|金庫を開くときに、このパスワードを……。
+167|Ten|You oughta write that down.|なにかメモを取るものが必要じゃな。
+168|Sig|No, it's cool. ^I can remember it.|いや、そんなものは必要ない。この程度なら余裕で覚えられる。
+169|Ten|You're gonna memorize it?|つまり、暗記すると……？
+170|Sig|Sure. No sweat. ^I've got a pretty good memory.|任せろ。記憶力には自信があるんだ。
+171||There's a password on the screen. ^It's a lot like the other one I saw.|パスワードが表示されている。さっき見たものと同じだ。
+172|Ten|Huh? ^It's different now.|おや？先ほどとは表示が変わっておるのぉ。
+173|Ten|The symbols changed, and they moved around.|違う記号、違う配列になっておるようじゃ。
+174|Phi|Well, it's probably related to the safe somehow.|いずれにせよ、これも金庫と関係があることは間違いなかろう。
+175|Phi|Can you remember this, Sigma?|シグマ、覚えられるか？
+176|Sig|Leave it to me.|任せてくれ。
+177||I've seen this password before, I think.|見覚えのあるパスワードが表示されている。
+178||The screen is white.|モニターが白い光を放っている。
+180|Phi|They're here!|うわ！サバ子が出て来た！
+182|Phi|This house is clean.|冗談だよ。
+183|Sig|What the hell are you talking about?!|サバ子って、なんだよ……。
+185|Sig|There's nothing on the screen...|モニターか……。なにも映ってないな……。
+186|Phi|That's because it isn't turned on.|電源が入っていないからだろう。
+187||It's a screen.|モニターがある。なにも映っていない。
+188||There's nothing on the screen, but maybe that's just 'cause it's not on.|モニターは沈黙している。電源を入れれば、なにかが映るようになるのだろうか？
+190||It's on now. I don't need to push the button again.|電源はすでに入っている。もうこのボタンを押す必要はないだろう。
+192||This looks like a power button.|電源ボタンのようだ。
+193|Phi|Try pushing it.|シグマ、押してみてくれ。
+194|Sig|Why do _I_ have to push it?|なんで俺が……。
+195|Phi|Well, it might be a trap or something.|もしかしたらなにかのトラップかもしれないだろう？
+196|Sig|That makes me want to push it even less!|だったらなおさら押したくないね！
+197|Phi|Fine. ^I'll push it then.|ふむ、仕方がない。それでは私が押そう。
+198|Ten|No, I'll do it—|いや、ここはわしが――！
+199|Sig|Gaaaah! ^Fine! I just need to push it, right?|あー、わかったよ！押せばいいんだろ、押せば！
+200|Phi|Please do.|どうぞどうぞ。
+201|Ten|Please do.|どうぞどうぞ。
+202|Sig|Urgh...|チッ……。
+203||A hand-held scanner.|小型のハンディスキャナがある。
+204|Sig|Okay, now that we've got the power on, what're we supposed to scan?|電源を入れたはいいが、こいつでなにをスキャンすればいいんだ？
+205|Ten|How about the sheet you put on the bed?|診療台にのせたシーツでも調べてみたらどうじゃ？
+206|Sig|Really?|シーツを……？
+207|Ten|Might as well.|ああ。ものは試しじゃよ。やってみてくれ。
+210|Ten|How about that square hole in the sheet?|診療台の上に四角く切り取られた部分があるな。そこを調べてみたらどうじゃ？
+211|Sig|The part that's been cut out?|切り取られた部分を……？
+212|Ten|Sure, why not?|ああ。ものは試しじゃよ。やってみてくれ。
+213|Sig|Awesome! ^Looks like that did it!|よし！うまくいったみたいだ！
+214|Ten|Hn. ^Good work.|ふむ。上出来じゃ、シグマ。
+215|Phi|The screen changed...|見ろ、モニターに変化が……。
+216|Sig|Did it work?|いったか……？
+217|Phi|Nice going, Sigma!|おお、やるじゃないか、シグマ！
+218|Ten|Guess you did something right.|どうやら成功のようじゃな。
+219|Ten|The screen's showing something again.|見ろ、さっきと同じようにモニターが……。
+220|Sig|Yessss! ^I did it!|うっしゃー！解けたぜ！
+221|Ten|Very nice work, Sigma. Well done.|さすがじゃな、シグマ。お見事じゃ。
+222|Phi|Look, the screen changed...|見ろ、モニターに変化が……。
+223|Sig|So I did it...?|成功……だよな？
+224|Phi|Nice! Good job!|おお、すごいじゃないか、シグマ！
+225|Ten|Seems you figured it out.|どうやら上手くいったようじゃな。
+227||I've already solved this puzzle.|このシーツの謎はすでに解いた。
+229|Sig|No good... ^I can't figure it out.|うーん、ダメだ……。わからん。
+230|Ten|There are two numbers and three different icons on the sheet.|シーツには【２つの数字】と【３つのマーク】が描かれておるな。
+231|Sig|Yeah. Looks like a 4 and a 5.|ああ。数字は【４】と【５】……。
+232|Sig|All three icons are for medicine, I think. Probably capsules, powder, and liquid.|マークは３つとも薬のマークで【カプセル剤】【粉剤】【液剤】を表わしてるんだと思う。
+233|Ten|Hn. ^Now, if we've got those two numbers, that might suggest that each of those icons represents a number too, right?|ふむ。だとすると【４】と【５】という数字があることから、
+235|Ten|For instance, the capsule could be 1, the powder might be 2, the liquid could be 3... Like that.|たとえば【カプセル剤】は【１】…【粉剤】は【２】…【液剤】は【３】…といった具合に。
+236|Sig|Hmm...|なるほど……。
+237|Sig|So I need to scan the 1 square, the 2 square, and the 3 square in order, then.|で【１のマス】【２のマス】【３のマス】……の順番で、スキャンをかけていけばいいってわけか。
+238|Ten|That'd be my guess.|おそらくな。
+239|Sig|But what numbers correspond to the icons?|だが【カプセル剤】は何番で【粉剤】は何番で【液剤】は何番なんだろう？
+240|Ten|You got me.|さあな。そこまではさすがにわからんよ。
+241||Damn... ^What am I supposed to do here?|くそっ……。一体どうすりゃいいんだ？
+242||The medicine icons are probably supposed to represent the numbers from 1 to 3.|薬のマークにはそれぞれ【１～３】までの数字が割り振られているらしい。
+243||I just need to figure out which is which number, and scan them in order.|その数字の順番通りに、対応するマス目にスキャンをかけていけばいいみたいなんだが……。
+244||This is pointless... ^I don't have any idea what numbers any of these are supposed to stand for.|ダメだ……。どの薬が何番なのかまったくわからん。
+245||If I could figure that out, this would be easy...|それさえわかれば、あとはその順番通りにスキャンをかけていき……
+246||I could just scan them in order, and then scan the 4 and the 5, and that would be it.|最後に【４→５】の順で同じようにスキャンをかければ、この仕掛けは解けると思うんだが……。
+247||There've gotta be some clues around here somewhere...|手がかりが足りないのか？
+248|Sig|Damnit... ^I give up.|チッ、まいったな……。完全にお手上げだ。
+249|Phi|You still don't get it?|なんだ、まだわからんのか？
+250|Sig|What, and you do?|おまえはわかったのかよ？
+251|Phi|Yeah, pretty much.|まあな。
+252|Sig|Then why don't you tell me. ^How the hell am I supposed to solve this thing?|だったら教えてくれ。一体どうすりゃ解けるんだ、この仕掛けは……？
+253|Phi|Do you remember seeing those medicine icons anywhere before?|【カプセル剤】【粉剤】【液剤】……この３つのマーク、どこかで見た覚えはないか？
+255|Ten|Oh yeah... They were on the blocks in the frame.|ああ、それならば、あの額に収められていたブロックに。
+256|Phi|Exactly. ^The icons on that sheet are exactly like the ones on the blocks.|そうだ。３種類の薬のマークは、額縁の中のブロックに描かれていたものと同じなんだよ。
+257|Phi|Now, try and remember them.|では、その絵のことをよく思い出してほしい。
+258|Phi|What color was the capsule?|【カプセル剤】は何色で描かれていた？
+259|Ten|Blue.|【青】じゃな。
+260|Phi|The powder?|【粉剤】は？
+261|Ten|That one was yellow.|【黄色】じゃ。
+262|Phi|How about the liquid?|【液剤】は？
+263|Ten|I'm pretty sure it was red.|【赤】じゃったと記憶しておる。
+264|Phi|Hmm...|ふむ……。
+265|Phi|Do you remember seeing anything with those colors assigned to numbers?|ところで【青・黄色・赤の３色に数字が割り振られたもの】……これもどこかで見かけたよな？
+266|Sig|Uh...|【青・黄色・赤の３色に数字が割り振られたもの】？
+267|Phi|Oh for Christ's sake, Sigma. ^Are you really this stupid, or are you just screwing with me?|おい、いい加減にしろよ、シグマ。ふざけてるのか？
+269|Phi|You _just found_ it.|おまえはさっき【青・黄色・赤の３色に数字が割り振られたもの】を手に入れたはずじゃないか。
+270|Phi|You seriously don't remember?|覚えてないのか？
+271|Sig|...That note...?|それってあの……メモ紙のことか？
+272|Phi|Yes! Finally!|そうだよ！
+273|Phi|What number was blue?|そのメモ紙には【青】は何番と書いてあった？
+274|Sig|1...|【１番】と……。
+275|Phi|And yellow?|【黄色】は？
+276|Sig|3...|【３番】……。
+277|Phi|And red?|【赤】は？
+278|Sig|2...|【２番】……。
+279|Phi|So what are they in order?|それらを順番に並べ替えると？
+280|Sig|Blue is 1, red is 2, and yellow is 3.|【青は１番】【赤は２番】【黄色は３番】
+281|Phi|Okay, now what colors were the different medicine icons on the blocks?|ところで額の中のブロックに描かれてた【カプセル剤・液剤・粉剤】は、それぞれ何色だったかな？
+282|Sig|The capsules were blue, the liquids were red, and the powders were yellow.|【カプセル剤は青】【液剤は赤】【粉剤は黄色】
+283|Sig|...Oh! ^I get it now!|あ、なるほど！そういうことか！
+284|Sig|Capsule = blue, liquid = red, powder = yellow...^¶Blue = 1, red = 2, yellow = 3!|【カプセル剤＝青】【液剤＝赤】【粉剤＝黄色】/【青＝１】【赤＝２】【黄色＝３】
+285|Sig|I just need to solve this equation!|……で、この方程式を解けばいんだな？
+286|Phi|I don't know that I'd call it an equation...|方程式なんて大袈裟なもんじゃないと思うが……。
+287||Capsule = blue = 1, liquid = red = 2, powder = yellow = 3.|【カプセル剤＝青＝１】【液剤＝赤＝２】【粉剤＝黄色＝３】
+288||So in other words, I need to scan them in the order of capsule -＞ liquid -＞ powder -＞ 4 -＞ 5.|要するに【カプセル剤→液剤→粉剤→４→５】の順番でスキャンをかければいいってわけか。
+290||I should be able to solve this if I scan the squares in the order of capsule -＞ liquid -＞ powder -＞ 4 -＞ 5.|【カプセル剤→液剤→粉剤→４→５】の順番でスキャンをかければ、この仕掛けは解けると思うんだが……。
+291||I already solved this one.|このシーツの謎はすでに解いた。
+293|Sig|Man, this is pretty hard...|うーん、難しいな……。
+294|Ten|What are you talking about? ^It's a cakewalk.|なにを言っておる。難しいわけがなかろう。
+295|Ten|You just have to scan the squares in order.|シーツに書かれている順番の通りに、マス目をスキャンしていけばいいだけではないか。
+296||Huh? ^Why isn't this working...|あれ？おかしいな……。
+297||I just need to scan the squares in order...|シーツに書かれている順番の通りに、マス目をスキャンしていけばいいと思うんだが……。
+298||If I scan the squares in order...|シーツに記された順番の通りに、マス目をスキャンしていけばきっと……。
+300|Ten|What are you doing? ^You aren't gonna get anything unless you put something there.|何をしとるんじゃ。シーツが無いと何もわからんじゃろ。
+301|Sig|I'm just checking, all right?|確認だよ、確認。
+302|Ten|Pretty fond of these sheets, aren't you?|おまえさんも、好きじゃのう。
+303|Sig|Huh... This seems weird.|うーん、なんだかよくわからんな……。
+304|Sig|See, when I scan part of the bed, a letter shows up here...|とりあえずスキャンをかけると、アルファベットが出て来るということだけはわかったが……。
+305|Phi|There's probably a bunch of metal plates or something in the mattress.|おそらく診療台のマットレスの下に、なにか鉄板のようなものが組み込まれているのだろう。
+306|Ten|You think the scanner's just reading the letters carved into them?|ハンディスキャナは、そこに刻まれた文字を読み取っているということか。
+307|Phi|Maybe. ^My point is you're not going to get anywhere doing that. You need clues.|とにかく、やみくもにスキャンをかけても無駄だ。なにか手がかりを探さないと……。
+308||Guessing isn't going to get me anywhere. ^I need clues.|デタラメにスキャンをかけても無駄だろう。なにか手がかりを探さないと……。
+309||No good. ^I need to have some kind of guide or I'm not going to find anything.|ダメだ……。やはり四角く切り取られた部分には、シーツをのせておいたほうがよさそうだ。
+310|Ten|This looks like some kind of hand-held scanner.|小型のハンディスキャナのようじゃな。
+311|Sig|Doesn't appear to be on...|電源は入ってないみたいだな……。
+312|Ten|It might be part of this thing it's sitting on.|下にある装置の本体と連動しておるのかもしれん。
+313|Sig|Do you think if we turn this on...|だとすると、本体の電源を入れれば……。
+314|Ten|Yeah. Might be able to use it then.|ああ、使えるようになるかもしれんな。
+315||A small hand-held scanner. ^It doesn't seem to be on.|小型のハンディスキャナのようだ。電源は入っていない。
+317|Phi|♪La-la-la! ^Lu-lu-lu!^¶♪Look at all the cats today!|♪ランランラァ～。ルルルルルゥ～。/♪今日も猫まみれぇ～。
+318|Sig|Stop singing!|歌うな！
+319|Sig|That's not a microphone!|それはマイクじゃない！ハンディスキャナだ！
+320|Phi|♪La-la-la! ^Lu-lu-lu!^¶♪Timeeeee gooooooes byyyyyyy!|♪ランランラァ～。ルルルルルゥ～。/♪時を越えて来たぁ～。
+321|Sig|For God's sake, that's not a microphone!|だからそれはマイクじゃないって言ってんだろ！
+322|Phi|♪La-la-la! ^Lu-lu-lu!^¶♪Whenever I think of you,^¶my heart is set on fire!^¶Nothing can come between me and you!|♪ランランラァ～。ルルルルルゥ～。/♪世界の救世主ぅ～。
+323|Sig|No! ^No! ^You can't rhyme "you" with itself! That's not how rhyming works! You are bad at songs!|世界の救世主って『頭痛が痛い』みたいになってんだろ！なんの歌だよ、それは！
+324|Ten|♪Yo yo yo, where my boys at?|♪Hey Yo！What's up，What's up！
+325|Ten|♪Tee to the en to the myo-yo gee! ^¶Droppin' the sickest beats till this puzzle completes!|♪いかしたジジィー、わしはテンミョージ！/♪解けぬこのギミック、響けこのリリック！
+326|Sig|Not you too... ^This is the most embarrassing thing I've seen in my life.|おまえもかよ……。つーかラップかよ……。
+327||A small hand-held scanner. ^We probably need to turn on the main unit for it to work.|小型のハンディスキャナがある。本体の電源を入れれば動きそうだ。
+328|Phi|There's something on the screen.|シグマ、モニターになにか表示されてるぞ。
+329|Sig|Yeah, looks like some words... ^Is this a hint?|ああ、文章だな……。なにかのヒントか？
+330|Phi|This is a pretty big screen.|ずいぶんと大きなモニターだな。
+331|Sig|It's not showing anything, though.|なにも映ってないな……。
+332|Phi|There are some arrows down here...|右下にマークがついてるが……。
+333||There's a big screen on the wall over the desk. ^What do those arrows mean...|デスクの前に大きなモニターが取りつけられている。右下のマークが気になる。
+336||The slot on the side of the screen. ^There's a card in it.|モニターのわきにカードスロットがついている。カードはすでに刺さっている。
+337||This looks like a slot for a memory card...|モニターのわきに【カードスロット】のようなものがついている。
+338|Sig|I think we're supposed to put a memory card in here.|たぶんこのメモリーカード、ここに挿せると思うんだよな。
+339|Ten|Try it out.|試してみてくれ。
+340|Sig|C'mon, you don't have to tell me what to do, I know what's up.|言われなくてもわかってる……よっと。
+341|Sig|There's a slot on the side of this screen... ^You think maybe something goes in here?|モニターのわきに溝がついてるな。なにかの挿し込み口か？
+342|Ten|I saw something like that in the AB Room.|確かＡＢルームにも似たようなものがあったな。モニターの隣についておった。
+343|Ten|Wasn't quite the same size, though.|もっとも、あれとこれとでは、サイズは若干違うようじゃが……。
+344|Sig|So you think this is a card reader?|つまりこいつは【カードスロット】ってことか？
+345|Ten|Yeah, that'd be my guess.|おそらく……。
+346||It looks like there's a card slot on the side of the monitor.|モニターのわきに【カードスロット】のようなものがついている。
+348||I think I could probably put a small memory card in here.|小さな【カード】を挿し込むことができそうだ。
+349|Phi|Hey, don't you think you could put it in this slot?|なあシグマ、この【カードスロット】……あれが刺さりそうじゃないか？
+350|Sig|Put what in there?|あれ？
+351|Phi|You know what I'm talking about.|おまえが手に入れた、例のあれのことだよ。
+352|Sig|Oh. Yeah...|そうか、あれか。
+353||This thing looks like a card reader. ^I think I've got just the thing for that...|モニターのわきに【カードスロット】のようなものがついている。手に入れたあれを挿してみよう。
+354||This thing looks like a card reader.|モニターのわきに【カードスロット】のようなものがついている。
+355||I think I could put a small card in there.|小さな【カード】を挿し込むことができそうだ。
+356||A desk. ^It seems perfectly normal. Very desky.|デスクだ。特に変わったところは見当たらない。
+358|Sig|Nice desk, I guess. ^Not much on it. Guess someone's organized...|デスクか……。ほとんど物が置いてないな。
+359|Phi|What's the gold thing?|その金色の物体はなんだ？
+360|Sig|Huh...?|金色の物体……？
+361||There's something gold on top of the desk.|デスクの上に金色の物体がある。
+362|Ten|It's a notebook.|ノートじゃな。
+363|Sig|Maybe there's something important in there...|なにか重要なことが書いてあるんじゃ……。
+364|Ten|No. I flipped through it earlier. All the pages are blank.|いや、さっきめくってみたが、すべてのページが白紙じゃったよ。
+365|Sig|Huh.|そうか……。
+366||A blank notebook.|なにも書かれていない白紙のノートがある。
+367|Phi|This chair is probably for the doctor.|椅子だな。医者が座るためのものだろう。
+368|Sig|Nothing suspicious about it, I guess.|特に怪しいところはないな……。
+369||A chair with a back.|背もたれのついた椅子がある。
+370||A chair.|椅子だ。

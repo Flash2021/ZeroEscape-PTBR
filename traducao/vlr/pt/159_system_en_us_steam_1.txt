@@ -1,0 +1,320 @@
+484|Volume dos efeitos
+485|Volume das vozes
+486|Restaurar o padrão
+487|INGLÊS
+488|JAPONÊS
+489|NÃO
+490|SIM
+491|BAIXA
+492|NORMAL
+493|ALTA
+494|Voltar as opções para o padrão?
+495|ACELERAR
+496|ITENS
+497|ARQ.
+498|NOTAS
+499|SALVAR
+500|MENU
+501|Examinar
+502|Combinar
+510|Agradecemos a compreensão e a colaboração de todos.
+511|Este jogo é uma obra de ficção.
+512|Não tem nenhuma relação com pessoas,
+513|lugares ou grupos reais.
+514|Esta é uma versão de demonstração.
+515|O conteúdo pode ser diferente do jogo completo.
+517|O tempo limite se esgotou.
+518|A demonstração termina aqui.
+519|Veja a continuação no jogo completo!
+520|Machado de dois gumes
+521|Bolas de bilhar
+522|Moedas
+523|Extensão elétrica
+525|Taco de bilhar
+526|Chave de ponta redonda
+528|Estojo de dardos
+529|Pontas de dardo
+530|Disco
+531|Disco de ouro
+535|Lança
+536|Spray de luminol
+537|Foto do K
+538|Retalho de pano
+539|Chave Allen
+540|Tridente
+541|Sala AB
+545|Sala dos GAULEMs
+546|Sala de tratamento
+549|Sala de jogos
+550|Câmara de descompressão
+551|Sala de controle
+554|Sala do diretor
+557|Armazém A
+558|Armazém B
+572|Deseja sobrescrever estes dados salvos?
+573|O jogo será salvo.
+574|Você ainda não salvou.¶Deseja sair assim mesmo e voltar para a tela de título?
+575|Deseja sair do jogo?¶Se escolher "Sim", você volta para a tela de título.
+576|Deseja continuar a partir destes dados salvos?
+577|Deseja apagar estes dados?
+578|Deseja apagar os dados salvos?¶O progresso concluído e os arquivos também serão apagados.¶Dados apagados não podem ser recuperados.
+579|Tem certeza?¶¶O progresso concluído e os arquivos também serão apagados.¶Dados apagados não podem ser recuperados.¶Se escolher "Sim", os dados salvos serão apagados.
+580|Não
+581|Sim
+582|Começar do início
+583|Apagar dados
+585|Continuar
+586|Apagar dados
+588|O jogo vai começar
+589|Escolha o idioma das vozes.
+590|Opções
+591|Aperte a tecla Enter
+592|Béquer vazio
+593|Béquer com água
+601|Peças do botão
+602|Peça de metal
+604|Gaveta queeeentinha
+605|Gaveta com gelo
+606|Gaveta com água
+607|Cubos de gelo
+608|Cartão de ID
+609|Reagente de pH
+610|Botão do aparelho
+611|Caixa de refeição: peixe
+612|Caixa de refeição: salada
+613|Caixa de refeição: macarrão
+614|Caixa de refeição: carne
+615|Caixa de refeição: sopa
+616|Tanque vazio
+620|Tanque com água
+624|Uma senha obtida nunca muda, mesmo que você volte ao passado ou salte entre as histórias. Para vê-la, abra a aba "SENHAS" do Arquivo.
+626|Este jogo é formado por duas partes: a Fuga e o Romance.
+627|O objetivo da Fuga é, como o nome diz, escapar da sala em que você está.
+628|Primeiro, clique em qualquer ponto da tela que chame a sua atenção.
+629|Arraste a tela para os lados para mudar a direção da câmera.
+630|Quando a palavra "ZOOM" aparecer em ciano no canto superior direito da tela, você está no modo zoom.
+631|Para voltar à visão normal, aperte Esc, arraste a tela para baixo ou clique no triângulo ciano na parte de baixo da tela.
+632|Para sair do modo zoom, arraste a tela para baixo ou clique no triângulo ciano na parte de baixo da tela.
+633|Se tiver dúvida sobre os controles, clique em "MENU" na parte de baixo da tela para abrir a barra de menu. Depois, clique no botão "ARQ." (Arquivo), na ponta esquerda.
+634|Em seguida, clique na aba amarela "AJUDA" para ver as instruções básicas.
+635|A tela que apareceu agora é a "tela de itens".
+636|Na tela de itens, você pode examinar, combinar e trocar os itens que encontrou.
+637|Para abrir a tela de itens durante a busca, clique no ícone de item, no canto superior esquerdo da tela.
+638|O ícone de item mostra o item que está na sua mão.
+639|Alguns itens podem ser combinados com outros para criar um item novo.
+640|Para combinar, primeiro deixe um dos itens na frente dos outros. Depois, clique no botão "Combinar".
+641|Em seguida, deixe o segundo item à direita do sinal de + e clique de novo no botão "Combinar".
+642|Se a combinação for possível, um novo item será criado. Se não for, aparecerá a mensagem "Não dá para combinar".
+643|Há dois tipos de item: os que servem de dica e os que servem para ser usados.
+644|Para usar um item, deixe-o na mão e clique no lugar onde quer usá-lo.
+645|O item que fica na frente, na tela de itens, passa a ser o item que está na sua mão.
+646|Ele também aparece no ícone de item, no canto superior esquerdo da tela.
+647|Durante a busca, você também pode encontrar documentos, que não são itens. Eles ficam guardados na aba "DOCS".
+648|Para ler os documentos, abra a barra de menu, clique no botão "ARQ." e depois na aba verde "DOCS".
+650|Você obteve o pôster do elevador.¶Ele pode ser visto na aba "DOCS" do Arquivo.
+651|Durante a Fuga, você pode trocar a dificuldade.
+652|Se empacar na busca, clique no botão de dificuldade, na ponta direita da barra de menu, e escolha "Fácil".
+653|No "Fácil", os personagens que estão com você dão dicas mais detalhadas.
+654|Mas atenção: depois de mudar para "Fácil", não dá para voltar para "Difícil" até concluir essa Fuga.
+655|Ao recomeçar uma Fuga do início ou entrar em outra, a dificuldade volta para "Difícil".
+656|As Fugas têm vários minijogos.
+657|Em geral, os controles e as regras são mostrados antes do minijogo, mas alguns começam sem explicação detalhada.
+658|Se não conseguir resolver um minijogo de jeito nenhum, clique no botão "VOLTAR", no canto inferior direito, para sair dele.
+659|E, se você insistir muitas e muitas vezes, seus companheiros vão se comover com tanto esforço e dar dicas mais detalhadas.
+660|Mas as dicas detalhadas só aparecem se a dificuldade estiver em "Fácil".
+661|Então, não esqueça: se empacar em um minijogo, mude para "Fácil" e tente várias vezes.
+662|Toda sala de Fuga tem um cofre em algum lugar.
+663|Cada cofre tem duas senhas: a da fuga e a do arquivo secreto.
+664|Se abrir o cofre com a senha da fuga, você consegue a chave para sair da sala.
+665|Se abrir o cofre com a senha do arquivo secreto, você consegue o arquivo de ouro (no "Difícil") ou o arquivo de prata (no "Fácil").
+666|Os arquivos de ouro e de prata trazem detalhes e curiosidades para aproveitar melhor a história. Eles não são necessários para escapar.
+667|★ Para escapar da sala, você _precisa_ abrir o cofre com a senha da fuga.
+668|Depois que você sair deste elevador, o jogo entra na parte Romance.
+669|Para saber como funcionam os controles do Romance, consulte a aba "AJUDA" do Arquivo.
+670|Para ler o documento obtido, abra o Arquivo e clique na aba verde "DOCS".
+673|Você obteve a senha do cofre: fuga.
+674|Para conferir, abra o Arquivo e clique na aba azul "SENHAS".
+675|Você obteve a senha do cofre: arquivo secreto.
+680|Você já tem este arquivo secreto.
+681|Para ver o conteúdo, abra o Arquivo e clique na aba vermelha "SECRETO".
+682|O arquivo de ouro já inclui o conteúdo do arquivo de prata. Quem tem o de ouro não precisa pegar o de prata.
+686|Para ver a senha do cofre, abra o Arquivo e clique na aba azul "SENHAS".
+687|Você obteve um arquivo de ouro.
+689|O arquivo de ouro traz detalhes e curiosidades para aproveitar melhor a história. Ele não é necessário para escapar.
+691|Você obteve um arquivo de prata.
+693|O arquivo de prata traz detalhes e curiosidades para aproveitar melhor a história. Ele não é necessário para escapar.
+695|Leve o bloco verde do canto superior esquerdo até o quadrado azul-escuro no canto inferior direito.
+696|Para mover os blocos verde e vermelho em qualquer direção, arraste a tela ou use as setas do teclado.
+699|Se não conseguir resolver este minijogo de jeito nenhum, clique no botão "VOLTAR", no canto inferior direito, para sair dele.
+700|Se tentar muitas vezes no "Fácil", você recebe dicas mais detalhadas.
+701|A senha obtida pode ser vista na aba "SENHAS" do Arquivo.
+702|Você obteve uma senha do cofre.¶Ela pode ser vista na aba "SENHAS" do Arquivo.
+703|Aperte os botões de estrela na ordem certa.
+706|Clique e arraste as moedas para colocá-las nos pratos.
+707|Aperte o botão "CONFERIR" da balança para comparar o peso do que está nos pratos.
+708|Depois de pesar, aperte o botão de reiniciar da balança.
+709|A dificuldade foi mudada para "Fácil".
+710|Se jogar o minijogo da balança mais duas vezes e começar de novo, a dificuldade muda para "Fácil".
+711|Você terminou a quarta tentativa na balança. Se tentar de novo, a dificuldade muda para "Fácil".
+712|Clique na seta ciano da tela para passar para a área ao lado.
+714|Você obteve um arquivo de ouro.¶Ele pode ser visto na aba "SECRETO" do Arquivo.
+715|Você obteve um arquivo de prata.¶Ele pode ser visto na aba "SECRETO" do Arquivo.
+719|No jogo completo, a dificuldade começa em "Difícil" e pode ser mudada para "Fácil" a qualquer hora. Nesta demonstração, só existe o "Fácil".
+721|Para voltar à visão normal, arraste a tela para baixo ou clique no triângulo ciano na parte de baixo da tela.
+725|A tela que apareceu agora é a "tela de itens".
+731|Em seguida, deixe o segundo item à direita do sinal de + e clique no botão "Combinar".
+732|Se a combinação for possível, um novo item será criado. Se não for, aparecerá a mensagem "Não dá para combinar".
+737|E, se você insistir muitas e muitas vezes, seus companheiros vão se comover com tanto esforço e dar dicas mais detalhadas.
+743|Você obteve um estilete.
+744|Nesta demonstração, o estilete e o rolo de papel-alumínio são combinados sozinhos e criam três itens novos.
+745|Você obteve um rolo de papel-alumínio.
+746|Nesta demonstração, o rolo de papel-alumínio e o estilete são combinados sozinhos e criam três itens novos.
+747|★ Dica da demonstração¶Este papel-alumínio pode ser colocado na gaveta da escrivaninha do quarto 1.
+748|★ Dica da demonstração¶Este papel-alumínio pode ser colocado na gaveta da escrivaninha do quarto 2.
+749|★ Dica da demonstração¶Este papel-alumínio pode ser colocado na gaveta da escrivaninha do quarto 4.
+750|★ Dica da demonstração¶Os quatro botões no alto do telefone são de ramais internos.
+751|Aperte "2" para ligar para a Alice, no quarto 2, ou "4" para ligar para a Phi, no quarto 4.
+753|Para ler os documentos, clique no botão "ARQ." e depois na aba verde "DOCS".
+755|Se empacar na busca, clique no botão de dificuldade, no canto inferior direito, e escolha "Fácil".
+760|Digite o código de quatro dígitos e aperte a tecla "ENTER", à direita.
+767|Raspe o pôster que aparece na tela para achar as dicas.¶Clique e arraste em um ponto para "raspar" essa parte.
+768|Clique nos triângulos verdes à esquerda para mover a tela para cima e para baixo.
+780|Você obteve um mapa-múndi. Ele pode ser visto na aba "DOCS" do Arquivo.
+783|Digite a senha de quatro letras e aperte a tecla "ENTER", à direita.
+787|Mova e gire os triângulos e quadrados para formar uma certa figura.
+788|O botão "Girar/Mover", no canto inferior esquerdo, alterna entre os modos girar e mover.
+789|No modo girar, arraste uma peça para girá-la.¶No modo mover, arraste uma peça para mudá-la de lugar.
+790|Quando a figura estiver pronta, aperte o botão "CONFERIR".
+799|Coloque os cartões de visita na ordem certa.
+800|Clique em um cartão e depois em outro para trocar os dois de lugar.
+803|Clique em um anel-guia amarelo. Vão aparecer outros anéis nos pontos até onde dá para traçar uma linha.
+804|Clique em um desses anéis para ligar os dois pontos com uma linha.
+805|Repita até ligar os círculos da mesma cor. São três pares ao todo.
+806|Mas atenção: as linhas não podem se sobrepor nem se cruzar.
+811|Você obteve a página 1 do documento dos cartões de visita. Ela pode ser vista na aba "DOCS" do Arquivo.
+812|Você obteve a página 2 do documento dos cartões de visita. Ela pode ser vista na aba "DOCS" do Arquivo.
+817|A senha obtida pode ser vista na aba "SENHAS" do Arquivo.
+818|Descubra o que significam os números na ponta dos canos e mexa nas alavancas para que cada béquer receba a quantidade certa de líquido.
+819|No fim, abaixe a alavanca de listras amarelas e pretas para conferir se acertou.
+822|Arraste para cima ou para baixo sobre a imagem da raiz para mudar a camada do corte.
+823|A última camada mostra oito círculos coloridos com números. Quatro deles estão em branco. Preencha com os números que achar corretos.
+824|Os números que podem ser usados aparecem embaixo do corte.¶Arraste cada um até um círculo em branco.
+828|Digite o código e aperte a tecla "ENTER", à direita.
+837|Você obteve uma folha de papel pautado.¶Ela pode ser vista na aba "DOCS" do Arquivo.
+838|Você obteve um marcador de livro.¶Ele pode ser visto na aba "DOCS" do Arquivo.
+839|Coloque os números certos para abrir a tranca. Cada clique gira o disco em uma posição.
+841|Clique e arraste os dados e os pesos para colocá-los nos pratos.
+842|Clique no botão "CONFERIR" da balança para comparar o peso do que está nos pratos.
+843|A cada pesagem, o botão "CONFERIR" vira "REINICIAR". Clique em "REINICIAR" para fazer a próxima pesagem.
+844|Para encerrar a pesagem, clique no botão "VOLTAR".
+846|Role os seis dados até os pontos indicados.
+847|Clique em um dado para escolher qual vai mover.
+848|Depois, arraste a tela na direção desejada ou use as setas do teclado para rolar o dado.
+851|O marcador de livro e a folha de papel pautado podem ser vistos na aba "DOCS" do Arquivo.
+852|Lá, o botão "NOTAS", no canto inferior esquerdo, permite fazer anotações enquanto você olha os documentos.
+855|Como mover um dado para o lado sem mudar o número de cima.¶Aqui, o dado vai da posição ■ até a casa 3.¶□□□□□□□ Primeiro, tombe o dado¶□□２３２□□ para a casa 1. Depois,¶□□１■１□□ role para a 2 e a 3.¶□□□□□□□ Na casa 3, o número de¶cima será o mesmo do início.
+857|Como mover um dado para o lado sem mudar o número de cima (avançado).¶Aqui, o dado vai da posição ■ até uma das casas ★.¶□□□□□□□ Primeiro, tombe o dado¶□□４★４□□ para a casa 1. Depois,¶□□３★３□□ faça 1, 2, ★ ou¶□□２★２□□ 1, 2, 3, ★, e assim por¶□□１■１□□ diante. Mesmo longe, o¶□□□□□□□ número de cima será¶o mesmo do início.
+863|Você obteve o manual para abrir a porta da câmara de descompressão (lado de fora). Ele pode ser visto na aba "DOCS" do Arquivo.
+866|O desenho digital à esquerda é o mesmo que está na barriga do traje de proteção do boneco.
+867|Clique aqui para escanear e ler as cores pintadas na barriga do boneco.
+868|Com base nisso, digite três números no lado direito da tela e aperte o botão "CONFERIR".
+874|Aperte os botões triangulares em cima e embaixo da coluna para trocar o desenho.
+875|Deixe os cinco desenhos corretos e aperte o botão amarelo na ponta direita.
+878|Você obteve o manual para abrir a porta da câmara de descompressão (lado de dentro). Ele pode ser visto na aba "DOCS" do Arquivo.
+879|Você obteve um papel com figuras coloridas. Ele pode ser visto na aba "DOCS" do Arquivo.
+888|Clique em um objeto do outro lado do vidro para dar instruções à Clover.
+905|Clique no lençol para escanear e ler as letras escondidas na maca.
+906|Com base nelas, digite a senha de cinco letras e aperte o botão "CONFERIR".
+911|Você obteve a dica do telão.¶Ela pode ser vista na aba "DOCS" do Arquivo.
+912|A dica obtida pode ser vista na aba "DOCS" do Arquivo.
+913|Digite o código com os botões e depois aperte "CONFERIR".
+915|Você obteve um bilhete com cores e números. Ele pode ser visto na aba "DOCS" do Arquivo.
+916|Você obteve um papel com figuras.¶Ele pode ser visto na aba "DOCS" do Arquivo.
+917|Leve os blocos vermelho, verde e azul até os quadrados da mesma cor.
+918|Para mover os três blocos em qualquer direção, arraste a tela ou use as setas do teclado.
+926|Há painéis certos e errados nas paredes. Use as dicas do cubo para achar os painéis certos.¶O mecanismo funciona quando só os painéis certos estiverem em ciano.
+927|Como achar os painéis certos: clique em um painel do cubo, e vão aparecer números nele e nos painéis em volta. Cada número indica quantos painéis certos existem ao todo no próprio painel e nos quatro vizinhos dele.
+928|Exemplo:¶¶□□□□□□■　　　　　　　　¶□□■□□□□　　□＝Errado ¶□■■□□□□　　■＝Certo ¶¶0010011¶0221001¶1231000
+929|Nota 1:¶A dica que aparece no cubo é diferente em cada lado.
+930|Digamos que a parede da saída seja a "parede norte", a da direita dela seja a "leste", a da entrada seja a "sul" e a da direita desta seja a "oeste". Então, no cubo, a dica do lado sul vale para a parede norte, a do lado oeste vale para a parede leste, a do lado norte vale para a parede sul e a do lado leste vale para a parede oeste.
+931|Nota 2:¶Uma parede não influencia a dica da outra. Cada parede é independente. Ou seja, mesmo que haja um painel certo bem na beirada da parede ao lado, ele não entra na conta dos números.¶Nota 3:¶Há 8 mecanismos nas paredes ao todo.
+932|[Parede norte]¶□□□□□□□¶□□□□□□□¶□□□□□□□¶■□□□□□□¶■□□Porta□□□¶■□□Porta□□□　　□＝Errado ¶■□□Porta□□□　　■＝Certo
+933|[Parede leste] ¶□□□□□□□¶□□□□□□□¶□□□□□□□¶□□□□□□□¶■■■□□□□¶■■□■■■□　　□＝Errado¶■■□■■■□　　■＝Certo
+934|[Parede sul] ¶□□□□□□□¶□□□□□□□¶□□□□□□□¶□□□□□□□¶□□□Porta□□■¶□□■Porta□□□　　□＝Errado ¶□■■Porta□□□　　■＝Certo
+935|[Parede oeste] ¶□□□□□□□¶□□□□□□□¶□□□□□□□¶□□□□□□□¶□□□□□□■¶■□□□□□■　　□＝Errado¶■□□□□□■　　■＝Certo
+941|Nota 2:¶Uma parede não influencia a dica da outra. Cada parede é independente. Ou seja, mesmo que haja um painel certo bem na beirada da parede ao lado, ele não entra na conta dos números.¶Nota 3:¶Há 8 mecanismos nas paredes ao todo.
+942|Esta mensagem só vai aparecer mais uma vez. Para rever, clique no chão da sala.
+949|Esta mensagem não vai aparecer mais depois desta vez. Para rever, clique no chão da sala.
+950|Saia do modo zoom e volte à posição normal para examinar melhor.
+953|Você obteve as fotos do dado azul, do dado verde e do dado vermelho.¶Elas podem ser vistas na aba "DOCS" do Arquivo.
+957|Você obteve o Jogo AB exclusivo da Sala Q.¶Ele pode ser visto na aba "DOCS" do Arquivo.
+962|Mas atenção: a posição de cada face dos dados também precisa ser igual à indicada.
+969|Exemplo: como pôr o dado azul no ponto B com o 5 para cima.¶□□□■□□□□・Com o 5 para cima, ponha¶□□□■□□□□　o dado em qualquer ■ ou ●¶□□□■□□□□　da figura.¶●●●Ｂ●●●● ・Se estiver em ■, tombe¶□□□■□□□□　para um dos lados.¶□□□■□□□□・Se estiver em ●, tombe¶□□□■□□□□　para cima ou para baixo.¶・Role o dado até ficar ao lado do B.¶・Tombe o dado para o B. Pronto.
+970|Exemplo: como girar um dado em 180 graus.¶□□□□□□□□・Comece no ponto B e role¶□□□□□□□□　o dado nesta ordem:¶□□□□□□□□¶□□□□□□□□・1→2→3→4→5¶□□５Ｂ１□□□　ou ¶□□４３２□□□　5→4→3→2→1 ¶□□□□□□□□・Por fim, tombe para o B.¶□□□□□□□□　O dado terá girado¶　　　　　　　　　180 graus.
+972|Exemplo: como girar um dado em 180 graus.¶□□□□□□□□・Comece no ponto B e role¶□□□□□□□□　o dado nesta ordem:¶□□□□□□□□¶□□□□□□□□　・1→2→3→4→5¶□□５Ｂ１□□□　ou ¶□□４３２□□□　5→4→3→2→1 ¶□□□□□□□□・Por fim, tombe para o B.¶□□□□□□□□　O dado terá girado¶180 graus.
+973|Clique nos hexágonos e triângulos para deixar as cores como indicado.¶Mas só dá para clicar cinco vezes.
+975|Lance três dardos e faça 100 pontos no total.
+976|Mas o primeiro dardo tem que acertar a área verde, o segundo a área azul e o terceiro a área vermelha.
+977|Clique e arraste o dardo e solte em cima da área desejada para lançá-lo.
+981|NÓS, A e B são duplas de duas pessoas cada.¶C, D e E são solos de uma pessoa cada.
+982|Primeiro, coloque as duplas A e B nos espaços vazios de "DUPLA", à esquerda. Depois, coloque os solos C, D e E nos espaços vazios de "SOLO". Clique e arraste as letras para movê-las.
+983|A dupla e o solo que ficarem frente a frente, com "VS" entre eles, vão se enfrentar no Jogo AB.¶As letras podem ser trocadas de lugar depois de colocadas.
+984|Definidos os adversários, o jogo começa.¶Escolha o voto de "NÓS": "Cooperar" ou "Trair".¶O resultado depende do nosso voto e do voto do adversário, e aparece embaixo, junto com o das outras equipes.
+985|Repita isso três vezes. Se um certo número de pessoas chegar aos BP indicados, você vence.
+989|Digite a senha e aperte a tecla "ENTER", à direita.
+993|Aperte os botões de sintonia para chegar a uma certa frequência.¶Depois, aperte o botão "CONFERIR" para testar.
+994|Os botões de sintonia têm que ser apertados exatamente quatro vezes.¶Com menos ou mais do que isso, não dá para conferir.
+997|A planta da sala pode ser vista na aba "DOCS" do Arquivo.
+998|Você obteve a planta da sala.¶Ela pode ser vista na aba "DOCS" do Arquivo.
+999|Você obteve uma lista de frequências.¶Ela pode ser vista na aba "DOCS" do Arquivo.
+1000|Você obteve um pôster com um olho no centro.¶Ele pode ser visto na aba "DOCS" do Arquivo.
+1001|Ligue os fios para que a corrente passe com a voltagem certa.
+1002|Pode começar em qualquer ponto da esquerda e terminar em qualquer ponto da direita. Clique em um quadrado para girar o fio dele.
+1003|Os números no meio dos fios indicam a voltagem. Ela vai sendo somada a cada ponto por onde a corrente passa.
+1010|Depois de girar os volantes, abaixe a alavanca da direita para pôr a quantidade certa de água nos béqueres.
+1012|Os béqueres contêm soluções de cultivo.
+1013|Cada semente só germina em uma das soluções.¶Ponha cada semente na solução em que ela pode germinar.
+1014|Clique e arraste uma semente e solte em cima de outra para trocar as duas de lugar.
+1015|Quando terminar, aperte o botão "CONFERIR".¶Se todas as sementes estiverem na solução certa, você vence.
+1020|Você obteve a Pesquisa de Soluções de Cultivo: 1 e 2. Elas podem ser vistas na aba "DOCS" do Arquivo.
+1021|Você obteve os passos para dissecar uma rã.¶Eles podem ser vistos na aba "DOCS" do Arquivo.
+1022|Você obteve o manual de extração de DNA.¶Ele pode ser visto na aba "DOCS" do Arquivo.
+1023|Mova as sequências para que todo A fique ligado a um T e todo G fique ligado a um C.
+1024|Clique e arraste uma sequência para os lados para deslizá-la.
+1027|Mas atenção: outra sequência pode se mover junto.
+1034|Você obteve uma revista de astronomia.¶Ela pode ser vista na aba "DOCS" do Arquivo.
+1035|Você obteve um pedaço do diário do barman. Ele pode ser visto na aba "DOCS" do Arquivo.
+1039|Ponha os ponteiros na hora indicada e aperte o botão "CONFERIR".
+1041|O documento obtido pode ser visto na aba "DOCS" do Arquivo.
+1043|Clique nos hexágonos e triângulos para deixar as cores como indicado.¶Mas só dá para clicar quatro vezes.
+1044|Descubra quantos segundos marca cada uma das cinco ampulhetas coloridas e preencha os espaços vazios.¶Se o número tiver um dígito só, ponha um zero na frente.
+1046|Reorganize as palavras para formar uma certa frase.
+1047|Mas há palavras sobrando no meio.¶Essas precisam ser apagadas.
+1061|Lance três dardos e faça 91 pontos no total.
+1062|Mas os pontos das áreas vermelha, azul e verde precisam seguir uma certa ordem de tamanho.
+1063|Acerte um dardo em cada cor respeitando a ordem indicada.
+1070|Você obteve um pôster com bolas de bilhar. Ele pode ser visto na aba "DOCS" do Arquivo.
+1071|Coloque as seis bolas nas caçapas na ordem A→B→C→D→E→F.
+1072|Cada caçapa tem a sua bola certa: a bola A vai na caçapa A, a bola B vai na caçapa B, e assim por diante.
+1073|Clique e arraste a bola e solte em cima da caçapa desejada para encaçapá-la.
+1074|Clique no triângulo amarelo à direita das bolas para alternar entre as bolas de 1 a 8 e as de 9 a 15.
+1079|Você obteve o pôster do jogo de dardos. Ele pode ser visto na aba "DOCS" do Arquivo.
+1085|Para deslizar os cubos de gelo, arraste a tela ou use as setas do teclado.
+1086|Leve o cubo de gelo do fundo, que tem alguma coisa dentro, até o buraco da frente.
+1087|Quatro cubos de gelo podem ser deslizados, mas cada um tem um limite de movimentos.
+1088|Ao chegar no limite, o cubo congela no lugar. Tome cuidado.
+1093|Você obteve a tabela de nutrição da equipe e a tabela de equilíbrio nutricional.¶Elas podem ser vistas na aba "DOCS" do Arquivo.
+1094|Você obteve o documento do reagente de pH.¶Ele pode ser visto na aba "DOCS" do Arquivo.
+1095|Você obteve um calendário.¶Ele pode ser visto na aba "DOCS" do Arquivo.
+1096|Você obteve a anotação do verso do calendário. Ela pode ser vista na aba "DOCS" do Arquivo.
+1102|A tela mostra os nutrientes que cada funcionário, de A a E, precisa consumir nos próximos cinco dias.
+1103|Reorganize as caixas de refeição para chegar a esses valores.
+1104|Clique e arraste uma caixa e solte em cima de outra para trocar as duas de lugar.
+1108|Coloque a opção que achar correta no espaço vazio e aperte o botão "CONFERIR".
+1118|Para mover as três águas-vivas, arraste a tela ou use as setas do teclado.
+1119|Aproveite as correntes do aquário para levar a água-viva roxa até o buraco de cima.
+1120|Se uma água-viva amarela chegar ao buraco de cima, você fracassa. E a decepção vai ser enorme.
+1124|Você obteve uma figura parecida com um jogo de tabuleiro.¶Ela pode ser vista na aba "DOCS" do Arquivo.
+1125|Você obteve o manual para abrir a porta da sala das cápsulas.¶Ele pode ser visto na aba "DOCS" do Arquivo.
+1126|A tranca desta porta tem um código de quatro dígitos.¶Use os números de HIT e BLOW, no canto superior direito, para descobrir qual é.
+1127|HIT mostra quantos dos quatro números digitados:¶a) fazem parte do código;¶b) e estão no lugar certo.

@@ -1,0 +1,330 @@
+0|主観|Where...where did she go?|[俺は]――^壁の一点を茫然と見つめていた。
+1|主観|June... ^No, Akane...|紫……。^茜……。
+2|主観|Where did you go?!|彼女は一体どこに行ってしまったのだろう……？　
+4|四葉|Santa!|サンタ――！　
+5|主観|Why's Clover--|響き渡った四葉の声――。
+6|主観|Oh shit.|振り返るとそこには……
+7|サンタ|Freeze.|動くな。
+8|主観|Santa's got the gun.|リボルバーを手にしたサンタの姿があった。
+9|主観|Guess he picked it up when we weren't watching...|どうやら目を離していた隙に、ＲＥ"の下から抜き取ったらしい。
+10|主観|Looks like he's turned the tables on Ace, though. Wonder how ⑳f2.he⑳f0. likes having a gun to his head.|その銃口は今、一宮の頭にぴたりと添えられている。
+11|サンタ|Get up.|立て。
+13|主観|Sure isn't about to take that gun off him for a minute, is he?|一宮のあごのあたりに銃口を突きつけたまま、じりじりと下がっていく。
+14|主観|Ace isn't putting up any kinda fight. I mean, I don't think I would either, but he just looks...drained.|もはや気力をなくしてしまったのか、一宮は抵抗する素振りさえ見せない。
+15|主観|I guess he's going for the door, huh...|徐々に遠ざかっていくふたりの姿……。
+16|主観|He doesn't need to verify to go through that door, but...|その行く手には、ぽっかりとくちを開けたゲートが待ちかまえていた。
+17|淳平|Hey. What's your plan, Santa? What are you doing?|どうするつもりだ……。
+18|主観|He can't get through any numbered doors with just 2 people... What the hell is he thinking?|混乱の極致におちいりながらも、俺はどうにか声を絞り出した。
+20|サンタ|Didn't I tell you? I'm Santa Claus.|俺はサンタクロース――。
+21|サンタ|It's time for me to go make a wish come true.|あいつの願いを……叶えてやるのさ。
+22|主観|That's it? That's all he's gonna give us?!|それが最後の言葉となった。
+23|主観|What the hell does that even mean?|サンタは一宮を引きずるようにしてゲートを出て行った。
+24|主観|Shit, they're out--|直後――。
+25|主観|...And now the gate's shut. ^Looks like the rest of us are stuck in here.|扉が閉まった。^焼却炉の中には５人が残された。
+26|主観|They're all looking at me...|ニルス、四葉、セブン、八代、それから俺の５人だ。
+27|主観|At least Seven's headache is gone. He seems to be all right...|痛みが引いたのか、セブンは頭を振りながらゆっくりと立ち上がった。
+28|主観|Well, I guess there's no harm in trying.|その姿を横目に見ながら、俺は扉に向かって飛びかかっていった。
+29|主観|Let's see if this door still opens...|無駄だとは思いながらも、圧力をかけてみる。
+30|淳平|...Damn. Well, it looks like this door isn't opening any time soon.|ダメだ、やっぱり開かない……。
+31|八代|You mean we're trapped?|閉じ込められたってこと……？　
+32|ニルス２|So it would seem...|みたいだね……。
+33|セブン|What the hell is Santa trying to do?|サンタの野郎、一体なにをたくらんでやがるんだ……。
+34|四葉|Oh my gosh...|まさか…………。
+35|セブン|"Oh my gosh" what?|まさか……なんだよ……？　
+36|ニルス２|Have you considered where we are? There can really only be 1 thing Santa would do now.|この状況から考えて、これからサンタが行なうことはひとつしかないだろう。
+37|八代|N-No... No, you can't be serious!|ちょ、ちょっとやめてよ、冗談でしょ……！？　
+38|主観|Oh, but he is! Shit... We've gotta do something!|俺はくるりと振り返り、走り出した。
+39|主観|Maybe we can still get out through door [9].|[９]の扉へと向かう。^他の４人もバタバタとあとを追ってきた。
+40|主観|There's the RED...|扉の左手にはＲＥ"が取り付けられている。
+41|主観|Yeah, all right, we can do this, I've just gotta--...|俺はそこに向かって手をのばし……。^しかしその手をすっと下ろした。
+42|主観|No. It's not gonna work... There's no way. ^The 5 of us can't open this door!|ダメだ……。^ダメなんだ……。^ここにいる５人じゃ[９]の扉は開けない……！　
+43|主観|2 + 4 + 5 + 7 + 8 = 26　→　2 + 6 = 8|２＋４＋５＋７＋８＝２６　→　２＋６＝８
+44|主観|Is there any combination that'll work...?|じゃあ一体どの組み合わせなら……。
+46|四葉|Junpei, can I borrow your pen and notebook?|淳平、手帳とペン、貸してもらえる？　
+47|主観|Sure, why not. I don't think I'm going to need them. ^...Ever again...|俺はそれらを手渡した。
+48|主観|Well, she certainly looks purposeful... ^Looks like she's writing equations. A lot of 'em...|四葉はペンを握りしめて手帳を開くと、そこに素早く足し算の式を書き始めた。
+49|主観|Huh? Ah man... She doesn't look very happy.|やがてその手が止まる。^刹那――四葉の表情がにわかに曇った。
+50|主観|--What?! Hey! No need to be ripping pages out like that! ^Geez!|かと思うと、彼女は突然そのページを破ってくしゃくしゃに丸めてしまった。
+51|セブン|What the hell are you doing, Clover?! Give me that!|おい、なにやってんだ、四葉！　貸せ！　
+52|主観|All right, at least Seven got it away from her. Maybe now I can get a look at what she was writing...|セブンは強引にそれを奪い取った。^破られたページを広げるセブン……。
+53|主観|Let's see...|俺もわきからそれをのぞき込んだ。^そこにはこう書かれていた。
+54|淳平|...|――――。
+55|セブン|...|――――。
+56|淳平|What...?|そんな……。
+57|セブン|Then there's no other way?|これ以外の組み合わせは……ねえっていうのか……。
+58|主観|Lotus...|俺とセブンは八代のほうを向いた。
+59|主観|...Looks like she'd figured it out, though. ^Man, this is just too cruel...|彼女はすでに察していたらしく、ふっと悲しげな笑みを浮かべて見せた。
+60|八代|It's okay. Go.|いいわよ……。行きなさい……。
+61|淳平|Lotus...|八代……。
+62|セブン|C'mon, you know we can't do that.|そんなことできるわけねえだろ。
+63|八代|Oh, don't give me that. I'm sure you'd love to get rid of me.|あら、意外ね……。厄介払いができてせいせいするんじゃないの？　
+64|セブン|Goddamnit, you idiot!|バカ野郎！！　
+65|主観|Whoa! Where the hell did that come from?!|セブンはいきなり怒鳴りつけた。
+66|主観|Looks like she expected that about as much as I did...|驚いて身をすくめる八代……。
+67|セブン|Without...uh... ^If you're not... ⑳N|おまえがいないと……。^おまえがいないとな……。⑳N
+68|セブン|Look, it'd be bad, all right?|困るんだよ……。
+69|主観|For a cop, he sure doesn't have much confidence.|セブンは視線をそらしてつぶやいた。
+70|八代|...Bad?|困る……？　
+71|セブン|Uh...yeah...|ああ、そうだ……。
+72|セブン|I-If there weren't assholes like you around, I'd be out of a job.|おめえみてえな悪い奴がいねえと、俺の商売は成り立たねえからな。
+73|八代|...Huh?|……え？　
+74|セブン|Look, I'm just not leavin' you behind, all right? End of story.|とにかく、おまえを置き去りにするわけにはいかねえんだよ。
+75|八代|Seven...|セブン……。
+76|淳平|He's right. I'm not leaving you either.|もちろん――俺も反対だ。
+77|四葉|Me too.|私も。
+78|ニルス２|You didn't honestly think I'd abandon you, did you?|ぼくもだ。
+79|八代|Ugh... You're all idiots.|ふっ、バカな連中ね、まったく……。
+80|主観|Act as tough as you want, Lotus. We can all see you're about to cry...|そんな強がりを言いながらも、八代の目には薄っすらと涙が浮かんでいた。
+81|ニルス２|That being said, however...|ただ……。
+82|淳平|...However?|ただ……？　
+83|ニルス２|I doubt we would be able to open the door anyway, even if we were to leave Lotus behind.|どっちにしろ、扉は開かないんじゃないかな？　４人で認証したとしても……。
+84|四葉|Huh? Why?|え……？　どうして……？　
+85|ニルス２|I trust you remember what happened to Ace?|一宮のことを思い出してくれ。
+86|ニルス２|I couldn't, ah, ⑳f2.see⑳f0. exactly what happened, but...|ぼくは目が見えないけれど、
+87|ニルス２|I was able to guess what he was attempting to do earlier, at the RED.|あのとき一宮がＲＥ"にしがみついてなにをしていたのかぐらいはわかる。
+88|淳平|Oh yeah...|ああ、そういえば……。
+89|一宮|No! What is this?! Why!?|そんなバカな……！　どうして……！　
+90|一宮|The digital root should be (9)! It ⑳f2.has⑳f0. to be (9)!|私と八代と窪田のバングル――数字根は間違いなく（９）になるはずだ！　
+91|一宮|Then why...why isn't it opening?!|なのに……なぜなんだ！　どうして開かない！　
+92|ニルス２|Just to see, why don't we give it a shot?|いちおう試すだけでもしておいたほうがいいんじゃないかな？　
+93|セブン|Give it a shot..?|試す……？　
+94|ニルス２|Yes, that...⑳f2.is⑳f0. what I said.|そう……。試すんだ。
+95|主観|...|……………………。
+96|主観|...|…………。
+97|主観|2 + 4 + 5 + 7 = 18 ^→　1 + 8 = 9|２＋４＋５＋７＝１８^　→　１＋８＝９
+98|主観|...|……………………。
+99|四葉|You were right...|ほんとだ……。
+100|セブン|It ain't openin'...|開かねえな……。
+101|ニルス２|But it did open 9 years ago. The digital root was (9) then, I'm sure of it...|９年前には確かに開いたはずなんだけどね。数字根が（９）になれば……。
+102|淳平|You think maybe they changed the settings?|なにか設定が変えられてるってことか？　
+103|ニルス２|Perhaps.|かもしれないね。
+104|主観|Shit. ^If we can't get through the door, we can't get out.|もはやどうすることもできなかった。^他に出口はないのだ。
+105|主観|The walls are way too high... There's no way in hell we could get to that hole Seven popped out of 9 years ago.|天井は高く、９年前にセブンが姿を現わした穴になんて届くはずもなかった。
+106|主観|All we can do is stand here and stare at this door with a [9] on it.|俺たち５人は[９]と書かれた扉の前にたたずみ、
+107|主観|I guess this is it... ^This is the end.|ただなす術もなく……途方に暮れるばかりだった。
+108|主観|...|……………………。
+109|主観|...|…………。
+110||[I] was watching. ^I had watched everything that was reflected in his eyes.|[私は]――^見ていた。^彼の目に映るもののすべてを見ていた。
+111||I was listening. ^Every sound that vibrated in his eardrums, I heard.|私は聞いていた。^彼の鼓膜を震わせる音のすべてを聞いていた。
+112||Smell, taste, touch... ^I felt everything he felt.|匂い、味、肌触り……。^彼の五感に届くもののすべてを感じていた。
+113||I knew.^ I knew everything about him.|私は知っていた。^彼のすべてを知っていた。
+114||What he was thinking, what he was feeling, what he was sensing...|なにを考え、なにを思い、なにを感じていたのか……。
+115||All of his feelings and worries and fears became mine...|彼の心の揺らめきが、私には手に取るようにわかった。
+116||My mind, my consciousness, was inside of him.|私の意識は彼の中にあった。
+117||Through the morphic fieldset we were resonant, and we were as one.|形成場を介して共鳴し、ひとつに重なりあっていた。
+118||I was him, and at the same time, I was an observer.|私は彼自身であり、同時にひとりの傍観者でもあった。
+119||...|……………………。
+120||It started with a tremendous noise like a clap of thunder.|それはけたたましい衝撃音とともに始まった。
+121||That was approximately 9 hours ago.|今からおよそ９時間前のことだ。
+122||A bomb had gone off on the ship we were on.|私たちが閉じ込められた[この船]が――^爆破されたのだ。
+123||That was when my resonance with him began.|彼との共鳴はそのときから始まった。
+124||My resonant event melted into him and we became one. ⑳n⑳N|私のモルフは彼の中に溶けてひとつになった。
+126||Inside of [Junpei]...|[淳平]の中に……。
+127||Somehow I found myself in Junpei's mind, 9 years in the future.|私は９年のときをへだてて、淳平の意識にアクセスしてしまったのだ。
+128||But I didn't lose myself...|とはいえ、完全に自我を失ってしまったわけではなかった。
+129||I was living in 2 realities at once.|私はふたつの現実を同時に生きていた。
+130||One was the present, and the other was the future.|ひとつは現在の現実で、もうひとつは未来の現実だった。
+131||Perhaps you can think of it as 2 movies showing on the same screen, at the same time. ^Eventually, it becomes difficult to separate them, and determine which movie is which.|たとえるならそれは、１枚のスクリーンに２本の映画が同時に映し出されているようなものだった。^それらは混濁し、融合し、境目は判然としなかった。
+132||However, if I concentrated, I was able to focus on one or the other.|それでも意識を集中しさえすれば、どちらか一方に焦点を合わせることができた。
+133||That was why I was able to grasp what was happening in front of me.|だから私は、すぐ目の前でなにが起こっているのかも、はっきりと認識していた。
+134||"Come on! Over here!" ^That was my brother Aoi. He was yelling.|「さあ！　こっちだ！」^……兄の葵が叫んだ。
+135||I followed him.|私は必死になって兄のあとを追った。
+136||Around me were 7 other children. ^They all looked like they were about my age.|まわりには他の７人の子どもたちもいた。^みんな私と同い年ぐらいの子たちだった。
+137||"C'mon! Hurry up!"|「ほら！　早くしろ！」
+138||We ran down a long straight hallway, and burst into the large hospital room.|私たちは長い直線通路を駆け抜けていき、大病室へと飛び込んでいった。
+139||Everyone was arguing. ^2 of the boys got in a fist-fight. ^A girl watching them began to cry.|激しい言い争いがあった。^ふたりの少年が取っ組み合いのケンカを始めた。^それを見て、ひとりの少女が泣き出した。
+140||"I wanna go home!" she cried. "I wanna go home!" ^Another girl slapped the crying girl and glared down at her.|「帰りたい、帰りたい」と言って彼女はわめき散らした。^その少女を、別の女の子がひっぱたいた。^泣いていた少女の目に、殺意のともし火が宿った。
+141||It has been 2 hours since the Nonary Game began. ^We were starting to fall apart.|ノナリーゲームが始まってから２時間。^みんなの心はバラバラになりかけていた。
+142||But just when all hope seemed lost... [Light] started talking. ^He was blind. 9 years later, we would call him [Snake].|そのとき……[ライト]が言った。^９年後に[ニルス]と呼ばれることになる盲目の少年だった。
+143||"Hello! Everyone! Could you come over here for a moment?" He was older than most of us and his voice had authority and dignity.|「みんな、ちょっと来てくれ」^……年長者である彼は威厳に満ちた声を放った。
+144||The fights died down, and we gathered around him.|一同は輪になって、彼のまわりに集った。
+145||"I have a little sister. She is very important to me. ^Right now she is over in Building Q and is desperately trying to send information over to me. ^Her name is [Clover] and today is her 9th birthday."|「ぼくには妹がいる。とても大切な妹だ。今はＱ棟のほうに連れ去られて、一生懸命ぼくに情報を伝えようとしている。^その妹の名は――[四葉]……。^今日は彼女の９回目の誕生日なんだ」
+146||As he spoke, he pulled something from his pocket.|彼はそう言って、ポケットからあるものを取り出した。
+147||In his hand were 9 4-leaf clovers.|それは９本の四つ葉のクローバーだった。
+148||"I was going to give these to her, as a birthday present. I was outside picking them when I was abducted. ^I'm sure I've already told you, but I am blind. For a man who can't see, collecting 9 of a very specific plant is... Well, it is difficult. ^But my sister means a great deal to me, and I hoped that these would show her how much I cared for her. ^Since it's her 9th birthday, I thought 9 4-leaf clovers would be appropriate."|「このクローバーは、誕生日プレゼントとして妹に贈ろうと思っていたものだ。ここに拉致されてくる前、近所の原っぱに行って摘んできたんだ。^みんなも知っていると思うけど、ぼくは目が見えない。これを９本も探すのはかなり骨が折れたよ。^その想いが少しでも伝わってくれればと思って、がんばって集めたんだ。^９つになる四葉のために、９本の四つ葉のクローバーをね……」
+149||"Every one of you has a brother or a sister in Building Q with Clover. ^For their sake we ⑳f2.have⑳f0. to survive. We ⑳f2.have⑳f0. to get off this ship. Do you understand?"|「みんなにも離れ離れになった兄弟がいるだろう。どうかその兄弟のことを思い出してほしい。^彼らのためにも、ぼくらは絶対に生きてこの船を脱出しなきゃならないんだ。……わかるね？」
+150||"If we're going to do that, there are 3 things you have to remember. ^We need ⑳f1.trust⑳f0. and ⑳f1.love⑳f0., and we have to ⑳f1.have faith⑳f0. in one another. ^If we can take all 3 of those to heart, then I promise that ⑳f1.good luck⑳f0. will come our way."|「そのためにやらなければならないことは３つある。^仲間を『信じ』『愛し』『希望』を抱き続けることだ。^みんながこの３つを守ってくれるなら、必ず『幸運』が訪れるだろう。
+151||"Did you know that the leaves on the 4-leaf clover mean 'faith' 'trust' 'love' and 'luck'? ^Those words are leaf words."|『希望・信頼・愛・幸運』……。^実はこの４つの言葉は、四つ葉のクローバーのリーフワードなんだ。葉っぱの１枚１枚に意味が込められていてね、それが今教えた言葉なんだよ」
+152||"So, if you believe what I've told you and you understand, then I want you each to have one of these. They're a promise between friends..."|「さあ、わかったらこれを受け取ってほしい。誓いの証しとして……」
+153||He gave a clover to each of us. I took one too.|ニルスがそう告げると、１本、また１本と、クローバーは彼の手元から抜き取られていった。^私もそれをつまんで手の中に収めた。
+154||Eventually, he was left with only a single 4-leaf clover.|ニルスの指先には、たった１本のクローバーだけが残された。
+155||He had one last thing to say...|彼は最後にこう言った。
+156||"Now don't ever forget... So long as you have that we will always be connected. Do you understand?"|「どうか忘れないでほしい。それを持っている限り、ぼくらは永遠に仲間だってこと。……いいね？」
+157||When he finished, the tension of only a few minutes before was gone. We were...calm.|私も含めて、８人の子どもたちは凛とした表情を浮かべてうなずいた。
+158||...|……………………。
+159||...|…………。
+161||After that, we ran around the ship for a while longer, and opened several of the numbered doors until we finally found a door with the number [9] on it.|私たちは船内を駆けずりまわり、何枚かのナンバリングドアをくぐり抜け、ついに[９]の扉がある部屋へと達した。
+162||In fact, there were 2 doors with [9] on them, and we found them in the chapel.|礼拝堂――。^[９]の扉は２枚あった。
+163||We split into 2 groups and walked through the doors.|私たちはふた手に分かれ、それぞれの扉の先へと突き進んでいった。
+164||Before long, we all found ourselves in a room with a ceiling that looked like an upside-down funnel.|やがてたどりついた場所は、漏斗を逆さまにしたような形のドームだった。
+165||For some reason, this room had another number [9], but this time, it was the only 1.|なぜかそこにも[９]の扉があった。^しかし今度は１枚しかない。
+166||But if there was only 1 door... That meant only 5 people could escape.|１枚しかないということは、多くても５人までしか進めないことを意味していた。
+167||"What are we going to do?!"|「どうすればいいんだ……！」
+168||"There aren't any other doors?!"|「他に扉はないのか……！」
+169||We began to panic...|うろたえるみんな……。
+170||Then, as if things had not gotten bad enough already...|その不安をあおるように――――
+171||Warning.|Emergency Alert.
+172||Warning.|Emergency Alert.
+173||Emergency incineration command has been acknowledged.|Emergency incineration command has been confirmed.
+174||Automatic incineration will take place in...18 minutes.|Automatic incineration will take action in…１８ minutes.
+175||Please evacuate the incinerator immediately.|Please evacuate the incinerator immediately.
+176||Repeat...|Repeat,
+177||Emergency incineration command has been acknowledged.|Emergency incineration command has been confirmed...
+178||"What?!"|「なんだ……！？」
+179||"What's happening?!"|「なにが起こったんだ……！」
+180||"What did that thing say?!"|「今の放送はなに……！？」
+181||"That didn't sound good!"|「なんて言ったの……！？」
+182||My brother Aoi swallowed hard and answered.|答えたのは兄の葵だった。^ごくりと唾を呑んで、兄は言った。
+183||"I think it means this room is gonna burn..."|「この部屋が……焼かれるらしい……」
+184||"Burn...?"|「焼かれる……？」
+185||"The plaque on the door says [incinerator]. ^And that voice said that the incineration is about to start... And incinerate means to burn..."|「表のプレートに[焼却炉]って書いてあった。^そして今のアナウンスは、焼却の開始を告げるもので……。だから……」
+186||"Nooooooo!"|「いやぁぁぁ―――っ！！！」
+187||"Help meeeee!"|「たすけてぇぇぇ―――っ！！！」
+188||Abject terror filled the room, as everyone began to scream and cry.|たちまち室内は阿鼻叫喚の地獄絵図と化した。
+189||Every pair of eyes were filled with despair.|逃げ惑うみんなの表情には、絶望の色が張りついていた。
+190||Then...|と――そのとき……。
+191||High up on the wall, a door opened, and a man appeared.|天井の一部を開いて、ひとりの男が姿を現わした。
+192||He was a huge, frightening mountain of a man, as large as a bear...|凶悪な人相をした、熊のように巨大な男……。
+193||9 years later, we would call him [Seven]...|それは今から９年後――[セブン]と呼ばれることになる男だった。
+194||"Don't worry kids! I'm not your enemy! I'm one'a the good guys! ^I'm a detective. I'm here to rescue you."|「安心しろ。敵じゃねえ。^刑事だよ。おまえらを助けにきたんだ」
+195||...|……………………。
+196||...|…………。
+197||The rest happened just like Seven had said it did.|そのあとのことは、セブンが語ったとおりだ。
+198||The 4 of us who had stayed behind were saved by Seven.|私たち４人はセブンに救出され……
+199||We crawled through the vent, away from the incinerator, and slid down into the hall.|通気孔のダクトを抜けて、わき道を滑り降りていった。
+200||We came out on the other side of door [9].|降り立った場所は[９]の扉の外側。
+201||On the wall opposite the door was a set of double-doors...|その反対側にも両開きの扉があり……
+202||We went through those, and began to run up the spiral stairs.|それを開いて、私たちは螺旋階段へと飛び込んでいった。
+203||As we ran, I lead the way.|はやる気持ちを抑え切れずに、私は先頭に立って走っていた。
+204||Behind me were Nona, my brother Aoi, Snake, and Seven.|続けて、ノナ、兄の葵、ニルス、セブンの順に私のあとを追ってきた。
+205||The other children, the ones who'd gone through door [9] before us, were up ahead.|他の５人の子どもたちは、先に上へと行ったらしい。
+206||I could hear them cheering each other on.|はるか彼方の頭上から、彼らの励ましあう声が聞こえてきた。
+207||We ran, and ran, and ran...|のぼる。^のぼる。^のぼっていく――。
+208||We leapt across as many stairs as we could, and kept running.|一段飛ばしで駆けのぼる――。
+209||The stairs spiraled upward like a tornado.|つむじ風のようにぐるぐると、渦を描いてのぼっていく――。
+210||Eventually, I pulled ahead of the rest.|いつしか後ろの４人とは距離が開いていた。
+211||Perhaps Nona had slowed them down.|たぶんノナが足を引っぱっているのだろう。
+212||I didn't want to lose them, so I slowed down as well.|私は速度をゆるめた。
+213||I didn't stop, but I glanced over my shoulder from time to time, to see if they had caught up.|後ろの様子をうかがいながら、それでも足だけは止めずに動かし続けた。
+214||That was when I realized...|と――そのときだった。^私は気づいた。
+215||"Oh no! Where is it?! ^Did I drop Jumpy's present?!"|「ない！！　^淳平くんからもらった宝物が！！」
+216||I knew I'd had it with me when we passed through the vent...|ダクトを這っていたときには、確かにあったはず……。
+217||Then...had I dropped it as we slid out?|すると落としたのは、ダクトのわき道を滑り降りていったときか……。
+218||I had to go back. I had to!|引き返そう……！　^そう思った。
+219||But I knew I couldn't tell the others.|けれど後ろの４人には言えない。
+220||They would stop me; I was sure of that.|そんなことを言ったって、引き止められるに決まっている。
+221||I didn't stop to think, I simply moved.|思うが早いか、私の体はとっさに動いた。
+222||I ran to the central hall, the room that connected to all the other areas of the ship.|途中のデッキへの接続部分、その踊り場のところに飛び込んでいく。
+223||I hid in the shadows, and moments later I felt a rush of wind as they ran past me, up the staircase.|壁の陰に身をひそめて、息を殺した。
+225||...|……………………。
+226||I waited until they were out of sight, and then I ran.|４人をやり過ごしてから、私はすぐに下へと向かった。
+227||I moved as quietly as I could, down and down and down.|足音を忍ばせながらも、転がるように階段を駆け下りていく。
+228||Finally, I reached the bottom deck.|そしてボトムデッキへ――。
+229||I ran into the hallway and looked around frantically.|通路に飛び出し、あたりを見まわした。
+230||"There it is!"|「あった！」
+232||It was just where I'd thought it would be, sitting under the opening of the vent.|天井にぽっかりとあいたダクトの穴。^その真下に宝物は転がっていたのだ。
+233||I ran over and snatched it from the floor, but as I ran back towards the stairs, and freedom--|私は急いでそこに駆け寄り、それを拾いあげた。
+235||The door to the incinerator opened, and a man stepped out.|焼却炉の扉が開いた。^その奥からひとりの男が姿を現わす。
+236||It was [Hongou]. ^Gentarou Hongou...|[本郷]だった。^本郷源太郎……。
+237||9 years later, we would call him [Ace].|今から９年後――[一宮]と呼ばれることになる男だ。
+238||"Ah how wonderful to see you decided to come back."|「やあ、よく戻ってきたね」
+239||His smile made my blood run cold.|本郷はそう言って、不気味にくちもとをゆるめて見せた。
+240||It looked mechanical, as if someone had simply pulled up the corners of his mouth.|まるで口角をピアノ線で吊り上げたような機械的な笑みだった。
+241||"Come with me. We must continue the experiment."|「さあ、一緒に行こう。実験の続きをするんだ」
+242||I shook my head, eyes wide.|私はゆっくりと首を振った。
+243||Slowly, I began to walk backwards.|じりじりと後ずさっていく。
+244||1 step...^2 steps...^3 steps...|１歩……。^２歩……。^３歩……。
+245||Then I spun around, and broke into a run--|くるりと身をひるがえした次の瞬間――！　
+246||I felt Hongou's hand close over my left wrist.|本郷の右手が私の手首をつかんだ。
+247||"I said ⑳f2.come with me⑳f0.!"|「さあ！　来るんだ！」
+248||There was an edge of insanity to his voice now.|グロテスクな蛮声を放つ本郷。
+249||I pulled as hard as I could.|私は必死の抵抗を試みた。
+250||"No! Stop! Let go of me! Let go!"|「いや！　やめて！　放して！　放して！」
+251||I shook my body and flailed my arms, trying desperately to get Hongou to let go of me.|デタラメに腕を振りまわし、どうにかして本郷の手を振りほどこうともがく。
+252||But I was still only a child... I was no match for a man like Hongou.|しかし中学にあがってからわずか半年しか経っていない私が、大の男の腕力にかなうはずはなかった。
+253||"Stop struggling goddamnit! Do as I tell you!"|「ジタバタするな！　言うことを聞け！」
+254||He heaved on my arm, trying to pull me into the incinerator.|本郷は私の腕をぐんぐんと引き寄せ、焼却炉の中に連れ込もうとした。
+255||I screamed.|私はとっさに叫んだ。
+256||"Help me! Somebody help me!"|「お兄ちゃん！！　お兄ちゃん！！　助けて！！」
+257||Then, suddenly--|すると――――
+258||"Akane!"|「茜！！」
+259||The door to the stairs flew open--|螺旋階段の扉が開いた。
+260||And my brother Aoi burst out of it.|その奥から兄の葵が勢いよく飛び出してくる。
+261||Behind him came Seven and Snake.|さらに兄のあとを追うようにセブンとニルスの姿も……。
+262||"Akane!" ^He cried my name again as he leapt toward Hongou.|「茜！！」^――ひと声放ち、兄の体が爆ぜる。
+264||"You came back!" I cried out.|「お兄ちゃん！！」^――私は声を限りに叫んだ。
+265||But then-- ^"Ha! You're too late idiot!"|直後――^「ふっ、遅いんだよ、まぬけが！」
+266||Hongou threw his full weight against my arm, pulling us both into the incinerator.|本郷は私の腕をたぐり寄せると、そのまま投げ捨てるように焼却炉の中へと放り込んだ。
+267||"Aaaaaah!"|「キャッ！」
+268||The force of it threw me to the floor.|私はごろごろと床の上を転がり、うつ伏せになってぱたりと倒れた。
+269||I scrambled to my feet, and looked toward the open number [9] door.|素早く身を起こす。^開け放たれた[９]の扉に目を向けた。
+270||Hongou stood between it and me, but behind him I could see my brother, his fists clenched.|本郷の姿はすでに焼却炉の中にあった。
+272||...But those fists never reached Hongou...|しかし、その拳が本郷の背中に達する前に――――
+273||With the cold, heartless screech of metal on metal, the door slammed shut.|無情にも……[９]の扉は轟音を響かせて閉まった。
+274||...|……………………。
+275||Hongou glanced at me mechanically, his face registering that there was an object there, but not anything he would consider a human being. Then he turned away, and walked to the RED that sat next to the door.|本郷はつまらなそうに私の姿を一瞥すると、扉のわきに設置されたＲＥ"のほうへと足をのばした。
+276||He reached into his pocket, and removed 2 bracelets.|ポケットからなにかを取り出す。^バングルだった。^ふたつある。
+277||He waved them both over the scanner panel.|彼はそのふたつのバングルを、立て続けにスキャナーパネルの前にかざした。
+278||2 asterisks appeared on the RED.|ＲＥ"の表示板にアスタリスクがふたつ灯った。
+279||He checked the screen, then tossed the bracelets carelessly onto the floor.|それを確かめてから、本郷はぞんざいな手つきでふたつのバングルを投げ捨てた。
+280||What was he doing? What was the point?|どういうこと……？　^本郷は一体なにをたくらんでるの……？　
+281||He made no effort to explain himself, of course.|困惑する私をよそに、本郷は静かに去っていった。
+282||He said nothing at all, and walked past me as though I were nothing more than a rock by the roadside.|なにも告げずに……。^まるで路傍の石ころのわきでも通り過ぎていくように……。
+283||A few moments later...|その数秒後――。
+284||The 2 other doors slid shut as well.|入口側の２枚の扉が閉まった。
+285||...|……………………。
+286||Faintly, I could hear someone pounding on the door behind me.|背後から扉をたたく音が聞こえてくる。
+287||I turned around and ran toward the door with the [9].|私は振り返り[９]の扉へと駆け寄った。
+288||"Akane! Akane! Are you okay?!" ^I could hear a voice from the other side of the door. ^A worried frightened voice.|「茜！　茜！　大丈夫か、茜！」^……扉の向こうから声。^気づかうような響き。
+289||"Help me!" ^My throat was already raw but I screamed as loud as I could. ^My voice echoed lonely around the empty room.|「お兄ちゃん！」^……私は喉から血を吐くように強く叫んだ。
+290||"What should I do?! I-I think I'm trapped in here!"|「ねえ、お兄ちゃん、どうすればいいの！？　閉じ込められたみたい！」
+291||"Where's Hongou!?"|「本郷は――！？」
+292||"He went out the other door!"|「反対側のドアから外に――！」
+293||"Wh-What!?"|「な、なんだって……！？」
+294||Then it started again.|と――次の瞬間――！　
+295||Warning.|Emergency Alert.
+296||Warning.|Emergency Alert.
+297||Emergency incineration command has been acknowledged.|Emergency incineration command has been confirmed.
+298|放送|Incineration will begin in...|Automatic incineration will take action in...
+299|放送|...18 minutes.|――１８ minutes.
+300|放送|Please evacuate the incinerator immediately.|Please evacuate the incinerator immediately.
+301|主観|Holy shit! ^Man, I knew what it was gonna say, but that is one hell of a creepy voice!|けたたましく鳴り響く警報――。^無機的で冷たいアナウンスの声――。
+302|四葉|I knew it...|やっぱり……。
+303|淳平|It's starting...|始まったな……。
+304|ニルス２|Santa started the incinerator...|サンタが自動焼却システムを作動させたんだね……。
+305|セブン|Fuck! Man, I never thought I'd hear that damn voice again, after 9 years...!|チッ……！　９年も経って、また同じアナウンスを聞くことになるとはな……！　
+306|八代|⑳f2.What the hell⑳f0.?! What! The! Hell?! What in God's name are you talking about?!|はあ～！？　なんなのよ！　なんなのよ、あんたたち！　
+307|八代|It's "9 years" this and "9 years that" and when it's not 9 years something then you're talking about some sort of fucking "experiments"! You aren't making any sense!|さっきから９年前だの、実験だの、わけのわからないことばっかり言って！　
+308|四葉|...|…………。
+309|ニルス２|...|…………。
+310|セブン|...|…………。
+311|淳平|I'm sorry, Lotus, but we really don't have time to explain it right now...|すまん、八代……。とてもじゃないが、今は説明なんてしてる場合じゃない。
+312|淳平|I promise, I'll tell you everything once we get out of here.|無事にここから脱出することができたら、そのときに教えてやるよ。
+313|八代|But--!|でも――！　
+315|放送|Incineration will begin in...|Incineration will start in...
+316|放送|...17 minutes.|――１７ minutes.
+317|四葉|You know what that means, right? "Incinerate" means "burn"--|聞こえたでしょう？　それともなんて言ってたのかわからなかった？　
+318|八代|What kind of an idiot do you think I am?! I know what "incinerate" means!|バカにしないでよ！　今ぐらいの英語ならわかるわ！　
+319|四葉|Well...|だったら――
+320|八代|God⑳f2.damnit⑳f0.. Okay. Okay! Fine!|ああ、もう、わかったわ！　
+321|八代|I won't ask anything else! Talk about whatever you want!|それじゃあもう聞かないわよ！　さっきの話は後まわしにしてあげる！　
+322|八代|But you have to do something for me. Seven! Figure this out!|だからその代わり――。セブン！　なんとかしなさいよ！　
+323|セブン|What?! Why me...?|はぁ～！？　なんで俺なんだよ……。
+324|八代|Just shut up and stop this thing!|いいから早く、焼却システムを止めて！　
+325|セブン|How the hell...|どうやって……。
+326|八代|There has to be some sort of emergency shut-off button!|どっかに緊急停止ボタンみたいなやつがあるはずよ！　
+327|ニルス２|There...isn't anything like that.|ないよ。そんなもの……。
+328|八代|How the hell do you know?!|なんで知ってんのよ！　
+329|ニルス２|Because I looked for it, 9 years ago.|９年前に……調べたからだよ。
+330|主観|Yeah, Lotus isn't happy about that... ^Can't really blame her.|八代は深々とため息をついて首を振った。
+331|主観|Wait--|と、そのときだった――。
+332|主観|The floor--it's moving!|床の中央……黄色いラインで囲まれた部分に異変が……！！　
+333|主観|What else can I say about it, but...|俺は思わずつぶやいた。
+334|淳平|W-What the hell is that?|な……なんだよ……。あれ……。
+335||"W-What is that?"|「な……なんなの……。あれ……」
+336||What else could I say.|私は思わずつぶやいた。
+337||The floor opened, and a machine rose up out of it.|床の中央からせりあがってきたのは１台の無骨なマシンだった。
+338||It looked like...a computer. ^At least, it kind of did.|パソコン……だろうか？　
+339||There was a monitor, a keyboard, and a cross-shaped device of some kind.|モニターにキーボード、それに十字型のスティックのようなものが付いている。
+340||Something about the machine scared me, but I forced myself to walk up to it.|私はこわごわと探るような足取りで、ゆっくりとそのマシンに向かって近づいていった。
+341||I was terrified.|すでに恐怖は限界に達していた。

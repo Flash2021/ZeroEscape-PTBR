@@ -1,0 +1,327 @@
+421|Então que tal dar uma olhada naquele pôster ali no fundo?
+422|O K tem razão. É melhor conferir primeiro o pôster do lado.
+423|Sigma-san, você viu aquele pôster, não viu?
+424|Parece que a regra deste jogo de dardos...
+425|...é que os pontos valem 1x, 2x e 3x, de fora para dentro do círculo.
+426|Por exemplo, a fatia que tem o 11 escrito na borda...
+427|...é pintada de verde, vermelho e azul, de fora para dentro.
+428|Se o dardo acertar o verde, são 11 x 1 = 11 pontos...¶Se acertar o vermelho, ^são 11 x 2 = 22 pontos...
+429|E, se acertar o azul, são 11 x 3 = 33 pontos. É assim que funciona.
+430|Então, na fatia que tem o 9 escrito na borda...
+431|...os pontos, de fora para dentro, são 9, 18 e 27.
+432|Em resumo, quanto mais perto da borda, menos pontos...
+433|...e, quanto mais perto do 100, que fica no centro, os pontos aumentam: duas vezes, três vezes.
+434|Falando nisso, tinha alguma coisa desenhada no ESTOJO DE DARDOS.
+435|Tenho a impressão de que aquilo é uma pista...
+436|Sigma-san, sobre o desenho dos alvos dentro do estojo de dardos...
+437|...ele aumentava nesta ordem: vermelho < azul < verde, não era?
+438|Isso quer dizer que...
+439|Os pontos do dardo que acertar o vermelho têm que ser os menores...
+440|...e os do que acertar o verde, os maiores, é...?
+441|Então os do dardo que acertar o azul têm que ser, necessariamente, mais do que os do vermelho e menos do que os do verde.
+442|E o total tem que dar 91 pontos...
+443|Os pontos do dardo que acertar o vermelho têm que ser os menores...
+444|...e os do que acertar o verde, os maiores. E parece que o total tem que dar 91 pontos.
+445|Beleza, vou tentar mais uma vez.
+446|Ora, ora... ^Pelo visto, o Sigma-san está cansado.
+447|Alice-san, responda por ele, por favor.
+448|Primeiro, entre as áreas verdes, qual é a que dá mais pontos?
+449|Não é a de 17 x 3 = 51?
+450|Então, para o total dar 91, faltam 40 pontos.
+451|Mas não existe nenhuma combinação em que vermelho + azul = 40 e o vermelho seja menor do que o azul.
+452|Portanto, já sabemos que acertar a área verde de 17 x 3 = 51 é um erro.
+453|Então, depois dos 51 pontos, qual é a área verde que dá mais pontos?
+454|A de 20 x 2 = 40.
+455|Nesse caso, o azul precisa ter 39 pontos ou menos...
+456|Mesmo que o segundo dardo acerte a área azul de 13 x 3 = 39, não dá para fazer 12 pontos com o terceiro.
+457|É que não existe nenhuma área vermelha que valha 12 pontos.
+458|Exatamente. ^Então onde é que o segundo dardo deve acertar?
+459|Na área azul de 11 x 3 = 33.
+460|Assim, se o terceiro dardo acertar a área vermelha de 6 x 3 = 18, o total dá exatamente 91.
+461|Eu juntei na cabeça tudo o que acabei de ouvir.
+462|O primeiro dardo tem que acertar a área verde de 20 x 2 = 40.
+463|O segundo tem que acertar a área azul de 11 x 3 = 33.
+464|E o último, a área vermelha de 6 x 3 = 18.
+465|(Se bem que a ordem não deve importar...)
+466|Assim, dá pra chegar em 91 pontos respeitando o vermelho < azul < verde.
+467|Beleza, vou tentar!
+468|Hum, não consigo acertar direito...
+469|Eu sei que tenho que acertar o 20 verde, o 11 azul e o 6 vermelho, mas...
+470|Uma geladeira.
+471|É daquelas geladeiras de bebidas.
+475|Peguei só uma garrafa. Será que é melhor levar mais?
+476|Não precisamos de tanto. ^Se faltar, é só vir buscar, não é?
+477|Tem um monte de garrafas do mesmo formato, uma do lado da outra.
+480|Quantas garrafas iguais.
+481|Será que algumas são certas, e outras, erradas? E que temos que escolher a certa...?
+482|Só que, pra mim, são todas iguais.
+483|Então pegue uma de que você goste.
+484|Do que é este pôster?
+485|Das esferas do dragão, não é? ^Aquelas que, juntando sete, realizam qualquer desejo...
+486|Ei, sete? Aqui tem mais do que o dobro disso!
+487|Então é um pôster de bolas de bilhar.
+488|Como assim, "então"...?
+489|Enfim, acho que é pista de alguma coisa. ^Vamos tirar da parede e levar.
+490|Um brinquedo em forma de Coelho Zero, daqueles de montar.
+494|Parece aqueles brinquedos de porta de supermercado.
+495|Tem a forma do Coelho Zero.
+496|Será que está zombando de nós...?
+497|Está começando a me dar raiva.
+501|Quem diria que ia acabar daquele jeito...
+502|Foi um pequeno pesadelo...
+503|Uma caixa de moedas com cara de leão.
+504|Acho que não preciso mais pôr moeda.
+505|Ora, vai pôr uma moeda nessa máquina?
+506|Vou. Se esta moeda tava lá dentro, quer dizer que ela faz isto funcionar, né?
+507|Entendi...
+508|Então eu ponho a moeda, e...
+509|Ei, K!
+510|O que é que você tá fazendo aí em cima?!
+511|Iuhuuu! ^Olhe só, Sigma-san!
+512|Oh, oh, oh...! Uh, uh, uh, uh, uh, uh!
+513|Isto é... ^constrangedor...
+514|É constrangedor e dá até dó...
+515|Ei, Sigma-san! ^Alice-san!
+516|Ei, Alice, o K tá dando tchau pra gente, todo feliz...
+517|Não olhe, não olhe... ^Não vejo, não vejo... ^Eu não vi nada. ^Eu não vi nada.
+518|Hum? ^O que foi isso?
+519|Parece que tiraram uma foto minha!
+520|Oba, oba!
+521|Ha, ha, ha, ha, ha! La, la, la, la, la!
+522|Ah, eu me diverti a valer.
+523|A propósito, onde está a foto que tiraram agora há pouco...?
+524|Oh, olhe só de onde ela veio!
+525|Saiu! A foto saiu!
+526|Sigma-san, é sua, de lembrança.
+527|Não, sinceramente, eu não quero...
+528|Sei lá, parece que só de ficar com ela eu já vou ser amaldiçoado...
+529|Ora, ora, não diga isso...
+530|O buraco de fechadura desta caixa azul e a ferramenta que tá na minha mão...
+531|É a peça do taco presa na chave Allen.
+532|A ponta tem um formato muito parecido com o do buraco.
+533|Vou enfiar pra ver.
+534|Abriu.
+535|Então vamos ver o que há dentro.
+536|Eu peguei a moeda de dentro desta máquina agora há pouco. Será que dá pra usar aqui de novo?
+537|Se saiu de dentro desta máquina, deve dar.
+538|Parece que dá pra usar na boca deste leão as moedas que eu peguei de dentro da máquina.
+539|Iupi! É grana! ^É grana! ^...foi o que eu pensei, mas... ^tem alguma coisa errada.
+540|É verdade. ^Há muitas moedas, mas com um desenho estranho.
+541|Se elas tavam aqui dentro, quer dizer que serviam nesta máquina, né?
+542|Creio que sim. ^Enfim, vamos pegar algumas emprestadas.
+543|Na frente da caixa azul tem um buraco de fechadura de formato estranho.
+544|Sigma-san, você não tinha uma coisa do mesmo formato deste buraco de fechadura?
+545|Do mesmo formato deste buraco...? Falando nisso, acho que eu tinha uma coisa assim...
+546|Acho que eu tinha uma coisa que parecia caber neste buraco de fechadura...
+547|Parece que esta caixa azul é ligada à base do brinquedo. Pra que será que ela serve?
+548|Não sei. Só que esse tipo de brinquedo não costuma funcionar com dinheiro?
+549|Mas não tô vendo nenhum lugar que pareça ser de pôr moeda.
+550|Este enfeite de leão bem na frente... ^Parece que a boca dele é oca. Será que...?
+551|Uma caixa azul com cara de leão... ^Embaixo tem um BURACO DE FECHADURA REDONDO.
+552|Mesmo que a boca deste leão seja o lugar de pôr moeda, a gente não tem moeda.
+553|Sim. Se houvesse ao menos uma máquina automática, eu catava o troco esquecido.
+554|Você se vira, hein? ^Eu fazia isso quando era pequeno.
+555|Ou então seria bom se desse para tirar o dinheiro que puseram neste brinquedo.
+556|Este buraco de fechadura embaixo... ^Se acharmos uma chave que sirva, acho que dá para abrir...
+557|Embaixo da caixa azul tem um BURACO DE FECHADURA REDONDO. ^Será que não tem uma chave que sirva aqui em algum lugar?
+558|É uma extensão enrolada em um carretel. Parece que está ligada a este brinquedo, mas... tem algo estranho.
+559|É só o cabo do brinquedo enfiado na extensão, né?¶O que é que tem de estranho?
+560|Está sobrando cabo demais. ^Será que ele não alcança a tomada mesmo sem a extensão?
+561|Então eu vou soltar isto do brinquedo e levar comigo.
+562|E aí você liga o cabo do brinquedo direto na tomada, não é?
+563|É, isso mesmo.
+564|A extensão. ^Tá ligada à jukebox.
+566|Hum...
+567|Eu borrifo o luminol nesta mesa, e...
+568|Hum...
+570|Ora, Sigma-san. Esse pano na sua mão...
+571|É, eu pensei em pôr ele na parte rasgada do feltro da mesa de bilhar.
+572|Pronto, grudou...
+573|Hum...
+574|Se não me engano, era por aqui que o feltro tava rasgado...
+575|Pronto, grudou...
+576|Pensei em usar as bolas de bilhar na mesa, mas...
+577|...nesta escuridão, acho que vou perder elas. ^Melhor usar as bolas só depois de acender a luz.
+578|Hum. ^Há seis letras na mesa de bilhar...
+579|É, elas brilham por causa da reação do luminol.
+580|São as letras de A a F.
+581|Parece que a ordem não segue nenhuma regra.
+582|A mesa de bilhar em que eu borrifei o luminol.
+583|No escuro, aparecem seis letras: de A a F...
+584|As letras de A a F estão escritas perto de cada caçapa.
+585|As caçapas são os buracos da mesa de bilhar.
+586|É mesmo. O que será que isso quer dizer...?
+587|No escuro, aparecem seis letras: de A a F...
+588|Cada uma tá escrita perto de uma caçapa da mesa.
+589|A mesa de bilhar em que eu borrifei o luminol. No escuro, aparecem cinco letras.
+590|Parece que falta uma...
+597|A mesa de bilhar.
+598|No pedaço de pano que você colou está escrito "E".
+599|A mesa de bilhar. ^No escuro, aparece a letra "E" no pano que eu colei.
+600|Aliás, por que será que a letra "E" daquele pano brilha?
+601|Talvez seja a reação do luminol...
+602|Sigma-san, que tal borrifar luminol na mesa toda?
+604|O K falou "que tal borrifar luminol na mesa toda?"...
+605|É a mesa de bilhar.
+606|Isso dá para saber até nesta escuridão.
+607|Parece a mesa de bilhar.
+610|A mesa de bilhar.
+611|A mesa de bilhar em que eu borrifei o luminol. Quando a luz da sala apaga, aparecem umas letras.
+615|O feltro da mesa de bilhar está todo úmido.
+616|É claro, eu borrifei um monte de luminol nele.
+617|Então vamos ver a reação.
+618|A reação...?
+619|A reação do luminol. ^Se apagarmos a luz da sala, deve dar para ver o resultado.
+620|A mesa de bilhar em que eu borrifei o luminol. ^Vou apagar a luz da sala.
+623|Parece que o pedaço de pano se encaixou direitinho na parte rasgada do feltro.
+624|A mesa de bilhar. ^Na parte rasgada do feltro eu pus o pano úmido.
+625|O feltro da mesa tá seco, mas o pano que eu pus tava úmido.
+626|Por que será?
+627|Talvez alguém tenha posto aquele pedaço de pano na boca e chupado com todo o empenho.
+629|É brincadeira.
+630|Deve haver algum motivo para o pano estar úmido.
+631|É só uma ideia que me ocorreu, mas que tal umedecer a mesa de bilhar toda?
+632|Por exemplo... com uma espécie de borrifador.
+633|Umedecer... a mesa de bilhar?
+634|Com uma espécie de borrifador?
+635|Uma mesa de bilhar, é...?
+636|Parece que uma parte do feltro... do pano está rasgada.
+637|O feltro, o pano que cobre a mesa de bilhar, tá rasgado em uma parte.
+640|Muito bem, e o que é que eu faço com estas 15 bolas brancas, afinal?
+641|Não é só derrubar as bolas nas caçapas, os seis buracos da mesa?
+642|Beleza, vou tentar!
+643|Isso! Resolvi!
+644|Sigma, parece que saiu alguma coisa de onde se pegam as bolas.
+645|Veja, embaixo da mesa de bilhar...
+646|O que é isto...? Uma cápsula?
+647|Não dá... ^Não sei.
+648|Hum... ^Que difícil...
+649|Sigma...
+650|Você já sabe qual letra é de cada caçapa, não sabe?
+651|Nós conferimos agora há pouco, no escuro, não foi?
+652|Em cima, à direita, é o A. Embaixo, à esquerda, o B. Em cima, à esquerda, o C...
+653|Bem, e o resto, como era mesmo...?
+654|Enfim, é só derrubar as bolas nas caçapas nessa ordem: A, B, C...
+655|Vamos, tente mais uma vez.
+656|Hum, que problema...
+657|Já sabemos qual letra é de cada caçapa...
+658|A questão é qual bola deve cair em cada uma.
+659|Falando nisso, eu vi ali um pôster de bolas de bilhar...
+660|Será que ele não é a pista?
+661|Parece que ainda faltam pistas.
+662|A Alice falou que viu um pôster de bolas de bilhar em algum lugar desta sala...
+663|Sigma, agora há pouco você borrifou luminol nesta mesa, não borrifou?
+664|Então vamos apagar a luz da sala e ver se aparece alguma reação.
+665|Vou apagar a luz da sala. ^Assim, talvez apareça alguma espécie de pista.
+666|Ei, Sigma, que tal borrifar nesta mesa aquele líquido que pegamos agora há pouco?
+667|Assim, talvez alguma pista...
+668|Vou borrifar AQUELE LÍQUIDO em cima da mesa.
+669|Droga... ^Que problema.
+670|Parece que faltam pistas.
+671|Que tal examinarmos mais um pouco a sala?
+672|Parece que faltam pistas. ^Vou examinar mais um pouco a sala.
+673|Que problema. ^Não faço a menor ideia.
+674|Em que ordem, em que caçapa e com que bola é que eu tenho que fazer isto?
+675|Parece que faltam pistas.
+676|Vamos examinar mais um pouco a sala.
+678|Sigma, ^por acaso o que você não sabe é qual bola tem que cair em cada caçapa?
+679|Então resolva olhando o pôster de bolas de bilhar que pegamos agora há pouco.
+680|Compare a cor das letras e o desenho do fundo, que aparecem na tela, com as bolas do pôster.
+681|Assim, com certeza...
+682|Sigma...
+683|Você sabia que as 15 bolas numeradas do bilhar são pintadas de dois jeitos?
+684|Umas são coloridas por inteiro, com o número dentro de um círculo branco.
+685|As outras têm só uma faixa colorida, também com o número dentro de um círculo branco.
+686|As primeiras são chamadas de lisas, e as outras, de listradas.
+687|Aliás, o desenho do fundo das letras que aparecem na tela também era de dois tipos, não era?
+688|Um é "um círculo dentro de outro círculo".
+689|O outro também é um círculo dentro de outro, mas o de dentro fica entre duas linhas paralelas, uma em cima e outra embaixo.
+690|Acho que isso mostra quais são as lisas e quais são as listradas.
+691|Por exemplo, deixe eu ver... ^De que cor apareciam as letras B e F?
+692|As duas são amarelas.
+693|E o desenho do fundo de cada uma?
+694|O do B não tem as linhas paralelas... E o do F tem as linhas em cima e embaixo do círculo de dentro.
+695|Quer dizer que o B é uma bola lisa, e o F, uma listrada?
+696|E qual é o número da bola lisa amarela?
+697|É só olhar o pôster. ^É a 1.
+698|E o da listrada amarela?
+699|A 9...
+700|E isso quer dizer que...?
+701|Entendi, já sei.
+702|É só derrubar a bola 1 na caçapa B e a bola 9 na caçapa F.
+703|Ei, Sigma, você ainda não entendeu?
+704|De que cor aparecia a letra A?
+705|Roxa.
+706|E o desenho do fundo?
+707|Acho que era o da bola lisa...
+708|Então, na caçapa A...?
+709|...é só derrubar a bola 4.
+710|Pense do mesmo jeito no C, no D e no E.
+711|O C é uma listrada laranja, então, na caçapa C, a bola 13...
+712|O D é uma lisa azul, então, na caçapa D, a bola 2...
+713|E o E é uma lisa verde, então, na caçapa E, a bola 6. É só derrubar cada uma na sua, é...?
+714|Juntando tudo o que a gente descobriu, a bola de cada caçapa é a seguinte.
+715|Caçapa A, em cima, à direita: ^bola 4.¶Caçapa B, embaixo, à esquerda: bola 1.
+716|Caçapa C, em cima, à esquerda: ^bola 13.¶Caçapa D, no meio, à direita: bola 2.
+717|Caçapa E, embaixo, à direita: ^bola 6.¶Caçapa F, no meio, à esquerda: bola 9.
+718|E parece que a ordem também é fixa: as bolas têm que cair na ordem A, B, C...
+719|Beleza, vou tentar mais uma vez!
+720|Ei, Alice, o que é aquele monitor em cima da mesa de bilhar?
+721|Não é um monitor que mostra os pontos durante o jogo?
+722|Em cima da mesa de bilhar tem um monitor grande, de mostrar os pontos.
+725|O lugar de onde se pegam as bolas de bilhar.
+726|Acho que não vai sair mais nada.
+727|A cápsula é só o recipiente, é...?
+728|Parece que tem alguma coisa dentro... ^Que tal abrir e tirar?
+729|Então vou ficar só com o que tem dentro.
+730|É daqui que se pegam as bolas, é...?
+731|É por onde saem as bolas que caem nas caçapas, os buracos da mesa.
+732|O lugar de onde se pegam as bolas.
+733|Sigma-san! ^Há um cervo enterrado na parede!
+734|Aquilo é um cervo empalhado! ^É só enfeite.
+735|Entendi. ^Então era isso. Eu estava estranhando aquelas pernas compridas demais.
+736|Tem um cervo empalhado na parede. ^Deve ser só enfeite.
+737|Puseram uma pele de tigre pros pés da mesa de bilhar não riscarem o chão.
+738|Tem uma pele de tigre no chão.
+739|Que luminária luxuosa.
+740|Uma luminária luxuosa.
+741|É a explicação dos pontos... dos dardos?
+742|Sim. Deve ser uma espécie de manual da máquina do lado.
+743|A regra dos dardos era assim mesmo?
+744|Não sei. ^Dardos não são só uma ferramenta que os homens usam para passar cantada nas mulheres?
+745|Isso é pra quem usa assim. Dardos são um jogo de salão nobre, refinado e cavalheiresco.
+746|E ganha quem conquistar mais mulheres?
+747|O que foi que fizeram com você no passado...?
+748|Tem uma coisa brilhando ali, mas tá escuro demais, não dá pra pegar.
+749|A sala tá tão escura que eu nem sei direito no que tô tocando.
+750|Ah!
+751|K, que barulho foi esse?
+752|N-N-Não, eu não quebrei nada!
+753|Será mesmo?
+754|Ai!
+755|Alice-san, o que está fazendo? ^Não vá esbarrar em alguma coisa importante e quebrar, por favor.
+756|Olhe só quem fala...!
+757|É perigoso ficar tocando nas coisas escuro desse jeito...
+758|Parece perigoso sair apalpando tudo com a luz da sala apagada.
+767|Essa é a porta por onde nós entramos. ^Está procurando a saída?
+768|Perto da porta de saída deve ter um buraco de fechadura.
+769|Tá, eu sei.
+770|A porta por onde a gente entrou.
+771|Sigma-san, você pegou a chave que estava no cofre, não pegou?
+772|Use essa chave na fechadura e vamos sair logo daqui.
+773|Primeiro eu tenho que destrancar a porta.
+774|Se não me engano, eu já peguei a chave...
+779|Parece ser o aparelho que destranca a porta. ^Tá escrito "LOCK".
+780|Muito bem, adeus, sala esquisita!
+781|Eu achei divertida.
+782|Vamos! É hora de mudar o foco!
+783|3... ^2... ^1!
+790|Isto é um cofre, né?
+791|É igual aos que tinha nas salas que a gente explorou antes.
+792|É só digitar a senha no painel que ele abre...
+793|Deve funcionar do mesmo jeito.
+794|Hunf... ^Essa foi moleza!
+795|Isso! ^Abriu!
+797|Não dá... ^Não sei.
+798|Hum...
+801|Muito bem, vamos conferir o que a gente ganhou.

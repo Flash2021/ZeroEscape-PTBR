@@ -1,0 +1,108 @@
+1|Ali|Oh, thank goodness you're back.|よかった、戻って来たのね！
+2|Clo|Yup!|うん！
+3|Sig|Are we the last ones?|俺たちが最後か？
+4|Ali|Yes.|ええ、そうよ。
+5|Ten|Hey! Where's Quark!?|おい、クォークはどうしたんじゃ！
+6|nov|Tenmyouji's expression was furious, and from the way he was stomping toward me I felt like I only had a few seconds before I was on the ground with his hands around my neck.|天明寺が血相を変えてたずねてくる。
+7|nov|I explained what had happened with Quark and the pods as quickly as I could.|今にもつかみかかってきそうな勢いだったので、俺はあわてて手の平で制して事情を説明した。
+10|Ten|So are these pod things really safe?|じゃが、その【治療用ポッド】とやらは、本当に安心できる代物なのか？
+11|Clo|Probably.|たぶんね。
+12|Ten|Probably?!|たぶん！？
+13|Sig|No, they're definitely safe.|いや、絶対だ。
+14|Sig|He's fine.|大丈夫だよ。
+15|Ten|Well are they safe or aren't they?!|どっちなんじゃ！
+18|Ten|Look, ah, I'm just worried about him, all right?|とにかく、わしはクォークのことが気がかりじゃ。
+19|Ten|Can you take me to this "treatment center," Clover?|四葉、その【治療室】とやらに案内してくれ。
+20|Clo|Uh...|えっ、でも……。
+21|Ten|Don't worry.|大丈夫じゃ。
+22|Ten|We've still got 20 minutes left.|投票の締め切り時刻までには、まだ20分はあるじゃろう。
+23|Ten|Plenty of time to go have a look and come back.|行って戻って来ても十分間に合う。
+26|Clo|Okay.|わかったよ。
+27|Clo|Come on, then.|じゃあついて来て。
+28|nov|As soon as she finished, she was off.|四葉がそう言って【紫色の扉】へと駆け寄る。
+29|nov|Tenmyouji followed at her heels, and in the blink of an eye they were gone, out the magenta door.|続けて天明寺がそのあと追い、そしてほどなく……
+33|Sig|All right, you guys got some 'splaining to do.|で、どういうわけなんだ、これは……？
+34|K|I beg your pardon?|なんのことでしょう……？
+35|Sig|You opened the AB Gates before Clover and I got back, didn't you?|俺と四葉が戻る前にＡＢゲートを開けただろう？
+36|Sig|I want to know why the hell you'd go and do something like that.|なんでそんな勝手なことをしたのかと聞いてる。
+37|Phi|Sigma, take a look.|シグマ、よく見ろ。
+38|nov|As she spoke, Phi gestured toward the line of AB Rooms.|そう言ってファイは、ずらりと並んだＡＢルームのほうを指さした。
+39|nov|Only one was open.|開いている扉はひとつだけしかなかった。
+40|Lun|It's not like we opened them all up.|私たちが全員で扉を開けたわけじゃないんですよ。
+41|Sig|So you're saying only one person, or one pair, jumped the gun here?|つまり、先走ったのはソロバンの１名、もしくはペアバンの２名だけってことか。
+42|Phi|Yes.|そうだ。
+43|Sig|Well then who was it?|そいつはどこのどいつなんだ？
+44|Dio|I opened it...|俺だよ、開けたのは……。
+45|Sig|So, it _was_ you...|ディオか……。
+46|Sig|Figured as much...|まあ、そうじゃないかと思ってたが……。
+47|Dio|It's not really a big deal, okay?|別に問題ないだろう？
+48|Dio|I mean, you came right back.|おまえらが戻る前に開けたって。
+49|Sig|Yes, Dio, yes it _is_ a big deal.|問題おおありだ。
+51|Dio|If you hadn't made it back by the deadline, you'd just have defaulted to "ally."|仮に締め切り時刻に間に合わなかったとしても、投票先が自動的に【協力】に設定されるだけで―――
+52|Sig|No, not "just."|だけじゃない。
+54|Sig|Are you telling me you didn't know?|おまえらが入った部屋にはなかったのか？
+55|Sig|Didn't you find one of these notes?|このメモ。
+56|Dio|What...?|なんだよ、これ……。
+57|Sig|We found this in the treatment center.|治療室で見つけたものだ。
+58|K|There was no such thing in the pressure exchange chamber.|私たちが入った部屋――【減圧室】にはありませんでしたね。
+59|Lun|I didn't see one in the pantry either.|私たちが探索した【食料庫】にもありませんでした。
+60|Sig|Huh.|そうか。
+61|Sig|Well, whatever.|まあいい。
+62|Sig|You should really probably read it, though.|とにかく書いてある内容を読んでみてくれ。
+63|Ali|"Hare are some more AB game rules for you!"|『【ルールの補足～ＡＢゲーム編～】……なんだウサ』
+64|Ali|"Not voting is not a hoption."|『ＡＢゲームのあるラウンドにおいて、
+65|Ali|"If both parties refuse to vote..."|対戦相手となるペアバン・ソロバンの双方が【未投票】のまま締め切り時刻を迎えてしまった場合、
+66|Ali|"...Then _everybunny_ gets penalized!"|その双方には【ペナルティ】が科せられちゃうんだウサ』
+67|Ali|"In other words..."|『言い換えると、ペアバン・ソロバンの両者のうち
+68|Ali|"...One person out of every color group of three _has_ to vote."|【少なくともどちらか一方は、必ず投票を行なわなければならない】ってことになるんだウサ』
+69|Sig|You get it now?|わかったか？
+70|Sig|If we hadn't gotten back in time, Clover, Quark and I could have _died_.|下手したら俺と四葉とクォークは死んでたかもしれないんだ。
+71|Sig|And you just...|それをおまえは……。
+72|Dio|All right, all right, I get it.|わかったよ。
+73|Dio|Sorry.|悪かった。
+74|Dio|Cut me some slack though, man. I didn't know.|だが、ほんとに知らなかったんだから、しょうがないだろう？
+75|Sig|So you wouldn't have opened the gate if you did?|知ってたら……ゲートを開けなかったのか？
+76|Dio|Of course I wouldn't have!|当たり前じゃないか。
+77|Dio|What the hell, bro...|なにを言ってるんだ、おまえは。
+80|Phi|You said the room you went into was a treatment center, right?|ところでシグマ、おまえたちが探索したのは治療室なんだよな？
+81|Sig|Yeah...?|そうだが……？
+82|Phi|If they treat people there, I'd think they'd have shelves of medicine and stuff.|治療室というと、なんだか薬品の類が大量に保管されているようなイメージがある。
+83|Phi|Did you find any Axelavir?|そこにラジカル６の抗ウイルス薬――【アクセラビル】はなかったのか？
+84|Sig|No...|いや、なかったな……。
+85|Sig|It's...not really that kind of place. It just had those pods, and that was it.|治療室とは言っても３台のポッドが置いてあるだけで、薬品棚みたいなものがあるわけじゃなかったんだ。
+86|Sig|Besides, if we'd found anything to cure Radical-6, we wouldn't have put Quark in the pod.|それに、そもそも抗ウイルス薬があるなら、クォークをポッドに収容する必要なんてないし……。
+87|Phi|I see.|そうか。
+88|Phi|Can the pod cure Radical-6?|だとするとポッドには、ラジカル６の感染症を治療する能力があると……。
+89|Sig|No, unfortunately...|いや、残念だがそれは……。
+90|Ali|How do you know that?|無理なの？
+91|Sig|Oh...|ああ。
+92|Sig|Well, it said so on the screen next to the pods.|ポッドのモニターにはこうあった。
+93|Sig|Something about how it can provide relief from the symptoms, but it can't actually cure the disease.|『ラジカル６による感染症の治療はできない。一時的に症状を緩和することはできるが、根治は不可能』ってな。
+94|Sig|That's better than nothing though.|だが、なにもしないよりはマシだろう？
+99|Sig|Oh, right, there's one more thing about the pods I should tell you...|ああ、そうそう、ポッドについて、もうひとつ報告しなきゃいけないことが……。
+100|nov|As quick as I could, I explained what the records had said about the pods' occupants and their cold sleep.|俺はコールドスリープの件についてみんなに伝えた。
+103|Lun|Cold sleep?|コールド……スリープ……？
+104|K|Are you suggesting that three of us were, until recently, cryogenically frozen?|つまり私たちのうちの３人は、氷漬けにされていた可能性があるということですか？
+105|Sig|If you can trust what we read, yeah.|記録がでっち上げじゃないとしたら、そうなるな。
+106|Ali|Which of us are the pod people then?|誰なのよ、その３人って……。
+107|Sig|I don't know, that's what I'm saying.|だからわからないって言っただろう？
+108|Sig|It didn't say who they were, or even when they were frozen.|コールドスリープの開始時期についても不明で……。
+111|Phi|So this cold sleep...|なあ、ひとつ確認させてくれ。
+112|Phi|That means they basically froze the body solid, right?|そのコールドスリープというのは、人体を『凍結保存する機能』なんだよな？
+113|Phi|Not like how a bear or something hibernates, where it just slows way down...|つまり熊や蛙が冬眠するのとは違って、体をガチガチに凍らせるものだと……。
+114|Sig|Yeah, I think so.|ああ、そうみたいだ。
+115|Phi|So what would happen to the heart?|すると心臓はどうなる？
+116|Sig|Uh...what?|し、心臓……？
+117|Phi|Wouldn't it stop when you were put into cold sleep?|コールドスリープにかけられているあいだは、停止することになるのではないか？
+119|Sig|Oh!|なるほど！
+120|Sig|So if we go into cold sleep, our bracelets would come off!|ポッドの中に入ってコールドスリープの状態になれば、この忌々しいバングルをはずすことができるんだな！？
+121|Dio|Then we can just defrost ourselves right away!|で、そのあとすぐに解凍すりゃあいいってわけか！
+122|Ali|You said there were three pods, right?|ポッドは３台あるって言ってたわよね！？
+123|Lun|We'd only need to do it three times for the nine of us!|だとすると、９人で順番にそれを行なったとしても３回で済みますよ！
+124|Phi|Uh-huh.|ふむ。
+125|K|I imagine that will work for you, but perhaps not so much for me...|しかし、みなさんはいいでしょうが、私は……。
+126|Sig|The armor...|ボディスーツ、か……。
+131|Ali|Don't worry, I'm sure we'll figure something out.|まっ、なんとかなるんじゃない？
+132|Ali|We should go have a look, at any rate.|とにかく行ってみましょう。
+133|Ali|We'll be able to come up with a plan once we know more.|話はそれからよ。
+134|K|Of course...|わ、わかりました……。

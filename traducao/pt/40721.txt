@@ -1,0 +1,433 @@
+0|Abriram a porta e entraram aos trambolhões na biblioteca.
+1|Hm... Quando é que parou de tremer?
+2|Parece que parou. Mas isso não quer dizer que podemos relaxar.
+3|É mesmo. Rápido.
+4|Eles atravessaram correndo os corredores que se cruzavam.
+5|A saída também é com o ⑳f1.cartão de Urano⑳f0..
+6|Os quatro se lançaram em direção à enorme porta de ferro.
+7|Ao lado dela, ficava o ⑳f1.leitor de cartão de Urano⑳f0..
+8|Ei, Junpei.
+9|Tá, eu sei.
+10|Junpei passou o cartão-chave pela fenda, e a porta se abriu devagar para os lados, com um ronco pesado.
+11|Beleza, abriu. Vamos!
+12|Saíram da biblioteca e dispararam pelo corredor.
+13|No final, havia uma porta... ^Junpei correu até ela e tirou a chave do bolso.
+14|Com a [chave de Netuno]... vai!
+15|Enfiou a chave na fechadura e girou.
+16|Isso! Senti que destravou!
+17|Com um clique agradável, a fechadura cedeu.
+18|Na mesma hora, agarrou a maçaneta e escancarou a porta.
+19|Do outro lado, erguia-se uma grande porta de ferro.
+20|Acima dela, havia uma placa...
+21|"INCINERATOR"...
+22|Então este é... o tal [incinerador]...
+23|É a primeira vez que vejo deste lado, mas parece que é.
+24|Então deve haver uma alavanca perto da porta...
+25|É. Ali.
+26|Junpei correu até lá.
+27|É só acioná-la, e a porta deve se abrir.
+28|Entendi.
+29|Junpei respondeu e baixou a alavanca.
+30|Com o barulho do motor, a porta se abriu de uma vez.
+31|Não era hora de hesitar.
+32|Vamos!
+33|Mal a porta se abriu, os quatro se lançaram para dentro.
+34|E, num instante, saltaram aos seus olhos os quatro de quem tinham se separado.
+35|Primeiro, Ace e Lotus, diante de uma porta com o número [9].
+37|Num canto do incinerador, Santa estava encolhido, com as mãos na barriga.
+38|E, por último, viram June...
+39|Ela estava recostada na parede, com a cabeça caída, sem forças.
+40|O que é que...
+41|Junpei não entendia nada, mas correu direto até June.
+42|Ele se ajoelhou ao lado dela.
+43|O que foi...?! Você está bem...?!
+44|O rosto dela estava branco, sem sangue...
+45|Dos lábios secos, escapou uma voz fina como um fio.
+46|Junpei-kun... Você... veio.
+47|É claro que eu vim! Eu nunca ia te abandonar.
+48|Que bom... Que bom...
+49|Repetindo as mesmas palavras, June deu um sorriso fraco.
+50|Ei, o que aconteceu...? Você está bem...?
+51|Eu... estou bem...
+52|Me senti mal de repente... e desmaiei...
+53|Mas já estou bem melhor do que antes...
+54|Tem certeza...?
+55|Tenho... Se eu descansar mais um pouquinho, logo vou melhorar.
+56|Mais importante...
+57|June olhou para Santa. ^Junpei também se virou para ele.
+58|...Santa.
+59|Santa continuava ofegando de dor.
+60|Seven o revistava com brutalidade, enquanto falava.
+61|Ei, cadê a arma?! Onde você escondeu?!
+62|Ugh... Aah...
+63|Santa respondeu entre gemidos.
+64|Não tá... comigo...
+65|Do nada... me deram um soco na barriga... e pegaram...
+66|Pegaram?! Quem?!
+67|Quem você acha...?
+68|Fui eu.
+69|Ace!!!
+70|De fato, era ele quem segurava o revólver.
+71|O cano estava colado à têmpora de Lotus.
+72|...!
+73|Nos braços dele, Lotus tremia da cabeça aos pés.
+74|Numa situação daquelas, nem ela conseguia se fazer de durona.
+75|Lotus não dizia uma só palavra.
+76|Com o rosto rígido de tensão, apenas suplicava com os olhos.
+77|O que você pensa que tá fazendo, Ace...?
+78|Ou melhor, CEO da Farmacêutica Cradle... [Hongou Gentarou]?
+79|Com uma voz grave e ameaçadora, Seven encarou Ace.
+80|Ace respondeu, contrariado, com um tique num lado do rosto.
+81|Não gosto nada disso.
+82|Você parece saber quem eu sou, mas eu não sei quem é você.
+83|Você faz ideia... do quanto eu sofri a vida toda com esse tipo de situação?
+84|É a prosopagnosia, né?
+85|Junpei falou, como quem não quer nada...
+86|Hmph, mais um para me irritar...
+87|Como sabe disso...? Que eu tenho prosopagnosia...
+88|...Sei lá.
+89|Por algum motivo, Junpei ⑳f2.sabia⑳f0.. Era aquela percepção inexplicável outra vez.
+90|Ora, tanto faz. Se não quer responder, não me importo.
+91|Isto é perda de tempo. Com licença, eu vou indo.
+92|Logo atrás de Ace, embutido num pequeno vão da parede, havia um RED.
+93|Ele se aproximou e, num gesto rápido, pôs a mão no painel do scanner.
+94|Primeiro... o 1.
+95|Vamos, me dê a mão!
+96|Aah...!
+97|Em seguida, torceu o braço esquerdo de Lotus e forçou a mão dela contra o painel.
+98|8...
+99|E agora, com isto...
+100|E, por último... ^ele tirou algo do bolso interno do casaco...⑳n⑳N
+101|...e bateu aquilo com força contra o painel.
+102|Na tela do RED, acendeu-se o 3º asterisco.
+103|...9.
+104|O que ele tinha usado por último... ^era a pulseira com o número (9) no mostrador.
+105|A pulseira do cara de cabelo de ninho... do Kubota...!
+106|1 + 8 + 9 = 18 → 1 + 8 = 9
+107|Este jogo... eu venci.
+108|Ace continuou, com um sorriso torto.
+109|Foi divertido brincar com vocês. Acho que devo agradecer ao Zero.
+110|Hã...? Do jeito que ele falou...
+111|...o Ace ainda não sabe quem é o Zero...?
+112|Junpei olhou de relance para Santa.
+113|U-Ugh...
+114|Santa continuava na mesma posição... ^com as mãos na barriga e cara de dor.
+115|Não dava para saber se era de verdade ou só encenação.
+116|O que você está tramando, Santa...?
+117|Seja como for, tudo termina aqui.
+118|Eu completo o jogo, e vocês ficam com o final ruim.
+119|Bem, aproveitem ao máximo o tempo que lhes resta. ^...Adeus.
+120|⑳f2.Espera⑳f0.!!
+121|Seven gritou.
+122|Ace, é claro, não deu ouvidos. ^Agarrou a alavanca às suas costas e a baixou com força. ^Só que...
+123|...
+124|...
+125|P-Por quê...?! ⑳f2.Por que⑳f0. não abre...?!
+126|Tsc...! De novo!!
+127|Descontrolado, Ace afrouxou o braço que prendia Lotus.
+128|Aah...!
+129|Mas logo a agarrou firme pelo pulso.
+131|Agora! Que tal?!
+132|Depois, passou a pulseira (9) na frente do RED e fez a própria autenticação.
+133|Só que...
+134|Não pode ser...! Por quê...?!
+135|A minha pulseira, a da Lotus e a do Kubota... A raiz digital ⑳f2.tem⑳f0. que ser (9)!
+136|Então... por quê?! Por que não abre?!
+137|De tão transtornado, Ace tinha soltado o revólver.
+138|Ele estava bem ali, debaixo do RED.
+139|Agora!!!
+140|Quem aproveitou a brecha foi Seven.
+141|Ele explodiu num salto... ^Com uma velocidade inimaginável para aquele corpo enorme, partiu para cima de Ace.
+142|⑳f2.UUURRAAAAAAAAAAAAAAAAAAH⑳f0.!!!⑳w45.⑳n
+143|...
+144|...
+145|Foi tão rápido que nem deu para entender o que tinha acontecido.
+146|Ugh...
+147|Quando se deram conta, Ace estava caído de bruços.
+148|Estirado no chão duro, ele gemia de dor.
+149|Uuugh...
+150|...!!
+151|Ao ver aquilo, Lotus saiu correndo, atabalhoada, ^na direção de Junpei.
+152|Escondida atrás dele, ela pôs só a cabeça para fora, com medo.
+153|Ufa... Você me salvou, Seven. Obrigada.
+154|Imagina. Não precisa agradecer.
+155|De pé ao lado de Ace, ^Seven continuou, bufando.
+156|Com o ódio que eu tenho desse aí, nem batendo o dia inteiro eu fico satisfeito.
+157|Pelo que ele fez 9 anos atrás, a vontade que eu tenho é de fazer ele em pedaços.
+158|Mas... não adianta nada, se o suspeito não puder abrir o bico.
+159|O resto a gente resolve com calma, depois que eu te jogar numa cela.
+160|Nove anos atrás...? Então você é... aquele homem...
+161|Hmph, finalmente lembrou, seu lerdo?
+162|Ugh...
+163|Com as duas mãos no chão, Ace balançou a cabeça, sem forças.
+164|...
+165|Junpei foi andando até ele.⑳w120.⑳n
+166|E parou bem na sua frente.
+168|Ace...
+169|Foi você quem matou o Kubota, o Nijisaki e o Musashidou, não foi?
+170|Espere... Você disse Nijisaki...?
+171|Ace ergueu um pouco a cabeça. ^Junpei respondeu.
+172|Ah, é... Você ainda não sabe.
+173|Tudo bem. Vou explicar na ordem em que aconteceu.
+174|Primeiro, o Kubota.
+175|Com a sua lábia, você convenceu o Kubota a entrar sozinho pela porta [5].
+176|E conseguiu matar ele sem sujar as próprias mãos.
+177|Você tinha 4 motivos.
+178|――1――
+179|Neste Jogo Nonário, o número (9) é uma ameaça pra todos os outros.
+180|Porque o (9) pode entrar em qualquer equipe, seja qual for a combinação.
+181|Some (9) a qualquer número, e a raiz digital continua a mesma.
+182|1 + 9 = 10　→　1 + 0 = 1
+183|2 + 9 = 11　→　1 + 1 = 2
+184|3 + 9 = 12　→　1 + 2 = 3
+185|...
+186|...Ou seja, o (9) é uma espécie de curinga.
+187|Então você decidiu eliminar, logo no começo, alguém que um dia ia virar uma ameaça.
+188|――2――
+189|Ao mesmo tempo, você queria a pulseira (9), o curinga...
+190|...pra ficar em vantagem no jogo.
+191|E você ⑳f2.usou⑳f0. mesmo a pulseira, quando matou o Nijisaki.
+192|――3――
+193|Além disso, mesmo sem contar o número, o Kubota era um problema pra você.
+194|Ele conhecia o seu passado... o crime que você cometeu 9 anos atrás.
+195|Você precisava calar a boca dele antes que contasse aos outros.
+196|――4――
+197|E o último motivo era fazer um teste...
+198|Você queria saber se este Jogo Nonário era sério ou só uma brincadeira de mau gosto.
+199|Então fez o Kubota quebrar as regras, pra ver o que acontecia.
+200|Esses são os motivos da morte do Kubota.
+201|Agora, o Nijisaki.
+202|Quando a gente se dividiu pra procurar as placas que faltavam nos REDs...
+203|...você encontrou o Nijisaki na enfermaria.
+204|Só que, por causa da prosopagnosia, você não percebeu que era ele.
+205|Naquela hora, ele estava com as roupas do Snake.
+206|Por isso, você confundiu o Nijisaki com o Snake.
+207|N-Não pode ser... Aquele era... o Nijisaki...?
+208|Por quê... Como...?
+209|Isso eu explico depois.
+210|Enfim, você achou que ele era o Snake.
+211|O Snake foi uma das cobaias do experimento de 9 anos atrás.
+212|Como ele é cego, você acabou percebendo isso.
+213|E aí você pensou:
+214|"O Snake foi uma das cobaias de 9 anos atrás. Ele com certeza me odeia."
+215|"Então por que ele não me diz nada...?"
+216|"Será que não percebeu quem eu sou, por não enxergar?"
+217|"Ou será que ele é cúmplice do Zero e está tentando me enganar?"
+218|"De qualquer modo, alguém que conhece o meu passado é uma ameaça."
+219|"É mais seguro me livrar dele antes que ele tente alguma coisa..."
+220|E você resolveu fazer isso na mesma hora.
+221|O que você usou foi a pulseira do Kubota, essa que estava na sua mão.
+222|Você passou ela na frente do RED...
+223|...fez a sua autenticação e, por fim, agarrou o braço do Nijisaki e forçou a mão dele no painel.
+224|E então...
+225|...chutou o Nijisaki pra dentro da porta [3] aberta.
+226|Nove segundos depois... a porta se fechou sozinha.
+227|E, passados 81 segundos...
+228|...o coitado do Nijisaki estava morto.
+229|...
+230|...
+231|Então quer dizer que o Snake ainda está vivo...
+232|Sim. Lamento informar, mas estou em plena forma.
+233|...
+234|Fui salvo por um engano, mas é desagradável saber que você tentou me matar.
+235|Se bem que, mesmo sem isso, eu já tinha ódio de sobra fervendo contra você...
+236|Hah, disso eu não duvido...
+237|De cabeça baixa, Ace riu de si mesmo.
+239|Junpei segurou a raiva que subia e continuou, sem alterar a voz.
+240|Por último, vamos falar da morte do Musashidou.
+241|Quando eu e a Clover investigávamos a sala de cartas náuticas, você veio até mim.
+242|E disse o seguinte:
+243|"Um relógio de bolso... Posso dar uma olhada?"
+244|Eu te entreguei o relógio. E você saiu da sala.
+245|Ace, você era o líder do Projeto Nonário.
+246|Conhecia bem todos os mecanismos espalhados pelas salas.
+247|É claro que também sabia como sair da casa do leme.
+248|Você acertou a hora do relógio e encaixou ele no vão da porta.
+249|Aí abriu a porta e foi pra cabine do capitão...
+250|Lá estava o Musashidou.
+251|E, do lado dele, um machado, como se pedisse pra ser usado...
+252|Você pegou o machado e desceu com tudo no peito dele.
+253|...E, em pouco tempo, o Musashidou estava morto.
+254|Depois, como se nada tivesse acontecido, você voltou pra sala de cartas náuticas.
+255|"Não é nada, eu só queria falar com o Junpei-kun. Pode vir comigo?"
+256|Você me chamou, e eu fui até a casa do leme.
+257|Quando entramos, você enfiou a mão no bolso do meu colete, lembra?
+258|E tirou um pedaço de papel, o que eu usei pra trapacear na votação.
+259|Mas o que você queria não era aquilo.
+260|Fingindo que tirava o papel, você colocou o relógio de volta no meu bolso, sem eu ver.
+261|Um álibi tão tosco e furado que nem dá pra chamar de truque...
+262|Você devia estar desesperado...
+263|Mas o que foi que te levou a uma loucura dessas...?
+264|Hein, Ace?
+265|Era o que Junpei queria saber.
+266|É só o motivo da morte do Musashidou que eu não entendo. Por que você matou ele...?
+267|Por causa disto...
+268|Ace tirou uma coisa do bolso.
+269|Era um pedaço de papel dobrado...
+270|O que é esse papel?
+271|...Leia e vai entender.
+272|...
+273|Junpei o pegou e abriu.
+274|Isto é...
+275|O papel dizia o seguinte:
+276|"Ao portador da pulseira número (1)..."
+277|"Existem dois caminhos para a sua salvação."
+278|"O primeiro é vencer o jogo que está prestes a começar, o [Jogo Nonário]."
+279|"O outro é confessar o crime que você cometeu 9 anos atrás."
+280|"Na cabine do capitão, instalei uma câmera."
+281|"Suas imagens serão transmitidas por satélite para o mundo inteiro."
+282|"Diante dela, declare o seu arrependimento."
+283|"Se contar toda a verdade, sem esconder nada, eu o deixarei sair deste navio."
+284|"Para dar credibilidade à confissão, deixei também uma [testemunha] na cabine do capitão."
+285|"Peça que ela deponha com você."
+286|"Você é livre para escolher o seu caminho. Faça como quiser."
+287|"――Zero――"
+288|...
+289|Quando acordei na cabine do Convés D, percebi...
+290|...que esse papel estava no bolso do meu casaco.
+291|...
+292|Foi por isso que, na votação, eu escolhi a porta [1].
+293|Eu sabia que a cabine do capitão ficava depois dela.
+294|Como você disse, eu também sabia como abrir a porta da casa do leme.
+295|Com sorte, eu acharia o relógio de bolso antes de todo mundo...
+296|E assim poderia forjar um álibi. ^...Era o que eu pensava.
+297|Mas você chegou primeiro.
+298|Aquela troca foi o que consegui improvisar.
+299|Pelo que você diz, já pretendia matar o Musashidou desde o começo, né?
+300|Só fiquei sabendo que era ele depois de entrar na cabine do capitão.
+301|Perguntei... e ele me disse quem era.
+302|Parecia que tinham lhe dado algum anestésico. Ele mal estava consciente.
+303|Com o Nijisaki foi igual. Ele também estava aéreo, como se tivesse perdido a alma...
+304|...
+305|Mas sim, você acertou. Eu pretendia matar desde o começo.
+306|Fui até a cabine do capitão para eliminar a tal [testemunha].
+307|Ace confessou tudo, sem esconder nada, ^com a cabeça baixa, quase encostada no chão...
+308|Mas nem por isso, é claro, os seus muitos crimes seriam perdoados.
+309|...
+310|Junpei sentiu uma repulsa violenta daquele homem servil, prostrado aos seus pés.
+311|Mas, ao mesmo tempo, num canto do coração, sentia também uma pontinha de pena.
+312|Porque... no fundo, quem matou aqueles três homens não foi Ace.
+313|Junpei falou em voz baixa.
+314|Ace... Você já percebeu, não percebeu?
+315|Que só estava sendo manipulado...
+316|Sim... É o que parece.
+317|Eu não passava de um fantoche... uma marionete.
+318|Quando cheguei a cada lugar, já estava tudo preparado.
+319|As placas estavam no RED da enfermaria, e o Nijisaki vestia as roupas do Snake.
+320|Na cabine, um machado à mão e o Musashidou anestesiado, sem poder reagir.
+321|...E o Nijisaki também. Hoje, não acredito que caí numa armadilha tão óbvia.
+322|Sim... Era uma armadilha.
+323|Eu caí direitinho no jogo do Zero e dancei conforme a música dele.
+324|É, é o que parece.
+325|Manipulando o Ace, o Zero cometeu três assassinatos sem sujar as próprias mãos.
+326|Tudo por vingança, pelo que aconteceu 9 anos atrás...
+327|Este Jogo Nonário foi armado só pra isso.
+328|Não é verdade...? ^Santa.
+329|Santa, que estava encolhido no chão...
+330|...se levantou, cambaleante, com a pergunta de Junpei.
+331|Hã...? Do que você tá falando...? Sei de nada, não...
+332|Não adianta se fazer de bobo, Santa. ^Ou melhor... [Kurashiki Aoi].
+333|Com uma expressão triste, Seven continuou.
+334|Eu me lembrei de tudo. Você é o Kurashiki Aoi, não tenho dúvida.
+335|Nunca imaginei que, 9 anos depois, a gente fosse conversar de novo nesta mesma sala...
+336|...
+337|Se bem que, pra você, isso já devia estar previsto...
+338|Afinal, quem planejou o Jogo Nonário desta vez foi...
+339|...o Zero. E o Zero é você.
+340|Heh... Então a sua memória voltou, é...?
+341|Santa abriu um sorriso atrevido.
+342|Então não adianta mais esconder.
+343|É, eu sou mesmo o Kurashiki Aoi. ^Uma das cobaias do experimento de 9 anos atrás.
+344|Sobrevivi ao Jogo Nonário junto com o Snake ali.
+345|Mas tem uma coisa... não, duas coisas que vocês entenderam errado.
+346|Eu... ^não sou o Zero.
+347|...Hã?!
+348|...O quê?!
+349|Eu ajudei o Zero, isso é verdade. Fui tipo o estrategista dele.
+350|Mas um estrategista é só um estrategista.
+351|Quem planejou este Jogo Nonário não fui eu.
+352|Eu só segui as ordens do Zero...
+353|Então... quem é... o verdadeiro Zero...?
+354|Calma aí. Eu falei "duas coisas", não falei?
+355|Tem mais uma que vocês entenderam errado.
+356|Junpei, agora há pouco você disse o seguinte:
+357|"Tudo por vingança, pelo que aconteceu 9 anos atrás..."
+358|"Este Jogo Nonário foi armado só pra isso."
+359|Só que não é bem assim... A vingança não era o único objetivo.
+360|Tem mais um motivo pra gente ter feito vocês jogarem.
+361|?
+362|Um resgate.
+363|Um resgate...?
+364|É. Existe um jeito... um único jeito...
+365|...de salvar a minha irmã, que morreu... ^De salvar a Akane...
+366|D-Do que você tá falando...?
+367|A Kurashiki Akane morreu 9 anos atrás, nesta sala--
+368|--!!
+369|De repente, o corpo de Seven deu um tranco.
+370|Como que atraído, ele se virou na direção de June.
+371|Junpei fez o mesmo.
+372|O q...
+373|Ela não estava lá... ^June tinha desaparecido...
+374|Como assim...? Cadê a Kurashiki Akane...? Cadê a Akane...?
+375|Seven murmurava, como num delírio...
+376|O seu rosto estava contorcido de agonia.
+377|Rangendo os dentes, ele levou as mãos à cabeça.
+378|Uuugh... Minha cabeça... Minha cabeça... Vai rachar...
+379|Gemendo, caiu de joelhos.
+380|Seven! O que você tem?!
+381|Não sei... Eu não sei... mas a minha cabeça dói como se fosse rachar...
+382|De algum lugar muito distante, veio um som pesado.
+383|Era como se uma engrenagem gigantesca começasse a girar.
+384|Santa continuou, ^solene, como se nada daquilo o abalasse.
+385|O que foi o Projeto Nonário...?
+386|Vocês já devem saber, mas vou repetir uma última vez.
+387|Foi um experimento criado pra comprovar um fenômeno.
+388|E que fenômeno era esse...?
+389|A comunicação entre Q e A, sem nenhum contato físico entre os dois.
+390|A hipótese dos campos morfogenéticos...
+391|Será que Q e A podem trocar informações por um campo que o ser humano não percebe...?
+392|O experimento foi feito pra descobrir isso.
+393|...
+394|Ele aconteceu em dois lugares: no Gigantic e na réplica de Nevada, o Prédio Q.
+395|As 9 crianças presas no Prédio Q tinham que resolver os enigmas de uma réplica perfeita do Gigantic...
+396|...e gravar as respostas no campo, pra que os 9 irmãos delas, no Gigantic, pudessem ler.
+397|...
+398|Os transmissores no Prédio Q, e os receptores no Gigantic...
+399|Os irmãos de cada dupla deviam ficar presos em lugares separados.
+400|Só que... houve um engano.
+401|A Akane era transmissora... ^Ela devia ter ficado no Prédio Q, mas...
+402|...por algum motivo, foi mandada pro Gigantic, junto comigo, que era receptor.
+403|Devem ter confundido ela com alguém que ia entrar no Grupo A.
+404|Enfim, a Akane foi trocada por essa pessoa e parou no Gigantic...
+405|...
+406|Bom, com isso já deu pra entender, né?
+407|Junpei, você já deve desconfiar.
+408|D-De quê...?
+409|Não se faz de bobo.
+410|Você sabe de coisas que ⑳f2.não teria⑳f0. como saber.
+411|Como é que você sabia que o Ace tinha prosopagnosia...?
+412|Por que sabia os motivos dele pra matar o Kubota, e como o Nijisaki foi morto...?
+413|Quando descobriu que o Ace era o Hongou, você ficou surpreso...?
+414|E o caixão onde a gente prendeu o Snake...
+415|Como foi que você conseguiu abrir...?
+416|É que...
+417|Isso é...
+418|A resposta é simples.
+419|Porque ⑳f2.eu⑳f0. sabia.
+420|Por meio do campo morfogenético, Junpei recebia as informações que eu enviava.
+421|Por isso ele sabia. É só isso.
+422|Então como eu podia conhecer histórias diferentes...?
+423|Imagine um rio que se divide em dois. ^Pense num Y de cabeça para baixo.
+424|A água corre, é claro, da nascente para a foz. ^Nunca no sentido contrário.
+425|Com a informação é igual. ^Ela sempre corre do passado para o futuro, e nunca volta.
+426|Por isso, quem está rio acima (no passado) não pode saber o que há rio abaixo (no futuro).
+427|E quem está num dos braços do rio também não sabe do outro braço.⑳N
+428|Porque a informação só é levada pela correnteza.
+429|Mas... eu posso saber. ^Pelo campo morfogenético, posso conhecer o que há rio abaixo.
+430|Conheço tanto o braço (A) quanto o braço (B) desse rio...
+431|...embora quem está em (A) e quem está em (B) nada saibam um do outro.
+432|Pois bem... ^E quem sou [eu], afinal?
+433|Eu sou eu... ^Em inglês, [I]... ^A (9)ª letra do alfabeto.
+434|E, ao mesmo tempo, sou também [Zero].
+435|Não, para ser exata, eu ainda não sou Zero. Talvez eu seja... [menos que Zero].
+436|Sou a futura [Zero]... ^Daqui a 9 anos... ^eu ⑳f2.vou⑳f0. me tornar ^[Zero].

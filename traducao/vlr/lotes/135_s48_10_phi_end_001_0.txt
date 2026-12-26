@@ -1,0 +1,304 @@
+0|nov|The dead, bleak landscape wasn't a surprise for me...|目の前に広がった荒涼たる光景……。
+1|nov|I'd seen it before, in another timeline.|それを見ても特に驚くことはなかった。
+3|nov|The others hadn't, however, and although I couldn't see their faces through the visors of their helmets, I heard more than a few gasps over the radio.|他のみんなの様子をうかがう。
+6|nov|For a few long moments we just stood there, astonished.|俺たちはその場に立ち尽くしたまま、しばらくのあいだ茫然としていた。
+7|nov|Then I felt something click near my left wrist.|左の手首に微かな震動を覚えたのは、それからまもなくのことだった。
+8|nov|It only took me a second to realize it was my bracelet unlocking.|どうやらバングルのロックが解除されたらしい。
+9|nov|The suit was actually fairly loose, so with a little work I was able to shake the bracelet off my wrist and into my sleeve.|防護服の内部には、比較的ゆったりとしたスペースがあった。
+11|Qua|Oh... My bracelet...|バングルが……。
+12|Ten|Looks like they're coming off.|はずれたようじゃな……。
+13|Ali|Where the hell are we?!|ねえ、一体どこなのよ、ここは！
+14|Clo|The...desert, I guess...?|砂漠……じゃない？
+15|Ali|I figured that out! I mean which one?!|どこの砂漠よ！
+16|Clo|I dunno, but...|わからないけど……でも……
+17|Clo|I think I know what day it is.|今がいつなのかは、なんとなくわかったかも。
+19|Clo|Look at the moon.|月を見て？
+20|Clo|It's red, right?|真っ赤に染まってるでしょ？
+21|Clo|That means today's the total lunar eclipse.|あれ、皆既月食だと思うんだ。
+22|Ali|So...?|で……？
+23|Clo|Remember the astronomy magazine in the lounge?|次にそれが起こるのは――2028年12月31日。
+24|Clo|Well, the next eclipse like this was gonna be on December 31st, 2028.|ラウンジに置いてあった天文系の雑誌に……そう書いてあって……。
+26|Ali|W-Wait a minute...|ちょ、ちょっと待ってよ。
+27|Ali|Let me get this straight...|それじゃあなに？
+28|Ali|Are you suggesting we were sleeping for a week after we were abducted?|私たちはさらわれてきてから１週間以上も眠り続けてたっていうの？
+29|Clo|I think so...|たぶん……。
+30|nov|Wherever we were must have been far away from any city... The air was clearer than I'd ever seen it.|夜空には無数の星々が輝いている。
+31|nov|And the stars... The sky was full of them; more stars than I'd ever seen in my life. I could even spot the hazy arm of the Milky Way.|大気が澄み渡っているせいか、星雲の形までもがはっきりと見てとれた。
+32|nov|But the most striking feature was the moon.|そのただ中に、ぽっかりと浮かんだ丸い月……。
+33|nov|It was blood red and massive. Much bigger, in fact, than I remembered it being.|赤銅色に染まったその衛星は、普段見慣れたそれよりもひときわ大きく輝いて見えた。
+36|nov|Then, as I watched, a black spot began to move across its surface.|月の左端に黒い染みが浮かんだ。
+37|nov|It was hard to see details, but it looked circular...|輪郭はボヤけていてよくわからなかったが、どうやらそれは丸い形をしているようだった。
+38|nov|The spot continued to move across the moon, heading for the right edge.|染みはゆっくりとゆっくりと、月の表面を横切るように、右側に向かって移動していた。
+39|Sig|Wh-What's that?|な、なんだ、あれは……。
+40|Ten|The Moon.|影じゃよ。
+41|Ten|Well, the Moon's shadow, actually.|【月の影】じゃ。
+42|Sig|The Moon's _shadow_?|月の……影？？？
+43|nov|I frowned.|言っていることがよくわからない。
+44|nov|That didn't make any sense.|俺はヘルメットの中で首をかしげた。
+45|Ten|Zero told me to stay quiet.|これまでは、ゼロに口止めされておったんじゃよ。
+46|Ten|I think he was worried I'd spill the beans on his operation.|絶対に真実を告げるな。
+47|Ten|He said if I didn't toe the line, he wouldn't just kill me, he'd kill Quark too.|さもないと、わしばかりか、クォークまでもが命を失うことになるだろう……そう言われてな。
+48|Ten|And I agreed, like an idiot, and brought Quark with me.|そのことを条件に、わしはクォークを連れて、今回のゲームに参加したんじゃ。
+49|Ten|Just...just so I could see her...|ただ……あいつに会うために……。
+50|Ten|Such an idiot...|それだけのために……。
+52|Ten|So, that being the case...|じゃが、もう話してもいいじゃろう。
+53|Ten|Might as well start with this.|おまえさんたちが知らない……真実について……。
+54|Ten|I think it's time I told you the truth.|わしのバングルも、クォークのバングルも……。
+55|Ten|There's a lot you don't know, but...|じゃから、もう話してもいいじゃろう。
+56|Ten|I meant what I said before:|もう一度言う。
+57|Ten|That up there is the Moon's shadow.|あれは【月の影】じゃ。
+58|Sig|What the hell are you saying?|【月の影】って……どういう意味だよ？
+59|Ten|Think about it.|そのままの意味じゃよ。
+60|Ten|If that's the Moon's shadow, then what's it falling on?|あれが【月の影】だとしたら、それが映し出された天体はなんじゃと思う？
+63|Phi|That's...Earth?|まさか――【地球】か？
+64|Ten|Yeah.|そのとおり。
+65|Ten|It's not the red moon you get from a lunar eclipse.|あれは【月食】によって赤く染まった月ではない。
+66|Ten|Then again, this isn't a lunar eclipse. It's a solar eclipse.|【月食】ではなく【日食】――。
+67|Ten|Anybody in the black spot down there is looking up at the moon covering the sun.|地球上のあの黒い影の中では、今まさに【皆既日食】が起こっておるんじゃよ。
+68|Sig|What...?|そんな……。
+69|Sig|No! No way!|そんなバカな！
+70|Sig|If that's the Earth, then where the hell are we?!|あれが【地球】だとしたら、俺たちが今立っているこの場所はなんだって言うんだ！
+71|Qua|The Moon, of course.|もちろん――【月】だよ。
+72|Qua|This is the lunar surface!|ここは月面――。
+73|Qua|We were just inside a moonbase.|ぼくらがついさっきまでいた施設は、そこに建設された基地だったんだ。
+74|Clo|No way...|嘘……。
+75|Clo|No, you've gotta be lying.|嘘でしょ……。
+76|Clo|How do you expect us to believe that?!|そんなの信じられないよ！
+77|Clo|This can't be the Moon...|ここが月だなんて、そんなこと……。
+78|Ali|Yeah.|ええ、そうよ……。
+79|Ali|That's pretty ridiculous.|そんなのあまりにも滑稽で、現実離れし過ぎてるわ。
+80|Ali|Besides, if this was the Moon, how do you explain the gravity?|だいいち、重力のことはどうなるのよ！
+81|Ali|The Moon only has one sixth of the Earth's gravity.|月の重力は、地球の約【６分の１】――。
+82|Ali|So what's _this_?|なのに……これはどういうこと？
+83|nov|She picked up a rock and dropped it.|アリスはそう言って、足元の岩石を手に取ると、それを下に向かってぽとりと落とした。
+84|Ali|See?|今の、見たでしょう？
+85|Ali|That looked perfectly normal.|地球上で物体が落下する速度となにも変わらなかったわ。
+86|Lun|Yes, it _looked_ that way.|いいえ、わずかに違いはあったはずです。
+88|Lun|You were right about the gravity, in a way.|重力の件については、私からご説明しましょう。
+89|Lun|I was one of the people who knew this wasn't Earth...|私も……ここが月面だと知っている者のうちのひとりですから……。
+90|Lun|Well, I suppose I'm not "people," if we're being honest, but...|もっとも『ひとり』という表現が正しいのかどうかはわかりませんが……。
+91|Ali|Excuse me, what?|あなた一体、なにを言ってるの……？
+92|Lun|Please, just listen.|とにかく、聞いてください。
+93|Lun|Alice, you were infected with Radical-6.|アリスさんはラジカル６というウイルスに感染しました。
+94|Lun|Then we gave you the Axelavir, which cured you.|そのウイルスは『アクセラビル』を投与することによって駆逐されましたが、
+95|Lun|The Radical-6 isn't completely gone, though. Some of its symptoms stick around for a while.|依然として、脳への後遺症は残っているのだと思います。
+96|Ali|What symptoms?|後遺症……？
+97|Lun|Um, well...|はい。
+98|Lun|Radical-6 can slow down your brain's processing speed by the root of one sixth.|ラジカル６は、脳の情報処理速度を【ルート６分の１】に低下させるという特徴を持っています。
+99|Lun|It can take a while for your brain to get back up to speed.|後遺症とはそのことです。
+102|Lun|Every one of us has been infected.|さらに付け加えておくと、そのウイルスは、ここにいるみなさん全員に感染しています。
+103|Lun|In other words, all of our brains have been processing information at a much lower speed.|つまり、全員の思考速度が【ルート６分の１】に低下しているということです。
+104|Lun|If you evaluated the root of one sixth, you'll get a number close to 0.408.|【ルート６分の１】――小数に変換すると、およそ/【0.408】になります。
+105|Lun|That means our brains are running at something slightly less than half speed...|したがって、通常の半分以下の速度で、みなさんは思考を行なっているということに……。
+108|Lun|As you said before, the Moon's gravity is about one sixth that of Earth's.|ところで、先ほどアリスさんがおっしゃった通り、月の重力加速度は地球の約【６分の１】になります。
+109|Lun|The time that it takes for an object to fall is inversely proportional to the square root of the gravitational acceleration.|そしてある高さから物体が落下し、地表面へと達するまでにかかる時間は、この重力加速度の平方根に反比例します。
+110|Lun|Since the gravity is lower on the Moon, that means the time increases.|要するに、月面で物体が落下するのにかかる時間は、地球のおよそ【ルート６倍】になるということです。
+111|Lun|...I guess that's a little technical.|……と、言葉で言ってもよくわからないですよね。
+112|Lun|Let me give you an example.|具体例を挙げて説明しましょう。
+113|Lun|Say you drop an apple from a height of 4.9 meters.|たとえば地球上で、4.9ｍの高さからリンゴが落下したとします。
+114|Lun|It will take approximately 1 second to hit the ground.|すると、地表面に到達するまでには【約１秒】かかることになります。
+115|Lun|On the Moon, however, that time would be 1 second times root 6... Which would be approximately 2.45 seconds.|これが月面だと【１秒】の【ルート６倍】――/【約2.45秒】かかる計算に……。
+116|Lun|I used 4.9 meters because it matches up with the acceleration of gravity nicely, but it could be anything.|今はわかりやすく、高さを4.9ｍとしましたが、
+117|Lun|The gravity constant is, well, a constant.|この値がいくつになっても、月面での落下時間が【ルート６倍】になることに変わりはありません。
+118|Lun|You could drop something from 10 centimeters or 10 meters and it would be the same.|10cmだろうと、10ｍだろうと同じです。
+119|Lun|Does that make sense?|繰り返します。
+120|Lun|So, now we've established that on the Moon, things fall root 6 times slower than they do on Earth.|月面での落下時間は、地球のそれの【ルート６倍】になる……。
+121|Lun|That being the case, what would happen if someone's brain slowed down by root one sixth?|ではこのとき、観測者の思考速度が【ルート６分の１】に低下していたとしたら、どうなるでしょうか？
+122|Lun|To them, 2.45 seconds would feel like 1 second. 4.9 seconds would feel like 2.|その人物にとっては【2.45秒】が【１秒】に【4.9秒】が【２秒】に【7.35秒】が【３秒】に感じるはずです。
+125|Lun|But it's not hypothetical.|これが――みなさんの脳内で起こっている現象です。
+126|Lun|That's what's been happening to every one of us.|みなさんはラジカル６に感染したため、本来の時間を、その【ルート６分の１】のものとして経験しているのです。
+127|Clo|Wait...|そんな……。
+128|Clo|You're saying _that's_ the reason we didn't notice the weaker gravity?!|だから重力が弱くなってることに、気づかなかったって言うの！？
+129|Lun|Are you _sure_ you didn't notice anything?|気づかなかった……ですか？
+130|Lun|Think back...|本当に？
+132|Lun|You and Sigma and Phi said something about it in the lounge.|だって、四葉さんも、シグマさんも、ファイさんも、ラウンジで言ってたじゃないですか。
+133|Lun|About how you felt weird...|『体に妙な違和感がある』って……。
+136|nov|It seemed insane, but... What Luna said made sense.|納得……せざるをえなかった。
+137|nov|In fact, it explained Phi's apparently superhuman strength quite well.|だとしたら、ファイの超人的な跳躍力についても説明ができてしまうからだ。
+143|Ali|Wait...|ねえ、待ってよ。
+144|Ali|This is crazy.|やっぱりおかしいわ。
+145|Ali|That can't possibly be Earth out there.|あの星が地球だなんて信じられない。
+146|Ali|Look at it... I've seen photos of Earth, and it's blue, and green, and beautiful!|私たちが知ってる地球は、もっと青くて、みずみずしく輝いてるはずじゃない！
+147|Ali|That thing is just..._red_!|なのに……どうしてあんなふうに赤く染まってるのよ！
+148|Ten|Ah...|ふむ……。
+149|Ten|Before we get into that, I should probably tell you something.|そのことを話す前に、今がいつなのかを教えておこうかのぉ。
+150|Ten|This isn't New Year's Eve in 2028.|今は2028年の大晦日ではない。
+151|Ten|Today is January 27th.|１月27日じゃ。
+152|Sig|In '29?|2029年のか……？
+153|Ten|No.|いいや。
+154|Clo|Don't tell me...'30?|まさか……2030年の？
+155|Ten|Still no.|それも違う。
+156|Ali|Then just what year _is_ this?!|じゃあ、一体いつの１月27日なのよ！
+159|Ten|It's '74. 2074.|20――74年のじゃ。
+160|Sig|No...|ありえない……。
+161|Sig|That's insane.|そんなバカなこと……。
+162|Sig|That would mean we were abducted more than forty-five years ago!|俺たちがさらわれて来てから、45年と１ヶ月も経ってるっていうのか！？
+163|Ten|I don't blame you if you don't believe me.|まあ、信じられんとしても無理はない。
+164|Ten|But it's the truth.|じゃが、これはまぎれもない事実じゃ。
+165|Phi|How can you be sure...?|どうしてわかる……？
+166|Ten|It's not that hard.|どうしてもなにもない。
+167|Ten|Quark and I left Earth on January 23rd, 2074.|わしとクォークが地球を旅立ったのは、2074年の１月23日のことじゃった。
+168|Ten|Solar eclipses are easy to predict.|そしてこの日食――。
+169|Ten|We've known there'd be one on the 27th for a long time.|これが１月27日に起こることは、あらかじめ決まっておった。
+170|Ten|That's just science.|天体の運行に関する摂理じゃよ。
+171|Ten|Nobody can change that.|誰にも揺るがすことはできん。
+172|Clo|But why is the Earth red?|でも、そのことと地球が赤いことと、どういう関係が？
+173|Ten|That's a long story...|今から45年ほど前――。
+174|Ten|About forty-five years ago, on April 13th, 2029, there were eighteen annihiliation reactors operating in various parts of the world.|2029年の４月13日に、地球上のあちこちで恐ろしいほどのエネルギーが放出されることになった。
+175|Ten|On the 13th, all eighteen of them went up. All at the same time.|当時、世界各地に存在していた18基の対消滅反応炉、それらがいっせいに大爆発を起こしたんじゃ。
+176|Ten|The explosion was about 180,000 times as powerful as the atom bomb they dropped on Hiroshima.|その威力は、広島型原爆の、およそ18万倍……。
+177|Sig|Wh...what? Why?|な……なんでそんなことが……。
+178|Ten|I suppose it started a few months before that.|話は数ヶ月ほどさかのぼる。
+179|Ten|The government had a test site for a future Mars mission out in the middle of Nevada.|2028年の12月31日――大晦日。
+180|Ten|On December 31st, 2028, there was an accident.|その日ネバダ砂漠に建設された火星探査用シミュレーション施設で、ひとつの事故が起こった。
+181|Ten|...Well, "accident" doesn't quite convey the right sense of the thing...|いや、事件というべきかもしれんな。
+182|Ten|The point is, Radical-6 claimed its first victims there, then escaped.|その施設から、ラジカル６が漏洩したんじゃよ。
+183|Ten|Didn't take long for it to spread to the rest of the world.|このことに端を発して、ウイルスはまたたく間に世界中へと拡散していくことになった。
+184|Ten|Like Luna explained, the virus slows your brain down.|ルナの言ったとおり、ラジカル６は感染者の思考速度を低下させる。
+185|Ten|But eventually, it also makes you kill yourself.|じゃが同時に、それは宿主の自殺衝動を喚起するウイルスでもあるんじゃ。
+186|Ten|Pretty soon the bodies started to pile up.|たちまち世界は、おびただしい数の死体の群れで埋め尽くされることになった。
+187|Ten|Some people would take a dive off a building or shoot themselves in the head. You know, the classics.|ビルの屋上から身を投げる者、銃で頭を撃ち抜く者……。
+188|Ten|But for some it was poison, or fire, or asphyxiation, or the noose...|服毒、焼身、練炭、首吊り……。
+189|Ten|Plenty of people jumped in front of trains or cars.|電車に飛び込む者は後を絶たず、
+190|Ten|One pilot on a passenger airline drove his plane into the ground.|旅客機のパイロットまでもが、多くの乗客をのせたまま、操縦桿を下に向ける始末じゃった。
+191|Ten|Most forms of transportation ground to a halt pretty fast.|このため、交通機関はことごとく麻痺……。
+192|Ten|That meant food couldn't get distributed, and thousands of people who weren't even infected died from starvation.|街に食料は届かず、やがてウイルスに感染していない者までもが餓死していくようになった。
+193|Ten|Everywhere you went there were just...piles of corpses, covered in flies and rats and crows.|さながら、阿鼻叫喚の地獄絵図じゃったよ。
+194|Ten|I don't know what Hell's like, but I imagine it's a lot like that.|街には屍に群がるカラスやネズミ、それから無数のハエだけが残されることになったんじゃ。
+197|Ten|After a while, people who'd managed to avoid getting infected started trying to get in touch with one another.|それからしばらくして、感染を免れた者たちが、世界の各地に集結し始めるようになった。
+198|Ten|They got a hold of some radios, and organized a couple meetings.|ラジオでここに集まるようにと指示を与えたりしてな。
+199|Ten|There was only one thing to discuss, of course.|そうして合流した彼らは考えた。
+200|Ten|How could they get rid of Radical-6?|『一体どうすれば、世界に拡散したウイルスを駆逐することができるのか』と……。
+201|Ten|The answer, they decided, was purification.|導き出された結論は――【浄化】
+202|Ten|They figured they could just roast the surface of the earth, and that'd kill the virus off for good.|世界を強烈な熱線で焼き尽くすことにしたんじゃ。
+203|Ten|On April 13th in 2029 they put their plan into effect.|かくして――2029年４月13日、作戦は決行されることになった。
+204|Ten|That plan was to detonate all eighteen annihilation reactors.|彼らは世界中の同志たちと連絡を取り合い、18基の対消滅反応炉をいっせいに――爆破したんじゃ。
+205|Ten|Now, the truth is that's mostly just rumor. Nobody really knows what happened.|じゃが、これは生き残った者のあいだで語り継がれている噂に過ぎん。
+206|Ten|But I've got my own theories.|真相は違ったのではないかと、わしはそう思っておる。
+207|Ten|I think that the bombers had already been infected...|本当は、爆破を実行した者たちも全員、ラジカル６に感染していたのではないかと……。
+208|Ten|And when they died, they took billions with them.|いわば、数十億人を道連れにした心中――。
+209|Ten|The ultimate "if I die, you're coming with me" gesture, I suppose.|死なばもろともというやつじゃ。
+210|Ten|I'd bet you money they'd all lost it long before they got to the reactors.|そうでなければ、こんな愚かな作戦を実行するはずがなかろう。
+211|Ten|Killing most of the world, no matter how bad things had gotten, was not a sane plan.|奴らはきっと理性を失っておったんじゃよ。
+212|Ten|Even if it wasn't directly responsible, Radical-6 killed most of the people on Earth.|ラジカル６のせいでな。
+215|Ten|Anyway, why it happened isn't that important. Point is, it happened.|ともあれ、いずれにせよ、それは起こった。
+216|Ten|You ever heard of nuclear winter? Well, that's basically what we got.|爆発によって舞い上がった粉塵は成層圏まで達し、地球をどす黒い煙で覆い尽くした。
+217|Ten|The explosions threw a ton of crap up into the stratosphere, where it joined up with smoke and ash from all the fires.|それから７年ものあいだ、世界は闇に包まれた。
+218|Ten|It blotted out the sun for seven years.|植物は枯れ、動物たちもほとんど死に絶え、
+219|Ten|Plants withered, and animals died by the millions.|かろうじて生き延びた者たちは、残されたわずかな保存食を分け合いながら、
+220|Ten|The few humans who were left banded together to survive.|あるいは奪い合いながら、細々と命をつないでおった。
+221|Ten|They were rough times.|とはいえ、巻き上げられた塵や埃は、いつまでも宙を漂っていたわけではなかった。
+222|Ten|Eventually they were over, though. The sky cleared and the sun came back.|やがて少しずつ少しずつ、それらは地表へと舞い降りてきて、空はしだいに明るさを取り戻し始めた。
+223|Ten|Plants started blooming again, and the animals that hadn't died out completely began to reappear.|植物からは新たな緑が芽吹き、動物たちの数もわずかながら増えていった。
+224|Ten|Things weren't quite back to normal, though.|それでも……。
+225|Ten|It's been 45 years now, but there's still quite a bit of dust and ash in the air.|45年経った今もなお、成層圏にとどまったまま浮遊を続ける塵や埃が大量に存在する。
+226|Ten|That's what you're seeing.|その結果が――あれじゃ。
+227|Ten|You know why a sunset's red? Well, this is the same thing.|夕焼けと同じ原理じゃよ。
+228|Ten|Blue and green light have short wavelengths, and they scatter when they run into debris in the air.|波長の短い青や緑の光は、大気中の微粒子にぶつかり、乱反射を起こして拡散してしまう。
+229|Ten|Red light, on the other hand, has a longer wavelength, which means it'll get a lot farther when the air's dirty.|じゃが、波長の長い赤色光だけは、それらをすり抜けて遠くまで届くことができるんじゃ。
+230|Ten|So there you are.|地球が赤く染まって見えておるのは、このため……。
+231|Ten|The Earth looks red because that's the only color of light that can make it through the atmosphere.|赤い光だけが目に届いておるから、あんなふうに見えるんじゃよ。
+234|nov|I was speechless.|なにも……。
+235|nov|What could I possibly say?|なにも言うことができなかった。
+236|nov|There was no reason for Tenmyouji to lie to us.|今の天明寺の話が作り話だとはとても思えない。
+238|nov|So we were standing on the Moon...|あれは――地球――。
+239|nov|Looking at the Earth.|そしてここは――
+240|nov|It was 2074.|――月――。
+241|nov|But...why?|2074年の――月面――。
+242|nov|Why were we there?|だが……なぜだ……。
+243|nov|Why were we _then_?|どうして俺たちは、こんなところに……。
+246|nov|I was so lost in thought I barely noticed Phi's approach.|そのときだった。
+248|Phi|Hey, Sigma...|なあシグマ……。
+249|Phi|I think I figured something out.|ひとつ、わかったことがあるんだ。
+250|nov|A window popped up on the inside of my helmet with "WHISPER" in the corner.|目の前に浮かび上がったウィンドウ、その端のところには『WHISPER』と表示されている。
+251|nov|She seemed to be using a circuit only we could hear.|どうやら俺だけにしか聞こえない回線を使って、ファイは話しているようだった。
+252|Sig|Yeah?|なんだ？
+253|Sig|What is it?|わかったことって……。
+254|Phi|I figured out why there's an extra "e."|【Ｅ】がひとつ多かった理由だ。
+255|Sig|An extra "e"...?|【Ｅ】が……ひとつ？
+256|Sig|Oh, you mean the graffiti...|それってもしかして……。
+257|Phi|Yeah, the one on floor B.|ああ、Ｂ階の倉庫にあった落書きのことだよ。
+258|Phi|I think it's an anagram, just like on floor A.|あれはたぶんＡ階のそれと同じように、アナグラムで解釈すべきものだったんだと思う。
+259|Sig|What's Anna say this time?|穴熊くん？
+260|Phi|Goddamnit Sigma!|アナグラムだ！
+261|Phi|Knock it off!|しつこいぞ！
+264|Phi|"Memento mori if the nineth lion ate the sun."|【MEMENTO MORI, IF THE NINETH LION ATE THE SUN.】
+265|Phi|If you rearrange the letters, you get...|このアルファベットを並べ替えると、どうなるか……。
+266|Phi|"The man on the moon rules the infinite time."|【THE MAN ON THE MOON RULES THE INFINITE TIME.】
+267|Phi|See?|こんな文章が作れるんだ。
+268|Phi|You need six "e"s to get that.|もとの文章に【Ｅ】が６つなければ、この組み換えは成立しない。
+269|Phi|So they stuck an extra one in "ninth."|だから、あえて【NINTH】のスペルに【Ｅ】が足されてたんだよ。
+270|Sig|"The man on the moon rules the infinite time."|【THE MAN ON THE MOON RULES THE INFINITE TIME.】
+271|Sig|Hm...|【月の男は（あるいは人間は）無限の時を支配する】か。
+272|Phi|I think it's a message for us, from Zero Sr. and Akane.|これは、ゼロボスや茜からの、我々に対するメッセージだと思うんだ。
+273|Phi|Remember what she was telling us?|ほら、茜が言ってただろう？
+276|Sig|So...um...what are you getting at?|それで……結局……なにが言いたい？
+277|Phi|My God you're slow.|ったく鈍いな。
+278|Phi|You don't get it?|わからないのか？
+279|Phi|They're saying _we_ rule the infinite time.|ゼロボスや茜は、我々が【無限の時を支配する】と言ってるんだ。
+280|Phi|_Infinite_ time...|【無限の時】――。
+281|Phi|They weren't just talking about having us jump a couple hours.|つまり、彼らが想定していたタイムスパンは、たかだか数時間単位のものではなかったってことだよ。
+282|Phi|I think they're planning to send us back. _Way_ back.|もっともっと前の、遥か昔の過去へと……彼らは我々の意識を飛ばそうと……。
+283|Sig|W-Wait a minute...|ちょ、ちょっと待ってくれ。
+284|Sig|Are you saying you think they're going to send us back 45 years?|その『遥か昔』っていうのは、もしかして……
+286|Phi|Yeah. I'd bet on it.|ああ、おそらく……。
+287|Sig|So the ultimate purpose of the AB Project is to send us back in time to that...catastrophe Tenmyouji was talking about?|要するに【ＡＢ計画】の最終的な目的は、俺たちの意識を/45年前にさかのぼらせることにあったと……。
+291|Sig|That doesn't make sense, though...|だが、どうも釈然としないな……。
+292|Sig|I mean, we came from that same time period—before it, actually.|もともと俺たちは45年前の過去にいたはずで……。
+293|Sig|So why bring us here and then send us back?|なのに……どうして……。
+296|Phi|Well, Akane should be able to tell us the rest.|とにかく、すべての真相を知っているのは茜だ。
+297|Phi|Let's go pay her a visit.|茜に会いに行こう。
+298|Sig|Do you know where she is?|どこにいるのか、知ってるのか？
+299|Phi|I've...got an idea.|心当たりは……ないこともない。
+301|Phi|C'mon, think.|思い出してくれ。
+302|Phi|Remember what she said when she gave you the key?|茜がおまえに【鍵】を託したとき、あのときに言った言葉を……。
+304|Sig|The grave!|墓か！
+305|Sig|The one in the garden!|ビオトープにある墓だな！
+307|Phi|Well come on, what are you waiting for?|行くぞ、シグマ！
+308|Phi|Let's go!|施設に戻るんだ！
+309|nov|We turned and ran back in to the pressure exchange chamber, the others following close behind.|減圧室に飛び込むと、他の者たちも続けて室内へと転がり込んで来た。
+310|K|*Pant* *Pant* *Pant*|はぁはぁはぁ……。
+311|K|What... What are you doing...?|一体……どういうつもりですか……。
+312|K|Did you forget something...?|どうして突然、戻ったりしたんです……？
+313|Sig|We're going to go have a talk with somebody.|決着を……つけに行くんだよ。
+314|K|Who...?|誰との……？
+315|Sig|You really need me to spell it out?|決まってるだろう？
+316|Sig|The person behind all this.|今回の一件をくわだてた首謀者との、だよ。
+317|K|You mean Akane?|それはもしかして、茜さんのことですか？
+319|K|I'll take that as a yes.|どうやら当たりのようですね。
+320|K|Let me accompany you, then.|ならば、私もお供させてください。
+322|Phi|Why do you know about Akane?|なんでおまえが茜のことを知ってる？
+323|K|I'll tell you when we get there.|詳しいことは中に入ってからお話しします。
+324|K|Now, if you please...|ですから――
+325|Ten|I'm coming with you.|そういうことならば、わしも付き合わせてもらうぞぃ。
+326|Ten|You folks just said the magic word.|茜の名を聞いて、黙っておるわけにはいかんからな。
+327|Qua|I'm going too then!|だったら、ぼくも行くよ！
+328|Ali|So am I.|私も行かせてもらうわ。
+329|Clo|Hey, um, is this Akane you're talking about...|ねえ、もしかして……その茜って……。
+331|Ten|You know her real well.|おまえさんのよく知っておる、あの茜のことじゃよ。
+332|Clo|Wait...|え？
+333|Clo|You...|え？
+334|Clo|You're not...|え？
+335|Clo|You're serious...?|なんなのよ、それ！
+336|Clo|What the hell is going on?!|一体どういうこと！？
+337|Sig|Argh! Shut up!|ああぁぁぁ――――っ、もうめんどくせえなぁ！
+338|Sig|Just shut up! Come if you want to! We don't need to do roll call!|だったらまとめてついて来い！
+339|Sig|Once we get there, Akane can explain everything!|茜を問いただせば、すべてはっきりするだろう！
+340|nov|With that, we headed back through the airlock.|かくして俺たちは全員で施設の中へと戻ることになった。
+343|nov|Again, we made our way through the three chambers, only backward this time.|やがて３度の加圧を終え……
+344|nov|Then, finally, we climbed out of our suits and onto the lift.|俺たちは防護服ならぬ宇宙服を脱ぎ捨て……
+346|K|Ah, clever...|なるほど、考えましたね。
+347|K|The number nine door on floor A is shut forever once the game ends.|Ａ階にある【９】の扉は、ゲームが終われば二度と開くことはない。
+348|K|Assuming Zero Jr. was telling the truth, of course...|ゼロ兎はそう言っていました。
+349|K|But the door on floor B...|しかし、このＢ階の扉なら……。
+350|Phi|Yeah. I thought we might be able to take the lift to it, and it looks like I was right.|ああ、リフト側からなら開くんじゃないかと思ったら、案の定だったな。
+351|Ten|Any idea where Akane might be?|それで、茜の居場所に心当たりはあるのか？
+352|Sig|Yeah.|墓だ。
+353|Sig|The grave.|あいつはたぶん墓にいる。
+354|Ten|Y-You mean the grave in the garden...?|そ、それはもしや、ビオトープの墓のことか？
+356|Sig|Don't worry.|だが安心しろ。
+357|Sig|I don't think she's buried there or anything.|別に亡くなって埋葬されたわけじゃないからな。
+358|Sig|Chances are she's alive.|あいつはきっと……生きてるはずだ。
+359|Sig|Just...in the grave...|墓の中で……。
+362|Sig|Anyway, let's move!|さあ、とにかく行ってみよう！
+363|Sig|To the garden!|ビオトープへ――！

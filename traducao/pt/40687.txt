@@ -1,0 +1,314 @@
+0|Este lugar... eu já vi antes.
+1|No meio do corredor, uma grade de ferro...
+2|Do outro lado dela, viam-se ⑳f1.dois elevadores⑳f0. e a ⑳f1.entrada da cozinha⑳f0..
+3|Se os elevadores estão do lado de lá, então...
+4|Pelo jeito, a gente entrou na cozinha por aquela porta e saiu por esta.
+5|Então o mapa estava certo mesmo!
+6|É o que parece.
+7|Então vamos usar o mapa pra montar uma estratégia.
+8|Uma estratégia?
+9|É. A gente precisa decidir pra onde vai agora, né?
+10|Verdade. Vamos resolver isso rapidinho.
+11|Pelo que dá pra ver, são quatro caminhos possíveis.
+12|Vamos chamar de A, B, C e D.
+13|Primeiro, o A e o B...
+14|Parece que os dois levam a uma sala em forma de L.
+15|É, só que aquelas duas portas...
+16|tavam trancadas. Não abriram.
+17|Agora, o corredor do caminho C...
+18|vai na direção da escadaria principal.
+19|Ou seja, é onde fica aquela porta numerada... a [5].
+20|Então os outros 4 estão no fim deste corredor...?
+21|Não, acho que já não estão mais lá.
+22|Por quê?
+23|Vejam, ali na escada. O portão está aberto, não está?
+24|Quando olhei, antes de entrarmos na cozinha, ele estava fechado...
+25|Mas agora está aberto. ...O que isso quer dizer?
+26|Que aqueles 4 abriram...
+27|Provavelmente.
+28|De qualquer jeito, ir pelo C é voltar pra trás.
+29|Não adianta muito, né?
+30|Então, quer dizer que...
+31|Todos olharam para o mesmo ponto.
+32|Ali, uma escada em curva suave descia...
+33|O D.
+34|É o D.
+35|É o D, né?
+36|Certo, está decidido.
+37|Eles desceram a escada correndo e logo chegaram ao [Convés C].
+38|Convés C... Não parece ter nada de estranho.
+39|Por via das dúvidas, vamos ver o andar de baixo também.
+41|Eu sabia. O Convés D está mesmo debaixo d'água.
+42|Igual ao fundo da escadaria principal...
+43|A superfície da água, lisa como um espelho...
+44|A única coisa boa é que o nível da água não mudou muito.
+45|É...
+46|Então vamos voltar pro Convés C.
+47|Bom... Vamos ver o que tem por aqui.
+48|Tem elevadores em frente à escada. Dois. ^Parecem iguais aos do andar de cima.
+49|Não, estes são um pouco diferentes dos de lá.
+50|Olha, tem um leitor de cartões entre as portas.
+51|De novo esses símbolos esquisitos...
+52|Este é o símbolo da Lotus.
+53|...Como é?
+54|É o símbolo de feminino com chifres de demônio. ^Por isso--
+55|Aaaaai, ai, ai, ai, ai, ai, ai, ai!!!
+56|Lotus o agarrou pelos cabelos.
+57|Depois de sacudi-lo com violência para a frente e para trás, ela o derrubou no chão.
+58|E então, o que tem o símbolo?
+59|N-Nada, não, senhora...
+60|Que brutalidade... ^Se aquilo não era um demônio, o que seria?!
+61|Então June falou, com um sorriso sem graça:
+62|Este é o [símbolo de Mercúrio].
+63|Os chifres, na verdade, representam as asas do cajado de Hermes.
+64|Hermes, herpes, sei lá...
+65|O fato é que, sem dar um jeito neste aparelho, o elevador não vai andar.
+66|Ou seja, precisamos de um [cartão-chave] com o [símbolo de Mercúrio].
+67|Deve ser isso.
+68|Bom, paciência. Vamos desistir dos elevadores.
+69|E este corredor à esquerda?
+70|Uaaau... Só tem porta.
+71|Eram tantas que dava desânimo.
+72|Ei, ei, se a gente for olhar uma por uma, o sol se põe antes de acabar.
+73|Acho que o sol já se pôs...
+74|Se alguma coisa vai afundar no horizonte, não é o sol, é o navio.
+75|Aí é que é pior ainda, pô!
+76|Vamos deixar este corredor para depois.
+77|Antes, vamos ver o outro lado.
+78|Então vamos voltar por onde a gente veio.
+79|Diante da escada, um corredor mais curto seguia também para a direita.
+80|Agora vamos pra direita.
+81|Eles atravessaram o corredor depressa...
+82|e saíram num espaço mais ou menos do mesmo tamanho que o da frente da escada.
+83|Do lado da popa, havia uma fileira de quatro portas duplas.
+84|Aqui também tem porta... Bom, sendo só quatro, está bem melhor que lá.
+85|Vamos abrir.
+86|Beleza. Vou começar pela mais próxima.
+87|Junpei assentiu e pôs a mão na porta.
+88|Puxou-a de leve.
+89|Não está... trancada. Lá vou eu.
+90|Depois de confirmar, Junpei abriu a porta de uma vez.
+91|E não acreditou no que viu.
+92|Quê--
+93|Sem palavras, ele ficou ali parado por um tempo, atônito.
+94|Os outros três também tinham os olhos arregalados e abriam e fechavam a boca sem emitir som.
+95|Por fim, Santa conseguiu espremer a voz:
+96|Ei... Mas o que é que é isto aqui...?
+97|Este lugar... gigantesco...?
+98|O espaço que se abria diante deles era tão vasto que parecia não ter fim.
+99|Em vez de dar sensação de liberdade, aquela imensidão chegava a dar aflição.
+100|Está tudo tomado de ponta a ponta... Quanta cama.
+101|Amontoadas por toda parte, eram camas simples: uma armação de canos de ferro e um colchão fininho.
+102|Será que é... uma enfermaria...?
+103|O que a fez pensar isso foi o cheiro forte que pairava no ar.
+104|É mesmo, tem cheiro de desinfetante...
+105|Pode ser. Tem umas prateleiras com remédios e instrumentos médicos.
+106|Mais importante que isso: aquelas quatro portas na parede do fundo...
+107|Em três delas, alguém tinha pintado com tinta vermelho-viva um enorme número de um só dígito.
+108|A primeira da esquerda é a [3].
+109|Pulando uma, a terceira é a [7].
+110|E a última da direita é a [8]...
+111|Não tem erro... São [portas numeradas].
+112|Ei, só a porta entre a [3] e a [7] não tem nada escrito...
+113|O que será... que isso quer dizer?
+114|Não adianta ficar pensando. Vamos examinar as portas.
+115|Sim, tem razão.
+116|Junpei e os outros três foram passando entre as camas até a parede do fundo.
+117|E examinaram as portas uma a uma, da [3], à esquerda, até a [8], à direita.
+119|Não tem jeito mesmo...
+120|Mas é claro.
+121|Se abrissem assim tão fácil, não haveria Jogo Nonário.
+122|Sem a autenticação no RED, as portas numeradas...
+123|...Ué?
+124|O que foi?
+125|Vejam o visor do RED... ^Não tem nada aceso.
+126|Aceso?
+127|No RED da escadaria principal aparecia, lembram?
+128|Quando não tinha ninguém lá dentro, estava escrito [VACANT], "livre"...
+129|Ah, é verdade...
+130|Mas agora...
+131|Não aparece nada, né?
+132|Pois é.
+133|Será que tá pifado?
+134|Vamos testar.
+135|...
+136|...
+137|...
+138|...
+139|Nem... reage.
+140|Os quatro se revezaram colocando a mão no painel, mas o RED não deu sinal de vida.
+141|Mexeram também na alavanca, mas nada mudou. Ele continuava teimosamente mudo.
+142|E não era só o RED da porta [8].
+143|O RED da porta [7] também...
+144|E o da porta [3] também...
+145|Todos parados do mesmo jeito...
+146|O que é que isso quer dizer?
+147|Hahaha, eu sabia. Tá tudo pifado.
+148|O Zero não fez a manutenção.
+149|Que absurdo... Isso é impossível.
+150|O Zero preparou tudo com tanto cuidado até aqui.
+151|Acham que cometeria um erro tão primário?
+152|Tá, mas... o que não funciona, não funciona...
+153|Foi nesse momento... ^que veio uma voz de trás deles.
+154|Parece que retiraram a placa de circuito.
+155|Eles se viraram, e ali estava...
+156|Snake...!
+157|...E não só ele.
+158|O Ace, a Clover, o Seven!
+159|Se bem que... a surpresa não foi tão grande.
+160|Eles já imaginavam que tinha sido o outro grupo a abrir o portão em frente à cozinha.
+162|Quem estava de olhos arregalados eram os outros três, menos Snake.
+163|Como...?
+164|O que é que vocês...
+165|...fazem num lugar destes?
+166|Isso pergunto eu.
+167|Bem, vamos trocar informações.
+168|...
+169|...
+170|E assim os dois grupos começaram a trocar informações.
+171|Por quais salas tinham passado e como tinham chegado ali.
+172|No fim, porém, ninguém ganhou nem deu nenhuma informação muito útil.
+173|Mesmo assim, ninguém desanimou, porque a alegria do reencontro era maior.
+174|Uns mais, outros menos, todos tinham um sorriso tranquilo no rosto.
+175|Como se já tivessem esquecido que o homem nº 9 tinha morrido...
+176|Não, talvez não fosse isso.
+177|Talvez sorrissem justamente porque tinham aquela morte em mente.
+178|Ele morreu. ^Mas nós estamos vivos.
+179|Era uma alegria instintiva, primitiva, pensou Junpei.
+180|Nós estamos vivos...
+181|Era uma pena por aquele homem, mas Junpei, pelo menos, estava sinceramente feliz com isso.
+182|...E foi isso.
+183|Com essas palavras, Ace encerrou o relato.
+184|Junpei cruzou os braços.
+185|Então é o seguinte, né?
+186|Quando vocês chegaram aqui, as placas já tinham sido tiradas dos REDs.
+187|Vocês procuraram por toda a enfermaria, mas não acharam...
+188|Então acharam que podia estar lá...
+189|no corredor cheio de portas.
+190|E foram procurar?
+191|Isso.
+192|E, enquanto procuravam, ouviram vozes.
+193|Uhum.
+194|Aí seguiram as vozes de volta pra enfermaria...
+195|Sim. E vocês estavam aqui.
+196|Só pra garantir, vamos olhar os REDs?
+197|É, vamos...
+198|Hã? Na parte de baixo do aparelho tem uma fenda fina e comprida...
+199|Uma fenda, um encaixe, sei lá... Mas com certeza é pra pôr um componente eletrônico.
+200|Mas que problema, hein...?
+201|Se os REDs não funcionarem, a gente não consegue seguir em frente...
+202|E aquele corredor reto?
+203|Não tinha nenhum lugar por onde desse pra passar?
+204|Não, nenhum.
+205|Quartos de hospital há aos montes, mas, fora isso, nada...
+206|Quartos? Então aquelas portas todas são de quartos de hospital?
+207|Sim. Diferentes desta enfermaria, são quartos individuais.
+208|Também tinha uma porta no fim do corredor, mas tava trancada...
+209|Na fechadura havia um daqueles símbolos de astros.
+210|Eu descobri pelo tato. É o [símbolo de Júpiter].
+211|De novo...? Isso tá por toda parte.
+212|O que será que eles significam...?
+213|Ouviram-se vários "hmm" vindos de todos os lados.
+214|Falando em significado, tem esta enfermaria também.
+215|O que é isto aqui, afinal...? Este navio não era um transatlântico...?
+216|Então Seven falou, como se fosse óbvio:
+217|Este navio deve ser um navio-hospital.
+218|E o nome dele deve ser... [Gigantic].
+219|Gigantic...???
+220|Junpei franziu a testa e inclinou a cabeça.
+221|Os outros também pareciam confusos.
+222|O que é esse Gigantic...?
+223|Diante da pergunta de Lotus, Seven assentiu e começou a contar:
+224|O Gigantic, sabem...
+225|Era um navio irmão do Titanic, construído no começo do século 20.
+226|O Titanic tinha navios irmãos idênticos a ele por dentro e por fora. O Gigantic era um deles.
+227|No começo, ele ia levar passageiros, como o Titanic. Só que, logo depois do lançamento, estourou a Primeira Guerra.
+228|Por causa disso, a Marinha britânica tomou o navio e o transformou em navio-hospital.
+229|Depois, no mar Egeu, o Gigantic bateu numa mina colocada pelos alemães.
+230|Mesmo danificado, deu um jeito de encalhar num banco de areia ali perto e escapou de afundar.
+231|E o que aconteceu com o Gigantic depois disso...?
+232|Dizem que um milionário inglês, um tal de [Lorde Gordain], comprou o navio.
+233|Parece que esse Lorde Gordain era um dos sobreviventes do Titanic. Talvez pelo trauma,
+234|ele colecionava tudo que era relíquia ligada ao navio.
+235|A mania foi crescendo, até que ele começou a querer o próprio Titanic.
+236|Mas isso era um sonho impossível... O Titanic tá no fundo do mar.
+237|Então ele pôs os olhos no navio irmão, igualzinho ao Titanic... o Gigantic.
+238|E o navio que esse tal de [Lorde Gordain] comprou... é este?
+239|É. Pelo menos eu acho que é.
+240|Tá doido?! Um navio de um século atrás não ia existir até hoje!
+241|Calma, vamos ouvir o que ele tem a dizer.
+242|E então? No que você se baseia?
+243|Me baseio?
+244|Para achar que este navio é o Gigantic.
+245|Ah, bom, isso aí é...
+246|Este navio tem as características do Titanic e as de um navio-hospital. ^Por isso...
+247|Não me diga que... é só por isso?
+248|N-Não, tem mais...
+249|O quê...?
+250|É, bom, isso é, quer dizer...
+251|Seven enrugou a cara feito uma ameixa seca.
+252|E coçou a cabeça com força, por cima do gorro.
+254|De seus lábios saiu um fiozinho de voz:
+256|Não sei...
+257|Lotus suspirou e balançou a cabeça...
+258|A sua amnésia... ainda não passou, não é?
+259|É, foi mal...
+260|P-P-P-Peraí! Calma aí! Amnésiaaaa?!?!
+261|Junpei soltou um grito esganiçado.
+262|Mas os outros estavam perfeitamente tranquilos.
+263|Aliás, era para Junpei que olhavam como se fosse esquisito.
+264|Hã...?
+265|Só agora...?
+267|Surpreso com a frieza da reação, Junpei perguntou com todo o cuidado:
+268|Será que... só eu... não sabia???
+269|Todos fizeram que sim.
+270|Por quê???
+271|Ah, é, pra você eu ainda não tinha contado.
+272|Eu contei pro resto do pessoal antes de você aparecer na escadaria principal.
+273|"Não consigo me lembrar de nada de antes de acordar." Foi o que eu falei.
+274|Não acredito...
+275|Foi então que...
+276|...de algum lugar distante, veio o som de um sino.
+277|Um sino...
+278|Parece o som daquele relógio da escadaria principal.
+279|Junpei apurou o ouvido e contou as badaladas.
+280|...10... ⑳w110.11... ⑳w110.12.⑳w110. Doze badaladas.
+281|Meia-noite...
+282|Faltam 6 horas pro fim do tempo...
+283|Não dá pra perder tempo.
+284|Vamos nos mexer. Temos que achar as placas dos REDs.
+285|Achar, achar... mas procurar onde?
+286|Esta enfermaria a gente já olhou.
+287|Então só sobra um lugar.
+288|Um...?
+289|Não, não é bem um...
+290|???
+291|E-Espera um pouco! Quer que a gente reviste todos esses quartos?!
+292|E-Espera um pouco!
+293|Quer que a gente reviste todos esses quartos?!
+294|Quer que a gente reviste todos esses quartos?!
+295|Fica tranquila. Quatro deles nós já olhamos.
+296|Quatro...
+297|O resto a gente divide entre nós 8, que dá certo.
+298|Se cada um olhar 6 quartos, dá pra liquidar 48.
+299|E restam 48 quartos?
+300|Perguntou Lotus, desconfiada.
+301|Seven respondeu, coçando a barriga:
+302|Sei lá.
+303|...
+304|Todo mundo entendeu qual é a sua área e a ordem?
+305|Entendi.
+306|Perfeitamente!
+307|Cada um recebeu a sua parte. Junpei, por exemplo, ficou com os ⑳f1.quartos do lado de fora do corredor de estibordo, da proa para a popa⑳f0..
+308|A gente procura até a próxima badalada. E se encontra... na enfermaria, pode ser?
+309|Sim, sem problemas.
+310|Quem achar uma placa dá um grito para avisar, certo?
+311|Tomara que dê pra achar a tempo...
+312|Se procurarmos tanto e não acharmos, será melhor pensar em outro plano.
+313|É por aí mesmo.
+314|Então, vamos lá!
+315|E assim começou a busca. Os oito se espalharam, cada um para a sua área.
+316|Saíram para o corredor, cada um rumo aos seus quartos.
+317|No entanto...
+318|...
+319|...

@@ -1,0 +1,320 @@
+0||I don't need to be looking at this right now. ^I can take care of it when I get back to the other room.|手に入れたものをここであらためるのはやめておこう。調べるのはもとの部屋に戻ってからだ。
+1|Ten|Hmph. Zero Sr. must be a real tightwad if he's stocking this cheap stuff. Might as well be water!|ふんっ、ゼロボスの奴め、こんな安物のブランデーなんぞ置きおって……。
+2|Sig|Is it really that bad?|そんなに悪い酒なのか？
+5|Ten|Well, I'll admit I can't be sure. ^It's hard to really judge a brandy until you taste it.|いや、あるいはわしの勘違いかもしれん。味見をしてみれば一発でわかるじゃろう。
+6|Ten|So—|というわけで―――
+7|Qua|No!|ダメだよ、じっちゃん！
+8|Ten|Aw...|しょぼーん……。
+9||Tenmyouji says this is cheap brandy.|天明寺の話によると、安物のブランデーらしい。
+10|Qua|Ah, Sigma...|ところでシグマさん。
+11|Qua|This bottle here...did you get it from over there?|このブランデーのボトルって、もしかしてもともとはあそこに置いてあったものなんじゃないかなぁ？
+12|Sig|Over where?|あそこ？
+13|Qua|There!|ほら、あそこだよ、あそこ。
+14||A bottle of cheap brandy. ^Where is Quark indicating?|安物のブランデーが入ったボトルだ。クォークが言っていた『あそこ』とはどこのことだろう？
+15|Ten|Oh ho! This is the good stuff right here!^¶From Fierre Perrin's 200 year old reserve!|おお、これは幻の高級ブランデー！/フィエールペランの200年ものではないか！
+16|Sig|You already told me that...|その話はさっき聞いたが……？
+17|Ten|Oh... Did I?|そうじゃったかのぉ……。
+18|Sig|Yeah. Two hundred years is pretty impressive, though.|それにしても200年ものって、すごくないか？
+19|Ten|Yes, yes it is.|ああ、そうじゃな。
+20|Ten|Then again, it's even older than that by now. Maybe it's gone bad.|これだけ長い年月が経っておると、中のアルコール分はすっかりと飛んでしまっておるかもしれん。
+21|Ten|It's probably just like water now.|つまり水みたいなものということじゃな。
+22|Ten|I should drink—|というわけで―――
+25||Apparently this is some pretty good brandy. ^Part of the bottle has red paint on it.|高級なブランデーのようだ。ボトルの一部に赤いペンキのようなものが塗られている。
+26|Qua|This bottle has red paint on it, right?|ねえシグマさん、このボトル、赤いペンキみたいなものが塗られてるよね？
+27|Qua|Have you looked around the room? There's a couple other places where there's red paint.|んで、室内を見まわしてみると、同じように赤く塗られたところがいくつもあって……。
+28|Qua|Do you think maybe they have something to do with each other?|これって、なにか関係があるんじゃないかなぁ？
+29|Qua|Like, maybe if we put the bottle in the right place, _this_ red paint will line up with some _other_ red paint.|たとえば、このボトルをどこかに置いてみると、赤いところがつながったりとかして……。
+31||Quark seems to think that the red paint might have something to do with the other bits of red paint around the room.|クォークは『このボトルをどこかに置いてみると、赤い部分がつながるのではないか』と言っていたが……。
+32|Sig|A historical adventure saga. ^There are three volumes.|これは歴史冒険小説だな。全部で３冊ある。
+33||A historical adventure saga. It's a three-volume set.|３巻セットになった歴史冒険小説だ。
+34||A historical adventure saga. It's a three-volume set.|【３巻】セットになった歴史冒険小説だ。
+36|Qua|I think these are philosophy books. ^The stuff in here is pretty sophisticated...|これ、哲学書みたいだね。なんだか小難しい内容がいっぱい書かれてるよ。
+37|Sig|I'm amazed you could get that far. ^I flipped the first one open and my brain just said "Screw this! I'm out!"|小難しいとわかっただけでも大したもんだな。俺はページを開いた瞬間に卒倒するかと思ったぞ。
+38||Three volumes of philosophizing.|３巻セットになった哲学書だ。
+39|Qua|Are those heavy? ^Just one of those books is pretty thick, but you picked up all three of them.|ところでシグマさん、その哲学書って重くない？１冊でも十分重そうなのに、それが３冊もあるんだもん。
+40|Qua|I don't think you need to carry those around. ^Why don't you just put them back?|わざわざ持ち運ぶ必要なんてないと思うんだけどな。もとの場所に戻しておいたら？
+41||Three volumes of philosophizing. ^Quark thinks I should just put them back. Maybe he's right.|【３巻】セットになった哲学書だ。クォークの言った通り、もとの場所に戻しておくべきかもしれない。
+42|Ten|This looks like a collection of literary analyses.|どうやら文学全般について書かれた書物のようじゃな。
+43|Qua|Do you think it has any hints to help us get out of here?|書いてある内容が、ここを出るためのヒントになってるのかな？
+44|Ten|If it does, we're screwed.|だとしたら、わしらはもう終わりじゃろう。
+45|Ten|I think we'd starve to death before we got through all four of those tomes.|こんなにも分厚い４巻セットの書物、読破する前に餓死してしまうわ。
+46||Four volumes of literary analysis.|４巻セットになった文学書だ。
+47|Ten|Maybe you oughta put those back.|ところでシグマ、その分厚い文学書、本棚に戻しておいたほうがよいのではないか？
+48|Ten|Aren't they heavy? I sure wouldn't want to be carrying them around.|いや、そうして持ち運ぶのは、あまりにも難儀ではないかと思ってな。
+49||Four volumes of literary analysis. ^It is pretty heavy... Maybe I should take Tenmyouji's advice and put them back.|【４巻】セットになった文学書だ。天明寺の言った通り、本棚に戻しておいたほうがいいかもしれない。
+50|Ten|Hey, a globe.|ふむ、地球儀じゃな。
+51|Qua|Doesn't it look kinda weird?|ねえ、この地球儀、表面のところがちょっと変じゃない？
+52|Qua|I think somebody glued a piece of paper to it.|なんか紙が貼りついてるように見えるけど……。
+53|Sig|Let's see if we can get it off then...|よし、剥がしてみるか。
+54|Qua|A mounted deer... ^Poor deer...|鹿の剥製だね……。なんだかちょっとかわいそう。
+55|Ten|Take a closer look. I think it's just a replica.|いや、よく見るとこれはレプリカのようじゃぞ。
+56|Qua|You mean it's fake?|作り物ってこと？
+57|Ten|Yeah.|ああ、そうじゃ。
+58|Qua|Whew. ^That's good to know.|なぁーんだ。よかった。
+59|Sig|You know, there's some red paint on its neck...|ところでこの鹿、首のところに赤いペンキみたいなものが塗られてるな。
+60|Qua|It's also got two pegs on the back of its board. ^Maybe we're supposed to put it up somewhere?|裏側には２つの突起がついてるよ。どこかに挿し込むのかもね。
+61||A fake deer head with red paint on it. ^It's got two pegs on the back.|赤い塗料が塗られた鹿の剥製。裏側には２つの突起がついている。
+62|Qua|Don't people usually put their deer heads up on a wall?|こういう鹿の剥製とかって、たいていは壁の上のほうに飾られてるよね？
+63|Qua|I think I saw a good spot for it earlier...|どこか上のほうに、この裏側の突起が挿し込めそうなところってなかったっけ？
+65||Is there somewhere on the wall with two holes that I could fit the pegs into?|どこか壁の上のほうに、この２つの突起を挿し込めそうなところはなかっただろうか？
+66|Ten|A slingshot.|スリングショット――パチンコと言ったほうがわかりやすいかもしれんな。
+67|Ten|Not the most impressive weapon, but it's simple as hell and it won't jam like a gun.|ゴムの力によって弾を撃ち出す原始的な武器じゃ。
+68||A slingshot.|スリングショット――いわゆるパチンコだ。
+70||I think perhaps there is something ingrained in our very DNA, passed down through thousands of years of evolution, that makes us really want to shoot something when we hold a slingshot.|こういうものを握りしめると、無性になにかを撃ちたくなってしまうのは男の性だろうか。
+71||A slingshot. ^I wonder if there's anything in here I can shoot with it...|スリングショット――いわゆるパチンコだ。なにか標的になりそうなものは……。
+72|Qua|So he's got a spear instead of a sword? ^This is a really short spear, though...|これって、剣じゃなくて槍だよね？ものすごく短い槍だけど……。
+73|Ten|If you look at the tip head-on, it looks kinda like a diamond.|先端を上からみると、ひし形になっておるのぉ。
+74|Sig|A diamond, huh...|ひし形……。ひし形か……。
+75||A short spear. ^It's short. ^If you look at the blade from the top, it looks like a diamond.|短い槍――短槍だ。先端を上から見ると、ひし形になっているのがわかる。
+76|Ten|Hey Sigma, why don't you see if the spear will fit in there.|シグマ、その短槍、あそこに突き刺してみてはどうじゃ？
+77|Ten|I think it just might...|ちょうどぴったりと嵌るような気がするんじゃが……。
+78||A short spear. ^If you look at it from the top, it looks like a diamond.|短槍だ。先端を上から見ると【ひし形】になっているのがわかる。
+79||Tenmyouji thinks I should insert it here, but...|天明寺は『あそこに突き刺してみてはどうか』と言っていたが……。
+80||The key for the facial recognition device.|顔認証装置の起動キーだ。
+81|Ten|That's a pretty small key. ^The tip is circular.|小さな鍵じゃな。先端が円形になっておる。
+82|Ten|Have you seen anything this key might fit into?|シグマ、この鍵が合いそうな鍵穴、どこかで見かけなかったか？
+83||A small key with a circular tip.|小さな鍵だ。先端が円形になっている。
+84|Qua|Hmm... A key with a circular tip...|うーん……先端が円形になった鍵か……。
+85|Qua|Yeah, that keyhole was a circle, wasn't it...|そういえば、あの装置の鍵穴も……。
+87|Qua|Oh, nothing. ^I was just talking to myself.|ううん、なんでもない。ただのひとり言。
+88||It's a small key with a circular tip.|先端が【円形】になった小さな鍵。
+89||It sounded like he was talking about a keyhole in something...|小声で上手く聞き取れなかったが、クォークは『あの装置の鍵穴も……』とつぶやいていたような気がする。
+90||The armor's helmet. ^There's red paint on it.|甲冑の頭部――兜だ。一部に赤い塗料が塗られている。
+92|Qua|Hurry up and put it on...|シ、シグマさん、それ、早く取りつけてあげようよ……。
+93|Qua|He looks so sad without a head...|首がないままじゃ、あの人かわいそすぎるし……。
+94||A helmet with red paint on it. ^We should return it to its owner.|一部に赤いペイントが施された兜……。持ち主に返してやろう。
+95|Ten|Do you know what that is, Sigma?|シグマ、それがなんだかわからんのか？
+96|Sig|Of course. I mean, it says it right there.|表面に書いてあるから、さすがにわかる。
+97|Sig|It's a battery, right? ^Just a really thin one...|バッテリーだろ？薄型の……。
+98|Ten|Maybe we're supposed to put it in some kind of thin electronic device.|なにか厚みのない電子機器に入れるのかもしれんな。
+99||A flat battery. ^Maybe it goes in some kind of flat electronic device...|平べったい形をしたバッテリーだ。薄型の電子機器に入れるのだろうか？
+100||A flat battery. ^Maybe it goes in some kind of flat electronic device...|平べったい形をした【バッテリー】だ。薄型の電子機器に入れるのだろうか？
+102|Qua|It looks like a tablet. ^Does it work?|ハンディモニターだね。動かないの？
+103|Sig|No... ^There's an empty slot on the back...|ああ。裏側の一部にぽっかりと空間が……。
+104|Qua|So it doesn't have a battery?|バッテリーが入ってないんだ？
+105|Sig|Guess not.|そうらしい。
+106|Qua|Then maybe if we can find a battery...|ってことは、バッテリーさえ入れれば……。
+107|Sig|We might be able to turn it on.|起動させることができるかもな。
+108||A tablet. ^It doesn't have a battery, so it won't turn on.|ハンディモニターだ。バッテリーが入っていないらしく動かない。
+109||A tablet. ^We might be able to turn it on if we put in a battery.|ハンディモニターだ。【バッテリー】を入れれば、起動できるかもしれない。
+111|Sig|Huh? ^What's this...|ん？これは……。
+112|Ten|Looks like the password for the safe.|おお、金庫のパスワードのようじゃな。
+113|Qua|Awesome! ^Now we can open it!|やったね！これを入力すれば、ちっちゃいほうの金庫を開くことができるんだ！
+114|Qua|Hey... ^It looks different than before.|あれ？さっきとは表示が変わってるね。
+115|Qua|The symbols are different, and they're in different places.|違う記号、違う並び方になってるみたい……。
+116|Ten|Looks like you got the tablet to turn on.|ハンディモニターか。どうやら電源が入ったようじゃな。
+117|Qua|Look! ^Something showed up on the screen.|見て！画面になにか表示されてるよ！
+118|Qua|You did it!|やったぁー！成功したみたいだよ、シグマさん！
+119|Ten|Mmm. ^Good work, Sigma.|ふむ。あっぱれじゃ、シグマ。
+120|Sig|Take a look at the screen...|なあ、それよりも見てくれ。モニターの表示が……。
+121|Sig|Phew. ^Looks like it worked.|ふぅ……どうにか認証をパスできたみたいだな。
+122|Ten|Good job.|なかなかやるではないか、シグマ。
+123|Qua|That was awesome!|すごいや、シグマさん！
+124|Ten|The screen changed...|ところで、モニターの表示に変化が……。
+125||Let's see what happens if I put in the password from before...|いちおうクリアはしたようだが、入力したのはさっきと同じ文字列だ。
+126||Nothing.|画面に変化はない。
+129|Sig|Arg... ^I don't get it.|ダメだ……。わからん。
+130||Hm... ^A four-letter password...|うーむ……４文字のパスワードか……。
+131|Qua|Did you see anything when you were sitting in the chair?|シグマさん、あの椅子から見えた景色の中に、なにかパスワードのヒントになりそうなものはなかった？
+132|Qua|Like, letters or something?|たとえば、文字が見えたとか……。
+133|Qua|I sat in the chair too...|シグマさん、実はぼくね……さっきあの椅子に座ってみたんだ。
+134|Qua|And I saw an "H" on the bookshelf, and an "E" where the deer is...|そしたら本棚のところに【H】って文字が、鹿のところに【E】って文字が、
+135|Qua|And there was an "L" on the armor...|甲冑のところに【L】って文字が見えたんだけど……
+136|Qua|Do you think those could be three of the four letters?|これって４文字あるパスワードのうちの３つなんじゃないかなぁ？
+137|Qua|Well, even if they are, they aren't much good without that last letter.|だけど、もしもそうだとしても、最後の１文字がわからないんだよね。
+138|Qua|Do you have any ideas?|シグマさん、なにか心当たりはない？
+139||Quark thinks the three letters he saw might be part of the password.|クォークは『あの椅子に座ったときに見えた３つの文字がパスワードになっているのではないか』と言っていた。
+140||But what would the last letter be? ^Maybe the letter on the wall in the hidden room...|すると、残る１文字はなんだろう？もしかして、隠し部屋の壁に書かれていたあの文字が……。
+141|Ten|That chair just showed up out of nowhere. Don't you think that's suspicious?|シグマ、どんでん返しによって出現したあの椅子、なにか怪しいとは思わんか？
+142|Ten|I mean, chairs don't usually do that. It's gotta mean something.|あんなところに椅子が現われたからには、きっとなにか重要な意味が込められておると思うんじゃ。
+143|Ten|Actually, you sat on it, didn't you...|そう言えばシグマ、おまえさんはあの椅子に腰かけたな？
+144|Ten|Did you see anything that might help us figure out the password?|そこから見えた景色の中に、なにか【４文字のパスワード】を知るための手がかりはなかったか？
+145|Sig|Hmm... You make a good point.|ああ、言われてみれば、確かに……。
+146|Ten|Then maybe you should have a seat and take another look around.|であるならば、もう一度あの椅子に腰を下ろして、じっくりと景色を眺めまわしてみるんじゃ。
+147|Ten|My eyesight's not what it used to be, so I'll leave it to you.|わしよりもおまえさんのほうが、遥かに目はよさそうじゃからな。頼んだぞ、シグマ。
+148||What could the password be?|４文字のパスワードとは一体なんだろう？
+149||Tenmyouji seems to think this chair will help me figure it out, but I'm not so sure...|天明寺は『もう一度あの椅子に腰を下ろして、じっくりと景色を眺めまわしてみろ』と言っていたが……。
+150|Ten|You're never gonna figure it out if you're just guessing.|シグマ、やみくもに入力しても無駄じゃろう。
+151|Ten|Shouldn't you look for some clues or something?|手がかりを探したほうがよいのではないか？
+152||The password has to be hidden somewhere in this room. ^I should look for clues.|４文字のパスワードは、必ずこの部屋のどこかに隠されているはずだ。手がかりを探そう。
+153||This is the key from the safe. ^It should open the exit.|金庫に入っていた鍵。たぶんこれを使えば出口の扉を開くことが……。
+154||A large, wooden credenza.|木製の大きな棚だ。
+155||A credenza.|棚だ。
+156||The left section has a laser shining across it.|棚の左側からレーザー光線が照射されている。
+157|Qua|Look! ^The laser beam's bending all around inside the bottle!|シグマさん、見て！レーザー光線がボトルの中で変な形に折れ曲がってるよ！
+158|Sig|Yeah, it made a parallelogram.|ああ、平行四辺形を描いてるな……。
+159|Sig|Huh... ^Well, putting the expensive brandy on the coaster didn't seem to do anything.|うーむ……コースターに高級ブランデーのボトルを置いてみたが、特に変わったところはないな。
+160|Qua|The laser beam just went right through it.|レーザー光線がまっすぐボトルを突き抜けただけだね。
+161|Ten|Hey! What the hell do you think you're doing?!|おい、こら、なにをしておるんじゃ！
+162|Ten|If you keep frying it with that laser you're gonna ruin the brandy!|そんなものにレーザーの光を当てたら、味が悪くなってしまうじゃろうが！
+163|Ten|Pull it out of there right now!|さあ、今すぐどかすんじゃ！
+164|Qua|This is a coaster, right? ^It looks just like the one on the bookshelf.|これってコースターだよね？本棚のところで見たやつと同じだ。
+165|Qua|Hmm...|ってことは……。
+166||A green coaster. ^There was one just like it on the bookshelf.|緑色のコースターだ。本棚にも同じものがあったが……。
+167|Qua|Look at this coaster... There's a stain in the middle.|ねえシグマさん、このコースター、真ん中に丸い跡があるよね？
+168|Qua|Doesn't it looks like there used to be something sitting on it?|これって、なにかが置いてあった跡じゃないかなぁ？
+169|Qua|Maybe if we put whatever it was back on the coaster...|だとしたら、それを戻してあげれば……。
+170||A green coaster. ^Am I supposed to put something here?|緑色のコースターだ。ここになにかを置くのか？
+171|Ten|Looks like a green coaster. ^The stain on there makes it look like something was sitting here earlier.|緑色のコースターじゃな。なにかが置いてあったのか、円形の跡がついておる。
+172||A green coaster. ^It looks like it used to have something circular on it.|緑色のコースターだ。中央になにかが配置されていたかのような形跡がある。
+173||The laser beam is making a parallelogram in the brandy bottle.|ボトルに照射されたレーザー光線が【平行四辺形】を描いている。
+174|Ten|Huh. ^This is cheap brandy.|ふむ。安物のブランデーじゃな。
+175|Ten|Alcohol this bad shouldn't even exist.|こんな質の悪い酒はこの世界に存在してはならん。
+176|Ten|So I think it's best if I dispose of it safely with my—|よってわしの胃袋に―――
+177|Sig|I'll be taking that.|ダメだ。俺があずかっておく。
+178|Ten|*Grumble*|ムムムッ……。
+179||A bottle of expensive brandy. It has some red paint on it.|高級ブランデーだ。ボトルには赤いペイントが……。
+180|Qua|I think the red paint on this bottle has something to do with the red section of the wall.|このボトルの赤いところ、奥の壁の赤い部分と関係がありそうだよね。
+181|Qua|Maybe it's part of a letter...|もしかして、文字になってるとか……。
+182|Sig|...Hm. I can't tell from here.|だとしても、ここからだと判読できそうもないな。
+183|Sig|Maybe if we look at it from another angle...|角度を変えて見たら、なにかわかるかもしれないが……。
+184||The paint on the bottle and the red part of the wall might be connected somehow.|ボトルのペイント部分と奥の壁の赤い部分には、なにか関係がありそうだ。
+185||I can't really tell from this angle, though.|だが、どんな関係があるのかは、この角度からではよくわからない。
+186|Ten|Ha ha! Now _this_ is brandy!^¶Fierre Perrin's 200 year-old reserve!|おお、これは幻の高級ブランデー！/フィエールペランの200年ものではないか！
+187|Sig|You can tell that just by looking at it?|見ただけでわかるのか？
+188|Ten|I can smell it.|匂いじゃよ。
+189|Sig|That's some nose you've got there...|すごい嗅覚だな……。
+190|Ten|Here, just let me have a taste...|どれ……１杯味見を……。
+191|Sig|I don't think so.|ダメだ。こいつは俺があずかっておく。
+192|Ten|How can you be so cruel...?|そんな、殺生な……。
+193||The right side of the credenza. ^There's nothing in here.|棚の右側だ。中にはなにもない。
+194||The right side of the credenza. ^There's a bottle of amber liquid in here.|棚の右側だ。琥珀色の液体が入ったボトルがある。
+195||The screen says "IILP."|モニターに【IILP】と表示されている。
+196|Sig|There's a screen built into the credenza.|棚の下のところ、モニターが埋め込まれてるな。
+197|Qua|It's got something on it...|なにか表示されてるみたいだよ？
+198|Ten|That's a tangram. ^It's a silhouette puzzle.|タングラムと呼ばれるシルエットパズルじゃな。
+199|Sig|I have no idea what that is. ^Let's give it a shot!|なんだかよくわからんが、とにかくやってみよう！
+200|Sig|Huh? ^It changed...|あれ？いつのまにか表示が変わってるぞ！
+201|Qua|That's looks like a puzzle...|パズルみたいなやつが映ってるね。
+202|Ten|It is. It's a silhouette puzzle called a tangram.|タングラムと呼ばれるシルエットパズルじゃな。
+204|Sig|Aw yeah! Who's the man!|だっしゃぁ――――っ！！
+205|Qua|That was amazing! ^How'd you do it? That puzzle was really hard!|すごい、すごいよ、シグマさん！こんな難しいパズルよく解けたね！
+206|Ten|Well done, Sigma. ^That was pretty impressive.|なかなかやるのぉ、シグマ。感服したわい。
+207|Sig|So, what do we get?|んで、ご褒美は一体何なんだ？
+208|Qua|Look! ^There's something on the screen!|見て！モニターになにか表示されてるよ！
+209|Ten|"IILP"? ^What does that mean...?|【IILP】？なんじゃ、これは……。
+210|Sig|This puzzle is too hard! I can feel my brain turning to mush!|おい、このパズル、脳汁が沸騰するほど難しいぞ！
+211|Qua|You can do it!|がんばって、シグマさん！
+212|Sig|But...|がんばってって言われても……。
+213||Hmm... ^What should I do...|うーむ……一体どうすれば……。
+214|Ten|You know what it's supposed to look like, right?|シグマ、目的となる完成形は、もうわかっておるんじゃろうな？
+215|Sig|Yeah, a parallelogram.|ああ、たぶん【平行四辺形】だと思う。
+216|Sig|That's the shape the laser makes in the brandy bottle.|この棚の左側にブランデーのボトルを設置したら、レーザー光線がその形を描いたんだ。
+217|Sig|I'm supposed to move these triangles and squares around...|だから、このパズルの三角形や四角形を組み替えて、
+218|Sig|...And eventually they're supposed to look like the shape in the bottle... Right?|あのボトルに浮かび上がったのと同じ【平行四辺形】を作ればいいんじゃないかと……。
+219|Ten|Then you just need to keep trying.|ならば、あとは試行錯誤を繰り返すのみじゃな。
+220|Qua|So we're supposed to use these shapes to make the shape we saw in the brandy bottle, right?|ねえシグマさん、このパズルで作らなきゃならない形は、あのレーザー光線が描いた【平行四辺形】なんだよね？
+221|Qua|Maybe you should start by putting the two biggest triangles on the left and the right...|だったらまず、一番大きい２つの三角形を、左右に配置してみたらどうかな？
+222|Qua|The one on the left should have its hypotenuse facing up and to the left, and the one on the right should have its hypotenuse facing down and to the right.|左側に置く三角形は、斜辺が左上を向くように、右側に置く三角形は、斜辺が右下を向くようにするんだ。
+223|Qua|Then you just need to use the other five pieces to make a square between the two triangles.|んで、その２つの三角形の間に『残った５つのピースで作った正方形』を置くんだよ。
+224|Qua|Make sense?|さあ、やってみて？
+225|Ten|All right, Quark already told you where to put the two big triangles.|シグマ、さっきクォークが言った通り、一番大きな２つの三角形の配置はすでに決まっておるのじゃから、
+226|Ten|So now you just need to make a square with the other five pieces.|残り５つのピースで正方形を作る方法を考えればいいんじゃよ。
+227|Ten|First you're going to need to make a trapezoid with one of the small triangles and the square.|そのためにはまず、小さな三角形と正方形で台形を作ってみるとよいじゃろう。
+228|Ten|Then you need to make a mirrored version of that trapezoid with the other small triangle and the parallelogram.|次に、それを反転させたのと同じ形の台形を、もうひとつの小さな三角形と平行四辺形で作るのじゃ。
+229|Ten|Now, what do you get if you put the two of them together?|そうして出来た２つの台形……これらの上底をぴったり合わせるとどうなるか？
+230|Ten|You'll get something that looks kind of like an M, or like someone cut a triangle out of a square.|ちょうど正方形をＶの字に切り取ったかのような、Ｍの字に似た形が出来るじゃろう。
+231|Ten|See? Now all you've gotta do is put the mid-size triangle into that V-shaped empty spot...|あとは余った中ぐらいの三角形を、このＶの字の部分にすっぽりと嵌めてやれば……。
+232|Ten|How about you give it a shot.|さあ、やってみるんじゃ。
+233||All right, here's what they told me|クォークと天明寺から聞いた話をまとめると、次のようになる。
+234||1: Make a trapezoid with a small triangle and the square.|１：小さな三角形と正方形で台形を作る。
+235||2: Make another trapezoid with the other small triangle and the parallelogram.|２：小さな三角形と平行四辺形で【１の台形】を反転させた形の台形を作る。
+236||3: That'll give me two trapezoids, which I then connect to one another.|３：【１の台形】と【２の台形】の上底をぴったりと合わせる。
+237||4: Once I've done that, I'll get a shape that looks like a square with a V cut out of it, and I should be able to fit the mid-size triangle into that hole.|４：すると正方形をＶの字に切り取ったような形が出来るので、このＶの字部分に中ぐらいの三角形を嵌める。
+238||5: That gives me a square, which I can put in between the two big triangles.|５：こうして出来た正方形の両側を、２つの大きな三角形で挟み込む。
+239||And _that_ should make a parallelogram just like the one the laser made...|これでレーザー光線が描いたのと同じ【平行四辺形】が出来るはずなのだが……。
+241|Qua|But... ^We don't even know what shape we're supposed to make.|っていうか……そもそもどんな形を作ればいいのかが謎だよね。
+242|Ten|That means we need to look for more clues.|手がかりが足りないということじゃな。
+243||It looks like we don't have enough information. ^We need to figure out what kind of shape we're supposed to make.|どうやら手がかりが足りないようだ。まずはどんな形を作ればいいのかがわからないと……。
+245|Qua|There's something on it...|なにか表示されてるみたいだよ？
+246||"Starting up. ^Please wait."|『現在起動中デス。シバラクオ待チ下サイ』
+247|Sig|What is it starting...?|なにを起動しようとしてるんだ？
+248|Qua|Beats me.|さあ……。
+249|Ten|Well, my money says that just means it won't do squat if you mess with it right now.|とにかく……今は触ってもなにも起こらんということじゃろう。
+250|Ten|How about you go have a look at something else?|ひとまずこいつのことは放っておいて、他をあたったほうがよいのではないか？
+251||It says it's still starting up.|モニターに『現在起動中デス。シバラクオ待チ下サイ』と表示されている。
+252||I probably can't do anything with it right now.|とりあえず今のところは、気にする必要はなさそうだ。
+253||There's a safe on top of the credenza.|棚の上に金庫がある。
+254||There's a safe and a globe on top of the credenza.|棚の上に金庫と地球儀がのっている。
+255||This is the facial recognition device. ^The picture Tenmyouji had with him is in front of the lens.|顔認証装置だ。レンズの前に、天明寺が所持していた１枚の写真が立てかけられている。
+256|Sig|What is this...? ^One of the training machines you see on late-night infomercials?|なんじゃ、こりゃ……？通販で買ったトレーニングマシンか？
+257|Ten|I think it's a facial recognition device.|こいつはおそらく【Facial Recognition Device】――/【顔認証装置】じゃよ。
+258|Sig|A what?|顔認証装置？
+259|Ten|You put your hands on either side and hold your face in front of that lens.|両脇のグリップの部分を握りしめて、丸いレンズの前へと顔を近づける。
+260|Ten|Then it checks your face against whatever it's got in its database.|するとその顔が、データベースに登録された特定の個人のものであるかどうかを識別することができるんじゃ。
+261|Sig|Oh... ^Huh.|ほぅ……なるほどね。
+262|Sig|How did you know that?|だが天明寺、どうしてあんたがそんなことを……？
+263|Ten|I'm in the salvage business. ^Every so often one of these babies shows up.|わしは廃品回収業を営んでおる。たまにこの手の機械が転がり込んでくることもあるんじゃよ。
+264|Qua|It doesn't look like it's turned on.|ところでこの装置、電源が入ってないみたいだよ？
+265|Sig|Yeah, nothing happens when I put my face in front of it.|ああ、レンズの前に顔を近づけてもなんの反応もないな。
+266|Ten|There's something to the right of the lens over there that looks an awful lot like a keyhole. ^If we had a key for it...|レンズの右側に丸い鍵穴のようなものがついておる。そこに鍵を挿し込めば……。
+267|Sig|You think maybe we could turn it on?|こいつを起動させることができる、と……。
+268|Ten|I assume so.|おそらくな。
+269|Qua|You've already got the key!|って、シグマさん！もうそれっぽい感じのやつ持ってるじゃん！
+270|Qua|Try putting it in.|さあ、早く鍵穴に挿してみて？
+271|Sig|Whoa, the light on the top turned on.|お、左上のランプが点灯したぞ。
+272|Ten|Looks like you managed to turn it on.|ふむ。装置が起動したようじゃな。
+273|Ten|What are you waiting for, Sigma?|シグマ……さっき手に入れたアレ、ここに使ってみてはどうじゃ？
+274|Ten|You see that keyhole next to the lens, right? Get on it.|ほら、レンズの右側に、鍵穴らしきものがついておるじゃろう？そこにアレを挿してみるんじゃよ。
+275||This is apparently some kind of facial recognition device. ^It seems to be off right now, but I think I might have something that can change that...|顔認証装置とかいう機械らしい。電源が入っていないようだが、さっき手に入れたアレを使えば……。
+276||A facial recognition device. ^There's a circular keyhole to the right of the lens.|顔認証装置とかいう機械のようだ。レンズの右側に円形の鍵穴らしきものがついている。
+277|Sig|All right, it's on. Now what?|それで、電源が入ったはいいが、どうすりゃいいんだ？
+278|Ten|Well, why don't we give it a face to look at?|ひとまず顔認証をしてみるしかなかろう。
+279|Qua|One of ours?|ぼくたちの顔で？
+280|Ten|Yeah.|そうじゃ。
+281||...Damn.|というわけで、俺たち３人は順番に、レンズの前に顔を近づけてみた。
+282||None of our faces work.|ところが、返ってきた答えはいずれも同じで……。
+283|Ann|Face not recognized. ^Gender mismatch.|『認証…エラー…デス。性別ガ…異ナリマス』
+284|Sig|What does it mean by "gender mismatch"?|性別が違うってどういうことだ？
+285|Qua|Maybe it's saying that it needs a girl?|『女性の顔で認証しなきゃダメ』ってことなんじゃない？
+286|Ten|But there's only three of us, and none of us are women.|じゃが、ここにはわしら３人しかおらん。言うまでもなく、わしらは全員男性じゃ。
+287|Sig|Well... ^Maybe if we dress Quark up like a girl...|クォーク……おまえが女装すれば、どうにかなるんじゃないか？
+288|Qua|No! No way!|や、やだよ！
+289|Qua|Why don't _you_ dress up then?!|だったらシグマさんがやればいいじゃん！
+290|Ten|No. ^Just thinking about that is making me want to puke.|やめろ。考えただけで虫酸が走る。
+291|Qua|Besides, do you see a wig or makeup or anything around here? ^¶How would any of us dress up like a woman anyway?|そもそもこの部屋にはウィッグも化粧道具もないし……。/一体どうやって女装すればいいって言うのさ？
+292|Sig|Dude, you totally want to do it.|やる気満々じゃないか、おまえ。
+293|Qua|N-No I don't...|そ、そういうわけじゃないけど……。
+297|Ten|Hey... ^Wait a minute... ^Maybe...|ん？待てよ……。もしかしたら……。
+298|Qua|What is it?|どうしたの？
+299|Sig|Did you have an idea?|なにか名案でも浮かんだのか？
+300|Ten|Well, it can't hurt to try. ^Yeah, definitely worth a shot.|とにかく、ダメでもともとじゃ。試してみる価値はあるじゃろう。
+301||...How long has he had that in his pocket?|天明寺はそう言って、ポケットから１枚の紙切れを取り出した。
+302||It looks like a piece of paper—no, it's a picture.|いや、紙切れではない。――写真だ。
+303||Oh yeah, I remember him looking at that in the infirmary.|おそらく医務室で見ていた例の写真だろう。
+304||I guess it's worth a shot—|それを装置のレンズの前に立てかける。すると……。
+305|Sig|Whoa!|こ……これは……！
+306|Qua|O-Oh my gosh! It's like we're in the villain's secret lair!|に……忍者屋敷……！？
+307|Ten|Huh... ^Didn't think _that_ would happen.|ふむ……。まさか壁の一部が回転する仕組みになっていたとはな……。
+308|Sig|I guess the recognition worked.|とにかく、認証は成功ってことか……。
+309|Qua|Y-Yeah...|そ、そうみたいだね……。
+310|Sig|So...^who is this girl...?|それで……この写真は一体……。
+311|Ten|Hey! ^Stop—!|よせ！やめろ！
+312|Sig|She's just a girl... ^Is she your granddaughter?|女の子……？あんたの孫か？
+313|Ten|No.|違う。
+314|Sig|Well who is she, then?|じゃあ誰なんだよ？
+315|Ten|Urgh... ^Damnit. Fine. You've already seen her, after all.|くっ……。見られてしまったからには仕方があるまい。
+316|Ten|Her name is Akane Kurashiki.|彼女の名前は【倉式茜（クラシキ・アカネ）】――。
+317|Ten|I've been looking for her for...for a long time.|わしは彼女の行方を……ずっと追い続けてるんじゃ。
+318|Sig|Why?|どうして？
+319|Qua|Because she's his first love.|じっちゃんの……初恋の人だからだよ。
+320|Ten|N-No! ^You've got it wrong!|ち、違う！決してそういうわけでは――！
+321|Qua|But you carry that picture everywhere.^¶I don't think I've ever seen you leave it somewhere.|でもじっちゃん、いつもこの写真を持ち歩いてるじゃん。/肌身離さず……。
+322|Qua|And when you don't think anybody's watching, you talk to it. ^I've seen you do it.|んで、誰も見てないところで、こっそりと話しかけたりとかしてるの。ぼく、知ってるんだからね。
+323|Ten|Urgh...|ムムッ……。
+324|Sig|Huh. ^Didn't mark you for a hopeless romantic, Tenmyouji.|なるほど。ちょっと意外だな。あんたがそんなロマンチストだったとは……。
+325|Ten|Look, it's not about love, and I'm not a goddamn romantic!|だから、恋だの金魚だのは関係がないと言っておろうが！
+326|Sig|Okay, okay. ^You don't want to talk about her, I get it.|わかったわかった。それじゃあまあ、そういうことにしといてやるよ。
+328||There's a picture in front of the lens. ^Quark says it's a picture of Tenmyouji's first love.|レンズの前に１枚の写真が立てかけられている。写っているのは、天明寺の初恋の少女らしい。
+329||I think the name was...|名前は確か……
+330||Akane Kurashiki...?|【倉式茜（クラシキ・アカネ）】……だったかな。
+331||I can't say I'd blame Tenmyouji for falling for her back when he was younger. ^She was a cute kid.|幼少期の天明寺が恋に落ちるのも無理はない。とても愛らしい少女だ。
+332||There's a picture in front of the lens.|レンズの前に１枚の写真が立てかけられている。
+333||Akane Kurashiki, huh...|【倉式茜（クラシキ・アカネ）】か……。
+334||A desk with a drawer in it. ^There's a old-fashioned-looking computer on it, along with a binder.|引き出しのついた机。上には旧式のPCと１冊のファイルが置かれている。
+335|Sig|Okay, let's have a look at the back of the business cards.|よし、名刺の裏側を確かめてみよう。
+336|Qua|It says... "BOOK 334."|【BOOK 334】って書いてあったね。
+337|Sig|What does it mean?|どういう意味だ……？
+338|Qua|Well, a "book" is a bunch of pieces of paper that are bound together with—|【本 334】ってことなんじゃない？
+339|Sig|I know what a book is...|そのまんまだな、おい……。
+340||So it says "BOOK 334" on the backs of these cards. ^I wonder what that means?|名刺の裏側には【BOOK 334】と書かれていた。一体どういう意味なんだろう？

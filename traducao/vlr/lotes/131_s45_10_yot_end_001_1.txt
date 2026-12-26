@@ -1,0 +1,64 @@
+403|nov|She didn't say anything, just stared at me with her mouth half-open.|ファイは答えなかった。
+404|nov|Her eyes seemed slightly glazed, and her body was unnaturally stiff.|くちを半開きにしたまま茫然とたたずんでいる。
+407|Sig|Uh...Phi...?|お、おい、どうしたんだよ、ファイ……？
+408|nov|I grabbed a shoulder and shook her gently.|肩をつかんで強く揺さぶる。
+409|nov|Slowly, she raised her arm, fingers drooping limply from it.|すると彼女の腕がゆっくりと持ち上がった。
+411|nov|She gestured toward the exit that lead away from the warehouse.|倉庫とは逆方向の出口を指し示している。
+412|Sig|That way?|あっちだな？
+413|Sig|She went out that door?|あっちの扉から出て行ったんだな？
+414|nov|Phi's only answer was a slow, shallow nod.|こくり……。
+416|Sig|Right, got it.|わかった。
+417|Sig|Thanks.|ありがとう。
+418|nov|I headed for the exit, then paused.|ひとこと礼を告げて、出口へと駆け寄る。
+420|Sig|You look pretty tired.|ファイ、疲れてるんだ。
+421|Sig|Get some rest, all right?|少し休め。
+424|nov|Still no response.|相変わらず返事はなかった。
+425|nov|There was something odd about her, but catching Clover seemed like more of a priority.|気にかけつつも、今は四葉を追うほうが先だと思った。
+426|nov|I turned back around and jogged out the door, toward the treatment center.|俺はくるりと振り返って扉を開くと……
+431|Sig|This is weird...|妙だな……。
+432|Sig|Where is everybody?|誰もいないぞ……。
+433|nov|I'd assumed Alice would be in the treatment center, so Clover would have gone there to find her, but...|四葉は『アリスに伝えてくる』と言って、俺のもとを去って行った。
+435|nov|The room was empty.|四葉どころか、アリスもいない……。
+436|nov|Luna and Tenmyouji were gone too.|おまけに天明寺とルナの姿もなかった。
+437|Sig|They'd left Quark, and the readout on his pod said his vital signs were still normal.|ただクォークだけは……いるみたいだが……。
+440|nov|As far as I could tell, he was still asleep.|クォークの容態に変化はなく、彼は相変わらずポッドの中で眠り続けているようだった。
+441|Sig|Fine.|仕方がない。
+442|Sig|Guess it's time to go look somewhere else.|別の場所に行ってみるか……。
+443|nov|I made my way out of the treatment center.|俺はつぶやいて、治療室をあとにした。
+453|Sig|What the hell?!|くそっ……！
+454|Sig|What is going _on_ here?!|どういうことだ！？
+455|Sig|I can't find anybody!|なんでどこにも誰もいない！
+456|Sig|Every single room is empty...|これで行けるところはすべて行ったはずだが……。
+459|Sig|Wait...|いや、待てよ……。
+460|Sig|There's still one place I haven't checked...|まだ調べてないところが……あるじゃないか……。
+463|Sig|The infirmary!|――医務室だ！
+464|nov|I ran into the room and stopped short.|部屋に飛び込んだ俺は我が目を疑った。
+465|nov|I might as well have run into a brick wall.|愕然とした。
+466|nov|My chest tightened so much I could barely breathe.|脊髄が震えた。
+468|Sig|No...|どうして……。
+469|Sig|What...what happened...?|なんで……こんなことに……。
+470|nov|I felt my whole body convulse—whether from terror or nausea, I couldn't tell.|引きつった喉笛がかすれた声を奏でた。
+472|nov|My legs went limp, and I crumpled to the floor.|体から力が失せていき、俺はついにこらえ切れなくなってガクリとその場にくずおれた。
+473|nov|Something sticky pressed against the palm of my hand, and I looked down to see blood.|ひざにぬめりとした感触を覚える。
+474|nov|A vast, warm pool of fresh blood, stretching out across the room, lapping at my legs and hands.|血だった。
+477|Sig|Why...|まさか……。
+478|Sig|This can't be real...|嘘だろ……。
+479|Sig|How could...|こんなこと……。
+481|nov|In the middle of the lake of blood, like an island of flesh, were bodies.|そこには折り重なるように倒れた死体の山があった。
+482|nov|They were a bloody tangle of lifeless limbs and dead eyes, with too much blood and chaos for me to tell who was who.|全員が血まみれで、誰が誰なのかもわからない。
+483|nov|Had they sliced themselves open? Or stabbed one another?|傷口も不明……。
+484|nov|I couldn't tell. All the blood...too much blood...|切られたのか、刺されたのかも判然としなかった。
+485|nov|Whatever they'd done, it was clear what tool they'd used to do it.|ただ凶器に使われたものがなんであるかだけはわかった。
+486|nov|A scalpel lay in the blood next to them, its handle and blade streaked with gore.|死体のかたわらに転がった１本のメス――。
+487|nov|This was how they had died... This tiny blade...|おそらく、このメスによって……みんなは……。
+490|Sig|Oh God...|ああ……。
+491|Sig|This is it.|もう終わりだ……。
+492|Sig|It's all over...|終わりだ……。
+493|Sig|This is how it ends.|なにもかも……。
+495|Sig|That's right...|そうだよ……。
+496|Sig|I have to end it.|こんな悪夢……。
+497|Sig|This nightmare will finally be over...|もう終わりにしよう……。
+499|Sig|Time to...wake up...|覚めるんだ……。
+501|nov|My fingers scraped across the floor as I picked up the scalpel.|俺はうわごとのようにつぶやいて、血の海に浸っていたメスを拾い上げた。
+502|nov|I lifted it slowly, carefully, to my neck, as if someone were guiding my hand with theirs...|そして……/なにかに導かれるようにして……/ゆっくりと……/それを首筋に……
+505|nov|...And drew it across my throat.|押しあてた。

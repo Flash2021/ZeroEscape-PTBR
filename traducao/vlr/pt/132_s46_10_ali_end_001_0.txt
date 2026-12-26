@@ -1,0 +1,338 @@
+0|Aí você respirou aquela fumaça branca, apagou e, quando viu, já tava dentro da Sala AB, né?
+1|Sim...
+4|Isso é tudo sobre mim e os Myrmidons.
+5|É claro que pulei os detalhes, mas deu para entender o principal, não deu?
+6|Deu.
+7|Obrigado.
+8|Quando agradeci, a Alice deu um sorriso triste e se levantou do banco.
+9|Vamos, vamos voltar.
+10|Não, ainda não.
+11|A história eu entendi, mas a resposta que mais importa ainda não veio.
+12|Resposta...?
+13|Quem é o membro dos Myrmidons? É essa a resposta.
+15|Quem plantou as bombas tá escondido no meio da gente.
+16|E ele é dos Myrmidons. Isso é certo, porque tava com a tabela de códigos da organização.
+17|...Né?
+18|Sim, é verdade.
+19|Então a gente tem que descobrir quem é...
+20|Descobrir, tudo bem, mas como...?
+21|É isso que eu quero perguntar pra você.
+22|Não tem nada que você tenha notado?
+23|Nada que eu tenha notado...
+24|Que eu tenha notado, hein...?
+25|Se eu conseguisse decifrar aquela tabela de códigos, talvez descobrisse alguma coisa, mas...
+26|Como é que faz pra decifrar?
+27|Eu já não disse?
+28|Para isso é preciso ter a chave.
+29|Sem saber qual é, não há o que fazer...
+30|Que chave?
+31|Chave é chave.
+32|É o que serve para decifrar.
+33|Os Myrmidons usam como chave um número com muitos algarismos...
+34|Espera...
+35|Um número... com muitos algarismos...?
+36|Isso... por acaso...
+41|78153 61098 83809 42419 90551.
+42|Q-Que número é esse...?
+43|Nem eu mesmo entendia direito.
+44|Por que aquele número tinha saltado da minha boca, assim, de repente...?
+45|Encarei a Alice como se pedisse que ela, sim, me desse a resposta. E ela também me olhou bem nos olhos...
+47|Hum...?
+48|Espere...
+49|Pode dizer esse número mais uma vez?
+50|78153 61098 83809 42419 90551.
+51|Mas isso é 198449351 elevado ao cubo!
+52|...Hã?
+53|Esse número de 25 algarismos que você disse agora...
+54|Se você o fatorar em primos, dá 198449351 elevado ao cubo.
+55|Fatorar em primos, se não me engano, é... escrever um número inteiro como uma multiplicação de números primos, né?
+56|Por exemplo, 30 é 2 x 3 x 5.
+57|Isso.
+58|Você aprendeu na escola, não aprendeu?
+59|Quer dizer que 198449351 é um número primo...
+60|...e, multiplicando ele por ele mesmo, três vezes, dá 7815361098838094241990551?
+61|Sim.
+62|Não vai me dizer que você fez essa conta de cabeça, vai?
+63|Fiz, sim. De cabeça.
+64|Calculei mentalmente.
+65|Que absurdo!
+66|É claro que não dá pra fazer uma coisa dessas!
+67|Eu não disse?
+68|Que sou melhor em matemática do que os outros.
+69|Isso não é questão de ser melhor ou não! É outro nível!
+70|E você, que acabou de recitar de cor um número com essa quantidade absurda de algarismos?
+71|Para mim, a sua memória é que é assombrosa.
+74|Aliás, onde foi que você ficou sabendo desse número de 25 algarismos?
+75|É que...
+76|"Onde", ela perguntava, e eu não tinha o que responder.
+77|Só podia dizer que o número tinha voltado de repente à minha cabeça...
+78|Entendi, você não pode dizer.
+79|Tudo bem.
+80|Mas, enfim, acho que não há dúvida de que esse número é a chave para decifrar aquela tabela de códigos.
+81|Nós já sabemos que os Myrmidons usam como chave números primos multiplicados entre si...
+82|E, num número qualquer de 25 algarismos, a chance de a raiz cúbica ser, por acaso, um número primo é praticamente zero...
+83|Ou seja, é bem provável que esse número tenha sido criado por alguém, de propósito.
+84|E-Escuta...
+85|Dá pra dizer isso com umas palavras um pouco mais fáceis?
+86|Em resumo, fatorando o número de 25 algarismos...
+87|...chega-se a 198449351 ao cubo, e essa é a pista para decifrar o código.
+89|Ainda não entendeu?
+90|Tente se lembrar da tabela de códigos que vimos há pouco, na enfermaria.
+91|O que aparecia no monitor?
+92|Deixa eu ver... se não me engano... na primeira linha...
+94|"CQUJHNMTEONERAXDFMIOVP".
+95|E na segunda...?
+96|"BYOLWXYPXSVZEQGTKRTLED"...¶Eu acho.
+97|Da terceira linha em diante, isso se repete.
+98|Mesmo assim, que memória incrível a sua...
+99|Eu até queria você na nossa organização...
+100|Tá, mas continua.
+101|Como é que faz pra decifrar?
+102|É só aplicar aquele número primo, 198449351, a essas letras.
+103|Aplicar como...?
+104|Você começa do alto, à esquerda, e segue a ordem...
+105|A primeira letra, depois a 9ª a partir dela, depois a 8ª a partir dessa...
+106|É só ir pegando as letras assim.
+107|Acho que, desse jeito, você consegue decifrar.
+108|Repeti aquilo na cabeça.
+109|O número primo que a Alice tinha dito era 198449351...
+110|Se eu fosse pegando as letras da tabela conforme aqueles algarismos, o que ia dar...?
+111|A primeira letra era o "C", no alto, à esquerda.
+112|Depois, andando 9 letras para a direita, a que estava lá era o "O".
+113|Em seguida, mais 8 letras para a direita...
+114|Fui pegando as letras assim, uma a uma, até que uma palavra se formou.
+115|E a palavra era...
+116|Não adianta...
+117|Não sei...
+118|Não sabe?!
+119|Como assim, não sabe?!
+120|O que é que eu posso fazer?!
+121|Se eu não sei, eu não sei!
+122|Mas o que é isso...?
+123|Já chega.
+124|Eu vou tentar decifrar sozinha.
+125|A Alice disse isso e foi embora.
+126|Ei, espera aí!
+127|Tentei correr atrás dela, afobado, mas...
+128|Não venha atrás de mim!
+129|Homem incapaz não me serve para nada!
+130|O grito cortante me fez parar.
+131|O olhar gelado dela me atravessou o peito.
+132|Eu não consegui mexer um dedo... Só pude ficar ali, calado, vendo a Alice se afastar.
+136|Já sei!
+137|"COMPLETED"... É essa a resposta!
+138|"COMPLETED"?
+139|Tem certeza disso?
+140|Tenho, sem dúvida.
+141|Pegando as letras do jeito que você falou, dá "COMPLETED".
+142|Quer dizer, pra ser exato...¶"COMPLETED COMPLETED COMPLETED".
+143|A chave era 198449351 ao cubo, né? Então, fazendo a mesma coisa com a 3ª e a 4ª linha, e com a 5ª e a 6ª...
+145|...dá pra ver que o texto é só "COMPLETED" repetido.
+146|Entendi...
+147|Eu não decorei com exatidão as letras da tabela, então não posso garantir...
+148|Mas, se você diz com tanta firmeza, deve ser isso mesmo.
+149|Não é "deve ser". É, com certeza.
+150|Está bem, está bem.
+151|Mas... o que será que quer dizer "COMPLETED"?
+152|Cumprido.
+153|Conseguido.
+154|Deve querer dizer "missão cumprida".
+155|Pra informar isso, ele usou aquele comunicador e...
+156|Ele...?
+157|Ele quem...?
+158|Que comunicador...?
+159|As perguntas da Alice não chegaram aos meus ouvidos.
+160|Porque, no instante em que deixei escapar aquelas palavras, as lembranças começaram a voltar.
+161|Elas vieram como uma enxurrada e explodiram de uma vez dentro da minha cabeça.
+164|Ah, meu pai, meu irmão, meu Brother...
+165|Finalmente cumpri a missão sagrada.
+166|Eu salvei a humanidade... com estas mãos.
+167|E só consegui graças à sua proteção...
+168|Agradeço do fundo do meu coração.
+169|Droga...!
+170|Como é que eu não percebi até agora?!
+171|Eu me lembrei do número de 25 algarismos e, mesmo assim, por quê...?!
+172|É isso, é isso...
+173|O membro dos Myrmidons era o Dio!
+174|E, ainda por cima, ele era o líder que comandava todos eles...
+175|Então é claro que quem plantou as bombas também foi ele!
+176|Ei, você está me ouvindo?
+177|A-Ah, tô...
+178|Então responda à minha pergunta.
+179|"Ele" quem, afinal?
+180|E que comunicador é esse?
+181|Eu não tinha certeza de que saberia explicar.
+182|E, mesmo que contasse, será que ela acreditaria...?
+183|Para começar, nem eu mesmo sabia o que era aquela lembrança que tinha acabado de voltar...
+184|Você não vai me dizer... que é um dos membros dos Myrmidons, vai?
+185|Se eu fosse, você acha que eu ia me entregar desse jeito tão idiota?
+186|Bem, isso também é verdade.
+187|E então...
+188|Puf, puf, puf...
+189|Era aqui que vocês tavam...
+190|Eu procurei vocês, viu?
+191|Procurou...?
+192|Agora tá todo mundo reunido no armazém do andar B...
+193|Bom, todo mundo menos a Luna e o Quark...
+194|Por quê...?
+195|Ainda faltam 45 minutos pra abrirem as próximas portas cromáticas, as primeiras portas brancas.
+196|Eu sei!
+197|Ah, é, você sabe.
+198|Ué, peraí...
+199|Espera...
+200|Você, o K e o Quark não deviam saber das portas brancas...
+201|O Tenmyouji-san me contou, na enfermaria!
+202|Aí ele falou que me mostrava onde elas ficam e me levou pro armazém do andar B...
+203|Então vocês resolveram deixar o Quark com a Luna, não é?
+204|É, isso.
+205|Aí a Phi, o K e o Dio também tavam lá...
+206|E...?
+207|E, de repente, a Phi, o Tenmyouji-san e o Dio começaram a brigar!
+208|B-Brigar?!
+209|Mas por quê...?
+210|Qual foi o motivo?
+211|Pelo que a Clover contou, tudo tinha começado por causa do último Jogo AB.
+212|A Phi tinha escolhido "trair", mesmo com o Tenmyouji em 1 BP.
+213|Por causa disso, os dois começaram a discutir... E logo a briga chegou também ao Dio, que tinha escolhido "trair" do mesmo jeito...
+215|Mas isso não é meio estranho?
+216|A Phi também estava com 1 BP, então acho que foi legítima defesa...
+217|Ah, chega!
+218|Só vem logo, por favor!
+219|O K tá se matando pra separar os três, mas ele é um só, uma hora não vai mais dar conta!
+220|T-Tá bom!
+221|Vamos, Alice!
+222|Sim, vamos!
+223|Logo chegamos ao nosso destino... Nem foi preciso procurar: os quatro saltaram aos meus olhos na mesma hora.
+225|Felizmente, a briga parecia ter parado... Mas havia entre eles uma tensão indescritível.
+227|Bastava uma faísca para tudo explodir...
+228|Até o K, que devia estar separando a briga, tinha os punhos cerrados, em guarda, pronto para o combate.
+229|Eu, a Alice e a Clover nos entreolhamos, fizemos que sim com a cabeça e corremos até eles.
+230|A Clover me contou o que houve.
+231|Parem de brigar por bobagem.
+232|Bobagem?!
+233|O que há de bobagem nisto?!
+234|É a minha vida que está em jogo!
+235|Eu sei disso!
+236|Mas ficar discutindo não vai resolver nada!
+237|Em vez disso, agora é melhor a gente confiar um no outro e se unir.
+238|Não acham...?
+239|Hunf.
+240|Como é que eu vou confiar em alguém que tentou me matar?
+241|Eu digo o mesmo.
+242|Já repeti isso várias vezes, Tenmyouji: você deixou o direito de voto nas mãos do Dio.
+243|Naquele momento, foi como se tivesse consentido em me matar.
+244|Já disse que, naquela hora, eu só conseguia pensar no Quark!
+245|Isso não serve de desculpa.
+246|Para começar, você me condena por eu ter escolhido "trair"...
+247|E daí?
+248|Está dizendo que eu devia ter escolhido "cooperar"?
+249|Se eu tivesse feito isso, a esta altura já não estaria mais neste mundo, sabia?
+250|Isso vale para mim também!
+251|Quando penso no que aconteceria se o Dio tivesse escolhido "cooperar", me dá um arrepio!
+252|Que tal vocês dois pararem com isso?
+253|Como o Sigma-san disse, agora não é hora de nos desentendermos, não acham?
+254|Olha só quem fala...
+255|O cara que traiu a Clover e tentou fugir sozinho.
+256|Acho isso muito melhor do que uma tentativa de homicídio...
+257|J-Já falei que aquilo foi pra salvar o Tenmyouji...!
+258|Aaaaah!
+259|Chega!
+260|Já deu, vocês todos!
+261|Gritei com toda a força.
+262|O silêncio tomou conta do lugar.
+263|Mas não dava para saber quanto tempo ele ia durar.
+264|Só havia um jeito de controlar aquela situação. E esse jeito, é claro, era...
+266|Escutem bem, todo mundo.
+267|Agora não é hora disso.
+268|Continuei, encarando um por um os que estavam ali.
+269|Na verdade... eu descobri... quem plantou as bombas.
+270|Q-Quem foi...?
+271|Por acaso é aquele de quem você falou...?
+272|Isso.
+273|É "ele" mesmo.
+274|Ele quem...?
+275|Explique direito o que quer dizer isso, por favor.
+276|Não, nem preciso explicar.
+277|Daqui a pouco, o próprio culpado vai começar a confessar.
+278|C-Confessar...?
+279|É, isso mesmo.
+280|Dio... quem vai confessar é você.
+281|Hahaha, haha, hahahahahahaha...!
+282|Do nada, ele me vem com uma dessas...
+283|Tá dizendo que o culpado sou eu?
+284|Tô.
+285|Ei, ei, pra desconfiar de alguém assim, você deve ter uma boa prova, né?
+286|Eu não tô desconfiando.
+287|Eu sei...
+288|Então, eu tô perguntando qual é a prova!
+289|Por mais que eu o pressionasse, o Dio não ia reconhecer o crime assim, por bem.
+290|Com certeza ia se fazer de desentendido até o fim.
+291|Por isso, resolvi jogar um verde.
+292|Na verdade, eu sou... da cúpula da Free the Soul.
+293|F-Free the... Soul...?
+294|O que é isso...?
+295|Nunca ouvi falar...
+296|Não se faz de bobo, Dio.
+297|Ou será que é melhor chamar você de Left?
+298|Eu vim pra este lugar por ordem do Brother.
+299|Pra vigiar o que você faz.
+300|...!
+301|Por um instante, os olhos do Dio vacilaram.
+302|E eu não deixei aquilo passar.
+303|Tá bom.
+304|Então, se eu falar umas coisas que só eu e você sabemos, você acredita em mim?
+305|Por exemplo...
+306|Continuei, sem lhe dar tempo de respirar.
+307|Falei ao Dio da infância do Brother, da morte brutal do irmão dele, o Left, e de como os membros dos Myrmidons tinham sido criados por clonagem.
+308|E aí?
+309|Ainda não acredita?
+310|Então, que tal esta...?
+311|7815361098838094241990551... Fatorando em primos, dá 198449351 ao cubo.
+312|Ninguém de fora ia saber uma coisa dessas, né?
+313|Não pode ser...
+314|Que absurdo, não pode ser...
+315|Parece que finalmente você acreditou.
+318|Vou falar mais uma vez.
+319|Eu fui mandado pra este lugar pra vigiar o que você faz.
+320|Parece que o Brother desconfia que você possa trair a gente.
+321|É mentira!
+322|Não é mentira.
+323|Se quiser, por que não pergunta pra ele, naquele comunicador lá de fora?
+324|Argh...!
+325|Não!
+326|Não!
+327|Isso é impossível!
+328|O Brother confia em mim!
+329|Foi por isso que ele me escolheu pra cumprir esta missão!
+330|Aliás, até pra ser o líder dos Myrmidons, fui eu que ele escolheu...!
+331|Hã?
+332|O que foi que você disse agora?
+333|Eu disse que até pra ser o líder dos Myrmidons fui eu que ele escolheu...!
+334|Heh...
+335|Sem querer, deixei escapar um sorriso.
+336|...N-Não me diga... que você...
+337|Você me enganou?!
+338|Foi mal, Dio.
+339|Eu nunca nem vi esse tal de Brother.
+340|Então o que foi isso que você falou agora?!
+341|Como é que você sabe dessas coisas?!
+342|Sei lá.
+343|Vai ver que eu recebi uma revelação.
+344|Tá de brincadeira comigo?!
+345|Ei, o que quer dizer isso, afinal...?
+346|O que são... esses Myrmidons...?
+347|A Clover e o Tenmyouji explicaram tudo à Phi e ao K, que não sabiam de nada. Que havia um cartão de memória caído embaixo da bomba 02... e que nele estava gravada uma tabela de códigos usada por um grupo terrorista chamado Myrmidons...
+352|Ou seja, quem plantou as bombas é um membro dessa organização, os Myrmidons, não é?
+353|E o Dio acabou de admitir exatamente isso...
+354|É, é isso aí.
+355|Eu não perdoo...
+356|Eu não perdoo...
+357|De repente, uma voz fervendo de ódio roçou o meu ouvido. Eu me virei, e lá estava a Alice, com a expressão de um demônio enfurecido.
+359|Eu mato você...
+360|Eu mato você...
+361|Eu mato vocêêê!
+362|Com um grito de rasgar a garganta, a Alice se atirou para cima do Dio.
+363|Ele se esquivou com leveza e tirou uma coisa do bolso.
+364|Opa, opa...
+365|Eu até gosto de mulher brava, mas é melhor parar por aí, pro seu próprio bem, sua velha.
+366|O-O que foi que você disse?!

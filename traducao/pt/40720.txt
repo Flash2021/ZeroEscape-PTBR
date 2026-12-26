@@ -1,0 +1,275 @@
+0|Foi mal, Santa. Mesmo assim, eu vou escolher a porta [3].
+1|O q-- Tá maluco?! Você pirou de vez, foi?!
+2|Por que essa fixação toda pela porta [3]?!
+3|Eu só...
+4|Havia algo que ele quase disse.
+5|Mas Junpei engoliu o que já estava na garganta e pôs outras palavras no lugar.
+6|Tem uma coisa na porta [3] que me incomoda. Muito...
+7|Isso não é motivo, pô!
+8|Motivo eu tenho. ^E vou explicar direitinho. Venham comigo.
+9|Dito isso, Junpei saiu andando.
+10|Os outros foram atrás dele.
+11|Alguns estavam com cara de dúvida, mas... ele daria um jeito.
+12|Junpei continuou andando, calado.
+13|Até chegar à frente da porta [3]...
+14|Ali, ele parou de repente e disse:
+15|O que me incomoda é isto aqui... o RED.
+16|Seven, foi mal, mas dá pra você se autenticar um instante?
+17|Hã? Por quê?
+18|Só faz isso, por favor.
+19|Olhando para ele com desconfiança, Seven pousou a mão pesada no leitor do RED.
+20|Assim tá bom?
+21|Tá, valeu.
+22|Com isso, o RED recebeu o valor (7).
+23|Agora você, June. Encosta no RED do mesmo jeito.
+24|Junpei-kun... O que você quer descobrir?
+25|É que, na verdade...
+26|Junpei fez um belo suspense antes de responder.
+27|Talvez dê pra descobrir outro jeito de escapar.
+28|Quêêê?!
+29|O que foi que você disse?!
+30|É sério?!
+31|Na mesma hora, todos se animaram... ^Tudo saía como ele tinha planejado.
+32|Então vai, June, a autenticação...
+33|T-Tá bom.
+34|7 + 6 = 13 → 1 + 3 = 4
+35|Chegando até ali, era como se já tivesse ganhado.
+36|Com um gesto bem natural, Junpei acendeu o terceiro asterisco.
+37|4 + 5 = 9
+38|Bom... Só quem ainda não se autenticou foi o Santa... e também a Clover e a Lotus.
+39|E daí...?
+40|Não percebeu? O que esta situação quer dizer...?
+41|?
+42|Somando o número da Clover com o seu, quanto dá?
+43|12...
+44|E a raiz digital?
+45|3...
+46|Igual ao do Santa.
+47|Aliás, Lotus, qual você acha que é o valor que está no RED agora?
+48|7 + 6 + 5 = 18... Então (9), não?
+49|Isso mesmo. E, somando (3), qual fica sendo a raiz digital?
+50|(3)... O mesmo número da porta...
+51|É isso aí.
+52|Ei, espera aí! O que é que você tá tramando?!
+53|Eu? Nada. ^Só estou... esperando a hora chegar.
+54|Que hora...?
+55|A hora em que o equilíbrio se quebrar.
+56|⑳f1.O Santa⑳f0.... ou ⑳f1.a Lotus e a Clover⑳f0....
+57|Se um lado se mexer, o outro vai ser obrigado a se mexer também.
+58|É essa hora... que eu estou esperando.
+59|Dito isso, Junpei pôs a mão na alavanca do RED.
+60|S-Seu desgraçado! Você enganou a gente!
+61|Então aquilo que você falou era tudo mentira?!
+62|Não é mentira. Este é o "outro jeito de escapar" que eu descobri.
+63|Pra que é que você fez uma coisa dessas...?!
+64|Junpei olhou de relance para June.
+65|Junpei-kun...
+66|Não me diga que é pra entrar na mesma porta que a June...!
+67|Só ⑳f2.por isso⑳f0. você fez tudo isso...?!
+68|Santa berrava, furioso.
+69|Junpei fechou os olhos e deixou aquilo entrar por um ouvido e sair pelo outro.
+70|E aí, quem vai se mexer?
+71|⑳f1.O Santa⑳f0....? ^Ou ⑳f1.a Lotus e a Clover⑳f0....?
+72|Ngh...!
+73|...
+74|...
+75|...
+76|Vamos! Clover!
+77|Hã?
+78|Aai!
+79|Quem saiu correndo primeiro foi Lotus.
+80|Puxando Clover pelo braço, ela veio com tudo na direção deles.
+81|Tsc...!
+82|Com um instante de atraso, Santa disparou.
+84|Leve e sozinho, ele tinha muito mais vantagem.
+85|Num piscar de olhos, ultrapassou Lotus e Clover...
+86|Espere!! Não!!
+87|Ignorando os gritos de Lotus...
+88|Aaaaaaaah!!
+89|...ele bateu com força a palma da mão no leitor do RED.
+90|Isso é loucura! Tá tudo errado!
+91|Gritou Santa, sem fôlego.
+92|É... Pode ser... Pode ser que esteja...
+93|Lutando para sufocar a emoção que lhe subia pelo peito, Junpei respondeu com frieza.
+94|Mas...!
+95|E baixou a alavanca do RED, ^com força.
+96|Com estrondo, a porta [3] se abriu.
+97|Ela só ficaria aberta por 9 segundos... ^Não havia tempo para pensar.
+98|Vamos!
+99|Um após o outro, os quatro se lançaram porta adentro.
+100|Assim que entraram, um som eletrônico e frio veio dos pulsos esquerdos...
+101|Os detonadores de tempo das pulseiras tinham sido ativados.
+102|Junpei se virou e viu Lotus e Clover do outro lado da porta que se fechava.
+103|Não... pode ser...
+104|...
+105|As duas estavam ali, paradas, sem poder fazer nada, com o desespero estampado no rosto. ^E então a porta se fechou.
+106|Isso foi golpe sujo, Junpei! Não foi justo!
+107|Assim que a porta se fechou, Santa partiu para cima dele, furioso.
+108|Você sabe o que fez, hein?! Aquelas duas, você...!
+109|Cala a boca!!! Para de encher o saco!!!
+110|Quem gritou não foi Junpei, foi Seven.
+111|Em vez disso, achem logo o DEAD!!!
+112|Nos pulsos esquerdos, as pulseiras seguiam a contagem, sem piedade.
+113|Só a autenticação no DEAD poderia detê-las.
+114|E, se não conseguissem, é claro que os quatro ali...
+115|Não falta nem um minuto!!! Não fiquem enrolando!!! Corram!!!
+116|Droga! Isso não vai ficar assim, seu desgraçado!!
+117|Às pressas, olharam ao redor.
+118|Mas não viam o DEAD em lugar nenhum.
+119|Cadê...? Cadê essa coisa?!
+120|O corredor seguia em três direções, mas, em todas, paredes de aço barravam o caminho.
+121|Ainda assim, nem tudo estava perdido.
+122|Havia uma porta... uma só.
+123|Ali! Só pode ser atrás daquela porta!!
+124|Gritou Seven, correndo até ela.
+125|Era uma porta de ferro enferrujada... ^Seven agarrou o puxador e a abriu com toda a força.
+126|Uou, está um breu...
+127|Não dá pra ver nada...
+128|Junpei enfiou a cabeça ao lado de Seven e espiou lá dentro.
+129|Não, aquilo é...
+130|Na parede da direita, uma luz vermelha piscava sem parar.
+131|Achei! É o DEAD!
+133|No instante seguinte...
+134|Hã...?
+135|O q-que é isto...?
+136|Tem uma coisa escorregadia aqui no chão...
+137|Junpei olhou para os pés. ^Mas, antes que pudesse ver o que era...
+138|Ei! O que é que você tá fazendo?!
+139|É que tem alguma coisa...
+140|Tanto faz, anda logo!!
+141|Com um empurrão de Seven nas costas, ele foi parar no fundo da sala.
+142|Os outros três entraram atropelados logo atrás.
+143|Todos sentiam que havia algo errado. ^Começavam a perceber que existia ali alguma coisa terrível.
+144|Mas não havia tempo nem para dizer isso.
+145|Depressa! Pro DEAD, rápido!
+146|Ao grito de Seven, todos dispararam ao mesmo tempo.
+147|E se amontoaram diante de um único ponto da parede,
+148|onde uma luz vermelha piscava, frenética...
+149|É ele...!
+150|No mesmo instante, um após o outro, bateram a palma da mão no leitor.
+151|Arf, arf, arf...
+152|Arf... arf... arf...
+153|Arf... arf... arf...
+154|Seven engoliu em seco e murmurou:
+155|Parou... Parou, pô...
+156|Haha, haha, hahahahahaha...
+157|No escuro, dava para entrever o rosto de Seven, rindo de puro nervosismo.
+158|Não importa quantas vezes eu faça isto... não dá pra acostumar.
+159|Mas, falando nisso............ Ugh... Urgh...!
+160|Com ânsia de vômito, Santa continuou:
+161|Que diabo de cheiro é este?!
+162|Não aguento mais! Vou vomitar!
+163|Santa tinha razão.
+164|Um fedor anormal tomava conta do lugar.
+165|Cheiro de carne crua, de azedo, de sujeira e de alguma coisa queimada...
+167|É mesmo, isto está de matar... Urgh.
+168|Com a mão na boca, Junpei segurou o que lhe subia pela garganta.
+169|Bom, vamos acender a luz.
+170|O interruptor... deixa eu ver... é ali.
+171|Bem ao lado da porta, uma luzinha fluorescente brilhava, difusa.
+172|Seven foi até ela, devagar.
+173|Parou... ^e estendeu os dedos para o interruptor.
+174|Certo, vou acender.
+175|A luz se acendeu.
+176|...Hã?
+177|No mesmo instante, ouviu-se June prender a respiração. ^E logo depois...
+178|KYAAAAAAAAAAAAAAAH!!!!
+179|Um grito ecoou pela sala.
+180|Junpei parou de respirar.
+181|O coração dele gelou.
+182|Era como se até o tempo tivesse congelado.
+183|A cabeça não conseguia entender a cena que se abria diante dos olhos.
+184|O quê...
+185|Ei...
+186|Isto aqui é...
+187|O lugar inteiro era um mar de sangue.
+188|E, no meio do sangue, estavam caídos os restos de um corpo estraçalhado.
+189|Parte do tronco tinha sido arrancada, e dali se esparramavam as entranhas rosadas.
+190|Pedaços de carne tinham voado até as paredes em volta.
+191|A gordura amarela, grudada nelas, escorria devagar, como lesmas rastejando.
+192|Morreu numa explosão...
+193|Murmurou Seven, com a voz abafada.
+194|Igual ao [9º homem].
+195|O detonador da pulseira deve ter ativado a bomba dentro do corpo.
+196|Que horror... O corpo está todo arrebentado. No braço esquerdo, tem até osso pra fora...
+197|Fratura exposta...
+198|A explosão devia ter sido muito forte.
+199|As pernas estavam torcidas em ângulos impossíveis, e o osso branco do braço esquerdo tinha rasgado a pele.
+200|Ao lado dele, estava caída a pulseira, solta.
+201|Talvez por ter batido com força na parede, o visor estava em pedaços.
+202|Pior que isso é o rosto...
+203|É, tá irreconhecível. Não dá nem pra saber quem é...
+204|A cabeça, esmagada, tinha perdido completamente a forma.
+205|Coberta de sangue, lembrava uma massa de pizza lambuzada de molho de tomate.
+206|E as roupas, é claro, também estavam tingidas de vermelho.
+207|A gravata cor de vinho, a camisa rasgada, o paletó azul-marinho com listras amarelas e a calça cinza...
+208|Mas esta roupa é...
+209|Ele já tinha visto aquela roupa.
+210|É o... Snake...?
+211|Dos lábios de Santa saiu uma voz seca.
+212|Não pode ser...
+213|A muito custo, Junpei conseguiu falar.
+214|Como foi que isso aconteceu...?
+216|NÃÃÃÃÃÃÃÃÃÃÃÃÃO!!!!!!
+217|De repente, June começou a gritar. ^Era um berro tão cheio de loucura que nem parecia humano.
+218|Não! Não!
+219|NÃÃÃÃÃÃÃÃÃÃÃÃÃO!!!!!!
+220|Ela gritava, sacudindo a cabeça sem controle. ^Agarrou os próprios cabelos ^e os puxou com toda a força. ^Dava para ouvir os fios se arrebentando.
+221|Para! Calma!
+222|Por reflexo, Junpei a segurou pelo pulso.
+223|Uaaaaaaah!!
+224|Ah, ei...!
+225|Mas June se soltou e correu.
+226|Correu para a saída...
+227|Por favor!!! Me tira daqui!!! Me deixa sair daqui!!!
+228|Agarrada à porta, ela gritava, ^batendo com tanta força que parecia prestes a quebrar as mãos...
+229|Por que fazem essa crueldade?!!! O que foi que nós fizemos?!!!
+230|June...
+231|Era um grito de rasgar a garganta. ^Enlouquecida, June não parava de bater na porta.
+232|Me tira daqui!!! Me tira daqui!!! Por favor!!!
+233|June!!
+234|Sem suportar mais aquilo, Junpei correu até ela. ^Envolveu-a por trás com os braços e a arrancou da porta à força.
+235|Calma, June!
+236|Me solta! Me solta! ⑳f2.Me solta⑳f0.!
+237|Por favor, se acalma...
+238|June se debatia, agitando braços e pernas. ^Mas a resistência não durou muito.
+239|De repente, as forças dela foram sumindo.
+240|Ugh... uuh...
+241|Sem forças, June foi caindo de joelhos...
+243|Nas costas da mão, Junpei sentiu gotas quentes.
+244|Ela está chorando...?
+245|Logo vieram também os soluços.
+246|Uuh... ah... aah...
+247|Com os ombros tremendo, June derramava lágrimas grossas, uma atrás da outra.
+248|Está tudo bem... Está tudo bem, June...
+249|Não... Akane...
+250|Sussurrou ele, ao ouvido dela.
+251|Eu estou aqui com você... Tá?
+252|A cabeça de June pendeu uma vez, num sim.
+253|Obrigada...
+254|Obrigada... de verdade... Junpei-kun.
+255|A voz chorosa dela parecia penetrar no peito de Junpei.
+256|Com carinho, ele acariciou os cabelos dela.
+257|Encostou o rosto neles. ^Tinham um cheiro que lhe dava saudade.
+258|Está mais calma...?
+259|Estou...
+260|Mas, só mais um pouco...
+261|Só mais um pouquinho... me deixa ficar assim.
+262|É que você... é tão... quentinho... Junpei-kun...
+263|...
+264|...
+265|Levou algum tempo até as lágrimas de June secarem.
+266|Por fim...
+267|Quando ela se acalmou, Junpei se afastou com delicadeza.
+269|...
+270|...
+271|Os dois não trocaram nenhuma palavra.
+272|...
+273|...
+274|Seven e Santa também não disseram nada.
+275|Uma pessoa estava morta.
+276|E tinha morrido naquela sala... ^de um jeito tão cruel...
+277|Era impossível simplesmente pensar em outra coisa.
+278|Sem conseguir afastar aquele ar pesado e sombrio, eles começaram a busca, em completo silêncio.
+279|Os passos dos que se espalhavam pela sala eram arrastados, como se puxassem bolas de chumbo.
+280|...Vou lá também.

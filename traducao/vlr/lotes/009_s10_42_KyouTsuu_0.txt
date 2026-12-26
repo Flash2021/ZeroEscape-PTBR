@@ -1,0 +1,80 @@
+0|Zero|Hooray! Everybunny's finally here!|やあやあ、やっとそろったみたいだね。
+1|Zero|I've been waiting...|待ってたよ。
+2|Sig|So have we!|待ってたのはこっちも同じだ！
+3|Sig|We've got some questions for you, Zero!|ゼロ、教えてくれ！
+4|Sig|Who was that old wo—|あの老婆は一体―――
+5|Zero|AAAARGH!|ああぁ――っ！
+6|Zero|Will all of you please stop bombarding me with questions?|みんなでいっぺんに話さないでくれる？
+7|Sig|All...?|いっぺんに……？
+8|Zero|The other people in the other rooms are asking me stuff just like you are, Siggy.|シグマくん、他の部屋でも同じようにやいのやいの言ってるんだよ。
+9|Zero|I guess you probably can't hear them, since these rooms are completely soundproof, but...|その部屋は完全な防音処置が施されてるから、きみたちには聞こえないだろうけど……。
+10|Zero|B.O. is...especially loud.|特にやかましいのはディオくんだ。
+11|Zero|For real B.O., I need you to shut up.|ディオくん、いい加減おとなしくしてもらえないかな？
+12|Zero|There isn't much time.|時間がないんだよ。
+13|Zero|I've gotta hurry and explain all this stuff or the game'll end before I'm done!|急がないと、ルール説明が終わる前に締め切り時刻になっちゃいそうだ。
+15|Zero|Soooo no more questions from now on!|というわけで、以降質問は禁止としまーす。
+16|Zero|No answers for anybunny, okay? You'll just have to wait.|いちいちみんなの問いかけに答えてるひまはないから、さくさくと進めることにするんだウサー。
+17|Zero|Now! Let's get this party started!|ほいじゃあ始めるよー。
+18|Zero|Let me tail you about the AB Game.|このＡＢゲーム――。
+19|Zero|Since it's a game, you're obviously going to have an opponent...|ゲームである以上は、当然対戦相手がいることになるわけなんだけど、
+20|Zero|...Buuuuut it's not like this is a battle royale where you just fight everybunny.|実はなにも、バトルロイヤル的に全員で戦うってわけじゃあないんだウサ。
+21|Zero|Each round will be a one-on-one battle. Mano-a-mano! Or mano-a-womano.|ひとつひとつのラウンドは個人戦になってる。
+22|Zero|...Well, there are two people in each pair, aren't there?|もっとも『ペアバンの２名を１人と見なした上での個人戦』だけど……。
+23|Zero|So it'll be more of a two-on-one battle I guess!|だから正確に言うと『２対１の戦い』ってことになるね。
+24|Zero|Now, I imagine you're all wondering who your hopponent is going to be. It's actually really easy! You'll be competing against whoever you paired up with to go through the Chromatic Doors.|さて、その対戦相手は誰なのかっていうと『さっきチームを組んで同じ色の扉に入った人物』がそれになる。
+25|Zero|For example: Siggy and Phido paired up with Moony, and went through the magenta door, didn't they?|たとえば【シグマくんとファイくんのペア】は【ソロバンのルナくん】と組んで【紫色の扉】に入ったよね？
+26|Zero|That means that Siggy and Phido will be playing against Moony.|したがって、シグマくんとファイくんの対戦相手は、ルナくんってことになるんだウサ。
+27|Zero|And it goes the other way, too!|もちろん逆も同じ。
+28|Zero|Moony's opponent will be Siggy and Phido.|ルナくんが戦うべき相手はシグマくんとファイくんってことになる。
+29|Zero|Obviously that means Potassium and Cleaver's enemy will be Alas...|同様に、Ｋくんと四葉くんにとっての敵は、アリスくんになり、
+30|Zero|...And B.O. and Quirk's enemy will be Tenmyoldy.|ディオくんクォークくんにとっての敵は天明爺さんになるんだウサ。
+31|Zero|For example: Siggy and Phido paired up with Tenmyoldy, and went through the yellow door, didn't they?|たとえば【シグマくんとファイくんのペア】は【ソロバンの天明爺さん】と組んで【黄色の扉】に入ったよね？
+32|Zero|That means that Siggy and Phido will be playing against Tenmyoldy.|したがって、シグマくんとファイくんの対戦相手は天明爺さんってことになるんだウサ。
+34|Zero|Tenmyoldy's opponent will be Siggy and Phido.|天明爺さんが戦うべき相手はシグマくんとファイくんってことになる。
+35|Zero|Obviously that means Potassium and Cleaver's enemy will be Moony...|同様にＫくんと四葉くんにとっての敵はルナくんになり、
+36|Zero|...And B.O. and Quirk's enemy will be Alas.|ディオくんクォークくんにとっての敵はアリスくんになるんだウサ。
+37|Zero|For example: Siggy and Phido paired up with Alas, and went through the cyan door, didn't they?|たとえば【シグマくんとファイくんのペア】は【ソロバンのアリスくん】と組んで【水色の扉】に入ったよね？
+38|Zero|That means that Siggy and Phido will be playing against Alas.|したがって、シグマくんとファイくんの対戦相手はアリスくんってことになるんだウサ。
+40|Zero|Alas's opponent will be Siggy and Phido.|アリスくんが戦うべき相手はシグマくんとファイくんってことになる。
+41|Zero|Obviously that means Potassium and Cleaver's enemy will be Tenmyoldy...|同様に、Ｋくんと四葉くんにとっての敵は、天明爺さんになり、
+42|Zero|...And B.O. and Quirk's enemy will be Moony.|ディオくんクォークくんにとっての敵はルナくんになるんだウサ。
+43|Zero|Weeeeell I guess "enemy" isn't really the right word, is it?|まあ『敵』っていう言い方は、あんまりふさわしくないかもしれないけど……。
+44|Zero|After all, if you choose "ally," then they're your ally!|お互いに【協力】を選べば『味方』にもなりうるわけで。
+46|Zero|What?|え？
+47|Zero|Don't get it?|意味がわからないって？
+48|Zero|Well, don't worry. Just listen while Zero III explains it all!|大丈夫だよ、ちゃんと説明してあげるから。
+49|Zero|First, I want everybunny to focus on the screen on the device in the back of the room.|まずは奥の装置にあるモニターに注目してもらいたいんだウサ。
+50|Zero|You should see "A: Ally" and "B: Betray" on it. Do you?|【Ａ：協力】【Ｂ：裏切り】って表示されてるよね？
+51|Zero|All you guys have to do is pick! Just pick one of those easy hoptions.|きみたちがすることはたったひとつ――【このうちのどちらかを選ぶこと】
+52|Zero|Your BP will go up or down, depending on what you pick.|その結果によって、きみたちの【ＢＰ＝バングルポイント】は増えたり減ったりすることになるんだウサ。
+53|Zero|It's a little complicated, and some of you are a little slow, so I made this handy chart!|わかりやすいように表にまとめておいたから、とりあえずこれを見てくれたまえー。
+54|Zero|The + and - are from your point of view.|ここにある【＋】や【－】の値は【自分】から見た場合のものね。
+56|Zero|So, let's say you choose "ally," and so does your opponent.|たとえば、自分が【協力】を選び、対戦相手も同じように【協力】を選んだ場合――。
+57|Zero|You'll get 2 BP, and so will they, and you'll all get a nice warm, fuzzy feeling inside.|この場合は、自分のＢＰは【２点】増え、相手のＢＰも同じように【２点】増えることになるんだウサー。
+58|Zero|We call that the "Best Pals" outcome.|なかよしこよしの展開だねぇー。
+59|Zero|Just puts a smile on your face, doesn't it?|ほほえましいなぁー。
+61|Zero|Next is what you get if you choose "ally," but your opponent chooses to betray!|次に、自分は【協力】を選んだのに、対戦相手は【裏切り】を選んじゃった場合――。
+62|Zero|If that happens, you lose 2 BP, and they get 3.|この場合は、自分のＢＰは【２点】減り、逆に相手のＢＰは【３点】も増えることになっちゃうんだウサー。
+63|Zero|We call that the "Stupid Jerkface" outcome.|ひどい相手だよねぇー。
+64|Zero|Somebody did that to me, I'd skin 'em and stew 'em with some taters.|ぼくだったらモチつきのキネで後頭部をぶん殴っちゃうなぁー。
+66|Zero|The third choice is the hopposite of that.|３番目は今の逆。
+67|Zero|It's when you choose "betray," but your nice, innocent opponent chooses "ally."|自分は【裏切り】を選んだにもかかわらず、お人好しの対戦相手が【協力】を選んでくれちゃった場合――。
+68|Zero|This time _you're_ the one who gets 3 BP, and _they're_ the one who loses 2.|この場合は、自分のＢＰには【３点】が加算され、逆に相手のＢＰからは【２点】が引かれることになるんだウサ。
+69|Zero|We call that the "Serves Them Right" outcome.|とはいえ罪悪感なんて覚える必要はないよぉー。
+70|Zero|I mean, what were they thinking? Choosing "ally" was a stupid choice. And there's nothing for you to feel guilty about!|相手がバカなのが悪いのさぁー。
+72|Zero|And finally...|で、最後。
+73|Zero|The very last scenario.|４つめは一番最初に言ったやつの反対になる。
+74|Zero|This is when you choose "betray"...and so does your opponent!|自分が【裏切り】を選び、対戦相手も同じように【裏切り】を選んだ場合――。
+75|Zero|If that happens, neither of you gets or loses anything.|この場合は、自分も相手もＢＰは変わらない。
+76|Zero|Absolutely zero change in BP.|【±０点】だ。
+77|Zero|Ugh. _Boring_.|つまんないよねぇー。
+78|Zero|We call this the "Why Even Bother" outcome.|退屈だよねぇー。
+79|Zero|As the gamemaster here, this is the situation I want to avoid the most!|進行役としては最も避けてもらいたい展開だよぉー。
+80|Zero|You're probably wondering about the pairs, aren't you?|ところで『ペアバンの場合はどうなるのか』って、気になるよね？
+81|Zero|Well, let me explain.|教えよう。
+82|Zero|Remember how I told you that both people in a pair share a destiny? Well, that applies here too.|ここでも２人で１人のルールは適用される。
+83|Zero|The two of you only get one vote.|２人が投じることのできる票は１票のみ。
+84|Zero|You get to choose once between "ally" or "betray."|【協力】か【裏切り】か、選択できるのは１度だけなんだウサ。
+85|Zero|That doesn't mean you split your points, though.|だからといって、さっき話した増減値が２分の１になったりすることはない。
+86|Zero|You both get 3 points, or lose 2 points, or whatever.|【＋３点】は【＋３点】だし【－２点】は【－２点】だ。
+87|Zero|In other words, what you see on this chart is what you get.|要するに、表にあった数値がそのまま２人のＢＰに反映されるってこと。

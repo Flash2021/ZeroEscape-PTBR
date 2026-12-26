@@ -1,0 +1,147 @@
+756||Even the puzzle panel looks similar.|暗証番号の入力パネルも似ている。
+757|Sig|Let's see here...|とりあえず触ってみるか……。
+758|Lun|You did it! ^It unlocked!|シグマさん、やりましたね！ロックが解除されたみたいですよ！
+759|Lun|See if you can open it!|開けてみてください！
+760|Sig|Huh... ^I don't get it.|うーん……わからん。
+761||There are four spots I need to fill.|入力すべきボタンの数は４つ……。
+762||If I put in the right numbers and press enter, it _should_ unlock...|その後エンターを押して、入力したボタンが合っていれば、ロックは解除されると思うんだが……。
+763||Arg... ^Don't we have any clues?|ダメだ……。手がかりが足りないのか？
+764|Lun|Sigma...|シグマさん。
+765|Lun|Do you see the blue clock and the red clock on the top of the panel?|入力パネルの上のところには【青い時計のマーク】と【赤い時計のマーク】が記されていましたよね？
+766|Lun|Don't you think those might be hints?|それがヒントになっているのでは……？
+767|Sig|Oh. ^You might be on to something...|【青い時計のマーク】と【赤い時計のマーク】か……。
+768||There's a blue clock icon and a red clock icon at the top of the panel. ^I think they might be hints...|【青い時計のマーク】と【赤い時計のマーク】……。それらがヒントになっているようだが……。
+769||Damnit. ^How the hell do I solve this?|くそっ……。一体どうすりゃ解けるんだ？
+770|Lun|You know how there's an "H" and an "M" next to the clock icons?|シグマさん、時計のマークの隣には【Ｈ】と【Ｍ】という記号が書いてありましたよね？
+771|Lun|I'm guessing they stand for "hour" and "minute."|この【Ｈ】と【Ｍ】は、おそらく【Hour】と【Minute】/すなわち【時間】と【分】を表わしてると思うんです。
+773|Sig|Oh! I get it!|そうか、なるほど……！
+774|Sig|I should convert the numbers from the clocks into hours and minutes, right?|室内にあった青い時計と赤い時計――。
+776|Lun|Yes, I think so.|ええ、そうだと思います。
+777|Sig|All right, let's give this another shot.|わかった。もう一度やってみよう。
+778|Lun|Sigma...|シグマさん、もしかして……
+779|Lun|Do you not know how to input numbers with this panel?|『入力パネルのどのボタンにどんな数字が割り振られているのか』……それがわからないんじゃないですか？
+781|Lun|It's pretty easy. ^All you have to do is add the number on the left with the number on top.|簡単なことですよ。９つのボタンの左側に記されている数字と、上に記されている数字を、足せばいいんです。
+782|Lun|Let's take the three buttons on the first row, going from the left.|すると１行目にある３つのボタンは、左から順に……
+783|Lun|2 + 1 = 3, ^2 + 13 = 15, ^and 2 + 6 = 8.^¶Right?|２＋１＝【３】２＋13＝【15】２＋６＝【８】/ってことになりますよね？
+784|Lun|You can do the same thing for the second and third rows.|２行目と３行目も、同じように計算すればいいんです。
+785|Lun|17 + 1, 17 + 13, 17 +6^¶4 + 1, 4 +13, 4 + 6|【17＋１】【17＋13】【17＋６】/【４＋１】【４＋13】【４＋６】
+786|Lun|The sum for each of those operations is what that button represents.|これらの足し算の結果が、それぞれのボタンに割り振られた数字になっているんだと思います。
+787|Lun|U-Um... ^Are you still struggling with it?|ちょ、ちょっとシグマさん、まだわからないんですか？
+789|Lun|Okay, well, take the 510 minutes from the blue clock, and convert that to hours and minutes. What do you get?|青い時計に記されていた【510分】を【時間】と【分】に変換すると、何時何分になります？
+790|Sig|8:30...|【８時30分】に……。
+791|Lun|Good. Now if you take the 11400 seconds from the red clock, and convert them into hours and minutes, what do you get?|じゃあ赤い時計に記されていた【11400秒】を、同じように【時間】と【分】に変換すると……？
+792|Sig|3:10...|【３時10分】になるな……。
+793|Lun|So which buttons should you press in what order?|ということは、押すべきボタンと、その順番は？
+794|Sig|That would be 8, 30, 3, 10.|【８】→【30】→【３】→【10】ってことになるのか。
+795|Lun|Well if you've got that figured out, the rest should be easy, right?|そこまでわかってるんだったら、もう簡単でしょう？
+796|Lun|You need to press 2 + 6, 17 + 13, 2 +1, and 4 + 6!|【２＋６】【17＋13】【２＋１】【４＋６】の順番で、各ボタンを押していけばいいんですよ！
+797||Luna says I should press 2 + 6, 17 + 13, 2 +1, and 4 + 6.|ルナは『【２＋６】【17＋13】【２＋１】【４＋６】の順番で、各ボタンを押していけばいい』と言っていた。
+798||That means I need to press the following buttons: Top right, center, top left, bottom right.|ということは【右上→中央→左上→右下】の順にボタンを押していけばいいということになるが……。
+801|Sig|Let's figure out how this works first.|まずは仕組みを調べてみよう。考えるのはそれからだ。
+802|Sig|Excellent! Unlocked!|うし、ロック解除成功、と……。
+803|Phi|Good work. Now open it up.|上出来だ、シグマ。さあ、扉を開けてみよう。
+804|Sig|Damn. ^I don't get it.|チッ……。わけがわからんな……。
+807||Shoot...|まいったな……。
+808||What order am I supposed to press the buttons in?|どのボタンをどの順番で押せばいいんだろう……？
+809|Phi|These buttons are green.|このボタン、緑色をしているな。
+810|Phi|I wonder if that means something.|緑色であることに、なにか意味があるのかもしれん。
+811|Sig|Hm...|緑色、か……。
+812||I don't know which buttons I'm supposed to press.|どのボタンをどの順番で押せばいいのか、わからない。
+813||Phi thinks that the buttons being green might mean something.|ファイは『ボタンが緑色であることに、なにか意味があるのでは？』と言っていたが……。
+814||There are four spots I need to fill. ^The buttons on this pad are green.|入力すべき暗証番号は４桁。ボタンの色は緑色。
+815||Actually... I think I saw a green, four-digit number somewhere...|そう言えばどこかで、緑色で表示された４桁の数字を見たことがあるような気が……。
+816|Phi|You know what number you're supposed to put in here, right?|シグマ、ここに入力すべき４桁の数字……もうわかってるよな？
+817|Sig|Yeah. ^The green numbers we saw on the laptop.|ああ。ノートパソコンに表示された、あの緑の数字のことだろう？
+818|Phi|Then—|だったら――！
+819|Sig|I know, I know.|わかってるって。
+820|Phi|Sigma... Don't tell me...|シグマ、おまえもしかして……
+821|Phi|You don't even know how to enter numbers on this thing, do you?|『入力パネルのどのボタンにどんな数字が割り振られているのか』……それがわからないんじゃないのか？
+823|Phi|It's easy.|簡単なことだよ。
+824|Phi|Take the number on the top and the number to the left, and perform the math operation that's on the button with them.|９つのボタンの左に並んでいる数字と、上に並んでいる数字を、各ボタンの記号の通りに四則演算すればいいんだ。
+825|Phi|So if you take the buttons in the first row from the left, you get...|すると１行目にある３つのボタンは、左から順に……
+826|Phi|5 + 4 = 9, ^5 ÷ 1 = 5, ^and 5 + 2 = 7.^¶Make sense?|５＋４＝【９】５÷１＝【５】５＋２＝【７】/ってことになるだろう？
+827|Phi|The same goes for the second and third rows.|２行目と３行目も同じだ。各ボタンの記号の通りに計算していけばいい。
+828|Phi|0 + 4, 0 x 1, 0 + 2^¶2 x 4, 2 + 1, 2 ÷ 2|【０＋４】【０×１】【０＋２】/【２×４】【２＋１】【２÷２】
+829|Phi|The result of each operation is the value of that button. ^I think.|これらの計算の結果が、それぞれのボタンに割り振られた数字になってるんだ。たぶんな。
+830|Phi|*Sigh* ^You still don't get it?|やれやれ……。まだわからないのか？
+832|Phi|What were the green numbers we saw on the laptop?|ノートパソコンに表示された緑の数字はなんだった？
+833|Sig|7213...|【7213】……。
+834|Phi|Okay.|ということは……
+835|Phi|That means you need to touch the buttons that will give you 7, 2, 1, and 3.|計算の結果が【７】【２】【１】【３】になるようなボタンを、順番に押していけばいいってことになる。
+837||Phi says I need to press the buttons for 7, 2, 1, and 3.|ファイは『計算の結果が【７】【２】【１】【３】になるようなボタンを、順番に押していけばいい』と言っていた。
+838||That probably means I need to press the buttons for 5 + 2, 0 +2, 2 ÷ 2, and 2 +1.|要するに【５＋２】【０＋２】【２÷２】【２＋１】のボタンを順番に押していけ、ということのようだが……。
+839||A shelf.|棚だ。
+841||The case I found the protractor in.|分度器が収納されていたケースだ。
+843||It looks like there's something in the red box.|赤い箱の中に何かが入っているようだ。
+844||Let's see what it is...|箱の物へと手を伸ばし、中に入っていたものをそっと取り出した。
+845||The case that had the compass in it.|コンパスが収納されていたケースだ。
+847||It looks like there's something in the blue box.|青い箱の中に何かが入っているようだ。
+849|Lun|Isn't that the door we came through?|シグマさん、それは私たちが入って来た扉ですよ？
+850|Lun|I don't think there's any point in going back out...|引き返しても意味がありません。ですから……。
+851|Sig|Yeah, you're right.|ああ、わかってるよ。
+852||This is the door we came in through. ^No point in going back out.|俺たちが入ってきた扉だ。引き返しても意味がない。
+853|Lun|What are you doing?|シグマさん、なにをしてるんですか？
+854|Lun|Please hurry up and unlock the door.|早くロックを解除してください。
+855||This is probably the exit. ^If I want to open it...|出口と思しき扉。ここを開くには……。
+856||This is probably the exit. ^It's locked.|出口と思しき扉。ロックがかかっていて開かない。
+860|Sig|I wonder what this room was anyway...|それにしても、結局ここはなんの部屋だったんだろうな？
+861|Lun|Oh? ^You didn't notice?|あれ……？ひょっとしてシグマさん、まだ見てないんですか？
+862|Sig|Notice what?|なにを……？
+863|Lun|The thing on the other side of the glass that looks kind of like a metal octopus.|ガラスの向こうにある、あのタコさんみたいな装置のことですよ。
+864|Lun|I think that maybe that's...an annihilation reactor...|あの装置……たぶん【対消滅反応炉】だと思うんです。
+879|Sig|I guess it doesn't really matter what the octopus is at this point...|まっ、あのタコの化けもんが何者だろうと、今さらどうでもいいことか……。
+880|Sig|We're all done with this room.|この部屋の探索は、もう終わったんだ。
+881|Sig|All we've got to do is insert the key.|あとはこの鍵をここに挿し込めば……。
+884|Sig|Okay, let's go.|さあ、それじゃあいくぞ。
+885|Phi|Yes, let's.|了解だ。
+886|Lun|I agree!|お願いします！
+888||The door's lock. ^It says "LOCK."|扉の開錠装置のようだ。【LOCK】と表示されている。
+889|Sig|Okay, let's go!|よし、それじゃあいくぞ！
+894|Phi|What are you doing?!|シグマ、なにをぐずぐずしている！
+895|Phi|We've got the key!|鍵はもう手に入れただろうが！
+896||The lock for the exit. ^I have the key for it.|鍵穴のついた開錠装置。これに合いそうな鍵を、俺はすでに持っている。
+897|Lun|The lock for the exit. ^It says "LOCK" unfortunately.|扉の開錠装置ですね。表示は【LOCK】になってます。
+898|Phi|This looks just like the one in the crew quarters.|キャビンにあったものと同じだな。鍵穴がついている。
+899|Sig|So we need to look for a key to open it, right?|要するに、キャビンのときと同じように、ここに合う鍵を探せばいいわけだな？
+900|Phi|That would be my guess, yes.|ああ、そうらしいな。
+901||The door's lock. ^It has a keyhole.|扉の開錠装置のようだ。鍵穴がついている。
+906|Lun|A safe.|これ……金庫ですね。
+907|Lun|It looks like the ones I saw in the AB Room and the infirmary.|ＡＢルームや、前に探索した医務室にあったものと同じです。
+908|Sig|So if we put in a password, it should open...|パネルにパスワードを入力すれば開く……。
+909|Sig|Looks like it works the same too.|仕組みも同じみたいだな。
+910|Sig|Piece of cake!|ふっ……。楽勝だぜ！
+911|Sig|Yes! ^It opened!|よし！開いたぞ！
+915|Sig|Damn. ^What am I doing wrong?|ダメだ……。わからん。
+918||No point guessing. ^I need clues.|デタラメに入力しても無駄だろう。手がかりを探そう。
+919|Sig|Okay, let's get our prizes.|さてと、戦利品をあらためさせてもらうとしよう。
+920|Sig|First we've got...|まずこれは……。
+921|Phi|A map.|マップだな。
+922|Lun|It says "FLOOR B."|左上に【FLOOR-B】――【Ｂ階】と書いてあります。
+923|Phi|The one we found in the crew quarters said "FLOOR A."|キャビンで手に入れたマップには【FLOOR-A】――/【Ａ階】と書いてあったな。
+924|Lun|So did the one in the infirmary.|医務室にあったマップも同じです。
+925|Phi|Hm... ^We came down here using an elevator, right?|ふむ……。ところで我々は、エレベータに乗ってこのフロアに下りてきたわけだが……。
+926|Sig|So that would make A the top floor.|すると上の階のほうが【Ａ階】で、下の階のほうが【Ｂ階】ってことになるわけか。
+927|Sig|Seems weird. Don't the numbers usually count up from the bottom floor?|なんだか、ややこしいな……。
+928|Phi|Well, look at it this way: A for "above," B for "below."|そうか？Aboveの【Ａ】……Belowの【Ｂ】と覚えれば楽じゃないか。
+929|Sig|Why does that seem...ominous...|よけい難しくなったような気が……。
+930|Sig|Whatever. ^Moving on.|まあいい。次だ。
+931|Sig|Our next prize is... ^Let's see...|次の戦利品は……えーと……。
+932|Lun|...Key cards.|【カードキー】……ですね。
+933|Phi|They have a moon on them.|月のマークが記されている。ということは……。
+934|Sig|That means these are the moon cards the announcer was talking about!|例のアナウンスで言ってた――【月のカードキー】ってやつだな！
+935|Lun|Now we can play the next AB Game!|じゃあそれを使えば、次のＡＢゲームをすることが……！
+936|Phi|They gave us two, just like with the sun cards.|太陽のときと同じく、カードは２枚あるな。
+937|Phi|I'm a solo, so I'll take one.|１枚はソロバンである私があずかっておこう。
+938|Phi|That's fine with you guys, right?|別にかまわないよな？
+939|Sig|Sure, go for it.|ああ、好きにしろ。
+940|Sig|We've got two other things left... ^I've seen one of them before, but this one...|さてと、残る物体はふたつ……。片方には見覚えがあるが、もうひとつ……こいつはなんだ？
+941|Lun|Is it some kind of input device? ^It has a keyboard on it...|小型の入力端末でしょうか？QWERTY配列のキーがずらりと並んでますね。
+942|Phi|And a cable connected to the top...|頭のところからはケーブルが１本のびてるが……。
+946|Sig|We can worry about that later.|まあ、考えるのは後にしよう。
+947|Sig|Might as well take it with us for now, though.|とりあえずこいつは持って行くとして……。
+948|Sig|And finally...|最後に残ったのは……。
+949|Phi|The key.|【鍵】だな……。
+950|Lun|We can get out now!|これ、出口の【鍵】ですよね、きっと！
+951|Phi|Yeah.|ああ。
+952|Phi|This should unlock the exit.|こいつを使えば、おそらくあの扉を開くことが……。
+953|Phi|No more screwing around! ^Let's move!|さあ、のんびりしている時間はない！行こう！

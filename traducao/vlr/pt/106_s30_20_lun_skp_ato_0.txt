@@ -1,0 +1,350 @@
+0|Espere, Sigma.
+1|Tive uma ideia.
+2|Uma ideia?
+3|Quando conferimos os monitores, há pouco, só prestamos atenção nas imagens ao vivo.
+4|O Tenmyouji, a Clover, o Quark...
+5|...e também o Dio e o K. Era porque estávamos procurando por eles.
+6|Só que as câmeras de vigilância não servem só para isso.
+7|Normalmente, além de ver as imagens do momento, dá para...
+8|Ah, já saquei...!
+9|O passado, né?!
+10|As imagens gravadas no passado!
+11|Se esses dados estiverem guardados em algum lugar, talvez a gente possa ver!
+12|Sim.
+13|Não sei, mas acho que vale a pena tentar.
+14|Beleza, vamos ver!
+15|Se bem que... como é que se faz isso?
+16|Deixe comigo.
+17|Você sabe usar?
+18|A interface deste painel foi feita para ser usada por seres humanos.
+19|E, quando uma coisa é feita para seres humanos...
+20|...quase sempre dá para descobrir como se usa só de ir mexendo nela.
+21|Com um caça, uma máquina de lavar ou um pregador de roupa, no fundo é tudo igual.
+22|É ir mexendo até descobrir o que faz o quê, e então...
+23|Está vendo?
+24|"Dados de vídeo do monitoramento"...
+25|É, parece que é isso mesmo.
+26|Mandou bem, Phi!
+27|Não me elogie.
+28|Assim parece que você é que manda aqui.
+31|Ei, espera aí!
+32|Como assim?!
+33|De cima até embaixo, tá tudo "sem registro"!
+34|Hum...
+35|Vou ver o histórico.
+36|Droga...
+37|Que situação.
+38|Parece que apagaram todos os dados de vídeo... antes de nós chegarmos.
+39|Foi o Zero que apagou?
+40|Provavelmente.
+41|Porque quem executou foi o "Administrator", o administrador.
+42|Tsc...
+43|Me deu esperança à toa...
+44|Se desse pra ver o que as câmeras gravaram, a gente ia saber onde tá todo mundo...
+46|Não só isso.
+47|Talvez também descobríssemos quem cometeu os três assassinatos.
+48|A câmera do quarto 2 deve ter gravado como a Alice e a Luna foram mortas...
+49|...e a do armazém do andar A deve ter filmado o momento em que mataram a idosa.
+50|E digo mais: talvez soubéssemos até quem é o Chefe Zero.
+51|Isso se tivesse ficado gravado o momento em que nos levaram para dentro das Salas AB.
+54|Ei, o que é isto?
+55|Quer que eu abra?
+56|Quero...
+57|O título é "GAULEM Status".
+58|O registro de atividades daqueles robôs...
+59|Lembra? Eu contei lá na despensa.
+60|"Depois da porta verde, havia uma sala com uma fileira de robôs"... É essa a história?
+61|Isso.
+64|Abriu.
+65|É.
+66|Aqui também não sobrou nada...
+67|Parece que não.
+68|Bom, de qualquer jeito, não ia adiantar nada ver o registro de atividades dos GAULEMs...
+69|Não, espera aí...
+70|O que foi?
+71|Tem uma barra de rolagem na direita, né?
+72|Desce ela pra ver.
+73|Eu sabia...
+74|O GAULEM que a gente encontrou, o G-OLM, ainda tá ativo.
+75|Como assim?
+76|Você não contou que esse tal de G-OLM soltou fumaça pela cabeça e caiu?
+77|É.
+78|Só que ele disse que o centro de pensamento dele ficava no computador principal.
+79|Acho que só desligaram o corpo, e o cérebro ficou inteiro. Então...
+81|Escuta, não dá pra ver o registro de atividades dele?
+82|Já estou fazendo isso.
+83|Pronto, abriu.
+84|Então... hum...
+85|Aqui em "dados de acesso"...
+86|Hum...
+87|Os nomes dos arquivos não fazem o menor sentido.
+88|Bom, tudo bem...
+89|Abre qualquer um deles, tanto faz.
+90|Certo.
+91|Isto é...
+92|Foi o que eu pensei.
+93|Deve ser logo depois de o K socar nós dois.
+94|Depois disso, o K vai jogar a gente dentro da porta branca da ponta esquerda.
+95|Olha só, hein?
+96|Viu?
+97|Entendi...
+98|Esta é uma imagem que o G-OLM puxou do computador principal.
+99|O arquivo original foi apagado, mas ela continuou no registro de acessos dele.
+100|É isso aí.
+101|Então, se formos voltando no tempo por estes dados...
+102|É.
+103|Talvez a gente descubra aonde foi todo mundo, quem cometeu os assassinatos e até quem é o Chefe Zero.
+104|Conseguimos!
+105|Grande feito, Sigma!
+106|Já falei pra não me elogiar!
+107|Aliás, eu não fiz quase nada...
+108|A gravação continuou.
+109|A câmera tinha filmado direitinho o K e o Dio pulando para dentro da porta branca da ponta direita.
+110|Ufa...
+111|Parece que os dois estão a salvo.
+112|Agora faltam o Tenmyouji, a Clover e o Quark...
+113|E então, no instante seguinte...
+114|Sem nenhum aviso, a minha vista de repente se retorceu.
+115|Perdi o equilíbrio e cambaleei.
+116|eioqueaconteceusigmavocêestábem...?
+117|(O-O que foi isso, essa voz...?)
+118|asuacaraestápéssimavocêestápálidofeito¶ummortonãoémelhordescansarumpouco?
+119|(É como ouvir uma gravação de voz na velocidade máxima.)
+120|(Por que ela tá falando tão rápido assim?)
+121|(Não dá pra entender nada desse jeito.)
+122|porqueestáparadoaífeitobobooseuolhar¶nãotemfocoparaondevocêestáolhando.
+123|(Os movimentos também são estranhos, dão arrepio.
+124|Parece que eu tô vendo um vídeo acelerado.)
+125|(O que foi que aconteceu, afinal...?)
+126|(Não...
+127|Será que o estranho sou eu...? A minha cabeça?)
+128|(Talvez o meu cérebro esteja processando as informações mais devagar.)
+129|(Vai ver é por isso que tudo na minha frente parece acelerado...)
+130|eirespondasigmaoquedeuemvocêenfim¶descansetemumsofáalideiteumpoucoe......
+131|No final, eu já não entendia absolutamente nada do que ela dizia.
+132|Confuso, pus a mão no peito e fechei os olhos, para organizar os sentimentos.
+135|Depois disso, para mim, passaram-se só alguns segundos.
+136|Quando dei por mim, estava deitado no sofá da sala de monitoramento, olhando para o teto.
+137|Levantei o corpo devagar e olhei em volta.
+138|A Phi estava sentada em frente aos monitores. Deve ter notado que eu tinha acordado, porque se virou e veio até mim.
+139|Você está bem...?
+140|A voz que saiu dos lábios dela tinha voltado ao normal.
+141|Os movimentos também estavam normais...
+142|Não havia nada de estranho.
+143|Soltei um suspiro de alívio.
+144|Tô, tô bem.
+145|Não se preocupa.
+146|É verdade...?
+147|É.
+148|Que bom.
+149|Você ficou tão caído, largado feito um morto, que por um momento eu não soube no que aquilo ia dar...
+150|Tudo bem comigo.
+151|Juro, tudo bem comigo. Juro, tudo bem.
+152|5, 7, 5... Eu disse "caído", e não "haicaído", ouviu?
+153|(He, he...)
+154|Se está assim, acho que não há problema.
+155|É.
+156|Deve ter sido só cansaço.
+157|Também, metido numa coisa destas...
+158|Tomara que seja isso...
+159|Você não pegou... nenhuma doença estranha, pegou?
+160|Por um instante, me lembrei do Radical-6, de que a Alice tinha falado.
+161|Mas eu não queria preocupar a Phi à toa.
+162|Resolvi não falar nada sobre aquilo.
+163|Enfim, você já está até mais corado... Posso ficar tranquila?
+164|Você é insistente, hein, Phi?
+165|Está bem.
+166|Vou acreditar em você.
+167|Aliás, Sigma, descobri uma coisa enquanto você descansava.
+168|Venha.
+169|O que é isto...?
+170|O quarto 2 do alojamento. É a imagem do quarto onde a Alice e a Luna foram encontradas mortas.
+171|Eu a desenterrei do registro de acessos do G-OLM.
+172|De quando é esta imagem...?
+173|Já, já você vai entender.
+174|Ali em cima, na direita, tem uma coisa que parece um contador de tempo, não tem?
+175|Você consegue decifrar?
+176|Não...
+177|É só uma fileira de números sem sentido. Não faço ideia.
+178|Pois é.
+179|Parece que o computador principal deste prédio usa uma unidade de tempo própria.
+180|Os nomes dos arquivos também pareciam seguir essa unidade.
+181|Por isso... só para achar esta gravação já foi um trabalhão.
+182|Opa?
+183|O K apareceu, hein? Entrou no quadro, por baixo da tela.
+185|Sim.
+186|Ele tá olhando a pulseira.
+187|Parece que tá vendo as horas...
+188|Vou pausar e ampliar.
+189|21 minutos...
+190|Resumindo, isto foi quando faltavam 21 minutos pras primeiras portas cromáticas abrirem, né?
+191|Isso.
+192|E essas primeiras portas são... as brancas, né?
+193|Sim, com certeza.
+194|Depois disto, o K sai do quarto e, uns 2 minutos depois, volta comigo e com você.
+195|O K apareceu no armazém do andar A quando faltavam 20 minutos.
+196|Então isto é o K 1 minuto antes.
+197|Sim.
+198|Quer dizer que, até logo antes disto, o K tava tentando reanimar a Luna.
+199|Isso se acreditarmos no que o K disse.
+200|Só por esta imagem, não dá para saber se ele estava mesmo tentando reanimá-la.
+201|Não tem gravação de outro ângulo?
+202|Procurei por toda parte, mas não achei.
+203|Só restou a imagem filmada desta posição.
+204|De todo jeito, o importante aqui é...
+205|...que o antes e o depois da morte da Luna tão gravados aqui. É isso... ^né?
+207|Isso.
+210|Está preparado?
+211|T-Tô...
+212|Certo.
+213|Então vou continuar.
+214|Vou voltar ao começo destes dados, e daí vamos ver tudo na ordem do tempo.
+215|Para facilitar, vamos chamar este ponto de partida de 0h00.
+216|É só um horário fictício, por conveniência.
+217|Tá, beleza.
+218|E esta é a imagem de 0h00.
+219|Não tem ninguém...
+220|Sim.
+221|A partir daqui, por mais ou menos 1 minuto, a imagem continua sem ninguém.
+222|Espera...
+223|Como é que você sabe que é 1 minuto?
+224|Por causa disto.
+225|Ah, a ampulheta que a gente usou agora há pouco...
+226|Isso...
+227|Passei a gravação na velocidade normal e marquei o tempo com esta ampulheta.
+228|Por isso eu já sei o que aconteceu e quantos minutos depois, contando a partir de 0h00.
+229|Saquei.
+230|Hum...?
+231|Entrou alguém...
+232|A Luna!
+233|E quem tá atrás dela é a Clover?!
+234|Sim.
+235|Esta é a imagem de 0h01.
+236|Aliás, nessa hora, eu e você estávamos falando com o Dio no armazém do andar B.
+237|Depois você pode fazer a conta para trás e conferir.
+238|O que é isso?
+239|Começaram a brigar?
+240|Não, tá mais pra Clover despejando tudo em cima dela.
+241|A Luna só tá ouvindo, calada...
+242|Sim.
+243|E a voz?
+244|O som não foi gravado?
+245|Quer ouvir?
+246|O que é isso...?
+247|Não sei.
+248|Parece que os dados do som foram convertidos em alguma outra coisa...
+249|Assim não dá pra entender nada do que elas tão falando.
+252|Bom...
+253|Vou acelerar, está bem?
+254|Hã...?
+255|Depois disto, por um tempo, não há nenhuma mudança. A Clover só continua cobrando explicações.
+256|A situação muda de repente 9 minutos depois de as duas entrarem, às 0h10.
+257|Aqui.
+258|Ei!
+259|As duas sumiram da tela!
+260|A Clover ia avançando aos poucos, e a Luna, acuada, recuou até sair da imagem...
+261|Em seguida, a Clover também saiu do quadro, por baixo da tela.
+262|E a imagem de outro ângulo...? Ah, é, você acabou de dizer que não tem...
+263|Sim.
+264|Só achei esta.
+265|Mas, vendo o que vem depois, acho que dá para ter uma boa ideia do que aconteceu nessa hora.
+268|A Clover... foi embora...
+269|Ela parecia meio afobada...
+270|É verdade.
+271|Esta cena é de mais ou menos 1 minuto e 40 segundos depois de as duas saírem do quadro. Às 0h11 e 40 segundos.
+272|Só a Clover saiu.
+273|A Luna continua no quarto.
+274|Quer dizer que...
+275|Calma, espere.
+276|Vamos deixar as deduções para depois de ver tudo.
+277|0h12. Agora entra outra pessoa, como se as duas trocassem de lugar.
+278|O Dio...
+281|Sumiu da imagem também.
+282|Saiu do quadro, por baixo da tela.
+283|O que é que ele tá fazendo...?
+284|Ao certo, eu não sei.
+285|Mas não há dúvida de que ele estava fazendo alguma coisa que não queria que soubéssemos.
+286|Por quê...?
+287|Em frente às portas brancas, quando você perguntou do Quark, ele respondeu assim.
+288|E eu lá vou saber?!
+289|Eu fiquei aqui o tempo todo desde aquela hora!
+290|Ou seja, ele tava mentindo.
+291|Ele não ficou o tempo todo no armazém do andar B. Depois que a gente se separou, ele veio pro quarto 2...
+292|Isso.
+293|Se mentiu, é porque tinha um motivo.
+294|Devia ter alguma culpa no cartório.
+295|E essa "culpa no cartório" vem do que ele fez nessa hora...?
+296|Acho que sim.
+297|Saiu.
+298|Parecia que tava com pressa.
+299|Talvez tenha ouvido um barulho.
+300|Um barulho...?
+301|O som da porta ciano se abrindo.
+302|10 segundos depois de o Dio sair, aparece... a quarta pessoa.
+303|No nosso horário fictício, isso é às 0h13 e 10 segundos.
+304|O K...
+305|Saquei.
+306|O Dio ouviu o K abrir a porta ciano e saiu correndo, afobado.
+307|Devia ser porque não queria que soubessem da tal culpa no cartório.
+310|Bom, o K sumiu.
+311|É, igual aos outros: saiu do quadro, por baixo da tela.
+312|Se o que o K disse estiver certo, foi a partir daqui que ele começou a tentar reanimar a Luna...
+313|E, de fato, nos próximos 16 minutos não acontece nada.
+314|A imagem vai seguindo sem ninguém, sem nenhuma mudança.
+315|Então... vou acelerar, está bem?
+316|Beleza.
+319|Certo, é por aqui.
+320|Vou voltar para a velocidade normal.
+321|Daqui a pouco vai aparecer na tela uma imagem que você já viu.
+322|O K entra no quadro, por baixo...
+323|Ele olha as horas na pulseira.
+324|Ah, é...?
+325|É aqui que se liga com a imagem que a gente viu no começo, né?
+326|Isso.
+327|Faltam 21 minutos para as primeiras portas brancas abrirem...
+328|No horário fictício, são 0h29.
+329|E, 1 minuto depois, às 0h30, o K vai para o armazém do andar A.
+330|E é lá que ele conta pra gente que a Luna morreu...
+333|Era isso que eu queria lhe mostrar.
+334|O que eu disse que tinha descoberto também está todo aí.
+335|Mais exatamente...
+336|...quem matou a Luna... né?
+337|Não dá para afirmar.
+338|Só estas imagens não bastam como prova.
+339|Mas acho que dá para dizer quem é o mais provável.
+340|Quem você acha que foi...?
+341|Organizei na cabeça tudo o que tinha visto na gravação.
+342|0h01: a Clover e a Luna entram.
+343|Logo depois, por uns 9 minutos, a câmera registra a Clover cobrando explicações da Luna, furiosa.
+344|0h10: as duas somem. Saem do quadro, por baixo da tela.
+346|0h11 e 40 segundos: a Clover vai embora.
+347|0h12: o Dio entra.
+348|Logo ele também sai do quadro.
+349|Supõe-se que, enquanto isso, ele tenha feito alguma coisa que explique a tal culpa no cartório.
+350|0h13: o Dio vai embora.
+351|0h13 e 10 segundos: o K entra.
+352|Como os outros, ele some da vista da câmera.
+353|A partir daí, por uns 16 minutos, a imagem continua sem ninguém.
+354|0h29: o K entra no quadro.
+355|Olha a pulseira.
+356|O visor mostra "00:21". É o tempo que falta para as primeiras portas brancas abrirem.
+359|Então eu disse:
+360|Quem matou a Luna deve ter sido...
+361|...a Clover.
+362|Por que você acha isso?
+363|Quando a Clover saiu do quarto, a Luna talvez ainda estivesse viva.
+364|Então não dá para descartar que o Dio, que veio depois, ou o K a tenham matado.
+365|...o Dio.
+366|Por que você acha isso?
+367|Porque não tem dúvida de que ele fez alguma coisa naquele quarto pra ter culpa no cartório.
+368|E essa coisa seria ter matado a Luna?
+369|Isso.
+370|Hum...
+371|É um argumento fraco...
+372|Então quem você acha que foi?
+373|Por enquanto, a mais provável é... a Clover.
+374|Por quê?
+375|Quando a Clover saiu do quarto, a Luna talvez ainda estivesse viva.
+376|Então não dá pra descartar que o Dio, que veio depois, ou o K tenham matado ela, dá?
+377|...o K.
+378|Por que você acha isso?

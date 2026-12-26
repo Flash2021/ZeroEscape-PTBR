@@ -1,0 +1,37 @@
+3|Phi|Yeah, looks like it...|ああ、確かに……。
+4|Sig|I wonder what this thing is?|この装置はなんだろう？
+6|Phi|It's got a lever...|レバーがついてるな。
+7|Phi|Try pulling it, Sigma.|シグマ、下げてみてくれ。
+8|Sig|Why should I—|なんで俺が―――
+9|Phi|It might be dangerous.|もしかしたら危険なものかもしれないだろう？
+10|Phi|Maybe it'll trigger an explosion?|下げた瞬間に『ドカーン！』とか
+11|Phi|Or possibly it shocks you when you pull it?|『ビリビリビリッ！』とか、
+12|Phi|Who knows.|そういうことになるかもしれん。
+13|Sig|Right.|そうか。
+14|Sig|Then I have no choice.|だったら仕方がないな。
+15|Sig|...Did you really think I'd say that, you heartless monster?!|って言うとでも思ったか、この薄情女め！
+16|Sig|There's nothing on either side, is there?|胸の内側まで薄っぺらいんだな、おまえは……。
+17|Phi|What's that supposed mean?|どういう意味だよ。
+18|Sig|Ah, sorry for the confusion: I was talking about your breasts.|『外側も薄っぺらいのに』って意味だよ。
+19|Phi|Guh...|ムカッ……。
+20|Phi|It's called dressing modestly! I'll have you know I'm a C cup!|こう見えてもＣカップなんだからな！
+21|Sig|If you're a C cup, I'm packing twelve inches!|嘘つけ！
+22|nov|We continued in that vein for some time, until...|などと、くだらないやり取りをしているあいだに……。
+23|Sig|...Huh?|……へ？
+24|Phi|...What?|……は？
+25|Lun|Eh he he...|えへっ。
+26|Lun|It sounded like you two might take a while, so I pulled the lever.|なんだか長くなりそうなので、レバー下げちゃいました。
+27|Lun|Is that okay?|いけませんでしたか？
+30|Phi|Only the one on the left opened...|開いたのは、左手の扉だけか……。
+31|Sig|The others are still shut tight.|他の扉は……無反応だな。
+32|Lun|Well, we should get going anyway.|とにかく、先へ進んでみましょう。
+34|Sig|Yup.|そうだな。
+35|Sig|What is this place...?|なんだ、ここは……。
+36|Lun|It looks like some kind of control room...|なにかの制御室、みたいですけど……。
+37|Phi|I can see a huge machine of some sort on the other side of this window.|ガラスの向こうに、大きな機械が見えるな。
+38|Phi|Maybe a generator...?|発電機かなにかか……？
+42|Sig|Right, well, let's split up and look around.|とにかく、手分けして室内を調べてみよう。
+43|Lun|We need cards with the moon on them for the next AB Game, right?|確か、次のＡＢゲームを行なうには【月のマークが記されたカードキー】が必要なんでしたよね？
+44|Sig|Yeah.|ああ、そうだったな。
+45|Sig|They're probably in this room somewhere.|もしかしたらこの部屋のどこかに、そいつがあるのかもしれない。
+46|Phi|Then let's get started!|よし、それでは捜索開始だ！

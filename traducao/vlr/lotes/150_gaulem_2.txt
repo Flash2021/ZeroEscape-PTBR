@@ -1,0 +1,153 @@
+719|Sig|Robots...|ロボット……か……。
+720|Sig|Huh? ^That's odd... ^Why won't it fit?|あれ？おかしいな……。嵌らないぞ。
+721|Ali|The star-shaped block?|その星型のブロックのこと？
+722|Sig|Yeah. ^It's the same shape and everything.|そうだ。形はまったく同じなんだが……。
+723|Ali|Well, maybe it's not the right size.|だったら、大きさが違うんじゃない？
+724|Sig|I guess so. ^It looks like this block is a little too big to fit.|ああ、どうやらそうらしい。このブロックのほうが、窪みよりもひとまわり大きいみたいだ。
+725||No good. ^Doesn't matter how many times I try, it won't fit. ^Maybe it goes somewhere else?|ダメだ……。何度やっても嵌らない。この星型のブロックは別の場所で使うのか……？
+726||There's a star-shaped slot in the wall. ^I probably need to fit something into it.|壁に星型の窪みがある。おそらく同じ形をしたなにかを嵌めるのだと思うが……。
+727|Sig|I never thought this was actually a platform for robots...|まさか、こいつらを設置するための台だったとは……。
+728||A platform for robots.|ロボットを設置するための台だ。
+729|Sig|This kind of looks like a stage...|なんだろう、このステージみたいなものは……。
+730|Ali|Yeah, like for disco.|ディスコのお立ち台みたいね。
+731|Sig|Really? Disco?|古っ。
+732|Lun|What's disco?|なんですか？ディスコのお立ち台って……。
+733|Ali|Wh-Who knows? Not me!|さ、さあ～、なにかしら……？
+734|Ali|Ha ha ha ha ha ha ha...|あははははははっ……。
+735||Both sides of the room have a long platform that looks kind of like a stage.|部屋の両脇にステージのようなものがある。
+736||One of the robot's eyes is glowing red.|ロボットの片目に赤い光が灯っている。
+737||The robot's right eye is glowing red.^¶By "right eye," I mean the eye on the right side from my perspective.|ロボットの【右側の目】に赤い光が灯っている。/右側というのは『こちらから見て』という意味だ。
+738||When I look into its eye, I can see a "B."|その瞳の奥をのぞき込むと【Ｂ】という文字が……。
+739||The robot's right eye is glowing red.^¶Deep inside it I can see the letter "B."|ロボットの【右側の目】に赤い光が灯っている。/その瞳の奥をのぞき込むと【Ｂ】という文字が……。
+743|Sig|This one's wearing boxers...|なあ、こいつがはいてるのって、トランクスだよな？
+744|Ali|Y-Yeah, looks like it...|え、ええ、そうみたいね……。
+745|Lun|Why would a robot be wearing underwear?|なんでロボットがトランクスなんかはいてるんでしょう？
+746|Sig|Maybe he's, uh, hiding something.|もしかして、見られちゃマズいものがついてるとか……。
+747|Lun|Hiding what, though?|見られちゃ……マズいもの？
+748|Lun|Like a diary or something?|それって、小学校の卒業文集とか……？
+749|Sig|Why the hell would you hide a diary in your crotch?!|そんなもん股間にぶら下げてどうすんだよ！
+750|Lun|Okay, well, maybe he's got a hose or something.|だったら、蛇口みたいなものでしょうか。
+751|Sig|Whoa, damn, way to cut to the chase there...|おいおい、いきなり核心をついてきたな……。
+752|Ali|Whatever. We'll know as soon as we get them off.|とにかく、ついてるかどうかは、これをひっぺがしてみればわかるわ。
+753|Ali|Remove these shorts of obfuscation and let us gaze upon it—this so-called "hose"!|さあ、拝ませてもらおうじゃないの！/彼の蛇口とやらを！
+754|Sig|Aren't you getting a little too excited about this?|おまえ、なにをそんなに力んでるんだ？
+755||The robot is wearing boxers. ^I should probably take them off. ^For...science...|このロボットはトランクスをはいている。とにかく脱がせてみよう。
+756||Both of this robot's eyes are dark.|ロボットの両目は暗いままだ。
+758|Ali|Is that it? ^It looks just like the other robots.|なーんだ。結局他のロボットと同じじゃない。
+759|Ali|That's a letdown...|期待して損しちゃった……。
+760|Sig|What the hell were you hoping for?|なにを期待してたんだ、おまえは……。
+761||Both of the robot's eyes are glowing red.|ロボットの両目に赤い光が灯っている。
+762||Both of the robot's eye are glowing red.^¶Deep inside them I can see the letters "E" and "A"...|ロボットの【両目】に赤い光が灯っている。左右それぞれの瞳をのぞき込むと【Ｅ】【Ａ】という文字が……。
+764||The robot's right eye is glowing red.^¶Deep inside it I can see the letter "C."|ロボットの【右側の目】に赤い光が灯っている。/その瞳の奥をのぞき込むと【Ｃ】という文字が……。
+767||The robot's left eye is glowing red.^¶By "left eye," I mean the eye on the left side from my perspective.|ロボットの【左側の目】に赤い光が灯っている。/左側というのは『こちらから見て』という意味だ。
+768||Deep inside the eye I can see the letter "O."|その瞳の奥をのぞき込むと【Ｏ】という文字が……。
+769||The robot's left eye is glowing red.^¶Deep inside it I can see the letter "O."|ロボットの【左側の目】に赤い光が灯っている。/その瞳の奥をのぞき込むと【Ｏ】という文字が……。
+771||The robot's left eye is glowing red.^¶Deep inside it I can see the letter "N."|ロボットの【左側の目】に赤い光が灯っている。/その瞳の奥をのぞき込むと【Ｎ】という文字が……。
+774||The robot's right eye is glowing red.^¶Deep inside it I can see the letter "O."|ロボットの【右側の目】に赤い光が灯っている。/その瞳の奥をのぞき込むと【Ｏ】という文字が……。
+777||The robot's left eye is glowing red.^¶Deep inside it I can see the letter "F."|ロボットの【左側の目】に赤い光が灯っている。/その瞳の奥をのぞき込むと【Ｆ】という文字が……。
+779|Ali|Hey, this one's got something...|ねえ、このロボット、なにか持ってるわよ？
+780|Lun|He's holding something in his right hand... ^I wonder what it is?|右手に赤いものを握ってますね。なんでしょう？
+781||There's something red in its right hand.|ロボットの右手が【赤いもの】を握っている。
+785||The robot's right eye is glowing red.^¶Deep inside it I can see the letter "H."|ロボットの【右側の目】に赤い光が灯っている。/その瞳の奥をのぞき込むと【Ｈ】という文字が……。
+791||Both of the robot's eye are glowing red.^¶Deep inside them I can see the letters "P" and "E"...|ロボットの【両目】に赤い光が灯っている。左右それぞれの瞳をのぞき込むと【Ｐ】【Ｅ】という文字が……。
+792|Ali|I know I'm repeating myself here, but what the hell are these things?|ねえ、繰り返しになるけど、こいつらは一体なんなの？
+793|Sig|They're robots. I told you.|だからロボットだって言ってるだろう。
+794|Ali|So what, is this some sort of secret military R&D lab?|だったらここは、軍かなにかの極秘研究施設ってこと？
+795|Lun|Why would you think that?!|どうしてそうなるんですか？
+796|Ali|Isn't it obvious? ^These things are weapons.|決まってるじゃない。こいつらが兵器として作られたものだってことは明らかだわ。
+797|Sig|You don't know that.|そうとは限らんだろう。
+798|Ali|What, are you gonna say these are built for housework?|だったらなに？お手伝いロボット？
+799|Ali|Sure, I can see people buying monstrous metal skeletons to stalk their house, vacuuming rooms, folding clothes, and rocking children to sleep.|こんな姿形で赤ん坊をおんぶしながら、部屋に掃除機をかけたり、洗濯物を干してくれたりするって言うの？
+801|Lun|I don't think all of these robots are here just to scare us, or surprise us, or something.|いずれにせよ、これはもうイタズラとかなんとかってレベルじゃないですよね……。
+802|Lun|This just seems like an awful lot of work to go to just to get a reaction out of us, you know?|ただ私たちをからかうためだけに、こんな大仕掛けを施したとは考えられません。
+803|Ali|Yeah... ^You have a point.|そうね……。もはや認めざるをえないわ……。
+804|Ali|These are definitely real robots.|彼らが本物のロボットだって……。
+805||There are a bunch of kind of creepy-looking robots lined up along either side of the room. ^They appeared to have been powered on, but they haven't moved at all.|不気味な姿形をしたロボットがずらりと並んでいる。電源が切れているのか、ぴくりとも動かない。
+806|Sig|All right, here goes...|よし、それじゃあこいつを……。
+807|Lun|Aaaah!|キャーッ！
+808|Sig|Luna, I haven't done anything yet. ^He's still decent.|ルナ、まだだ。まだ脱がしてない。
+810|Sig|Besides, when you covered your face you opened your fingers so you could see out.|それから、今手の平で顔を覆ったとき、中指と薬指のあいだが開いてたぞ？
+811|Sig|How old _are_ you?|女子小学生か、おまえは……。
+812|Lun|He he he...|えへへっ……。
+813|Ali|Argh! You two are driving me nuts!|あー、もう、じれったいなぁ！
+814|Ali|I'll just take them off!|だったら私が脱がすわよ！
+816|Ali|Hi-ya!|せーの……ほりゃ！
+817|Ali|What are you doing?!|シグマ、どこに行くつもり？
+818|Ali|That's the door we came in through. ^There's no point to going back out it.|それは私たちが入って来た扉よ？引き返しても意味がないわ。
+819|Ali|All you're going to find is the closed Chromatic Door.|来た道をたどっていっても、その先にあるのは閉ざされた/ＣＤだけだし……。
+820|Ali|You _do_ know that, right?|わかってるでしょう？
+822|Lun|U-Um... ^Sigma?|あ、あの……シグマさん……。
+823|Lun|Could you please hurry up?|早くロックのほうを……。
+827|Sig|You guys ready? ^I'm gonna open the door!|いいか？扉を開くぞ？
+829|Ali|I'm all set.|準備万端よ。よろしく頼むわ。
+830|Sig|Okay, here we go.|それじゃあいこう。
+833|Ali|What are you screwing around for?|シグマ、なにぐずぐずしてるのよ！
+834|Ali|You've already got the key, right?|鍵はもう手に入れたでしょう！？
+837||Nothing's happening.|無反応だ。
+838|Sig|Huh? ^There's a button up here.|ん？上にボタンがついてるな。
+839|Lun|Then maybe you should press it.|押してみてください。
+840|Sig|Right.|ああ、わかった。
+841|Sig|Here...goes!|ポチっとな。
+844|Lun|This is a safe, right?|これって……金庫ですよね？
+845|Lun|It looks like the ones in the AB Rooms and the lounge.|ＡＢルームや、前に探索したラウンジにあったのと同じものだと思います。
+846|Ali|Yeah.|ええ、そうみたいね。
+847|Ali|This one is embedded in the table, but the door looks the same...|台の中に埋まってるけど、扉は一緒だし……。
+848|Sig|It probably works like the others too, then.|ってことは、仕組みも同じか。
+849|Sig|We just need a password to open it, right?|パネルにパスワードを入力すればいいんだな？
+850|Lun|You did it! ^Good work!|やった！開きましたよ、シグマさん！
+851|Ali|Hmph. ^Well done.|ふむ。ご苦労。
+852|Sig|What's with the attitude?|なんだよ、その上から目線は……。
+853|Ali|Never mind that.|まあ、いいじゃない。
+854|Ali|Let's just see what's inside.|それよりも早く中を調べましょう？
+855|Lun|Oh! It opened again!|あ、また開きましたよ！
+856|Ali|I wonder what's inside this time?|今度はなにが入ってるのかしら……？
+861||No point in just guessing. ^I need more information.|デタラメに入力しても無駄だろう。手がかりを探そう。
+862|Ali|There's a lot of stuff in here.|なんだかいろいろと詰め込まれてるわね。
+863|Sig|That's good, isn't it? ^Better than having nothing, at least.|ありがたいじゃないか。なにも入ってないよりは遥かにマシだ。
+864|Lun|Let's go through them one by one.|順番に取り出していきましょう。
+865|Lun|First we've got...|まずこれは……。
+867|Ali|It says "FLOOR B."|左上に【FLOOR-B】――【Ｂ階】って書いてあるわ。
+868|Lun|The map we found in the lounge said "FLOOR A" on it.|ラウンジで手に入れたマップには【FLOOR-A】――/【Ａ階】と記されていました。
+869|Ali|Well, we took the elevator _down_ to get here, so...|ってことは、上の階のほうが【Ａ階】で、下の階のほうが【Ｂ階】ってことになるわね。
+870|Ali|Floor A must be the upper floor.|私たちはエレベータに乗って、このフロアに下りてきたわけで……。
+871|Sig|Yeah.|ああ、そうなるな。
+872|Ali|Keep going. ^There's still a lot in there.|続けましょう。他にもまだたくさん入ってるわ。
+873|Ali|These must be...|これはたぶん……。
+874|Sig|Key cards.|【カードキー】だな……。
+875|Lun|They have a picture of the moon on them.|月のマークが描いてありますね。ってことは……。
+876|Sig|This must be what the announcer was talking about, then.|例のアナウンスで言ってた――【月のカードキー】ってやつか。
+877|Ali|And we've got two of them, just like with the sun cards.|太陽のときと同じで、カードは２枚あるわね。
+878|Sig|You should take one, Luna.|ルナ……１枚持っていけ。
+879|Lun|Huh? ^Why?|え？どうしてですか……？
+880|Sig|You're a solo. ^Alice and I can keep the other one.|おまえはソロバンだからだよ。俺とアリスで１枚持っておくから、おまえはもう１枚を……。
+881|Lun|O-Oh, of course. ^Thank you.|わ、わかりました。では遠慮なく……。
+882|Sig|All right, what's next?|さてと……。次はなんだ？
+883|Ali|Looks like a note.|１枚のメモ紙ね。なにか書いてあるわ。
+885||"Not voting is not an hoption."|『ＡＢゲームのあるラウンドにおいて、対戦相手となるペアバン・ソロバンの双方が、
+886||"If both parties refuse to vote,|【未投票】のまま締め切り時刻を迎えてしまった場合、その双方には【ペナルティ】が科せられちゃうんだウサ』
+887||then _everybunny_ gets penalized!"|『言い換えると、ペアバン・ソロバンの両者のうち、
+888||"In other words, one person out of every color group of three _has_ to vote."|【少なくともどちらか一方は、必ず投票を行なわなければならない】ってことになるんだウサ』
+889|Lun|So all three of us can't abstain.|要するに、私たち３人が全員で棄権することはできないってことですね……。
+890|Lun|There has to be at least one vote.|必ず誰かが投票しないと……。
+891|Sig|Why would there be a rule like that, though? It seems...pointless.|だが、どうしてわざわざそんなことを……。
+892|Lun|I think Zero Sr. wants to make sure people are actually _playing_ the game, regardless of the situation.|ゼロボスは、どんな状況になろうとゲームを続行させるつもりなんだと思います。
+893|Ali|What sort of situation are you talking about?|なによ、その状況って……？
+894|Lun|Well... ^It could be anything, really.|それは……わかりませんが……。
+898|Ali|Whatever. ^We've only got two things left.|まあいいわ。残る物体はあとふたつ。
+899|Ali|What's this thing...?|これはなにかしら……？
+900|Lun|It looks like some sort of plug or key...|特殊な形状の【プラグ】みたいですね……。
+901|Lun|I'd guess you insert it into something and twist.|どこかに挿してひねるための道具だと思います。
+902|Sig|Did you see anything in here that it could fit into?|じゃあ、この部屋のどこかにこいつの挿し込み口が？
+903|Ali|Even if we did, does it really matter at this point?|あったとしても、もう関係ないでしょ？
+904|Sig|What?|どうして？
+905|Ali|Look in the safe. ^What's the last thing in there?|金庫の中を見て？最後に残ったものはなに？
+906|Sig|A key.|【鍵】か……。
+907|Lun|Is that the key to the exit?!|これってもしかして、出口の【鍵】……！？
+908|Ali|Pretty sure it is.|ええ、間違いないと思うわ。
+909|Ali|We can get out now.|これを使えばきっと、あの扉を開くことが……。
+910|Sig|Awesome! Let's—|よし、それじゃあ――！
+911|Lun|Wait!|あ、待ってください！
+912|Lun|What should we do about the plug?|この【プラグ】はどうしましょう……？
+913|Ali|Um... ^Fine, I guess I'll hold onto it.|えーと……そうね、私があずかっておくわ。
+914|Ali|I doubt we'll need it, but you never know...|特に必要ないと思うけど、念のため……。
+915|Sig|Sounds good. Let's go!|さあ、行こう！

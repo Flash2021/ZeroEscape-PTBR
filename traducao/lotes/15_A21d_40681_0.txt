@@ -1,0 +1,330 @@
+0|四葉|You think we should go back?|戻ろうか。
+1|淳平|Yeah, I think that's probably best.|ああ、そうだな。
+2||Clover nodded, and left.|四葉が部屋を出て行く。
+3||Junpei was about to follow her when he realized that Seven wasn't following suit.|淳平も後に続こうと思い、ドアのほうに向かったのだが……
+4|セブン|Hm...?|ん……？　
+6|淳平|Hey, Seven, what's up?|おい、どうしたんだよ、セブン。
+7|セブン|Oh...well...|ん……ああ、ちょっとな。
+8||He looked up at Junpei distractedly, and then back down at the brown bottle he held cupped in his large hands.|セブンの手にはなにか、茶色いものが握られていた。
+10|淳平|Is that...a medicine bottle?|それ……薬のビンか？　
+11|セブン|I got curious about it. Here.|ちょっと気になってな……ほらよ。
+12||In response, Seven tossed the bottle gently to Junpei.|淳平がたずねると、セブンはその茶色いビンをふわりと投げて寄こした。
+13||He caught it, and twisted it around to read the label.|淳平はそれをパシッとつかみ、側面に貼られたラベルのところに目を向けた。
+14|淳平|Ethylenediamine tartrate?|Ethylene Diamine Tartrate？？？　
+15|セブン|Yeah, that's right, it's EDT.|Ｅ"Ｔ――酒石酸エチレンジアミンのことだ。
+16|淳平|What kind of medicine is that?|なんの薬だ？　
+17|セブン|It's not medicine. I think it's an industrial-strength detergent.|医薬品じゃねえ。確か工業用の清浄剤かなにかだったはずだ。
+18|淳平|Why would they have something like that here?|どうしてそんなものがここに……？　
+19|セブン|Well, probably to clean stuff up.|なにかを浄化するためだろう。
+20|淳平|Clean ⑳f2.what⑳f0. up?|なにかって、なにを？　
+21|セブン|Fuck if I know. Still...|さあな。だが少なくとも……
+22|セブン|It looks like it's cleaned my brain up.|俺の頭ん中は、ほんの少しだけ浄化してくれたみたいだぜ？　
+23||Junpei looked up from the bottle.|淳平はゆっくりと顔をあげてたずねた。
+24|淳平|You remember something?|なにか思い出したのか？　
+25|セブン|Yeah.|ああ。
+26||Seven nodded, slowly, and spoke.|セブンは静かにうなずいて語り始めた。
+27|セブン|Well, I remember a story about EDT.|思い出したのは、Ｅ"Ｔにまつわるこんな話だ。
+28|セブン|It happened about 50 years ago.|今から半世紀以上も前のことになる。
+29|セブン|There was this factory, somewhere in America, making big old EDT crystals.|アメリカのとある工場で、Ｅ"Ｔの巨大な結晶を作っていた。
+30|セブン|They were makin' it to sell as an industrial-strength cleaner, like I told you before.|目的は、さっきも言ったが、工業用の清浄剤として売るためだ。
+31|セブン|But...|ところが…………。
+32|セブン|A year after the factory started up...|その工場が稼動を始めてから１年後のある日……。
+33|セブン|Somethin' strange started happening with the crystals they were building.|タンクの中で生成していたこの結晶に、奇妙な異変が現われ始めた。
+34|セブン|Water molecules started attaching themselves to the EDT crystals. This made 'em into a sort of mutation of the original crystals, called a "hydrate".|Ｅ"Ｔに水の分子がひとつだけくっついた、いわゆる水和物と呼ばれる結晶ができるようになってしまったんだ。
+35|セブン|Once the crystal turns into a hydrate, though, it's useless as a cleaner. ^The factory had to just dump the crystals--as a hydrate, they were useless.|こうなってしまうと、もはや清浄剤としては役に立たない。^工場は出来た結晶を廃棄処分にせざるをえなかった。
+36|セブン|But it didn't end there.|だが……話はそれだけでは終わらない。
+37|セブン|After that day, the same thing started happening in EDT factories everywhere, even ones nowhere near that first American factory.|この日を境にして、距離をへだてた別の工場でも、同じ現象があらわれるようになった。
+38|セブン|They'd been making crystals the same way, with the same materials and the same equipment and environment.|今までとまったく同じ手順で、まったく同じ材料を使って、まったく同じ環境のもとで、生成していたにもかかわらず、
+39|セブン|But now, all of a sudden, every single crystal they formed turned into a hydrate.|できあがったものはどれもこれも水和物の結晶ばかりで……
+40|セブン|In fact, ever since that day, no factory anywhere has been able to make a pure EDT crystal.|それからというもの、世界各地のありとあらゆる工場で純粋なＥ"Ｔの結晶は一切作れなくなってしまったらしい。
+41|セブン|Even in EDT research done years before, they'd never gotten a hydrate.|それまでは、研究期間も含めて、そんな現象は一度たりとも発生したことはなかったのに……。
+42|セブン|But after it happened at the first factory, it just...spread...|最初の工場でそれが生み出されたとたん……まるで……
+43|セブン|It was like... Man, how do you say it...|まるで……なんて言やぁいいんだ……？　
+44|*|⑳C5│You heard the ice-9 story⑳C0|⑳C5│Ｉｃｅ９の話を聞いている⑳C0
+45|*|⑳C5│Didn't hear the ice-9 story⑳C0|⑳C5│Ｉｃｅ９の話を聞いてない⑳C0
+46|*|⑳C5│Go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+47|淳平|"Like the molecules were communicating with one another."|『あたかも物質同士が互いにささやきあっているかのように……』
+48|淳平|"Transmitting information in a way humans couldn't perceive..."|『目には見えないなにかで情報を伝えあっているかのように……』
+49|淳平|"This phenomena spread throughout the world." ...Right?|『その現象はまたたく間に世界各地へと広がっていった』――だろ？　
+50||Junpei looked up at Seven with half a smirk.|淳平は推しはかって言った。
+51||Seven stared at him, dumbfounded.|するとセブンはきょとんとした顔をして……
+52|セブン|Yeah, that's... That's it, exactly.|そうだ。要するにそういうことなんだ。
+53|セブン|But...how did you know?|だが……なんでわかった？　
+54|淳平|I heard another story kinda like that one.|似たような話を聞いたことがあるからだよ。
+55|セブン|When?|どこで？　
+56|淳平|In the freezer.|冷凍庫で。
+57|セブン|What? The freezer?|冷凍庫～？　
+58|淳平|Yeah. June told me...|ああ。そこで紫から聞いたんだが……。
+59||Junpei told Seven the story he'd heard from June in the freezer in the kitchen.|淳平は厨房の冷凍庫で紫から聞いた話をセブンに伝えた。
+60||How one day, glycerin began to crystallize...|ある日を境にして、世界中のグリセリンが結晶化するようになった話――。
+61||...And the story of ⑳f1.ice that wouldn't melt at room temperature⑳f0..|それに関連してもうひとつ……。
+63|セブン|Hmm...|むぅ……。
+64||When Junpei was done, Seven looked thoughtful, and absent-mindedly rubbed the scar on his chin.|淳平が話し終えると、セブンはあごのまわりの傷痕を撫でるようにして言った。
+65|セブン|Ice that doesn't melt at room temperature, huh...|常温でも溶けない氷、か……。
+66|淳平|That sounds familiar?|なにか思い当たることでも……？　
+67|セブン|Yeah, hold up... I feel like I can remember something... It's...right there...|ああ、ちょっと待ってくれ、もう少しで思い出しそうなんだ……。
+68||Seven squinted.|顔をしかめるセブン。
+69||His eyes stared off into space, as if he were trying desperately to focus on something far away.|視線をさまよわせて、懸命に記憶の糸をたどろうとしているようだ。
+70|淳平|Do you...|もしかして……
+71|*|...Know something about it?|なにか心当たりが……？　
+72|淳平|...Know something about it?|なにか心当たりが……？　
+73|セブン|I told you, I think I do! Just hold on...|ああ、だからあるって言ってんだろーが！　ちょっとだまっててくれ！　
+74|セブン|Um... It was...|えーっと……たしかだな……。
+75||Seven thought hard, and mumbled to himself.|それからしばらくのあいだ、セブンは苦悶の表情を浮かべてウンウンとうめき……。
+76||After a few minutes, he gave up.|やがて聞こえよがしに大きな舌打ちをして言った。
+77|セブン|Arg! Damnit!|チッ！　くそっ！　
+78|セブン|Why'd you have to ask me some dumbass question?! I totally lost my train of thought!|おまえがどうでもいいことを聞くから、つかみかけてた記憶の尻尾を逃しちまったじゃねえか！　
+79|淳平|...|…………。
+80|淳平|...|……………………。
+81|淳平|S-Sorry, man...|す、すまん……。
+82||As Junpei was trying to figure out what on Earth he was going to say next--|と……そのときだった。
+83||Clover's shrill voice pierced the room.|ドアの向こうから四葉の声が届いた。
+84|四葉|Hey! What are you 2 doing over there?!|ちょっと！　ふたりともなにやってんのよ！　
+85|四葉|Stop wasting time and get over here!|そんなところでダベッてないで、早く出てきなさいよ！　
+86|セブン|Okay, okay, we're coming.|ああ、わかったわかった、すぐに行くよ。
+87|四葉|Geez!|ったくもう！　
+88||Seven looked at Junpei.|セブンは淳平のほうに向きなおると……
+89|セブン|Ah well. Look, if I remember anything, I'll let you know, all right?|とにかく、またなにか思い出したら教えてやるよ。
+90|セブン|Right now, we need to get the hell outta this room though, okay?|今はこの部屋から脱出することのほうが先だ。行くぞ。
+91||With that, he turned and left.|そう言って部屋を出て行った。
+92||Junpei, his mind still occupied with the story Seven had told him, slowly followed.|淳平は今のセブンの話を気にかけながらも、しぶしぶその背中を追った。
+93|*|...Know about ice-9?|Ｉｃｅ９のこと知ってるのか？　
+94|淳平|Do you know about ice-9?|Ｉｃｅ９のこと、知ってるのか？　
+95|セブン|Ice-9...?|Ｉｃｅ９……？　
+96|セブン|Ice-9... ice-9...|Ｉｃｅ９……Ｉｃｅ９……。
+97|セブン|Ice... Ice... Ice...|アイス……アイス……アイス……。
+98||Suddenly, Seven's eyes shot open.|次の瞬間だった。
+100|セブン|That's it! I remember now! That woman! She's on this boat!|そうだ！　思い出したぜ！　この船にはあの少女がいるんだ！　
+101|淳平|That woman...?|あの少女……？　
+102|セブン|Alice!|アリスのことだよ！　
+103|淳平|Who's Alice?|アリスって誰だよ……？　
+104|セブン|Come on! The woman who won't melt at room temperature!|だから常温でも溶けない――凍りついたあの少女のことだ！　
+105|淳平|?|？？？　
+106||It became clear to Seven that Junpei had no idea what he was talking about.|淳平は眉をひそめて首をかしげた。
+107||He ran his hand across his face and took a deep breath.|セブンは手の平で顔を拭うと、大きく息をついてから話し始めた。
+108|セブン|You know how the Titanic sank on April 15th, 1912, right?|１９１２年４月１５日の未明――タイタニック号が沈没したことは知ってるよな？　
+109|淳平|Yeah. More than 1500 people died. Worst maritime accident in history.|ああ。犠牲者の数は１５００名以上。史上最悪の海難事故だ。
+110|淳平|What about it?|それがどうかしたのか……？　
+111|セブン|Did you hear about the boat that was sent to collect the dead bodies?|遺体を回収した船のことは？　
+112|淳平|Uh, I think that was the RMS Carpathia, right?|確か、カルパチア号じゃなかったかな……？　
+113|淳平|It was a cruise liner, just like the Titanic.|タイタニック号と同じ、イギリス船籍の客船だったと思うが……。
+114|セブン|No. That was the ship that picked up the survivors.|違う。そいつは生存者を救出した船のことだ。
+115|セブン|The ship that collected the dead bodies was the ⑳f1.CS Mackay-Bennett⑳f0..|遺体を回収した船は『マッケイ・ベネット号』という。
+116|セブン|The Mackay-Bennet showed up on April 17th, 2 days after the accident...|ベネット号は、事故発生から２日後の４月１７日――
+117|セブン|It set out from Halifax, a port in Canada, and recovered 306 bodies.|カナダのハリファクスにある港を出港し、現場海域において３０６人の遺体を収容した。
+118|セブン|The Atlantic that far north was really cold. It would have to be, for there to be icebergs and stuff.|そこは氷山の漂う極寒の海原……。
+119|セブン|Anyway, the bodies they pulled out of the water were frozen solid.|当然のごとく、引き揚げられた遺体はガチガチに凍りついていたという。
+120|淳平|This isn't a very nice story. ...So, what happened next?|あまり気分のいい話じゃないな。……それで？　
+121|セブン|Well, they say the Mackay-Bennet recovered something more than just dead bodies.|ベネット号が引き揚げたのは、なにも遺体だけじゃなかった。
+122|セブン|There were various bits of stuff floating around in the water--things the drowned had carried with them, or stuff that dislodged as the ship sank.|洋上に浮かんだ数々の遺品も回収したと言われている。
+123|セブン|One of the things they found was a coffin.|その中に一基の棺（ひつぎ）があった。
+124|淳平|A coffin?|棺……？　
+125|セブン|Yeah. A wooden one.|そう……棺だ。木製のな。
+126|セブン|The craftsman who'd made it must've been pretty skilled.|おそらく腕の立つ職人が作ったんだろう。
+127|セブン|It wasn't just a wooden coffin--|組み木細工のような構造をしていたその棺は、
+128|セブン|It was ⑳f2.all⑳f0. wood. No nails, no reinforcements, and no gaps in the wood anywhere. The thing was airtight.|１本の釘も使われていなかったにもかかわらず、少しの隙間もなくびっちりと密閉されていたらしい。
+129|セブン|The crew got pretty curious about what might be inside it, and opened it up.|船員たちは気になって、その棺を開けてみることにした。
+130|セブン|They had to get a wedge and hammer it open, it was so well-made.|クサビを打ち込んで、無理矢理こじ開けたんだ。
+131|セブン|Inside...|すると中に収められていたのは――
+132|セブン|...They found a woman. Or, I guess you should say, they found the dead body of a woman.|ひとりの少女の……亡骸だった。
+133|セブン|Her hair was thick and black, and her skin rich brown with no blemishes or signs of decomposition.|あでやかな黒髪、みずみずしくうるおいをまとった褐色の肌。
+134|セブン|They say that she looked gorgeous, like a goddess.|気品ただようその顔立ちは、まるで女神のように美しかったという。
+135|セブン|She was obviously dead, but everyone who looked at her said she just looked like she was sleeping.|彼女は、眠るように死んでいた。
+136|セブン|Her skin was so lifelike, she looked like she might wake up any minute.|今にも起き上がってきそうなほど、血色のいい艶やかな肌をしていた。
+137|セブン|She didn't though.|……だが、彼女が目覚めることはなかった。
+138|セブン|Like the rest of the bodies they found, she was frozen solid.|他の犠牲者たちと同じように、彼女の体は冷たく凍りついていたんだ。
+139|セブン|Eventually, the Mackay-Bennet finished searching and returned to Halifax.|やがて、捜索を終えたベネット号は母港であるハリファクスの港へと戻った。
+140|セブン|The 306 bodies were unloaded, and taken ashore.|次々と陸揚げされていく３０６体の遺体……。
+141|セブン|However, it was warm enough that they began to thaw.|春のうららかな日差しを浴びて、その頃にはもう、凍っていた遺体は、ぐずぐずと溶け出していた。
+142|セブン|They say that the stink was horrible.|中には腐臭を放ち始めていたものもあったとか……。
+143|セブン|But there was 1 body that didn't thaw...|ところが１体だけ、凍りついたままのきれいな遺体が存在した。
+144|セブン|And that was--|それが――
+145|淳平|The girl in the coffin.|棺の中に収められていた少女だったと……。
+146|セブン|That's right.|そうだ。
+147|セブン|Everybody thought for sure that she'd melt and start to rot like the rest of 'em eventually.|最初は誰もが思った。ほんの２、３日もすれば、彼女の体も腐り始めるだろうと。
+148|セブン|But weeks passed, and nothing happened.|だが、１週間経っても２週間経っても、状態はまるで変わらなかった。
+149|セブン|Then a month passed, and another, and it was summer, and she was still frozen solid.|ひと月が経ち、ふた月が経ち、季節はすでに夏……。
+150|セブン|After a while, people started to say she was some sort of ⑳f1.miracle⑳f0..|それでもなお凍ったままの彼女の姿は、やがて人々から『奇跡』と呼ばれるようになった。
+151|セブン|Rumors about her started to spread...|噂は噂を呼んでまたたく間に広がり、
+152|セブン|People came to visit Halifax from all over.|奇跡の少女をひとめ見ようと、大勢の人々がハリファクスの港へと押し寄せることになった。
+153|セブン|After a while, people started to call her "⑳f1.All-ice⑳f1."...|そんな中、誰からともなく彼女のことを、こんなふうに呼び始めた。
+154|セブン|...⑳f1.Alice⑳f0..|[ＡＬＬ－ＩＣＥ]――[アリス]と……。
+155|セブン|Course, those rumors didn't last long.|だが、その噂も長くは続かなかった。
+156|淳平|Why?|どうして……？　
+157|セブン|Well, she up and disappeared. One day, Alice was there, the next day, she wasn't.|消えちまったんだよ、アリスの姿が、忽然と。
+158|セブン|They say someone snuck into where they were keeping her and stole the body.|何者かが倉庫に忍び込んで、アリスの遺体を持ち去ったらしい。
+159|セブン|With the body gone, the rumors followed pretty quickly.|姿が消えれば、噂も消える。
+160|セブン|And after a while, no one remembered her.|しだいに彼女のことは忘れ去られていき……
+161|セブン|You might be able to find something about her if you could find a newspaper from back then, but that's about it.|今では当時の新聞に、その名残りをわずかにとどめるばかりだ。
+162|淳平|Wait... You just said that she was on this boat...|待ってくれ。おまえはさっき『この船にはあの少女がいる』って……。
+163|セブン|Yeah, I did. Alice has got to be somewhere on this ship.|ああ、言ったな。アリスは間違いなくこの船のどこかにいるはずだ。
+164|淳平|Now why the hell would you say something like that?|なぜ……？　
+165|セブン|'Cause I know.|俺は知ってるからだ。
+166|淳平|And just what is it you know?|なにを……？　
+167|セブン|What happened to Alice after she was stolen.|その後アリスがどうなったのかを。
+168||Junpei gulped.|淳平はごくりと固唾を呑んだ。
+169|淳平|All right, tell me. What happened to Alice...?|聞かせてくれ。どうなったんだ、アリスは……？　
+170||Seven nodded, slowly, and took on the look of a man recalling something long buried.|セブンはゆっくりとうなずいて話を続けた。
+171|セブン|Well, around that time, the word was that there was a special black market in New York. All millionaires, from all over the world.|当時ニューヨークには、世界中の富豪達が集まるブラックマーケットがあったと言われている。
+172|セブン|I've heard that Alice went up for auction there.|そこのオークションで、アリスは競売にかけられたんだ。
+173|セブン|The person who won the auction was... ^[Lord Dashiell Gordain].|落札した人物の名は――^[サー・デュエフ・ゴルダイン]
+174|セブン|You've heard that name before, right?|聞いたことのある名前だろ？　
+175|淳平|Lord Gordain...|ゴルダイン卿……。
+176|淳平|Isn't he the guy who bought the Gigantic? The Titanic's sister ship.|タイタニック号の姉妹船――ギガント号を買い取った人物か……。
+177|セブン|Yeah, that's him. Although I guess he hadn't done that yet...|その通り。……まあ、時系列的には逆になるんだがな。
+178|淳平|What do you mean?|というと……？　
+179|セブン|Gordain bought Alice in 1912. Then, 4 years later in 1916, he bought the Gigantic...|ゴルダイン卿は１９１２年にアリスを手に入れてから、その４年後の１９１６年にギガントを買い取ったんだ。
+180|セブン|And he hid Alice somewhere on the Gigantic.|そしてギガントのどこかにアリスを隠した。
+181|セブン|But nobody knows where.|それがどこなのかはわからん。
+182|セブン|He died in 1931.|彼は１９３１年にこの世を去っている。
+183|セブン|And apparently, he died without ever telling anyone where Alice was hidden.|アリスの隠し場所を誰にも告げぬまま、くたばっちまったのさ。
+184|セブン|However...|ただ……。
+185|淳平|However...what?|ただ……なんだ？　
+186|セブン|Well, he did have one close friend, who asked him...|ゴルダイン卿の側近が、一度だけたずねたことがあるそうだ。
+187|セブン|"Where is Alice...?"|『アリスはどこに……？』
+188|セブン|And he said...|すると彼はこう答えたという。
+189|セブン|"Alice sleeps in a small chamber past the forest of knowledge beneath the navel of the Gigantic."|『ギガントのへその下、知識の森を抜けた小部屋にアリスは眠っている』
+190|淳平|What the hell is that? Some kind of riddle?|なんだそりゃ。暗号か？　
+191|セブン|Your guess is as good as mine.|さあな。
+192||Seven threw his hands up in defeat.|セブンがお手上げのポーズをしてみせる。
+193|セブン|So that's it. Whatever you think, I believe it.|とにかくそんなわけで、俺は確信してるんだよ。
+194|セブン|She's hidden somewhere on the Gigantic. ^In other words, she's hidden somewhere on this ship.|ギガントのどこかに――^つまりこの船のどこかに、氷の少女が隠されてるってな。
+195|淳平|Hmm...|うーん……。
+196||Before Junpei could dispute Seven's rather bizarre claim--|淳平は腕を組んで低くうなった。
+197||As Junpei was trying to figure out what on Earth he was going to say next--|と……そのときだった。
+198||Clover's shrill voice pierced the room.|ドアの向こうから四葉の声が届いた。
+199|四葉|Hey! What are you 2 doing over there?!|ちょっと！　ふたりともなにやってんのよ！　
+200|四葉|Stop wasting time and get over here!|そんなところでダベッてないで、早く出てきなさいよ！　
+201|セブン|Okay, okay, we're coming.|ああ、わかったわかった、すぐに行くよ。
+202|四葉|Geez!|ったくもう！　
+203||Seven looked at Junpei.|セブンは淳平のほうに向きなおると……
+204|セブン|Yeah, so, anyway, that's the story.|とにかくまあ、そういうわけだ。
+205|セブン|It might be useful someday. Don't forget it.|今話したこと、いずれ役に立つときがくるかもしれん。忘れんなよ。
+206||With that cryptic remark, he turned and left the room.|そんな言葉を残して、ドアの向こうへと消えていった。
+207|淳平|...Alice, huh.|……アリス、か。
+208||Junpei was left behind to ponder what he'd just heard.|あとに残された淳平……考える。
+209||He tried to remember what June had told him earlier...|よみがえってきたのは、紫のこんな言葉だった。
+210|紫|That mummy wasn't just a normal mummy.|その王女のミイラは、普通のミイラじゃなかったんですよ。
+211|紫|They say...that she was frozen.|彼女……凍ってたみたいなんです。
+212|紫|The story says that from the time of its discovery, all the way through to when it got put on the Titanic...|発見されたときから、タイタニックに積み込まれるまで、ずっと……。
+213|紫|Even though it was carried through the desert...her body never melted.|凍りついたその体は、砂漠の上を運ばれているときでさえ、決して溶けることはなかったと言われています。
+214|淳平|Then was that Egyptian priestess Alice?|……そのエジプトの王女が、アリス？　
+215|淳平|Did the water in her body become ice-9?|体内にある６０％の水分が、すべてＩｃｅ９でできていた？　
+216||...|……………………。
+217||...|…………。
+218|淳平|No, that's nuts.|バカバカしい……。
+219|淳平|There's no way somebody like that could exist.|そんな人間、いるわけないじゃないか。
+220||Junpei shook his head, trying desperately to clear it, and followed Seven to the operating room where Clover was waiting.|淳平はひとりごちて首を振り、四葉たちの待つ手術室へと向かった。
+221|淳平|You mean like it was infected with a virus or something?|ウイルスにでも感染したかのように？　
+222||Seven shook his head.|淳平が推しはかって告げる。
+224|セブン|No, not like that.|いや、違う、ウイルスとはちょっと違うんだ。
+225|セブン|It spread like wildfire. It showed up in labs that were completely isolated from the rest of the world.|その現象は瞬く間に世界中へと広がり、隔離された研究室の中でも、
+226|セブン|It even started happening to crystals that were completely sealed up.|密閉された容器の中でも、観測されたと言われてる。
+227|セブン|It doesn't seem like it could have been a result of this stuff coming in contact with other samples.|だから、なんらかの物質が作用を及ぼしたとは考えられねえのさ。
+228|淳平|Then...|じゃあ……。
+229|セブン|Well, I'd guess it was some sort of ⑳f1.information⑳f0..|強いて言うなら『情報』……だろうな。
+230|セブン|Like...the crystals were transmitting this ⑳f1.information⑳f0. all across the world somehow.|情報が伝播するかのように、世界各地へと広がっていったんだ。
+231|淳平|What ⑳f1.information⑳f0.?|その『情報』っていうのは……？　
+232|セブン|How to make a new crystal.|新しい結晶の作り方のことだ。
+233|セブン|Someone had to...tell the stuff how to do it, right?|そいつを誰かがこっそりと教えたのさ。
+234|セブン|Like it just whispered to the EDT in the tank...|タンクの中のＥ"Ｔに向かって……そっと耳元でささやくように言ったんだ。
+235|セブン|"Hey, if you do this...you can take in water molecules."|『ほら、こうすれば水の分子を取り込むことができるよ』ってな。
+236|淳平|C'mon man, that's just... I mean, who is this "someone" anyway?|バカな……。だいいちその誰かっていうのは誰なんだよ……？　
+237|セブン|Someone you can't see.|目には見えない誰かだ。
+238|セブン|Someone who exists all over the world.|そしてそいつは世界中のありとあらゆる所に遍在している。
+239|淳平|You mean, like...a god?|神のことか……？　
+240|セブン|Or maybe the devil.|あるいは……悪魔かもしれんな。
+241||Seven grinned.|そう言ってセブンはニヤリと笑った。
+242||As Junpei was trying to figure out what on Earth he was going to say next--|と……そのときだった。
+243||Clover's shrill voice pierced the room.|ドアの向こうから四葉の声が届いた。
+244|四葉|Hey! What are you 2 doing over there?!|ちょっと！　ふたりともなにやってんのよ！　
+245|四葉|Stop wasting time and get over here!|そんなところでダベッてないで、早く出てきなさいよ！　
+246|セブン|Okay, okay, we're coming.|ああ、わかったわかった、すぐに行くよ。
+247|四葉|Geez!|ったくもう！　
+248||Seven looked at Junpei.|セブンは淳平のほうに向きなおると……
+249|セブン|Yeah, so, anyway, that's the story.|とにかくまあ、そういうわけだ。
+250|セブン|It might be useful someday. Don't forget it.|今話したこと、いずれ役に立つときがくるかもしれん。忘れんなよ。
+251||With that cryptic remark, he turned and left the room.|そんな言葉を残して、ドアの向こうへと消えていった。
+252||Junpei was left behind to ponder what he'd just heard.|あとに残された淳平……考える。
+253|淳平|Information being transmitted invisibly...|情報が伝播するかのように、か……。
+254|淳平|Could such a thing really happen?|そんな現象、本当にあるんだろうか……？　
+255||...|……………………。
+256||...|…………。
+257|淳平|Well, thinking about that crap isn't going to help me right now.|まあ、考えていても仕方がない。
+258|淳平|We need to figure out how to get the hell out of here first.|今はそれよりも捜索を続けるほうが先だ。
+259||He took a deep breath, tried to clear his mind, and followed after Seven.|淳平はつぶやいてセブンのあとを追った。
+260|セブン|Hey, hold on.|おい、ちょっと待て。
+261||Junpei stopped, about to put the key into the doorknob.|鍵を挿し込もうとしたところで、突如セブンが声を放った。
+262|淳平|What's up?|どうしたんだ？　
+263|セブン|Where's Clover?|四葉がいねえ。
+264|淳平|Huh...?|……え？　
+265||Junpei turned around. Clover was nowhere to be seen.|振り返ると確かに四葉の姿はなかった。
+266|淳平|Goddamnit. Where the hell did she go?|ったく、なにやってんだよ、あいつ。
+267|淳平|Arg. Okay, just hold on a minute. I'll go get her.|セブン、ちょっと待っててくれ、連れてくるから。
+268|セブン|Sure thing.|ああ、わかった。
+269||Junpei left Seven at the door, and headed back to the operating room.|淳平はセブンをその場に残し、手術室へと引き返した。
+270||He found her, standing next to the operating table.|四葉は手術台のわきに立っていた。
+271||She was staring at the mannequin.|目の前に横たわった人形をぼんやりと眺めている。
+272|淳平|Hey, Clover, what's wrong? C'mon, let's get outta here.|おい、どうしたんだよ、四葉。早く行くぞ。
+273|四葉|...|…………。
+274||She didn't respond.|声をかけたが、返事がない。
+275||If she hadn't been standing up and breathing, Junpei might have thought she was dead.|四葉は魂が抜けたように立ち尽くしたまま、ぴくりとも動かなかった。
+276|淳平|What're you doing?|なあ、なにしてんだよ。
+277|淳平|Did you want to come back here and say good-bye to John?|そんなにジョンくんと別れるのが名残り惜しいのか？　
+278||It wasn't the best joke, but it was something. An attempt to lighten the mood.|淳平は冗談めかしてそう言った。
+279||Clover didn't laugh.|しかし四葉はくすりともしない。
+280||She stood stock-still, and said nothing.|青白い表情を浮かべたまま、亡霊のようにたたずんでいる。
+281|淳平|Hey, Clover, can you hear me?|なあ、四葉、聞いてんのか？　
+282||Perhaps it was something he'd said, or perhaps it was...something else.|そのときだった。
+283||Suddenly, her mouth opened, and she whispered in a dry, dead voice...|四葉の乾いたくちびるから、かすれた声がこぼれた。
+284|四葉|My brother...might be dead...|お兄ちゃん……もしかしたら殺されたのかもしれない……。
+285|淳平|...|…………。
+286|四葉|...|…………。
+287|淳平|Huh...?|……え？　
+288|四葉|That's why we couldn't find him.|急にいなくなっちゃったのは、きっとそのせいで……。
+289|四葉|If he's dead...|だとしたら……だとしたらたぶん……
+290|四葉|...I'm going to be next.|……次に狙われるのは……私だと思う……。
+291||Suddenly the operating room felt very, very cold.|息が止まった。^胸がひやりと凍える。
+293|淳平|Wh-What are you talking about?|な……なに言ってんだよ……。
+294|淳平|What's wrong with you?|どうしちまったんだよ、突然……。
+295||He gave her a small shake, but she still didn't respond.|やっとの思いで言葉を吐いた。
+296|四葉|...|…………っ。
+297||The silence grew heavier.|けれど四葉は答えない。
+299|*|⑳C5│Accepted clover⑳C0|⑳C5│クローバー受け取った⑳C0
+300|*|⑳C5│Didn't accept clover⑳C0|⑳C5│クローバー受け取ってない⑳C0
+301|*|⑳C5│Go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+302||Junpei...|淳平は……
+303|主観|《What do you want to do...?》|《どうする……？》
+304|*|...Told Clover they needed to leave.|とにかくここを出よう
+305|*|...Gave her the 4-leaf clover.|四つ葉のクローバーを手渡す
+306|淳平|Oh, yeah...|あ、そうだ……。
+307||He didn't know why, but suddenly, Junpei remembered something he'd been given earlier.|ふと、思いついたことがあった。
+308|淳平|It's in my pocket somewhere... Ah, here it is.|たしか、ポケットに……っと、あったあった。
+309||He reached into his pocket, and dug it out.|淳平はポケットをまさぐり、あるものを取り出した。
+310|淳平|A ⑳f1.4-leaf clover⑳f0....|『四つ葉のクローバー』――。
+311||Santa had given it to him in the 2nd class room.|２等船室を調べていたときに、サンタからもらったものだった。
+312||He held it out to Clover.|それを四葉のほうに差し出して、淳平は言った。
+313|淳平|Hey, did you know?|知ってるか？　
+314|淳平|Each leaf means something.|四つ葉のクローバーの葉っぱには１枚ずつ意味が込められてるんだぜ？　
+315|淳平|⑳f1.Hope⑳f0., ⑳f1.faith⑳f0., ⑳f1.love⑳f0., and ⑳f1.luck⑳f0..|『Hope・Faith・Love・Luck』……
+316|淳平|That's what a 4-leaf clover stands for.|『希望・信頼・愛・幸運』だ。
+317|淳平|Take it. Use it as a good luck charm.|こいつをおまえにやろう。お守りだ。受け取ってくれ。
+318||He pressed the 4-leaf clover into her hand.|そう言って淳平は、彼女にクローバーを握らせた。
+319|淳平|Listen to me, Clover.|いいか、四葉。
+320|淳平|No matter what happens, you can never lose ⑳f1.hope⑳f0.. ^You have to remember what's most important, and that's to have ⑳f1.faith⑳f0., and to have ⑳f1.love⑳f0..|いつでも、どんなときでも、『希望』を捨てちゃいけない。^大切なのは『信じること』……そして『愛すること』だ。
+321|淳平|If you can remember all of those, that'll bring you ⑳f1.good luck⑳f0..|この３つがそろったとき、初めて『幸運』が訪れる――。
+322|四葉|...|…………。
+323|淳平|Snake--I mean, your brother--... He's not dead.|おまえの兄貴――ニルスは殺されてなんかいない。
+324|淳平|He's alive, somewhere. I'm sure of it. You've just gotta believe in that...|きっとどこかで生きている。そう信じるんだ、強く……。
+325|四葉|...!|…………っ。
+326||Clover stared at the 4-leaf clover in her hand.|四葉は手の中のクローバーをじっと見つめていた。
+327||He could see tears start to form at the corners of her eyes.|目にいっぱいの涙を浮かべて……。
+328|四葉|Thank you...|ありがとう……。
+329||Her voice was tiny and broken, and as she spoke, she started to cry.|つぶやいた拍子に、大粒のしずくがこぼれ落ちていった。
+330||She tried to hide her tears by looking at the floor, but it did little good.|それを隠そうとしたのか、四葉はさらに顔をうつむけた。
+331||She wiped away tears with the baggy arms of her jacket, but more quickly took their place.|だぶだぶになったパーカーの袖で、何度も何度も目のまわりを拭う。
+332||No matter how she tried, she couldn't stop crying.|それでも涙は止まらなかった。
+333||Her tears made small wet circles on the floor.|タイル張りになった床の上に、不規則なまだら模様が描かれていく。
+334|四葉|Thank you...|ありがとう……。
+335||She said it again.|もう一度言った。
+336||Then she looked up at Junpei, and seemed to choke down the last of her grief.|顔をあげると、その表情に少しだけ明るさが戻っているのがわかった。

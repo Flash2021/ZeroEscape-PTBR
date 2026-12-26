@@ -1,0 +1,120 @@
+2|Dio|Hey, the doors're open!|おい、第１扉が開いちまったぞ！
+3|Qua|We need to figure out who's gonna go through which door!|早く誰がどの扉に入るのかを決めないと……！
+4|Sig|Um... Well, what are our options this time?|えーと……今回の組み合わせはどうなるんだ？
+5|Phi|Pay attention.|時間がない。
+6|Phi|I'm only saying this once.|前と同じように私から説明しよう。
+7|Phi|Just like the last time, we've got three possible combinations.|考えられうる組み合わせの数は前回と同じく３つになる。
+8|nov|Phi quickly laid out our choices.|そう言ってファイは、次の３通りのパターンについて教えてくれた。
+10|nov|Luna and I (yellow) pair up with Clover (cyan) and go through the green door.|【黄ペアの『俺』・ルナ】と/【水ソロの 四葉 】が組んで【緑の扉】を開く。
+11|nov|Tenmyouji and Dio (magenta) pair up with Alice (yellow) and go through the red door.|【紫ペアの天明寺・ ディオ 】と/【黄ソロのアリス】が組んで【赤の扉】を開く。
+12|nov|K and Quark (cyan) pair up with Phi (magenta) and go through the blue door.|【水ペアのＫ・クォーク】と/【紫ソロのファイ】が組んで【青の扉】を開く。
+14|nov|Luna and I (yellow) pair up with Phi (magenta) and go through the red door.|【黄ペアの『俺』・ルナ】と/【紫ソロのファイ】が組んで【赤の扉】を開く。
+15|nov|Tenmyouji and Dio (magenta) pair up with Clover (cyan) and go through the blue door.|【紫ペアの天明寺・ ディオ 】と/【水ソロの 四葉 】が組んで【青の扉】を開く。
+16|nov|K and Quark (cyan) pair up with Alice (yellow) and go through the green door.|【水ペアのＫ・クォーク】と/【黄ソロのアリス】が組んで【緑の扉】を開く。
+18|nov|Luna and I (yellow) pair up with Alice (yellow) and go through the blue door.|【黄ペアの『俺』・ルナ】と/【黄ソロのアリス】が組んで【青の扉】を開く。
+19|nov|Tenmyouji and Dio (magenta) pair up with Phi (magenta) and open the green door.|【紫ペアの天明寺・ ディオ 】と/【紫ソロのファイ】が組んで【緑の扉】を開く。
+20|nov|K and Quark (cyan) pair up with Clover (cyan) and open the red door.|【水ペアのＫ・クォーク】と/【水ソロの 四葉 】が組んで【赤の扉】を開く。
+23|Sig|How do we want to do this?|どうするか……。
+24|Ali|Well, you decided the first time right?|最初のＣＤに入ったときには、シグマが行き先を選んだわよね？
+25|Sig|Y-Yeah...|あ、ああ……。
+26|Ali|Then can I decide this time?|それじゃあ次は、私に選ばせてもらえる？
+27|Sig|Why you?|な、なんでおまえが―――
+28|Ali|I think I deserve it.|私にはその権利があるはずよ。
+29|Ali|I only have 1 BP left...|なにしろ私の今のＢＰは【１】なんだから……。
+30|Ali|Doesn't it seem like the fair thing is to let the person who's at the greatest disadvantage choose?|こういうのは、最も不利な人間にこそ、優先的に選択権が与えられるべき。
+31|Ali|Wouldn't you agree?|そう思わない？
+34|Qua|That means you should get to choose too.|だったら、じっちゃんにもその権利があることになるよ。
+35|Qua|I mean, you've only got 1 BP, right?|だってじっちゃんのＢＰも【１】だし……。
+36|Ten|You've got a point.|うむ、確かにそうじゃな。
+37|Ten|But how about we listen to what Alice wants first?|じゃが、まずはアリスの希望から聞かせてもらうことにしようか。
+38|Ten|So, tell us. Which door and which people do you want?|アリス、おまえさんはどの扉に入りたいと思っておるのかね？
+39|Ali|The green door.|【緑の扉】よ。
+40|Ali|And I want to go with K and Quark.|【水色のペア】であるＫとクォークと組んで……。
+41|K|I see.|なるほど……。
+42|K|Option B, then.|すると【パターンＢ】ということになりますね。
+43|K|That means Tenmyouji and Dio will go with Clover through the blue door...|天明寺さんとディオさんのペアは、四葉さんと組んで【青の扉】に……。
+44|K|Is that all right with you, Tenmyouji?|天明寺さん、いかがですか？
+45|Ten|Yeah, sure. I don't mind.|ああ、わしはそれでもかまわんよ。
+46|Clo|Wh-Why?|ど、どうして……？
+47|Clo|If we go through there together, that means you'll be playing against me in the next AB Game.|次のＡＢゲームでも、私と対戦することになるんだよ？
+48|Clo|Are you really, really sure?|それでもいいの？
+49|Ten|Yeah I'm sure. Matter of fact, that's _why_ I want to go with you.|だからこそ、じゃよ。
+50|Ten|You said you didn't trust me, right?|四葉、さっきおまえさんは、わしのことなど信頼できるはずがないと言ったな？
+51|Ten|Well, I'd like to change your mind.|その汚名をわしはぜひ返上したいと思っておるのじゃよ。
+52|Ten|I figure this'll give me the chance.|この機会に。
+53|Clo|U-Um...|天明寺さん……。
+54|Ten|I've been wanting to pair up with Alice, too.|とはいえ、アリスと組んでもかまわんと、実は思っておったのじゃがな。
+55|Ten|There's something I want to talk to you about.|アリスにも折り入って話しておきたいことがあってのぉ。
+56|Ali|Oh? And that is...?|な、なによ、それ……。
+57|Ten|We'll get to that later.|まあ、それはおいおいということで……。
+60|Lun|Anyway, Alice's first choice would be Option B, then?|とにかく、アリスさんの第１希望は【パターンＢ】なんですよね？
+61|Ali|Y-Yes. ^...I guess.|え、ええ、まあ……。
+62|Lun|What about the rest of you?|他のみなさんはどうでしょう？
+63|Lun|Is that okay too?|それで問題ないですか？
+64|nov|I thought about it for a moment.|俺は考えた。
+65|nov|If I went with Option B, then Luna and I would go through the red door with Phi.|【パターンＢ】の場合、俺とルナのペアは、ファイと組んで【赤の扉】に入ることになるが……。
+66|nov|As far as how I felt about that...|俺は【パターンＢ】でいくことについて……
+67|Sig|Yeah, that's fine.|ああ、俺もそれでＯＫだ。
+68|Phi|I don't have any problems with it.|私もかまわん。
+69|Sig|No.|ダメだ。
+70|Sig|That's not okay.|俺は反対だ。
+71|Ali|Why not?|なんでよ！
+72|Sig|Because.|なんでもだよ。
+73|Ali|Rrgghh...|くっ……。
+74|Lun|Oh no...this is bad...|弱りましたね……。
+75|Lun|Which door do you want then?|それじゃあシグマさんはどの扉に入りたいと？
+76|Lun|The only other choices are A and C...|残ってるのは【パターンＡ】と【パターンＣ】になりますが……。
+77|nov|I thought about it again.|俺はふたたび考えた。
+78|nov|If I went with A, then Luna and I would end up paired with Clover, and we'd go through the green door.|【パターンＡ】の場合、俺とルナのペアは、四葉と組んで【緑の扉】に入ることになる。
+79|nov|On the other hand, if I chose C, we'd be going through the blue door with Alice.|一方【パターンＣ】の場合は、アリスと組んで【青の扉】/へ……。
+80|nov|So which one did I want?|どっちだ……？
+82|nov|I decided to go with...|俺が選んだのは……
+83|Sig|I want Option A.|【パターンＡ】だ。
+84|Sig|We'll take Clover and go through the green door.|四葉と組んで【緑の扉】に入りたい。
+85|Ali|What gives you the power to just decide that?!|勝手なこと言わないでよ！
+86|Sig|I'd like to take Option C.|【パターンＣ】だ。
+87|Sig|We'll take Alice and the blue door.|アリスと組んで【青の扉】に入りたい。
+88|Ali|Are you dense!?|あんたバカじゃないの！？
+89|Ali|What on Earth makes you think I'd be willing to do that!?|私がそんなこと、了解すると思う！？
+91|Ali|There's no way in hell!|私は嫌よ！
+92|Ali|I'm not going anywhere with you.|絶対に嫌！
+93|Ali|You betrayed me in the last AB Game!|だってあなた、さっきのＡＢゲームで私のこと裏切ったじゃない！
+94|Ali|I don't pair up with <S:I>assholes<S:I>.|そんな人間ともう一度組むなんてごめんだわ！
+96|Lun|Um...um...oh no... What are we going to do?|うーん……えーと……どうしましょう？
+97|Lun|We don't have much time left...|時間が差し迫ってきましたし……。
+98|Lun|Sigma, please, can't you reconsider...?|シグマさん、申し訳ないのですが、考えなおしてもらえないですか？
+101|nov|I didn't really have a choice.|仕方がない。
+102|nov|There was no way I'd be able to physically force Alice to come with me, at least not in less than a minute.|アリスを無理やり引きずって行くわけにもいかないしな。
+103|Sig|Fine.|わかったよ……。
+104|Sig|In that case...|それじゃあ俺は……
+105|Sig|I'll settle for Option A.|【パターンＡ】に変えよう。
+106|Sig|That's Clover and the green door.|四葉と組んで【緑の扉】に……。
+108|Sig|You know what, Option B is fine.|やっぱり【パターンＢ】に変更だ。
+109|Sig|I'm good with taking Phi.|ファイと組んで【赤の扉】に……。
+110|Ali|Wise choice.|賢明な選択ね。
+111|Ali|I have no objections.|異論はないわ。
+112|Ten|Fine by me.|わしは別にかまわんぞい。
+113|Ten|Like I said before, there's something I want to talk to Alice about.|さっきも言ったとおり、アリスにも話しておきたいことがあるんでな。
+114|Ali|Are you going to tell me what this thing _is_?|何なのよ、その話しておきたいことって……。
+115|Ten|That'll have to wait.|ここでは言えん。
+116|Ten|Talk to me again on the other side.|あとで話そう。
+117|Ali|Gah!|ああ、もう！
+118|Ali|Now I'm curious!|そんなこと言われたら気になるじゃない！
+119|Lun|So you're fine with this, Alice?|じゃあ、アリスさんもいいんですね？
+120|Lun|With Option A, I mean.|【パターンＡ】で。
+121|Ali|Do whatever you want. I don't care.|ふんっ、好きにすれば。
+122|Lun|Are there any other objections?|他に異論のある方はいらっしゃいますか？
+125|Lun|Okay, that's it then.|それじゃあ、これで決まりですね。
+126|Lun|Let's go, everybody!|行きましょう！
+131|nov|We nodded quickly to one another, and split up.|俺たちは互いにうなずきあうと、３方向に分かれて散っていった。
+132|nov|Tenmyouji, Dio, and Alice headed toward the red door, while K, Quark, and Phi made their way toward the blue one.|天明寺、ディオ、アリスは【赤の扉】へ――。
+134|nov|The gaping maw of the green door bounced in front of me as Clover, Luna, and I ran toward it.|そして、俺、ルナ、四葉の３人は【緑の第１扉】の先へと飛び込んでいった。
+139|nov|There were no objections.|他の者たちからも、特に反対意見は出なかった。
+140|Lun|Then we're all set.|それじゃあ、これで決まりですね。
+147|nov|K, Quark, and Alice headed for the green door, while Tenmyouji, Dio, and Clover ran toward the blue one.|Ｋ、クォーク、アリスは【緑の扉】へ――。
+149|nov|My feet slapped against the hard metal of the warehouse floor and Luna, Phi, and I ran to the red Chromatic Door, and the next stage of the Nonary Game.|そして、俺、ルナ、ファイの３人は【赤の第１扉】の先へと飛び込んでいった。
+154||Yes|賛成する
+155||No|反対する
+156||Go through the green door with Clover.|四葉と組んで【緑の扉】に
+157||Go through the blue door with Alice.|アリスと組んで【青の扉】に
+159||Go through the red door with Phi.|ファイと組んで【赤の扉】に

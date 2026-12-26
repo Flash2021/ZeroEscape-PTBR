@@ -1,0 +1,160 @@
+718|Sig|Whatever. ^Just help me clean it up.|まあいい。とにかくこいつを片づけるぞ。
+720|Sig|Huh? ^This wasn't here before...|ん……？なにか落ちてるな。
+721|Clo|It's that plastic thing that was stuck in the trunk!|さっきのカケラだぁ！幹の隙間に挟まってたやつ！
+722|Sig|It must have fallen out when the plant shattered...|粉砕のときの衝撃でこぼれ落ちたのか……。
+723|Sig|All right, I think that should complete both of the tests.|さてと、これで２つの試験は終わったわけだが……。
+724|Clo|So hurry up and put Quark in!|じゃあ、早くクォークを――！
+725|Sig|I know, I know. ^Hang on.|わかってる。待っててくれ。
+727|Sig|There we go...|これでよしと……。
+728|Sig|He's sure sleeping pretty hard, huh? ^You'd never think he's sick...|それにしても安らかな寝顔だな。病魔におかされてるっていうのが嘘みたいだ。
+729|Clo|I guess that Soporil stuff is pretty strong.|例の麻酔薬――マンドレインが効いてるからだよ。
+730|Sig|Yeah...|ふむ……。
+731|Sig|So... ^What do we do now?|それで……どうすりゃいいんだ？
+732|Clo|How about closing the cover like we did before?|さっきと同じようにカバーを閉めてみたら？
+733|Clo|That should start the automatic diagnosis...|自動診断なんとかっていうのが働くみたいだから……。
+734|Sig|Got it.|わかった。
+735|Ann|Identifying subject...done. ^Diagnosing subject...done.^¶Single human occupant secured.|自動識別モード…診断モード…作動。/ヒト１名ノ…収容ヲ…確認。
+736|Ann|Beginning treatment.|コレヨリ…治療ヲ…開始シマス。
+737|Sig|Is he going to be...okay?|本当に……これで大丈夫なのか？
+738|Clo|Maybe we should check the screen.|いちおうモニターのほうも確認してみない？
+742||What a relief...|俺と四葉は顔を見あわせ、ホッと安堵のため息をついた。
+743||Wait...|だが……。
+744|Clo|There's something else down at the bottom...|待って……。一番下のところ、なにか書いてあるみたい。
+745||"Radical-6 virus detected in subject."|『収容者ノ体内ヨリ【ラジカル６】ヲ検出シマシタ』
+746||System is not equipped to treat Radical-6.|『コノウイルスニヨル感染症ノ治療ハデキマセン』
+747||"Current program will alleviate symptoms, but cannot cure viral infection."|『一時的ニ症状ヲ緩和スルコトハデキマスガ、根治ハ不可能デス』
+748|Clo|What the heck!?|ちょ、ちょっと、なによ、それ！
+749|Clo|Then what was the point of putting him in here?!|それじゃあクォークをポッドに入れた意味がないじゃん！
+750|Sig|Well, I don't think there was _no_ point...|いや、意味がないってことはないだろう……。
+751|Sig|After all, it says it can alleviate the symptoms...|『症状を緩和することならできる』って、書いてあるわけだし……。
+752|Clo|But—|だけど――！
+753|Sig|Hold on. ^Let's keep looking.|まあ待て。この画面、下にスクロールできるみたいだ。
+754|Sig|It says more...|今の文章には続きがある。読んでみよう。
+755||"This system is capable of inducing a cold sleep state."|『ナオ、コノポッドニハ【コールドスリープ機能】モ搭載サレテイマス』
+756||"Cold sleep state freezes subject with CAS, preserving cellular structure."|『コレハＣＡＳ冷凍ヲ用イタシステムデ、全身ノ細胞ヲ破壊スルコトナク、人体ヲ凍結保存デキル機能デス』
+757||"During cold sleep state, body functions are suspended, preventing viral spread."|『コノ機能ヲ用イルコトニヨリ、ウイルスノ侵攻ヲ食イ止メルコトガデキマス』
+758||"Activate sleep function? ^YES/NO"|『コールドスリープ機能ヲ使イマスカ？【YES/NO】』
+759|Clo|C-Cold sleep? ^What the heck is that?!|コ、コールドスリープって……一体どういうこと！？
+760|Sig|I have no idea...|わからん……。
+761|Sig|But...remember the freezing test...?|わからんがおそらく、さっきの冷凍実験は……。
+764|Sig|Whatever. We need to get out of here and tell everyone else about this!|とにかく早くここを出て、このことをみんなに伝えよう！
+765|Clo|What should we tell it to do?|でも……質問の答えは？どうするの？
+766|Sig|Huh?|質問？
+767|Clo|Do we put him in cold sleep?|モニターに表示されてる質問のことだよ。
+769|Sig|No question!|こんなもん考えるまでもないだろ！
+770|Sig|What if he got smashed like the plant?!|クォークが、さっきの植物みたいに粉々になっちまったらどうするんだよ！
+771||"NO" it is!|俺は四葉がなにか言い始める前に【NO】のボタンを素早くたたいた。
+772|Clo|There's something in here!|シグマ、なにか落ちてるよ！
+773|Sig|A key?|鍵か……？
+774|Sig|Yeah...|なにかあるな……。
+775|Clo|It is a key, isn't it?|うん。鍵じゃない？
+776||Pod 2. ^Nothing particularly interesting in here, save the clock drawn on the inside of the cover.|２号ポッドだ。内部に変わったところは見当たらない。/カバーには【時計】のマークが描かれている。
+777|Sig|There's nothing on the bed.|他にはなにもないな……。特に変わったところも見当たらない。
+778|Clo|Well, no, but what about the cover?|ポッドの中にはね。でもカバーにはあるよ？
+779|Sig|What?|カバー？
+780|Clo|Look at the glass. There's something written on it.|ほら、ガラスのところ、なにか描いてあるでしょ？
+781||Pod 2. ^There's nothing particularly interesting on the bed, but the cover...|２号ポッドだ。内部におかしなところは見当たらない。だが【カバー】のほうには……。
+782||Pod 3. ^There's nothing particularly odd in the bed.^¶There's a laser shining onto the inside of the cover.|３号ポッドだ。内部に変わったところは見当たらない。/カバーにはレーザー光線が照射されている。
+783|Sig|Hm... I don't see anything very interesting here.|うーん、特に変わったところは……。
+784|Clo|Are you even looking?!|ちょ、ちょっとどこ見てんの、シグマ！
+785|Clo|Of course there's nothing down there!|そんな下のほうに注目したって、なにも見つかるわけないでしょ！？
+787|Clo|Look up! ^The cover!|もっと上だよ、上！カバーのところ！
+788||Pod 3. ^There's nothing interesting on the bed, but Clover keeps talking about the cover...|３号ポッドだ。中に異状は見当たらない。四葉は『カバーを見ろ』と言っていたが……。
+789||Pod 3. ^There's nothing particularly odd in the bed.^¶There's a time written on the inside of the cover. It looks like a digital clock.|３号ポッドだ。内部に変わったところは見当たらない。/カバーにはデジタル式の表記で【時刻】が記されている。
+790|Sig|There's nothing here...|なにもないな……。
+791|Clo|Yeah. It's empty.|空っぽだね。
+792|Sig|No clues or—|特に手がかりらしきものも―――
+793|Clo|Wait...|あ、待って。
+794|Clo|There's something written on the inside of the cover.|カバーの裏側、なにか描いてあるみたいだよ？
+795||Pod 3. ^There's nothing particularly odd in the bed.^¶The cover, on the other hand...|３号ポッドだ。内部におかしなところは見当たらない。だが【カバー】のほうには……。
+796|Clo|I know you're worried about Quark...|シグマ、クォークのことが心配なのはわかるけど、
+797|Clo|So don't you think we should get him in the pod as soon as we can?|だったら一刻も早く彼を治療用ポッドの中に入れてあげるべきじゃない？
+798|Clo|That should be our first priority.|まずはそのための方法を探そうよ。
+799||This is the door we came in through. ^Quark's on the other side.|俺たちが入ってきた扉だ。この扉の向こうにはクォークがいる。
+800|Sig|Hang on little guy. ^You're gonna be okay.|待ってろよ、クォーク。すぐに助けてやるからな。
+802||Quark's in the pod now. ^There's nobody on the other side of this door.|クォークはポッドの中に収容した。この扉の向こうにはもう誰もいない。
+803|Clo|What're you doing?!|ちょっとシグマ！なにやってるの！？
+808|Sig|All right, let's just unlock—|えーと、さっきの鍵をここに―――
+809|Clo|Hey! What're you doing?!|ちょ、ちょっと待ってよ！
+810|Clo|Aren't you forgetting something important?!|大事なこと、忘れてない！？
+811|Sig|Huh...?|大事なこと……？
+812|Clo|Quark!|クォークのことに決まってるでしょ！
+813|Sig|O-Oh... ^Yeah...|あ、ああ……そっか……。
+814|Sig|I didn't forget about him...|いや、忘れてたわけじゃないぞ？
+815|Sig|I just...thought I should make sure the key works first...|ただ、手に入れた鍵が、本当に使えるかどうか確かめてみようと思っただけで……。
+816|Clo|Oh don't give me that! We need to help him!|言い訳はいいから、早くクォークをなんとかしないと！
+817|Sig|Y-Yeah, you're right.|ああ、そうだな。
+818||It didn't take us too long to solve the rest of the puzzles.|その後、俺と四葉は、手つかずのまま残されていたありとあらゆる謎を解き、
+820||Quark should be safe in the pod.|そして……。
+821|Sig|That's all we need to do, right?|さあ、四葉、これでもうやり残したことはないな？
+823|Clo|I'm a little worried about Quark, but we really need to go tell everybody else about the pods...|クォークのことはちょっと心配だけど、とにかく早くみんなにポッドのことを知らせないと……。
+824|Sig|I agree. ^Let's go.|そうだな。それじゃあ行こう！
+827|Sig|Are you ready?|四葉、準備はいいか？
+828|Clo|Yeah. ^I'm ready.|うん！ＯＫだよ！
+829|Sig|Okay, let's do this!|よし、それじゃあ行こう！
+833|Clo|This says "LOCK" on it. ^It must be what's keeping the door shut.|扉の開錠装置だね。表示は【LOCK】になってる。
+834|Sig|It looks just like the one in the infirmary.|医務室にあったものと同じだ。鍵穴がついてる。
+835|Clo|Yeah, we saw one in the crew quarters, too.|キャビンにも同じものがあったよ。
+836|Sig|So in order to get out of here we're gonna have to find the key that fits it.|要するにこの部屋を出るためには、前と同じようにここに合う鍵を探せばいいってわけだ。
+837|Clo|Yeah, that's how it worked before.|うん、そうみたいだね。
+842|Sig|Yeah. ^Just like the ones in the AB Room and infirmary.|そうだな。ＡＢルームや、前に探索した医務室にあったものと同じだ。
+843|Sig|It should open when we plug in the right password. ^Assuming it works like the others, of course...|パネルにパスワードを入力すれば開く。おそらく仕組みも同じだろう。
+844|Clo|You did it! ^You opened it!|やったやったぁー！開いたよ、シグマ！
+846|Clo|Good job! ^That's twice you opened it!|やったね！これで２回目だ！
+848||Damn... ^What should I do?|ダメだ……。わからん。
+849||Hm...|うーむ……。
+852|Clo|Whoa...that thing looks dangerous.|ねえ、なんだかやけに物騒なものが入ってない？
+853|Sig|You mean this gun thing?|もしかして、この銃のことか？
+855|Sig|I wouldn't worry about it.|だがこいつはただの……
+856|Sig|I think this is just an injection gun. ^It's a helpful tool, not a weapon.|注射銃だぞ？むしろ平和的な道具だと思うが……。
+857|Clo|Are you sure? ^I think that kinda depends on what's in that vial there.|それはどうかなぁ……？装填されてる薬品にもよると思うけど……。
+858|Sig|The label says "Neostigmine."|ビンのラベルには【ステログミン】って書いてあるな。
+859|Clo|Huh? ^What did you just say?|え……？今なんて？
+860|Sig|"Neostigmine"? ^Why, does that mean something?|【ステログミン】だ。知ってるのか？
+861|Clo|L-Let me see it!|ちょ、ちょっと貸して！
+862|Clo|Neostigmine... ^Neostigmine...|ステログミン……。ステログミン……。
+863|Clo|I feel like I've...heard that somewhere before...|どこかで……聞いたことがあるような……。
+865|Clo|...No good. ^I can't remember.|ダメだ……。やっぱり思い出せない。
+866|Sig|Damn.|なんだよ……。
+867|Clo|I don't think it's bad, though.|悪い薬じゃなかったと思うんだけど……。
+868|Sig|Do you have any proof?|確証は……？
+869|Clo|Nope.|ない。
+870|Sig|Of course not.|やれやれ……。
+871|Clo|Um, could you let me hang on to this?|とにかくこれ、ちょっとあずからせてもらえないかなぁ？
+872|Sig|Are you sure it's not dangerous?|本当に危険な薬じゃないんだろうな？
+873|Clo|What would you do if it was?|もしもそうだとしたら、どうするの……？
+876|Sig|All right. ^I trust you.|わかったよ。信じてやる。
+877|Sig|You don't seem like a bad person.|おまえ、悪い奴じゃなさそうだしな。しばらく一緒にいてわかったよ。
+878|Clo|He he he! ^Thanks. ^Then how about I let you take me on a date sometime?|えへへ♪ありがとう。それじゃあ今度、デートしてあげよっか？
+879|Sig|If we get out of here in one piece.|ここを無事に出られたらな。
+881|Sig|Cool. ^Moving on...|というわけで……続けるぞ。
+882|Sig|We've still got a bunch of stuff in here.|金庫の中には、他にもまだいろいろと入ってる。
+883|Clo|Yeah, but it's all flat stuff.|あとは薄っぺらいものばっかりだね。
+884|Sig|Uh...yes it is. ^First we've got...|ああ。まずこれは……。
+885|Sig|A map.|マップだな。
+886|Clo|"Floor B"...|左上に【FLOOR-B】――【Ｂ階】って書いてあるよ。
+887|Sig|The map I found in the infirmary said "Floor A."|医務室で見つけたマップには【FLOOR-A】――【Ａ階】と記されていたはず。
+888|Clo|I guess that means floor A is the top floor?|ってことは、上の階のほうが【Ａ階】で、下の階のほうが【Ｂ階】ってことになるね。
+889|Clo|I mean, we took the elevator _down_ to get here, right?|私たちはエレベータに乗って、このフロアに下りてきたわけで……。
+890|Sig|Yeah, that sounds right.|ああ、そうなるな。
+891|Sig|Up next... ^Some grey cards.|次だ。この灰色のカードはおそらく……。
+892|Clo|Key cards.|【カードキー】だね。
+893|Clo|They've got moons on them, too.|月のマークが描いてある。ってことは……。
+894|Sig|These must be the moon keys the announcer was talking about.|例のアナウンスで言ってた――【月のカードキー】ってやつか。
+895|Clo|There are two of them, just like with the sun keys.|太陽のときと同じで、カードは２枚あるね。
+896|Sig|One for you and me...|１枚はペアバンである俺と四葉のぶんで……
+897|Clo|And the other one's for Quark.|もう１枚はソロバンであるクォークのぶんだね。
+898|Sig|But he's...|だがクォークは今……。
+901|Sig|Well, there's not much point in giving it to him. ^I'll hang onto it for now.|仕方がない……。ひとまずクォークのぶんは、俺があずかっておこう。
+902|Sig|Okay... ^What's next?|さてと……。次はなんだ？
+903|Clo|A piece of paper with something written on it...|１枚の紙切れだね。なにか書いてあるみたいだけど……。
+906||If both parties refuse to vote,|【未投票】のまま締め切り時刻を迎えてしまった場合、その双方には【ペナルティ】が科せられちゃうんだウサ』
+909|Clo|In other words, all three of us can't not vote.|要するに、私とシグマとクォークの３人が、全員で投票を棄権することはできないってことだね。
+910|Clo|One of us _has_ to.|必ず誰かが投票しなきゃいけないんだ。
+911|Sig|So either you or me, you mean.|誰かっていうか、俺と四葉が、だろ？
+913|Sig|Oh well. ^There's no reason not to pick ally in the next round anyway.|まあいい。とにかく次のラウンドで、俺たちが【協力】を選べばいいだけのことだ。
+914|Sig|Of course, first we've gotta get out of this room...|そのためにはとりあえず、この部屋を出る必要があるわけだが……。
+915|Clo|And that'll be easy!|大丈夫だよ。
+916|Clo|Just look at the last thing in the safe...|だって、最後に残ったこれ――この【鍵】はきっと……。
+917|Sig|The key to the exit!|出口の……【鍵】か。
+918|Sig|Let's go!|さあ、行くぞ、四葉！

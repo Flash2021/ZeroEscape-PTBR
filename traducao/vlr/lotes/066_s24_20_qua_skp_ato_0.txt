@@ -1,0 +1,107 @@
+0|Dio|Hey, hold on a minute.|おい、ちょっと待ってくれ。
+2|Dio|There's something—no, I guess there's a couple things—I wanna double-check.|ひとつだけ、いや、ふたつだけ、確認しておきたいことがあるんだ。
+3|Dio|Well, one of them's not really significant, I guess...|まあ、ひとつめのほうは、たいしたことじゃないかもしれないが……。
+4|Clo|Huh?|なに……？
+5|Dio|First off, this machine.|まずはこれ……この機械のことだ。
+6|Dio|We didn't even end up using this thing, did we?|結局こいつ、最後まで使わなかっただろう？
+8|Dio|I was just wondering what it was.|だから、何なんだろうと思ってな。
+9|Sig|Well, I'm not sure how I'm supposed to answer that...|何なんだろうって言われてもな……。
+12|Sig|Hmm.|ん？
+13|Sig|Look at the side here... There's a name or something.|よく見たら、側面になにか書いてあるな。
+14|Sig|"IG Replicator"...?|【IB REPLICATOR】……？
+15|Clo|"Replicator" makes it sound like it makes copies of stuff.|【REPLICATOR】は文字通り、レプリカを作る機械のことだね。
+16|Sig|So it's like a copy machine.|要するになにかの【複製機】ってことか。
+17|Clo|Yeah.|うん。
+18|Clo|Probably copies...IG. Whatever that is.|たぶん頭についてる【IB】ってやつのね。
+19|Sig|Any ideas?|その【IB】っていうのはなんだ？
+20|Clo|Who knows?|さあ～、なんだろう？
+21|Clo|Ice cream by the gallon?|イカのバター焼きのことかな？
+22|Sig|Of course!|なるほど！
+23|Sig|This machine must be here so we can just make all the ice cream we want—are you nuts?!|だったらこの機械を使えば、イカのバター焼きを無限に複製することができて嬉しいなってバカだろおまえ！
+24|Sig|You're one idiotic girl, you know that?|『１級品のバカ』だろ！
+25|Sig|In other words, an IG!|略して【IB】だ！
+26|Clo|Oooooh good one!|おっ、上手いこと言うねぇ～。
+27|Dio|Hey, this isn't the time for stupid jokes.|おいおい、くだらんことを言ってる場合じゃないだろう。
+28|Dio|There's a helpless child back there in the infirmary who needs our help.|いたいけな子どもがひとり、病に倒れて苦しんでるっていうのに……。
+33|nov|He was right, of course.|確かに……ディオの言ったとおりだった。
+34|nov|I hung my head in shame.|俺は四葉につられて調子にのった自分を恥じた。
+36|Dio|At any rate, as long as we don't know what "IG" means, we can't do anything with this machine, right?|とにかく【IB】とやらがなんなのかわからない限り、この機械は使いようがないってことだな？
+37|Clo|That's right.|そうなるね。
+38|Dio|Makes sense.|わかった。
+39|Dio|On to the second issue.|それじゃあふたつめの質問に移ろう。
+40|Dio|Sigma, you found a journal and some sort of vial in the safe, right?|シグマ、おまえさっき【日記帳】らしきものと【抗ウイルス薬のビン】を手に入れたよな？
+42|Dio|The vial...could you show it to me again?|そのうちの後者――抗ウイルス薬のほうを、もう一度よく見せてもらえないか？
+43|Sig|Why?|どうして……？
+44|Dio|I didn't really get a good look at it before.|単純に、俺はまだ確認してないからだよ。
+45|Dio|You guys were in there so close I could barely see it.|おまえらふたりが顔を突き合わせてのぞき込んでたから、よく見えなかったんだ。
+46|Dio|Was it really Axelavir?|本当に、あれはアクセラビルだったのか？
+47|Sig|Yeah, definitely.|間違いないって。
+48|nov|As I spoke, I pulled the vial out of my pocket.|言いながら、薬のビンを取り出して見せる。
+49|Sig|See, it's written right there on the label.|ほら、ラベルにちゃんと書いてあるだろう？
+50|Sig|"Axelavir"...|【AXELAVIR】って……。
+51|Dio|Heh.|ふっ……。
+52|Dio|You really are an idiot.|バカだなぁ、おまえは……。
+53|Sig|...Huh?|……え？
+54|Dio|Although I guess in this case the G in IG stands for "guy."|おまえの言葉を借りるなら『１級品のバカ』――/略して【IB】だ。
+55|Sig|What...? I don't—|それって……どういう―――
+56|nov|The words were barely out of my mouth when he moved.|言いかけたそのとき――！
+57|nov|Before I could blink the vial disappeared from my hand.|目にもとまらぬ速さだった。
+59|Sig|Hey! What gives!?|おい、なんの真似だ……！
+60|Clo|What're you doing?|どういうこと……！？
+61|nov|Dio slipped the vial quickly into his coat.|ディオはポケットの中に薬のビンをしまってから言った。
+62|Dio|Oh don't worry, I'll keep it safe.|大丈夫だ、安心しろ。
+63|Dio|I'll even give it back to you later.|あとで返してやる。
+64|Sig|No, not later!|あとじゃダメだ！
+65|Sig|Give it back _now_!|今すぐ返せ！
+66|Dio|I don't think so. If you want it back, you're going to have to listen to my request.|だから、俺の頼みを聞いてくれたら返してやるって。
+67|Clo|Request?|頼み……？
+68|Dio|Yeah, that's what I said.|そう。
+69|Dio|If you want this back, in the next AB Game...|今、俺のポケットに入ってるこの薬――返してほしければ、次のＡＢゲームで……
+70|Dio|...You have to choose "ally."|【協力】を……選ぶんだ。
+71|Sig|"Ally"...?|【協力】を……？
+72|Sig|Wait, is that why you took the medicine? To blackmail me?!|まさかそのために薬を奪ったのか！？
+73|Clo|That's horrible!|最低！
+74|Clo|You're using Quark's life as leverage!|それって『クォークの命と引き換えに』って意味じゃない！
+75|Dio|Well I've got some reeeeeeeally good reasons to do so.|まあ、俺にも深ぁ―――い事情ってもんがあってね。
+76|Dio|I'll be happy to give it back if you just do what I say.|俺の言うことを聞いてくれたら、ちゃんと返してやるさ。
+77|nov|I didn't realize until they started to hurt that I'd curled my hands into fists.|俺は拳を握りしめて身がまえた。
+78|nov|If Dio would only give me an opening...|ディオが隙を見せたら、すぐにでも飛びかかっていこうと……。
+79|Dio|Ah ah ah! I wouldn't try and take it back by force if I were you.|おっと、無理やり取り返そうとしたってダメだぜ？
+80|Dio|You make any sudden moves, and I'll smash it.|少しでも不穏な動きを見せたら、この薬――たたき割ってやるからな。
+81|nov|He patted his pocket gently.|ディオはそう言って、ふくらんだポケットをポンポンとたたいた。
+82|Dio|Oh, and one more thing...|あ、あとそれからもうひとつ……。
+83|Dio|Don't tell those other idiots that you found some Axelavir in here.|この部屋で抗ウイルス薬を見つけたこと、他の奴らに言うなよ？
+84|Dio|I hear one word about it, and the next thing _you_ hear will be little bits of glass shattering on the floor.|少しでも話せば、次の瞬間には、薬は床の上にぶち撒かれることになるだろう。
+86|Clo|That's not fair...|卑怯だよ、そんなの……。
+87|Dio|This game isn't about compassion, and it's not about being clever.|このゲームにＩＱや愛嬌は必要ない。
+88|Dio|It's about one thing—how well you can manipulate people to your advantage. How _un_fair you can be.|重要なのはたったひとつ――いかに卑怯になれるかだ。
+91|Dio|So, what're you going to do?|さあ、どうする？
+92|Dio|Ready to promise me you'll pick "ally"?|【協力】を選ぶと、約束してくれるか？
+99|Sig|Fine...|わかった……。
+100|Sig|I promise.|約束しよう……。
+101|Clo|Sigma!|シグマ！
+102|Dio|Ahahahahahahahaha!|ぬははははははははっ、あははははははっ！
+103|Dio|Oh, I knew you'd say it eventually.|きっとおまえならそう言ってくれると思ったよ。
+104|Dio|I'm glad you understand how this works.|話のわかる奴でよかったぜ。
+105|Dio|But don't think about trying anything funny. Break your promise and...well, you know what happens.|だがもしも約束を破るようなことがあったらそのときは……わかってるな？
+110|Dio|See you chumps later.|じゃあな。
+111|Dio|I'm really looking forward to the next round.|次のラウンド、楽しみにしてるぜ？
+112|nov|With one last self-satisfied chuckle, Dio strutted out of the room.|そんな言葉を残して、ディオは部屋を出て行った。
+113|Clo|Are you really going to do what he says?!|シグマ、本気なの！？
+115|Clo|Sigma, you've only got 1 BP right now...|シグマの今のＢＰは【１】――。
+116|Clo|If we choose "ally" and he chooses "betray"...|こっちが【協力】を選んで向こうが【裏切り】を出したら……。
+117|Sig|I know.|わかってる……。
+118|Sig|I'll drop to -1, and that means I'll get penalized...|俺のＢＰは【－１】になって、ペナルティが科せられることに……。
+119|Clo|But that means—|だったら――！
+120|Sig|Look, it's not like I want to, all right?|仕方ないだろう……？
+121|Sig|If we don't do as he says, then he'll destroy the medicine.|こっちが【協力】を選ばなかったら、抗ウイルス薬は手に入らない。
+122|Sig|If he does that, then Quark will...|そうなったら、クォークは……。
+123|Sig|Quark will...|クォークは……。
+124|Clo|So you're going to die to save his life...?|自分の命を犠牲にしてまで、助けるっていうの……？
+125|Clo|That's...|クォークを……。
+128|Clo|Why would you do that?|なんで、そこまでして……。
+133|nov|In all honesty, I was terrified.|実のところ、俺の心は揺れ動いていた。
+134|nov|My choice was far from a foregone conclusion.|本当に【協力】を選ぶべきなのか、それとも……。
+137|Sig|Well, we should get back to the upper floor.|とにかく、一度上の階に戻ろう。
+138|Sig|Everybody else is probably finished already. I bet they're waiting for us.|他のみんなも、すでに探索を終えて戻って来てるかもしれないし……。
+139|nov|I didn't wait for Clover's response.|俺は四葉の返事を待たずに部屋の出口へと向かった。

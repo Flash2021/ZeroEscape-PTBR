@@ -1,0 +1,328 @@
+391|Por favor, Sigma-san, capriche.
+392|Hum... ^Que difícil.
+393|Ei, ei, está apanhando de um problema que até um aluno do primário resolveria?
+394|Mesmo assim, se eu não sei, eu não sei. O que é que eu posso fazer?
+395|Ai, ai... ^Não tem jeito. ^Vou dar uma dica.
+396|Em vez de dica, me fala logo a resposta, já que você sabe...
+397|Não quero.
+398|Por quê?
+399|Porque é divertido ver você se torturando.
+400|Você é uma sádica de verdade, hein...?
+401|Disse alguma coisa?
+402|Não, nada...
+403|Ah, é?
+404|Então vou começar explicando a ponta do cano da direita.
+405|Que quantidade de líquido tem que chegar aí?
+406|São dois "?"... ^Então é uma quantidade de dois algarismos.
+407|Aliás, a Luna disse que este líquido nunca volta de baixo para cima, não disse?
+408|Disse.
+409|Então dá para ver que, nessa ponta da direita, só chega líquido do "240" lá de cima, à direita.
+410|É.
+411|Quantas alavancas há no caminho?
+412|Duas.
+413|Ou seja, só podem chegar aí 240, 120 ou 60 unidades de líquido.
+414|Ah, saquei, é isso!
+415|Desses, só o 60 tem dois algarismos. Então o jeito é dividir 240 pela metade, e pela metade de novo.
+416|Ou seja...?
+417|A alavanca da direita da fileira de cima e a da direita da fileira de baixo ficam as duas no meio.
+418|Ei, Sigma, já chega, hein?
+419|D-Desculpa... ^Me dá só mais uma diquinha?
+420|Francamente, você não tem jeito...
+421|Então agora vamos à segunda ponta, da direita para a esquerda.
+422|As duas alavancas do lado direito já estão decididas: ficam no meio.
+423|Ou seja, quanto líquido chega, no mínimo, a essa segunda ponta?
+424|120 mais 60... 180.
+425|Mas só com 180 não está certo, não é?
+426|É. ^O algarismo das dezenas tem que ser 4...
+427|Então o que se deve fazer?
+428|O jeito é puxar líquido do "320".
+429|Mas não posso mandar os 320 inteiros.
+430|Porque, somando com os 180 que vêm da direita, o algarismo das dezenas não dá 4.
+431|Então...?
+432|Então só dividindo 320 pela metade, que dá 160.
+433|Aí, somando com 180, dá 340, e o algarismo das dezenas é 4.
+434|Então a alavanca bem embaixo do "320"...?
+435|Também fica no meio, com certeza...
+436|V-Você está de brincadeira?
+437|Eu tô levando isso bem a sério, pode acreditar...
+438|Das oito alavancas, a posição de três já está decidida. ^Faltam cinco...
+439|Até um aluno do primeiro ano resolveria isso.
+440|N-Não, do primeiro ano também já é demais...
+441|Será?
+442|Mas pelo menos dá para saber que número entra no "?" da terceira ponta, da direita para a esquerda.
+444|Aí só chega líquido que vem do "320". Mesmo dividindo pela metade, e pela metade de novo, o menor valor é 80.
+445|Então...?
+446|Então o que entra neste "?" ^é 0! Não pode passar nenhum líquido aqui!
+447|Ou seja, o certo é girar pra esquerda a alavanca que fica acima e à esquerda daqui!
+448|Sigma-san, fiquei olhando calada até agora, mas a minha paciência chegou ao limite.
+449|A-Até você, Luna? Não seja tão fria comigo, vai...
+450|Então resolva sozinho, por favor!
+451|Se eu conseguisse, não ia tá aqui sofrendo...
+452|Haa... ^Não tem jeito. ^Então eu também vou dar uma pequena dica.
+453|É sobre o número da ponta esquerda.
+454|Aí só chega líquido que vem do "240" lá de cima, à esquerda, e do "210" ao lado dele.
+455|Você sabe quantas quantidades diferentes são possíveis?
+456|Hum... ^Umas sete, acho. ^Como não pode ter número com vírgula na resposta, tirando esses...
+457|E quais são essas sete?
+458|450, 345, 285, 240, 225, 180 e 120... ^eu acho.
+459|Sigma-san, se você já sabe tudo isso, então a resposta é fácil.
+460|Já está decidido que a quantidade de líquido aí tem que ser de 300 a 399...
+461|Saquei! ^345... ^É esse o número da ponta esquerda!
+462|Sigma-san, eu vou ficar brava de verdade!
+463|Se o número da ponta esquerda é 345, então só pode ser o "240" lá de cima, à esquerda, mais a metade do "210" ao lado dele!
+465|Então, para onde você acha que tem que ir a outra metade do líquido... os 105 que sobraram?!
+466|Só pode ser para a segunda ponta, da esquerda para a direita!
+467|Porque o número dela tem três algarismos e termina em 5!
+468|Não pode ser 0 nem 52,5, que é a metade de 105!
+469|Os 105 só podem ir para essa segunda ponta!
+470|Entendeu?! ^Vou dizer mais uma vez!
+471|Na ponta esquerda tem que chegar 345! E, na que fica à direita dela, 105!
+472|Vamos, mais uma vez! Tente!
+473|Haa... ^Está bem...
+474|Já chega... ^Já é o suficiente...
+475|Sigma-san, você deve estar cansado. ^Que tal descansar um pouco?
+476|Deixe que eu cuido do resto...
+477|Cuida do resto...?
+478|Sim...
+479|Vou girar para a esquerda a alavanca da ponta esquerda da fileira de baixo, a que fica à direita dela e a seguinte.
+480|Aí, se você baixar a alavanca listrada, com certeza o problema vai estar resolvido...
+481|Pelo que a Luna falou, dá pra resolver este problema só virando três alavancas pra esquerda.
+482|São estas três: a da ponta esquerda da fileira de baixo, a que fica à direita dela e a seguinte.
+483|Acho que não preciso mais deste papel.
+484|Hum. ^Você desenhou um círculo no papel com o compasso.
+485|O círculo passa por cima de algumas palavras.
+486|Talvez os "ON" e "OFF" que estão em cima deste círculo sejam uma pista de alguma coisa.
+487|O círculo que eu desenhei com o compasso passa por cima de algumas palavras.
+488|Talvez os "ON" e "OFF" que tão em cima deste círculo sejam uma pista de alguma coisa.
+489|Ei, Sigma, o que dá se você for lendo na ordem as palavras que estão em cima do círculo?
+490|Que ordem? Pra começar, onde é o ponto de partida? ^De onde eu começo a ler?
+491|Tem uma linha vertical no meio, não tem?
+492|Acho que é só começar de onde essa linha toca no círculo e ir lendo no sentido do relógio.
+493|Então... ^dá ON, ^OFF, ^ON, ^OFF, ^OFF, ^OFF, ^né?
+494|Só o terceiro, o "ON", é vazado, com letras brancas... ^Será que quer dizer alguma coisa?
+495|ON, OFF, ON, OFF, OFF, OFF...
+496|Talvez seja a pista pra algum aparelho que se controla com "ON" e "OFF".
+497|No papel colado na parede tem um monte de "ON" e "OFF" espalhados, sem nenhuma ordem.
+498|No meio do papel tem um buraquinho, como se tivessem fincado uma ponta de metal.
+499|Hum...
+500|É só fincar a ponta de metal do compasso neste buraco e...
+501|No meio do papel colado na parede tem um buraquinho, como se tivessem fincado uma ponta de metal.
+502|Sigma-san, que tal fincar aqui... aquilo de agora há pouco?
+503|"Aquilo"... de agora há pouco?
+505|A Luna falou pra eu fincar aqui aquilo de agora há pouco...
+507|Sigma, por acaso você está pensando em fincar a ponta do compasso nesse buraco?
+508|Tô.
+509|Mas as pernas do compasso não estão abertas. ^Acho que, do jeito que está, não dá para desenhar um círculo.
+510|Desenhar... um círculo?
+511|Pelo que a Phi falou, não adianta fincar o compasso do jeito que ele tá. Então...
+513|Sigma-san, o que você está fazendo com esse transferidor na mão?
+514|Nada, só pensei em medir um ângulo...
+515|O ângulo de quê?
+516|É que...
+518|Este papel e o transferidor não têm nada a ver um com o outro. ^Talvez o transferidor seja pra combinar com alguma coisa.
+519|Off, off, on, on, on, off, off, off, off, off, on, on, off, off, off, on, off, off, on, off, é...?
+520|N-Não precisava ler tudo, assim, tim-tim por tim-tim...
+521|Aliás, tem um buraquinho no meio deste papel.
+522|É mesmo...
+524|No meio do papel tem um buraquinho, como se tivessem fincado uma ponta de metal.
+525|Mas o que será este buraco...?
+526|É um buraquinho, como se tivessem fincado uma ponta de metal...
+527|Ponta de metal... Uma ponta de metal...
+528|Você não viu em algum lugar alguma coisa que tivesse uma ponta de metal?
+529|Se fincar essa coisa neste buraco, talvez dê para descobrir alguma coisa...
+530|No papel colado na parede tem um monte de "ON" e "OFF" espalhados, sem nenhuma ordem.
+532|Tem um aparelho gigante aqui. Acho que não preciso mais mexer nele.
+533|E aí, o que é que eu faço?
+534|A Phi-san já não disse?
+535|Acho que este aparelho é controlado pelo monitor da esquerda.
+536|Parece que este aparelho é controlado pelo monitor da esquerda.
+537|Que aparelho gigantesco é este...?
+538|Pelo jeito, é um aparelho para analisar alguma coisa...
+539|Mas parece que estão faltando peças.
+540|Ei, Sigma-san! ^Isso que você está carregando debaixo do braço...!
+541|Ah, isto aqui...?
+542|É. ^Acho que dá pra encaixar este negócio em forma de anel aqui.
+543|Assim... e pronto.
+544|Hum...
+545|Este negócio que parece uma raiz da cor do arco-íris... acho que dá pra instalar aqui...
+546|Isso, perfeito. ^Agora que pusemos o que faltava, o aparelho está completo.
+547|Ué? ^Mas que estranho...
+548|O que foi?
+549|Apertei o botão, mas ele não responde.
+550|Talvez esteja faltando energia...
+551|Agora é a energia...
+552|Tem um aparelho gigante aqui. ^Parece que preciso mandar energia pra ele funcionar.
+553|Hum, tem alguma coisa que não encaixa...
+554|Tenho a impressão de que ainda falta alguma coisa...
+555|Parece que ainda falta alguma coisa pra este aparelho funcionar.
+556|Hum, parece que a energia já está chegando...
+557|Mas, enquanto não pusermos as peças, não adianta...
+558|Tem um aparelho gigante aqui. A energia já tá chegando, mas parece que faltam peças.
+559|Tem um aparelho gigante aqui. Deve ser pra analisar alguma coisa, mas parece que faltam peças.
+561|Moçooo! Troque a grelha, por favooor!
+562|Phi, isso não é uma churrasqueira, tá?
+563|O-O quê?!
+565|Olhem.
+569|U-Ué? ^Não aconteceu nada...
+570|Não, espere. ^O aparelho está...
+571|E-Está funcionando...!
+572|Parece que, agora, está tudo pronto.
+573|Pronto pra quê?
+574|Provavelmente...
+575|...para fazermos alguma coisa com isto.
+576|Com este monitor...?
+577|Isso. ^Eu acho.
+578|A peça de máquina em forma de anel. ^A luz do meio tá acesa.
+582|A peça de máquina em forma de anel. ^A luz do meio tá apagada.
+586|A raiz de árvore que eu pus no aparelho.
+587|Tem um brilho misterioso.
+588|Sim, é linda. Fico até encantada.
+589|Acha? ^Para mim, é só grotesca.
+591|A raiz de árvore que eu pus no aparelho. ^Tá brilhando com as cores do arco-íris.
+594|A raiz de árvore com as cores do arco-íris. ^Já pus ela no aparelho, mas o que será que eu faço agora?
+598|Isto é...
+599|Eu sabia. ^É a senha de sempre. ^Você também já viu, não viu, Luna...?
+600|Sim. ^Na Sala AB e na enfermaria que nós exploramos antes...
+601|É para abrir o cofre, não é?
+602|Isso.
+603|Tem um monitor comprido, em pé, aqui.
+604|Parece que a energia já está chegando...
+605|Mexi nele, mas não respondeu.
+606|Um monitor comprido, em pé. ^Parece que tá ligado, mas eu mexo e nada muda.
+607|É um monitor comprido, em pé.
+608|Não aparece nada nele...
+609|Não estará desligado?
+610|Tem um monitor comprido, em pé, aqui. ^Não aparece nada na tela.
+611|Tem um monitor comprido, em pé, aqui. ^Parece que tá desligado.
+613|Sigma-san, Phi-san, já sei.
+614|Acho que a máquina gigante da direita é um tomógrafo.
+615|Tomógrafo? Aquele... que tem nos hospitais?
+616|Sim.
+617|Se não me engano, é uma máquina que mostra o cérebro e os órgãos em fatias, sem precisar cortar a pessoa, né?
+618|Isso.
+619|É claro que não é só o corpo humano que dá para ver em fatias.
+620|Pode ser, por exemplo, uma raiz de árvore...
+621|Entendi...
+622|Ou seja, o que aparece do lado esquerdo desta tela é aquela raiz com as cores do arco-íris, cortada em fatias?
+624|Acho que sim.
+625|E aí... o que é que eu faço, afinal?
+626|É fazendo que se aprende, Sigma. ^Comece mexendo aí de qualquer jeito.
+627|De qualquer jeito...?
+628|Bom, tanto faz. Enfim, vamos tentar.
+629|Ufa... ^Parece que deu certo.
+630|Conseguiu, Sigma-san! ^Incrível!
+631|Belo trabalho, Sigma.
+632|Opa, a cor da tela...
+633|Mudou!
+634|Será que esta cor é...?
+635|Sigma, examine isto.
+636|Hum... ^Não sei.
+637|Sigma-san, vamos com calma.
+638|Se você pensar direitinho, com certeza vai conseguir resolver.
+639|Não dá... ^É mais difícil do que parece...
+640|Sigma, isto é a raiz da árvore cortada em fatias, em três camadas.
+641|Não acho que esses números sejam aleatórios, sem relação entre si.
+642|Parecem separados... mas, na verdade, estão todos ligados.
+643|E daí...?
+644|Não entendeu?
+645|Chamando de camada 1, 2 e 3, de cima para baixo...
+646|...a soma dos números da camada 3 deve ser igual ao número da camada 1. ^É isso.
+647|Sigma, para ficar mais fácil, vamos começar pela camada 2.
+648|Na camada 2 apareciam três frações, não é?
+649|Mas elas não estavam dentro dos círculos. Estavam todas do lado de fora.
+650|4/16 ao lado do círculo amarelo, 3/15 ao lado do vermelho e 6/20 ao lado do verde.
+652|É...
+653|Então eu pergunto: ^o que você acha que essas três frações querem dizer?
+654|Hum... ^Deixa eu ver...
+655|O círculo da camada 1 é o tronco, grosso...
+656|Os da camada 2 devem ser as raízes, depois que ele se divide em quatro...
+657|Então as frações não dizem que parte do tronco foi pra cada raiz?
+658|Então que número entra no círculo amarelo?
+659|100 vezes 4/16, ou seja, 1/4... Dá 25, né?
+660|E no círculo vermelho?
+661|100 vezes 3/15, ou seja, 1/5... Não é 20?
+662|E no verde? Que número entra?
+663|100 vezes 6/20, ou seja, 3/10... Dá 30.
+664|E a soma deles?
+665|75.
+666|Está faltando, não está?
+667|É, tá faltando. ^A soma dos números de todas as raízes tem que dar 100...
+668|Então o que entra no círculo azul...?
+669|O mesmo que no amarelo... 25, né?
+670|Sigma, ainda não entendeu?
+671|É só fazer o mesmo de agora há pouco.
+672|Você usou o número do círculo da camada 1 para achar os da camada 2, não foi?
+673|Então basta usar os números da camada 2 para descobrir os da camada 3.
+675|O círculo amarelo da camada 2... Que número entrava nele mesmo?
+676|25.
+677|Então a soma dos números dos círculos amarelos da camada 3 também tem que dar 25, não é?
+678|É...
+679|Aliás, dos dois círculos amarelos da camada 3, um já tinha um número escrito.
+680|Você se lembra de qual era?
+681|Se não me engano... ^era 19...
+682|Quanto falta para 25?
+683|6... né?
+684|Hum. ^Ou seja, o número que falta no círculo amarelo é 6.
+685|O resto você já entendeu, não é?
+686|É só fazer a mesma coisa com os círculos vermelho, verde e azul.
+687|Vamos, só mais um pouco. ^Força.
+688|Sigma, seu desgraçado!
+689|É só eu ser boazinha por um tempo que você já abusa!
+690|D-Desde quando você foi boazinha...?
+691|Calma, calma, Phi-san. ^Daqui em diante, deixe comigo...
+692|Tsc...
+693|Sigma-san, quanto precisa dar a soma dos números dos círculos vermelhos da camada 3?
+694|20. ^Porque o número do círculo vermelho da camada 2 é 20.
+695|E, dos dois círculos vermelhos da camada 3, um já tem o número escrito, não tem?
+696|Você se lembra de qual era?
+697|Se não me engano... era 12...
+698|Quanto falta para 20?
+699|8... né?
+700|Isso. ^Portanto, o número que falta no círculo vermelho é 8.
+702|Vamos fazer a mesma conta com os círculos verdes.
+703|No círculo verde da camada 2 entra 30.
+704|E, dos dois círculos verdes da camada 3, em um estava escrito 21.
+705|Então o que entra no outro círculo verde, que está vazio...?
+706|É 9.
+707|E, por último, os círculos azuis.
+708|No círculo azul da camada 2 entra 25.
+709|E, dos dois círculos azuis da camada 3, em um estava escrito 15.
+710|Então o que entra no outro círculo azul, que está vazio...?
+711|10...?
+712|Vamos, tente mais uma vez.
+713|Na camada 3, 6 no círculo amarelo, 8 no vermelho, 9 no verde e 10 no azul...
+714|Parece que é só preencher assim...
+715|Um monte de caixas de papelão dobradas.
+719|São estas as caixas... que apareciam na tela do notebook...
+720|Beleza, vamos tirar daí.
+721|Um relógio azul. ^No mostrador tá escrito "510min".
+724|É um relógio azul. Parece que está parado, com os ponteiros na meia-noite.
+725|"510min" quer dizer 510 minutos, né?
+726|Deve ser.
+727|Escute, Sigma-san. Será que isto não indica a mesma coisa que aquele relógio vermelho?
+728|Ou seja, é só calcular que horas são 510 minutos depois da meia-noite...?
+729|Sim. ^Que horas são?
+730|Hum...
+731|Hum... 510 minutos... O que será que isso quer dizer?
+732|Os ponteiros estão parados na meia-noite.
+733|Talvez indique 510 minutos depois disso.
+734|510 minutos depois da meia-noite?
+735|Isso. Que horas são?
+736|Hum...
+737|Um relógio azul. ^510 minutos depois da meia-noite são 8h30.
+738|Um relógio vermelho. ^No mostrador tá escrito "11400sec".
+741|É um relógio vermelho. ^Será que está quebrado? ^Parece que não está funcionando...
+742|É. Tá parado, com os ponteiros na meia-noite.
+743|"11400sec" quer dizer 11.400 segundos, não é? Então...
+744|Ei, Sigma, isto não indica a mesma coisa que aquele relógio azul?
+745|Ou seja, é só calcular que horas são 11.400 segundos depois da meia-noite?
+746|Hum. ^Que horas são?
+747|Hum...
+748|Hum... ^11.400 segundos... ^O que será que isso quer dizer?
+749|Os ponteiros estão parados na meia-noite.
+750|Talvez indique 11.400 segundos depois disso.
+751|11.400 segundos depois da meia-noite?
+752|Isso. Que horas são?
+753|Hum...
+754|Um relógio vermelho. ^11.400 segundos depois da meia-noite são 3h10.
+755|Parece um armário do mesmo tipo dos que tinha no alojamento.

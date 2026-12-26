@@ -1,0 +1,41 @@
+4||Move the cursor with the left stick and press the X button to examine anything on the screen that catches your attention.|まずは『左スティック』でカーソルを動かし、/背景の気になるところを『○ボタン』で調べてみて下さい。
+5||You can change the camera angle by pressing L1 button and R1 button.|部屋を見渡したい場合は、/『Ｌ１ボタン』か『Ｒ１ボタン』で/カメラの向きを変えることができます。
+7||To return to your normal view from zoom mode, press the Circle button.|もとに戻るには『×ボタン』を押してください。
+8||To exit zoom mode, just press the Circle button.|【ZOOM状態】からもとに戻るには/『×ボタン』を押してください。
+13||To access the item screen during an escape, press the Triangle button.|探索中に【アイテム画面】を開くには/『△ボタン』を押してください。
+16||To combine items, start by navigating to the first item you want to combine. Then press the Triangle button.|アイテムを組み合わせるには/まずひとつのアイテムを画面の最前面に配置し、/『△ボタン』で【組み合せ】を開始して下さい。
+17||Once you've done that, navigate to the second item, so that it appear to the right of the + symbol. Then press the Triangle button again.|続けて、組み合わせたいアイテムを/【＋】記号の右側に配置してから/『△ボタン』で組み合わせを実行します。
+25||Toggle between "FILE" tabs with the L1 button and R1 button to review the files you've collected.|タブを『Ｌ１ボタン・Ｒ１ボタン』で切り替え、/【FILE】タブに切り替えることで/入手した【FILE】を閲覧することができます。
+75||If you can't solve this minigame, just quit by examining the "BACK" button in the bottom right corner of the minigame screen.|どうしてもこのミニゲームが解けない時は/『左スティック』でカーソルを【BACK】に合わせ/『○ボタン』で抜けることができます。
+82||Hold the X button to grab coins and use the directional buttons to place them on the plate. Release the X button to release the coin.|コインの上で『○ボタン』を押し続け、/つかんだコインを『左スティック』でお皿に移動させます。/『○ボタン』を離すとコインを置くことができます。
+93||Move the cursor with the left stick and press the X button to examine a spot that catches your attention.|まずは『左スティック』でカーソルを動かし、/背景の気になるところを『○ボタン』で調べてみて下さい。
+94||You can change the camera angle by pressing the L1 button and R1 button.|部屋を見渡したい場合は、/『Ｌ１ボタン』か『Ｒ１ボタン』で/カメラの向きを変えることができます。
+97||To exit zoom mode, just press the Circle button.|もとに戻るには『×ボタン』を押してください。
+98||To return to your normal view from zoom mode, press the Circle button.|【ZOOM状態】からもとに戻るには/『×ボタン』を押してください。
+143||Search for hints on the poster.¶Hold the X button and move the cursor across areas of interest to "scratch" them.|ポスターをこすってヒントを見つけてください。/『○ボタン』を押しながら『左スティック』でカーソルを動かすと/その部分を『こする』ことができます。
+165||Press the X button and move the left stick to rotate a piece while in rotation mode or move a piece while in movement mode.|『○ボタン』と『左スティック』でピースを引っ張ると/回転モード時には図形を【回転】させ、/移動モード時には図形を【移動】させる事ができます。
+169||You can rotate a piece by dragging it while in rotation mode.¶Dragging while in movement mode will move the piece in question.|『○ボタン』と『左スティック』でピースを引っ張ると/回転モード時には図形を【回転】させ、/移動モード時には図形を【移動】させる事ができます。
+176||By selecting one business card and then another, you can swap their positions.|『左スティック』と『○ボタン』で名刺を選び/さらに別の名刺を同じように選ぶと/両者の位置を入れ替えることができます。
+179||When you select the yellow guide ring, other rings will appear at other points that you can draw lines to.|黄色いガイドリングを『○ボタン』で選択すると/そこから線を引くことが可能な地点に/別のガイドリングが表示されます。
+198||Hold the X button and press the left stick up and down where the image of the root is displayed to scroll between layers.|根っこの断面をスキャンします。/根っこの図を上下に引っ張ると、/スキャンする位置を切り替えられます。/『○ボタン』を押しながら、『左スティック』の上下で操作します。
+200||The numbers you can use are displayed below the cross section.¶Grab a number with the X button and move it with the left stick.|１から１０までの数字の玉は、/『○ボタン』と『スティック』で引っ張ることで/断面図の空欄に置くことができます。
+215||Enter the correct numbers to open the lock. Select the dial once to advance it by one notch.|正しい番号に合わせて開錠してください。/ダイヤルを『○ボタン』で調べると/１目盛りずつ回転させることができます。
+217||Press the X button and use the left stick to place the dice where you want them.|サイコロと分銅は『○ボタン』を押してつかみます。/『左スティック』で運び、皿の上へとのせることができます。
+218||Selecting the "CHECK" button on the scale will compare their weight.|天秤についた【ＣＨＥＣＫ】ボタンを/『○ボタン』で調べると、皿にのせたもの同士で/重さを量ることができます。
+220||Once you are done weighing things, select the "BACK" button to leave.|計量を終えたい場合は【ＢＡＣＫ】を/『○ボタン』で選択してください。
+223||Choose which die you would like to move by selecting it.|サイコロは『○ボタン』で選択すると/『方向キー』で上下左右に動かせるようになります。
+243||Select it to scan the pattern, so the device can read the colors in the pattern.|これを『○ボタン』でスキャンすると/ヌイグルミの腹部にペイントされていた色/を読み取ることができます。
+264||You can direct Clover by selecting objects on the other side of the glass.|『○ボタン』でガラス越しに対象物を指すと/四葉に指示を出すことができます。
+281||Examining the bedsheet will activate the scanner so that you can read the hidden letters.|シーツを『○ボタン』で調べると、/スキャナの機能によって診療台に仕込まれている/【文字】を読み取ることができます
+303||Here is how to find the "winning" panels: When you select a panel on the cube, it will display a number. Each surrounding panel will also display a number. This number indicates the number of winning panels that border each panel.|【当たり】の見つけ方は次の通りです。/『○ボタン』でキューブのパネルを調べると/パネルとその周囲に数字が表示されます。/この数字は『調べたパネル自身と/そのパネルに隣接する四方のパネルに/【当たり】がいくつ存在するか』/を表わしています。
+318||Examine the floor to view this message one more time. After that it will be gone forever.|なお、このメッセージは/あと【１回だけしか】表示されません。/もう一度確認する場合は、室内の【床】を/『○ボタン』で調べてください。
+325||Examine the floor to view this message one more time. After that it will be gone forever.|なお、このメッセージが表示されるのは/これで最後になります。/もう一度確認する場合は、室内の【床】を/『○ボタン』で調べてください。
+349||Change the colors to the correct ones by selecting the hexagons and triangles.¶Remember that you only have five "moves" to complete this puzzle.|六角形や三角形に『○ボタン』でさわり/配色を所定のものに変更してください。/ただし、さわれる回数は５回までです。
+353||To throw a dart at a particular area, grab it by pressing the X button and then release the dart on the area where you'd like it to land.|ダーツの矢は『○ボタン』でつかみ/目的のエリア上で放すと/そこに向かって投げることができます。
+358||First, move the pairs A and B to the blank areas on the left under "Pair." Next, move solos C, D, and E to the blank areas on the left over "Solo." Press the X button to grab and move the letter icons.|まずはペアバンである【Ａ】と【Ｂ】を/左側のPAIRの空欄に移動させて下さい。/次にソロバンである【Ｃ・Ｄ・Ｅ】を/左側のSOLOの空欄に移動させて下さい。/アルファベットの各アイコンを/『○ボタン』でつかむと/任意の空欄に移動させることができます。
+378||You can begin anywhere on the left, and finish anywhere on the right. You can rotate a wire by selecting its corresponding square.|始点は左端のどこでもよく/また終点は右端のどこでもかまいません。/正方形のマス目を『○ボタン』で調べると/その配線を回転させることができます。
+390||Press the X button to grab a seed, then place it on top of another seed to switch them.|種子を『○ボタン』でつかみ/別の種子の上で放すと/両者の位置を入れ替えることができます。
+400||Press the X button to grab a row, then move it with the left stick until the letters match up.|動かしたい配列を『○ボタン』でつかみ/『左スティック』で左右どちらかに引っ張ると、その配列を/左右へとスライドさせることができます。
+419||Change the colors to the correct ones by selecting the hexagons and triangles.¶Remember that you only have four "moves" to complete this puzzle.|六角形や三角形に『○ボタン』でさわり/配色を所定のものに変更してください。/ただし、さわれる回数は４回までです。
+449||Press the X button to grab a ball, then drag the ball to the desired pocket and release it to drop it.|ボールを『○ボタン』でつかみ/目的のポケット上で放すと/ボールをそこに落とすことができます。
+480||Press the X button to grab a box, then place it on top of another box to switch them.|ボックスを『○ボタン』でつかんで移動し、/別のボックス上で放すと/両者の配置を交換することができます。

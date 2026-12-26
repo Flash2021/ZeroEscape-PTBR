@@ -1,0 +1,330 @@
+0||From far away, Junpei heard the bell ring.|遠くのほうから鐘の音が聞こえてきた。
+1||It did so only once--it was 1 a.m.|たった一度だけ……。^午前１時を告げる時報だった。
+2|淳平|It's 1... I better get back to the others.|１時か……みんなの所に戻らないと。
+3||He jogged through the entrance of the large hospital room to find 6 of the others already there.|淳平が大病室の中に駆け込むと、そこにはすでに６人の姿があった。
+4|淳平|Huh?|ん？　
+5||Ace, Santa, Clover, June, Seven, and Lotus.|一宮、サンタ、四葉、紫、セブン、八代。
+6||They had gathered in front of door number [8].|彼らは[８]の扉の前に群がっていた。
+7||Or perhaps, to be accurate, they had gathered ⑳f1.in front of the RED⑳f0. next to door number [8].|いや、正確にいうと[８]の扉の『ＲＥ"の前に』だ。
+8|淳平|What are they doing over there...|あいつら、あんなとこに集まって何を……
+9||Had one of them found the missing piece?|もしかして基盤が見つかったのだろうか……？　^淳平は止めていた足をふたたび動かし、彼らのもとに向かった。
+10|淳平|What happened, guys?!|どうしたんだ……！？　
+11||It was June who answered him.|彼らの背中に向かって声を放つ。
+13|紫|Jumpy, look!|淳平くん、見てください……！　
+14||She was pointing at the RED.|彼女の指し示した先にはＲＥ"があった。
+15||He pushed through the others until he stood in front of it.|淳平は人垣を掻き分けてＲＥ"の正面へと躍り出た。
+16||Immediately, he knew what she had meant.|変化にはすぐに気がついた。
+17|淳平|"VACANT"...?|[ＶＡＣＡＮＴ]……空室、だと？　
+18||Junpei sighed.|淳平はため息をついて言った。
+19|淳平|C'mon guys, who was it?|おいおい、基盤を見つけたのはどこのどいつだよ……。
+20|淳平|I thought we're supposed to yell if we found it.|見つけたら声をあげて知らせるって、そういう決まりだっただろ？　
+21|紫|Well...|それが……。
+22||Junpei wondered why she was hesitating.|紫が言いよどむ。
+23||The others looked as confused as June, but kept their mouths shut.|他の者たちも困惑の表情を浮かべて、じっと押し黙っていた。
+24|淳平|What the hell? What is up with you guys?|なんだよ……。なんで黙ってるんだ？　
+25||They all knew something he didn't and Junpei wasn't about to leave things that way.|重ねて問いかける淳平。
+26||Finally, Lotus frowned and spoke.|すると八代が眉をひそめて言った。
+27|八代|Well, that's the thing... We don't know.|それがね、わからないのよ……。
+28|淳平|You don't know?|わからない……？　
+29|八代|When I got back, it was already like this.|私がここに戻ってきたときには、すでにこの状態で……。
+30|八代|There was no one else here...|そのとき部屋の中には誰もいなかったの。
+31|八代|That means I was the 1st one back, but...|つまり私が一番乗りだったってこと……。
+32|八代|The missing parts were already back in the RED.|なのに……基盤が……。
+33|淳平|What?! Let me see!|はぁ？　ちょっと見せてみろ！　
+34||Junpei looked at the bottom of the RED again, just to make sure.|淳平は確かめるようにＲＥ"の下をのぞき込んでみた。
+35||The slot that had been open on the bottom was now covered with metal.|さっきまであった隙間が鋼鉄のカバーで覆われている。
+36|淳平|You're right. It's in there...|確かに……下に何か刺さってるな。
+37|淳平|What about the other 2...?|他の２台は……？　
+38|八代|They're the same.|同じよ。
+39|淳平|Let me take a look.|……確かめてくる。
+40||Junpei quickly examined the other 2 boxes.|淳平は素早くそれらを調べ……
+41|淳平|It's just as you said...|八代の言ったとおりか……。
+42||Satisfied that they were also repaired, but still very confused, he returned to the others.|ふたたび彼らの前に戻ってきてたずねた。
+43|淳平|All right, I just wanna be sure here.|なあ、念のため確認させてくれ。
+44|淳平|Nobody has any idea what the hell happened here, right?|ここにいるみんなは、全員、心当たりがないんだよな？　
+45|一宮|Correct...|ああ……。
+46|紫|None...|ないですね……。
+47||Ace and June nodded silently.|一宮と紫が静かにうなずく。
+48||Seven raised his hands as if to say "not me" and Santa just shrugged.|セブンはお手上げのポーズをして見せ、サンタはとぼけたように肩をすくめた。
+49|四葉|...|…………。
+50||Only Clover lowered her head and did nothing.|ただ四葉だけは深くうなだれたまま、なんの反応も示さず……。
+51|淳平|Huh? ...Wait a minute...|あれ……？　ちょっと待てよ……。
+52||That was when he noticed...|そのとき初めて淳平は気づいた。
+53|淳平|Where's Snake?|ニルスは……どこだ……？　
+54||Junpei swept his eyes across the room a second time, but Snake was nowhere to be seen.|部屋の中をぐるりと見まわしてみたが、ニルスの姿は見当たらなかった。
+55|淳平|Does that mean that he found them...?|ってことは……ニルスが基盤を……？　
+56|一宮|I've no idea. There's nothing to suggest it, but nothing to suggest he didn't either.|さあな。わからん。
+57|八代|I don't suppose we'll know until we can ask him in person.|直接聞いてみないことにはなんとも言えないわね。
+58|セブン|Well, whatever he did or didn't do, he's pretty damn late. What the hell is he up to?|それにしても遅せえな、あの野郎……。一体どこをほっつき歩いてんだ？　
+59|紫|Maybe he's lost...|もしかして、道に迷ってるんじゃないでしょうか。
+60|サンタ|Yeah, well, that seems likely. Dude can't see. I don't know how he gets around in the first place...|ああ、その可能性は高いな。あいつは目が見えないわけで……。
+61||Clover raised her head.|と――そのときだった。
+62|四葉|No, that's impossible!|そんなことありえないよ！！！　
+63||Suddenly, she was shouting.|突如四葉が狂気的な声を放った。
+64|四葉|Yeah, my brother's blind, but he's got really great hearing! He can get around as well as anyone who can see!|お兄ちゃんは確かに目が見えないけど、音を聞けばなんだってわかるんだから！　
+65|四葉|So he...he couldn't get lost... That's impossible...|だから、道に迷うなんて、そんなこと……そんなこと……絶対に……。
+66||Clover had started to shake, and the knuckles of her hands had gone white.|四葉は両手を握りしめて肩を震わせていた。
+67|四葉|...!|……っ。
+68||She spun around, but before she did Junpei noticed tears welling up in her eyes.|その瞳にはあふれんばかりの涙が浮かんでいる。
+70|四葉|I'm gonna go look for him!|私――探してくる！　
+71||The words were barely out of her mouth when she began to run.|そう言って勢いよく駆け出した。
+72|淳平|Hey! Hold on, Clover! Wait!|おい！　待てよ、四葉！　待てって！　
+73||Junpei cried out to her, but he was too slow.|淳平はすかさず引き止めようとした。
+74||She kept going, and before anyone else could react, she was gone.|けれど彼女の耳には届かない。
+76|淳平|Well, that didn't work...|行っちまった……。
+77|淳平|Damnit... What should we do now?|まいったな……。どうするか……。
+78|八代|Well, the RED ⑳f2.is⑳f0. working now...|ＲＥ"は動くようになったけど……。
+79|紫|No, we're not leaving 2 people behind! We should go look for them!|ふたりを置いては行けません！　私たちも探しに行きましょう！　
+80|セブン|Aw man, this ain't good...|ったく、しょうがねえな……。
+81|サンタ|Oh, yes, what an excellent idea! We just wasted a bunch of time looking for some piece of electronic junk, now let's waste some more by looking for a couple of idiots!|基盤探しのあとは人探しか……。やれやれだぜ。
+82|一宮|Then remain here, if you feel you must, but there's no time.|とにかく行こう。ぐずぐずするな。
+83|一宮|We've only 5 hours left.|タイムリミットまで、あと５時間を切ってるんだからな。
+84||Junpei and the others nodded to one another, and took off at a run.|淳平たちはうなずくと、大病室の外へと飛び出していった。
+85||...|……………………。
+86||...|…………。
+87||In front of the stairs that led to B Deck, they decided to split up.|Ｂデッキへと続く階段の前――そこで６人は分かれることになった。
+88|淳平|Let's split up.|ここからは手分けして探そう。
+89|サンタ|All right. I'll take this direction.|はいよ。じゃ、俺はこっちを調べるぜ。
+90|一宮|Then I shall look that way.|では、私は向こうへ行こう。
+91|セブン|I'll be over here.|俺はあっちだな。
+92|八代|See you all later.|それじゃ、またあとでね。
+93||Soon only 2 of them were left.|たちまち４人の姿が見えなくなった。
+94||Those 2 were Junpei and June, who had been a few steps behind the others.|あとには出遅れた淳平と紫だけが残った。
+95|淳平|All right, we should go too!|さあ、俺たちも探しに行こう！　
+96|紫|Yes! Let's go!|はい！　行きましょう！　
+97|紫|But...where should we start?|でも……どこから探せばいいんでしょうか……。
+98|淳平|Let's see...|まずは……そうだな……。
+99|*|The casino (B Deck)|カジノバー付近（Ｂデッキ）
+100|淳平|How about the casino on B Deck?|Ｂデッキのカジノバーのほうに行ってみよう！　
+101|紫|Okay, let's go, Jumpy!|わかりました。了解です。
+102||They took off up the stairs at a run.|淳平は紫とともに階段を駆けのぼっていった。
+103|*|The 1st class cabin (B Deck)|１等船室方面（Ｂデッキ）
+104|淳平|What about the 1st class cabin on B Deck?|Ｂデッキの１等船室のほうに行ってみよう！　
+105|紫|Okay, let's go, Jumpy!|わかりました。了解です。
+106||They took off up the stairs at a run.|淳平は紫とともに階段を駆けのぼっていった。
+107|*|The hallway with all the rooms (C Deck)|個室が並んだ直線通路（Ｃデッキ）
+108|淳平|We should go check out that hallway with all the rooms.|あっちの直線通路のほうに行ってみよう！　
+109|紫|Okay, let's go, Jumpy!|わかりました。了解です。
+110||They turned around, and took off down the hallway to their left.|淳平は紫とともに左手の通路へと飛び込んでいった。
+111|*|Back to the large hospital room (C Deck)|大病室（Ｃデッキ）に戻る
+112|淳平|Let's head back to the large hospital room.|大病室に戻ってみるか。
+113|紫|Huh? Why would we go back?|え……？　戻るんですか？　
+114|淳平|Well, I mean, we might have just missed him, you know? Maybe he really was just late.|ああ。もしかしたらどこかで行き違いになってるかもしれないだろ？　
+115|紫|Oh... I hadn't thought of that... Okay, let's go.|なるほど。わかりました。行ってみましょう。
+116||They turned, and ran down the hallway to their right.|淳平は紫とともに右手の通路へと飛び込んでいった。
+117|淳平|...|…………。
+118|淳平|There's no one here....|誰もいないな……。
+119|淳平|Let's try somewhere else.|仕方ない。別の場所に行ってみよう。
+120||Before they knew it, they were there.|すぐに目的地についた。
+121||So was Lotus.|そこには八代の姿があった。
+122||She was leaning against the wall, examining her nails.|彼女は壁に背中をあずけて、つまらなそうに爪の先を眺めていた。
+123|淳平|Hey, what do you think you're doing?|おい、そんなとこで何やってんだよ。
+125||She glanced up at him, unimpressed.|彼女はめんどくさそうに顔をあげ……
+126|八代|Isn't it obvious? I'm looking for Snake.|見ればわかるでしょ？　ニルスを探してるのよ。
+127|淳平|I'm just not seeing it...|まったく、そんなふうには見えないが？　
+128|八代|Really? Maybe you need to look harder.|そう？　気のせいじゃない？　
+129|淳平|I don't think that's the problem...|いや、気のせいだとか何だとか、そういう問題じゃないだろ……。
+130|八代|Oh, by the way...|ところで淳平くん、紫さん……。
+131|八代|I've got a proposal for you 2... Care to hear it?|ひとつ提案があるんだけど……聞いてもらえる？　
+132|*|Listen to what she has to say.|とりあえず聞いてみる
+133|淳平|What is it?|なんだ……？　
+134|八代|Well, I don't like to beat around the bush, so I'll get right to it.|遠まわしな話は嫌いだから端的に言うわね。
+135|八代|Why don't we team up?|あなたたち……私と組む気ない？　
+136|淳平|Team up?|組むって……？　
+137|八代|Yeah. What, you need me to explain it to you?|組むは組むよ。
+138|八代|I'm saying, why don't we go through a numbered door?|『私と一緒にナンバリングドアに入らない？』って言ってるの。
+139|紫|Even if we wanted to, that's impossible.|そんなこと言ったって……無理ですよ。
+140|八代|Why?|どうして？　
+141|紫|Jumpy's bracelet number is 5, mine is 6, and yours is 8.|淳平くんのバングルナンバーは５、私は６、八代さんは８だから、
+142|紫|Our digital root would be (1).|私たち３人の数字根は（１）になります。
+143||5 + 6 + 8 = 19|５＋６＋８＝１９
+144||→ 1 + 9 = 10|→　１＋９＝１０
+145||→ 1 + 0 = 1|→　１＋０＝　１
+146|紫|But there's no number [1] door in the large hospital room.|でも、あの大病室に[１]の扉はありませんでした。
+147|紫|The only doors there are [3], [7], and [8]...|あったのは[３][７][８]の扉だけで……。
+148|八代|Then we add another person.|だったら１人加えればいいじゃない。
+149|紫|...Huh?|……え？　
+150|淳平|Who?|……誰を？　
+151|八代|What, isn't that easy? ^Seven.|わからないの？　^セブンよ。
+152|淳平|Oh. If we add Seven...|なるほど。確かにセブンを加えれば……
+153|淳平|5 + 6 + 8 + 7 = 26|５＋６＋８＋７＝２６
+154|淳平|The digital root of 26... 2 + 6 = 8|２６の数字根は……　２＋６＝[８]　か。
+155||Then the 4 of them could go through the number [8] door.|その４人なら[８]の扉に入れることになる。
+156||But...|だが……
+157|淳平|Wait a minute.|ちょっと待ってくれ。
+158|淳平|What about the other 4? ^Ace, Snake, Santa, and Clover?|他の４人はどうするつもりだ……？　^一宮、ニルス、サンタ、四葉の４人は……。
+159|八代|Why don't you add them up?|足してみればわかるでしょ？　
+160||That was simple enough...|言われたとおり、足してみた。
+161|淳平|1 + 2 + 3 + 4 = 10|１＋２＋３＋４＝１０
+162|淳平|And 1 + 0 = 1...|ってことは１＋０＝１になるから……
+163|淳平|The digital root for those 4 would be (1).|おいおい、４人の数字根は（１）じゃないか。
+164|八代|That's right.|そうね。
+165|淳平|And you...know the number [1] door isn't in the big hospital room, right?|そうねって……あの大病室に[１]の扉はないんだぞ？　
+166|八代|Of course I know that.|知ってるわよ。
+167|紫|No! Are...are you saying you'd leave them behind?|もしかして――置き去りにするつもりですか！？　
+168|八代|Of course not. What kind of a woman do you think I am?|人聞きの悪いこと言わないでよ。
+169|八代|Once we get off the ship, we could come back and rescue them, couldn't we?|私たちがこの船から脱出したら、救助を連れて戻ってくればいいでしょ？　
+170|八代|Then we wouldn't ⑳f2.really⑳f0. be leaving them behind...|そうすれば、置き去りってことにはならないわ。
+171|紫|Don't try to lie to us. ^I don't think you'd do anything of the sort.|嘘つかないでください。^そんなつもりなんてないくせに……。
+172|八代|Really? Why do you think that?|あら？　どうして？　
+173|紫|You remember, don't you? We have less than 5 hours left.|わかってるんでしょう？　タイムリミットまで、あと５時間もないんですよ？　
+174|紫|Even if we managed to escape...|仮に今すぐ脱出できたとしても、
+175|紫|There's no way we could come back to rescue them in less than 5 hours!|５時間で救助を連れて戻ってくるなんて……不可能ですよ！　
+176|八代|Well, you never know until you try.|そんなこと、やってみなければわからないじゃない。
+177|淳平|No, no... You're not thinking this through.|いや、待て待て待て……。というか、そもそもだ――
+178|淳平|Even if we brought Seven with us, we wouldn't be able to get off the ship.|俺たち３人にセブンを加えたところで、この船から脱出することなんてできないぞ。
+179|淳平|The 4 of us couldn't open door [9].|俺たちだけじゃ[９]の扉は開けないんだからな。
+180|淳平|"It is hidden, but an exit can be found."|
+181|淳平|"Seek a way out... Seek a door that carries a [9]. "|
+182|紫|Yeah... Yeah, that's right.|そっか……。そういえば、そうですね。
+183|紫|The digital root for the 4 of us would be (8), so we'd have to add Ace to make (9)...|４人の数字根は（８）だから、一宮さんの（１）を加えないと……。
+184|淳平|That's right.|そういうことだ。
+185|淳平|Unless we bring Ace too, we'll be stuck.|４人で進んだところで、一宮がいない限りは手詰まりになっちまうんだよ。
+186||Lotus scratched the back of her ear.|淳平がそう告げると、八代は耳の裏側をぽりぽりと掻いて言った。
+187|八代|Oh. Hmmm... Well, that's unfortunate.|あら、そう……。それは困ったわね。
+188|淳平|Unfortunate? That's all you have to say...?|困ったわねって、おまえ……。
+189||She didn't sound particularly bothered by what Junpei said.|まったく、これっぽっちも、困っているような言い方には聞こえなかった。
+190||...Nor did she seem particularly surprised.|まるで淳平が今言ったことを、初めから知っていたかのような……。
+191||...|………………。
+192|紫|Well, let's try and find another way, okay? ^A way to get out of here with all 8 of us.|とにかく、別の方法を考えましょう。^８人全員で脱出できる方法を……。
+193|八代|That's impossible. Are you being serious?|そんなの無理よ。なに寝ぼけたこと言ってんの？　
+194|八代|You do know that only 5 people, at most, can go through 1 of the numbered doors, right?|ナンバリングドアの先へは、多くても５人までしか進めないのよ？　
+195|八代|The number [9] isn't going to be an exception to that rule. Regardless, at least 3 people will get left behind.|[９]の扉だって同じでしょう？　間違いなく３人はあぶれることになるわ。
+196|紫|...|…………。
+197|淳平|Yeah... I guess that makes sense.|確かに……それもそうだな……。
+198||The moment he said it, Junpei felt a chill run down his spine.|つぶやいたとたん、背筋を冷たい戦慄が駆け抜けていった。
+199|淳平|...No, wait just a second. ^You're skipping over a really big detail...|……いや、ちょっと待て。^今の話には、なにか重要な事実が抜け落ちてる気がする……。
+200||Yes, what she said ⑳f2.was⑳f0. true, but...|そうだ。^そうなのだ。
+201||How Lotus could remain cavalier about so terrifying a prospect was beyond him.|八代はあっさりと言ったが、それはとても恐ろしいことを意味するのだった。
+202|淳平|...Is that really okay?|……でも、本当にそれでいいのか？　
+203|淳平|That means 3 people will die in the end. Are you okay with that?|少なくとも３人はあぶれるんじゃなくて……確実に死ぬってことだろ？　
+204|淳平|That's... That's just...|それは……そんなのは……。
+205||Lotus's forehead furrowed.|八代は眉間にしわを寄せて言った。
+206|八代|Do you think I could have a moment alone?|ねえ、悪いけど、ちょっとひとりにしてもらえない？　
+207|八代|There are some things I need to think about.|考えたいことがあるの。
+208||...|……………………。
+209||...|…………。
+210||Junpei and June turned, and began walking away from Lotus.|淳平と紫は八代のもとを離れた。
+211|紫|That didn't turn out to be a very pleasant conversation...|なんだか後味の悪い話を聞いてしまいましたね……。
+212|淳平|Yeah...|ああ……。
+213||Junpei's heart felt heavy, and his steps sluggish.|胸の奥のほうに鉛の塊がずしりとのしかかっているようで、なんとも言えぬ息苦しさを覚えた。
+214||But, he told himself, pessimism would get them nowhere.|とはいえ……悲観ばかりしていてもなにも始まらない。
+215|淳平|Well, regardless...|まあ……なんだ。
+216||So he forced himself to smile, and turned to June.|淳平は不穏な考えを振り払うように、無理に微笑んで言った。
+217|淳平|Let's just focus on finding Snake for now, okay?|とにかく、今はニルスを探すことだけに専念しよう。
+218|紫|Yes...you're right.|そうですね……。
+219|紫|We can think about those other things later...|先のことを考えるのは、あとにしましょう。
+220|淳平|Yeah.|ああ、そうだな。
+221||Junpei nodded.|淳平は力強くうなずいて……
+222|淳平|All right, where should we go next?|さてと、それじゃあ次はどこに行けばいいかな……。
+223|*|Refuse and leave.|断ってその場を離れる
+224|淳平|No, that's all right. ^Let's go, June.|いや、悪いが遠慮しとくよ。^行こう、紫。
+225||Junpei tugged June's arm, and lead her quickly back toward the stairs.|淳平は紫の手を引いて、すたすたと階段の前に戻った。
+226|紫|Was that okay? You don't think we should have listened to her?|いいんですか？　話、聞かなくても……。
+227|淳平|No, I've got a pretty good idea what her "proposal" would've been.|どーせしょーもない提案だろ？　
+228|淳平|We should be looking for Snake.|そんなことよりも、今はニルスを探すほうが先だ。
+229|紫|...|…………。
+230|淳平|Well, where should we go next...|さて、次はどこを当たってみるか……。
+231|*|The 1st class cabin (B Deck)|１等船室方面（Ｂデッキ）
+232|淳平|Let's go take a look at the 1st class cabin. It's really close...|すぐ近くだし……１等船室のほうに行ってみよう。
+233||They turned around, and took off down the hallway to their left.|淳平は紫とともに左手の通路へと飛び込んでいった。
+234|*|The hallway with all the rooms (C Deck)|個室が並んだ直線通路（Ｃデッキ）
+235|淳平|Let's go back downstairs and check out that hallway with all the doors.|下に戻って、個室が並んでた通路のほうを調べてみるか。
+236||Together, they ran down the stairs.|淳平は紫とともに階段を駆け下りていった。
+237|*|Back to the large hospital room (C Deck)|大病室（Ｃデッキ）に戻る
+238|淳平|Hey, why don't we go back to the big hospital room?|なあ、大病室に戻ってみないか？　
+239|紫|Sure. Let's go.|いいですよ。戻ってみましょう。
+240||Together, they ran down the stairs.|淳平は紫とともに階段を駆け下りていった。
+241|淳平|...|……………………。
+242|淳平|No one's here.|誰もいない……。
+243|淳平|Maybe we'll have more luck somewhere else.|他を当たるしかないな……。
+244|淳平|But where?|次はどこに行けばいいだろう……？　
+245||Outside of the 1st class cabin, they found Clover. ^She was standing in front of the wall.|四葉は１等船室の前にいた。^壁に背中をあずけて立っている。
+246||She was staring at a meaningless point on the wall, her eyes blank.|ぼんやりと魂が抜けたように、彼女は虚空の一点を見つめていた。
+247|主観|《What should Junpei do?》|《どうする……？》
+248|*|Talk to her.|声をかける
+249|淳平|Are you all right?|大丈夫か……？　
+250||He did his best to sound friendly, but Clover didn't respond.|気づかうように淳平はたずねた。
+251|四葉|...|…………。
+253|淳平|Look, I know you're really worried, but...um...|心配なのもわかるが……なんというか……。
+254||He could think of no words to say that didn't sound hollow and fake.|『大丈夫だって、元気出せよ、きっとそのうち見つかるさ』^……そんな励ましの言葉は、むしろ軽薄に聞こえるだけだろう。
+255||Junpei hesitated.|淳平は言いよどんだ。
+256||Clover was so consumed by worry and fear that Junpei feared it would crush her.|今、四葉は押し潰されそうなほどの恐怖や不安を抱えているはずだった。
+257||Her actions didn't surprise him--she had suddenly lost her brother, who she seemed to have been very close to.|無理もないことだ。
+259|四葉|...lone...|……といてよ……。
+260||Her voice was thin, and barely audible.|糸のようにかぼそい声が、四葉のくちびるからこぼれた。
+261|四葉|...lone...|……といて……。
+262|淳平|?|……？　
+263|四葉|...lone...|……といてって……。
+264|紫|...?|……？？？　
+265|四葉|I said ⑳f2.leave me alone⑳f0.!|――ほっといてって言ってんの！！！　
+266||Suddenly she was screaming.|突如放たれた金切り声――。^淳平は思わず身をすくめた。
+267|四葉|You're so annoying! Just go ⑳f2.away⑳f0. and leave me alone! Just looking at you guys is pissing me off!|うざいんだよ！　消えてよ！　イライラするの！　あんたたちを見てるの！　
+268|四葉|Go away, okay?! Just go...somewhere else! Stop bothering me!|私のことなんかかまわないで！　どっか行ってよ！　目障りだから！　
+269||Junpei was taken aback.|憎悪に満ちた熱い言葉が次から次へとあふれだす。
+270|淳平|Eh, ah...|えっ、あ……。
+271||Such anger and hate...|あまりの勢いに圧倒され、淳平は言葉を失った。
+272||June's eyes had gone wide with surprise as well.|隣の紫も気おされている様子。^表情が硬くこわばっているのがわかった。
+273|四葉|Why are you still here!? Didn't you hear me?!|なにボケッと突っ立ってんのよ！　聞こえなかったの！？　
+274|淳平|...|…………。
+275|紫|...|…………。
+276|四葉|Fine! Forget it. If you aren't gonna leave, then I'll just--|そう、だったらいいや。あんたたちが行かないなら私が――
+277|淳平|All right. Let's go, June.|わかったよ。行こう、紫。
+278|紫|Y-Yeah...|え、ええ……。
+279||They turned, and left Clover.|淳平は紫を連れて四葉のもとを離れた。
+280|四葉|...!|…………っ。
+281||As they did, Junpei glanced back over his shoulder to see Clover wiping tears from her face.|去り際……静かに振り返ると、四葉が目尻に浮かんだ涙を拭っているのが見えた。
+282|*|Leave her alone.|そっとしておく
+283||Something told Junpei that Clover probably wasn't in much of a mood to talk.|どうも気安く声をかけられそうな雰囲気ではなかった。
+284||He leaned over and whispered quietly to June.|淳平は隣の紫に小声で言った。
+285|淳平|Maybe we should leave her alone...|そっとしといてやろう……。
+286|紫|Yes... I think you're right...|はい……。そうですね……。
+287||They turned, and walked quietly down the stairs.|淳平と紫はきびすを返し、階段前へと戻った。
+288||Clover had driven home the misery of their situation, but Junpei told himself that getting depressed would get him nowhere but depressed.|なんだか気分が重いが、塞ぎこんでいても仕方がない。
+289|淳平|We really need to find Snake. For Clover's sake...|四葉のためにも、早くニルスを見つけてやらないとな……。
+290||He did his best to push away the misery and depression, and forced a smile.|淳平は気を取り直してつぶやいた。
+291|淳平|So, where do you think we should go next?|次はどこを調べてみるか……。
+292|*|The casino (B Deck)|カジノバー付近（Ｂデッキ）
+293|淳平|How about the casino?|カジノバーのほうは……？　
+294|紫|Let's go take a look.|行ってみましょうか。
+295||They turned, and headed off down the hallway to their right at a jog.|淳平と紫は右手の通路に向かった。
+296|*|The hallway with all the rooms (C Deck)|個室が並んだ直線通路（Ｃデッキ）
+297|淳平|Hey, why don't we go back to C Deck?|なあ、Ｃデッキに戻ってみないか？　
+298|淳平|We can take a look at that hallway with all the rooms.|あの個室が並んだ通路のほうを調べてみよう。
+299|紫|Okay. Let's get going, then.|わかりました。行ってみましょう。
+300||Together, they ran down the stairs.|淳平は紫とともに階段を駆け下りていった。
+301|*|Back to the large hospital room (C Deck)|大病室（Ｃデッキ）に戻る
+302|淳平|Let's head back to the large hospital room.|大病室に戻ってみるか。
+303|紫|All right. That's probably the best idea.|そうですね。戻ってみましょう。
+304||Together, they ran down the stairs.|淳平は紫とともに階段を駆け下りていった。
+305|淳平|...|……………………。
+306|淳平|Nobody's here.|人影はないようだな……。
+307||Snake, of course, was nowhere to be found.|当然ニルスの姿は見当たらなかった。
+308|淳平|Let's look somewhere else.|別の場所に行ってみるか……。
+309|紫|But where?|次はどこに行きますか……？　
+310|淳平|Oh... It's Ace.|ん……一宮か。
+311||Ahead of them, farther down the hallway, they spotted Ace.|通路の先に一宮の姿を見つけた。
+313|一宮|Hey! Snake! Where are you?!|おーい！　ニルス！　どこだ！　どこにいる！　
+314|一宮|Answer me if you're there!|いたら返事をしてくれ――っ！！　
+315|主観|《What should Junpei do?》|《どうする……？》
+316|*|Run to Ace.|一宮のもとに駆け寄る
+317|淳平|Let's go.|行こう、紫。
+318||With June in tow, Junpei jogged up to Ace.|紫とともに一宮のもとへと駆け寄った。
+319||Hearing their footsteps, he turned to greet them.|足音が聞こえたのだろう、一宮は振り返って言った。
+320|一宮|Ah, hello there.|ああ、きみたちか……。
+321|一宮|Snake is... Well, that's obvious, isn't it?|ニルスは…………って、聞くまでもないか。
+322|一宮|I assume you haven't found him yet?|その様子からすると、まだ見つかっていないようだね。
+323|淳平|Yeah. Doesn't seem like you're having any luck either.|ああ。そっちも同じみたいだな。
+324|紫|I really wonder where he could have gone.|本当に、どこに行っちゃったんでしょうね、ニルスさん。
+325|一宮|Well, wherever he's disappeared to, we must find him as quickly as we can, for Clover's sake.|四葉のためにも、早く見つけてやらないとな。
+326|紫|Right.|そうですね。
+327||June's face looked kinda enraptured.|答えた紫の表情は、なんだかうっとりしているように見えた。
+328|淳平|By the way... Do you think Clover and Snake are really siblings?|それにしても……四葉とニルスって、本当に兄妹なのかな……？　
+329|一宮|Ah... Why would you say that?|ん？　どうしてそう思うんだい？　
+330||"Why would you say that?"|『どうしてそう思うんだい？』^……一宮はそんなふうにたずねてきた。
+331||The question seemed somehow...odd to Junpei.|その言葉に、淳平はちょっとした違和感を覚えた。
+332|淳平|Why? Well, it's obvious, isn't it?|どうしてって……そんなこと聞くまでもないだろ？　
+333|淳平|They don't look alike at all.|ふたりはまったく似てないじゃないか。
+334||Ace looked at him for a moment, and then spoke.|ややあってから一宮は答えた。
+335|一宮|Yes, you know, now that you mention it, they don't.|まあ、言われてみれば、確かにそうだね。
+336||"Now that you mention it"...?|言われてみれば……？　

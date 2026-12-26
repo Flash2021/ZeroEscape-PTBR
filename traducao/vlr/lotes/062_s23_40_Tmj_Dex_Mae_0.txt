@@ -1,0 +1,119 @@
+0|nov|We returned to the warehouse to find only K.|倉庫に戻ると、そこにはＫの姿だけがあった。
+1|nov|I explained what had happened with Quark, then glanced around the room.|俺はＫに向かって、クォークの件（薬を投与した件）について伝えると、続けてあたりを見まわしてこうたずねた。
+2|Sig|Hey, where's Dio?|ところで、ディオはどこだ？
+3|K|He has gone into his AB Room.|先にＡＢルームの中へと……。
+4|Ali|Already?|入っちゃったの？
+5|K|Indeed.|ええ。
+6|Clo|Then he opened the first AB Gate, right?|だとすると、最初にＡＢゲートを開けたのは……。
+7|K|Of course.|むろんディオさんです。
+8|Phi|This is bad.|まいったな。
+9|Phi|I won't be able to talk with him.|それでは協議のしようがないではないか。
+10|Phi|This is going to limit my choices...|私とルナの対戦相手は、ソロバンであるディオなんだが。
+11|Ali|You've only got 1 BP left, don't you?|確か、ファイのＢＰは【１】だったわよね？
+12|Phi|Yeah. Luna's the same.|同じくルナもだ。
+13|Clo|If Phi chooses "ally" and Dio picks "betray"...|じゃあ、もしもファイが【協力】を選んで、ディオが【裏切り】を選んだら……。
+14|K|Phi and Luna will be penalized.|ファイさんとルナさんには、例のペナルティが科せられることになりますね。
+15|Phi|Hrm...|チッ……。
+16|Phi|I don't have a choice.|仕方がない。
+17|Phi|I'll have to pick "betray." The risk with "ally" is just too high.|こちらも防御のために【裏切り】を選ばざるをえんな。
+18|Sig|Hey Alice, don't you have 1 BP too?|そういえば、アリスのＢＰも【１】だったよな？
+19|Ali|That's right.|ええ、そうね。
+20|Ali|But K and I will be playing against Quark.|でも、私とＫの対戦相手はクォークだから……。
+21|Clo|...And he'll just default to "ally."|クォークの投票先は【協力】で確定――。
+22|Clo|I guess you don't need to worry about getting penalized then, huh?|アリスにペナルティが科せられる心配はなさそうだね。
+23|Sig|But what if Alice and K choose "betray"?|だが、アリスとＫのペアが【裏切り】を選んだら……。
+24|K|You needn't worry.|ご安心ください。
+25|K|That will not happen.|そのようなことは断じてありません。
+26|K|Even though, as you have told me, Quark is recovering, he is still weak.|病状は快方へと向かっているとはいえ、クォークくんは病に倒れたのです。
+27|K|Moreover, he is only a child.|しかも彼は、年端もいかぬ子どもではありませんか。
+28|K|To betray an innocent child, would be...|そのような無垢な少年を相手に【裏切り】を選ぶなどということは決して……。
+29|Ali|Yeah. That would be unthinkable.|ええ、ありえないわね。
+30|Ali|Even if you ignore his age or condition, it's hardly fair to take advantage of someone who can't vote.|病気や年齢のことは抜きにしても、投票できない相手を出し抜くなんてフェアじゃないわ。
+31|Sig|So you'll vote to ally?|じゃあ、ふたりは【協力】を選ぶと……？
+33|Ali|Of course.|もちろんよ。
+36|K|Well then, shall we go?|さあ、行きましょう、アリスさん。
+38|nov|K and Alice nodded to one another and disappeared into the AB Room second from the right.|ふたりは軽くやり取りを交わして、右から２番目のＡＢルームの中へと消えていった。
+39|nov|Without saying anything, Phi turned and walked into the room just left of theirs.|続けてファイが、そのすぐ左隣の部屋へと入る。
+40|nov|That left only myself, Clover, and Tenmyouji.|かくして倉庫には、俺、四葉、天明寺の３人だけが残されることになった。
+41|Ten|Do you remember what you said to me when you chose the blue door?|シグマ、おまえさんは確か【青の扉】を選んだときに、こう言っておったな？
+42|Ten|Something about how you'd convince me to choose "ally."|次こそは必ずわしに【協力】を選ばせてみせると……。
+43|Ten|Seems like now would be the time to let me know how you're going to convince me.|あれは、どういう策略があってのことだったんじゃ？
+44|Sig|Well, it's not that complicated...|策略というほどのことでもない。
+45|Sig|I promise you that Clover and I will vote "ally."|俺と四葉は次のラウンド――必ず【協力】に投票する。
+46|Sig|That's it, pretty much.|ただそれだけのことだよ。
+47|Ten|Hmm. I see.|ふむ、なるほど……。
+48|Ten|And you figure I'll believe you because you've only got 1 BP.|シグマのＢＰは【１】じゃからな。
+49|Ten|Once you've told me that you plan to "ally," I won't be able to choose "betray."|【協力】に投票するという宣言を聞かされてしまった以上、わしは【裏切り】を選ぶことはできないというわけか。
+50|Ten|Since if you're telling the truth...|さもないと、わしはおまえさんのことを……。
+51|Sig|You'll kill me.|ああ、殺すことになるな。
+54|Ten|Not a bad plan, but it assumes that I've taken killing you off the table. Seems like a risky bet for you.|じゃが、そんなふうに【協力】を宣言しておきながら、実は【裏切り】に……という手もないことはないな。
+55|Sig|I disagree.|それは絶対にありえない。
+56|Ten|And why is that?|その根拠は……？
+57|Sig|Clover's BP is 6.|四葉のＢＰが【６】だからだよ。
+58|Sig|If you ally and we betray, then she'd have enough points to escape, right?|あんたが【協力】を選んで、こっちが【裏切り】を選んだら、
+59|Sig|She could run off through the number nine door as soon as this round is over.|四葉は俺たちを置き去りにして、脱出しちまうかもしれないだろう？
+60|Clo|I'd never—|そんなこと―――
+61|Sig|That's easy for you to say.|ないと言うのは簡単だ。
+62|Sig|But think about it from my perspective.|だが、俺の立場になって考えてみてくれ。
+63|Sig|Sure, you might not, but you also might. If I guess wrong, that's a pretty big loss for me.|その可能性は、否定できないはずだ。
+66|Ten|Well, what if Clover tries to seduce you to get what she wants?|ならば、もしも四葉が色仕掛けを使ってきたら、どうするつもりじゃ？
+68|Clo|...Huh?|……は？
+69|Ten|That's just an example. What I'm trying to say is that once you two are in that room, Clover might try and make some sort of bargain with you.|今のはただのたとえじゃが、とにかく四葉が部屋の中で、なんらかの取り引きを持ちかけてくる可能性はある。
+70|Ten|I'm asking what you're going to do if that happens?|そのときはどうするつもりなのかと聞いておるんじゃ。
+71|Ten|Are you _sure_ you'll still choose "ally"?|それでも【協力】を選ぶと断言できるか？
+72|Sig|Seduce me, huh...|色仕掛け……。
+76|Clo|H-Hey!|ちょ、ちょっと！
+77|Clo|What're you staring at, you perv!|なにジロジロ見てんのよ、変態！
+78|Clo|There's no way on _Earth_ I'd do anything like that!|私はそんなことしないってば！
+79|Clo|Ugh! As if!|するわけないでしょう！？
+80|Clo|In your _dreams_, creep.|なに期待してんのよ！
+81|Sig|...Well, that's that, then.|……だそうだ。
+82|Sig|Not gonna lie though, I'm a little disappointed...|いささか残念ではあるが……。
+83|Ten|Hmph...|ふむ……。
+84|Ten|So I can trust you?|では信じてもよいのじゃな？
+85|Ten|You're gonna choose "ally"?|必ず【協力】を選ぶと。
+87|Clo|You can trust us.|任せといて。
+88|Ten|Promise?|約束できるか？
+90|Clo|We promise.|約束する。
+93|Ten|All right.|わかった。
+94|Ten|I guess I'll vote "ally" too, then.|そこまで言うのであれば、わしも【協力】に票を投じよう。
+95|Ann|Three minutes remain until Ambidex Game polling closes.|投票ノ…締メ切リマデ…残リ…３分…デス。
+96|Ten|Well, it looks like we don't have much time left.|さあ、いよいよ時間が迫ってきたぞ。
+97|Ten|I'm trusting you.|それでは……頼んだからな。
+98|Sig|I'm trusting you too.|あんたのほうも、よろしく頼むぞ。
+99|nov|Tenmyouji gave us a curt nod, then turned and strode into the second AB Room from the left.|天明寺は深くうなずくと、左から２番目のＡＢルームへと飛び込んでいった。
+100|Sig|Right, well, let's get to it.|よし、俺たちも入ろう。
+101|Clo|Yeah.|うん。
+102|Clo|Hey, Sigma, I wanted to ask you something...|ねえシグマ、相談があるんだけど……。
+103|Sig|What's up?|なんだ？
+104|Clo|Could you...pick "betray"? For me?|【裏切り】……選んでくれないかなぁ？
+106|Clo|I mean, I _could_ try and, like, tackle you.|このまま投票装置に向かって飛びかかっていってもいいんだけど、
+107|Clo|But you're so big and strong, you'd probably just throw me on the ground and that'd be it.|そしたらシグマ、力づくでも妨害しようとするでしょう？
+108|Sig|Y-Yeah, well, um...|あ、ああ、そうだな……。
+109|Clo|So I thought I might as well just ask you really nicely.|だから、こうして頼んでるの。
+110|Clo|Oh! I mean, I'd be happy to...um...pay you back...|もちろん、ただとは言わない。
+111|Clo|If you just pick "betray" for me, then I'll listen to aaaaaaaaanything you say.|もしも【裏切り】を選んでくれたら、シグマの言うこと、/な～んでも聞いてあげる。
+112|Sig|A-Anything...?|な――なんでも……？
+113|Clo|Yup.|そう。
+114|Clo|_Anything._|な・ん・で・も♪
+117|Clo|So think carefully, okay?|それに、よく考えてみて？
+118|Clo|If you choose "ally," you're trusting him with your life.|こっちが【協力】を選ぶってことは、天明寺さんに命を託すことになるんだよ？
+119|Sig|Yeah. If he chooses "betray," it's all over.|向こうが【裏切り】を選んだら、俺は命を失うことになるからな。
+120|Clo|Uh-huh.|うん……。
+121|Clo|Are you really, really sure you can trust that old fart?|あのジジイのこと、そんなに信用できる？
+122|Sig|Hey now, that's not very nice...|ジジイって……。
+123|Clo|The only safe choice is to pick "betray."|安全策を取るなら【裏切り】の一択で決まりじゃない。
+124|Sig|But if he chooses "ally" and we don't...|だが、もしも向こうが【協力】で、こっちが【裏切り】を選んだら……。
+125|Clo|Then I'll have 9 BP.|私のＢＰは【９】になるね。
+126|Clo|But you don't need to worry about that!|でも、安心して？
+127|Clo|Even if I do get 9 BP, I won't just go and open the number nine door all by myself.|万が一そうなったとしても、私は【９】の扉を開いたりなんてしないから。
+128|Clo|I mean, Alice wouldn't have 9 points yet...|だって、私にはアリスがいるし……。
+129|Clo|And I can't leave her behind...|アリスを置き去りにして、ひとりで脱出することなんてできないもん。
+132|Clo|Please...?|だから……お願い、シグマ……。
+133|Clo|Will you pick "betray"?|【裏切り】を……選んで？
+134|Ann|Twenty seconds remain until Ambidex Game polling closes.|投票ノ…締メ切リマデ…残リ…20秒…デス。
+135|nov|The voting machine was in front of me.|俺は投票装置の前に立った。
+136|nov|I didn't have much time left to think.|残されたわずかな時間で考える。
+137|nov|Would I keep my promise to Tenmyouji, and pick "ally"?|天明寺との約束を守って【協力】を選ぶべきか……。
+138|nov|Or would I betray him for Clover, and...and...|それとも四葉の言ったとおり【裏切り】に投票するべきなのか……。
+142|nov|In the end, there was only one possible answer—|俺の導き出した答えとは――。

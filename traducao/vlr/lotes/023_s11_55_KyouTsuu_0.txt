@@ -1,0 +1,320 @@
+5|nov|So I shook my head, stood up straight, and headed off.|とりあえず俺は、次の場所に向かってみることにした。
+7|K|Ah...Sigma.|ああ、シグマさん……。
+8|Dio|Hmph.|けっ、シグマか……。
+9|Dio|Another dude... This place is turning into a real sausagefest.|Ｋといい、シグマといい、野郎ばっかりぞろぞろと集まるなよ。
+10|Sig|What're you telling _me_ for?|んなこと言ったって……。
+13|Sig|Oh yeah... You were one of the first people in here, weren't you?|あ、そういえば、ここを調べたのってディオのチームだったよな？
+14|Dio|Yeah. So?|それがどうした？
+15|Sig|Well, did you notice anything?|なにか気づいたことはないか？
+16|Dio|No.|ないね。
+17|Dio|Although I guess I did notice that the sofa's pretty comfortable.|しいて言うなら、ソファの座り心地が悪くないってことぐらいかな。
+18|Sig|Uh...|あのなぁ……。
+19|Sig|Okay, how about something more...useful.|もっと有意義な情報はないのかよ？
+20|Dio|I'd say that the comfort level of a sofa is pretty useful.|ソファの座り心地だって、十分有意義な情報だろ？
+21|Sig|Right.|なんでだよ。
+22|K|Dio...what's this?|ディオさん、これは……？
+23|Dio|That?|ああ、それか？
+24|Dio|What, you can't tell?|見りゃわかんだろ？
+25|Dio|It's a dirty magazine.|イヤラシイ写真が満載の雑誌だ。
+26|Sig|Oh come on!|どこがだよ！
+27|Sig|It's about astronomy! Can you even _read_?|どっからどう見たって天文系の雑誌だろうが！
+28|Dio|Can you even _see_?|だからイヤラシイんじゃねえか。
+29|Dio|Just look at those rings on Saturn. Don't they excite you?|土星の輪っかなんてゾクゾクするぜ？
+30|Sig|Different strokes, I guess...|凄まじい想像力だな、おまえ……。
+31|K|It appears to be a special dedicated to a lunar eclipse.|どうやら月食に関する特集記事が載っているようですね。
+32|K|The cover says the eclipse can be observed on December 31st, 2028.|表紙にもありますが、2028年の12月31日に月食が観測されるようです。
+33|Dio|Oh, right.|ああ、そうそう。
+34|Dio|Yeah, I guess it did say something like that...|そんなことが書いてあったっけ……。
+35|Sig|December 31st, huh.|12月31日か……。
+36|Sig|That's 6 days from now, right?|６日後だな。
+37|Dio|Six days, huh?|６日後？
+38|K|You mean today is December 25th?|今日は12月25日――クリスマスということですか。
+39|Sig|Yeah.|ああ。
+40|Sig|Well, I mean, I think it is.|たぶんな。
+41|Sig|Depends on how long I was out after they hit me with that gas, I suppose.|白い煙を吸い込んでから、どれぐらい意識を失ってたかにもよるが……。
+44|Dio|Hey, K... Your team went to the crew quarters, right?|ところでＫ……おまえらのチームはキャビンに行ったんだろう？
+45|Dio|Did you find anything?|なにかなかったのか？
+46|K|Nothing of interest.|いえ、特には……。
+47|Dio|You better not be hiding something.|隠してんじゃねえだろうな？
+48|K|There really wasn't anything helpful.|本当になにもなかったんですよ。
+49|K|At least, nothing that could help us escape.|手がかりになりそうなものは……。
+50|K|There was a book about a cat, though...|ただ……猫の本ならありましたが。
+51|Dio|A cat?|猫の本～？
+52|Dio|What, so now Zero Sr.'s a crazy cat lady?|ゼロボスは猫マニアか？
+53|Dio|And just what the hell are we supposed to do with _that_ tidbit?|なんの役にも立たねえ情報だな。
+54|Sig|Well, it's more useful than how comfortable the sofa is...|ソファの座り心地よりはマシだろう？
+55|Dio|Hey! The sofa's comfort level is _very_ useful!|だからソファの座り心地は大事だって言ってんだろうが！
+56|K|Um...|あの……。
+57|Dio|What?|ん？
+58|K|I think you must have misunderstood me. This book isn't for, ah, "cat ladies."|なにか勘違いされているようですが、そういった猫好きのための本ではなかったんですよ。
+59|K|It is about Schrödinger's cat.|【シュレディンガーの猫】について、書かれた本だったのです。
+60|Dio|Uh, I don't really give a shit about the breed, genius.|知らねえよ、猫の種類なんて……。
+61|Dio|Anyway, I'm a dog person, if you couldn't tell.|俺は犬派なんだ。
+62|K|No, it's not an issue of breed...|ですから、そうではなく……。
+63|Dio|Okay, okay, okay.|ああ、わかった。
+64|Dio|So it's a story about poor Mr. Schrödinger and his beloved cat, right?|シュレディンガーさんが飼ってる猫の話だな？
+65|Dio|Don't tell me: The cat dies at the end.|んで、最後その猫が死ぬんだろう？
+66|Dio|Boo-fucking-hoo.|くぅ～っ、泣けてくるね。
+67|K|Fine.|わかりました……。
+68|K|Never mind.|もう結構です。
+69|nov|Just as I was about to open my mouth and tell K that _I_ cared about what he'd found even if Dio didn't, Luna and Phi appeared.|と、そのとき……。
+70|Lun|Oh, hello Sigma.|あ、シグマさん。
+71|Phi|So this is where you were.|ここにいたのか。
+72|Lun|Did any of you find anything?|みなさん、なにか見つかりましたか？
+73|Sig|Nope. We got squat.|さっぱりだ。
+74|Phi|You _were_ looking though, right?|ちゃんと調べてたんだろうな？
+77|Phi|Hey. Answer me.|おい、なぜ黙ってる？
+78|Sig|Oh, uh, well, I mean, we weren't wasting time...|いや、無駄に時間を費やしてたわけじゃないぞ？
+79|Sig|I was just asking them what they'd found.|ディオやＫから、探索のときになにか発見できなかったか聞いてたんだ。
+80|Phi|And...?|で、収獲は……？
+81|Sig|Nothing...|特になにも……。
+82|Phi|Useless.|なんだよ……。
+83|K|What about you, Sigma?|シグマさんたちはどうだったんですか？
+84|K|You were one of the people searching the infirmary, weren't you?|医務室を調べたんですよね？
+85|Sig|Oh, yeah. I almost forgot...|ああ、そうそう、大事なことを伝え忘れるところだった。
+87|Sig|It'd take too long to explain.|百聞は一見にしかず。
+88|Sig|Just have a look at this.|まずはこいつを見てくれ。
+89|nov|I dug the paper out of my pocket and handed it to Luna.|俺はそう言って、医務室で手に入れた例のものをポケットから取り出して見せた。
+90|Lun|It looks like...a piece of newspaper.|新聞の……切り抜き……？
+91|Sig|Yeah. We found it in the infirmary safe.|ああ、医務室の金庫に入ってたんだ。
+92|K|The headline says...|見出しには、こう書かれていますね。
+93|K|"Radical-6 Infection Spreads, Cure Continues to Elude Authorities."|【ラジカル６感染拡大いまだ終息のきざし見えず】
+94|Lun|Wh-What...?|な、なんでしょう？
+95|Lun|What is...Radical-6...?|【ラジカル６】って……。
+96|Sig|Just read the article.|いいから記事を読んでみてくれ。
+98|Lun|"The Radical-6 virus continues to spread across the globe like wildfire."|『現在世界中で猛威をふるっている【ラジカル６ウイルス】その感染拡大が止まらない』
+99|Lun|"The WHO has confirmed...|『先頃ＷＨＯ（世界保健機関）は、
+100|Lun|...that the death toll is estimated to have passed 100,000 victims."|このウイルスによるものと見られる死亡者の数が、推定で十万人を超えたと発表した』
+101|Lun|"Immediate quarantine of any infected patients is strongly advised."|『ＷＨＯは各国の政府に対し、感染者の隔離を早急に行なうよう対応を求めている』
+104|nov|A cold silence fell over the room.|室内に冷たい沈黙が満ちていった。
+105|nov|For several long minutes, no one spoke.|しばらくのあいだは、誰もなにも語らなかった。
+106|nov|It was K who finally broke the spell.|そんな中、まず最初に言葉をもらしたのはＫだった。
+107|K|Is there a chance...|まさか……。
+108|K|I mean, I certainly hope it isn't the case, but... Could it be that this facility is, in fact, one of the quarantine locations that clipping mentions?|まさかとは思いますが、いま私たちがいるこの場所が、その隔離施設という可能性は……。
+109|Lun|Then...you're saying we're all infected with this Radical-6 virus?|つまり、私たちは全員【ラジカル６】とかいうウイルスに感染しているということですか？
+110|Sig|I dunno...|どうだろう？
+111|Sig|It doesn't really fit.|それは考えにくいんじゃないか？
+112|Sig|I mean, none of us have shown any kind of symptoms, right?|俺たちの中には、それらしき症状を見せてる奴なんていないし……。
+113|nov|The words were barely out of my mouth when I remembered...|と言ってから、俺は気がついた。
+114|nov|Quark.|そういえば……クォークは……？
+115|nov|No... He'd just been tired. Right?|いや、あれはきっと……疲れが出たからで……。
+118|Phi|Well, I do feel a little strange. I've lost my balance a few times.|多少体に違和感があって、足がふらついたりはするがな。
+119|Sig|My body feels kind of weird too, now that you mention it.|体がぎこちないのは俺も同じだ。
+120|Lun|That's probably just because you were asleep for so long.|それはたぶん長時間眠らされていたせいでしょう。
+121|K|Are you suggesting that our incarceration here has nothing to do with this article?|ではこの新聞の記事と、私たちが閉じ込められたことには、なにも関係がないと……？
+122|Dio|Yeah.|俺は関係ないと思うけどな。
+123|Dio|It just doesn't add up. The order's backwards.|だいいち順番が逆だろう。
+124|Dio|Maybe if we'd been thrown in here after this virus started spreading...|ウイルスが広まってから俺たちが隔離された、というのならまだわかるが、
+125|Dio|But right now it looks like we were abducted _before_ this thing turned into a pandemic.|俺たちがさらわれてきてからパンデミック――
+126|Dio|How's that make any kind of sense?|世界的なウイルスの感染拡大が発生したというのは、どう考えてもおかしい。
+127|Dio|Besides... You found that article in the safe, right?|それに……その記事は金庫の中に入ってたんだろう？
+128|Dio|That means Zero Sr. put it there specifically so we could find it and read it.|ってことは要するに、ゼロボスが俺たちにそいつを読ませようとして、わざと配置しておいたってことになる。
+129|Lun|Why would Zero do something like that...?|どうしてそんなことをしたんでしょう、ゼロボスは……？
+130|Dio|So that we'd think this place is a quarantine facility.|ここがその隔離施設だと思わせるためだよ。
+131|Dio|So that we'd think what Zero wants us to think.|そういう舞台設定だと示すために、そいつを金庫の中に。
+132|K|How do you mean?|舞台設定というのは……？
+133|Dio|And this thing is just a...a prop. Something to set the scene.|このゲームを盛り上げるための仕掛け、大道具のことだ。
+134|Dio|Zero's trying to freak us out.|その意味でいうと、新聞の切り抜きのほうは小道具ってことになるな。
+135|Dio|That article is a fake.|つまりその記事は偽物……作り物ってことだよ。
+136|Sig|You've got a point...|なるほど……。
+137|Sig|If it _was_ real, why cut it out?|確かに本物だとしたら、切り抜く必要なんてないもんな。
+138|Sig|Just leave a newspaper with the article circled in red pen or something.|新聞を丸ごとそのまま置いといて、赤ペンかなにかで記事を囲んでおけばいい。
+139|Dio|Right?|だろう？
+140|Dio|That lazy son of a bitch...|ったく、ゼロボスの野郎、手を抜きやがって……。
+141|Dio|Probably too much of a pain in the ass to fake a whole paper.|新聞を丸ごと偽造するのは手間がかかるから、切り抜きなんてもんを……。
+142|Phi|What does the other side look like?|なあシグマ、さっきの記事の裏側はどうなってる？
+143|Sig|The other side?|裏側？
+144|Sig|Oh... Uh, hold on...|ああ、えーと、待ってくれ……。
+145|Sig|It's...black.|真っ黒……だ。
+146|Dio|See? There you go.|ほらな、言わんこっちゃない。
+147|Dio|Why would a newspaper just be black on one side?|記事の裏側が真っ黒に塗りつぶされてるなんてこと、ありえるか？
+148|K|Well, perhaps there was an ad there...|広告だとしたら、ないこともないと思いますが……。
+149|Dio|An ad?|広告……？
+150|K|Some sort of full-page ad, with a black background.|黒を背景とした全面広告のようなものです。
+151|Sig|No...|いや……。
+152|Sig|I'd bet you money an article like this was front-page news. It's too big of a story.|表のほうの記事、書かれていた内容の深刻さからすると、掲載されていたのは一面である可能性が高いだろう。
+153|Sig|And I really don't think they put full-page ads on the back of the front page.|その一面の裏側が全面広告になるなんてことは、まず……
+154|Dio|Exactly.|ねえよな。
+155|Dio|Even I know that, and I can count the number of times I've read a paper on one hand.|新聞を読まねえ俺でもわかるぜ、そのぐらいのことは。
+158|Dio|If Zero Sr. really wanted to trick us, why not go all-out?|それにしてもゼロボスの奴、だますんならだますで、もっと気合い入れろってんだよな。
+159|Dio|Only an idiot would fall for this. It's pathetic.|こんな手抜きだらけの贋作、誰が信じるかっつーんだよ。
+160|Dio|Am I right or what?|なあ？
+161|K|I suppose you do have a point.|言われてみると、確かにそんな気がしてきました。
+162|Lun|Yes...I agree.|ええ、そうですね……。
+163|Sig|Besides, I don't remember ever hearing any news about any pandemic...|そもそも俺がさらわれてくる前に『ウイルスが蔓延している』なんてニュース、一切報じられてなかったしな……。
+164|Sig|If it was really killing hundreds of thousands of people, I'm pretty sure that would've been on the news or _something_...|それが意識を失っているあいだに一気に広まっていって、今や死者が十万人に達しているなんて、そんなこと……。
+165|Lun|You're right, we would have heard about it...|まあ、普通に考えれば、ありえないですよね……。
+166|Phi|Hm...|うーむ……。
+171|nov|We were staring at one another, unsure what to say next, when—|と、そこに姿を現わしたのは――。
+172|Ten|*Pant* *Pant* *Pant*|はぁはぁはぁ……。
+173|Sig|Tenmyouji?|天明寺……。
+174|Sig|What's wrong?|どうしたんだ？
+175|Ten|L-Luna!|ル、ルナは！
+176|Ten|Wh-Where's Luna?!|ルナはどこじゃ！
+177|Lun|I-I'm right here...|私なら……ここに……。
+178|Ten|Thank God!|ああ、ルナ！
+179|Ten|You're a doctor, right?!|おまえは確か医者だと言っておったな！
+180|Lun|Y-Yes...|え、ええ……。
+181|Lun|W-Well, sort of...I mean—|まあ……。
+182|Ten|You have to come with me!|では、わしと一緒に来てくれ！
+183|Ten|Quark...he...|クォークが……！
+184|Ten|S-Something's wrong with him!|クォークが……大変なんじゃ！
+185|Phi|Hey, calm down.|おい天明寺、落ち着くんだ。
+186|Phi|Just tell us what happened to him?|クォークが一体、どうしたと……？
+187|Ten|He...he just collapsed!|突然――倒れてしもうたんじゃ……！
+188|Ten|J-Just hurry!|と、とにかく、早く来てくれ！
+189|Ten|We have to go to the infirmary!|場所は医務室じゃ！
+190|Ten|Please!|頼む！
+191|Ten|He needs your help!|クォークを……！
+192|Ten|You have to save Quark!|クォークを助けてやってくれ！
+193|nov|A quick glance made its way around the room, and then we were off to the infirmary.|俺たちは顔を見あわせてうなずくと、先を争うように部屋を飛び出していった。
+194|Sig|All right, let's have a look around. See if we can find anything else.|とにかく、他にもなにか手がかりがないか探してみよう。
+195|K|Good idea.|そうですね。
+196|Sig|I'll be off then.|俺は別の場所に行ってみる。
+197|Sig|What about you guys?|おまえらは……？
+198|nov|The consensus seemed to be that they intended to remain.|たずねると、４人ともここにとどまるという答えが返ってきた。
+199|Sig|Okay.|わかった。
+200|Sig|See you all later.|それじゃあまた、あとでな。
+201|nov|With a wave, I made my way to the exit.|俺は軽く片手をあげて見せると、ひとり静かに部屋の出口へと向かった。
+204|Ten|Sigma, huh.|シグマか……。
+205|Ten|What do you want?|なんの用じゃ……？
+206|Sig|Want? I just came by to check up on you.|用って……ただ様子を見に来ただけだよ。
+207|Ten|Oh.|そうか。
+208|Ten|I thought maybe you were here to kill me.|てっきりわしを殺しに来たのかと思ったわい。
+209|Sig|Wh-Why would I do that...?|な、なんでだよ……？
+210|Ten|Because I betrayed you in the last AB Game.|わしはさっきのＡＢゲームで【裏切り】を選んだ。
+211|Ten|I'm the reason you and Phi are down to 1 BP.|その結果、おまえとファイのＢＰは【１】に……。
+212|Sig|Yeah, but...that's hardly a reason to _kill_ you.|その程度のことで、あんたを殺すわけないだろう？
+213|Ten|Maybe...|さて、どうだかな……。
+214|nov|It was clear _that_ conversation wasn't going anywhere.|こんなやり取りを続けていても仕方がない。
+215|nov|I shut my mouth and looked around the room.|俺は早々に話題を切り上げて、ゆっくりとあたりを見まわした。
+216|Ten|Hmph. Sigma.|ふんっ、シグマか……。
+217|Ten|What do you want?|なにしに来おった？
+218|Sig|What do I want...? What, you think I'm here to play doctor? Only if you're secretly Clover.|なにしにって……あんたとお医者さんごっこをしに来たとでも思うか？
+219|Ten|Tell you what, how about I'll be the doctor.|わしが医者で、おまえさんが患者なら、してやってもかまわんぞ。
+220|Ten|You get on the exam table and I'll cut you open with that scalpel over there.|そうしたら、おまえさんを診療台の上に横たわらせて、そこに置いてあるメスで体中を切り刻んでやるわい。
+221|Sig|Man... Are you still pissed?|やれやれ、まだ怒ってるのか……。
+222|Ten|What the hell do you think?!|当たり前じゃろうが！
+223|Ten|My BP's down to 1 thanks to you!|おまえさんのせいで、わしのＢＰは【１】になってしもうたんじゃからな！
+224|Sig|C'mon, I already told you I was sorry...|だから悪かったって謝ってるじゃないか……。
+225|Ten|Yes, and that makes it all better, _you goddamn idiot!_|謝って済む問題ではなかろう！
+226|Sig|Well then what the heck am I supposed to do?|じゃあ、どうすりゃいいんだよ……？
+227|Ten|Piss off.|往ね。
+228|Sig|Seems like I'm already doing that.|わんっ！
+229|Ten|You don't know the half of it.|それは犬……。
+230|Ten|Just get outta my sight.|さっさとここから立ち去れと言っておるんじゃ。
+231|Sig|Easy solution, then: Just close your eyes.|ったく、取りつくひまもないな……。
+232|Ten|Leave before I make yours black.|ひまではなく島。
+233|Ten|The last guy I fought went home in an ambulance.|取りつく島もない。
+234|Sig|Shouldn't have picked a fight with a paramedic then.|いちいちあげやし取んなよな！
+235|Ten|Shut up.|あげ足。
+238|Sig|Fine...|チッ……。
+239|nov|I shoved my hands in my pockets and looked around the room.|俺は舌打ちをして首を振り、あたりを見まわした。
+240|Sig|So is it just you here?|なあ天明寺、ここにはあんただけなのか？
+241|Ten|On this side of the divider, yeah.|ついたての向こうにふたりいる。
+242|Sig|This side...?|ふたり……？
+243|Ten|Quark's over there, having a look around.|ひとりはクォーク、向こう側を調べておる。
+244|Ten|And there's... You really gonna make me say it?|もうひとりは……言わなくてもわかるじゃろう。
+245|Sig|Oh... The lady who was murdered, you mean.|例の……殺された老婆か……。
+248|Sig|Yeah... You've been acting kinda weird ever since we found her.|そういえばあんた、老婆の死体を発見したとき、様子がおかしかったよな。
+249|Sig|Why is that?|あれは……なんでだ？
+250|Ten|What, isn't that normal?|こんなところでふいに死体を目の当たりにすれば、誰だって取り乱すじゃろう。
+251|Ten|We found a dead body! Who the hell _doesn't_ get a little freaked out?|当然のことじゃ。
+252|Ten|What ain't normal is all of you just runnin' around like nothing happened.|むしろ今、何事もなかったかのように行動しておるみんなのほうが、わしには不思議でならんよ。
+253|Ten|Hell, some of you probably don't even remember she's in here...|中にはきっと、ここに死体があることさえ忘れておる者もおるじゃろうし……。
+254|Sig|That's just because we've got a lot of other stuff to think about.|それはたぶん、他のことで頭がいっぱいだからだよ。
+255|Sig|Can you blame them for being a little single-minded? They're trying to escape from a game that's just made it clear it has no problems killing them.|みんな、一刻も早くここから脱出しようと思って必死なんだ。
+256|Ten|Just trying to survive, huh?|生き延びるために……？
+257|Sig|Yeah.|ああ……。
+258|Ten|Then don't you think we oughta figure out who killed her first?|であるならば、犯人を見つけ出すことのほうが先ではないか？
+259|Sig|What does that have to do with anything?|犯人って……あの老婆を殺した……？
+260|Ten|Ya don't think much do you?|彼女を殺し、わしらを閉じ込めた、じゃよ。
+261|Ten|I'll bet you a pound of neodymium the bastard who grabbed us is the same bastard who killed her.|両者は同一人物である可能性が高い。
+262|Ten|Who else could it be?|わしはそう思っておる。
+263|Sig|If Zero is one of us...|つまり……俺たちの中に隠れ潜んでる【ゼロボス】ってことか。
+264|Sig|Then you're saying one of us murdered the old lady?|あのガスマスクをかぶった謎の人物が、老婆を殺したと。
+267|Sig|You saw it too, right?|なあ天明寺、あんたも見たんだろう？
+268|Sig|The person in the gas mask?|あのガスマスクをかぶった奴。
+269|Ten|Y-Yeah...|あ、ああ……まあな。
+270|Sig|Did you notice anything?|そのとき、なにか気づいたことはなかったか？
+271|Ten|Not really...|さあ、特には……。
+272|Ten|The gas made pretty short work of me.|白い煙を吸い込んで、すぐに意識を失ってしまったからな。
+273|Ten|Me and Quark...|わしも、クォークも……。
+274|Sig|What?!|なに……！？
+275|Sig|You and Quark were grabbed together?!|天明寺とクォークは一緒にさらわれて来たのか！？
+276|Ten|Y-Yeah. Yeah, we were...|あ、ああ……そうじゃ。
+277|Sig|Is he your grandson?|クォークはあんたの孫か……？
+278|Ten|So what if he is? Why do you want to know?|そんなことを聞いてどうする？
+279|Ten|That doesn't have anything to do with what's going on here.|関係ないじゃろうが。
+280|Sig|But what if it does?|関係あるかもしれないだろう？
+281|Sig|Maybe it'll shed some light on something else...|そのことから事件の真相が見えてくるかもしれないし。
+282|Ten|I'm pretty sure it won't.|真相など見えてはこん。
+283|Sig|Why's that?|どうして？
+284|Ten|Quark's got nothing to do with this.|クォークのことは関係ないからじゃ。
+285|Sig|So it's got something to do with _you_ then?|ってことは、あんたには関係があるんだな？
+286|Ten|Guuh...|くっ……。
+287|Ten|What is it, goddamnit?!|何なんじゃ！
+288|Ten|What do you want!?|何なんじゃ一体！
+289|Ten|Why don't you just leave me alone?!|どうしてわしのことばかり追及してくる！
+290|Sig|Because you're suspicious.|あんたが……怪しいからだよ。
+291|Ten|Wh-What?!|な、なんじゃと！？
+292|Ten|There's nothing suspicious about me!|わしは怪しくなどないわ！
+293|Sig|All right, tell me this then:|じゃあ聞かせてくれ。
+294|Sig|When and where did Zero Sr. abduct you?|あんたがゼロボスに襲われたのは、いつ、どこでのことだ？
+295|Ten|Yeah right. Like I'm gonna tell that to someone who betrayed me!|わしを裏切った相手に、教えてやる義理などない。
+296|Ten|Forgive me if I don't feel like spilling my guts to a guy who probably hates 'em right now.|わしのことを恨んでいるであろう相手に、教えてやる必要などない。
+297|Sig|All right, fine.|そうか、わかったよ。
+298|Sig|I'll just ask Quark.|だったらクォークに聞こう。
+299|Sig|Quark!|おい、クォーク！
+300|Ten|Hey!|よせ！
+301|Ten|Stop it!|やめろ！
+302|Ten|Quark!|クォーク！
+303|Ten|Don't tell him a damn thing!|決して答えてはならんぞ！
+304|Sig|Whoa, you're getting more suspicious by the—|おいおい、ますます怪しいじゃないか……。
+305|nov|I'd started toward the partition as I spoke, with the intention of finding Quark.|言いながら、俺はついたての奥をのぞき込んでみた。
+306|nov|I found him as I rounded the divider, but...|するとそこには――。
+307|Sig|Q-Quark!|ク――クォーク……！
+308|Ten|Wh-What...|な……なんということじゃ……。
+309|Ten|Move!|どけ！
+310|nov|With a yell, he shoved me away and ran to the boy's side.|天明寺が俺を押しのけて、クォークのもとへと駆け寄る。
+311|Ten|Quark!|おい、クォーク！
+312|Ten|What's wrong?|どうしたんじゃ！
+313|Ten|Say something!|しっかりしろ！
+314|nov|Tenmyouji shook the boy's body.|激しく肩を揺さぶるが、クォークから反応は返って来なかった。
+315|Sig|Is he breathing?!|息は！？
+316|Ten|Yeah!|だ、大丈夫じゃ！
+317|Ten|He's breathing...|息はしておる！
+318|Sig|Then he just passed out?|気を失って、倒れたってことか！？
+319|Ten|I don't know!|わからん！
+320|Ten|Look, that doesn't matter. Just...go find that girl...Luna!|それよりも早くルナを！
+321|Ten|She said she was a doctor, didn't she?|ルナを連れて来てくれ！
+322|Ten|Quark needs a doctor!|あいつは確か、医者だと言っておったからな！
+323|Sig|R-Right!|あ、ああ、わかった！
+324|Sig|Hang on!|待っててくれ！
+325|Sig|I'll be right back!|すぐに呼んで来る！
+326|nov|She was probably still in the lounge.|たぶんルナはまだラウンジにいるはずだ。
+327|nov|I spun around and ran off.|俺は弾かれたように振り返ると、急いで部屋を飛び出していった。
+328|nov|He was just standing there, a blank, slightly confused look on his face.|魂が抜けたように立ち尽くすクォークの姿があった。
+331|Sig|H-Hey...Quark?|だ、大丈夫か、クォーク？
+332|Sig|You all right?|どうしたんだ？
+335|Sig|Can you hear me?|なあ、聞いてんのかよ……？
+336|Qua|Huh?|え……？
+337|Qua|...What?|なに……？
+338|Qua|Is...something...happening?|どうか……した……？
+339|nov|I turned to look at Tenmyouji.|俺は背後に立った天明寺のほうへと目を向けた。
+340|nov|He looked back, confused.|天明寺は眉根を寄せて、困惑の表情を浮かべている。
+341|Sig|Weren't you listening to our conversation?|もしかして、俺たちの話、聞いてなかったのか？
+342|Qua|Y-Yeah...|う、うん……。
+343|Qua|You were just...talking so fast... I couldn't really understand...|なんか、早口で、よくわからなくて……。
+344|Sig|Fast...?|早口……？
+345|Qua|My head felt kinda foggy, and I couldn't really make out what you were saying...|頭がぼやーっとして、なにを言ってるのか、聞き取ることができなくて……。
+348|Qua|I-I'm fine now, though.|でも、今はもう大丈夫。
+349|Qua|Whatever it was seems to be gone.|治ったみたい。
+350|Sig|Are you sure you're okay?|ほんとに平気なのかよ……？
+351|Qua|I think I'm just tired.|たぶん疲れが出たんだと思う……。
+352|Qua|Being stuck in this place is pretty exhausting...|突然こんなところに閉じ込められて……。
+353|Qua|And...|それに……。
+354|Qua|And...|それに……。
+355|nov|He glanced at the bed in the back of the room.|クォークの視線が、奥のベッドのほうへと向かう。
+356|nov|On it lay the body of the old woman.|そこにはあの老婆の亡骸が横たわっていた。
+357|Sig|What...|うっ……。

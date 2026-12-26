@@ -1,0 +1,321 @@
+526|八代|It's a bolt. ^And it's really rusty.▼|カンヌキね。^ガビガビに錆びついちゃってるわ。▼
+918|八代|Will this even open...?▼|開くのかしら、これ・・。▼
+863|淳平|We won't know 'til we try! ^Let's give it a shot.▼|よし。^試してみよう！▼
+336|HERO|All right, let's see if you're gonna come out...▼|しかし――。▼
+370|淳平|Damn... ^No dice.▼|チッ、ダメだ。^びくともしない。▼
+306|紫|A rusted bolt...▼|錆びたカンヌキかぁ・・。▼
+811|紫|This door won't open until we can do something about this bolt.▼|これを引き抜かない限り、ドアは開きそうもないですね。▼
+611|八代|Maybe if we had some kind of lubricant...▼|潤滑油みたいなものでもあれば、抜けるかもしれないけど・・。▼
+727|HERO|The bolt is rusted in place. ^It won't move.▼|カンヌキは錆びついている。▼
+454|HERO|I don't think I can get it out unless I have some kind of lubricant.▼|潤滑油のようなものでもない限り、動かすことはできそうもない。▼
+726|HERO|The bolt is off! ^It's all oily and gross, though...▼|カンヌキは開いている。^ヌメヌメしていて気持ち悪い。▼
+308|サンタ|A sink. ^It's still got water in it.▼|シンクか。^水がたまったままになってるな。▼
+768|サンタ|There're a couple'a plates in there, but I don't think they're gonna help us much.▼|食器が何枚か沈んでるが、これといって使い道はなさそうだな。▼
+535|HERO|It's a sink with water in it. ^There're a couple of plates in the water.▼|水のたまったシンク。^食器が何枚か沈んでいる。▼
+517|淳平|It looks like the area under the plate opens up...▼|グリルの下のほうが開きそうだが・・。▼
+638|八代|No, you can't.▼|無理よ。▼
+447|八代|I already checked. It's sealed shut.▼|さっき確かめてみたけど、ガッチリと固定されちゃってて開かないの。▼
+481|八代|I think that's where the coal goes...▼|たぶん、そこは炭を入れる場所だと思うけど・・。▼
+813|HERO|This is apparently the area where you put the coal. ^It's sealed shut. We can't get it open.▼|炭を入れる部分らしい。^ガッチリと固定されていて開かない。▼
+486|淳平|I wonder what this drawer is...▼|なんだろう、この引き出し・・。▼
+955|八代|You see the metal grate on top of the grill?▼|グリルの上が網になってるでしょう？▼
+800|八代|They make it like that so that the fat and juices can drip off of the meat while it cooks.▼|肉を焼いたときに出る油や燃えカスが、そこに落ちるようになってるのよ。▼
+734|HERO|The drawer seems to be stuck. ^It won't open.▼|引き出しは固定されているようだ。^開かない。▼
+607|HERO|Man, this pork smells good...▼|豚肉から香ばしい匂いが漂ってくる。▼
+628|淳平|Mmmmmm...▼|じゅるるるる・・。▼
+337|淳平|All right, now that I've sharpened the knife...▼|さて、この研ぎすまされた包丁を使ってと・・。▼
+941|淳平|Yes! I cut the pork!▼|よし、豚肉が切れたぞ！▼
+355|サンタ|Awesome, Junpei. ^Now we can cut out the paper.▼|やったな、淳平。^それなら紙切れを取り出せそうだ。▼
+519|サンタ|It looks like we'll have to cut into that meat to get that piece of paper.▼|肉を切らないと紙切れは抜けないっぽいな。▼
+425|サンタ|Hey, Junpei, I thought you had something you could cut meat with, didn't you?▼|ところで淳平、おまえ、肉を切るための道具、持ってなかったっけ？▼
+882|HERO|We're gonna have to cut into that meat to get the piece of paper.▼|肉を切らないと紙切れは抜けそうもない。▼
+376|HERO|Did I have anything in my items?▼|所持品の中に、そのための道具はなかっただろうか。▼
+559|HERO|I'm not gonna be able to cut the meat unless I sharpen this knife.▼|豚肉を切るには、包丁を研ぐ必要がありそうだ。▼
+886|淳平|We've got to cut open the meat to get to the paper.▼|紙切れを取り出すには、肉を切る必要がありそうだな。▼
+477|淳平|I should be able to use this knife to cut it...▼|よし、この包丁で切ってみよう。▼
+548|淳平|It's not working. ^This knife is too dull.▼|ダメだ。^この包丁じゃ、まったく歯が立たない。▼
+875|紫|Well, that's probably because it's all rusty.▼|錆びてるから・・ですね。▼
+499|紫|If we had something you could sharpen the knife with...▼|何か包丁を研ぐものがあればいいんですが・・。▼
+826|HERO|This paper is stuck in here real good.▼|紙切れは肉の中にガッチリと食い込んでいる。▼
+493|HERO|If I'm gonna get it out, I need to cut the meat open.▼|引き抜くには、肉を切る必要がありそうだ。▼
+598|HERO|Look at that pork, roasting on the grill... ^Man, that looks good.▼|グリルの上には、解凍された豚肉がある。^美味そうだ。▼
+331|淳平|All right, I'm gonna use this knife I sharpened...▼|さて、この研ぎすまされた包丁を使ってと・・。▼
+414|HERO|Have I got anything that can do that?▼|所持品の中に、そのための道具はなかっただろうか。▼
+411|HERO|Guess I'll put this meat on the grill.▼|火の入ったグリルに豚肉をのせる。▼
+430|八代|Hey, what are you doing!?▼|ちょっと何やってんのよ！▼
+891|八代|What are you going to do if the paper burns!?▼|紙切れが燃えちゃったら、どうするの！▼
+368|サンタ|C'mon, it'll be fine. ^I mean, it's not like it's gonna burn right away, right?▼|紙鍋は、中に水を入れてりゃあ、直接火にかけても燃えない。▼
+857|サンタ|We just gotta keep an eye on it, and the paper'll be fine.▼|それと同じ原理で・・。▼
+877|HERO|Well, they can argue all they want.▼|２人がそんなやり取りを交わしている間に、▼
+557|HERO|I'm gonna keep an eye on this pork...▼|豚肉はどんどんと赤みを帯び始め・・。▼
+365|淳平|Cool, looks like it's about time. ^I'm gonna try taking the paper out.▼|よし、そろそろ大丈夫そうだな。^紙を引き抜いてみよう。▼
+567|紫|Jumpy, be careful.▼|淳平くん、気をつけてくださいね。▼
+710|HERO|Sweet of her to care, but I know what I'm--▼|と言われたそばから――▼
+647|淳平|OUCH!▼|熱っつ！！▼
+686|紫|See...? ^I told you.▼|ほら・・。^だから言ったのにぃ。▼
+431|サンタ|Hey, what the hell are you doing? Hurry up and take the paper out--▼|おい、何やってんだよ。さっさと紙を――▼
+545|淳平|It's not coming out.▼|抜けないんだ。▼
+834|淳平|This thing's frozen stiff. I can't get it out.▼|中にガッチリと食い込んじまってて、取れないんだよ。▼
+695|八代|So are we going to have to cut the meat?▼|肉を切らないと無理ってこと？▼
+933|淳平|Yeah, looks that way.▼|ああ。^そうみたいだ。▼
+574|紫|Jumpy...▼|淳平くん・・。▼
+947|紫|You could probably heat stuff up on there now, you know.▼|このグリルに例のアレをのせれば、解凍できるんじゃないでしょうか。▼
+173|淳平|...Huh?▼|例の・・アレ？▼
+736|HERO|The grill's all fired up now.▼|グリルには火が入っている。▼
+470|HERO|I might be able to defrost frozen stuff on it.▼|凍ったものを溶かすことができるかもしれない。▼
+333|淳平|All right, it's going... ^Do you think this was all part of Zero's plan?▼|火が入ってるな・・。^これもゼロの仕業か？▼
+675|サンタ|Probably. ^Kinda hard to believe there's a chef on board somewhere.▼|だろうな。^この船にコックがいるとは思えねえし。▼
+529|HERO|It's a grill.▼|グリルだ。▼
+769|HERO|There're some coals down here. ^They're bright red.▼|金網の下には敷き詰められた炭。^真っ赤に燃えている。▼
+299|HERO|A grill ready to grill.▼|火のついたグリルだ。▼
+291|HERO|A card reader. ^The light is green.▼|カードリーダーだ。^ランプが青い光を放っている。▼
+942|淳平|Yes! ^I think it's unlocked now!▼|よし！！　^ロックが解除されたみたいだ！！▼
+951|紫|You did it, Jumpy!▼|やりましたね、淳平くん！！▼
+589|紫|Let's get out of here!▼|さあ、早くここから出ましょう！！▼
+576|サンタ|Junpei what the hell are you doin'!?▼|淳平、何やってんだよ！▼
+585|サンタ|Just hurry up and do it!▼|さっさと手に入れたアレを使ってくれ！▼
+649|サンタ|Oh for the love of-- ^Seriously?! You don't know what I'm talking about!?▼|まさか・・^わからねえのか？▼
+646|淳平|O-Of course...I do... ^Duh!▼|わ、わかってるよ！　^わかってるに決まってんだろ！▼
+729|HERO|The card reader's light is red. It's still locked.▼|カードリーダーのランプは赤い。ロック状態を示したままだ。▼
+492|HERO|If I want to unlock it...▼|解除するには・・。▼
+527|サンタ|It's a card reader.▼|カードリーダーだな。▼
+694|サンタ|Since the light's red, I figure it's probably still locked.▼|赤いランプはロック状態を示してるんだろう。▼
+738|サンタ|The key card for it's gotta be around here somewhere.▼|たぶん、この装置に適合するカードキーが、部屋のどこかにあるはずだ。▼
+856|サンタ|We just gotta find it.▼|そいつを探そう。▼
+292|HERO|A card reader. ^The light is red.▼|カードリーダーだ。^赤いランプが灯っている。▼
+943|淳平|Yes! ^Let's go!▼|よし！！　^行こう！！▼
+843|紫|Um... Jumpy....▼|あの・・淳平くん。▼
+457|紫|I don't think you can leave until you've unlocked the door...▼|ロックを解除しないと、ドアは開かないと思うんですけど・・。▼
+449|HERO|I can fiddle with this knob until the cows come home...▼|ドアノブをひねっても意味がない。▼
+546|HERO|It's not gonna do me much good unless I unlock the door!▼|その前にロックを解除しなければ！▼
+730|HERO|The door is locked. ^It won't open.▼|ドアにはロックがかかっている。^開かない。▼
+580|八代|Junpei.▼|淳平くん。▼
+692|HERO|She's pointing at the card reader...▼|八代はそう言って、カードリーダーを指差した。▼
+936|HERO|Yeah, yeah, I get it.▼|何を言わんとしているのかは、聞くまでもなくわかった。▼
+808|HERO|This door is locked. If I want to unlock it...▼|ドアにはロックがかかっている。解除するには・・。▼
+372|淳平|Damnit! Didn't work.▼|くそっ、やっぱり開かないか。▼
+514|八代|It doesn't matter how many times you try it.▼|いくらやっても無駄よ。▼
+809|八代|This door isn't going to open until we've solved all the puzzles in this room.▼|この部屋に散りばめられた謎を解かない限り、ドアは開かない。▼
+563|八代|I'm sure this is all just part of Zero's plan.▼|それもゼロのたくらみのうちのひとつなんだと思うわ。▼
+466|八代|I just can't imagine what his motives could be...▼|目的は・・わからないけどね。▼
+515|八代|It doesn't seem hot at all.▼|熱は持ってないようね。▼
+606|サンタ|Man, if the card got burned here, I'm never gonna forgive Zero.▼|ここでカードが焼かれてたら、俺はゼロを許さないね。▼
+737|HERO|The inner walls of the oven. ^They feel cool, like old metal.▼|オーブンの内壁だ。^ひんやりしている。▼
+928|淳平|Yeah! ^The door opened!▼|うし！！　^扉が開いたぞ！！▼
+408|紫|Good job, Jumpy!▼|さすがです！！　^淳平くん！！▼
+345|サンタ|An iron oven. ^Looks pretty heavy-duty.▼|鉄製のオーブンか。^結構頑丈に作られてやがる。▼
+552|紫|It's probably industrial quality. ^I bet you could cook anything with this.▼|業務用でしょうか。^これならどんなお料理も作れそうですね。▼
+350|淳平|Anyway, let's have a look inside...▼|そんなことより中は・・と。▼
+371|淳平|Damn...I knew it. ^It's locked.▼|チッ、やっぱりか・・。^ロックがかかってる。▼
+820|HERO|This is the oven door. ^It's locked. Of course.▼|オーブンの扉。^ロックがかかっていて開かない。▼
+742|HERO|The password input device. ^Don't need to screw with this piece of junk anymore!▼|暗証番号の入力装置。^もう操作する必要はないだろう。▼
+828|淳平|This plate must be for putting stuff in the oven.▼|オーブンに物を置くための鉄板だな。▼
+540|HERO|It's an iron plate.▼|鉄板だ。▼
+775|HERO|There's a pot on top of the oven.▼|オーブンの上に鍋がある。▼
+423|サンタ|Hey man. ^We don't need to mess with that anymore.▼|おいおい。^もう触る必要はないだろ？▼
+797|HERO|These buttons are for entering numbers.▼|数字を入力するためのボタンだ。▼
+816|八代|This is probably what you're supposed to use to enter the password.▼|暗証番号の入力装置みたいね。▼
+612|八代|Maybe if we put in the right number it'll open the oven door.▼|正しい番号を入力したら、オーブンの扉が開くようになるのかも。▼
+579|八代|Junpei, maybe the note you found earlier...▼|ねえ淳平くん、もしかしたら、さっきのメモ・・。▼
+937|淳平|Yeah. ^I know.▼|ああ。^わかってるよ。▼
+380|八代|Do you know how to enter those numbers?▼|入力の仕方はわかる？▼
+484|八代|I think [E] is for enter and [C] is for clearing.▼|たぶん[Ｅ]はエンターで[Ｃ]はクリアだと思うわ。▼
+696|淳平|So basically, when I'm ready to submit my answer, I press [E].▼|要するに、答えを入力したら[Ｅ]を、▼
+697|淳平|So if I screw up, I just press [C], right?▼|間違ったら[Ｃ]を押せばいいってことだろ？▼
+603|HERO|Lotus nodded.▼|八代はうなずいた。▼
+334|淳平|All right, let's give it a shot!▼|よし、やってみよう！▼
+698|淳平|So if I want to enter my answer, I press [E], and if I screw up and need to start over, I should press [C], right?▼|答えを入力したら[Ｅ]を、間違ったら[Ｃ]を押せばいいんだったよな。▼
+594|淳平|Let's try this again!▼|よし、もう一度やってみよう！▼
+706|HERO|Sounds like metal is falling...▼|何か金属のはずれるような音が響いた。▼
+866|HERO|Well, I guess that went well.▼|どうやら上手くいったらしい。▼
+446|淳平|Huh? ^This is weird...▼|あれ・・？　^おかしいなぁ・・。▼
+436|サンタ|Hey... You're just punchin' in random numbers, aren't you?▼|おまえ・・デタラメに入力してんだろ？▼
+613|八代|Maybe if you just enter it like it said in the hint...▼|ちゃんとヒントの通りに入力すれば――▼
+324|淳平|Aaaaaah shut up! ^Just shut up!▼|えーい、うるさい！　^黙っててくれ！▼
+693|淳平|Shit. It didn't work...▼|チッ、失敗か・・。▼
+382|紫|Do you think the note we found in the pork wasn't a hint?▼|やっぱり、豚肉の中にあったメモはヒントじゃなかったんでしょうか。▼
+982|紫|"C + 10 + F"▼|『Ｃ＋１０＋Ｆ』▼
+764|紫|There aren't any letters on the input device...▼|入力装置には、アルファベットのボタンは付いてないですし・・。▼
+610|紫|Maybe if we can find a way to convert letters to numbers...▼|何か、アルファベットを数字に変換する方法があるといいんですけど・・。▼
+654|サンタ|Oh yeah.. The voucher we found next to the plates had some letters on it, didn't it?▼|ああ、そういや、皿のところの伝票にもアルファベットが書いてあったな。▼
+616|サンタ|Maybe they've got something to do with it.▼|もしかしたら、関係があるのかもしれないぜ？▼
+718|淳平|That voucher...next to the plates?▼|皿のところの・・伝票？？？▼
+676|紫|Remember, the paper we found in the pork said...▼|豚肉に挟まってたメモには、確かこう書いてありましたよね？▼
+763|紫|There aren't any letters on the input device, though.▼|でも入力装置にはアルファベットのボタンは付いていません。▼
+893|紫|What does that mean...?▼|ということは・・。▼
+622|淳平|Maybe "C + 10 + F" is a hexidecimal number?▼|もしかしたら『Ｃ＋１０＋Ｆ』は１６進数の表記なのかもしれないな。▼
+497|淳平|If we convert it to base-10...▼|だとしたら、それを１０進数に変換すれば、きっと・・。▼
+568|紫|Jumpy, did you look at the voucher Santa was talking about?▼|淳平くん、サンタさんの言ってた伝票って調べました？▼
+415|紫|He said there were some letters on it.▼|その伝票にも、アルファベットが書いてあったみたいなんですけど・・。▼
+700|紫|So you convert "C + 10 + F" to base-10, right?▼|『Ｃ＋１０＋Ｆ』を十進数に変換するんですよね？▼
+872|淳平|Well, if you look at the voucher, and the number of plates, then F = 15.▼|伝票と皿の枚数を考えると『Ｆは１５』を表わすらしい。▼
+752|紫|Then what about 10?▼|それじゃあ『１０』は？▼
+453|紫|I don't think 10 is 10 from base-10.▼|たぶんメモに書いてあった『１０』は十進数の『１０』じゃないと思うんです。▼
+876|淳平|Well, then that would mean that 10 is actually a 1 and a 0 in hexidecimal.▼|『１０』は１６進数の『１０（イチゼロ）』ってことか。▼
+946|紫|Yes. ^Then that means...▼|ええ。^だとすると・・。▼
+178|淳平|1 and 0 in hexadecimal is actually 16 in base-10.▼|１６進数の『１０（イチゼロ）』は、十進数だと『１６』になるみたいだな。▼
+753|紫|Then what about C?▼|それじゃあ『Ｃ』は？▼
+358|淳平|C is... ^Well... ^A is 10 and B is 11 so...▼|Ｃは・・^えーと・・^Ａが１０で、Ｂが１１だから・・。▼
+396|紫|F = 15 and 10 = 16▼|『Ｆは１５』『１０は１６』▼
+343|紫|All we need to do is figure out what C is, and we'll have it in the bag.▼|あとは『Ｃ』さえわかれば楽勝ですね。▼
+569|紫|Jumpy, figure it out already!▼|淳平くん、そろそろなんとかしてください！！▼
+397|紫|F = 15, right!? ^10 is 16!▼|Ｆは１５ですよね！！　^１０っていうのは１６です！！▼
+381|紫|Do you know what 15 + 16 is!?▼|１５＋１６はわかりますか！？▼
+927|淳平|Y-Yes... Of...course I do.▼|は、はい・・。▼
+750|紫|Then we already know what F + 10 is, right?!▼|じゃあ『Ｆ＋１０』は片付きましたね！！▼
+582|紫|Just add C to it!▼|あとはそれに『Ｃ』を足せばいいんですよ！！▼
+283|淳平|A = 10, B = 11...what's C?!▼|Ａは１０で、Ｂは１１だから、Ｃは・・。▼
+420|八代|Hey Junpei, why don't you try entering the numbers we found on the voucher earlier?▼|ねえ淳平くん、さっきの伝票に記されてた数を入力してみたらどう？▼
+741|淳平|The one that said "Appetizer 9, Meat dish 10, Soup A, Seafood dish F"?▼|『前菜９、肉料理１０、スープＡ、魚料理Ｆ』ってやつか？▼
+945|八代|Yes. ^Convert the 10, A, and F to base 10.▼|そう。^１０とＡとＦは１０進数に変換して・・。▼
+874|HERO|Well, it's worth a shot...▼|さっそく試してみた。^しかし・・。▼
+634|淳平|No dice. ^Looks like that's too many numbers.▼|ダメだ。^それだとケタが多すぎるみたいだ。▼
+601|HERO|Looks like the number on the voucher isn't the actual passcode.▼|伝票に記されていた数が暗証番号、というわけではなさそうだ。▼
+521|淳平|It looks like you can enter numbers into this thing...▼|数字が入力できるようになってるな。▼
+509|淳平|Is it an oven timer?▼|オーブンのタイマーか何かか？▼
+551|八代|It's probably for entering a passcode.▼|たぶん暗証番号の入力装置よ。▼
+326|八代|After all, the oven door ⑳f2.is⑳f0. locked...▼|そのオーブンの扉、ロックがかかってるみたいだし・・。▼
+631|八代|My guess is that it'll open if we put in the correct code.▼|装置に正しい番号を入力すると、扉が開くんじゃないかしら。▼
+796|HERO|These buttons are for entering a passcode.▼|暗証番号を入力するボタンのようだ。▼
+852|HERO|We don't have a passcode yet, though.▼|だが肝心の番号がわからない。▼
+478|HERO|I should probably look for some hints before I start messing around with this thing...▼|まずは手がかりを探すのが先だろう。▼
+479|HERO|I shouldn't be messing around with this unless I have at least some idea of what I should be entering.▼|手がかりがない以上、やみくもに操作しても無駄だろう。▼
+818|HERO|This is the display area above the buttons.▼|ボタンの上に表示板がついている。▼
+740|HERO|The light for the pantry.▼|食料庫を照らすライトだ。▼
+785|淳平|There's milk in here...▼|ここには牛乳が貯蔵してあるな。▼
+626|紫|Milk in an iron barrel.▼|鉄の樽に入った牛乳ですね。▼
+566|紫|Judging by the rust...it's probably really old.▼|錆びた感じからすると、かなり昔のもののようですが・・。▼
+620|淳平|Maybe we shouldn't open it up.▼|中は見ないほうがよさそうだな。▼
+455|淳平|I don't think it'd be a pretty sight.▼|とんでもないことになってそうだ。▼
+770|HERO|There's a big barrel of milk behind the cloth.▼|布の裏には牛乳用の大きな樽がある。▼
+790|紫|There's so much stuff in here.▼|なんだかいろんな物が並んでますね。▼
+322|紫|A whole lot of cans...▼|缶詰が多いみたいですけど・・。▼
+815|淳平|This is probably a pantry.▼|ここは食料庫なのかもな。▼
+761|HERO|There are cans lining every shelf in here.▼|棚には缶詰が並んでいる。▼
+920|HERO|Wooden box on the second row, though.▼|２段目に平べったい木箱が置いてある。▼
+829|HERO|This shelf has a white cloth on it.▼|棚は白い布で覆われている。▼
+516|紫|It looks like some kind of large, tin container.▼|大きなブリキの容器ですね。▼
+873|淳平|Well, it's empty...▼|中は空だな。▼
+288|HERO|A big container made of tin. ^There's nothing inside.▼|ブリキでできた大きな容器。^何も入っていない。▼
+462|HERO|I feel like something happened here...▼|ここで何かが起きたような気がする・・▼
+361|HERO|Can't remember what, though. ^Whatever. Back to searching...▼|ただ、何が起きたのかは思い出せない。^探索を続けよう。▼
+772|HERO|There's a knife in this box.▼|箱の中に包丁が・・。▼
+788|HERO|There's nothing inside.▼|中には何もない。▼
+437|淳平|Hey... ^There's something behind the cheese.▼|ん・・？　^チーズの後ろに何か見えるな。▼
+961|紫|You're right.▼|本当ですね。▼
+909|紫|Why don't we move some of the cheese.▼|そこのチーズ、どかしてみたらどうでしょう？▼
+329|HERO|All right guys, time to move it. June and I need to look behind you...▼|チーズを棚から下ろす。^すると・・。▼
+774|HERO|There's a little green bottle back there.▼|奥のほうから緑色の小ビンが姿を現した。▼
+760|HERO|There are a number of cheeses lined up on the shelf.▼|木製の棚の中、等間隔にチーズが並べられている。▼
+814|紫|This is gouda cheese. ^The most famous Dutch cheese.▼|これ、ゴーダチーズですね。^オランダの代表的なチーズです。▼
+503|紫|If you don't cut open the casing, it usually won't go bad.▼|ナイフを入れない限り急激に熟成することはないので、▼
+174|紫|...So you can store it at room temperature for quite a while.▼|常温でも保存できるんですよね。▼
+699|淳平|So we can eat this?▼|つまり食べられるってことか？▼
+630|紫|Most likely.▼|たぶん。▼
+842|HERO|Uh, I'm not hungry. At all.▼|だが食欲がまったくわいてこない。▼
+463|HERO|I guess it's hard to get hungry in a situation like this.▼|こんな状況で、腹が減るほうがどうかしてるだろう。▼
+783|HERO|There's cheese on this shelf. ^Sweet.▼|棚にチーズが並んでいる。▼
+565|紫|J-Jumpy... ^You're searching with such tenacity.▼|じゅ、淳平くん・・。^すごい執念ですね。▼
+458|紫|I don't think you have to search down there...▼|そんな下のほうまで調べなくてもいいと思いますけど・・。▼
+467|淳平|I just want to be sure.▼|念には念を入れてな。▼
+392|淳平|Everything's frozen in here.▼|どれもこれも凍りついてるな。▼
+513|紫|It doesn't look like there's anything else interesting.▼|他には特に変わったものは見当たりませんね。▼
+745|HERO|The shelves are covered with frozen food. ^Nothing special about that.▼|棚には凍りついた食料が・・。^特に変わったものは見当たらない。▼
+791|紫|There's some frozen meat up there.▼|棚の上に、凍りついたお肉がのってますね。▼
+600|紫|Looks like pork...▼|豚肉みたいですけど・・。▼
+172|淳平|...Huh? What's this? It looks like a...tag or something...▼|なんだろう、タグみたいなのが飛び出してるな。▼
+833|サンタ|This thing's frozen solid. ^This pork?▼|肉がガチガチに凍ってるな。^豚肉か？▼
+935|淳平|Yeah, seems like it.▼|そうみたいだが・・。▼
+902|淳平|What's this thing? It looked like a tag or something...▼|なんだろう、タグみたいなのが飛び出してる。▼
+338|HERO|All right, this is totally a freezer.▼|踏み込むと、そこは冷凍庫の中だった。▼
+871|HERO|Well, can't say it surprises me that Lotus can't handle the cold...▼|寒さに耐えかねたらしく、八代はすぐに退散・・。▼
+645|HERO|Now, if Santa would just leave too, then maybe June and I--▼|狭い室内には、俺、紫、サンタの３人だけが残された。▼
+897|HERO|What the hell was that?!▼|と――そのとき！！▼
+832|紫|This thing is covering something.▼|何かを覆っているカバーですね。▼
+542|淳平|It's frozen solid. ^I can't flip it over.▼|ガチガチに固まっちまってるな。^めくれそうもない。▼
+294|HERO|A cover. ^It's frozen in place. I can't get it off.▼|カバーだ。^凍りついて剥がせない。▼
+332|HERO|All right, I've got a water bottle full of dry ice. ^Awesome.▼|手の中にはドライアイスの詰め込まれたペットボトル――。▼
+590|HERO|Let's just get a little of this water in here...and close it up!▼|その中にパイプから漏れ出した温水を注ぎ、しっかりとふたを閉めた。▼
+591|HERO|Let's just tie that to the doorknob... Good.▼|それをドアノブのところにくくりつける。▼
+341|HERO|All right...▼|そして―――。▼
+714|HERO|Thank God we made it out of there alive... ^Damn freezer.▼|俺たち３人は無事に冷凍庫から脱出することに成功したのだった。▼
+784|HERO|There's ice surrounding the doorknob.▼|ドアノブの周囲には氷がこびりついている。▼
+635|淳平|No good. ^I can't hit it hard enough to break it.▼|ダメだ・・。^この氷、叩いたくらいじゃびくともしないぜ。▼
+614|サンタ|Maybe it just needs more of a shock, you know?▼|砕くには、もっと強い衝撃が必要ってことか。▼
+629|紫|More of a shock...▼|強い衝撃、ですか・・。▼
+795|紫|There's water dripping from this pipe.▼|パイプからチョロチョロと水が流れ落ちてますね。▼
+442|淳平|Hmmm...▼|この水道管が破裂して、ドアノブの所に水がかかり、凍りついてしまった。▼
+520|淳平|It looks like when the pipe burst the water hit the doorknob and froze it in place.▼|どうやらそういうことらしいな。▼
+836|HERO|This water actually seems almost...warm...▼|触れてみると、水はわずかに熱を持っているようだった。▼
+794|HERO|There's warm water flowing from the pipe.▼|パイプから温かい水が流れ落ちている。▼
+537|HERO|It's a thin pipe.▼|細いパイプが張りめぐらされている。▼
+636|淳平|No luck... ^It's too hard, I can't break it.▼|ダメだ・・。^硬くて割れそうもない。▼
+792|サンタ|There's too much mist to see what's going on over at the other end.▼|霜がついてて、向こう側の様子も見えないな。▼
+780|HERO|There's a window in the door, but it's pretty thick. ^We won't be able to break it.▼|扉についた分厚い窓。^割れそうもない。▼
+643|HERO|Now I've just gotta tie it to the doorknob...▼|それをドアノブのところにくくりつける。▼
+426|サンタ|Hey, Junpei...▼|なあ、淳平・・。▼
+379|サンタ|Didn't you find some dry ice earlier?▼|そういやさっき、ドライアイスを手に入れたよな？▼
+940|淳平|Yeah?▼|ああ。▼
+793|サンタ|There's warm water coming out of that pipe...▼|で、扉のわきにあるパイプからは、温かい水が流れ落ちてると・・。▼
+435|サンタ|Hey... If we put some of that dry ice and some of that warm water together in something we can close up...▼|ドライアイスと温水、このふたつを密閉した容器に詰め込んだら――▼
+434|サンタ|Hey, you've already got one!▼|って、言うまでもなく、もうほとんど準備ができてるじゃねえか！！▼
+864|サンタ|Well hell, just use that...▼|あとはそいつを・・。▼
+640|サンタ|Not yet, Junpei.▼|まだだ、淳平。▼
+883|サンタ|We're not gonna get the result we want unless you can hook that bottle to the doorknob somehow.▼|ボトルをドアノブのところにくくりつけないと、効果は期待できない。▼
+543|サンタ|It's gotta explode ⑳f2.right next⑳f0. to the ice on the doorknob.▼|こびりついた氷のすぐ近くで、ボトルを破裂させないとな。▼
+860|淳平|We need to figure out a way to attach the bottle to the doorknob.▼|ボトルをくくりつけるための準備が必要ってことか。▼
+473|HERO|I need to figure out how I'm going to attach the water bottle to the doorknob.▼|ペットボトルをくくりつけられるようにしないと。▼
+846|サンタ|Warm water and dry ice...▼|ドライアイスと温水――。▼
+892|サンタ|What do you think would happen if we put that stuff in a sealed container together?▼|このふたつを密閉した容器に詰め込んだら、どうなる？▼
+898|サンタ|What the hell, Junpei? ^You're doing it wrong.▼|ほら、何やってるんだ、淳平。^さっさと準備を整えろよ。▼
+953|サンタ|You gotta put the crushed dry ice into the water bottle.▼|ペットボトルに砕いたドライアイスを入れるんだ。▼
+335|HERO|All right, let's just put some of this dry ice into the water bottle...▼|ペットボトルに砕いたドライアイスを・・。▼
+592|サンタ|Let's start off by putting the dry ice into the water bottle.▼|とりあえず、ドライアイスをペットボトルの中に入れてみようぜ。▼
+356|淳平|But the dry ice is too big...▼|入れるっていっても、ドライアイスが大き過ぎて・・。▼
+880|サンタ|Well, you gotta figure out a way to make it smaller then, don't you genius.▼|だったら、ドライアイスを細かく砕けばいいだろうが。▼
+472|HERO|I need to crush the dry ice if I want to get it in the bottle...▼|ドライアイスをボトルに入れるには、細かく砕く必要がありそうだ。▼
+716|HERO|That ice keeps the doorknob from moving... I can't open the door as long as it's there.▼|ドアノブの周囲に氷がこびりついていて開かない。▼
+609|HERO|Maybe if I put some of the dry ice into a sealed container with some of that warm water...▼|ドライアイスと温水を密閉した容器に詰め込めば、もしかしたら・・。▼
+912|淳平|Why don't we try putting the water into the water bottle we just found?▼|さっき手に入れたペットボトルに水を入れてみるか。▼
+916|サンタ|Why would we do that?▼|そんなことして何になるんだよ。▼
+525|淳平|It'll turn into ice.▼|氷になる。▼
+348|サンタ|And what the hell are we gonna do with ice? We're gonna BE ice in a few minutes!▼|氷を作ってどうするんだ・・？▼
+461|淳平|I dunno...▼|さあ、そこまでは、考えてないが・・。▼
+841|サンタ|Ugh...▼|ったく・・。▼
+810|HERO|This door leads out of here.▼|外に出るための扉だ。▼
+844|HERO|Unfortunately, the doorknob's covered in ice.▼|ドアノブの周囲に氷がこびりついていて開かない。▼
+786|淳平|There's no way we could break this door down.▼|この扉をぶち破るのは、いくらなんでも無理だな。▼
+749|紫|Then that means...▼|ということは・・▼
+855|紫|We have to do something about that ice.▼|ドアノブのまわりについた氷を、何とかするしかないってことですね。▼
+939|サンタ|Yeah.▼|そうなるな。▼
+665|HERO|Oooooh shiiiiit! The door! The door's closed!▼|振り返ると、入ってきた扉が閉まっていた。▼
+366|HERO|C'mon c'mon c'mon, open! ^Damn... It's not gonna budge.▼|すかさず駆け寄って開こうとしたのだが、無駄だった。▼
+518|HERO|It looks like the water pipe next to the door exploded...▼|どうやらわきの水道管が破裂したらしい。▼
+746|HERO|The water must have frozen instantly.▼|亀裂から噴き出した水がドアにかかり、瞬時に凍りついてしまったようだ。▼
+323|サンタ|A-Are we...trapped here?!▼|と、と、と、閉じ込め・・られたのか！？▼
+488|紫|I-I-I-I think so...▼|み、み、み、みたいですね・・。▼
+587|淳平|L-L-Let's f-find a w-w-way out.▼|と、と、と、とにかくなにか・・方法を探そう。▼
+711|紫|T-Two h-heads are b-better than one.▼|さ、さ、さ、三人寄れば文殊の智恵です。▼
+564|紫|I'm sure we'll figure it o-o-out...▼|きっとなんとかなりますよ・・。▼
+926|サンタ|Y-Yeah... R-Right...▼|そ、そ、そ、そうだな・・。▼
+595|サンタ|Let's...let's just look around this r-room really carefully, and g-g-get out of here.▼|とりあえずこの部屋を・・片っ端から探してみよう。▼
+680|淳平|S-Sure thing.▼|りょ、了解だ・・！▼
+766|HERO|There isn't anything else here that looks useful.▼|他には使えそうなものはなさそうだ。▼
+789|紫|There's so much stuff in here...▼|何かいろいろと詰め込まれてますね。▼
+910|紫|Why don't we take some of it out, Jumpy.▼|淳平くん、取り出してみましょう。▼
+309|HERO|A storange area built into the floor, like a small cellar. ^There are a couple bottles in here.▼|床下の穴。^ビン詰め等が詰め込まれている。▼
+779|HERO|There's a voucher at the end of the counter.▼|カウンターの隅に伝票がある。▼
+835|淳平|This voucher doesn't match the number of plates on the table...▼|この伝票、並べてある皿の数と全然違うな。▼
+522|八代|It says "Appetizer 9, Meat dish 10, Soup A, Seafood dish F" on the voucher.▼|『前菜９、肉料理１０、スープＡ、魚料理Ｆ』これが伝票の数値ね。▼
+347|八代|And the plates on the table are... "9 Appetizer, 16 Meat, 10 Soup, 15 Seafood".▼|『前菜９、肉料理１６、スープ１０、魚料理１５』・・これがお皿の数。▼
+615|八代|Maybe they're using [hexadecimal] here.▼|ひょっとして[１６進数]を使ってるんじゃないかしら？▼
+346|淳平|And hexadecimal is...?▼|１６進数っていうと・・。▼
+532|八代|It's a number system that goes 8, 9, A, B, C, D, E, F, 10, 11...▼|・・８・９・Ａ・Ｂ・Ｃ・Ｄ・Ｅ・Ｆ・１０・１１・・と続く特殊な数字の数え方よ。▼
+959|八代|You're familiar with base-10, right? ^That's the "normal" system of numbers.▼|１０進数は知ってるわよね？　^普通の数字の数え方。▼
+724|八代|The base-10 equivalents for hexadecimal numbers would go like this:▼|１６進数の代用記号を１０進数の数字に置き換えるとこうなるわ。▼
+281|八代|A = 10, B = 11, C = 12, D = 13, E = 14, F = 15...▼|Ａ＝１０　　　Ｂ＝１１　　　Ｃ＝１２　　　Ｄ＝１３　　　Ｅ＝１４　　　Ｆ＝１５▼
+169|八代|...And 10 = 16▼|そして１０＝１６▼
+723|八代|The 10 becomes 16 in base-10.▼|１６進数における『１０（イチゼロ）』は１０進数で『１６』になるの。▼
+469|八代|I know it sounds strange, but you can think of it as just 6 letters added on to the normal number system after 9.▼|特殊な法則だけど６つの記号を挟んで数が繰り上がると覚えておけばいいわ。▼
+279|HERO|A = 10, B = 11, C = 12, D = 13, E = 14, F = 15, 10 = 16, and so on...▼|Ａ＝１０　　　Ｂ＝１１　　　Ｃ＝１２　　　Ｄ＝１３　　　Ｅ＝１４　　　Ｆ＝１５　　　１０＝１６▼
+480|HERO|I think I get it...▼|なるほどな・・。▼

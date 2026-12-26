@@ -1,0 +1,932 @@
+0|Certo. Entendi a história.
+1|Vocês seis se dividiram em dois grupos e entraram nas portas [7] e [8].
+2|Resolveram os enigmas da [sala de cirurgia] e do [laboratório], respectivamente,
+3|e acabaram se encontrando no corredor do outro lado das saídas...
+4|Disse Ace, com o rosto inchado de quem acabou de acordar.
+6|Mal ouviu o relato de cada grupo e já o resumiu em poucas palavras.
+7|Mesmo assim, não sei, não... Sinto como se o meu gesto tivesse sido à toa.
+8|"Eu sei que vão voltar para me buscar."
+9|Foi mesmo o que eu disse... mas não imaginei que seria tão cedo.
+10|Ace balançou a cabeça, com um sorriso de quem ri de si mesmo.
+11|Bom, seja como for, todo mundo se reencontrou são e salvo. É o que importa.
+12|Continuou Seven, com um sorriso largo.
+13|Enfim, vamos dar o fora deste lugar sinistro e seguir em frente logo.
+14|A chave pra isso, a gente já achou.
+15|⑳C5│Passed through A1 and A2⑳C0
+16|⑳C5│Passed through B1 and A2⑳C0
+17|⑳C5│Passed through A1 and B2⑳C0
+18|⑳C5│Passed through B1 and B2⑳C0
+19|⑳C5│Go with the flow⑳C0
+20|Que chave?
+21|Acabei de falar, não foi? A [chave de Júpiter]. Achamos na sala de cirurgia.
+22|Né, Junpei?
+23|É.
+24|Junpei assentiu.
+25|Ah, as tais chaves do Sistema Solar.
+26|Nesse caso, nós também achamos uma, no laboratório...
+27|Tome... a [chave da Terra].
+28|Dizendo isso, Lotus estendeu a ⑳f1.chave gravada com o símbolo da Terra⑳f0..
+29|Se ficar comigo, sou capaz de perder. Guarde você.
+30|Tá, pode deixar.
+31|Junpei pegou a chave.
+32|Bom, com isso, são três chaves que ainda não usamos?
+33|É.
+34|A [chave de Júpiter], que a gente achou na sala de cirurgia...
+35|O [cartão-chave de Saturno], que a gente achou na cozinha...
+36|E a [chave da Terra], que a Lotus acabou de me dar... São três.
+37|Que chave?
+38|Acabei de falar, não foi? A [chave de Júpiter]. Achamos na sala de cirurgia.
+39|Né, Junpei?
+40|É.
+41|Junpei assentiu.
+42|Ah, as tais chaves do Sistema Solar.
+43|Nesse caso, nós também achamos, no laboratório e na cozinha...
+44|Tome... a [chave da Terra] e o [cartão-chave de Saturno].
+45|Dizendo isso, Lotus estendeu uma chave de metal e um cartão-chave.
+46|A chave tinha o ⑳f1.símbolo da Terra⑳f0., e o cartão, o ⑳f1.símbolo de Saturno⑳f0..
+47|Se ficar comigo, sou capaz de perder. Guarde você.
+48|Tá, pode deixar.
+49|Junpei pegou os dois.
+50|Bom, com isso, são três chaves que ainda não usamos?
+51|É.
+52|A [chave de Júpiter], que a gente achou na sala de cirurgia...
+53|A [chave da Terra], que a Lotus acabou de me dar...
+54|E o [cartão-chave de Saturno], que ela também me deu... São três.
+55|Que chave?
+56|Acabei de falar, não foi? A [chave de Júpiter]. Achamos na sala de cirurgia.
+57|Ó, é esta aqui.
+58|Seven jogou para ele um objeto pequeno.
+59|Uou!
+60|Haha, bela pegada!
+61|Pô...
+62|Junpei examinou bem o que tinha pegado.
+63|Entendi, então este é o de Júpiter...
+64|Ali estava mesmo gravado um símbolo parecido com o número (4).
+65|Ao lado dele, June assentia. ^Então só podia ser o ⑳f1.símbolo de Júpiter⑳f0..
+66|Fica com você. Guarda aí.
+67|Tá, pode deixar.
+68|Junpei guardou a chave.
+69|E aí, no fim, quantas chaves ainda não usamos?
+70|A [chave da Terra], que a gente achou no laboratório...
+71|O [cartão-chave de Saturno], que a gente achou na cozinha...
+72|E a [chave de Júpiter], que o Seven acabou de me dar... São três.
+73|Que chave?
+74|Acabei de falar, não foi? A [chave de Júpiter]. Achamos na sala de cirurgia.
+75|Ó, é esta aqui.
+76|Seven jogou para ele um objeto pequeno.
+77|Uou!
+78|Haha, bela pegada!
+79|Pô...
+80|Junpei examinou bem o que tinha pegado.
+81|Entendi, então este é o de Júpiter...
+82|Ali estava mesmo gravado um símbolo parecido com o número (4).
+83|Ao lado dele, June assentia. ^Então só podia ser o ⑳f1.símbolo de Júpiter⑳f0..
+84|Fica com você. Guarda aí.
+85|Tá, pode deixar.
+86|Então, aproveitando, eu também...
+87|Tome. É o [cartão-chave de Saturno]. Achamos na cozinha.
+88|Se ficar comigo, sou capaz de perder. Guarde você.
+89|Tá, pode deixar.
+90|Junpei pegou o cartão.
+91|E aí, no fim, quantas chaves ainda não usamos?
+92|A [chave da Terra], que a gente achou no laboratório...
+93|A [chave de Júpiter], que o Seven acabou de me dar...
+94|E o [cartão-chave de Saturno], que a Lotus me deu... São três.
+95|Então eu cuido delas, podem deixar comigo.
+96|Junpei guardou as chaves no bolso.
+97|Então June disse:
+98|A [chave de Júpiter] é a daquela porta no fim do corredor comprido, né?
+99|Isso.
+100|Pelo mapa, do outro lado fica a escadaria principal.
+101|E, ali em volta da escadaria...
+102|Espera.
+103|Interrompeu Clover, de repente.
+104|Com uma expressão séria, ela continuou:
+105|E a porta [3]...?
+106|"E a porta [3]"...? Você também viu o mapa do navio, não viu?
+107|É igual à [7] e à [8]. No fim, ela também volta pra esta enfermaria.
+108|Não tem motivo pra ver o que tem lá.
+109|Tem motivo, sim. ^Pelo menos pra mim...
+110|Com lágrimas nos olhos, Clover encarava Seven.
+111|Parecia um filhotinho indefeso...
+112|Diante daquele olhar, até o grandalhão teve que ceder.
+113|Coçando a cabeça, Seven resmungou um pedido de desculpas.
+114|Ah, é mesmo, foi mal...
+115|O Snake pode estar do outro lado da porta [3]...
+116|Clover fez que sim, com um leve aceno.
+117|Quem falou em seguida foi Ace...
+118|Muito bem. Então eu a acompanho.
+119|Já descansei bastante. Agora é a minha vez de trabalhar.
+120|Sendo assim, Seven... você nos ajuda, não é?
+121|Hã...? Eu...?
+122|Junpei fez as contas de cabeça.
+123|4 + 1 + 7 = 12 → 1 + 2 = 3
+124|Seven também devia ter feito. ^Ele deixou cair os ombros, conformado.
+125|Tsc, então é isso...
+126|O jeito mais rápido é eu ir, né?
+127|Exatamente.
+128|Pô, fazer o quê...?
+129|E assim, Clover, Ace e Seven foram ver o que havia além da porta [3].
+130|Bom, a gente vai dar um pulo lá.
+131|Tomem cuidado.
+132|Olha só! Nunca pensei que ia ouvir isso de você, Lotus.
+133|Hunf, não se iluda. É que, se vocês três morrerem, eu fico em apuros.
+134|Só com o Junpei-kun, o Santa, a June e eu, não dá para abrir a porta [9].
+135|Ah, entendi. É por isso.
+136|Assentindo como quem diz "tá bom, tá bom", Seven baixou a alavanca do RED.
+137|Certo! Vamos!
+138|A porta se abriu... ^E os três se lançaram para dentro...
+139|...6... ⑳w60.7... ⑳w60.8... ⑳w60.⑳n
+140|Exatos 9 segundos depois, a porta se fechou com estrondo.
+141|Bem, então vamos nós também?
+142|...Hã?
+143|...Vamos?
+144|...Vamos pra onde?
+145|Junpei, June e Santa inclinaram a cabeça, todos ao mesmo tempo.
+147|Ficar só esperando é perda de tempo, não é?
+148|Por isso...
+149|...
+150|...
+151|Ah, entendi. A gente vai usar a [chave de Júpiter] pra ver o que tem depois da porta.
+152|Isso. Talvez o Snake esteja por lá...
+153|Estavam no fim do corredor reto, o dos quartos individuais.
+154|É mesmo, tem o ⑳f1.símbolo de Júpiter⑳f0. na fechadura...
+155|Então, Junpei-kun, faça as honras, por favor.
+156|Tá, pode deixar.
+157|Junpei tirou a [chave de Júpiter] do bolso e a pôs na fechadura.
+158|Girou.
+159|Com um estalo gostoso, sentiu a tranca ceder.
+160|Junpei respirou fundo e abriu a porta em silêncio.
+161|Era como estava no mapa do navio.
+162|Do outro lado, ficava o amplo salão da escadaria principal.
+163|Ei, ei, voltamos à estaca zero... Tá certo isso?
+164|...O quê?
+165|A gente já revirou cada canto daqui, né?
+166|Tô perguntando se tem algum motivo pra vir pra cá.
+167|É claro que tem
+168|Tem motivo. É claro que tem, pô.
+169|Não dá pra saber se você é esperto ou avoado, viu?
+170|...Hã?
+171|Isto. Isto aqui.
+172|Dizendo isso, Junpei tirou duas coisas do bolso.
+173|O [cartão-chave de Saturno] e...
+174|a [chave da Terra]...?
+175|E o que é que tem?
+176|Santa ainda inclinava a cabeça, sem entender.
+177|Vendo aquilo, June explicou, com toda a delicadeza:
+178|Santa-san, você não lembra?
+179|Não faço ideia
+180|Seeei lá. Boa pergunta...
+181|Junpei inclinou a cabeça.
+182|Vendo aquilo, Lotus balançou a cabeça, perplexa...
+183|Não acredito... Vocês vieram para cá sem nem saber por quê?
+184|...
+185|...
+186|Junpei-kun, você está com as chaves do Sistema Solar, não está? Pode me mostrar?
+187|Ah, tá...
+188|Junpei fez o que ela pediu e pegou as chaves.
+189|O [cartão-chave de Saturno] e...
+190|a [chave da Terra]... né?
+191|E o que é que tem elas?
+192|Junpei ainda não tinha entendido nada.
+193|Ele e Santa fizeram a mesma cara de bobo.
+194|Então June disse, com toda a delicadeza:
+195|Junpei-kun, Santa-san, vocês não lembram?
+196|Aqui no Convés C... atrás da escadaria principal, tinha um elevador, lembram?
+197|E do lado dele tinha um leitor de cartões com o ⑳f1.símbolo de Saturno⑳f0....
+198|E também, na porta da esquerda do Convés A...
+199|...acho que tinha uma fechadura com o ⑳f1.símbolo da Terra⑳f0..
+200|Ou seja, com as duas chaves que você tem, Junpei-kun...
+201|Dá pra pôr o elevador pra funcionar e abrir a porta do Convés A...
+202|Sim. É isso mesmo.
+203|June assentiu com um sorriso radiante.
+204|Santa também abriu um sorriso, em resposta...
+205|Beleza, entendi. Se é assim, mãos à obra.
+206|Vamos nos dividir em dois.
+207|Eu e a Lotus vemos a [Terra]. Junpei e June, vocês ficam com [Saturno].
+208|Entendido. Então é melhor eu te dar esta chave.
+209|Dizendo isso, Junpei entregou a [chave da Terra] a Santa.
+210|E assim, divididos em dois grupos, eles começaram a exploração.
+211|A gente não sabe como é lá pra frente...
+212|Então nada de ir muito longe. É só dar uma olhada, coisa de uns 10 minutos, e voltar.
+213|Com esse trato feito, os dois grupos se separaram.
+214|Junpei e June foram até os elevadores...
+215|Dos dois elevadores, só o da esquerda tem leitor de cartões.
+216|Bom, vou passar o [cartão-chave de Saturno] aqui.
+217|A luz do canto superior esquerdo se acendeu, como se despertasse.
+218|Isso. Parece que ligou.
+219|Agora é o botão, né? O de chamar o elevador.
+220|O botão ficava do lado direito da porta.
+221|Só tem o botão com o ⑳f1.triângulo invertido⑳f0., pra baixo.
+222|Não tem botão pra subir...?
+223|Bom, vou tentar apertar este.
+224|E então...
+225|A... abriu! Junpei-kun!
+226|Disse June, nervosa.
+227|É, abriu. Vamos lá.
+228|Junpei deu um passo em direção ao elevador...
+229|...e, na mesma hora, sentiu que lhe agarravam o braço.
+230|E-E-E-Espera um pouquinho.
+231|O que foi...?
+232|E-E-E-Eu ainda não estou preparada...
+233|Junpei fazia uma ideia do que a assustava tanto.
+234|《O que June temia era...》
+235|Ficar a sós com ele num lugar fechado
+236|June devia estar com medo de ficar a sós com ele em um lugar tão apertado e fechado.
+237|É, a gente vai ficar sozinho lá dentro...
+238|Que gracinha. ^Era o que antigamente chamavam de "donzela recatada", não?
+239|O elevador parecia mesmo apertado. ^Mas não a ponto de um ficar ⑳f2.grudado⑳f0. no outro.
+240|E, ainda assim, todo aquele nervosismo... ^"Mas que menina pura", pensou Junpei.
+241|He, hehe...
+242|Junpei-kun?
+243|A-Ah. Não, eu só estava pensando numa coisa.
+244|Deixa disso e vamos logo.
+245|Dizendo isso, ele deu um passo à frente...
+246|...e, mais uma vez, ela o segurou pelo braço.
+247|Já falei... espera!
+248|Mas por quê?!
+249|Você não tem... medo, Junpei-kun?
+250|Hããã?!
+251|Eu... tenho... ^É que é a minha... primeira vez...
+252|Primeira... vez...?
+253|Ela nunca tinha entrado num elevador sozinha com um homem???
+254|Mas que menina desconfiada...
+255|E se... eu ficar molhada...?
+256|Mo-- ⑳f2.Molhada⑳f0.?!?!
+257|Lá embaixo... Toda encharcada...
+258|B-Bom, isso aí... é natural, né...?
+259|Nunca ouvi falar de ninguém que ficasse encharcada... lá em cima...
+260|Isso... é verdade...
+261|...
+262|E você não liga?
+263|Pra quê...?
+264|Pra ficar tudo encharcado.
+265|S-Sei lá... ^Por mim, até... seja bem-vindo, sabe...?
+266|Que incrível, Junpei-kun! Quanta coragem!
+267|S-Será...? Todo homem não é assim?
+268|Se tem onde entrar, a gente entra com tudo. Homem que é homem é assim.
+269|Q-Que legal, Junpei-kun! Eu te admiro!
+270|Não sei se isso é coisa pra se admirar...
+271|Eu... tenho medo... Muito medo...
+272|E-Entendi... Você falou que é a primeira vez, né?
+273|É...
+274|Por isso, acho que não vou aguentar muito... e já vou logo embora...
+275|...E-Embora...???
+276|É. Quer dizer, subir pro céu.
+277|...Pro céu...???
+278|Vai dando uma coisa assim, a gente meio que flutua, vai perdendo os sentidos...
+279|Ouvi dizer que é assim que fica. De quem já passou por isso.
+280|A-Ah, isso eu também já ouvi dizer.
+281|Se bem que parece que os homens não sentem isso...
+282|...Hã?
+283|...Hã?
+284|Com homem é a mesma coisa, né? É igual pra todo mundo.
+285|Quando entra, acho que todo mundo fica assim.
+286|...Não... mas no homem... não entra nada... em geral...
+287|Entra, sim.
+288|No homem também, uma hora acaba entrando. Se ficar daquele jeito por muito tempo...
+289|O q-que é que você está querendo fazer comigo?
+290|Eu...? Eu não vou fazer nada.
+291|Só estou dizendo que acontece naturalmente. É uma reação normal do corpo.
+292|É assim... que funciona...?
+293|Seria esse o curso natural da vida...?
+294|Vai ver ele tinha vivido até ali sem saber disso.
+295|Apavorado, Junpei começou a tremer.
+296|Sem nem reparar, June continuou, com toda a naturalidade:
+297|Mesmo que os homens tenham mais fôlego,
+298|ninguém consegue prender a respiração por 10, 20 minutos, né?
+299|Uma hora, a água vai acabar entrando nas vias respiratórias.
+300|Aí não tem jeito: a gente começa a flutuar, vai perdendo os sentidos...
+301|...
+302|...
+303|...
+304|...
+305|Haha, haha, hahahahahaha...
+306|Foi aí que Junpei finalmente entendeu
+307|do que June estava falando. ^E do que ela tinha medo, desde o começo.
+308|É, aí a pessoa vai embora mesmo. Rapidinho.
+309|Viu?
+310|O que a assustava devia ser o fato de o ⑳f1.elevador só ter botão para descer⑳f0..
+311|Só haver botão para descer
+312|O que a assustava devia ser o fato de o ⑳f1.elevador só ter botão para descer⑳f0..
+313|E isso queria dizer, é claro, que aquele elevador não ia a nenhum andar acima daquele.
+314|Pensando bem, na área da escadaria principal, não havia elevador nem no Convés A nem no B.
+315|Ou seja, aquele elevador só descia.
+316|Pensando bem, o andar de baixo... o Convés D está completamente debaixo d'água.
+317|Um elevador que vai pra um andar inundado... Dá ⑳f2.medo⑳f0. mesmo.
+318|Não, espera um pouco.
+319|Agora há pouco, este elevador veio lá de baixo, não veio?
+320|Ah, deixa eu ver... É, veio, sim.
+321|A porta não abriu logo que você apertou o botão.
+322|Só abriu depois que deu pra ouvir um motor funcionando...
+323|Não foi?
+324|Foi, foi.
+325|Só que... olha lá dentro do elevador.
+326|Junpei apontou com o queixo.
+327|Não está nada molhado, viu? Nem a parede, nem o chão.
+328|Agora que você falou... é mesmo.
+329|Disse June, espiando lá dentro.
+330|Vamos fazer um teste.
+331|Um teste...?
+332|É, assim, ó.
+333|...Upa.
+334|É só pôr um pé dentro, assim de lado, e procurar os botões...
+335|Hm? Só tem dois? ^⑳f1.C⑳f0. e ⑳f1.E⑳f0....
+336|Certo, vou apertar o ⑳f1.E⑳f0..
+337|Junpei bateu no botão ⑳f1.E⑳f0. e pulou para fora.
+338|E então...
+339|Ah... Dá pra ouvir uma porta abrindo, bem baixinho, lá embaixo...
+340|Isso. Agora é só apertar o botão do triângulo de novo...
+341|Pouco depois...
+342|Hum. Eu sabia, não tem nem uma gota d'água.
+343|Viu?
+344|Junpei abriu um sorriso convencido.
+345|June fez cara de quem não tinha entendido...
+346|O que isso quer dizer...?
+347|O Convés D está inundado, mas o E, embaixo dele, não?
+348|Parece que não.
+349|Uma parte do Convés E e o poço do elevador devem ser vedados.
+350|Tipo assim...
+351|Junpei tirou a caderneta e a caneta do bolso e fez um desenho simples.
+352|Entendi... É por isso que o navio continua boiando?
+353|É como um frasco afundado na água...
+354|É, deve ser isso.
+355|Junpei fechou a caderneta e continuou.
+356|Então eu vou lá embaixo dar uma olhada. Você espera aqui.
+357|Hã...? Mas...
+358|Faz o que eu estou dizendo. Tá bom?
+359|Junpei a segurou firme pelos ombros, virou-se depressa e entrou no elevador.
+360|Apertou o botão ⑳f1.E⑳f0.. ^A porta foi se fechando...
+361|Do outro lado, June parecia aflita...
+363|E-Eu também vou!
+364|Hã...?!
+365|June se esgueirou pela fresta e entrou no elevador.
+366|E-Ei! Espera aí...!
+367|Junpei foi depressa apertar o botão "OPEN"...
+368|Mas já era tarde.
+369|Aah! F-Fechou...
+370|A porta de aço se fechou, e o elevador começou a descer.
+371|Ele nem teve tempo de se preparar.
+372|Acabei entrando.
+373|Pô, você...
+374|Mal o elevador parou, a porta se escancarou.
+375|Os dois saíram.
+376|...Parece que está tudo normal.
+377|Nenhum peixe dançando, nenhuma água-viva flutuando por ali.
+378|Mas havia um baiacu. ^O rosto de June.
+379|De bochechas infladas, ela prendia a respiração com todas as forças.
+380|Mmmmmpf...
+381|Calma. Eu sabia, esta parte escapou da inundação.
+382|Pô, é só olhar que dá pra ver!
+383|Quando ele disse isso...
+384|Puáá...!
+385|...June soltou o ar de uma vez.
+386|É mesmo... Não tem água nenhuma.
+387|Viu?
+388|Mas, em cima da gente, tem toneladas de água...
+389|É, está tudo em cima da gente.
+390|E se o teto desabar?
+391|Junpei pensou um pouco e respondeu:
+392|Aí... a gente se molha de cima pra baixo.
+393|...Hã?
+394|Aí... a gente morre.
+395|N-Não... Não fala uma coisa dessas com essa calma toda...
+396|Enfim, vamos dar uma olhada e voltar logo.
+397|A Lotus e o Santa já podem ter voltado.
+398|Tá bom. Entendido.
+399|Bom...
+400|Junpei olhou ao redor.
+401|A primeira coisa que chamou a atenção foi uma grade de ferro bem resistente.
+402|Ela ficava entre os dois elevadores e barrava o caminho.
+403|Uma grade de ferro... Por aqui não dá pra passar.
+404|É.
+405|E do outro lado...?
+406|Junpei se virou e viu uma abertura no canto do saguão dos elevadores.
+407|Deixa eu ver...
+408|Os dois espiaram.
+409|Pra cá tem um corredor bem comprido, todo reto.
+410|Tem alguma coisa escrita na porta lá do fundo... Não me diga que é...!
+411|Vamos lá ver!
+412|Junpei e June dispararam.
+413|E logo chegaram à porta.
+414|Nela, em tinta vermelho-viva...⑳N⑳n
+415|...estava escrito [6].
+416|Eu sabia...
+417|É uma porta numerada...!
+418|Ao lado dela, havia também um RED.
+419|Mas, só com nós dois, não dá pra fazer nada.
+420|Vamos voltar! Temos que avisar todo mundo!
+421|Sim!
+422|Os dois deram meia-volta e correram de volta para o Convés C.
+423|Hm...?
+424|No caminho, Junpei encontrou um mapa colado na parede.
+425|Isto aqui na parede é... o [mapa do Convés E]?
+426|...Vou levar, por via das dúvidas.
+427|...
+428|...
+429|Ah, é...? Do lado de vocês é a [1]...
+430|Murmurou Junpei, depois de ouvir o relato de Santa e Lotus.
+431|Segundo eles, atrás da porta do Convés A (a da fechadura da Terra) também havia uma porta numerada, como no Convés E.
+432|E o número escrito nela era [1]...
+433|Então agora a gente achou mais duas: a porta [6] e a porta [1].
+434|Mesmo assim, é uma surpresa que o Convés E não esteja inundado...
+435|Disse Lotus, roendo a unha do polegar.
+436|Bom, não dá pra saber se o Convés E inteiro está bem.
+437|A gente só viu a parte em volta do elevador...
+438|Não faz diferença. Continua sendo um fato espantoso.
+439|E ainda por cima tinha a porta [6] no fim do corredor, né?
+440|Tinha.
+441|Então o Zero calculou que tudo isso ia acontecer
+442|e fez uma baita reforma neste navio.
+443|Isso não é coisa de gente em sã consciência.
+444|É mesmo. Quanto tempo e dinheiro será que gastaram...?
+445|Deve ser um número astronômico.
+446|Então deve ser como o Ace disse:
+447|o mais natural é achar que foi alguma organização cheia da grana.
+448|É, talvez seja isso mesmo...
+449|Com essas palavras, veio o silêncio.
+450|...
+451|...
+452|...
+453|...
+454|June mordia o lábio, Lotus suspirava, e Santa estalava o pescoço, com o olhar perdido ao longe.
+455|É que...
+456|Hã?
+457|Não está na hora de a gente voltar?
+458|Disse June, erguendo os olhos para ele.
+459|Ah, é mesmo. O Ace e os outros já podem ter voltado...
+460|Se bem que a porta [1], a June, o Junpei-kun e eu já conseguimos abrir.
+461|Hã? Vão me deixar pra trás, é?
+462|8 + 6 + 5 = 19
+463|→ 1 + 9 = 10
+464|→ 1 + 0 = 1
+465|Brincadeira.
+466|Bem, vamos.
+467|Ao chamado de Lotus, os quatro voltaram para a enfermaria.
+468|Entraram. ^No mesmo instante, um vozeirão ameaçador ecoou pelo salão.
+469|Ei!! Onde diabos vocês se meteram?!
+470|Era Seven quem gritava.
+471|Seven??
+472|...
+473|...
+474|Logo atrás dele estava Ace e, um pouco mais afastada, Clover.
+475|O que foi...?
+476|Havia algo de estranho com os três.
+477|Seven tinha um ar terrível, o rosto de Ace estava branco, e Clover parecia tão frágil que ia sumir a qualquer momento.
+478|Junpei e os outros três se entreolharam.
+479|Sem jeito, Junpei voltou os olhos para Seven e perguntou:
+480|Aconteceu... alguma coisa?
+481|Se aconteceu?! É muito pior que isso, seu idiota!!
+482|Gritou Seven, com os punhos cerrados.
+483|Com os ombros tremendo, ele continuou, espremendo a voz:
+484|O Snake, ele...⑳N
+485|O Snake...
+486|Mas as palavras não vieram.
+487|Com o rosto amargurado, Seven desviou o olhar.
+488|Quem completou foi Ace.
+489|Ele respirou fundo, fechou os olhos e disse:
+490|O Snake... estava morto...
+491|De um jeito cruel... como aquele homem nº 9...
+492|!!!
+493|Um calafrio atravessou Junpei de ponta a ponta.
+494|O coração disparou. ^Ele não conseguia respirar direito.
+495|Um suor frio foi brotando da testa e do pescoço.
+496|Ao lado dele, June, Santa e Lotus estavam iguais.
+497|Com o desespero estampado no rosto, nenhum dos três se mexia.
+498|Não... É mentira, né...?
+499|...
+500|Enfim, vamos conferir nós também...!
+501|É... É, vamos...
+502|Os quatro assentiram e correram para a porta [3].
+504|Ah, não! Não é por aí!
+505|O quê...? Não é a porta [3]?
+506|Ao ouvir Seven, eles pararam.
+507|Quando se viraram, Seven apontava para a [porta sem número]...
+508|Prendi a porta com uma chave de fenda.
+509|Não tá trancada, então entrem por ali, pela porta sem número.
+510|E depois...?
+511|Foi na [sala do chuveiro], à esquerda do corredor.
+512|Lá também prendi a porta, com um cabo de vassoura.
+513|Então dá pra entrar nessa tal [sala do chuveiro] pela saída, sem passar pela porta numerada?
+514|É, dá.
+515|Então está decidido. Vamos.
+516|Os quatro mudaram de rumo e foram para a [porta sem número].
+517|Entraram no corredor e logo viram, à esquerda, uma porta de ferro.
+518|É esta...? É aquela que não abria quando a gente passou aqui antes.
+519|Mas agora, como Seven tinha dito, havia uma vassoura presa no vão, e bastou puxar para ela se abrir.
+520|Certo, vamos entrar...
+521|Junpei e os outros criaram coragem e entraram.
+522|Ugh... Que cheiro horrível...
+523|Lotus fez uma careta e tapou a boca.
+524|Em seguida, Santa tapou o nariz...
+525|É, tá horrível mesmo... Me dá vontade de vomitar.
+526|Os dois tinham razão.
+527|Um fedor anormal tomava conta do lugar.
+528|Cheiro de carne crua, de azedo, de sujeira e de alguma coisa queimada...
+529|Tudo aquilo misturado irritava o nariz sem parar.
+530|Ugh...
+531|Junpei também não aguentou e cobriu a boca com a mão.
+532|Onde? Onde é que o Snake...?
+534|Não foi difícil descobrir.
+535|...Ali?
+536|Na parede em frente à porta por onde tinham entrado, havia respingos de sangue fresco.
+537|Eles se espalhavam em leque, e estava claro de onde tinham vindo.
+538|Snake devia estar atrás do biombo.
+539|June, espera aqui.
+540|Mas...
+541|Fica quieta e faz o que eu estou dizendo. Tá bom?
+542|Junpei não deu chance para resposta. ^Deteve June com a mão e saiu andando.
+543|...Eu vou lá.
+544|Devagar, bem devagar, com passos cautelosos, ele foi se aproximando.
+545|...
+546|...
+547|Santa e Lotus vinham logo atrás, quase agarrados às costas dele.
+548|Pouco depois, chegaram ao biombo.
+549|Os três se olharam em silêncio e assentiram de leve.
+550|Com as duas mãos no biombo, Junpei espiou, temeroso, o outro lado.
+552|...!
+553|Ele parou de respirar. ^O coração gelou.
+554|Era como se até o tempo tivesse congelado.
+555|O que havia ali era uma cena de fazer qualquer um virar o rosto.
+556|O lugar inteiro era um mar de sangue.
+557|E, no meio do sangue, estavam caídos os restos de um corpo estraçalhado.
+558|Parte do tronco tinha sido arrancada, e dali se esparramavam as entranhas rosadas.
+559|Pedaços de carne tinham voado até as paredes em volta.
+560|A gordura amarela, grudada nelas, escorria devagar, como lesmas rastejando.
+561|É como o Ace falou...
+562|Murmurou Santa, com a voz abafada.
+563|Igual àquele homem nº 9.
+564|O detonador da pulseira deve ter ativado a bomba dentro do corpo.
+565|A explosão devia ter sido muito forte.
+566|Que horror... O corpo está todo arrebentado. No braço esquerdo, tem até osso pra fora...
+567|Fratura exposta...
+568|As pernas estavam torcidas em ângulos impossíveis, e o osso branco do braço esquerdo tinha rasgado a pele.
+569|Ao lado dele, estava caída a pulseira, solta.
+570|Talvez por ter batido com força na parede, o visor estava em pedaços.
+571|Pior que isso é o rosto...
+572|É, tá irreconhecível. Não dá nem pra saber quem é...
+573|A cabeça, esmagada, tinha perdido completamente a forma.
+574|Coberta de sangue, lembrava uma massa de pizza lambuzada de molho de tomate.
+575|E as roupas, é claro, também estavam tingidas de vermelho.
+576|A gravata cor de vinho, a camisa rasgada, o paletó azul-marinho com listras amarelas e a calça cinza...
+577|Mas esta roupa é...
+578|Ele já tinha visto aquela roupa.
+579|Não há dúvida... É o Snake...
+580|Dos lábios secos de Lotus saiu uma voz pesada.
+581|...
+582|...
+583|Bem, até daqui a pouco.
+584|Vamos, June.
+585|A gente já volta.
+586|É aqui, né?
+587|Estavam diante dos dois elevadores, em frente à escada que levava ao cassino e à cozinha.
+588|É, é este leitor de cartões com o ⑳f1.símbolo de Mercúrio⑳f0..
+589|É nele que a gente usa o cartão que o Seven-san deu, né?
+590|É.
+591|Achei isso quando vasculhava aquela sala do chuveiro.
+592|Foi mais ou menos isso que o Seven falou...
+593|Bom, vamos tentar.
+594|Sem perder tempo, ele passou o cartão no leitor.
+595|Com um leve som eletrônico, a luz do aparelho se acendeu.
+596|Agora dá pra usar o elevador... né?
+597|Junpei-kun... É... somos só nós dois, mas vamos dar o nosso melhor juntos!
+598|O q-que foi, assim do nada?
+599|É que eu fiquei meio feliz por terem escolhido você e eu.
+600|Mas foi só porque a gente já tinha explorado o Convés E, né?
+601|Mesmo assim, foi bom ser com você, Junpei-kun.
+602|...Ah, é?
+603|Primeiro, vamos ver se este elevador não vai parar debaixo d'água.
+604|Do mesmo jeito que da outra vez, né?
+605|Opa, voltou.
+606|Eu sabia, não tem nem uma gota d'água.
+607|Bom, vamos lá?
+608|Vamos...
+609|Depois de conferir, Junpei e June entraram no elevador.
+610|Olha...
+611|Os botões estão todos quebrados...
+612|É, só dá pra apertar "C" e "Bottom".
+613|A gente está no Convés C... então, na prática, só dá pra ir pro "Bottom", né?
+614|É. Bom, vou apertar.
+615|Junpei apertou o botão "Bottom".
+616|A porta se fechou.⑳N
+617|...E o elevador começou a descer devagar.
+618|Então este é o [Convés Inferior]...
+619|Logo à direita da saída, um corredor de uns 7 ou 8 metros.
+620|No fim, não havia passagem.
+621|Mas não era um simples beco sem saída.
+622|Aquilo ali é...
+623|É uma porta numerada...
+624|Com esta, são oito...
+625|No Convés B da escadaria principal, tinha duas portas numeradas.
+626|A [4] e a [5].
+627|Depois, na enfermaria, mais três...
+628|Nelas estava escrito [3], [7] e [8].
+629|E mais uma no Convés E, que nós dois vimos, e outra no Convés A, que a Lotus-san e o Santa-san viram.
+630|A do Convés E é a [6]... e a do Convés A é a [1], né?
+631|[4], [5], [3], [7], [8], [6], [1]...
+632|E agora, diante deles, estava a porta marcada com [2].
+633|Quer dizer que...
+634|Será que... a próxima porta é...?
+635|É, deve ser isso mesmo...
+636|A próxima porta que a gente achar deve ser... a [9].
+637|Junpei sentiu o coração bater mais forte.
+638|E, ao mesmo tempo, um medo sinistro que lhe arrepiava a pele...
+639|Finalmente, né?
+640|...É.
+641|Você não parece muito animado.
+642|Não, eu só estava pensando que seria bom se tudo desse certo assim, sem problema.
+643|É mesmo... Vamos torcer.
+644|Vem, vamos voltar.
+645|Vamos...
+646|Para espantar aquilo, Junpei deu meia-volta e retornou com June ao Convés C.
+647|...
+648|...
+649|1, 2, 3, 4... Certo, sete papéis.
+650|Aos pés de Junpei havia papeizinhos dobrados em quatro.
+651|Eram folhas arrancadas da caderneta dele, preparadas para uma votação.
+652|Só pra confirmar: todo mundo escreveu o ⑳f1.próprio apelido⑳f0. e o ⑳f1.número da porta⑳f0. em que quer entrar?
+653|Escrevi, sim.
+654|Quem diria, uma votação a esta altura.
+655|E por que estavam fazendo aquela votação...?
+656|"Quem fala primeiro leva vantagem"? "É pra ser justo"? Que ideia mais trabalhosa, viu?
+657|Anda logo, Junpei-kun, dono da ideia.
+658|Sim, tinha sido Junpei quem dissera que não era justo perguntar a um de cada vez em qual porta queria entrar.
+659|Tá, já entendi, calma.
+660|E Junpei tinha um plano.
+661|Guardando-o para si, ele foi abrindo os votos como se não fosse nada.
+662|Então vou abrir os votos.
+663|O primeiro...
+664|O Ace quer a porta [1]...
+665|Isso mesmo. Devo dizer o motivo também?
+666|Não, a gente não tem tempo. Vamos em frente.
+667|Em seguida, ele abriu o segundo papel.
+668|Agora é o Santa. Ele quer a porta [6]...
+669|É, como tá escrito aí.
+670|Junpei abriu o terceiro, o quarto e o quinto papel e os leu em voz alta, um por um.
+671|A Clover quer a [1]... a Lotus, a [2]... e o Seven também quer a porta [2].
+672|Hein?! E-E-E-Espere um pouquinho!
+673|Eu me recuso! Não entro na mesma porta que um homem que parece ídolo de festival da fertilidade!
+674|Não dá. Se eu for deixar isso toda hora, a votação perde o sentido.
+675|Mas--!
+676|Desiste, Lotus.
+677|Eu também não queria andar com uma velha exibicionista feito você.
+678|Exibicionista, não! Eu estou vestida, não estou?!
+679|Tá praticamente pelada.
+680|E daí?! O que é que tem de errado nisso?!
+681|É atentado ao pudor, é isso que tem de errado.
+682|Ninguém quer ver corpo de velha, que nem caqui seco...
+683|GRRRRRAAAAAAH!!! EU VOU TE ⑳f2.MATAAAAR⑳f0.!!!
+684|Descabelada, Lotus se debatia, possessa...⑳n
+685|Ei... Isso não!
+686|Me largue!! Me largue já!! Eu vou matar esse homem!!!
+687|Ace a imobilizou e disse:
+688|Junpei-kun...! Vamos, continue enquanto é tempo...!
+689|Ah... Tá, entendi...
+690|Junpei se recompôs e estendeu a mão para o sexto papel.
+691|Abriu-o. Ali estava escrito:
+692|"June: quero a porta [6]"...
+693|É. Não tenho nenhum motivo especial, foi só um palpite...
+694|Com isso, já se sabia o que queriam os seis, fora Junpei.
+695|Ele organizou tudo depressa na cabeça.
+696|Então, juntando o que todo mundo quer...
+697|Quem quer a porta [1] são o Ace e a Clover.
+698|(Aquela porta ficava no [Convés A], na área da escadaria principal.)
+700|Quem quer a porta [2] são o Seven e a Lotus.
+701|(Aquela porta ficava no [Convés Inferior], descendo pelo elevador que estava bem ali.)
+703|Quem quer a porta [6] são o Santa e a June...
+704|(Aquela porta ficava no [Convés E], descendo pelo elevador da escadaria principal.)
+705|É isso. Então, a porta que eu tenho que escolher é...
+706|Num instante, Junpei juntou todas as informações, abriu o sétimo papel e disse:
+707|Bom, o último é o meu.
+708|Eu quero...
+709|A porta [1].
+710|A porta [2].
+711|A porta [6].
+712|Como se brotasse das profundezas, ouviu-se o ranger do metal.
+713|Parecia o gemido de um fantasma... ^Por mais que o ouvisse, ele não se acostumava.
+714|Era sempre desagradável, não importava quanto tempo passasse.
+715|E ali estava uma garota que também parecia um fantasma.
+716|Era Clover.
+717|...
+718|Sentada na beira da cama, ela estava com a cabeça caída.
+719|Os olhos turvos e vazios não olhavam para lugar nenhum. Ela só respirava, mecanicamente, sem mostrar nenhuma outra reação.
+720|Estava imóvel como uma estátua de areia.
+721|Parecia tão frágil que se desfaria ao menor toque.
+722|O Snake deve ter sido assassinado.
+723|Encurralado do mesmo jeito que aquele homem nº 9, quando morreu.
+724|Talvez por consideração a Clover, Seven falou em voz baixa.
+725|Em volta dele estavam Junpei e mais quatro pessoas.
+726|Ace, Santa, June e Lotus...
+727|Seven olhou para todos eles e continuou, sem se alterar.
+728|O método é bem simples. Dá pra explicar fácil.
+729|Primeiro, os culpados fizeram a autenticação no RED junto com o Snake e abriram a porta [3].
+730|Aí, jogaram só o Snake lá pra dentro.
+731|Nove segundos depois... a porta fechou sozinha.
+732|Isolado, o Snake não tinha o que fazer. Mesmo assim, ele não desistiu.
+733|Sabendo que era inútil, entrou correndo na sala do chuveiro, atrás do DEAD.
+734|Se agarrando a qualquer fiapo de esperança...
+735|Mas fiapo é só fiapo.
+736|Mesmo se autenticando no DEAD, o detonador da pulseira não ia parar.
+737|Pra parar, todo mundo que se autenticou no RED tem que encostar no DEAD.
+738|E, 81 segundos depois de ele passar pela porta...
+739|O resultado foi ⑳f2.aquilo⑳f0..
+740|Entendi... Por isso você falou "culpado⑳f2.s⑳f0.", né?
+741|Pra abrir uma porta numerada, precisa de pelo menos três pessoas, contando o Snake.
+742|Com o Snake e só um culpado, a porta não abre de jeito nenhum. Então...
+743|É isso aí.
+744|Resumindo: não foi uma pessoa só. Foi mais de uma.
+745|Junpei cruzou os braços e soltou um grunhido.
+746|Só pra confirmar uma coisa...
+747|Se essa dedução estiver certa, quando será que o Snake foi morto?
+748|Quando a gente se separou pra procurar as placas do RED... eu acho.
+749|Foi depois disso que a gente notou que ele tinha sumido.
+750|Então quer dizer que ninguém tem álibi.
+751|Cada um estava num canto, procurando as placas na sua parte...
+752|É... ^Quer dizer que qualquer um de nós pode ser o culpado.
+753|E-Espera um pouco! Vocês dois ficaram malucos?!
+754|Aflita, June se intrometeu.
+755|Vocês estão falando como se fosse a coisa mais normal do mundo...
+756|...mas isso quer dizer que tem um culpado entre nós, não quer?!
+757|É. E não é um só. São dois, no mínimo, com certeza.
+758|Pare com isso, Seven...
+759|De que adianta atiçar a desconfiança agora? É exatamente o que Zero quer.
+760|O que Zero... quer?
+761|Isso mesmo. Este é um jogo que ele armou para nós, não é?
+762|E, sendo um jogo, sempre há vencedores e perdedores.
+763|Quem entrar na porta [9] vence, e quem ficar de fora perde.
+764|Ele está tentando nos fazer competir por essa vitória.
+765|Quer dizer que ele quer causar uma divisão entre nós de propósito...?
+766|Isso mesmo.
+767|É por isso que não podemos nos deixar levar pela desconfiança.
+768|Temos que confiar uns nos outros e nos manter unidos.
+769|Do contrário, tudo sairá como Zero planejou.
+770|Então... quem matou o Snake também foi...?
+771|Sim, provavelmente foi Zero.
+772|Aliás... para começar, a primeira pessoa de quem deveríamos suspeitar é Zero.
+773|Ele é o mentor deste jogo, não é? Também foi ele quem nos sequestrou.
+774|Não é mais natural pensar que foi ele quem matou o Snake?
+775|Hmm... Será...?
+776|Junpei refletiu.
+777|Se foi Zero que matou o Snake, então Zero está dentro deste navio...
+778|Junpei...
+779|《A ideia de que Zero está dentro do navio...》
+780|Parece duvidosa
+781|Parecia duvidosa. ^Ele resolveu perguntar.
+782|Ainda acho isso meio estranho...
+783|Hm? Disse alguma coisa?
+784|É que tem só uma coisa que eu queria confirmar...
+785|O que seria?
+786|O Zero... está dentro... deste navio?
+787|Ace fez cara de surpresa...
+788|Ora, ora, o que houve com você, Junpei-kun? Logo você...
+789|Isso é óbvio, não é?
+790|Óbvio? Por quê?
+791|"⑳f1.Este navio⑳f0."...
+792|...Hã?
+793|No primeiro anúncio, Zero disse "⑳f1.este navio⑳f0." três vezes.
+794|Eu sou Zero... O capitão ⑳f1.deste navio⑳f0..
+795|O objetivo do jogo é... sair ⑳f1.deste navio⑳f0. com vida.
+796|Como já devem ter percebido, ⑳f1.este navio⑳f0. está afundando.
+797|Se Zero não estivesse aqui, não usaria a expressão "⑳f1.este navio⑳f0.", certo?
+798|Se estivesse em outro lugar, diria "⑳f1.esse navio⑳f0." ou "⑳f1.aquele navio⑳f0.".
+799|Entendi... É, faz sentido...
+800|Convencido, Junpei baixou a cabeça.
+801|E murmurou:
+802|Mas, se é assim, em que parte do navio será que o Zero está?
+803|Parece óbvia
+804|Parecia óbvia. ^Era claro que sim.
+805|É, é isso mesmo...
+806|Zero estava dentro do navio...
+807|Mas, em que parte dele, Junpei não sabia.
+808|Sem querer, ele murmurou a dúvida em voz alta.
+809|Mas onde será que esse tal de Zero está escondido...?
+810|De repente... fez-se silêncio.
+811|Um silêncio que vinha se infiltrando devagar, rastejando pelos pés.
+812|O gemido do fantasma chegou outra vez aos ouvidos deles.
+813|E, logo em seguida, alguém surgiu de repente, também como um fantasma.
+814|Era Clover.
+815|Olhando para o chão, ela murmurou, com a voz enferrujada:
+816|Eu acho...
+817|Eu acho que o Zero... ^tá... entre nós...
+818|?!
+819|Todos ficaram paralisados, como se estivessem pregados no chão.
+820|Só os olhos se moviam, inquietos. ^Como se cada um sondasse o coração do outro...
+821|Toda vez que os olhares se cruzavam, o ar ficava mais pesado.
+822|《Eu tenho que dizer alguma coisa...》
+823|"É... Pode ser mesmo."
+824|É... Pode ser mesmo.
+825|...Hã?
+826|O Zero pode estar entre nós, como a Clover disse...
+827|O q-que você está falando, Junpei-kun?!
+828|Você não ouviu o que o Ace-san acabou de dizer?!
+829|Exato. Eu já disse para não desconfiarmos uns dos outros sem motivo--
+830|Sem motivo? Não é sem motivo. Eu tenho um bom fundamento.
+831|E que fundamento é esse...?
+832|As pulseiras.
+833|Dizendo isso, Junpei estendeu o braço esquerdo.
+834|Por que as bombas dentro da gente são ligadas às [pulseiras]?
+835|O Zero não estava vigiando a gente de algum lugar?
+836|Então, se alguém quebrasse as regras, era só explodir por controle remoto.
+837|É mais garantido e dá menos trabalho. Mas...
+838|...por que é o detonador da pulseira que faz a bomba explodir?
+839|É... Faz sentido...
+840|E não é só isso. Dá pra dizer o mesmo de todo o Jogo Nonário.
+841|Todos os mecanismos do navio funcionam sozinhos.
+842|Ou seja, sem o Zero mexer um dedo...
+843|...tudo vai avançando por conta própria.
+844|Por quê? Por que o Zero teria esse trabalho todo?
+845|Junpei perguntou, olhando para todos.
+846|Quem respondeu foi Santa.
+847|Zero tá infiltrado entre nós...
+848|Se for assim, fica difícil vigiar cada passo da gente ou mexer nas coisas à distância.
+849|Por isso, tudo no navio tinha que funcionar sozinho.
+850|...É isso que você quer dizer?
+851|É.
+852|Junpei assentiu e continuou.
+853|Seven, agora há pouco você disse...
+854|...algo como "quem matou o Snake está entre nós", né?
+855|É, eu disse.
+856|Agora eu queria perguntar pra você, Ace.
+857|Você acha que "foi Zero quem matou o Snake", não é?
+858|Sim, exatamente... Não consigo imaginar outra explicação.
+859|Então, juntando essas duas afirmações, o que é que dá?
+860|É tipo um sistema de equações. Resolvendo, fica assim:
+861|(Quem matou o Snake) = (Zero) = (Está entre nós)
+862|Ou seja, o que o Seven e o Ace dizem pode ser verdade ao mesmo tempo, sem contradição.
+863|Isso se o Zero... estiver mesmo entre nós.
+864|Ninguém rebateu.
+865|Não dava para saber se estavam convencidos, mas todos ficaram calados, com a expressão séria.
+866|Só surgiu uma pergunta. ^Foi Lotus quem a fez:
+867|E qual seria o motivo...?
+868|Motivo...?
+869|Sim. Isso é importante, não é?
+870|Por que Zero precisaria se infiltrar entre nós...?
+871|Isso é... é que... bom...
+872|Junpei se atrapalhou.
+873|Vasculhou a cabeça em busca de uma resposta.
+875|...Não sei.
+876|Quando Junpei soltou só aquelas palavras, Lotus deu um longo suspiro.
+877|Aah... Lá se foi boa parte da credibilidade...
+878|Em outras palavras, só há provas circunstanciais...
+879|Só com isso, fica difícil...
+880|Ugh...
+881|Os olhares de todos doíam.
+882|Junpei desviou os olhos, para fugir deles.
+883|Então... foi nesse momento.
+884|"Que absurdo! ^Isso é impossível!"
+885|Que absurdo! Isso é impossível!
+886|Não é?! Daqui a poucas horas, este navio vai afundar!
+887|Se ele andasse junto com a gente, estaria se pondo em perigo!
+888|Por que ele ia correr um risco desses pra se infiltrar entre nós?!
+889|Não tem motivo! Que motivo ele teria...?!
+890|Quando ele disparou tudo aquilo, Clover disse, com o rosto cheio de tristeza:
+891|Você... não acredita em mim, né?
+892|...
+893|...
+894|Ugh...
+895|Aquele olhar de lamento...
+896|No instante em que o viu, Junpei foi tomado por uma culpa enorme.
+897|É claro que ele não achava errado o que tinha dito.
+898|Mas o jeito de dizer tinha sido ruim. ^Insensível demais.
+899|Clover tinha perdido o irmão.
+900|E não só o perdera: tinha visto com os próprios olhos o corpo dele, destroçado por uma bomba.
+901|O que ela devia estar sentindo... ^Ele não se atrevia nem a imaginar.
+902|Naquele estado, não era de espantar que ela desconfiasse de qualquer um.
+903|Para ela, todos eram inimigos. ^Ele devia ter entendido pelo menos isso.
+904|Junpei sentiu vergonha das próprias palavras.
+905|"Vou pedir desculpas...", pensou.
+906|Mas, antes que pudesse fazer isso...
+907|Clover, eu...
+908|Clover, eu entendo como se sente... Entendo que queira desconfiar de todos nós.
+909|Ace foi mais rápido.
+910|Com uma voz serena, ele se dirigiu a Clover.
+911|Mas, por favor, entenda...
+912|Quanto mais desconfiarmos uns dos outros, mais cairemos na armadilha do inimigo.
+913|Quem fez aquilo com o Snake provavelmente foi Zero.
+914|Ficaria satisfeita em ser manipulada por alguém assim?
+915|...
+916|Clover não respondeu. ^Nem sequer olhou para Ace.
+917|Os olhos dela continuavam voltados para Junpei.
+918|Aquele olhar doía.
+919|Os olhos dela, da cor de um lago no auge do inverno, tremiam de tristeza.
+920|Então... foi nesse momento.
+921|Ouviram-se badaladas. ^Era o relógio da escadaria principal.
+922|É a badalada daquele relógio... Três horas.
+923|Faltam três horas para o tempo se esgotar...
+924|Em todo caso, agora só nos resta agir.
+925|Seven, Clover, Junpei-kun... Entendi o que os três querem dizer,
+926|mas, agora, é muito mais importante acreditarmos uns nos outros. Não acham?
+927|Isso... é verdade, mas...
+928|Junpei não conseguiu rebater.
+929|Engoliu as palavras que já estavam na garganta e soltou um pequeno suspiro.
+930|Seven e Clover também não deram sinal de que fossem resistir.
+931|De boca fechada, os dois olhavam para algum ponto distante.
+932|Em todo caso, agora só nos resta agir.
+933|Entendi o que o Seven e a Clover querem dizer,
+934|mas, agora, é muito mais importante acreditarmos uns nos outros. Não acham?
+935|Seven e Clover não deram sinal de que fossem resistir.
+936|De boca fechada, os dois olhavam para algum ponto distante.
+937|Vamos, não temos tempo!
+938|Ao chamado de Ace, todos começaram a andar.
+939|O destino já estava decidido.
+940|O próximo lugar aonde a gente tem que ir é... [Mercúrio].

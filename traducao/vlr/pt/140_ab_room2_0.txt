@@ -1,0 +1,67 @@
+0|A chave que tava no cofre.
+1|Com ela, dá pra destrancar a portinha na parte de cima do painel.
+2|Um monitor. ^Não tem nada na tela.
+4|A porta tá aberta.
+5|Ei, Sigma, o que você está fazendo?!
+6|Você já pegou a chave, não pegou?!
+7|Destranque logo isso!
+8|Eu já tenho a chave pra abrir esta porta.
+9|Agora é só usar ela aqui e...
+10|Uma portinha com um buraco de fechadura.
+11|No meio dela tem um recorte, coberto por uma placa de plástico transparente.
+14|Ei, Sigma, você esqueceu?
+15|Para apertar esse botão, é preciso abrir a portinha.
+16|E, para abrir a portinha...
+17|Tá, eu sei, eu sei.
+18|É só usar a chave que tá no cofre, né?
+19|Uma portinha com um buraco de fechadura. ^Tenho que destrancar logo isto.
+20|Beleza, então eu vou abrir a portinha com esta chave.
+21|Chega de conversa e abra logo!
+22|Não precisa gritar. Eu já entendi.
+23|Pronto!
+24|Muito bem. ^Parece que destrancou.
+25|Um buraco de fechadura. ^É só enfiar aquela chave aqui e...
+27|Phi, tá pronta...?
+28|V-Você...
+29|Tá, tá, já sei. ^"Não precisa pedir licença toda hora." É isso que você quer dizer, né?
+30|Se você já sabe, então ande logo e...!
+31|Pode deixar! ^Então, lá vai!
+32|10! ^9! ^8!
+33|1! ^Apertei.
+34|S-Sua... ^Você apertou o botão!
+35|Que saco! É você que fica enrolando!
+36|Chega de conversa e vamos!
+37|Tsc...
+38|Não tem mais nada aqui dentro.
+40|Tá vazio...
+42|Já peguei a chave. ^Não preciso mais abrir o cofre.
+43|Sigma, lembre-se da senha do cofre!
+44|Você já devia saber qual é!
+45|Beleza, abriu!
+46|Oh, muito bem, Sigma!
+47|Agora ande, pegue logo o pepino-do-mar e...!
+48|Pepino-do-mar...?
+49|Ah, errei! ^Não é pepino-do-mar, é a chave, a chave!
+50|Como é que alguém confunde chave com pepino-do-mar...?
+51|Chega de conversa e ande logo...!
+52|Bom, abrir eu abri, mas...
+53|Não! ^Não é essa senha!
+54|A chave aparece é com a outra!
+55|Sigma, não precisa examinar isso aí!
+56|Nós voltamos ao passado! Não entende o que isso significa?!
+58|Que a mesma história deve estar se repetindo!
+59|Ou seja...!
+60|A senha do cofre é a mesma da história anterior?
+61|Isso! ^Agora ande, abra logo o cofre...!
+62|Você não ouviu o que eu disse?!
+63|Aliás, foi você mesmo que falou!
+64|A senha do cofre é...!
+65|Eu sei. É a mesma da história anterior, né?
+66|Então ande logo e...!
+67|Não preciso examinar isto aqui. ^Tenho que abrir logo o cofre...!
+68|Sigma! ^O que você está fazendo?!
+69|Use logo a chave que você pegou e abra aquela portinha!
+70|Eeeei! ^Sigma-kuuun!
+71|Alô, alô! Está me ouvindo?!
+72|Não é hora de examinar isto aqui.
+73|Tenho que usar logo a chave que eu peguei e abrir aquela portinha em cima do painel.

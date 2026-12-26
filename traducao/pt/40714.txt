@@ -1,0 +1,90 @@
+0|Ao sair da cabine, deram em um longo corredor reto.
+1|Outro corredor...
+2|Hm?
+3|Junpei se virou para trás.
+4|...Pronto, assim tá bom.
+5|Seven estava agachado, mexendo em alguma coisa na porta.
+6|O que ele está fazendo...?
+7|Junpei falou, às costas dele.
+8|Seven se levantou e respondeu:
+9|Enfiei uma das placas de partitura no vão da porta.
+10|Já que deu trabalho destrancar, é pra ela não trancar de novo.
+11|Assim dá pra voltar pra esta cabine quando a gente quiser, né?
+12|Voltar... para fazer o quê?
+13|Perguntou Snake. ^Seven se fez de desentendido.
+14|Tocar piano, ué.
+15|Piano...?
+16|Bora. Vamos em frente.
+17|E, dizendo isso, Seven saiu andando...
+18|...Ora, ora.
+19|Snake deu de ombros, balançou a cabeça e o seguiu em silêncio.
+20|...
+21|Mentira... ^pensou Junpei.
+22|O Seven não tem a menor cara de quem toca piano...
+23|E, mesmo que tocasse, as teclas daquele piano estão todas fora de ordem. Não acho que ele queira voltar por causa disso...
+24|Então por que ele não quis que a porta trancasse...?
+25|...Não faço ideia.
+26|Ei, peraí! Me esperem!
+27|Ainda com a dúvida na cabeça, Junpei foi atrás deles.
+28|No fim do corredor, saíram em um espaço um pouco mais aberto.
+29|Uma grade de ferro?
+30|Uma grade de ferro dividia o espaço ao meio.
+31|O que uma coisa dessas está fazendo aqui...! Nngh!
+32|Ele se agarrou à grade e a sacudiu, mas, como já era de se esperar, ela nem balançou.
+33|...É, não ia dar mesmo.
+34|Aquilo ali é... um elevador? Tô vendo umas portas que parecem ser!
+35|Dois elevadores... Se estão funcionando... daqui não dá pra saber.
+36|Tem uma porta também, à esquerda da grade.
+37|Mas ela estava trancada e não abriu.
+38|...Parece que está trancada.
+39|É...
+40|Junpei voltou os olhos para a esquerda.⑳n
+41|Lá no fundo tem uma escada pra baixo.
+42|Só que tá fechada por um portão de ferro.
+43|Mas, ao contrário daquela grade, este aqui parece ser móvel.
+44|Ou seja, dá pra abrir e fechar!
+45|Isto aqui não tá trancado, não? Olha só.
+46|No centro, havia um buraco de fechadura. ^E, junto dele, estava gravado um símbolo.
+47|Que símbolo é este? ⑳f1.Feminino⑳f0....???
+48|Murmurou Junpei, inclinando a cabeça.
+49|Então Snake falou:
+50|Ah... Creio que seja o [símbolo de Vênus].
+51|Perto da escadaria principal também havia símbolos parecidos, lembram?
+52|Símbolos dos astros do Sistema Solar...
+53|Ah, é verdade...
+54|O Sol...
+55|Saturno...
+56|E... tinha a Terra também.
+57|Portanto, este também deve ser...
+58|Não o símbolo feminino, mas o de um astro... o [símbolo de Vênus].
+59|Creio que sim.
+60|Hum...
+61|Ué, cadê o Seven...?
+62|Enquanto os dois conversavam, Seven tinha sumido sem que ninguém notasse.
+63|Eles olharam ao redor.⑳n⑳w15.
+64|Ah, achei. Ele está ali naquele corredor.
+65|Era o corredor à direita da escada. ^Seven já ia andando mais à frente.
+66|Por aqui, Snake. Vem comigo.
+67|Guiando Snake, Junpei foi atrás de Seven.
+68|Os três... pararam diante de uma porta.
+69|⑳f2.Esta⑳f0. porta...
+70|Era uma porta dupla.⑳n
+71|Opa, tá aberta.
+72|Com um leve empurrão, viram que não estava trancada.
+73|Depois de confirmar, Junpei a abriu de uma vez.
+74|E entrou...
+75|Isto aqui é...
+76|Depois de correr os olhos por todo o lugar, Junpei murmurou:
+77|Um cassino... com bar?
+78|É o que parece.
+79|Foi então que veio um som de trás deles...
+80|Que problema...
+81|Quando se viraram, Snake estava sacudindo a porta por onde tinham entrado.
+82|Ele largou a porta, virou-se para eles e ergueu as mãos, como quem se rende.
+83|Parece que nos trancaram aqui dentro.
+84|Mesmo assim... não era motivo para pânico.
+85|Bom, de qualquer jeito, mesmo voltando, a gente continuaria sem ter pra onde ir...
+86|Só nos resta procurar aqui dentro um meio de seguir em frente.
+87|Bom, vamos nos dividir e procurar.
+88|Vamos, chega de moleza! Se mexam!
+89|Ao comando de Seven, os três se espalharam pela sala.

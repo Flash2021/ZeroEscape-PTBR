@@ -1,0 +1,320 @@
+383|Sig|All right, let's figure this out.|さて、この宝箱の絵を左から解読していくか。
+384|Ali|This is the treasure chest, right?|銅の宝箱を指している絵からね。
+385|Lun|And this is... ^An island?|これは……島でしょうか？
+386|Ali|There aren't any island in here, though.|この部屋に島なんてないわよ？
+387|Sig|There's something green growing on the top...|てっぺんに緑色のなにかが生えてるんだよな。
+388|Ali|Yeah, but there's grass everywhere in here. ^Maybe it's something else.|草なんてそのへんに生えてるわよね。別のものかしら。
+389|Lun|Well, let's look for something with green on the top!|とにかく、てっぺんに緑色のなにかが生えた場所を探してみましょう！
+390||The copper treasure chest is near something that's covered in something green.|てっぺんに緑色のなにかが生えた場所に銅の宝箱が隠されているようだ。
+391|Ali|Huh... I wonder where the copper treasure chest is?|うーん、銅の宝箱、一体どこにあるのかしら？
+392|Ali|Maybe we should look at this a different way.|ちょっと着眼点を変えてみましょうか。
+393|Lun|You mean think of other things this picture might mean?|『てっぺんに生えた緑色のなにか』以外の特徴を探すってことですか？
+394|Ali|Yes.|そうね。
+395|Ali|This bottom part, for instance, that made us think it was an island. ^What if that just means it's a pile of dirt?|私たちが島だと思ってる土台の部分……水ではなく、陸の上に盛られた土だとしたら？
+396|Lun|So you saying it's just a hill?|絵が表わしているのは島ではなく、丘ってことですか？
+397|Ali|Right. We should look for a mound of dirt.|そう、土が盛られて、まわりより少しだけ高くなってる場所を探せばいいのよ。
+398|Lun|I don't know if I've seen anything like that...|アリスさんの言ってた丘、全然わからないんですが……。
+399|Ali|Well, I found a promising spot, but we won't know for sure until we've gone at it with the shovel.|それっぽいところは見つけたけど、掘り起こしてみないとわからないのよね。
+400|Sig|Why didn't you say something when you found it?|アリス、見つけたなら教えてくれよ！
+401|Ali|It's just a pile of dirt. Nothing to be excited about until we do a little excavation.|だから掘ってみないとわからないって言ったじゃない！
+402|Ali|See? It's over there.|ほら、あっちを見て。
+403|Lun|Oh...|あの小高い丘ですか？
+404|Ali|It's got moss growing on the top.|てっぺんに生えてるのはコケよ。
+405|Sig|That _is_ green stuff...|ってことは、あそこを調べてやればいいんだな。
+406|Ali|So what are you waiting for? Get out that shovel.|調べるといっても、穴を掘らないとわからないけどね。
+407||The hint for the copper treasure chest is a drawing of a hill. ^Alice seems to have found it...|銅の宝箱のヒントは丘の絵。アリスが見つけたという丘の位置は確か……。
+408||If we dig it up, we should find the chest.|あそこの土を掘り起こせば、銅の宝箱が出てくるはずだ。
+409||We don't need to move it anymore.|もう取りはずす必要はないだろう。
+411|Sig|It's just a flower pot.|ただの植木鉢だな。
+412|Sig|There's nothing special about it at all...|特に変わったところはなにも……。
+413|Lun|Wait!|シグマさん、ちょっと待ってください！
+414|Lun|Don't people usually hide their house keys under a flower pot or in the mailbox?|玄関の鍵を隠すなら、ポストか植木鉢って言いますよね。
+415|Sig|They do...?|言うのか……？
+416|Lun|Just trust me. ^I'm sure there's something under there.|見ててください。きっとこの下になにか……。
+417|Ali|This is...|これは……。
+418|Lun|It looks like a tombstone.|墓石のようですね……。
+419|Sig|So the people buried here are Mr. Tu Fui and Mrs. Ego Eris?|『ツ・フイ』さんと『エゴ・エリス』さんの墓か？
+420|Lun|What...?|え……？
+421|Sig|Well, that's what it says...|だって墓石にそう刻まれてるだろう？
+422|Sig|Tu fui, ego eris.|【Tu fui, ego eris】って……。
+423|Ali|That's an epitaph.|これは墓碑銘でしょう？
+424|Ali|Something that they feel represents them, or just...a phrase they liked.|このお墓の下で眠ってる人の……座右の銘か、遺言かなにかよ。
+425|Sig|What does it mean?|意味は……？
+426|Ali|Beats me.|さあ～、わからないわ。
+427|Sig|Any ideas, Luna?|ルナも……？
+428|Lun|It looks like it's Latin, but I don't know what it means either...|ええ。ラテン語のようですけど、意味までは……。
+429|Sig|Hmm...|うーむ……。
+430|Ali|Did you see this? ^It looks like there's a keyhole down here near the bottom.|ところでこの墓石……右下のところに【鍵穴】みたいなものがついてるわね。
+431|Sig|You're right...|確かに……。
+432||Let's see if the key I've got works...|俺は握りしめた鍵を墓石の鍵穴にねじ込んでみた。
+433||Nope, no luck.|だが、なんの反応もない……。
+434||I don't think this key is for this keyhole.|どうやらこの鍵と墓石にはなんの関係もないようだ。
+435||Tu fui, ego eris.|【Tu fui, ego eris】と刻まれた墓石。墓石の右下のところには【鍵穴】らしきものがついている。
+436|Sig|Looks like there's just enough room for two on this bench...|これはもしや……カップルベンチというやつか？
+437|Lun|Wh-Why are you looking at me...?|シ、シグマさん、どうして私のほうを見てるんですか？
+438|Sig|Oh, no reason...|いや、別に……。
+439|Lun|It's a bench with room for two.|カップルベンチですね。
+440|Sig|They say sitting on a park bench with your boyfriend is pretty romantic... You ever done that Luna?|ルナはこういうのに恋人と一緒に座ったことは？
+441|Lun|O-Of course not! ^Stop making fun of me.|あ、ありませんよ！もぅ、なにを言ってるんですか。
+442|Sig|You wanna sit down with me?|じゃあ、俺と座ってみるか？
+443|Lun|With...^you...?|シグマさんと……ですか……。
+444|Lun|Um...^well...^um...|それは……その……あの……。
+445|Lun|L-Let me think about it!|ちょ、ちょっと考えさせてくださいっ！
+446||A bench.|カップルベンチだ。
+448||A metal scale. ^There's a plate on each side.|金属製の吊り天秤だ。左右の皿になにかがのっている。
+449||On the right plate...|右の皿にのっているのは……。
+450||And on the left plate...|続いて左の皿にのっているものを……。
+451||I don't have anything else I need to weigh.|天秤で重さを量る必要があるものは、もうなさそうだ。
+453|Lun|A balance scale. ^I can use this to see how heavy things are.|吊り天秤ですね。両方のお皿になにかをのせれば、どちらが重いのか量ることができますよ。
+454|Sig|I should weigh the coins with this, huh.|これでコイン同士の重さを量ればいいのか。
+455|Lun|This is a balance scale. ^You can use it to weigh things.|吊り天秤ですね。両方のお皿になにかをのせれば、どちらが重いのか量ることができますよ。
+456|Lun|It can help you tell if things that look similar have different weights.|ひと目じゃわからないものの重さを比べるのに使えそうですね。
+457|Ali|Like those four coins, for instance.|たとえばシグマが持ってる４枚のコインとかね。
+458|Lun|I'm sorry, Sigma, but we can't afford to let you keep going like this.|シグマさんには悪いですけど、もう任せておけません。
+459|Ali|Don't worry, it happens to a lot of men.|気を落とさないで。私たちも一緒になって考えるから。
+460|Ali|We'll back you up.|ここはシグマを全力で応援しましょう。
+461|Sig|What?! ^They just...flew everywhere!|うわっ！コインが弾け飛んだぞ！
+462|Lun|Do you think it's broken?|この天秤、壊れてるんでしょうか？
+463|Ali|Let's see.|ちょっと調べてみましょう。
+464|Ali|Oh, I get it.|わかったわ。
+465|Ali|If you use the scale more than five times, it triggers this spring, which makes the whole thing shake.|この天秤、５回触ると、内部に仕込まれたバネが弾けて、天秤全体を激しく震動させるようになってるみたい。
+466|Lun|It'll do the same thing if you stop using it before you've reached five times.|途中でやめても同じみたいですね。
+467|Lun|Oh, right, we need to pick up all the coins...|って忘れてました。散らばったコインを集めましょう。
+468|Sig|Oh...|あ……。
+469|Lun|They went everywhere again.|また弾け飛んでしまいましたね。
+470|Ali|I guess we can't just take our time here.|あまり悠長に調べてられないってことかしら。
+471|Lun|We'll give you two more tries to try and figure out the weight.|シグマさん、今の反応があと２回起こるまでに、重さの比較を終えてください。
+472|Ali|If you can't manage it, we're going to have to take over.|それがダメなら、私たちもくちを出すしかないわね。
+473|Lun|She's right. ^If you keep this up, the scale might break.|そうです。こんなことが続いたら、天秤が壊れてしまうかもしれないですから。
+474|Ali|You've got one more try.|シグマ、あと１回よ。
+475|Lun|We've already figured out the weights of the coins! ^You can leave the scale alone now.|シグマさん！コインの重さの比較が終わってるなら、もう使わなくてもいいんですからね。
+476|Ali|Stop messing around.|はい……。シグマひとりで好き勝手に使うのはこれでおしまいね。
+477|Lun|Did you finish weighing the coins?|コインの重さの比較は終わりましたか？
+478|Ali|Next time we'll look at it with you.|次から天秤を使うときは私たちも一緒に考えてあげるわ。
+479|Ali|So we need to use this scale to compare the weights of the coins, right?|この天秤でやることは、コインそれぞれの重さを比較することよね？
+480|Lun|Yes.|そうです。
+481|Lun|Alice and I noticed that when we put the yellow and white coins on the left, and the red and green coins on the right, they weighed the same.|私とアリスさんで調べてみたところ、左の皿に【黄と白】/右の皿に【赤と緑】をのせて釣り合いました。
+482|Ali|So then we compared the red and green coins.|次に、右のお皿にのってた【赤と緑】を比べたわ。
+483|Ali|We put the red one on the left, and the green coin on the right. The green one turned out to be heavier.|左に【赤】右に【緑】のコインをのせたら【緑】のほうが重いとわかったの。
+484|Lun|Then we compared the yellow and white coins.|同じように、最初左の皿にのっていた【黄と白】を比べます。
+485|Lun|The yellow one went on the left, and the white one went on the right. It turned out the yellow one was heavier.|左に【黄】右に【白】のコインをのせたら【黄】のほうが重いとわかりました。
+486|Ali|Finally, we compared the red coin with the white coin.|最後に、緑より軽い【赤】と、黄より軽い【白】を比較したわ。
+487|Ali|And we figured out that the white coin was heavier.|すると【白】のほうが重いとわかったの。
+488|Lun|Does that all make sense? Can you figure it out now?|これだけ情報がそろえばわかりますよね？
+489|Sig|Hmm... ^Well, let me go pick up the scattered coins.|うーん……。とりあえずコインを集めてくる。
+490|Ali|Did you figure it out?|シグマ、答えはわかった？
+491|Lun|Let me explain...|私とアリスさんは……
+492|Lun|Alice and I compared each of the coins to see which ones were lighter, since the yellow and white coins balanced out the red and green coins.|【黄と白】と【赤と緑】は同じ重さなので、次にそれぞれの皿で軽いほうのコインを調べてみました。
+493|Lun|The white weighed less than the yellow, and the red weighed less than the green.|【黄と白】では【白】のほうが軽く、【赤と緑】では【赤】のほうが軽いようです。
+494|Lun|So then we compared the white and red coins.|そしてそれぞれの軽いほう……【白】と【赤】を比較しました。
+495|Ali|Ultimately, the red one was lighter.|結果は【赤】のほうが軽かったの。
+496|Ali|So if the yellow and white coins weigh the same as the red and green coins, and the red coin is lighter than the white one...|【黄と白】と【赤と緑】が同じ重さで、【赤】が【白】より軽いなら……。
+497|Ali|The only way that makes sense is if the green coin is heavier than the yellow one.|【緑】は【黄】より重くないと、釣り合わないのよ。
+498|Lun|So that would give us red ＜ white and yellow ＜ green, right?|つまり【赤＜白】と【黄＜緑】となるわけですね。
+499|Ali|And since white is lighter than yellow...|そして【白】は【黄】より軽いから……。
+500|Lun|If you order them by weight, you get red ＜ white ＜ yellow ＜ green.|コインの重さは【赤＜白＜黄＜緑】になるんです。
+501|Sig|I see. ^Just let me go pick up the coins....|なるほど。とりあえずコインを……。
+502|Ali|We've already weighed the coins. What are you doing?|あら……。コインの重さの比較は終わったのにまだやってたの？
+503|Lun|Ordering the coins by weight gives you red ＜ white ＜ yellow ＜ green.|コインの重さは【赤＜白＜黄＜緑】ですよ。
+504|Sig|O-Oh...right... ^I'll just go pick them up, then.|そ、そうだったな。とりあえずコインを……。
+506||Well, now I've got the coins.|コインを集め直した。
+507|Lun|This is a balance scale.|金属製の吊り天秤ですね。
+508|Ali|Oh, right, you can put things on the plates to see what's heavier.|左右の皿になにかをのせれば、どっちが重いかを量ってくれる道具ね。
+509||A balance scale. ^I can use it to weigh things.|金属製の吊り天秤だ。左右の皿にものをのせれば、どちらが重いかを量ることができる。
+512||There's nothing in the drawer anymore.|引き出しの中にはもうなにも入っていない。
+514|Sig|There's something in the drawer.|引き出しの中になにか入ってるな。
+515|Lun|What is this...? ^It feels like it's metal.|なんの部品でしょうか？金属で出来ているようですが。
+516|Sig|It looks like there's some sort of tile mosaic on the bottom of the pond.|池の底にタイルを使った絵が埋め込まれてるみたいだ。
+517|Ali|A lion...|ライオンね……。
+518|Sig|Yeah. ^Looks like a lion all right.|ライオン……だな。
+519||There's a tile mosaic of a lion at the bottom of the pond.|池の底にタイルで描かれたライオンが見える。
+520||There's a very bright light hanging from the ceiling. ^I guess that's supposed to be the sun?|ひときわ強く輝く照明が吊るされている。この部屋の小さな太陽といったところか。
+522||It looks like this soil was disturbed recently.|地面に掘り返した跡がある。
+524|Sig|All right, let's try digging here.|さてと、この場所を掘り起こしてみるか。
+525|Sig|I think this is the place Alice was talking about.|アリスが言ってた場所は確かここだったな。
+526|Lun|Don't you have a shovel?|シグマさん、確かシャベルを持ってましたよね。
+527|Lun|I think it might help you dig.|さあ、ここをシャベルで掘ってみてください。
+528||A shovel would probably help me here.|ここをシャベルで掘ってみよう。
+529|Sig|It looks like the dirt has been piled up in a few places.|土が盛り上がってまわりより少しだけ高くなってるな。
+530|Lun|There's green moss growing on the top too.|てっぺんに緑色のコケが生えてますね。
+531|Lun|Do you think the mound here is higher than the others because someone dug up a bunch of dirt and piled it here?|ここだけ高くなってるのは、どこかで掘った土をここに盛ったんでしょうか？
+532||There's a small mound of dirt here. ^Moss is growing on top of it.|土が少しだけ盛り上がっている。表面にはコケが生えているようだ。
+533|Sig|Is this the area you were talking about, Alice?|アリスが言ってた場所は確かここだったな。
+534|Ali|Yeah, but... ^I don't think you have anything you'll be able to dig with.|そうだけど……シグマは土を掘れるような道具をなにも持ってないんじゃない？
+535||I don't want to admit it, but she's right.|アリスが怪しいと言っていた場所はここだ。しかし肝心の掘る道具を持っていない。
+538||It looks like this soil was disturbed recently.|地面には掘り返した跡がある。
+540|Sig|A red, spotted mushroom. ^I think I'll try digging here.|水玉模様の赤いキノコだ……。この場所を掘り起こしてみるか。
+541||There's a red, spotted mushroom growing in the shadow of this tree.|大木の根元に、水玉模様の赤いキノコが生えている。
+545|Lun|You're going to dig up the skunk cabbage?|シグマさん、水芭蕉を掘ってしまうんですか？
+546|Lun|Poor thing, it's never done anything to you...|それはいくらなんでもかわいそうですよ……。
+547|Sig|Don't worry, I'll replant it when we're done.|心配するな。ちゃんと植え替えておくから。
+548|Sig|A white flower with green leaves.|大きな緑色の葉に包まれた白い花か。
+549|Lun|It's a skunk cabbage. The white "flower" part is actually a leaf.|水芭蕉ですね。花に見える白い部分はブツエンホウと呼ばれる葉なんですよ？
+550||There is a bunch of skunk cabbage here.|水芭蕉が群生している。
+553||A pepper that's been split in half. It's on the ground.|真っ二つに割られたパプリカが転がっている。
+555|Sig|A pepper that's been split in half. ^This is where I found the yellow coin.|真っ二つに割られたパプリカだな。ここで黄色いコインを拾ったんだ。
+556|Lun|The coin was inside this pepper, right?|桃太郎みたく、パプリカの中にコインが入っていたのでしょうか？
+557|Lun|Maybe there are things in the other vegetables too.|だとすると、他の野菜も割ってみたら、中になにか入っているかもしれませんね。
+558||A pepper that's been split in half.|真っ二つに割られたパプリカだ。
+559||I wonder if some of the other vegetables here have coins in them...|他の野菜も、これと同じようにコインが仕込まれていたりするのだろうか？
+560|Lun|This pepper looks like it was cut in half.|このパプリカ、まるで刃物を使ったかのように鋭利な切り口をしてますね。
+561|Sig|So it didn't split naturally... Someone cut it.|落ちて自然に割れたわけではなく、道具を使って切られたってことか。
+562|Lun|If there are coins in the other vegetables, we'd need some kind of knife to cut them in half.|もしも他の野菜にもコインが仕込まれてるとしたら、刃物を使って割ってあげる必要がありそうですね。
+563||A pepper that's been split in half with a knife.|刃物で真っ二つに割られたパプリカだ。
+564||Does that mean if we cut open more vegetables, coins will come out?!|他の野菜も同様に刃物を使って割ってみると、コインが出てきたりするのだろうか？
+565|Sig|Hey, it's a paprika!|ピーマンだっ！
+566|Lun|No, that's a pepper. Probably a bell pepper. ^Paprika is what you call the spice you make from them.|それはパプリカだと思います。ピーマンに似ていますが別の野菜です。
+567|Sig|Oh...huh. ^Why's it split in half?|パプリカか。なんで真っ二つに割れてるんだ？
+568|Lun|I'm not sure...|うーん、なぜでしょう……？
+569|Lun|Wait...is there something in there?|それより、パプリカのあいだになにか落ちていませんか？
+570|Sig|Oh yeah... ^Lemme take a look...|この黄色いやつのことか。どれどれ……。
+571|Sig|What should we do with the rest of this tomato?|余ったトマトはどうしようか？
+572|Lun|Well, we can't really plant it... And it doesn't seem fair to eat it without telling the others...|私たちが植えたものじゃありませんし、他のみんなに黙って食べるのも悪いですよね……。
+573|Sig|I guess we can just leave it here, then.|じゃあ、残りのトマトはこのままにしておくか。
+574|Lun|I think that would be best. ^We can always come back and eat them if we can't find anything else.|それがいいと思います。この施設のどこにも食べるものがなかったら、お世話になりましょう。
+575||There are a lot of tomatoes here. ^None of the others looks very suspicious, though.|トマトがたくさんなっている。もう怪しいトマトはないようだ。
+576|Lun|Oh! ^The metal detector seems to be responding to this tomato!|シグマさん！このトマトに金属探知機が反応してるみたいです！
+577|Sig|All right, grab it.|よし、そのトマトをもぎってくれ。
+578|Lun|O-Okay.|は、はい。
+579|Sig|Did it react to any of the others?|他に反応があるトマトは……。
+580|Lun|No, just this one. ^Here you go.|これだけですね。はい、これがさっきのトマトです。
+581|Lun|Aren't the coins made of metal?|確か野菜の中に入っているコインは金属製でしたよね。
+582|Lun|You've got the perfect way to find them then, don't you?|シグマさん、金属を探すのにぴったりの道具を持ってませんでした？
+583|Sig|Really?|金属を探すのにぴったりの道具、か……。
+584||I need to find the coins, but I think I've got just the thing for that.|野菜の中から金属製のコインを探さなくてはならない。確かそういうときに使える道具を持っていたはずだ。
+585|Lun|Don't you think the metal detector might...detect the coins?|シグマさん……【金属探知機】なら金属で出来たコインに反応するんじゃないでしょうか？
+586||I need to find the coins. The metal detector might help me do just that.|野菜の中から金属製のコインを探さなくてはならない。【金属探知機】ならコインに反応するはずだ。
+587|Sig|Do you think there might be coins in these tomatoes too?|このトマトの中にもコインが埋め込まれてる可能性があるのか？
+588|Lun|Maybe, but there are an awful lot of them, and they all look the same.|でもたくさん実ってますよ？一体どれに入ってるのか、外見じゃ見分けがつきません。
+589|Sig|If only we had a way to tell which tomato had a coin in it...|金属製のコインが埋め込まれたトマトだけを、簡単に見分ける方法があればな……。
+590||How can we figure out which one of these tomatoes has the coin in it?|このたくさんのトマトから、金属製のコインが埋め込まれたものだけを見分ける方法はないだろうか？
+593||Someone was growing tomato vines on these stakes. ^Each vine has several red tomatoes hanging off of it.|支柱に絡みつくようにのびたツタ。そのあちこちに小さな赤い実がなっている。どうやらトマトのようだ。
+597|Sig|There are still a lot of onions.|まだたくさんタマネギがあるな。
+598|Lun|If we start digging any deeper, our clothes are going to get dirty.|これ以上掘ると、手だけじゃなく服までドロドロになっちゃいますね。
+599|Sig|That's okay... ^If you get dirty, you can just wash your clothes in the stream.|大丈夫だ……。ドロドロになったら、すぐそこの川で洗えばいい。
+600|Lun|Are...are you trying to get me to take my clothes off?|もしかしてシグマさん、脱がそうとしてます？
+602||There are a lot of onions here.|このうねにはたくさんタマネギが植えられている。
+603|Lun|Oh! This one! It's reacting to this onion!|シグマさん、このタマネギに金属探知機が反応してます！
+604|Sig|All right, let's dig it up.|よし、そのタマネギを掘り起こそう。
+605|Sig|This was the only one that got a reaction, right?|反応があったタマネギはこれだけのようだな。
+606|Sig|Looks like someone's planted some onions here.|ここに植わってるのはタマネギか。
+607|Lun|Do you think there might be a coin in one of them?|タマネギの中にもコインが入ってるんでしょうか。
+608||How can we figure out which one of these onions has the coin in it?|このタマネギの中から、金属製のコインが埋め込まれたものだけを見つける方法はないだろうか？
+611||There are leaves sprouting out of the ground here. ^They look like onions.|うねのあちこちから葉がのびている。タマネギが植えられているようだ。
+615|Ali|There's quite a few cucumbers here.|あら、このうねにはキュウリがたくさん実ってるのね。
+616|Ali|Judging by the firmness, thickness, and length, they all look like pretty good specimens.|固さ、太さ、長さ、どれをとっても申し分ない立派なキュウリじゃない。
+617|Sig|Firm...thick...long...|固くて太くて長いキュウリ、か……。
+618|Sig|Hey, you want one of these cucumbers, Alice?|なあアリス、そのキュウリを１本やるからお願いを聞いてほしいんだ。
+619|Ali|Really? Sure.|え、もらっていいの？
+620|Sig|Cool, but... ^Can you, like...kind of slide it down into your cleavege and then take a bite...?|ああ、その代わり……そのキュウリを……胸で挟みながらかじって……。
+621|Ali|I'm not hungry anymore.|急に食欲が失せたわ。
+622|Sig|Yeah, I've lost my...appetite...too...|俺も急に煩悩が失せました……。
+623||There are a lot of cucumbers here.|キュウリがたくさん実っている。
+624|Lun|Oh! Look! The metal detector is reacting to this one!|シグマさん！キュウリに金属探知機が反応してます！
+625|Sig|Okay, can you grab that one then?|よし、そのキュウリだけ引き千切れるか？
+626|Lun|Right.|は、はい。
+627|Sig|Did any of the others cause any reaction?|他に反応があるキュウリは……。
+628|Lun|No, just this one. ^Here you go.|これだけですね。はい、これがさっきのキュウリです。
+629|Sig|Cucumber... ^Cucumber...|キュウリ……キュウリか……。
+630|Lun|These cucumbers are so long... ^Do you think there might be a coin in one of them?|キュウリって細長いですよね。この中にコインなんて入ってるんでしょうか？
+631|Sig|Maybe we should just go through one by one and bite into them?|ひとつずつもぎって、片端からかじっていくか？
+632|Lun|That's...not a good idea.|それは……無理です。
+633|Lun|There's got to be something we could use to make it easier...|なにか道具を使って、簡単に調べられるといいのですが。
+634||How can we figure out which of these cucumbers has the coin?|このキュウリの中から、金属製のコインが埋め込まれたものだけを見つける方法はないだろうか？
+637||There are some vines with cucumbers growing on them hanging off of the frame.|支柱に巻きつくようにのびたツタ。そのあちこちから、たくさんのキュウリがぶら下がっている。
+641||A waterfall runs down the rocks that go along the wall.|壁沿いに積み上げられた岩山から、滝が流れ落ちている。
+643|Lun|Wow, they even made a waterfall...|ビオトープの中に滝なんて作っちゃうんですね。
+644|Ali|Hold on...doesn't it look like there's something built into the rock wall behind the waterfall?|ちょっと待って。滝の奥の岩肌になにかが埋め込まれてるように見えない？
+645|Sig|Yeah, the walkway goes under it, doesn't it? ^I wonder what's back there?|足場も滝壺まで続いてるな。なにがあるんだ？
+646||It looks like there's something build into the rock wall behind the waterfall. ^We can't get to it, though.|滝の奥の岩肌になにかが埋め込まれているようだ。滝のせいで今は近づけない。
+647|Lun|Is there a way to...stop the waterfall or something?|この滝を止める方法はないんでしょうか？
+648|Ali|Stop the waterfall? ^How would we do that?|滝を止める？そんなのどうやって……。
+649|Lun|Well, this isn't a natural waterfall. I'm sure there's a way to adjust the flow.|これは誰かが作った施設ですから、水の流れくらい調節できるはずです。
+650|Ali|You've got a point. ^Let's have a look around, then.|なるほどね。じゃあ、水を止める方法がないかどうか調べてみましょう。
+651||There's something hidden behind the waterfall. ^If we can adjust the flow of water, we can probably have a look at it.|滝の奥の岩肌になにかが埋め込まれている。滝の流れを止めれば近づくことができそうだ。
+652|Lun|This is the stream that runs through the garden.|ビオトープを流れる川です。
+653|Lun|When it's "night," stars show up in it.|夜のあいだだけ、水面に星が現われるようですね。
+654||There are stars in the water.|水面に星が映っている。
+657|Ali|Hey, look at that...|あら？なにか水面に映ってるわね。
+658|Ali|Are these...^stars?|これは星……かしら？
+659|Lun|Maybe the idea was that when night falls, the stars come out?|夜になったから星が現われた。そういうことでしょうか？
+660|Ali|Hm...|うーん……。
+662|Ali|The stars showed up once "night" fell. ^I wonder if there's some significance to that...|夜になってから水面に映し出された星……なにか意味があるのかしら。
+663|Lun|What a nice stream...|ビオトープを流れる川ですね。
+664|Lun|It's too bad there aren't any fish.|残念ながら魚はいないみたいです。
+665||The stream that flows through the garden.|ビオトープを流れる川だ。
+668||So far I've found 1 star.|これまでに１つ、星を発見している。
+669||So far I've found 2 stars.|これまでに２つ、星を発見している。
+670||So far I've found 3 stars.|これまでに３つ、星を発見している。
+671||So far I've found 4 stars.|これまでに４つ、星を発見している。
+672||So far I've found 5 stars.|これまでに５つ、星を発見している。
+673|Sig|This star is...purple.|赤でもなく青でもない……紫色の星か。水面に紫色の星が映ってるな。
+674|Ali|It's so small and cute.|少し小さめの、可愛いサイズのお星さまね。
+675||A small, purple star.|少し小さめの紫色の星が水面に映っている。
+676|Sig|This one's blue.|水面に映ってるのは……青い星みたいだな。
+677|Ali|I feel like I could just reach out and grab it.|こう見てると、まるで両手でつかめそう。
+678|Sig|How romantic.|へえ、ロマンチックなことを言うんだな。
+679|Ali|Well, I _am_ a woman. ^It looks a little large for me to carry, though.|乙女ですもの。でも乙女が抱えるにしても、これは少し大きいわね。
+680||A slightly larger blue star.|少し大きめの青色の星が水面に映っている。
+681|Sig|This star is yellow.|黄色い星が水面に映ってるぞ。
+682|Ali|The size, shape, and color are all exactly what I'd expect from a star. ^I guess you could say this is a typical star.|私たちが思い浮かべる、普通のカタチ、普通の色。まさに普通って言葉が似合う星ね。
+683|Ali|I would say it's...mid-sized.|サイズも中くらいって感じよ。
+684||A mid-sized yellow star.|中くらいのサイズの黄色い星が水面に映っている。
+685|Sig|That star looks pretty green.|緑色の星だ。水面に緑色の星が映ってるぞ。
+686|Ali|That's a pretty small star. ^I'm impressed you even saw it.|かなり小さい星ね。よく見つけたものだわ。
+687||A very small green star.|かなり小さい緑色の星が水面に映っている。
+688|Sig|That star is definitely red.|赤い星が水面に映ってるな。
+689|Ali|The light is right underneath it. ^This is a big star.|その下にうっすらと見えるのは、例の照明ね。それにしてもかなり大きな星だわ。
+690||A very large red star.|かなり大きな赤色の星が水面に映っている。
+691|Ali|We're going to have to cross the water to get over there.|向こうのエリアへ移動するには、このボードウォークの上を歩いていけばいいのね。
+692|Lun|Please be careful. If you slip, you could fall into the stream.|足を滑らせて川に落ちないよう気をつけてくださいね。
+693||It's too dark to tell what's going on.|暗くてよくわからない……。
+694||It's really dark... I can barely see.|暗すぎて、ほとんど見えない……。
+695|Sig|It's too dark... ^Maybe I should go somewhere else.|暗いな……。他を探して見るか。
+696|Sig|I can't see anything...|まさに夜だな……。なにも見えん。
+697||It's too hard to see anything when it's this dark.|この暗さだと、よく見えないな。
+698||I think there's something here...but I can't really tell.|なにかあるようだ……。だがここからでは調べることができない。
+699||What is that? ^Maybe I should got take a closer look.|あれはなんだ？近くによって確かめてみるか。
+700||I can't see anything from here.|ここからでは調べられないな。
+701||There's something here. ^I need to get closer.|なにかある。近くによって確かめる必要がありそうだ。
+702||Hm... ^That's a ways away.|うーん……遠いな。
+703||A door.|扉がある。
+704|Sig|This is where we came in.|あそこから入って来たんだったな。
+705||The door we came in through.|俺たちが入ってきた扉だ。
+706||That's the door we came in through. ^No point going back.|俺たちが入ってきた扉だ。引き返しても意味がない。
+708||That's probably the exit. ^What do I need to do to get it open...?|出口と思しき扉。ここを開くには……。
+710|Ali|What are you doing?|シグマ、なにしてるの？
+711|Ali|Hurry up and unlock the door.|早くロックを解除しなさいよ。
+713||This is probably the exit.|出口と思しき扉がある。
+714||This is probably the exit. ^It's locked, of course.|出口と思しき扉。ロックがかかっていて開かない。
+715||This says "LOCK" on it, so it's probably the lock for this door.|扉の開錠装置のようだ。【LOCK】と表示されている。
+716|Sig|All right, let's open this door!|さて、扉を開くとするか。
+717|Ali|Yes, let's.|よろしく頼むわ。
+718|Lun|Please do!|お願いします！
+719|Sig|Here we go...|それじゃあいくぞ。
+720|Sig|Three... ^Two... ^One!|３……２……１！
+722|Lun|Hurry up, Sigma!|シグマさん、急ぎましょう！
+723|Lun|We've already got the key!|鍵はもう手に入れているはずです！
+724||A lock with a keyhole in it. ^I've got a key that I'm pretty sure goes in here.|鍵穴のついた開錠装置。これに合いそうな鍵を、俺はすでに持っている。
+725||This is probably the lock for this door. ^It's got a keyhole and everything.|扉の開錠装置のようだ。鍵穴がついている。
+726||There's nothing else in here.|中にはもうなにもない。
+728|Lun|This is a safe, right?|これは……金庫ですよね？
+729|Ali|It looks like one at least. ^There was a safe that looked like this in the crew quarters too.|ええ、そのようね。キャビンにも置いてあったわ。
+730|Sig|Let's see if we can get it open...|とにかく触ってみよう。
+731|Sig|Yes! ^It opened!|よし！開いたぞ！
+732|Lun|You did it!|やりましたね！シグマさん！
+733|Ali|Good job, Sigma.|シグマ、よくやったわ。
+734|Ali|Whoa, it opened again.|あら、また開いたわね。
+735|Lun|Is there something inside?|なにが入ってるのでしょうか？
+736||The safe is closed tight.|金庫の扉はかたく閉ざされている。
+737|Sig|Damnit... ^I just don't get it.|くそ、ダメだ……。わからん。
+740||There's no point to just guessing. ^I need a clue.|デタラメに入力しても無駄だろう。手がかりを探そう。
+741|Lun|There's a lot of stuff in here.|いろいろ入ってますね。
+742|Ali|Let's have a look at it, then.|ひとつずつ見ていきましょう。
+743|Ali|First off...|まずこれは……。
+744|Ali|This looks like a map.|マップのようね。
+745|Lun|On the upper left it says...^"FLOOR B."|左上に【FLOOR-B】――【Ｂ階】って書いてあります。
+746|Ali|The map we found in the crew quarters said "FLOOR A."|キャビンで手に入れたマップには【FLOOR-A】――/【Ａ階】と記されてたわ。
+747|Lun|So A is the top floor, and B is the bottom floor?|ということは、上の階のほうが【Ａ階】で、下の階のほうが【Ｂ階】ってことになりますね。
+748|Lun|I mean, I know we took the elevator _down_ to get here, so...|私たちはエレベータに乗って、このフロアに下りてきましたから……。
+749|Sig|Right.|確かにそうなるな。

@@ -1,0 +1,321 @@
+0|Um scanner USB que cabe na palma da mão.
+1|Dá pra ligar no notebook.
+5|Quando fui ver no notebook a imagem que ele tinha lido, aconteceu uma coisa inesperada...
+7|Quando fui ver no notebook a imagem que ele tinha lido, o resultado foi inesperado...
+8|Bom, passei o scanner no papel que tava na prancheta...
+9|...e ele leu as letras que tavam escritas...
+10|Então que tal ligar esse scanner no computador mais uma vez?
+11|Que computador? Aquele notebook?
+12|Isso. Acho que assim dá para passar para ele a imagem que o scanner leu.
+13|E depois de passar, o que é que eu faço?
+14|Não sei... ^Até aí eu não sei dizer...
+15|Um scanner USB que cabe na palma da mão. ^Ele leu as letras que tavam no papel da prancheta.
+16|Parece que, pra passar a imagem, preciso ligar ele no notebook.
+21|Sigma-san, parece que isto não é um pen drive.
+22|Hã?
+23|Acho que é um scanner, daqueles que cabem na palma da mão.
+24|Veja, atrás tem uma fenda bem fininha, não tem?
+25|Acho que, encostando esta parte no papel e deslizando, dá para ler as letras e os desenhos que estão nele.
+26|E, ligando isto na entrada USB de um computador...
+27|...dá pra passar pra ele as letras e os desenhos, né?
+28|Um scanner USB que cabe na palma da mão. ^Parece que ele lê letras e desenhos que tão no papel.
+30|Se eu achar um papel com alguma coisa escrita, talvez seja uma boa combinar os dois.
+33|Uma prancheta com um papel preso, onde tá escrito "TEST".
+38|Ei, Sigma, este "TEST" está escrito com caneta marca-texto, não está?
+39|Tá. ^Só que cada letra é de uma cor...
+40|Então talvez aquele "T" que aparecia na tela do notebook fosse isto aqui, lido por um scanner ou coisa assim.
+42|Hã? ^Como assim?
+43|É que, às vezes, o scanner não reconhece letras escritas com marca-texto.
+44|Talvez, por causa da combinação daquele scanner com a caneta, as letras em azul, amarelo e rosa tenham sumido.
+45|E por isso só sobrou o "T" verde...?
+46|Não sei, mas é bem possível.
+47|A Phi falou que, às vezes, o scanner não reconhece letras escritas com marca-texto.
+48|Então talvez aquele "T" que aparecia no notebook fosse o "TEST" desta prancheta, lido pelo scanner.
+56|Tem um papel preso nesta prancheta.
+57|Está escrito "TEST".
+58|Cada letra é de uma cor.
+59|A primeira, o T, é verde. A segunda, o E, é azul...
+60|A terceira, o S, é amarela... e a última, o T, é cor-de-rosa.
+61|Parece que todas foram escritas com caneta marca-texto...
+63|Cada letra de "TEST" foi escrita com um marca-texto de cor diferente.
+68|Tem um papel preso na prancheta. São quatro linhas, cada uma com quatro números...
+69|As cores dos números estão todas misturadas.
+70|Verde, azul, amarelo, rosa...
+71|Só que todos parecem ter sido escritos com algum tipo de marca-texto...
+72|Hum... ^Marca-texto, é...?
+73|Tem um papel preso na prancheta. ^Nele tem um monte de números escritos com marca-texto de quatro cores...
+75|Falando nisso, a Phi falou que, às vezes, o scanner não reconhece letras escritas com marca-texto...
+77|Que saudade disto. ^É um transferidor.
+78|É para medir ângulos.
+79|Tem uma linha vermelha a 30 graus da marca dos 90.
+80|O que será esta linha vermelha...?
+81|Não quer dizer para ajustar alguma coisa neste ângulo?
+82|Um transferidor. ^Tem uma linha vermelha a 30 graus da marca dos 90.
+83|Talvez queira dizer pra ajustar alguma coisa neste ângulo.
+88|É um compasso. ^Tem uma ponta de metal numa perna e um grafite na outra.
+89|Será que é pra fazer alguma coisa com ele?
+90|Desenhar um círculo, talvez?
+91|Onde?
+92|Em algum lugar... Acho que num papel...
+93|Um círculo de que tamanho?
+94|Não sei... ^O raio eu não sei dizer.
+95|Se ao menos soubéssemos em que ângulo abrir as pernas dele...
+96|Um compasso. ^Será que é pra desenhar um círculo em algum lugar? ^Mas em que ângulo eu tenho que abrir as pernas dele?
+97|Um compasso. ^Será que é pra desenhar um círculo em algum lugar? ^Mas em que ângulo eu tenho que abrir as pernas dele?
+98|Se eu achar alguma coisa que sirva de referência pro ângulo, talvez seja uma boa combinar os dois.
+101|Um compasso com as pernas abertas em 60 graus, medidos com o transferidor.
+102|Bom... ^O problema é saber onde eu desenho um círculo com isto...
+103|Seria bom se houvesse em algum lugar uma marca mostrando o centro.
+104|Uma marca mostrando o centro...
+105|Um compasso com as pernas abertas em 60 graus, medidos com o transferidor. ^Uma das pernas tem uma ponta de metal.
+106|Um compasso com as pernas abertas em 60 graus, medidos com o transferidor.
+107|Será que não tinha em algum lugar uma marca pra fincar a ponta de metal?
+110|A alavanca que ficava naquele aparelho com "ON/OFF" escrito. ^A Phi falou que ela parecia servir pra alguma coisa...
+112|Sigma, essa alavanca não dá para pôr ali?
+113|Ali? Ali onde...?
+114|Ali é ali.
+115|Uma alavanca. ^Se é pra pôr ela em algum lugar...
+116|O que é este negócio em forma de anel...?
+117|É grande pra caramba...
+118|Não será para pôr na cabeça?
+119|E pôr na cabeça pra quê?!
+120|Isso não é uma peça de alguma máquina?
+121|Talvez dê para pôr ali...
+122|Um objeto gigante em forma de anel... ^Parece uma peça de máquina.
+123|Um objeto gigante em forma de anel... ^Parece uma peça de máquina. ^Será que dá pra pôr em algum lugar...?
+125|Mas que combinação de cores medonha, hein...?
+126|O que é este troço estranho...?
+127|Não é uma raiz de árvore?
+128|Existe raiz de árvore com uma cor sinistra destas?!
+129|A cor não deve ser natural. ^Acho que pintaram depois.
+130|Que mau gosto...
+131|Concordo...
+132|E aí, o que é que eu faço com isto...?
+133|Bem que eu queria levar de lembrança pra casa, mas com certeza iam me pegar na alfândega...
+134|Não é para... instalar em algum lugar?
+135|Instalar...?
+136|Isso. Naquela máquina ali.
+137|Uma raiz de árvore com as cores do arco-íris. ^Tá guardada numa caixa de vidro.
+138|A Luna falou alguma coisa do tipo "não é para instalar naquela máquina ali?"...
+143|A chave que tava no cofre. ^Com ela, deve dar pra abrir a porta de saída...
+147|Parece a mesa de controle deste lugar. ^Tem um monte de monitores e teclados, um do lado do outro.
+151|É uma caixa de papelão.
+152|Dentro dela... ^hum... ^parece que tem um monte de máquinas complicadas.
+153|Dá pra usar?
+154|Não, não sei direito que máquinas são...
+155|Tem uma caixa de papelão aqui.
+156|Parece que tá cheia de máquinas, mas não sei pra que elas servem.
+157|Uma caixa de papelão. ^Não tem nada que pareça útil dentro.
+160|Uma caixa de papelão... ^Se nos cobrirmos com isto, talvez os inimigos não nos achem.
+161|Do que você tá falando...?
+163|É papelão. Parece que são caixas dobradas, amarradas com fita PP.
+164|Fita PP?
+165|É uma fita de amarrar, feita de polipropileno.
+166|Caixas de papelão dobradas. ^Tão amarradas com uma tal de fita PP.
+168|Pi, pi, piriri!
+169|Ugh... a minha barriga...
+170|Até que você sabe brincar, hein?
+171|Q-Que saco!
+173|Uma pasta...
+174|Peguei a pasta e abri pra ver...
+175|...mas todas as páginas tavam cobertas de fileiras de símbolos difíceis, e não consegui entender nada.
+176|Tinha outras pastas, mas eram todas iguais... ^Nenhuma parecia servir de pista.
+177|Uma pasta. ^As páginas tão cobertas de um monte de símbolos sem sentido.
+180|Tem alguns livros aqui.
+181|Uns livros técnicos e isto aqui... é um romance?
+182|Hum... ^Não parece ter nada escrito que sirva de pista.
+183|Tem alguns livros aqui. Não parece ter nada de importante escrito neles.
+184|Tem alguns livros aqui, mas não vejo nada escrito que pareça útil.
+185|Ei, Luna, você pode ler um pouco deste livro aqui?
+186|Está bem.
+187|Então... Aham.
+188|"Era uma noite sem lua. Justamente por estar tão escuro que não se via nem o rosto um do outro, achei que podia expor este corpo impuro diante daquele homem."
+189|"Levantei de uma só vez a barra da camisola e.........
+190|Mió!"
+191|Mió?
+192|I-I-Isto... ^isto é um romance indecente! ^O que você está me fazendo ler, Sigma-san?!
+193|Ah, não... ^é que... ^Por que é que tem um negócio desses aqui...?
+194|Não se faça de bobo! ^Você sabia e me fez ler de propósito, não foi?!
+195|Os homens são uns lobos! ^São assustadores! ^São indecentes! ^Não chegue perto de mim!
+196|Phi, por favor, me defende aqui...
+197|Desculpe, mas não. ^Resolva você mesmo.
+198|P-Poxa...
+199|Tem alguns livros aqui. ^Talvez um dia eles sejam úteis, mas agora acho que não preciso deles.
+200|Tem alguns livros aqui. Não tem nada de importante escrito neles.
+201|Mas o que será aquilo ali, afinal?
+202|Não é um polvo?
+203|Que polvo gigante, hein?!
+204|É, nem numa vida inteira eu conseguiria comer tudo.
+205|Não come, não...
+206|Escutem... ^hum...
+209|Aquele aparelho... talvez seja um reator de antimatéria.
+210|A-Antimatéria? Aquela... da bomba...?
+211|Sim. ^É a aniquilação, o mesmo fenômeno que faz a bomba de antimatéria funcionar.
+212|Acho que a Phi-san entende bem mais disso do que eu...
+213|Não é que eu entenda muito. ^Só sei o que é de conhecimento geral.
+214|Conhecimento geral, sei...
+215|Enfim, se isto for o que a Luna disse, dentro daquele aparelho grotesco...
+216|...a matéria e a antimatéria, provavelmente átomos de hidrogênio e de anti-hidrogênio, estão se chocando e reagindo.
+217|E a massa que se perde nessa hora é convertida em energia...
+218|Ah, espera aí! ^Não quero saber dessa conversa complicada!
+219|Resumindo, aquele monstro em forma de polvo é uma máquina que usa a tal da aniquilação, né?
+220|Mais do que uma máquina, é um motor. ^No mesmo sentido de motor a vapor e motor de combustão interna.
+221|Talvez toda a energia deste prédio venha daquele senhor polvo roxo.
+222|Então deste lado do vidro... este lugar onde a gente tá agora...
+223|...é a sala que regula o funcionamento daquele senhor polvo. ^Ou seja, a sala de controle do motor de aniquilação, não acham?
+224|Tem um polvo do outro lado do vidro. ^Parece que é um gerador de energia chamado reator de antimatéria.
+225|Aliás, Luna, é verdade mesmo que aquele monstro em forma de polvo é um reator de antimatéria?
+226|Sim, acho que não há dúvida.
+227|Como você sabe?
+228|É que o meu pai é técnico de reatores de antimatéria. ^Uma vez, ele me mostrou uma foto...
+230|Ele não vai explodir, vai?
+231|Não, acho que não há perigo.
+232|A não ser que aconteça alguma coisa muito grave...
+233|Que coisa muito grave...?
+234|Bem...
+238|Não mexe mais. Deve ser porque uma das alavancas saiu.
+239|Tentei pôr de volta a alavanca que saiu, mas... não adiantou.
+240|Parece que não dá mais pra pôr esta alavanca aqui.
+241|A alavanca saiu. ^Não tem mais como mexer.
+242|Ei, Sigma, parece que esta alavanca se move.
+243|É mesmo...
+244|Em cima está escrito "OFF", e embaixo, "ON".
+245|"OFF" e "ON"... Desligado e ligado...
+246|S-S-S-Sigma-san! ^O que você está fazendo?! ^Não pode quebrar!
+247|Não, não é isso, eu não quebrei! ^Ela saiu sozinha!
+248|É verdade...?
+249|É...
+250|Ei, mais importante: esta alavanca que caiu não parece servir para alguma coisa?
+251|Servir... pra alguma coisa?
+252|Opa, a tela ficou azul.
+253|Isto é...
+254|Ah, o que aparece na tela...
+255|Mudou...
+256|Vou ligar isto mais uma vez.
+257|Hum. ^Parece aquela tal senha.
+258|A que se digita no painel do cofre, né...?
+259|Provavelmente...
+260|Ué? ^Mas é estranho...
+261|Isto são os números que estavam no papel da prancheta, lidos pelo scanner, não são?
+262|Mas na tela só aparecem quatro números...
+263|Seguindo as setas, dá pra ler 7, 2, 1, 3...
+264|Na tela aparecem quatro números verdes. Dá pra ler 7, 2, 1, 3.
+265|Entendi, então é isso mesmo...
+266|O que estava escrito com marca-texto azul, amarelo e rosa não foi reconhecido pelo scanner e sumiu.
+267|Só o que estava em verde foi reconhecido, e então...
+268|O que é que você tá resmungando aí sozinha, desde agora há pouco?
+269|Não é nada. ^Não se preocupe.
+271|Enfim, aqui aparece 7, 2, 1, 3, em verde.
+272|Talvez isto seja algum código.
+273|Alguma coisa em que se digita um código de quatro números... Isso não lembra nada a você?
+274|Se me lembra alguma coisa... ^Hum, deixa eu ver...
+275|Talvez a pista seja a cor verde.
+276|Na tela aparece 7, 2, 1, 3, em verde. ^Será algum código?
+277|Ué? ^Que estranho...
+278|O que foi?
+279|Olhe bem para esta imagem. ^A prancheta que nós pegamos ainda está aparecendo aí.
+280|Ah, é verdade...
+281|Então isto não é uma imagem ao vivo?
+282|Quer dizer que não é a câmera de cima que tá mostrando como tá aqui agora.
+283|V-Vocês... estão bem da cabeça?
+284|Nós não estamos aparecendo aí. ^É evidente que não é uma imagem ao vivo.
+285|Ah, agora que você falou...
+286|É verdade... ^Tem razão...
+287|Ei, ei, prestem mais atenção, por favor...
+288|Na tela aparecem dois montes de caixas de papelão dobradas.
+289|Não é uma imagem ao vivo, parece que foi gravada antes.
+290|Será que esta imagem é da câmera que está ali em cima?
+291|Dois montes... de caixas de papelão dobradas...
+292|É verdade, são iguais aos que estão atrás de nós.
+293|Hum...
+294|Escutem... ^Entre as caixas da esquerda e a parede, não parece que há alguma coisa encostada?
+295|É mesmo... ^Tem alguma coisa...
+296|Certo, vamos examinar.
+298|Parece que tem alguma coisa entre as caixas e a parede...
+299|Na tela aparece um "T".
+300|Na tela aparece um "T". ^Tô curioso com esse negócio ligado do lado direito do notebook...
+301|Um notebook...
+302|Tem alguma coisa aparecendo na tela.
+303|É a letra "T"...
+304|"T"... Um "T"...
+305|Aliás, Sigma-san, tem alguma coisa ligada do lado direito do notebook.
+306|É. ^Parece um pen drive.
+307|Hum...? ^O que aparece na tela mudou.
+308|Será que é porque eu arranquei o negócio que tava ligado?
+309|Tem uma câmera em cima do notebook.
+311|Tem uma câmera em cima do notebook...
+312|Ei, Gitarô!
+313|Isso não é aquele monstrinho que é um globo ocular com corpo. É uma câmera.
+314|Tem uma câmera instalada em cima do notebook.
+315|A energia já chegou. ^Acho que não preciso mais mexer nisto.
+316|O que é isto...?
+317|É cheio de canos para todo lado.
+318|Na parte de cima, à direita, dentro da moldura vermelha, tem uma alavanca com listras amarelas e pretas.
+319|E, logo abaixo dela, está escrito "Power"...
+320|Então isto é o encanamento da eletricidade ou coisa assim?
+321|Talvez dê para mudar o caminho da eletricidade girando as alavancas que há em alguns pontos.
+322|E o que acontece se mudar...?
+323|Não sei, até aí eu não sei dizer...
+324|Como está escrito "Power", deve ser para mandar energia para algum aparelho.
+325|Hum... ^Então, sem perder tempo...
+326|Espere. ^Não se apresse. ^Olhe embaixo de onde está escrito "320".
+327|Ah, a alavanca...
+328|Está faltando...
+329|Acho que, assim, não adianta mexer em nada. Primeiro, precisamos pôr uma alavanca embaixo do "320"...
+330|Ei, você já está com tudo pronto.
+331|...Hã?
+332|Isso que você está segurando na mão. ^Acho que encaixa direitinho.
+333|Vamos, ponha ali.
+334|Alavanca... ^Será que essa alavanca...?
+336|Hum... ^Esta alavanca vai aqui...
+337|Beleza. ^Encaixei.
+338|Parece o encanamento da eletricidade. ^Falta a alavanca que fica embaixo do "320".
+339|Sigma-san, aquilo que você achou agora há pouco não encaixaria direitinho aqui?
+340|"Aquilo"... de agora há pouco?
+342|A Luna falou que aquilo que eu achei agora há pouco parecia encaixar direitinho aqui...
+344|Será que não tem em algum lugar desta sala uma alavanca que sirva aqui?
+347|Ah, falando nisso...
+348|Falando nisso, o quê?
+349|Acho que vi por ali uma alavanca igual a estas que estão aqui...
+350|Por ali onde?
+351|Perto de onde está o notebook.
+352|Parece o encanamento da eletricidade. ^Falta uma alavanca.
+353|A Luna falou que viu perto do notebook uma alavanca igual às que tão aqui...
+354|E aí, o que eu faço com este aparelho...?
+355|O manual estava caído bem ali.
+356|Segundo ele, este aparelho funciona com uma coisa diferente da eletricidade comum...
+357|...Hã?
+358|Parece que ele usa um sistema em que a energia passa por um líquido especial.
+359|Bom, deixando os detalhes de lado...
+360|Enfim, parece que é só mexer nas alavancas dos canos para regular a passagem do líquido.
+361|Por exemplo, digamos que você gire para a esquerda a alavanca mais alta da direita.
+362|Então todo o líquido lá de cima, que é de 240 unidades, vai para o cano da esquerda.
+363|Girando para a direita, é claro que é o contrário... As 240 unidades vão todas para o cano da direita.
+365|E se eu deixar a alavanca no meio...?
+366|Aí vai metade de 240 para cada lado... São 120 unidades para o cano da esquerda e 120 para o da direita.
+367|E estes "?" que aparecem embaixo?
+368|São os valores que cada cano tem que atingir na ponta.
+369|Onde há três "?", o número tem três algarismos. Onde há dois "?", tem dois...
+370|...e, onde só aparece um "?", tem um algarismo. Parece que é isso que eles indicam.
+371|E o que começa com 3...?
+372|Acho que quer dizer que o algarismo das centenas é 3.
+373|Então "?4?" ^quer dizer que o das dezenas é 4... ^e "??5", que o das unidades é 5...
+374|Isso mesmo.
+375|Ah, hum, então, resumindo, é o seguinte, né?
+376|"Descobrir o número da ponta de cada cano e regular as alavancas pra que chegue ali essa quantidade de líquido."
+377|Sim, é isso.
+378|E, quando terminar de regular...
+379|Parece que é só baixar a alavanca de listras amarelas e pretas, assim.
+380|Saquei. Aí ele mostra se tá certo ou não.
+381|Bom, era isso que eu tinha para explicar.
+382|Só mais uma coisa, para terminar...
+383|Parece que este líquido só corre de cima para baixo.
+384|No manual estava escrito para tomar cuidado com isso, porque ele nunca volta de baixo para cima.
+385|Tá bom. ^Enfim, vamos tentar!
+386|Beleza, perfeito!
+387|Sigma-san, Phi-san, vejam! O aparelho do lado...!
+389|Parece que... a energia chegou.
+390|Não dá... ^Não sei.
+74|Tem um papel preso na prancheta. ^Nele tem um monte de números escritos com marca-texto de quatro cores...
+85|Talvez queira dizer pra ajustar alguma coisa neste ângulo.
+100|Se eu achar alguma coisa que sirva de referência pro ângulo, talvez seja uma boa combinar os dois.

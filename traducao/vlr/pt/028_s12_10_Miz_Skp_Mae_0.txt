@@ -1,0 +1,61 @@
+0|Acho que eu vou com a Alice, pela porta ciano.
+1|Phi, Alice, tudo bem?
+3|Entendido.
+4|Então eu e o Quark vamos com a Luna.
+5|Por mim, tudo bem.
+6|Com a Luna-san eu fico tranquilo...
+7|Por mim também, sem problemas.
+8|É só entrar na porta amarela, não é?
+9|Então a Clover-san e eu vamos com o Tenmyouji-san pela porta magenta...
+10|Não vou... com a Alice.
+11|Não está contente comigo?
+12|Contente, não. Tô é com medo.
+13|Por quê?
+14|Não é óbvio?
+15|É que você... tá caindo aos pedaços.
+16|O-Ora, sua...!
+17|Pois saiba que eu, mesmo com esta aparência...!
+22|Ei, a gente não tem tempo!
+23|Vamos!
+24|Grr...
+25|Clover, depois você vai ouvir tudinho sobre as minhas façanhas...
+26|Tá, tá...
+32|É só um... corredor?
+33|Na porta estava escrito "CABIN AREA".
+34|Como o nome já diz, deve ser uma área de alojamento.
+35|As portas dos dois lados são numeradas.
+36|Não seriam os quartos 1, 2, 3 e 4 do alojamento?
+37|Hum...
+38|Vamos abrir um pra ver.
+39|É isso mesmo.
+40|De qualquer lado que se olhe, é um quarto de alojamento.
+41|Um lugar pra alguém dormir, então?
+42|Sim...
+43|Mas... "alguém"... quem?
+44|É simples demais para ser quarto de hóspedes...
+45|Funcionários, operários, trabalhadores...
+46|Enfim, deve ser para quem trabalha neste lugar.
+47|Que tipo de trabalho?
+48|Não sei.
+49|Não pergunte para mim.
+50|Para começar, não sei nem para que serve este lugar.
+51|Para que será que ele foi construído...?
+52|Será uma mina de carvão...?
+53|Hum...
+54|Ou uma plataforma de petróleo...
+55|Não sei...
+58|O que será que tem no fim deste corredor?
+59|Vamos ver?
+60|Vamos.
+62|Tá trancada.
+63|Então só dá para seguir em frente se acharmos um jeito de abrir.
+64|Provavelmente...
+67|Beleza!
+68|Vamos nos dividir e examinar os quatro quartos!
+69|O Zero falou que depois das portas cromáticas tem um cartão-chave pra abrir a tal Sala AB.
+70|Pode estar escondido em algum destes quatro quartos.
+71|Então... mãos à obra!
+72|Ao meu comando, a Phi e a Alice se mexeram.
+73|A Phi correu para o quarto 4, e a Alice, para o quarto 2.
+2|Sim.
+61|Não dá...

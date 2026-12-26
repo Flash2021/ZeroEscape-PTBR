@@ -1,0 +1,317 @@
+0|淳平|The hallway goes to the left.|通路が奥に伸びてるな。
+1|八代|But I don't see any doors.|でも、扉ひとつ見当たらないわよ。
+2|セブン|Guess we just need to keep goin'...|道なりに進むしかねぇか……。
+3|淳平|Right, let's go.|だな。行こう。
+4||It turned left twice before they saw the elevator.|それから２度、左折を繰り返すと、突き当たりにエレベータが……。
+5|セブン|An elevator.|エレベータか。
+6|淳平|Just what we need. Let's take this to C Deck.|ちょうどいい。こいつに乗ってCデッキまで行こう。
+7||In silence, they jogged up to it.|淳平たちは迷わず、そのエレベータの中に駆け込んでいった。
+8||Junpei pushed the "C" button.|『Ｃ』のボタンを押す。
+9||The elevator motor ground away, and before long they found themselves once again on C Deck.|エレベータは速やかに上昇を始め、まもなくＣデッキへと到着した。
+10||The door opened, and they stepped off.|扉が開く。^外へと転がり出る。
+11|*|⑳C5│Passed through C21⑳C0|⑳C5│Ｃ２１を通った⑳C0
+12|*|⑳C5│Passed through either A21 or B21⑳C0|⑳C5│Ａ２１またはＢ２１を通った⑳C0
+13|*|⑳C5│Go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+14|淳平|...Huh?|……ん？　
+15||They'd expected to find 4 other people waiting for them. ^There were none.|あたりを見まわしてみたが、待っているはずの他の４人の姿が見当たらなかった。
+16|淳平|No one's here.|誰もいないな。
+17|セブン|Where did they go...?|どこに行っちまったんだ、あいつら……。
+18|八代|I have no idea...|さあ～。
+19||Lotus shrugged.|八代が肩をすくめて見せる。
+20||Something in the pit of Junpei's stomach stirred.|なんだか嫌な予感が……した。
+21|淳平|...|…………。
+22||He tried to forget the feeling, and took off down the long hallway before him.|それを振り払うように、淳平は長い直線通路へと飛び込んでいった。
+23|セブン|H-Hey! Junpei!|あ、おい淳平！　
+24|八代|We should follow him.|私たちも行きましょ。
+25||Seven and Lotus followed at a run.|セブンと八代も、あとを追ってくる。
+26|八代|Let's go.|行きましょ。
+27|セブン|Yeah.|おう。
+28||Junpei, Lotus, and Seven nodded at one another, and took off running down the long hallway in front of them.|淳平たち３人はうなずきあい、長い直線通路へと飛び込んでいった。
+29||They ran, and ran, and ran.|走る――。^走る――。^走る――。
+30||The hallway seemed endless.|どこまでも続く直線通路をつらぬくように駆け抜けていく。
+31|淳平|I know where we need to go...|……目的地はすでに決まっている。
+32|淳平|The door behind the central staircase...|大階段の裏手にある１枚の扉――。
+33|淳平|There was a [Sun symbol] on the keyhole of that door...|あの扉の鍵穴には[太陽のマーク]が刻まれていた。
+34|淳平|And I happen to have the [Sun key] in my pocket right now.|そして今、俺のポケットの中にはさっきの部屋で手に入れた[太陽の鍵]がある。
+35|淳平|...This should open that door.|……これを使えば、あの扉を開くことができるはず。
+36||That was why they ran for the central staircase.|だからこうして、大階段を目指して走っているのだ。
+37||They had run for quite some time when they arrived at the door that ended the hallway.|走り続けることしばし……。
+39|*|⑳C5│Passed through C21⑳C0|⑳C5│Ｃ２１を通った⑳C0
+40|*|⑳C5│Passed through either A21 or B21⑳C0|⑳C5│Ａ２１またはＢ２１を通った⑳C0
+41|*|⑳C5│Go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+42||Junpei stopped.|立ち止まる。
+43|淳平|*Pant* *Pant* All right, time to open this.|はぁ……はぁ……。よし。開けるぞ。
+44||He laid his hand on the doorknob, his breathing heavy--|肩で息をしながら、ノブに手をかけ……
+45||Seven laid a hand on his arm.|……ようとしたところで、セブンにがっしりと腕をつかまれた。
+46|セブン|Hold on a sec there.|ちょっと待て。
+47|淳平|Huh?|ん……？　
+48|セブン|We don't have the key for this one yet, right?|ここの鍵は、まだ手に入れてないぜ？　
+49||There is the ⑳f1.Jupiter symbol⑳f0. engraved over the keyhole.|ドアの鍵穴のところには『木星のマーク』が刻まれている。
+50|淳平|That's...|これは……。
+51|八代|Oh, it's the Jupiter symbol?|木星のマークでしょ？　
+52||Seven was right. They had no Jupiter key.|確かに、淳平たちはそれに該当する鍵を見たことがなかった。
+53|淳平|Then we can't open this door...|じゃあ、この扉は開かないっていうのか……？　
+54|八代|Unfortunately, no, we can't.|残念だけど、そうなるわね……。
+55|淳平|Geez... The Sun door's gotta be just on the other side of this, you know...?|そんな……。太陽の鍵穴がある扉は、もうすぐそこなんだぜ……？　
+56|淳平|We can't just stop--|こんなところで――
+57||Frustrated, he twisted the doorknob.|淳平はあきらめ切れずにノブをつかんだ。
+59||The door opened.|わずかにドアが開いた。
+60|淳平|...Hey! It opened!|おい……！　開いたぞ……！　
+61|セブン|What...?|なんでだ……！？　
+62|八代|The others must have found the [Jupiter key].|他の４人が、どこかで[木星の鍵]を見つけてきたのかもしれないわ。
+63|淳平|Well, what are we waiting for?!|とにかく――行ってみよう！　
+64||As he spoke, he shoved the door the rest of the way open.|淳平は力強くそう告げて、勢いよくドアを開け放った。
+65||The Jupiter door was already unlocked.|ここの鍵――[木星の鍵]はすでに開いている。
+66|淳平|Let's go!|行くぞ！　
+67|セブン|Yeah!|おう！　
+68||Junpei grabbed hold of the doorknob and threw it open.|淳平はノブをつかむと、勢いよくドアを開け放った。
+69||They rushed through--|３人……広いホールの中に向かって次々と飛び込んでいく。
+70||And stopped cold.|次の瞬間――。^淳平の視界に信じがたい光景が飛び込んできた。
+71|淳平|Wha--?!|なっ――
+72||The terrible scene before them made their blood run cold.|淳平は我が目を疑った。
+73||3 people lay dead on the floor, covered in blood.|そこには血まみれになった３人の体が転がっていたのだ。
+74|淳平|W-Why...|なん、で…………。
+75||Junpei felt a cold sweat trickle down his spine.|戦慄が背筋をつらぬくように駆け抜けていく。
+76|淳平|...|…………。
+77||He couldn't breathe. ^His legs shook.|息ができない。^足がガクガクと震えた。
+78||His body felt cold, deathly cold...|体中が冷気に包まれて今にも凍えそうだ。
+79||...But his blood was boiling hot.|だがその一方で、全身を駆けめぐる血潮は沸き立つように熱かった。
+80||He could feel his mind begin to fade...|たちまち頭の中が白く染まっていく……。
+81|淳平|...|………………。
+82||He couldn't think, he couldn't concentrate... ^His mind was...blank...|なにも考えることができない。^なにも……。^なにも……。
+83|セブン|Wh-What the hell...|な……なんてことだ……。
+84|セブン|What the hell happened...?|一体……なにがあったっていうんだ……。
+85||Seven's voice was weak and broken.|セブンがボソボソと錆びた言葉を吐く。
+86||He edged toward the bodies, his movements stiff.|ミシミシと関節をきしませるようにして、彼は３人のもとへと近づいていった。
+87|セブン|Clover...|四葉……。
+88||He bent down over Clover, and pressed his fingers to her wrist.|四葉のかたわらにしゃがみ込む。^首筋に手を添え、脈を取った。
+89|セブン|Nothing... She's dead...|ダメだ……。死んでる……。
+91|八代|!|……っ！！　
+92||Suddenly, Lotus moved.|八代が突然動いた。
+93||Before he understood what was happening, her hand was in Junpei's vest pocket.|淳平の着ていたベストのポケット。^その中へといきなり手を突っ込んできたのだ。
+94|淳平|H-Hey! What're you doing?!|お、おい！　なにすんだよ！　
+95||He leapt back--|淳平はとっさに飛びのいた。
+96||Lotus looked up at him, terrified.|八代が答える。^顔面をガチガチにこわばらせて……。
+97|八代|The key! Give me the [Sun key]...!|鍵よ……！　[太陽の鍵]を貸して……！　
+98|淳平|W-Why...?|ど、どうして……。
+99|八代|Why do you think?! We have to get out of here before the murderer comes back!|決まってるでしょ！　犯人が戻ってくる前に、逃げるのよ！　
+100|淳平|The...murderer...?|はん……にん……？　
+101||The murderer... ^The murderer...|犯人……。^犯人……。
+102||Once again, Junpei looked at the dead bodies.|淳平はふたたび死体のほうへと目を向けた。
+104|淳平|Santa...^Clover...^and Ace...|サンタ……。^四葉……。^一宮……。
+105|淳平|3 people... 3 dead bodies...|３人……３つの、死体……。
+106|淳平|That means that the person who had killed them was...|ということは……この３人を殺した……犯人は……。
+107|淳平|...|……………………。
+108|淳平|No... No, it can't be true.|そんな……。嘘だろ……。
+109|八代|Give it to me!|貸して！　
+110||Before Junpei could react, Lotus dove back into his pocket, and came out with the key.|茫然としているあいだに、八代に鍵を奪われた。
+111|八代|Let's go!|さあ、行くわよ！　
+112||Without waiting for Seven or Junpei, she ran, straight for the central staircase.|彼女はそう言って、大階段の裏手に向かって駆けていった。
+113||They followed.|セブンがそのあとを追う。
+115|淳平|...!|……っ。
+116||Junpei shut his eyes and swallowed his emotions. ^Mourning would have to wait.|強い未練を断ち切るように、まぶたをぎゅっとつむって、ふたりの背中を追い駆けた。
+117||Soon they stood in front of the door.|目的のドアの前につく。
+118|八代|Open...!|これで……！　
+119||Lotus shoved the [Sun key] into the keyhole--⑳n⑳N|八代が[太陽の鍵]を鍵穴に挿し込み、⑳n⑳N
+120||And twisted it, hard.|それを素早くひねった。
+121||But...|ところが……。
+122||...|……………………。
+123|八代|Wh...Why...|な……なんで……。
+124|セブン|What happened?|どうしたんだ……？　
+125|八代|Nothing... Nothing happened! I didn't feel it unlock!|手ごたえがないのよ……。開錠の手ごたえが……。
+126|セブン|Oh no... Is it the wrong key?|そんな……。鍵が合わないっていうのか？　
+127|八代|I don't know... Maybe...|わからないけど……。もしかして……。
+128||Lotus sighed, defeated, and leaned against the doorknob.|言いながら、八代はノブに手をかけた。
+129||She felt it twist--|それをひねり、静かに引き寄せる。
+131||A small gap appeared between the door and the frame.|ドアと壁のあいだに細い隙間が生まれた。
+132|八代|It's...open...|開い……た……。
+133|セブン|What the hell is this?!|どういうことだ……？　
+134|八代|You mean...the door was already unlocked...?|どういうこともなにも……。鍵はあいてたってことよ。
+135|セブン|Why?|なぜ……？　
+136|八代|How would I know that?|知らないわよ、そんなの……。
+137|セブン|...|…………。
+138|八代|Whatever. Let's just go.|とにかく、先に進んでみましょう。
+139||Lotus took a deep breath and slowly opened the door the rest of the way.|八代は緊張の色を浮かべながら、ドアをゆっくりと開いた。
+140||They stepped inside.|そして中へ――。
+141||In front of them was another hallway.|踏み込むとそこには通路がのびていた。
+142||It stretched out toward the bow of the ship.|船首のほうに向かってまっすぐ続いている。
+143|淳平|...!|…………っ。
+144||They began to run.|淳平たちは走った。
+145||Faster and faster they ran, trying desperately to reach the end of the hallway.|ただひたすらに、がむしゃらに、突き当たりを目指して一心不乱に駆け抜けていった。
+146||A few seconds later, they were there.|ものの数秒と経たずに通路の最果てへと達した。
+147||In front of them stood a massive metal door.|眼前には大きな鉄の扉が立ちはだかっている。
+148|淳平|*Pant* *Pant* *Pant*|はぁはぁはぁ……。
+149||They were all breathing heavily as Junpei spoke.|息を切らして淳平は言った。
+150|淳平|What the hell is this door?!|なんだよ、この扉は……。
+151|淳平|I can't see anything that looks like a doorknob or switch or lever or card reader or...or...or anything!|ノブも取っ手もスイッチもレバーもカードリーダーも鍵穴さえ付いてないぞ。
+152|淳平|How the fuck are we supposed to open this?!|一体どうやって開けっていうんだ……！　
+153|セブン|We don't have a choice. We're gonna have to go back.|仕方ねえ……。引き返すしかねえか……。
+154|八代|No! ⑳f2.No⑳f0.! I'm not going back there! There's a ⑳f2.murderer⑳f0. back there!|嫌よ！！　殺人鬼のいるところになんて戻りたくないわ！！　
+155||There was more stark terror in Lotus's voice than authority. She was almost begging.|八代は火を吐くように烈々と叫んだ。
+156|セブン|But I don't see any other doors...|だが……。他に開きそうなドアは見当たらねえしな……。
+157||As he spoke, Seven stepped toward the door in front of them, as if to illustrate that it was the only door.|言いながら、セブンが目の前の扉に向かって近づいていく。
+159|八代|No way...|うそ……。
+160|淳平|I-It opened by itself...|ひ、開いた……。勝手に開いたぞ……。
+161|八代|It's an automatic door...?|自動ドアだったってこと……？　
+162|セブン|Look, guys, I've got a really bad feeling about all this.|おいおい……なんだか嫌な予感がするぜ……。
+163|セブン|The other doors were already unlocked, and this one's automatic...|鍵があいてたり、自動ドアだったりよ……。
+164|セブン|We haven't seen anything like this before...|こんなこと今までにはなかったじゃねえか……。
+165|淳平|Bad feeling...?|嫌な予感だって……？　
+166|淳平|Ha, hahaha...|は、ははは……
+167||How could their situation possibly get worse? ^3 people were already dead!|嫌な予感もなにもない。^――すでに３人死んでいるのだ！　
+168|淳平|We've hit bottom. This can't get any worse...|これ以上、嫌なことなんて……あってたまるかよ……
+169|淳平|Shit...!|くそっ……！　
+170|セブン|H-Hey! Junpei!|あ、おい！　淳平！！　
+171||He stepped through the door...|淳平は気持ちを奮い立たせて、開け放たれた扉の先へと踏み込んでいった。
+172|淳平|I can't take this anymore...|そうだよ。これ以上なんて……
+173|淳平|No one can...|あるはずが……
+174|淳平|...|…………。
+175|淳平|...|…………。
+176||...And whatever hope Junpei had managed to summon disappeared.|しかし――その想いはたちまちにして裏切られることになった。
+177|淳平|!|――っ。
+178|淳平|No... It's a lie... It's gotta be...|そんな……。嘘だろ……。嘘だろ……。
+179|淳平|This can't be real...N-No, it's...it's impossible... ^If it's a dream, just ⑳f2.wake up⑳f0. already...|こんな現実はありえない……。ありえない……。ありえない……。^夢なら早く醒めてくれ……。
+180|淳平|Someone please tell me it's all just a joke...|誰か嘘だと言ってくれ……。
+181|淳平|I... I'm imagining things...|幻覚を見ているだけだと言ってくれ……。
+182|淳平|Yeah... That's it... This is all obviously a lie... ^It's a big elaborate trick... An illusion or something... Or a dream... It's made up...|そうだ……。そうだよ……。こんなものは嘘に決まっている……。^幻だ……。幻想だ……。夢だ……。虚構だ……。
+183||It wasn't real...right? ^June...|そうだろ……？　^紫……。
+184||No! No, the code names meant nothing now!|いや、もはやそんな呼び名はどうでもいい！　
+185|淳平|Ugh... Ah...ah...|う、あぁ、あ……ぁ……。
+186||Kanny... ^ Kanny!|茜……。^茜……。^茜……。
+187|淳平|Kanny!|茜――っ！！！　
+188||Junpei cried out and leapt through the door.|淳平は強く叫んでフロアを蹴った。
+189||He flew to her side, his heart like a stone in his chest.|弾丸のごとき素早さで、茜のもとへと駆け寄っていく。
+190|淳平|Kanny! Kanny! Hang on!|茜！！　茜！！　しっかりしろ！！　
+191||Junpei swept her up, and shook her by the shoulder.|抱き起こし、激しく肩を揺さぶる。
+192|茜|...!|…………っ。
+193||She moaned, and her eyes fluttered open, but only barely.|すると彼女は薄っすらとまぶたを開いた。
+194|淳平|Kanny!|茜！！　
+195|茜|Jumpy...?|淳平……くん……？　
+196||Her face was pale, and her lips were dry and cracked.|血の気の失せた顔……。^カラカラに干からびたくちびる……。
+197||Her eyes were blank and cloudy. They stared straight at Junpei, but saw nothing.|虚ろな瞳はどんよりと濁り、それは淳平のことを見ているようでいて、しかしどこも見てはいなかった。
+198||Junpei put his hand against the small of her back to hold her up.|淳平は彼女の背中に手をまわした。
+199||It felt warm and...wet.|ぬるぬるとした生温かい感触を覚える。
+200||He lifted his hand up. ^It was covered in blood.|持ち上げてみると、手の平は真紅の艶めきにまみれていた。
+201|淳平|Oh man... Kanny...|ああ……。茜……。茜……。
+202|淳平|There's...so much blood...|血が……血が、こんなに……。
+203|淳平|What the hell happened to you...|一体なにがあったっていうんだ……。
+204|淳平|How did this happen...?|どうしてこんなことに……。
+205||It was all he could do not to break into tears.|淳平はあふれてくる涙を懸命にこらえてたずねた。
+206|茜|Jumpy... I'm sorry...|淳平くん……。ごめんなさい……。
+207||Her voice was thin, a miniscule thread that was the only thing keeping her with him.|糸のようにかぼそい声がこぼれる。
+208|茜|I...I might not make it.|私……もう……ダメかも……。
+209|淳平|N-No way! No way I'm gonna let you die! I'm gonna save you, I promise!|なに言ってるんだ！　絶対に死なせるもんか！　必ず助けてやる！　
+210|茜|Thank you, Jumpy...|ありがとう……。淳平くん……。
+211|茜|Thank you so much... For everything...|今まで……本当に……ありがとう……。
+212|茜|I was...really happy...|私……幸せでした……。
+213|茜|...To see you again, Jumpy...|もう一度……淳平くんに……会えて……。
+214|茜|...Really...happy...|本当に……。本当に……嬉しかった……。
+215|淳平|Don't gimme that "I was" crap! You're gonna see me again lots more times!|バカ野郎！　一度どころか、二度でも三度でも、何回だって会ってやるよ！　
+216|淳平|You've... You've just gotta hang on, all right Kanny!?|だから……。頼む、しっかりしてくれ、茜！　
+217|茜|...|…………。
+218|淳平|You... You...|とにかく……。とにかく……。
+219|淳平|You... What can I do!?|とにかく……なんだ！？　どうすればいいんだよ……！？　
+220|淳平|Damnit!|くそっ！！　
+221||He looked up from Kanny desperate for something, anything--|そう思って淳平は顔をあげた。
+222|淳平|Wh-What's that...?|な、なんだ……？　
+223||Then he saw it. ^A small submarine...|すると正面に、なにやら潜水艇らしきものが……！　
+224|淳平|A submarine?! What on Earth is a submarine doing here?!|潜水艇……！？　どうしてこんなところにそんなものが……！　
+225||No, that didn't matter. Nothing mattered, except saving Kanny.|疑問に思ったものの、もはや理由だのなんだのはどうでもよかった。
+226||That was the only thing he wanted.|とにかく茜が助かりさえすればそれでいい。
+227|淳平|Th-That's it...!|そ、そうだ……！　
+228||Junpei turned his head back to look down at her.|淳平は視線を戻して言った。
+229|淳平|Hang on, all right? There's a submarine over there. I'm gonna go see if it works.|待ってろ。すぐそこに潜水艇があるんだ。動くかどうか見てくるから――
+230|茜|No... ^Don't go... Please, don't go...|ダメ……。^行かないで……。行かないでください……。
+231|茜|Please, just...stay with me, okay...?|お願いだから……そばにいて……。
+232|茜|I want to...be close to you, Jumpy... When...when I...|最期ぐらい……淳平くんのそばに……いさせてほしいんです……。
+233|淳平|Kanny...|茜……。
+234|茜|Jumpy, did you know...|淳平くん……知ってました……？　
+235|茜|You...meant a lot to me...when we were kids...|私……淳平くんのこと…………。
+236|茜|I've liked you...for a long time, Junpei... ^A really...long...time...|小学校の頃から……。^ずっと……。ずっとずっと……。
+237|淳平|...!|………………っ。
+238||Junpei's vision had gone blurry. It took him a moment to realize his eyes were filled with tears.|目頭が熱くなる。^たまらなくなって、淳平は涙をこぼした。
+239||He could feel a piercing point of heat deep in his heart, like a white-hot flame.|胸の中も熱い。^燃えるようだ。^灼熱の塊に焼き尽くされてしまいそうだった。
+240|茜|Jumpy, do you remember...how we hung out a lot when we were...kids?|淳平くんと……いろんなとこ……行きましたよね……？　
+241|茜|We went to the pool... And to...the fair...|プール行ったり……。お祭り行ったり……。
+242|茜|Do you remember...playing snowball at the school...?|雪の積もった校庭で……雪合戦したりとか……。
+243|茜|They're all memories I'll...never forget...|みんなみんな……かけがえのない想い出……。
+244|茜|All of those moments are...treasures...to me...|どの瞬間も……私にとっては……宝物……。
+245|淳平|...|…………。
+246|茜|But I also wanted to...go to a lot of other places with you... A lot more...|本当は……もっともっと……いろんなとこ……行きたかったんですけど……。
+247|茜|But...that...won't happen...now...|でも……。もう……。無理ですね……。
+248|淳平|No! I mean yes! Yes, it will happen! We'll go all sorts of places, Kanny!|そんなことない……！　そんなことないぞ、茜……！　
+249|淳平|You hear me?! I promise! We'll go wherever you want!|さっき言っただろ……！？　何回だって会ってやるって……！　
+250|茜|...Really...?|本当に……？　
+251|淳平|Yeah, really. I swear.|ああ、本当だ……。
+252|茜|That makes me happy... Really...happy...|よかった……。よかった……。
+253||She said it to herself, over and over, a weak smile creasing her tired face.|茜は繰り返し何度もそう言って、力なく口元をゆるめた。
+254|茜|Jumpy...|淳平くん……。
+255|茜|I feel...sleepy...|私……なんだか……眠くなって……きちゃいました……。
+256|淳平|No, Kanny! Don't fall asleep!|ダメだ、茜！　寝ちゃダメだ！　
+257|茜|Thank you...Jumpy... ^Thank you...so much...|ありがとう……淳平くん……。^ほんとに……ありがとう……。
+258||Her eyes were slowly closing...|彼女のまぶたがゆっくりと下りていく。
+259||Junpei screamed, even as he felt his throat go hoarse.|引き止めるべく淳平は必死になって叫んだ。
+260|淳平|Kanny! Kanny! ⑳N|茜！！！　茜！！！　⑳N
+261|淳平|⑳f2.Kaaaaannnnyyyyy⑳f0.!|茜――――――っ！！！！　
+262||...|……………………。
+263||...|………………。
+264||...|…………。
+265||Time passed.|それからどれぐらい時間が経っただろう。
+266||Junpei wept, curled around Kanny's body.|淳平は茜を抱きしめて泣き続けた。
+267||He cried and cried until he had no tears left.|涙が枯れ果てるまで泣いて……。^泣いて泣いて……。
+268||When the last tear fell, Junpei was no more. His body remained, but only as an empty shell.|最後の一滴がこぼれ落ちたとき、淳平は空虚な抜け殻と化していた。
+269||Somewhere, he heard a bell ring. ^It was the clock at the central staircase.|そのときふと、鐘の音が聞こえてきた。^大階段の時計の音だ。
+270||It rang 5 times, then faded.|音は周期的な律動を５回響かせてから、吸い込まれるように消えていった。
+271|淳平|5 o'clock...|５時……か……。
+272||Quietly, gently, softly, he set Kanny down on the floor. ⑳n⑳N|茜の体を静かに横たえ、⑳n⑳N
+273||Slowly, Junpei stood.|淳平はゆっくりと身を起こした。
+274||Only then did he realize that Seven and Lotus had not followed him. ^Where had they gone?|そういえば、セブンと八代はどこに行ったんだろう……？　
+275||Slowly, he looked around the room.|ぼんやりとあたりを見まわす。
+276||There was nothing. ^No sign that they had ever been there.|しかしふたりの姿は見当たらない。^気配さえなかった。
+278||It felt as though every part of Junpei's body was made of lead.|淳平はガラクタを引きずるようにとぼとぼと歩いた。
+279||Slowly, he made his way to the door he'd come through.|入ってきた扉へと向かう。
+281||As he approached it, it opened, sliding apart with a sound like grinding stone.|近づくと同時に、ゴリゴリと石を削るような音を響かせながら左右に開いた。
+282||Junpei passed through the gate and into the hallway.|そのゲートをくぐり抜け、淳平は通路へと戻った。
+283||His heart rattled in his chest, an empty lifeless thing.|もう……限界だった……。^心が壊れてしまいそうだった……。
+284||It had been so utterly broken that there was nothing left to feel.|いや、すでに壊れてしまっているのかもしれない。
+285||When he saw their bodies, he simply stared.|ふたりの死体を目にしても、淳平はもう、なにも感じることはなかった。
+286||It was a lake--a sea--of blood. 2 bodies lay in it.|血だまり……。^赤い海……。^その中に浸ったふたつの肉体……。
+287||There was no need to check. There was no breath left in them.|息をしていないことは明らかだった。
+288||His eyes lit on Lotus's wrist.|ひとつ気づいたことがある。
+289||Her [bracelet]... ^It was gone.|八代の左手首から……^[バングル]が……^消えていたのだ。
+290||He stared. It meant nothing to him.|だからなんだというのだ。
+291||He didn't care anymore. ^He couldn't care anymore.|もはやどうでもよかった。^どうでもいい……。^どうでもいい……。
+292||Junpei's body felt numb.|淳平の心は乖離していた。
+293||A part of him knew the lump of lead in his chest had once been a heart. He couldn't quite remember what it had been for.|少し離れたところに、心はかすみのように漂っていた。
+294||Tears poured from his eyes in great streams. He wasn't sure why.|ただ涙だけがポロポロとこぼれ落ちていった。
+295||He gave up trying to make them stop.|もう搾ったって一滴も出ないと思っていたのに……。
+296||He turned around. The door opened again, and slowly, numbly, he walked through.|振り返る……。^扉を開いて、もとの部屋に戻った。
+297||He kept walking. Why stop?|歩く……。^歩く……。^歩く……。
+298||An object set in motion, simple inertia carried him forward.|なにも考えず、ただ本能のおもむくままに、ひたすら歩き続けた。
+299||Eventually, he found himself in front of the submarine.|やがてその足は、潜水艇の前へと達し、動きを止めた。
+300||His arm reached for the hatch--|ハッチに手をのばす。
+302||And then he was floating in water.|気がつくと、淳平は水の上に浮かんでいた。
+303||His eyes stared down into it. He couldn't see the bottom.|ぷかぷかと、ぷかぷかと、漂うように浮かんでいた。
+304||His back was hot. ^Dimly, he felt the blade of a knife in it.|背中が熱い。^なにか巨大な刃物で切り裂かれたらしい。
+305||Who...?|誰に……？　
+307||One dead body lay behind door number [5].|[５]の扉の先には１つの死体がある。
+308||The body of the 9th Man.|（９）番の男……。
+309||Another lay in the shower room.|シャワー室にも１つの死体がある。
+310||The body of Snake.|ニルス……。
+311||At the central staircase were 3 more...|大階段には３つの死体があり……。
+312||Ace, Santa, and Clover.|一宮、サンタ、四葉……。
+313||Just outside the door were 2 corpses...|この部屋の外にも２つ転がっている。
+314||Those of Seven and Lotus.|セブン、八代……。
+315||And in this very room lay the body that had once been Kanny.|さらに室内には茜の亡骸が横たわっている。
+316||And now, Junpei would join them.|そして今――淳平もまさにその仲間になろうとしていた。
+317||Who, then, had killed them all...? ^Who...?|じゃあ……みんなを殺したのは……^一体誰なんだ……？　
+318||...|……………………。
+319||...|…………。
+320||Junpei let out one last breath. Faintly, he felt the bubbles creep up the side of his face.|淳平はごぽりと最期の吐息をこぼした。
+321||His consciousness faded quickly, dissolving away into the cold, gentle lapping of the water.|意識はたちまちにして、冷たい水の揺らめきの中に溶けていった。
+322|主観|⑳C4You have reached one ending.|⑳C4ひとつめのエンディングを迎えました。
+323|主観|This game has multiple endings.|このゲームには複数のエンディングがあります。
+325|主観|In order to experience all the endings, you need to play through the game multiple times.|
+326|主観|Make sure to save your progress now to retain all information you've acquired.|
+329|主観|⑳C4Memory of Escape has been added to the title screen.|⑳C4タイトル画面に脱出の記憶が追加されました。
+330|主観|Memory of Escape enables you to replay the escape rooms you have completed.⑳C0|脱出の記憶では、これまでに通過したステージをプレイすることができます。⑳C0

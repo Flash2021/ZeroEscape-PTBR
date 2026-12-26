@@ -1,0 +1,135 @@
+0|Eu e a Luna saímos da Sala AB.
+1|Os outros três também foram saindo das salas e se juntando em frente ao monitor.
+2|Sigma-san, você cooperou mesmo, não foi?
+3|Foi...
+4|Só consegui responder isso, e com muito custo.
+5|Uma sombra ruim continuava passando pelo meu peito.
+6|A minha cabeça estava tomada por aquele líquido branco.
+7|Vamos ver o resultado...?
+8|É, vamos...
+9|A Luna foi andando para o monitor. Mas as minhas pernas não se mexeram nem um pouco.
+11|Abri de leve a mão esquerda e examinei o corte.
+12|O líquido ainda não tinha parado de sair. Do corte afiado, ele brotava aos poucos, com uma viscosidade sinistra.
+13|O que é isto... de verdade...?
+14|Não me diga que era... sangue...?
+15|Que absurdo...
+16|Não podia ser...
+17|Por mais glóbulos brancos e plaquetas que se juntassem, nunca iam formar um líquido tão branco assim.
+18|E é claro que o meu sangue também não "sempre foi branco"...
+19|Em 22 anos de vida, eu já tinha sangrado incontáveis vezes.
+20|Quando criança, ralei o joelho numa queda, cortei a ponta do dedo com uma faca...
+21|Mas em todas elas (como é óbvio)... o meu sangue era vermelho.
+22|Era a primeira vez que eu via uma coisa líquida, branca daquele jeito, transbordar de dentro do meu corpo.
+23|O que foi que aconteceu com o meu corpo...?
+26|Ei, Sigma, o que você tá fazendo?!
+27|Vem logo pra cá!
+28|Já vai sair o resultado!
+29|T-Tá, tá bom...
+30|Já vou!
+31|Fazendo força para parecer calmo, fui até eles.
+36|Que incrível!
+37|Todo mundo cooperou!
+40|K-san, você votou em "cooperar", como prometeu!
+41|Depois de tudo o que a Phi-san me disse, eu não podia trair, não é?
+42|E o Tenmyouji-san e o Dio-san também cooperaram...
+43|É claro.
+44|Se nós traíssemos, os BP da Alice cairiam para 0 ou menos.
+45|Bom, é por aí.
+46|Preciso agradecer a vocês dois também, Luna-san...
+47|Obrigado por terem cooperado.
+48|Se é para agradecer, agradeça ao Sigma-san, por favor.
+49|Quem votou, na verdade, foi ele...
+50|Sigma-san, muito obrigado.
+53|Sigma-san...?
+56|Sigma-san...???
+59|Ei, o que foi, Sigma?
+60|Responda, pelo menos.
+61|...Hã?
+62|A-Ah... é mesmo...
+63|Então todo mundo... cooperou...
+64|Que bom, né...?
+67|Sigma...
+68|O que foi que aconteceu com você...?
+69|Falando nisso, faz tempo que ele tá com a cabeça na lua.
+70|Vai ver a Luna deu um fora nele lá na Sala AB...
+71|Não é nada disso...
+72|Ei, ei, não leva a sério.
+73|Já nem entende uma piada...
+74|É, esse aí tá mal mesmo.
+75|Logo depois, um ruído metálico e pesado ecoou.
+77|Jogo Ambidex... terceira rodada... será a... Rodada da Estrela.
+81|Dá para abrir os portões infinitamente.
+82|Então quer dizer que...
+83|Com os cartões-chave da Estrela, dá para fazer quantos Jogos AB quisermos.
+84|Parece que é isso.
+87|Ei, falando nisso, o Coelho Zero não falou uma coisa assim?
+90|É verdade...
+91|Pessoal, desculpem, mas podem me mostrar as pulseiras?
+92|Quero conferir a cor e o tipo de cada uma.
+93|Atendendo ao Tenmyouji, todos estenderam as pulseiras.
+94|Eu também... Na verdade, eu não tinha cabeça para aquilo, mas não podia me recusar.
+95|Para ninguém ver o corte, fechei bem a mão e a estendi.
+96|Cada vez que os olhares se voltavam para o meu pulso, o meu coração dava um salto.
+97|Entendi...
+98|O Dio e o K são dupla amarela...
+99|A Luna e eu também somos dupla, mas as cores são diferentes.
+100|Sim.
+101|O senhor é ciano... e eu sou magenta.
+102|Só o Sigma é solo, é...?
+103|Solo vermelho...
+104|E os quatro que tão na enfermaria? Que cor e que tipo eles têm?
+105|A Luna e eu somos dupla, então cada um de nós deve ter um parceiro lá...
+106|Aí os outros dois são solo.
+107|As cores... não dá pra saber...
+108|Acho que são verde e azul.
+109|Como é que você sabe...?
+110|Vocês não viram?
+111|No armazém do andar B... as portas brilhando em branco...
+112|Com certeza são as próximas portas cromáticas a abrir...
+113|Ah, essas eu e a Phi-san também vimos.
+114|Foi depois da busca no biotopo, quando levávamos o Quark-kun, que tinha desmaiado...
+115|Ao lado das portas havia aquele aparelho que mostra se estão trancadas.
+116|Então acho que não há dúvida.
+117|Aquelas portas brancas são as próximas portas cromáticas.
+118|Para abrir as segundas portas brancas, a mistura das cores das pulseiras tem que dar branco.
+119|E as cores das duplas são três: ciano, magenta e amarelo, não é?
+120|Então...
+121|...as cores que, misturadas com elas, dão branco são vermelho, verde e azul. É isso...?
+122|Sim, é isso.
+125|Bom...
+126|Eu vou voltar para a enfermaria.
+127|Estou preocupado com o Quark e a Alice.
+128|Então eu volto com o senhor.
+129|Acho que eu também vou.
+130|Não adianta nada ficar num lugar destes.
+131|E vocês, Sigma-san, Luna-san, o que vão fazer?
+132|Eu... queria conversar com o Sigma-san...
+133|Conversar...?
+134|Sim...
+135|Ao contrário da expressão calma de até pouco antes, o rosto da Luna tinha ficado grave, quase sombrio.
+136|Ela já devia ter percebido.
+137|A coisa estranha... que estava acontecendo com o meu corpo...
+138|E a conversa provavelmente era sobre isso...
+139|Tá, tudo bem...
+140|Respondi, forçando a voz a sair da garganta apertada.
+141|Ei, ei, vão ficar os dois de segredinho?
+142|O que é que vocês tão tramando...?
+143|Não estamos tramando nada.
+144|Não é nada de mais, é verdade.
+147|Tsc...
+148|Bom, tanto faz.
+149|Façam o que quiserem.
+150|O Dio cuspiu essas palavras e foi para a porta amarela.
+151|O Tenmyouji e o K foram logo atrás.
+152|E em pouco tempo... os três sumiram porta adentro, como se ela os engolisse.
+156|O que foi...?
+157|O que você queria conversar...?
+158|Eu já desconfiava, mas faltava coragem para tocar no assunto eu mesmo.
+159|Fingi que não sabia de nada e inclinei a cabeça, me fazendo de bobo.
+160|Hum... É que...
+161|Aqui não é um bom lugar para conversar... Vamos para outro?
+162|Outro lugar...?
+163|Sim...
+164|Quando procurávamos a Alice-san, achei um lugar bom.
+165|Eu não tinha motivo para recusar.
+166|Em silêncio, decidi segui-la.

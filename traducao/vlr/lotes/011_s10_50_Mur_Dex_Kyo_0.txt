@@ -1,0 +1,116 @@
+0|nov|As Phi and I stepped out of the AB Room, I could see the others running toward the monitor, shoving and pushing to get closer.|俺とファイはＡＢルームを出た。
+2|nov|Tenmyouji was left behind, his footsteps a slow, heavy plod.|ただひとり、天明寺の足取りだけは相変わらず重かった。
+3|nov|What had happened to make him like that?|一体なにを思っているのだろう、天明寺は……。
+4|Phi|What was that, Sigma?|シグマ、どういうつもりなんだ……？
+5|Sig|Huh?|なにが……？
+6|Phi|Don't play dumb.|言わなくてもわかってるだろう？
+7|Phi|You chose "ally."|おまえが【協力】を選んだ件についてだよ。
+8|Phi|Didn't you hear me?|ＢＰが【０以下】になれば死ぬ……。
+9|Phi|I told you that if your BP drops to 0, you die.|私はそう言ったはずだが……？
+10|Sig|Yeah, I heard you.|ああ、確かに聞いたよ。
+11|Sig|A whole second before the deadline.|締め切りの１秒前にな。
+12|Sig|How can you expect me to think anything through that quick?|たった１秒でどうしろっていうんだ。
+13|Sig|It would've taken, like, half a second just to process what you'd said.|冷静な判断なんてできるはずないだろ？
+14|Phi|No. You could have done it.|いや、あのときのおまえならできたはず。
+16|Phi|The brain's processing power increases during a crisis.|人間は危機に瀕したとき、脳の情報処理速度が限界を超えて加速されることがある。
+17|Phi|It starts working so fast that a second can seem like an eternity.|要するに頭の回転が速くなり、わずか１秒のあいだに永遠とも思えるような時間の流れを経験するということだ。
+18|Phi|Your brain was doing that right before time ran out, wasn't it?|あのときのおまえはそういう状態にあった。
+19|Phi|Well? Am I wrong?|……違うか？
+20|Sig|Wh-What the hell are you talking about?|な、なにを言ってるんだ、おまえ……。
+21|Sig|...Okay, fine. Let's be generous and say, _hypothetically_, that you're right about this crisis overclocking thing.|だいいち、百万歩譲っておまえの言ってることが正しいとしても、
+22|Sig|How would you know whether or not _my_ brain was doing that?|どうしておまえが俺の脳細胞の活動状況について言及できるんだよ？
+23|Sig|Did you crack open my skull while I wasn't looking?|俺の知らない間にこっそりと俺の頭蓋骨をかち割って、
+24|Sig|You just wedge a microscope in there and have a look at my neurons?|顕微鏡の対物レンズをぐりぐりと脳のしわしわの隙間にねじ込んだとでもいうのか？
+26|Sig|Lemme be straight with you:|はっきり言おう。
+27|Sig|Your shit is wack. Like, hella wack.|おまえの発言は終始一貫して怪しさ満載、夫婦漫才、お汁粉ぜんざいだ。
+28|Sig|I mean...|どうして知ってる……？
+29|Sig|You "just know" stuff you shouldn't.|なぜわからないはずのことがわかる？
+30|Sig|Stuff like my name, or how if your BP hits 0 you die.|俺の名前を言い当てた件についてもそうだし、今回の『ＢＰが【０以下】になれば死ぬ』って話についてもそうだ。
+31|Sig|You told me you don't know why, but...|なんで知ってるんだよ。
+32|Sig|More and more I'm starting to think you've been lying to me...|そんなことを、おまえが……。
+35|Zero|Yo! Wasssuuuuuuup!|おぉーい！
+36|Zero|Siggyyyyyyyyy!|シグマくぅーん！
+37|Zero|Phidooooo!|ファイくぅーん！
+38|Zero|Hey! What're you kids doing over there?|なにしてるんだよぉー！
+39|Zero|We're about to announce the results!|結果発表、始めちゃうよぉー！
+42|Phi|Let's go.|行こう、シグマ。
+43|Phi|Time to see what the results are.|とにかく結果とやらを聞こうじゃないか。
+44|Phi|Maybe it's different this time...|もしかしたら歴史が……変わってるかもしれないし……。
+45|Sig|Huh...?|は……？
+46|Sig|"This time"...?|歴史……？
+48|Sig|Phi! Hold on!|ちょっと待てよ、ファイ！
+49|Sig|Shit...|くそっ……。
+50|Zero|Good good good.|うん。
+51|Zero|Looks like you're all here. _Finally_.|そろったみたいだね。
+52|Zero|Let's get ready to rock!|ほいじゃあさっそくだけど、始めることにしよっか。
+53|Zero|Ambidex Gaaaaaaaaame!|あんびでっくすげぇぇぇむ！
+54|Zero|Round one!|第１らうんど！
+55|Zero|The results!|結果発表ぉぉぉ！
+56|Zero|If everybunny would please direct their eyes to this monitor...|みなさん、画面にご注目ください！
+57|Zero|Here are the results from your game!|というわけで、結果発表は以上なんだウサ。
+58|Zero|Now, lettuce check the numbers on our bracelets.|各自バングルの数字を確かめてほしいんだウサ。
+59|Sig|Thanks, Luna.|ありがとう、ルナ。
+60|Lun|Oh, no, it's nothing. You don't have to thank me...|いえ、お礼なんて言わないでください……。
+61|Lun|I only did what anybody would have done.|当然のことですよ。
+62|Lun|I believed in you and Phi.|だって私、シグマさんのことも、ファイさんのことも、信じてましたから。
+63|nov|When Luna glanced away, I threw Phi what could only be described as a smug grin.|俺はファイのほうに向かって思いっきり鼻頭をもたげて見せた。
+65|nov|Rather frustratingly, she didn't respond, only turned away unperturbed.|ところがファイは、気にもとめていない様子で、いつもの無表情を顔に貼りつけたまま、ただ静かに視線をそらしただけだった。
+66|nov|I was about to press the issue when I heard Tenmyouji's voice.|とそのとき、天明寺の重く沈むような声が届いた。
+68|Ten|Quark... What happened?|クォーク、これは一体どういうことじゃ……？
+69|Qua|N-No, it wasn't me!|ち、違うんだよ、じっちゃん！
+70|Qua|Mr. Dio tricked me!|ぼくはディオさんにだまされたんだ！
+71|Qua|He told me he'd pick "ally"!|ディオさんが【協力】を選ぶっていうから！
+72|Qua|H-He promised!|だから！
+73|Qua|That's why I let him do the voting!|だからぼくはディオさんに投票を任せて！
+74|Ten|Is this true, Dio?|ディオ、本当か……？
+75|Dio|You serious? This kid's full of shit.|ケッ、デタラメに決まってんだろうが、そんなもん。
+76|Qua|Wh-What?!|え――ええっ！？
+77|Dio|I didn't do squat.|俺はあの装置には指一本ふれてない。
+78|Dio|Quark was the one who decided how we were gonna vote.|選択したのはクォークだ。
+79|Dio|You wanna know what he told me?|こんなことを言って、奴は装置の前に立ったんだ。
+80|Qua|You just leave the voting to me, Mr. Dio.|ディオさん、投票はぼくに任せてよ。
+81|Qua|Grandpa's gonna choose to ally for sure, 'cause I'm his opponent on this one.|じっちゃんは、対戦相手にぼくがいるから必ず【協力】を選ぶはず。
+82|Qua|I think we should betray.|だからぼくらは【裏切り】でいこう。
+83|Qua|To be honest, I'm getting kinda tired of that grumpy old bastard.|ぶっちゃけて言うと、あの耄碌ジジイには正直うんざりしてたところなんだ。
+84|Qua|He's had a good life, but it's time for him to go.|厄介払いができるいいチャンスだよ。
+85|Qua|What do you say we leave the old fart here and leave?|あいつを置き去りにして、ぼくらだけで【９】の扉から脱出しよう。
+86|Qua|I've got a plan, see?|大丈夫だよ。
+87|Qua|Don't worry about me.|ぼくのことなら心配いらない。
+88|Qua|I'll just tell him you tricked me.|悪いんだけど『ディオさんにだまされた』ってことにさせてもらうから。
+89|Qua|He'll believe whatever I tell him.|そうすれば、あの耄碌ジジイのことだもん、簡単にあざむけると思う。
+90|Qua|Besides, if he still trusts me, that'll make it easier to use him again later.|それに、ぼくのことを信頼した状態でいてくれたほうが、後々また利用させてもらうときに都合がいいし……。
+91|Qua|What do you say, Mr. Dio?|ね？
+92|Qua|Pretty good plan, huh?|いいでしょ、ディオさん！
+93|Qua|All right, let's do it!|そうしようよ！
+94|Qua|Y-You're lying!|な、なんでそんな嘘つくんだよ、ディオさん！
+95|Qua|I never should have trusted you!|ううん、もう『ディオさん』なんて呼ばないよ！
+96|Qua|Dio!|ディオ！
+97|Qua|You're a lying jerk!|おまえは大嘘つきのペテン師野郎だ！
+98|Dio|Sure kid, keep whining. See if I care.|ふんっ、どうとでも言うがいいさ。
+99|Qua|Grandpa!|じっちゃん！
+100|Qua|You believe me, right?!|じっちゃんはぼくの言うこと、信じてくれるよね！？
+101|Dio|Don't let this brat fool you, old man.|だまされんなよ、天明寺。
+102|Dio|All of this is just part of his plan.|今のセリフは台本どおりだ。
+103|Qua|You bastard!|お、おまえ！
+104|Qua|I'm not gonna let you get away with this!|もう許さないぞ！
+105|Ten|That's enough, Quark.|こら、やめんか、クォーク。
+106|Ten|Don't lose your temper.|そう取り乱すでない。
+107|Ten|How long have I known you?|一体おまえと何年付き合ってると思う……？
+108|Ten|I could be deaf and blind and I'd _still_ know if you were lying to me.|おまえが嘘をついてるかどうかぐらい、目をつむっていようと耳をふさいでいようと手に取るようにわかるわ。
+109|Qua|R-Really...?|じ……じっちゃん……。
+110|Dio|Heh. You're just as gullible as he said you'd be.|けっ、クォークの予想どおりだな。
+111|Dio|Hook, line, and sinker.|ころっとだまされちまいやがった。
+112|Dio|Lemme give you a little warning, Tenmyouji.|天明寺、ひとつだけ忠告しておこう。
+113|Dio|That little shit is a hell of an actor.|そのクソガキはただもんじゃないぞ？
+114|Dio|I'll bet you money he's a born con man.|人をあざむくことにかけては天才かもしれん。
+115|Dio|I dunno what he is to you, but if I were you I'd trust the kid as far as I could throw him, and at your age that can't be much.|おまえらがどんな関係にあるのかは知らんが、あまり気をゆるめないほうが身のためだ。
+116|Dio|You hearing me, old man?|いいか、わかったな、天明寺。
+117|Dio|Keep an eye on him.|そのガキをあなどるなよ。
+120|Ali|It's all right. I understand.|とりあえず、話はわかったわ……。
+121|Clo|I'm so sorry...|本当にごめんね、アリス。
+122|K|I apologize.|私からも謝ります。
+123|K|This is very unfortunate.|大変申し訳ありませんでした。
+124|nov|It looked as though another argument had taken place while Quark and Dio were fighting.|どうやらディオとクォークがやりあっているあいだに、このチームでもひと悶着あったらしい。
+125|nov|Whatever it had been about, it appeared to have resolved itself.|今はもう、落ち着いているようだが……。
+126|Ali|The past is the past, there's no point complaining about it.|とにかく過ぎたことを言っても仕方がないわ。
+127|Ali|I'll just have to try and get those points back in the next AB Game...|次のＡＢゲームで挽回すればいいだけのことだし……。

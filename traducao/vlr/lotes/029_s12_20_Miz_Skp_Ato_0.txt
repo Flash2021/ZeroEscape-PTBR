@@ -1,0 +1,16 @@
+0|nov|We made our way down the hallway, and at the end waiting for us...|通路を道なりに進んで、突き当たりの空間へ……。
+2|Sig|Hey, looks like the gang's all here.|おいおい、勢ぞろいじゃないか。
+3|Sig|What's up?|一体どういうことだ……？
+4|Ten|Nothing's up.|どういうこともなにもない。
+5|Ten|We left our room, headed left...|部屋を出て、まっすぐ左へと進んできたら……。
+6|Dio|And ended up here.|ここにたどりついたってわけだ。
+7|Phi|Sigma, lemme see that map you found earlier.|シグマ、さっきのマップ、もう一度見せてもらえないか？
+8|Sig|Oh, right...|あ、ああ……。
+9|Sig|Oh...|なるほど……。
+10|Sig|No matter which door we took, all of them led back here.|３つのルートに分かれて進んでも、結局はここで合流するようになってたってわけか。
+11|K|That's the same as the map we found in the lounge.|そのマップ、【ラウンジ】にあったものと同じですね。
+12|Sig|The lounge?|ラウンジ……？
+13|Qua|Oh, we found something like that too.|あ、それだったらぼくたちも見つけたよ。
+14|Qua|Our room was an infirmary.|【医務室】で。
+15|Sig|That so...|そっちは医務室か……。
+16|Sig|We found ours in the crew quarters.|俺たちが入ったところは【キャビン】だったが……。

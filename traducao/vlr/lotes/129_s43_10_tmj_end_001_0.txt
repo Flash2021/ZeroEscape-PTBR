@@ -1,0 +1,192 @@
+0|Sig|Hey!|天明寺、クォーク！
+1|Sig|What the hell, guys?!|なぜだ！
+2|Sig|Why'd you betray me?!|なぜ裏切った！
+3|Ten|Quark had nothing to do with this.|クォークのことは関係ない。
+4|Ten|I made the vote.|投票はわしの独断で行なったんじゃ。
+5|Qua|Grandpa...|じっちゃん……。
+6|Sig|All right, fine!|だったら天明寺、おまえに聞く！
+7|Sig|Why'd _you_ break your promise, Tenmyouji!?|どうして約束を破った！
+9|Ten|I only promised you one thing:|わしが誓ったのは、次のことだけじゃ。
+10|Ten|We wouldn't open the number nine door even if we got 9 points.|『わしらは目標値に達しても、決して【９】の扉は開かない』
+12|Sig|So...you're not going to leave?|つまり……脱出しないってことか？
+13|Ten|Not what I said.|いいや、そうではない。
+14|Ten|Of course we're going to leave.|脱出は……もちろんさせてもらう。
+15|Sig|What...?|それって……どういう……。
+16|Ten|Look.|見ろ、あれを。
+17|Ten|See Clover over there?|四葉が【９】の扉の前に立っておるじゃろ？
+19|Sig|Don't tell me—|まさか――！
+20|K|Oh no...|そんな……。
+21|Lun|She's...|【９】の扉が……。
+22|Dio|That bitch!|あのバカ女――開きやがったな！
+23|Phi|Wait, Quark and Tenmyouji have—|だが、結果発表によると、確か天明寺とクォークも……。
+24|nov|The words were barely out of her mouth when Tenmyouji and Quark ran past.|つぶやいたファイのかたわらを、天明寺とクォークが駆け抜けていく。
+25|Dio|No! Goddamnit!|おい、待てよ、この野郎！
+26|Lun|C-Clover...|よ、四葉さん……。
+27|Lun|Are you really going to leave...?|まさか……脱出するつもりなんですか？
+28|Clo|Well...yeah.|そうじゃなかったら開かないでしょう？
+29|Clo|Why else would I open the door?|【９】の扉……。
+30|K|But why?|どうして……。
+31|Clo|I'm going to go call the others...|外に出て、仲間を呼んで来るの……。
+32|Clo|So we can capture Zero Sr.|ゼロボスを捕まえるためにね……。
+33|Phi|Tenmyouji. Are you and Quark going too?|天明寺とクォークも、行くのか？
+34|Ten|Yeah. Sorry about that.|ああ、すまんな。
+35|Qua|Sorry everybody.|ごめんね、みんな。
+38|Ten|So, Sigma...|どうじゃ、シグマ……。
+39|Ten|Happy?|納得したか？
+40|Ten|I kept my promise.|わしは約束を破ってはおらん。
+41|Ten|Clover opened the door, not me.|【９】の扉を開いたのは、わしらではなく、四葉じゃからな。
+42|Sig|Like hell I'm happy!|納得なんてできるわけないだろう！
+43|Sig|That's some shady shit, Tenmyouji!|汚いぞ、天明寺！
+44|Ten|If you say so.|まあ、どうとでも言うがいい。
+45|Ten|I have to get out of here, and that's that.|わしはどうしても、外に出なければならんのじゃ。
+46|Ten|He's gotta pay for what he's done.|一刻も早くここを出て、奴に制裁を下さねばならん。
+47|K|"He"...?|奴というのは……？
+48|Ten|Zero.|むろんゼロボスのことじゃよ。
+49|Lun|You mean you know who Zero Sr. is?!|ゼロボスがどこにいるのか、知ってるって言うんですか！
+51|Ten|No point keeping it a secret now, I suppose.|ここまで来たのじゃから、もう言ってもかまわんじゃろう。
+52|Ten|I know _exactly_ who Zero Sr. is.|わしはゼロボスのことを……よく知っておるんじゃ。
+53|Phi|What?!|なんだと！？
+56|Clo|Let's go!|さあ、行くよ！
+57|Clo|C'mon guys!|天明寺さん！
+58|Clo|Time to move!|クォーク！
+59|Ten|Right...|うむ……。
+60|Qua|Oh! Wait!|あ、ちょっと待って！
+61|Qua|This is for you, Mr. Sigma!|シグマさん、これ、読んでもらえる？
+62|nov|Quark held something out.|そう言ってクォークが差し出したもの――。
+63|nov|I looked down to see two pieces of folded paper.|それは４つ折りになった２枚の紙切れだった。
+64|Sig|What is this...?|な、なんだよ、これ……。
+65|Qua|It's a letter.|手紙……。
+66|Qua|I wrote it in the director's office before the AB Game.|ＡＢゲームの前に所長室で書いたんだ。
+68|Qua|I wanted to tell you what kind of guy Grandpa is...|これを読んでもらえれば、じっちゃんとぼくのこと、わかってもらえると思う。
+69|Qua|So...|だから……。
+70|Qua|Read it, okay?|はい。
+71|nov|He pressed it into my hand.|クォークが俺の手の平に手紙を押しつけてくる。
+73|Qua|See you later, Mr. Sigma.|それじゃあね、シグマさん。
+74|nov|Then he turned and ran toward the door, Tenmyouji and Clover following in his footsteps.|言い残して、クォークが扉の先へと駆け込んでいく。
+76|nov|I was so surprised by the letter that I didn't even try to stop them.|手紙のことに唖然としていて、引き止めることもできなかった。
+77|nov|Before I could think of anything to say...|そうして言葉を探しているうちに……。
+78|Ten|See you.|ではな……。
+79|Clo|Goodbye...|じゃあね……。
+88|Dio|Shit...|くそっ……。
+89|Dio|They're gone.|行っちまったな……。
+90|Phi|All we can do now is hope they bring help back.|あとは、あの３人が助けを呼んでくれることを、祈るばかりだな……。
+91|K|Indeed...|ええ……。
+92|Lun|I agree.|そうですね……。
+95|nov|I looked down at Quark's letter, and slowly unfolded it.|俺は４つ折りになった手元の紙切れに視線を落とした。
+97|nov|His handwriting was still slightly uneven, but he'd filled both pages with writing. I began to read.|そこにはびっしりとクォークのつたない文字が書き連ねられていた。
+98|nov|It was a really stormy day when he found me.|ぼくがじっちゃんに拾われたのは大雨の日。
+99|nov|He said the rain was coming down so hard it almost hurt, but somehow he managed to hear a baby crying.|雨が地面にたたきつけられる音がうるさいくらいだったのに、赤ん坊の泣き声が聞こえたってじっちゃんが言ってた。
+100|nov|I guess I must have been crying pretty loud.|ぼくの声はもっとうるさかったみたい。
+101|nov|He took me home and did his best to raise me, but he'd never been married or had a kid before, so I think it was really hard for him.|それで、じっちゃんはぼくを拾って育ててくれたんだけど、なにせ一度も結婚できなかった独身男だからさ、大変だったらしいよ。
+102|nov|He couldn't figure out how to mix the formula, so he was always carrying the directions around with him.|ミルクの作り方がなかなか覚えられなくて、いつもメモを持ち歩いてたんだって。
+103|nov|Also, I guess I was a pretty picky eater, so if he didn't get the water-to-formula ratio just right, I wouldn't eat it. I guess I was kind of a pain, huh?|それに加えてぼくはグルメで、ちょっとでもお湯と粉ミルクの分量が違うと飲まなかったっていうし、散々だよね。
+104|nov|But he didn't give up, and now here I am.|でもそのおかげでぼくはこうして大きくなれたってわけ。
+105|nov|When he found me I was really, really small, and he was worried that I might not make it.|拾われてきたときは普通の赤ん坊よりもふたまわりくらい小さくて、ちゃんと育つか不安だったってじっちゃんがよく言ってた。
+106|nov|That's why he named me Quark. A quark is a really, really small thing, and I was really, really small too.|ちなみに、ぼくの名前のクォークっていうのは素粒子のことで、ぼくが小さかったからつけたんだって。
+107|nov|Grandpa didn't need to worry, though, because it turned out that I was pretty tough.|結局じっちゃんの心配は杞憂でさ、ぼくは結構悪運が強かった。
+108|nov|When I was one, he forgot I was sleeping in the bed of his truck, and drove off. I rolled out and went off the back, but I didn't even get scratched.|１歳の頃にはじっちゃんがトラックの荷台にぼくを寝かせたのを忘れて、トラックが動き出すのと同時にぼくは地面に転がり落ちたんだけど、無傷。
+109|nov|I started walking when I was two, and when he wasn't looking I fell down the stairs.|２歳のときは、歩き始めたぼくが、じっちゃんが目を離したすきに２階から転落。
+110|nov|I didn't get hurt then either.|でもやっぱり無傷。
+111|nov|When I was three, I got really sick. I had a super high fever for a week, but eventually I got better.|３歳のときには、高熱を出して１週間生死の境をさまよったあと、無事に快復。
+112|nov|I guess you could say I'm pretty lucky.|本当に運がいいよね、ぼくって。
+113|nov|Anyway, I didn't really have any more accidents after that, and I was a pretty healthy kid.|それからは大きな怪我も病気もなく、すくすくと元気に育った。
+114|nov|By the time I was six, I'd started helping Grandpa out with his work.|そうして６歳になった頃には、じっちゃんの仕事を手伝うようになったんだ。
+115|nov|His job was to gather junk from abandoned buildings.|仕事っていうのは、廃墟から使えるガラクタを集めてくること。
+116|nov|Then he'd fix it up or pull out the useful parts and sell them.|それをじっちゃんが改造したり修理して使えるようにして、売るんだよ。
+117|nov|There were plenty of abandoned buildings, but finding good stuff in them was hard.|廃墟は腐るほどあるんだけど、使えるガラクタっていうのが難しくてさ。
+118|nov|You had to know which parts were useful, or you could end up wasting a bunch of time.|使えるパーツがなんなのかわかってないといけないし結構大変なんだよ。
+119|nov|Every time I'd find something, he'd explain to me what it was, how it was supposed to work, how to fix it, all sorts of things.|じっちゃんは、いちいちぼくが拾ったパーツの仕組みを、ぼくに説明するんだ。
+120|nov|Usually, though, I just wanted to finish up work so I could go to the theater.|ぼくは早く仕事なんて終わらせて、映写屋のところに行きたいっていうのに。
+121|nov|The theater came to our town once a week in a wagon.|映写屋は週に１回ワゴンでやってくるんだ。
+122|nov|They'd show old news or movies.|大昔のニュースとか、映画とかを見せてくれるんだよ。
+123|nov|I went every single week, but Grandpa only went once in a while, and he'd only go weeks when they showed movies.|ぼくは毎週行ってるけど、じっちゃんはたまにしか行かない。
+125|nov|Oh, yeah... I didn't know that I'd been adopted until I was seven.|そういえば、ぼくが拾われたときの話をしたけど、ぼくが拾われたことを知ったのは７歳になったときなんだ。
+126|nov|One of the other kids on my block told me.|近所の子から聞いた。
+127|nov|I guess after Grandpa found me, he looked all over town to try and find somebody who'd take me.|ぼくを拾ったとき、じっちゃんは、あちこち里親を探したんだって。
+128|nov|The kid from my block actually had a mom, and he'd asked her if she would take me too.|近所のその子には母親がいるんだけど、その母親のところにも頼みに行ったらしいよ。
+129|nov|I gotta admit, I was pretty shocked when I heard that.|それを聞いたときは、結構ショックだったなぁ。
+130|nov|There weren't a lot of kids with parents around, so hearing that someone lived with his actual _mom_ was pretty impressive.|だってまわりは身寄りのない子どもたちばっかりだから、肉親に育てられるって、結構ステータスのひとつだったんだよね。
+131|nov|I was also kind of surprised that Grandpa had tried to get someone else to take me. Did that mean he didn't want me?|まあ、ショックだった理由はそれだけじゃなくて、里親を探したってことは、ぼくを育てるのがじっちゃんにとっては不本意なことだったのかなぁと思ってさ。
+132|nov|The kid who'd told me about Grandpa trying to get rid of me was a real jerk.|その話を教えてくれた子が、またすごく意地悪な子でさ、母親はその子に仕事をさせないから遊んでばっかり。
+133|nov|He was totally spoiled, and he'd brag to everybody about how he had a mom.|わがままだし、母親がいることをいちいちまわりに自慢するんだ。
+134|nov|He liked to come up to me while I was working and say stuff like, "Must be hard not having a mother."|ぼくがガラクタの山で働いていると、母親がいないやつは大変だなとかイヤミったらしく言ってくるし。
+135|nov|It'd never bothered me before, but after I found out that Grandpa had adopted me, I started to think that maybe he didn't really want me.|それまでは気にしてなかったんだけど、拾われたってことを知ってからは、もしかしたらじっちゃんは、ぼくから離れたいのかなって思うようになった。
+136|nov|If I could work on my own, then he could get rid of me.|ぼくがひとりで働けるようになったら、じっちゃんは自由になれるでしょ。
+137|nov|I was scared to know the truth, so I never asked him.|じっちゃんに直接聞くのは怖くて、聞けなかったけどさ。
+138|nov|Then one day he took me to a bar in our neighborhood.|でもある日、じっちゃんが近所にあるバーに連れて行ってくれたんだ。
+139|nov|During the day, of course.|もちろん昼間だよ。
+140|nov|He went there sometimes to drink scotch, but I'd never gone before.|バーなんて、じっちゃんがたまにスコッチを飲みに行くくらいだから、ぼくが入ったのはそのときが初めてだった。
+141|nov|When we got in he just walked up to the counter with that grumpy look he has and I thought, "Oh no, he's gonna make me work here..." But I was wrong.|じっちゃんがいつものいかつい顔のままカウンターに近づいていくのを見て、もしかしてこれからぼくはここで働かされるのかなとか思ったんだけど……違った。
+142|nov|I saw him pass something to the bartender, and then he picked me up and set me down on a stool next to the counter.|じっちゃんはマスターになにか頼むと、ぼくを抱き上げてカウンターのスツールに座らせたんだ。
+143|nov|The stool was pretty high, especially for a seven year old kid, and my legs just dangled off of it. It seemed really, really high to me, and I was pretty nervous.|もちろん足は届かないし、目線が高くなるから、なんか妙に緊張したよ。
+144|nov|Eventually the bartender came back over with a glass of scotch and another big glass full of something else.|そのうち、じっちゃんと負けず劣らずいかめしい顔をしたマスターが、スコッチのグラスと一緒に大きなグラスを出してきたんだ。
+145|nov|As I looked closer I realized that the second glass was full of some sort of brown liquid with a scoop of ice cream in it.|入ってたのは透き通ったエメラルドグリーンのジュースと、白い半球のアイスクリームだった。
+146|nov|It took me a minute to realize what it was...|それってなんだかわかる……？
+147|nov|A root beer float!|クリームソーダだったんだよ！
+148|nov|I'd never seen one before! I was so surprised!|ぼく、本物を見たのは初めてだったから、びっくりしちゃった。
+149|nov|Root beer was even more expensive than the nicest alcohol in the bar.|だってクリームソーダって、バーにある一番上等のお酒よりも高いんだよ。
+150|nov|To me and the other kids it seemed more like an urban legend than a real drink...|子供たちの間では都市伝説みたいな存在だったんだ。
+151|nov|But there it was, right in front of me.|だってエメラルドグリーンのジュースなんて、ありえないって思わない？
+152|nov|I stared at the float (I still wasn't sure it was real at that point) and then turned to look at Grandpa.|ぼくはクリームソーダらしきものを（まだ確信が持てなかったからね）じっと見た後、じっちゃんを見た。
+153|nov|He looked back at me.|じっちゃんはぼくを黙って見下ろしてた。
+154|nov|I didn't know what to do, so I turned to the bartender.|ぼくはどうしていいかわからなくなって、次にマスターを見た。
+155|nov|He'd already turned around and moved off, though, so I figured he must have put the glass down in front of me on purpose.|そうしたら、マスターはもうぼくたちに背中を向けてた。
+157|nov|It still didn't seem like it could be real, and I was just staring at it when Grandpa told me to hurry up and drink it before the ice cream melted.|それでも、まだ信じられなくてきょろきょろしてたら、じっちゃんが、アイスが溶けるから早く飲めって言ったんだ。
+158|nov|His gruff voice sounded like an angel's.|じっちゃんのしわがれた声が天使の声に聞こえたよ。
+159|nov|"Is this really mine?"|『本当にいいの？』
+160|nov|He nodded.|って一度確認して、じっちゃんがうなずく前にぼくはクリームソーダを飲んじゃった。
+161|nov|Words can't describe how awesome it was.|あのときの感動は言葉にできないね。
+162|nov|I'd never tasted anything like root beer before.|今まで飲んだこともないような甘いジュースが、口の中で弾けたんだ。
+163|nov|The creamy sweetness of the ice cream made my entire head feel light.|ぷかぷか浮いたバニラのアイスクリームもソーダの味とあわさって、すごく甘くておいしいんだ。
+164|nov|I felt like the luckiest boy in the whole world.|ぼくは世界で一番幸せな子供だって思ったよ。
+165|nov|That's not an exaggeration, I really thought that.|冗談じゃなくて、本当にそう思ったんだ。
+166|nov|The root beer float was delicious, but what made me even happier was Grandpa. When I looked over at him, he was smiling.|クリームソーダがおいしかったのもそうだけど、ふと横を見たら、ぼくを見てるじっちゃんと目が合ってさ、じっちゃんが、すごく優しい目をしてたんだ。
+167|nov|I know that's gotta be hard for you to imagine! But he really was.|あの顔からは想像できないだろうけど、本当だよ。
+168|nov|Right then I didn't care whether he'd just found me and adopted me or not.|それを見たら拾われたことなんてどうでもよくなっちゃった。
+169|nov|He'd bought me a root beer float.|じっちゃんはぼくにクリームソーダを買ってくれた。
+170|nov|That made me way luckier than some kid who had a mother but had never tasted root beer.|母親がいてもクリームソーダを飲んだことがないあの子よりも、ぼくは幸せだ。
+171|nov|Of course, after we left the bar he was the first kid I bragged to.|もちろんバーから帰ったら、一番にあの子に自慢したよ。
+172|nov|So Grandpa and I were doing pretty good...|そんな感じで……ぼくとじっちゃんはおおむねうまくやってた。
+173|nov|Until the fight.|でも一度だけ大喧嘩をしたことがあるんだ。
+174|nov|I was in a super bad mood that day. I'd torn one of my shoes that morning, and some old drunk guy had yelled at me. All the junk I found was totally useless.|その日は朝からお気に入りの靴のかかとが破けるし、通りすがりの酔っ払いに怒鳴られるし、ガラクタを集めに行ってもゴミしか見つからないしで、ぼくはいらいらしてた。
+175|nov|The day was almost over, and I was fed up, so I just grabbed some random trash and took it back to the house.|結局面倒くさくなって、適当にゴミを拾ってじっちゃんのところに持って行ったんだ。
+176|nov|When I showed what I'd found to Grandpa, he frowned.|じっちゃんはぼくが集めてきたゴミを見て顔をしかめた。
+177|nov|He started going through each thing I'd brought back, explaining why they were all useless.|それからひとつひとつのパーツをぼくに見せながら、ぼくに全部ゴミだって説明し始めたんだ。
+178|nov|I got really mad and just yelled, "I don't _care_!"|ぼくはなんだかむしゃくしゃしてたから、どうでもいいよって言っちゃったんだ。
+179|nov|Then _he_ got mad, and I couldn't take it anymore. So I ran away.|そうしたらじっちゃんが怒って、ぼくは全部嫌になって逃げ出した。
+180|nov|I was pretty upset, and I started thinking that maybe Grandpa had only adopted me so he could raise me to work and make money for him.|廃屋に隠れてるあいだ、じっちゃんがぼくに仕事をさせるのは、やっぱりぼくが拾われたからなんじゃないかとか、働かせるために育てたんじゃないかとか……そんなことを考えてた。
+181|nov|After a while I went and hid in an abandoned building, but by then I'd started to calm down and think that maybe I should go back and apologize. It had started raining pretty hard, though, so I decided I should wait for it to stop.|そのうち頭が冷えてくると、じっちゃんに謝らなくちゃいけないとは思ったんだけど、ちょうど雨がひどく降ってたから、雨がやむのを待つことにしたんだ。
+182|nov|...But that was just an excuse. The truth was that I was nervous. Part of me knew I'd done something wrong, but I didn't want to admit it.|まあ、それは言い訳で、気まずかったからなんだけど。
+183|nov|The rain didn't stop, though, so I just sat there staring out at the gloomy, gray sky.|雨は全然やまなくてさ、ぼくはどんよりと濁った空をずっと見てた。
+184|nov|I imagined Grandpa coming to get me...|じっちゃんが迎えに来る姿を想像しながら。
+185|nov|It kept raining all night, and he never showed up.|結局、雨は一晩中降っていて、じっちゃんは迎えに来なかった。
+186|nov|I gave up waiting and decided it was time to go home. I was about halfway there when I heard somebody groaning.|重たい足をひきずって、じっちゃんのところに戻ろうとしたら、途中でうめき声が聞こえたんだ。
+187|nov|At first I thought I should just ignore it and not get involved, but I went over anyway and... It was Grandpa.|最初は関わらないほうがいいかなと思ったんだけど、なんとなく近づいてみたら、じっちゃんが倒れてた。
+188|nov|He was totally soaked, and I could tell right away that he'd been there for a really long time.|じっちゃんは全身びっしょり濡れていて、雨の中ずっとそこに倒れてたって、すぐにわかった。
+189|nov|I yelled, and he opened his eyes a little bit. He smiled weakly and said he was glad I was safe.|ぼくがじっちゃんを呼ぶと、じっちゃんは少しだけ目を開いて、それからぼくが無事でよかったって言ったんだ。
+190|nov|He'd spent all night out in the rain, looking for me.|じっちゃんは雨の中ぼくのことをずっと探してたんだよ。
+191|nov|I felt awful.|ぼくは早く帰ればよかったって、すごくすごく後悔した。
+192|nov|Grandpa had been out in the rain looking for me so long that he'd collapsed.|だってじっちゃんはずっと雨に打たれたせいで倒れちゃったんだから。
+193|nov|I was horrible.|ぼくって最低だよね。
+194|nov|He'd heard me crying in the rain, but I hadn't heard him.|じっちゃんには赤ん坊だったぼくの泣き声が聞こえたのに、ぼくにはじっちゃんの声が聞こえなかった。
+195|nov|As I ran to get the doctor, I promised whatever god might be listening that if they would only save Grandpa, I'd never ask for another root beer float ever again.|走ってお医者さんを呼びに行くあいだ、ぼくは神様に、もう一生クリームソーダを飲めなくてもいいから、じっちゃんを助けてほしいって何度もお願いしたよ。
+196|nov|He got a real bad fever, and his temperature wouldn't go down for days. The doctor said that if it kept up, he'd die.|でもじっちゃんの熱は何日も下がらなくて、このまま下がらなかったら死ぬかもしれないってお医者さんに言われた。
+197|nov|If he died, then I'd be all alone.|じっちゃんがいなくなったらぼくはひとりぼっちになる。
+198|nov|There wouldn't be anybody left to care about me.|誰もぼくのことなんて気にかけてくれない。
+199|nov|The thought of that happening terrified me.|そう思ったら本当に怖くて、どうしたらいいかわからなかった。
+200|nov|Fortunately I must have passed some of my luck on to Grandpa, because a week later his fever finally broke.|でもじっちゃんにもぼくの悪運は伝染したみたいで、１週間後、ようやく熱が下がったんだ。
+201|nov|I was glad he wasn't going to die, but I was also a little scared.|じっちゃんが目を覚ましたとき、ぼくはちょっと怖かった。
+202|nov|What if he had decided he didn't want a stupid kid like me around anymore?|もうおまえみたいな奴はいらないって言われるんじゃないかって思った。
+203|nov|My plan was to apologize as soon as he woke up, but when the moment came my brain just stopped.|だから一番に謝ろうと思ったのに、結局声は出なくて、そうしたらじっちゃんのほうが先に謝ったんだ。
+204|nov|Grandpa started to talk, and it took me a minute to realize _he_ was apologizing. I didn't know what to think...|ぼくはびっくりした。
+205|nov|He explained that he was an old man, and that meant he was probably going to die sooner rather than later. He was strict with me because he wanted to make sure I'd be able to make it on my own after he was gone, but maybe he'd been a little _too_ strict.|じっちゃんはぼくに、いつか自分は年寄りだから死ぬ、そのときにひとりで生きていけるように厳しくしたけど、やりすぎたかもしれないって言った。
+206|nov|All of the things I'd worried about had been stupid and selfish.|じっちゃんはぼくのことをずっと考えてくれてたんだ。
+207|nov|Grandpa cared about me a whole lot. He'd been worried when I ran off, and he'd gone out into the rain to look for me.|それに、ぼくのことを心配して雨の中を走りまわってくれた。
+208|nov|I tried to apologize, but when I opened my mouth I just started crying.|ぼくはとにかく全部を謝りたくなって、大泣きした。
+209|nov|I don't think I've cried that much since I was a baby.|あれだけ泣いたのは赤ん坊のとき以来じゃないかな。
+210|nov|But he just smiled and patted my head.|じっちゃんは、ただぼくの頭を撫でてくれた。
+211|nov|I asked him if he'd ever regretted adopting me.|そのあと、ぼくはじっちゃんに、ぼくを拾ったことを後悔してないか聞いたんだ。
+212|nov|His eyes got all wide and he said, "Of course not."|そうしたら、じっちゃんは目を丸くして、まさか、って言った。
+213|nov|He told me that he was looking for a really important lady, and because of that he'd had to give up on pretty much everything else in his life. But when he took me in and started raising me, he felt like he'd gotten some of what he lost back.|それから、自分はある女の人を探すために友人や恋人や家族と生きることをあきらめたけど、ぼくを拾って育ててると、あきらめたものが戻ってきたように思えるって言ったんだ。
+214|nov|That was when I decided I'd stay with him forever.|ぼくはそのとき、じっちゃんが死ぬまで、じっちゃんとずっと一緒にいようって決めたんだ。
+215|nov|Even if he said I couldn't.|たとえじっちゃんが……ダメだって言ってもね。

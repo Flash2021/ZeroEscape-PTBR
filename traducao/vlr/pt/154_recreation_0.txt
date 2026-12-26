@@ -1,0 +1,325 @@
+0|Oh, um disco dourado... Um disco de ouro, é...? Parece bem caro.
+1|Esse dourado é só um banho. Melhor não achar que ele vale o que parece.
+2|Um disco dourado... Um disco de ouro.
+3|Será que dá pra tocar um disco de ouro?
+4|Se dá ou não, eu não sei. Mas isso normalmente se dá de lembrança por alguma coisa, não é?
+5|Uma coisa destas não é melhor deixar em exposição?
+6|Um disco de ouro. ^Quero pôr ele em exposição em algum lugar.
+7|Este é o estojo de guardar os dardos, não é? Se já tiramos o que tinha dentro, não precisamos mais dele, precisamos?
+8|Pois é, mas tem um desenho aqui...
+9|É verdade. ^Tem alguma coisa escrita.
+10|Um alvo vermelho, um azul e um verde, cada um com um dardo espetado.
+11|E também está escrito "SCORE 91"...
+12|O que será isto...?
+13|Um estojo de guardar dardos.
+14|Tem um desenho de dardos espetados em um alvo vermelho, um azul e um verde. ^E também tá escrito "SCORE 91"...
+15|Ei, o desenho de dentro deste estojo não está meio estranho?
+16|Veja, o tamanho do vermelho, do azul e do verde é diferente.
+17|O vermelho é o menor, e o azul é maior do que ele. E o verde é maior ainda do que o azul?
+18|Vai aumentando nesta ordem: vermelho < azul < verde.
+19|Hum? ^Mas espere...
+20|E estes sinais na tampa...?
+21|Pondo eles em cima do desenho dos alvos, fica vermelho > azul > verde.
+22|É o contrário da ordem de tamanho.
+23|O que será que isso quer dizer?
+24|Não será que existem duas respostas?
+25|Duas...
+26|...respostas?
+27|O estojo onde tavam os dardos.
+28|Dentro dele, os alvos tão desenhados na ordem vermelho < azul < verde e, embaixo, tá escrito "SCORE 91".
+29|Mas, quando eu fecho a tampa e ponho os sinais em cima do desenho,¶fica vermelho > azul > verde.
+30|Será que, como o K falou, existem duas respostas...?
+31|É um estojo de dardos. ^Tem três coisas dentro que parecem dardos.
+32|Só que tão sem ponta... ^Só têm as aletas e o cabo.
+33|Dentro do estojo há um desenho que parece ser de alvos.
+34|E, na tampa, uns sinais...
+35|Bom, podemos pensar nos desenhos e nos sinais depois.
+36|Acho melhor, antes disso, completar os dardos.
+37|Dentro do estojo tem três dardos sem ponta.
+38|Como pode ver, há três dardos sem ponta dentro do estojo.
+39|Como a Alice-san disse, não será preciso completar os dardos primeiro?
+41|Juntando com umas pontas de dardo, com certeza...
+42|É uma chave Allen.
+43|É uma ferramenta de enfiar em buracos hexagonais e girar.
+44|Uma chave Allen. ^É uma ferramenta de enfiar em buracos HEXAGONAIS e girar.
+47|É um taco de bilhar.
+48|Por que será que a armadura tava segurando um negócio destes?
+49|Será que há algo de estranho nele?
+50|Na ponta de trás tem uma espécie de peça presa.
+51|E, no fundo dela, um buraco hexagonal...
+52|Um taco de bilhar. Tem uma peça presa na ponta de trás. E, no fundo dela, um buraco hexagonal...
+54|De fato, na ponta de trás do taco há uma peça com um buraco hexagonal.
+55|Se tivéssemos uma chave Allen, acho que daria para girar e soltar a peça...
+56|Um taco de bilhar. ^Na ponta de trás tem uma peça com um buraco HEXAGONAL.
+57|Com uma chave Allen, acho que dá pra soltar.
+58|É uma lábris... ^Ou melhor, acho que é mais fácil de entender se eu disser "machado de dois gumes".
+59|É uma arma ocidental, com lâminas iguais dos dois lados.
+60|O machado de dois gumes que a armadura tava segurando.
+61|Este machado estava com a segunda armadura da direita, a que está ajoelhada, não estava?
+62|Tava, sim...
+63|Não acha isso pouco natural?
+64|Pela pose, acho que seria mais natural se este machado estivesse com a segunda armadura da esquerda...
+65|O machado de dois gumes que tava na mão da segunda armadura da direita.
+66|E se eu der ele pra segunda armadura da ESQUERDA...?
+67|É uma lança, mas daquelas usadas a cavalo, para investir contra o inimigo. ^Uma lança de cavalaria.
+68|Vê como a ponta é aguda? ^Como parece, é uma lança feita só para perfurar.
+69|Uma lança de cavalaria. ^É um tipo de lança feito pra perfurar.
+70|Eu disse que essa lança é feita para perfurar. É claro que, para o resto, ela não serve.
+71|Por exemplo, ela não é boa para cortar.
+72|É boa pra perfurar, mas não pra cortar, é...?
+73|Uma lança de cavalaria. ^É boa pra perfurar, mas parece que não serve pra cortar.
+74|Isto é um arpão de pegar peixe, né?
+75|Originalmente, sim.
+76|Mas acho que esta é uma arma feita a partir dele.
+77|Uma arma chamada tridente.
+78|Um tridente. ^É uma arma parecida com um arpão, com a ponta dividida em três.
+81|Tá escrito "luminol".
+82|É um spray de luminol.
+83|Quando se borrifa em um lugar com marcas de sangue, ele brilha com uma luz azulada...
+84|É aquilo que se usa nas investigações da polícia científica.
+85|Entendi. ^Mas o que é que eu faço com isto?
+86|Que tal borrifar na mesa de bilhar?
+87|Na mesa de bilhar?
+88|Por quê?
+89|É que, quando eu a examinei agora há pouco, vi umas marcas bem leves, como se tivessem limpado alguma coisa.
+90|Se aquilo for marca de sangue...
+91|Um spray de luminol.
+92|Segundo a Alice, em cima da mesa de bilhar tinha umas marcas, como se tivessem limpado alguma coisa.
+93|Será que eu borrifo ali...?
+100|São bolas de bilhar...?
+101|Mas são estranhas. ^As bolas de bilhar normalmente são coloridas, não são?
+102|Só que estas são todas brancas. Só têm os números.
+103|Hum...
+104|Enfim, vou tentar usar na mesa de bilhar.
+105|Parecem bolas de bilhar. ^Vou usar na mesa de bilhar.
+108|Apareceu uma coisa escrita neste pedaço de pano.
+109|Então ele foi feito para brilhar no escuro.
+110|Tá escrito... o número 3?
+111|Se virarmos ao contrário, também parece a letra "E"...
+112|No escuro, o que tá escrito no pano brilha com uma luz azulada.
+113|Parece um "3" ou um "E"...
+114|Aliás, parece que este pedaço de pano foi arrancado de algum lugar...
+115|Se foi, que tal pôr de volta no lugar de onde ele saiu?
+116|Parece que este pano foi arrancado de algum lugar.
+117|A Alice falou "que tal pôr de volta no lugar de onde ele saiu?"...
+118|É um pedaço de pano. ^Não sei por quê, mas tá úmido.
+119|Se está úmido, quer dizer que o molharam com alguma coisa.
+120|Um pedaço de pano. ^Não sei por quê, mas tá úmido.
+121|Aliás, o que será este pedaço de pano?
+122|Parece que foi arrancado de algum lugar...
+123|Que tal pôr de volta no lugar de onde ele saiu?
+124|Parece que este pano úmido foi arrancado de algum lugar.
+125|O K falou "que tal pôr de volta no lugar de onde ele saiu?".
+126|São as moedas que pegamos emprestadas do brinquedo.
+127|Não sei se valem como dinheiro, mas parece que nesta sala elas podem ser usadas.
+128|As moedas que a gente pegou emprestadas do brinquedo. ^Parece que nesta sala dá pra usar elas.
+129|E os lugares desta sala em que parece dar para usar moedas são...
+130|O brinquedo e a jukebox.
+131|Umas moedas especiais. ^Parece que dá pra usar no BRINQUEDO e na JUKEBOX.
+132|Vejam, vejam! ^Não saí bem bonito?
+133|Eu gostaria de distribuir uma para cada um, mas parece que não dá para fazer cópias.
+134|Que pena, que lástima...
+135|Hum? ^Ora? ^Há alguma coisa escrita atrás.
+136|"Z9" e "D1"... O que será que isso quer dizer?
+137|Atrás da foto tá escrito "Z9" e "D1".
+138|Atrás da foto está escrito "Z9" e "D1".
+139|Hum, letras e números, é...?
+140|Ei, por acaso isto não será o número de uma faixa?
+141|De uma faixa...?
+142|Uma faixa de disco. Uma música.
+144|A Alice falou "será que não é o número de uma música?"...
+145|É a extensão que estava ligada ao brinquedo do Coelho Zero.
+146|O cabo de energia está enrolado nela em várias voltas.
+147|Uma extensão elétrica. ^O cabo tá enrolado nela em várias voltas.
+148|Uma extensão ajuda bastante quando o plugue não alcança a tomada, não é?
+149|Uma extensão elétrica. ^Serve pra quando o plugue NÃO ALCANÇA A TOMADA.
+150|São três pimentas-malaguetas? ^Daquelas bem vermelhas e ardidas.
+151|Alice-san, prove, por favor.
+152|Não vou comer isso!
+153|Nem que fosse pimenta de verdade!
+154|Isto são pontas de dardo. Dá para ver muito bem, não dá?
+155|Eu olho muito bem e não vejo ponta de dardo nenhuma.
+156|Você não conhece dardo de ponta macia?
+157|A ponta desses dardos não é de metal, é de plástico.
+158|São pontas de dardo de plástico.
+159|Umas PONTAS DE DARDO de plástico. ^Será que é pra pôr no cabo dos dardos?
+161|Muito bem, os dardos ficaram prontos.
+162|Dardos só têm duas utilidades.
+163|Ou se atira no alvo, ou se atira na foto daquele chefe insuportável.
+164|Mas, infelizmente, parece que aqui não há nenhuma foto de chefe insuportável...
+165|É mesmo. Então só nos resta a primeira.
+166|São dardos. ^Vou usar no alvo.
+169|Você soltou com a chave Allen a peça que estava no taco, não foi?
+170|Foi. ^Só que a chave não sai mais da peça...
+171|E a peça e a chave viraram uma coisa só...
+172|Mas não veio a calhar?
+173|Veio a calhar por quê?
+174|É que a ponta disto... ^parece uma chave redonda.
+175|Acho que, com isto, dá para abrir aquela fechadura de lá.
+176|A peça que tava na ponta de trás do taco, presa na chave Allen.
+177|A ponta parece uma CHAVE REDONDA.
+186|Uma tomada.
+187|O lugar de pôr moeda da jukebox. ^Acho que não preciso mais mexer nele.
+189|O lugar de pôr moeda da jukebox.
+191|Saiu um disco dourado desta jukebox, não saiu?
+192|E será que não dá para ouvir os discos normais?
+193|É, parece que não...
+194|A jukebox. ^Infelizmente, parece que não dá pra ouvir os discos.
+197|Oh, que nostalgia! ^Isto é uma jukebox.
+198|É uma máquina que usa os saudosos discos de vinil. Você aperta um botão e ouve a música de que gosta.
+199|Mas parece que o cabo de energia, aí embaixo, não tá ligado em lugar nenhum.
+200|Tem uma tomada um pouco mais longe, mas o cabo é curto demais.
+201|Quer dizer que o cabo não alcança a tomada?
+202|De qualquer forma, desse jeito não dá pra fazer a jukebox funcionar.
+203|Ei, Sigma, é só usar isso que você está carregando!
+204|De fato, com isso, parece que dá para levar o cabo até a tomada.
+205|Vamos, por favor.
+206|Hum...
+207|Eu ligo o cabo de energia nesta extensão, enfio a outra ponta na tomada, e...
+208|A moeda eu já pus. ^Dá pra fazer a jukebox funcionar.
+210|Hum... ^Eu ponho esta moeda na jukebox, e...
+211|Parece que os botões se acenderam.
+212|Parece que agora funciona.
+213|Sigma-san, você pôs uma moeda agora?
+214|Pus, mas ela não reagiu...
+215|É claro que não. ^Está desligada da tomada.
+216|A jukebox. ^O cabo de energia é curto demais, não alcança a tomada.
+217|Antes de pôr a moeda, preciso dar um jeito na energia.
+222|Muito bem, com a extensão ligada, a jukebox já tem energia...
+223|Sigma, que tal usar aqui a moeda que pegamos agora há pouco?
+224|Acho que, pondo uma moeda, dá para fazer esta jukebox funcionar.
+225|Vou usar a moeda que eu peguei.
+228|Muito bem, com a extensão ligada, a jukebox já tem energia...
+229|Mas parece que só isso ainda não basta.
+230|Para ela funcionar, é preciso pôr uma moeda.
+231|Parece que, pra fazer a jukebox funcionar, preciso pôr uma moeda. ^Vou procurar uma.
+235|Sigma-san, que tal usar aquilo que pegamos agora há pouco?
+236|Acho que, com aquilo, dá para levar o cabo até a tomada...
+238|O K falou "com aquilo que pegamos agora há pouco, não dá para levar o cabo até a tomada?"...
+246|Seria bom se tivesse alguma espécie de extensão...
+249|Quantos discos tem aqui.
+250|Mas a tampa não abre.
+251|Por enquanto, vamos pegar o disco dourado que saiu...
+252|Tem um monte de discos guardados aqui.
+253|Por enquanto, vou levar o disco dourado que saiu.
+254|O disco de ouro tá exposto dentro da moldura.
+258|Encaixei o disco de ouro no vão da moldura.
+259|Tem um vão redondo dentro da moldura.
+260|Talvez seja para encaixar alguma coisa redonda.
+261|Tem um vão redondo dentro da moldura. ^Será que é pra encaixar alguma coisa redonda?
+262|Ei, será que esta moldura não é para expor um disco?
+263|Acho que, no tamanho, serve direitinho...
+264|Tem um vão redondo dentro da moldura. ^Será que é pra encaixar um disco aqui?
+265|Tem um vão no meio da moldura... ^O que é isto?
+266|Sigma, foi você que pegou o estojo de dardos que estava aí, não foi?
+267|Opa, é mesmo!
+268|No meio da moldura tem o vão onde tava encaixado o estojo de dardos.
+269|Ei, Sigma, você pôs um disco de ouro na moldura do lado, não pôs?
+270|Mas só em uma delas...
+271|Que tal pôr um disco na outra também, do mesmo jeito?
+272|Parece que esta trava tem a ver com as molduras dos dois lados. ^Vou pôr um disco de ouro na outra também.
+273|Ué? ^A tampa não abre...
+274|Parece que tem alguma coisa dentro da moldura, mas, sem abrir a tampa, não dá para pegar.
+275|A tampa da moldura tá trancada. Não abre.
+276|Hum? ^Fez um barulho agora.
+277|Olhe, Sigma. ^A luz da moldura do meio...
+278|Ficou verde. Então quer dizer que...
+279|Talvez tenha destrancado.
+280|O que é isto?
+281|Uma caixa com dardos dentro... Não é um estojo de dardos?
+282|O que a armadura tem na mão é um taco de bilhar.
+283|De qualquer forma, vamos ficar com ele.
+284|Uma armadura. ^Acho que não preciso mais mexer nela.
+286|A armadura está segurando alguma coisa...
+287|Troquei a arma que eu tinha na mão pela que a armadura tava segurando.
+288|Uma armadura...
+289|Uma armadura.
+290|A armadura de joelho no chão continua erguendo o escudo de vidro quebrado.
+292|Esta haste de metal presa no escudo... Podemos tirar, não podemos?
+293|É, vou soltar ela.
+294|Será de vidro o escudo que esta armadura está erguendo?
+295|Ei, não parece que tem alguma coisa atrás do vidro?
+296|Parece alguma ferramenta... ^Mas, coberta pelo vidro desse jeito, não dá para pegar.
+297|A armadura tá erguendo um escudo. ^A frente do escudo é coberta por um vidro grosso.
+298|E, atrás do vidro, tem uma coisa que parece uma ferramenta...
+303|Os cacos do vidro que o machado quebrou tão espalhados.
+304|É melhor não tocar. ^Você vai se machucar.
+305|Os cacos do vidro que o machado quebrou tão espalhados pelo chão.
+306|Os holofotes tão acesos.
+308|No meio do palco tem dois holofotes.
+310|Parece um painel de controle.
+311|Tem alguma coisa escrita no monitor.
+312|"Botão quadrado: acende e apaga as luzes do palco."¶"Botão redondo: ^as armaduras do palco se mexem." ^É o que diz...
+313|Um painel de controle. ^Tem uma mensagem no monitor.
+314|"Botão quadrado: acende e apaga as luzes do palco."¶"Botão redondo: ^as armaduras do palco se mexem."
+319|O botão que faz as armaduras se mexerem.
+320|Acho que não preciso mais mexer nele.
+323|Tem um triângulo desenhado no meio do botão redondo.
+324|Vou apertar, hein?
+325|Apertei o botão redondo.
+326|Sigma! ^O escudo...
+327|O vidro... quebrou.
+328|A arma que a armadura baixou bateu no escudo da armadura agachada e foi repelida.
+332|A armadura não tem nada nas mãos. Ela só baixou os braços.
+334|No palco aparecem dois círculos de luz, que parecem de holofote.
+335|Parece que estas luzes vêm do outro lado da parede.
+336|Do outro lado... da parede?
+337|Sim. Como pode ver, a luz não bate nas armaduras. As luzes da frente são falsas.
+338|Deve haver algum mecanismo do outro lado da parede.
+339|Na parede atrás das armaduras aparecem umas sombras falsas.
+343|A luz não bate nas armaduras. ^Então por que será que aparece a sombra delas?
+344|Hum...
+345|Enfim, vamos acender a luz da sala e apertar o botão redondo do painel.
+346|Assim, talvez descubramos alguma coisa.
+347|No palco aparecem dois círculos de luz, que parecem de holofote, mas acho que não são.
+348|Vou acender a luz da sala e apertar o botão redondo do painel. ^Assim, talvez eu resolva o mistério...
+354|O que é isto? Por que a sombra da armadura da esquerda está segurando um machado?
+355|Nem adianta perguntar por quê, que eu também não faço ideia... ^Não é coisa de fantasma?
+356|É claro que não.
+357|Em vez de pensar no truque que fez esta sombra aparecer...
+358|...que tal pensarmos agora no que ela significa?
+359|No que esta sombra significa, é...?
+361|Atrás da armadura da esquerda, não sei por quê, aparece a sombra de uma armadura com um MACHADO na mão.
+364|E se eu puser um MACHADO na mão da armadura da esquerda, igual a esta sombra?
+368|As luzes iluminam o palco.
+370|Quando se aperta o botão quadrado, as luzes batem assim.
+371|Com a luz da sala acesa, quase não dá para ver sombra mesmo...
+372|Mas não ter sombra nenhuma também é estranho.
+373|Que tal apagar a luz da sala?
+374|Se não me engano, o interruptor da luz ficava perto da porta de saída.
+375|As luzes iluminam o palco, mas tem alguma coisa que não parece natural.
+376|Vou apagar a luz da sala. ^Parece que o interruptor fica perto da porta de saída.
+381|O monitor de cima tá brilhando, todo branco.
+385|Isto é... uma senha?
+386|Oh, muito bem, Sigma-san!
+387|Esta deve ser a senha para abrir o cofre.
+388|Conseguiu, Sigma!
+389|É uma senha diferente da que a gente viu antes?
+390|Será outra senha...?
+391|Uma máquina de dardos, é...?
+392|Se tivéssemos dardos, talvez desse para jogar.
+393|É um alvo de dardos. ^Se eu tivesse os dardos, dava até pra começar o jogo agora mesmo...
+396|Que incrível, Sigma!
+397|Parece que estava certo!
+398|Conseguiu, Sigma-san.
+399|Vejam. O monitor de cima mudou...
+400|Você tentou uma resposta diferente de antes, não foi?
+401|Foi, e parece que deu certo.
+402|Olhem. O que aparece no monitor mudou.
+403|Parece que passei, mas os lugares em que eu acertei os dardos foram os mesmos de antes.
+404|Nada mudou no monitor de cima.
+405|O mistério desta máquina de dardos eu já resolvi.
+406|Mas tenho a impressão de que existe outra resposta...
+407|Parece que não adianta acertar três lugares quaisquer.
+408|Parece que vai ser preciso usar um pouco a cabeça.
+409|Hum... ^Que difícil...
+410|Sigma-san, você já percebeu como funciona o placar?
+411|Como assim?
+412|Este alvo é bem colorido, não é?
+413|É. ^É dividido em três cores: vermelho, azul e verde.
+414|Quando o dardo acerta o alvo, aparece um número no placar...
+415|Acertando o vermelho, o número é vermelho; acertando o azul, é azul. A cada dardo, o número aparece na cor que ele acertou.
+417|Quer dizer que não importam só os pontos, mas também a cor que eu acertei?
+418|Sim, creio que sim.
+419|Aliás, Sigma-san, você sabe como se calculam os pontos?
+420|É só somar, né? ^Fora isso, não sei nada.

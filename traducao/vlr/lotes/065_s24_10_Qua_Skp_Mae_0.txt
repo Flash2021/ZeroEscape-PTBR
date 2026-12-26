@@ -1,0 +1,57 @@
+0|Sig|What is this?|なんだ、ここは……。
+1|Sig|There're three different doors...|扉が３枚あるが……。
+2|Dio|Which one do we take?|どこに進めばいいんだ？
+3|Clo|Dunno, but it looks like they're all locked anyway.|っていうか、全部ロックしてあるみたいだよ。
+4|Dio|So this is a dead end? Great.|行き止まりってことか？
+5|Sig|No, hold on...|いや、待て。
+6|Sig|What's this thing?|この装置はなんだ？
+7|Dio|Well, it's got a lever on it.|レバーがついてるな。
+8|Clo|Don't get too attached, it's probably a leaver!|そのレバーを下げたらいカンゾウ～。
+13|Sig|Are you serious?|もしかして【レバー＝肝臓】っていうのと掛けたのか？
+14|Clo|Yeah, pretty good, huh?|天才的なギャグじゃない？
+15|Clo|Am I great or what?|ね？
+16|Clo|Huh? Huh?|ね？
+21|Dio|Hey, Sigma, is this chick...simple or something?|なあシグマ、この女、バカなのか？
+22|Sig|I wouldn't rule it out...|かもな……。
+23|Sig|Let's just take it easy with her, okay?|相手にしないほうがいいだろう。
+24|Clo|Heeeeeeeey!|ちょっとちょっと～。
+25|Clo|What kind of a gentleman has a secret conversation in front of a lady?|レディを前にして、男同士で密談みたいなことしないでくれる？
+26|Clo|I guess it can't be helped, though. You boys just secrete secrets.|普通こんなかわゆい女の子がいたら、内緒話なんてしナイッショ。
+31|Clo|He he he...|ぷぷっ……。
+32|Clo|Ah ha ha ha ha!|ぷぷぷぷぷっ……。
+33|Clo|Oh man I'm good!|私ってば最高！
+34|Dio|Sigma, please, let me give her a smack.|なあシグマ、この女、殴っていいか？
+35|Sig|I wouldn't do that.|やめとけ。
+36|Sig|What if it only makes her _worse_?|これ以上頭が悪くなったらどうする。
+37|Clo|Well, I think that's enough genius comedy for now.|とまあ、そういうわけで、私の天才的なギャグ披露についてはこれぐらいにして……。
+38|Clo|How about we throw that lever?|レバー、下げてみない？
+39|Sig|I thought you said we should stay away from it...|下げたらいかんのじゃなかったのか？
+40|Clo|Well, you don't really think anything bad's gonna happen if you pull it, do you?|でも、下げないことにはなにも始まらないと思うよ？
+41|Clo|Besides, it's not like we can go back...|後戻りなんてできないんだし……。
+42|Dio|Fine.|わかったよ。
+43|Dio|I'll do it.|それじゃあ俺が下げてやる。
+44|Dio|Ready?|いいか？
+45|Dio|Here...we...go!|いくぞ？
+46|Sig|Huh.|お？
+47|Sig|The center one opened.|正面の扉が開いたぞ。
+48|Dio|Looks like the others are still locked, though.|他はロックされたままだが……。
+49|Sig|Hmm...|うむ……。
+50|Clo|Through the center one, then!|とにかく、開いたほうに進んでみようよ。
+51|Clo|Forward!|行こっ。
+52|nov|Without waiting for a response, Clover marched through the door.|四葉がそう言って、扉の奥へと突き進んでいく。
+53|nov|Dio and I shared a glance, shook our heads, and followed.|俺とディオは顔を見あわせて首を振り、やや遅れて四葉のあとに続いた。
+54|Sig|What is this place?|なんだ、ここは……？
+55|Dio|Well, it said "Laboratory" on the door, didn't it?|扉には【生物学研究室】って書いてあったな。
+56|Dio|I figure that means they're dissecting frogs or building mind rays or something.|いわゆる【バイオラボ】ってやつだ。
+57|Sig|A laboratory, huh...|バイオラボ、か……。
+58|Clo|Do you think they might research stuff like viruses here?|ねえ、もしかしたらここって、ウイルスとかの研究をする場所なんじゃない？
+59|Clo|If they _do_...|だとしたら……。
+60|Sig|Good idea!|そうか！
+61|Sig|We might be able to find some of that Axelavir!|ラジカル６の抗ウイルス薬――【アクセラビル】があるかもしれないな！
+62|Clo|If we do, we can cure Quark!|もしもそれが見つかったら、クォークを治療することが！
+64|Dio|You really think it'll be that easy?|そう簡単にいくかねぇ……。
+65|Sig|Well, somebody's a positive thinker.|なんだよ、その言い方。
+66|Dio|Shut it.|別に……。
+67|Dio|Just saying... This place hasn't exactly been set up for us to succeed so far.|ただ思ったことを言ったまでだよ。
+68|Sig|Well, we won't know until we look.|とにかく、室内を調べてみよう。
+69|Sig|So let's get started!|さあ！

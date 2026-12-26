@@ -1,0 +1,207 @@
+835|Ali|Yeah, it's just like the one in the AB Room and the infirmary.|そうね。ＡＢルームや、前に探索した医務室にあったものと同じだわ。
+836|Sig|So all we need is a password...|パネルにパスワードを入力すれば開く……。
+837|Sig|Should be just like the others.|仕組みも同じみたいだな。
+839|Sig|Piece of cake...|ふっ……。朝飯前だな。
+845||The door to the safe is shut tight.|金庫の扉はかたく閉ざされている。
+847|Sig|All right, let's see what we've got...|さてと、なにが入ってるんだ……？
+848|Sig|First is...|えーと……これは……。
+851|Ali|The one we found in the infirmary said "FLOOR A."|医務室で手に入れたマップには【FLOOR-A】――/【Ａ階】って書いてあったわ。
+852|Sig|Yeah, so did the one in the lounge.|ラウンジにあったマップも同じだ。
+855|Sig|Yeah, you're right.|ああ。どうやらそういうことみたいだな。
+856|Ali|Okay, let's keep looking. ^There's a lot of stuff in here.|続けましょう。他にもまだなにか入ってるわ。
+859|Clo|They have moons on them...|月のマークが描いてある。ってことは……。
+862|Sig|You take one, Clover.|四葉……１枚持っていけ。
+863|Clo|Huh? Why?|え、どうして……？
+864|Sig|Well, you're a solo, right? ^Alice and I only need one.|だっておまえはソロバンだろう？俺とアリスで１枚持っておくから、おまえはもう１枚を……。
+865|Clo|Oh, right. ^Got it.|そっか。わかった。
+866|Sig|Now, what've we got left...|というわけで、最後に残ったのは……。
+867|Ali|A key.|【鍵】ね……。
+868|Clo|Is that the exit key?!|これってもしかして、出口の【鍵】！？
+869|Ali|Yeah, it must be.|ええ、間違いないと思うわ。
+870|Ali|This is our ticket out of here...|これを使えばたぶん、あの扉を開くことが……。
+871|Ali|What are we waiting for?! ^Let's go!|さあ、長居は無用よ！行きましょう！
+872|Sig|Right! ^Let me give it a shot!|よし！やってみよう！
+873|Sig|Gurrrraaaaaaaaaagh!|ぬおぉぉぉ――――っ！！
+874|Sig|I just solved the _shit_ out of this puzzle!|解けた解けた！！解けたどぉぉぉ――――っ！！
+875|Clo|H-Hey, um, aren't you getting a little _too_ excited...?|ちょ、ちょっと喜び過ぎじゃない……？
+876|Ali|Yeah, it's...kind of freaking me out.|そうね……。軽く引くわ……。
+877|Clo|Uh...did you see the screen?|ねえ、そんなことよりも見て？モニターが……。
+878|Sig|Huh. ^I don't get it.|うーん……わからん。
+879|Clo|Come on...|しっかりしてよ、シグマ……。
+880||This is bad. ^How am I supposed to solve this?|ダメだ……。一体どうすれば解ける……？
+881|Sig|Argh! This is too hard!|おい、死ぬほど難しいぞ、これ！
+882|Clo|Just do your best!|がんばって、シグマ♪
+883|Sig|Urgh...|ううっ……。
+884|Ali|Are you matching everything up to the charts?|シグマ、ちゃんと資料と照らし合わせてる？
+885|Ali|Remember, you've got two: the management chart and the balance chart.^¶I really think you're going to need both of them.|【スタッフの栄養管理表】と【栄養バランス表】……。/両方見ないと、一生解けないと思うわよ？
+886|Sig|The management chart and the balance chart...|【栄養管理表】と【バランス表】か……。
+887|Ali|Oh no... ^Do you not understand how to read them?|シグマ……もしかしてグラフの見方がわからないんじゃないの？
+889|Ali|I suppose I should have expected this. ^All right, let me explain the balance chart.|仕方がないわね。まずは【バランス表】のほうから教えてあげるわ。
+890|Ali|You see the pictures of all the different meals, right?|そこには【肉料理・魚料理・サラダ・パスタ・スープ】の絵が描いてあるわよね？
+891|Ali|Next to those you've got pictures of bread, meat, and butter, and orange, red, and yellow bar graphs.|その隣には【パン・肉・バター】の絵が描いてあって、そこから【オレンジ・赤・黄色】の棒グラフがのびてると。
+892|Ali|Those represent the main groups of nutrients. The bread represents carbohydrates, the meat represents protein, and the butter represents fats.|これはね、いわゆる三大栄養素ってやつを表わしてるの。パンは炭水化物、肉はタンパク質、バターは脂質のこと。
+893|Ali|Let's look at the meat.|要するに、たとえば肉料理だったら……
+894|Ali|According to the balance chart, it has 1 unit of carbs, and 3 units each of proteins and fats.|【炭水化物＝１・タンパク質＝３・脂質＝３】の栄養素によって構成されているってことになるわけ。
+895|Ali|...Ok, this is going to get confusing otherwise, so I'm just going to call them "orange," "red," and "yellow," okay?|とはいえ【炭水化物・タンパク質・脂質】なんて言ってもわかりにくいと思うから、
+897|Sig|You're just gonna call them by the graph colors?|グラフ上の色をそのまま使うってことだな？
+899|Ali|Now, can you take a look at the management chart?|それじゃあ次は【管理表】のほうを見てくれる？
+900|Ali|This uses bar graphs that have the same colors. See?|こっちにも、さっきと同じように３色の棒グラフが書いてあるわよね？
+901|Ali|It's showing the nutrients that need to be consumed over a five-day period by these five people, represented by the letters A through E.|これはＡさん～Ｅさんに設定された『５日間に摂取すべき三大栄養素』のグラフ。
+902|Ali|So B, for example, would need 7 orange, 9 red, and 4 yellow.|たとえばＢさんだったら【オレンジ＝７・赤＝９・/黄色＝４】の栄養素が必要ってことになるの。
+903|Sig|Then couldn't I just give him meat, fish, and two salads?|じゃあＢさんの表は【肉料理・魚料理・サラダ・サラダ・/スープ】のボックスで埋めればいいのか？
+904|Ali|That's not going to work. ^It _would_ get you 7 orange, which is the number you need there...|ダメよ。確かに今の配分だったら、オレンジの総量は【７】になって【管理表】の数値と合うことになるけど……
+905|Ali|But it would be 10 red and 6 yellow. That's more than you're supposed to have, right?|でも、赤の総量は【10】、黄色の総量は【６】になって、さっき言った規定値をオーバーしちゃうでしょう？
+907|Ali|You need to change what each person gets so that the totals match up to what you've got on the management chart.|【オレンジ・赤・黄色】――３つの総量が【管理表】の数値と合うように、各スタッフの献立を組み替える。
+908|Ali|That's the goal for this puzzle.|それがこのパズルの目的よ。
+909|Ali|All right, why don't you give it another try?|さあ、もう一度、チャレンジしてみて？
+910|Sig|Hmm... ^This is hard...|うーむ……難しい……。
+911|Ali|You really can't figure it out?|どうしてもわからない？
+912|Sig|Yeah, I give up.|ああ、降参だよ。
+913|Ali|All right, fine. ^I'll tell you the answer.|わかったわ。だったら答えを教えてあげる。
+914|Sig|...Huh?|……え？
+915|Ali|B should get fish, salad, salad, soup, and soup.|Ｂさんに与えるべきレーションボックスは……/【魚料理・サラダ・サラダ・スープ・スープ】
+916|Ali|C should get meat, meat, salad, pasta, and soup.|Ｃさんに与えるべきレーションボックスは……/【肉料理・肉料理・サラダ・パスタ・スープ】
+917|Ali|D should get meat, fish, fish, salad, and pasta.|Ｄさんに与えるべきレーションボックスは……/【肉料理・魚料理・魚料理・サラダ・パスタ】よ。
+918|Ali|A already has the "OK" and if you arrange the meals like I told you, what's left over for E will be correct.|Ａさんについては、すでに【ＯＫ】のサインが出てるし、
+919|Ali|Make sense?|Ｅさんについては、残り３人の献立を今言った通りに組み替えれば、自動的に正解になるはず。
+920|Sig|H-hold on a minute... ^Is that really the answer?|ちょ、ちょっと待ってくれ……。今のって、本当に答えなのか？
+921|Ali|Yes.|ええ。
+922|Sig|Seriously...? ^I didn't think you'd give it to me so easily...|マジかよ……。まさか直球で答えを教えてくれるとは……。
+923|Ali|Well, I want to get out of here as soon as possible.|だって、私も早くここを出たいし……。
+925|Ali|If you really want to know how to get it, hit the "BACK" button one more time after you've clicked the screen.|もしも『どうしても解き方が知りたい』って言うなら、画面をクリックしてから、もう一度【BACKボタン】を押して。
+926|Ali|I'll explain it to you.|そうしたら、解法を教えてあげるわ。
+928||All right, I should go over what Alice told me.|アリスが教えてくれた答えは次の通りだ。
+929||B should get fish, salad, salad, soup, and soup.|Ｂさんに与えるべきレーションボックスは……/【魚料理・サラダ・サラダ・スープ・スープ】
+930||C should get meat, meat, salad, pasta, and soup.|Ｃさんに与えるべきレーションボックスは……/【肉料理・肉料理・サラダ・パスタ・スープ】
+931||D should get meat, fish, fish, salad, and pasta.|Ｄさんに与えるべきレーションボックスは……/【肉料理・魚料理・魚料理・サラダ・パスタ】
+932||If I want to know how to get that answer, I just have to press the "BACK" button and she'll tell me.|なぜこの答えになるのか？どうしても解き方が知りたい場合は再度【BACKボタン】を押せば教えてくれるらしい。
+933|Sig|Okay, I'll give it another shot!|よし、とにかくもう一度やってみよう！
+934|Ali|Hmm, I guess you really want to know how to solve it.|ふーん、そんなに解き方が知りたいんだ。
+935|Sig|Yeah, I want to know how you figure it out.|ああ。ただ答えを聞いただけじゃあ、どうも釈然としないんでな。
+936|Ali|All right, fine. ^Allow me to explain.|わかったわ。それじゃあ教えてあげる。
+937|Ali|Let's start with the orange, red, and yellow values on the balance chart.|まずは【バランス表】にある【オレンジ・赤・黄色】の数値についてだけど、
+938|Ali|You're probably making it more difficult for yourself by thinking of them individually.|これら３つをバラバラのものだと考えるから難しく思えるのよ。
+939|Ali|It's much easier if you just add them all together.|簡単にするには、全部足しちゃえばいいの。
+940|Ali|Take the meat, for example. What's the total nutrient value?|たとえば、肉料理の栄養素の合計はいくつになる？
+941|Sig|That would be 7.|【７】だな。
+942|Ali|The fish?|魚料理は？
+943|Sig|6.|【６】だ。
+944|Ali|What about the salad, pasta, and soup?|サラダとパスタとスープは？
+945|Sig|Those would be 3, 6, and 4, respectively.|それぞれの合計値は【３】【６】【４】になるな。
+946|Ali|Okay, now look at the management chart.|じゃあ、次は【管理表】のほうを見て？
+947|Ali|How much do B's orange, red, and yellow values add up to?|Ｂさんに設定された【オレンジ・赤・黄色】の数値を足すといくつになる？
+948|Sig|7 + 9 + 4 = 20.|７＋９＋４＝【20】だ。
+949|Ali|So the sum of the nutrients from each dish needs to be 20, right?|すると、各料理の栄養素の総数を５つ足したものが【20】/になればいいってことになるわよね？
+950|Ali|You've got the numbers 7, 6, 4, and 3.|要するに【７・６・４・３】……
+951|Ali|You need to find an addition equation with 5 values that uses these numbers to get to 20.|これら４つの数字を５回使って足し算を行ない、/その結果が【20】になればいいってこと。
+952|Sig|Even though there are 5 dishes, fish and pasta both add up to 6, so you only really have four numbers to work with.|魚料理とパスタは、両方とも栄養素の総数が【６】だから、使うべき数字は４つってことになるわけか。
+953|Ali|Right.|ええ。
+954|Ali|Now, what ways can you put those numbers together to get 20?|そうすると、５回足し算を行なった結果が【20】になるのは……
+955|Ali|7 + 4 + 3 + 3 + 3 or 6 + 4 + 4 + 3 + 3. Anything else doesn't work.|【７＋４＋３＋３＋３】か【６＋４＋４＋３＋３】以外にはありえないことがわかるでしょう？
+956|Sig|So...^¶There are only three possible combinations...|つまり……/【Ⅰ：肉料理・スープ・サラダ・サラダ・サラダ】か、
+957|Sig|I: Meat, soup, salad, salad, salad.|【Ⅱ：パスタ・スープ・スープ・サラダ・サラダ】か、/【Ⅲ：魚料理・スープ・スープ・サラダ・サラダ】か、
+958|Sig|II: Pasta, soup, soup, salad, salad.^¶III: Fish, soup, soup, salad, salad.|組み合わせの可能性としては、この３つのパターンに絞られるわけだ。
+960|Ali|But what are the red totals for options I and II?|でも【Ｉ】と【Ⅱ】の赤の合計はそれぞれいくつ？
+961|Sig|I would be 8 and II would be 7.|【Ⅰ】は【８】で【Ⅱ】は【７】だ。
+962|Ali|And what does B need?|Ｂさんに必要な赤の総量は？
+963|Sig|9.|【９】
+964|Ali|So neither of those works, right?|どっちも足りないわよね？
+965|Sig|Right.|足りないな。
+966|Ali|What does that mean?|ということは？
+967|Sig|That we can't use I or II.|【Ｉ】と【Ⅱ】の可能性は消えたことになる。
+968|Ali|So what about III?|じゃあ【Ⅲ】だったらどうかしら？
+969|Sig|The red total for that one is 9, which is what B needs. ^The orange and yellow values match up too.|赤の合計は【９】だ。Ｂさんに必要な量と合致する。さらに計算してみると、オレンジと黄色の合計値もぴったりだ。
+970|Ali|Of course. ^That means B's meals should be...|そうね。したがって、Ｂさんに与えるべき５つのレーションボックスは……
+971|Ali|Fish, soup, soup, salad, salad, just like in III. ^Get it?|【Ⅲ】の【魚料理・スープ・スープ・サラダ・サラダ】ってことになるわけ。わかった？
+973|Ali|You can use the same system to figure out C and D.|で、今のと同じことを、ＣさんとＤさんについてもやっていけばいいの。
+974|Sig|So I narrow down the possibilities using the total nutrients, then examine that smaller set of options to see if they match.|要するに、まずは栄養素の合計値で可能性を絞り、そこから個別に分けて見ていけばいいってことか。
+975||I should go over what Alice showed me...|アリスが教えてくれた『各スタッフへのレーションボックスの配分』は次の通りだ。
+976||B: Fish, salad, salad, soup, soup.^¶C: Meat, meat, salad, pasta, soup.|Ｂ【魚料理・サラダ・サラダ・スープ・スープ】/Ｃ【肉料理・肉料理・サラダ・パスタ・スープ】
+977||D: Meat, fish, fish, salad, pasta.^¶Okay, time to give this another shot.|Ｄ【肉料理・魚料理・魚料理・サラダ・パスタ】/さあ、もう一度やってみよう！
+978||Damnit. ^I just can't figure this out. ^Maybe there are instructions or something somewhere?|ダメだ……。このままではどうがんばっても解けそうもない。なにか資料が必要なのか……？
+979|Sig|Oh, hey, the screen lit up.|お、モニターが明るくなったぞ。
+980|Clo|Looks like it's designed to turn on when you touch it.|画面に触れると、電源が入る仕組みになってるんだね。
+981|Sig|I think we need to type something in.|なにか入力するみたいだな。
+982|Clo|Yeah...|うん……。
+983|Sig|Okay, let me give it a shot!|よし、やってみよう！
+984|Sig|There! ^Did it work?|よし！いったか……！？
+985|Ali|Look at the shelves!|シグマ、左手の棚を見て！
+986|Sig|Huh?|棚……？
+987|Ali|The shelves! The drawers! Whatever you want to call them!|ええ、引き出しが……！
+988|Clo|Look, another one!|シグマ、まただよ！
+989|Clo|It just...popped out!|また引き出しが出て来るみたい！
+990|Sig|There we go! ^Come on, drawer!|ＯＫだ！カモン、引き出し！
+991|Sig|That's four!|４回目も突破！
+992|Clo|Looks like there's another one...|次はあのへんから出て来そうだけど……。
+993|Ali|Okay, that makes five.|うん、上手くいったわね。これで５回目になるわ。
+994|Sig|Come on! Let's do this!|さあ、いでよ、引き出し！
+995|Ali|The screen's blue now.|見て、画面が青くなったわ。
+996|Clo|Do you think this could maybe possibly be it?!|これってもしかしてもしかするともしかするよね？
+997|Ali|Yeah. ^It's probably the safe password.|ええ、そうね。たぶん【金庫のパスワード】が……。
+998|Sig|That's good, right?|【金庫のパスワード】……？
+999|Ali|Well, there's one problem.|だけど、ひとつだけ問題が……。
+1000|Ali|This screen shuts off after a set amount of time...|ここの画面、一定時間が経過すると、自動的に消えちゃうのよね。だから……。
+1001|Clo|N-No! ^We need to be fast!|そ、そんな！だったら早く確認しないと！
+1002|Sig|I can do it! ^I've got a really good memory! ^All I need is a moment!|任せろ！記憶力には自信がある！一瞬でも確認できれば十分だ！
+1003|Clo|Well? ^Did you memorize it?|シグマ、どう？暗記できた？
+1004|Sig|Indeed I did. ^It's locked away up here.|大丈夫。バッチリだ。
+1005|Clo|Phew... ^What a relief.|ふーっ……よかった。
+1006||That was a valid solution, but it was the same one I put in before. ^Nothing's changed.|いちおう正解だったみたいだが、今の答えは前に入力したものと同じだ。特に変化はない。
+1008||Huh? ^That's odd... ^I should've been able to just do the same thing as before.|あれ？変だな……。さっきと同じことをすればいいはずなんだが……。
+1009||Last time I converted the dates on the calender pages to point to shelves, and typed that in.|日めくりカレンダーの各日付を、棚にあるような形式に変換すればいいんだったよな。
+1010||Like, January 13th would be something like January through March section, Thursday = E, week 3.|たとえば【１月13日】だったら【１～３月期】の/【木曜日＝Ｅ】で【第３週】にある、みたいな感じで。
+1012||Damn. ^What the hell am I supposed to do?|まいったな……。どうすりゃいいんだ？
+1013|Ali|You might want to look over to the left there.|シグマ、装置の左側になにか貼ってあるわよ？
+1014|Ali|I think that might be a clue.|もしかしたら、ここに入力すべき数字やアルファベットの手がかりかもしれないわ。
+1015||No good... ^I just can't get it to work. ^Maybe I should check out that thing Alice was talking about...|ダメだ……。上手くいかない。装置の左側に貼ってあるものが、手がかりになっているのだろうか？
+1016|Sig|I've got all these choices, but I don't know which one to go with...|うーん、いちおう選択肢はあるが、どれを選べばいいのかわからんな……。
+1017|Clo|Do you think maybe it has something to do with all those shelves?|すぐそこにある棚と、なにか関係があるんじゃない？
+1018|Sig|Huh?|棚？
+1019|Clo|You saw them, right? With all those drawers? ^Maybe you should take another look at them.|壁一面にずらーっと引き出しが並んでるでしょ？あの棚のことだよ。もうちょっと調べてみたら？
+1020||Damnit... ^I just don't get it.|くそっ……。わからん。
+1021||Maybe I should go have another look at the shelves like Clover said.|四葉は『引き出しが並んだ棚を、もう少し調べてみては？』と言っていたが……。
+1022|Ali|Do you think this has anything to do with the calendar?|ねえ、もしかしてこれって、暦と関係があるんじゃないかしら？
+1023|Sig|What do you mean?|暦と？
+1024|Ali|Well, if it does, then maybe those dates are a hint of some sort.|ええ。だとしたら、あそこに貼ってある【日付】がヒントになってるのかも……。
+1025||Argh... ^No luck.|チッ……。上手くいかんな……。
+1026||Alice was saying maybe the dates were a hint, though...|アリスは『あそこに貼ってある【日付】がヒントになってるのかも』と言っていたが……。
+1027|Clo|Hey, I was just thinking...|ねえ、思ったんだけどさ。
+1028|Clo|You remember those calendar pages on the dolly?|これって、あそこに貼ってあった【日めくりカレンダーの日付】を入力すればいいんじゃない？
+1029|Clo|Maybe we need to plug in those dates.|ほら、台車の上の装置に貼ってあったでしょ？/【日めくりカレンダー】の紙が５枚……。
+1030|Sig|Really?|ああ、確かに貼ってあったな。
+1031|Clo|Well, do you remember what the dates were?|全部の日付、覚えてる？
+1032|Sig|Uh... ^January 13th, March 27th, May 7th, July 30th, and November 11th...Right?|えーと、確か……【１月13日】【３月27日】【５月７日】/【７月30日】【11月11日】……の５つだったかな？
+1033|Clo|Yeah. Try putting those in.|じゃあ、その５つの日付を入力してみて？/そうしたら、きっと……。
+1034|Sig|Aaaargh! I can't figure this out!|うおー、わからん！
+1035|Clo|What do you mean? ^We already figured out what dates you need to put in...|一体なにがわからないって言うの？入力すべき日付は、もう判明してるっていうのにさ……。
+1036|Sig|So you're saying you've figured it out?|じゃあ、おまえはわかるって言うのか？
+1037|Clo|Yup!|うん！
+1038|Sig|Then tell me what to do.|だったら教えてくれ。
+1039|Sig|What are these sections? 123, 456, and all that.|最初の選択肢――【1 2 3】【4 5 6】【7 8 9】/【10 11 12】ってえのは一体なんだ？
+1040|Clo|Those are the months! ^They match up to the shelve divisions!|そんなの【月】に決まってるでしょう！？あの棚の区分と同じだよ！
+1041|Clo|You said it yourself!|シグマ、自分で言ってたじゃん！
+1042|Clo|"In other words, this is a calendar divided into quarters"!|『つまりこいつは、四半期ごとに分けられた【カレンダー】になってるのか』って！
+1044|Clo|So if you want to put in May 7th, for example, first you gotta push 456!|だから、たとえば【５月７日】を入力するとしたら、まず最初に【4 5 6】のところを押せばいいんだよ！
+1045|Clo|Isn't that easy?|簡単でしょ！？
+1046|Sig|So the letters are the days of the week?|ってことは、次に出て来るアルファベットは曜日か？
+1047|Sig|Like, A = Sunday, B = Monday, C = Tuesday...|【Ａ＝日曜】【Ｂ＝月曜】【Ｃ＝火曜】といった感じで、/各アルファベットに曜日が割り振られてると……。
+1048|Clo|Yeah. ^So if that's the case, what's the 1 through 14 that you have to put in last?|うん。だとすると、最後に入力する【１～14】は？
+1049|Sig|That's the week, counting from the beginning of that quarter.|週だな。３ヶ月ごとの区切りで【第何週】かを表わしてるんだ。
+1050|Clo|Exactly.|そういうこと。
+1051|Clo|It looks like you've figured it out, so get going!|はい、わかったらさっさとやる！
+1052|Clo|Have you taken a good look at that year calendar?|ねえシグマ、ちゃんと１年間のカレンダー、見てる？
+1053|Sig|Huh?|カレンダー？
+1054|Clo|It was right next to you and you picked it up, remember?|ほら、すぐそこに貼ってあったやつ、剥がしたでしょう？
+1055|Clo|It oughta have the day, week, and quarter on it...|あれを見れば、何月何日が【何曜日】で、四半期ごとの/【第何週】にあるか、すぐにわかると思うんだけど……。
+1056|Clo|Argh! You're driving me crazy!|あー、もう、イライラするぅ！
+1057|Clo|January 13th is Thursday!^¶It's in the 3rd week of the January through March quarter!|【１月13日】は【木曜日】で、/【１～３月期】の【第３週】にあるの！
+1058|Clo|March 27th is Monday!^¶It's in the 14th week of the January through March quarter!|【３月27日】は【月曜日】！/【１～３月期】の【第14週】！
+1059|Clo|May 7th is Sunday!^¶It's in the 7th week of the April through June quarter!|【５月７日】は【日曜日】！/【４～６月期】の【第７週】！
+1060|Clo|July 30th is also a Sunday!^¶It's in the 6th week of the July through August quarter!|【７月30日】もやっぱり【日曜日】で、/【７～９月期】の【第６週】！
+1061|Clo|Finally, November 11th is a Saturday!^¶It's in the 6th week of the October through December quarter!|んで最後！【11月11日】は【土曜日】！/【10～12月期】の【第６週】にあるんだ！
+1062|Clo|Got it?! ^All you need to do now is convert each day into the right letter!|わかった！？わかったらあとは曜日をアルファベットに変換するだけ！
+1063|Clo|Now _hop to it_!|さあ、やってみて！
+1064||If I convert the five dates, I'll get the following...^¶Jaunary 13th: 123 E 3|入力すべき５つの日付を変換すると、次のようになる。/【１月13日】→【1 2 3】【Ｅ】【３】
+1065||March 27th: 123 B 14^¶May 7th 456 A 7|【３月27日】→【1 2 3】【Ｂ】【14】/【５月７日】→【4 5 6】【Ａ】【７】
+1066||July 30th: 289 A 6^¶November 11th: 101112 G 6|【７月30日】→【7 8 9】【Ａ】【６】/【11月11日】→【10 11 12】【Ｇ】【６】
+1067||Okay, let's give this another shot!|さあ、もう一度やってみよう！

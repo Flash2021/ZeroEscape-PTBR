@@ -1,0 +1,161 @@
+426|Ali|I don't remember much after that...|そのあとのことは、よく覚えてないけど……。
+427|Ali|But when I woke up in the infirmary, suddenly all that fear was back.|とにかく医務室で目覚めたとたん、たちまちあのときの恐怖がよみがえってきたの。
+428|Ali|So I...|だから――。
+429|Ali|All I could think about was getting out of this place as fast as I could!|だから私は一刻も早く脱出したいって、そう思って――！
+430|Ali|It never even crossed my mind that it could kill you!|あなたが死ぬかもしれないなんて、考えもしなかったわ！
+431|Ali|God help me, even if it had I don't think I would have cared!|あなたが死ぬかどうかなんて、どうでもよかったのよ！
+434|Ali|See?!|ほらね！
+435|Ali|I'm horrible!|憎いでしょう！？
+436|Ali|You hate me, don't you?!|殺したくなった！？
+437|Ali|Just do it!|私のこと……。
+438|Sig|What? Do what?|なに言ってんだよ……。
+439|Ali|Kill me!|殺しなさいよ！
+440|Ali|Get it over with!|さあ！
+441|Sig|What the hell, Alice. I'm not going to kill you.|できるわけないだろ……。
+442|Sig|I don't even hate you.|俺は別に、おまえのことを、憎んでなんかいないし……。
+443|Ali|You're lying!|嘘よ！
+444|Ali|I could have killed you! I _would_ have killed you!|一歩間違えば死ぬところだったのよ！？
+445|Sig|C'mon, calm down! No one's killing anyone!|だから、もういいって言ってるだろ！
+450|nov|A single tear rolled down Alice's cheek.|そのときふと、アリスの瞳から大粒の涙がこぼれた。
+451|nov|Then another, and another, leaving shining lines across her face.|彼女の褐色の頬に、幾すじもの冷たい軌跡が描かれていく。
+452|nov|When I reached out, I saw her tense just slightly.|俺はそこに向かってゆっくりと手をのばした。
+453|nov|Slowly, I brushed my thumb across her cheek and off, taking her tears with it.|彼女の濡れた頬を、そっと親指で拭ってやる。
+454|Ali|Why are you doing this?|どうしてそんなふうに優しくしてくれるの……？
+457|Ali|You know, you kind of remind me of my father...|なんだか、亡くなった父のことを思い出すわ……。
+458|Sig|That's who you were after, right? The people who killed your dad?|そういえば、追い駆けてたって言ってたな？
+460|Ali|Yes...|ええ……。
+461|Sig|Did they have anything to do with the Myrmidons?|それって、例のテロ組織と関係が……？
+466|Ali|Will you promise not to tell Clover that I cried?|私が泣いたこと、四葉に黙っててくれる？
+467|Sig|Ha! Come on...|ふっ、なんだよ、それ……。
+468|Ali|If you keep your mouth shut, I'll tell you what you want to know.|もしも黙っててくれるなら、口止め料として教えてあげるわ。
+469|Ali|About myself, and about the Myrmidons. Deal?|クレイドールズのことも、それから、私自身のことも。
+470|Sig|Sure.|わかった。
+471|Sig|My lips are sealed.|誰にも言わないよ。
+472|Ali|Really?|本当に……？
+473|Sig|What crying? I don't remember any crying.|本当だ。
+474|Ali|Good.|そう……。
+475|Ali|All right then...|それじゃあ、聞かせてあげるわ……。
+476|nov|Alice took a deep breath and began.|アリスは悲しげな表情を浮かべたまま静かに語り始めた。
+477|nov|My father is Egyptian, but my mother is French.|私の父はエジプト人。
+479|nov|They met while my mother was in Egypt on vacation, and married shortly thereafter.|ふたりは母がエジプトに旅行してるあいだに知り合って結婚。
+480|nov|When I was three, we all moved to the US.|その後、私が３歳になったとき、父の仕事の都合で一家そろってアメリカに移住したの。
+481|nov|My father was a scientist, and his field was cloning. He was recruited by an American lab, which was why we moved.|父はクローン技術の研究をしていて、アメリカの研究所にヘッドハンティングされて転職することになったのよ。
+482|nov|Both of my parents had used English around me from the time I was born, so I didn't have any problems adapting to life in the United States.|もともと父も母も会話は英語交じりだったし、私はまだ小さかったから、言葉を覚えるのにも苦労はしなかったわ。
+483|nov|By my ninth birthday, we'd been there for six years. That was when it happened.|そして、アメリカでの生活が６年目に入った頃、ちょうど私が９歳の誕生日を迎えた直後のことだった。
+484|nov|In the middle of the day, my mother showed up at school.|目を真っ赤に腫らせた母が、突然学校に迎えに来たの。
+485|nov|Her eyes were red and puffy, but she didn't say anything to me on the drive home.|車を走らせてる間、母はなにも教えてくれなくて……。
+486|nov|When we arrived, there were several policemen there to meet us.|家に帰ると、なぜかそこには何人もの警察官が……。
+487|nov|My father had always been a very punctual man, and when dinnertime came and went with no sign of him, even I began to realize something terrible had happened.|いつもなら定時に帰ってくる父は、いつまで経っても戻ってこなくて、なにか大変なことが起こったっていうのは幼い私にもわかったわ。
+488|nov|It wasn't until several years later that I finally learned the truth: My father's lab had been attacked by terrorists, and he had been kidnapped.|父の研究所がテロ組織に襲われて、父がさらわれたっていうのがきちんと理解できたのは、それから何年も経った後のことだった。
+489|nov|For the rest of my childhood, my mother raised me by herself.|父が突然いなくなった後、母は女手ひとつで私を育ててくれた。
+490|nov|I didn't realize it then, but it must have been incredibly difficult for her, as a single mother alone in a country where any relatives were a trans-Atlantic flight away.|親戚も誰もいない土地だから相当苦労してたと思う。
+491|nov|She did her best not to let me see it, but every so often when she thought she was alone, the mask would fall away and in every line of her face I could see exhaustion and loneliness. As much as I missed my father, it was those moments that made me wish more than anything that he'd never been taken.|いつも疲れた表情をしてる母を見るたびに、事件さえ起こらなければって何度も思ったわ。
+492|nov|Fortunately, I was an excellent student and did especially well in math. I earned a full ride scholarship straight out of high school and spent the next several years studying.|でも幸い私は人よりも数学が得意だったから、特待生として奨学金をもらって大学を無事に卒業することができたの。
+493|nov|After graduation I took a job with the Department of Defense, hoping that they might have the resources to help me look for my father.|そして、父を探すために国防総省に就職。
+494|nov|I was immediately assigned to the Special Office of Internal Security. Their purpose is to investigate, and sometimes deal with, terrorist organizations and other serious threats to the state.|入るとすぐに、テロリストや危険思想を持つ団体を極秘で捜査する特務機関に配属を希望したの。
+495|nov|I could tell my mother wasn't happy about my decision, but she chose to remain silent about it.|私の選択について、母は賛成してくれなかったけど、反対もしなかったわ。
+496|nov|Eventually I learned that the terrorist organization that had taken my father was none other than the Myrmidons, although at the time that name didn't mean anything to me.|そこで働くうちにわかったのが、父をさらったテロ組織――/クレイドールズのこと。
+497|nov|They were suspected of human cloning. Specifically, it was thought that they had been using cloning techniques to copy their most useful members and expand their ranks.|クレイドールズには『クローン技術を使ってクローン人間を作り、構成員として育てているのではないか』という疑惑が持たれてるの。
+498|nov|The Myrmidons apparently believed that they could use cloning to create a new race of humans.|彼らは構成員とは呼ばずに、新人類と表現してるみたいだけど……。
+499|nov|Now, at last, I knew the reason for my father's abduction.|とにかく、父をさらったのはそのためだとわかったのよ。
+500|nov|The commander of the Myrmidons is a man named "Left."|クレイドールズのリーダーは【レフト】という男。
+501|nov|We know his name and his gender, but not his appearance or his age.|名前と性別だけはわかってるんだけど、残念ながら容姿や年齢は一切不明なの。
+502|nov|The Myrmidons are closely associated with a cult known as "Free the Soul."|このテロ組織の背後には、カルト教団である【フリー・ザ・ソウル】の存在があると目されてるわ。
+503|nov|We believe that Free the Soul provides their funding...|クレイドールズの活動資金はどうやらそこから出ている可能性が高いみたい。
+504|nov|But trying to pin any kind of misdeeds on the cult's leader, a man named "Brother," is like trying to nail Jell-O to a wall.|ところが【ブラザー】と呼ばれているこの教団の主宰が海千山千のくせ者で、なかなか尻尾をつかませないのよね。
+505|nov|Brother is supposed to be fairly advanced in years, and rumors say he's so old he can't even get out of bed. Unfortunately, his mind seems to be as sharp as ever.|ブラザーはかなりの高齢で、噂によると、すでに自力では立てないのではないかと言われてるんだけど、悔しいことに頭のほうは衰えてないみたいで……。
+506|nov|At that point, I hit a wall. I knew the Myrmidons had been behind my father's kidnapping, but that was all I could learn about them.|そうしてクレイドールズの実態がつかめないまま、何年かの月日が過ぎていった。
+507|nov|Then, one day, I got a tip that some of them were hiding in a building in the Nevada desert.|そんなある日のこと――『ネバダ砂漠に建設されたとある施設に、クレイドールズのメンバーが潜伏している』という情報が私のところに飛び込んできたの。
+508|nov|I headed out immediately.|私はすぐに捜査のため現場へと向かったわ。
+509|nov|On the way there my car had some engine trouble and stalled out.|だけど、そこに向かう途中でエンジントラブルが発生。
+510|nov|I was trying to decide what to do when an SUV appeared out of nowhere.|立ち往生してたところに１台のＳＵＶが通りかかったの。
+511|nov|I'll give you one guess who was behind the steering wheel.|ハンドルを握ってたのは誰だと思う？
+512|nov|...Clover.|四葉だったのよ。
+513|nov|That was the first time we met.|それが、私と四葉が出会ったキッカケ。
+514|nov|There were four other people in the car with her, and when I asked them what they were doing I got what was just about the last answer I'd expected.|車内には四葉の他にも４人の人間がいて、彼らから話を聞いてみると予想外の答えが返ってきたの。
+515|nov|They told me they'd been locked up inside of the very building I'd been on my way to investigate, and that they were currently in pursuit of the people who had kidnapped them in the first place.|彼らはみんな、私が目指していた施設についさっきまで閉じ込められていて、今は彼らをさらってきた犯人たちを追い駆けている途中だって言うのよ。
+516|nov|My priorities shifted very quickly.|私は急遽、目的地を変更することにしたわ。
+517|nov|After a short discussion, I convinced them to allow me to come along.|彼らの車に乗せてもらって、彼らを拉致した犯人たちを一緒に追跡することにしたの。
+518|nov|My hope was to find the people they were chasing, who I was certain were Myrmidons.|もしかしたら、その犯人たちがクレイドールズのメンバーなのかもしれないって思ったから……。
+519|nov|In the end, however, we were unable to track them down.|でも結局犯人たちを見つけることはできなくて……。
+520|nov|In fact, I _still_ don't know where they might have gone.|いまだに消息不明のまま、足取りをつかむことさえできていないの。
+521|nov|Eventually I took Clover and her companions to SOIS headquarters.|その後、私は四葉たちを、私が所属する特務機関の本部へと連れて行った。
+522|nov|We decided that involving the police would only complicate things.|本来は警察を通すべきなんだけど、そうするといろいろと面倒なことになるから……。
+523|nov|After some questioning, it was determined that the people who had instigated this particular event were not connected to the Myrmidons.|そこで事情聴取を行なった結果、彼らをネバダの施設に閉じ込めた犯人たちは、クレイドールズとは一切関係がないことがわかったの。
+524|nov|We did, however, discover that the mysterious disappearance and subsequent reappearance of several children nine years prior was connected to Free the Soul.|その代わり、９年前（今からだと10年前のことになるけれど）に日本で発生した『少年少女たちの拉致監禁事件』――その事件に、さっき話したフリー・ザ・ソウルが関与していることが判明して……。
+525|nov|There was also a sixth person in the SUV, although they weren't...riding in it, per se.|実は、私が乗り込んだ車にはもうひとりの人間がいたの。
+526|nov|A middle-aged man, who I'll just call "H" for now, had been bound and placed in the trunk.|中年の男性。
+528|nov|According to the other four, he had been behind the disappearance of the children nine years earlier.|彼はトランクの中で拘束されてたんだけど、話によるとどうやら、さっきの『少年少女拉致事件』の首謀者だったみたいなのよね。
+529|nov|We also learned that his pharmaceutical company, a major player on the world stage, was effectively controlled by Free the Soul.|で、そのＨを代表取締役とする製薬会社がフリー・ザ・ソウルの傘下にあることが判明したの。
+530|nov|More specifically, I suppose, H was a member of Free the Soul, and very committed to their cause.|要するにＨは、カルト教団『フリー・ザ・ソウル』の信者だったってこと。
+531|nov|So why had he kidnapped all those children?|ところでＨはなぜ、今から10年前に罪もない子どもたちを拉致監禁したのか……？
+532|nov|Apparently it had been part of an experiment designed to test the ability of certain people to access what's called the "morphogenetic field."|彼の目的は『形態形成場へのアクセス能力』について実験することにあったの。
+533|nov|I don't imagine you've ever heard of it before, so I'll try and give you a quick rundown.|と言っても、なにがなんだかさっぱりわからないと思うんだけど……。
+534|nov|Simply put, these people can access a sort of field that allows their consciousness to resonate with the consciousnesses of certain other people.|簡単に言うと、その能力っていうのは――/『目には見えないフィールドを介して意識を共鳴させる不思議な力』のこと。
+535|nov|To be honest, it might be simpler to just call it telepathy...|テレパシーみたいなものと言えば、わかりやすいかしら……。
+536|nov|The SOIS had heard of this particular ability before, and had actually used it in a number of investigations, so I wasn't surprised to learn of its existence.|私が所属する特務機関では、以前からこの能力に着目し、捜査のために利用してきたの。
+538|nov|I was shocked, however, to learn that these experiments had been carried out by a member of Free the Soul.|ただ『フリー・ザ・ソウルの信者がその実験を行なっていた』という事実については、さすがに衝撃を受けたけど。
+539|nov|If that was the case, then Brother must have known about it...|だって、だとしたら、主宰であるブラザーも当然その能力について知っていることになるわけで……。
+540|nov|The thought of him discovering a way to control and harness that power was terrifying.|敵がその力を手に入れたらと思うと、あるいはすでに手に入れているかもしれないと思うと、戦慄を覚えずにはいられなかったのよ。
+541|nov|It wasn't too long after the incident in Nevada that another tip about the Myrmidons crossed my desk.|そしてネバダでの一件があってからしばらく経った頃、今度はクレイドールズに関する別の情報が飛び込んできたの。
+542|nov|This time it claimed that the Myrmidons intended to launch a large-scale biological terrorist attack.|それは『クレイドールズが近々、大規模なバイオテロを行なうらしい』という情報だった。
+543|nov|My bosses decided that we needed more agents to deal with a threat of that magnitude, and Clover was recruited.|私たちはこれを阻止するために捜査官を増員することにして四葉たちにも声をかけたの。
+544|nov|Because she'd been a test subject in H's experiment, we knew she had the ability to access the morphogenetic field, and we wanted to put that ability to use.|四葉はＨが画策した実験の被験者――『形態形成場へのアクセス能力』の持ち主だったから、その力を借りることにしたのよ。
+545|nov|After several months of training, she was sent on her first mission.|それから数ヶ月間の研修を経て、四葉は初めての任務に就くことになったの。
+546|nov|She would be tasked with the infiltration and investigation of a Myrmidon cloning lab.|クレイドールズのクローン技術研究所への潜入捜査――それが与えられたミッションの内容だった。
+547|nov|I was assigned to be her commanding officer.|指揮官はこの私……。
+548|nov|I hoped that our investigation might also give me a lead on my father's whereabouts.|私は父の消息がわかるかもしれないと思って、その任務に賭けてたわ……。
+549|nov|At last, I had a chance to find out what had happened to him.|９歳のときに父がいなくなってからずっと、そのために頑張ってきたんだから。
+550|nov|I wouldn't let that chance pass me by.|絶対に失敗するわけにはいかなかった。
+551|nov|Perhaps that was what kept me from noticing the truth...|でも……。
+552|nov|The whole operation was a trap.|結果は見事に失敗……。
+554|nov|The lab was fake, and Clover was captured almost immediately.|研究所はダミー施設で、四葉はあえなく敵の一味に捕まってしまったの。
+555|nov|I got there as fast as I could, but when I arrived the building was only an empty shell.|私はすぐさま現場へと乗り込んでいったわ。
+557|nov|All of the conspirators who had pretended to be researchers and the like had already fled.|ダミー施設とはいえ、組織に雇われて研究者のふりをしていた人間もいたはずなんだけど、その彼らもみんな逃げ出してしまった後だったのよ。
+558|nov|I searched frantically for Clover until at last, in a basement room, I found her.|私は血まなこになって四葉の姿を探し続けた。
+560|nov|She had been tied to a chair, but on the floor next to her was another body.|駆けつけてみるとそこには、椅子に縛りつけられた四葉の姿があったの。
+562|nov|It was my father.|父だった。
+563|nov|He looked as if he'd just been dumped there, and when I got to him his body was already cold.|父はボロ雑巾のようにその場に転がっていて、すでに冷たくなっていた。
+564|nov|He was covered in dark, ugly bruises.|体にはいくつもの殴られた形跡が……。
+565|nov|It wasn't until later that I learned he had died from ruptured organs and internal bleeding.|これは後でわかったことだけど、死因は内臓破裂による失血死。
+566|nov|They had beaten him to death.|要するに撲殺されたってこと。
+569|nov|As soon as Clover had been captured, a Myrmidon in a mask had come to visit her.|四葉は拘束された直後に覆面をかぶったクレイドールズの一員に会っていて、そいつからこんなことを……。
+570|nov|He'd said that unless she wanted to end up like my father, she would leave them alone, and tell her masters at the SOIS to do likewise.|『もしもこの男のようになりたくなければ、これ以上我々のことには関わるな』――そしてそのことを特務機関の人間にも伝えるようにと言われたみたいなの。
+571|nov|In retrospect, they must have known who I was, and who my father was.|たぶん連中は、私と父のつながりを知ってたんだと思う。
+572|nov|That was why they'd killed him.|だから父を殺したのよ。
+573|nov|Perhaps they'd thought they were sending a message to me.|父を殺せば、私が捜査から手を引くと思ったのね。
+574|nov|Or that once he was gone, I'd lose my reason for chasing them.|探している人間がいなくなれば、もう追いかけては来ないだろうと、彼らはそう考えたんだと思う。
+575|nov|They were very, very wrong.|大間違いだけど……。
+576|nov|I took Clover with me and left.|とにかく、私は四葉を連れてその施設を出たの。
+577|nov|I tried to console myself with the fact that I had, at least, been able to save her.|彼女を無事に救出できたことだけが唯一の救いだったわ。
+578|nov|Some time later I received a call from the coroner.|監察医に呼び出されたのは……それから数時間後のことだった。
+579|nov|He told me there was something I needed to see.|見てほしいものがあるっていうの。
+580|nov|There in the morgue was my father, cold and pale on a steel table.|行ってみるとそこは解剖室で、ステンレス製の無機質な台の上には、無残に変わり果てた父の姿があった。
+581|nov|I could barely stand to look at him, but the coroner insisted.|思わず目を背けずにはいられなかったけど、監察医にうながされるようにして、私は父の左腕を見てみたの。
+582|nov|On his arm were two rows of numbers, comprised of 8s and 9s.|するとそこには『８桁の数字』と『９桁の数字』が２行に分かれて刻まれていて……。
+583|nov|It took me a moment to recognize my father's handwriting.|その文字の向きから、どうやら書いたのは父本人らしいということがわかったの。
+584|nov|He had carved them into his own skin...|父はみずからの手で、針先かなにかを使って、それらの数字を肌に刻み込んでいたのよ。
+585|nov|On his chest was another message, but they were letters this time, not numbers.|それからもうひとつ、胸元にも、同じように彫り込まれたいくつかの文字が……。
+586|nov|Not many, just enough to make a short sentence.|それは数字ではなく、アルファベットで構成された短い文章だった。
+588|nov|"I love you, Alice."|///////『アリス、愛してる』
+589|nov|I broke down crying, right there in the morgue.|私はその場に泣き崩れた。
+590|nov|They were the first tears I'd shed since the operation had started, and there was no stopping them.|拭っても拭っても涙が止まらなかった。
+591|nov|There would be no forgiveness.|許せなかった。
+592|nov|Not for the monsters who'd put my father through this.|父をこんな目にあわせた犯人たちを……。
+593|nov|They'd destroyed my family.|私からすべての幸せを奪っていった連中のことを……。
+594|nov|I would make them pay, even if I had to die to do it.|必ず復讐してやる。
+595|nov|That night I made a promise to myself...|そのとき私は胸に誓ったの。
+596|nov|I would avenge my father.|絶対に父の仇を取るって……。
+599|nov|It didn't take long to figure out that the numbers he'd written were latitude and longitude.|一方『８桁と９桁の数字』のほうは、解析の結果、緯度と経度を表わしていることが判明したの。
+601|nov|They pointed to a chemical factory that had been disguised as an abandoned building.|そこにあったのは廃墟と化した化学工場……。
+602|nov|Further investigation revealed that it was the mother lode we'd been looking for: the headquarters of the Myrmidons.|さらに調査を進めてみると、そここそが私たちが目指すべき本丸――クレイドールズのアジトであることがわかったの。
+603|nov|I think my father must have known how things would turn out.|父はたぶん、いずれこうなるであろうことを予感してたんだと思うわ。
+604|nov|Knowing he was going to die, he'd written the directions to our enemy's fortress on his own body.|だから体に刻み込む形で、敵の本拠地の情報を伝えてくれたのよ。
+605|nov|He'd sacrificed too much for me to waste this opportunity with recklessness.|その想いを裏切るわけにはいかなかった。
+606|nov|_This_ time our operation would succeed.|次こそは必ず作戦を成功させなければ……。
+608|nov|_This_ time, I wouldn't let my excitement put Clover, or any of my other agents, in danger.|部下である四葉を危険な目にあわせてしまったという前回のあやまちもあったし……。
+609|nov|So we took our time. We gathered information, we did our research, and we planned.|だから私は、私たちは、入念な情報収集と作戦会議を繰り返し……。
+610|nov|Finally, we were ready.|そして……。
+611|nov|December 25th, 2028, was going to be the day we finally set foot inside the Myrmidon stronghold.|2028年12月25日――今年のクリスマスに、クレイドールズのアジトへと踏み込むことが決まったの。
+612|nov|But then, on the 22nd, only three days before the operation was scheduled to begin...|なのに……その強制捜査を３日後に控えた12月22日――。
+613|nov|A man in a gas mask appeared.|私と四葉が作戦の最終確認をしていたところ、突如ガスマスクをかぶった何者かに襲われて……。

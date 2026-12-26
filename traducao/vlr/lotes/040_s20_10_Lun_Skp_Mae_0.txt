@@ -1,0 +1,38 @@
+0|Sig|Alice!|アリス！
+1|Sig|Luna!|ルナ！
+2|Sig|The green door!|【緑の扉】だ！
+3|Ali|Right!|わかったわ！
+4|Lun|I'm coming!|急ぎましょう！
+5|nov|They both took off for the door, and I followed behind at a run.|告げるや否や、ふたりは弾かれたように駆け出していき【緑の第２扉】に食らいついた。
+7|nov|I glanced back over my shoulder in time to see the others head into their respective doors.|振り返ると、他の６人もふた手に分かれて、それぞれ別々のＣＤへと飛び込んでいくのが見えた。
+8|nov|Phi, Dio, and K ducked into the red door—|ファイ・ ディオ・Ｋの３人は【赤の扉】へ――。
+9|nov|Just as Tenmyouji carried Quark through the blue door, Clover right on his heels.|天明寺はクォークを抱きかかえながら、四葉とともに【青の第１扉】をくぐり抜けた。
+14|Sig|Whoa...|ん……？
+15|Sig|Is this a dead end?|行き止まりか？
+16|Lun|All three doors seem to be locked.|扉は３枚ありますが、いずれもロックがかかってるようですね。
+17|Ali|That's unfortunate.|ええ、そうみたいね。
+18|Sig|What's this thing here?|この装置はなんだ？
+19|Lun|It looks like the device next to the number nine door...|【９】の扉のわきにあったものと似てますが……。
+20|Ali|Why don't you try pulling the lever?|レバー、下げてみたら？
+21|Sig|Might as well...|ああ、そうだな。
+22|Sig|Huh?|お？
+23|Sig|Look at the door on the right...|右側の扉が……。
+24|Lun|It opened.|開きましたね。
+26|Sig|That doesn't make sense.|だがよくわからないな……。
+27|Sig|Why would just the one on the right open?|なんで右側の扉だけが開いたんだ？
+28|Sig|How do you open the other two?|他の２枚はどうやって開く……？
+31|Ali|You're probably just overthinking it.|ま、細かいことはいいじゃない。
+32|Ali|That door opened; that means we're going through it.|とにかく『こっちへ進め』ってことなんでしょ。
+33|Ali|Bring it on.|行ってやろうじゃないの。
+34|Sig|But...|だが……。
+35|Ali|Don't go soft on me now. I'll leave you behind.|うだうだ言ってると置いてくわよ。
+36|Lun|Come on, Sigma, let's go.|さあ、シグマさん、行きましょう。
+39|Sig|What is this place...?|なんだ、この部屋は……？
+40|Ali|It is kind of confusing, isn't it...|いまいちつかみどころのない部屋ね……。
+41|Ali|What is it for?|一体なにをするための部屋なのかしら……？
+42|Lun|Well, I think it looks like some sort of work room...|なにかの作業部屋……みたいですけど……。
+43|Ali|If you say so. We should split up and search it.|とにかく、手分けして室内を捜索しましょう。
+44|Lun|We need to find, um, key cards with moon symbols on them, right?|確か、次のＡＢゲームを行なうには【月のマークが記されたカードキー】が必要なんでしたよね？
+45|Ali|Yes.|ええ、そうね。
+46|Ali|They _should_ be somewhere in this room.|たぶんこの部屋のどこかにあるはずよ。
+47|Sig|All right! Let's get to it!|よし、とにかく探してみよう！

@@ -1,0 +1,122 @@
+75||⑳S0.　　　　　　This game is fiction.⑳n|⑳S0.⑳X264.この作品はフィクションです。⑳n
+76||⑳S0.　　　　　　All names, characters, and incidents portrayed in this production are fictitious.⑳n|⑳S0.⑳X258.実在する人物・地名・団体とは⑳n
+82||⑳S0.There are 2 modes of play: Novel and Adventure.⑳n|⑳S0.本作は「ノベル」「アドベンチャー」の２つのモードを、⑳n
+83||⑳S0.You can switch in and out of each interchangeably.⑳n|⑳S0.⑳X220.切り替えながらプレイする事ができます。⑳n
+84||A loud noise startled Junpei awake, and his eyes snapped open.|けたたましい衝撃音を耳にして、淳平はハッと目を見開いた。
+85|淳平|Wh-What the...?|な、なんだ……！？　
+86||As they adjusted to the light, he realized that he didn't recognize his surroundings.⑳n|反射的に身を起こすと、いつもとは違う高さに天井があった。⑳n
+87|淳平|Ow!|痛って！　
+88||With a crack Junpei's head connected with something metal.|したたか頭を打ちつける。
+89||He rolled over and threw out his hand to steady himself, but he found himself groping at empty air.|身をよじって手をつこうとしたのだが、その先にはなにもなかった。
+90|淳平|Wha--WHOA!?|なっ――うわぁ！？　
+91||His balance lost, and his still-fuzzy mind struggling to understand what was going on, Junpei tumbled down to the cold, grey floor.|淳平はバランスを崩し、灰色の床に向かって転がり落ちていった。
+92|淳平|OOOOOOWWWCHGODDAMNIT! Gah! What the hell!?|痛っ―――――てえなあ！　くそっ！　
+93||Junpei glared around the room, still trying to determine where he'd woken up.|顔をしかめて頭上のそれを睨みつける。
+94||The fall had shaken the last cobwebs of sleep from his mind, and finally he understood where he'd fallen from.|どこから落ちたのか、そのときになってようやくわかった。
+95|淳平|A bed...?|ベッド……？　
+96||A 3-level bunk bed, in fact. Junpei had fallen, apparently, from the topmost bunk.|三段ベッド。^その最上段から転落したらしい。
+97|淳平|I fell pretty far.|あの高さから落ちたのかよ……。
+98|淳平|Ugh... That really hurt.|くっそ……痛ってぇ。
+99||His shoulder hurt, his knee hurt, his hip hurt... His entire body hurt.|肩、ひざ、腰……体のあちこちがジンジンと痛んだ。
+100||He could feel a bump forming on his forehead, where he'd slammed it against the low ceiling.|天井にぶつけた頭もだ。
+101|淳平|Damn, my eyesight's kind of blurry... Must've hit my head.|くそ、目の前がぐらぐらする……打ちどころが悪かったか。
+102|淳平|No wait. That's not it...|いや、ちがうな。そうじゃない……。
+103||At first, he thought the tremor that ran through his legs was just another effect of his rude awakening, but as he looked around, he realized it was real... ^The whole room was shaking.|震動は床からじかに伝わってくる。^部屋全体が揺れているのだとわかった。
+104|淳平|An earthquake...? But it's shaking too fast for that.|地震……？　にしてはやけに小刻みな揺れ方だよな。
+105||Then again, Junpei had no idea what it was, if not an earthquake.|では何なのかと問われても、淳平にはまるで見当もつかなかった。
+106|淳平|Anyway...|って、そんなことより……
+107||Junpei rubbed the growing bump on his head and gingerly climbed to his feet.|淳平は痛めた体をさすりながら、ゆっくりと腰をあげた。
+108||His balance regained, he finally took his first good look around the room...|あたりを見まわす。
+109||...And muttered to himself.|そしてつぶやく。
+110|淳平|Where...|ここは一体……
+111|淳平|...Am I...?|どこなんだ……。
+112||His pain momentarily forgotten in the face of the confusion of his circumstances, Junpei looked around the room once again.|見知らぬ部屋の景色を前に、淳平は体の痛みも忘れ、しばし茫然とその場に立ち尽くしていた。
+113||Minutes passed while Junpei struggled to get his bearings.|やがて……
+114||Then, as suddenly as they had begun, the tremors ceased.|何事もなかったかのように震動は引いていった。
+115|淳平|Wait... It stopped?|止まった……のか。
+116||A cold silence fell over the room.|冷たい静寂が這うように、部屋の隅々へと満ちていく。
+117||From somewhere far away, Junpei could hear the sound of metal squeaking.|どこか遠くのほうから、金属のきしむような音が聞こえてきた。
+118|淳平|What's that sound...?|なんだ、この音……薄気味わりぃ。
+119||In an attempt to distract himself, Junpei looked around the room once more.|あらためて室内を見まわしてみる。
+120||There was a stove that looked more antique than functional.|骨董品のような年代物のストーブ。
+121||The 3-level bunk bed had mattresses that were so thin that they were little more than blankets.|薄いマットレスが敷かれただけの簡素な三段ベッド。
+122||On the other side of the room was an identical bed, and set in the wall between the beds was a slightly dirty iron door.|ベッドは向かい側にももうひと組設置されていて、そのはす向かいの壁には、どんよりと薄汚れた鉄の扉が石碑のようにたたずんでいた。
+123|淳平|That's...?|あれは……？　
+124||The first thing Junpei noticed about the door was the number roughly emblazoned across it.|まず真っ先に目を引いたのは、そこに書き殴られた文字だった。
+125||On the surface of the door, in red paint, someone had written...|扉の表面にデカデカと、真っ赤な塗料でこう記されていたのだ。
+126||――[5]――|――[５]――
+127|淳平|[5]...?|[５]……？　
+128|淳平|What's this [5] mean...|[５]って何だよ……。
+129||Suspicious, and still utterly confused, Junpei approached the door, slowly.|怪訝なまなざしを向けながら、誘われるように近づいていく。
+130||Standing, at last, in front of the door, Junpei grabbed hold of the L-shaped handle. ^A push yielded no movement, and a pull the same result.|扉の前に立った。^Ｌ字型の取っ手をつかんで前後に揺さぶる。
+131|淳平|Ugh. It won't open...|開かない……か。
+132||It didn't matter how much he pushed and shoved. The handle wouldn't budge.|押しても引いてもびくともしなかった。
+133||Next to the door was an odd-looking device that reminded Junpei of a card reader.|扉のわきにはカードリーダーと思しき無骨なデバイスが設置されている。
+134|淳平|What's this...? Is this keeping the door shut?|なんだ、これ……この装置が扉のロックを制御してるってことか？　
+135||Junpei knocked, hard, on the door.|淳平は右の拳を握りしめ、鉄の扉を強く叩いた。
+136|淳平|Hey! Hello? Is anyone there!?|おい！　誰か！　誰かいないのか！　
+137|淳平|Open the door!|開けてくれ！　
+138||There was no response.|返事はない……。
+139|淳平|...|…………。
+140||Junpei threw his left fist into the door--|さらに左手の拳を振り上げる。
+141||--and stopped.|そのときふと、淳平は異変に気がついた。
+142|淳平|...Huh?|……ん？　
+143|淳平|What the hell is this...|なんだよ、これ……。
+144||He wasn't really sure what else to say.|思わずつぶやかずにはいられなかった。
+145||On his left wrist was a bracelet of a sort he'd never seen before.|左の手首に、見覚えのない腕輪が嵌められていたのだ。
+146||In the center was a large LCD display.|中央の部分に、デジタル表示の文字盤が付いている。
+147|淳平|A watch...? Hmm, it doesn't look like one.|腕時計……じゃあないよな。
+148|淳平|(5)...|（５）……。
+149|淳平|That's...that's the same as the door...|同じだ、扉の数字と……。
+150||True, the numbers were the same, but he had no idea what that might mean.|だがそれがなにを意味するのかなんてわからない。
+151||All he knew was that it was strange, and new, and he wanted it off.|淳平は疑問に思いながらも、とりあえずその腕輪を外してみることにした。
+152||Junpei flipped his hand over, as if to remove a watch, but...|腕時計を外すときの要領で、手の平を返す。
+153|淳平|Wha... How do I take this off?|なっ……これ、どうやって外すんだ？　
+154||The other side of the bracelet was solid: no buckle, no clasp, nothing.|しかし裏側には、留め金やバックルのようなものはなにも付いていなかった。
+155||He sighed, and flipped the thing back over. There were a number of rivets around the rim of the face. Perhaps...|あきらめて表に返すと、文字盤の左右にひとつずつ、リューズらしき突起物が顔をのぞかせているのを見つけた。
+156|淳平|Maybe pushing something on this will work...?|この横に出っ張ってんの……こいつを押せばいいのか？　
+157||He pushed them, but nothing happened.|適当に押してみたが反応はない。
+158||On a watch, they might be dials for adjusting date or time, but on this bracelet they did nothing.|腕時計のリューズとは違って、まわしたり、引き出したりすることもできなかった。
+159|淳平|Nothing. Damn... Guess I'll have to force it off.|くそっ、反応がない……腕から無理やり引っこ抜くしかないか。
+160||Growing more desperate, he began to tug at it.|淳平はぐいぐいと力任せにそれを引き抜こうとした。
+161||However...|けれど……。
+162|淳平|Urrrrng!|うぅぅぅぅ――――っ！　
+163|淳平|No good... This stupid thing won't come off!|くそっ！　ダメだ！　全然抜けない！　
+164||A steel ring ran from the face, around Junpei's wrist, and back in to the face. He wouldn't be pulling the bracelet off any time in the near future.|文字盤からのびた鋼鉄のリングは、肌に食い込むほどにきつくきつく淳平の手首を絞めつけていた。
+165|淳平|What the hell is the deal with this thing?!|ったく、何なんだよ、この腕輪は！！　
+166||Frustration and desperation were beginning to mix as the reality of the situation began to dawn fully on Junpei.|いらだちまぎれに怒鳴り声をあげる。
+167||So much was happening, and none of it made sense. Junpei felt as though he were about to explode.|とにかくわからないことだらけで、頭が破裂しそうだった。
+168|淳平|Where am I!?|ここは一体どこなんだ！　
+169|淳平|And why the hell am I here!?|なんで俺はこんなところにいる！　
+170|淳平|Why!?|なぜだ！　なぜ！　
+171|淳平|What the hell happened to me!?⑳n|一体なにがあったっていうんだ！　⑳n
+172|淳平|Ugh... My head...|うっ……。頭が……。
+173||Pain bloomed, but he did his best to shake it off. He raised his head--|突き刺すような痛み。それを振り払うように顔を上げる。
+174|淳平|Oh...|あ……。
+175||It was at that moment that he noticed the window.|ふと……ドアの向かい側の壁に窓を見つけた。
+176|淳平|This is...|この窓……。
+177||The window was round, rimmed in riveted brass, like a window from an early 20th century ship.|船にでも付いていそうな丸い窓だった。
+178|淳平|Hold on... Am I on a ship?|これって……まさか、ここは船の中なのか？　
+179||Junpei walked slowly toward the window.|ゆっくりと窓に向かって近づいていく。
+180||He could see nothing beyond it but thick, impenetrable darkness.|外は奥行きの失せた漆黒の闇……。
+181|淳平|I can't see anything...|暗くてなにも見えねぇな……。
+182|淳平|If only it wasn't so dark outside...|せめて、外の様子がわかれば……いいんだが……
+183||Junpei squinted, trying to see something...anything...|さらに目を凝らして闇の彼方をうかがう。
+184||It was at that moment--|と、次の瞬間――――。
+185|淳平|Huh? ⑳n|え？　⑳n
+186|淳平|What the--!? ...You gotta be kidding me!|お……おい……マジかよ……！　
+187|淳平|Wh-What the hell is going on here?!|何なんだよ、これは……！　
+188||A crack split the glass of the window, and for a moment Junpei stared at it.|窓ガラスが弾けるように砕け散った。
+189||Then the window burst, and water began to pour into the room.|と同時に、大量の水が怒涛のごとく流れ込んできた。
+190|淳平|WHAT THE HELL! GODDAMN IT!|何なんだよ、これは――！！！　くそっ！！！　
+191||Junpei yelled, and spun around.|淳平は叫び声をあげて、身をひるがえした。
+192||His feet slipping on the water already coming through the window, he ran for the door.|鉄の扉に向かって猛然と飛びかかっていく。
+193|淳平|Hey! Anyone! Is anyone there!?|おい！！　誰か！！　誰かいないのか！！　
+194|淳平|C'mon, if you're there, say something!|いたら返事をしてくれ！！　
+195||There was no reply.|やはり答える者はない。
+196||As Junpei screamed, and pounded on the door, the water began to rise.|そうしているあいだにも、水位はみるみるうちに上昇し……
+197||It was now ankle-deep on the floor, and rising quickly toward his knees.|今やくるぶしを呑み込み、ひざのあたりにまで達しようとしていた。
+198|淳平|I-It's not stopping...|み、水が……もうこんなところにまで……。
+199|淳平|Not good... Not good at all...|まずい……。まずいぞ……。
+200|淳平|I need to find a way out...and fast!|とにかく、どうにかしてこの部屋を出ないと……！　
+201||Junpei ran a hand across his forehead, brushing the sweat out of his eyes, and looked around the room.|淳平はひたいに噴き出した汗を拭い、部屋をぐるりと見まわした。

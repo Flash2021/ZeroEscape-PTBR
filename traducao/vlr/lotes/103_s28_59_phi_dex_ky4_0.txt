@@ -1,0 +1,320 @@
+1|Sig|So what do we do?|どうする？
+2|Phi|Get the input device ready.|とりあえず、パスワードの入力装置を……。
+3|Sig|All right, done.|ああ、わかった。
+4|Sig|All hooked up and everything.|接続したぞ。
+5|Phi|How many minutes do we have left?|残り時間は何分だ？
+6|Sig|Well, they'll go off when the doors open, so...|次の第１扉が開くのと同じ時間だから……
+7|Sig|Twenty-one minutes.|21分だ。
+8|Phi|That means we have seven minutes per bomb.|すると１個につき７分以内に解除しなければならない計算になるな。
+9|Phi|That includes travel time, though...|ただし、移動時間も込みでだ。
+10|Sig|Bomb number two is in the control room on floor B...|爆弾【02】はＢ階の制御室に……
+11|Sig|And bomb number one is also on floor B, with the garden...|【01】は、同じくＢ階のビオトープにあったから……
+12|Sig|So...um... Argh!|ああ……えーと……まあいい！
+13|Sig|We just need to hurry, right?|とにかく急がなきゃならないってことだな！？
+14|Phi|Yeah...|うむ……。
+15|Sig|So what're we supposed to do?|で、どうすりゃいいんだよ？
+16|Sig|I mean, you do have some sort of plan, right?|なにか考えがあるんだろ？
+17|Phi|Well, it's not like I _don't_ have one...|まあ、ないこともない。
+18|Sig|Then stop being so mysterious and tell me!|だったら、もったいぶってないでさっさと教えてくれ！
+19|Sig|What the hell am I supposed to do?!|一体なにをすればいい！？
+24|Phi|You need to make a jump.|飛び越えるんだ。
+25|Sig|J-Jump?!|と――飛び越える？
+27|Phi|To another world. Another history.|別の世界へと、歴史へと……。
+28|Sig|I-I can't...|そ、そんな……。
+29|Phi|You didn't just _guess_ that Dio set the bombs, did you?|おまえはさっき、ディオが爆弾を仕掛けた犯人だと言い当てたな？
+30|Phi|You _knew_ it, because you remembered it happening in another history, didn't you?|あれは、別の歴史で起こったことを覚えてたからだろう？
+31|Sig|Yeah...|あ、ああ……。
+32|Sig|I did, but that's...I mean...|確かに……そうだが……。
+33|Phi|You just have to do that again.|だったら、それと同じことをすればいい。
+34|Sig|So you're saying I need to go to another history and get the password out of Dio somehow?|つまり『別の歴史にジャンプして、ディオからパスワードを聞き出して来い』って……そう言ってるのか？
+35|Phi|Doesn't have to be another one, it could be this one.|あるいは、今と同じ歴史でもかまわん。
+36|Phi|Just go back to the past and question him.|過去へとさかのぼって、ディオを問い詰めるんだ。
+37|Phi|Then again, if you do that, you might end up changing things so you don't end up here...|ただしその場合は、今とは異なった歴史の流れが生み出されることになるだろう。
+38|Phi|That would mean you couldn't deactivate the bombs in this history...|したがってその歴史の中で爆弾を解除しても意味がない。
+39|Phi|So you have to come back to this exact moment, or—|必ず今のこの歴史へと、戻って来なければ……。
+40|Sig|Argh!|ああ！
+41|Sig|Damnit!|くそっ！
+42|Sig|This is so confusing!|ややこしいなぁ！
+43|Phi|Well, don't think about it, then.|とにかく、難しいことを考えるのは後まわしだ。
+44|Phi|We don't have time anyway.|時間がない。
+45|Phi|Just jump.|さっさと飛べ。
+46|Sig|Okay, okay.|ああ、わかったよ。
+47|Sig|I get it. See you later, then!|それじゃあちょっと行ってくるわ。
+48|Sig|Are you insane?!|って、バカか、おまえ！
+49|Sig|You're talking about _transporting myself across space and time_!|そこらへんの小石を飛び越えるのとはわけが違うんだぞ！？
+51|Sig|Also, why should _I_ have to do everything?!|だいたい、なんで俺だけに頼るんだよ！
+52|Sig|Can't you jump too?!|おまえだって、同じ能力を持ってるはずじゃないか！
+53|Phi|My jumps happen suddenly, out of the blue.|私はその能力を自在に操ることができない。
+54|Phi|I can't control them.|跳躍の瞬間は、自分の意思とは無関係にふいに訪れるんだ。
+55|Sig|Neither can I!|そんなもん、俺だって同じだよ！
+56|Phi|Hm.|そうか……。
+57|Phi|That's a problem.|そいつは困ったな。
+58|Phi|All right, consider this:|なあ、だったらこういう可能性は考えられないか？
+59|Phi|Maybe we've already jumped from another history to this one...|すでに我々の意識は、別の歴史から今の歴史へと飛び越えてきた後なのだと……。
+60|Phi|But our memories of that history got damaged or something.|だが前の歴史の記憶は完璧に保たれているわけではない。
+61|Phi|We forgot most of what happened in that other timeline.|というか、そこで起こった出来事はほとんど忘れてしまっている。
+62|Phi|If we can remember even a little bit, though...|本当は……覚えてるはずなのに……。
+63|Phi|Anyway, it's just a hypothesis.|だとすると、だとするとだ。
+64|Sig|Are you saying I might know it already?|もしかしたら俺たちは、知ってるかもしれないっていうのか？
+65|Sig|And I just have to try and remember it?|パスワードを……。
+67|Phi|I just...I feel like we _know_...|なんとなく、そんな気がするんだ……。
+70|Phi|So?|どうだ……？
+71|Phi|Anything?|思い出せないか、シグマ……？
+72|Phi|We need the bomb password.|爆弾【03】のパスワード――。
+73|Phi|Do you remember hearing it in another timeline?|どこか別の世界で、それを聞いた覚えは……？
+74|nov|I stared down at the input device.|足元に転がった入力装置……。
+76|nov|Password...|パスワード……。
+77|nov|Password...|パスワード……。
+78|nov|The bomb password...|爆弾【03】の……パスワード……。
+79|nov|Actually...I did remember it. I _had_ heard it...|そういえば……どこかで……耳にした記憶が……。
+80|Phi|Good job!|でかしたぞ、シグマ！
+81|Phi|It worked!|解除成功だ！
+82|Sig|Phew...|ふぅーっ……。
+83|nov|I sighed and wiped what felt like a bucket's-worth of sweat from my forehead.|俺は大きく息を吐いて、ひたいに噴き出した汗を拭った。
+84|Phi|So you knew the password after all?|やっぱりおまえ、知ってたんだな？
+85|Phi|Interesting...|パスワード。
+86|Sig|Yeah, I guess I did...|ああ、そうらしい……。
+87|Phi|You heard it in another history?|別の歴史で知ったのか？
+89|Phi|Just what happened in that other timeline...?|その歴史では一体なにが……？
+90|Phi|Uh, never mind. We don't have time for that.|って、そんなことを聞いている場合ではないな。
+91|Phi|How much longer...?|残り時間は……？
+92|Sig|Eighteen minutes.|18分だ。
+93|Phi|Good, we've still got time.|よし、まだ間に合うぞ。
+94|Phi|C'mon, let's go!|急ごう、シグマ！
+95|Phi|We've still got two more!|次だ！
+96|Phi|The number two bomb is next on the list!|次は爆弾【02】を止める！
+97|Sig|So we're heading to the control room?|ってことは、制御室だな？
+99|Phi|No time to waste.|――行こう！
+100|Phi|Oh, and don't forget the input device!|ああ、入力装置を忘れるなよ！
+101|nov|And then she was gone.|そう言ってファイは部屋を飛び出していった。
+102|nov|I hurriedly disconnected the device from the bomb and chased after her.|俺は爆弾から入力装置を取りはずすと、急いでファイのあとを追った。
+103|Phi|*Pant* *Pant*|はぁはぁはぁ……。
+105|Phi|You got it...?|例の装置は……？
+106|Sig|Yeah, right here...|ああ、ここにある……。
+107|Phi|Hook it up...|接続を……。
+108|Sig|Right.|了解……。
+109|Sig|...Done.|準備完了だ。
+110|Phi|Okay.|よし。
+111|Phi|Hurry it up.|それではさっそく始めてくれ。
+112|Phi|Plug in the password.|さっきのパスワードを入力するんだ。
+113|Sig|Done.|ああ、わかった。
+115|Sig|What the hell?!|なんでだよ！
+116|Phi|Calm down.|落ち着け。
+117|Phi|You probably just typed it in wrong.|文字を打ち間違えたんじゃないのか？
+118|Sig|No, no way, I'm sure I did it right...|いや、そんなはずは……。
+119|Phi|Try it again.|とにかく、もう一度試してみろ。
+120|Sig|Yeah, nothing...|やっぱりダメだ……。
+121|Sig|That password's no good.|さっきの文字列じゃ認証できない。
+122|Phi|Then it's different...|パスワードが違うということか……。
+123|Phi|All three bombs use different passwords...|つまり３つの爆弾には、それぞれ別々のパスワードが設定されていると……。
+124|Sig|Yeah, looks like it.|ああ、そうみたいだな。
+125|Phi|Shit!|くそっ！
+126|nov|Phi slammed her foot against the locker, her face uncharacteristically twisted by anger and frustration.|ファイはめずらしく感情をあらわにし、近くのロッカーを蹴飛ばした。
+127|Phi|This is bad...|弱ったな……。
+128|Phi|What the hell are we going to do?|一体どうすればいいんだ……。
+131|Phi|Try and remember it.|なあシグマ、もう一度よく思い出してみてくれ。
+132|Phi|Did you see or hear anything in another history that could be a password? A different password?|さっきとは別の歴史で、なにかパスワードのようなものを見たり聞いたりしたことはないか？
+133|Sig|You mean, like, a different history from the other one I remembered?|さっきとは……別の歴史……？
+135|Phi|You figured it out there...|本当は、おまえはそこで答えを手に入れていて……
+136|Phi|You just can't remember it very well right now.|だが今はそれを、上手く思い出すことができないだけなのかもしれない。
+137|Phi|Remember what happened with the last bomb?|【03】のときと同じだよ。
+138|Phi|This one is just like that.|だとしたら、ここにある【02】だって……。
+141|nov|Another history...|別の歴史……。
+142|nov|Another history...|別の歴史……。
+143|nov|The password...|パスワード……。
+144|nov|Do I...do I know what it is?|俺はそれを……知っている……？
+145|nov|Can I remember it...?|知っているのか……？
+146|nov|I have to...|本当に……？
+147|Phi|Damn, this is crazy...|な、なんだよ、おまえ……。
+148|Phi|So you _did_ know it.|やっぱりパスワード、知ってたんじゃないか。
+149|Sig|Yeah... Guess so.|そう……らしいな。
+150|Phi|Don't scare me like that, all right?|ったく、冷や冷やさせるなよ……。
+151|Sig|Come on, it's not like I was hiding it.|別に隠してたわけじゃないぞ？
+152|Sig|I just couldn't remember it at first. Then it just kind of...floated up.|最初は思いつかなかったんだが、ふいに……わいてきたんだ。
+153|Sig|Or maybe it drifted down...|いや、降ってきたと言うべきかな……。
+154|Phi|Whatever.|どっちでもいい。
+155|Phi|The point is, we disarmed the thing.|いずれにせよ、これで【02】は解除できたんだ。
+156|Phi|Amazing.|お手柄だよ。
+157|Sig|You sure don't sound very amazed...|まったく褒めてるように聞こえないんだが……？
+158|Phi|Okay...|さてと……。
+159|Phi|That just leaves us with the last bomb.|次は最後の爆弾――【01】だな。
+160|Phi|It's...um...|場所は……えーと……。
+161|Sig|It's in the garden.|ビオトープだ。
+162|Phi|Right.|うむ。
+163|Phi|Let's go take care of it while you're on a roll with these things.|この調子で、とっとと次も片づけてしまおう。
+164|Sig|Guh...|チッ……。
+165|Sig|You make it sound so easy...|簡単に言ってくれるよな……。
+166|Phi|Well don't just stand there!|さあ、ぐずぐずするな！
+167|Phi|Let's go!|――行こう！
+168|nov|She spun around and was gone.|ファイがくるりと振り返り、走り出す。
+169|nov|I gripped the input device tightly and headed off after her.|俺は入力装置を握りしめ、ファイの背中を追いかけた。
+172|Phi|Finally... The last one...|いよいよ最後だな……。
+174|Phi|How many minutes left?|あと何分だ……？
+175|Sig|Less than ten...|10分を切ってる……。
+176|Phi|It's okay.|大丈夫だ。
+177|Phi|We can still make it.|まだ間に合う。
+178|Phi|Just stay calm, all right?|落ち着いていこう。
+179|Phi|You have the input device?|入力装置は……？
+180|Sig|Yeah.|ＯＫ。
+181|Sig|There we go, connected.|つないだぞ。
+182|Phi|Okay. Go.|では……始めてくれ。
+183|Sig|Go?|は、始める……？
+184|Phi|We've done this twice already.|もうこれで３度目だぞ？
+185|Phi|Do you really need a third pep talk?|いちいち言わせるな。
+186|Sig|You want me to remember another password, right?|パスワードを、思い出せっていうのか？
+187|Phi|Exactly.|そうだよ。
+188|Phi|What else would I be talking about?|それ以外になにがある……？
+190|Phi|Don't sweat it.|大丈夫だよ。
+191|Phi|You did great the last two times.|これまで二回も成功させてきたんだ。
+192|Phi|I'm sure this one'll be a cakewalk.|次だってきっと、上手くいくさ。
+193|Phi|Third time's the charm, right?|ほら『仏の顔も三度まで』って言うだろう？
+194|Sig|That's, uh, not really how that's used...|使い方が間違ってると思うが……？
+195|Sig|I'm just worried that lightning's not gonna strike twice, or thrice in this case I guess.|それを言うなら『二度あることは三度ある』だろ？
+196|Phi|No, I think mine still works.|いいや、間違ってはいない。
+197|Phi|There's nothing to suggest the first and second times aren't charmed too.|『仏様も三回までなら助けてくださる』……そう解釈することもできるわけだから。
+198|Sig|Uh...I guess so...|言いようだな……。
+199|Phi|Whatever. Just do it.|いいからさっさと始めてくれ。
+200|Phi|You're the only person who can.|今はおまえだけが頼りなんだ。
+201|Sig|What about you?|おまえは……？
+202|Sig|You can jump to other worlds too, right?|さっきも言ったが、おまえにだって世界ジャンプの能力はあるわけだろう？
+203|Phi|Yeah, but I...|私は……。
+204|Phi|I can't remember things as well as you, all right?|私はおまえみたいにすんなりと思い出すことができないんだよ。
+205|Phi|I'm doing the best I can, but...|これでも努力はしてるんだぞ？
+206|Phi|Either I haven't seen the stuff you have, or...|どうにかして答えの刻まれた記憶をたぐり寄せようとしてる。
+207|Phi|I just can't remember it.|だが……どうも上手くいかなくてな。
+208|Phi|Maybe we've been going to different worlds.|もしかしたらおまえとは、世界の飛び先が違うのかも。
+211|Phi|Anyway—|とにかく―――
+212|Sig|Yeah.|わかったよ。
+213|Sig|I'll give it a shot.|やってみる。
+214|Phi|I'm counting on you.|頼んだぞ。
+215|nov|The password...|パスワード……。
+218|nov|Remember...|思い出せ……。
+219|nov|Remember, Sigma...|思い出すんだ、シグマ……。
+220|nov|Come on, lightning _can_ strike twice! Or even three times!|『二度あることは三度ある』――そうだ！
+221|nov|You can do it!|そうだよ！
+222|nov|You did it before! You did it _twice_ before!|さっきだって、その前だって、上手くいったじゃないか！
+223|nov|This is nothing. You're a champion!|だからきっと……今回も……。
+224|nov|Come on, Sigma! You can do this!|さあ、思い出せ、シグマ！
+225|nov|Pull open the door to your memories!|記憶の扉を――こじ開けるんだ！
+226|Sig|Yeeaaaaaah!|うっしゃぁぁぁ――――っ！
+227|Sig|Suck on that Dio, you arrogant son of a bitch!|ざまあ見ろぃ、ディオの野郎め！
+228|Sig|Ahahahahahahaha!|だぁぁぁはっはっはっはっはっはっはっ！
+231|Sig|Ahhhhh that feels good.|うーん、実にすがすがしい。
+232|Sig|I haven't felt this satisfied in _ages_.|心地よく満ち足りた気分だ。
+233|Sig|It's like my whole brain is just swimming in endorphins.|まるで脳みそ全体が、エンドルフィンの湯船にとっぷりと浸かっているような感じ、とでも言おうか。
+234|Sig|I feel like it's just going to melt and dribble out my ears...|このまま脳細胞のすべてがとろとろに溶けて、鼻や耳の穴からポタポタとしたたり落ちてきそうだ。
+235|Sig|This is, without a doubt, what heaven feels like.|ああ、本当に、本当に、天にも昇る気分だ。
+236|Sig|Honestly, I feel like I could fly right now.|胸の中を爽やかな春のそよ風が吹き抜けていくようだ。
+237|Sig|Hell, I almost wish there was another bomb so I could feel this again.|こんな快感が得られるなら、もう一度やったっていいぐらいだぜ。
+238|Sig|Isn't this great...?|なあ、ファイ……？
+241|Sig|Phi...?|ファイちゃん……？
+244|Sig|Hey, what's going on?|おい、どうしたんだよ、ファイ。
+245|Sig|You're really harshing the vibe here.|そんな険しい顔して。
+246|Sig|Would it really kill you to smile? We just saved everybody.|こんなときぐらい笑って見せたらどうだ？
+249|Sig|Oh, also, not that I need it or anything, but it sure would be nice to get a thank you or something.|それに、感謝の言葉もまだ聞いてないぞ？
+250|Sig|"Oh, thank you Sigma!|『ありがとう、シグマ！
+251|Sig|You're the greatest!|最高だよ！
+252|Sig|You're so awesome!|かっこいいよ！
+253|Sig|I'll dress up in that swimsuit for you just like I promised!"|約束通りスク水姿を見せてあげるね♪』
+254|Sig|I mean, just the swimsuit thing would be fine really, but...|そのぐらい気の利いたこと、言えないのかよ。
+257|Sig|Are you even listening to me?|なあファイ、聞いてるのか？
+258|Phi|I am.|聞いてる……。
+259|Phi|You said you wished there was another bomb, right?|『もう一度やったっていいぐらいだ』――今おまえはそう言ったな？
+260|Sig|W-Well, I mean, I don't _really_—|あ、ああ、言ったが……？
+261|Phi|I hope you're happy.|だったら喜べ。
+262|Phi|You're going to get your wish.|どうやらその望みが、叶うことになりそうだ。
+263|Sig|Wh-What?|な、なにを言ってるんだ、おまえ……？
+264|Phi|I remembered something too.|思い出したんだよ、私も……。
+265|Phi|Just a glimpse...|別の歴史のことを……。
+266|Phi|We must have confronted Dio about the bombs...|あのときディオは確かにこう言ったんだ。
+267|Phi|I'm not sure how, but we got him to tell us about them.|みんなの前で。
+268|Dio|Exactly.|そのとおり。
+269|Dio|I've planted four bombs.|仕掛けた爆弾は全部で４つだ。
+270|Dio|There are the ones numbered one, two, and three, but there's also one more.|【03】【02】【01】の他にも、もうひとつあるんだよ。
+271|Dio|Bomb number zero.|【No.00】の――爆弾がな。
+272|nov|I felt a cold shiver run down my spine.|瞬間――俺の脊髄を戦慄が駆け抜けていった。
+273|nov|Suddenly I remembered it too.|思い出したのだ、俺も……。
+276|nov|I'd heard Dio say those very words in the floor B warehouse.|今とまったく同じセリフを、俺は確かにＢ階の倉庫で耳にしたことがあった。
+277|Sig|N-No...|そ――そんな……。
+278|Sig|No way...|なんてことだ……。
+279|Phi|Looks like you remember it too.|その様子からすると……おまえも思い出してくれたようだな。
+281|Phi|How much time do we have?|残り時間は……？
+282|Sig|Shit!|くっ……！
+283|Sig|We've only got four minutes!|４分しかないぞ！
+284|Phi|Well hurry up!|急げ、シグマ！
+285|Phi|We need to get to the zero bomb!|【00】のありかに向かうんだ！
+287|nov|I yanked the input device out of the bomb, and turned to chase after—|俺は素早く入力装置を取りはずすと、ファイの後を……。
+290|Sig|What are you just standing there for?!|おい、なにをボケッとしてる！
+291|Sig|Go! Show me where the bomb is!|さっさと案内してくれ！
+292|Phi|What?!|え――ええっ！？
+293|Phi|Are you telling me you don't know where it is?!|おまえ――知ってるんじゃないのかよ！
+294|Phi|You have got to be kidding me!|４つめの爆弾の場所！
+295|Sig|How the hell would I know where the bomb is?!|知ってるわけないだろう！
+296|Sig|Oh...oh shit. You don't know...?|ということは……おまえも？
+297|nov|She bit her lip and nodded.|ファイはカラカラに干からびたくちびるを噛みしめて、ゆっくりと静かにうなずいた。
+298|Sig|Damnit...|チッ……！
+299|Sig|What the hell are we supposed to do now?!|一体どうすればいいんだ……！
+300|Sig|We can't deactivate the bomb if we don't know where the damn thing is!|場所がわからなければ、解除のしようがないじゃないか！
+301|Phi|Calm down, just calm down...|落ち着け、落ち着け……。
+302|Phi|You need to think, Sigma.|考えろ、考えるんだ、シグマ……。
+303|Phi|There has to be a clue somewhere.|きっとなにか手がかりがあるはず……。
+304|Phi|Pretend you're Dio. You need to hide the bomb.|ディオが爆弾を設置するとしたら、どこだ……？
+305|Phi|Where would you hide something important?|あいつが大事なものを隠しそうな場所は……？
+306|Sig|Hide something...important...|大事なものを……隠す……？
+307|Phi|Right.|そうだ……。
+308|Sig|Hide...|隠す……。
+311|Sig|If I was Dio... Where would I hide—|ディオが……大事なものを……隠すとしたら……
+312|Sig|Ah!|それは―――。
+313|Phi|Sigma, wait!|おい、待て、シグマ！
+314|Phi|Where are you going?!|どこに行く！
+315|Sig|Don't follow me!|おまえは来るな！
+316|Sig|Go find the others!|みんなのところに行ってろ！
+317|Phi|Idiot!|バカ！
+318|Phi|Do you really think I'd do that?!|そんなわけにはいかない！
+319|nov|I could hear her following me, but there was no time to argue.|背中に追い駆けてくるファイの足音が届いた。
+321|nov|Instead, I focused on my goal. There was still time...|俺は足を止めず、振り向きもせずに、ひたすら目的地に向かって走り続けた。
+323|Phi|*Pant* *Pant*|はぁはぁはぁ……。
+324|Phi|Here...?|ここか……？
+326|Sig|Should be...between these AB Rooms...|たぶん……このＡＢルームのあいだに……。
+327|Sig|Good... I was right.|やっぱり……思ったとおりだ。
+328|Sig|How much time do we have left?!|残り時間は――！？
+329|Phi|About a minute!|１分だ！
+330|Sig|Shiiiiiit!|くそっ……！
+331|Phi|Hurry!|急げ、シグマ！
+332|Sig|I'm hurrying as fast as I can!|わかってるよ！
+333|nov|The input device was plugged in. I was ready to go.|準備は整った。
+334|nov|Now I just had to enter the password.|あとはこいつにパスワードさえ入力すれば……。
+335|nov|But...what was the password?|そのパスワードはなんだ……？
+337|nov|I couldn't shake the feeling that I'd already used up my third-time charm.|『仏の顔も三度まで』――嫌な言葉が脳裏をチラつく。
+338|nov|Still, I had to try. I shook my head and concentrated—|それを追い払うようにかぶりを振り、俺は―――。
+339|nov|It was actually fairly anticlimatic.|幕切れは、やけにあっけないものだった。
+340|nov|There wasn't time for anything. No time to say goodbye to Phi, or try to shield her from the blast—for all the good it would have done.|ファイと言葉を交わすことも、その小さな体をかばってやることもできずに、俺は――次の瞬間――
+341|nov|When I came to, I was floating in a field of nothingness.|気がつくと、なにもない虚空の中を漂っていた。
+342|nov|Every moment felt like an eternity.|その刹那に俺は永遠を知り、無限の０と成り果てた。
+347|Sig|It...it stopped.|止まっ……た……。
+348|Phi|Yeah...|みたいだな……。
+349|nov|Phi and I crumpled to the ground, the adrenaline that had sustained us suddenly gone.|俺とファイは力を失い、その場にへなへなと座り込んだ。
+350|Phi|How did you know it was here?|どうしてわかったんだ？
+351|Phi|Did you see it in another history?|ここに爆弾があると……。
+352|Sig|It's...hard to explain.|話すと長くなる。
+353|Sig|The short version is that Dio hid something here, in another timeline.|だが、手短に言うと……
+355|Sig|I guessed maybe he'd put the bomb here too...|だから、ひょっとしたら爆弾も……。
+357|Phi|Pretty good guess.|ビンゴだったってわけか。
+358|Sig|Yeah...|ああ、そういうことだ。
+361|Phi|Well, you did it.|とにかく、礼を言うよ。
+362|Phi|So...thanks.|ありがとう。
+363|Sig|Oh, I don't need any thanks.|礼なんて要らない。
+364|Sig|Just...ah...|ただ……。
+365|Phi|Just what?|ただ……？
+366|Sig|About that...swimsuit you promised...|約束の……スク水は……？
+367|Phi|What?!|は？？？
+368|Phi|What on Earth are you talking about?|スク水？？？
+375|Phi|This is bad!|まずいぞ、シグマ！
+376|Phi|The white doors have opened!|【白の扉】が開いてしまったらしい！
+377|Phi|We need to hurry.|急がないと！
+378|Phi|Everyone else is waiting for us in the floor B warehouse!|Ｂ階の倉庫で、みんなが待ってるはずだ！
+379|Sig|Um...what about the swimsuit...?|え……でも……スク水は？
+380|Phi|What the hell are you going on about?!|おまえ、さっきからなにをわけのわからんことを言ってるんだ？
+383|Phi|Just go!|さあ、行くぞ！
+384|nov|Before I could protest, she turned and ran toward the magenta door.|ファイはそう言って【紫の扉】に向かって駆けていった。
+385|nov|I sighed and headed off after her.|俺は小さくため息をついてから、急いでファイの後を追いかけた。

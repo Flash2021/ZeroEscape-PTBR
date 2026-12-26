@@ -1,0 +1,224 @@
+0|*|⑳C5│Did you try going in [3] once?⑳C0|⑳C5│一度[３]に入ろうとした？　⑳C0
+1|*|⑳C5│If you directly chose[7]⑳C0|⑳C5│直で[７]を選んで来た場合⑳C0
+2|*|⑳C5│Go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+3|淳平|Okay, okay. Fine...|わかったよ……。仕方がない……。
+4|淳平|I'll go with door [7].|それじゃあ俺は[７]の扉を選ぶよ。
+5|サンタ|Okay. [7] it is.|そうか……[７]だな。
+6|淳平|Yeah.|ああ。
+7|サンタ|All right then, that means June's gotta go through [8].|すると必然的に、紫は[８]ってことになるわけだが……。
+8|紫|...Huh? Why?|……え？　……どうしてですか？　
+9||June's face was blank and confused.|紫がきょとんとしてたずねる。
+10||Santa muttered to himself and turned to Junpei.|サンタはめんどくさそうな顔をして、淳平のほうに視線を移した。
+11|サンタ|Junpei, you figured it out, right? Can you explain it to her?|淳平、おまえはもう気づいてるんだろ？　説明してやってくれ。
+12|淳平|Okay, so, June. If we want all 6 of us to go through a door...|紫、聞いてくれ。俺達が６人でこの先へ進むためにはな……
+13||Junpei chose his words carefully.|淳平は慎重に言葉を選びながら、さっき気づいた事実について紫に伝えた。
+14||...|………………………。
+15||When Junpei finally finished, June looked as though she was about to cry.|話し終えると、紫は今にも泣き出しそうな瞳で淳平を見つめ……
+16|紫|Oh no...|そんな……。
+17|紫|You're saying we aren't going to see each other again for a long time...|それじゃあ私は、この先ずっと淳平くんと離れ離れに……。
+18|淳平|I...|俺は……。
+19|淳平|I think... I'm gonna go with door [7].|俺は[７]の扉に……入ろうと思う。
+20|サンタ|Okay. [7] it is.|そうか……[７]だな。
+21|淳平|Yeah.|ああ。
+22|サンタ|All right then, that means June's gotta go through [8].|すると必然的に、紫は[８]ってことになるわけだが……。
+23|紫|What?! Why?!|……え！？　……どうしてですか！？　
+24|淳平|What...?|なんでだよ……！　
+25||Santa grimaced, and muttered angrily to himself, but finally began to explain.|淳平と紫が詰め寄ると、サンタはめんどくさそうな顔をして言った。
+26|サンタ|If the 6 of us are gonna keep going without leaving anyone behind...|俺たち６人がそろってこの先へと進むにはな……
+27|サンタ|...There're only 3 ways we can do it.|次の３通りのパターンで分かれる以外に方法はねえんだよ。
+28||--Plan A--|――プランＡ――
+29|サンタ|Have 3, 5, and 8 go through [7], and 4, 6, and 7 go through [8].|（３５８）で[７]に入り、（４６７）で[８]に入るか。
+30||--Plan B--|――プランＢ――
+31|サンタ|4, 5, and 7 go through [7], and 3, 6, and 8 go through [8].|（４５７）で[７]に入り、（３６８）で[８]に入るか。
+32||--Plan C--|――プランＣ――
+33|サンタ|Or 3, 6, and 7 go through [7], and 4, 5, and 8 get [8].|もしくは、（３６７）で[７]に入り、（４５８）で[８]に入るか。
+34|サンタ|There are no other combinations.|これ以外の選択肢はない。
+35|サンタ|In other words, 3 & 4 and 7 & 8 can never go through the same doors.|要するに（３と４）（５と６）（７と８）は、絶対に同じ扉には入れねえってことだ。
+36|サンタ|You get it now?|わかったな……？　
+37||As Santa finished, June looked over at Junpei, tears welling up at the corners of her eyes.|話を聞き終えると、紫は今にも泣き出しそうな瞳で淳平を見つめ……
+38|紫|Oh no...|そんな……。
+39|紫|You're saying we aren't going to see each other again for a long time...|それじゃあ私は、この先ずっと淳平くんと離れ離れに……。
+40|淳平|...|…………。
+41||Junpei felt just as June did. He wanted to be at her side through whatever trials they were preparing to face.|淳平だって同じ気持ちだった。^できることなら紫のそばにいてやりたかった。
+42||But he knew if they were to survive, he had to swallow his feelings.|だが……仕方がない。
+43||In order for the 6 of them to move forward, he and June had to be separated.|６人で先へと進むためには、どうしてもここで彼女と別れるしかないのだ。
+44||He looked at June. He was scared to lose her, but... He swallowed, steeled his resolve, and did his best to smile.|淳平は込み上げてくる感情をぐっとこらえながら、無理に笑みを浮かべて言った。
+45|淳平|Hey, c'mon, you're making it sound like we're never gonna see each other again.|おいおい、そんな今生の別れみたいな言い方するなよ。
+46|淳平|We gotta split up, but only for a while.|離れ離れになるって言ったって一時的なものだ。
+47|淳平|This is just like when we went into the [4] and [5] doors, remember?|最初の[４]と[５]の扉のときだって、そうだっただろ？　
+48|淳平|We got split up then too, but we all met back up.|チームは２つに分かれたが、結局はこの部屋で合流することになった。
+49|淳平|I'll bet [7] and [8] are just like that.|きっと同じだよ。[７]と[８]の扉も。
+50|紫|You mean they're connected somewhere?|どこか先のほうで繋がってると……？　
+51|淳平|Yeah... Probably...|ああ……。おそらくな。
+52|紫|...Probably?|おそらくって…………。
+53||She didn't sound very hopeful.|紫が絶望的な声をもらす。
+54||It was Seven that interjected.|助け舟を出してくれたのはセブンだった。
+55|セブン|I'm sure they're gonna connect somewhere.|俺は間違いなく繋がってると思うぜ。
+56|紫|Why...? What makes you think so?|どうして……そう思うんですか？　
+57|セブン|If they don't...then neither team can get through door [9].|もしも繋がってなかったとしたら、どっちのチームも[９]の扉には入れなくなっちまうからだ。
+58|セブン|In other words, the game would end right here.|つまりこの段階でゲームオーバーってことになる。
+59|セブン|Zero's been on top of his shit so far, I don't think he'd blow it now.|ここまで用意周到に事を運んできたゼロが、こんなところですべてを終わりにするとは思えねえ。
+60|セブン|I'm damn sure that son of a bitch wants to have his fun as long as possible.|奴は最後の最後まで、このゲームを楽しむつもりでいるはずだ。
+61|セブン|He's not gonna end this game until we get through the [9] door.|誰かが[９]の扉に……たどりつくまでな。
+62||June said nothing.|紫はなにも言わなかった。
+63|紫|...|…………。
+64||The tears were gone, but her eyes were still sad as they looked at Junpei.|ただ悲しみに濡れた瞳で、淳平のことをまっすぐ見ていた。
+65||He met them, and with what reassurance he could manage, laid his hand gently on her shoulder.|淳平はその瞳を見つめ返し、肩にそっと手をかけて言った。
+66|淳平|Everything's gonna be fine. We're gonna see each other again. I promise.|大丈夫だ。もう一度必ず会えるさ。絶対に。
+67||June bit her lip and gave him an almost imperceptable nod.|紫はきゅっとくちびるを噛みしめてうなずくと……
+68|紫|Yes... Promise...?|はい……。約束ですよ……？　
+69||Her voice was barely above a whisper.|ささやくようにそう言った。
+70||Santa's voice shattered the moment.|そこに割り込んできたのはサンタで……。
+71|サンタ|*Yawn* ...You guys are done, right?|ふぁ～あ、やっと終わったみたいだな。
+72||He stretched and continued.|大きくのびをしながら彼は続けた。
+73|サンタ|Anyway, that's pretty much it.|とにかくこれで、問題はほぼ片付いたことになる。
+74|サンタ|Clover and I will both go into separate groups.|残った俺と四葉は、自動的にどっちかへと割り振られる事になるからな。
+75|サンタ|I figure I'll take [8], and Clover can take [7].|えーと、なんだ？　俺が[８]で、四葉が[７]に入りゃあいいのか？　
+76|サンタ|Any problems with that, Clover?|四葉、なにか異論は……？　
+77||Clover looked away, and was silent for a moment.|四葉は視線をそらし、少しだけ考え込むような素振りを見せてから……
+78|四葉|Whatever...|別に……。
+79||It was more of a dismissal than an agreement, but Santa didn't seem to care.|素っ気ない仕草でそう答えた。
+80|サンタ|All right, we're ready to go then.|うし、それじゃあこれで決まりだ。
+81|サンタ|Let's move!|行こう！　
+82||At Santa's command, the group split, and headed for their respective doors.|サンタの号令を受けて、６人がそれぞれの方向へと散らばる。
+83||Clover, Seven, and Junpei walked toward door [7]...|四葉、セブン、淳平の３人は[７]の扉のほうへ……。
+84||Santa, Lotus, and June headed for door [8].|サンタ、八代、紫の３人は[８]の扉のほうへと向かった。
+85||For a long moment, they stood in front of the door.|扉の前に立つ。
+86||Seven took a deep breath.|大きく深呼吸を繰り返してから、セブンが言った。
+87|セブン|You guys ready?|準備はいいか？　
+88|淳平|Yeah...|ああ……。
+89|四葉|Okay...|うん……。
+90|セブン|Okay. Let's go.|いくぞ？　
+91|淳平|It's open...!|開いた……！　
+92||A narrow hallway stretched out before them.|その先は狭い通路になっていた。
+93||Seven and Clover leapt through the door.|そこに向かって、セブンと四葉が飛び込んでいく。
+94|セブン|Let's do this...!|ようし……！　
+95|四葉|Hurry!|いこう！　
+96||The moment they did, their bracelets beeped.|ゲートをくぐると同時に、ふたりのバングルが電子音を奏でた。
+97||The detonators in the bracelets had been activated.|時限起爆送信機が作動を始めたのだ。
+98||Junpei stepped forward to follow them...|淳平もすぐに後を追い駆け……
+99||But as he was about to step over the threshold, he stopped.|ようと思ったのだが……
+100|淳平|...Nngh!|……くっ！　
+102||He looked to his right... ^Toward door [8]...⑳n⑳w15.|右を見る。^[８]の扉のほうを……。⑳n⑳w15.
+103||June stood there, a mirror image of Junpei.|するとそこには紫の姿だけがあった。
+104||She turned and looked toward him.|彼女も同じように、開け放たれたゲートの手前で立ち止まっていた。
+105||Their eyes met. ^They nodded.|
+107|淳平|June...|紫……。
+108|紫|Jumpy...|淳平くん……。
+110||Their farewell took almost 1.5 seconds.|その間……わずか１．５秒。
+112|セブン|What the hell are you doing, Junpei?!|なにやってんだ淳平！　
+113||Then someone took hold of Junpei's arms, and hauled him bodily through the door.|ぐんっ！　と暴力的な勢いで腕を引き寄せられ、淳平はゲートの中へと引きずり込まれていた。
+114||He heard the sound of the numbered door slam shut behind him.|背後からナンバリングドアの閉まる音が届いた。
+115||His bracelet gave a cold, electronic beep.|続けて、左手のバングルから寒々しい電子音が……。
+116|セブン|Only 81 seconds left!|残り８１秒だ！　
+117|セブン|No time to waste, guys! Let's get movin'!|って言ってる時間ももったいねえ！　行くぞ！　
+118||Seven lead the way down the hallway.|セブンが通路の先に向かって走り出す。
+119||Junpei and Clover followed him, as fast as they could.|四葉がすぐにその背中を追い駆け、淳平もすかさず後を追った。
+120||After what seemed like far more than 81 seconds, they reached the end of the hall.|やがて通路の突き当たりへと達した。
+122|四葉|Look! The door on the left! I can see the DEAD!|見て！　左の扉！！　あそこに"ＥＡ"がある！　
+123||There was no time to rest, or catch their breath.|息を整えている暇などない。
+124||All 3 slammed their hands, in quick succession, over the scanner panel on the DEAD.|３人は次々と"ＥＡ"のスキャナーパネルに手の平を叩きつけていった。
+125|セブン|*Pant* *Pant* *Pant*...|はぁはぁはぁ……。
+126|四葉|*Pant*... *Pant*... *Pant*...|はぁ…はぁ…はぁ…。
+127|淳平|*Pant*... *Pant*... *Pant*...|はぁ……はぁ……はぁ……。
+128||Still trying to catch his breath, Seven leaned heavily against the wall.|ごくり……セブンが喉を鳴らしてつぶやく。
+129|セブン|It...stopped... It stopped...|止まった……。止まったぜ……。
+130|セブン|Haha...Haha...HAHAHAHHAHAHA...|ははっ、ははっ、ははははははははっ……。
+131||His smile seemed forced, and a little crooked.|笑顔が引き攣っていた。
+132|セブン|This is the 2nd time we've gone through one of these numbered doors, but...|ナンバリングドアを通り抜けたのはこれで２度目になるが……
+133|セブン|*Phew* You never really get used to it...|ふーっ……やっぱり冷や冷やするもんだな……。
+134||He stood up straight, no longer out of breath, and wiped some of the sweat from his head and neck.|セブンは首のまわりの汗を手の甲で拭った。
+135||Clover smirked at him.|すると四葉はあざけるようにくちもとをゆるめ……
+136|四葉|I would'a thought a guy your size would have bigger balls than that.|図体の割りには、意外と肝っ玉は小さいんだね、おっさん。
+137|セブン|What!? What the hell did you just say!? Say it again. I ⑳f2.dare⑳f0. you!|あ～ん！？　なんだとテメエ！　もういっぺん言ってみろや、ゴルァ！　
+138|四葉|YOU HAVE NO--|ズウタイノワリニハ　イガイトタマハ……
+139|セブン|Y-You little--... You wanna die?|テ、テメエ……殺されてえのか……？　
+140|四葉|I'd like to see you try!|やれるもんならやってみなさいよ！　
+141|セブン|You fucking brat... All right, let's go!|おう、上等じゃねえか、このくそガキが！　
+142|淳平|Hey, hey, calm down guys. This isn't the time for...uh...this.|おいおい、こんなところで仲たがいはやめろよ。
+143|淳平|It's not gonna do us any good.|なんの得にもならないだろーが。
+144|セブン|Hrm.|ケッ。
+145|四葉|Hmph.|ふんっ。
+146|淳平|Gosh...|ったく……。
+147||Junpei sighed...|淳平はあきれ果ててため息をついた。
+148||Sometimes, he wondered if the doors and the puzzles were really the greatest challenge they faced...|そして告げる。
+149|淳平|Wait here for a minute, all right? I'm gonna go see if there're any other doors.|ちょっとここで待っててくれ。他にも扉がないかどうか調べてくるから。
+150||They didn't respond, but Junpei wasn't in the mood for a conversation anyway.|返事はなかったが、気にせずにきた道を引き返した。
+151|淳平|We just came through this door... And of course, it's shut tight.|ナンバリングドアは……やっぱり、こっち側からじゃ開かないか。今入ってきたばかりだもんな。
+152|淳平|There's a short hallway on the left here...|こっちの左のほう……１本だけ脇道があるみたいだが……。
+153|淳平|And an iron wall... I doubt I can get through it.|鉄の壁か……。どうやっても開けられそうにないな。
+154||At last, he gave up, and returned to Seven, who was tapping lightly on the wooden door.|あきらめて元に戻ると、セブンが木製の扉をコンコンと軽く叩いて言った。
+155|セブン|This door's the only option we've got, right?|どうせここを開くしかないんだろ？　
+156|淳平|Yeah, looks like it.|ああ、そうみたいだ。
+157|四葉|Hey, something's written on the door. ^On that iron plate.|扉の上になにか書いてあるね。^読める？　　あの金属製のプレート。
+158|セブン|It says [Operating Room].|[Operating Room]……だな。
+159|セブン|If this thing's tellin' the truth, there could be body parts inside here.|どうやらこの先は[手術室]になっているらしい。
+160|淳平|Well, this is probably not going to be pleasant...|手術室か……少なくともいま聞いてうれしい名前じゃないな。
+161||Something about it made Junpei feel...nervous...|なんだかとても……嫌な予感がした……。
+162|セブン|Well, there's no point to standin' around.|とにかくウダウダやってても仕方がねえ。
+163|セブン|Might as well go in and see what's waitin' for us.|さっそくだが、中を拝ませてもらうことにしよう。
+164||Seven grabbed the brass knob, and slowly opened the door.|セブンが真鍮製のノブをつかんだ。
+166||The creak of the hinge sounded like the groan of an old woman.|チョウツガイの軋む音が、皺枯れた老婆のうめき声のように響いた。
+167|淳平|Ugh...|うっ……
+168|セブン|What's wrong?|どうした？　
+169|淳平|No, it's nothing.|いや、なんでもない。
+170||A chill snaked its way down Junpei's spine.|背筋に悪寒が走る。
+171|淳平|...Let's just go.|……入ろう。
+172||Quickly, he gathered what courage he could, and took the first step into the room.|気持ちを奮い立たせて、まずは淳平が最初の一歩を踏み出した。
+173||Seven followed, with Clover right behind him.|続けてセブンと四葉が、淳平の足跡をたどった。
+174|淳平|Huh...?|ん……？　
+175||Part of the room just past the door was obscured by a screen.|部屋に入ったものの、室内の全景は見渡せなかった。
+177|セブン|What the hell is this?|なんだ、このついたては。
+178|四葉|Why don't we take a look!|見てみればわかるでしょ！　
+179|淳平|H-Hey! Clover!|あ、おい！　四葉！　
+180||Clover's curiosity got the better of her, and she darted past Junpei to peer around the screen.|好奇心に負けたのか、ふいに四葉が淳平を追い越し、ついたての向こうへと飛び込んでいった。
+181|四葉|Eyyyyyyyaaaaagh!|キャァ――ッ！！　
+182||Her scream nearly blew out Junpei's eardrums.|甲高い悲鳴がとどろいたのは、その直後のことだった。
+183|セブン|WHA...!?|なっ……！？　
+184|淳平|Clover!|四葉！　
+185||He and Seven ran toward Clover, to see what had frightened her.|何事かと思い、淳平とセブンは彼女のあとを追った。
+186|淳平|Hey, what's wrong?!|おい、どうした！　
+187||They rounded the screen, and the cause of her outburst was immediately clear...|開けた空間へと転がり込む。
+189|セブン|Wh-What the hell is this?!|な……なんだ、こいつは！　
+190|淳平|Is...is this a corpse!?|まさか……死体！？　
+191||It was something that looked...kind of like a human, lying across some sort of bed.|それはベッドの上に横たわったヒト型の……なにかだった。
+192||...No, not a bed. ^An ⑳f1.operating table⑳f0..|いや、ベッドというよりは『手術台』と呼ぶべきものなのかもしれない。
+193||The table sat on a rusty steel lift, and a cluster of bright operating lights shown down on it from the ceiling.|台座の部分には錆びた鉄骨の昇降機が組み込まれていて、真上からは無影灯の強烈な光が煌々と真下のそれを照らしていた。
+194|セブン|...We should probably take a closer look.|……確かめるか。
+195|淳平|Yeah...|ああ……。
+196||Slowly, they approached.|恐る恐る近づいてみる。
+197||As they got closer to the body, it became clear that it wasn't a body at all.|上からのぞき込むと、ようやくそれが有機物ではないことがわかった。
+198|セブン|This is...|こいつは……。
+199|淳平|What the hell... That's just a huge doll or something...|ちっ、なんだよ、ただの人形じゃないか……。
+200|四葉|A...d-doll...?|に……人形？？？　
+201||Clover did not look terribly comforted.|それでも四葉は不安げな様子。
+202||Slowly, she approached the operating table and looked, as intently as possible, from as far away as possible, at the ⑳f1.thing⑳f0..|そろりそろりと手術台に近づき、半身の姿勢で『彼』を眺め下ろした。
+204|四葉|*Phew*|ふーっ……。
+205||Junpei could see her relax.|安堵の吐息がくちびるからもれた。
+206|四葉|You're right... It's only a doll...|ほんとだ……。人形じゃん……。
+207|四葉|Man, it really scared me...|ったく、脅かさないでよね、もう……。
+208||She heaved a great sigh of relief, and wiped a few drops of sweat from her forehead.|肩からすとんと力を抜いて、四葉がひたいの汗を拭う。
+209||Seven smirked.|それを見て、セブンが言った。
+210|セブン|Heh... Well, I guess it would'a been weird if you actually ⑳f2.had⑳f0. any balls.|ふっ、肝っ玉の小せえ女だな。体と同じでミクロサイズか。
+211|四葉|Shut it! Don't you start with me, fatty!|うるさい！　黙れ、筋肉バカ！　
+212|セブン|Oh, what's this? You want a piece of me, short stuff?|おっ、やんのか、ちびっ子め。
+213|四葉|Yeah, bring it on, you whale!|上等じゃないのよ、この黒ブタまんじゅう！　
+214|淳平|Hey, guys...not again, okay...? Seriously, knock it off.|おいおい、またかよ……。いい加減にしてくれ、頼むから。
+215|セブン|Hrm.|ケッ。
+216|四葉|Hmph.|ふんっ。
+217|淳平|Geez...|やれやれ……。
+220|淳平|Anyway, it looks like he's got something the 2 of you could stand to have a little more of...|ところで、どうやら『彼』も立派な肝っ玉を持ってるらしいな。
+221|淳平|...I'm talking about a heart.|といっても肝臓ではなく、心臓のようだが……。
+222|セブン|Huh? Oh, this? You mean in his chest?|あ？　こいつか？　この胸のところにある……。
+223|淳平|Yeah.|そうだ。
+224||It was set a little higher than normal for a human body, but from the shape of the organ, there could be no doubt that it was a heart.|ちょっと位置は高すぎるようにも思えたが、形状や配色からいって心臓であることに間違いはなかろう。
+225|四葉|Why would there be a heart in a doll...?|なんで心臓なんか……。
+226|淳平|I don't think it's a doll.|ただの人形じゃないってことだろうな。
+227|四葉|You think maybe it's, like, a medical mannequin or something?|人体模型？　
+228|セブン|Or maybe it's got more...personal uses...?|夜のお友だちかもしれないぜ？　
+229||Seven's grin was more than a little perverted.|そう言ってセブンは下卑た笑みを浮かべた。
+230|四葉|...|…………。
+231||Clover glared at him.|四葉がジロリと睨みつける。
+232|淳平|⑳f2.Anyway⑳f0.... How about we take a look around this place? Let's go!|とにかく室内を調べてみよう。行動開始だ！　
+233|四葉|Okay...|うん……。
+234|セブン|Sure thing.|了解だ。

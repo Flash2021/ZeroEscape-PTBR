@@ -1,0 +1,54 @@
+2|Tem três portas...
+3|...mas parece que tão todas trancadas.
+4|Hum...
+5|O que é este aparelho? Tem uma alavanca...
+7|Por que você não baixa?
+8|Ei, ei, eu tô com as duas mãos ocupadas.
+9|Ah, é...
+10|Então eu fico com o Quark.
+11|Você não quer mesmo baixar esta alavanca, hein?
+12|É que ela é suspeita demais.
+13|E se umas agulhas envenenadas saírem da parede,
+14|assim, "FIU!", o que é que eu faço?
+15|Você pensa demais.
+16|Então baixa você.
+17|Que saco...
+18|Pus o Quark no ombro e baixei a alavanca com a mão livre.
+19|Viu só?
+20|Não aconteceu nada.
+21|É.
+22|Só abriu uma porta.
+23|Ei, tava escrito alguma coisa nessa porta que abriu, né?
+24|Acho que era "TREATMENT ROOM".
+25|Será que é "sala de tratamento"...?
+26|Antes foi a enfermaria, agora é a sala de tratamento...
+27|Parece que eu só entro em sala de médico...
+28|Murmurei isso e olhei para o Quark, no meu ombro.
+29|Ei, Clover...
+30|Talvez a gente tenha dado sorte.
+31|Hã?
+33|Se aí dentro é uma sala de tratamento, talvez dê pra curar o Quark!
+34|Ah, é...
+35|É mesmo!
+36|Enfim, vamos entrar!
+37|Vamos!
+38|O que são aquelas coisas que parecem caixões...?
+39|Olha do lado.
+40|Tá escrito "TREATMENT POD".
+41|São cápsulas de tratamento!
+42|Então, com aquilo, talvez dê pra tratar o Quark!
+43|É!
+44|Droga...! Nada. Tá trancada.
+46|Por enquanto, vamos examinar a sala.
+47|Talvez tenha alguma pista escondida pra abrir isto aqui.
+48|Beleza!
+49|Respondeu a Clover, e se afastou de mim.
+50|Por precaução, deitei o Quark do outro lado da porta por onde tínhamos entrado.
+51|Podia haver algum mecanismo perigoso naquela sala.
+52|Espera só um pouco, Quark...
+53|A gente já vai curar você...
+54|Sussurrei, passando a mão de leve no cabelo dele.
+55|Logo me virei e comecei a examinar a sala.
+0|Hum?
+1|Não tem saída?
+32|Como assim?

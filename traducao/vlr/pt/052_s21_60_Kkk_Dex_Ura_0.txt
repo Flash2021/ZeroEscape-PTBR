@@ -1,0 +1,338 @@
+2|O K... também escolheu "trair"...
+3|Foi um empate.
+4|Você não se sente nem um pouco mal?
+5|Estamos quites, não?
+8|Bom, isso é verdade.
+9|Achei que você fosse cooperar, Sigma-san.
+10|Aí você ia chegar a 9 BP, né?
+11|Eu não ia deixar você ganhar e ir embora tão fácil.
+12|Como eu disse antes, chegar a 9 BP não quer dizer que eu fosse escapar sozinho.
+13|Talvez eu esperasse até os outros chegarem a 9 pontos.
+14|Isso... eu também pensei.
+15|Mas...
+16|Quer dizer que você não confia em mim.
+18|Tudo bem.
+19|Este jogo... é assim mesmo.
+20|Aliás, você também falou pra gente cooperar e acabou traindo.
+22|Realmente, não sou digno de confiança.
+23|Não é você que tem que falar isso.
+24|Tsc, a Clover também traiu.
+25|Se você tivesse cooperado, eu ia chegar a 9 pontos.
+26|É claro que eu não ia cooperar.
+27|Estranho seria achar que a Clover ia cooperar com você podendo chegar a 9.
+28|Você não é meio burro, não?
+29|Tsc, que gente folgada.
+30|O Tenmyouji escolheu "trair".
+31|É claro.
+32|A pulseira da Luna já saiu do pulso dela.
+33|Mesmo que os BP dela cheguem a 0 ou menos, não vai haver penalidade.
+34|E, com isso, o Quark-kun chegou a 9 BP.
+35|Está com medo de que o Quark escape?
+36|Bom, se ele escapasse, nós não poderíamos mais sair.
+38|Devem estar bem aliviados por o Quark não estar aqui, não é?
+39|Ei, ei, ninguém falou uma coisa dessas.
+40|Não dá para saber o que vocês pensam por dentro.
+42|Jogo Ambidex... terceira rodada... será a... Rodada da Estrela.
+46|Dá pra abrir infinitamente?
+47|Então, com os cartões-chave da Estrela, a gente pode fazer quantos Jogos AB quiser?
+48|É o que parece.
+49|E onde estão... esses cartões-chave da Estrela?
+50|Devem estar depois das próximas portas cromáticas.
+51|Próximas portas cromáticas?
+52|Já acharam?
+53|Ah, é mesmo, eu esqueci de contar.
+54|Olhem o mapa.
+55|No armazém do andar B tinha três portas brancas.
+56|Portas brancas...
+57|Talvez o Quark esteja depois delas...
+60|Armazém do andar B, não é?
+61|Mas não dá pra passar até as portas abrirem.
+62|Ainda faltam mais de 80 minutos.
+63|Tanto assim...?
+64|Agora temos que combinar as cores das pulseiras para dar branco, não é?
+65|É melhor conferirmos a cor de cada pulseira.
+67|Embaralharam tudo de novo.
+68|Aliás, eu sou...
+69|Azul, solo.
+70|Eu sou magenta, dupla.
+71|Eu também sou magenta, dupla.
+72|Então vou com você...
+73|Bom, é melhor do que o Dio.
+74|Disse alguma coisa?
+75|De que cor é a sua, Dio?
+76|A minha é verde, solo.
+77|Ai...
+78|Ei, por que esse suspiro?!
+79|Não ligue para isso...
+80|E vocês, Tenmyouji, Clover?
+81|Eu sou ciano, dupla.
+82|Eu também... ciano, dupla...
+83|Aliás, as pulseiras da Alice-san e da Luna-san também mudaram de cor.
+84|As duas são amarelas, dupla.
+85|Então... qual é a cor do Quark?
+86|Deve ser vermelho, solo.
+87|Para abrir as portas brancas, precisamos das três cores: vermelho, azul e verde.
+88|Mas dois solos não podem ir juntos, né?
+89|Por isso mesmo as duplas estão com magenta, amarelo e ciano.
+90|Magenta é a mistura de vermelho e azul. Amarelo, de vermelho e verde. E ciano, de azul e verde.
+91|Portanto, com magenta e verde, dá para entrar numa porta branca...
+92|Saquei...
+95|Bom...
+96|É só ir pro armazém do andar B quando der a hora, né?
+97|Até lá, eu faço o que eu quiser.
+98|Aonde você pretende ir?
+99|Pra qualquer lugar que não seja aqui.
+100|Eu é que não fico junto com um assassino.
+101|Quem diz isso costuma ser a próxima vítima.
+102|O que você disse?!
+103|Ou então é justamente ele o assassino.
+104|Tá querendo dizer que fui eu que matei?!
+105|Pelo menos é quem parece mais suspeito, com certeza.
+106|Qual é a sua, seu velho gagá?!
+107|Ei, parem com isso.
+108|Quem garante que o culpado é um de nós?
+109|Mas o verdadeiro Zero, o Chefe Zero, com certeza está entre nós.
+110|E, por enquanto, sou obrigado a dizer que é muito provável que ele e o assassino sejam a mesma pessoa.
+111|Mas por que o Chefe Zero ia matar a Alice e a Luna bem naquela hora?
+112|Ele podia ter feito isso a qualquer momento.
+113|A gente tava desmaiado quando ele trouxe todo mundo pra cá.
+114|Ele não tinha motivo pra preparar um jogo destes só pra matar as duas.
+115|Então você está dizendo que há aqui dentro um assassino que não é nenhum de nós?
+116|É uma possibilidade.
+117|Eu acho que a gente devia procurar esse assassino, todo mundo junto.
+122|Realmente, ficar parado aqui não leva a nada.
+123|É verdade...
+124|Eu também preciso... procurar o Quark...
+125|Se vamos procurar, é melhor irmos de dois em dois.
+126|E quem vai com quem?
+127|Com o K eu não vou.
+128|Vai que ele me fura assim que a gente ficar sozinho.
+129|Então eu também não quero ir com o Dio.
+130|Com o Dio eu também não vou.
+131|Então, muito contra a minha vontade, eu fico com o Dio.
+132|Que jeito de falar é esse?!
+133|Só achei que era a escolha que causaria menos briga.
+134|Além disso, de um jeito ou de outro, na próxima busca vou ter que formar equipe com você.
+135|Então dá na mesma começar agora.
+136|Nesse caso, eu vou com o Sigma-san.
+137|Comigo...?
+138|Não quer?
+139|Não, por mim tudo bem...
+140|Então sobramos eu e a Clover.
+141|Parece que sim.
+142|Então tá decidido.
+143|Nós vamos pela porta ciano do andar A e examinamos depois da porta azul do andar B.
+144|Nós vamos pela porta magenta e examinamos a vermelha.
+145|Aí sobra pra gente a porta amarela e, depois, a verde.
+146|No final, todo mundo se encontra no armazém do andar B, pode ser?
+147|Está bem.
+148|Então, até mais tarde.
+149|Na enfermaria... não tem ninguém...
+150|Nem o Quark, nem ninguém que pareça o assassino...
+151|Não, dizer "ninguém" não é bem exato.
+152|Aqui está aquela...
+153|A idosa.
+154|Ah, é mesmo...
+155|A idosa jazia em silêncio na maca mais ao fundo.
+156|Não fosse o sangue no peito e nas mãos, a expressão dela era tão serena que daria para acreditar que só estava dormindo.
+157|E até o sangue já tinha secado por completo e mudado de cor. Parecia uma simples mancha.
+158|Nesse momento, notei uma coisa.
+160|O pulso dela... não tá meio estranho?
+161|Só uma parte está bem limpa.
+162|É, não sei por quê, mas só aqui não tem sangue.
+163|Será que ela usava alguma coisa no pulso?
+164|Um relógio, por exemplo.
+165|Um relógio...?
+167|E alguém o roubou depois que ela foi morta.
+168|Por isso não teria sangue só na parte onde ficava o relógio...
+169|Hum, um relógio...
+170|Mas, pra um relógio, acho que é largo demais.
+171|Relógio de mulher costuma ser mais fino, né?
+172|Realmente... é verdade...
+173|Então... uma pulseira?
+174|Uma pulseira...
+175|Uma pulseira...
+176|É isso, é isso mesmo!
+177|Como é que eu não percebi antes?!
+178|É a marca da nossa pulseira, sem dúvida nenhuma!
+179|Olha aqui, a largura é igualzinha!
+180|Isso quer dizer que...
+181|Ela tava com uma pulseira do jogo.
+182|Ela era uma das participantes.
+183|Esta idosa... uma participante...?
+184|Ela jogaria... o Jogo Nonário...?
+187|K...?
+188|O que foi...?
+189|N-Não é nada...
+190|Mas onde será que o culpado escondeu a pulseira roubada...?
+191|Todos nós vasculhamos este lugar quando procurávamos uma passagem.
+192|Mas eu não vi pulseira nenhuma, e ninguém disse que tinha achado uma.
+193|Então o culpado continua com a pulseira da idosa até agora.
+194|É bem provável.
+195|Não, espera...
+196|Se fosse assim, o sensor das portas cromáticas ia acusar.
+197|Com uma pulseira fora da combinação, a segunda porta não abre...
+198|Então o culpado estava com a pulseira da idosa...
+199|...e, mesmo assim, foi reconhecido como parte de uma combinação válida.
+200|Como assim...?
+201|Ele pôs a pulseira roubada no próprio pulso.
+202|E, provavelmente, continua com ela até agora.
+203|Não seria isso...?
+204|A pulseira... desta idosa?
+206|No próprio... pulso?
+207|Isso.
+208|"Se o coração da pessoa parar, a pulseira dela sai."
+209|Acho que o Coelho Zero disse algo assim.
+210|Então o culpado matou a idosa, pegou a pulseira que se soltou sozinha e a pôs no próprio pulso...
+211|Por que ele ia fazer isso...?
+212|Não seria para participar do Jogo Nonário?
+214|Talvez ele não estivesse previsto como participante deste jogo.
+215|Mas, por algum motivo, precisava participar de qualquer jeito.
+216|E então resolveu matar a idosa, que era uma das participantes, e tomar o lugar dela...
+217|P-Pra que alguém ia fazer isso...?
+218|Isso...
+223|Não sei...
+224|Por que ele precisava participar do jogo...?
+225|O que ele pretende fazer com isso...?
+226|Por enquanto, não dá para dizer...
+229|Ué...?
+230|Mas... por quê?
+231|O que foi?
+232|No pulso da idosa tem uma parte sem sangue.
+233|Quer dizer que o sangue que era pra ter caído ali ficou na pulseira.
+234|Sim.
+235|Mas ninguém aqui usa uma pulseira suja de sangue...
+236|Sigma-san, isso nem é preciso dizer.
+237|É claro que o culpado limpou.
+238|O sangue da pulseira...
+239|Limpou...?
+241|Ele limpou...?
+242|Alguma coisa o incomoda...?
+247|K!
+248|Já sei como descobrir quem é o culpado!
+249|...?
+250|É só usar o luminol!
+251|Mesmo que tenham limpado o sangue, com aquilo dá pra achar o vestígio...!
+252|E-Entendo!
+253|Realmente, há esse jeito!
+254|Então vamos chamar todos para a sala de jogos agora mesmo.
+255|Era lá que estava o luminol...
+256|É, vamos.
+257|Mas, antes, também tem o Quark...
+258|A nossa parte é esta enfermaria e o que tem depois da porta verde.
+259|A gente examina lá e depois vai pro armazém do andar B, onde marcou com o pessoal.
+260|Está bem.
+261|Vamos fazer assim.
+262|Aqui também... tem três portas...
+263|É igual a depois da porta azul.
+269|Por que será que tem duas portas destrancadas...?
+270|Realmente...
+271|A porta da frente e a da direita estão em "OPEN".
+272|Será que a estrutura é diferente...?
+277|Bom, tanto faz.
+278|Vamos começar pela porta da direita.
+279|Que sala é esta...?
+280|Há algo que parece uma bancada de trabalho...
+281|Não dá pra saber pra que serve.
+284|Enfim, vamos procurar o Quark.
+285|K, olha lá no fundo.
+286|Está bem.
+289|Nada...
+290|Ele também não tá aqui...
+291|K!
+292|E aí?!
+295|Ei, K!
+296|Não tá me ouvindo?!
+297|O K estava agachado, de costas para mim. Parecia espiar embaixo da tal bancada...
+299|O que ele tá fazendo...?
+300|Murmurei só isso e fui até ele.
+301|Ei, K, o que foi...?
+302|N-Não... é só...
+303|O K gaguejou... Olhei para o lugar que ele estava espiando e vi uma espécie de cofre.
+305|Não tem nada...
+306|É... verdade...
+307|Por acaso tinha alguma coisa aí dentro...?
+308|Não, já estava vazio...
+309|É verdade...?
+310|Sim...
+311|Então o que você tava fazendo, olhando pra dentro de um cofre vazio?
+312|Estava só pensando...
+313|Pensando em quem teria aberto este cofre.
+314|Não foi a equipe que entrou pela porta verde...?
+315|O Dio, a Phi e a Clover...
+316|Não, é pouco provável.
+317|Quando nos reencontramos, o Dio-san disse que tinham entrado na sala de tratamento.
+318|Mas, pela placa lá fora, aqui é a sala dos GAULEMs...
+319|Ou seja, não foi aqui que os três entraram...?
+320|Acho que não.
+321|Por isso fiquei em dúvida.
+322|Afinal, quem foi que abriu este cofre...?
+327|Bom, não adianta ficar só pensando.
+328|Vamos voltar pra onde ficam aquelas três portas.
+329|Vai examinar a outra porta que está em "OPEN"?
+330|É, isso.
+331|Vamos.
+332|Então aqui é a sala de tratamento...
+333|Foi por aqui que o Dio-san e as outras passaram.
+334|Mesmo assim, é estranho...
+335|Até agora, depois de cada porta cromática só tinha uma sala, né?
+336|Por que só depois da porta verde tem duas salas onde dá pra entrar?
+337|Não sei... por que será...?
+338|Depois eu pergunto pra eles.
+339|Eu e o K nos dividimos e começamos a procurar algum lugar onde o Quark pudesse se esconder ou alguma passagem.
+341|...O que é isto?
+342|Não seria a tal cápsula de tratamento de que o Dio-san falou?
+343|O lado de dentro tá coberto de gelo, não dá pra ver direito.
+344|Vamos abrir?
+345|É, vamos.
+346|Abre aí.
+347|M-Mas isto é...!
+348|Quark...!
+349|Não...
+350|Não pode ser... A pulseira... do Quark...
+352|Se a pulseira... saiu... quer dizer que...
+353|Não, espere, Sigma-san!
+354|Calma!
+355|O peito dele... parece que está subindo e descendo de leve!
+356|O-O quê?!
+357|Agarrei depressa o pulso do Quark.
+358|Procurei a pulsação, e uma vibração firme chegou à ponta dos meus dedos.
+359|T-Tá vivo...
+360|O Quark... tá vivo!
+361|Ufa...
+362|Que bom...
+363|Que bom mesmo... que ele está a salvo...
+364|Eu e o K nos abraçamos sem pensar.
+365|Demos tapinhas nos ombros um do outro, dividindo a alegria.
+366|Mas por que será que a pulseira saiu...?
+367|Pela explicação do Coelho Zero, ela só sai quando a pessoa morre...
+368|Não teria sido o Chefe Zero que a tirou...?
+369|O Chefe Zero?
+370|Pra quê?
+371|Não sei, mas...
+372|Então foi ele também que botou o Quark aqui...?
+375|Mas, mesmo que seja isso, continuo sem entender o motivo. Por que o Chefe Zero ia botar o Quark num lugar destes...?
+377|Isto é uma cápsula de tratamento.
+378|Talvez o Quark-kun tenha alguma doença...
+379|Doença?!
+380|Que doença?!
+381|Não sei... isso eu já não...
+382|Enfim, vamos contar aos outros sobre o Quark-kun.
+463|Entramos.
+516|Tá.
+17|Isso...
+21|Ha, ha.
+37|Hunf.
+66|É mesmo.
+159|Hum...?
+166|Sim.
+205|Sim.
+213|...Hã?
+240|Sim.
+264|Mas...
+273|Hum...
+340|Hum?
+389|Saquei...
+392|A-Ah...
+446|Ah, é...?
+459|Hum...

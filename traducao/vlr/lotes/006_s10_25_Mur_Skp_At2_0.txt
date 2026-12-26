@@ -1,0 +1,26 @@
+0|Clo|So...this is the lounge...|ここが……ラウンジ……。
+1|K|It would seem Zero's notes were telling the truth.|確かにメモにあったとおりですね。
+2|K|Getting back here was easy enough.|すんなりと入ることができました。
+3|Ali|That means we could all go visit the infirmary too.|ってことは、私たちがいた医務室にも、みんなで入れるってわけね。
+4|Dio|Or the crew quarters.|俺たちが通ってきたキャビンにもな。
+5|Qua|Hey Grandpa, check this out.|ねえ、見て見て、じっちゃん。
+6|Qua|It's some of your favorite scotch.|じっちゃんの大好きなスコッチが置いてあるよ。
+7|Ten|Oh ho...|ふむ。
+8|Ten|Tempting, but I don't really think now's the time.|一杯ひっかけていきたいところじゃが、今は先を急ぐとしよう。
+9|sem|(Whoa, hold on...|（待て……。
+10|sem|"Grandpa?")|『じっちゃん』――！？）
+11|sem|(Since when were they buddies?)|（こいつら、いつのまにそんなに親しくなったんだ？）
+12|nov|Or had they always been that close?|いや、初めから親しかった、ということか……。
+13|nov|In other words, they'd known each other before the Nonary Game...and if Quark was calling Tenmyouji "Grandpa," maybe they were even related.|つまり知り合い――『じっちゃん』という呼び方から考えると、祖父と孫の関係にあるのかもしれない。
+14|nov|Alice and Clover seemed to be close too...|アリスと四葉にも面識があるようだし……。
+15|nov|Just how many of these people knew each other already?|一体この中には知人の関係にある奴らはどれだけいるんだ……？
+16|Ten|Let's go, buddy.|さあ行こう、クォーク。
+17|Ten|Soon as we get out of here I can drink all the scotch I want.|早くここを出て、スコッチを浴びるほど飲むんじゃ。
+18|Ten|And _you_ can drink all the root beer floats you can stomach.|もちろんおまえはお気に入りのクリームソーダじゃがな。
+19|Qua|What?!|え！？
+20|Qua|You're gonna get me a root beer float?!|クリームソーダ、買ってくれるの！？
+21|Qua|But...|大丈夫？
+22|Qua|Are...are you sure?|じっちゃん……。
+23|Qua|Do you have enough money...?|破産しちゃわない？
+24|Ten|Oh, ye of little faith...|心配するな。
+25|Ten|I found an old factory full of rare earth metals the other day...|ついこのあいだ、レアアースが大量に格納されてる工場を見つけてな……。

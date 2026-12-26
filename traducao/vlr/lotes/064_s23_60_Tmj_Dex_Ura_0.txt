@@ -1,0 +1,58 @@
+4|Ten|So, that's how it is, huh.|なるほど、そうきたか……。
+5|Ten|Promises are made to be broken, I see.|見事に約束を破ってくれたようじゃな。
+6|Sig|Sorry...|悪いな……。
+7|Sig|I just couldn't bring myself to trust you.|あんたのことを信用することはできなかったんだ。
+8|Ten|I could have chosen "betray" and killed you.|もしかしたら、わしが【裏切り】を選んで、おまえさんのことを殺すことになるかもしれない。
+9|Ten|That _was_ a possibility.|そう思ったということか……。
+11|Sig|After all, you did choose "betray" in the last round.|あんたは前回のラウンドで【裏切り】を選んでるからな。
+12|Ten|That was a completely different situation...|あのときとは、状況はまったく異なるじゃろうが……。
+15|Ten|Well, in any event your idiotic paranoia has given Clover 9 BP.|いずれにせよ、おまえさんのその杞憂のせいで、四葉のＢＰは【９】になってしもうたぞ？
+16|Ten|How do you intend to deal with that?|どうするつもりなんじゃ。
+17|Sig|Don't worry.|心配するな。
+18|Sig|She'd never try and open the—|四葉は【９】の扉を開いたりなんて――。
+19|Ten|Really. Then what's _that_?|ならば、あれは一体どういうことかのぉ。
+20|Sig|Huh...?|あれ……？
+21|Ten|Look.|見ろ。
+22|Ten|I believe she's standing in front of the number nine door right now.|四葉は今――【９】の扉の前に立っておるぞ。
+23|Sig|Wh-What the hell!?|な――なんだって！？
+24|Sig|No... No way...|そんな……バカな……。
+25|K|Oh...the number nine door...|ああ……【９】の扉が……。
+26|Dio|She opened it!|あの女――開きやがった！
+27|Phi|Shit...!|くっ……！
+28|Sig|Clover!|おい、四葉！
+29|Sig|What the hell are you doing?!|一体どういうつもりなんだ！
+30|Clo|Sorry!|ごめんね。
+31|Clo|Alice gave me an order, though.|アリスから事前に命令されてたの。
+32|Ali|Clover, you have to get out of here and call for help.|四葉、あなたが先に脱出して、助けを呼んで来なさい。
+33|Ali|My BP's down to 1.|私のＢＰは【１】だから、
+34|Ali|I'll have to play the AB Game at least 3 more times in order to get to 9.|これを【９】にするためには、少なくともあと３回はＡＢゲームをする必要があるわ。
+35|Ali|If someone beats me to it, then we'll be trapped here forever.|それまでに誰かに先を越されたら、私たちは永遠にこの施設から出られないことになる。
+36|Ali|That _can't_ happen.|だから四葉、その前にあなたが脱出するのよ。
+37|Ali|I am giving you an order as your commanding officer.|これは上官からの正式な命令――。
+38|Ali|Escape.|従いなさい、四葉。
+41|Sig|What about the promise you made me?!|だったら、あの約束はどうなるんだよ！
+42|Clo|Promise?|約束？
+43|Sig|You said you'd listen to anything I said!|俺の言うこと――なんでも聞いてくれるって言っただろ！
+44|Clo|So? I am, aren't I? I can sure hear you well enough.|だから、聞いてるじゃん。
+45|Clo|Every little word is reaching my ears, isn't it?|シグマが発声した言語は、全部私の耳に届いてるよ？
+46|Sig|Y-You...|お、おまえ……。
+47|Clo|What, were you thinking of something gross?|もしかして、変なこと考えてた？
+48|Clo|You're a perv.|ばっかじゃないの。
+49|Sig|H-Hey, come on now!|な、なんだと――！？
+52|Clo|Anyway, I did what I promised, so I'll be heading off now.|というわけで、これにて私は失礼するのだ。
+53|K|Clover!|四葉さん！
+54|Phi|Clover!|四葉！
+55|Dio|You fucking bitch!|テメエ！
+56|Dio|You're not getting out of here!|行かせるか！
+57|nov|Dio leapt toward Clover with a roar, but she danced quickly aside, dodging his punch with ease.|ディオが拳を握りしめて、四葉に向かって飛びかかっていく。
+59|Clo|Bye guys!|じゃあね。
+60|nov|With a last carefree grin, she leapt through the number nine door.|余裕の笑みを浮かべて【９】の扉の先へと飛び込んでいった。
+69|K|She's gone...|行ってしまいましたね……。
+70|Dio|Shit!|くそっ！
+71|Sig|All we can do now is wait for her to call for help...|あとは……四葉が助けを呼んで来てくれるのを待つしかないな……。
+72|Ten|Help, huh...|助け、か……。
+73|Ten|Let's hope there's still someone who can...|助けてくれる人間が……いればいいがな……。
+74|Sig|What's that supposed to mean?|どういう……意味だ？
+77|nov|Tenmyouji said nothing, just shuffled off through the yellow door and out of the room.|天明寺は不吉な言葉の真意を語ることなく【黄色の扉】の先へと消えていった。
+78|nov|A cold silence descended on the rest of us.|残された俺たちのあいだには長い沈黙が訪れた。
+79|nov|It was a silence that promised to remain for a very, very long time.|それは永遠に閉ざされた扉の沈黙を表わすかのようだった。

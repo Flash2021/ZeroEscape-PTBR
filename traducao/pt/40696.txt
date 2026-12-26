@@ -1,0 +1,520 @@
+520|Algum tipo de aparelho... ^Um painel de controle?▼
+391|Parece um painel de controle. ^Tem três terminais atrás...▼
+521|Parece algum painel de controle. ^O que chama a atenção são os três terminais atrás.▼
+406|O volante que se soltou do guincho.▼
+604|Atrás, tem pinos pra encaixar nos furos.▼
+563|É o disco de ouro. ^Tem vários sulcos retos gravados.▼
+336|São de três cores: vermelho, azul e preto...▼
+323|O que será que significam...?▼
+564|É o disco de ouro. ^Tem vários sulcos retos gravados.▼
+583|É o disco de prata.▼
+387|Tem um monte de linhas gravadas, mas as vermelhas são as que mais chamam a atenção.▼
+580|As vermelhas, é...?▼
+582|É o disco de prata. ^As linhas vermelhas chamam muito a atenção.▼
+236|Bom, a questão é o que fazer com esse carvão...▼
+309|Aqui, só tem um lugar onde se usa carvão, né?▼
+407|A caixa de madeira está cheia de carvão.▼
+637|Só consigo pensar num uso pra este carvão.▼
+543|É o disco de bronze. ^Tem linhas gravadas em três cores: vermelho, azul e preto.▼
+235|A corda e o gancho do guincho. ^Não tem mais nada pendurado.▼
+234|A corda e o gancho do guincho. ^Tem uma caixa de madeira logo embaixo.▼
+233|A corda e o gancho do guincho. ^A caixa de madeira está pendurada.▼
+662|Um pilar sobe até o teto.▼
+632|A esteira está coberta pelo carvão que veio de lá.▼
+425|Junpei-kun, acho que não precisa mais se preocupar com a esteira.▼
+631|A esteira está coberta pelo carvão que veio de lá.▼
+242|Ah, a esteira andou e trouxe o carvão lá da direita...▼
+451|Parece uma esteira pra ⑳f2.transportar⑳f0. carvão.▼
+449|Parece uma esteira pra transportar carvão. ^E o que tem à esquerda dela é...▼
+418|Pelo jeito, esta esteira serve para transportar carvão.▼
+397|O carvão vem lá do outro lado...▼
+103|...é retirado pelas aberturas do túnel e jogado na fornalha.▼
+519|Então, se a gente fizer a esteira andar...▼
+744|Sim, talvez venha carvão.▼
+450|Parece uma esteira pra transportar carvão. ^Agora está parada.▼
+232|É um túnel. ^Vai em linha reta, atravessando o navio de lado a lado.▼
+410|É carvão. ^Preto e lustroso.▼
+516|Com a esteira funcionando, veio um monte de carvão.▼
+385|O carvão chegou ao fim da esteira, à esquerda, e caiu direto na caixa de madeira.▼
+621|Tem muito carvão na esteira. ^E na caixa de madeira à esquerda também...▼
+645|A caixa de madeira está vazia.▼
+480|Mas acho que dá pra pôr alguma coisa nela...▼
+237|É uma caixa de madeira. ^E o que tem dentro é...▼
+523|Uma escada vai da passarela até a caldeira.▼
+550|Um túnel em arco segue reto, cobrindo a esteira.▼
+597|Na lateral do túnel... tem umas portinhas aqui e ali.▼
+365|Devia ser por ali que tiravam o carvão da esteira pra jogar na fornalha.▼
+106|Mas... as portinhas tão bem soldadas. ^Não parece que vão abrir.▼
+556|A máquina a vapor já está funcionando. ^Não preciso fazer mais nada.▼
+683|Hmm, um acendedor... Não vejo nada por aqui...▼
+428|Junpei-kun, e do outro lado?▼
+763|É mesmo. ^Vamos lá.▼
+707|Não tem acendedor na lateral da caldeira. ^Vou procurar em outro lugar.▼
+458|Mas que caldeira enorme.▼
+351|Precisa de uma fornalha deste tamanho pra mover o navio a vapor?▼
+677|Só com esta fornalha, não acho que ele ganhe muita velocidade...▼
+761|Para mover este navio direito, seriam precisas mais três ou quatro iguais.▼
+328|Hmm, você entende do assunto.▼
+705|Isso é conhecimento geral.▼
+659|A fornalha da enorme caldeira.▼
+606|Na parte redonda, embaixo, tem uma portinha pra pôr o carvão.▼
+524|É a escada do andar de cima. ^Ela se liga à caldeira.▼
+657|É a fornalha da enorme caldeira. ^No vão, tem uma engrenagem grande.▼
+655|É a fornalha da enorme caldeira. ^Deste lado também não vejo nenhum acendedor.▼
+656|É a fornalha da enorme caldeira. ^Tem três vãos em forma de arco.▼
+289|Em cada vão, tem uma engrenagem grande.▼
+658|É a fornalha da enorme caldeira. ^Nos vãos, tem engrenagens grandes.▼
+660|É a entrada do carvão. ^São três, mas todas enferrujadas, não abrem.▼
+517|É aqui que se põe o carvão, né?▼
+539|Isso mesmo.▼
+353|Eu verifiquei há pouco. Essas portinhas estão enferrujadas.▼
+498|Que tal verificar o outro lado?▼
+611|Tem um barril debaixo da escada.▼
+687|Infelizmente, está vazio.▼
+605|Tem um barril debaixo da escada.▼
+213|É um barril...▼
+697|Se o Seven jogasse esse barril do alto da escada...▼
+399|...ia ficar igualzinho a um jogo das antigas.▼
+243|Ah, aquele em que o chefe é um gorila...▼
+262|E nós subiríamos até o topo, pulando os barris...▼
+612|Tem um barril debaixo da escada. ^Está vazio.▼
+609|Tem caixas de madeira empilhadas perto da parede.▼
+333|Já olhei agora há pouco. Não tinha nada dentro.▼
+228|Caixas de madeira empilhadas debaixo da escada. ^Não tem nada dentro.▼
+561|As engrenagens...▼
+644|Parece que giraram...▼
+717|Por que vocês tão aí parados?!▼
+441|Vamos logo ver isso!!▼
+623|Tem duas caixas de madeira penduradas.▼
+640|Dentro... ^não tem nada.▼
+622|Duas caixas de madeira penduradas. ^As duas estão vazias.▼
+608|Tinha um pilar destes do outro lado também.▼
+739|É, tinha mesmo...▼
+593|Dois pilares se erguem até o teto.▼
+447|Ei, olha, Ace!!▼
+415|Uns bonequinhos de neve se juntaram e tão cochichando alguma coisa!!▼
+673|Aquilo são sacos cheios de areia.▼
+759|São usados como contrapeso, para levantar carga com roldanas.▼
+459|Tsc, não entende uma piada...▼
+595|Vários sacos de pano amontoados num canto. ^Só tem areia dentro.▼
+652|O painel de controle da esteira. ^Várias luzes estão acesas.▼
+461|Este buraco deve ser pra encaixar o painel de controle...▼
+709|Enquanto murmurava, encaixei o painel no buraco quadrado.▼
+288|Boa. ^Parece que deu certo.▼
+486|Mas... e agora, o que eu faço?▼
+731|Que tal apertar o botão ao lado?▼
+578|Este botão com a luz laranja acesa?▼
+748|Esse mesmo.▼
+248|Certo, vou apertar.▼
+505|Clique.▼
+528|Logo em seguida, todas as luzes do painel se acenderam de uma vez.▼
+264|E, ao mesmo tempo, um som de máquina funcionando...▼
+483|Opa!? ^O que é isso?! ^O que aconteceu?!▼
+429|Junpei, olha! ^A esteira começou a andar!▼
+552|A esteira...?▼
+107|Olhei pra esteira, e nela havia um monte de carvão...▼
+639|E o carvão que transbordou do final dela...▼
+388|...caiu na caixa de madeira onde antes estava o painel de controle.▼
+280|Carvão... ^Carvão, é...?▼
+431|Junpei-kun, este buraco quadrado...▼
+287|Não acha que é perfeito para encaixar aquilo que você acabou de pegar?▼
+627|Um buraco quadrado na lateral do túnel. ^No fundo, tem três encaixes que parecem terminais.▼
+405|Um buraco... quadrado... ^Não tem nada dentro.▼
+241|Mas tem algo interessante lá no fundo.▼
+337|São três encaixes que parecem terminais.▼
+752|Então é pra encaixar algum aparelho aqui?▼
+500|Talvez seja.▼
+575|A luz do botão está apagada. ^Não preciso mais apertar.▼
+646|Um botãozinho com uma luz laranja. ^Aperto e não acontece nada.▼
+272|Mas, com aquilo que acabei de pegar...▼
+445|Um botão... ^Tá com uma luz laranja acesa.▼
+538|Deve servir pra alguma coisa...▼
+352|Enquanto murmurava, Santa apertou o ⑳f2.botão⑳f0.. ^Mas...▼
+321|Tsc... ^Não acontece nada.▼
+231|É uma portinha quadrada.▼
+651|É a parte de baixo da enorme caldeira.▼
+711|A fornalha está bem cheia de carvão.▼
+374|Agora, se eu acender o fogo, com certeza...▼
+479|Vou procurar um acendedor.▼
+620|Tem uma abertura pra jogar carvão na fornalha.▼
+463|Será que, se eu jogar carvão aqui dentro e acender...▼
+487|Certo, vamos tentar.▼
+255|Joguei pela abertura todo o carvão que estava na caixa.▼
+263|Mas... não aconteceu nada.▼
+701|É claro. ^Eu só joguei carvão dentro da fornalha...▼
+240|Então Ace falou.▼
+426|Junpei-kun, só para confirmar.▼
+762|O que você pretende fazer é...▼
+108|...acender o carvão que jogou na fornalha...▼
+109|...esquentar com ele a água guardada lá em cima e gerar vapor...▼
+260|...é isso, não é?▼
+380|Resumindo, usar a pressão desse vapor...▼
+101|...pra girar uma turbina em algum lugar e ligar a máquina a vapor, né?▼
+733|É, é... ^Falando em detalhes, acho que é isso aí.▼
+322|Hmm. ^Nesse caso, parece que ainda falta muito carvão.▼
+648|A fornalha é grande desse jeito.▼
+518|Tem que meter muito mais carvão aí dentro.▼
+689|Certo, então vamos abastecer a fornalha juntos, nós três.▼
+368|Eu... também ajudo...▼
+456|June tinha se aproximado sem eu perceber.▼
+267|Você... está bem mesmo?▼
+734|Estou...▼
+110|Mentira. ^A sua cara está branca feito farinha.▼
+364|Descansa mais um pouco... ^tá?▼
+273|Mas...!▼
+469|Pode deixar! ^Fica descansando lá onde você estava!▼
+111|...▼
+488|Está bem... ^Entendi...▼
+256|E assim... começou o trabalho dos três homens.▼
+437|Fomos jogando na fornalha, sem parar, o carvão que estava na esteira.▼
+104|Até que...▼
+247|Certo, já deve ser o suficiente.▼
+254|Agora é só acender...▼
+427|Junpei... me empresta um fósforo.▼
+716|Eu não tenho isso, não!▼
+355|Hmm...▼
+590|Então como é que a gente acende este troço?▼
+496|Talvez haja um acendedor em algum lugar.▼
+442|Vamos procurar.▼
+522|Um acendedor, é...?▼
+363|É a abertura pra jogar combustível na fornalha.▼
+316|Ei, Junpei, que tal jogar aqui aquele carvão que a gente pegou?▼
+373|Aí, se a gente acender, pode ser que aconteça alguma coisa.▼
+402|Tem uma abertura pra jogar carvão na fornalha.▼
+334|É a abertura para abastecer a fornalha com carvão.▼
+376|Talvez, se jogarmos carvão aqui e acendermos...▼
+592|A máquina a vapor funciona...?▼
+409|Pode ser.▼
+261|Tem uma abertura pra jogar carvão na fornalha.▼
+326|Ai, que quente!!!▼
+715|Você é idiota, é...?▼
+401|Atrás dessa porta, tá um inferno em chamas. ^Claro que é quente.▼
+549|O carvão está em brasa na fornalha. ^Melhor não abrir a porta.▼
+551|Do outro lado do arco, dá pra ver a lateral do túnel que cobre a esteira.▼
+392|O túnel que cobre a esteira... ^e a portinha na lateral dele.▼
+541|Por ali se tirava o carvão da esteira, para jogar na fornalha.▼
+553|Mas agora aquela portinha está bem soldada e não abre.▼
+626|É uma portinha na lateral do túnel. ^Está soldada, não abre.▼
+217|Uma engrenagem de ouro, é...?▼
+386|Não parece que ela sempre foi dourada.▼
+700|Ou seja, foi preparada para este jogo...▼
+225|É uma enorme engrenagem de ouro. ^Deve querer dizer alguma coisa...▼
+649|É uma engrenagem enferrujada, mas bem resistente.▼
+430|Junpei-kun, o disco de ouro que pegamos...▼
+285|Lembra em que parte deste encaixe ele estava?▼
+686|Acho que era... embaixo, à esquerda...▼
+732|O que tem isso?▼
+484|Não, só uma ideia...▼
+420|O disco de ouro estava ⑳f1.embaixo, à esquerda⑳f0., se não me engano...▼
+610|Um encaixe curioso, como três círculos sobrepostos.▼
+619|Embaixo, à esquerda, tem um disco dourado encaixado...▼
+562|O disco de ouro está no encaixe.▼
+566|É a engrenagem dourada. ^Não tem mais nada no encaixe.▼
+565|É a engrenagem dourada. ^Com o giro de 180 graus...▼
+105|...apareceu a parte que estava escondida debaixo do chão.▼
+216|É a engrenagem dourada. ^Tem alguma coisa no encaixe...▼
+403|É uma engrenagem de prata...▼
+286|Será que é de prata pura...?▼
+471|Até parece. ^Claro que não.▼
+411|É só uma engrenagem de ferro banhada.▼
+680|Tsc... ^Me deu esperança à toa...▼
+515|Esperança... ^Você ia levar essa engrenagem enorme embora?▼
+468|O Seven não consegue carregar?▼
+226|É uma enorme engrenagem de prata. ^Deve querer dizer alguma coisa...▼
+317|Ei, Junpei, aquele disco de prata que a gente tirou...▼
+684|Não estava... na parte de cima?▼
+485|Não, só uma ideia...▼
+421|O disco de prata estava na ⑳f1.parte de cima⑳f0. do encaixe, se não me engano...▼
+638|Tem um encaixe esquisito, tipo três círculos sobrepostos.▼
+443|Parece um pão de três recheios visto de cima.▼
+624|Na parte de cima, tem um disco prateado encaixado...▼
+581|O disco de prata está no encaixe.▼
+585|É a engrenagem prateada. ^Não tem mais nada no encaixe.▼
+584|É a engrenagem prateada. ^Com o giro de 180 graus...▼
+230|É a engrenagem prateada. ^Tem alguma coisa no encaixe...▼
+625|É uma portinha na lateral do túnel. ^Está soldada, não abre.▼
+227|É uma enorme engrenagem de bronze. ^Deve querer dizer alguma coisa...▼
+574|É o encaixe onde, ⑳f1.embaixo, à direita⑳f0., ficava o disco de bronze.▼
+636|Agora não tem mais nada...▼
+630|Que encaixe diferente... Parecem três círculos sobrepostos...▼
+389|Lembra o modelo molecular do ozônio...▼
+719|Hã...?▼
+318|Aliás, você está bem mesmo?!▼
+747|Estou... ^sim... ^estou bem...▼
+238|Mal acabou de falar, June cambaleou.▼
+512|Viu só? ^Fica quietinha, descansando.▼
+746|Está bem... ^Desculpa...▼
+542|O disco de bronze está no encaixe.▼
+400|É a engrenagem de bronze. ^Não tem mais nada no encaixe.▼
+544|É a engrenagem de bronze. ^Com o giro de 180 graus...▼
+545|É a engrenagem de bronze. ^Tem alguma coisa no encaixe...▼
+540|São os canos e a parte de baixo da passarela.▼
+338|Dá pra ver uma porta de aço que parece bem resistente.▼
+653|É a porta por onde entramos na sala da máquina a vapor.▼
+246|Todas as luzes brilham num amarelo suave.▼
+330|Quando passei por aqui antes...▼
+722|...acho que só as duas colunas da direita tavam vermelhas...▼
+764|De fato...▼
+271|Mas agora todas estão da mesma cor.▼
+367|Talvez seja um sinal de que ⑳f1.algo ficou pronto⑳f0..▼
+245|Todas as luzes brilham num amarelo suave.▼
+641|Só as duas colunas da direita são diferentes.▼
+576|Estão com a luz vermelha acesa...▼
+602|Uma fileira de luzes. ^Só as duas colunas da direita estão vermelhas.▼
+344|Não preciso mais mexer na alavanca.▼
+382|Será que...?▼
+358|Pode ser...▼
+398|É bem possível...▼
+362|Este talvez seja o acendedor da fornalha.▼
+532|Então, se abaixar esta alavanca...▼
+250|Certo, vamos tentar!▼
+310|Falei e abaixei a alavanca... ^E então...▼
+311|Ei, Junpei, Ace, olhem...!!▼
+635|As engrenagens debaixo da caldeira...!!▼
+100|...?▼
+587|As três alavancas da esquerda estão abaixadas, mas só esta está levantada.▼
+596|Também tem uma espécie de sulco gravado em volta.▼
+356|Claramente, há alguma intenção nisso.▼
+432|Junpei, tenta abaixar essa alavanca.▼
+706|Fiz o que Santa disse e abaixei a alavanca. ^Mas...▼
+477|Nenhuma reação... é?▼
+475|Não acontece nada...▼
+460|Talvez precise de algum... preparo.▼
+765|Então, fazendo alguma coisa em outro lugar, ela passa a funcionar?▼
+742|É o que imagino...▼
+476|Abaixo a alavanca, e não acontece nada.▼
+664|A alavanca está bem presa. ^Não se mexe.▼
+663|Tem uma alavanca vermelha.▼
+350|Ace segurou a alavanca e tentou empurrar pra cima... ^mas...▼
+324|Hmm... ^Não dá... ^Não se mexe nem um pouco.▼
+448|Santa segurou a alavanca e tentou empurrar pra cima... ^mas...▼
+688|Tsc...! ^Não dá... ^Não se mexe nem a pau.▼
+704|Segurei a alavanca e tentei empurrar pra cima... ^mas...▼
+678|Argh...! ^Não dá... ^Nem se mexe.▼
+547|É a passarela do andar de cima. ^Uma escada vai dela até a caldeira.▼
+598|Caixas de madeira empilhadas debaixo da escada. ^Estão vazias.▼
+481|Junpei, acho que deixei passar uma coisa importante!▼
+721|Q-Que coisa importante...?▼
+446|Olha bem aquela escada!▼
+531|Aquele vão! ^Aquela altura! ^E aquele ângulo! ^É simplesmente perfeita!▼
+495|Perfeita? ^Perfeita pra quê...?▼
+720|Não importa, traz a Clover aqui agora!▼
+530|E manda ela subir e descer aquela escada!▼
+332|Hãããã???▼
+279|A Clover nem está aqui... ^Do que esse cara está falando?▼
+345|Não entendi direito, mas parece que é uma escada perfeita.▼
+567|É o corrimão.▼
+628|Uma porta grossa de ferro barra o caminho.▼
+758|Será que é aqui...?▼
+745|Sim. ^Parece ser a saída.▼
+454|É uma porta que desliza pra cima.▼
+669|Uma porta grossa de ferro barra o caminho. ^Pelo jeito, a saída é aqui.▼
+395|Parece ser o aparelho que destrava a porta.▼
+618|Na parte de cima, tem um encaixe em forma de três círculos sobrepostos.▼
+464|Os três discos que pegamos... ^Se eu encaixar aqui, com certeza...▼
+708|Enquanto murmurava, pus os discos no encaixe. ^Mas...▼
+331|Hm...? ^Que estranho... ^Não acontece nada...▼
+462|Não pôs nos lugares errados?▼
+497|Ou talvez estejam virados para o lado errado.▼
+499|Não seria preciso girar os discos até um certo ângulo?▼
+325|Entendi... ^Vou tentar.▼
+775|⑳C4Como jogar:▼
+723|Clique em um disco para girá-lo.▼
+726|Clique em uma seta branca para trocar os discos de lugar.▼
+504|Atenção: ao trocar os discos, o ângulo deles volta ao inicial. ⑳C0▼
+724|Pressione um disco pra girá-lo.▼
+727|Pressione uma seta branca pra trocar os discos de lugar.▼
+725|Toque em um disco para girá-lo.▼
+728|Toque em uma seta branca para trocar os discos de lugar.▼
+251|Certo, mais uma vez!!▼
+579|As linhas vermelhas gravadas nos discos...▼
+359|Quando elas formaram uma estrela de nove pontas... ^No mesmo instante!!▼
+679|Hmm... ^É mais difícil do que eu pensava...▼
+343|Em que lugar vai cada disco...?▼
+369|Se eu soubesse isso, o resto seria fácil...▼
+435|Junpei-kun, esses três discos...▼
+284|Lembra em que parte do encaixe das engrenagens cada um estava?▼
+375|Sabendo isso, talvez dê para descobrir o lugar certo de cada um.▼
+729|O lugar onde os discos estavam, é...?▼
+370|Se eu olhar de novo os encaixes das três engrenagens, acho que lembro.▼
+457|Hmm, que difícil...▼
+315|Ei, Junpei, que tal olhar de novo o lugar onde os discos tavam?▼
+754|Ouro, prata e bronze... Os encaixes daquelas engrenagens.▼
+753|Olhando lá, talvez você ache alguma pista.▼
+473|Não dá... ^Não entendo nada...▼
+508|Santa disse algo como "nos encaixes das engrenagens tem uma pista"...▼
+371|Se eu encaixar aqui o disco que peguei...▼
+319|Ei, espera aí, Junpei.▼
+749|Basta olhar pro formato do encaixe. ^São precisos três discos.▼
+693|Não temos o suficiente ainda...▼
+650|Na parte de cima do aparelho, tem um encaixe em forma de três círculos sobrepostos.▼
+327|Como fazer os discos se encaixarem direitinho aqui?▼
+714|Isto é...▼
+305|Pelo lugar onde está instalado...▼
+661|...deve ser o aparelho que destrava a porta ao lado.▼
+629|Tem um encaixe esquisito na parte de cima.▼
+757|É pra encaixar alguma coisa aqui?▼
+743|Sim, provavelmente.▼
+313|Ei, Junpei, o que você tá fazendo?!▼
+413|A caldeira tá um inferno em chamas!!▼
+283|Esqueceu que a gente acendeu a fornalha?!▼
+244|Ah, é... ^É mesmo...▼
+335|A fornalha já está queimando. ^É perigoso abrir esta porta.▼
+489|Uma porta na lateral da fornalha... ^Na placa branca, está escrito [B].▼
+453|Tem uma porta pra lá também...▼
+642|As caixas empilhadas atrapalham a passagem pela passarela.▼
+257|Então...▼
+603|A passarela acompanha as paredes deste lugar enorme.▼
+548|É a passarela.▼
+312|Ei, Junpei, passarela não é aquele negócio...▼
+444|...onde as modelos desfilam?▼
+735|Eu sei.▼
+274|Eu sei, mas... então como é que eu chamo isto aqui?▼
+682|Hmm, deixa ver... Que tal "passadão"?▼
+417|É mais largo que uma passarela...▼
+215|Nenhuma modelo teria coragem de desfilar aqui... ^Bom, talvez eu esteja exagerando.▼
+265|Por enquanto, vou continuar chamando de passarela.▼
+614|A carga bloqueia o caminho.▼
+692|As caixas empilhadas tão bloqueando o caminho.▼
+718|O que será que tem dentro? ^São pesadas demais, não se mexem.▼
+214|As caixas empilhadas impedem a passagem.▼
+560|A fornalha da enorme caldeira.▼
+348|É como se houvesse um ginásio dentro de outro ginásio.▼
+314|Ei, Junpei, aonde você vai?▼
+577|Lá só tem a porta numerada, fechada.▼
+436|Não adianta voltar, é?▼
+737|É, é por aí.▼
+554|É a porta por onde entramos. ^Não está trancada, mas não adianta voltar.▼
+675|Vou pensar num jeito de seguir em frente.▼
+490|Uma porta na lateral da fornalha... ^Na placa branca, está escrito [C].▼
+634|Tem uma porta ali também...▼
+740|É... ^Mas ir por cima daquela estrutura parece meio difícil.▼
+354|Bom, impossível não é, mas com certeza é bem perigoso.▼
+360|Vamos ver se não tem um caminho mais seguro.▼
+615|A passarela continua até o outro lado.▼
+736|À direita do vão, tem uma passagem estreitinha...▼
+424|Junpei-kun, você teria coragem de passar por ali?▼
+377|Caindo desta altura, não seria só um osso quebrado.▼
+654|Ali está a fornalha da enorme caldeira.▼
+361|Acho que aquilo é o que chamam de caverna, a armação do casco.▼
+643|É tipo uma costela que sustenta o lado do navio.▼
+666|É a armação do casco. ^Não é uma escada.▼
+491|Uma porta na lateral da fornalha... ^Na placa branca, está escrito [A].▼
+616|No meio da porta, tem um volante redondo...▼
+252|Certo, vou girar.▼
+703|E então...▼
+102|Com um rangido, a porta se abriu.▼
+698|Vamos entrar...?▼
+258|Beleza.▼
+438|Vamos lá.▼
+613|Tem uma caixa pendurada. ^Dentro, parece cheia de cinzas.▼
+492|A armação sustenta a lateral do navio.▼
+416|É a passarela, miau.▼
+760|Junpei, quer que eu empurre você daqui?▼
+470|Não quero, miau.▼
+751|S-Seu...▼
+702|Mas que cano grosso, hein?▼
+452|Parece que, lá embaixo, ele se liga à ponta da esteira.▼
+589|Pelo visto, é este cano que abastece a esteira de carvão.▼
+379|Ele deve estar bem cheio de carvão.▼
+229|É o cano que se liga à esteira.▼
+594|Tem um monte de caixas empilhadas na passarela.▼
+347|Por ali não dá pra passar.▼
+601|As caixas empilhadas bloqueiam o caminho.▼
+558|A fornalha da enorme caldeira. ^Na placa da porta, está escrito [B].▼
+557|A fornalha da enorme caldeira. ^Na placa da porta, está escrito [A].▼
+672|Aqui é...▼
+685|...o lado oposto...▼
+695|...de onde estávamos, ^pelo visto.▼
+730|Ou seja, tamos bem em cima da esteira...▼
+268|Enfim, vamos examinar tudo em volta.▼
+339|Dá pra ver que também tem uma passarela na parede do outro lado.▼
+668|É a armação que sustenta a lateral do navio.▼
+694|Ali fica bem em cima do lugar onde June está descansando.▼
+600|As caixas empilhadas impedem a passagem. ^Não dá pra passar.▼
+559|A fornalha da enorme caldeira. ^Na placa da porta, está escrito [C].▼
+599|As caixas empilhadas bloqueiam o caminho.▼
+667|É a armação que sustenta a lateral do navio. ^Não é um trilho de trem.▼
+665|É a armação que sustenta a lateral do navio. ^Não é uma centopeia gigante.▼
+472|Não, nem parece uma centopeia gigante. ^Forcei a barra.▼
+408|A armação de aço sustenta a lateral do navio.▼
+586|Do outro lado destas caixas, tem a escada pra descer, né?▼
+750|Boa memória. ^Convém desenhar bem o mapa na cabeça.▼
+535|Assim, você não se perde.▼
+674|As caixas empilhadas impedem a passagem. ^Não dá pra passar.▼
+224|A fornalha da enorme caldeira. ^Tem três portas na lateral.▼
+223|É um guincho manual. ^Já não tem volante.▼
+222|É um guincho manual. ^O volante que se soltou está comigo.▼
+439|Vou tentar pôr de volta.▼
+617|Pensei nisso e enfiei os pinos do volante nos furos, mas...▼
+281|Não dá... ^Está frouxo demais.▼
+414|Os pinos do volante são bem menores que os furos...▼
+372|Se é assim, esse volante...▼
+536|...nunca foi deste guincho, pra começo de conversa...▼
+591|Então quer dizer que...▼
+218|É um guincho manual. ^O volante que se soltou está comigo.▼
+221|É um guincho manual. ^Já não tem volante.▼
+671|É um guincho igual ao que a gente viu antes.▼
+259|Mas este tem volante...▼
+220|É um guincho manual. ^Tem um volante.▼
+537|É um guincho manual.▼
+404|Girando o volante, a corda se enrola ou se solta...▼
+756|...e assim se levanta ou se desce a carga.▼
+434|Junpei, que tal girar esse volante aí?▼
+588|O volante...?▼
+219|É um guincho manual. ^Vou girar o volante...▼
+253|Certo, vou girar este volante.▼
+712|U-Ué...? ^Que estranho...▼
+342|Não sinto resistência nenhuma...▼
+303|Mal acabei de falar...!!▼
+306|Aaah, você quebrou...▼
+340|Eu não quebrei!! ^Soltou sozinho!!▼
+546|A passarela continua, formando um M.▼
+607|Dá pra ver uma caixa de madeira pendurada debaixo da passarela.▼
+647|As caixas empilhadas bloqueiam o caminho.▼
+633|Na ponta da corda do guincho, tem uma caixa de madeira pendurada.▼
+394|Parece que tem alguma coisa dentro da caixa...▼
+357|June está descansando bem ali embaixo.▼
+572|É um guincho manual. ^Tem um volante.▼
+568|É um guincho manual. ^Vou girar o volante que coloquei.▼
+573|É um guincho manual. ^Mas não vejo nenhum volante.▼
+482|Falando nisso, agora eu tenho...▼
+423|...o volante redondo que peguei no outro guincho.▼
+440|Vou tentar encaixar...▼
+529|Opa, encaixou certinho.▼
+474|E não está frouxo. Com isto, dá pra girar direito.▼
+307|Muito bem, Junpei-kun.▼
+696|Agora podemos içar a caixa de madeira até aqui.▼
+755|Veja... aquela caixa. ^Olhe debaixo da passarela.▼
+412|Está pendurada na ponta da corda do guincho, não está?▼
+393|Parece que há um aparelho quadrado dentro da caixa.▼
+422|Só não sei que aparelho é...▼
+269|Bom, enfim, gire o volante.▼
+419|Vamos, conto com você.▼
+570|É um guincho manual. ^Mas não vejo nenhum volante.▼
+433|Junpei, que tal pôr aqui aquele volante que você arrancou?▼
+341|Eu não arranquei! ^Ele soltou sozinho!▼
+738|Tá, tá, põe logo.▼
+571|É um guincho manual. ^Vou tentar pôr o volante...▼
+390|Parece um guincho manual...▼
+270|...mas não vejo nada pra enrolar ou soltar a corda.▼
+533|Ou seja, está sem volante.▼
+569|É um guincho manual. ^Mas não vejo nenhum volante.▼
+346|Não preciso mais girar este volante.▼
+249|Certo, vou girar o volante.▼
+329|Ué...?▼
+713|O que foi?▼
+670|Este volante só gira pra esquerda.▼
+396|Só para a esquerda...?▼
+534|Então não dá pra enrolar a corda.▼
+741|É, parece que não... ^Só dá pra descer.▼
+381|Entendo... ^Bom, assim também serve.▼
+699|É só baixar a caixa e depois irmos até o andar de baixo.▼
+366|Sendo assim, Junpei-kun... conto com você.▼
+527|Deixa comigo.▼
+349|Tenho a sensação de que aconteceu alguma coisa aqui...▼
+276|Só não lembro o quê. ^Vou continuar a busca.▼
+710|Pra ser exato, June está um pouco mais à esquerda, não bem embaixo...▼
+681|Bom, esse detalhe não importa agora.▼
+266|Enfim, aqui estamos bem em cima da ponta da esteira.▼
+555|A ponta da esteira deve ficar bem aqui embaixo.▼

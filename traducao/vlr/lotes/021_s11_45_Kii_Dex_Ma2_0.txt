@@ -1,0 +1,37 @@
+2|Zero|Weeell, actually there's a little bit more, but...|本当はもうちょっとだけ言わなきゃいけないことがあったんだけど……。
+13|Zero|Have a nice trauma!|Have a nice trauma～！
+17|Phi|Rock, paper, scissors.|ジャンケンしよう。
+18|Sig|R-Rock, paper, scissors...?|ジャ……ジャンケン？
+19|Phi|We have to decide who's going to press the button.|どちらが投票のボタンを押すか決めるんだ。
+20|Sig|And you think _that's_ a good way to decide?!|そんな……ジャンケンで決めるなんて……。
+21|Phi|Just shut up and do it!|いいからいくぞ！
+22|Phi|One! Two! Three!|せーの、ジャンケン――！
+23|Phi|Scissors!|チョキ！
+24|Sig|Rock!|グー！
+25|Phi|Paper!|パー！
+26|Sig|Scissors!|チョキ！
+27|Phi|Rock!|グー！
+28|Sig|Paper!|パー！
+29|Sig|Heh... Looks like I won.|へっ……勝ったな。
+30|Phi|Damnit...|くそっ……。
+31|Phi|So what are you going to pick?|それで……どっちを選ぶつもりなんだ？
+32|Sig|I guess "ally"?|とりあえず【協力】かな？
+33|Phi|We're playing against Tenmyouji.|私たちの対戦相手は天明寺……。
+34|Phi|Do you have any reason to think he won't betray you?|あいつが【協力】を出すという保証でもあるのか？
+35|Sig|Um...|もちろん……
+38|Sig|...I guess not.|……ない。
+39|Phi|Yeah.|だよな。
+40|Phi|If he does, what does that make our BP?|もしも天明寺に裏切られた場合、私たちのＢＰはどうなると思う？
+41|Sig|We'd be down to...uh...1 point each.|【３点】から【２点】が引かれて【１点】に……。
+42|Sig|But that's not hopeless.|でも、だからって望みが絶たれるわけじゃないだろう？
+43|Sig|I mean, sure, we'll be a little further away from the goal, but all we've gotta do is earn those points back.|確かに一時的に目標値からは遠ざかることになるが、
+45|Phi|And when will we do that?|いずれって、いつのことだ？
+46|Sig|Okay, well, I don't actually know.|いつかはわからない。
+47|Sig|But it's pretty obvious that we'll be playing this game more than once.|だが、このゲームが繰り返し何度も行なわれることは間違いないだろう。
+48|Sig|After all, we can't get to 9 BP if we don't.|そうじゃなければ、誰のＢＰもゴールである【９点以上】にはならないからな。
+50|Phi|Well, you won.|とにかく、おまえはジャンケンに勝った。
+51|Phi|The decision's yours.|約束どおり、投票はおまえに任せることにするよ。
+52|Phi|Now decide.|さあ、選ぶんだ、シグマ。
+53|Phi|Ally...|【協力】か……。
+54|Phi|Or betray.|【裏切り】か……。
+58|nov|In that last moment before the counter reached zero, I made my choice.|俺はギリギリのタイミングで、そのボタンをたたいた。

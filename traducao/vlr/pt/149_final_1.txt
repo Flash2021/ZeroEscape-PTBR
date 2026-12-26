@@ -1,0 +1,160 @@
+362|Dado vermelho com o 5 em cima: ¶esquerda, esquerda, ^baixo, direita, direita.
+363|Dado verde com o 3 em cima: ¶cima, direita, ^cima, cima, direita.
+364|Parece que é só mover nessa ordem.
+365|Beleza, vou tentar mais uma vez!
+366|Ué...? ^Tenho a impressão de já ter feito este quebra-cabeça em algum lugar...
+368|Bom, deixa pra lá. ^Vou tentar!
+369|Será que... resolvi?
+370|Sim, parece que estava certo.
+371|Olhem.
+372|A tampa de vidro...
+373|...abriu.
+374|Muito bem. ^O mérito é seu, Sigma.
+375|Hum... ^Que difícil...
+376|Que problema... Como é que se resolve isto, afinal?
+378|Ei, para começar, você sabe de que cor tem que deixar?
+379|Sei. ^É só deixar com as mesmas cores daquela estante, né?
+380|Ah, você já sabia.
+381|É que eu já fiz isto antes.
+382|Pois é. ^Naquela sala de monitoramento...
+383|Isso.
+384|E-Ei... ^Do que é que vocês dois estão falando...?
+387|Depois eu explico direitinho.
+388|Agora, antes de tudo, eu tenho que dar conta deste quebra-cabeça.
+390|Sigma, conto com você.
+391|É só pintar todos os hexágonos e triângulos de vermelho, como naquela estante.
+393|Droga! ^Que irritante...
+394|Encerrar à força depois de 5 toques é rigor demais!
+395|Você já não disse uma coisa parecida antes?
+396|Disse...?
+397|Quer que eu ensine... como se resolve?
+398|E você por acaso sabe a resposta...?
+399|Uma coisa destas eu resolvo até de olhos fechados.
+400|Ué...? ^Tenho a impressão de já ter ouvido essa frase antes também...
+401|Bom, tente se virar sozinho mais um pouco. ^Se não tiver mais jeito, eu ajudo.
+402|Tsc... ^Não tá dando certo...
+403|Ah... ^Não sei...
+404|Não dá. ^Perdi feio. ^Eu me rendo.
+405|Como é que se resolve isto, afinal...?
+406|Não tem jeito. ^Eu ensino.
+407|A Phi me ensinou os seguintes passos.
+408|1: tocar no triângulo vermelho de ponta pra baixo que fica embaixo, à esquerda.
+409|2: tocar no triângulo vermelho de ponta pra baixo que fica embaixo, à direita.
+410|3: tocar no hexágono verde que fica no meio, à esquerda.
+411|4: tocar no hexágono verde que fica no meio, à direita.
+412|E o último toque... nem preciso dizer, não é?
+413|Os passos que a Phi me ensinou são estes.
+418|Aí, o último toque é no verde...
+419|Ué...? ^Eu sabia...
+420|Estes dardos... eu já fiz isto antes, em algum lugar...
+422|Bom, deixa pra lá. ^Vou tentar!
+423|He, he, he, que tal?! ^Viram só a minha pontaria com os dardos?!
+424|Sim, vi muito bem. ^Você é bom mesmo.
+425|Mas precisava ficar a exatos 2,37 m do alvo, todo certinho?
+426|É que eu sou um homem justo.
+427|Tanto que, na formatura do primário, a turma me elegeu e eu ganhei o prêmio "Justo Ele".
+428|Sei, sei...
+429|Ei, deixem isso para lá e olhem.
+430|A tampa da vitrine...
+431|...abriu.
+432|Beleza. ^Agora dá pra pegar o cartão de memória verde.
+433|Hum... ^Que difícil...
+434|Não dá... Não consigo acertar.
+435|Ah, lembrei!
+436|Se não me engano, a regra é que os pontos valem 1x, 2x e 3x, de fora pra dentro do círculo.
+437|Por exemplo, a fatia que tem o 11 escrito na borda é pintada de verde, azul e vermelho, de fora pra dentro.
+438|Se o dardo acertar o verde, ^dá 11 x 1 = 11 pontos...¶Se acertar o azul, dá 11 x 2 = 22 pontos...
+439|E, se acertar o vermelho, dá 11 x 3 = 33 pontos. É assim que funciona.
+440|Então, na fatia que tem o 9 escrito na borda...
+441|...os pontos, de fora para dentro, são 9, 18 e 27.
+442|Em resumo, quanto mais perto da borda, menos pontos...
+443|...e, quanto mais perto do 100, que fica no centro, os pontos aumentam: duas vezes, três vezes.
+444|Isso.
+445|Ora. ^Se já sabemos disso, o resto não é simples?
+446|Vamos, tente mais uma vez.
+447|Sigma, vamos pular o primeiro dardo e pensar no segundo e no terceiro.
+448|Está decidido que o segundo tem que acertar uma área azul.
+449|Entre as áreas azuis, qual é a que dá mais pontos?
+450|A de 14 x 2 = 28 pontos.
+451|E no terceiro, qual é a que dá mais pontos? ^O terceiro tem que acertar uma área vermelha...
+452|A de 11 x 3 = 33 pontos.
+453|Quanto dá a soma dos dois?
+454|28 + 33 = 61 pontos.
+455|Quantos pontos faltam para chegar a 100?
+456|100 - 61 = 39 pontos.
+457|Então qual é a área verde em que você deve mirar o primeiro dardo?
+458|Hum...
+460|Já sei! ^É a de 13 x 3, né?
+461|Hum... ^Não consigo acertar direito.
+462|Eu sei que tenho que mirar o primeiro no 13 verde, o segundo no 14 azul e o terceiro no 11 vermelho, mas...
+463|Beleza, passei!
+464|Muito bem, Sigma!
+465|Hum, meus parabéns!
+466|Mas a cor da tela mudou...
+467|É, será que isto é...
+468|Será que...
+469|É, será...
+470|Oh, nada mau, Sigma.
+471|Parece que estava certo.
+472|Parece que passei, mas a condição que eu cumpri foi a mesma de antes. Nada mudou na tela.
+474|Não dá... ^Não sei.
+475|Hum... O que é que eu faço, afinal...?
+476|Droga... ^É mais difícil do que parece.
+477|Força, Sigma!
+478|Você é a minha única esperancinha!
+479|Cala a boca! Esse "inha" tá sobrando!
+480|Ei, Sigma, não será que faltam informações?
+481|Como é que se vence este jogo, afinal? ^Você sabe qual é a condição para vencer?
+482|N-Não, isso...
+483|Parece melhor procurarmos uma pista.
+484|Desse jeito, parece que eu não vou resolver nunca. ^Vamos procurar uma pista.
+485|Ei, Sigma, aquele papel que achamos agora há pouco... ^o título era "Jogo AB da Sala Q", não era?
+486|Será que não estava falando deste jogo?
+487|Se não me engano, nele estava escrito: "Primeira solução: alcance o 9 com seis cooperadores".
+488|Então essa deve ser a condição para vencer. ^É só cumprir essa condição, e pronto.
+489|Vamos, tente mais uma vez.
+490|Sigma, naquele papel também estava escrito isto:
+491|"Três pessoas sempre escolhem 'cooperar'."¶"Três pessoas sempre escolhem 'trair'."
+492|"Uma é o misterioso Homem-Espelho. ^Ele sempre escolhe a mesma coisa que o adversário."
+493|O Homem-Espelho é uma pessoa só.
+494|E, se é uma só, com certeza é um dos solos: C, D ou E.
+495|Então as duplas A e B...
+496|...ou sempre escolhem "cooperar", ou sempre escolhem "trair". É uma coisa ou outra.
+497|É simples confirmar isso. ^Basta jogar mais uma vez.
+498|E, quando descobrirmos o que A e B são...
+499|...é só verificar em seguida o que são C, D e E. ^É muito fácil.
+500|Sigma, já entendi.
+501|A, B, C, D e E... Parece que o comportamento de cada um é este.
+502|E a Phi me ensinou o seguinte.
+503|A: sempre escolhe "trair". ^B: sempre escolhe "cooperar".
+504|C: sempre escolhe a mesma coisa que o adversário.¶D: ^sempre escolhe "cooperar". ^E: sempre escolhe "trair".
+505|E então? Sabendo disso tudo, o resto é simples, não é?
+506|É só cumprir a condição para vencer, "alcance o 9 com seis cooperadores".
+507|Beleza, vou tentar mais uma vez.
+508|Sigma... Você entendeu direito o que quer dizer "alcance o 9 com seis cooperadores"?
+509|Quer dizer o seguinte: além das três pessoas, entre dupla e solo, que sempre escolhem "cooperar"...
+510|...nós dois, o "US", também escolhemos "cooperar" e, ainda por cima, fazemos o Homem-Espelho escolher "cooperar".
+511|É isso que quer dizer.
+512|Em resumo, basta pôr A e E, que sempre escolhem "trair", um contra o outro.
+513|E nós, o "US", votamos em "cooperar". Aí é só repetir isso três vezes...
+514|Sim. Assim, com certeza... a condição vai ser cumprida.
+515|Vamos, Sigma, tente mais uma vez.
+516|A solução que o Tenmyouji e a Phi me ensinaram é esta.
+517|1: pôr A contra E.¶2: ^nós escolhemos "cooperar".
+518|3: repetir isso três vezes.
+519|Beleza, vou tentar mais uma vez.
+520|Ei, Sigma, o que é que você está fazendo?
+521|Este jogo você já resolveu, não resolveu?
+522|É... ^Mas eu tenho a impressão de que existe outra resposta...
+523|Aquela do "Só nós vamos passar do 9"?
+524|Isso. ^Fiquei meio encucado com ela.
+525|Este jogo eu já venci. ^Mas tenho a impressão de que existe outra resposta.
+526|Será que a pista é aquele "Só nós vamos passar do 9", que tava no papel?
+527|Muito bem...
+528|Mas, nesta sala sem nada, o que é que temos que fazer?
+529|Esperem... ^Não estão ouvindo alguma coisa?
+532|Parece que os preparativos terminaram.
+533|É... É mesmo. Vamos examinar.
+377|Não dá... ^Não sei.
+392|Eu sei, eu sei.
+531|Hum...

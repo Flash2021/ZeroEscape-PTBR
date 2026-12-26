@@ -1,0 +1,44 @@
+0|Hum...?
+1|Três portas...?
+2|Sim, mas parece que estão todas trancadas.
+3|É um beco sem saída?
+4|Tem uma alavanca estranha aqui.
+5|Sigma, baixe para ver.
+6|Por que você mesma não faz isso?
+7|Que jeito de falar é esse...?
+8|Ainda está com raiva por causa do Jogo AB?
+9|É claro!
+10|E-Ei, vocês dois, não briguem num lugar destes, por favor.
+11|Daqui para a frente, todos nós vamos ter que cooperar...
+12|...Não é?
+13|Tsc...
+14|Hunf...
+15|Não tem jeito...
+16|Então eu vou baixar a alavanca, está bem?
+17|Posso?
+18|Sim, vá em frente.
+19|Faça como quiser.
+20|A porta... abriu...
+21|Mas foi só uma.
+22|Como será que se abrem as outras?
+23|Enfim, vamos em frente.
+24|O-O que é isto aqui...?
+25|Não me diga que a gente saiu...
+26|Infelizmente, parece que não.
+27|Olhe só.
+28|Há um teto em forma de domo.
+29|Falando nisso, na porta aparecia "BIOTOPE", biotopo.
+30|O que é um biotopo...?
+31|É um espaço especial onde se reproduz um ecossistema com certos seres vivos.
+32|Hum...
+33|Parece que só aqui é outro mundo.
+34|Um oásis que surge do nada, no meio de um lugar sem graça nenhuma.
+35|Sei que é estranho dizer isso, já que estamos trancados, mas...
+36|...é um lugar gostoso, amplo e cheio de verde.
+37|Mas, com este tamanho todo, vai dar trabalho para examinar.
+38|A saída é aqui...?
+39|Não dá mesmo...
+40|Tá trancada.
+41|Enfim, vamos nos dividir e procurar.
+42|Vamos.
+43|Então vamos começar logo.

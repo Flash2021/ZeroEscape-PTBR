@@ -1,0 +1,23 @@
+2||Press the Touch pad to open a menu bar along the bottom of the screen with several useful buttons.|『タッチパッド』で画面下部の【MENUバー】を開くと
+11||Pressing this button will, if all goes well, take you to your Notes. Once there, feel free to use the X button and left stick to write down whatever you want. It'll stay until you erase it.|『メモ画面』を開くことができます。
+13||[Flowchart]|覚えておきたい情報を自由に書き残すことができます。
+37||*Move the cursor over anything on the screen that you want to get a better look at and press the X button.|・カーソルを『左スティック』で操作し、
+46||Just press the L1 or R1 buttons|・『Ｌ１ボタン・Ｒ１ボタン』を押します。
+51||*Don't panic!|・画面下部の『水色の三角形』をカーソルで/調べてください。
+52||*Pressing the circle button, L1 or R1 buttons will also return you to the normal view.|・また『×ボタン・Ｌ１ボタン・Ｒ１ボタン』を押しても
+53||*Whew.|もとに戻ることができます。
+59||*Just press the triangle button.|『△ボタン』でアイテム画面を開くことができます。
+78||*Move the item in question to the front and examine with the X button.|・アイテムを最前面に配置して『○ボタン』を押すと、
+80||*First, use the techniques we've already discussed to select one of the items you want to combine. Once you've done that, click the "Combine" button (or triangle button).|■アイテム画面：アイテムを組み合わせるには……？
+82||*Then scroll through the rest of your items until you find the second half of your combination, and press the triangle button again.|次に『△ボタン』で『組み合せ』を開始します。
+91||*Press the right directional button to visit "Arch." This is your Archive. Use the L1 and R1 buttons to toggle between tabs. You can view files you've collected from the "File" tab.|・『方向キー右』で『MENUバー』の『ARCH』を呼び出し、
+123||*Just press the X button, or hold down the Circle button to auto-scroll the text!|・『○ボタン』で物語を読み進めることができます。
+126||*Just use the directional buttons to select an answer and confirm it by pressing the X button.|■選択肢を選ぶには……？
+129||*If you're in Auto (or Skip) mode, press the X button to switch to "Stop," and you'll be able to advance the story at your own pace.|・画面右下の表記がAUTO（またはSKIP）の状態で、
+132||*If you're in Stop mode, hold down the Square button to switch to "Auto," and the story will begin to advance automatically.|■物語を自動で進行させるには……？
+138||*If you are in Auto mode, just press the Square button to switch to "Skip." The game will begin fast-forwarding through text you've already read.|・そんなときは『SKIP』が有効です。
+139||§Note:§ You can also enable "Skip Text" from the Options menu to skip even unread text.|・画面右下の表記がAUTOの状態で『□ボタン』を押すと
+149||Save\t\t: OPTIONS button|セーブ画面：OPTIONSボタン
+155||Move cursor quickly\t\t: Hold down square button and left stick|カメラ移動：Ｌ１ボタン・Ｒ１ボタン
+156||Move camera\t\t\t: L1 and R1 buttons|ＺＯＯＭ状態から戻る：×ボタン
+174||Switch section\t\t\t: L1 and R1 buttons|ジャンルの切替：Ｌ１ボタン・Ｒ１ボタン

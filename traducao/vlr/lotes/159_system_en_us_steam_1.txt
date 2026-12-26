@@ -1,0 +1,320 @@
+484||SFX|ＳＥ音量
+485||VOICE|ボイス音量
+486||Reset to Default|デフォルト設定を読み込む
+487||ENGLISH|英語
+488||JAPANESE|日本語
+489||OFF|ＯＦＦ
+490||ON|ＯＮ
+491||LOW|低速
+492||NORMAL|普通
+493||HIGH|高速
+494||オプションの設定をデフォルトに戻しますか？(en,us)|オプションの設定をデフォルトに戻しますか？
+495||SPEEDUP|SPEEDUP
+496||ITEM|ITEM
+497||ARCH|ARCH
+498||MEMO|MEMO
+499||SAVE|SAVE
+500||MENU|MENU
+501||Examine|調べる
+502||Combine|組み合せ
+510||Thank you for your compliance.|みなさまのご理解とご協力をお願い致します。
+511||This game is a work of fiction.|このゲームはフィクションです。
+512||All names, characters, and incidents|実在する人物・地名・団体とは一切関係ありません。
+513||portrayed in this production are fictitious.|
+514||This is a demo version of the game.|このゲームは体験版です。
+515||Some portions will differ from the full game.|製品版とは内容が異なる部分もありますので
+517||The alloted time has passed.|一定時間が経過しました。
+518||The demo is at an end.|体験版は以上で終了となります。
+519||Buy the full game to finish the story!|この続きは製品版にてお楽しみください。
+520||Double-bladed axe|両刃斧
+521||Billiard balls|ビリヤードのボール
+522||Coins|コイン
+523||Extension cord|コードリール
+525||Pool cue|キュー
+526||Key with circular tip|先端が円形になった鍵
+528||Dart case|ダーツケース
+529||Dart tips|ダーツの針
+530||Record|レコード
+531||Gold record|ゴールドディスク
+535||Lance|ランス
+536||Luminol|ルミノール試薬スプレー
+537||Photo of K|Ｋの写真
+538||Scrap of felt|布の切れ端
+539||Allen wrench|六角レンチ
+540||Trident|トライデント
+541||AB Room|ＡＢルーム
+545||GAULEM Bay|ゴーレムルーム
+546||Treatment Center|治療室
+549||Rec Room|娯楽室
+550||PEC|減圧室
+551||Control Room|対消滅機関制御室
+554||Director's Office|所長室
+557||Warehouse A|Ａ倉庫
+558||Warehouse B|Ｂ倉庫
+572||Do you wish to overwrite this save?|セーブデータを上書きしますか？
+573||This will save your game.|セーブデータを作成します。
+574||You have not saved yet.¶Do you wish to exit this game and return to the title screen?|まだセーブをしていません。/このままゲームを終了し、タイトル画面に戻りますか？
+575||Do you wish to exit the game?¶Choosing "Yes" will return you to the title screen.|ゲームを終了しますか？/『はい』を選択するとタイトル画面に/戻ります。
+576||Do you wish to resume from this save?|セーブデータからゲームを再開しますか？
+577||Do you wish to delete this game data?|このデータを消しますか？
+578||Do you wish to delete this save?¶All the playthrough and archive information it contains will also be deleted.¶Once deleted, it cannot be recovered.|セーブデータを削除しますか？/クリア情報やアーカイブも削除されます。/削除したデータは復活できません。
+579||Are you sure?¶¶All the playthrough and archive information it contains will also be deleted.¶Once deleted, it cannot be recovered.¶Choosing "Yes" will delete this save.|本当によろしいですか？/クリア情報やアーカイブも削除されます。/削除したデータは復活できません。/『はい』を選択すると、セーブデータを/削除します。
+580||No|いいえ
+581||Yes|はい
+582||Start from beginning|はじめから
+583||Delete game data|データを消す
+585||Continue|つづきから
+586||Delete save data|データを消す
+588||Begin the game|ゲームを始めます
+589||Please select audio language.|音声言語を選択してください。
+590||Options|オプション
+591||Press the Enter key|Press the Enter key
+592||Empty beaker|空のビーカー
+593||Water-filled beaker|水の入ったビーカー
+601||Button parts|ボタンのパーツ
+602||Metal piece|金属製の部品
+604||Waaaaarm Drawer|温か～い引き出し
+605||Drawer with ice in it|氷の入った引き出し
+606||Drawer with ice in it|水の入った引き出し
+607||Ice cubes|氷のキューブ
+608||ID card|ＩＤカード
+609||pH detection chemical|pH検査薬
+610||Button|装置のボタン
+611||Box of fish rations|魚料理のレーション箱
+612||Box of salad rations|サラダのレーション箱
+613||Box of pasta rations|パスタのレーション箱
+614||Box of meat rations|肉料理のレーション箱
+615||Box of soup rations|スープのレーション箱
+616||Empty container|空のタンク
+620||Water-filled container|水の入ったタンク
+624||Once a password has been found, it will never change: Going back to the past or changing timelines won't alter it.|一度入手したパスワードは/過去にさかのぼっても歴史を飛び越えても/変更されることはありません。/【MENUバー】【ARCH】内の/【PASS】から閲覧することができます。
+626||The game consists of two sections: the Escape portion, and the Novel portion.|このゲームは/【脱出パート】と【ノベルパート】/２つのパートによって構成されています。
+627||The goal of the Escape portion is to escape from whatever room you're in, hence the name.|【脱出パート】の目的は/文字通り【部屋から脱出すること】です。
+628||First, click anything on the screen that catches your attention.|まずはスクリーンの/気になるところをクリックしてみて下さい。
+629||You can change the camera angle by dragging the cursor across the screen.|スクリーンを/【左右にドラッグ】すると/カメラの向きを変えることができます。
+630||When you see the word "ZOOM" in cyan in the top right corner of your screen, the game is in "zoom mode."|スクリーンの右上に水色のZOOMという/表示があるときは【ZOOM状態】です。
+631||To return to your normal view from zoom mode, press Esc key, drag downward, or click the cyan triangle at the bottom of the screen.|もとに戻るにはESCキーを押すか/スクリーンを【下方向にドラッグ】。/もしくは、スクリーン下部にある/【水色の三角形】をクリックしてください。
+632||To exit zoom mode, just drag downward, or click the cyan triangle at the bottom of the screen.|【ZOOM状態】からもとに戻るには/スクリーンを【下方向にドラッグ】か/またはスクリーン下部にある/【水色の三角形】をクリックします。
+633||If you need help with the controls, click the "MENU" button at the bottom of the screen to make the menu bar appear, then click the "ARCH," or "Archive" button on the left end.|操作方法がわからなくなったときは/まずスクリーン左下にある/【MENU】タブをクリックして/【MENUバー】を出現させ/次に左端にある【ARCH】ボタンを/クリックしてください。
+634||Then click the yellow "HELP" tab to see a list of basic controls.|続けて/黄色い【HELP】タブをクリックすると/基本的な【操作説明】について/閲覧することができます。
+635||The screen that's just appeared is called the "item screen."|今表示されていた画面は【アイテム画面】/と言います。
+636||While on the item screen, you can inspect items you've found, and combine or hold them.|【アイテム画面】では入手したアイテムを/調べたり、組み合わせたり、持ち替えたり/することができます。
+637||To access the item screen during an escape, click the item icon, which you can find in the top left corner of the screen.|探索中に【アイテム画面】を開くには/スクリーン左上の【アイテムアイコン】を/クリックしてください。
+638||The item icon will show whatever item you are currently holding.|【アイテムアイコン】は/【現在選択中のアイテム＝手に持っている/アイテム】を表わしています。
+639||Some items can be combined with others to make new items.|アイテムによっては/別のアイテムと組み合わせることによって/新たなアイテムを/生成することができるものもあります。
+640||To combine items, start by navigating to the first item you want to combine. Then click the "Combine" button.|アイテムを組み合わせるには/まずひとつのアイテムを/画面の最前面に来るように配置し、次に/【組み合せ】ボタンをクリックして下さい。
+641||Once you've done that, navigate to the second item, so that it appear to the right of the + symbol. Then click the "Combine" button again.|続けて、組み合わせたいアイテムを/【＋】記号の右側に来るよう配置してから/【組み合わせる】ボタンをクリックします。
+642||If it's possible to combine the two items you've selected, a new item will be created.|このとき、組み合わせが可能な場合には/自動的に新たなアイテムが生成され/不可能な場合には『組み合わせられない』/というメッセージが表示されます。
+643||You'll find two types of items in the game: Hints in item form, and items you can use in some way.|アイテムには【ヒント用のアイテム】と/【使用することを目的としたアイテム】の/２種類があります。
+644||In order to use an item, click whatever you want to use it on while holding the item.|アイテムを使用する時は、そのアイテムを/【選択状態＝手に持っている状態】にして/目的の場所をクリックしてください。
+645||Whatever item is in the "front" on the item screen is the item you are currently holding.|アイテムを/アイテム画面の【最前面】に配置すると、/そのアイテムが自動的に【選択状態＝/手に持っている状態】となります。
+646||A picture of it will also appear in the item icon when you're holding it.|ここで【選択状態＝手に持っている状態】/となったアイテムは/探索画面左上にある【アイテムアイコン】/に表示されます。
+647||Some things you come across and collect won't be stored with the rest of your items. Instead, they'll be put in the "file."|探索中に、アイテムとは異なった資料等を/手に入れることがあります。/これを【FILE】と言います。
+648||To look at and review them, just click the Archive button in the menu, and then navigate to the tab called "FILE."|【FILE】を閲覧するには/まずスクリーン左下にある/【MENU】タブをクリックして/【MENUバー】を出現させ/次に左端にある【ARCH】ボタンを/クリックしてください。
+650||You've found the elevator poster.¶You can review it from the "FILE" tab in the Archive.|【エレベータのポスター】/を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+651||During an escape, you are given the opportunity to switch difficulty levels.|脱出パートでは/難易度の切り替えを行うことができます。
+652||If you get stuck, you can switch the difficulty level to Easy by opening the menu and clicking the difficulty button.|探索に行き詰まったら/【MENUバー】の右端にある/【難易度切替ボタン】をクリックして/難易度を【EASY】に設定してください。
+653||In Easy mode, the other characters will give you more hints.|すると探索をともにしているキャラクター/たちが、より詳しいヒントを与えてくれる/ようになります。
+654||However, once you've switched the difficulty to "Easy," you can't switch it back to "Hard" until you've finished that escape.|ただし難易度を【EASY】に切り替えると/その脱出パートをクリアするまで/【HARD】に戻すことはできなくなるので/注意してください。
+655||When you start over in a particular escape, or enter it for the first time, the difficulty level is automatically set to "Hard."|ふたたびその脱出パートを頭から始めるか/または別の脱出パートに突入すると/難易度は【HARD】に戻ります。
+656||There are a number of minigames you will play during an escape.|脱出パートの中には/様々なミニゲームが盛り込まれています。
+657||Controls and rules will generally be given to you before a minigame begins, but some start without giving you detailed instructions.|操作方法やルールについては、基本的には/ミニゲームの開始前に提示されますが/中には詳しい説明が行なわれずに/ミニゲームに突入する場合もあります。
+658||If you can't solve a minigame, just quit by clicking the "BACK" button in the bottom right corner of the minigame screen.|どうしてもそのミニゲームが解けない時は/ミニゲーム画面の右下にある/【BACK】ボタンをクリックして/そのミニゲームを終了してみてください。
+659||If you keep trying, though, the other characters might start to give you hints.|さらに何度も何度も繰り返し/そのミニゲームに挑戦し続けていると/そんなあなたのけなげな姿に心打たれて/探索をともにしているキャラクターたちが/より詳しいヒントを与えてくれるように/なるでしょう。
+660||They'll only do this when you're playing in Easy mode, though.|ただし詳しいヒントが聞けるのは/難易度が【EASY】に設定されている場合/のみです。
+661||So remember: If you get stuck on a minigame, give it several tries before you switch the difficulty to "Easy."|『ミニゲームに行き詰まったら/難易度を【EASY】にして/繰り返し何度も挑戦してみる』/このことをぜひ覚えておいてください。
+662||Each escape room has a safe somewhere.|脱出パートが行なわれる部屋の中には/必ずどこかに金庫が設置されています。
+663||These safes have two passwords: one for escaping, and one for a hidden file.|金庫には【脱出用のパスワード】と/【隠しアーカイブ用のパスワード】/２種類のパスワードが設定されています。
+664||When you open the safe using the escape password, you'll get a key that will allow you to leave the room you're in.|【脱出用のパスワード】を入力して金庫を/開くと、部屋から脱出するための【鍵】を/手に入れることができます。
+665||If you open the safe with a hidden file password in Hard mode, you'll get a gold file. If you do the same in Easy mode, you'll get a silver file instead.|【隠しアーカイブ用のパスワード】を/入力して金庫を開くと/・難易度【HARD】の場合は……/【金のファイル】を/・難易度【EASY】の場合は……/【銀のファイル】を/それぞれ手に入れることができます。
+666||The gold and silver files contain supplementary facts and background information that will give the novel sections added depth, but are not necessary for escaping.|【金／銀のファイル】に書いてある内容は/本編をより深く楽しんでいただくための/補足や設定に関する事柄で/脱出に必要な情報ではありません。
+667||★ In order to escape and continue the game, you _must_ open the safe with the escape password.|★部屋から脱出するには/【脱出用のパスワード】を入力して/金庫を開く必要があります。
+668||Once you leave this elevator, the novel section of the game will begin.|この後エレベータから脱出すると/ゲームは【ノベルパート】に突入します。
+669||For more information on the controls for the novel section, have a look at the "Help" section in the Archive.|【ノベルパート】の操作方法については/【MENUバー】【ARCH】内の/【HELP】に記載されておりますので/お手数ですが、そちらをご参照ください。
+670||To view the document you've acquired, visit the Archive and navigate to the green "FILE" tab.|入手した【FILE】を閲覧するには/【MENUバー】左端の【ARCH】ボタン/をクリックし、次に緑色の【FILE】タブ/をクリックしてください。
+673||You have found an escape password.|【金庫のパスワード：脱出用】/を入手しました。
+674||To view it, visit the Archive and navigate to the blue "PASS" tab.|確認するには/【MENUバー】左端の【ARCH】ボタン/をクリックし、次に青色の【PASS】タブ/をクリックしてください。
+675||You have found a hidden file password.|【金庫のパスワード：隠しアーカイブ用】/を入手しました。
+680||You've already got the hidden file.|【隠しアーカイブ】は入手済みです。
+681||To see what's inside, visit the Archive and navigate to the red "Secret" tab.|中身を確認するには/【MENUバー】左端の【ARCH】ボタン/をクリックし、次に赤の【SECRET】タブ/をクリックしてください。
+682||The gold file contains all the information from its corresponding silver file, so there's no reason to get the silver file if you already have the folder.|なお【銀のファイル】の項目は/【金のファイル】の中に含まれているため/【金のファイル】取得後に/【銀のファイル】を入手する必要は/ありません。
+686||To view it, visit the Archive and navigate to the blue "PASS" tab.|【金庫のパスワード】を確認するには/【MENUバー】左端の【ARCH】ボタン/をクリックし、次に青色の【PASS】タブ/をクリックしてください。
+687||You have found a gold file.|【隠しアーカイブ：金のファイル】/を入手しました。
+689||The gold file contains supplementary facts and background information that will give the novel sections added depth, but are not necessary for escaping.|【金のファイル】に書いてある内容は/本編をより深く楽しんでいただくための/補足や設定に関する事柄で/脱出に必要な情報ではありません。
+691||You have found a silver file.|【隠しアーカイブ：銀のファイル】/を入手しました。
+693||The silver file contains supplementary facts and background information that will give the novel sections added depth, but are not necessary for escaping.|【銀のファイル】に書いてある内容は/本編をより深く楽しんでいただくための/補足や設定に関する事柄で/脱出に必要な情報ではありません。
+695||You need to move the green block from the top left to the blue square on the bottom right.|左上の緑のブロックを/右下の紺色のマスまで誘導してください。
+696||You can move the green and red blocks up and down as well as sideways by clicking and dragging the mouse or using the arrow keys.|緑と赤のブロックは/スクリーンをドラッグするか/矢印キー（↑↓←→）を操作することによって/上下左右に移動します。
+699||If you can't solve this minigame, just quit by clicking the "BACK" button in the bottom right corner of the minigame screen.|どうしてもこのミニゲームが解けない時は/ミニゲーム画面の右下にある/【BACK】ボタンをクリックして/このミニゲームを終了してみてください。
+700||Trying to solve it over and over on Easy mode will cause your companions to offer hints.|難易度【EASY】の状態で/さらに繰り返し何度も挑戦し続けていると/より詳しいヒントを/得ることができるようになります。
+701||To view the password you've found, visit the Archive and navigate to the "PASS" tab.|入手したパスワードは/【MENUバー】【ARCH】内の/【PASS】から閲覧することができます。
+702||You have found a safe password.¶To view it, navigate to the "PASS" tab in the Archive.|【金庫のパスワード】を入手しました。/【MENUバー】【ARCH】内の/【PASS】から閲覧することができます。
+703||Press the star buttons in the correct order.|星のボタンを順番に押してください。
+706||Drag the coins to place them on the plate.|コインをクリックしたままドラッグすると/コインを皿の上にのせることができます。
+707||You can press the "CHECK" button on the scale to compare the weights of the coins placed on it.|天秤についたチェックボタンを押すことで/皿にのせたもの同士の重さを比べることが/できます。
+708||Once you've finished weighing them, press the reset button.|重さを量り終えたあとは、天秤についた/リセットボタンを押してください。
+709||The difficulty level has been changed to "Easy."|難易度が【EASY】に変更されました。
+710||If you start the scale game again after playing it twice, the difficulty level will be automatically changed to "Easy."|天秤のゲームをあと２回プレイしたあと/再度天秤のゲームを開始すると/難易度が【EASY】に変更されます。
+711||You have played the scale minigame four times. If you try it one more time, the difficulty will be automatically changed to "Easy."|４回目の天秤のゲームを終了しました。/再度このゲームに挑戦すると/難易度が【EASY】に変更されます。
+712||Clicking the blue arrow will move you from the current area to an adjacent one.|スクリーン内の水色の矢印をクリックすると/今いるエリアから隣のエリアへと/移動することができます。
+714||You have found a gold file.¶To view it, visit the "SECRET" tab in the Archive.|【金のファイル】を入手しました。/【MENUバー】【ARCH】内の/【SECRET】から/閲覧することができます。
+715||You have found a silver file.¶To view it, visit the "SECRET" tab in the Archive.|【銀のファイル】を入手しました。/【MENUバー】【ARCH】内の/【SECRET】から/閲覧することができます。
+719||In the full version, the game defaults to the "Hard" difficulty setting, but can be switched to "Easy" at any time. In the demo, however, only Easy mode is available.|なお製品版では/難易度が【HARD】の状態から始まり、/いつでも自由に【EASY】に切り/替えることができますが、この体験版では/【EASY】のみの仕様となっています。/あらかじめご了承ください。
+721||To return to your normal view from zoom mode, just drag downward, or click the cyan triangle at the bottom of the screen.|もとに戻るには/スクリーンを【下方向にドラッグ】か/またはスクリーン下部にある/【水色の三角形】をクリックしてください。
+725||The screen that just appeared is called the "item screen."|今表示されていた画面は【アイテム画面】/と言います。
+731||Once you've done that, navigate to the second item, so that it appears to the right of the + symbol. Then click the "Select" button.|続けて、組み合わせたいアイテムを/【＋】記号の右側に来るよう配置してから/【組み合わせる】ボタンをクリックします。
+732||If the two items you've selected can be combined, they'll disappear and a new item will show up! Only some items can be combined.|このとき、組み合わせが可能な場合には/自動的に新たなアイテムが生成され/不可能な場合には『組み合わせられない』/というメッセージが表示されます。
+737||If you keep trying, though, the other characters might start to give you hints.|さらに何度も何度も繰り返し/このミニゲームに挑戦し続けていると/そんなあなたのけなげな姿に心打たれて/探索をともにしているキャラクターたちが/より詳しいヒントを与えてくれるように/なるでしょう。
+743||You have found a box cutter.|【カッター】を入手しました。
+744||In this demo, you will create three new items by combining the box cutter and the roll of foil.|この体験版では【カッター】と/【アルミ箔のロール】を組み合わせて/自動的に３つの新アイテムを生成します。
+745||You have found a roll of foil.|【アルミ箔のロール】を入手しました。
+746||In this demo, you will create three new items by combining the box cutter and the roll of foil.|この体験版では【アルミ箔のロール】と/【カッター】を組み合わせて/自動的に３つの新アイテムを生成します。
+747||★ Demo Hint¶This aluminum foil can be put into the desk drawer in room 1.|★体験版専用ヒント/このアルミ箔は【１号室の机の引き出し】/に設置することができます。
+748||★ Demo Hint¶This aluminum foil can be put into the desk drawer in room 2.|★体験版専用ヒント/このアルミ箔は【２号室の机の引き出し】/に設置することができます。
+749||★ Demo Hint¶This aluminum foil can be put into the desk drawer in room 4.|★体験版専用ヒント/このアルミ箔は【４号室の机の引き出し】/に設置することができます。
+750||★ Demo Hint¶The four buttons at the top of the phone connect to internal lines.|★体験版専用ヒント/電話機の上のほうにある４つのボタンは/内線用のボタンです。
+751||You can call Alice in room 2 by pressing "2," or Phi in room 4 by pressing "4."|【２】を押すと【２号室】にいるアリスに/【４】を押すと【４号室】にいるファイに/それぞれ電話をかけることができます。
+753||To look at and review them, just click the Archive button, and then navigate to the tab called "FILE."|【FILE】を閲覧するには/●画面下部にある【ARCH】/をクリックし、次に緑色の【FILE】タブを/クリックしてください。
+755||If you get stuck, you can switch the difficulty level to Easy by opening the menu and clicking the difficulty button.|探索に行き詰まったら、●画面右下にある/【難易度切替ボタン】をクリックして/難易度を【EASY】に設定してください。
+760||Enter a four-digit code, then press the "ENTER" key on the right.|４桁の暗証番号を入力して/画面右のエンターキーを押してください。
+767||Search for hints on the poster.¶Click and drag across areas of interest to "scratch" them.|画面に表示されるポスターをこすって/ヒントを見つけてください。/特定の箇所をクリックしてドラッグすると/その部分を『こする』ことができます。
+768||Click the green triangle on the left to move your view up and down.|また左にある緑色の三角形をクリックすると/画面を上下移動させることができます。
+780||You have found a world map. To view it, visit the "FILE" tab in the Archive.|【世界地図】を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+783||Enter a four-digit password, then press the "ENTER" key on the right.|４文字のパスワードを入力して/右端のエンターキーを押してください。
+787||Move or rotate the triangles and squares to get the shape you need.|三角形と四角形のピースを【回転・移動】/させて、あるひとつの形を作って下さい。
+788||Pressing the rotate/move button will allow you to switch between move and rotate mode.|左下の【回転・移動】ボタンをクリックする/ごとに【回転モード】と【移動モード】が/切り替わります。
+789||You can rotate a piece by dragging it while in rotation mode.¶Dragging while in movement mode will move the piece in question.|回転モード時にピースをドラッグすると/その図形を【回転】させる事ができます。/移動モード時にピースをドラッグすると/その図形を【移動】させる事ができます。
+790||Once you've made the shape you want, press the "CHECK" button.|目的の図形が完成したら最後に/【CHECK】ボタンを押してください。
+799||Place the business cards in the correct order.|正しい配列に名刺を並べ替えてください。
+800||By clicking one business card and then another, you can swap their positions.|ある名刺をクリックしてから/別の名刺をクリックすると/両者の位置を入れ替えることができます。
+803||When you click the yellow guide ring, other rings will appear at other points that you can draw lines to.|黄色いガイドリングをクリックすると/そこから線を引くことが可能な地点に/別のガイドリングが表示されます。
+804||Click one of these other rings to draw a line connecting the two.|続けてこのリングをクリックすることで/最初の地点とその地点を/線で結ぶことができます。
+805||Repeat this process until you have connected all three pairs.|この操作を繰り返して/【色のついた丸】と【色のついた丸】を/線で結んでください。/結ぶべき色の組は全部で３つです。
+806||Remember, however, that the lines should not overlap or cross one another.|ただし、このときに引いたラインは/重なったり交わったりしてはいけません。
+811||You have found page one of the business card instructions. You can review it in the Archive.|【名刺ファイルの資料１】/を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+812||You have found page two of the business card instructions. You can review it in the Archive.|【名刺ファイルの資料２】/を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+817||To view the password you've found, visit the Archive and navigate to the "PASS" tab.|入手した【パスワード】は/【MENUバー】【ARCH】内の/【PASS】から閲覧することができます。
+818||Figure out what the numbers at the ends of the pipes mean, and then adjust the lever so that the appropriate amount of liquid is poured into each beaker.|パイプの末端に示されている数字を推測し/その数字の量の液体が注ぎ込まれるように/レバーを操作してください。
+819||Once that's done, pull the lever with the black and yellow stripes to see if you got it right.|最後に【黄色と黒のシマ模様のレバー】を/下ろすと判定が行なわれます。
+822||Dragging up and down where the image of the root is displayed will allow you to scroll between layers.|根の画像が表示されている領域を、上下に/ドラッグすると、輪切りにする部分の階層/を変更することができます。
+823||The bottom layer has eight circles of different colors. Four of those circles are blank. Assign an appropriate number to each circle.|最下層には、色分けされた８つの円と数字/が表示されています。このうち４つの円は/空欄になっているので、その中に正しいと/思われる数字を埋めてください。
+824||The numbers you can use are displayed below the cross section.¶You can move the numbers where they need to go by dragging them.|その際に用いる数字は/断面図の下に表示されています。/これらの数字はドラッグすることによって/空欄部分へと移動させることができます。
+828||Enter the code, then press the "ENTER" key on the right.|暗証番号を入力して/画面右のエンターキーを押してください。
+837||You have found a report.¶To review it, visit the Archive.|【レポート用紙】を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+838||You have found a bookmark.¶To review it, visit the Archive.|【しおり】を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+839||Enter the correct numbers to open the lock. Click the dial once to advance it by one notch.|正しい番号に合わせて開錠してください。/ダイヤルをクリックすると/１目盛りずつ回転させることができます。
+841||You can place the dice by dragging them to where you want them.|サイコロと分銅はクリックしたままドラッグ/すると、皿の上にのせることができます。
+842||Pressing the "CHECK" button on the scale will compare their weight.|天秤についた【ＣＨＥＣＫ】ボタンを/クリックすると、皿にのせたもの同士で/重さを量ることができます。
+843||When the scale is activated, the "CHECK" buttons switches to the "RESET" button. Click the reset button to move on to another measurement.|計量するたびに【ＣＨＥＣＫ】ボタンは/【ＲＥＳＥＴ】ボタンに切り替わります。/【ＲＥＳＥＴ】ボタンをクリックして/次の計量に移ってください。
+844||Once you are done weighing things, click the "BACK" button to leave.|計量を終えたい場合は【ＢＡＣＫ】ボタン/をクリックします。
+846||Roll the six dice to move them to where they need to go.|６つのサイコロを転がして/所定のポイントまで移動させてください。
+847||Choose which die you would like to move by clicking it.|各サイコロをクリックすると/移動するサイコロを選択できます。
+848||You can roll it vertically or horizontally by clicking and dragging the mouse or using the arrow keys.|次にスクリーンを上下左右にドラッグするか/矢印キー（↑↓←→）を操作することで/サイコロを転がすことができます。
+851||You can view the bookmark and report by visiting the "FILE" tab in the Archive.|【MENUバー】【ARCH】内の/【FILE】から【しおり】や/【レポート用紙】を参照できます。
+852||Opening the menu and clicking the "MEMO" button will open the notepad, which will allow you to make notes while looking at the items in the Archive.|このとき、左下の【メモボタン】を押すと/資料を閲覧しながら/メモを取ることもできます。
+855||How to move a die so that it ends with the same number facing up.¶Here, we'll be moving the die from the ■ position to square 3.¶□□□□□□□ First, move the die from¶□□２３２□□ position 1, to position 2.¶□□１■１□□ Next, move the die from¶□□□□□□□ position 2 to position 3.¶At position 3, the die should be showing¶the correct number.|例：サイコロの上面の目を変えずに/１マス隣にずらす方法。//・下の図で■の位置のサイコロを/３のマスへと移動したい場合/まずサイコロを１のマスへ倒します。/・１→２→３と転がすことで/□□□□□□□上面の目を変えずに/□□２３２□□１マス隣に移動する/□□１■１□□ことができます。/□□□□□□□
+857||How to move a die so that it ends with the same number facing up, advanced version.¶Here, we'll be moving the die from the ■ position to one of the ★ positions.¶□□□□□□□ First, move the die to square 1.¶□□４★４□□ Then, move from 1, to 2, to ★.¶□□３★３□□ Or, from 1, to 2, to 3, to ★.¶□□２★２□□ And so on. In this way, ¶□□１■１□□ you can move the die¶□□□□□□□ essentially anywhere and the¶number of the top will be correct.|例：１マス隣にずらす方法の応用。//・下の図で■の位置のサイコロを/★のマスへと移動したい場合/まずサイコロを１のマスへ倒します。/□□□□□□□・１→２→★や/□□４★４□□・１→２→３→★と/□□３★３□□転がすことで/□□２★２□□遠くのマスでも/□□１■１□□上面の目を変えずに/□□□□□□□移動できます。
+863||You have found an instruction manual for the outside of the pressure exchange chamber door. You can view it in the Archive.|【減圧室扉：開放の手引き（外側）】を/入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+866||The pattern on the display is the same as the pattern on the stomach of the stuffed animal wearing the protective suit.|画面左に表示される【デジタル表示】の/模様は、ヌイグルミが着用している/防護服の腹部に描かれていたものです。
+867||Click it to scan the pattern, so the device can read the colors in the pattern.|ここをクリックすると/装置のスキャン機能によって/ヌイグルミの腹部にペイントされていた色/を読み取ることができます。
+868||Once you have that, enter three number on the right side of the screen and press "CHECK."|これを手がかりにして/画面右に【３つの数字】を入力し/下の【CHECK】ボタンを押して下さい。
+874||Press the triangular buttons above and below the column to change the image.|円柱の上下にある三角のボタンを押すと/絵柄を変えることができます。
+875||Change all five images as appropriate, then press the yellow button on the right.|５つの絵柄を適切なものへと変更し/右端の黄色いボタンを押してください。
+878||You have found an instruction manual for the inside of the pressure exchange chamber door. You can view it in the Archive.|【減圧室扉：開放の手引き（内側）】を/入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+879||You have found a sheet of paper with colorful shapes on it. You can view it in the Archive.|【カラフルな図の描かれた紙】を/入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+888||You can direct Clover by clicking objects on the other side of the glass.|ガラス越しに対象物をクリックすると/四葉に指示を出すことができます。
+905||Clicking the bedsheet will activate the scanner so that you can read the hidden letters.|シーツをクリックするとスキャナの/機能によって、診療台に仕込まれている/【文字】を読み取ることができます
+906||Use that information to enter the five-digit password, and then press the "CHECK" button.|それをもとに５文字のパスワードを入力し/最後に【CHECK】ボタンを押して下さい
+911||You've found a hint for the large screen.¶You can view it in the Archive.|【巨大モニターヒント】を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+912||You can view your hint by pressing the Archive button at the bottom of the lower screen.|入手した【ヒント】は/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+913||Use the buttons to enter a PIN, then press the "CHECK" button.|ボタンを押して暗証番号を入力し/最後に【CHECK】ボタンを押して下さい
+915||You have found a note with colored numbers on it. You can view it by visiting the Archive.|【色と数字が描かれたメモ】/を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+916||You have found a note with shapes on it.¶You can view it by visiting the Archive.|【図の描かれた紙】を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+917||Move the red, green, and blue blocks to squares that correspond to their colors.|赤・緑・青のブロックを同じ色のマスまで/誘導してください。
+918||You can move the three blocks up and down as well as sideways by clicking and dragging the mouse or using the arrow keys.|３つのブロックは/スクリーンをドラッグするか/矢印キー（↑↓←→）を操作することによって/上下左右に移動します。
+926||There are "winning" and "losing" panels on the wall. The cube can help you find the winning panels.¶When the winning panels, and only the winning panels, are highlighted in cyan the system will activate.|壁面のパネルには【当たり】のパネルと/【ハズレ】のパネルがあります。/キューブのヒントを手がかりにして/【当たり】のパネルを見つけてください。/【当たり】のパネルだけが/水色の状態になると仕掛けが作動します。
+927||Here is how to find the "winning" panels: When you click a panel on the cube, it will display a number. Each surrounding panel will also display a number. This number indicates the number of winning panels that border each panel.|【当たり】の見つけ方は次の通りです。/キューブのパネルをクリックすると/パネルとその周囲に数字が表示されます。/この数字は『クリックしたそのパネル自身と/そのパネルに隣接する四方のパネルに/【当たり】がいくつ存在するか』/を表わしています。
+928||For example:¶¶□□□□□□■　　　　　　　　¶□□■□□□□　　□＝Losing ¶□■■□□□□　　■＝Winning ¶¶0010011¶0221001¶1231000|～例～/□□□□□□■/□□■□□□□□＝ハズレ/□■■□□□□■＝当たり//００１００１１/０２２１００１/１２３１０００
+929||Note 1:¶The hint that appears on the cube is different for each side.|※補足１/キューブをクリックしたときに表示される/ヒントは【各側面】ごとに異なります。
+930||Hypothetically, if the wall with the exit is the "north wall," then the wall to the right of that would be the "east wall," which would make the wall with the entrance the "south wall," and the wall to the left of that would be the "west wall." That would mean that "a hint that appears on the west side" would actually refer to the east wall, "a hint that appears on the north side" would actually refer to the south wall, and "a hint that appears on the east side" would refer to the west wall.|今仮に……/出口の扉がある壁を『北の壁』/その右側にある壁を『東の壁』/入口の扉がある壁を『南の壁』/その右側にある壁を『西の壁』とすると/キューブの……/『南側の面のヒント』は『北の壁』と/『西側の面のヒント』は『東の壁』と/『北側の面のヒント』は『南の壁』と/『東側の面のヒント』は『西の壁』と/それぞれ対応していることになります。
+931||Note 2:¶Adjacent walls don't provide hints for one another. Each hint is specific to that wall. That means that even if there are winning panels on the border with an adjacent wall, those panels will not be reflected in the initial panel's numbers.¶Note 3:¶There are a total of 8 puzzles hidden in the walls.|※補足２/ヒントについては隣の壁は無関係です。/各壁ごとに/独立したものとして設定されています。/したがって、もしも仮に/隣の壁際に【当たり】があったとしても/パネルの数字には反映されません。//※補足３/壁の仕掛けは全部で【８つ】です。
+932||[North Wall]¶□□□□□□□¶□□□□□□□¶□□□□□□□¶■□□□□□□¶■□□Door□□□¶■□□Door□□□　　□＝Losing ¶■□□Door□□□　　■＝Winning|【北の壁】/□□□□□□□/□□□□□□□/□□□□□□□/■□□□□□□/■□□扉□□□/■□□扉□□□□＝ハズレ/■□□扉□□□■＝当たり
+933||[East Wall] ¶□□□□□□□¶□□□□□□□¶□□□□□□□¶□□□□□□□¶■■■□□□□¶■■□■■■□　　□＝Losing¶■■□■■■□　　■＝Winning|【東の壁】/□□□□□□□/□□□□□□□/□□□□□□□/□□□□□□□/■■■□□□□/■■□■■■□□＝ハズレ/■■□■■■□■＝当たり
+934||[South Wall] ¶□□□□□□□¶□□□□□□□¶□□□□□□□¶□□□□□□□¶□□□Door□□■¶□□■Door□□□　　□＝Losing ¶□■■Door□□□　　■＝Winning|【南の壁】/□□□□□□□/□□□□□□□/□□□□□□□/□□□□□□□/□□□扉□□■/□□■扉□□□□＝ハズレ/□■■扉□□□■＝当たり
+935||[West Wall] ¶□□□□□□□¶□□□□□□□¶□□□□□□□¶□□□□□□□¶□□□□□□■¶■□□□□□■　　□＝Losing¶■□□□□□■　　■＝Winning|【西の壁】/□□□□□□□/□□□□□□□/□□□□□□□/□□□□□□□/□□□□□□■/■□□□□□■□＝ハズレ/■□□□□□■■＝当たり
+941||Note 2:¶Adjacent walls don't provide hints for one another. Each hint is specific to that wall. That means that even if there are winning panels on the border with an adjacent wall, those panels will not be reflected in the initial panel's numbers.¶Note 3:¶There are a total of 8 puzzles hidden in the walls.|※補足２/ヒントについては隣の壁は無関係です。/各壁ごとに/独立したものとして設定されています。/したがって、もしも仮に/隣の壁際に【当たり】があったとしても/パネルの数字には反映されません。
+942||Click the floor to view this message one more time. After that it will be gone forever.|なお、このメッセージは/あと【１回だけしか】表示されません。/もう一度確認する場合は、室内の【床】を/クリックしてください。
+949||Click the floor to view this message one more time. After that it will be gone forever.|なお、このメッセージが表示されるのは/これで最後になります。/もう一度確認する場合は、室内の【床】を/クリックしてください。
+950||You can look around more by exiting zoom mode and returning to the normal view.|【ZOOM状態】からもとの位置に戻ると/詳しく調べることができます。
+953||You have found a picture of a blue die, a picture of a green die, and a picture of a red die.¶You can review them by visiting the Archive.|【サイコロ（青）の写真】/【サイコロ（緑）の写真】/【サイコロ（赤）の写真】/を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+957||You have found instructions for the Q Chamber's AB Game.¶You can review it by visiting the Archive.|【Qの部屋専用ABゲーム】/を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+962||The direction of each side of each die must match a specific pattern.|ただしこのときサイコロの各面の向きも/所定のものと同じでなければなりません。
+969||Example: How to place the blue die at point B with "5" facing up.¶□□□■□□□□・With side "5" facing up, ¶□□□■□□□□　place it in a ■ or ● in the¶□□□■□□□□　illustration on the left.¶●●●Ｂ●●●● ・If it's placed in ■, roll it¶□□□■□□□□　to either right or left. ¶□□□■□□□□・If it's placed in ●, roll it¶□□□■□□□□　either up or down. ¶・Roll it until it sits next to point B. ¶・Roll it to point B. Done.|例：Ｂ地点に、青いサイコロを、/５の面を上に向けて、配置する方法。/□□□■□□□□・５の面を上に向けた状/□□□■□□□□態で、左図の■または/□□□■□□□□●のどこかに置く。/□□□■□□□□・■に置いた場合は左右/●●●Ｂ●●●●のどちらかに倒す。/□□□■□□□□・●に置いた場合は上下/□□□■□□□□のどちらかに倒す。/□□□■□□□□・Ｂ地点の隣に来るまで/サイコロをころころと転がしていく。/・Ｂ地点に向けてサイコロを倒す。完了。
+970||Example: How to rotate a die 180 degrees. ¶□□□□□□□□・Start from point B and¶□□□□□□□□　roll the die in the¶□□□□□□□□　following order:¶□□□□□□□□・1→2→3→4→5¶□□５Ｂ１□□□　or ¶□□４３２□□□　5→4→3→2→1 ¶□□□□□□□□・End on point B. Die¶□□□□□□□□　is now rotated¶　　　　　　　　　180 degrees.|例：Ｂ地点にあるサイコロを、５の面を上/に向けたまま180度回転させる方法。/□□□□□□□□/□□□□□□□□・１→２→３→４→５/□□□□□□□□または/□□□□□□□□５→４→３→２→１/□□５Ｂ１□□□のルートをたどるよう/□□４３２□□□サイコロを移動する。/□□□□□□□□/□□□□□□□□/・最後にＢ地点に向けてサイコロを倒せば/完了。
+972||Example: How to rotate a die 180 degrees. ¶□□□□□□□□・Start from point B and¶□□□□□□□□　roll the die in the¶□□□□□□□□　following order:¶□□□□□□□□　・1→2→3→4→5¶□□５Ｂ１□□□　or ¶□□４３２□□□　5→4→3→2→1 ¶□□□□□□□□・End on point B. Die¶□□□□□□□□　is now rotated¶180 degrees.|例：Ｂ地点にあるサイコロを、５の面を上/に向けたまま180度回転させる方法。/□□□□□□□□/□□□□□□□□・１→２→３→４→５/□□□□□□□□または/□□□□□□□□５→４→３→２→１/□□５Ｂ１□□□のルートをたどるよう/□□４３２□□□サイコロを移動する。/□□□□□□□□/□□□□□□□□/・最後にＢ地点に向けてサイコロを倒せば/完了。
+973||Change the colors to the correct ones by clicking the hexagons and triangles.¶Remember that you only have five "moves" to complete this puzzle.|六角形や三角形の部分をクリックして/配色を所定のものに変更してください。/ただしクリックできる回数は５回までです。
+975||Get a score of 100 with three darts.|ダーツの矢を３回投げて/合計スコア＝100点を目指して下さい。
+976||However, the first dart must land in the green area, the second in the blue area, and the third in the red area.|ただし……/１投目は【緑】のエリアに/２投目は【青】のエリアに/３投目は【赤】のエリアに/ダーツの矢が刺さらなければなりません。
+977||To throw a dart at a particular area, drag and then release the dart on the area where you'd like it to land.|ダーツの矢はクリックしたままドラッグし/目的のエリア上で放すと/そこに向かって投げることができます。
+981||US, A, and B are all pairs consisting of two people.¶C, D, and E are solos consisting of a single person.|【US・Ａ・Ｂ】は/それぞれ【２名ずつ】のペアバンです。/【Ｃ・Ｄ・Ｅ】は/それぞれ【１名ずつ】のソロバンです。
+982||First, move the pairs A and B to the blank areas on the left under "Pair." Next, move solos C, D, and E to the blank areas on the left over "Solo."You can move them by sliding the letter icons.|まずはペアバンである【Ａ】と【Ｂ】を/左側のPAIRの空欄に移動させて下さい。/次にソロバンである【Ｃ・Ｄ・Ｅ】を/左側のSOLOの空欄に移動させて下さい。/アルファベットの各アイコンを/クリックしたままドラッグすると/任意の空欄に移動させることができます。
+983||A pair and a solo aligned vertically with "VS" between them will face off against one another in the AB Game.¶You can still move icons even after you've placed them.|このとき【VS】を挟んで/上下に対峙しているペアバンとソロバンが/ＡＢゲームで対戦することになります。/なお、配置後に/各アイコンを入れ替えることもできます。
+984||Once an opponent has been selected, the game will begin.¶Choose the vote for the "US" pair—either "ally" or "betray."¶The results of your match will be displayed, along with the results from the other teams.|対戦相手を決めたらゲームの開始です。/【US＝我々】の投票先を選んで下さい。/【協力】か【裏切り】か、こちらの選択と/対戦相手の投票先によって結果が決まり、/画面下部の結果欄に表示されます。/他の２チームの対戦結果も同じく結果欄に/表示されます。
+985||If the correct number of people reach the target BP after playing 3 rounds, the game will be completed.|この手順を３回繰り返し/ある定まった人数が目標のＢＰに達すれば/クリアです。
+989||Enter the password, then press the "ENTER" button on the right.|パスワードを入力して/右端のエンターキーを押してください。
+993||Press the tuning buttons until you match the desired frequency.¶Press the "CHECK" button to test your solution.|画面下の【チューニングボタン】を押して/特定の周波数に合わせてください。/その後【CHECKボタン】を押すと/判定が行なわれます。
+994||You must press the tuning buttons exactly four times.¶Pressing the "CHECK" button before then will do nothing.|なお【チューニングボタン】を押す回数は/４回と決まっています。/３回以下・５回以上での判定は/できないので注意してください。
+997||You can view the room layout in the Archive.|入手した【室内の見取り図】は/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+998||You have found an image of the room layout.¶You can review it in the Archive.|【室内の見取り図】を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+999||You have found a frequency list.¶You can review it in the Archive.|【周波数リスト】を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+1000||You have found a poster with an eye in the center of it.¶You can view it in the Archive.|【中央に目の描かれたポスター】/を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+1001||Supply the correct voltage by connecting the wires.|配線を接続して/適切な【電圧（Ｖ）】となるように/電気を流してください。
+1002||You can begin anywhere on the left, and finish anywhere on the right. You can rotate a wire by clicking its corresponding square.|始点は左端のどこでもよく/また終点は右端のどこでもかまいません。/正方形のマス目をクリックすると/その配線を回転させることができます。
+1003||The numbers in the middle of each wire indicate the voltage of that wire.|配線の途中にある数字は【電圧】を/表わしています。/これらの地点を経由することによって/通電時の電圧は加算されていきます。
+1010||After turning the correct levers, pull down on the lever on the right to pour water into the beakers.|ハンドル操作後、右側のレバーを下ろして/ビーカーに適量の水を注いでください。
+1012||The beakers contain a liquid culture.|ビーカー内に入っているのは培養液です。
+1013||Each seed requires a particular kind of culture.¶Place each seed in the appropriate beaker.|ひとつの種子はひとつの培養液の中でしか/発芽することはできません。/発芽可能と思われる培養液の中に/種子を入れてください。
+1014||By dragging a seed on top of another seed, you can switch them.|種子をクリックしたままドラッグし/別の種子の上で放すと/両者の位置を入れ替えることができます。
+1015||Press the "CHECK" button after you have put the seeds in the correct places.¶When each seed is in the correct culture, you will have completed this puzzle.|位置が決まったら/最後に【CHECK】を押してください。/すべての種子が/発芽可能な培養液内に入ればクリアです。
+1020||You have found Hydroponics Research: 1 and 2. You can review them in the Archive.|【植物培養液研究資料：１】および【２】/を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+1021||You have found steps for dissecting a frog.¶You can review them in the Archive.|【カエルの解剖手順】を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+1022||You have found DNA extraction instructions.¶You can review them in the Archive.|【DNA抽出実験マニュアル】/を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+1023||Reposition each row so that each A is connected to a T, and each G is connected to a C.|すべての【ＡとＴ】【ＧとＣ】が/結合するように配列を動かしてください。
+1024||Move each row sideways until the letters match up.|動かしたい配列をクリックしたまま/横方向にドラッグすると、その配列を/左右へとスライドさせることができます。
+1027||Doing so may cause other rows to move, however, so be careful.|ただしこのとき/別の配列があわせて移動してしまうことも/あるので注意してください。
+1034||You have found an astronomy magazine.¶You can review it in the Archive.|【天文雑誌】を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+1035||You have found a fragment of a bartender's diary. You can review it in the Archive.|【バーテンダーの日記の切れ端】を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+1039||Move the hand to a specific time, then press the "CHECK" button.|時計の針を所定の時刻に合わせ/【CHECK】ボタンを押してください。
+1041||You can view this item on the "FILE" tab in the Archive.|入手したアーカイブアイテムは/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+1043||Change the colors to the correct ones by clicking the hexagons and triangles.¶Remember that you only have four "moves" to complete this puzzle.|六角形や三角形の部分をクリックして/配色を所定のものに変更してください。/ただしクリックできる回数は４回までです。
+1044||Determine the value (in seconds) for each hourglass, then fill in the blanks.¶If the value is a single-digit number, place a zero before it.|色分けされた５つの砂時計の秒数を求め/空欄に入力してください。/数字が１桁の場合は頭に０をつけます。
+1046||Rearrange the words to create a specific sentence.|単語を並べ替えて/ある特定の文章を作って作ってください。
+1047||Not all of the words are needed, however.¶The unneeded words should be erased.|ただし中には不要な単語も入っているので/それらは【消す】必要があります。
+1061||Get a score of 91 with three darts.|ダーツの矢を３回投げて/合計スコア＝91点を目指してください。
+1062||Keep in mind, however, the score for each area must have a specific relationship to the other scores.|ただし【赤・青・緑】それぞれのエリアに/矢が刺さったときの得点には【大きさ】の/順番指定があります。
+1063||Toss a dart into each area to reach the correct point value.|得点の大小が指定のものと一致するように/各色のエリアにダーツを刺してください。
+1070||You have obtained a poster with pool balls on it. You can review it in the Archive.|【ビリヤードボールのポスター】/を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+1071||Place each of the six balls into the correct pockets in the following order: A→B→C→D→E→F|【Ａ→Ｂ→Ｃ→Ｄ→Ｅ→Ｆ】の順番通りに/６つのボールをポケットに入れて下さい。
+1072||Specific balls must go in specific pockets.¶For instance, ball A would need to go into pocket A, and so forth.|【Ａ】のボールは【Ａ】のポケットに……/【Ｂ】のボールは【Ｂ】のポケットに……/といったように、各ポケットに入れるべき/ボールは決まっています。
+1073||Drag each ball to the desired pocket and then release the ball to drop it.|ボールをクリックしたままドラッグし/目的のポケット上で放すと/ボールをそこに落とすことができます。
+1074||Clicking the yellow triangle will allow you to switch which ball group is displayed—either 1-8 or 9-15.|またボールの右側にある【黄色い三角形】/をクリックすると【１番～８番のボール】と/【９番～15番のボール】を/入れ替えることができます。
+1079||You have found a poster with instructions for darts. You can review it in the Archive.|【ダーツゲームのポスター】/を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+1085||You can slide the ice cubes by clicking and dragging the mouse or using the arrow keys.|スクリーンをドラッグするか/矢印キー（↑↓←→）を操作することによって/氷のキューブを滑らせることができます。
+1086||Move the ice cube with something in it to the hole in the front.|一番奥にある/【なにかが入った氷のキューブ】を/手前の【穴】まで導いてください。
+1087||You can slide four of the ice cubes, but there is a limit to the number of times each one can be moved.|なお、滑らせることができる/氷のキューブは４つありますが/それぞれの移動回数には制限があります。
+1088||Once you've reached the limit, the ice cube will freeze in place.|一定の回数滑らせると/キューブはその場に凍りついてしまうので/注意してください。
+1093||You have found a nutritional management chart and a nutritional balance chart.¶You can review them in the Archive.|【スタッフの栄養管理表】/【栄養バランス表】を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+1094||You have found a pH scale.¶You can review it in the Archive.|【pH検査薬資料】を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+1095||You have found a calendar.¶You can review it in the Archive.|【カレンダー】を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+1096||You have found a note on the back of the calendar. You can review it in the Archive.|【カレンダー裏のメモ】を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+1102||The chart shows the nutrient values that each staff member requires for the next five days.|画面内にある【Ａ～Ｅ】のスタッフには/今後５日間に摂取すべき栄養素の値が/それぞれ設定されています。
+1103||Rearrange the order of the rations boxes so that they match these values.|この数値に合うように/レーションボックスの配置を組み換えて/ください。
+1104||By dragging a box over another one, you can swap them.|ボックスをクリックしたままドラッグし/別のボックス上で放すと/両者の配置を交換することができます。
+1108||Enter the most appropriate option in the blank area, then press the "CHECK" button.|空欄に適切と思われる選択肢を入れ/【CHECK】ボタンを押してください。
+1118||You can move the three jellyfish by clicking and dragging the mouse or using the arrow keys.|スクリーンをドラッグするか/矢印キー（↑↓←→）を操作することによって/３匹のクラゲを移動させる事ができます。
+1119||Move the purple jellyfish to the hole using the water currents in the tank.|水槽内の水流を上手く使って/紫色のクラゲを上の穴へと導いて下さい。
+1120||If you move one of the yellow jellyfish to the hole instead, you are a failure and we are very disappointed in you.|黄色のクラゲが上の穴に来ると失敗です。
+1124||You have found an image of a board game.¶You can review it in the Archive.|【スゴロクのような図】を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+1125||You have found instruction for unlocking the pod room.¶You can review them in the Archive.|【ポッドルーム扉開放の手引き】/を入手しました。/【MENUバー】【ARCH】内の/【FILE】から閲覧することができます。
+1126||This door can only be unlocked with the correct four-digit code.¶You can use the HIT and BLOW numbers to determine the correct number.|この扉の解錠装置には/４桁の暗証番号が設定されています。/画面右上に表示される/【HIT/BLOW】の数を手がかりにして/この４桁の暗証番号を推理してください。
+1127||For each of the numbers that is¶a) The correct number¶b) In the correct place¶you will get one "HIT."|入力した４つの数字のうちのいずれかが/４桁の暗証番号の中に含まれていて/なおかつ、その数字の場所（桁数）も/一致している場合は、それが何個あるのか/【HIT】の欄に表示されます。

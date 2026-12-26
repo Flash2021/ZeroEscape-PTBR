@@ -1,0 +1,515 @@
+337|Ei, Junpei, o que tá fazendo aí...?▼
+533|Você já pegou água com esse vaso. ^Agora só falta uma coisa, não é?▼
+290|Anda, vamos logo dar um jeito naquilo.▼
+359|Naquilo...???▼
+608|O vaso está cheio da água que peguei na banheira.▼
+564|O vaso está cheio de água, não está?▼
+363|Você pretende despejar isso na cabeça do Seven?▼
+348|Hum, não é má ideia.▼
+672|Desejo do fundo do coração que você coloque esse plano em prática agora mesmo.▼
+131|...▼
+488|Um vaso, hein? ^Com isso aí, provavelmente...▼
+243|Um vaso. ^Parece que cabe bastante coisa dentro...▼
+244|Um vaso? ^De onde saiu isto?▼
+536|Achei lá na sala.▼
+381|Entendo...▼
+681|Parece bom para bater na cabeça do Seven.▼
+586|Não, eu não vou bater nele.▼
+450|É um vaso. ^É bem fundo. Parece que cabe bastante coisa dentro.▼
+428|Uma placa de cerâmica, hein...?▼
+418|Tem uma pauta desenhada, mas nenhuma nota musical.▼
+237|Uma partitura branca, feita de cerâmica. ^Fora a pauta, não tem mais nada.▼
+347|É uma placa retangular, não é?▼
+661|Por esta textura, o material é... cerâmica?▼
+695|E a cor...?▼
+692|É branca.▼
+405|Há alguma coisa escrita?▼
+708|Tem, parece uma pauta de música...▼
+507|Mas não tem nenhuma nota.▼
+402|Hum... ^Que estranho...▼
+206|Uma partitura branca, feita de cerâmica. ^Fora a pauta, não tem mais nada.▼
+656|É uma placa de vidro transparente.▼
+456|Na pauta, só tem notas ⑳f1.Dó⑳f0....▼
+558|Você sabe ler partitura, Seven? ^Por essa eu não esperava.▼
+698|Tá me achando burro? ^Dó-ré-mi até eu sei!!▼
+239|Uma partitura transparente, feita de vidro. ^Só tem notas ⑳f1.Dó⑳f0..▼
+717|Hum, hum... Esta textura é de vidro.▼
+230|Uma placa retangular de vidro...▼
+365|O que há na superfície...?▼
+234|Uma pauta, só com notas ⑳f1.Dó⑳f0..▼
+242|É uma placa de vidro transparente.▼
+444|Na pauta, só tem notas ⑳f1.Fá⑳f0..▼
+240|Uma partitura transparente, feita de vidro. ^Só tem notas ⑳f1.Fá⑳f0..▼
+216|Uma placa retangular de vidro... ^Onde você a encontrou...?▼
+424|Estava no fundo da banheira.▼
+546|Ora... ^No fundo da banheira...▼
+440|Uma placa retangular. ^É de vidro, dá pra ver do outro lado.▼
+415|Na pauta, só tem notas ⑳f1.Sol⑳f0....▼
+355|O que será que isso quer dizer...?▼
+241|Uma partitura transparente, feita de vidro. ^Só tem notas ⑳f1.Sol⑳f0..▼
+441|Uma placa retangular... ^Parece ser feita de vidro.▼
+455|Nela, tem uma pauta e só notas ⑳f1.Sol⑳f0..▼
+750|⑳f1.Sol⑳f0....▼
+238|Uma partitura transparente, feita de vidro. ^Só tem notas ⑳f1.Lá⑳f0..▼
+380|Hum, hum... Esta textura parece ser de vidro.▼
+231|Uma placa retangular de vidro...▼
+407|Não há alguma coisa escrita na superfície...?▼
+709|Tem uma pauta, só com notas ⑳f1.Lá⑳f0....▼
+480|Só ⑳f1.Lá⑳f0....?▼
+710|É. Só tem ⑳f1.Lá⑳f0., mais nada.▼
+651|Um sofá de 3 lugares...▼
+491|Combina direitinho comigo.▼
+129|O quê...?▼
+537|Esse jeitão elegante...▼
+593|Que o sofá é elegante, eu concordo...▼
+336|Como é que é?!▼
+668|Não, nada, não...▼
+592|É um sofá refinado. ^Não combina com um homem grosseiro.▼
+618|Tem uma luminária na parede.▼
+594|Em cima da mesa, está a capa de uma partitura.▼
+625|Em cima da mesa, tem uma cartolina dobrada ao meio.▼
+632|É uma cadeira que parece cara.▼
+423|É uma capa onde está escrito "SCORE". ^Deve servir pra guardar partituras.▼
+217|É uma cartolina dobrada ao meio.▼
+416|Na frente, está escrito "SCORE".▼
+745|"Score"... Quer dizer ⑳f1.partitura⑳f0., né?▼
+396|Então a partitura que achei agora há pouco...▼
+116|...talvez estivesse guardada aqui dentro.▼
+408|Isso é a capa de alguma coisa?▼
+422|Parece que é pra guardar alguma coisa no meio, mas não tem nada aí.▼
+685|Na frente, está escrito "SCORE".▼
+562|Então é pra guardar uma tabela de placar ou coisa assim?▼
+509|Não, neste caso, "SCORE" deve querer dizer "partitura".▼
+561|Ou seja, é uma capa pra guardar partituras.▼
+623|Tem uma luminária na parede.▼
+624|Em cima da mesa, está a capa de uma partitura.▼
+627|Em cima da mesa, tem uma cartolina dobrada ao meio.▼
+429|É uma cadeira.▼
+210|Uma cadeira, hein...?▼
+583|Posso sentar, mano?▼
+386|Não pode, mano.▼
+582|A cadeira parece bem confortável.▼
+333|Ei, Junpei, aonde você vai? ^Essa é a porta por onde a gente entrou.▼
+508|Não adianta voltar.▼
+263|Lá fora, só tem a porta numerada trancada e...▼
+213|...o corpo despedaçado daquele homem... né?▼
+130|É...▼
+587|Do outro lado da porta, está o corpo do [9º homem]. ^Não tenho vontade de voltar lá...▼
+566|Uma cadeira com pés de gato, é...?▼
+425|Se o Seven sentar, vai desmontar toda.▼
+503|Cuide da sua vida!!▼
+209|É uma cadeira com pés de gato.▼
+208|Uma cadeira com pés de gato...▼
+207|É uma cadeira com pés de gato, miau.▼
+662|É uma escrivaninha antiga.▼
+493|Bom, nesta sala, tudo parece antiguidade...▼
+720|Vendendo tudo junto, ia dar uma fortuna.▼
+266|Uma escrivaninha antiga. ^Tem um ar de elegância.▼
+434|É uma cartolina dobrada ao meio.▼
+417|Na frente, está escrito "SCORE".▼
+744|"SCORE"... Quer dizer ⑳f1.partitura⑳f0., né?▼
+510|Não, neste caso, "SCORE" deve querer dizer ⑳f1.partitura⑳f0..▼
+374|Entendi, vai usar o vaso... ^Tá esperto, hein, Junpei?▼
+676|É só encher isso de água que vai dar certo.▼
+699|Hã? ^Do que você está falando?▼
+526|Ah, não... Você não percebeu?▼
+477|Leve isso aí e dê uma olhada em volta. ^Você logo vai entender.▼
+622|É a mesinha onde estava o vaso.▼
+341|Ei, Seven, olha!! ^Tem um marciano pálido ali!!▼
+390|Idiota...▼
+457|É só um vaso em cima de uma mesinha com pés de gato.▼
+679|Bom, até que parece mesmo um marciano com anemia...▼
+633|Em cima da mesinha, tem um vaso que parece caro.▼
+635|Tem uma grade de ferro na frente da lareira.▼
+292|Assim, o Santa não vai conseguir sair daí.▼
+360|Hã? ^Aquele de cabelo prateado?▼
+514|Não, não esse Santa... O Claus.▼
+490|Uma grade de ferro. ^O fogo da lareira apagou.▼
+475|Vamos logo tirar o que tem aí dentro.▼
+597|O fogo da lareira está apagado. ^Dá pra ver alguma coisa do outro lado da grade.▼
+466|Tenho nas mãos um vaso com água.▼
+367|Mas não adianta jogar água na grade. ^Tem que ser direto no fogo...▼
+479|Não adianta jogar água na grade. ^Tem que ser direto no fogo...▼
+634|Tem uma grade de ferro na frente da lareira. ^Atrás dela, tem alguma coisa...▼
+621|É a lareira, com o fogo apagado.▼
+214|Uma lareira, é...? ^Que raro.▼
+273|Hoje em dia, é difícil ver uma lareira com fogo de verdade.▼
+433|É uma lareira.▼
+432|Uma lareira...▼
+332|Junpei, e isto aqui...?▼
+588|O Pensador... ^De Rodin.▼
+547|Acertou!!▼
+215|É uma lareira.▼
+489|Um combustível que parece coque. ^O fogo está apagado.▼
+283|Carvão vegetal... não, mineral? ^Talvez seja aquilo que chamam de coque.▼
+522|Atrás do combustível apagado... tem alguma coisa.▼
+478|O combustível, já apagado. ^Atrás dele, tem alguma coisa.▼
+258|Certo, vou jogar a água.▼
+247|Isso, manda ver!▼
+329|Um, dois e... já!▼
+325|Hahaha! Muito bem, muito bem!▼
+270|Deu certo. ^Fogo apagado com sucesso.▼
+385|No fundo da lareira... dá pra ver alguma coisa no meio das chamas.▼
+548|Vai, Junpei, com tudo!▼
+298|Com tudo... o quê?▼
+287|Você sabe muito bem! ^É pra jogar aquilo aí!▼
+531|A-Ah, é... ^Verdade.▼
+701|Tá enrolando por quê?! ^Anda logo!▼
+249|É pra apagar este fogo e pegar o que tem lá no fundo, não é?!▼
+648|Dentro da lareira... dá pra ver alguma coisa atrás das chamas.▼
+278|Pra apagar este fogo...▼
+357|Hm...? ^Tem alguma coisa no fundo da lareira...▼
+486|Murmurei isso e, com medo, estendi a mão.▼
+474|Só mais um pouco...▼
+319|Ai, que quente!!!▼
+719|Você é burro, é...?▼
+289|É claro que é quente. Você enfiou a mão no fogo!▼
+305|Até um macaco sabe disso.▼
+354|Pra tirar isto daqui...▼
+373|Tenho a sensação de que aconteceu alguma coisa aqui...▼
+280|Só não lembro o quê. ^Vou continuar a busca.▼
+254|Certo, vou pegar.▼
+301|Vou puxar a manga da camisa, pra não me queimar, e...▼
+430|É a porta do closet.▼
+655|É uma mala de couro.▼
+678|Ora, ora... ^Tá vazia...▼
+435|É uma mala de couro. ^Não tem nada dentro.▼
+436|É uma mala de couro.▼
+293|Tsc, não tem nada dentro...▼
+638|Não tem mais nada dentro.▼
+421|Tem alguma coisa dentro do armário...▼
+334|Junpei, seu sangue é tipo A, não é...?▼
+128|Hm...? ^Por quê?▼
+691|Porque você é todo certinho.▼
+506|Gente normal não ia examinar um lugar tão sem importância...▼
+438|É o interruptor da luz.▼
+545|O interruptor da luz...▼
+338|Junpei, fiz uma música pra você, que é todo certinho.▼
+579|Escute só. ^"A Canção do Certinho".▼
+740|♪ Certiiinho... Certiiinho...▼
+741|♪ Não é carinho, mas é certiiinho...▼
+738|♪ Põe tudo no lugariiinho...▼
+671|Começou a me dar uma leve vontade de matar.▼
+330|Junpei, fiz a segunda parte. ^Escute só.▼
+742|♪ Não é santinho, mas é certiiinho...▼
+739|♪ Só o intestino é que é fraquiiinho...▼
+344|Começou a me dar uma imensa vontade de matar.▼
+221|É o interruptor da luz. ^Aperto, mas nada acontece.▼
+449|Uma privada, hein...? ^Não tem nada na caixa d'água nem no vaso...▼
+447|É um vaso sanitário. ^Não tem nada de estranho.▼
+448|É um vaso sanitário. ^Não tem nada de estranho... né?▼
+471|Junpei, olhe!! ^Tem uma mão branca saindo da privada!!▼
+473|Brincadeira.▼
+517|Que piada de merda...▼
+465|Num banheiro, você queria que fosse de quê?▼
+401|Alguém tira esse homem do palco!▼
+211|É um banheiro bem limpo. ^Não tem nada na caixa d'água nem no vaso.▼
+645|Tem um rolo de papel higiênico na parede.▼
+519|Não parece ter nada de suspeito.▼
+644|Tem um rolo de papel higiênico na parede.▼
+646|Tem um rolo de papel higiênico... na parede.▼
+255|Certo, vou sair desenrolando este papel higiênico!▼
+549|Desenrola, desenrola, desenrola... Desenrola, desenrola, desenrola...▼
+335|Junpei... ^Chega de palhaçada...▼
+687|Ora, vamos dar descarga nesse assunto.▼
+643|Tem um rolo de papel higiênico na parede. ^Não tem nada de suspeito.▼
+437|É o interruptor da luz. ^Aperto, mas nada acontece.▼
+581|Ah, ah, ah.▼
+342|Alô, som, testando... Um, dois, três...▼
+716|Tão me ouvindo? ^Câmbio.▼
+585|Seven, isso não é um microfone. ^É só um chuveiro.▼
+694|O q-- ^O quê?!▼
+431|É um chuveiro seco. ^Pelo jeito, não sai água.▼
+602|Uma luminária...▼
+515|Não parece ter nada escondido aí.▼
+617|É a luminária do banheiro. ^Não tem nada de estranho.▼
+112|Olhei pro espelho e vi, lado a lado, um grandalhão de gorro e eu...▼
+576|Num banheiro apertado... ^A sós com um homem que mais parece uma fera...▼
+697|Que situação mais lamentável.▼
+346|Hm? ^Que cara de enterro é essa?▼
+669|Não... nada.▼
+626|Tem um espelho.▼
+223|Um espelho...▼
+505|Espelho, espelho meu...▼
+705|Quem é o jovem mais forte, mais sexy e mais belo do mundo?▼
+746|"É claro ^que é ^o Seven-san."▼
+327|Hahahahaha!!▼
+631|Tem um espelho redondo na parede.▼
+654|É a torneira pra encher a banheira.▼
+689|Que pia limpinha. ^E a água...?▼
+520|Não sai... ^Abri a torneira, e nem barulho ela faz.▼
+445|É a pia do banheiro. ^Não sai uma gota d'água.▼
+630|Na ponta da corrente, está a tampa do ralo da banheira.▼
+616|Tem uma tampa de ralo na ponta da corrente.▼
+260|Certo, vou esvaziar a banheira.▼
+711|Isso, puxa com tudo.▼
+259|Segurei a corrente e puxei a tampa do ralo.▼
+118|E então...▼
+339|Ei, espere aí, Junpei...▼
+398|Se puxar essa tampa, a água vai toda embora.▼
+463|Tem uma coisa pra fazer antes, não tem...?▼
+629|Tem uma tampa de ralo na ponta da corrente.▼
+392|Se eu puxar isto, a água da banheira vai embora. ^Mas, antes disso...▼
+567|Parece que o Seven tem alguma ideia. ^Por enquanto, não vou puxar a tampa.▼
+619|Tem uma tampa de ralo na ponta da corrente. ^Vou puxar.▼
+706|Não, espere aí!▼
+109|...?▼
+387|Talvez dê pra usar esta água...▼
+125|Usar...?▼
+640|Não tem mais nada na banheira.▼
+628|Tem uma placa no fundo da banheira...!▼
+609|A água está suja, mas, por fora, a banheira até que é limpa.▼
+264|É como se tivessem posto água turva de propósito...▼
+495|Mas que água suja, hein...?▼
+281|Não dá pra ver nem 10 cm abaixo...▼
+368|O fundo, então, não se enxerga quase nada...▼
+350|Hm...? ^Será que...▼
+123|Será que... o quê?▼
+610|A água está turva, e não dá pra ver o fundo.▼
+573|Pra ter certeza...▼
+393|Pra ter certeza, preciso puxar a tampa do ralo...▼
+591|A banheira está cheia de água turva.▼
+115|Por enquanto, vou puxar a tampa do ralo.▼
+261|Certo... ^Vou pegar água com este vaso azul.▼
+714|Hum...▼
+397|É só encher esse vaso e jogar a água naquele lugar...▼
+361|???▼
+518|Não entendi muito bem o que ele disse... ^Ah, deixa pra lá.▼
+483|Enfim, vou encher o vaso e...▼
+331|Ei, Junpei, a gente não achou um vaso azul agora há pouco?▼
+725|Será que não dá pra usar aquele vaso?▼
+257|Na minha frente, tem água turva. ^E, entre as minhas coisas, tem um vaso...▼
+589|A banheira está cheia de água.▼
+406|É. Será que misturaram cinza? ^Tá toda acinzentada.▼
+484|Vou puxar a tampa do ralo.▼
+511|Não, espere aí!▼
+500|Talvez dê pra usar esta água...▼
+124|Usar...?▼
+590|A banheira está cheia de água turva.▼
+340|Ei, Junpei... ^E se você jogar esta água naquele lugar?▼
+614|Aí talvez dê pra pegar o que tinha lá no fundo.▼
+499|Se eu jogar esta água naquele lugar, com certeza...▼
+358|Hm...? ^Esta torneira está dura demais.▼
+494|Faço força com as duas mãos, mas a torneira nem se mexe.▼
+328|Tsc, que fracote. ^Saia da frente.▼
+353|Hnnngh!! ^Grrrrraaaaah!!▼
+291|Droga, não dá... ^Nem se mexe.▼
+420|Parece que tá travada na base.▼
+684|Se nem o Seven consegue... é melhor desistir.▼
+653|A torneira está bem fechada. ^Pelo jeito, não vai sair água.▼
+426|É uma cama. ^Mas, deixando isso de lado...▼
+204|Uma cama, é...?▼
+469|Junpei-kun, você parece bem interessado nessa cama.▼
+539|Por acaso, você quer... comigo...▼
+317|P-Para com isso! ^Não fala coisa estranha! ^Agora eu imaginei!▼
+427|Tem uma cama. ^Melhor não examinar mais, antes que alguém entenda errado.▼
+600|A luminária está acesa.▼
+236|É uma penteadeira. ^Mas, deixando isso de lado...▼
+460|Uma penteadeira... daquelas com espelho.▼
+250|Em inglês, ela também se chama "vanity". ^Você sabia, Junpei-kun?▼
+525|E "vanity" também quer dizer ^"vaidade" e "presunção".▼
+274|Ou seja, toda manhã, as mulheres...▼
+559|...ficam frente a frente com a própria vaidade e presunção.▼
+300|Que vazio, não...? ^Você não acha?▼
+265|Uma penteadeira antiga. ^Não tem nada na gaveta. ^Só o vazio.▼
+246|É uma janela. ^Está coberta por fora com uma chapa de ferro.▼
+205|É uma cama.▼
+446|Uma cadeirinha redonda. ^Parece ser da penteadeira.▼
+245|Tem uma mesa branca. ^É meio delicada.▼
+682|Lâmpada da marca "Light", é...?▼
+700|Hã?!▼
+324|O-O que foi? ^Por que esse susto todo? É só a marca da lâmpada.▼
+524|N-Não... Não é nada...▼
+165|???▼
+601|A luminária está acesa.▼
+530|Hum. ^Que textura agradável. ^Parece confortável.▼
+235|Uma cadeirinha redonda. ^É fofa quando aperto.▼
+571|Fof...▼
+570|Fof... fof...▼
+569|Fof... fof... fof...▼
+568|Fof... fof... fof... fof...▼
+470|Junpei-kun, até quando você pretende brincar com essa cadeira?▼
+382|Se não parar de uma vez... ^vai levar uma surra, viu?▼
+345|Apesar do rosto sereno, a voz dele tinha sede de sangue.▼
+322|Que medo...▼
+372|Não quero apanhar, então é melhor parar de apertar a cadeira.▼
+451|Tem uma mesa branca. ^Mas, deixando isso de lado...▼
+453|Tem uma mesa branca. ^O Snake passou a mão de leve por ela e disse:▼
+349|Hmm... O material é muito bom.▼
+580|Teca ou mogno, eu diria.▼
+707|Dá pra saber até isso...?▼
+529|Pois é.▼
+452|Tem uma mesa branca. ^É meio delicada.▼
+652|É a porta que dá pra sala. ^Acho que não preciso mais ir lá.▼
+702|O que é isto...? ^Não é uma partitura...▼
+409|É um mapa... do navio?!▼
+222|Um mapa?! ^Há um mapa do navio aí?!▼
+612|Ele será muito útil. ^Fique com ele, Junpei-kun.▼
+532|Pode deixar.▼
+748|⑳C4[Tela do mapa]▼
+603|A tela do mapa só pode ser usada durante as partes de história.▼
+704|Nela, você pode ver a planta do navio, que será obtida ao longo da história.▼
+285|Clique nas partes verdes da planta para ver cada sala de cima.⑳C0▼
+543|Use ⑳TSTICKL@ e ⑳TA@ nas partes verdes da planta para ver cada sala de cima.⑳C0▼
+664|Toque nas partes verdes da planta para ver cada sala de cima.⑳C0▼
+544|Use ⑳TSTICKL@ e ⑳TCROSS@ nas partes verdes da planta para ver cada sala de cima.⑳C0▼
+637|Não preciso mais mexer no piano.▼
+267|Um piano vertical...▼
+316|Pela textura da madeira, parece ser bem antigo.▼
+577|É um piano vertical, com um jeito de outra época.▼
+605|É o teclado. ^Acho que não preciso mais tocar piano.▼
+726|Junpei-kun, você vai tentar outra vez, não é?▼
+636|Mas saiba que não vai dar certo tocando ao acaso.▼
+724|É preciso saber direitinho que som cada tecla produz.▼
+378|Já sei! ^Deixa comigo!▼
+721|Junpei-kun, você já errou agora há pouco, não foi...?▼
+272|Desta vez, vai dar certo mesmo...?▼
+743|"Ah, esta nota é igual à nota número tal, contando do começo"...▼
+751|É ⑳f2.assim⑳f0. que você deve pensar. Com certeza vai dar certo.▼
+523|Vamos, tente mais uma vez.▼
+747|"Esta nota é igual à nota número tal, contando do começo"...▼
+683|O Snake disse que, pensando assim, ia dar certo...▼
+252|Certo, mais uma vez!!▼
+114|Quando terminei de tocar, ouvi um pequeno som atrás de mim.▼
+468|Junpei-kun!! ^Conseguimos!! ^Parece que deu certo!!▼
+376|Ouvi o som de uma tranca se abrindo, vindo da saída!!▼
+482|Vamos até lá!!▼
+320|E então...▼
+572|Levantar! ^Cumprimentar! ^Sentar!▼
+126|O Seven apareceu do nada e disse isso.▼
+276|O Snake deixou escapar um sorriso.▼
+326|Hahaha. ^De fato, foi igual ao sinal das escolas japonesas.▼
+371|Mas imagino que a intenção do Zero...▼
+512|...fosse lembrar Westminster, não acham?▼
+693|Westminster?▼
+604|É o palácio de Londres que hoje abriga o Parlamento.▼
+727|Lá existe uma torre de relógio famosa, o Big Ben, certo?▼
+277|Essa melodia é a mesma dos sinos daquele relógio.▼
+487|Londres... ^A capital da Inglaterra, hein...?▼
+275|Bem, seja como for, a saída está destrancada.▼
+485|Vamos sair logo daqui!▼
+598|É o teclado com os sons todos trocados.▼
+384|Sinto que alguma coisa vai acontecer se eu tocar uma certa música.▼
+462|Mas não consigo tocar sem ver a partitura.▼
+395|Pra tocar a música, a partitura...▼
+394|Pra tocar a música, tenho que pôr a partitura... na estante...▼
+649|O teclado com os sons todos trocados.▼
+528|Falando nisso, achei uma placa de partitura agora há pouco...▼
+229|É o teclado do piano.▼
+127|O Snake pôs os dedos nele e tocou de leve algumas teclas.▼
+658|Este piano... está com as teclas todas erradas.▼
+722|Quer dizer que está desafinado?▼
+513|Não, não se trata disso.▼
+690|Alguém trocou os sons de propósito.▼
+611|A tecla do ⑳f1.Dó⑳f0. não toca ⑳f1.Dó⑳f0., e sim outra nota.▼
+606|A tecla do ⑳f1.Ré⑳f0. também...▼
+650|...não toca Ré, e sim outra nota.▼
+356|Por que será que está assim...?▼
+412|Não é óbvio? ^Porque o Zero quis assim.▼
+657|Em suma, este piano...▼
+119|...é um dos truques preparados pelo Zero.▼
+538|Talvez, tocando certas teclas na ordem correta...▼
+122|...aconteça alguma coisa.▼
+400|Ou seja, a gente precisa tocar alguma música específica neste piano.▼
+364|Provavelmente...▼
+351|Hmm...▼
+256|As placas da partitura estão empilhadas na estante.▼
+660|Esta música... só usa 4 notas: ⑳f1.Dó, Fá, Sol e Lá⑳f0..▼
+584|Então só é preciso tocar 4 teclas brancas, e nenhuma outra.▼
+607|A música só tem 4 notas: ⑳f1.Dó, Fá, Sol e Lá⑳f0..▼
+228|É uma estante de partitura.▼
+439|É uma estante de partitura. ^As placas empilhadas estão nela.▼
+379|Pra tocar piano, tenho que ir pro teclado...▼
+224|É uma estante de partitura. ^Vou pôr aqui as partituras que achei.▼
+476|Coloco a partitura branca de cerâmica por baixo...▼
+111|...e, por cima, vou empilhando as transparentes, de vidro.▼
+262|E então...▼
+578|Hum. ^Com isto, dá pra tocar a música.▼
+472|Então, Junpei-kun, poderia tocar o piano conforme a partitura?▼
+464|Só que... ^nem preciso dizer, mas...▼
+599|...as teclas deste piano estão todas trocadas.▼
+749|A tecla do ⑳f1.Dó⑳f0. não toca ⑳f1.Dó⑳f0., e a do ⑳f1.Ré⑳f0. não toca ⑳f1.Ré⑳f0..▼
+723|Preste muita atenção e distinga os sons de ouvido. ^Está bem?▼
+712|Entendi. ^Bom, vamos tentar.▼
+502|Vou pôr aqui as partituras que achei.▼
+461|É só colocar a partitura branca de cerâmica por baixo...▼
+110|...e, por cima, as transparentes, de vidro, e--▼
+674|Ué?▼
+703|O que foi?▼
+680|Eu empilhei as partituras, mas tem alguma coisa estranha.▼
+414|Seguindo as notas, não dá uma música de verdade...▼
+613|Então talvez ainda faltem partituras.▼
+677|Com certeza é preciso empilhar mais alguma placa de vidro.▼
+306|Mesmo empilhando as partituras que tenho, não dá uma música de verdade.▼
+620|Parece que ainda tem mais alguma partitura escondida por aí.▼
+688|Será que ponho aqui a partitura que achei...?▼
+121|Não... mas...▼
+403|Aconteceu alguma coisa...?▼
+458|Esta partitura de vidro é transparente. É difícil ver as notas.▼
+498|Se tivesse alguma coisa pra pôr por baixo...▼
+352|Hum... ^Alguma coisa para pôr por baixo...▼
+370|Só com a partitura de vidro, não dá pra ver as notas.▼
+391|Se tivesse alguma coisa pra pôr por baixo...▼
+227|É uma estante de partitura... ^Será que é pra pôr as partituras aqui...?▼
+120|Mas eu só tenho a partitura branca, de cerâmica...▼
+268|Na pauta, não tem nada escrito.▼
+383|Sinto que ainda falta alguma coisa...▼
+225|É uma estante de partitura. ^Sinto que ainda falta alguma coisa.▼
+226|É uma estante de partitura. ^Não tem nada nela.▼
+696|O que é isto...? ^Uma partitura... não, não é...▼
+527|É um mapa... do navio?!▼
+713|É mesmo... O sinal ficou verde.▼
+389|Deve indicar que a tranca foi aberta.▼
+615|Então chega de enrolar!! ^Vamos embora logo!!▼
+454|Já está destrancado.▼
+563|É o aparelho da tranca. ^A luz vermelha está acesa.▼
+404|E isso aí na ponta é... um microfone?▼
+419|Tem o formato de uma antena parabólica...▼
+481|Vejamos... ^Hum...▼
+686|Pelo tato, parece ser um microfone de captação.▼
+388|Talvez ele reaja a um som tocado em algum lugar...▼
+113|...e então destranque a porta. Deve ser esse o mecanismo.▼
+565|É o aparelho que tranca a porta. ^Está ligado a um microfone de captação.▼
+253|Certo!! ^Vamos!!▼
+299|Não estou vendo nenhum buraco de chave na porta.▼
+665|No lugar dele, parece haver um objeto estranho.▼
+595|É a porta da saída. ^Está trancada, não abre.▼
+203|Uma cama com dossel...▼
+467|Já vi em filme e na TV, mas, de verdade, é a primeira vez.▼
+666|De fato, é raro.▼
+369|Eu não enxergo, então não sei os detalhes, mas...▼
+377|...deve ser uma cama de princesa, do tipo que faria a Clover feliz.▼
+286|A Clover... feliz?▼
+718|Isso mesmo.▼
+560|Com uma cama de princesa?▼
+296|Sim. ^Ficou surpreso?▼
+667|É, um pouco.▼
+251|Junpei-kun, parece que você precisa treinar mais os olhos do coração.▼
+269|Não perceber a verdadeira essência dela...▼
+218|Uma cama luxuosa, com dossel. ^Quero ir logo pra casa e dormir...▼
+375|Tenho a sensação de que aconteceu alguma coisa aqui...▼
+117|Só não lembro o quê. ^Vou continuar a busca.▼
+642|Não tem mais nada debaixo do travesseiro.▼
+271|Tirei o travesseiro do lugar. ^E então...▼
+212|É a porta do closet.▼
+220|É uma mala de couro.▼
+641|Parece que não há nada dentro.▼
+366|Dá para saber pelo peso e pelo som ao balançar.▼
+219|É uma mala de couro. ^Não tem nada dentro.▼
+670|Infelizmente, está vazia.▼
+659|Este cofre... está trancado.▼
+459|É uma tranca de disco.▼
+413|Não tem buraco de chave. Acertando os discos, deve abrir...▼
+295|Seven, você não viu nada que sirva de pista por aí?▼
+516|Não, eu não vi. ^E você, Snake?▼
+362|Também não toquei em nada do tipo.▼
+233|Um cofre...▼
+443|Um cofre, não é...?▼
+232|Um cofre... é...?▼
+596|A saída parece que destrancou...▼
+715|Mas este cofre não abriu até o fim.▼
+297|O que será que isso quer dizer...? ^O que será que tem aí dentro...?▼
+442|É um cofre com tranca de disco. ^Sem saber os números, não tem como abrir.▼
+323|Por enquanto, vou deixar o cofre pra lá e seguir em frente.▼
+639|Não tem mais nada dentro.▼
+647|Tem alguma coisa aí dentro...▼

@@ -1,0 +1,169 @@
+373|Sig|This face...|こいつは……。
+375|Aka|It's your face, Doctor Sigma Klim.|シグマ・クライム博士――あなたご自身の顔ですよ。
+376|Aka|Although to the you that's behind it now, it's your face forty-five years from now.|今のあなたの意識にとっては【45年後】のものになりますが……。
+377|Aka|Zero, the mastermind of the AB Project...|つまり、このＡＢ計画の首謀者である【ゼロ】とは――
+378|Aka|...Is you.|シグマさん――あなたのことだったのです。
+380|Sig|No! That's not possible!|ありえない！
+381|Sig|That's bullshit!|そんなのデタラメに決まってる！
+383|Aka|It's the truth.|事実です。
+384|Aka|Fighting it isn't going to do you any good.|認めてください。
+385|Aka|Please, Doctor...|博士……。
+386|Sig|I'm not a doctor!|俺は博士なんかじゃない！
+387|Aka|You will be.|これから……博士になるのです。
+388|Aka|A pioneer in the field of genetic engineering...|遺伝子工学の博士に……。
+389|Sig|You're lying!|嘘だ！
+390|Aka|No, I'm not.|嘘ではありません。
+391|Aka|You created him.|彼を作ったのもあなたです。
+392|Aka|Well, I suppose I should say you are _going_ to create him.|いえ、これから作ると言うべきでしょうか。
+393|Sig|Create...?|作る……？
+394|Aka|His name is Kyle Klim.|彼の名前は【Kyle Klim】……。
+395|Aka|Your clone.|【Sigma Klim博士】――あなたのクローンなのです。
+396|Aka|That is why he looks just like a younger version of yourself.|彼の顔が、かつてのあなたと瓜ふたつなのはそのため。
+397|Aka|Twenty-three years ago, in the biolab here in Rhizome 9, you created Kyle.|あなたは今から23年後、この施設のバイオラボで彼を――/【カイル】を生み出すことになります。
+398|Aka|Well, I suppose for you, that's still in the future.|23年後というのは、あなたの主観における時間のことですが……。
+399|Aka|When I said I was born and raised here, I was still pretending to be him.|私が先ほど、この施設で生まれ育ったと言ったのは、もちろん彼のことです。
+400|Aka|The gravity here is only one sixth of Earth's.|彼は、重力が地球の６分の１しかない環境で育ちました。
+401|Aka|If nothing was done, the reduced gravity would cause his bones to be weaker than normal human ones.|通常であれば、骨格は弱体化し、まともに発育することはできません。
+402|Aka|But you prepared for that...|そこで、博士が彼に与えたのが……
+403|Aka|You gave him that armor.|この金属製のボディスーツだったのです。
+404|Aka|Ever since he was born he's lived inside of it.|彼は幼い頃から、このスーツを身につけて暮らしてきました。
+405|Aka|It kept his muscles and bones strong.|そうすることによって、骨格や筋力が衰えていくのを防いでいたのです。
+406|Aka|He wasn't forced into it for the Nonary Game...|つまり彼は、この日のためにスーツを着たわけでも、着せられたわけでもなく、
+407|Aka|He's been wearing it every day, all his life.|常日頃から、これを身にまとっていたということです。
+408|Sig|But...|なぜだ……。
+409|Sig|Why would I—why would...future me...create a clone?|どうして未来の俺は……クローンなんか……。
+410|Aka|He was to be your...spare.|カイルはあなたのスペア――予備としての存在でした。
+411|Aka|If something happened to you before the project began, he would take your place.|計画を始める前に、万が一あなたが不慮の事故によって倒れた場合には、彼が代役を務める手はずだったのです。
+414|Aka|I mentioned before that the AB Project's A and B stood for "After" and "Before."|私は以前【ＡＢ計画】のＡは『After』の『Ａ』/Ｂは『Before』の『Ｂ』だと言いました。
+415|Aka|That isn't all they mean, though.|けれど、ＡとＢのふた文字には、実はもうひとつの意味があったのです。
+416|Aka|The A also means "Anima," and the B means "Body."|『Anima』の『Ａ』と『Body』の『Ｂ』……。
+417|Aka|"Anima" is another word for the soul, or the consciousness. "Body" is, well, exactly what it says on the tin.|『Anima』とは『魂――意識』のことで、『Body』とは言うまでもなく『肉体』のことです。
+418|Aka|The past consciousness will go into the future body, and the future consciousness will go into the past body. They...switch.|過去の『意識』を未来の『肉体』に……未来の『意識』を過去の『肉体』に……それぞれ入れ替える。
+419|Aka|That was the chief goal of the project.|それが、この計画の主要な目的でした。
+420|Sig|Wait, so the...future person goes into the...past person...?|未来の『意識』を……過去の『肉体』に？
+421|Aka|Sigma, do you remember the note you found in the garden?|シグマさん、このビオトープで発見したメモのこと、覚えていませんか？
+422|Clo|You mean...this, right?|それってもしかして……これのこと？
+423|Aka|Yes.|ええ、そうです。
+424|Aka|Ah, of course, it was _you_ who investigated the garden in this timeline.|そういえば、この歴史でビオトープを探索されたのは、四葉さんたちでしたね。
+426|Aka|Sigma, take a good look at this.|シグマさん、この図をよく見てください。
+427|Aka|It's an illustration of the time jumps your consciousness is making.|これは、あなたの意識が時間跳躍していく様子を図解したものです。
+430|Aka|"A" is where everything began.|まず【点Ａ】は、すべてが始まったあのときのことを表わしています。
+431|Aka|December 25th, 2028.|【2028年12月25日】
+432|Aka|You inhaled the white smoke in your car and lost consciousness.|あなたは車の中で白い煙を吸い込み、意識を失った。
+433|Aka|From there, you jumped to "B."|そして【点Ｂ】へ……。
+434|Aka|January 25th, 2074.|【2074年１月25日】
+435|Aka|You woke up in one of the AB Rooms in Rhizome 9.|あなたはこの施設――リゾーム９のＡＢルームで目覚めることになります。
+436|Aka|You are in your own body, but it is sixty-seven years old.|そこにあったのは、67歳になったあなたの体……。
+437|Aka|Your consciousness has jumped forty-five years into the future.|つまりあなたの意識は、およそ45年後の未来の肉体へと飛んできたということです。
+438|Aka|I believe that may explain why you didn't notice the reduced lunar gravity.|シグマさん、あなたが重力の減少に気づかなかったのは、そのせいでもあるのだと思います。
+439|Aka|The body you woke up in was much older...|あなたの肉体は老人のもの……。
+440|Aka|Normally you would have noticed that your muscles were much weaker.|意識は若いままでも、筋力は衰えている。
+441|Aka|In this case, however, the lower gravity balanced that out.|したがってそのために、この月面での重力にも、さほど違和感は覚えなかったのでしょう。
+444|Aka|Moving on...|続けます。
+445|Aka|If you continue along this line, what happens next?|さらにラインをたどっていくと、どうなるか……。
+446|Aka|You reach "C," which is January 27th, 2074.|【2074年１月27日】――【点Ｃ】へとたどりつくことになります。
+447|Aka|That is today.|要するに、今日、この日のことです。
+448|Phi|Whoa...|ん……？
+449|Phi|Wait, what do you mean?|どういうことだ……？
+450|Phi|Are you saying it's been two days since we woke up?|私たちが目覚めてから、すでに２日も経っていると……？
+451|Aka|Thirty-six hours, to be exact.|正確に言うと【36時間ほど】になるでしょうか。
+452|Aka|Have you already forgotten?|お忘れになってしまいましたか？
+453|Aka|You were all infected with Radical-6.|ラジカル６のこと。
+454|Aka|The virus slowed your brain down.|あなた方みなさんの思考速度は、そのウイルスの影響によって遅くなっています。
+455|Aka|So yes, thirty-six hours of "real" time have passed...|このため、実際には【36時間】が経過していても、
+456|Aka|But to you, it only seemed like 14 hours and 40 minutes.|体感時間としてはそのルート６分の１【14時間と40分】程度にしか感じられないのです。
+459|Aka|Now comes the important part.|さて、ここからが大事なところです。
+460|Aka|After this, your consciousness will return to the past.|この後シグマさんの意識は、約45年前の過去へとさかのぼることになります。
+461|Aka|It will re-emerge at point "D."|その場所は――【点Ｄ】
+462|Aka|April 13th, 2029.|【2029年４月13日】
+463|Aka|You will return to your younger body.|このときの肉体に、シグマさんの意識は飛び移ることになるのです。
+464|Ten|But that's the same day as the reactor explosions!|それは対消滅反応炉が爆破される日と同じではないか！
+465|Aka|Yes.|ええ、そうですね。
+466|Aka|That is why I said it will be too late.|だから私は、手遅れだと言ったのです。
+467|Aka|You will return to the past, but the events you would want to prevent will have already happened.|過去へさかのぼっても、おそらくなにもすることはできないだろうと……。
+470|Aka|The story does not end there, however.|けれど、話はこれで終わりというわけではありません。
+471|Aka|The line continues.|ラインはまだ続いているのです。
+472|Aka|After reaching point "D," you will eventually return to "B."|【点Ｄ】へとたどりついたシグマさんは、その後ふたたび【点Ｂ】へ……。
+473|Aka|But this time you won't be jumping through time, or at least not at a rate faster than normal.|ただしこのときには、時間を飛び越えるわけではありません。
+474|Aka|Your consciousness will spend forty-five years inhabiting the same body.|シグマさんの意識は、45年もの長きに渡って、肉体とともに歩み続けていくことになるのです。
+475|Aka|Until you reach point "B"...|【点Ｂ】へと至るまで……。
+478|Aka|Do you remember when "B" is, Sigma?|ところでシグマさん、この【点Ｂ】がいつのことだったか、覚えていらっしゃいますか？
+479|Sig|January 25th, 2074.|【2074年１月25日】
+480|Sig|According to what you just told us, it's 36 hours ago.|おまえの話によると、今から36時間ほど前のことだと。
+482|Aka|That was when the consciousness of the twenty-two year old Sigma jumped into the body of sixty-seven year old Sigma.|そのとき今の【22歳のシグマさんの意識】は【67歳になった肉体】の中へとすっぽりと収まった。
+483|Aka|So where did the older version of you go when you took his body?|では、それまで体の中にあったはずの【67歳の意識】は、どこへ行ってしまったのでしょうか？
+484|Sig|Point "A"...|【点Ａ】か……。
+485|Sig|December 25, 2028. The day all of this started...|【2028年12月25日】――すべてが始まったあのときの体に……。
+486|Aka|Yes.|ええ……。
+487|Aka|His consciousness will go back in time forty-five years.|その後、45年前にさかのぼった【67歳のシグマさんの意識】は【点Ｄ】へと至ることになります。
+488|Aka|For a period of time, he will inhabit your younger body.|若々しい【22歳の肉体】とともに……。
+489|Aka|While your younger consciousness is elsewhere, he will be you in the past.|通常の時間経過のとおりに、歴史を歩んでいくのです。
+490|Sig|But once that body reaches point "D," my twenty-two year old consciousness will come back from point "C"...|だが【点Ｄ】にたどりついた【その肉体】には【点Ｃ】からやってきた【22歳の俺の意識】が……。
+491|Aka|That's correct.|ええ、飛び込んでいくことになりますね。
+492|Aka|When that happens, the older version of you will be ejected from your younger body and return to your body at "C."|その結果【67歳の意識】は弾き出されて、所有者を失った【点Ｃ】の【肉体】へと戻るのです。
+493|Sig|So it's...rotating?|つまり……循環してる、と？
+494|Aka|Rotating...|循環、ですか……。
+495|Aka|I suppose you could put it that way.|まあ、そう言えないこともないですが……。
+496|Aka|But look at this illustration closely.|しかし、もう一度図をよく見てください。
+497|Aka|What if you take all these lines and untangle them?|これらをスルスルとひも解いていくと、
+498|Aka|You get one single line.|１本のラインとして結ばれていることがおわかりになっていただけるでしょう。
+499|Aka|It may look complicated, but in truth it's a single, straight path.|複雑に絡み合っているように見えて、実はただの１本道なのですよ。
+500|Aka|With one exception...|たったひとつの例外を除いて……。
+501|Sig|This line here at point "E," right?|【点Ｅ】からのびている、このラインのことだな？
+502|Aka|Exactly.|そのとおりです。
+503|Aka|Point "E" is December 31st, 2028—the day of the total eclipse.|【点Ｅ】は【2028年12月31日】――皆既月食が起こる日のことを指し示しています。
+504|Sig|The day Radical-6 got out of the test facility...|ラジカル６がシミュレーション施設から漏洩したときのことか……。
+506|Aka|By now you've likely figured it out on your own.|ここまで言えば、もうわかっていただけるかと思います。
+507|Aka|The purpose of the AB Project was to get the consciousness of the sixty-seven year old Sigma from point "B" to point "A."|【ＡＢ計画】は【67歳のシグマさんの意識】を【点Ｂ】から【点Ａ】へと飛ばすために行なわれました。
+508|Aka|If we can do that, we can change what happened forty-five years ago.|そうすることによって45年前の過去を変えようと……。
+509|Sig|So the old version of me will keep Radical-6 from getting out...|つまり【67歳になった俺の意識】が、ウイルスの漏洩を防ぐっていうのか……。
+510|Sig|...By jumping into my twenty-two year old body on New Year's Eve 2028?|【22歳の肉体】を持ちながら【2028年の大晦日】に。
+511|Aka|Yes.|そうです。
+512|Aka|That is why this line could not be interrupted.|そのためには、１本のラインのどこが途切れていてもいけませんでした。
+513|Aka|In order for the sixty-seven year old version of you to reach point "B," we first have to go through point "D."|【67歳のシグマさんの意識】が【点Ｂ】へと至るためには、その前に【点Ｄ】を経由していなければならず、
+514|Aka|In order to get to point "D," we must jump from point "C"...|【点Ｄ】へとたどりつくためには【点Ｃ】のジャンプを、
+515|Aka|And for point "C" to happen, we had to recreate everything that happened in this facility.|【点Ｃ】のそれを発生させるには、この施設で起こったすべての出来事を再現する必要がありました。
+516|Aka|That is why we have faithfully retraced history up to this point.|ですからこれまで、私たちは忠実に歴史をなぞってきたのです。
+517|Aka|So that we might save humankind from destruction...|ただ……人類を破滅の危機から救うために……。
+518|Aka|And undo the horrors of the last forty-five years...|45年前の忌まわしい過去を……変えるために……。
+521|Sig|...Tell me one thing.|なあ……ひとつだけ聞かせてくれ。
+522|Aka|What is that?|なんでしょう……？
+523|Sig|You said that point "C" is January 27th, 2074, which is today.|【点Ｃ】は【2074年１月27日】――今日この日のことだとおまえは言った。
+524|Sig|There's going to be a jump, and I'll jump to April 13th, 2029.|その地点でジャンプが発生し、
+526|Aka|Yes, that's right.|ええ、言いましたね。
+527|Sig|But...look.|しかし……見てくれ。
+528|Sig|I'm still..._old_.|この俺の無様な姿を……。
+530|Sig|When is this jump supposed to happen?|一体いつ起こるっていうんだ？
+532|Aka|Very soon.|まもなくです。
+533|Sig|Soon?|まもなく……？
+534|Aka|Yes.|はい。
+535|Sig|And what's going to trigger it?|キッカケは……？
+536|Aka|We need potential energy stored to send your consciousness into the fourth dimension.|意識を４次元へと弾き出すためには、ポテンシャルが必要です。
+537|Aka|Fortunately, we now have plenty of that.|けれどそれについてはもう十分にたまっています。
+538|Aka|Thanks, ironically, to Radical-6.|ラジカル６の影響によって……。
+539|Aka|All that remains is to launch your consciousness...|あとは意識を撃ち出すのみ……。
+540|Aka|Like a bullet from a slingshot...|スリングショットの弾丸のように……。
+541|Sig|And how do you propose to do that?|どうやって、それを……？
+542|Aka|Didn't I tell you?|言ったでしょう？
+543|Aka|A crisis.|危機を与えるのです。
+544|Aka|A moment balanced between life and death.|死に瀕するような危機を……。
+545|Aka|That can jump-start your brain.|それによって、脳の情報処理速度は限界を超えて加速されます。
+546|Sig|Uh...what do you mean?|つまり……どういうことだ？
+547|Aka|You haven't figured it out...?|わかりませんか……？
+549|Aka|I mean this.|こういう――ことですよ。
+550|Sig|Dio's knife...?|ディオの……ナイフ……。
+551|nov|No sooner were the words out of my mouth—|つぶやいた次の瞬間――！
+552|Sig|Phi!|ファイ！
+553|nov|I screamed and leapt toward them.|叫び声をあげると同時に地を蹴った。
+554|nov|Akane was already in motion, the knife diving toward Phi's chest.|ファイの眼前には、ナイフを振りかざした茜――。
+556|nov|I was almost there—!|直後――！
+559|nov|When I regained consciousness, I was on the floor.|気がつくと、俺は大地の上に横たわっていた。
+560|nov|There was a dull pain in my chest.|腹部に鈍い痛みを覚える。
+561|nov|I felt for a cut, but something was in the way.|傷口を確かめようとしたが、それはかなわなかった。
+562|nov|It took me a moment to realize that it was Akane's body, lying on top of me.|俺の上には、茜の体が覆いかぶさっていたからだ。
+563|nov|I twisted my neck to look around.|ふと、頭上に目を向けた。
+564|nov|Nearby was an old tombstone.|古ぼけた墓石が鎮座している。
+565|nov|On it was written a few words in Latin...|そこにはラテン語で、こんな言葉が刻まれていた。
+566|PRINT|Tu fui, ego eris.|Tu fui, ego eris.
+567|PRINT|What you are, I was.|私はかつてあなただった。
+568|PRINT|What I am, you will be.|あなたはいずれ……私になるだろう。

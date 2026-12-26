@@ -1,0 +1,42 @@
+0|A porta de aço, escancarada...
+1|Junpei e os outros três entraram correndo por ela.
+2|Beleza! Esta é a próxima...
+3|Seven falou, olhando ao redor.
+4|Mas, logo em seguida...
+5|Atrás deles, um estrondo metálico.
+6|A porta...!
+7|Eles se viraram. ^A porta de ferro por onde tinham entrado estava fechada.
+8|Fechou sozinha?
+9|Não vai me dizer que não dá mais pra voltar!
+10|Acho que não é o caso, mas...
+11|Junpei se agarrou à maçaneta e puxou com toda a força. Mas...
+12|Hrrrrrrrrrnnnngh!
+13|Droga! Não vai...
+14|Pelo jeito, ela trava automaticamente.
+15|Há alguma outra saída...?
+16|Tem outra porta à direita. Do lado dela, tem um leitor de cartão.
+17|Mas a luz está vermelha, então aquela também deve estar trancada.
+18|Mas ⑳f2.há⑳f0. um leitor de cartão, certo?
+19|É.
+20|Então, se acharmos o cartão-chave, talvez possamos sair daqui.
+21|É... pode ser, mas...
+22|E-Ei, calma aí!
+23|Quer dizer que a gente vai ter que sair procurando de novo?!
+24|Nesta... sala?
+25|Eles olharam de novo ao redor.
+26|A sala transbordava de todo tipo de coisa, num verdadeiro caos.
+27|Parecia que, depois de uma tempestade, um gigante tinha agarrado a sala e sacudido umas cinco ou seis vezes.
+28|Pelo jeito... é isso aí.
+29|Junpei ficou sem saber o que fazer.
+30|Aff...
+31|Sério...?
+32|Ao lado dele, Clover e Seven também estavam quase chorando.
+33|De todo modo, se não quisermos morrer, só nos resta agir.
+34|Afinal, já não temos quase tempo nenhum.
+35|Vamos, temos que achar logo o [cartão-chave].
+36|Ah, e também a [chave de Netuno].
+37|Sem ela, não poderemos seguir pelo corredor.
+38|...
+39|...
+40|...
+41|Muito bem, então vamos começar a busca!

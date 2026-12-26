@@ -1,0 +1,320 @@
+0|Sig|This...|ここは……。
+1|Phi|It looks like another warehouse.|倉庫のようだな。
+2|Sig|I guess there's one on this floor too, then.|下のＢ階にも倉庫があったってわけか。
+3|Sig|Makes sense. I guessed as much when I saw the map.|まあマップを見たときからなんとなく察しはついてたが。
+4|Sig|What's that over there...|あれはなんだ……？
+5|Phi|Probably more graffiti.|落書きだろう？
+6|Phi|There was one on floor A too, remember?|Ａ階の倉庫にもあったじゃないか。
+7|Sig|Yeah, there was, but...|ああ、確かにあったが……。
+8|Phi|Never mind that.|それよりも見ろ。
+9|Phi|There's someone else here.|向こうに誰かいる。
+10|Sig|Is that Dio?|ディオか……？
+11|Phi|Looks like it.|そのようだな。
+12|Phi|Let's go see what he's up to.|行ってみよう。
+13|Sig|What are you doing here, Dio?|ディオ、こんなところでなにしてるんだ？
+14|Dio|Oh...|別に……。
+15|Dio|Nothing.|なにも。
+16|Dio|Just going with the flow, you know? Seeing where life takes me.|ただ過ぎゆく時の流れに身を任せてるだけだ。
+17|Phi|You don't seem to have any interest in searching for Quark.|クォークを探す気はないらしいな。
+18|Dio|Why would I?|あのガキを見つけ出してどうするっていうんだ。
+19|Dio|Do we even know he's really missing? Maybe the little shit's just off having naptime somewhere.|もしかしたらどっかで、オネンネしてるだけかもしれないだろ？
+20|Dio|So I figure, let sleeping dogs lie, right? Or kids in this case, I guess.|だとしたら、文字通り寝た子を起こすような真似はしないほうがいい。
+21|Dio|If we wake him up, he might realize he's got enough BP to blow this popsicle stand and ditch us.|さもないと、自分のＢＰが目標値に達していると気づいたクォークは【９】の扉から脱出しちまうかもしれん。
+22|Dio|That happens and it's all over.|そうなったら一巻の終わりだ。
+23|Dio|We'll be stuck in here for the rest of our lives. Which probably won't be that long.|俺たちは永遠にこの建物から出られないことになる。
+24|Sig|The rest of our lives...?|永遠に……？
+25|Dio|Yeah, did I stutter?|そう、永遠にだ。
+26|Dio|Or did you just forget?|忘れたのか？
+27|Dio|Zero Jr. told us, remember?|ゼロ兎が言ってただろう？
+30|nov|Close for good, huh...|永遠に、か……。
+31|nov|I had to admit I'd kind of forgotten that detail, but if Zero Jr. had been telling the truth...|これまで強く意識することはなかったが、確かにゼロ兎の言ったことが本当だとするなら、そういうことになるのだろう。
+32|nov|We wouldn't be able to get out until we died.|俺たちは死ぬまでここを出られない……。
+33|nov|Hell, even that might not be enough. Maybe they'd just leave our corpses there to rot...|いや、死んでもここを出られないのかもしれない。
+34|nov|My stomach did a little flip.|あらためてそのことを認識し、俺は足元から干上がっていくような感覚をおぼえた。
+35|Dio|So?|で？
+36|Dio|What are you guys here for?|おまえらはなにしに来たんだよ？
+37|Dio|Did you bring Phi here so I can kill her?|ファイのほうは、俺に殺されに来たのか？
+38|Phi|What?|なんだと……？
+39|Dio|Oh, really? You already forgotten your little stunt earlier?|さっきの俺に対する背信行為、忘れたわけじゃなかろう。
+40|Dio|We're damn lucky K chose "ally."|間抜けなＫが【協力】を選んでくれたからいいものの……
+41|Dio|If he hadn't, you'd be hanging from that crane right now.|もしそうならなかったら、今頃おまえの体はあのクレーンにぶら下がってるところだったぜ。
+42|Phi|Hmph.|ふんっ。
+43|Phi|Sounds like you're getting a little desperate.|追いつめられてやけになってるのか？
+44|Phi|Word of advice, Dio.|ディオ。
+45|Phi|That's not a smart attitude to have here.|このゲームでそういう言動をするのは、あまり賢明ではないと思うぞ？
+46|Phi|All you'll do is make sure that whoever plays against you in the AB Game won't pick "ally."|ＡＢゲームでおまえの対戦相手になった者は絶対に【協力】を選ぼうとは思わないだろうからな。
+47|Dio|You talk as if I give a fuck.|別にかまわんさ。
+48|Dio|I already know I won't be up against you two.|少なくとも、おまえらが次回の対戦相手にならないことは、もうわかってるわけだし……。
+49|Sig|Why not?|なんでだ……？
+50|Dio|K and I are the yellow pair.|俺のバングルはＫと同じ【黄色】の【ペア】なんだよ。
+51|Dio|You guys are the magenta pair, right?|おまえらは【紫色】の【ペア】だろ？
+52|Dio|Two pairs can't go through the same Chromatic Door.|ＣＤの第２扉を開くのに【ペア】同士が組むことはありえない。
+53|Dio|Simple enough for you?|だからだよ。
+54|Phi|How do you know our colors?|どうしてＫや、私たちの色を知ってる……？
+55|Dio|K told me.|Ｋから聞いたんだよ。
+56|Dio|He was here a while ago.|さっきここにやって来てな。
+57|Dio|Speaking of which...|そのときに……。
+58|Dio|Tenmyouji and Clover were here too.|ちなみに天明寺や四葉とも会ったぜ？
+59|Dio|Guess everybody misses my company.|奴らもここに来たんだ。
+60|Dio|Anyway, that's how I know what everyone's colors are.|だからふたりのバングルの表示色も知ってる。
+61|Sig|Was K by himself?|Ｋはひとりだけだったのか？
+62|Dio|Yeah.|ああ。
+63|Phi|What about Luna?|ルナは？
+64|Dio|Luna?|ルナ？
+65|Dio|Haven't seen her.|ルナなんて見かけちゃいないが？
+68|Sig|I see...|そうか……。
+69|Dio|Anyway, K and I won't be pairing with you two.|とにかく、俺とＫのペアが次に組む相手は、おまえらじゃない。
+70|Dio|We'll be taking the blue solo.|【青のソロバン】の奴だ。
+71|Sig|That's...that's Alice's bracelet.|【青のソロバン】――アリスのバングルか……。
+72|Sig|But...how did you know that?|だが、なんでわかるんだよ……？
+73|Dio|Oh come on. Are you really that thick?|おいおい、まだ気づいてなかったのか？
+74|Dio|Look at the doors in front of you.|おまえらの目の前にあるこの発光した扉――。
+75|Dio|These are the next Chromatic Doors.|こいつが次のＣＤなんだよ。
+76|Sig|So the next color is...white?|じゃあ、次の扉の色は【白】ってことか？
+77|Dio|Bingo!|ああ。
+78|Dio|See that thing next to the door there? Looks familiar, doesn't it?|見覚えのある装置がわきについてるだろ？
+79|Dio|Yes, yes it does.|間違いないと思うぜ？
+80|Phi|I get it.|なるほどな。
+81|Phi|You and K are both yellow...|おまえとＫの表示色は【黄色】……。
+82|Phi|You can get yellow by adding red and green together. If you add blue to that...|【黄色】は【赤】と【緑】の合成色だから、それに【青】を加えれば……。
+83|Sig|It becomes white.|【白】になるってわけか。
+84|Dio|Exactly.|そういうことだ。
+85|Sig|You get magenta by adding red and blue together, and then adding green to that gives you white...|じゃあ【紫色】の俺とファイは【緑のソロバン】――ルナと組むことになるな。
+86|Sig|So that means Phi and I would need to pair up with the green solo, which is...Luna.|【紫色】は【赤】と【青】の合成色だから、それに【緑】を加えて【白】に……。
+87|Phi|Right.|ああ、そうだな。
+88|Sig|That means the other three would be in the same team as before.|すると、残りの１チームはさっきと同じ組み合わせになるのか。
+89|Sig|Tenmyouji, Clover, and Quark.|天明寺、四葉、クォーク……。
+90|Sig|We know that Tenmyouji's a red solo and Clover is a cyan pair, so...|天明寺は【赤のソロバン】で、四葉は【水色のペアバン】であることがわかってるから……。
+91|Phi|The only one left is the other cyan pair, so we can assume that's what Quark is.|足りないもうひとりの【水ペア】が、おそらくクォークだろう。
+92|Sig|Could there be any other combinations?|これ以外の組み合わせは……？
+93|Phi|No.|ないな。
+94|Phi|There's only one option this time.|チームはもう確定してる。
+95|Dio|All we've gotta do now is wait for these white doors to open.|あとは、ここにある【白の第１扉】が開く時間を、ただひたすら待つだけってわけだ。
+96|Sig|We've only got five minutes left before it's time to meet up with everybody else.|おいファイ、集合の時間まであと５分しかないぞ。
+97|Sig|We should get back to floor A...|Ａ階の倉庫に戻らないと……。
+98|Dio|Sorry, but I'm gonna stay here.|悪いが、俺はここで待たせてもらうぜ？
+99|Dio|Moving around so much is a pain in the ass.|いちいち上に行ったり、下に行ったりすんのは、かったるいからな。
+100|Sig|Nobody invited you.|誰も誘っちゃいないよ。
+101|Sig|C'mon Phi.|……行くぞ、ファイ！
+102|Phi|Right.|ああ。
+103|Phi|On my way.|行こう。
+106|Sig|Huh?|ん？
+107|Sig|Something up?|どうしたんだ？
+108|Sig|Why'd you just stop?|突然立ち止まったりして……。
+109|Phi|Well...|いや、ちょっとな……。
+110|Phi|You see that clock over there? The one that looks like the sun.|そこに太陽の形をした時計があるだろう？
+112|Phi|It reminded me of something we saw earlier.|それを見たら、さっきのことを思い出したんだ。
+113|Sig|What do you mean?|さっきのこと……？
+114|Phi|Remember the graffiti on floor B?|Ｂ階の倉庫にあった……あの落書きのことだよ。
+115|Phi|Do you remember what it said?|覚えてないか？
+116|Sig|Uh...|えーと……確か……。
+117|Sig|"Memento mori"...right?|【MEMENTO MORI, IF THE NINTH LION ATE THE SUN.】……だったかな。
+118|Phi|Do you know what that means?|意味はわかるか？
+119|Sig|It's Latin for something like..."be aware of death," or "remember death"...|【MEMENTO MORI（メメント・モリ）】はラテン語で【死を記憶せよ】【死を思い出せ】って意味だったはず。
+120|Sig|I think it's usually used to mean "We're all going to die someday, so don't forget about your own mortality."|『我々はいつか必ず死ぬ。
+123|Phi|What about the other part?|後半のほうは？
+124|Sig|Well, I mean, that's pretty straightforward, right?|そのまんまの意味だろう。
+125|Sig|"If the ninth lion ate the sun." I mean, yeah, it's kind of nonsense, but—|【もしも第９の獅子が太陽を食べたら】……だ。
+126|Sig|Oooooh. I get it.|ああ、なるほど。
+127|Sig|That's what the clock made you think of, right? The sun in that sentence.|だから太陽の時計を見て、思い出したんだな？
+128|Phi|Yeah.|うむ。
+129|Phi|Did you notice anything...strange about that graffiti?|ところで……あの文章を見て、なにか気づいたことはなかったか？
+130|Sig|Apart from the fact that it made no sense?|気づいたこと？
+131|Sig|Not really...|いや、特にないが……。
+132|Phi|Heh... Wrong answer.|ふっ、まだまだだな、シグマくん。
+133|Phi|Maybe you're not the eagle eye I thought you were.|観察力が足りないんじゃないか？
+135|Phi|I guess I have to do _everything_.|教えてやろう。
+136|Phi|Part of it was spelled wrong.|実はな、あの文章にはスペルミスがあったんだよ。
+137|Phi|Specifically, they spelled "ninth" wrong.|【ナインス】のつづりが間違っていた。
+138|Phi|It should be N, I, N, T, H, but the graffiti had N, I, N, E, T, H.|【N・I・N・T・H】ではなく【N・I・N・E・T・H】と表記されていたんだ。
+139|Sig|Oh...|ああ……。
+140|Sig|Yeah, I guess you're right.|言われてみれば、確かにそうだったかも……。
+141|Sig|They just put an extra "e" in there?|【TH】の前の【E】が余計だったんだな？
+142|Phi|Exactly.|そうだ。
+143|Sig|That's kind of a bonehead mistake...|どうしてそんな単純なスペルミスをしたんだろう？
+144|Sig|Do you think it was, like, a kid who wrote it?|書いたのは小学生か？
+145|Phi|Maybe it wasn't a mistake at all.|あるいは、単なるスペルミスではなかったのかもしれん。
+146|Sig|I'm not following.|というと……？
+147|Phi|Maybe Zero put that "e" in there on purpose.|意図的に【E】を加えたということだ。
+148|Sig|But...why?|なぜ……？
+149|Phi|Maybe because he didn't have enough letters otherwise?|足りなかったから……かな？
+150|Sig|Uh...what?|足りなかったから……？？？
+155|Phi|Anyway, if Zero wrote that graffiti, then it's got to be significant.|とにかく、あの文章を書いたのがゼロだとするなら、なにか重要な意味が込められているのは間違いないだろう。
+156|Sig|"Remember death.|【死を思い出せ。
+157|Sig|If the ninth lion ate the sun."^¶ Huh...|もしも第９の獅子が太陽を食べたら】/か……。
+160|Phi|...Shit.|おい、シグマ。
+161|Phi|Hey.|まずいぞ。
+162|Phi|It's already 2 minutes past time.|約束の時間をもう２分も過ぎてる。
+163|Phi|We should get moving.|急ごう。
+164|Sig|Right.|了解だ。
+165|Sig|Huh?|あれ？
+166|Sig|K and Luna aren't here...|まだ来てないのか、Ｋとルナ……。
+167|Phi|Astute observation.|ああ、そうらしいな。
+168|Sig|What should we do?|どうする？
+169|Phi|What do you mean, what should we do? All we _can_ do is wait.|どうするって、待つしかないだろう。
+170|Phi|We don't want to end up missing each other by accident.|行き違いになったら面倒だしな。
+171|Sig|Yeah...|そうか……。
+172|Sig|Guess you've got a point.|そうだな。
+173|Sig|H-Hey! Where are you going?|っておい、どこ行くんだよ？
+174|Phi|I just want to check something really quick.|待ってるあいだに、調べておきたいことがある。
+175|Sig|Check _what_?|調べて……おきたいこと？
+177|Phi|The last time we saw Alice alive, she was right here.|生前のアリスを最後に見かけた場所だ。
+178|Phi|Remember?|覚えてるだろう？
+179|Phi|She was kneeling down, looking at something on the ground.|アリスはあのとき、ここに屈み込んでなにかをじっと見ていた。
+180|Sig|Yeah...|ああ、確かに……。
+181|Sig|What do you think she was looking at?|なにを見てたんだろうな。
+183|Sig|Huh...?|ん……？
+184|Phi|Find something?|どうした？
+185|Sig|Isn't this...blood?|これって……血痕じゃないか？
+186|Phi|Ah hah! Nice work there, Sigma!|おお、でかしたぞ、シグマ！
+187|Sig|I don't need you to pat me on the back.|褒めんなよ。
+188|Sig|It makes me feel stupid or something.|おまえのほうが立場が上みたいじゃないか。
+189|Phi|The truth hurts.|事実、上なんだから仕方がない。
+191|Phi|Hmm...|うーむ……。
+192|Phi|So...|血痕……。
+193|Phi|Blood, huh...|血痕か……。
+198|Phi|Oh my God...|まさか……。
+199|nov|Phi suddenly looked up at the ceiling.|ひと言つぶやいて、ファイは天井を仰ぎ見た。
+200|nov|I followed her gaze, and found myself looking up at a metal crane.|俺も釣られて視線を上に向ける。
+202|nov|It was the kind you might see in a shipyard; the sort that moves along a metal track, and has a claw to grab and lift cargo containers.|レールに沿ってスライドするタイプのもので、可動部分の先端には貨物を両側から挟み込むためのツメがついていた。
+203|Sig|So... What's the deal with the crane?|あのクレーンが……どうかしたのか？
+204|Sig|Wha—?!|っておい……！
+205|Sig|Damn...gone again.|またいなくなってるし……。
+206|Sig|Stop running around!|なにも言わずに勝手に移動すんなって！
+207|Sig|Just tell me what you found!|今度はなんだ？
+208|Phi|I noticed something.|気づいたんだよ。
+209|Sig|Oh yeah? And what, pray tell, was that?|なにに？
+210|Phi|The same thing Clover and Alice noticed.|『四葉が気づいたアリスが気づいたこと』に。
+211|Sig|That's...arg.|ややこしいな……。
+212|Sig|Can't you just _tell me_?|なんだよ、それは……。
+213|Phi|Look at the number six AB Room.|あの６つのＡＢルーム。
+214|Phi|The side that's facing the wall has blood on it.|一番右端の壁際には血痕が残されていた。
+215|Phi|What's the first thing you think of when you hear "blood"?|血痕と言って、真っ先に思いつくものはなんだ？
+216|Sig|...Vampires?|人生の墓場か？
+217|Phi|Yeah, this whole thing kind of sucks, right?|男性にとってはな。
+218|Phi|Come on!|ってふざけてるのか？
+219|Phi|This is no time to be screwing around.|そっちの結婚ではない。
+221|Phi|I'm talking about this thing.|これだよ。
+222|Phi|The handkerchief Alice had.|アリスが所持していたハンカチだ。
+223|Phi|There's some blood on it that we assumed belonged to the old lady.|老婆のものと思われる血痕が、ここには付着している。
+224|Phi|Consider this for a moment...|さて、ここでひとつの仮説を立ててみよう。
+225|Phi|Let's say this thing was on the floor next to the rightmost AB Room.|ＡＢルームの右端に、このハンカチが落ちていたとする。
+226|Phi|We'll assume that the blood on the side facing the wall came from this handkerchief.|壁際に残されていた血痕は、このハンカチから滲み出たものだと考えてみるんだ。
+227|Phi|Okay, then what?|するとどうなる？
+228|Sig|Alice was looking at the handkerchief...|アリスがあのときじっと見ていたものは、そのハンカチだった、と……？
+230|Phi|What do you think was going through her mind?|だとすると、そのときアリスはなにを思っただろう？
+231|Sig|"Why is there a bloodstained handkerchief here?"|『どうしてこんなところに血のついたハンカチが？』
+232|Sig|...Or something along those lines.|……たぶんそう思ったんじゃないか？
+233|Phi|And...?|で……？
+234|Sig|"Did this belong to the old woman?|『これは老婆の血だろうか？
+235|Sig|It must have."|きっとそうに違いない』
+237|Sig|"But if it did...then who put it here?"|『誰がこんなところに置いたんだろう……』
+238|Sig|Or...wait... Maybe someone just dropped it. Or they could have thrown it here...|いや……落としたのかもしれないし、捨てたのかもしれないが……。
+240|Sig|You want more?|まだ続くのかよ。
+241|Phi|You're almost there.|もう一歩だ。
+242|Sig|Hmmm.|うーん……。
+243|Sig|"How long has this handkerchief been here?"|『そもそもこのハンカチは、一体いつからここにあったんだろう？』
+244|Sig|Something like that?|……そう考えたかもしれないな。
+245|Phi|Yes! Exactly!|そこだ！
+246|Phi|So how long do you think it was here?|いつからだと思う？
+247|Sig|Well, I imagine it wasn't here from the start...|最初に見たときにはなかったはずだから……。
+248|Phi|Wait.|待て。
+249|Phi|When's "the start"?|最初というのはいつのことだ？
+250|Sig|You know, when we started.|最初は最初だよ。
+251|Sig|When you and I escaped from the AB Room through the hatch on the roof.|俺とファイがＡＢルームのハッチを開いて抜け出してきたときのことだ。
+252|Sig|The first thing we did after we got out and met everyone except for Clover and K was go look at the number nine door.|あのとき俺たちは、真っ先にこの【９】の扉の前へと駆け寄り、Ｋと四葉を除いた他の５人と出会ったんだ。
+253|Sig|We spent a lot of time examining the AB Rooms too.|そこで何度も俺はＡＢルームのほうを見ている。
+254|Sig|Yeah, I know we looked at this from this exact angle.|そう、ちょうどこの角度からな。
+256|Sig|I'm pretty sure there wasn't any handkerchief there then...|あのとき右端のＡＢルームの壁際に、ハンカチなんてもんは……。
+257|Sig|There wasn't...|ハンカチなんて……もんは……。
+260|Sig|W-Wait.|あ……あれ？
+261|Phi|Heh.|ふっ。
+262|Phi|Finally figured it out, huh?|どうやらやっと気づいたようだな。
+263|Sig|No way...|そんな……。
+264|Sig|The AB Room _moved_?!|ＡＢルームが移動してる！？
+266|Sig|Was it that crane?|あのクレーンを使って移動したのか！？
+267|Phi|Probably.|たぶんな。
+268|Phi|They moved the rightmost one all the way to the left...|一番右端のＡＢルームを一番左端へ……。
+269|Phi|So...what was in the leftmost AB Room?|ところで……左端のＡＢルームと言えば、なにがあった場所だ？
+270|Sig|The body of the old woman...|老婆の死体か……。
+271|Phi|And who was trapped in there when the Nonary Game started?|そこに最初に閉じ込められていたのは誰だ？
+272|Sig|Well, it would have been the AB Room on the right at first, so...|もともとは右端にあったはずのＡＢルームだから……。
+273|Sig|...Luna.|ルナ……。
+276|nov|For the third time, Phi walked off without saying anything.|ファイはみたび、なにも告げずに歩き出した。
+277|nov|My body felt like lead, but I forced myself to follow her.|俺は凝り固まった体を無理やり動かして彼女のあとを追った。
+279|nov|She stopped in front of the graffiti that began "Two milkmen..."|そこは【TWO MILKMEN……】で始まる例の落書きが記された場所だった。
+280|Phi|What do you think this is?|これ……なんだと思う？
+281|Sig|Well... I thought it was just paint from the graffiti at first, but...I'm guessing you don't think so.|落書きに使われた塗料がぶち撒かれた跡……だとばかり思っていたが、きっと違うんだろうな。
+282|Sig|Is that more of the old woman's blood?|こいつも老婆の血だっていうのか？
+283|Phi|Seems like it.|おそらく。
+284|Sig|So Luna would have killed her here, then taken her to the rightmost AB Room.|つまりルナは、老婆をここで殺害し、自分がいた右端のＡＢルームに運び込んだってわけか。
+285|Sig|After that, she would have moved the room with the body in it so that no one would suspect her...|そしてそのあと、自分が疑われないようにするために、ＡＢルームを移動したと……。
+286|Sig|That would mean the first person to get out was Luna, not Alice...|だとすると、最初にＡＢルームから出て来たのは、アリスじゃなくて、ルナだったことになるが……。
+290|Sig|So what about that handkerchief?|なあ、あの血のついたハンカチは……？
+291|Phi|This thing?|これのことだな。
+292|Phi|Here, look.|ここをよく見てくれ。
+293|Phi|You see this line?|直線的な跡があるだろう？
+294|Phi|It's possible that line is from whatever the weapon was, which means this might have been wrapped around whatever was used to kill the old woman.|これが犯行に使われた凶器の痕跡だとするなら、このハンカチはそれをくるんでいたという可能性もある。
+295|Phi|So maybe Luna wrapped the weapon with this handkerchief...|ルナはその凶器をこのハンカチで包み、
+296|Phi|And then threw it between the rightmost room and the one next to it.|右端のＡＢルームと、そのひとつ隣のＡＢルームのあいだに隠したのではないだろうか。
+298|Phi|Then when the room was moved, it came out.|ところが部屋を移動したことによって、そのハンカチは表にさらされることになってしまったわけだ。
+300|Sig|That means Alice picked up the weapon along with the handkerchief...|それじゃあアリスは、ハンカチと一緒に凶器も拾ってたってことか……。
+301|Phi|Seems pretty likely.|その可能性は高いだろう。
+304|Phi|This is all just speculation, understand?|繰り返しになるが、これまで話してきたことはすべて可能性の話だぞ？
+305|Phi|There are a whole lot of things we still don't know.|今の推測だけでは、説明できないことが多すぎるしな。
+306|Sig|Yeah. It's a mystery all right.|ああ、まだまだ謎だらけだな。
+307|Sig|For example...|ルナはどうして、いったんＡＢルームを出てから、外で老婆を殺害し、
+308|Sig|Why would Luna leave the AB Room, murder the old woman, and then carry the body back and hide it in the same room?|その死体を担いでふたたび同じ部屋へと舞い戻ったのか。
+309|Sig|I guess it's possible she just wanted to hide the body...|死体を隠すためか……？
+311|Sig|But we still don't have any idea why she would have wanted to kill her in the first place.|なんで老婆を殺さなければならなかったのかは、まったく理解できない。
+313|Sig|It's also worth noting that Zero Jr. seems to have let all this slide.|ゼロ兎が、この件について完全にスルーしていた点も気になる。
+314|Sig|He's supposed to be making sure the game goes according to plan, but...|ゲームを計画通りに遂行するのが奴の役目のはずなのに、
+315|Sig|So far there have been two murders and he hasn't done anything about either of them.|どうして奴は、何事もなかったかのように振る舞っていたのか……。
+316|Sig|Do you think that means Luna is Zero Sr.?|ルナがゼロボスだからか……？
+317|Sig|Even if she was, though, I'm not sure why she killed the old woman.|しかし、もしも仮にそうだとしても、やっぱり老婆を殺した理由は相変わらず謎のままだ。
+318|Sig|It's possible that she was some kind of intruder who wasn't supposed to be here, but...|老婆は侵入者で、邪魔な存在で、だから排除したとも考えられるが、
+319|Sig|If Luna's Zero Sr., couldn't she have found a better place to hide the body?|ならば他に死体の隠し場所はなかったのかと問いたい。
+320|Sig|She'd have access to the entire facility.|ゼロボスはこの施設の構造について、完璧に把握してるはずだからな。
+322|Sig|That's not all, either.|まだあるぞ。
+323|Sig|Let's say Luna moved the AB Room to divert suspicion away from herself.|仮にＡＢルームを移動したのがルナで、その目的は自分が疑われないようにするためのものだったとしよう。
+324|Sig|If that's the case, why did she leave the handkerchief and the weapon there?|もしもそうだったとしたら、どうしてルナは、右端のＡＢルームを移動したときに、
+325|Sig|She had to have known they'd be discovered after she moved the room.|凶器をくるんだハンカチをその場に残したままにしたんだろう？
+326|Sig|Besides, when and how did she operate that crane?|というか……そもそもルナは、一体いつ、どうやって、あのクレーンを操ったんだ？
+327|Sig|Luna was with us since we first got out of the AB Rooms all the way till when we found the old lady's body.|最初にこの倉庫を出てから老婆の死体を発見するまで、ルナはずっと俺たちのそばにいたじゃないか。
+328|Sig|You, me, and her went through the magenta door and investigated the lounge.|俺、ファイ、ルナの３人は【紫色の扉】を抜け、ラウンジを探索し、
+329|Sig|Then we went down to floor B together, and came back to the warehouse.|みんなと一緒にＢ階に下りてから、すぐにこの倉庫へと戻ってきた。
+330|Sig|By then the room must have been moved...|そのときにはすでに、ＡＢルームの移動は行われていたはずで……。
+331|Sig|...Of course!|ああ、そうだ……！
+332|Sig|Ha! Why didn't I see that sooner?!|そうだよ……！
+333|Sig|Luna has an alibi! She couldn't have moved the AB Room!|ＡＢルームの移動に関しては、ルナにはれっきとしたアリバイがあるじゃないか！
+334|Sig|_We're_ her alibi!|その証人は他ならぬ――俺たち自身だ！
+337|Phi|Interesting...|なるほど……。
+338|Phi|I have to admit, you've got a point.|言われてみれば、確かにそうだな。
+339|Sig|Wait, what...?|え……？
+340|Sig|You didn't even put up a fight...|あっさりと認めちゃうんだな……。
+341|Phi|You're going to make me repeat myself.|何度も言わせるな。
+342|Phi|I never said Luna was the killer.|私はルナが犯人だと断定した覚えはないぞ？
+344|Phi|Still, I have a feeling Alice thought she was.|だがいずれにせよ、アリスはそう考えたんだと思う。
+345|Phi|Which would mean that Clover probably does too...|そしておそらく四葉も……。
+346|Sig|Oh... You mean that stuff she said about what she noticed?|例の……『四葉が気づいたアリスが気づいたこと』ってやつだな？
+347|Phi|Right.|そうだ。
+348|Sig|Hey...Phi?|なあファイ……。
+349|Phi|Hm?|ん……？
+350|Sig|I'm starting to get a really bad feeling about this.|なんだか嫌な予感が……しないか……？
+351|Sig|We were supposed to meet the others 20 minutes ago, but...there's no one here.|約束の時間……もう20分も過ぎてるぞ……？
+352|Phi|You're right...|そうだな……。
+357|K|Sigma...|シグマさん……。
+358|K|Phi...|ファイさん……。
+359|K|There you are.|来ていたのですね。
+360|Sig|K...|Ｋ……。
+361|K|I'm sorry.|すみません……。
+362|K|I have some bad news.|残念なお知らせがあります……。
+363|K|Luna...|ルナさんが……。
+364|K|Luna is dead.|ルナさんが……亡くなりました……。
+365|K|She's in room 2 in the crew quarters.|キャビンの２号室……。
+366|K|The same room where Alice was murdered.|アリスさんが殺されたのと同じ部屋です。
+367|nov|This was the third time I'd touched a body and felt cold skin.|もう３度目になる。
+369|nov|I'd thought it might get easier, but it had only gotten worse.|だが何度繰り返そうとも、その感触に慣れることはなかった。
+370|nov|I didn't think I'd ever get used to it, but I didn't want to.|慣れることはなかったし、慣れたくもなかった。
+371|nov|My hands began to shake, and I tried to steady them as I pressed a pair of fingers to her neck to check for a pulse.|俺の手の平はじっとりと汗ばんでいた。
+373|nov|Nothing, of course.|その指先に伝わってきたのは、まごうかたなき骸（むくろ）の感触だった。

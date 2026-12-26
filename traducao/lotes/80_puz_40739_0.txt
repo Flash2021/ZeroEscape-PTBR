@@ -1,0 +1,330 @@
+508|HERO|Okay. ^Put the 2-prong plug onto the head of this power cable...▼|よしっ。^この電源ケーブルの先に、ふた又プラグを嵌めて、と・・。▼
+316|八代|Ethanol... I wonder if this is for antisepsis.▼|エタノールね・・消毒用かしら。▼
+497|八代|Oh, it says anhydrous ethanol.▼|あら、無水エタノールって書いてあるわ。▼
+264|淳平|Anhydrous? ^Is that different from the regular ethanol?▼|無水？　^普通のエタノールと違うのか？▼
+294|八代|Come on, that's common knowledge. Anhydrous ethanol is a powerful cleaner--it can even erase marks left by a permanent marker.▼|生活の知恵よ、無水エタノールって油性ペンの落書きとか消せるんだから。▼
+305|八代|Did you know that ethanol is used in some alcoholic drinks?▼|知ってた？　^エタノールってお酒のアルコール成分のことなのよ。▼
+542|淳平|So does that mean you can use booze to clean up marker graffiti?▼|酒ってことは、さっき言ってた油性ペンの落書きも酒で消せるのか？▼
+679|八代|Well, I don't know about that. ^I'd rather drink it than use it to clean.▼|知らないわよ。^それに、お酒をそんなことに使うぐらいなら飲むわ。▼
+659|淳平|Uh...don't drink that...▼|それ・・飲むなよな。▼
+441|八代|I'm not gonna drink it!▼|飲まないわよ！▼
+228|HERO|A bottle of anhydrous ethanol. ^Apparently, it can erase the marks of a permanent marker.▼|無水エタノールのビンだ。^油性ペンの落書きが落とせるようだ。▼
+703|淳平|What key is this?▼|なんの鍵だろう・・？▼
+332|八代|From the shape of it, I'd say it's not for a door.▼|形状からいって、ドアに使うものではなさそうね。▼
+523|八代|Probably...some sort of device...▼|たぶん・・何かの装置の・・。▼
+150|八代|...Oh!▼|――あっ！！▼
+702|淳平|What is it?▼|どうしたんだ・・？▼
+397|八代|I wonder... Do you think maybe this is the activation key for that thing?▼|それ・・もしかしたら、あの装置の起動キーじゃないかしら！？▼
+563|淳平|The activation key...?▼|起動キー・・？▼
+730|八代|Yes, it has to be! ^I feel good about this!▼|そうよ！　^きっとそうだわ！▼
+415|HERO|It looks like it's a key to activate...something.▼|どうやら何かの装置を起動させるための鍵のようだ。▼
+648|八代|This's the 2-prong plug that we can use to convert the power cable from a 3-pronged cable into a 2-pronged one.▼|電源ケーブルの先端を、ふた又にするプラグね。▼
+630|HERO|This is the adapter that makes the 3-pronged cable into a 2-pronged one.▼|先端が３つに分かれている電源ケーブルを、ふた又にするプラグだ。▼
+413|八代|It fits perfectly.▼|ぴったり嵌まったわね。▼
+645|八代|This should be just what we need.▼|これを使えば、あれが起動できるんじゃない？▼
+635|HERO|This is the power cable with the 2-prong plug attached to it. ^This should do the trick...▼|ふた又プラグを嵌めた電源ケーブルだ。^これであれが起動できると思う。▼
+234|HERO|A power cable with 3 prongs.▼|三つ又の電源ケーブルだ。▼
+629|八代|This is definitely a power cable.▼|どこからどう見ても電源ケーブルよね。▼
+306|八代|Do you remember if we ran into anything that ⑳f1.didn't have power⑳f0.?▼|どこかに何か『電力が供給されてないもの』ってなかったっけ？▼
+235|HERO|A power cable. ^Maybe I can plug it into something...▼|電源ケーブルだ。^これを繋げられそうなものは・・。▼
+309|四葉|Don't do that, Junpei! We've gotta get out of here!▼|そんなもの見ていないで早く逃げようよ、淳平！▼
+709|八代|What're you doing Junpei!? ^We need to save Clover!▼|何してるの淳平くん！　^早く四葉を助けないと！▼
+487|HERO|Now is not the time for looking at handrails!▼|手すりなんか見ている場合ではない！▼
+237|淳平|A silver handrail.▼|銀色の手すりだな。▼
+414|HERO|It looks like a regular handrail.▼|ただの手すりのようだ。▼
+422|HERO|It's a mannequin the size of a human being. It's on fire.▼|窓の向こうには、業火に包まれた人形が・・。▼
+242|HERO|A window made of really thick glass. ^I don't even think a bullet could break it.▼|分厚い窓ガラスだ。^弾丸でも撃ち抜けそうもない。▼
+241|HERO|A window made of really thick glass. ^Doesn't matter what I hit it with. It might as well be made of steel.▼|分厚い窓ガラス。^叩いてもびくともしない。▼
+601|HERO|There is a double door in the back of the room.▼|部屋の奥に両開きの扉が見える。▼
+285|淳平|Clover! ^Isn't that back door open!?▼|おい四葉！！　^奥の扉は開かないのか！？▼
+136|四葉|*Cough* ^*Cough*▼|ゲホゲホッ・・！　^ゴホゴホッ・・！▼
+436|四葉|I'll try!▼|やってみる・・！▼
+283|HERO|Clover stumbled toward the door, coughing violently.▼|けれど・・・。▼
+481|四葉|No, it's not working! ^It won't move at all!▼|ダメみたい！！　^１ミリも動かないよ！！▼
+446|四葉|Junpei! ^Help me! Get me out of here!▼|淳平！！　^早く助けて！！▼
+604|HERO|There's a double door in the back. ^It seems to be locked and, unsurprisingly, won't open.▼|部屋の奥に両開きの扉が見える。^ロックがかかっていて開かないようだ。▼
+288|淳平|Clover, there's a door in the back, isn't there?!▼|四葉、奥に扉があるぞ！？▼
+666|四葉|Wait right there! ^I'll take a look!▼|待ってて！　^調べてみる！▼
+154|HERO|...▼|・・・・・・。▼
+495|四葉|Oh noooo, it's locked... ^I can't get it to move...▼|ダメ、ロックがかかってるみたい・・。^全然開かないよ・・。▼
+711|四葉|What're you doing, Junpei!? ^It's dangerous over there!▼|何やってるのよ淳平！　^そっちは危険だって！▼
+299|淳平|Damn! ^The gate's still shut!▼|ダメだ！　^鉄格子は降りたままだ！▼
+280|HERO|Clover is in trouble on the other side of the gate. ^We gotta save her, now!▼|鉄格子の先で四葉が苦しんでいる。^早く助け出さなければ！▼
+345|四葉|Hey! ^Why're you holding onto the handrail like that?▼|ちょっと！　^手すりにしがみついて何してるの！▼
+268|四葉|Are you scared?▼|もしかして、おびえてるわけ！？▼
+614|HERO|There's no point to holding onto the handrail. ^Nobody's gonne save us.▼|手すりにしがみついても無駄だ。^誰も助けてはくれない。▼
+700|八代|What are you doing, Junpei!?▼|何してるのよ、淳平くん！▼
+734|八代|You can't save Clover by pulling on that handrail!▼|手すりを引っぱったって、四葉は助けられないわ！▼
+330|HERO|Forget about the handrail! ^We have to save Clover!▼|手すりなんかどうでもいい！　^早く四葉を助けないと！▼
+426|淳平|It's a silver handrail.▼|銀色の手すりだな。▼
+538|HERO|Seems like a regular, run-of-the-mill handrail.▼|ただの手すりのようだ。▼
+609|HERO|There's a mannequin on fire on the other side of the window.▼|窓ガラスの向こう・・炎に包まれた人形が見える。▼
+588|HERO|The skin is already melting and dripping off. I can see some of its metal bones...▼|ドロドロと表皮が溶け落ち、一部、金属の骨格が剥き出しに・・。▼
+710|四葉|What're you doing, Junpei! ^Let's just get out of here!▼|何してるの、淳平！　^早く逃げようよ！▼
+282|HERO|Clover is on the other side of this gate. She's in pretty bad shape.▼|窓ガラスの向こう側で、四葉が苦しんでいる。▼
+701|八代|What are you doing, Junpei?! ^You need to save Clover, now!▼|何してるの、淳平くん！　^早く四葉を助けないと！▼
+281|HERO|Clover is in trouble. ^I've gotta help her!▼|窓ガラスの向こう側で、四葉が苦しんでいる。^早く助けなければ！▼
+699|四葉|What are you doing Junpei!? ^Not that way!▼|何やってんのよ、淳平！　^そっちじゃないでしょ！▼
+267|四葉|Are you an idiot?!▼|あんたバカじゃないの！？▼
+561|四葉|That's the laboratory! ^Y'know, the room full of FIRE!? ^You wanna burn to death?!▼|そっちは実験室！　^火災の発生した部屋！　^焼け死にたいの！？▼
+340|四葉|Heeeeeeeey! Knock that off!▼|だぁーかぁーらぁー！▼
+727|淳平|Yeah, yeah, I know...▼|わかってるって。▼
+380|淳平|I just feel kinda bad for leaving Science Boy in there to die...▼|ただ、実験くんを助けてやらないと、かわいそうかなぁと思って。▼
+696|四葉|Whaaaaaaaa?! ^The MANNEQUIN!?▼|はあ～！？　^実験くん！？▼
+291|HERO|Clover's eyes are kinda freaking me out right now. ^Maybe I should just give up on the mannequin...▼|四葉の目が怖い。^実験くんのことはあきらめよう。▼
+543|HERO|So long, mannequin... ^You may not have been a real man, but I always thought of you as kin...▼|さようなら、実験くん。^またいつか、どこかで・・。▼
+560|HERO|That's the door to the laboratory, not the exit.▼|実験室への扉だ。^出口はここではなく・・。▼
+449|八代|Junpei! ^Look at the light!▼|淳平くん！　^ランプを見て！▼
+731|淳平|Yes, it's green!▼|ああ、緑色に変わってるな！▼
+571|淳平|The emergency system has activated and disabled the lock!▼|緊急システムが作動して、ロックが解除されたんだ！▼
+489|淳平|Now, we can save Clover!▼|これで四葉を助けることが――！▼
+454|四葉|Junpei!▼|淳平！！▼
+298|HERO|C'mon kid... Jump! ^She's safe!▼|開け放たれたドアから、四葉が飛び出してくる。▼
+492|HERO|Oh man, that smoke is some serious business.▼|と同時にどす黒い煙がもくもくと、天井を這うように流れ込んできた。▼
+650|HERO|Time to close this door again, I think.▼|あわてて扉を閉める。▼
+284|淳平|Clover! ^Are you okay? ^Are you hurt?!▼|四葉！　^大丈夫か！？　^ケガは！？▼
+135|四葉|*Cough* *Cough*▼|ゲホゲホッ、ゴホゴホッ・・！▼
+300|HERO|Damn, she's coughing so hard she can't even talk...▼|四葉は激しく咳き込みながら言った。▼
+247|四葉|Ah-Ah-Ah-*Cough*...▼|だ・・だ・・だ・・▼
+490|四葉|Of course I'm not all right! ^What the hell took you so long, you big jerk!▼|大丈夫なわけないでしょ！　^なにモタモタしてんのよ、ボケなす！▼
+392|四葉|I was almost dead!▼|あと一歩で死ぬところだったじゃない！▼
+530|淳平|S-Sorry... I was going as fast as I could...▼|す、すまん・・。これでも急いだつもりなんだが・・。▼
+732|八代|You 2 can do this later. Right now, we need to get the hell out of here.▼|もう、そんなことどうでもいいから早く逃げましょう！▼
+555|八代|That fire's not going to stay in that room forever!▼|こっち側に火の手がまわってくるのも時間の問題よ！▼
+346|淳平|Hey, Clover! ^There's a door over here too!▼|おい四葉！　^こっちにもドアがあるぞ！▼
+667|四葉|Wait! ^I'll be right there!▼|待って！　^今行く！▼
+362|HERO|I can hear her over there...▼|ドアの向こうからバタバタと足音が聞こえてきた。▼
+409|HERO|Is this door gonna...▼|ノブをつかみ、それを開こうとしたが・・▼
+301|淳平|Damnit! ^I can't open it!▼|ダメだ！　^開かない！▼
+286|淳平|Clover! ^What about your side?▼|四葉！　^そっちはどうだ！▼
+420|四葉|It won't work! ^I can't even move the knob!▼|無理！　^ドアノブが固定されちゃっててまわらないもん！▼
+570|HERO|The door to the laboratory is locked up tight. It's not going to open.▼|実験室への扉・・ガッチリとロックがかかっていて開かない。▼
+277|HERO|Clover can't open the door from her side either.▼|四葉のほうからも開けないようだ。▼
+566|HERO|The control device for the electronic door lock. ^The green light is on.▼|扉の電子ロック制御デバイスだ。^緑色のランプが灯っている。▼
+641|HERO|This looks like the control for an electronic door lock.▼|扉の電子ロックを制御しているデバイスのようだ。▼
+611|HERO|There's a red light on the display. That means it's locked.▼|ランプの表示は赤――ロック状態であることを示している。▼
+402|HERO|If we can get that light to turn green, then maybe we can get Clover back.▼|これを緑に変えれば、四葉を連れ戻すことができるかもしれない。▼
+567|HERO|The control device for the electronic door lock. ^The red light is on.▼|扉の電子ロック制御デバイス。^赤いランプが灯っている。▼
+457|八代|Junpei, look!▼|見て！　^淳平くん！　^電子ロックの制御デバイス！▼
+576|八代|The light! It's green!▼|ランプが緑色に変わってるわ！▼
+664|八代|W-Wait, Junpei!▼|ちょ、ちょっと待ってよ、淳平くん！▼
+733|八代|You aren't going to leave Clover behind, are you?▼|四葉を置いていくつもり！？▼
+671|HERO|We can't leave Clover behind.▼|四葉を置いては行けない。▼
+670|HERO|We can't leave Clover behind...▼|四葉を置いては行けない・・。▼
+366|HERO|I could leave her... ^Just book it with Lotus. At least we could save ourselves--▼|四葉を置いて・・・・^このまま八代とふたりで逃げてしまおうか。▼
+483|HERO|No...no! What the hell are you thinking, Junpei?! What is wrong with you!?▼|そんな不埒な想いが、一瞬、脳裏をよぎった。▼
+591|HERO|Then again, she is--▼|だが・・。▼
+479|HERO|No! No no no no NO! I can't do that!▼|いやいやいや、そんなわけにはいかない！！▼
+382|HERO|I might survive, but I couldn't live with myself...▼|首を振ってよこしまな考えを追いやった。▼
+279|HERO|Clover is in big trouble over in the laboratory. ^We gotta save her!▼|四葉が実験室の中でもがき苦しんでいる。^早く助けなければ！▼
+416|八代|It looks like this door is the exit. ^The door on the right just goes to the laboratory...▼|この扉が出口みたいね。^右側の扉は実験室に繋がってるだけだし・・。▼
+149|HERO|...Nope, this door isn't going anywhere.▼|俺はノブをつかむと激しく前後に揺すってみた。▼
+477|淳平|No dice. ^It won't open.▼|ダメだ。^開かないな。▼
+381|淳平|I mean, that's about as much as I expected...▼|と言ってもまあ、ある意味予想通りだが・・。▼
+370|八代|I don't think Zero would let us out of the room quite that easily.▼|あのゼロが、そう簡単に部屋から出してくれるわけがないわよね。▼
+255|淳平|All right, let's think about ways we could open this door.▼|とりあえず、ここを開く方法を考えてみるか。▼
+465|八代|Like...what?▼|でも・・どうやって？▼
+318|HERO|Everything suggests this door is the exit. ^The only problem is figuring out how it opens...▼|この扉が出口のようだ。^問題はどうやって開くかだが・・。▼
+572|四葉|The green light is lit! ^It's gotta be unlocked now!▼|緑色のランプが点いてる！　^ロックが解除されたんだ！▼
+450|八代|Junpei! ^The light turned green!▼|淳平くん！　^ランプが緑色に――！▼
+593|淳平|Then the lock must be open!▼|ロックが解除されたんだ！▼
+669|HERO|We can't just leave, though...▼|だがふたりで脱出するわけにはいかない。▼
+675|HERO|We have to save Clover first!▼|その前に四葉を助けなければ！▼
+642|八代|This looks like the control for some kind of electric lock.▼|扉の電子ロックを制御してるデバイスみたいね。▼
+587|八代|The red light is on--▼|赤いランプが点いてるから――▼
+592|淳平|Then it's gotta be locked.▼|ガッチリ施錠されてるってことだろうな。▼
+605|八代|There's a green light just below it... ^Although that one isn't lit.▼|下には緑色のランプもあるわね。^消えてるけど・・。▼
+361|淳平|I bet it'll turn on if we can unlock it, right?▼|ロックが解除されたら点くんじゃないか？▼
+729|八代|Yes, but...how are we going to unlock it?▼|でも・・どうやって解除すればいいのかしら・・。▼
+613|八代|There's no keyhole, no card reader, and no keyboard for putting in a password.▼|鍵穴も、カードリーダーも、暗証番号の入力装置も付いてないのに。▼
+355|淳平|Hmmm...▼|うむ・・。▼
+375|淳平|I have no idea.▼|わからん。▼
+568|HERO|The control device for the electronic door lock. ^There's no way to input the password, though.▼|扉の電子ロック制御デバイスだ。^だが入力装置がまったく存在しない。▼
+403|HERO|If we want to open this door, I bet we need to do...something, somewhere else.▼|この扉を開くには、別の場所で何かをする必要がありそうだ。▼
+673|四葉|We don't have time to mess with that, Junpei! We need to get out of here!▼|そんなもん見てる暇ないでしょ！　^早く逃げようよ、淳平！▼
+293|HERO|Clover's still in trouble. ^We have to save her, now!▼|今も四葉が苦しんでいる。^早く助け出さなければ！▼
+238|HERO|A stand for various pieces of equipment. ^Some of them might be useful.▼|機材の置いてある台だ。^特に使えそうなものは見当たらない。▼
+606|八代|There's a lot of stuff here.▼|なんかいろんな機材が置いてあるわね。▼
+367|淳平|I don't know how we could use any of these...▼|どれもこれも何に使うもんなのかさっぱりわからないな。▼
+353|八代|Hmm... Well, I can say for sure that I do know how to use at least one of these things.▼|あ・・でもひとつだけ、わかるものがあるわよ？▼
+719|淳平|Which one?▼|なんだ？▼
+580|八代|The one on top. I think it's a power cable.▼|台の一番上にのっかってるやつ・・たぶん電源ケーブルだと思うわ。▼
+583|淳平|The power cable, huh...▼|電源ケーブル、か・・。▼
+435|HERO|I'll take that!▼|俺はそれをつかみ取った。▼
+672|四葉|We don't have time to look at that, Junpei!▼|そんなもの見ていないで早く逃げようよ、淳平！▼
+573|八代|The hands on the clock have stopped moving.▼|この時計、針が止まってるのね。▼
+565|淳平|The clock may stop, but time goes on.▼|針が止まっても、時間そのものは止まってくれない。▼
+478|淳平|No time to screw around.▼|無駄話してる時間なんてないぞ。▼
+676|淳平|We need to figure out a way out of here.▼|早くこの部屋から出る方法を見つけないと・・。▼
+421|HERO|It's a clock. ^The hands have stopped, so we don't know what time it actually is.▼|時計だ。^針は止まっている。^正確な時刻はわからない。▼
+395|淳平|I wonder what this cable is connected to?▼|このケーブル、どこに接続されてるんだろうな？▼
+503|八代|Okay, one side of this thing is in the room with us.▼|片方は目の前のコンソール、もう片方は・・▼
+582|八代|The other side extends into the laboratory where Clover is.▼|四葉のいる部屋、実験室の中にもぐり込んでるわね。▼
+406|淳平|In other words, the console in front of us is connected to the device in the laboratory.▼|つまりこのコンソールは、実験室の装置と繋がってるってことか。▼
+600|HERO|There are thick cables covering the walls and ceiling.▼|太いケーブルが壁や天井を這っている。▼
+595|八代|There are 2 levers here.▼|レバーが２つ付いてるわね。▼
+307|八代|Do you think they...activate something?▼|何かを作動させるためのレバーじゃないかしら？▼
+691|淳平|Well, why don't you move one?▼|動かしてみたらどうだ？▼
+250|八代|All right, I'll give it a try.▼|そうね、やってみましょう。▼
+484|八代|Nope. ^Doesn't look like anything's happened.▼|ダメね。^なんの変化も現れないわ。▼
+581|HERO|The only thing about the room that's changed is that the lever is down now. ^Not very impressive.▼|レバーを動かしても無反応。^なんの変化も現れない。▼
+624|HERO|They're cardboard boxes. ^There's some papers and stuff in them.▼|段ボールだ。^中には書類のようなものが詰まっている。▼
+713|八代|What's in the boxes? ^They look quite full.▼|何が入ってるの？　^随分びっちり膨らんでるけど。▼
+271|淳平|As far as I can tell, it's a bunch of notes about some kind of experiments... But it's all really technical and...stuff. I don't really get it.▼|実験関係の書類みたいだが・・専門的すぎてわからないな。▼
+623|HERO|They're cardboard boxes filled with papers.▼|書類の詰まった段ボールだ。▼
+310|HERO|Don't need the computer anymore.▼|もうパソコンに用はなさそうだ。▼
+682|HERO|Well, guess there's nothing in the other 8 lockers.▼|他の８つの扉も調べてみたが、中には何も入っていなかった。▼
+428|HERO|It's a steel locker. ^There's nothing in here.▼|スチール製のロッカー。^もう何もない。▼
+467|八代|Look, Junpei! ^The lights on the lockers are green!▼|淳平くん、見て！　^ロッカーのランプが緑に変わってるわ！▼
+594|淳平|Then we must have unlocked it with the computer puzzle!▼|ＰＣのパズルでロックが解除されたんだ・・！▼
+240|HERO|A whole bunch of steel lockers.▼|スチール製のロッカーだ。▼
+562|HERO|The 9 on the right all have little red lights on them.▼|右側の９つの扉にだけ、赤いランプが灯っている。▼
+525|淳平|Red lights, huh...▼|赤いランプってことは・・。▼
+681|HERO|Well, can't hurt to give these babies a try...▼|しかし・・。▼
+728|淳平|Yep, just as I thought. ^Locked tight, all 9 of 'em.▼|やっぱりか。^この９つの扉はロックされてるらしい。▼
+393|八代|I wonder if there's anything important in there...▼|なにか大事なものでも入ってるのかしら・・。▼
+239|HERO|A whole bunch of lockers. ^9 of them are locked.▼|スチール製のロッカー。^９つの扉にロックがかかっている。▼
+621|八代|These lockers are a little larger than the ones on top.▼|上にのってるロッカーより、少し大きめのサイズね。▼
+464|淳平|Let's see if there's anything useful in here... ^...And no. Nothing.▼|中に使えそうなものは・・どうやら何もなさそうだ。▼
+229|HERO|A couple vertical lockers. ^There isn't anything useful in them.▼|縦長のロッカーだ。^めぼしいものは何もない。▼
+680|HERO|Well, I guess that's all there is.▼|他には特に何もない。▼
+575|HERO|The keyboard.▼|キーボードだ。▼
+597|HERO|There are a bunch of green squares on the screen.▼|モニターには緑に染まったパズルが映し出されている。▼
+471|HERO|Maybe I should run over the instructions one more time...▼|操作方法を確認しておくか。▼
+437|HERO|I'm dealing with the red and green panels here.▼|操作の対象となるのは、赤と緑の９つのパネルだ。▼
+716|HERO|When I touch one of the panels, some of the others will change color. There's a pattern to it.▼|パネルに触れると、ある規則にのっとってパネルの色が切り替わる。▼
+386|HERO|I need to get all the panels to turn green.▼|最終的には、すべての面を緑色にすればいいようだ。▼
+376|HERO|I have to do it in 4 turns--4 touches. ^It automatically resets if I go higher than that.▼|制限は４手以内。^不正解の場合は自動的にリセットされる。▼
+253|淳平|All right, let's give this another shot!▼|よし、もう一度やってみよう！▼
+249|淳平|All right! ^I solved it!▼|うっしゃ！　^解けたぜ！▼
+304|八代|Did you hear a noise just now?▼|何か今、音がしたわよね？▼
+724|淳平|Yeah, I did... It sounded like something unlocking...▼|ああ、確かに、何かが外れたような音が・・。▼
+718|八代|Where did it come from?▼|なんの音かしら・・？▼
+546|淳平|So when I press one of the panels, the colors of the ones next to it switch...▼|触れたパネルと隣接するパネルの色が、切り替わるんだな。▼
+498|HERO|Oh, looks like there's some text here...▼|目の前の画面に触れながら呟いていると、画面の端を流れる文字に気づいた。▼
+746|HERO|[All Panels Green = Unlock]▼|[ロック解除条件：全パネル・・緑]▼
+747|HERO|[Restriction: No more than 4 attempts. Will automatically reset after failure.]▼|[制限・４手以内。不正解の場合は自動的にリセット]▼
+405|HERO|In other words, I have to get all the panels green in less than 4 tries.▼|つまり、４手以内に全て緑にしろという問題なのだろう。▼
+252|HERO|All right, I've got the ⑳f1.2-pronged power cable⑳f0. in my hand.▼|手元には『ふた又の電源ケーブル』がある。▼
+442|HERO|I'm pretty sure this will work.▼|これなら大丈夫だろう。▼
+662|HERO|Under the desk I go...▼|俺は机の下に潜り込むと、▼
+141|HERO|...And let's just plug this thing into the monitor...▼|モニターとコンセントに、それぞれケーブルの両端を突き刺した。▼
+257|淳平|All right, that ought to do it!▼|うしっ、これでＯＫだ。▼
+256|八代|All right, let's turn the power on.▼|じゃあ電源を入れてみましょうか。▼
+658|淳平|Uh... ^I don't think anything's going to happen.▼|ああ・・。^でも何も起こらないと思うぜ？▼
+722|八代|Why not?▼|どうして？▼
+687|淳平|Well, it's not connected to the ⑳f1.main computer⑳f0..▼|パソコンの『本体』と繋がってないからだよ。▼
+735|八代|You never know until you try.▼|やってみないとわからないでしょ。▼
+522|HERO|Pretty optimistic...▼|そんなことを言いながら・・・・▼
+683|HERO|Well, here goes nothing... Huh--?▼|モニターを点ける。^その後だ、何かが起きたのは。▼
+705|HERO|What the heck is--what's going on here? ^I don't--▼|何が起きたのかは思い出せない。^ただ・・▼
+351|HERO|Hm. All right. Well, this certainly looks like a puzzle. I guess I need to rearrange these panels of green and red squares, huh.▼|気がつけば、目の前のモニターには９面のパズルが出現していた。▼
+459|八代|Junpei, you're not too bright, are you?▼|淳平くんって意外とのんびりしてるのね。▼
+360|淳平|Huh? ^What are you trying to say?▼|は？　^どういうことだよ。▼
+270|八代|Arg! ^The cable! ^The plug!▼|もう！　^ケーブル！　^コンセント！▼
+737|八代|You still don't get it?▼|ここまで言って、まだわからない？▼
+243|淳平|A-Ah... Of...course I do.▼|あ、ああ・・わかってるって。▼
+585|HERO|The power to the computer is not switched on.▼|パソコンには電源が入っていない。▼
+458|八代|Junpei, why did we get the 2-prong plug from Clover?▼|淳平くん、なんのために四葉からふた又プラグを受け取ったのよ。▼
+545|淳平|So we could connect it to the plug.▼|ケーブルをコンセントにつなぐため・・。▼
+505|八代|Okay, then you do know. ^Now, hurry up and do it, quickly!▼|わかってるじゃない。^だったら早く行動に移す！▼
+602|HERO|There is no power going to the computer.▼|パソコンには電源が入っていない。▼
+643|HERO|This monitor doesn't have a power cable.▼|このモニターには電源ケーブルが付いていない。▼
+547|HERO|So, one end of this cable needs to be connected to a monitor...▼|そこで手もとの電源ケーブルの一端をモニターに接続・・。▼
+142|HERO|...And the other end needs to plug in under the desk.▼|さらにもう一端を、机の下のコンセントに・・▼
+254|HERO|All right, let's just slip you in--▼|突き刺そうとしたのだが・・。▼
+359|淳平|Huh? ^Well, shoot. I can't use this.▼|あれ？　^使えないじゃないか、この電源ケーブル。▼
+715|八代|What's wrong?▼|どうしたの？▼
+625|淳平|This cable has 3 prongs, but the socket only has 2 holes.▼|このケーブルは三つ又、コンセントはふた又用になってるんだ。▼
+432|淳平|It's not gonna fit, is what I'm saying.▼|形が全然違うから刺さらないんだよ。▼
+407|八代|In other words, we're gonna need a plug to change the power cable to one with 2 prongs.▼|つまり電源ケーブルをふた又に変えるプラグが必要ってことね？▼
+559|淳平|That's right.▼|そうなるな。▼
+694|HERO|We've got the power cable, but without the 2-prong plug, it can't be connected.▼|電源ケーブルは手元にあるが、ふた又プラグがないと接続できない。▼
+384|HERO|I need a 2-prong plug. ^I wonder if there's one around here somewhere...▼|ふた又プラグが必要だ。^どこかにないだろうか・・？▼
+383|HERO|I need a 2-prong plug. ^I don't see one in here...▼|ふた又プラグが必要だ。^この部屋には見当たらないが・・。▼
+385|HERO|I need a 2-prong plug. ^There doesn't seem to be one in this room, so...▼|ふた又プラグが必要だ。^この部屋にないとすると・・？▼
+632|淳平|This is the computer. ^The power isn't on.▼|パソコンだな。^電源が入ってないみたいだ。▼
+690|淳平|Well, there is a power button...▼|えーと、電源ボタンは、と・・。▼
+628|八代|This is a waste of time.▼|無駄よ。▼
+152|淳平|...What?▼|・・え？▼
+369|八代|I don't see a power cable.▼|電源ケーブルが見当たらないもの。▼
+512|淳平|Oops yeah, you're right. No power cable.▼|ああ、そういえば確かに、電源ケーブルが付いてないな。▼
+647|淳平|This thing isn't even connected to a ⑳f1.main computer⑳f0., though!▼|ってこのパソコン、よく見たら『本体』もないじゃないか！▼
+431|淳平|It's got a monitor, keyboard, mouse... But that's it.▼|あるのはモニターと、キーボードと、マウスだけだ。▼
+463|淳平|Just sticking the power cable in isn't going to do anything.▼|電源ケーブルを挿しただけじゃ、動きそうもないな。▼
+496|八代|Oh, I don't know about that.▼|さあ～、どうかしらね。▼
+195|淳平|?▼|？？？▼
+455|八代|Junpei, can we get back to what we were talking about, please?▼|ところで淳平くん、話を戻すわよ？▼
+626|八代|This computer doesn't have a power cable.▼|このパソコンには電源ケーブルが付いてない・・。▼
+480|淳平|No, it sure doesn't.▼|ああ、そうみたいだな。▼
+262|淳平|And...?▼|で・・？▼
+311|八代|Don't say "and...?" It's rude.▼|『で・・？』^　じゃないでしょう！？▼
+338|八代|Have you already forgotten what you just picked up?▼|さっき見つけた物のこと、忘れたの！？▼
+697|淳平|What I just picked up?▼|さっき見つけた物・・？▼
+631|HERO|This is the computer. It doesn't have any power right now, so it isn't working.▼|パソコンだ。^電源ケーブルが刺さっていないので起動できない。▼
+423|HERO|It's a perfectly normal computer mouse.▼|ただのマウスだ。▼
+368|HERO|I don't really need to mess with it right now. It wouldn't do anything.▼|今はマウスに触る必要はないだろう。▼
+652|HERO|Touching the mouse doesn't seem to do anything.▼|マウスを操っても反応がない。▼
+468|HERO|Looks like I'll have to use the touchscreen to solve the puzzle.▼|パズルを解くには、画面に直接触れればいいだろう。▼
+569|HERO|The display itself is the input device, I guess.▼|ディスプレイ自体が、タッチ式の入力装置になっているのだ。▼
+634|HERO|This is the mouse. ^...Doesn't seem to do anything.▼|マウスだ。^操っても反応がない。▼
+579|HERO|The mouse.▼|マウスだ。▼
+617|HERO|There's nothing in here. It's empty.▼|他には何もない。^空っぽだ。▼
+712|淳平|What's in here... ⑳w30.Keys?▼|中に入っているのは・・⑳w30.鍵か？▼
+612|淳平|There's more than one key in here.▼|何かの鍵が入ってるな、しかもひとつだけじゃない。▼
+644|八代|This one is small, and looks like it goes to some sort of machine.▼|ひとつは、どこかの装置に使いそうな小さな鍵で・・▼
+143|八代|...And this one has the [Earth symbol] on it.▼|もうひとつのほうには[地球のマーク]がついてるわね。▼
+387|淳平|I think the [Earth symbol] matches a keyhole in a door on the A Deck.▼|[地球のマーク]って、確かＡデッキの扉の鍵穴についてたやつだよな。▼
+685|八代|Well, if that's the case, we probably don't need the [Earth key] right now.▼|とすると・・[地球の鍵]のほうは、今は使わないかもしれないわね。▼
+248|淳平|All right then, [Earth key]...▼|それじゃあ[地球の鍵]は、▼
+434|淳平|I'll just tuck you away deep in my pocket.▼|ポケットの奥のほうにしまっておくことにして、と・・。▼
+488|淳平|Now, as for the other key...▼|もうひとつの小さい鍵のほうは・・・。▼
+373|HERO|I feel like something happened here...▼|ここで何かが起きたような気がする・・▼
+274|HERO|Can't remember what, though. ^Whatever. Back to searching...▼|ただ、何が起きたのかは思い出せない。^探索を続けよう。▼
+616|HERO|There's nothing here anymore. ^It's empty.▼|他には何もない。^空っぽだ。▼
+618|八代|There's something in here...▼|何か入ってるわね・・。▼
+619|HERO|There's something in the locker.▼|ロッカーの中に何かある。▼
+534|HERO|Science Boy's head is on fire.▼|実験くんの頭が真っ赤な炎に包まれている。▼
+533|淳平|Science Boy! Noooooooooo! ^Oh, the humanity! ▼|ああ、ああ、実験くんがぁぁぁぁぁぁ・・！！　^実験くんがぁぁぁぁぁぁ・・！！▼
+706|八代|What the hell is "Science Boy"?! ^Are you...are you talking about the mannequin?!▼|実験くんって何よ！！　^もしかして、あの人形のこと！？▼
+153|淳平|...Yes...▼|そうだ・・。▼
+331|八代|Forget about the mannequin! ^You need to help Clover, now!▼|人形のことなんて、どうでもいいでしょ！！！！　^それよりも早く四葉を――！！！！▼
+372|HERO|I feel bad for him, but he's already done for. I need to save Clover!▼|かわいそうだが、それよりも早く四葉を助けてやらないと！！▼
+577|HERO|The mannequin's head is on fire.▼|人形の頭が真っ赤な炎に包まれている。▼
+502|HERO|Okay, it looks kinda funny, but this is no laughing matter!▼|なんだか滑稽にも見えるが、決して笑い事ではない！▼
+401|HERO|If I don't do something, Clover will--!▼|このままでは四葉が――！▼
+410|四葉|Is this, like, an examination table...?▼|これって実験台っていうのかな・・。▼
+603|四葉|There's a creepy mannequin in here, guys...▼|なんかキモイ人形が寝てる・・。▼
+620|四葉|There's something sticking out of the mannequin's head, like...wires or something.▼|人形の頭・・なんか刺さってる。電極ってやつみたい・・。▼
+707|淳平|What the hell were they doing in there...▼|一体ここで何が行なわれてたんだろうな・・。▼
+147|HERO|...Huh? Why's she all quiet now?▼|ややあってから、四葉がぽつりと言った。▼
+622|四葉|They were doing experiments on humans... ^Probably...▼|人体実験だよ。^きっと。▼
+491|HERO|Oh man, now she looks sad...▼|そのまなざしは、どこか悲しそうに見えた。▼
+608|HERO|There's a mannequin lying on the exam table.▼|実験台の上・・人形が横たわっている。▼
+364|HERO|I can't really see it very well from here, but it looks like there are a bunch of electrodes sticking out of its head.▼|ここからではよく見えないが、頭には電極が刺さっているらしい。▼
+607|HERO|There's a mannequin lying on the exam table. ^It's got a bunch of electrodes sticking out of its head.▼|実験台の上に人形が横たわっている。^頭には電極が・・。▼
+556|HERO|That mannequin looks so...sad... ^I gotta admit, I'm starting to feel kinda sorry for it.▼|頭に電極の刺さった人形、か・・。^なんだか哀れに思えてきた。▼
+259|HERO|Am I getting attached to this thing?▼|あの人形、ずっと見てるうちに愛着がわいてきたぞ。▼
+148|HERO|...Maybe I should give it a name.▼|名前をつけてやろう。▼
+356|HERO|How about the ⑳f1.Science Boy⑳f0....?▼|『実験くん』というのはどうだろうか・・？▼
+532|HERO|Science Boy is lying on the table. ^His poor head is full of electrodes.▼|台の上に『実験くん』が横たわっている。^頭には電極が・・。▼
+578|HERO|The monitor looks like it was almost melted by the heat from the fire.▼|モニター装置・・。^炎の熱で今にも溶けてしまいそうだ。▼
+347|淳平|Hey, Clover, how're the power cables over there?▼|なあ四葉、そのへんの電源ケーブルってどうなってる？▼
+358|四葉|Huh? ^Wadda ya mean?▼|は？　^どうなってるって？▼
+308|淳平|Does the plug have 3 prongs or 2?▼|ケーブルの先端は２つのやつか？　^それとも３つに分かれてる？▼
+656|四葉|Uh... I dunno what you're talking about. Lemme go look.▼|えーと・・なんだかよくわからないけど、ちょっと待ってて。▼
+337|HERO|Guess she does have to kinda crouch down to get a look under there...▼|そう言って四葉は身を屈め、ほどなく・・▼
+564|四葉|The cable on the monitor has...uh...▼|このモニターのケーブルなら、▼
+430|四葉|It's got 2 of those little metal things. ^What does that mean?▼|コンセントに挿し込むところが２つになってるよ。^・・それが？▼
+557|淳平|That's it!▼|よし！▼
+501|淳平|Okay, can you unplug that cable and bring it over here?▼|それじゃあそいつを引っこ抜いて、こっちに渡してくれないか？▼
+660|四葉|Uh...okay, but...▼|わかった・・けど・・。▼
+145|淳平|...But?▼|けど・・？▼
+678|四葉|Well, I can unplug it, but it's connected to the main computer... I can't take it over to you.▼|ケーブルの本体側のほうは抜けないよ。^直接繋がっちゃってるもん。▼
+302|淳平|Damnit, that's no good then.▼|なんだよ、それじゃあ無理だな・・。▼
+684|四葉|Well, how about just the plug?▼|プラグだけじゃダメなの？▼
+590|四葉|The...plug? ^Well, maybe more like a...uh...connector?▼|プラグ。^コネクタって言うのかな？▼
+427|四葉|It's a sort of thing that makes the plug with the 3 metal thingies into a plug with 2 metal thingies. ^...Still useless?▼|三つ又のやつをふた又でも使えるようにする部品。^それじゃダメ？▼
+485|淳平|Not useless! Not useless at all!▼|ダメじゃない！　^全然ダメじゃない！▼
+558|淳平|That's just what we were looking for!▼|探してたのは、まさにそいつなんだ！▼
+506|四葉|Okay. ^Can you hold on for a little bit?▼|わかった。^それじゃあちょっと待っててくれる？▼

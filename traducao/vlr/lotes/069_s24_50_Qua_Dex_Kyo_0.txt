@@ -1,0 +1,215 @@
+0|nov|Clover and I stepped out of the AB Room.|俺と四葉はゆっくりとＡＢルームを出た。
+5|nov|For several long moments, we just stared at one another.|しばし無言のまま見つめ合う。
+6|nov|Words weren't necessary.|言葉は要らなかった。
+7|nov|Everything she would have tried to tell me I could already see in her eyes.|四葉の目を見れば、なにが言いたいのかは痛いほど伝わってきた。
+8|Sig|Let's go.|行こう。
+9|nov|I turned and headed toward the results screen.|俺はひと言だけそう告げて、ディスプレイの前へと向かった。
+10|Clo|Sigma...|シグマ……。
+11|nov|I heard her behind me, her voice barely louder than a whisper.|背中にかぼそい声が届く。
+12|nov|The choice was already made. I stood up straight and kept walking.|けれど振り向くことなく、俺はひたすら前へと歩き続けた。
+13|Ann|Results from round two of the Ambidex Game will now be displayed.|結果ハ…以上ノヨウニ…確定シマシタ。
+15|Phi|What?!|なに――！？
+16|K|Sigma's BP is...|シグマさんのＢＰが……
+17|Lun|Negative!|【マイナス】……！
+18|nov|Suddenly all eyes were on me.|みんなの視線がいっせいに突き刺さる。
+19|nov|I felt their weight, but stood my ground.|けれど俺は一切動じることはなかった。
+20|nov|It was the result I had expected.|予想通りの……結果だったからだ。
+21|nov|I took a deep breath and closed my eyes.|俺は覚悟を決め、そっとまぶたを閉ざした。
+22|nov|I didn't have to wait long.|直後――！
+23|nov|There was a sharp, quick pain in my wrist, barely even noticeable.|左の手首に鋭い痛みを覚えた。
+24|nov|I couldn't feel anything flowing into my veins, but I knew it was there.|注射を打たれたのだ……。
+25|nov|First would be the anesthetic Soporil...|まずは第１の薬……マンドレインを……。
+26|nov|I blinked, and my vision started to blur.|視界がゆがむ……。
+27|nov|When I tried to think, it felt like my mind had been stuffed with cotton.|脳がとろける……。
+28|nov|My legs began to wobble, then gave out entirely as I crumpled to the floor.|体から力が失せていき、俺はどうにもこらえ切れなくなって、その場にバタリと倒れ伏した。
+29|Phi|Sigma!|シグマ！
+30|Phi|_Sigma_!|シグマ！
+31|Phi|Hang on!|しっかりしろ！
+32|Clo|Hey!|ねえ！
+33|Clo|Sigma!|シグマ！
+34|Clo|Get up!|起きて！
+35|K|Sigma!|シグマさん！
+36|Lun|Oh no...|そんな……。
+37|Lun|Oh no, oh no, oh no...|どうして……。
+38|nov|Trying to open my eyelids was like trying to lift sheets of lead.|俺は鉛のように重いまぶたを強引にこじ開けた。
+39|nov|My eyes had lost the ability to focus, but I could make out a blur that had to be Dio in front of the number nine door.|ぼんやりとかすんだ視界の彼方……【９】の扉の前にたたずむディオの姿が見えた。
+40|Sig|D-Damnit...|くそっ……。
+41|Sig|You'll keep...your promise...Goddamnit...|約束は……守ってもらうからな……。
+42|nov|I groaned and with a herculean effort lifted my head, and then my sluggish body, off the floor.|小さくつぶやいて顔をあげる。
+44|nov|Every step was a battle, and whenever I shifted my weight my muscles threatened to give out again.|一歩、また一歩と、おぼつかない足取りで慎重に歩を進めていく。
+45|nov|But somehow I forced myself ahead, a single thought burning in my mind...|時おり足がもつれて転びそうになりながらも、どうにか体勢を立て直して前へ……。
+46|nov|I would reach Dio.|前へ前へと、俺はディオのもとを目指してひたすら歩き続けた。
+47|nov|Then, at last...|やがて……。
+48|nov|The smudge of color faded into a recognizable person.|おぼろげだった奴の輪郭があらわに……。
+49|nov|I threw out my hand in front of him.|俺はそこでぴたりと足を止めると、手の平を前に突き出して言った。
+50|Sig|Give...|さあ……。
+51|Sig|Give it back... Give me...the medicine...|薬を……返せ……。
+52|Dio|Give it back? Don't act like it's yours.|返せって、まるで自分の物みたいに言うなよ。
+53|Dio|Aren't we supposed to share everything we find here?|この施設で見つけたものは、俺たち全員にとっての共有財産だろ？
+54|Sig|I don't...care... Just...hand me...the medicine...|いいから……抗ウイルス薬を……渡すんだ……。
+55|Phi|What are you talking about?|おい、抗ウイルス薬って、どういうことだ……？
+56|Sig|We found the Axelavir...|見つけたんだよ、アクセラビルを……。
+57|Sig|in the laboratory.|バイオラボで。
+58|Clo|And Dio...stole it...|それを……ディオに奪われて……。
+59|K|Wh-What?!|な、なんですって……！？
+60|Lun|You...you mean he has it?|それじゃあ今……ディオさんは、持ってるって言うんですか？
+61|Lun|Right now?|抗ウイルス薬を……。
+62|Dio|Yeah. So?|ああ、まあな。
+65|Sig|I kept...my promise...|約束は……守っただろ……？
+66|Sig|Now...you...|だから……おまえも……。
+67|nov|I wasn't a fool. I knew the kind of person Dio was.|ディオのことだ。
+68|nov|There was a chance he wouldn't give us back the Axelavir.|素直に返してはもらえないのではないかという一抹の不安があった。
+69|nov|If he didn't, then I'd die with my hands around his throat.|もしもそうなったら、絞め殺してでも奪い返してやる。
+70|nov|I gathered as much of my mind as I could, and got ready to attack.|そんなことを思いながら、俺はいつでもディオに向かって飛びかかれるよう、拳を握りしめて身がまえていた。
+72|Dio|Hmph...|ふっ……。
+73|Dio|Fine.|わかったよ。
+74|nov|Not quite what I'd been expecting...|思いがけぬ返事……。
+75|Dio|Here.|ほら。
+76|nov|With a shrug he pulled the vial out of his pocket and tossed it toward me.|そんなひと言とともに、ディオは薬のビンをふわりと投げて寄越した。
+77|nov|I caught it and pulled the tiny glass bottle to my chest, worried I might drop it.|手の平でしっかりとつかむ。
+78|nov|The label said, unmistakably, "AXELAVIR."|真っ先にラベルを確かめると、そこには間違いなく【AXELAVIR】と記されていた。
+79|nov|It was the real thing.|本物だ。
+80|Sig|Clover...take it...|四葉……持っててくれ……。
+81|nov|I held it out toward her.|薬のビンを四葉に向かって差し出す。
+82|Clo|R-Right!|う、うん！
+83|Clo|Of course!|わかった！
+84|nov|She quickly tucked it into her pocket.|四葉はそれを受け取ると、ポケットの中にねじ込んだ。
+85|sem|(Good...)|（よかった……）
+86|sem|(Now at least Quark will be all right...)|（これで少なくとも……クォークだけは……助かる……）
+87|nov|With that, the last of my strength left me, and I dropped to my knees.|安堵のためだろうか、体から力が抜けていき、俺はその場にガクリとひざまずいた。
+88|Phi|Aah!|おい！
+89|Phi|Sigma! Are you okay?!|大丈夫か、シグマ！
+90|Lun|Sigma!|シグマさん！
+92|sem|(I guess this is it...)|（いよいよこれで……終わりか……）
+95|nov|Nine minutes...|９分……。
+96|nov|Once the Soporil was injected, I had 9 minutes until the muscle relaxant followed it.|麻酔薬が打たれてから、筋弛緩薬が投与されるまでの時間は９分間。
+97|nov|About 4 minutes had already passed, which left me with...5, give or take a little.|しかしすでに第１の薬液を注入されてから４分は経っているはずだから……。
+99|nov|In 5 minutes, I would be dead.|あと５分で俺の命は尽きる。
+102|nov|What could I do in 5 minutes?|あと５分でなにができる……？
+103|nov|How could I save myself?|どうすれば俺は助かる……？
+104|Sig|Heh...|ふっ……。
+105|nov|I gave a raspy, quiet laugh. Even with death staring me in the face, I seemed to be determined to struggle right up until the very end.|この期に及んでもなお、生き残る道を模索しようとしているおのれに対して、俺は思わず自嘲の笑みを浮かべた。
+106|sem|(Okay Sigma...)|（よし、いいだろう……）
+107|sem|(You can do this...)|（最期の悪あがきだ……）
+108|nov|Clinging desperately to what little consciousness I had left, I wracked my brain for any possible solutions.|俺は薄れゆく意識を懸命につなぎとめながら、必死になって考え始めた。
+109|nov|How could I save myself?|どうすれば助かる……？
+110|nov|How...?|どうすれば……。
+113|nov|There had to be _something_!|きっとなにか方法があるはずだ……！
+114|nov|Every problem, no matter how difficult, has a solution!|どんな難問にだって必ず答えはある！
+115|nov|There's _always_ another option!|どんな窮地にだって一縷の望みはある！
+116|nov|Hopelessness is a state of mind!|完璧な絶望なんて――この世には存在しないんだ！
+117|nov|I just had to _think_!|さあ、考えろ！
+118|nov|Think, think, think!|シグマ！
+119|nov|If there was a way out, I'd find it!|考えろ！
+123|nov|I wasn't ready to give up on life yet!|おのれの命をつなぎとめるための方法とは――！
+124|nov|There had to be an answer—!|その答えは――！
+125|Lun|Sigma...what's wrong with your hand?|シグマさん、その手……どうしたんですか？
+126|Lun|There's something...white on it...|なにか……白いものがついてるみたいですけど……。
+127|Lun|The structure of the "bones" in your arms isn't anything close to human.|シグマさんの両腕の中には、人間の骨とは明らかに異なった骨格が存在しています。
+128|Lun|Your arms are...cybernetic.|つまり、シグマさんの両腕は【サイバネティック・アーム】だったということに……。
+129|sem|(What the hell was that...?)|（なんだったんだ……今のは……）
+130|sem|(I have...cybernetic arms...?)|（俺の腕が……サイバネティック……アームだって？）
+131|nov|It was both shocking and utterly obvious.|愕然とする自分がいる一方で、しかしそれを当たり前のこととして平然と受け入れている自分もいた。
+132|nov|Of course my arms were artificial.|そうだ、そうだよ……。
+134|nov|Titanium alloy bones with an ABT exterior to mimic human skin.|チタン合金製の骨格にＡＢＴ（人工生体組織）を外装されたもの……。
+135|nov|But I had no idea why.|理由はわからない。
+136|nov|Nor did I know when my human arms, which I distinctly remembered having, had been replaced.|いつから俺の両腕が、そんな得体の知れぬ物体にすげ替えられたのかも……。
+137|nov|And that flash of Luna I'd seen...|それから、さっき頭の中に蘇ってきたあの光景――。
+138|nov|I was certain it had never happened.|それらをいつ、どこで目にしたのかもわからなかった。
+139|nov|Those things hardly mattered, though.|だが、今はそんなことを考えている場合ではない！
+140|nov|If I survived, I could worry about them later.|時間がないのだ！
+141|nov|The fact that my arms were mechanical, however...|とにかく、もしも俺の両腕がサイバネティック・アームだとしたら……。
+142|nov|That might be useful...|だとしたら……きっと……。
+143|nov|I called up all the strength I had left and stood one more time.|俺は渾身の力を込めて再度立ち上がると、ディオのほうへと向き直って言った。
+144|Sig|What're you waiting for?|おい、なにをしてる……？
+145|Sig|Why don't you open it already?|さっさと開いたらどうだ……？
+146|Dio|What...?|なにを……？
+147|Sig|Did I stutter?|決まってるだろう？
+148|Sig|Open the number nine door.|【９】の扉だよ。
+149|Clo|S-Sigma!|シ、シグマ……！
+150|Lun|Wh-What are you saying?!|な、なにを言ってるんですか、シグマさん！
+151|Dio|Heh...|ふっ……。
+152|Dio|Looks like you finally gave up.|ついに自暴自棄になっちまいやがったか。
+153|Dio|Whatever.|まあいい。
+154|Dio|I was just about to flip the switch anyway.|言われなくてもそうするつもりだったよ。
+155|Sig|Then hurry up and—|だったらさっさと――！
+156|Dio|Hey!|待てよ。
+157|Dio|Don't rush me.|そう急かすなって。
+158|Dio|K!|おい、Ｋ！
+159|Dio|You've got 9 BP now, right?|おまえのＢＰも確か【９】だったよな？
+160|K|Y-Yes...|え、ええ……。
+161|Dio|Well? What do you say?|おまえはどうする？
+162|Dio|Wanna come with?|一緒に行くか？
+163|K|I...|私は……。
+164|K|I...|私は……。
+167|K|I will remain here.|私はここに……残ります。
+169|K|I cannot abandon Sigma.|シグマさんがこんな状態なのに、見捨てて行くわけにはいきません。
+170|Sig|Don't worry...about me...|俺のことは……かまうな……。
+171|Sig|Go...|行け、Ｋ……。
+172|Sig|You have to get outside and call for help.|おまえが外に出て、助けを呼んで来るんだ。
+173|K|But...|い、いや、しかし……。
+174|Sig|Do you think Dio will?|ディオにそんなこと、期待できるか？
+175|Sig|If he's the only one who gets out of...here...there's no hope for the rest of us.|あいつをひとりで行かせちまったら、残された俺たちには希望がなくなる。
+176|Sig|You're the only one we can...count on...|おまえだけが……頼りなんだよ、Ｋ……。
+181|K|...I understand.|わ、わかりました……。
+182|Dio|Great!|うしっ！
+183|Dio|Glad we got that settled.|決まりだな？
+184|Dio|Shall we go?|行くぞ、Ｋ。
+185|Phi|No!|よせ！
+186|Phi|Stop!|やめろ！
+187|nov|Phi began to move, but it was already too late.|ファイが飛びかからんとしたときにはもう遅かった。
+188|nov|Dio grabbed the lever and threw it down.|ディオは【９】の扉の開放レバーをつかむと、たたきつけるようにそれを下ろした。
+191|Dio|It's been fun!|それじゃあな。
+192|Dio|Peace!|あばよ！
+193|K|I promise to call for help and return as soon as I can.|みなさん、必ず助けを呼んで戻って来ます。
+194|K|Please, do not give up hope.|ですから、希望を捨てずに……。
+195|Sig|Yeah, I know...|わかってるよ……。
+196|Sig|Just get going already.|いいから早く行け。
+197|Sig|But...|ただし――
+200|Sig|...Just you, K.|Ｋだけな。
+201|Dio|...Huh?|……え？
+202|nov|As Dio turned to look at me, I crouched.|ディオがつぶやくと同時に、俺は身を屈めた。
+203|nov|Then, calling on every last bit of strength my wearied body could supply, I launched myself toward him like a coiled spring.|腰をため、ひざを折り、弾かれたバネのごとく飛翔する。
+205|nov|I slammed into his legs, knocking him to the floor and wrapping my hands around his ankle before he could get back up.|俺はディオの足首めがけて猛然とつかみかかっていった。
+206|Dio|H-Hey!|お、おい、テメエ！
+207|Dio|What're you doing, you bastard?!|なにしやがんだ、この野郎！
+208|Dio|The door's gonna close!|扉が閉まっちまうじゃねえかよ！
+210|Dio|Let go, goddamnit!|放せ！
+211|Dio|Let me _go_!|放せっつってんだろうが、ゴルァ！
+212|nov|He lashed out with his free leg at my head, shoulders, and arms, but I held on.|ディオは片足を俺につかまれたまま、もう片方の足で何度も何度も俺の頭を蹴った。
+214|nov|I ignored the pain, tightening my grip with every blow.|ディオの足首を捕らえたまま、それを絞めあげるように、手の平にさらなる力を込めてつかみ続けた。
+215|Dio|Hey!|おい！
+216|Dio|What the hell is this shit?!|これは一体なんの真似だ！
+217|Dio|Why're you doing this?!|どうしてこんなことをする！
+218|Dio|I kept my promise, didn't I?!|約束だったら、ちゃんと守っただろうが！
+219|Sig|Yeah, so did I...|ああ、知ってるよ……。
+220|Sig|Far as I recall, it didn't say anything about letting you escape.|だからこれはただの……嫌がらせだ。
+221|Dio|What?!|い、嫌がらせ～！？
+224|Dio|Shit!|くそっ！
+225|Dio|Stop screwing around, asshole!|ふざけんなよ、テメエ！
+226|Dio|I have to get out of here!|とにかく俺は、なんとしてでもここを出なきゃならねえんだ！
+227|Dio|I'm not going to let my sacred mission get fucked up by some self-righteous idiot!|ただの嫌がらせなんかで、俺の崇高な任務を邪魔されてたまるかよ！
+228|nov|Dio began to pull himself along with his elbows, bit by bit edging closer to the exit.|ディオは腹這いになったまま、両ひじを立てて前へ前へと突き進んでいく。
+230|nov|He was headed straight through the door...|行く手には開け放たれた【９】の扉――。
+231|nov|But the gate was already beginning to close.|しかし今やもうゲートは閉まる寸前だった。
+232|nov|With only a few feet to spare before it shut, he crawled across the threshold and beyond the door.|それが完全に閉ざされる間際、ディオの体は倉庫と向こう側との境界を越えた。
+233|Clo|Sigma!|シグマ！
+234|Clo|Stop!|もういいよ！
+235|Clo|That's enough!|もう十分だよ！
+236|Lun|Please, you have to let go!|手を放してください、シグマさん！
+237|Phi|The door's going to shut on you if you don't let go!|このままでは扉に挟まれるぞ！
+244|Sig|Heh...|ふっ……。
+245|Sig|All right...|わかったよ……。
+246|Sig|See you later, Dio...|それじゃあな、ディオ……。
+247|Dio|Ha!|ははっ！
+248|Dio|Ahahahahaha!|ははっ！
+249|Dio|Ahahahahahahahahahahaha!|あははははははははっ！
+250|Dio|You're an idiot right up until the end, aren't you?|しかし、最後の最後までマヌケな男だったな、おまえは！
+251|Dio|Just hurry up and _die_!|とっととくたばりやがれ！
+252|Dio|You senile old fuck!|この死にぞこないが！
+254|Sig|I...|俺は……。
+259|Sig|...I'm going to live.|死なん……。
+260|Dio|Wha—?|……えっ？
+267|nov|The announcer's voice grated at the inside of my skull.|頭上から降り注いできたいつもの声……。
+268|nov|I felt tired. So very, very tired. I felt my eyes flutter closed...|その無機質で抑揚のない声を聞きながら、俺はついにこらえきれなくなってまぶたを閉ざした。
+269|nov|And then nothing.|次の瞬間――俺の意識はこつ然と途絶えた。

@@ -1,0 +1,258 @@
+410|Sig|What's going to happen when I push it?|押すとどうなる？
+411|Phi|You'll get a fresh loaf of bread?|お湯が出て来るかも。
+412|Sig|That's... ^I'm not going to dignify that with a response.|バカな……。
+413||Some kind of machine. ^It has a button.|なにかの機械のようだ。上部中央に青いボタンがついている。
+414|Phi|Wait! ^Hold on!|待て！早まるな！
+415|Phi|If you push that now, everything's going to get soaked in water! ^...Well, soaked in alcohol, I guess.|今そのボタンを押したら、あたりが水びたし……ならぬ酒びたしになってしまうだろう？
+416||I should put a glass under there before I press the button.|ボタンを押すのはグラスを置いてからにしよう。
+417|Phi|Hey! What are you, a child?!|おい、何度言ったらわかるんだ！
+418|Phi|Put a glass in there before you push the button!|ボタンを押す前にグラスを置け！
+419|Lun|She's right.|そうですよ、シグマさん。
+420|Lun|If you don't, everything down there is going to get wet.|そうしないと、そこが濡れちゃうじゃないですか。
+421|Sig|...Huh? ^Wait, what?|……え？……今なんて？
+422|Lun|I said everything down there is going to get wet?|ですから、そこが濡れちゃうって言ってるんです。
+424||...I approve.|なぜだろう、俺は少しだけ得をしたような気分になった。
+425||Things are going to get complicated if everything down there gets wet, so I don't think I'll push the button right now.|いろいろと濡れちゃったりすると困るので、ボタンを押すのはやめておこう。
+426||I still haven't put a glass in the machine. ^I can't push the button until I do that.|まだグラスを置いていない。ボタンを押すのはそれからだ。
+427|Lun|W-Wait!|ちょ、ちょっと待ってください、シグマさん！
+428|Lun|Isn't there still something missing?|なにかが足りないような気がしませんか……？
+429||I feel like I've forgotten something important...|今はまだボタンを押すべきときではなさそうだ。なにか大事なものを設置し忘れているような気がする。
+430|Lun|There are two upside-down bottles plugged into the machine, right?|シグマさん、今この機械には、ボトルが逆さまになった状態で２本刺さってますよね？
+431|Lun|Don't you think that it'll just go everywhere if you press the button now?|ボタンを押したら、その中身が注がれるようになってるんじゃないでしょうか？
+432|Lun|I think you need something for the alcohol to go into.|だとしたら、それを受け止めるものが必要ですよね。
+433|Sig|I need to put a glass in there, huh.|グラスか。グラスを置けばいいんだな？
+434||I need a glass before I can push the button.|今はまだボタンを押すのはやめておこう。その前にグラスを置かなければ……。
+435|Phi|Hey! ^It's gonna overflow if you add any more!|おい！それ以上押したらあふれるぞ！
+436|Sig|Whoops! That was close...|おっと、危ない危ない……。
+437|Phi|How much were you planning to put in there? ^¶You're a real lush, aren't you?|もしかしてグラスのふちスレスレまで注ごうとしたのか？/ったく、イヤシイ奴だな。
+438|Sig|I may have a glass or two with dinner. ^Or three. ^Or four.|たまぁ～にファミレスとかで、飲み放題のドリンクを２杯分ぐらい入れたりすることはある。
+439|Sig|But not all the time, all right! Just...special occasions.|だが、いつもではないぞ、いつもでは！
+440|Phi|What, like weekdays and weekends?|いつもしてるんだな……。
+441||The glass is already full.|グラスはすでに満杯だ。
+442|Phi|I'm telling you it's full, you idiot!|だから中身が入ってると言ってるだろう、バカタレが！
+443|Phi|Stop before you get it everywhere!|それ以上注ぐな！まずはグラスを取れ！
+444|Phi|I swear, you couldn't pour water out of a boot!|『息子は盆に帰らず』ってことわざ、知らんのか！？
+445|Sig|That was uncalled for...|知らねえよ……。どこのことわざだよ……。
+446||I shouldn't push the button right now. ^If I do, Phi's gonna make my life a living heel.|今はボタンを押すのはやめておこう。『覆水盆に返らず』だ。
+447|Phi|The glass is full of liquid now.|お、グラスに液体が……。
+448|Lun|It looks like we've made a cocktail.|どうやらカクテルが出来たようですね。
+449||...Huh. Looks like nothing happens if I push the button.|ボタンを押してみたが反応はない。
+450|Phi|There are two openings for bottles, if you hadn't realized.|シグマ、ボトルの挿し込み口は２つあるぞ？
+451|Sig|So I need to put in another one, huh?|もう１本挿さなきゃダメってことか。
+452|Phi|Yeah. I think so.|ああ、そうだろう。
+453||No point to pushing the button now: I need two bottles for it to work.|今ボタンを押しても無駄だろう。ボトルは２本必要らしい。
+454|Lun|You know this machine makes cocktails, right?|シグマさん、これがカクテルを作る機械だということは、もはや言うまでもないですよね？
+455|Lun|Do you know what a cocktail is?|ところで、カクテルとは……
+456|Lun|It's usually an alcoholic drink made by mixing several different drinks together.|ベースとなるお酒に、その他のお酒、またはなんらかの液体等を混ぜて作るアルコール飲料のことです。
+457|Lun|But...you knew that already, didn't you?|そのことは、知ってますよね？
+458|Sig|Y-Yeah, sure...|あ、ああ……。
+459|Lun|So...|だったら……。
+460||There's no point to pushing the button now. ^I need two bottles to make a cocktail.|今ボタンを押しても無駄だろう。カクテルを作るには、ボトルは２本必要らしい。
+461|Phi|What're you doing?|おい、なにをしてるんだ、シグマ？
+462|Phi|You haven't put any bottles into the machine. ^Nothing's going to happen if we press the button.|今この機械に酒のボトルは刺さっていない。ボタンを押してもなにも起こらないだろう。
+463||This button makes a cocktail. ^I should push it after I've inserted two bottles.|カクテルを作るためのボタン。２本のボトルを挿してから押そう。
+466||A button. ^Nothing happens when I push it.|ボタンがついている。押しても反応がない。
+467||Nothing happens when I push this button. ^I wonder what this "Y" means...|ボタンを押してみたが反応はない。このＹの字型のマークはなんだろう？
+468|Lun|There's a "Y" on this button.|このボタン、Ｙの字型のマークがついてますね。
+469|Lun|Do you think this is a cocktail icon?|これってもしかして、カクテルのマークなんじゃないでしょうか？
+470|Sig|A...what?|カクテルの……マーク？
+471|Lun|Well, I mean, it kind of looks like a cocktail glass, doesn't it?|ええ。もしもそうだとすると、これはカクテルを作る機械なのかも……。
+472|Phi|Yeah, and we could probably stick a pair of bottles into the holes on the top.|確かに、頭の部分に２箇所、なにかを挿し込めるようなところがあるな。
+474|Sig|So you think we can use this to make a cocktail?|カクテルが作れる、と……？
+475|Lun|Yes.|だと思います。
+476||There's an icon that looks kind of like a cocktail glass on this button.|ボタンにカクテルのマークのようなものがついている。
+477||I've inserted a bottle.|ボトルが１本刺さっている。
+478||There's another opening, but it doesn't look like this bottle will fit.|挿し込み口はもうひとつあるが、この形のボトルは刺さらないようだ。
+479||I've inserted two bottles.|ボトルはすでに２本刺さっている。
+480||If I want to use other kinds of alcohol, I'll need to pull these bottles out.|別のボトルを挿すためには、まずはセットされているそれをはずさなければ……。
+481||The cocktail glass I just set down. ^It's empty.|さっき置いたカクテルグラス。中にはなにも入っていない。
+483||The countertop.|カウンターだ。
+485|Sig|Um...what is this?|これは……えーと……流しか？
+486|Phi|I think that's for people who've had a little too much and need to blow chunks.|泥酔した奴がリバースするための穴だな。
+487|Sig|No it's not!|違うだろ！
+488|Lun|There's an icon on the counter above it.|カウンターの上にマークがついてますけど……。
+489|Sig|Huh. ^I guess it's a drain. You pour leftover drinks down it.|ふむ。飲み残しを捨てるための排水口ってわけか。
+490|Lun|Why don't we try and drain something?|シグマさん、流してみたらどうですか？
+491|Sig|Like what?|なにを？
+492|Lun|How about the cocktail you're holding?|あなたが今手にしているカクテルを。
+494|Phi|That seems like such a waste.|もったいないだろうが。
+495|Lun|Please, just do it.|いいからいいから。
+496|Sig|Oh ho!|あっ……！
+497|Sig|So this is a drain for throwing away leftover drinks, huh?|これ、飲み残しを捨てるための排水口だったよな？
+498|Lun|Yes, I think so.|ええ、おそらく。
+499|Sig|I'll toss this cocktail, then.|じゃあ俺が今手に持ってるカクテル、ここに捨てるぞ？
+500|Phi|No! Why waste it? ^Drink the thing.|なんともったいない！飲み干せばいいだろうが。
+501|Sig|I'd like to, but what if it's poisoned?|そうしたいのは山々だが、毒でも入ってたらどうする？
+503|Sig|See? I think it's better if I just pitch it.|というわけで、いいか？流すぞ？
+504||There it goes... ^Well, now I have an empty glass again.|排水口にカクテルを捨てた。手に持っていたグラスの中身は空になった。
+505|Sig|What's this thing? ^Some kind of sink?|なんだ、これ？流しか？
+506|Phi|Ah, clever. ^If you get wasted, you can just puke into here.|なるほど。泥酔した奴がここに首を突っ込んで吐くんだな。
+507|Sig|That's not what it's for!|違うだろ！
+508|Lun|There's an icon on the counter above it.|見てください。カウンターの上にマークがついてますよ？
+510||A drain for disposing of drinks.|飲み残しを処分するための排水口のようだ。
+511|Lun|There are a lot of bottles here.|お酒のボトルがたくさん並んでますね。
+512|Sig|How'd you like to have a drink with me?|ルナさん、ぼくと一緒に１杯いかがです？
+513|Lun|Huh? ^O-Oh, um...|え？えーと……その……。
+514|Phi|You really think this is a good time to be making a pass at someone? ^She's getting all nervous now.|こんなときに口説いてどうする。ルナが困ってるだろうが。
+515|Lun|Ahahahahaha....|あはははははははは……。
+516||A bunch of bottles of alcohol.|酒のボトルがたくさん並んでいる。
+518|Phi|*Drool*|ゴクリッ……。
+519|Sig|You want some?|飲みたいのか？
+520|Phi|Just a little... ^Can I?|ちょっとだけ……ダメか？
+521|Sig|Of course not!|ダメに決まってんだろうが！
+522|Phi|Why not? ^I'm actually a really friendly drunk!|どうして？こう見えても酒癖はいいほうだぞ？
+523|Sig|That's not the problem!|そういう問題じゃない！
+524|Phi|Guh... ^Jerk.|チェッ……。ケチ。
+525||There are a bunch of bottle of alcohol here. ^Phi is staring at them like a fox in a henhouse.|酒のボトルがたくさん並んでいる。ファイが物欲しそうな目でそれらを眺めている。
+526||It looks like a clock, but it doesn't have any hands.|時計のようにも見えるが、針が見当たらない。
+527|Lun|Do you think those needles you found might go on there?|シグマさん、今持ってるその針、取りつけられないですか？
+528|Sig|Let's see...|ああ、わかってるよ。やってみる。
+529|Sig|...There we go.|よし。うまくいったぜ。
+530|Sig|This thing looks weird.|奇妙なオブジェだな。
+531|Lun|Is it supposed to be the sun or something...?|太陽を模したものでしょうか……？
+532|Phi|There are twelve words on it. They're arranged kind of like the spokes on a wheel.|円の中、放射状に12個の単語が並んでるな。
+533|Phi|Let's see here...|上から順に、右まわりで読み上げてみよう。
+534|Phi|RED ^WHITE ^BLUE ^ISLAND ^GREEN ^MOON ^BLACK ^OCEAN ^YELLOW ^EARTH ^SUN ^PLANET|RED・WHITE・BLUE・ISLAND・GREEN・MOON/BLACK・OCEAN・YELLOW・EARTH・SUN・PLANET
+535|Sig|Huh...|うーん、12個……。12個の単語か……。
+536||An object shaped like the sun. ^There are twelve words written on it like wheel spokes. Or rays, I guess, if we're going with sun metaphors.|太陽の形をしたオブジェ。12個の単語が並んでいる。
+537|Phi|Hey, you think this might be a clock?|なあ、これってもしかして、時計なんじゃないか？
+538|Sig|A clock?|時計……？
+539|Lun|There aren't any hands, though.|でも針がついていませんよ？短針も長針も……。
+540|Phi|Well, imagine it has some hands on it. Then would it look like a clock?|それは逆に言うと『針さえつければ時計のように見えないこともない』ということだよな？
+541|Lun|Yes, I guess so.|ええ、まあ……。
+542|Phi|What about those needles you found?|そういえばシグマ、おまえどこかで針を手に入れなかったか？
+543|Sig|What about them?|針を……？
+544|Phi|Just thinking they looked kind of like clock hands...|ああ。おまえはそれを持ってると思うんだが……。
+545||It looks like a clock, but it doesn't have any hands. ^I wonder if there's something around here that could work as a clock hand...|時計のようにも見えるが、針が見当たらない。どこかに針があるのだろうか……？
+546||This thing looks like a clock, but it doesn't have any hands.|時計のようにも見えるが、針が見当たらない。
+547||Phi mentioned those needles I found, though...|ファイは『俺が針を持っている』と言っていたが……。
+548||A clock that looks like the sun. ^There's a beam of light coming out of the center of it.|太陽の形を模した時計。中央から白い光線が放たれている。
+549|Phi|The hour hand is pointing to "GREEN" and the minute hand is pointing to "SUN."|短針は【GREEN】のところを、長針は【SUN】のところを指し示してるな。
+550||The sun clock. ^The hands are pointing to "GREEN" and "SUN."|太陽の時計。２本の針はそれぞれ【GREEN】と【SUN】を指し示している。
+553||An old fashioned leather sofa.|古めかしい革張りのソファだ。
+554||A red leather sofa.|革張りの赤いソファだ。
+555||A sofa.|ソファだ。
+556|Phi|Do-ti-la?|ドシラ？
+557|Sig|How do I solve a problem like Phi?|ソファだ。
+559||I said it's a sofa, goddamnit!|だからソファだって！
+560||A red leather sofa that appears to have been well-used.|よく使い込まれた感じの革張りの赤いソファだ。
+561|Lun|A red leather sofa. ^It looks as though it's seen better days.|赤い革張りのソファ。なんだか使い込まれてる感じですね。
+562|Phi|Yeah, it's pretty dirty. ^Is that...mold?|ああ、汚いな。カビでも生えてるんじゃないか？
+563||An old-fashioned leather sofa.|古めかしい革張りのソファだ。
+564|Phi|Have you examined both the cushions yet?|クッションが２つあるな。両方とも調べたか？
+565|Sig|No, not yet...|いや、まだ……。
+566||A old-fashioned leather sofa. ^There are cushions at the corners.|古めかしい革張りのソファ。隅にクッションがある。
+567|Phi|Huh? ^There's something behind this cushion...|ん？クッションの後ろになにかあるぞ。
+568||A cushion.|クッションだ。
+572|Sig|A red leather cushion.|革張りの赤いクッションだ。
+573|Phi|Ah...^ah...^ah...^achoo!|ヘッ……ヘッ……ヘッ……ヘックッション！
+576|Phi|Hey, c'mon! That was a real sneeze! ^It was dusty!|お、おい、誤解するな！今のは本当のくしゃみだ！埃っぽかったんだよ！
+580|Sig|Is this...a magazine?|雑誌……か？
+581|Lun|What is it about?|なんの雑誌でしょう？
+582|Phi|Looks like...astronomy.|見たところ、天文関係の雑誌のようだな。
+583||A shelf. ^The light coming from the ceiling makes it shine with a bluish light.|棚だ。天井のライトに照らされ青白く光っている。
+587|Sig|What's this? ^A note?|なんだ、これ……？メモか……？
+588|Lun|It looks like a page from a journal...|日記の切れ端みたいですね……。
+595|Phi|What're you doing?|おいシグマ、なにをしている？
+596|Phi|We aren't going to be able to open that door until we unlock it.|ロックを解除しなければ扉は開かない。
+597|Phi|You _do_ understand how a lock works, right?|わかってるだろう？
+604|Phi|You have the key we found in the safe, right?|シグマ、おまえは今、金庫で手に入れた鍵を握りしめてるな？
+605|Sig|Yeah. I think so.|ああ。
+606|Phi|I'm assuming you know how to unlock a lock...?|おそらくそいつを鍵穴に挿せば、わきにある扉は開くだろう。
+607|Phi|Anyway, there's something I want to talk to you about before we open that door.|だがその前に……ひとつだけ話しておきたいことがあるんだ。
+608|Sig|Well, what is it?|話して……
+609|Lun|Don't keep us in suspense...|おきたいこと？
+610|Phi|You should probably hear this too, Luna.|そうだ。ルナも聞いてくれ。
+611|Phi|I want to tell you about total lunar eclipses.|【皆既月食】についての話だ。
+619|Sig|So the Moon looks red during a lunar eclipse?|皆既月食の月は、赤く染まって見える？
+620|Phi|Yeah. I think so.|ああ。
+621|Sig|So...uh...why are you telling us this?|だが、それがどうしたって言うんだ。どうして突然そんな話を……。
+622|Phi|I just...thought I should...|いや……ただ……なんとなくな。
+623|Sig|What kind of an answer is that?|なんとなくって……。
+624|Phi|Anyway, that's it. I'm done. ^Hurry up and open the door.|さあ、話はこれで終わりだ。さっさと扉を開いてくれ。
+626|Phi|Come on, what are you waiting for? Get on with it.|ほら、なにをしてる。早くしろ。
+628|Sig|All right, fine.|わかったよ。
+629||Time to get on with it, then.|俺はファイに急かされるようにして、握りしめた鍵を装置の鍵穴にねじ込んだ。
+631|Sig|Okay, I'm gonna put the key in. ^You ready?|よし、鍵を挿すぞ？準備はいいか？
+632|Phi|I keep telling you, you don't have to ask every single—|だからイチイチ断らなくてもいいとあれほど―――
+633|Sig|I'm not asking _you_. ^I'm asking Luna.|おまえに聞いたんじゃない。ルナに聞いたんだ。
+634|Lun|O-Oh... ^I'm...um...I'm ready!|わ……私は……えーと……大丈夫です！
+635|Sig|Here we go...|うむ。それじゃあいこう。
+638|Lun|Please don't tease us.|シグマさん、じらさないでください。
+640|Lun|You've got the key, don't you?|この鍵穴に合いそうな鍵、シグマさんはもう持ってるじゃないですか。
+641|Lun|Hurry up and use it!|早く挿してみましょうよ。
+642||A lock with a keyhole. ^I think I've got a key that should fit it.|鍵穴のついた開錠装置。これに合いそうな鍵を、俺はすでに持っているような気がする。
+643|Lun|It says "LOCK." ^Maybe this thing is keeping the door locked...|【LOCK】って表示されてますね。扉の開錠装置でしょうか？
+644|Phi|Well, the _keyhole_ does lend some credence to that theory.|鍵穴もついてるし、おそらくそうだろう。
+647|Lun|Yes, that should do it.|ええ、たぶん……。
+649|Lun|Oh! I saw something like this before!|あ、これ……私、見たことがあります！ＡＢルームで！
+650|Phi|You too?|ルナも？
+651|Lun|Yes. ^There was one in your AB Room?|ええ。ということはファイさんとシグマさんも？
+653|Sig|It opened a safe back then.|金庫を開くときに、このパスワードを……。
+654|Lun|We should write this down somewhere...|なにかメモを取るものが要りますね。
+656|Lun|You're going to memorize it?|暗記するって言うんですか？
+658|Lun|Huh? ^It changed...|あれ？さっきとは表示が変わってますね。
+659|Lun|Now there are different shapes, in different places.|違う図形、違う配置になってます。
+663||There's a small LCD screen on the corner of the counter. ^The screen is glowing white.|カウンターの片隅に小さな液晶モニターがある。画面が白く光っている。
+665|Sig|I wonder what this screen is for...|モニター、か……。
+666|Lun|It doesn't look like it's turned on.|なにも映っていませんね。
+667|Sig|Can you see a switch?|スイッチは？
+668|Lun|No...nothing.|いえ、見当たりません。
+669||There's a small LCD screen on the corner of the counter, but there's nothing on it.|カウンターの片隅に小さな液晶モニターがある。画面にはなにも映っていない。
+673|Sig|There's nothing else in there.|他にはなにもないな……。
+674|Phi|There's air.|空気はあるぞ？
+675|Sig|Sounds just like your head.|おまえは小３か！
+676||There isn't anything in here anymore.|中にはもうなにもない。
+679|Lun|This safe is just like the one I saw in the AB Room.|これ、金庫ですね。ＡＢルームにあったものとそっくりです。
+684|Lun|Good job, Sigma!|やりましたね、シグマさん！
+685|Phi|Hm. ^Well done.|ふむ。お手柄だ。
+686|Lun|Huh? ^I guess there's another password that can open it too.|あれ？もうひとつのパスワードでも開くんですね。
+687|Phi|So it would seem.|そのようだな。
+688|Sig|Wh-What...? ^That's weird... It won't open.|あ、あれ……？おかしいな……。開かないぞ？
+689|Sig|What the hell!? Why won't you open?!|おい、なんでだよ！なんで開かないんだ！
+690||Damn. I screwed up _again_...|まただ。またしても失敗……。
+691||Why can't I remember the password we saw on the LCD screen?|モニターに表示されていたパスワード、俺はしっかりと覚えてるはずなんだが……。
+692|Sig|No good... ^I can't do it.|ダメだ……。わからん。
+694||The door to the safe is locked up tight.|金庫の扉はかたく閉ざされている。
+696|Sig|There's a bunch of stuff in here.|なんだかいろいろとごちゃごちゃ入ってるな。
+697|Sig|Let's see...|まずこれは……。
+698|Sig|First we've got...a map?|マップか……？
+699|Lun|It says "FLOOR A" in the corner.|左上に【FLOOR-A】――【Ａ階】と書いてありますね。
+703|Sig|Right.|わかった。了解だ。
+706|Lun|Do you think...these could be the keycards for the AB Rooms?|シグマさん、ファイさん、これ……/【ＡＢルームのカードキー】じゃないでしょうか？
+707|Lun|See? It says "AMBIDEX ROOM" right on them.|だってほら、表面に【AMBIDEX ROOM】って書いてありますし……。
+709|Sig|Now we can get into the AB Rooms.|すると、こいつを使えばＡＢルームの扉を開くことが……。
+710|Phi|And that means we can start getting more Bracelet Points.|そこに入れば、なんらかの方法によって【ＢＰ＝バングルポイント】を変えられる。
+711|Lun|Once we've got 9, then we can open the number nine door and get out of here.|そしてそれが【９以上】になれば【９】の扉を開いてこの建物から脱出できる。
+712|Lun|At least, that's what that rabbit said...|あの兎……ゼロはそう言ってましたね。
+722|Sig|But! But but but, you have to escape before you can take advantage of this Free Rein Rule!|ただし、ＣＤの先にある部屋を抜けた後じゃないと、この【自由開放ルール】は適用されないんだウサ。
+724|Lun|I see...|なるほど……。
+725|Lun|So in other words, once we get out of here, we can get back to the warehouse. ^Right?|要するにこの部屋を脱け出しさえすれば、倉庫へと引き返すことも可能になる。……そういうことですね？
+727|Sig|So that means this key here is the last piece of the puzzle.|で、この部屋を脱け出すには……。
+729|Sig|Well, I put the hands on the clock, but nothing's happening.|時計に針を取りつけてみたが……特に変化なし、か……。
+730|Lun|What if you move them?|針を動かしてみたらどうでしょう？
+731|Sig|Move them where?|針を……動かす？
+732|Lun|I don't know. Experiment.|ええ。
+733|Sig|All right. Let's give it a try then...|わかった。やってみよう。
+734||How about...4:50.|俺は時計の針を【４時50分】に合わせた。
+735||That puts the short hand at "GREEN" and the long hand at "SUN."|短針は【GREEN】を、長針は【SUN】を、それぞれ指し示している。
+736|Phi|A green sun...|【GREEN SUN】か……。
+737||What?!|と、そのとき――！
+738|Sig|Whoa!|な、なんだ――！？
+739|Lun|There's a beam of light coming out of the center of the clock!|時計の中心から光線が……！
+740|Phi|That's pretty impressive.|ふっ。やけに手の込んだ仕掛けだな。
+741|Sig|Damn. No dice. ^I can't figure it out.|うーん、ダメだ……。わからん。
+742|Sig|I'm guessing I need to move them to a particular time, but...|針を特定の時刻に合わせれば、なにかが起こりそうな気がするんだが……。
+743||The clock is silent. ^Where am I supposed to move the hands to?|時計は沈黙を続けている。一体【何時何分】に合わせればいいのだろう？
+744|Sig|Damnit... ^What the hell am I supposed to do here?|くそっ……。どうすりゃいいんだ……。
+745|Sig|What time is this clock supposed to be set to?|一体【何時何分】に合わせりゃいい……？
+746|Lun|If only we had some sort of hint...|なにか手がかりがあるといいのですが……。
+747|Lun|Wasn't there something with a time written on it?|この部屋のどこかに、なにか特定の時刻を記したものはなかったでしょうか？
+748|Sig|There was?|特定の時刻を……記したもの？
+750||The clock is silent. ^Was there something with a time written on it in here somewhere?|時計は沈黙を続けている。この部屋のどこかに【時刻を記したもの】はなかっただろうか？
+751|Sig|Arg! This is pointless. ^I give up!|チッ、ダメだ……。完全にお手上げだよ。
+752|Phi|Hey, do you still have that astronomy magazine?|シグマ、そう言えばさっき、天文関係の雑誌を手に入れたよな？
+753|Phi|What did it say on it?|あそこになにか書いてなかったか？
+754|Sig|Hmm...|天文関係の……雑誌？
+755||The clock is silent.|時計は沈黙を続けている。
+756||Phi asked what was on the astronomy magazine...|ファイは『天文関係の雑誌になにか書いてなかったか？』と言っていたが……。

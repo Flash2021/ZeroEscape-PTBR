@@ -1,0 +1,330 @@
+513|淳平|Let's try cutting this organ with a scalpel.▼|試しに、この内臓をメスで切ってみるか。▼
+329|四葉|Are those...scissors? ^They look kinda funny.▼|それ・・ハサミ？　^少し形が変だけど。▼
+547|セブン|No, that's probably a pair of Kocher forceps.▼|いや、おそらくこいつはコッヘル鉗子ってやつだろう。▼
+606|セブン|Surgeons use 'em during operations. They can hold blood vessels shut, and keep tissue outta the way.▼|手術中、血管をつまんで止血したり、組織を把持したりするときに使う道具だ。▼
+747|セブン|We can use it to pull stuff outta small holes, or something like that.▼|そいつを使えば、狭い隙間にある何かを引っぱり出すことができるかもな。▼
+507|HERO|Kocher forceps. ^They can fit into small holes and...stuff.▼|コッヘル鉗子。^狭い隙間にねじ込むことができそうだ。▼
+302|セブン|A scalpel that's not rusty...▼|錆ついてないメスか・・。▼
+586|淳平|Seems like it was put here for a reason, huh?▼|用意されたとしか思えないな。▼
+797|四葉|You think it's telling us to ⑳f1.cut something⑳f0.?▼|つまり『何かを切れ』ってこと？▼
+778|淳平|Yeah, I do.▼|だと思う。▼
+616|四葉|That's a scalpel.▼|メスだね。▼
+792|セブン|You could probably cut somethin' soft with it.▼|やわらかいもんならスパッと切れそうだな。▼
+759|淳平|What about Seven?▼|セブンは？▼
+390|四葉|He looks more like a scalper.▼|オスだね。▼
+793|セブン|You guys are jerks.▼|何くだらねえこと言ってんだ、おまえら。▼
+150|四葉|...▼|・・・・。▼
+303|HERO|A sharp scalpel. ^I can probably cut things with this, just not anything that's too tough.▼|切れ味の良さそうなメス。^やわらかいものなら切れそうだ。▼
+488|四葉|It's the right arm of the body... ^It's kinda creepy...▼|模型の右腕だね。^ちょっと不気味・・。▼
+658|HERO|The right arm of a medical mannequin.▼|人体模型の右腕だ。▼
+280|四葉|A heart. ^This thing is super creepy...▼|心臓だね。^気持ち悪い・・。▼
+725|セブン|This ain't good for the heart.▼|心臓に悪いな・・。▼
+639|HERO|The heart of a medical mannequin.▼|人体模型の心臓だ。▼
+660|セブン|The right foot of the medical mannequin.▼|模型の右足か・・。▼
+431|セブン|I guess it's a woman's foot but damn... Doesn't look hot at all...▼|女性の生足だってえのに、まったく色気を感じさせねえな。▼
+389|四葉|Have you got a thing for feet, Seven?▼|もしかして、セブンって足フェチ？▼
+541|セブン|N-No! Th-That's crazy...▼|ち、ちげえよ、バカッ！！▼
+805|四葉|You're sure actin' kinda shady...▼|うろたえすぎ・・。▼
+659|HERO|The right foot of a medical mannequin.▼|人体模型の右足だ。▼
+731|四葉|This is the left foot of the mannequin.▼|模型の左足だね。▼
+355|四葉|Do you think I'm better?▼|勝ったな・・。▼
+740|淳平|Uh...what?▼|なにが・・？▼
+358|四葉|Do you think my legs are skinnier?▼|足の細さ。▼
+644|HERO|The left foot of a medical mannequin.▼|人体模型の左足だ。▼
+730|四葉|This is a really big nose.▼|ものすごく巨大な鼻だね。▼
+619|セブン|That's no nose... ^It's a stomach!▼|鼻じゃねえ！　^こいつは腹だ！▼
+558|四葉|Oh... ^A stomach.▼|そっか・・。^お腹か。▼
+144|四葉|*Tap* *Tap* *Tap* ^*Tap* *Tap* *Tap*▼|ポンポコポンッ！　^ポンポコポンッ！▼
+405|セブン|Hey, that ain't a drum, kid!▼|こら、腹をたたくな！▼
+663|HERO|The stomach of a medical mannequin.▼|人体模型の腹部だ。▼
+369|四葉|Ewwwwwww that's gross.▼|なにそれキモイ。▼
+735|セブン|This's the chest... ^It's a woman's chest...▼|人体模型の胸・・。^女の胸だな。▼
+640|セブン|The heart's gone, but it's pretty hot.▼|心臓のところがえぐられてて、まったく官能的じゃねえが。▼
+443|四葉|If that kinda thing turns you on, Seven, you're a real creepo.▼|それに欲情してたら、あらゆる意味でセブンを軽蔑してたと思う。▼
+628|HERO|The chest of a medical mannequin. ^There's a hole in the left side of the chest.▼|人体模型の胸部だ。^左胸のところに穴があいている。▼
+608|四葉|That bottle has purple liquid in it.▼|紫の液体を入れたボトルだね。▼
+275|HERO|A bottle with purple liquid in it.▼|紫の液体が入ったボトルだ。▼
+274|HERO|A bottle with people liquid in it.▼|紫の体液が入ったボトルだ。▼
+742|HERO|W-Wait, what?!▼|ち、違う！！▼
+765|HERO|What would "people liquid" even--oh...⑳f2.oh⑳f0.! ^It wouldn't even be this color--aah! Why am I even thinking about that?!▼|何を言ってるんだ！！　^想像してしまったじゃないか！！▼
+646|HERO|The liquid in the bottle is purple! ⑳f2.Purple⑳f0.!▼|紫色の液体が入ったボトルだ！！▼
+622|四葉|That's the bottle that had the purple liquid in it.▼|紫の液体を入れてたボトルだね。▼
+707|淳平|There's nothing in there anymore, though.▼|今は何も入ってないけどな。▼
+269|HERO|A bottle that had purple liquid in it once.▼|紫の液体を収めていたボトルだ。▼
+268|HERO|A bottle for storing people liquid.▼|紫の体液を収めていたボトルだ。▼
+311|HERO|Aah! No! ⑳f2.No⑳f0.!▼|ち、違う！！▼
+762|HERO|What the hell am I saying!? ^What kind of pervert am I!?▼|何を言ってるんだ！！　^変態か、俺は！！▼
+486|HERO|It's purple! It's just a purple liquid!▼|紫色の液体を収めていたボトルだ！！▼
+272|HERO|A bottle with a purple-colored liquid in it!▼|紫色の液体を収めていたボトルだ！！▼
+689|四葉|There's a key in this organ...▼|内臓の中に鍵が・・。▼
+381|セブン|Found a key in an internal organ...▼|内臓に内蔵されてた鍵ってわけだ。▼
+281|HERO|A key we found in one of the mannequin's internal organs.▼|内臓の中から見つけた鍵。▼
+273|HERO|A bottle with blue liquid in it.▼|青い液体が入ったボトルだ。▼
+463|四葉|It looks like there's something inside that bottle.▼|そのボトル、何か液体が入ってるみたいね？▼
+777|セブン|Why don't you try pouring some out into the cap?▼|キャップに少しだけ注いでみたらどうだ？▼
+343|HERO|Can't see any reason why not...▼|言われたとおり、注いでみた。▼
+767|四葉|What's that? It's bright blue. ^Do you think it's...alien blood?▼|何それ、真っ青じゃん。^もしかして・・宇宙人の血とか？▼
+143|セブン|*Sigh*▼|はぁ・・。▼
+774|セブン|Where the hell did that come from?▼|どっからそういうぶっ飛んだ発想が出てくんのかねえ。▼
+668|四葉|Then what do you think it is, Seven?▼|じゃあ、セブンはなんだと思うの？▼
+427|セブン|I dunno... Some sorta special bath soap?▼|入浴剤かなんかじゃねえか？▼
+738|四葉|Ugh. What a boring guess...▼|ものすっごい庶民的な発想だね。▼
+609|セブン|That bottle used to have blue liquid in it.▼|青い液体が入ってたボトルだな。▼
+336|セブン|But now it's empty...▼|今は空っぽになってるが・・。▼
+270|HERO|A bottle that used to have blue liquid in it.▼|青い液体が入っていたボトルだ。▼
+474|HERO|It's a bottle full of red liquid.▼|赤い液体が入ったボトルだ。▼
+768|四葉|What's that? It's bright red. ^Do you think it's...blood?▼|何それ、真っ赤じゃん。^もしかして・・人間の血？▼
+546|セブン|No, blood's thicker than that.▼|いや、血液にしては透明度が高すぎる。▼
+669|四葉|Then what is it?▼|じゃあ、なんなの？▼
+332|セブン|Beats me...▼|さあな・・。▼
+607|四葉|That bottle had red liquid in it.▼|赤い液体が入ってたボトルだね。▼
+784|淳平|Yeah, well, it's empty now.▼|今はもう空っぽだけどな。▼
+271|HERO|A bottle that used to have red liquid in it.▼|赤い液体が入っていたボトルだ。▼
+599|四葉|So we took the organ thingy out of the chest thingy...▼|胸像から取り出した内臓だね。▼
+476|セブン|It's a ⑳f1.lung⑳f0., not an "organ thingy".▼|正確にいうと『肺』だな。▼
+422|四葉|Huh? ^This part here, on the back... It's all rubbery...▼|ん？　^なんか裏側の一部がゴムみたいになってるけど・・。▼
+803|セブン|You're right.▼|ああ、ほんとだ。▼
+604|HERO|So? It's a fake organ, of course it'd be--wait, what's Seven grabbing it for?▼|そう言ってセブンは、ゴムの部分を親指で押した。▼
+402|セブン|Hey, it feels like there's something in here.▼|おい、中に何か入ってるみたいだぜ？▼
+801|四葉|You think we can cut through the rubber part?▼|ゴムのところ、切れないかなぁ？▼
+650|HERO|The organ we took out of the chest.▼|胸像から取り出した内臓。▼
+570|HERO|Part of the back of it is a little rubbery. It feels like there's something inside it.▼|裏側の一部がゴムになっていて、中に何か入っていることがわかる。▼
+445|HERO|If we can cut the thing open, we should be able to get whatever's in there.▼|何か切り裂く道具があれば、取り出すことができそうだ。▼
+323|HERO|An organ from the medical mannequin. ^There's something inside it.▼|模型の内臓。^中に何か入っている。▼
+446|HERO|If we cut open the rubbery part, we should be able to pull out whatever's in there.▼|ゴムの部分を切り裂けば、それを取り出すことができそうだ。▼
+396|セブン|Hey!▼|おい！！▼
+664|セブン|The symbol engraved in that key... ^Isn't it the Jupiter symbol!?▼|その鍵に刻まれてる印――^木星のマークじゃねえか！？▼
+670|セブン|Then...that means--!▼|だとしたら、そいつを使えば、きっと――！！▼
+283|HERO|A key with the Jupiter symbol on it. ^I'm pretty sure I've seen this symbol before...▼|木星のマークが刻まれた鍵。^どこかで同じ印を見たような・・。▼
+695|淳平|There's a mark engraved on this key.▼|この鍵、なんかマークが印されてるな。▼
+436|四葉|I think it's the [Jupiter symbol].▼|たぶん[木星のマーク]だと思う。▼
+282|HERO|A key with the Jupiter symbol engraved on it.▼|木星のマークが刻まれた鍵だ。▼
+356|四葉|Do you think John is still John...even if parts of his body are switched?▼|体の大部分が入れ替わっても、ジョンはジョン・・なのかな？▼
+739|淳平|Uh... ^What the hell are you talking about?▼|は・・？　^何言ってんだ、おまえ。▼
+554|四葉|Oh, nothing. ^Don't worry about it.▼|ううん、なんでもないの・・。^気にしないで。▼
+498|HERO|John looks like he might know the answer, but he's not telling.▼|ジョンくんは黙して語らず。▼
+385|HERO|Goodbye, John. ^See you around...▼|さようなら、ジョンくん。^またいつか、どこかで・・。▼
+400|セブン|Hey, Junpei, look at the scale!▼|おい淳平、見ろよ、体重計のところ・・！▼
+496|HERO|John can't talk. ^There's something suspicious about the scale...▼|ジョンくんは何も語らない。^体重計のところが気になる・・。▼
+688|HERO|There's a creepy-looking medical mannequin lying here.▼|気味の悪い人体模型が横たわっている。▼
+467|HERO|It says "John" on it.▼|台に『Ｊｏｈｎ（ジョン）』と書いてある。▼
+727|四葉|This doll over here looks like a woman.▼|この人形、あっちにある女性の人形と似てるよね。▼
+794|セブン|You mean Lucy?▼|『ルーシー』のことか？▼
+788|四葉|Yeah.▼|そう。▼
+408|淳平|Hey, this thing says something too...▼|こっちの台にも、なんか書いてあるぞ。▼
+471|淳平|It says...^"John".▼|『Ｊｏｈｎ（ジョン）』・・^だとさ。▼
+537|セブン|Miss Lucy over here has only got a head and a left arm.▼|ルーシー嬢には頭と左腕だけしかなかった。▼
+515|セブン|Looks like John's still got all his parts, though.▼|一方こっちのジョンくんは、体のパーツがすべてそろってる。▼
+764|セブン|What the hell's goin' on here...▼|一体どんな意味が・・。▼
+719|四葉|These dolls are really kinda creepy, you know...▼|改めて見ると、すごいインパクトだよね。▼
+404|セブン|Hey, it says something here...▼|台になんか書いてあるぞ。▼
+836|淳平|"John"...?▼|『Ｊｏｈｎ（ジョン）』・・？▼
+800|四葉|You think that's this doll's name?▼|この人形の名前かな？▼
+534|淳平|Maybe?▼|かもな。▼
+733|四葉|This thing is creepy...▼|それにしても、気味が悪いね、この人形・・。▼
+441|セブン|I wonder why it's on the bed...▼|なんでこんなもんがベッドに・・。▼
+279|HERO|A creepy medical mannequin is lying on the bed.▼|気味の悪い人体模型が横たわっている。▼
+328|HERO|Apparently, his name is "John".▼|名前は『ジョン』というらしい。▼
+497|HERO|John is just lying there.▼|ジョンくんが横たわっている。▼
+322|四葉|An operating table...▼|手術台だね・・。▼
+359|四葉|Do you think old operating tables looked like this?▼|昔の手術台って、こんな感じだったのかな？▼
+432|淳平|I have no idea...▼|さあ、どうだろうな・・。▼
+478|HERO|It's an old operating table. ^The medical mannequin is lying on it.▼|古めかしい手術台だ。^人体模型が横たわっている。▼
+309|HERO|A white cloth.▼|白い布がかかっている。▼
+411|四葉|Hey... ^I wonder what this thing is...▼|なんだろう・・？　^ここに取り付けられた装置・・。▼
+468|四葉|It says ⑳f1.kg⑳f0. on the display...▼|パネルに『ｋｇ』って表示されてるけど・・。▼
+798|セブン|You think maybe it's a scale?▼|もしかして・・体重計か？▼
+421|セブン|Huh? ^There's some sorta lid on this thing...▼|ん？　^この装置、正面のところにフタみてえなもんがついてるな。▼
+776|四葉|Why don't you try opening it?▼|開けてみたら？▼
+344|セブン|Can't. There's no handle.▼|いや、取っ手がついてねえから無理だ。▼
+425|セブン|I can't get under it with my nails either...▼|隙間に爪をかけても、こじ開けられねえ。▼
+717|HERO|There's something that looks like it could be a scale next to the operating table.▼|手術台に体重計らしきものが設置されている。▼
+461|HERO|It has something that looks like a lid on the front of it.▼|正面にはフタのようなものがついている。▼
+710|HERO|There's nothing left on the scale.▼|体重計にはもう何も残っていないようだ。▼
+420|淳平|Huh? ^The lid on the scale...▼|ん？　^体重計の正面のフタが・・▼
+403|淳平|Hey, it opened!▼|お、開いたぞ！▼
+559|淳平|Oh...I get it! ^It must've opened because we matched John's weight to what's on the chart!▼|そうか、ジョンくんの体重を合わせたから鍵がはずれたんだな。▼
+715|HERO|There's something in the part that's sticking out.▼|飛び出してきた部分に何か入っている。▼
+769|セブン|What's this thing? It's got these short iron legs...▼|なんか脚の短い鉄の物体が置いてあるな。▼
+527|四葉|Maybe it's a heater...?▼|暖房器具か何かかな・・？▼
+708|淳平|There's nothing inside it.▼|中には・・^何もないな。▼
+520|HERO|Looks like it's probably a heater. ^There's nothing in it.▼|暖房器具のようだ。^中には何もない。▼
+698|四葉|There's a pipe going outside.▼|パイプが外に向かってのびてるね。▼
+397|淳平|Hey, I know! ^Let's go through that pipe and escape!▼|そうだ！　^あのパイプを通って外に脱出しよう！▼
+330|四葉|Are you nuts? What the hell is wrong with you?▼|は・・？　^何言ってんの？▼
+499|四葉|Junpei, are you flexible like an octopus or something?▼|淳平の体って軟体タコ人間みたいにふにゃふにゃなわけ？▼
+593|HERO|Since we're not octopi, we can't go through that.▼|軟体タコ人間ではないので、通れそうもない。▼
+398|セブン|Hey, Junpei! What are you doing? ^Let's go!▼|おい、何やってんだ、淳平！　^早く行くぞ！▼
+613|HERO|That's a lot of tools.▼|手術用具が置いてある。▼
+276|HERO|A bunch of surgical tools. ^None of them look very useful.▼|手術用具が置いてある。^使えそうな物は特にない。▼
+726|セブン|This bed doesn't look very comfortable.▼|寝心地の悪そうなベッドだな。▼
+321|HERO|An old, hard bed.▼|古くて硬いベッドだ。▼
+562|淳平|Okay... ^So we've collected the 6 parts of the medical mannequin...▼|さてと・・。^人体模型の６つのパーツが集まったわけだが・・。▼
+600|淳平|So you think these, uh...parts here go to this...um...▼|言うまでもなく、これらのパーツが・・^えーと・・・・。▼
+557|四葉|Oh, you mean Lucy?^▼|彼女の名前？　^▼
+617|四葉|That's her name, I think.▼|だったら『Ｌｕｃｙ（ルーシー）』だと思うよ？▼
+585|四葉|See, it says "Lucy" right here.▼|ほら、台にそう書いてあるでしょ？▼
+556|淳平|Oh, yeah. Right.▼|ああ、ほんとだ・・。▼
+612|セブン|That table over there says "John".▼|あっちの台には『Ｊｏｈｎ（ジョン）』とか書いてあったな。▼
+417|淳平|Hmm...▼|なるほど。^ルーシーとジョンか・・。▼
+755|淳平|Well, it doesn't look like John is missing any of his parts...▼|それじゃあ、あらためて―――。▼
+149|淳平|...So the one's we've got must be for Lucy. Right?▼|言うまでもなく、これらのパーツがルーシーのものであることは明らかだ。▼
+587|セブン|Seems like it.▼|だろうな。▼
+753|淳平|Well, I say we give Lucy her parts back.▼|というわけで、集めたパーツは彼女に返してやろうと思う。▼
+326|淳平|Any objections?▼|何か異論は？▼
+549|四葉|Nope.▼|ないよ。▼
+423|セブン|I agree.▼|賛成だ。▼
+493|セブン|I'm pretty sure our John over there would be happy too.▼|あっちで寝てる『Ｊｏｈｎ（ジョン）』くんとやらも大喜びだろう。▼
+313|セブン|Agreed.▼|賛成だ。▼
+315|淳平|All right, let's get started.▼|よし、それじゃあさっそく始めるとしよう。▼
+340|淳平|COMBINE!▼|――合ッ体！！▼
+325|四葉|Another...medical mannequin...?▼|こっちにも・・人体模型・・？▼
+382|セブン|From the looks of it, this one's a chick.▼|見たところ、こっちのほうは女みてえだな。▼
+592|四葉|She has a name too...▼|こっちの台にも名前が書いてあるよ。▼
+837|淳平|"Lucy"...▼|『Ｌｕｃｙ（ルーシー）』か・・。▼
+574|セブン|Poor thing...▼|かわいそうに・・。▼
+516|セブン|Looks like Miss Lucy only has a head and a left arm.▼|ルーシー嬢は、頭と左腕だけしか持ってねえみてえだぞ？▼
+531|四葉|Maybe we're supposed to gather all her parts?▼|もしかして、体のパーツを全部集めろってことかな？▼
+524|HERO|Lucy's head and left arm are sitting on the bed.▼|ベッドにルーシーの頭と左腕が置いてある。▼
+530|HERO|Maybe something will happen if we gather all of her body parts.▼|体のパーツを全部集めれば、何かが起こるような気がする・・。▼
+412|四葉|Hey... ^Nothing happened.▼|あれ・・？　^何も起こらないみたいだけど・・。▼
+620|セブン|That's odd...▼|変だな・・。▼
+529|淳平|Maybe it's the wrong weight?▼|もしかして・・^体重が違うのか？▼
+750|四葉|Weight?▼|体重？▼
+785|淳平|Yeah, well, you know how there's a scale on the side of the bed?▼|ああ、ベッドのわきに体重計らしき装置が付いてるだろ？▼
+533|淳平|Maybe...▼|もしかしたら体重を、▼
+749|淳平|We need to get the scale to a specific number.▼|何か定まった数値に合わせないといけないのかもしれない。▼
+147|セブン|...How're we gonna do that?▼|合わせるって・・どうやって？▼
+437|淳平|I think we're supposed to ⑳f1.swap her body parts with John's⑳f0..▼|おそらく『ジョンのパーツと入れ替えることによって』だ。▼
+560|四葉|Oh...▼|なるほど・・。▼
+508|セブン|Let's give it a shot.▼|やってみるか。▼
+838|HERO|⑳C4Operating Instructions▼|⑳C4操作方法の説明。▼
+661|HERO|The screen will display 2 medical mannequins.▼|画面に表示される２体の人体模型は、身体の一部を⑳TB@で選ぶことで、▼
+790|HERO|You can switch their body parts by selecting the part you want to switch out.⑳C0▼|選んだパーツを、もう１体のものと入れ換えることができます。⑳C0▼
+391|セブン|Hey Junpei, I just heard something!▼|おい淳平、なんか今、音が聞こえたぞ！？▼
+460|セブン|It came from John's operating table!▼|あっちの・・ジョンがいる手術台のほうだ！▼
+745|セブン|We better check it out.▼|行ってみよう！▼
+545|淳平|No dice. ^I think if we knew the weight of each part, we could figure it out...▼|ダメか。^パーツ毎の重さをきちんと把握すればなんとかなりそうな気がするけど。▼
+500|四葉|Junpei, are you looking at that medical record? ^You gotta use your hints, or you're never gonna figure it out.▼|淳平、カルテ見てる？　^手に入れたヒントはちゃんと使わないと役に立たないよ？▼
+802|淳平|You're right. Maybe I oughta take a look at that thing...▼|そうだな、一度カルテをじっくりと見てみたほうがいいかもしれないな。▼
+732|四葉|This says Lucy weighs [51] kg, right?▼|ルーシーって、最初は体重計に[５１]って表示されてるよね。▼
+449|四葉|If you add up everything on her medical record, it's only [21].▼|でも、カルテに書いてあるルーシーのパーツの重さって、合計が[２１]みたい。▼
+827|四葉|[51 - 21 = 30]. ^So then that means the head and arms are 30 kg.▼|[５１－２１　＝　３０]だから、頭と腕の部分が３０キログラムもあるんだね。▼
+638|淳平|The head and arms are 30kg, huh...▼|頭と腕で３０キロか・・。▼
+563|四葉|On Lucy's medical record it says [53.2] kg, but the head and left arm don't move, right?▼|ルーシーのカルテに[５３．２]って書いてあるけど、頭と左腕は動かないんだよね。▼
+828|四葉|[53.2 - 30 = 23.2]. ^That's how much the rest of her body weighs.▼|[５３．２－３０　＝　２３．２]・・これが、頭と左腕以外のパーツの重さ。▼
+595|四葉|So basically, we need to make Lucy's weight equal to [23.2] kg.▼|つまりルーシーは最終的に、パーツの合計が[２３．２]になればいいんだよ。▼
+577|淳平|Right, we need to get Lucy's parts to weigh [23.2] kg. ^All we've gotta do is a little calculation...▼|ルーシーはパーツの合計を[２３．２]にすればいいのか。^あとは計算するだけだな。▼
+737|HERO|To make Lucy's weight 53.2 kg, we need to make the rest of her parts total up to [23.2] kg!▼|ルーシーの体重を５３．２にするためには、パーツの合計を[２３．２]にしなければ！▼
+337|淳平|But there's no point to switching the parts around unless I know how much each one weighs.▼|入れ替えると言っても、どれがどのくらいの重さなのか全然わからないな・・。▼
+349|淳平|Damn... If only we know how much all the parts weighed...▼|うう・・せめてパーツ毎の重さがわかればなぁ。▼
+773|四葉|What's wrong, Junpei? ^You keep messing up.▼|どうしたの、淳平。^さっきから失敗ばかり。▼
+489|淳平|It's the weight... I don't know how much each part weighs.▼|体重が・・パーツ毎の重量がわからなくて困ってるんだよ。▼
+354|四葉|Did you look for any hints? ^I think it's probably better to look for some hints than just sit around doing it wrong.▼|ねぇ、ヒントとか探した？　^ここで悩むよりも、ヒントを探した方がいいと思うけど。▼
+787|淳平|Yeah, you're right. ^There might be some more hints lying around somewhere.▼|ああ、そうか。^まだ見つけていないヒントがどこかにあるかもしれないな。▼
+706|HERO|There's gotta be some more hints around here that I haven't found yet.▼|まだ見つけていないヒントがどこかにあるはずだ。▼
+523|HERO|Lucy is lying quietly on the bed.▼|ルーシーが静かに横たわっている。▼
+301|HERO|A scale. ^The display now shows ⑳f1.53.2 kg⑳f0..▼|体重計だ。^表示は『５３．２ｋｇ』に変わっている。▼
+555|四葉|Oh, there's a number on here...▼|あ、なんか数字が出てる・・。▼
+156|セブン|51 kg? ^What's this? ^Is this the weight?▼|５１ｋｇ？　^なんだ？　^体重か？▼
+758|淳平|Well, we were just stacking body parts on it, so it makes sense that it'd be the weight.▼|今パーツをのせたから、体重を測定したのかもしれない。▼
+472|HERO|It seems to be a scale that measures the patient's weight.▼|患者の体重を測る装置のようだ。▼
+651|HERO|The panel says ⑳f1.51 kg⑳f0..▼|パネルには『５１ｋｇ』と表示されている。▼
+713|HERO|There's some kinda device attached to the bed.▼|ベッドに何かの装置が取り付けられている。▼
+469|HERO|It says ⑳f1.kg⑳f0. on the panel...▼|パネルのところには『ｋｇ』という表示が・・。▼
+456|淳平|Is this...a scale?▼|体重計か・・？▼
+716|HERO|There's something that appears to be a scale attached to the bed.▼|ベッドに体重計らしきものが設置されている。▼
+532|四葉|Maybe you're suppose to heat something like that gauze to kill the bacteria?▼|ガーゼとかを熱湯消毒する場所、かな？▼
+675|四葉|There's a boiling thingy over there.▼|煮沸用の器具が置いてあるよ。▼
+711|淳平|There's nothing on the lid or in the drawers...▼|フタや引き出しの中には・・何もないな。▼
+308|HERO|A thing for boiling tools to sterilize them. ^There's nothing in the drawer.▼|煮沸台だ。^引き出しの中には何もない。▼
+636|四葉|The drawer is empty.▼|引き出しの中は・・^空っぽだね。▼
+782|淳平|Yeah, nothing there.▼|何もないな・・。▼
+712|HERO|There's nothing on the lower shelf.▼|棚の下段・・引き出しの中には何もない。▼
+662|HERO|The shelves are packed with bottles of medicine I can't identify.▼|棚の中に、正体不明の薬のビンが所狭しと並べられている。▼
+673|HERO|There are a whole bunch of bottles on the shelves. ^They all look like medicine.▼|棚の中に大量のビンが並んでいる。^薬のビンだ。▼
+724|HERO|They've got labels, but they're all big, medical words that I don't understand.▼|ラベルに書かれているのはすべて外国語で、何の薬なのかはよくわからない。▼
+614|四葉|That's a lotta medicine.▼|薬のビンがたくさん並んでるね。▼
+439|セブン|I wonder if one'a these is a laxative...▼|えーと、下剤、下剤は、と・・。▼
+780|HERO|Yeah, it sounds kinda gross, but...▼|あまり品のいい話ではないが、▼
+492|HERO|I'm pretty sure every one of us has had the same idea.▼|ここに監禁された者たちは、誰もが一度はセブンと同じことを考えたはずだ。▼
+447|HERO|If we had some laxatives...maybe we could crap out the bombs Zero put in us.▼|下剤さえあれば、体内の小型爆弾を排泄することができるのではないかと。▼
+741|HERO|Unfortunately...▼|しかし・・。▼
+352|セブン|Damnit...▼|チッ、ダメだ・・。▼
+426|セブン|I don't know what medicine does what here...▼|どれがなんの薬なのか、さっぱりわからねえ。▼
+694|HERO|There's a lot of different kinds of medication. ^It's hard to tell them apart.▼|薬のビンが大量に置かれている。^どれが何の薬なのかはわからない。▼
+505|セブン|Just a wooden partition.▼|ただのついたてだ。▼
+551|セブン|Nothin' special about it.▼|特に怪しいところはなさそうだぜ？▼
+304|HERO|A simple wooden partition. ^It separates the hallway from the operating room.▼|ついたてだ。^通路と手術室を分けている。▼
+631|HERO|The chest of the medical mannequin.^ An organ is missing.▼|人体模型の胸像だ。^内臓の一部が失われている。▼
+307|セブン|A table with a scalpel and forceps.▼|メスや鉗子が置いてある台だ。▼
+722|セブン|They're all rusty, though. Don't think they'll be real useful.▼|どれも錆びついてて、使い物にはならなそうだぜ？▼
+703|HERO|There's a scalpel and a pair of forceps on the table.▼|台の上にメスや鉗子が置いてある。▼
+723|HERO|They're rusty, though. I don't think they'd be very useful.▼|錆びついているため、使い物にはならないだろう。▼
+299|HERO|A partition. ^Nothing suspicious about it.▼|ついたてだ。^怪しいところは特にない。▼
+665|HERO|The table that the mannequin is sitting on.▼|人体模型を支えている台だ。▼
+629|HERO|The chest of the medical mannequin. ^One of the organs is missing.▼|人体模型の胸像だ。^内臓の一部が失われている。▼
+649|淳平|The organ is...?▼|内臓が・・？▼
+148|四葉|...Or-gone?▼|な、無いぞぉ・・？▼
+575|淳平|Really Clover? I expected more from you.▼|自分で言ったギャグに照れんなって。▼
+553|四葉|Oh, like you could do better!▼|淳平が言わせたんでしょ！▼
+630|HERO|The chest of the medical mannequin. ^Part of one of the organs is missing.▼|人体模型の胸像だ。^内臓の一部が失われている。▼
+450|セブン|If you pull out the lung on the right, there's still more stuff in there...▼|右の肺を除けば、まだまだたっぷりと詰め込まれてるな。▼
+526|淳平|Man... You're kinda slow, aren't you...?▼|チッ、ノリの悪い奴だ・・。▼
+796|セブン|You say something?▼|あ？　^なんか言ったか？▼
+296|淳平|A medical mannequin with its guts showing.▼|内臓剥き出しの人体模型、か・・。▼
+368|四葉|Ew... ^Gross.▼|うわっ・・^キモッ・・。▼
+393|セブン|Hey Junpei. ^There's a slit in this thing's chest.▼|おい淳平。^この模型、肺のところだけ分かれてるぞ？▼
+783|淳平|Yeah, sure is.▼|ああ、そうみたいだな。▼
+718|セブン|There's somethin' in there... ^Maybe we can get it out.▼|取りはずせるかもしれねえ。^やってみよう。▼
+142|セブン|*Grunt*▼|うぅぅぅ―――っ！！！▼
+351|セブン|Damnit! ^Stinkin' thing won't budge.▼|くそっ・・！　^ダメだ。▼
+487|セブン|It's stuck.▼|びっちりと食い込んじまってて、びくともしねえ。▼
+752|四葉|Well, I guess you can't use force on this one, then.▼|力任せじゃダメみたいだね。▼
+748|四葉|We need something small that can fit into that little hole...▼|何か隙間にねじ込めるような物があるといいんだけど・・。▼
+789|HERO|You can see this thing's internal organs.▼|人体の内部を露呈した胸像。▼
+448|HERO|If we had something that could fit into those cracks, maybe we could take out some of the internal organs.▼|何か狭い隙間にねじ込める物があれば、臓器の一部を取り出せるかも。▼
+320|HERO|An internal organ--specifically, a lung.▼|人体模型の内臓（肺）だ。▼
+277|HERO|A bunch of surgical tools.▼|各種様々な手術用具が置いてある。▼
+721|四葉|They use these for surgery, right?▼|ここに置いてあるのって、手術に使う道具だよね？▼
+512|四葉|Let's see... Syringes...cups...a plate...▼|スポイトにコップにお皿・・。▼
+704|四葉|There's a sort of scissor-ish thingy...▼|それから、真ん中にはハサミみたいな物もあるね。▼
+672|HERO|There are a bunch of surgical tools on the table. ^One of them looks kind of like a pair of scissors.▼|各種様々な手術用具が置いてある。^中央にはハサミのような物もあるが・・。▼
+548|四葉|None of this other stuff looks useful.▼|他には特に使えそうな物はなさそうだね。▼
+781|セブン|Yeah, it's all pretty rusty.▼|ああ、ボロボロに錆びちまってるからな。▼
+720|HERO|These tools are all pretty rusty.▼|台の上に、錆びついて動かなくなった手術用具が並んでいる。▼
+615|四葉|That's a lotta surgery stuff.▼|手術用具がたくさん置いてあるね。▼
+674|セブン|There're some scalpels, a few pairs of forceps, and a couple'a syringes...▼|メスに、鉗子に、注射器か・・。▼
+314|セブン|All of it's too rusty to be useful, though.▼|ほとんど錆びついてて使いもんにならねえな。▼
+407|四葉|Hey, there's a scalpel here that looks new!▼|ねえ、だけど１本だけ、きれいに磨かれたメスがあるよ？▼
+538|HERO|Most of these tools are too rusty to be worth anything...▼|台の上に、錆びついて動かなくなった手術用具が並んでいる。▼
+335|HERO|But it looks like there's a scalpel that might still be usable.▼|だが１本だけ、使えそうなメスが・・。▼
+438|HERO|I think you hang your coat here. There's a bunch of hooks.▼|壁に白衣か何かを掛けるためだろう、フックが取り付けられている。▼
+690|HERO|There's a lightbulb illuminating the room.▼|電球が室内を照らしている。▼
+310|四葉|Aaaahhh...▼|よっこらしょと。▼
+763|セブン|What the hell're you doin'?!▼|おい、何をのん気に座ってやがる！！▼
+362|セブン|Don't you want to get out of here!?▼|ここから出たくねえのか！？▼
+334|四葉|But I'm tiiirreeed.▼|だってぇ～、疲れたんだもん。▼
+693|HERO|There's a long chair in the corner of the room.▼|部屋の隅に長椅子が置いてある。▼
+511|HERO|Let's see if...huh. A piece of paper...▼|引き出しを開くと、中にはバインダーに挟まれた１枚の紙が・・。▼
+771|淳平|What's this...?▼|なんだ、これ・・。▼
+455|淳平|Is this some kind of medical record?▼|カルテ・・^か？▼
+696|HERO|There's a medical record in the drawer.▼|引き出しの中に、カルテらしきものがある。▼
+709|HERO|There's nothing left in the drawer.▼|引き出しの中にはもう何もない。▼
+278|HERO|A cabinet with a drawer in it.▼|引き出しの付いたチェストがある。▼
+770|セブン|What's this... ^A light switch?▼|なんだ、こいつは・・。^電気のスイッチか？▼
+415|セブン|Hmm... Doesn't seem to be working.▼|押しても反応がねえな・・。▼
+518|HERO|Looks like a light switch, but it ain't working.▼|どうやら電気のスイッチのようだが、押しても反応はない。▼
+692|HERO|There's a lock on the door.▼|扉に鍵穴が付いている。▼
+641|HERO|The key I've got won't open it.▼|しかし今手にしているこの鍵では、開かないようだ。▼
+691|HERO|There's a lock on the door. ^It won't open with the key I've got.▼|扉に鍵穴が付いている。^手の中の鍵では開かない。▼
+705|淳平|There's a symbol engraved over the keyhole.▼|鍵穴の上のところにマークが刻まれてるな。▼
+410|四葉|Hey... This is a [Jupiter symbol].▼|これ・・[木星のマーク]だ。▼
+394|セブン|Hey wasn't this Jupiter symbol engraved by the keyhole on the other door?▼|木星のマークって、確か例の扉の鍵穴にも、同じもんが刻まれてたよな。▼
+567|淳平|Other door?▼|例の扉・・？▼
+633|四葉|The door at the end of the hallway with all those rooms.▼|個室がずらっと並んでた直線通路、その突き当たりの扉のことだよ。▼
+799|セブン|You think maybe this door and that door use the same key?▼|ってことは、あの扉と、この扉は、同じ鍵で開くってことか？▼
+635|HERO|The door's key hole. ^There's a [Jupiter symbol] engraved here.▼|扉の鍵穴。^上のところに[木星のマーク]が刻まれている。▼
+483|淳平|It's locked. ^It won't even budge.▼|鍵がかかってるな。^びくともしないぜ。▼
+360|四葉|Do you think this is the exit...?▼|ここが出口ってことかな・・？▼
+484|HERO|It's locked. ^It won't open.▼|扉には鍵がかかっている。^開かない。▼

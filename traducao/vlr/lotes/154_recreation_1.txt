@@ -1,0 +1,320 @@
+421|K|Then will you please take a look at the poster here?|では奥に見えるポスターでもご覧になってみてはいかがでしょう？
+422||I guess I should do as he says.|確かにＫの言っていたとおりだ。まずは隣のポスターを確認するのが先だろう。
+423|K|Have you examined the poster I mentioned?|シグマさん、先ほどのポスター、ご覧になりましたよね？
+424|K|This game of darts seems to have its own unique rules.|このダーツゲームはどうやら、
+425|K|Depending on how close to the center a target area is, its point value can be multiplied by 1, 2, or 3.|円の外側から内側に向かって、得点が１倍・２倍・３倍になっていくルールになっているようです。
+426|K|For instance, take the target areas for the 11 section.|たとえば円周に【11】と記された扇形のエリアは、
+427|K|From outside to inside they are green, red, and then blue.|外側から内側に向かって緑・赤・青の順で塗り分けられていますが、
+428|K|If you land a dart in the green area, you would get 11 points, since the value for that area is 11 x 1.^¶A dart in the red area would net you 22 points, or 11 x 2.|その緑のエリアに矢が刺さったら11×１で【11点】……/赤のところに矢が刺さったら11×２で【22点】……
+429|K|And of course putting your dart in the blue area would be worth 33 points, or 11 x 3.|赤のところに矢が刺さったら11×３で【33点】がもらえる仕組みになっているということです。
+430|Ali|The 9 section would be the same, right?|じゃあ円周に【９】と記された扇形のエリアには、
+431|Ali|You'd get 9, 18, or 27 points, depending on where you threw your dart.|外側から内側に向かって【９点・18点・27点】が、それぞれ割り振られてることになるわね。
+432|Sig|So you get more points the closer you get to the center of the dartboard.|要するに、円の外側に近いエリアのほうが得点は低く、
+433|Sig|Seems simple enough.|中央の【100】に近づくにつれて、得点は２倍・３倍と高くなっていくってことか。
+434||Actually, I think there was something written on the dart case...|そう言えば【ダーツケース】になにか描いてあったな。
+435||Maybe that's a hint?|あれがヒントになってるような……。
+436|K|Have you considered the drawings on the dart case?|シグマさん、ダーツケースの中に描かれていた的の模様についてですが、
+437|K|They were arranged red, blue, green in order of size, correct?|【赤＜青＜緑】の順で大きくなっていましたよね？
+438|K|How would you interpret that?|ということは……。
+439|Sig|The red score should be the smallest...|赤のエリアに矢が刺さったときの得点が一番小さくなり、
+440|Sig|...And the green score should be the largest.|緑のエリアに矢が刺さったときの得点が一番大きくなればいいってことか。
+441|K|Then by necessity the blue score would fall in the middle.|すると青のエリアに矢が刺さったときの得点は、必然的に、赤よりも大きく、緑よりも小さいことになりますね。
+442|Sig|Plus, I need to get all those scores to add up to 91.|で、合計の得点を91点にすればいいと……。
+443||It looks like I need to get a score of 91 in total, while making sure my individual color scores line up like so:|赤のエリアに矢が刺さったときの得点が一番小さくなり、
+444||Red: lowest^¶Blue: middle^¶Green: highest|緑のエリアに矢が刺さったときの得点が一番大きくなるようにしながら、合計得点を91点にすればいいみたいだ。
+445|Sig|Okay, I'll give it a shot.|よし、もう一度やってみよう。
+446|K|Oh dear... ^Perhaps you're just tired.|やれやれ……。どうやらシグマさんはお疲れのようです。
+447|K|Alice, maybe you can help here.|アリスさん、代わりに答えてください。
+448|K|Which green area should the dart go in for the most points?|まずは緑のエリアで、矢が刺さったときに得点が一番大きくなるのはどこでしょう？
+449|Ali|The 17 area, right? That would be 17 x 3 for 51 points.|【17×３＝51】のところじゃない？
+450|K|Then if we want 91 in total, we need 40 more.|ということは、合計得点を91点にするには、あと40点必要ということになりますね。
+451|K|Unfortunately, if we want to insure that the red point value will be less than the blue, there is no possible combination of red and blue that will give us 40 points.|しかし【赤＜青】の制約を守りながら【赤＋青＝40点】となるような組み合わせは存在しません。
+452|K|Therefore, we can conclude that putting a dart into the green 17 area is not the right choice.|したがって【17×３＝51】となる緑のエリアに矢を刺すのは間違いだということがわかります。
+453|K|So, what would the next highest green score be?|では、同じく緑のエリアで、51点の次に得点が高くなるのはどこでしょう？
+454|Ali|That would be 20 x 2, for 40 points.|【20×２＝40】のところね。
+455|K|Then we would need to make blue 39 points or less...|すると青は39点以下にする必要があるわけですが……。
+456|Ali|But getting 12 points with the third dart after putting the second one in the blue 13 area for 13 x 3 = 39 is impossible.|【13×３＝39】となる青のエリアに２投目の矢を刺しても次の３投目で12点を獲得することは不可能。
+457|Ali|There's no 12-point red area.|なぜなら、赤のエリアには12点が割り振られたところは存在しないから。
+458|K|Correct. ^So where should the second dart go?|ですね。では２投目のダーツの矢はどこに刺せばいいのでしょうか？
+459|Ali|The 11 section, for 11 x 33 = 33 points.|【11×３＝33】となる青のエリアよ。
+460|Ali|This way we can put the third dart in the 6 section for¶6 x 3 = 18 points. That should add up to 91.|これなら、次の３投目で【６×３＝18】となる赤のエリアに矢を刺せば、合計得点はぴったり91点になるわ。
+461||Okay, I should probably go over that really quick...|俺は今聞いた話を頭の中でまとめた。
+462||The first dart needs to go in the green area of the 20 section, so that I get 20 x 2 for 40 points.|まず１投目は【20×２＝40】となる緑のエリアにダーツの矢を刺せばいい。
+463||Next, I need to put the second dart in the blue area of the 11 section, so I get 11 x 3 for 33 points.|次の２投目は【11×３＝33】となる青のエリアにダーツの矢を刺せばいい。
+464||Finally, the last dart goes in the red area of the 6 section, for¶6 x 3 = 18 points.|そして最後は【６×３＝18】となる赤のエリアにダーツの矢を刺せばいいようだ。
+465||Although I guess I can throw the darts in whatever order I want...|（もっとも順番は関係ないはずだが……）
+466||This should get me 91 points, and make sure the colors are in the right order.|これで【赤＜青＜緑】の制約を守りながら、合計得点を91点にすることができる。
+467|Sig|All right, let's give this a try!|よし、やってみよう！
+468||Damn, I just can't seem to hit them...|うーん、上手く当たらないな……。
+469||Remember Sigma, you need 20 green, 11 blue, and 6 red...|【20の緑】【11の青】【６の赤】に、ダーツの矢を刺せばいいとわかっているのだが……。
+470||A refrigerator.|冷蔵庫だ。
+471|Ali|It's a minifridge, like the ones college students have. Usually they're full of cheap beer.|ドリンクなんかを冷やしておくような冷蔵庫ね。
+475|Sig|I already took one, but maybe I should grab another...|１本だけ拝借したけど、もっと持って行ったほうがいいかな？
+476|Ali|No, I don't think so. ^If you really need another one, you can just come back, right?|そんなに要らないわよ。足りなかったら取りに来ればいいでしょう？
+477||It contains several apparently identical bottles.|同じ形のボトルがいくつも並んでいる。
+480|Sig|Looks like these are all the same thing.|なんだか同じようなボトルがたくさん並んでるな。
+481|Ali|Do you think we're supposed to pick the right bottles or something?|このボトルにはアタリとハズレがあって、正しいボトルを選べ……とか？
+482|Sig|I hope not. They all look exactly alike to me.|とはいっても、全部同じものにしか見えないぞ？
+483|Ali|Then just take whichever one you want.|じゃあ、好きなやつを１本取ったら？
+484|Sig|What's this supposed to be a picture of?|これはなんのポスターだ？
+485|Ali|They're those balls from that kid's show, right? ^If you collect seven of them then you get a wish.|龍の玉じゃない？ほら、７つ集めるとなんでも願いを叶えてくれるっていう……。
+486|Sig|But there's more than twice that here!|おい、７つどころかその倍以上あるぞ！
+487|Ali|Oh, then it's a set of billiard balls.|じゃあ、ビリヤードで使うボールのポスターでしょ。
+488|Sig|"Then"?|じゃあって……。
+489|Ali|Look, I think it's probably a hint. ^Just grab it and bring it with you.|とにかくなにかのヒントだと思うわ。剥がして持って行きましょう。
+490||A ride that looks like Zero Jr.|ゼロ兎の形をした遊具だ。
+494|Ali|It's one of those rides like you see in front of the grocery store...|デパートの屋上にありそうな遊具ね。
+495|Sig|It looks like Zero Jr.|ゼロ兎の形をしてるな。
+496|Ali|I get the feeling someone's laughing at us...|私たちをからかってるのかしら……。
+497|Ali|I don't like it.|なんか腹が立ってきたわ。
+501|Sig|Never thought I'd see _that_...|まさかあんなことになるなんてな……。
+502|Ali|It will stay with me until I die.|ちょっとした悪夢だったわ……。
+503||A coin box with a lion's face on it.|ライオンの顔がついたコインボックスだ。
+504||I don't need to put coins in it anymore.|もうコインを入れる必要はないだろう。
+505|K|Oh? Were you planning to put a coin in there?|おや、その機械にコインを入れるんですか？
+506|Sig|Yeah. I figure if I put a coin in here, then maybe it'll start up, right?|ああ、このコインが入ってたってことは、こいつに入れれば動くってことだろ？
+507|K|Hm...|なるほど……。
+508|Sig|Okay, I'll just drop a coin in and—|というわけで、コインを入れて、と……。
+509|Sig|K?!|って、Ｋ！
+510|Sig|Why the hell are you riding it?!|おまえ、なに乗ってんだよ！
+511|K|Eeeeee he he he he he he he he! ^Look at me go!|うひょひょひょひょ～♪見てください、シグマさん！
+512|K|Ahahahahahahahahahaha!|おほほっ……ふほほほほほほっ！
+513|Ali|I...^I can't watch this...|なんだか……いたたまれないわ……。
+514|Sig|There is no god...|いたたまれないし、痛々しいな……。
+515|K|Heeeey! Sigma! ^Alice!|おーい、シグマさーん！アリスさーん！
+516|Sig|H-He's waving at us now... ^Alice, what's going on? I'm scared...|おいアリス、Ｋがうれしそうに手を振ってるぞ……。
+517|Ali|I'm not watching. ^This isn't happening. ^Everything is fine.|見ない見ない……。見えない見えない……。私はなにも見なかった。私はなにも見なかった。
+518|Sig|Huh? ^What was that?|ん？なんだ？
+519|K|It seems to have taken a picture!|今、写真を撮られたみたいです！
+520|K|Hooray!|やったやったぁー！
+521|K|Ahahahahaha!|あはははは♪るるるるる♪
+522|K|Aaah, that was delightful.|いやあ、たっぷりと堪能させていただきました。
+523|K|Now, where is that photograph...|ところで、さっき撮影された写真はどこに……。
+524|K|Ah, there we are!|おお、こんなところから！
+525|K|Excellent.|出て来ましたよ、写真が！
+526|K|I give this to you as a memento of our time together, Sigma.|シグマさん、記念に差し上げます。
+527|Sig|U-Uh, I...I don't really...|いや、正直要らんのだが……。
+528|Sig|Just holding it makes me feel...wrong...|なんだか持ってるだけで呪われそうで……。
+529|K|Now now, that's hardly necessary.|まあまあ、そんなこと言わずに……。
+530|Sig|All right, this tool I've got here _should_ fit the keyhole here...|この青い箱についた鍵穴、そして俺がいま手に持っている道具……。
+531|K|It took a bit of work to make, but yes.|キューについていた部品と、レンチを組み合わせたものですね。
+532|K|The tip _does_ look remarkably similar.|先端が鍵穴の形によく似ています。
+533|Sig|Okay, here we go...|試しに挿してみるぞ。
+534|Sig|It opened.|開いたな。
+535|K|Then let us take a look inside.|では中を見てみましょうか。
+536|Sig|Do you think I can use the coins in the ride?|さっきこの機械の中からコインを手に入れたんだが、またここに使えるのか？
+537|Ali|Well, you took them out of it, so I'd imagine so.|この機械の中から出てきたんだから使えるでしょう。
+538||I guess I can use these coins on the machine I took them out of.|このライオンのくちに、機械の中から手に入れたコインを使えそうだ。
+539|Sig|You know, I was all excited about finally being rich after we found these in here but... ^They don't look right.|イヤッホウ！ゼニやゼニや……と思ったが……なにか違うな。
+540|K|I agree. ^The markings are...strange.|そうですね。変な模様のコインがたくさん入っているようですが。
+541|Sig|I have a feeling they only work on this ride.|この中にあるってことは、この機械には使えたってことだよな。
+542|K|That seems likely. ^In any event, we may as well take a few of them.|そうだと思います。とにかく、数枚ほど拝借しておきましょう。
+543||There's an oddly-shaped keyhole on the front of this box.|青い箱の正面に、変な形の鍵穴がついている。
+544|K|Don't you have something that's shaped just like that keyhole?|シグマさん、この鍵穴の形状にそっくりな物ってなにか持ってませんでしたか？
+545|Sig|Oh yeah, now that you mention it...|この鍵穴にそっくりな物か。そう言えばそれっぽい物を持っていたような……。
+546||I think I have something that should fit this keyhole.|確かこの鍵穴に入りそうな物を持っていたはずだが……。
+547|Sig|It looks like this box is connected to the ride somehow, but...why?|この青い箱は遊具の土台と繋がってるようだが、なんのためについてるんだ？
+548|K|I can't say for sure, but don't rides often require payment in order to run?|わかりません。ただ、この手の遊具はお金を入れて動かすのではないでしょうか？
+549|Sig|Yeah, but I don't see anywhere to stick a coin in.|でもコインを入れられそうな場所が見当たらないぞ？
+550|K|Have you looked closely at the lion? ^There seems to be a slot in the mouth...|目の前にあるライオンの飾り。口のところが空洞になっているようですが、もしや……。
+551||A blue box with a lion's face on it. ^One of the lower corners has a circular keyhole.|ライオンの顔がついた青い箱……。下のところには【円形の鍵穴】がついている。
+552|Sig|Well, even if the lion's mouth is made to take coins, I don't have any.|このライオンのくちが硬貨を入れる構造になっていたとしても、肝心の硬貨を持ってないぞ。
+553|K|If there were some vending machines nearby, then we could check for loose change...|ええ、自動販売機でもあればお釣りの返却口を漁るところですが。
+554|Sig|That seems a little desperate. ^...Then again, I did it a bunch when I was a kid.|たくましいな。小さい頃にやったよ、それ。
+555|K|Or we could take some of the money that's already been deposited in this ride.|もしくはこの遊具に使われたお金を取り出せればいいのですけどね。
+556|K|You see the keyhole here? ^If we had the key, we could open the box.|この下のところについた鍵穴。ここに合う鍵を見つければ開くことができそうですが……。
+557||There's a circular keyhole on the box. ^Maybe there's a key around here somewhere?|青い箱の下のところに【円形の鍵穴】がついている。ここに合う鍵はどこかにないだろうか？
+558|Ali|It looks like this extension cord is plugged into the ride, but... I'm not sure why?|延長コードが巻かれたコードリールね。目の前の遊具につながってるようだけど……なにか変ね。
+559|Sig|What do you mean? It's probably there so the ride can get power.|遊具の電源ケーブルが延長コードに刺さってるだけだろ。/どこが変なんだ？
+560|Ali|That's not what I mean. ^There's way too much slack. ^Doesn't it look like the ride's power cable is long enough without the extension cord?|ケーブルの長さが余り過ぎてるのよ。本当はコードリールにつながなくてもコンセントまで届くんじゃない？
+561|Sig|Then let's take the extension cable with us.|じゃあこいつは遊具からはずして持って行っちまおう。
+562|Ali|Don't forget to plug the ride back into the outlet.|で、遊具からのびてる電源ケーブルを直接コンセントにつなぐのね？
+563|Sig|Yeah, yeah.|ああ、そういうことだ。
+564||A bunch of cord. ^It's connected to the jukebox.|コードリールだ。ジュークボックスとつながっている。
+567|Sig|Now to spray this table with luminol.|ルミノール試薬を、この台に噴きかけて、と。
+570|K|Ah, looking at your piece of felt I see.|おや、シグマさん。その手に持った布は……。
+571|Sig|Yeah, I was thinking about trying to fit it into this bare spot on the pool table.|ああ、ビリヤードの台のラシャが破れた部分に貼りつけてみようと思ってな。
+572|Sig|Aaaand...there.|ぴとっと……。
+574|Sig|Looks like the felt came from...here...|確かこのへんだったかな、ラシャが破れてるのは……。
+575|Sig|There we go...|ぴとっと……。
+576||A pool table seems like a natural place to use pool balls...|ビリヤードのボールをビリヤード台に使ってみようと思ったが……。
+577||No, it's too dark. Dunno what might happen to them. ^Better turn the lights back on before I get my balls out.|この闇の中ではボールをなくしてしまいそうだ。ボールを使うのは明かりを点けてからにしよう。
+578|K|Hm. ^There are six letters on the table...|ふむ。ビリヤード台に６つのアルファベットが……。
+579|Sig|Yeah, looks like they were written in something that reacted with the luminol.|ああ、ルミノール反応を起こして光ってるな。
+580|K|They appear to be the letters A through F.|Ａ～Ｆのアルファベットですね。
+581|K|No pattern that I can see, though...|順番に規則性はないようです。
+582||The pool table. I've sprayed it with luminol.|ルミノール試薬を噴きかけたビリヤード台。
+583||In the dark, I can see the letters A through F.|闇の中にＡ～Ｆ……６つのアルファベットが浮かび上がっている。
+584|K|Each letter is written next to a pocket.|Ａ～Ｆのアルファベット、各ポケットの近くに記されていますね。
+585|K|By pocket, of course, I mean the holes the pool balls go into.|ポケットとは、ビリヤード台の穴のことです。
+586|Sig|I know what pockets on a pool table are, K.|そうだな。一体どんな意味が……。
+587||Now that it's dark, I can see the letters A through F.|闇の中にＡ～Ｆ……６つのアルファベットが浮かび上がっている。
+588||Each pocket has a letter next to it.|文字はそれぞれ台のポケットの付近に記されている。
+589||It looks like the luminol revealed 5 letters painted on the pool table.|ルミノール試薬を噴きかけたビリヤード台。闇の中に５つのアルファベットが浮かび上がっている。
+590||It feels like there's one letter missing...|どうやら足りない文字があるようだが……。
+597|Sig|A pool table.|ビリヤード台だな。
+598|K|There's an "E" on that scrap of cloth.|貼りつけた布の切れ端に【Ｅ】と書いてありますね。
+599||A pool table. ^In the dark, I can see a letter E on the piece of felt I put down.|ビリヤード台だ。闇の中、貼りつけた布の部分に【Ｅ】という文字が浮かび上がっている。
+600|Sig|Why do you think the E is glowing?|ところで、あの布に記された【Ｅ】って文字、どうして光ってるんだろうな？
+601|K|Maybe it's reacting to the luminol...|もしかしたら、ルミノール反応かも……。
+602|K|Why don't you try spraying the entire table with luminol?|シグマさん、この台全体にルミノール試薬を噴きかけてみませんか？
+604||A pool table. ^In the dark, I can see a letter E on the piece of felt I put down.|Ｋは『台全体にルミノール試薬を噴きかけてみては？』と言っていたが……。
+605|K|A pool table.|ビリヤード台ですね。
+606|K|Even in the darkness you can tell what it is.|さすがにこの暗闇の中でもわかります。
+607||This appears to be a pool table.|ビリヤード台のようだ。
+610||A pool table.|ビリヤード台だ。
+611||I sprayed the table with luminol, and now when we turn the lights off I can see letters on it.|ルミノール試薬を噴きかけたビリヤード台。部屋の照明を消すと、文字が浮かび上がるようになっている。
+615|K|All of the felt is damp now.|ビリヤード台のラシャ全体が湿ってますね。
+616|Sig|Well, yeah. I sprayed luminol all over.|そりゃあ、ルミノール試薬をたっぷりと噴きかけてやったからな。
+617|K|Shall we check for a reaction then?|では反応を見てみましょう。
+618|Sig|Reaction...?|反応……？
+619|K|Yes, to see if the luminol has reacted with anything. ^Turning off the lights should give us the answer.|ルミノール反応ですよ。部屋の照明を消してみれば、結果がわかるはずです。
+620||I sprayed this with luminol. ^Won't show me anything until I turn off the lights, though.|ルミノール試薬を噴きかけたビリヤード台だ。部屋の照明を消してみよう。
+623|K|It looks as though that scrap fit into the hole perfectly.|ラシャの破れた部分に、布の切れ端がぴったりとはまったようですね。
+624||A pool table. ^Now there's a slightly damp piece of felt covering the bare spot.|ビリヤード台だ。ラシャが破れたところには湿った布を当ててある。
+625|Sig|The felt around it feels dry, but the scrap I had felt damp...|ビリヤード台のラシャは乾いてるのに、当てた布だけは湿っていた。
+626|Sig|Why do you think that is?|なぜだろう？
+627|K|Perhaps someone was chewing on it.|あの切れ端を、誰かがくちに入れて一生懸命しゃぶっていたのかもしれませんね。
+629|K|That was a joke.|冗談ですよ。
+630|K|I imagine there is an excellent reason as to why the scrap of felt you had was damp.|当てた布が湿っていたのにはなにか意味があるはずです。
+631|K|This is just a thought, but... Have you considered making the entire table wet?|これは単なる思いつきですが、ビリヤード台の全体を湿らせてみてはどうでしょう？
+632|K|With some sort of spray, perhaps.|たとえば……霧噴きのようなものを使って。
+633||Spray the table to get it wet?|ビリヤード台を……湿らせる？
+634||That seems...odd...|霧噴きみたいなものを使って？
+635|Sig|A pool table, huh...|ビリヤード台か……。
+636|K|It looks as though a piece of the felt has been torn off.|ラシャ……布の一部が破れているようですね。
+637||Some of the felt has been torn off.|ビリヤード台を覆う布――ラシャが一部破れている。
+640|Sig|All right, what am I supposed to do with these white balls?|さてと、この15個の白いボールを使って、一体なにをすればいいって言うんだ？
+641|Ali|Maybe you need to drop them into the pockets on the pool table?|ポケット――ビリヤード台の６つの穴の中に、ボールを落としていけばいいんじゃない？
+642|Sig|All right, let's give it a try!|よし、とにかくやってみよう！
+643|Sig|Ha! That was easy!|よし！解けたぜ！
+644|Ali|It looks like something came out of the ball retrieval slot...|シグマ、ボールの取り出し口のところから、なにか出てきたみたいよ？
+645|Ali|You see? Down here...|ほら、ビリヤード台の下のところ……。
+646|Sig|What is this...?|なんだこれは……？カプセル？
+647|Sig|Damn, no good... ^I don't get it.|ダメだ……。わからん。
+648||Hm... ^This is pretty tough.|うーむ……難しいな……。
+649|Ali|Sigma...|シグマ……。
+650|Ali|You _do_ understand what letter is assigned to what pocket, right?|とりあえず、どのポケットにどのアルファベットが割り振られてるのかは、もうわかってるわよね？
+651|Ali|Remember what we saw when the lights were off?|さっき暗闇の中で確かめたでしょう？
+652|Ali|The upper right corner was A, the lower left was B, the upper left was C...|右上が【Ａ】・左下が【Ｂ】・左上が【Ｃ】で……。
+653|Ali|Hm, how did the rest go...?|えーと、あとはどうだったかしら……？
+654|Ali|Whatever. Anyway, the balls should go in the order of A, B, C, etc.|とにかくその【Ａ→Ｂ→Ｃ→……】の順番で、ポケットにボールを落としていけばいいのよ。
+655|Ali|Give it another shot.|さあ、もう一度やってみて。
+656|K|Hm. We seem to be at a loss...|うーむ、弱りましたね……。
+657|K|We've determined what letter is assigned to what pocket...|どのポケットにどのアルファベットが割り振られているのかは、すでに判明していますが……。
+658|K|But the question remains: Which ball should go in which pocket?|問題は『それぞれのポケットに何番のボールを入れればいいのか』です。
+659|Ali|You know, I think I saw a poster with some pool balls on it earlier...|そういえば、さっきあっちのほうで【ビリヤードボールのポスター】を見かけたけど……。
+660|Ali|Maybe it might have a hint of some sort?|もしかして、あれがヒントになってるんじゃないかしら？
+661||Looks like I don't have enough information yet.|どうやらまだ手がかりが足りないようだ。
+662||Alice mentioned a poster she noticed earlier...|アリスはこの部屋のどこかで『ビリヤードボールのポスターを見かけた』と言っていたが……。
+663|Ali|You've sprayed the table with luminol, right?|シグマ、さっきこのビリヤード台の上にルミノール試薬を噴きかけたわよね？
+664|Ali|Why don't we turn off the lights and see if there's a reaction?|じゃあ部屋の照明を消して、反応が現われてないかどうか調べてみましょう。
+665||I should turn off the lights. ^Maybe that'll reveal something helpful.|部屋の照明を消してみよう。そうすれば、なにかヒントのようなものが現われるかもしれない。
+666|Ali|Hey Sigma, you know that bottle you found? Why don't you try spraying that on the table.|ねえシグマ、この台の上に、さっき手に入れたあの液体を噴きかけてみたらどうかしら？
+667|Ali|Maybe it'll...I dunno, do something.|そうすれば、なにかヒントが……。
+668||I should try spraying the table with that bottle I found.|台の上に【あの液体】を噴きかけてみよう。
+669|Sig|Damnit... ^I still can't figure this out.|くそっ……。まいったな。
+670|K|We don't seem to have enough information.|どうやら手がかりが足りないようですね。
+671|K|Perhaps we should examine the room some more?|もう少し室内を調べてみませんか？
+672||I don't have enough information. ^Time to look around the room a little more.|どうやら手がかりが足りないようだ。もう少し室内を調べてみよう。
+673|Sig|Damn. ^I honestly have no idea what to do here.|まいったな。さっぱりわからんぞ。
+674|Sig|What's the right order?|一体どの順番で、どのポケットに、どのボールを落とせばいいんだ？
+675|Ali|I don't think we have enough information.|どうやら手がかりが足りないみたいね。
+676|Ali|We should look around the room a little more.|もう少し室内を調べてみましょう。
+678|Ali|Sigma... ^Do you know where they're supposed to go?|シグマ、もしかして、それぞれのポケットに『何番のボールを入れればいいのか』……それがわからないの？
+679|Ali|You should take a look at that poster you picked up.|だったらさっき手に入れた【ビリヤードボールのポスター】を見ながら解いてみるといいわ。
+680|Ali|You need to compare the letters and patterns on the screen with the balls on the poster.|画面に表示された【アルファベットの色・背景の模様】と、ポスターのボールを見比べるのよ。
+681|Ali|See?|そうすればきっと……。
+682|Ali|Hey, Sigma...|シグマ……。
+683|Ali|Did you know that the 15 balls you use in pool are colored in two different ways?|ポケットビリヤードで使う数字の書かれた15個のボール、それらには着色のされ方に２種類あるって知ってた？
+684|Ali|With one type the entire ball is colored, except for a white circle with the number in it.|ひとつは球の全体に色がついていて、白抜きになった円の中に数字が記されているもの。
+685|Ali|The other type only has a stripe of color, although it still has the white circle with the number.|もうひとつは、帯状に色がついていて、その一部が同じように白抜きになって数字が記されているものよ。
+686|Ali|The first type is called "solid," and the second type is called "stripes."|前者は『ソリッドボール』、後者は『ストライプボール』って呼ばれてるわ。
+687|Ali|Did you notice the letters on the screen have two types of patterns behind them?|ところで、画面に表示されたアルファベット、その背景の模様にも２種類あったわよね？
+688|Ali|Some of them had a circle inside of another circle...|ひとつは『円の中にもうひとつ円が書かれてるもの』で、
+689|Ali|And the others had the same symbol, but with two parallel lines.|もうひとつは『円の中に円があるのは同じだけど、その内側のほうの円の上下が２本の平行線で挟まれてるもの』
+690|Ali|I think the two patterns are referring to the solid and striped balls.|これってたぶん『ソリッドボール』と『ストライプボール』の区別を表わしてると思うのよね。
+691|Ali|So for example, uh... ^What colors were B and F?|たとえば、えーと……アルファベットの【Ｂ】と【Ｆ】は何色で表示されてたかしら？
+692|Sig|Both yellow.|両方とも黄色だ。
+693|Ali|And what patterns did they have?|それぞれの背景の模様は？
+694|Sig|F had the parallel lines, but B just had circles.|【Ｂ】のほうは『平行線がないタイプ』で……【Ｆ】のほうは『内側の円の上下に平行線があるタイプ』だったな。
+695|Sig|So B is a solid, and F is a stripe.|つまり【Ｂ】はソリッドボール、Ｆはストライプボールってことになるのか。
+696|Ali|What number was the yellow solid ball?|ところで、黄色のソリッドボールは何番？
+697|Sig|That's on the poster... ^It's number 1.|ポスターを見ればわかる。【１番】だ。
+698|Ali|What about the yellow striped ball?|じゃあ、黄色のストライプボールは？
+699|Sig|Number 9.|【９番】……。
+700|Ali|So...?|ということは……？
+701|Sig|Ah, I see.|なるほど、わかったぞ。
+702|Sig|I need to put the number 1 ball in the B pocket, and the number 9 ball in the F pocket.|【Ｂ】のポケットには【１番】のボールを、【Ｆ】のポケットには【９番】のボールを入れればいいんだな。
+703|Ali|Come on, you still don't get it?|ちょっとシグマ、まだわからないの？
+704|Ali|What color was the letter A?|【Ａ】の文字は何色で表示されてた？
+705|Sig|Purple.|紫だ。
+706|Ali|And what was the pattern behind it?|背景の模様は？
+707|Sig|The solid ball one...|ソリッドボールのものだったはず……。
+708|Ali|So what goes in the A pocket?|じゃあ【Ａ】のポケットには……？
+709|Sig|The number 4 ball.|【４番】のボールを落とせばいい。
+710|Ali|All right, now tell me about C, D, and E.|同じように【Ｃ・Ｄ・Ｅ】についても考えてみて？
+711|Sig|C is an orange striped ball, so I need to put the number 13 ball in the C pocket.|【Ｃ】はオレンジのストライプボールだから【Ｃ】のポケットには【13番】のボールを……
+712|Sig|D is a solid blue ball, so I need to put the number 2 ball in the D pocket.|【Ｄ】は青のソリッドボールだから【Ｄ】のポケットには【２番】のボールを……
+713|Sig|E is a solid green ball, so I need to put the number 6 ball in the E pocket.|【Ｅ】は緑のソリッドボールだから【Ｅ】のポケットには【６番】のボールを、それぞれ落とせばいいってことか。
+714||All right, lemme just run over that one more time...|これまでの情報をまとめると、各ポケットに入れるべきボールの番号は次のようになる。
+715||The A pocket in the upper right: the number 4 ball.^¶The B pocket in the lower left: the number 1 ball.|右上の【Ａ】のポケット：【４番】のボール。/左下の【Ｂ】のポケット：【１番】のボール。
+716||The C pocket in the upper left: the number 13 ball.^¶The D pocket in the center right: the number 2 ball.|左上の【Ｃ】のポケット：【13番】のボール。/右中の【Ｄ】のポケット：【２番】のボール。
+717||The E pocket in the lower right: the number 6 ball.^¶The F pocket in the center left: the number 9 ball.|右下の【Ｅ】のポケット：【６番】のボール。/左中の【Ｆ】のポケット：【９番】のボール。
+718||Also they need to go in the order of A, B, C, and so on.|ちなみに順番も決まっているらしく【Ａ→Ｂ→Ｃ→……】の順でボールを落とさなければならないようだ。
+719|Sig|Okay, let's give this one more shot!|よし、もう一度やってみよう！
+720|Sig|Hey Alice, what's the deal with that screen over the pool table?|なあアリス、ビリヤード台の上にある、あのモニターはなんだ？
+721|Ali|I think it's a scoreboard.|ビリヤードのゲーム中にスコアとかを表示してくれるモニターじゃない？
+722||There's a large scoreboard hanging from the ceiling above the pool table.|ビリヤード台の上に、大型のスコア表示用モニターが設置されている。
+725||The ball retrieval slot.|ビリヤードボールの取り出し口だ。
+726||Nothing here, I guess.|もうなにも出て来ないだろう。
+727|Sig|Some sort of container, huh.|カプセルはただの容器か。
+728|Ali|There's something inside. ^Why don't you take it out?|中になにか入ってるみたいね……。開けて取り出してみたらどう？
+729|Sig|Sounds good. ^I'll just hang onto this then...|じゃあ中身だけいただくとするか。
+730|Sig|The ball retrieval slot.|ボールの取り出し口か。
+731|Ali|Yeah, that's where the balls that go into the pockets come out.|ポケット――ビリヤード台の穴に入ったボールが出てくる場所ね。
+732||The ball retrieval slot.|ボールの取り出し口だ。
+733|K|My God! ^This deer must have phased halfway through the wall and then gotten stuck! How horrific!|シグマさん！壁に鹿が埋め込まれています！
+734|Sig|That's just a mounted head! ^It's a decoration.|あれは鹿の剥製！ただの飾りだ。
+735|K|Ah. ^I _did_ think it had extraordinarily long legs.|なるほど。やけに足の長い鹿だと思ったらそういうことでしたか。
+736||There's a deer mounted on the wall. ^It's just a decoration.|壁に鹿の剥製が飾られている。ただの飾りだろう。
+737||There's a tiger skin spread out on the floor underneath the table so the legs don't scratch the floor.|ビリヤード台の脚で床が傷つかないよう、虎の毛皮が敷かれている。
+738||There's a tiger skin spread out on the floor.|虎の毛皮が敷かれている。
+739|Sig|That's a pretty fancy fixture.|豪華な照明だな。
+740||A fancy fixture.|豪華な照明だ。
+741|Sig|Does this explain how darts works?|ダーツの得点の見方……なのか？
+742|Ali|Apparently. I wonder if these are instructions for the dart scoreboard here...|そうね、お隣にあるマシンの説明書みたいなものかしら。
+743|Sig|Are these the rules darts normally uses?|ダーツってこういうルールだっけ？
+744|Ali|I have no idea. ^Isn't darts just a way to flirt with girls?|知らないわよ。あれって男が女をひっかけるためのナンパツールでしょう？
+745|Sig|I guess some people use it that way, but darts is a legitimate and dignified indoor sport for gentlemen.|それはそういう人の使い方だろ。ダーツは立派で格調高い紳士的な室内遊技のひとつだ。
+746|Ali|What, where you compete to see how many girls you can get?|女をひっかけた数を競うの？
+747|Sig|What the hell happened to you...?|おまえ……過去になにがあったんだよ……。
+748||I think I can see something glowing, but I can't tell what it is...|光っている物体があるが、暗すぎて取り出すことができない。
+749|Sig|It's so dark in here... I'm not even sure what I'm touching.|部屋が暗くて、なにに触ってるのかよくわからないな。
+750|K|Ah!|あっ！
+751|Ali|K! What was that noise?|Ｋ、今の音はなに？
+752|K|I-I definitely haven't broken anything!|な、な、な、なにも壊していませんよ。
+753|Ali|You sure?|本当かしら？
+754|Ali|Aiiee!|キャッ！
+755|K|What are you doing, Alice? ^Please don't accidentally break something valuable!|アリスさん、なにをやってるんですか。ぶつかって大切なものを壊したりしないでくださいよ？
+756|Ali|You're one to talk!|あなたこそ……！
+757|Sig|I guess it's dangerous to just fumble around in the dark...|この状態で、暗い場所に触れるのは危険か……。
+758||I don't really think I should run around too much with the lights off. ^That seems...dangerous.|部屋の照明を落としたまま、手探りでそこら中を調べるのは危なそうだ。
+767|K|That's the door we came in through. ^Are you looking for the exit?|それは私たちが入って来た扉です。出口をお探しですか？
+768|Ali|There should be a keyhole near the exit.|出口の扉の近くには鍵穴があるはずよ。
+770||This is the door we came in through.|俺たちが入ってきた扉だ。
+771|K|You have the key from the safe, don't you?|シグマさん、金庫から鍵を手に入れましたよね？
+772|K|We should leave as quickly as possible.|それを鍵穴に使って早くここから出ましょう。
+773||I need to unlock the exit.|扉のロックを解除するのが先だ。
+774||I've got the key...|確か鍵を手に入れていたはずだが……。
+779||This is the lock for the exit. ^It says "LOCK" right now.|扉の開錠装置のようだ。【LOCK】と表示されている。
+780|Sig|Time to kiss this weird-ass room goodbye!|さて、このヘンテコな部屋ともこれでお別れだ！
+781|K|I actually had a rather nice time.|私は面白かったですが。
+782|Ali|Whatever. I'd rather forget any of this ever happened.|さあ、気持ち切り換えていくわよ！
+790|Sig|A safe.|これは金庫だな。
+791|Sig|It looks just like the one I found in the last room.|前に探索した部屋にあったものと同じだ。
+792|Sig|Putting in a password should open it up.|パネルにパスワードを入力すれば開く……。
+793|Sig|Assuming it _does_ work the same...|仕組みも同じだろう。
+794|Sig|Ha! ^Piece of cake!|ふっ……。楽勝だぜ！
+795|Sig|All right! ^It opened!|よし！開いたぞ！
+801|Sig|Now, shall we collect our spoils?|さてと、戦利品をあらためさせてもらうとしよう。

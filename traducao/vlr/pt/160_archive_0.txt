@@ -1,0 +1,229 @@
+201|Cofre: elevador
+202|Cofre: lounge
+203|Cofre: enfermaria
+204|Cofre: alojamento
+205|Cofre: sala dos GAULEMs
+206|Cofre: sala de jogos
+207|Cofre: despensa
+208|Cofre: descompressão
+209|Cofre: laboratório
+210|Cofre: sala de tratamento
+211|Cofre: biotopo
+212|Cofre: sala de arquivos
+213|Cofre: sala de controle
+214|Cofre: monitoramento
+215|Cofre: sala do diretor
+216|Cofre: Sala Q
+218|É a sala onde se joga o Jogo AB. Foi feita com uma cabine de elevador.
+220|São seis Salas AB no armazém do andar A. Da esquerda para a direita, elas também são chamadas de 1ª Sala AB, 2ª Sala AB, 3ª Sala AB e assim por diante.
+221|Todas são exatamente iguais por dentro: um aparelho de votação na parede do fundo e uma escotilha no teto.
+222|Portão AB
+223|É a porta da Sala AB. As portas de elevador costumam abrir para os lados, mas esta veio de uma construção especial e abre para cima e para baixo.
+225|Elevadores comuns também têm um dispositivo esperto que treme e volta atrás quando alguma coisa fica presa na porta. Este não tem.
+226|Pulseira: 1
+227|É o aparelho preso no pulso esquerdo dos participantes. Dentro dele há seringas. Quem quebra as regras, ou cai em certas condições, recebe duas drogas, uma depois da outra.
+229|A pulseira só se solta em dois casos:
+230|1. Quando quem está com ela escapa do prédio.
+231|2. Quando o coração de quem está com ela para de bater.
+233|Não existe outro jeito de tirá-la. Tentar arrancar ou quebrar a pulseira é considerado quebra de regra na mesma hora.
+234|IA
+235|Sigla de "Ih, Acordou!", ou seja, inteligência artificial. Pesquisadores do mundo inteiro tentam criá-la, mas até hoje não nasceu uma IA forte, capaz de pensar como um ser humano. Afinal, o que é inteligência? A resposta muda conforme a pessoa.
+236|Ah, claro: o "Ih, Acordou!" é mentira. O certo é mesmo inteligência artificial. Quanto à IA que aparece nesta história, não dá para saber se ela está "acordada" ou não.
+237|Boa ◯◯◯agem!: 1
+238|São as palavras que o Zero III deixa quando vai embora.¶Há algumas variações. Aqui vai o significado de três delas:
+240|・Boa malandragem! = Boa travessura!
+242|・Boa sabotagem! = Boa armadilha!
+244|・Boa trairagem! = Bom traidor!
+245|Computador quântico
+246|Não, não é o PC que dona Quântia Santos, do lar, montou sozinha depois de se perder na Santa Ifigênia.¶É uma máquina que calcula usando a superposição dos quanta, as menores unidades da matéria. Digamos que você queira fatorar o número 5183. Um computador comum vai testando um por um: "Hum... Será que 5183 dá para dividir por 2? E por 3? E por 5?". Já a Quântia (a máquina, não a dona de casa) responde na hora: "Ah, tá, 5183. É 71 x 73, né?". Como um quantum pode ser 0 e 1 ao mesmo tempo, um computador quântico de 8 qubits, por exemplo, consegue dividir um número por tudo o que existe de 0 a 255 de uma vez só.¶Você é demais, Quântia! Casa comigo!
+247|Pichação do andar A
+248|Na parede do armazém do andar A, alguém escreveu com tinta vermelha: "TWO MILKMEN GO COMEDY". Ao pé da letra, quer dizer "dois leiteiros vão comédia".
+250|Só que a gramática está esquisita: o normal seria "GO TO THE COMEDY"...
+251|Deve haver algum motivo para faltar o "TO THE".
+252|O que é o Jogo Nonário?
+253|É o jogo do qual nove pessoas trancadas são obrigadas a participar.
+254|O nome oficial é Jogo Nonário: Edição Ambidex.
+256|O conjunto todo se chama Jogo Nonário. Os jogos disputados dentro dele se chamam Jogo Ambidex, ou Jogo AB.
+257|Regras do Jogo Nonário
+258|*Qual é o objetivo do Jogo Nonário?
+259|Abrir a porta de número 9 e escapar do prédio.
+260|*Como se abre a porta de número 9?
+261|É preciso ter 9 BP ou mais.
+262|*Como se chega a 9 BP?
+263|Entrando na Sala AB e jogando o Jogo AB.
+264|*Como se entra na Sala AB?
+265|Passe o cartão-chave certo no leitor ao lado do Portão AB, e a porta se abre.
+266|*Onde ficam os cartões-chave?
+267|Depois das portas cromáticas.
+268|Regras extras
+269|Aqui vão umas regrinhas extras, nhoc!
+271|Uma porta que já foi aberta pode ser aberta à vontade, por dentro e por fora, nhoc!
+272|Com as portas cromáticas é igualzinho! Depois de abertas, dá pra entrar e sair quantas vezes quiser, nhoc!
+273|E aí também não tem mais limite de pessoas nem de cor de pulseira, nhoc!
+274|Mas, porém, contudo: essa Regra do Passe Livre só vale depois que vocês saírem da sala que fica atrás da porta cromática, nhoc!
+275|Antes de abrir a saída da sala, a porta é só de ida. Não adianta tentar voltar pelo caminho de onde vieram. Tomem cuidado... nhoc!
+276|Solo e dupla
+277|Debaixo do número, cada pulseira mostra a palavra SOLO ou PAIR. A primeira é a pulseira de solo, e a segunda é a pulseira de dupla.
+279|Para cada cor, existe uma pulseira de solo e duas de dupla.
+281|As duas pessoas com pulseira de dupla são tratadas como uma só e dividem o mesmo destino: o resultado do voto no Jogo AB vale igualmente para as duas.
+282|BP
+283|São os "Bracelet Points", os pontos da pulseira. O número está sempre à mostra na pulseira do pulso esquerdo.
+285|Com 9 BP ou mais, dá para abrir a porta de número 9 e escapar do prédio.
+287|Já com 0 BP ou menos, as seringas da pulseira entram em ação...
+288|Porta de número 9
+289|É a porta enorme que fica no armazém do andar A. Quem tem 9 BP ou mais pode abri-la e sair do prédio. É, por assim dizer, a linha de chegada do jogo. Depois que alguém abre a porta e ela se fecha, não há jeito de abri-la de novo.¶Na história, o Zero III diz a todos: "A porta de número 9 só fica aberta por nove segundos, nhoc!".¶Para ser exato, isso é o tempo entre a porta terminar de abrir e começar a fechar. Somando o tempo que ela leva para abrir e para fechar, sobra uma fresta por bem mais do que nove segundos.
+290|Eclipse lunar total
+291|Quando o Sol, a Terra e a Lua ficam alinhados nessa ordem, a Lua cheia entra na sombra da Terra e escurece. Só que ela não some: fica com uma cor de cobre, porque a luz do Sol que passa pela atmosfera da Terra chega até ela. Ou seja, é a luz do pôr do sol refletida na Lua. O eclipse da véspera de Ano-Novo de 2028, citado na história, é baseado em uma previsão real. Poderá ser visto da Europa até o Pacífico, passando pela Ásia, com o ponto máximo às 16h52 (hora universal). No Japão, já será madrugada do dia 1º de janeiro.
+292|Soporil β
+293|Uma das drogas que ficam dentro da pulseira: um anestésico fortíssimo. É a primeira a ser injetada em quem quebra as regras ou cai em certas condições. Este remédio também aparece em 999, o jogo irmão deste. Quem o criou foi o Sr. H, personagem daquela história e presidente da Farmacêutica Cradle, a partir de um alcaloide extraído e refinado de uma variedade da mandrágora. Em excesso, provoca uma grave perda de memória como efeito colateral. Vaporizado, serve de gás anestésico.
+294|Tubocurarina
+295|Uma das drogas que ficam dentro da pulseira: um relaxante muscular fortíssimo. É a segunda a ser injetada, nove minutos depois do Soporil. Ela paralisa os músculos da respiração e tira, literalmente, o fôlego da pessoa. A tubocurarina faz parte dos venenos que povos indígenas da América do Sul usam nas flechas de caça desde tempos antigos. O antídoto é um inibidor da colinesterase, mas não se sabe se existe algum neste lugar.
+296|ADAM
+297|Sigla de "Automatic Diagnosis and Analysis Machine". ¶É um aparelho que examina e diagnostica seres vivos usando ressonância magnética nuclear.
+299|Resumindo: é aquele aparelho de ressonância dos hospitais, só que muito menor e muito melhor. O computador dentro dele faz até o diagnóstico sozinho. O suprassumo da ciência do futuro.
+301|Se a pessoa examinada já estiver morta, ele descobre a causa da morte, como em uma autópsia.
+302|Recorte de jornal
+305|O vírus Radical-6 continua fazendo estragos no mundo inteiro, e a epidemia não para de crescer.
+307|A OMS (Organização Mundial da Saúde) anunciou que o número estimado de mortes causadas pelo vírus já passou de cem mil.
+309|A OMS pede aos governos que isolem os infectados o mais rápido possível.
+310|Pandemia
+311|É quando uma doença contagiosa se espalha pelo mundo inteiro.
+313|A humanidade já enfrentou várias. Entre as mais famosas estão a cólera, o tifo, a peste, a tuberculose e a varíola.
+315|As grandes epidemias mundiais de gripe também contam como pandemias. A gripe espanhola, entre 1918 e 1919, teria matado de 40 a 50 milhões de pessoas.
+316|Radical-6
+317|É o vírus terrível que se espalha pelo mundo desta história.
+319|"Radical" também quer dizer "extremo", e o nome combina com a velocidade com que ele se espalhou. Mas, se for só isso, o que seria esse "6"? Na verdade, "radical" tem ainda outro sentido... A resposta aparece ao longo da história, então vamos guardar segredo por enquanto.
+320|Pistola de injeção
+321|É, literalmente, uma seringa em forma de pistola. Na parte de trás há um encaixe para o frasco do remédio, que pode ser trocado por qualquer outro do mesmo padrão.
+322|Porta cromática: primeira porta
+323|São as portas coloridas. Neste lugar, existem sete tipos: ciano, magenta, amarela, vermelha, verde, azul e branca. Cada uma é formada por duas portas, uma atrás da outra. A primeira se abre sozinha na hora marcada. Para saber quanto tempo falta, basta apertar ao mesmo tempo os botões dos dois lados da pulseira.
+324|Porta cromática: segunda porta
+325|Para abrir a segunda porta, é preciso que no espaço entre as duas portas estejam:¶duas pulseiras de dupla da mesma cor e uma pulseira de solo.¶Além disso, a cor da dupla somada à cor do solo tem que dar a cor da porta ou a cor complementar dela.¶Como assim fica difícil demais de entender, aqui vão as contas prontas:
+327|Vermelha + azul = abre a segunda porta magenta
+328|Verde + verde = abre a segunda porta magenta
+329|Verde + vermelha = abre a segunda porta amarela
+330|Azul + azul = abre a segunda porta amarela
+331|Azul + verde = abre a segunda porta ciano
+332|Vermelha + vermelha = abre a segunda porta ciano
+333|Erolidade
+334|É a qualidade do que é erótico.
+335|Não basta ser só safado para ter erolidade alta. Também não basta ter beleza artística.
+337|O que conta é: ser um erotismo prático, que dure bastante, que tenha emoção e bom gosto e que traga a obsessão do autor em cada detalhe. Em geral, têm erolidade alta as obras que sabem mostrar só um pouquinho.
+338|Vídeos uisquisitos
+339|São vídeos... só um pouquinho safados. Combinam com uísque.
+340|Não confundir com os vídeos _esquisitos_, que são outra coisa. Na hora de pedir, capriche na pronúncia.
+342|Já os vídeos que rendem até a terceira dose são chamados de uisquisitíssimos.
+343|O gatês do Sigma: 1
+344|O Sigma tem uma mania estranha: quando fala de gatos, não consegue evitar e começa a falar em gatês. Tudo começou com uma coisa que aconteceu quando ele era bem pequeno. Perto do jardim de infância dele, havia uma casa abandonada que todos chamavam de Mansão dos Gatos. Como ele sempre adorou gatos, ia lá todos os dias e dividia o almoço com eles. Até que um dia ele percebeu: "Ué? Por que será que eu tô entendendo o que os gatinhos falam?". Esse poder era um presente de um gato mágico preto, para agradecer pela comida que ele sempre levava para os amigos. "Porém...", disse o gato mágico preto.¶(Continua...)
+345|O gatês do Sigma: 2
+346|"Não conte isso para ninguém, nunca. Se contar, vai cair uma maldição sobre você." Só que o Sigma estava tão feliz por entender os gatos que não se aguentou e acabou contando para uma amiguinha. Como castigo por quebrar a promessa, ele foi amaldiçoado: dali em diante, só conseguiria falar a língua dos gatos. Mas um gato mágico branco ficou com pena e desfez a maldição. O Sigma voltou a falar como gente, mas ficou com uma sequela: quando o assunto é gato, o sotaque sempre escapa. E viveram felizes para sempre.
+347|Telefone
+348|Aparelho que transforma a voz em sinais elétricos, envia esses¶sinais e os transforma em voz de novo do outro lado. Assim,¶pessoas que estão longe uma da outra podem conversar.¶Dizem que foi inventado por Alexander Graham Bell em 1876,¶mas há controvérsias.
+350|Nesta história, há telefones no alojamento. Claro que as ligações para fora estão cortadas. Mas o que será que acontece se você ligar para 5309 ou 6969?
+351|Há outros números que também funcionam. Tente vários!
+352|Golem
+353|Boneco ritual das lendas judaicas. É um autômato feito de barro que obedece fielmente às ordens de quem o criou. Mas há várias regras rígidas para lidar com ele e, se elas não forem respeitadas, o golem sai de controle.
+354|Para criar um golem, um líder religioso faz jejuns e orações, molda um boneco de barro, recita um encantamento e cola na testa dele um pergaminho com a palavra "emeth" (verdade). Se a primeira letra, o "e", for apagada, a palavra vira "meth" (morto), e o golem é destruído.
+355|G-OLM
+356|Um dos GAULEMs que existem neste lugar. Estava deitado na mesa de manutenção da sala dos GAULEMs.
+358|O código de produto dele é GTM-CM-G-OLM. Ele mesmo pediu para ser chamado só pela parte final, e assim ficou G-OLM. Só que, lendo em voz alta, sai "golem"... e acaba dando na mesma que chamá-lo pelo nome da máquina.
+360|Aliás, GTM-CM-G-OLM quer dizer...
+361|"§G§AULEM §T§ipo §M§asculino - §C§arioca §M§odelo nº G-OLM"
+362|Quarto chinês
+363|É um experimento mental que o filósofo americano John Searle criou para contestar o teste de Turing. A história explica os detalhes, mas a ideia é esta: uma máquina que parece dar respostas inteligentes talvez só esteja puxando de um banco de dados a resposta que combina com cada pergunta. Se for assim, dá para dizer que ela é inteligente de verdade?¶Claro que também dá para retrucar: "Mas a gente não é igual?". Não há como saber por qual processo as outras pessoas respondem às perguntas. E, pensando bem, também não dá para garantir que o seu próprio pensamento seja diferente do quarto chinês.
+364|Teste de Turing
+365|É um teste criado pelo matemático inglês Alan Turing para decidir se uma máquina é inteligente. ¶Funciona assim: você conversa várias e várias vezes com uma IA e com um ser humano. Se as respostas dos dois parecerem humanas e você não conseguir dizer qual deles é a IA, então dá para afirmar que ela é inteligente o bastante.
+366|Mais adiante, a Phi levanta a hipótese de que todos foram trancados ali por causa de um teste. O teste de que ela fala é este.
+367|Regras extras: Jogo AB
+368|Mais regrinhas extras, agora do Jogo AB, nhoc!
+370|Se acabar o tempo de uma rodada e nem a dupla nem o solo tiverem votado, os dois lados levam uma penalidade, nhoc!
+372|Ou seja: pelo menos um dos dois lados _precisa_ votar, sem falta, nhoc!
+373|GAULEM
+374|Sigla de "General-purpose AUtonomous Labor Electronic Machine", ou máquina eletrônica autônoma de trabalho para uso geral.
+375|São robôs criados e vendidos por uma empresa americana, a Hephaestus Systems. Os que são usados neste lugar vieram basicamente de lá, mas o Chefe Zero melhorou bastante o programa de alguns deles. O material que cobre alguns dos GAULEMs, o ABT, também foi feito pelo Chefe Zero A propósito, ABT é a sigla de "Artificial Biological Tissue", ou tecido biológico artificial.
+376|A conversa do G-OLM: resumo
+377|O que o G-OLM queria dizer era o seguinte: "O centro do meu pensamento não fica neste corpo. Fica no computador principal, e o corpo só obedece às ordens que vêm de lá. E os humanos? Será que não são iguais? Ninguém consegue provar que não. Também não dá para saber se os outros têm mesmo um eu. Pensando bem, nem dá para ter certeza de que você tem um. Talvez a ideia de que você move o próprio corpo por vontade própria seja só ilusão, e quem manda nele de verdade seja uma outra coisa, que não é você. E, se for assim...?"
+378|Pichação do andar B
+379|MEMENTO MORI
+380|IF THE NINETH LION ATE THE SUN
+381|São as palavras escritas com tinta vermelha na parede do armazém do andar B. Ao pé da letra: "Lembre-se da morte. Se o nono leão comesse o sol".
+383|Só que "NINETH" está claramente errado: o certo é "NINTH", sem o "E". O que será que isso quer dizer?
+384|Será que, como na pichação do andar A, trocando as letras de lugar aparece outro sentido? Nesse caso...
+385|Ampulheta
+386|A ampulheta que aparece ao fundo marca 4 segundos. Na vida real, ela não deve nem existir, porque não serve para nada. Mas pode ser boa para gente impaciente. Por exemplo: você está em um restaurante, esperando o seu pedido...
+387|"Escuta, até quando vocês vão me deixar esperando? Eu já virei esta ampulheta 100 vezes!"
+388|Cem vezes são só 400 segundos, ou seja, 6 minutos e 40 segundos. Mas "100 vezes" causa tanto impacto que os garçons vão tremer, entrar em pânico e trazer a comida correndo. Então, dê já uma ampulheta de 4 segundos para aquela pessoa impaciente que você conhece!
+389|Índice de cavalheirismo
+390|Mede o quanto você é um cavalheiro. Os critérios são decididos, do jeito que lhe dá na telha, por uma pessoa com jeito de se chamar Jane Trueman, presidente de uma coisa parecida com uma Associação dos Cavalheiros, em um lugar com cara de Inglaterra. Todo ano, lá pela primavera, alguém parecido com um funcionário da associação finge que fiscaliza os sócios de surpresa e faz algo parecido com o cálculo do índice de cada um. A fórmula é esta:
+392|(velhinhas que você carregou nas costas para atravessar a¶rua) x (cartolas que você tem) x¶(dinheiro que você doou à associação) = índice de cavalheirismo
+393|Faca
+394|Uma pequena faca de sobrevivência.
+395|Olhando bem, dá para ver a palavra "Myrmidons" gravada em um ponto da lâmina.
+397|Comprimento da lâmina: 150 mm¶Largura na base: 30 mm¶Espessura na base: 3 mm
+399|A lâmina está toda suja de sangue. De quem será?
+400|Trancas dos corredores do andar B
+401|Alguns pontos dos corredores do andar B têm uma tranca especial. São os lugares marcados com setas no mapa. Ao lado da porta que fica do lado oposto ao da seta, há uma alavanca para soltar a tranca. Depois de abaixar essa alavanca, dá para ir e vir à vontade.
+402|Lei da causalidade
+403|É a lei da causa e do efeito: todo resultado só existe porque houve uma causa antes, e essa ordem nunca se inverte. Era tida como o princípio maior do universo inteiro... pelo menos até pouco tempo atrás. As pesquisas da teoria quântica, desde o século passado, mostraram que as coisas não são bem assim.¶No mundo quântico, observar o resultado pode mudar a causa, que já devia estar decidida lá no passado. É uma história esquisita, sem dúvida. Mas, pensando bem, este jogo também...
+404|Os dez mandamentos de Knox
+405|Regras para escrever romances policiais, criadas pelo escritor inglês Ronald Knox:¶¶1. O criminoso deve aparecer logo no começo da história.¶2. O detetive não pode usar poderes sobrenaturais.¶3. Não pode haver mais de uma passagem secreta no local do crime.¶4. Não se pode usar um veneno desconhecido nem uma máquina que precise de explicações complicadas.¶5. Não pode aparecer ninguém com poderes paranormais.¶6. O detetive não pode resolver o caso por acaso nem por intuição.¶7. O detetive não pode ser o criminoso.¶8. O detetive não pode usar pistas que não foram mostradas ao leitor.¶9. O ajudante, o "Watson", não pode esconder do leitor nada do que pensa.¶10. Gêmeos e sósias precisam ser avisados ao leitor com antecedência.
+406|Ferimento: 1
+407|●4º espaço intercostal esquerdo
+408|É o espaço entre a 4ª e a 5ª costela, contando de cima, do lado esquerdo do peito.
+409|●Ferida perfurante
+410|Ferida feita por uma lâmina ou outro objeto de ponta afiada.
+411|●Bordas da ferida: regulares
+412|Quer dizer que as bordas do corte estão certinhas.
+413|●Ângulos da ferida: um agudo, um rombo
+414|Uma ponta do corte é bem afiada, e a outra não.¶Como a maioria das facas só tem fio de um lado, quase toda ferida perfurante fica assim. De um jeito ou de outro, deve doer.
+415|Ferimento: 2
+416|●Profundidade da ferida
+417|Quase sempre é igual ao comprimento da lâmina que fez a ferida.
+418|●Comprimento do corte
+419|É o tamanho do corte na pele.¶Quase sempre é igual à largura da base da lâmina.
+420|●Largura do lado rombo
+421|É a largura da ponta que não é afiada, entre os ângulos da ferida.¶Quase sempre é igual à espessura da base¶da lâmina.
+422|Médico-legista
+423|É quem examina um corpo para descobrir a causa e a hora da morte. Ao contrário do que a TV faz parecer, não é ele quem sai por aí interrogando suspeitos: isso é trabalho da polícia.
+424|De qualquer forma, ninguém quer precisar nem de um, nem da outra.
+425|Autópsia
+426|É o exame de um corpo para descobrir a causa da morte. A rigor, quando se trata de uma morte violenta, como a da idosa desta história, os médicos preferem o termo "necropsia". Só que os personagens estão trancados em um lugar longe de qualquer hospital ou delegacia, e ficaria estranho alguém falar assim numa hora dessas. Por isso, usamos "autópsia" mesmo. Como isso está com cara de desculpa esfarrapada, vai uma charada para disfarçar: o que a autópsia e o roteirista que leva bronca por usar a palavra errada têm em comum? Os dois acabam em pedacinhos. ...É, essa não foi das melhores.
+427|Reagente de luminol
+428|O luminol é um composto orgânico de fórmula C8H7N3O2. Misturado com uma solução de carbonato de sódio e água oxigenada, vira o reagente usado pela polícia científica. Borrifado em um lugar onde houve sangue, ele provoca uma reação química e brilha com uma luz azulada.
+429|Dizem que, em certos escritórios, há quem também mude de cor na hora ao ouvir a palavra "casamento".
+430|Pulseira: 2
+431|A pulseira do K parece diferente das outras oito, como se fizesse parte da armadura. Mas não é assim. Ela também está presa direto no pulso dele, como a de todo mundo, e só o mostrador aparece por um buraco da armadura. Ou seja: mesmo que ele conseguisse tirar a armadura, a pulseira não sairia junto. Como as outras, ela só se solta se ele escapar daqui ou se o coração dele parar.
+432|Amnésia global
+433|É um tipo de perda de memória. A pessoa continua sabendo falar, tem noção de como o mundo funciona e se lembra do que aprendeu, mas não consegue lembrar nada do próprio passado. Quase sempre tem origem psicológica. É muito raro surgir por causa de uma pancada na cabeça.
+434|O K disse que talvez tivesse sofrido uma terrível desilusão amorosa, mas quase ninguém fica com amnésia global por causa disso. "Não seria mais comum o contrário, gente que adoece porque quer esquecer e não consegue?", disse a pessoa que senta atrás de mim.
+435|Pratos: 1
+436|●Hui guo rou
+437|Prato da culinária de Sichuan, na China. Carne de porco, repolho, pimentão e cebolinha refogados com pastas de feijão doce e apimentada.
+438|●Paella
+439|Prato espanhol. Arroz, carne, frutos do mar e legumes cozidos com açafrão em uma panela rasa.
+440|●Nasi goreng
+441|Prato da Indonésia. Arroz frito com temperos como sambal, kecap manis e terasi.
+442|●Schnitzel
+443|Prato alemão. Carne bem batida, empanada com farinha, ovo e farinha de rosca e frita na manteiga ou na banha.
+444|Pratos: 2
+445|●Yukgaejang
+446|Prato coreano. Carne de boi, legumes e brotos cozidos devagar com pimenta em pó. Arde muito.
+447|●Borscht
+448|Prato russo. Carne e legumes cozidos por muito tempo, com beterraba no final. Come-se com creme azedo.
+449|●Tom kha gai
+450|Prato tailandês. Frango cozido no leite de coco com pimenta vermelha, gengibre e molho de peixe. Também arde.
+451|●Macarrão ao humor do chef
+452|O prato muda conforme o humor do chef.¶Você só descobre o sabor depois de provar.¶Às vezes, nem depois de provar.
+453|Boa ◯◯◯agem!: 2
+454|São as palavras que o Zero III deixa quando vai embora.¶Há algumas variações. Aqui vai o significado de três delas:
+456|・Boa traumagem! = Bom trauma!
+458|・Boa rastreagem! = Boa pista!
+460|・Boa trombetagem! = Boa trombeta!
+461|Free the Soul
+72|Depois, toque no lugar onde quer usar.
+79|*Use os botões da tela ou o direcional para a esquerda e para a direita para passar os itens.
+86|*Assim:
+88|*Depois, toque no botão "Combinar" (ou aperte o botão triângulo).
+90|*Em seguida, passe os itens até achar o segundo e use "Combinar" (ou o botão triângulo) de novo.
+91|*Se a combinação for possível, os dois itens somem e um novo item é criado.
+159|Notas\t: Direcional para a esquerda

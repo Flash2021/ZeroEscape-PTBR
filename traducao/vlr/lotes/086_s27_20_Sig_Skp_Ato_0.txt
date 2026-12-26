@@ -1,0 +1,53 @@
+3|Clo|Is this another warehouse?|倉庫……？
+4|Lun|It looks like it.|のようですね。
+5|Sig|Just like the one on floor A...|上の階――Ａ階にあったのと、ほとんど同じ作りだな。
+6|Clo|There's grafitti on the wall here, too.|壁にも落書きがあるね。
+7|Clo|It's something different, though...|書いてある文章は違うけど……。
+8|Sig|"Memento mori if the nineth lion ate the sun."|【MEMENTO MORI, IF THE NINETH LION ATE THE SUN.】か……。
+9|Lun|Did...did they make a mistake?|スペルミスでしょうか？
+10|Lun|That isn't how you spell it...|【ナインス】の綴りが間違っています。
+11|Lun|They added that "e" to "ninth," but why?|正しくは【N・I・N・T・H】のはずで……。
+12|Sig|Yeah...|確かに……。
+13|Sig|That is weird.|【E】がひとつ余計だな。
+14|Clo|What does it mean?|意味は……？
+15|Sig|Well, I think "memento mori" is Latin for something like "remember death" or "don't forget your mortality."|【MEMENTO MORI（メメント・モリ）】はラテン語で【死を記憶せよ】【死を思い出せ】って意味だったはず。
+16|Sig|That other part, I mean, I assume it's just what it says on the tin.|後半のほうは、あえて訳すまでもないだろう。
+17|Lun|A conditional relating to whether or not a lion has eaten the sun?|【もしも第９の獅子が太陽を食べたら】ですね。
+18|Sig|Uh...yeah.|ああ。
+19|Clo|But what on Earth does that mean?|でも……どういうこと？
+20|Clo|It just seems like gibberish.|なにが言いたいのか、さっぱりわかんないんだけど……。
+21|Sig|Agreed.|同じく……。
+22|Sig|Whatever it means is beyond me.|見当もつかんな。
+25|Lun|Look at that door over there...|向こうにある大きな扉――。
+26|Lun|Doesn't it look just like the one on the other floor?|あれも、Ａ階にあったものと同じですね。
+27|Clo|Yeah, but there isn't anything written on this one.|だけど、なにも書いてないよ？
+28|Sig|Yeah.|ああ。
+29|Sig|There's a big "9" on the other door.|上の倉庫には【９】と記されていたが……。
+30|Sig|I guess that means this door isn't important.|ここはゴールの扉じゃないってことか。
+31|Lun|I don't see anything that looks like it might open it either.|扉を開くための装置のようなものも見当たりませんね。
+32|Sig|...Yup.|ダメだ……。
+33|Sig|Nothing. Not opening.|開かない。
+34|Clo|Of course it isn't.|まっ、そりゃそうでしょ。
+35|Clo|I mean look at this thing... It's solid steel.|こんな頑丈そうな鉄の扉なんだから……。
+36|Sig|Well how do you open it, then?|じゃあ、どうやったらこいつは開くんだよ？
+37|Lun|From the other side, maybe...?|もしかしたら……向こう側からだったら……。
+38|Sig|The other side?|向こう側から……？
+41|Clo|Hey... What's the deal with those doors over there? The ones that are glowing white...|ところであっちの……白く光ってる扉はなにかな？
+42|Lun|Do you think they could be Chromatic Doors?|３枚ありますね。
+43|Lun|There are three of them...|ＣＤ――カラードドアでしょうか……？
+44|Sig|Hm...|ふむ……。
+45|Sig|Yeah, I think you're right.|どうやらそうみたいだな。
+46|Sig|See? They've got those little boxes.|わきにロックの状態を示す装置がついてる。
+47|Sig|These must be the next set of Chromatic Doors we're supposed to go through.|きっとこれが、次に開放されるＣＤなんだろう。
+48|Clo|But...they're all the same color.|じゃあ、次の扉の色は【白】ってこと？
+49|Lun|Well...|たぶん……。
+50|Lun|For all the other doors, we had to add colors together to make another color.|バングルの表示色を混ぜ合わせたもの――それが【白】になれば、この扉は開く。
+51|Lun|In this case, we probably just have to make white instead.|おそらく、そういうことなんだと思います。
+52|nov|Suddenly, the voice of the announcer echoed through the warehouse.|と、そのとき……。
+55|Sig|What?!|あ！？
+56|Sig|How the hell did that happen!?|どういうことだ！？
+57|Lun|Someone on one of the other teams must have opened one!|もしかしたら、別のチームが開いてしまったのかもしれません！
+58|Lun|All they'd need is one of the moon keys...|【月のカードキー】を使って、ＡＢゲートを……。
+59|Sig|Wh-Why would they do that without waiting for the rest of us?!|な、なんでそんな勝手なことを――！
+60|Clo|We can ask them when we get there!|とにかく、Ａ階の倉庫に戻ってみよう！
+61|Clo|Come on!|さあ――早く！

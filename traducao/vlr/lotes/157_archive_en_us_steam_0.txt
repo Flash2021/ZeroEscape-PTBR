@@ -1,0 +1,172 @@
+0||The More You Know, part 1|知っておきたいこと：１
+1||The Useful Menu Bar!|■便利なMENUバー
+2||There is a menu bar along the bottom of the screen with several useful buttons.|画面下部の【MENUバー】を開くと
+3||From left to right, they are as follows...|各種【MENUボタン】が表示されます。
+5||[Archive]|
+6||Clicking this button will, shockingly, take you to the Archive.|【ARCH：アーカイブボタン】
+7||The archive is where information you collect is kept.|今見ている『アーカイブ画面』を開くことができます。
+8||This includes game instructions, hints you've uncovered, and who-knows-what else.|ゲーム中の操作方法から、手に入れたヒントまで
+9||The More You Know, part 2|知っておきたいこと：２
+10||[Notes]|【MEMO：メモボタン】
+11||Clicking this button will, if all goes well, take you to your Notes. Once there, feel free to use the cursor to write down whatever you want. It'll stay until you erase it.|『メモ画面』を開くことができます。
+13||[Flowchart]|覚えておきたい情報等を自由に書き込むことができます。
+14||This button will take you to the Flowchart if you click it!|
+15||From here, you can click on any part of the story that you've read before and jump to that point. How convenient!|【FLOW：フローチャートボタン】
+16||The More You Know, part 3|知っておきたいこと：３
+17||[Save]|【SAVE：セーブボタン】
+18||You want to play the game, of course, but sometimes life happens: Perhaps a spectral horse floats through your wall and demands your servitude. Perhaps a rival martial artist challenges you to a duel. If you find yourself interrupted, simply click the Save button and resume your game later.|ゲームをプレイ中に中断したくなったときは、
+20||[History]|セーブをしておくと、
+21||Did he _really_ just say that?! Find out with the History button!|セーブした状態からゲームを再開することができます。
+22||Use it to rewind dialog, so you can check before you wreck.|
+23||Escapes and Novels|脱出パートとノベルパート
+24||The Escape and the Novel|■脱出パートとノベルパート
+25||This game consists of two types of gameplay:|このゲームは【脱出パート】と【ノベルパート】
+26||The Escape and the Novel.|２つのパートによって構成されています。
+28||What is the Escape?|【脱出パート】とは……？
+29||During an Escape, your job is to examine the room you're in to find hints, tools, and other items that can help you get out.|部屋の中を探索し、ヒントやアイテムを手に入れ、
+31||What is the Novel?|
+32||The Novel sections are all about dialog and story progression. Make the right choices when they come up and you just might survive!|【ノベルパート】とは……？
+33||Escape: Investigate|脱出：調べる
+34||[Controls During an Escape]|【脱出パートの操作方法】
+36||How do I investigate?|■調べるには……？
+37||*Click anything on the screen that you want to get a better look at.|・画面内の調べたい箇所をクリックします。
+38||*If you're not a touchy-feely person, you can also use the W/A/S/D keys to move the cursor and the Enter key to select.|・またはカーソルを『W/A/S/Dキー』で操作し、
+40||What happens when I click something?|『Enterキー』を押してください。
+41||One of these things:|
+42||*Some things are suspicious enough for you to zoom in on them.|■調べることが可能な物体をクリックすると
+43||*Other things will just provide you with hints.|以下のような反応があります。
+44||*Certain objects are picked up and added to Item or File sections.|・怪しそうなものに近づく＝『ZOOM状態』に移行する。
+45||Escape: Camera|脱出：カメラの移動
+46||How do I change the position of the camera?|■カメラの向きを変えるには……？
+47||*Click and drag left or right.|・左か右にドラッグするとカメラの向きが変わります。
+48||*Or just press the Q or E keys.|・『Qキー／Eキー』でも行えます。
+49||How do I get a closer look at suspicious objects?|■怪しそうなものに近づくには……？
+50||*If something's important, the camera will zoom in automatically.|・重要な物体をクリックすると
+51||*This puts you in the "zoom" state.|自動的にカメラが近づきます。
+52||Help! I don't like this! How do I un-zoom?!|・これを『ZOOM状態』と言います。
+53||*Don't panic!|■ZOOM状態からもとに戻るには……？
+54||*Click and drag downward, or click the green triangle you see on that screen.|・下方向にドラッグするか、画面下部に表示されている
+55||*Pressing the Esc, Q, or E keys will also return you to the normal view.|『水色の三角形』をクリックします。
+56||*Whew.|・『Escキー／Qキー／Eキー』を押しても
+57||Escape: The Item Screen|脱出：アイテム画面
+58||What is the deal with the Item screen?|■アイテム画面とは……？
+59||*You can read about items you've collected, combine them (if you're gentle), and even turn them around to look at them from any angle.|・入手したアイテムを調べたり、組み合わせたり、
+61||Sounds great! How do I do it?|■アイテム画面を開くには……？
+62||*Just click the Item icon in the top left corner of the screen, or click the Tab key.|・画面左上にある『アイテムアイコン』を
+64||What's the Item icon?|■アイテムアイコンとは……？
+65||*It's the thing in the top left corner of the screen.|・左上に表示されているアイコンの絵です。
+66||*It looks like a hand holding a little circle.|・『いま手に持っているアイテム』を表しており
+67||*Whatever item you're holding will be shown in the circle.|アイテム画面や、『Vキー』で
+68||*Use the Item Screen or V key to change the item.|アイテムを持ち替えることができます。
+69||Escape: Using Items|脱出：アイテムを使う
+70||So how do I use items?|■アイテムを使うには……？
+71||*Select the item you want (it'll show up in the Item icon), then click the area you want to use it on.|・そのアイテムを『選択状態＝手に持っている状態』にして
+73||Well, how do I _select_ an item?|
+74||*Scroll through the items on the Item screen until the one you want is in the front (or until nothing's in front, if you want to have nothing selected).|■アイテム画面：アイテムを選択状態にするには……？
+76||Item Screen: How do I scroll through items?|自動的に『選択状態＝手に持っている状態』となります。
+77||*The on-screen buttons, as well as the left and right arrow keys, will scroll through your items.|・解除するには『EMPTY』を最前面に配置してください。
+78||Escape: Examining Items|脱出：アイテムを調べる
+79||Item screen: How do I examine items?|■アイテム画面：アイテムを調べるには……？
+80||*Just click the Examine button in the lower left corner of the screen, or click the center of the screen.|・画面左下にある『調べるボタン』をクリックするか、
+81||*Or you can press the Enter key.|または画面中央の領域をクリックしてください。
+82||Escape: Combining Items|脱出：アイテム組み合わせ
+83||*To combine items, start by navigating to the first item you want to combine. Then click the "Combine" button (or Tab key).|■アイテム画面：アイテムを組み合わせるには……？
+85||*Once you've done that, navigate to the second item, so that it appears to  the right of the + symbol. Then click the "Combine" button (or Tab key) again.|次に画面下部の『組み合せ』ボタンをクリックします。
+87||*If it's possible to combine the two items you've selected, a new item wil l be created. If it's not, you'll get a message saying they can't be combined.|
+88||Escape: File|脱出：FILE
+89||What is this "File"?|■FILEとは……？
+90||*During the course of your investigations, you might find documents that contain important information, but aren't really "items."|・探索中、アイテムとは異なった資料等を
+91||*These will be put into your File. "Filed," I guess you could say.|手に入れることがあります。これを『FILE』と言います。
+93||How do I look at them again?|■FILEを閲覧するには……？
+94||*On the menu bar, you'll see a button that says "Arch." This is your Archive. Click it, then click the green "File" tab.|・『MENUバー』『ARCH』内にある
+95||Escape: Difficulty, part 1|脱出：行き詰まったら１
+96||Help! I'm investigating this stuff and I don't know what to do next!|■探索に行き詰まったら……。
+98||*No problem! Just click the Difficulty button on right end of the menu bar, and change the difficulty to "Easy."|『難易度切り替えボタン』をクリックして
+100||*This will cause the characters accompanying you to give out more detailed hints. Hooray!|・すると探索をともにしているキャラクターたちが、
+102||*Unfortunately, you have now passed the point of no return: ¶Once you go Easy, you never go back. To Hard, specifically.¶It's all Easy, all the time, or at least until you beat that Escape.|・ただし難易度を『EASY』に切り替えると、
+104||*If you restart that Escape, or move to a new Escape, you'll be able to change back to Hard.|『HARD』には戻せないので注意してください。
+105||Escape: Difficulty, part 2|脱出：行き詰まったら２
+106||Help! This minigame is kicking my butt!|■ミニゲームで行き詰まったら……。
+107||*Part of each Escape will be beating several minigames.|・脱出パートには様々なミニゲームが盛り込まれています。
+108||*If you're having trouble with one of them, just click the Back button, located on the bottom right of the lower screen. This will end the minigame and return you to the room you're in.|・どうしてもそのミニゲームが解けないときは、
+109||*Keep trying the minigame to get hints. They'll get more detailed the more you try (and fail).|ミニゲーム画面右下の『BACK』ボタンをクリックして
+110||*You'll only get _detailed_ hints on Easy, though.|そのミニゲームを終了してみてください。
+112||★So remember! If you're really stuck on a minigame, change the difficulty to Easy, and keeping hammering away at that minigame. Eventually your desperate, futile scrabbling at doors of success may be answered.|より詳しいヒントが聞けるようになります。
+113||Escape: The Safe|脱出：金庫について
+114||So inside each room there's this safe.|■金庫について……。
+115||*There are two types of passwords you can enter into each safe:|・金庫には『脱出用』と『隠しアーカイブ用』
+116||Escape passwords and Hidden Archive passwords.|２種類のパスワードが設定されています。
+117||*Entering the Escape password will give you the key to get out of the room you're trapped in.|・脱出用のパスワードを入力して金庫を開くと、
+118||*Putting in the Hidden Archive password will open the safe and give you either a gold file or a silver file.|部屋から脱出するための鍵を手に入れることができます。
+119||*These files contain additional information about the world and characters, but nothing that you have to know in order to complete the game.|・隠しアーカイブ用のパスワードを入力して金庫を開くと、
+121||★In order to escape from a room, you have to find the Escape password and enter it into the safe.|・これらのファイルに記載されている内容は、
+122||Novel: Basic Controls|ノベル：基本操作
+123||[How to Navigate the Novel]|【ノベルパートの操作方法】
+125||How do I advance the story?|■物語を手動で読み進めるには……？
+126||*Just click the screen! That's it! Click it anywhere!|・ノベルパート中に画面をクリックすると、
+127||*If you'd prefer a button-based approach, hit the Enter key.|物語を読み進めることができます。
+129||How can I make a choice?|
+130||*Just click the option that you want.|■選択肢を選ぶには……？
+131||*...Or use the W/A/S/D keys to select an answer and confirm it by pressing the Enter key.|・表示された選択肢をクリックすることで、
+132||Novel: Stop and Auto|ノベル：STOPとAUTO
+133||What if I want to advance dialog manually?|■物語を手動で進行させるには……？
+134||*If you're in Auto (or Skip) mode, click the Auto Fast-Forward button on the right side of the menu bar until it changes to "Stop," and you'll be able to advance the story at your own pace.|・AUTO（またはSKIP）の状態で、
+135||*You can accomplish the same thing by pressing the Ctrl key.|『MENUバー』右端の『自動送りボタン』をクリックすると
+137||What if I want dialog to advance automatically?|物語を手動で進行できるようになります。
+138||*If you're in Stop mode, then click the Auto Fast-Forward button on the right side of the menu bar until it changes to "Auto," and the story will begin to advance automatically.|・ボタン操作の場合は『Ctrlキー』を押します。
+139||*You can accomplish the same thing by pressing the Ctrl key.|■物語を自動で進行させるには……？
+140||Novel: Skip|ノベル：SKIP
+141||What if I want to fast-forward through the story?|■物語を早送りするには……？
+143||*There may be times where you encounter text that you've already read.|・ゲームの構成上、一度読んだことのあるシナリオの部分に
+144||*Skip functionality has been implemented for this very situation!|ふたたび突入することがあります。
+145||*If you are in Auto mode, just click the Auto Fast-Forward button on the right side of the menu bar until it changes to "Skip." The game will begin fast-forwarding through text you've already read.|・そんなときは『SKIP』が有効です。
+146||*You can also accomplish this by pressing the Ctrl key.|・AUTOの状態で、
+147||§Note:§ You can only skip through text that you have already read.|『MENUバー』右端の『自動送りボタン』をクリックすると
+148||Keys|共通のキー操作
+149||Button actions common to both Escape and Novel sections:|■脱出パート・ノベルパート共通のキー操作
+151||Select/Advance text\t: Enter or Space keys|決定／メッセージ送り：Enterキー／Spaceキー
+152||\t\t\t\t\t\t  left click|マウスを左クリック
+153||Cancel/Return\t\t\t: Esc or C keys|キャンセル／戻る：Escキー／Cキー
+154||\t\t\t\t\t\t  right click|マウスを右クリック
+156||Archive\t\t: Right arrow or 3 key|アーカイブ画面：→/3キー
+157||Notes\t\t: Left arrow or 1 key|メモ画面：←/1キー
+158||Flowchart\t: Down arrow or 2 key|フローチャート画面：↓/2キー
+159||Save\t\t: Z key|セーブ画面：Zキー
+160||History\t\t: Up arrow or 4 key|バックログ画面：↑/4キー
+161||\t\t\t  mouse wheel|マウスホイールを上入力
+162||Escape Keys|脱出パートのキー操作
+163||Button actions for the Escape sections:|■脱出パートのキー操作
+164||Examine/Advance text\t: Enter or Space keys|調べる／メッセージ送り：Enterキー／Spaceキー
+165||Move cursor\t\t\t: W/A/S/D keys|カーソル移動＋加速：W/A/S/Dキー＋Ctrlキー
+166||Move cursor quickly\t\t: Hold down Ctrl key and W/A/S/D keys|カメラ移動：Qキー／Eキー
+167||Move camera\t\t\t: Q/E keys|ＺＯＯＭ状態から戻る：Escキー／Cキー
+168||Un-zoom\t\t\t\t: Esc or C keys|アイテム画面：Tabキー
+169||Item screen\t\t\t\t: Tab key|アイテム切り替え：Vキー
+170||Item switch\t\t\t\t: V key|
+172||Button actions for the Item screen:|アイテム組み合わせ／実行：Tabキー
+173||Examine item\t: Enter key|アイテム選択：←キー／→キー
+174||Combine items\t: Tab key|アイテムモデルを回転：W/A/S/Dキー
+175||Item switch\t\t\t\t: Left/right arrows|-
+176||Rotate item in 3D\t\t: W/A/S/D keys|-
+177||Novel Keys|ノベルパートのキー操作
+178||Button actions for the Novel sections:|■ノベルパートのキー操作
+179||Advance text/Select option\t\t\t\t: Enter or Space keys|メッセージ送り／選択肢決定：Enterキー／Spaceキー
+180||Move cursor\t\t\t\t\t\t\t: Up/down arrows|選択肢のカーソル移動：↑/↓キー
+181||Switch to automatic progression (Auto)\t: Ctrl key¶\t\t\t\t\t\t\t\t\t\t  (During Stop mode)|自動送りに切替：Ctrlキー（STOP時）
+182||Switch to fast-forward (Skip)\t\t\t: Ctrl key¶\t\t\t\t\t\t\t\t\t\t  (During Auto mode)|早送りに切替：Ctrlキー（AUTO時）
+183||Switch to manual progression (Stop)\t: Ctrl key¶\t\t\t\t\t\t\t\t\t\t  (During Skip mode)|手動送りに切替：Ctrlキー（SKIP時）
+184||Other Keys|その他の操作
+185||*Button actions for Archive screen:|■アーカイブ画面のキー操作
+186||Switch section\t\t\t: Q/E keys|ジャンルの切替：Qキー／Eキー
+187||Select Archive\t\t\t: W/S keys|アーカイブ選択：Wキー／Sキー
+188||Switch page\t\t\t: A/D keys|ページ切替：Aキー／Dキー
+189||Display selected\t\t: Enter or Space keys|選択したアーカイブを表示：Enterキー／Spaceキー
+190||Display Memo screen\t: Ctrl key|メモ画面を表示：Ctrlキー
+191||*Button actions for Memo screen:|■メモ画面のキー操作
+192||Write/Erase\t\t\t\t: Enter or Space keys|ペンで書く／消しゴムで消す：Enterキー／Spaceキーを
+193||Move pen\t\t\t\t: W/A/S/D keys|押し続ける
+194||Switch between ¶Write and Erase modes\t: Ctrl key|ペンカーソルを移動：W/A/S/Dキー
+195||Erase all notes\t\t\t: Tab key|ペン／消しゴムの切替：Ctrlキー
+196||*Button actions for History screen:|メモ内容の全削除：Tabキー
+197||Scroll up/Scroll down\t: W key/S key|■バックログ画面のキー操作
+198||\t\t\t\t\t\t  mouse wheel|上スクロール／下スクロール：Wキー／Sキー

@@ -1,0 +1,82 @@
+0|Ora, ora, finalmente todo mundo chegou.
+1|Eu tava esperando.
+2|Quem tava esperando era a gente!
+3|Zero, fala pra gente!
+4|Quem era aquela mu...
+5|Aaaaaah!
+6|Dá pra não falar todo mundo ao mesmo tempo?
+7|Ao mesmo tempo...?
+8|Sigma-kun, nas outras salas também tá essa mesma gritaria.
+9|Essa sala é totalmente à prova de som, então vocês não devem escutar...
+10|O mais barulhento é o Dio-kun.
+11|Dio-kun, dá pra sossegar de uma vez?
+12|A gente não tem tempo.
+13|Se eu não correr, o prazo acaba antes de eu terminar de explicar as regras.
+15|Por isso, de agora em diante, nada de perguntas!
+16|Não tenho tempo de ficar respondendo pra cada um, então vou direto ao ponto, nhoc!
+17|Então, lá vai!
+18|Este Jogo AB...
+19|Já que é um jogo, é claro que tem um adversário...
+20|Mas não é um todos contra todos, nhoc!
+21|Cada rodada é um duelo individual.
+22|Se bem que os dois da dupla contam como uma pessoa só...
+23|Então, pra ser exato, é um duelo de dois contra um.
+24|E quem é o adversário? É quem formou equipe e entrou com vocês pela porta da mesma cor.
+25|Por exemplo: a dupla do Sigma-kun e da Phi-kun entrou na porta magenta com a solo Luna-kun, né?
+26|Portanto, a adversária do Sigma-kun e da Phi-kun é a Luna-kun, nhoc!
+27|É claro que o contrário também vale.
+28|Quem a Luna-kun tem que enfrentar são o Sigma-kun e a Phi-kun.
+29|Do mesmo jeito, a inimiga do K-kun e da Clover-kun é a Alice-kun...
+30|...e o inimigo do Dio-kun e do Quark-kun é o Tenmyovô, nhoc!
+31|Por exemplo: a dupla do Sigma-kun e da Phi-kun entrou na porta amarela com o solo Tenmyovô, né?
+32|Portanto, o adversário do Sigma-kun e da Phi-kun é o Tenmyovô, nhoc!
+34|Quem o Tenmyovô tem que enfrentar são o Sigma-kun e a Phi-kun.
+35|Do mesmo jeito, a inimiga do K-kun e da Clover-kun é a Luna-kun...
+36|...e a inimiga do Dio-kun e do Quark-kun é a Alice-kun, nhoc!
+37|Por exemplo: a dupla do Sigma-kun e da Phi-kun entrou na porta ciano com a solo Alice-kun, né?
+38|Portanto, a adversária do Sigma-kun e da Phi-kun é a Alice-kun, nhoc!
+40|Quem a Alice-kun tem que enfrentar são o Sigma-kun e a Phi-kun.
+41|Do mesmo jeito, o inimigo do K-kun e da Clover-kun é o Tenmyovô...
+42|...e a inimiga do Dio-kun e do Quark-kun é a Luna-kun, nhoc!
+43|Bom, talvez "inimigo" não seja bem a palavra...
+44|Se os dois lados escolherem "cooperar", podem até virar aliados.
+46|Hã?
+47|Não entenderam?
+48|Calma, eu vou explicar direitinho.
+49|Primeiro, olhem pro monitor do aparelho lá no fundo, nhoc!
+50|Tá aparecendo "A: Cooperar" e "B: Trair", né?
+51|Vocês só têm que fazer uma coisa: escolher um dos dois.
+52|E, dependendo do resultado, os BP de vocês aumentam ou diminuem, nhoc!
+53|Eu fiz uma tabela pra ficar mais fácil. Deem uma olhada!
+54|Os valores de mais e de menos são do ponto de vista de vocês, tá?
+56|Por exemplo: você escolhe "cooperar", e o adversário também escolhe "cooperar"...
+57|Nesse caso, você ganha 2 BP, e o adversário também ganha 2 BP, nhoc!
+58|Todo mundo amiguinho!
+59|Que coisa mais fofa!
+61|Agora, você escolhe "cooperar", mas o adversário escolhe "trair"...
+62|Nesse caso, você perde 2 BP, e o adversário, pelo contrário, ganha 3 BP inteirinhos, nhoc!
+63|Que sujeito cruel, né?
+64|Se fosse comigo, eu pegava o meu socador de mochi e dava na nuca dele!
+66|O terceiro caso é o contrário.
+67|Você escolhe "trair", mas o bobinho do adversário escolhe "cooperar"...
+68|Nesse caso, você ganha 3 BP, e o adversário perde 2, nhoc!
+69|Mas não precisa sentir culpa, não!
+70|Quem mandou o outro ser burro?
+72|E, por último...
+73|O quarto caso é o oposto do primeiro.
+74|Você escolhe "trair", e o adversário também escolhe "trair"...
+75|Nesse caso, os BP não mudam pra ninguém.
+76|Zero a zero.
+77|Que sem graça, né?
+78|Que tédio, né?
+79|Como apresentador, é o que eu mais quero que vocês evitem!
+80|A propósito, vocês querem saber como fica no caso das duplas, né?
+81|Eu conto.
+82|Aqui também vale a regra de dois em um.
+83|A dupla só tem direito a um voto.
+84|"Cooperar" ou "trair": só dá pra escolher uma vez, nhoc!
+85|Mas isso não quer dizer que os pontos de que eu falei sejam divididos por dois.
+86|Mais 3 é mais 3, e menos 2 é menos 2.
+87|Resumindo: os números da tabela valem inteirinhos pros dois.
+33|É claro que o contrário também vale.
+39|É claro que o contrário também vale.

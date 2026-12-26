@@ -1,0 +1,320 @@
+425|Clo|Open it up and have a look.|開けてみてよ、シグマ。
+426||A machine on a dolly.^¶I think I still need to do something with it...|台車の上に特殊な装置がのっている。/まだなにかが……。
+427||A machine on a dolly.|台車の上に特殊な装置がのっている。
+428||The top row of cubbies doesn't have any boxes in it, though. ^Should I put some in there...?|５×５マスの最上段だけ【金属製のボックス】が入っていない。それをここに入れるのか……？
+429|Ali|Hey, there's something in the drawer.|ねえ、引き出しの中になにか入ってるわよ。
+430|Sig|Huh... ^Wonder what it is...|ああ。なんだろうな、これ……。
+431|Sig|Whoa!|うわっ！
+432|Clo|What are you doing?!|ちょ、ちょっとシグマ、なにやってるのよ！
+433|Clo|You broke it!|引き出し、はずれちゃったじゃない！
+434||A drawer full of hot water. ^I don't need it anymore. ^I don't _want_ it anymore.|お湯が入った引き出しだ。もう用はないだろう。
+435|Sig|Hey, look, the water from the ice melted—Ah! ^Hot!|お、氷が溶けて水に……いや、お湯になってるぞ！
+436|Ali|The card's underneath the water...|お湯の底にカードが……。
+437|Sig|Okay, here goes...|よし。いただくとしよう。
+438|Sig|Aaah!|熱っ！
+439|Ali|A-Are you okay?|だ、大丈夫？
+440|Sig|...Just kidding.|……というのは嘘だ。
+441|Ali|Dick move.|ったく、なによ、もう……。
+442||The bottom of the machine, where the tanks of water go.|装置の下部に水の入ったタンクがセットされている。
+444|Ali|This looks like the password from the AB room and the infirmary.|いつものパスワードね。ＡＢルームと、前に探索した医務室で見たものと同じだわ。
+445|Clo|You did it!|やったね！
+446|Clo|Now we can open the safe!|これを入力すれば、金庫の扉を開くことが……！
+447|Sig|Hm...|モニターか……。
+448|Ali|The screen's dark.|画面は真っ黒ね。なにも表示されてないわ。
+449|Sig|Maybe it's not on?|電源が入ってないのかもしれないな。
+450|Ali|Looks like there's a card slot right under it.|ねえ、モニターの下のところ、カードスロットみたいなものがついてるわよ。
+451|Ali|You think maybe there's a connection?|なにか関係があるんじゃないかしら……？
+452||A screen. It's not powered on. ^There's something below it that looks like a card slot.|電源の切れたモニターだ。下にカードスロットのようなものがついている。
+453||A screen. It's not powered on. ^There's something below it that looks like a card slot.|電源の切れたモニターだ。下に【カードスロット】のようなものがついている。
+455||A card slot. ^It's got a card in it already.|カードスロットだ。カードはすでに挿し込んである。
+456||There's what looks like a card slot below the monitor.|モニターの下に、カードスロットのようなものがついている。
+457|Sig|All right, let's slide this baby in.|よし。氷の中に閉じ込められてたカード、ここに挿してみるぞ。
+458|Clo|Yeah!|うん！
+459|Ali|Go for it.|頼んだわ。
+461|Sig|Hm...|ああ……。これは……。
+462|Clo|H-Hey, what's going on?!|ちょ、ちょっとどういうこと！？
+463|Ali|Looks like it's on now...|モニターは起動したみたいだけど……。
+464|Sig|Why is the screen...red?|画面が……真っ赤だな……。
+465|Clo|Do you think something's wrong?|なにか間違ってるってことかな？
+466|Ali|Wait... ^It says something...|待って。画面にメッセージが表示されてるわ。
+468|Clo|Yeah, I think that might be where it goes... Don't you?|ねえシグマ、さっきのアレ……使ってみたら？
+470||I think I've got just the thing for that...|さっきのアレが挿せそうだが……。
+471|Clo|Looks like a card slot. ^Probably for some kind of special card.|カードスロットみたいだね。ここに、なにか特定のカードを挿し込むんじゃないかな？
+472|Sig|Hm...|カード、か……。
+474||Probably takes some kind of special card.|ここになにか特定のカードを挿し込むのかもしれない。
+475|Sig|So, uh... ^What are we supposed to put in here?|ところで……ここにはどんなカードを入れればいいんだろうな？
+476|Clo|Don't you have one?|お店のポイントカードとかじゃない？
+478|Clo|All the guys I know have one. My brother's always pulling his out.|じゃなかったら……西瓜とか。
+479|Sig|Wh-What?! Wait, how would it even fit...? ^No, hold on, why is he pulling it out all the time?!|西瓜がこんな狭い隙間に入るわけないだろ！
+480|Clo|Well, I mean, we use it a lot...|入るよ。
+481|Sig|You do _what_?! ^Do I even want to know what you use it _for_?!|どうやって入れるんだよ！ミキサーにかけてぐちゃぐちゃにでもするのか！？
+482|Clo|Uh, well, like...groceries and stuff?|ぐちゃぐちゃにしなくても入るって。
+483|Sig|Groceries?!|そもそも西瓜はカードじゃないだろ！
+484|Clo|Yeah. Is that weird?|カードだし。
+485|Sig|Of course it's weird! And indecent! And probably illegal!|果物じゃないか！
+486|Ali|Come on, Sigma. I agree that they make it too easy to spend money you don't have, but there's nothing illegal about having a credit card.|野菜よ。厳密に言うと。
+487|Clo|Yeah, that's...wait, what did you think... ^<F:B>Ew! You're disgusting!|だからカードなんだってば、日本では！
+489||I don't think it's for...credit cards... ^Probably need to find something else.|西瓜は入りそうもないので【カード】を探そう。
+491||If I put a card in here, then...|ここに【カード】を挿し込めば、きっと……。
+492||Number of ration boxes insufficient.^¶Please rectify.|【レーションボックス】の数が不足しています。/【レーションボックス】を正しくセットしてください。
+493||Cannot verify presence of acidic water vessel.^¶Please rectify.|【SLIGHT ACID WATER】のタンクを認識できません。/タンクを正しくセットしてください。
+494||Content of acidic water vessel incorrect.^¶Please rectify.|【SLIGHT ACID WATER】のタンクの中身が不正です。/適切な水質の水を注入してください。
+495||Cannot verify presence of neutral water vessel.^¶Please rectify.|【NEUTRAL WATER】のタンクを認識できません。/タンクを正しくセットしてください。
+496||Content of neutral water vessel incorrect.^¶Please rectify.|【NEUTRAL WATER】のタンクの中身が不正です。/適切な水質の水を注入してください。
+497||Contents of basic water vessels incorrect.^¶Please rectify.|【ALKALINE WATER】のタンクの中身が２つとも正しくありません。適切な水質の水を注入してください。
+498||Content of single basic water vessel incorrect.^¶Please rectify.|【ALKALINE WATER】のタンクの中身が１つだけ正しくありません。適切な水質の水を注入してください。
+499||Cannot verify presence of basic water vessels.^¶Please rectify.|【ALKALINE WATER】のタンクを認識できません。/２つのタンクを正しくセットしてください。
+500||Number of basic water vessels insufficient.^¶Please rectify.|【ALKALINE WATER】のタンクが不足しています。/２つのタンクを正しくセットしてください。
+501|Sig|Fractions...?|分数……？
+502|Clo|No, I think these are pages from a day calendar.|違うよ。これ、日めくりカレンダーだと思う。
+503|Clo|The blue ones are Saturdays, and the red ones are Sundays.|青い文字のやつは土曜日で、赤い文字のやつは日曜日。
+504|Sig|So the black numbers are weekdays?|じゃあ、黒い文字のやつは平日か……。
+505||Five pages from a day calendar.|日めくりカレンダーの紙が５枚、貼りつけられている。
+506||It looks like they're for January 13th, March 27th, May 7th, July 30th, and November 11th.|それぞれは【１月13日】【３月27日】【５月７日】/【７月30日】【11月11日】を表わしているようだ。
+507|Clo|You think this is a hint?|これ、なにかのヒントになってるのかな？
+508|Sig|How so?|ヒント……？
+509|Clo|Well, maybe something happens when you plug these dates in somewhere...|たとえば、この日付をどこかに入力すると、なにかが起こるとか……。
+510|Sig|Hm...|日付を入力する、か……。
+512||Am I supposed to plug these dates in somewhere?|この５つの日付をどこかに入力すると、なにかが起こるのだろうか？
+513||A table. ^Looks like a work area, nothing special.|テーブルだ。ただの作業台だろう。
+515|Sig|A table.|テーブルだな。
+516|Ali|Well I'm favor-able.|私はノーブルよ。気高いって意味。
+517|Sig|More like unbelieve-able.|ノーブルというよりはノーブラだろ……。
+518|Ali|Huh? ^Did you say something?|え？なにか言った？
+519|Sig|Oh, nothing...|いや、なにも……。
+521|Clo|Mmm, does that mean we're getting pancakes?|私の髪はマーブルだよ。
+522|Sig|That's "maple"!|だからなんだ！
+523|Clo|Frankly my dear, I don't give a damn.|ひいおじいちゃんは昆虫記を書いたんだ。
+524|Sig|Have you even _seen_ that movie?!|ファーブルかよ！すごいな、おまえ！
+525||There's a table in the corner of the room.|部屋の片隅にテーブルが置いてある。
+526||An ice machine. ^It's cold.|製氷機だ。ひんやりしている。
+528||An ice machine. ^It's cold to the touch.|製氷機だ。触れると冷たい。
+529|Clo|Don't get too close, Alice.|アリスはあんまり近づかないほうがいいね？
+531|Clo|She'll freeze if her body temperature gets too low.|だってアリス、体温が下がると凍っちゃうから。
+532|Ali|He he he...|ふふふっ……。
+534||A large ice machine. ^I'm all done with it now.|大きな製氷機。もう用はなさそうだ。
+535|Ali|Yeah, there we go.|やっぱりね。あったわ。
+536|Clo|There's our cube!|うん。確かに穴から落っこちた、あのキューブだね。
+537||All that work for a single cube.|製氷機の中に氷のキューブが落ちている。
+538||This is the lower part of this huge machine.|大きな機械の下の部分だ。
+539||The is the lower part of the ice machine.|製氷機の下の部分だ。
+540||This is the lower part of this huge machine. ^There's a button on the front.|大きな機械の下の部分。前面にボタンがある。
+541||The is the lower part of the ice machine. ^There's a button on the front.|製氷機の下の部分。前面にボタンがある。
+542||This is the lower part of this huge machine. ^There's a small hole on the front.|大きな機械の下の部分。前面に小さな穴がある。
+543||The is the lower part of the ice machine. ^There's a small hole on the front.|製氷機の下の部分。前面に小さな穴がある。
+544|Sig|There we go! ^Should be in there pretty good now.|ＯＫだ！しっかりはまったぞ！
+545|Clo|Yeah, looks good to me.|うん。上手くいったみたいね。
+546|Ali|Well why don't you go ahead and push it?|それじゃあ、さっそくだけどそのボタン……押してみてもらえる？
+547|Ali|Don't you think that thing we made probably goes here?|ねえ、さっきのアレ、ここに上手くはまりそうじゃない？
+548|Clo|Yeah, why don't you give it a shot?|うん。取りつけてみてよ、シグマ！
+549||There's a hole here. ^I think I have the thing that goes in it.|穴があいている。ここに取りつけられそうな物体を、俺はすでに持っているような気がする。
+550|Clo|I don't think that's going to work... ^You probably need a complete button.|シグマ、そのままじゃ上手くいかないと思うよ？ちゃんとボタンを完成させないと……。
+551||There's a hole here.|穴があいている。
+552||I think I can make a button to go here, but I don't have enough parts yet.|ここにボタンをはめたいのだが、俺が今握りしめているパーツだけではダメみたいだ。
+553|Sig|There's a hole here.|穴があいてるな。
+554|Ali|Looks like there's a diagram to the left of it.|左側に緑色とオレンジ色のマークがあるわね。
+555|Clo|"LOCK" and "UNLOCK"... ^Do you think they're showing a button here?|【UNLOCK】と【LOCK】……。これって、ボタンのことを表わしてるんじゃないかな？
+556|Sig|So pushing this hypothetical button will release a lock?|そいつを押したら【ロックが解除される】ってことか。
+557|Ali|I don't see a button anywhere, though.|でも、ボタンなんてどこにも見当たらないわよ？
+558|Sig|Maybe it's in the hole...|この穴の奥にあるとか……。
+559|Ali|I...don't think so.|まさか……。
+560|Clo|Could we put one on?|ねえ、ないんだったら、取りつけてみたらどう？
+561|Sig|One what?|なにを？
+562|Clo|Have you even been listening? ^A button.|決まってるじゃん。【ボタン】を……だよ。
+563||There's a hole here. ^Clover thinks maybe we put a button on it.|穴があいている。四葉はここに『ボタンを取りつけるのではないか』と言っていたが……。
+564||The button is in the "UNLOCK" position.|ボタンは【UNLOCK】の状態になっている。
+565|Sig|And...there.|ポチッとな。
+566|Sig|Did you hear that?|なんか今、音がしたな。
+567|Ali|Yeah, sounds like the lock opened.|ええ、ロックが解除されたんだわ。
+568|Clo|So we can open it?|ってことは……。
+569|Ali|I'd assume so, yeah.|上の部分、開くようになったんじゃないかしら？
+570|Sig|Hm...|上の部分……か。
+571||This appears to be a graphic of some sort.|緑色とオレンジ色のマークがついている。
+572||This appears to be a graphic of some sort.^¶There's a small hole to the right of it...|緑色とオレンジ色のマークがついている。/右側には小さな穴が……。
+573||The top of the ice machine. ^I can leave it alone now.|製氷機の上の部分だ。もう触らなくてもいいだろう。
+574||The top of the ice machine.|製氷機の上の部分だ。
+576|Sig|I wonder what this thing is...|この機械はなんだろう？
+577|Ali|Well, it's full of ice cubes...|ガラスの内側に氷のキューブが散らばってるわね。
+578|Clo|Do you think maybe it's an ice machine?|製氷機ってやつじゃない？
+579|Sig|It's pretty big for something like that.|やけにバカでかい製氷機だな。
+580|Clo|Maybe it's an industrial ice machine...|業務用なんだよ、きっと……。
+581|Ali|These look like handles, right? ^I wonder if you can lift it open...|ところで、これってなんだか開きそうじゃない？パイプのところを握って持ち上げたら……。
+582|Sig|Lemme give it a shot.|よし、やってみよう。
+583|Sig|Urgh. ^No good. ^Won't even budge.|チッ……ダメだ。びくともしないぜ。
+584||The top of the ice machine. ^It looks like it should open, but it won't even budge no matter how hard I pull at it.|製氷機の上の部分。持ち上げれば開きそうなのだが、力を込めてもびくともしない。
+586||It appears to be locked.|ロックがかかっているようだ。
+587||The top of the ice machine. ^It looks like I could probably lift it up if it was unlocked.|製氷機の上の部分。ロックを解除すれば、持ち上げることができそうだ。
+588|Sig|Huh... ^So it _is_ supposed to open.|なるほど……。確かに開くようにはなったが……。
+589|Clo|Oh... ^It's empty.|なんだ……。空っぽじゃん。
+590|Ali|I wonder why?|なにも入ってないわね。どういうことかしら？
+591|Sig|Looks like I can open it from both sides...|この上の部分、反対側にも開くんだな。
+592|Sig|See?|ほら……。
+593|Clo|I think you could do that from the front or back too.|それだけじゃなくて、奥にも手前にも開くみたいだよ？
+594|Ali|Then there's no hinge, it's just one huge lid. It's just sitting on top of the bottom.|要するにチョウツガイが存在しないのね。上の部分は、ただ下の部分にのっかってるだけで……。
+596|Clo|Hey... Does it look like there's something inside that ice cube to you?|ねえ、ところでさ、氷のキューブのうちのひとつに、なにか閉じ込められてるように見えない？
+597|Sig|Yeah, you're right. ^I wonder if we can get to it...|ああ、確かに……。どうにかして取れないもんかな？
+598|Ali|Well, we won't just be grabbing it, that's for sure. ^This glass is in the way.|直接は無理よね。ガラスに覆われちゃってるし……。
+599|Clo|How about dropping it through that hole?|だったら、そこにある穴に落としてみたらどう？
+600|Sig|Hole?|穴に……？
+601|Clo|There's a square hole down here, see? ^I think you just need to slide the ice cube into it.|ほら、手前のところに四角い穴があいてるでしょ？そこに向かって氷のキューブを滑らせていくんだよ。
+602|Sig|How?|どうやって……？
+603|Clo|I really have to explain it? ^All right fine. Just pay attention...|だからそれは――。
+604|Sig|Okay, got it. ^Here goes!|よし、わかった。やってみよう！
+605|Sig|Ha! It worked!|よし、成功だ！
+606|Clo|Good job, Sigma!|やったね、シグマ！すごいすごい！
+607|Ali|Open it up. We should be able to get that ice cube now.|さあ、上の部分を開けてみましょう。今落下したキューブが転がってるはずよ。
+608|Sig|Damnit... ^I can't figure it out.|くそっ……。上手くいかないな。
+609|Ali|Just keep trying. You can do it.|がんばってよ、シグマ。
+610||Rrgghh... ^How does this work?|うーん……どうしたもんか……。
+611|Clo|It looks like the cubes freeze at different times...|ねえシグマ、それぞれのキューブで、凍りつくまでの回数は違うみたいだよ？
+612|Sig|Huh. Really?|え？そうなのか？
+613|Sig|Interesting...|だったら、きっと……。
+614|Clo|Are you dumb or something?|ねえ、シグマってバカなの？
+615|Sig|Urgh...|ムカッ……。
+616|Clo|This is easy.|こんなの簡単じゃん。
+617|Sig|Then _you_ do it!|だったらおまえがやればいいだろ！
+618|Clo|You think I can lift up that huge slab of metal? Nice try.|このかぼそい両腕で、こんな巨大な鉄の塊を持ち上げられると思う？
+620|Clo|Do it again.|さあ、もう一度やってみて。
+621|Clo|Argh! You're pissing me off!|あー、イライラするぅー！
+622|Clo|If my brother was here we'd have been done with this _hours_ ago.|お兄ちゃんだったら、こんなの楽勝なのになぁ……。
+623|Sig|Your brother...? ^Also, it's barely been fifteen—|お兄ちゃん？
+624|Clo|Shut up. ^...Fine. Pay attention, okay?|いい、シグマ？
+625|Clo|First we need to number the ice cubes that we can move. Starting from the bottom, let's call them cube 1, cube 2, and cube 3. Got it?|動かすことができる氷のキューブを、/下から順番に【氷１・氷２・氷３】とするね？
+626|Clo|Next we have to get the ice cube we want to drop through the hole. Understand?|で、穴に落とさなければならない氷のキューブを/【氷Ｘ】とする。……いい？
+628|Clo|Okay. ^Try sliding cube 1 right, down, and then left.|それじゃあまずは【氷１】を【右・下・左】の順番で滑らせてみて？
+629|Clo|Then it'll probably freeze, so bring cube 2 over...|そしたら【氷１】が凍りつくと思うから、その上に【氷２】を持って来て……。
+630|Sig|Bring it over?|持って来て……？
+631|Clo|That should be enough for you to figure out the rest.|ここまで言ったら、もうわかるでしょ？
+632|Clo|Now get on with it!|さあ、やったやった。
+633|Clo|Come on!|だからぁ！
+634|Clo|So first you slide cube 1 right, down, then left.|【氷１】を【右・下・左】の順番で滑らせたら、
+635|Clo|After that you just need to slide cube 2 down, then right!|その後【氷２】は【下・右】の順番でスライドさせればいいんだってば！
+636|Clo|When you get it to that spot, cube 2 should briefs—|そしたらその場で【氷２】はブリーフ状態になるから――
+637|Sig|"Briefs"? ^How on Earth did you mistake that for "freeze"?|ブリーフ状態？それってもしかして……フリーズ状態のことか？
+639|Sig|Men's underwear is really, like...a _thing_ for you, isn't it?|どんだけおまえ、下着好きなんだよ……。
+640|Clo|Goddamnit!|あー、もうっ！腹立つわー！
+641|Clo|_Anyway_ cube 1 is right, down, left!^¶Cube 2 is down, right!|とにかく【氷１】は【右・下・左】！/その後【氷２】は【下・右】の順番だから！
+642|Clo|You got it!?|いい！？わかった！？
+643|Clo|H-Hey, Sigma, are you all right? ^Maybe you aren't feeling well...|ね、ねえ、ほんとに大丈夫、シグマ？どこか具合でも悪いんじゃ……。
+644|Sig|Shut up! ^Just tell me how to do this, goddamnit!|うるさい！いいから黙って答えを教えろ！
+645|Clo|Oh. ^Well. ^If you're going to be like that, I don't think I will.|あ。あ。そんな言い方するんなら教えてあーげないっと。
+646|Sig|Oh no no no no no no I am so, _so_ sorry. ^Please, _please_ tell me the answer.|ごめんなさい……。教えてください……。
+647|Clo|Theeen... ^"Clover-chan is hella moe."|じゃあ『四葉ちゃんは世界一かわいいね♪』って言って。
+649|Clo|Say it!|ほら、さっさと言いなさいよ！
+650|Sig|C-Clover-chan is...^hella moe...|よ、よ、四葉ちゃんは、世界一……かわいいね……。
+651|Clo|Louder!|もっと大きな声で！
+652|Sig|Clover-chan is hella moe!|四葉ちゃんは世界一かわいいねっ！
+653|Clo|Eeeeeee! ^Oh, you're embarrassing meeee! ^He he he.|そんなぁ～。当たり前のこと言われてもぉ～。きゃぴっ。
+654|Ali|What in God's name is wrong with you...|あほだ……。ここまで真性のあほだとは思わなかったわ。
+655|Clo|Huh? ^Did you say something?|え？なんか言った？
+656|Ali|No, nothing.|ううん、なにも……。
+657|Clo|Whatever. ^Anyway, lemme show you how it works.|まあいいや。とにかく答えを教えてあげるね。
+658|Clo|After you move cube 2 like I told you before, you just need to move cube 3 down, then left.|【氷２】をさっきの場所まで移動させた後の【氷３】は/【下・左】の順番で動かせばいいの。
+659|Clo|Then it'll brie—I mean freeze there, so you can bounce cube X off of it.|そしたらその場でブリ――じゃなくてフリーズ状態になるから、あとはそこに【氷Ｘ】をぶち当てれば……。
+660|Ali|Getting it into the hole should be easy.|【Ｘ】を穴に落とすのは簡単よね。
+661|Clo|Okay, give it one more shot!|さあ、もう一度やってみて！
+666|Sig|Clover-chan is hella—|四葉ちゃんは世界一……！
+667|Clo|Gah! Okay! I get it! ^You really need me to tell you the _whole_ thing?|あー、もう、わかったよ！教えればいいんでしょ、教えれば！
+668|Sig|Please.|お願いします。
+669|Clo|I'm sick of doing this, so I'm just gonna give you all the moves you need to make, okay?|こうなったらもう面倒だから、傾け方の順番だけ言うよ？
+670|Clo|Right, down, left...^down, right, down, left...^right, down, left, down.^¶...And then you should be able to get cube X into the hole.|【右・下・左…下・右・下・左…右・下・左・下】/これでたぶん【氷Ｘ】は穴に入るはず……。
+671|Sig|Thanks! ^Here goes!|ありがとう！やってみよう！
+672||Right, down, left...^down, right, down, left...^right, down, left, down.^¶That should be it.|【右・下・左…下・右・下・左…右・下・左・下】/これが四葉から教わった手順だが……。
+673||There are two cabinets up against the back wall. This is the left one. ^It has a sliding door, but I can't get it open.|奥の壁際に設置された２つの棚のうちの左側の棚。スライド式の扉がついているが、障害物があって開けない。
+677||There's something in here.|棚の中になにかある。
+678|Sig|Okay, let's have a look inside.|さてと、中を拝見させてもらうことにするか。
+679|Ali|Huh... Looks like it's empty.|他にはなにもないみたいね。
+680|Clo|Well, it's empty on _this_ side at least.|こっち側にはね。
+682|Clo|This is just the left side, right? We haven't checked out the right side yet.|今、私たちはスライド式の扉の左側を開けたわけだけど、右側のほうはまだ確かめてないじゃない？
+683|Clo|So...|だから……。
+684|Ali|True, but we can't open the door on the right.|そんなこと言ったって、右のほうにある扉をどうやって開けるのよ？
+685|Ali|These shelves are in the way.|手前の棚が邪魔になってて、開けないじゃない。
+686|Clo|Then we've gotta move it.|だったら、動かせばいいじゃん。
+687|Ali|Move it?|動かす？
+688|Clo|Yeah. ^See? The cabinet's got wheels.|うん。この棚には車輪がついてるんだからさ。
+689||The cabinet has wheels. ^If we could move it, then maybe we could open the door on the right...|この棚には【車輪】がついている。動かせば、右側の扉を開くことができるかも……。
+690||Nothing else, I guess.|他にはなにもないようだ。
+691||There are wheels on this thing, though. ^If we can move it, maybe we can get to the door on the right.|だが、この棚には【車輪】がついている。動かせば、右側の扉を開くことができるかもしれない。
+694|Ali|Why the hell did they put a cabinet back in a corner like this?|なにも、こんな隅っこのほうに棚を設置しなくたっていいのに……。
+695|Ali|It's really hard to get to.|使いづらいったらありゃしないじゃない。
+696|Sig|Agreed.|まったく。
+697|Clo|It's got a sliding door.|この棚、スライド式の扉がついてるね。
+698|Sig|All right, let's slide it then.|ああ、とりあえず開けてみよう。
+699||The wheel lock has been released.|車輪のロックは解除済みだ。
+700||This one's already been unlocked.|この車輪のロックはすでに解除されている。
+701|Ali|You see this red button?|赤いボタンがついてるわ。
+702|Clo|I think it keeps the wheel in place.|車輪を固定するためのものだね。
+703|Sig|So if we push it, it'll unlock?|押すとロックが解除されるのか。
+704|Clo|I think we can move this thing if we release all the locks.|４つのロック、すべてを解除したら、この棚を動かすことができると思う。
+705|Sig|Sounds good. ^Let's get to it, then.|わかった。とにかく押してみよう。
+706||If we press all the buttons we should be able to move this cabinet. ^First, though...|このボタンを押せば、おそらく棚を動かすことができるだろう。だがその前に……。
+707|Ali|All right, all the wheel locks should be released now.|これで車輪のロックはすべて解除されたことになるわね。
+708|Sig|Good. let's see if we can move this thing.|よし、棚を動かしてみよう。
+709|Sig|What's this? ^...A binder?|なんだ、これ？バインダーか？
+710|Clo|It's got a couple pieces of paper inside. ^We probably ought to hang onto 'em, huh?|紙切れが２枚挟んであるみたいだよ？なにかの資料じゃない？
+711|Sig|There's a binder here, too.|こっちにもバインダーがあるな。
+712|Ali|And this is...what, some kind of chemical?|あとは……なにかしら、これ？薬品？
+713|Sig|Let's take that binder first...|とりあえず、まずはバインダーのほうからいただくことにして、と……。
+714|Sig|Now the chemical.|次は薬品だな。
+715|Ali|I don't think we need to mess with these drawers anymore.|この引き出し、もう開く必要はなさそうね。
+716|Ali|We've got five boxes. ^I think that's enough.|手に入れたボックスの数は５つ。もう十分だと思うわ。
+717||There are a bunch of metal drawers here. ^I guess I can leave them alone now.|金属製の引き出しがずらりと並んでいる。もう開く必要はなさそうだ。
+718||There are a bunch of metal drawers here. ^I feel like another one ought to be opened up somewhere...|金属製の引き出しがずらりと並んでいる。まだどこか開きそうな気がするが……。
+719|Sig|So these are all drawers, huh?|ここに並んでるのって、引き出しだよな？
+720|Clo|Yeah. Tons of them.|うん。めちゃくちゃいっぱいあるね。
+721|Sig|Ummm... ^Wow, how many are there, I wonder?|えーと……全部でいくつあるんだ？
+722|Ali|366.|【366】……。
+724|Ali|I said there are 366 drawers.|だから【366】個よ、引き出しの数は……。
+725|Sig|You just...looked at them and figured that out?|パッと見てわかったのか？
+726|Ali|No. ^I did math.|まさか。計算したのよ。
+727|Ali|They're divided into 4 sections, each row is numbered 1 through 14.|この棚は４つに分かれてるけど、すべての区分の左端に/【１～14】までの番号が振られてるでしょう？
+728|Ali|In other words, there are 14 rows in each section.|つまり、全部で【14行】あるってこと。
+729|Ali|The columns are labeled with the letters A through G, so you've got 7 columns per section, and 4 sections means 28 columns total.|列の数は、それぞれ【Ａ～Ｇ】までの【７列】で、/それが４つあるから【28列】――。
+730|Ali|Now, each section has a few spots where there aren't any drawers, right? ^Well, specifically there are 26 of those spots.|でも、各区分には、引き出しが存在しないところもあるわよね？その総数は【26】――。
+731|Ali|So you just calculate 14 x 28 - 26.|すると要するに【14×28－26】を計算すればいいってことになるわけで……。
+732|Clo|And that's 366?|その答えが【366】になるの？
+733|Ali|Right.|そうよ。
+734|Sig|You did all of that in your head?|それを暗算で？
+735|Ali|Of course. ^It's pretty simple stuff.|もちろん。こんなの簡単じゃない。
+738||The shelves are divided into four sections, labeled 123, 456, 789, and 101112.|棚は４つの区分に分かれていて、それぞれの上のほうには/【1 2 3・4 5 6・7 8 9・10 11 12】
+740||Additionally, each section has rows numbers 1 through 14, and the letters A through G assigned to its seven columns.|さらに各区分には【１～14】までの行番号と/【Ａ～Ｇ】までの列番号が振られている。
+741||This drawer came out. ^I should take it.|棚から出て来た引き出しがある。回収しよう。
+742||A drawer from another shelf...|別の棚の引き出しが……。
+743|Sig|Hmm... ^366 drawers, huh...|うーん……【366】個の引き出しか……。
+744|Clo|There are 366 days in a leap year, you know.|【366】って、うるう年の日数と同じだね。
+745|Sig|You know... The shelf numbers go from 1 to 12, and there are 12 months in the year...|そういや、棚の上にある数字は【１～12】で月の数と同じだな。
+746|Ali|It's the same with A through G. ^There's one for each day of the week.|あとは【Ａ～Ｇ】もね。曜日の数と同じ。
+747|Sig|In other words, this is a year calendar divided into quarters.|つまりこいつは、四半期ごとに分けられた【カレンダー】になってるってことか。
+748|Sig|Going from right to left, they correspond to the months January through March, April through June, July through September, and October through December...|左から順に【１月～３月】【４月～６月】【７月～９月】/【10月～12月】の暦にそれぞれ対応していると……。
+749|Clo|Oh... ^The five columns between A and G are a different color.|そっか。だから【Ａ列】と【Ｇ列】は、真ん中の５列とはちょっと色が違うんだ。
+750|Ali|The A column is Sunday, so it's red...^¶And the G column is Saturday, so it's blue.|【Ａ列】は日曜日だから赤に……/【Ｇ列】は土曜日だから青になってるのね。
+751||This shelf is January through March.|【１月～３月】までの棚だ。
+752||The columns lettered A through G represent the days of the week, and the rows numbered 1 through 14 are the weeks.|列番号である【Ａ～Ｇ】は【曜日】を……/行番号である【１～14】は【週】を表わしてるらしい。
+763||This shelf is April through June.|【４月～６月】までの棚だ。
+775||This shelf is July through September.|【７月～９月】までの棚だ。
+787||This shelf is October through December.|【10月～12月】までの棚だ。
+788||The A through G columns are the days of the week...^¶And the numbered rows are weeks.|列番号である【Ａ～Ｇ】は【曜日】を……/行番号である【１～14】は【週】を表わしてるらしい。
+789|Clo|Hey, this is from a calendar, right?|ねえ、ここに貼ってあるの、カレンダーだよね？
+790|Sig|Yeah. It looks a little weird, though...|ああ……。普通のやつとは、ちょっと配列が違うみたいだけどな。
+791|Clo|Wait... ^I think there's something written on the back of it.|ん……？今剥がしたカレンダー、裏側になにか書いてあったみたいだよ？
+792|Sig|Oh yeah... ^There _is_ something back here.|ああ、確かに……書いてあるな。
+793||The screen doesn't respond when I touch it. ^I guess that means we're done here.|モニターに触れても反応がない。これ以上、操作はできないようだ。
+794||Ration boxes set in the upper row of cubbies. ^They're held in place by something. I can't pull them out.|装置の上段にセットされたレーションボックス。ガッチリと固定されていて引き抜けない。
+799||There's a bunch of these cubbies in the wall.|壁の上のほうに収納のようなものが設置されている。
+800||All of them seem to be locked, though. I can't open them.|だが、いずれにもロックがかかっていて開かない。
+801||I don't see anything like a keyhole, either. I'm not sure I _can_ open them.|鍵穴のようなものも見当たらないため、これを開くのは不可能だろう。
+802||There's some kind of storage compartment here. ^The door's locked tight, though. It won't open.|壁の上のほうに収納のようなものがある。だが扉は固く閉ざされていて開かない。
+803|Ali|Where do you think you're going?|ちょっと、どこに行くつもり？
+804|Ali|That's the door we came in through, you know. ^There's no point to going back out there.|それは私たちが入って来た扉よ？引き返してもどうにもならないわ。
+805|Ali|All you'll find is a locked Chromatic Door.|来た道をたどっていっても、その先にあるのは閉ざされた/ＣＤだけだし……。
+806|Ali|You didn't really think this through, did you?|わかってるでしょう？
+809|Clo|Hurry up and open the lock!|早くロックを解除してよ！
+815||This is the exit. ^It's locked.|扉の開錠装置のようだ。【LOCK】と表示されている。
+818|Ali|Do it!|頼んだわ！
+821|Ali|What're you standing around for?!|シグマ、なにぐずぐずしてんのよ！
+822|Ali|You've got the key, use it!|鍵はもう手に入れたでしょう！？
+824|Clo|That's the door lock, right? ^It says "LOCK."|扉の開錠装置だね。表示は【LOCK】になってる。
+825|Ali|We saw one in the infirmary. ^Looks like it's got a keyhole.|医務室にあったものと同じね。鍵穴がついてるわ。
+826|Sig|Yeah, I saw one in the lounge too.|俺が探索したラウンジにも、同じものがあったな。
+827|Sig|All we need to do is find the key, and we should be good to go.|要するに、前と同じように、ここに合う鍵を探せばいいってわけだ。
+828|Ali|So it would seem.|ええ、そうみたいね。

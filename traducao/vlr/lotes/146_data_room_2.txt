@@ -1,0 +1,26 @@
+727|Lun|So it would seem.|ええ、そういうことになりますね。
+728|Clo|There's more stuff in there.|他にもまだたくさん入ってるみたいだね。
+729|Clo|Oh, I know what those are.|これはたぶん……。
+730|Sig|Yeah. Key cards.|【カードキー】だな。
+731|Clo|These ones have moons on them.|月のマークが描いてある。ってことは……。
+732|Sig|They must be the moon keys the announcer was talking about, then!|例のアナウンスで言ってた――【月のカードキー】ってやつか。
+733|Lun|That means we can play the AB Game!|じゃあそれを使えば、次のＡＢゲームをすることが！
+734|Clo|We got two, just like with the sun keys.|太陽のときと同じで、カードは２枚あるね。
+735|Sig|As a pair, Luna and I should only need one.|１枚はペアバンである俺とルナのぶんで……
+736|Clo|Then I'll take the other one.|もう１枚はソロバンである私のぶんだね。
+737|Sig|So... ^What's next?|さてと……。次はなんだ？
+738|Clo|A piece of paper. ^It has something written on it...|１枚の紙切れだね。なにか書いてあるみたいだけど……。
+739||"Hare are some more AB game rules for you!"|『【ルールの補足～ＡＢゲーム編～】……なんだウサ』
+740||"Not voting is not an hoption.|『ＡＢゲームのあるラウンドにおいて、対戦相手となるペアバン・ソロバンの双方が、
+741||If both parties refuse to vote, then _everybunny_ gets penalized!"|【未投票】のまま締め切り時刻を迎えてしまった場合、その双方には【ペナルティ】が科せられちゃうんだウサ』
+742||"In other words,|『言い換えると、ペアバン・ソロバンの両者のうち、
+743||one person out of every color group of three _has_ to vote."|【少なくともどちらか一方は、必ず投票を行なわなければならない】ってことになるんだウサ』
+744|Lun|In other words, we can't all abstain...|要するに、私たち３人が全員で棄権することはできないってことですね……。
+745|Lun|We have to vote...|必ず誰かが投票しないと……。
+747|Lun|A-Anyway, what else is there in the safe?|と、とりあえず残りの金庫の中身を取っちゃいましょう！
+748|Clo|Only one thing...|最後に残ってるのは……。
+749|Sig|...A key.|【鍵】か……。
+750|Lun|Is this the exit key?!|これってもしかして、出口の【鍵】……！？
+751|Clo|Looks like it.|うん、間違いなさそうだね。
+752|Clo|We can open the door!|これを使えばきっと、あの扉を開くことが……。
+753|Sig|Let's go!|さあ、行こう！

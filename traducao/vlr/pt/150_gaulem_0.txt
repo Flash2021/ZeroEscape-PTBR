@@ -1,0 +1,328 @@
+0|Um bloco em forma de V.
+1|Parece que dá pra grudar um bloco no outro...
+8|O que será isto...?
+9|É um bloco hexagonal. ^Só que não é um hexágono normal: um dos vértices é para dentro...
+10|Hum...
+11|É igual ao bloco de antes.
+12|Por que será que tem dois iguais...?
+13|Será que não é para grudar um no outro?
+14|Grudar...?
+15|Sim. ^É que parece que há ímãs dentro das laterais...
+16|O terceiro bloco.
+17|Tem o mesmo formato dos outros dois.
+18|Grudaram direitinho.
+19|Então havia ímãs dentro deles.
+20|Então quer dizer que...
+21|Dois blocos grudados. ^Parece que tem ímãs dentro deles.
+22|Os três blocos grudaram e formaram uma estrela.
+23|Um bloco em forma de estrela.
+24|Ei, Sigma, você não viu em algum lugar uma coisa com este mesmo formato?
+25|Um bloco em forma de ESTRELA.
+26|Hum... ^Estrela, é...?
+27|Bem, isto é... ^uma manivela?
+28|Olhem a base dela. ^Também tem forma de estrela, igual ao bloco de antes.
+29|Então talvez seja para encaixar em um buraco em forma de estrela.
+30|Sigma-san, você não viu em algum lugar um buraco com o mesmo formato desta base?
+31|Uma manivela com a base em forma de estrela. ^Se eu encaixar em algum lugar, acho que dá pra girar...
+32|Falando nisso, na parede perto da porta por onde entramos...
+33|Hã...?
+34|Não, não é nada. ^Só estou falando sozinha.
+36|H-a-r-o-l-d... Harold...
+37|Parece que é o crachá do Harold-san.
+38|E parece que também há alguma coisa escrita atrás...
+39|Parece que é o crachá do senhor Harold. ^Atrás também tem alguma coisa...
+40|Parece o crachá de um tal de Harold.
+41|Atrás está escrito "ID 11010".
+42|Será o número de identificação dele...?
+43|Parece o crachá de um tal de Harold.¶Atrás tá escrito "ID 11010".
+44|Tem uma antena. ^Será um rádio?
+45|Sigma-san, ligue, por favor.
+46|Pois é, eu até tentei ligar, mas ele não deu sinal de vida.
+47|Vai ver tá sem pilha.
+48|Ah...
+49|O que foi?
+50|Parece que ele não funciona a pilha.
+51|É que, do lado, há uma entrada de energia...
+52|Quer dizer que, sem ligar um cabo de energia, não funciona?
+53|Um rádio. ^Tem uma entrada de energia.
+54|Um rádio com entrada de energia.
+55|Se tiver um cabo de energia em algum lugar, acho que dá pra ligar ele...
+58|Mas que chave é esta...? ^Está completamente enferrujada.
+59|Não me admira que não gire quando a gente enfia na fechadura.
+60|A chave que tava enfiada na caixa de ferramentas. ^Tá muito enferrujada. Desse jeito, não dá pra abrir a caixa.
+61|Hum... ^Será que não tem um jeito de fazer esta chave enferrujada funcionar...?
+62|Sigma-san, que tal deixar bem lambuzada?
+63|...Hã?
+64|Estou dizendo para deixar bem lambuzada! A chave enferrujada!
+65|Se fizer isso, com certeza...
+66|Uma chave enferrujada. ^Se eu deixar ela bem lambuzada com óleo ou coisa assim, talvez dê pra abrir a caixa de ferramentas.
+67|A chave que tava enfiada na caixa de ferramentas. ^Eu mergulhei ela no óleo, então tá toda lambuzada.
+69|Sim, ficou bem lambuzada.
+70|Lambuzada e escorregadia.
+71|Lambuzada desse jeito, acho que ela consegue... naquela caixa...
+72|A chave da caixa de ferramentas, toda lambuzada. ^Agora, com certeza...
+73|Uma chave prateada.
+74|Parece que dá para abrir alguma coisa trancada.
+75|Hum...
+76|Uma chave prateada. ^Será que tinha alguma coisa trancada por aqui?
+77|Ei, essa não é a chave daquela gaveta?
+78|A chave da gaveta...?
+79|Uma chave prateada. ^A Alice falou "não é a chave daquela gaveta?"...
+80|Um frasco de detergente. ^Eu já vi o comercial deste na TV.
+81|É aquele do "até a gordura mais teimosa some com um frasco só!".
+82|Um frasco verde de detergente. ^Parece que ele tira até a gordura mais teimosa.
+83|Um frasco verde de detergente. ^Parece que ele tira até a mancha de óleo mais teimosa.
+85|É uma cueca samba-canção. ^Sigma-san, vista, por favor.
+86|P-Por que eu...?!
+87|É que eu acho que vai ficar bem em você.
+88|Claro que não vai!
+89|Bom, se você não vai vestir, para que será que serve essa cueca?
+90|Hum...
+91|Que tal... polir alguma coisa?
+92|Polir?
+93|Isso. ^Não é para vestir, é para polir.
+94|Uma cueca samba-canção. ^Parece que dá pra limpar alguma coisa com ela...
+96|Já sei! ^Com isto, dá pra limpar aquele óleo que derramaram...!
+97|Mas acho que não é só esfregar que aquela sujeira sai...
+98|Se eu não encharcar ela com alguma coisa tipo um detergente...
+99|Uma cueca samba-canção. ^Se desse pra encharcar ela com alguma coisa tipo um detergente...
+100|Você encharcou a cueca de detergente, não foi? ^Com isso, até a mancha de óleo mais teimosa deve sair de uma vez só.
+101|Uma cueca samba-canção encharcada de detergente. ^Agora é só usar isto pra...
+102|Uma cueca samba-canção encharcada de detergente. ^Com isto, até a mancha de óleo mais teimosa sai de uma vez só...
+104|Uma chave de fenda. ^Nem preciso dizer que serve para soltar parafusos.
+105|Uma chave de fenda. ^Acho que dá pra soltar parafusos com ela.
+106|Uma chave de fenda. ^Com ela, acho que dá pra soltar algum parafuso.
+108|Isto é uma bateria. ^Daquelas finas, usadas em notebooks e coisas assim.
+109|Uma bateria azul, achatada. ^Será que vai em algum aparelho eletrônico fino?
+110|Uma BATERIA azul, achatada. ^Será que vai em algum aparelho eletrônico fino?
+112|Sigma-san, você não sabe o que é isso?
+113|Tá escrito nela, então até eu sei.
+114|É uma bateria, né? Daquelas finas...
+115|Talvez seja para pôr em algum aparelho eletrônico bem fininho.
+116|Uma bateria vermelha, achatada. ^Será que vai em algum aparelho eletrônico fino?
+117|É aquele conjunto de tambores e pratos, não é?
+118|Essa é a outra bateria.
+119|Não me diga que... é a bateria da banda da Sardako?!
+120|Ainda essa história...?
+121|Uma BATERIA vermelha, achatada. ^Será que vai em algum aparelho eletrônico fino?
+122|Um monitor portátil, é...? ^Eu toco na tela, e não acontece nada.
+123|Uma parte de trás dele está presa com parafusos. ^Deve ser onde se põe a bateria...
+124|Um monitor portátil. ^Atrás dele tem uma tampa presa com parafusos.
+125|Um monitor portátil. ^Atrás dele tem uma tampa presa com PARAFUSOS.
+127|O monitor portátil... Você soltou com a chave de fenda a parte de trás, que estava parafusada?
+128|Soltei. ^Mas dentro, como você tá vendo, não tinha nada.
+129|Aí é o lugar de pôr a bateria, não é?
+130|Acho que sim.
+131|Então, se tivermos uma bateria...
+132|...talvez dê pra ligar.
+133|Um monitor portátil. ^Abri a tampa de trás e descobri que ele tá sem bateria.
+134|Um monitor portátil. ^Se eu puser uma BATERIA, talvez ele ligue.
+136|Você pôs a bateria no monitor, não foi?
+137|Pus. ^Mas ele continua sem dar um pio.
+138|Não está faltando?
+139|Faltando o quê?
+140|É óbvio, não é? ^Bateria.
+141|Parece que tem mais um lugar de encaixar, ao lado desse...
+142|Um monitor portátil. ^Atrás dele, embaixo da tampa, só tem uma bateria azul encaixada.
+143|O monitor portátil continua em silêncio. ^Pra ligar ele, preciso pôr mais uma BATERIA...
+145|Você pôs a bateria no monitor, não foi?
+146|Pus. ^Mas ele continua sem dar um pio.
+147|Será que não falta bateria?
+148|Veja, ao lado tem mais um lugar de encaixar bateria, não tem?
+149|Um monitor portátil. ^Atrás dele, embaixo da tampa, só tem uma bateria vermelha encaixada.
+152|Hum? ^Isto é...
+153|A senha do cofre!
+154|Tem uma senha aparecendo, mas é a mesma que eu vi antes.
+155|Ué? ^Está mostrando uma coisa diferente de antes.
+156|Parece que os símbolos e as posições mudaram...
+157|Tem uma senha daquele tipo que eu já conheço aparecendo.
+158|Opa, ligou.
+159|Está aparecendo alguma coisa...
+160|Será uma tela de senha...?
+161|Com certeza está protegido por uma trava de segurança.
+162|Conseguiu, Sigma-san!
+163|Parece que a senha foi aceita!
+164|"BEACON OF HOPE"... ^Quer dizer "luz da esperança".
+165|Mais importante, olhem. ^O monitor...
+166|Hunf, eu sabia...
+167|Que incrível, Sigma-san! Como você descobriu?!
+168|Qual será o prêmio...?
+169|Parece que o monitor mudou...
+170|Parece que passei, mas as letras que eu digitei foram as mesmas de antes.
+171|Nada mudou na tela.
+174|Sigma-san, parece que temos que digitar 12 letras.
+175|O que será que existe em número de 12 nesta sala?
+176|Acho que essa deve ser a pista...
+177|Hum... ^Não sei.
+178|A Luna falou "a pista não será alguma coisa que existe em número de 12 nesta sala?"...
+179|Sigma, agora há pouco você pegou um pôster, não pegou?
+180|Aquele com um olho todo vermelho desenhado no meio?
+181|Isso. ^Se não me engano, naquele pôster havia 12 círculos desenhados, não havia?
+182|E, em cada círculo, duas letras...
+183|Entendi... ^Parece que tem alguma relação.
+184|Sigma-san, será que os círculos daquele pôster não representam os robôs?
+185|Veja, eram seis círculos em cima e seis embaixo, não eram?
+186|Os robôs também estão divididos assim, seis de cada lado.
+187|Então quer dizer que...
+188|Ei, Sigma, você já deu uma olhada nos olhos dos robôs?
+189|Eu examinei agora há pouco. Parece que, no fundo dos olhos acesos, dá para ver umas letras.
+190|Talvez aquelas letras...
+191|A Alice falou que dava pra ver letras no fundo dos olhos dos robôs. ^Vou dar uma olhada...
+192|Hum, não dá...
+193|Acho melhor examinar direito todas as letras no fundo dos olhos dos robôs.
+194|Nos olhos acesos dos robôs... dava pra ver, lá no fundo, as seguintes letras:
+195|"B-E-A-C-O-N-O-F-H-O-P-E".
+196|Isso olhando primeiro os robôs que ficam à esquerda de quem tá de frente pra porta de entrada, da esquerda pra direita...
+197|...e depois os do lado oposto, da direita pra esquerda.
+198|A ordem é essa mesmo, não tem erro. A relação com o pôster deixa isso claro.
+199|"BEACON OF HOPE"... ^Acho que essa deve ser a senha...
+200|Não dá... ^Não sei.
+201|Precisamos de alguma pista...
+202|Não adianta digitar qualquer coisa. ^Vamos procurar uma pista.
+203|A chave que tava no cofre. ^Com ela, deve dar pra abrir a porta de saída...
+207|Tem uma coisa que parece um robô deitada na mesa. ^É igual aos que desceram dos dois lados da sala.
+208|Ei, mas o que é isto, afinal...?
+209|Quem sabe uma múmia egípcia...
+210|Que absurdo! ^Dá pra ver muito bem que é de metal!
+211|Por acaso... não será um robô?
+212|Por acaso, não. É isso mesmo. ^Não pode ser outra coisa.
+213|Está brincando, não está? ^É impossível...
+214|Então você acha que é o quê?
+215|É só um... ^É só um...¶É só um modelo bem-feito, ^com certeza...
+216|Mas... os olhos dele estão brilhando, não estão?
+217|É porque eu apertei o botão em cima do cofre agora há pouco.
+218|E o que tem isso? Até um modelo pode ter olhos que brilham. Não é nada difícil.
+219|Olhem! ^Os olhos do robô...!
+220|Estão brilhando... em vermelho.
+221|Será que... ele ligou?
+225|Tem uma coisa que parece um robô deitada na mesa. ^Perto do ombro direito tem óleo derramado.
+226|Ei, agora há pouco apareceu na tela do computador uma espécie de planta da sala, não apareceu?
+227|Aquela que tinha um X vermelho marcado, não é?
+228|Isso. ^O lugar que o X mostrava... não acham que era por aqui?
+230|Ei, você já esqueceu? ^Tente se lembrar direito.
+231|Tem uma coisa que parece um robô deitada na mesa.
+232|A Alice falou "o X da planta que apareceu no computador não mostrava por aqui?"...
+233|Bem...
+234|Se não me engano, ^o lugar marcado com o X era...¶perto do ombro esquerdo... ^do robô...
+235|Ah, mas, vendo daqui, quer dizer "perto do ombro que está à direita"...
+237|Parece que o lugar que o X da planta mostrava era perto do ombro que tá à direita...
+238|Tem uma coisa que parece um robô deitada na mesa. ^Parece que ele ligou, mas nem se mexe.
+239|Aliás, se ele se mexesse, aí é que eu tava frito...
+240|Tem uma coisa que parece um robô deitada na mesa. ^Parece que vai se mexer a qualquer momento.
+241|Tem uma coisa que parece um robô deitada na mesa. ^Não parece ser só um modelo...
+242|Um cabo.
+243|O que será este líquido marrom...?
+244|Está bem escorregadio. ^Não será óleo?
+245|Ah, Sigma-san, por acaso você está pensando em mergulhar aqui isso que tem na mão?
+246|Se for isso, acho uma ótima ideia!
+247|Fique à vontade!
+248|Beleza. Então vou usar isto aqui.
+249|Você vai limpar o óleo derramado aqui com a cueca encharcada de detergente, não é?
+250|Isso.
+251|Então, por favor.
+252|Isso. ^Ficou limpo.
+253|O que será isto...?
+254|Apareceu alguma coisa escrita embaixo da sujeira...
+255|Entendi...
+256|Você quer usar esse detergente para limpar o óleo derramado, não é?
+257|Acho que é mesmo uma boa ideia, mas...
+258|...não acho que a sujeira vá sair só de jogar detergente. ^Sem alguma coisa para limpar...
+259|Então que tal juntar o detergente com alguma coisa para limpar? ^É mais prático.
+260|Tem óleo derramado em uma parte da mesa.
+261|Pra limpar isto aqui, acho que o mais rápido é juntar o detergente com alguma coisa de limpar.
+262|Sigma, por acaso você quer limpar o óleo com essa cueca?
+263|Mas parece que esta sujeira está bem grudada...
+264|Acho que só esfregar com um pano não vai tirar isto de jeito nenhum.
+265|Sem encharcar com um detergente ou algo assim, não vai dar conta, vai?
+266|Tem óleo derramado em uma parte da mesa. ^Acho que só esfregar com um pano não vai limpar.
+270|Se eu mergulhar a chave enferrujada neste óleo, acho que...
+271|Tem óleo derramado em uma parte da mesa. ^Será óleo lubrificante?
+273|Sigma-san, aquilo que você pegou agora há pouco... Que tal mergulhar aqui?
+274|Assim, deve deslizar melhor...
+276|A Luna falou "que tal mergulhar aqui aquilo que você pegou agora há pouco?"...
+277|Ah, é aqui.
+278|A planta que apareceu no computador...
+279|Acho que o X marcado nela mostrava este lugar, com certeza.
+280|Se havia um X vermelho, quer dizer que há alguma pista importante escondida aqui, não é?
+281|Acho que sim.
+282|Mas, pelo que tô vendo, ^não tem nada de importante aqui.¶Só óleo derramado...
+283|Então que tal limpar?
+284|Limpar?
+285|Sim. ^Assim talvez descubramos alguma coisa...
+286|Tem óleo derramado em uma parte da mesa. ^Como será que eu limpo este óleo?
+287|Hum... Limpar este óleo, é...?
+288|Com que será que dá pra deixar isto limpinho...?
+289|Já vou avisando: a minha roupa é cara.
+290|Ninguém falou em usar a sua roup...
+291|Ah, então eu limpo com a minha saia?
+293|...Hã?
+294|Seria uma grande ajuda. ^Afinal, deve ser uma coisinha barata, comprada em um hipermercado qualquer, não é?
+295|Sim. ^Custou 1.980 dólares.
+296|...
+297|N-Não, não pode!
+298|Não dá pra sujar uma coisa cara dessas de jeito nenhum!¶Deus castiga!
+299|E, pra começar, só esfregar com um pano nem vai tirar esta sujeira!
+300|Então o que vamos fazer...?
+301|Seria bom se tivéssemos, pelo menos, algum detergente...
+302|Detergente...?
+303|Sim, detergente.
+305|Hum, detergente, é...?
+309|Tem óleo derramado. ^Está tudo lambuzado.
+310|Hã? ^O que foi que você falou?
+311|Eu falei que está tudo lambuzado.
+312|Ah, é? Tá lambuzado, é...?
+313|Sim. ^Está lambuzado. ^Muito, muito lambuzado.
+314|Por quê? Algum problema?
+315|N-Não... ^Nada...
+318|Enfim, se você mergulhar aqui uma coisa que queira lambuzar, ela vai ficar lambuzada.
+319|Tem óleo derramado em uma parte da mesa. ^Se eu mergulhar aqui uma coisa que eu queira lambuzar, ela vai ficar lambuzada.
+320|A... 0... Z... l...?
+321|Não é isso. Tem que olhar do outro lado da mesa.
+322|"120V", é...?
+323|Tem uma coisa gravada em uma parte da mesa.¶Tá escrito "120V".
+324|Será que esse "V" do final é de volts?
+325|Se for, quer dizer que é uma voltagem.
+326|120 volts... ^Talvez seja para ajustar alguma coisa para esse valor.
+327|Em uma parte da mesa tá gravado "120V", ou seja, 120 volts. ^Será que é pra ajustar a voltagem de alguma coisa?
+328|Está cheio de chaves e botões. ^E, no monitor, uma coisa que não dá para entender...
+329|Não faço a menor ideia de qual botão pode apertar e qual não pode.
+330|A parte de cima do painel de controle. ^Tá cheia de chaves e botões que eu não sei pra que servem.
+331|Tudo piscando... É tão bonito!
+332|Parece o Paraíso Eletrotécnico.
+333|O que é isso...?
+334|Você não conhece? É o desfile noturno da Dizneilênia.
+335|Ah, aquele parque temático famoso...
+336|Eu sempre quis ver aquele desfile, nem que fosse uma vez só...
+337|Então por que não vai ver?
+338|M-Mas...
+339|Para ir a um lugar assim, não é preciso ter namorado?
+340|Claro que não. ^Acho que não tem problema nenhum ir ver com uma amiga.
+341|Então, Alice-san, você iria comigo?
+342|Se conseguirmos... sair daqui sãs e salvas...
+345|Está bem. ^Vamos.
+346|Eba! ^Está prometido, hein!
+347|Sim, sim.
+349|A parte de baixo do painel de controle. ^Tá cheia de chaves e medidores que eu não sei pra que servem.
+350|A parte de baixo do painel de controle. ^No meio tem um botão vermelho.
+351|Acho que não preciso mais apertar este botão.
+352|O botão de que o aviso falou é este, né?
+353|Prontas? ^Vou apertar, hein?
+354|Sim. ^Já me preparei.
+355|Eu também. Por favor.
+356|Então, lá vai.
+357|Um, dois e... ^já!
+358|Será que... deu certo?
+359|Sigma-san, Alice-san, olhem!
+360|Os olhos dos robôs...!
+361|Os olhos...?
+362|Esse botão também deixou você curioso, não foi?
+363|Foi. ^No meio de tanto botão que eu não sei pra que serve, este é o único que parece dizer alguma coisa.
+364|Dizer o quê...?
+365|Listras amarelas e pretas e, no meio, um único botão, bem vermelho.
+366|Só pode ser o botão do "NÃO APERTE!".
+367|Pode ser um botão de autodestruição...
+368|Ou, na hora em que a gente aperta, sai gás venenoso, pssss... Coisa assim.
+369|Não é um botão de lançar mísseis, é?
+370|Aí também já é...
+371|Toma!
+372|No meio do painel de controle tem um botão vermelho.

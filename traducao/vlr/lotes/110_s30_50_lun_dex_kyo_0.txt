@@ -1,0 +1,169 @@
+0|Phi|Hey! Sigma!|おいシグマ！
+1|Phi|Are you insane?!|正気か！？
+2|Phi|Why the hell did you choose "ally"?!|一体どうして【協力】なんか―――
+4|Sig|We can talk about that later.|その話はあとだ。
+5|Sig|Right now...|今はそれよりも……。
+6|Sig|She's gone.|いない……。
+7|Sig|Where'd she go?|なんでいないんだ……。
+8|Phi|That's odd...|妙だな……。
+9|Phi|We came out the moment the gates opened.|私たちはゲートが開放されてから、すぐに部屋を出てきた。
+10|Phi|There's no way she could have left already...|ルナが逃げる時間などなかったはずだが……。
+14|nov|...There it was.|そこにはルナのバングルが転がっていた。
+15|Sig|I thought so...|やっぱりだ……。
+16|Sig|She didn't pick it up.|ルナはバングルを拾わなかったんだ。
+17|Sig|Without the bracelet, she couldn't have voted.|バングルがなければ、ＡＢゲームを開始することはできない。
+19|Phi|Then...she let the system vote "ally" for her?|棄権したっていうのか……？
+22|Ann|Results from round three of the Ambidex Game will now be displayed.|アンビデックスゲーム…第３ラウンドノ…結果ヲ…発表シマス。
+24|Sig|Right, the results!|とにかく結果を……！
+26|Phi|Let's go have a look.|見てみよう。
+29|Sig|Since Luna didn't vote, she got set to "ally" automatically...|ルナは未投票のため自動的に【協力】……。
+30|Sig|And the other six got...penalized.|他の６人は……例の【ペナルティ】か……。
+31|nov|Hare are some more AB game rules for you!|【ルールの補足～ＡＢゲーム編～】……なんだウサ。
+32|nov|Not voting is not an hoption. If both parties refuse to vote, then _everybunny_ gets penalized!|ＡＢゲームのあるラウンドにおいて、対戦相手となるペアバン・ソロバンの双方が【未投票】のまま締め切り時刻を迎えてしまった場合、その双方には【ペナルティ】が科せられちゃうんだウサ。
+33|nov|In other words, one person out of every color group of three _has_ to vote.|言い換えると、ペアバン・ソロバンの両者のうち【少なくともどちらか一方は、必ず投票を行なわなければならない】ってことになるんだウサ。
+34|Sig|Then again, five of them are already dead...|もっとも、そのうち５人はもうこの世にはいないし……
+35|Sig|We don't know where Quark is, but his bracelet's already off...|安否が不明なクォークのバングルも……すでにはずれてるから……。
+36|Phi|Yeah.|ああ、そうだな……。
+37|Phi|That means all those penalties are meaningless.|【ペナルティ】の意味は……ないことになる。
+40|Phi|Why did Luna show up, then?|ルナがどういうつもりで、我々の前に姿を現わしたのかはわからない。
+41|Phi|I mean, we've got our 9 BP now, but...|だがいずれにせよ、彼女のおかげで、今こうして我々のＢＰは目標値へと到達するに至ったわけだ。
+44|Phi|All right.|さてと……。
+45|Phi|What do you want to do, Sigma?|どうする、シグマ……？
+46|Phi|Do you want to leave...?|【９】の扉から……脱出するか……？
+47|Sig|What?! You're kidding, right?|おい、冗談だろ……！？
+48|Sig|Weren't you the one who kept going on about how Quark's still alive?!|『クォークは絶対に生きている』――そう言ったのはおまえじゃないか！
+49|Sig|I can't just run off and leave him here...|あいつを置いて脱出するなんて、そんなこと……。
+50|Phi|You sure?|できるわけがない、か……。
+54|Phi|Well.|ふっ。
+55|Phi|That's a relief.|安心したよ。
+56|Phi|I was hoping you'd say that.|実はその言葉が聞きたかったんだ。
+57|Phi|Well, let's get moving.|さあ、行こう。
+58|Phi|We need to find Quark.|クォークを探しに。
+59|Sig|And Luna too, right?|あとは……ルナもだろ？
+60|Phi|Luna...|ルナ……。
+61|Phi|Hm...|ルナか……。
+65|Ann|Round four of the Ambidex Game will be the Star Round.|アンビデックスゲーム…第４ラウンドモ…前回ト同ジク…【星ノ回】ニ…ナリマス。
+67|nov|Phi and I checked our bracelets out of sheer reflex.|俺とファイは反射的にバングルの表示色を確かめた。
+68|nov|I was a magenta pair, just like before, but Phi had changed to a red solo.|俺は【紫色のペア】でさっきと変わらず、一方のファイは【赤のソロ】に変化していた。
+69|nov|It didn't really matter, though.|だが……そんなことはもうどうでもいいことだった。
+70|nov|Both of our bracelets showed the number nine.|俺とファイのバングルには、すでに【９】の文字が表示されているのだ。
+71|nov|All we had to do was open the number nine door, and we'd never have to play another AB Game again.|あとは【９】の扉を開放すればいいだけのことであって、もう二度とＡＢゲームを行なう必要などない。
+73|Phi|All right, Quark comes first!|とにかく――今はクォークを見つけ出すほうが先だ！
+74|Phi|Let's go!|行くぞ、シグマ！
+75|nov|She spun around and headed for the cyan door.|ファイがくるりときびすを返し【水色の扉】に向かって駆けていく。
+76|nov|I followed on her heels.|俺もすぐにそのあとを追った。
+81|Phi|Sigma, there's something I want to ask you.|なあシグマ、聞きたいことがある。
+83|Phi|There are three doors here.|ここには３枚の扉があるわけだが……
+84|Phi|You, Alice, and Luna went through the one on the right. That took you to the GAULEM bay, correct?|おまえ、アリス、ルナの３人は、このうち右側の扉を開いてゴーレムルームに入ったんだよな？
+86|Sig|According to the map, that's the door on the bottom.|マップでいうと、下の扉ってことになるな。
+87|Sig|There's a lever on that thing in the middle, right?|中央の装置にレバーがついてるだろ？
+88|Sig|We pulled it, but it only opened one of the doors.|そいつを下げたんだが、その扉しか開かなくてな。
+89|Sig|What about it?|それが……どうかしたのか？
+90|Phi|Hm...|うむ……。
+91|Phi|Take a look.|見てくれ。
+92|Phi|See the lock?|真ん中の扉のわきにある、電子ロックの装置……。
+93|Sig|"Open"?!|【OPEN】……！？
+95|Sig|Then who the hell opened it? And how?!|一体誰が、どうやって開いたっていうんだ……！
+96|Phi|There's only one person who _could_ have opened it.|思い当たるのは、ひとりしかいない。
+99|Sig|Luna.|ルナか……。
+102|Phi|All right, let's head in.|とにかく中に入ってみよう。
+103|Sig|Okay.|ああ、そうだな。
+104|Sig|What the heck are these things?|なんだ、このカプセルみたいな機械は……。
+105|Phi|I think they're...treatment pods of some sort.|治療用のポッド……だと思う。
+106|Sig|What-ment pods?|治療用の……ポッド？
+107|nov|Even as I spoke, part of me knew what they were.|疑問を呈しながらも、なぜか俺の中には『そんなの当然のことだろう？
+109|nov|I didn't know how or why...|一体いつ、どうして、このポッドのことを知ったのかはわからない。
+110|nov|But I felt a strong sense of deja vu when I looked at them, and suddenly realized I knew exactly how to operate the pods.|だが俺の中には明確な既視感があり、さらにどういうわけか、機械の扱い方まで鮮明に思い出すことができた。
+111|nov|It was a strange, unsettling feeling, as if somewhere deep inside was a version of myself that I didn't actually know.|俺は自分の中にもうひとりの知らない自分がいるような気がして、なんだか薄気味の悪い想いを抱いた。
+113|Phi|One of them is lit up.|ひとつだけ、ポッドの内部に明かりが灯ってるな。
+114|Sig|The one on the left. Is it being used?|左端のポッドか。動いてるのか？
+115|Phi|The glass is all fogged up. I can't really see inside...|ガラスが曇ってて、中はよく見えないが……。
+116|Sig|Let's crack it open, then.|開けてみよう。
+120|Sig|Q-Quark...|ク……クォーク……。
+125|nov|Our feet pounded across the floor of the warehouse.|俺とファイはＡ階の倉庫へと飛び込んだ。
+129|Phi|This is it...|いよいよだな……。
+130|nov|Quark's body bounced in my arms as I ran.|今……俺の腕の中にはクォークの体がある。
+131|nov|His pulse and breathing were normal.|脈拍、呼吸、ともに正常。
+132|nov|He was limp and unconscious, but he was alive.|ぐったりしてはいるが、クォークは――生きていたのだ。
+133|nov|The pod's display had given us a little information on his condition.|どうやら麻酔薬を投与されて眠っているらしい。
+134|nov|As far as we could tell, he'd been given an anesthetic, which had put him to sleep.|治療用ポッドのモニターに、そのことを示す内容が表示されていた。
+135|Phi|Ready?|心の準備は……いいか……？
+138|Phi|What's wrong?|おい、どうしたんだよ、シグマ。
+139|Phi|You're supposed to say "Yeah, sure."|ここはふたつ返事で『ああ、大丈夫だ』……だろ？
+140|Sig|Um...|なあ……。
+141|Sig|Is it really okay for us to just...leave?|本当に脱出しちまって……いいのかな？
+142|Phi|Wh-What the hell is this?!|な――なにを言い出すんだ、突然！
+143|Phi|You want to stay here?!|ここにとどまってどうするつもりだ！？
+144|Phi|What if Luna kills you too?!|ルナに……ルナに殺されるかもしれないんだぞ！？
+146|Phi|Think about it!|老婆、アリス、四葉、天明寺。
+147|Phi|Alice, Clover, Tenmyouji, the old woman... Even Dio and K...|それからディオとＫ。
+148|Phi|There's a good chance Luna killed all of them.|この６人を殺したのは、ルナである可能性が高い。
+149|Sig|But...why?|どうして……。
+150|Phi|"Why" doesn't matter.|どうしてもなにもないだろう。
+151|Phi|Remember what we saw on Clover's thigh?|四葉の大腿部に残されていた血文字……なんて書いてあったか、忘れたのか？
+153|Phi|And what's that the same number as?|それはなにと同じ数字だ？
+154|Sig|The last three digits of Luna's product ID...|ルナのプロダクトＩＤ、その末尾３桁の数字と……。
+155|Phi|Where did we find the old woman's corpse?|じゃあ、老婆の死体が発見されたのは……？
+156|Sig|In the AB Room that Luna came out of.|最初にルナがいた……ＡＢルームの中だ。
+157|Phi|And if you're right, her brain is in the central computer core.|ところでおまえの話によると、ゴーレムの頭脳は、この施設のメインコンピュータの中にあるそうじゃないか。
+158|Phi|That means she could've easily moved that crane, right?|だとしたら、あのクレーンを遠隔操作で動かすことだって可能だろう？
+159|Phi|She could have used it any time she wanted.|いつでも、どんなときでも、ルナが望んだタイミングで。
+160|Sig|That means any alibi she might have for not being able to move the crane is worthless.|つまりＡＢルームの移動に関するルナのアリバイは……崩れたってことか。
+162|Phi|She _must_ have moved the AB Room.|ルナはおそらくＡＢルームを移動した。
+163|Phi|Alice noticed it right away.|そしてそのことに真っ先に気づいたのがアリスだった。
+164|Phi|At the very least, that would mean Luna had a reason to try and kill Alice.|このことから、少なくともルナには、アリスを殺すための動機があったことがうかがえる。
+165|Sig|To keep her quiet...|口封じのため、か……。
+166|Phi|She could also have murdered Dio and K.|ディオとＫの殺害だって、ルナならば可能だ。
+167|Phi|Remember their star keys?|ふたりが所持していた【星のカードキー】――。
+168|Phi|Luna must have taken them, which puts her in the room with Dio and K!|これをルナが奪ったことは明らかであり、このことは、ルナの犯行を裏付けるひとつの状況証拠であるとも言える。
+171|Phi|You understand, don't you?|さあ、これでもうわかっただろう？
+172|Phi|I admit none of this evidence is conclusive.|確かにいずれの場合も、明確な根拠があるわけではない。
+173|Phi|But look at our options: You, me, Quark, and Luna.|だが残された３人の中で……私を含めれば４人になるが、
+174|Phi|Who do you think is the most likely to be the murderer?|とにかくその中で６人を殺した可能性が最も高いのは、ルナであると言わざるをえないんだよ。
+176|Phi|Think this through, Sigma.|それに……もう一度よく考えてみてほしい。
+177|Phi|Luna's a GAULEM.|そもそもルナは――ゴーレムなんだぞ？
+178|Phi|That means she's a robot that's part of this facility, designed to do God-knows-what.|彼女はこの得体の知れぬ施設で働く労働電子機械であり、
+179|Phi|If what you said about GAULEMs and the central computer is true, she's basically a puppet of Zero Jr.'s.|おまえの話が確かなら、ゼロ兎にとっての手足のような存在でもあるという。
+180|Phi|There isn't really much of an argument to be made here.|だったら、今なにをなすべきかは自明のことだろう？
+181|Phi|The _only_ option is to leave her here and _get out_!|ルナを置いて、この施設から逃げるんだ、すぐに！
+186|Lun|Have you ever heard of the Three Laws of Robotics?|【ロボット工学３原則】って、聞いたことないですか？
+187|nov|A robot may not injure a human being or, through inaction, allow a human being to come to harm.|～第１条～
+190|Lun|A robot without the Three Laws is just a bunch of metal and plastic.|３原則のないロボットなんてただの鉄の塊に過ぎません。
+193|Sig|Okay...|わかったよ……。
+194|Sig|You're right.|確かにおまえの言うとおりだ。
+195|Sig|Let's get out of here.|【９】の扉から……脱出しよう。
+196|Phi|Damn...|ふぅ……。
+197|Phi|Don't scare me like that...|冷や冷やさせるなよ、ったく……。
+198|Phi|Okay, I'm going to open it. You ready?|よし、それじゃあ開くぞ？
+199|Sig|You don't have to ask me.|いちいち断らなくてもいい。
+200|Sig|Isn't that what you always say?|……おまえの口癖じゃなかったか？
+201|Phi|Heh. Yeah, I guess so.|ふっ、そうだな。
+202|Phi|It's time we got out of here.|長居は無用だ。
+203|Phi|Let's go!|――行こう！
+204|nov|With a heavy, labored groan the number nine door began to open.|【９】の扉が開いていく……。
+206|nov|As soon as the gap was wide enough to admit her body, Phi slipped through it.|ほどなく……人ひとりがようやく通れるぐらいの隙間が開いた。
+208|nov|I followed her through, Quark still cradled in my arms.|俺もクォークを抱いたまま、彼女のあとに続く。
+209|nov|Inside was a massive lift platform, like the kind used to move industrial cargo.|そこは、貨物を搬入するためのものだろうか、台座だけで形成された巨大なリフトになっていた。
+210|nov|Phi turned to face me—|その中央に立ち、くるりと振り返るファイ――。
+211|nov|And I shoved Quark into her arms.|俺はその胸元へと……クォークの体を……押しつけた。
+214|Phi|...Huh?|……え？
+215|nov|Before she could respond, I spun around and ran.|すかさず身をひるがえし、フロアを蹴る。
+219|Phi|Sigma!|おいシグマ！
+220|Phi|What the hell are you thinking?!|一体なにを考えてる！
+221|Phi|Get back here!|早くこっちへ来るんだ！
+222|Sig|Sorry Phi...|すまん……ファイ……。
+223|Sig|There's just... There's something I have to do.|どうしても……やらなきゃならないことがあるんだ……。
+224|Sig|Take care of Quark...|クォークを……よろしく頼む……。
+225|Phi|No...|そんな……。
+226|Phi|You don't mean...|まさか……。
+227|Phi|You're going to go find Luna?!|まさかルナのところへ――！？
+229|Phi|Goddamnit Sigma!|バカな真似はやめろ！
+230|Phi|Think about what you're doing!|考えなおすんだ、シグマ！
+232|Phi|Listen to me!|シグマ！
+233|Phi|You can't do this!|シグマァァァ――――――――ッ！！
+242|nov|I had no regrets.|後悔はなかった。
+243|nov|In fact, with Phi and Quark's successful escape I felt a profound sense of relief.|むしろふたりが無事に脱出してくれたことで、俺の中には少なからず安堵の感情さえ芽生えていた。
+244|nov|One of my objectives had been achieved, and a difficult choice had been made.|目的がひとつに定まったことも、この平静たる境地へと至った大きな要因であろう。
+245|nov|My mind felt clear and focused, more so than it had in a long time.|頭の中はやけにクリアで、まるで洗われたようにさっぱりとしていた。
+246|Sig|All right, time to go.|さあ行こう。
+247|Sig|Luna's waiting.|ルナのところへ……。

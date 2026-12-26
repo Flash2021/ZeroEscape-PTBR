@@ -1,0 +1,524 @@
+513|Vou tentar cortar este órgão com o bisturi.▼
+329|Isso é... uma tesoura? ^O formato é meio estranho.▼
+547|Não, isso aí deve ser uma pinça Kocher.▼
+606|É usada em cirurgia pra prender vasos e estancar o sangue, ou pra segurar tecidos.▼
+747|Com ela, talvez dê pra puxar alguma coisa de um vão estreito.▼
+507|Uma pinça Kocher. ^Parece caber num vão estreito.▼
+302|Um bisturi sem ferrugem, é...?▼
+586|Só pode ter sido deixado aqui de propósito.▼
+797|Ou seja, é pra gente ⑳f1.cortar alguma coisa⑳f0.?▼
+778|Acho que sim.▼
+616|É um bisturi.▼
+792|Se for coisa mole, deve cortar fácil.▼
+759|E o Seven?▼
+390|É um bis-touro.▼
+793|Que bobagem é essa de vocês dois?▼
+150|...▼
+303|Um bisturi que parece bem afiado. ^Deve cortar coisas moles.▼
+488|É o braço direito do boneco. ^Meio sinistro...▼
+658|É o braço direito do boneco anatômico.▼
+280|É o coração. ^Que nojo...▼
+725|Isso não faz bem pro coração...▼
+639|É o coração do boneco anatômico.▼
+660|A perna direita do boneco, é...?▼
+431|É perna de mulher, mas não tem nadinha de sexy.▼
+389|Seven, por acaso você tem tara por pés?▼
+541|C-Claro que não, sua boba!!▼
+805|Ficou nervoso demais...▼
+659|É a perna direita do boneco anatômico.▼
+731|É a perna esquerda do boneco.▼
+355|Ganhei...▼
+740|Ganhou o quê...?▼
+358|A minha é mais fina.▼
+644|É a perna esquerda do boneco anatômico.▼
+730|Que nariz gigante.▼
+619|Isso não é nariz! ^É a barriga!▼
+558|Ah... ^É a barriga.▼
+144|Pom, poco, pom! ^Pom, poco, pom!▼
+405|Ei, não batuca na barriga!▼
+663|É o abdome do boneco anatômico.▼
+369|O que é isso? Que nojo.▼
+735|É o peito do boneco... ^Peito de mulher.▼
+640|Mas, com um buraco no lugar do coração, não tem nada de sensual.▼
+443|Se você se animasse com isso, Seven, eu ia desprezar você em todos os sentidos.▼
+628|É o peito do boneco anatômico. ^Tem um buraco do lado esquerdo.▼
+608|É o frasco com o líquido roxo.▼
+275|É um frasco com líquido roxo.▼
+274|É um frasco com fluido corporal roxo.▼
+742|N-Não!!▼
+765|O que é que eu estou ⑳f2.dizendo⑳f0.?! ^Até imaginei a cena!!▼
+646|É um frasco com ⑳f2.líquido⑳f0. roxo!!▼
+622|É o frasco que tinha o líquido roxo.▼
+707|Mas agora está vazio.▼
+269|É o frasco que guardava o líquido roxo.▼
+268|É o frasco que guardava o fluido corporal roxo.▼
+311|N-Não! ⑳f2.Não⑳f0.!▼
+762|O que é que eu estou dizendo?! ^Virei tarado, é?!▼
+486|É o frasco que guardava o líquido roxo!!▼
+272|É o frasco que guardava o líquido de cor roxa!!▼
+689|Uma chave dentro do órgão...▼
+381|Uma chave nas entranhas... Que coisa mais entranha.▼
+281|A chave que achei dentro do órgão.▼
+273|É um frasco com líquido azul.▼
+463|Parece que tem algum líquido nesse frasco, né?▼
+777|Que tal pôr só um pouquinho na tampa?▼
+343|Fiz o que ele disse e pus um pouco.▼
+767|O que é isso? É azulzinho. ^Será que... é sangue de alienígena?▼
+143|Aff...▼
+774|De onde é que você tira essas ideias malucas?▼
+668|Então o que você acha que é, Seven?▼
+427|Não é sal de banho ou coisa assim?▼
+738|Que ideia mais sem graça.▼
+609|É o frasco que tinha o líquido azul.▼
+336|Agora tá vazio...▼
+270|É o frasco que tinha o líquido azul.▼
+474|É um frasco com líquido vermelho.▼
+768|O que é isso? É vermelhinho. ^Será que... é sangue humano?▼
+546|Não, é transparente demais pra ser sangue.▼
+669|Então o que é?▼
+332|Sei lá...▼
+607|É o frasco que tinha o líquido vermelho.▼
+784|Mas agora já está vazio.▼
+271|É o frasco que tinha o líquido vermelho.▼
+599|É o órgão que a gente tirou do busto.▼
+476|Mais exatamente, é o ⑳f1.pulmão⑳f0..▼
+422|Hm? ^Aqui atrás, tem uma parte que parece de borracha...▼
+803|É mesmo.▼
+604|Seven apertou a parte de borracha com o polegar.▼
+402|Ei, parece que tem alguma coisa aqui dentro.▼
+801|Será que não dá pra cortar a borracha?▼
+650|O órgão que tiramos do busto.▼
+570|Uma parte de trás é de borracha, e dá pra sentir que tem alguma coisa dentro.▼
+445|Com alguma coisa que corte, dá pra tirar o que está lá dentro.▼
+323|O órgão do boneco. ^Tem alguma coisa dentro.▼
+446|Se eu cortar a parte de borracha, devo conseguir tirar.▼
+396|Ei!!▼
+664|O símbolo gravado nessa chave... ^não é o de Júpiter?!▼
+670|Então, com ela, aposto que...!!▼
+283|Uma chave com o símbolo de Júpiter gravado. ^Acho que já vi esse símbolo em algum lugar...▼
+695|Esta chave tem um símbolo gravado.▼
+436|Acho que é o [símbolo de Júpiter].▼
+282|É uma chave com o símbolo de Júpiter gravado.▼
+356|Mesmo trocando a maior parte do corpo, o John continua sendo... o John?▼
+739|Hã...? ^Do que você está falando?▼
+554|Nada, não... ^Deixa pra lá.▼
+498|John guarda silêncio.▼
+385|Adeus, John. ^Até um dia, em algum lugar...▼
+400|Ei, Junpei, olha ali na balança...!▼
+496|John não diz nada. ^O que me intriga é a balança...▼
+688|Um sinistro boneco anatômico está deitado aqui.▼
+467|Na mesa, está escrito "John".▼
+727|Este boneco parece com aquela boneca ali, né?▼
+794|A "Lucy"?▼
+788|É.▼
+408|Ei, nesta mesa também tem alguma coisa escrita.▼
+471|É... ^"John".▼
+537|A senhorita Lucy só tinha a cabeça e o braço esquerdo.▼
+515|Já o nosso John aqui tá com todas as partes no lugar.▼
+764|O que será que isso quer dizer...?▼
+719|Olhando de novo, impressiona, né?▼
+404|Ei, tem alguma coisa escrita na mesa.▼
+836|"John"...?▼
+800|Será que é o nome do boneco?▼
+534|Pode ser.▼
+733|Mas que boneco sinistro...▼
+441|Por que puseram uma coisa dessas na cama...?▼
+279|Um sinistro boneco anatômico está deitado aqui.▼
+328|Pelo jeito, o nome dele é "John".▼
+497|John está deitado.▼
+322|É uma mesa de cirurgia...▼
+359|Será que antigamente elas eram assim?▼
+432|Vai saber...▼
+478|É uma mesa de cirurgia bem antiga. ^O boneco anatômico está deitado nela.▼
+309|Um pano branco.▼
+411|O que será...? ^Este aparelho preso aqui...▼
+468|No painel, aparece ⑳f1.kg⑳f0....▼
+798|Não será... uma balança?▼
+421|Hm? ^Na frente do aparelho, tem tipo uma tampa.▼
+776|Que tal abrir?▼
+344|Não dá, não tem puxador.▼
+425|Nem enfiando a unha no vão eu consigo abrir.▼
+717|Tem uma espécie de balança instalada na mesa de cirurgia.▼
+461|Na frente, tem algo parecido com uma tampa.▼
+710|Parece que não tem mais nada na balança.▼
+420|Hm? ^A tampa da frente da balança...▼
+403|Opa, abriu!▼
+559|Ah, abriu porque a gente acertou o peso do John.▼
+715|Tem alguma coisa na parte que saltou pra fora.▼
+769|Tem um troço de ferro com pés curtinhos.▼
+527|Será que é um aquecedor...?▼
+708|Lá dentro... ^não tem nada.▼
+520|Parece um aquecedor. ^Não tem nada dentro.▼
+698|O cano vai lá pra fora.▼
+397|Já sei! ^Vamos fugir por aquele cano!▼
+330|Hã...? ^Do que você tá falando?▼
+499|Por acaso você é um homem-polvo, todo molenga, Junpei?▼
+593|Como não sou um homem-polvo, acho que não passo por ali.▼
+398|Ei, o que você tá fazendo, Junpei? ^Vamos logo!▼
+613|Tem instrumentos cirúrgicos aqui.▼
+276|Instrumentos cirúrgicos. ^Nada que pareça útil.▼
+726|Que cama com cara de desconfortável.▼
+321|É uma cama velha e dura.▼
+562|Bom... ^Juntamos as seis partes do boneco anatômico...▼
+600|Nem preciso dizer que estas partes são da... ^hã...▼
+557|O nome dela?^▼
+617|É "Lucy", eu acho.▼
+585|Olha, tá escrito na mesa.▼
+556|Ah, é mesmo...▼
+612|Na mesa de lá, estava escrito "John".▼
+417|Entendi. ^Lucy e John...▼
+755|Então, continuando...▼
+149|Nem preciso dizer que estas partes são, obviamente, da Lucy.▼
+587|É, né?▼
+753|Por isso, acho que devemos devolver as partes pra ela.▼
+326|Alguma objeção?▼
+549|Nenhuma.▼
+423|Apoiado.▼
+493|E o tal do "John", que está deitado lá, vai adorar.▼
+313|Apoiado.▼
+315|Certo, então vamos começar.▼
+340|FUSÃO!!▼
+325|Aqui também tem... um boneco anatômico...?▼
+382|Pelo jeito, este é mulher.▼
+592|Nesta mesa também tem um nome escrito.▼
+837|"Lucy", é...?▼
+574|Coitada...▼
+516|A senhorita Lucy só tem a cabeça e o braço esquerdo.▼
+531|Será que é pra gente juntar todas as partes do corpo?▼
+524|A cabeça e o braço esquerdo de Lucy estão em cima da cama.▼
+530|Sinto que alguma coisa vai acontecer se juntarmos todas as partes...▼
+412|Ué...? ^Não aconteceu nada...▼
+620|Que estranho...▼
+529|Será que... ^o peso está errado?▼
+750|O peso?▼
+785|É. Tem um aparelho do lado da cama que parece uma balança, não tem?▼
+533|Vai ver o peso...▼
+749|...tem que bater com um número certo.▼
+147|Bater... como?▼
+437|Provavelmente, ⑳f1.trocando partes com o John⑳f0..▼
+560|Entendi...▼
+508|Vamos tentar.▼
+838|⑳C4Como jogar:▼
+661|A tela mostra dois bonecos anatômicos.▼
+790|Selecione uma parte do corpo para trocá-la com a do outro boneco.⑳C0▼
+391|Ei, Junpei, eu ouvi um barulho agora!▼
+460|Veio de lá... da mesa de cirurgia do John!▼
+745|Vamos lá!▼
+545|Não deu. ^Sabendo direitinho o peso de cada parte, acho que dá.▼
+500|Junpei, você tá olhando a ficha médica? ^A dica só ajuda se você usar.▼
+802|É, acho que é melhor dar uma boa olhada na ficha.▼
+732|No começo, a balança da Lucy mostra [51], né?▼
+449|Mas a soma das partes dela, pela ficha, dá [21].▼
+827|[51 - 21 = 30]. Então a cabeça e o braço pesam 30 quilos.▼
+638|Trinta quilos de cabeça e braço...▼
+563|Na ficha da Lucy tá escrito [53,2], mas a cabeça e o braço esquerdo não saem, né?▼
+828|[53,2 - 30 = 23,2]. É o peso das outras partes.▼
+595|Ou seja, no fim, as partes da Lucy têm que somar [23,2].▼
+577|As partes da Lucy têm que somar [23,2], é? ^Então é só fazer a conta.▼
+737|Pra Lucy pesar 53,2, as partes têm que somar [23,2]!▼
+337|Trocar, tudo bem, mas não faço ideia de quanto pesa cada uma...▼
+349|Argh... Se pelo menos eu soubesse o peso de cada parte...▼
+773|O que foi, Junpei? ^Você só tá errando.▼
+489|É o peso... Não sei quanto pesa cada parte.▼
+354|Você procurou alguma dica? ^Acho melhor do que ficar aqui quebrando a cabeça.▼
+787|Ah, é. ^Pode ter alguma dica que a gente ainda não achou.▼
+706|Deve ter alguma dica que ainda não achei.▼
+523|Lucy está deitada em silêncio.▼
+301|É a balança. ^Agora ela mostra ⑳f1.53,2 kg⑳f0..▼
+555|Ah, apareceu um número...▼
+156|51 kg? ^O que é isso? ^O peso?▼
+758|A gente acabou de pôr as partes. Ela deve ter medido o peso.▼
+472|Parece um aparelho que mede o peso do paciente.▼
+651|No painel, aparece ⑳f1.51 kg⑳f0..▼
+713|Tem um aparelho preso à cama.▼
+469|No painel, aparece ⑳f1.kg⑳f0....▼
+456|É uma balança...?▼
+716|Tem uma espécie de balança instalada na cama.▼
+532|Será que é aqui que esterilizam a gaze em água fervente?▼
+675|Tem um negócio de ferver coisas ali.▼
+711|Na tampa e nas gavetas... não tem nada.▼
+308|É um esterilizador por fervura. ^Não tem nada na gaveta.▼
+636|A gaveta... ^tá vazia.▼
+782|Não tem nada...▼
+712|A prateleira de baixo... Não tem nada na gaveta.▼
+662|O armário está abarrotado de frascos de remédios desconhecidos.▼
+673|Um monte de frascos no armário. ^São de remédio.▼
+724|Os rótulos estão todos em língua estrangeira. Não sei que remédios são.▼
+614|Quanto frasco de remédio.▼
+439|Vejamos, laxante, laxante...▼
+780|Não é um assunto muito fino, mas...▼
+492|...todos os que estão presos aqui já devem ter pensado a mesma coisa que o Seven.▼
+447|Com um laxante, será que não dava pra expelir a minibomba do corpo?▼
+741|Mas...▼
+352|Tsc, não dá...▼
+426|Não faço a menor ideia de que remédio é qual.▼
+694|Um monte de frascos de remédio. ^Não dá pra saber qual é qual.▼
+505|É só um biombo.▼
+551|Não parece ter nada de suspeito.▼
+304|É um biombo. ^Separa o corredor da sala de cirurgia.▼
+631|É o busto do boneco anatômico. ^Falta parte dos órgãos.▼
+307|É a mesa com os bisturis e as pinças.▼
+722|Tá tudo enferrujado, não deve servir pra nada.▼
+703|Tem bisturis e pinças em cima da mesa.▼
+723|Estão enferrujados, não devem servir pra nada.▼
+299|É um biombo. ^Nada de suspeito.▼
+665|É a mesa que sustenta o boneco anatômico.▼
+629|É o busto do boneco anatômico. ^Falta parte dos órgãos.▼
+649|Faltam órgãos...?▼
+148|Que... desórgãonização...?▼
+575|Não fica com vergonha da própria piada.▼
+553|Foi você que me fez falar!▼
+630|É o busto do boneco anatômico. ^Falta parte dos órgãos.▼
+450|Tirando o pulmão direito, ainda tá bem recheado.▼
+526|Tsc, que cara sem graça...▼
+796|Hã? ^Falou alguma coisa?▼
+296|Um boneco anatômico com os órgãos à mostra, é...?▼
+368|Eca... ^Que nojo...▼
+393|Ei, Junpei. ^Neste boneco, só o pulmão é separado do resto.▼
+783|É, parece que sim.▼
+718|Talvez dê pra tirar. ^Vou tentar.▼
+142|Hrrrrrgh!!!▼
+351|Droga...! ^Não dá.▼
+487|Tá encaixado com tudo, nem se mexe.▼
+752|Pelo jeito, na força bruta não vai.▼
+748|Se tivesse alguma coisa pra enfiar no vão...▼
+789|O busto com o interior do corpo à mostra.▼
+448|Com alguma coisa que entre num vão estreito, talvez dê pra tirar um dos órgãos.▼
+320|É um órgão do boneco anatômico: o pulmão.▼
+277|Vários tipos de instrumentos cirúrgicos.▼
+721|Isto aqui são instrumentos usados em cirurgia, né?▼
+512|Conta-gotas, copo, prato...▼
+704|E, no meio, tem um negócio que parece uma tesoura.▼
+672|Vários instrumentos cirúrgicos. ^No meio, tem algo parecido com uma tesoura...▼
+548|O resto não parece ter nada útil.▼
+781|É, tá tudo comido de ferrugem.▼
+720|Em cima da mesa, instrumentos cirúrgicos travados pela ferrugem.▼
+615|Quanto instrumento cirúrgico.▼
+674|Bisturis, pinças e seringas, é...?▼
+314|Quase tudo enferrujado, não serve pra nada.▼
+407|Ei, mas tem um bisturi aqui que tá brilhando!▼
+538|Em cima da mesa, instrumentos cirúrgicos travados pela ferrugem.▼
+335|Mas tem um bisturi que parece servir...▼
+438|Tem ganchos na parede, provavelmente pra pendurar jalecos.▼
+690|Uma lâmpada ilumina a sala.▼
+310|Ufaaa...▼
+763|Ei, por que você tá aí sentada, toda tranquila?!▼
+362|Não quer sair daqui?!▼
+334|Aaah, é que eu cansei.▼
+693|Tem um banco comprido no canto da sala.▼
+511|Abro a gaveta e encontro uma folha de papel presa numa prancheta...▼
+771|O que é isto...?▼
+455|Uma ficha médica...?▼
+696|Tem algo parecido com uma ficha médica na gaveta.▼
+709|Não tem mais nada na gaveta.▼
+278|Tem uma cômoda com gavetas.▼
+770|O que é isto...? ^Interruptor de luz?▼
+415|Aperto e não acontece nada...▼
+518|Parece um interruptor de luz, mas aperto e não acontece nada.▼
+692|A porta tem uma fechadura.▼
+641|Mas a chave que tenho não parece abrir.▼
+691|A porta tem uma fechadura. ^A chave que tenho não abre.▼
+705|Tem um símbolo gravado em cima da fechadura.▼
+410|Este... é o [símbolo de Júpiter].▼
+394|O símbolo de Júpiter não tava também na fechadura daquela outra porta?▼
+567|Que outra porta...?▼
+633|A do fim daquele corredor reto, cheio de quartos.▼
+799|Então a mesma chave abre aquela porta e esta aqui?▼
+635|A fechadura da porta. ^Em cima, está gravado o [símbolo de Júpiter].▼
+483|Está trancada. ^Nem se mexe.▼
+360|Será que a saída é aqui...?▼
+484|A porta está trancada. ^Não abre.▼
+306|É uma pia.▼
+632|Os médicos e enfermeiros deviam lavar as mãos aqui antes das cirurgias.▼
+550|Não parece ter nada de suspeito.▼
+305|Uma pia. ^Nada de suspeito.▼
+348|Droga! ^Não abre.▼
+473|Está bem trancado.▼
+481|Tem uma placa roxa em cima...▼
+289|Um armário com uma placa roxa. ^Está trancado, não abre.▼
+416|Hmm... ^Não abre.▼
+462|Parece que tá trancado.▼
+702|Tem uma plaquinha vermelha em cima. Será que quer dizer alguma coisa?▼
+292|Um armário com uma placa vermelha. ^Está trancado, não abre.▼
+350|Tsc... ^Não abre.▼
+514|Trancado, pra variar.▼
+626|Essa placa azul em cima me intriga...▼
+285|Um armário com uma placa azul. ^Está trancado, não abre.▼
+294|Um armário com uma placa vermelha. ^Não tem mais nada dentro.▼
+295|Um armário com uma placa vermelha. ^Tem alguma coisa dentro.▼
+286|Um armário com uma placa azul. ^Está trancado, não abre.▼
+293|Um armário com uma placa vermelha. ^Está trancado, não abre.▼
+287|Um armário com uma placa azul. ^Não tem mais nada dentro.▼
+288|Um armário com uma placa azul. ^Tem alguma coisa dentro.▼
+290|Um armário com uma placa roxa. ^Não tem mais nada dentro.▼
+291|Um armário com uma placa roxa. ^Tem alguma coisa dentro.▼
+429|Tem um béquer aqui.▼
+477|Tem um béquer vazio.▼
+671|Branca, vermelha, azul e roxa... São luzes de quatro cores.▼
+361|Será que acendem quando reagem a alguma coisa...?▼
+699|O raio de luz atravessa o béquer.▼
+146|E bate no aparelho da direita...▼
+700|Um raio de luz branca atravessa o béquer.▼
+667|A luz branca, a de cima, tá acesa.▼
+779|Mas a vermelha, a azul e a roxa, embaixo dela, continuam apagadas.▼
+565|Só a luz branca, a de cima, está acesa.▼
+657|A vermelha, a azul e a roxa continuam apagadas.▼
+509|Agora vou pôr o líquido azul.▼
+490|Primeiro, o líquido vermelho volta pro frasco...▼
+266|É o béquer com o líquido vermelho. ^A luz que passa por ele fica vermelha.▼
+655|A luz vermelha está acesa.▼
+656|Agora a luz ficou vermelha.▼
+435|Parece que ouvi outro barulho...▼
+395|Ah, a luz ficou vermelha!▼
+380|Deixa isso. Vocês não ouviram um barulho agora?▼
+267|É o béquer com o líquido vermelho.▼
+645|As luzes do aparelho estão apagadas.▼
+510|Agora vou pôr o líquido vermelho.▼
+610|Por enquanto, o líquido azul volta pro frasco...▼
+263|É o béquer com o líquido azul. ^A luz que passa por ele fica azul.▼
+625|A luz azul está acesa.▼
+479|Agora a luz ficou azul!▼
+406|Opa, a luz azul acendeu.▼
+324|E teve um barulho também. ^Parecia um trinco se soltando...▼
+262|É o béquer com o líquido azul.▼
+264|É o béquer com o líquido roxo. ^A luz que passa por ele fica roxa.▼
+653|A luz roxa está acesa.▼
+430|Ah, entendi...▼
+791|Você juntou o líquido vermelho com o azul e fez o roxo.▼
+384|Muito bem, Junpei!▼
+652|A luz roxa acendeu, e teve um barulho de trinco se soltando!▼
+494|Aposto que destrancou! ^O armário da placa roxa!▼
+317|Certo, vamos lá ver.▼
+654|A luz roxa do aparelho acendeu.▼
+576|Na mesma hora, teve um barulho de novo. O que será que foi?▼
+611|Foi aqui perto. ^Alguma coisa mudou nesta sala.▼
+316|Vamos ver.▼
+265|É o béquer com o líquido roxo.▼
+347|Isso, destrancou.▼
+485|Está trancada.▼
+482|Está trancada. ^Mas...▼
+746|Se a gente procurar, talvez ache a chave. ^Vamos ver em outro lugar.▼
+729|A porta está bem trancada. ^Sem a chave, não dá pra entrar.▼
+470|"⑳f1.Sala de preparação⑳f0.", diz aqui...▼
+327|Pelo jeito, atrás desta porta fica a ⑳f1.sala de preparação⑳f0..▼
+637|A entrada da sala de cirurgia. ^Não está trancada, mas não adianta voltar.▼
+647|Lá só tem a porta numerada, fechada.▼
+634|É a porta por onde entramos. ^A porta que preciso abrir agora não é esta...▼
+504|Junpei, aonde você vai?▼
+623|Essa é a porta por onde a gente entrou.▼
+648|Lá só tem o outro lado da porta numerada...▼
+491|Nem preciso dizer que a porta numerada só abre de um lado. ^Então...▼
+804|Não adianta voltar. ^É isso?▼
+145|Os dois assentiram.▼
+434|Vou pensar num jeito de seguir em frente.▼
+475|"⑳f1.Depósito de remédios⑳f0.", diz aqui...▼
+333|Pelo jeito, atrás desta porta fica o ⑳f1.depósito de remédios⑳f0..▼
+331|OK, consegui destrancar.▼
+519|Pelo jeito, tá trancada.▼
+387|Então precisamos de uma chave pra abrir, é?▼
+728|A porta está bem trancada. ^Será que não tem uma chave em algum lugar?▼
+300|É uma bancada retangular. ^Será que era pra preparar remédios?▼
+701|Tem uma bancada retangular no centro da sala.▼
+428|Tenho a sensação de que aconteceu alguma coisa aqui...▼
+342|Só não lembro o quê. ^Vou continuar a busca.▼
+686|Tem uma lata de dióxido de carbono na prateleira. ^Nela está escrito [CO2].▼
+444|Se não tem líquido roxo, é só fazer.▼
+442|Se eu misturar o vermelho e o azul no béquer, com certeza...▼
+392|Ei, Junpei, eu tava pensando...▼
+363|Será que não dá pra ⑳f2.fazer⑳f0. o líquido roxo?▼
+525|Fazer?▼
+786|Acho que é só misturar... ^o vermelho e o azul.▼
+506|Que tal pôr os dois no béquer?▼
+618|É isso!!▼
+502|Junpei, não tem líquido roxo em lugar nenhum.▼
+544|Se a gente procurar, vai achar. ^Só mais um pouquinho.▼
+501|Junpei, por acaso você tá procurando um líquido roxo?▼
+751|Tinha um vermelho e um azul. ^Então deve ter um roxo em algum lugar...▼
+772|O que é isto...?▼
+517|É uma lata com bico de spray.▼
+466|Tá escrito [CO2] nela.▼
+597|Ou seja, a lata está cheia de dióxido de carbono.▼
+830|[CO2], é...?▼
+339|C é o carbono, e O é o oxigênio.▼
+596|Então o dióxido de carbono é uma molécula formada por...▼
+153|...1 átomo de carbono e 2 átomos de oxigênio, né?▼
+687|Tem uma lata de dióxido de carbono na prateleira.▼
+624|A molécula de CO2 é formada por ⑳f1.1 átomo de carbono⑳f0. e ⑳f1.2 átomos de oxigênio⑳f0..▼
+684|Tem um frasco de água na prateleira. ^No rótulo, está escrito [H2O].▼
+399|Ei, Junpei!! ^Tem um frasco de monóxido de di-hidrogênio na prateleira!!▼
+775|Fala "água", como todo mundo...▼
+833|[H2O], é...?▼
+388|H é de hipopótamo, e O é de ovo.▼
+601|Ou seja, [H2O] são dois hipopótamos e um ovo.▼
+591|Seven...▼
+457|Você tá bem... da cabeça...?▼
+685|Tem um frasco de água na prateleira.▼
+666|A molécula de água é formada por ⑳f1.2 átomos de hidrogênio⑳f0. e ⑳f1.1 átomo de oxigênio⑳f0..▼
+682|Tem um frasco de sal na prateleira. ^No rótulo, está escrito [NaCl].▼
+401|Ei, Junpei, será que tem lesma neste navio?▼
+419|Hã...?▼
+754|Se tiver, eu queria jogar isto nela, só de maldade.▼
+766|Clover apontava pra um frasco transparente.▼
+643|No rótulo, está escrito [NaCl].▼
+581|Sal, é...?▼
+357|Se jogar no Seven, será que ele encolhe?▼
+409|Hã? ^Falou alguma coisa?▼
+835|[NaCl], é...?▼
+542|Na é o sódio, e Cl é o cloro.▼
+598|Então o sal é uma molécula formada por...▼
+155|...1 átomo de sódio e 1 átomo de cloro, né?▼
+683|Tem um frasco de sal na prateleira.▼
+580|O sal é formado por ⑳f1.1 átomo de sódio⑳f0. e ⑳f1.1 átomo de cloro⑳f0..▼
+680|Tem um frasco de pó de ferro na prateleira. ^No rótulo, está escrito [Fe].▼
+503|Junpei, tem um frasco de pó de ferro na prateleira.▼
+418|Como você sabe que é ferro?▼
+642|É que tá escrito [Fe] no rótulo.▼
+832|[Fe] é ferro, não é?▼
+453|Ferro é [Fe]... Uma substância feita de um átomo só, né?▼
+681|Tem um frasco de pó de ferro na prateleira.▼
+452|O ferro é [Fe]... Mesmo com só ⑳f1.1 átomo⑳f0., já conta como molécula.▼
+678|Tem um frasco de etanol na prateleira. ^No rótulo, está escrito [C2H5OH].▼
+561|Opa, olha só que coisa boa. ^Acho que vou tomar um gole.▼
+760|Do que você está falando...?▼
+495|Deste frasco aqui na prateleira.▼
+465|[C2H5OH], tá escrito, não tá?▼
+480|Etanol, é...?▼
+621|Isso. ^Também chamado de álcool etílico. ^Resumindo, é o que tem na bebida.▼
+603|E aí... ^vai beber?▼
+543|Não, melhor não.▼
+464|O rótulo diz isso, mas vai saber o que tem aí dentro.▼
+829|[C2H5OH], é...?▼
+338|C é o carbono, H é o hidrogênio, e O é o oxigênio.▼
+594|Então o etanol é uma molécula com 2 átomos de carbono...▼
+157|...6 átomos de hidrogênio e 1 átomo de oxigênio, né?▼
+679|Tem um frasco de etanol na prateleira.▼
+367|O etanol é formado por ⑳f1.2 C⑳f0., ⑳f1.6 H⑳f0. e... ⑳f1.1 O⑳f0..▼
+676|Tem um frasco de amônia na prateleira. ^No rótulo, está escrito [NH3].▼
+414|Hm...? ^Que cheiro ruim.▼
+454|É deste frasco? ^Está escrito [NH3].▼
+757|É amônia. ^Claro que fede.▼
+834|[NH3], é...?▼
+540|N é o nitrogênio, e H é o hidrogênio.▼
+602|Então a amônia é uma molécula formada por...▼
+154|...1 átomo de nitrogênio e 3 átomos de hidrogênio, né?▼
+677|Tem um frasco de amônia na prateleira.▼
+318|A amônia é formada por ⑳f1.1 átomo de nitrogênio⑳f0. e ⑳f1.3 átomos de hidrogênio⑳f0..▼
+627|A caixa está trancada.▼
+521|Pelo jeito, só abre digitando o código neste teclado numérico.▼
+424|Só dá pra digitar 3 números, é?▼
+831|[E] é "enter", e [C] é "cancela".▼
+564|Depois de digitar os números, aperto [E]. Se errar, aperto [C].▼
+697|Tem um bilhete largado em cima da bancada.▼
+839|⑳f1.Ferro=1 Sal=2 Água=3⑳f0. ^⑳f1.Dióxido de carbono=? Amônia=? Etanol=?⑳f0.▼
+761|Isto... será que é alguma dica?▼
+528|Se está assim, tão à vista, pode ter relação com esta caixa.▼
+756|Pelos três primeiros, no lugar do ⑳f1.?⑳f0. também deve entrar um número.▼
+440|Que números será que vão depois de dióxido de carbono, amônia e etanol...?▼
+734|Esta caixa... não abre. ^Tá trancada?▼
+795|Deve ser pra digitar um código.▼
+433|Olha, tem até um teclado numérico aqui...▼
+284|Tem uma caixa trancada. ^Pelo jeito, só abre digitando o código no teclado numérico.▼
+298|O teclado numérico. ^Não preciso mais mexer nele.▼
+297|O bilhete com a dica. ^Não preciso mais ⑳f2.olhar⑳f0..▼
+319|É uma caixa vazia. ^Não tem mais nada dentro.▼
+714|Tem alguma coisa dentro da caixa...▼

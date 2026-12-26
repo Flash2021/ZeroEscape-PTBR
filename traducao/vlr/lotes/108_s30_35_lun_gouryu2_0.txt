@@ -1,0 +1,203 @@
+1|Sig|There's no one here...|誰もいないな……。
+2|Sig|Did they run off?|逃げられたのか？
+3|Phi|Why would they run away?|どうして逃げる必要がある？
+4|Sig|Hell if I know.|知らねえよ、そんなもん。
+6|Sig|How the hell did Quark open an AB Gate anyway?|ところでクォークのやつ、一体どうやってＡＢゲートを開放したんだ？
+7|Sig|Without a star key he shouldn't have been able to get it open...|【星のカードキー】がなければ……あの扉は開けないはずだが……。
+8|Phi|He must have taken one from Dio or K before we got to the rec room.|おそらく私たちが娯楽室に行く前に、ディオとＫのふたりから奪ったのだろう。
+9|Phi|We know they went through a white door.|あのふたりが【白の扉】の先に進んだのは間違いない。
+10|Phi|Remember? We saw the footage in the security office.|モニタールームの映像で確認しているからな。
+11|Phi|That means they had a star key, just like we did.|したがって、彼らも私たちと同じように【星のカードキー】を手に入れたはずなのだが……。
+12|Sig|But you didn't find one when you searched them?|所持品を調べたときには、見つからなかったと……。
+14|Sig|Well maybe Quark's a suspect after all, then.|おい、だったらやっぱりクォークが怪しいじゃないか。
+15|Sig|You shouldn't write him off just because he's a kid.|子どもだからといって、あなどれないぞ？
+16|Sig|Maybe he knows how to use a lance or an axe.|もしかしたら、槍や斧の扱い方を心得てるのかもしれないし。
+17|Phi|That's impossible.|バカな。
+18|Phi|You're being an idiot.|絶対にありえん。
+19|Phi|It's much more likely he found the key card after they died.|カードキーを手に入れるのは、ディオとＫのふたりが死亡してからでも可能だろう？
+20|Sig|Oh. Hmm...|まあ、確かにそうだが……。
+23|Sig|All right, let's go find him.|とにかく、クォークを探しに行こう。
+24|Phi|Any ideas where to look?|あてはあるのか？
+25|Sig|Nothing.|ない。
+26|Sig|How on Earth would I know where he might be?|あるわけないだろう？
+27|Phi|Hmm...|ふむ……。
+28|Phi|Well, there's one place I'd like to check out.|それじゃあ、念のため調べておきたいところがあるんだ。
+29|Phi|Come on.|来てくれ。
+30|Sig|Do you know something I don't?|調べておきたい……ところ？
+31|Sig|Ah...|なるほど。
+32|Sig|The room Dio and K investigated.|ディオとＫが入った部屋を調べるってわけか。
+34|Phi|Aren't you curious?|……気になるだろう？
+35|Sig|Of course.|もちろん。
+36|Sig|Besides, Quark might be there.|それに、もしかしたらクォークがいるかもしれないしな。
+38|Sig|All right, let's move.|行ってみよう。
+39|Sig|The door says..."Director's Office."|おい……【DIRECTOR'S OFFICE】って書いてあるぞ？
+40|Phi|Probably belongs to the director.|たぶん【所長室】だろう。
+41|Sig|I hope it has one of those chairs.|赤飯でも炊くか。
+42|Phi|...Chairs?|……は？
+43|Sig|You know, the folding ones that say "Director" on the back? I've always wanted to sit in one and say stuff like "Action!" or "Cut!" or "Double decaf chai soy latte, now!"|この先にあるのは【所長室】――いよいよピリオドが打たれるって感じがするじゃないか。
+44|Phi|And _that's_ what you think we'll find in there?|だから……赤飯なのか？
+45|Sig|Yeah!|そうだよ。
+46|Sig|Aren't you excited?|めでたいだろう？
+47|Phi|Well, there could be anything in there, so no, not really.|まだ中になにがあるのかわからないから、なんとも……。
+48|Sig|Yeah, what if Zero Sr. was in there waiting for us?|意外とゼロボスが待ってたりな。
+49|Phi|That would make things easy.|だったら話は早い。
+50|Phi|We'd settle things right now, and then get the hell out.|一気に決着をつけて、さっさとここを出よう。
+51|Sig|Right.|そうだな。
+53|Sig|Okay, I'm gonna open it.|よし、開くぞ？
+54|Phi|You don't need to keep asking me if—|だから、いちいち断らなくてもいいとあれほど――。
+55|Sig|Huh...|誰も……
+56|Phi|There's no one here...|いないな……。
+59|Sig|That computer's been turned on.|コンピュータに電源が入ってるぞ？
+61|Phi|Maybe Dio and K did that...|ディオとＫが起ち上げたのかも……。
+63|Phi|A lion...|ライオンが……
+64|Sig|...Is biting...|太陽を……
+65|Phi|A sun...?|かじってるな……。
+68|Sig|It has a couple input fields for a user ID and a password.|その下にあるのは【ユーザーＩＤ】と【パスワード】の入力欄か。
+69|Phi|We probably can't use it unless we know what those are.|おそらくセキュリティロックがかけられてるんだろう。
+70|Sig|Why don't you put something in?|試しに、なにか入れてみたらどうだ？
+71|Phi|Sure.|わかった。
+72|Phi|I'll give it a shot.|やってみよう。
+73|Phi|...Yeah, just as I thought.|やっぱりな。
+76|Phi|Might as well forget about this thing for now.|ひとまず、このコンピュータのことはあきらめたほうがよさそうだ。
+77|Phi|We can't get anywhere without a password.|パスワードがわからない限り、どうにもならないからな。
+78|Phi|Let's see if we can find any other clues.|それよりもなにか、別の手がかりを探そう。
+79|Phi|This is the director's office, after all. If we turn the place upside down, we're bound to find _something_.|なにしろここは【所長室】なんだから、ひっくり返せば、役に立つ情報のひとつやふたつは見つかるだろう。
+80|Phi|Shall we?|さあ、始めるぞ。
+81|nov|Phi turned and headed off toward a bookshelf, leaving me alone next to the desk.|ファイはそう言って俺のそばを離れると、本棚のほうに向かって歩いていった。
+83|nov|I felt...compelled to stay, and found myself staring at the screen.|なぜかその場を動くことができず、もう一度画面に視線を向けた。
+84|Sig|A lion...biting...the sun...|ライオンが……太陽を……かじってる……。
+86|Sig|A lion...biting...the su—|ライオンが……太陽を……かじっ――――
+87|sem|Memento mori, if the nineth lion ate the sun.|【MEMENTO MORI, IF THE NINETH LION ATE THE SUN.】
+88|sem|"Remember death.|【死を思い出せ。
+89|sem|If the ninth lion ate the sun."|もしも第９の獅子が太陽を食べたら】
+90|Sig|Could...could this be the ninth lion?|もしかして……これが……第９の……獅子……？
+91|Sig|Then...|だとしたら……。
+92|Sig|Maybe...|だとしたら……きっと……。
+93|PRINT|Memento mori...|MEMENTO MORI...
+94|PRINT|Remember death...|死を思い出せ……。
+100|PRINT|Remember—|死を―――――。
+101|nov|It was no good.|ダメだ……。
+102|nov|I didn't know anything.|わからない……。
+103|nov|Still, I couldn't shake the feeling that I'd seen the ID and password somewhere before...|ここに入力すべき【ＩＤ】と【パスワード】……。
+110|Sig|Phi...|ファイ……。
+111|Sig|Come...come over here...|ちょっと……来てくれ……。
+113|Sig|I...I got in...|認証を……クリア……できてしまった……。
+114|Phi|What?!|あ～！？
+115|Phi|How did you figure out the login?!|なんでわかったんだよ！
+116|Sig|I-I don't know...|さ、さあ……。
+117|Sig|I just...|なんでだろう……？
+118|Sig|I just _knew_ it...|ただ……なんとなく……。
+119|Phi|What the hell do you mean, you "just knew it"!|なんとなくってなんだ！
+120|Sig|"I just knew it" means "I just knew it!"|なんとなくはなんとなくだよ！
+121|Sig|You gave me the same line when I asked you how you knew my name!|おまえだって、俺の名前を知ってた理由についてたずねたとき、そう答えただろうが！
+122|Phi|Why are you bringing _that_ up!?|どうしていきなりそんな話が出てくるんだ！
+123|Phi|It doesn't have anything to do with this!|関係ないだろ！
+124|Sig|You sure?! It might!|関係あるかもしれないんだよ！
+127|Phi|What...? I don't...|なにを言ってるんだ、おまえ……？
+132|Sig|Uh...|とにかく……。
+133|Sig|Look, just...forget about that. Come take a look at this.|とにかくこいつを調べてみてくれ。
+134|Phi|Sure.|そうか。
+136|Phi|Just let me get right on that.|それじゃあさっそく調べてみよう。
+137|Phi|Are you out of your damn mind?!|なんて簡単に言えるわけないだろう、このバカたれが！
+138|Phi|Tell me what the _hell_ is going on here!|一体どういうことなのか説明しろ！
+139|Phi|Why do you know how to log in to this computer?!|なんでおまえが【ユーザーＩＤ】と【パスワード】を知ってるんだよ！
+140|Sig|Are you even listening to me?!|だからぁぁぁ――――っ！
+141|nov|We continued to yell at one another for several more minutes.|その後しばらくのあいだ、不毛なやり取りが続いた。
+142|nov|But no matter what Phi asked me, I could never come up with an answer that satisfied her.|だがいくら問いただされても、まともな説明などできるはずもなく……。
+143|nov|Eventually, she seemed to give up.|そうこうしているうちに、さすがにファイもあきらめた様子で……。
+145|Phi|You still don't make any sense, but...|言ってることはさっぱりわからんけどな。
+146|Phi|I don't think you're lying.|しかし少なくとも、おまえが嘘をついていないらしいということだけはわかった。
+147|Sig|Damn right I'm not.|うむ。
+148|Phi|And the AB Game deadline isn't getting any further away...|ＡＢゲームの締め切り時間も迫ってるしな。
+149|Phi|All right.|仕方がない……。
+150|Phi|Let's see what this thing has for us.|調べてみよう、こいつを。
+151|Phi|...Where are we supposed to start?|とはいえ……どこから手をつければいいんだ？
+152|Phi|It looks like there's tons of stuff in here.|見たところ、膨大なデータが格納されているようだし。
+155|Phi|Oh, can you tell me the ID that you put in?|そうだ、シグマ、おまえが入力したＩＤを教えてくれないか？
+156|Phi|I can try searching for that.|そのＩＤをキーワードにして、検索をかけてみよう。
+157|Phi|Maybe we'll get a hit.|もしかしたら、なにか引っかかるかもしれん。
+158|nov|I gave her what she'd asked for.|俺は言われたとおり、ユーザーＩＤを教えた。
+159|nov|"GTF-DM-L-016"|【GLTF-TM016】――。
+160|nov|Her search returned several files, and after examining them for a moment, Phi opened one.|続けてファイがエンターキーをたたくと、画面には関連するファイルが次々と表示されていった。
+162|Sig|"GAULEM Unit Details"... Are these product specifications for a GAULEM?|【GAULEM PRODUCT SPECIFIC DATA】――ゴーレムの製品仕様か？
+163|Phi|Looks like it.|ああ、そうみたいだな。
+164|Sig|So was GTF-DM-L-016 a GAULEM's ID?|すると【GLTF-TM016】っていうのは、ゴーレムのプロダクトＩＤだったと……。
+165|Phi|Don't ask me.|私に聞くな。
+166|Phi|You seem to know more about all this than I do.|おまえのほうがよく知ってるはずじゃないか。
+169|Phi|Fine. Whatever.|まあいい。
+170|Phi|Just read the file. Maybe it'll make more sense.|とにかく中身を見れば、すべてはっきりするだろう。
+171|Phi|Let's see here...|さあ、きたぞ。
+176|Sig|Luna...|ルナ……。
+177|Phi|Yeah...|だな……。
+178|Sig|Why's there a picture of Luna in this file?|どうしてルナの画像が……こんなところに……。
+179|Phi|There's something written underneath it...|下にキャプションがついている。
+180|Phi|It says "Appearance after application of ABT."|【ＡＢＴ外装後ノアピアランス】だと。
+181|Sig|ABT...|ＡＢＴ……。
+182|Sig|ABT...|ＡＢＴ……。
+190|Phi|Luna was a GAULEM...|要するにルナは【汎用自律制御型労働電子機械】――/【ゴーレム】だったってわけだ。
+191|Phi|And "DM-L-016" was her product ID...|【TM016】というのは、彼女のプロダクトＩＤで……。
+192|Sig|That must have been what G-OLM was trying to tell us when he was...stopped.|５０６は、そのことを俺とアリスに伝えようとして……止められたのか。
+194|Sig|But...why?|だが……なんのために……？
+195|Sig|Why would Luna be in the game?|どうしてルナは、プレイヤーのひとりとしてこのゲームに参加してたんだろう……？
+196|Phi|Hm...|彼女はロボットだ。
+197|Phi|I don't know how autonomous she really is, but I find it hard to believe she would have come here of her own free will.|いくら自律制御型とはいえ、独断で行動していたとは思えん。
+198|Sig|So you're saying she was sent here by Zero Sr.|つまり『ゼロボスの指示を受けて』ってことか。
+199|Phi|Probably.|ああ。
+201|Phi|At the bottom of the screen it shows her current status.|画面の右下、現在のステータスが表示されている。
+202|Sig|"Currently operational"...|【現在稼働中】……。
+203|Sig|"Executing special mission"...?|【特殊任務実行中】……？
+204|Sig|You think her "special mission" is to participate in the game?|この【特殊任務】っていうのが、ゲームに参加することだと？
+205|Phi|Probably.|たぶんな。
+206|Sig|So why did Zero Sr. want a robot as a participant?|だとしたら、ゼロボスの目的はなんだ？
+209|Sig|You think maybe it was to supervise the rest of us?|監視のためか？
+210|Sig|Maybe if something unexpected happened, she was supposed to...correct it or something?|なにか不測の事態が発生しそうになったときに、それを止める役割を担ってたとか……。
+211|Phi|What if it was some kind of Voight-Kampff test...|あるいは、テストのためかもしれん。
+212|Sig|A what?|テスト？
+213|Phi|It's from an old book. A test to see how human she was—whether or not eight people would be able to figure out she was a robot.|『他の８人がルナの正体を見抜けなかったら、ルナは一級品のゴーレムとして合格』とかな。
+214|Phi|That might almost explain the whole game, actually.|もしもそうだとすると、これまでにゲームをさせてきた理由もわからないでもない。
+215|Phi|Making us solve puzzles and play the AB Game...|室内のパズルを解かせたり、駆け引きが必要なＡＢゲームをやらせたり……。
+216|Phi|All of those things could have been designed to give us a chance to see her true nature.|それらのひとつひとつが、ルナの人間らしさを見極めるための判断材料になっていたのかも……。
+217|Sig|So it's kind of like the Chinese room.|それじゃあ、まるで……。
+220|Phi|Luna is the girl locked in the room...|ルナは部屋の中に閉じ込められたひとりの少女……。
+221|Phi|And the eight of us are the people outside it.|我々を含めた他の８人は、その判定員のような存在だったとも考えられる。
+222|Sig|Hmmm...|ルナが人間らしいかどうかを見極めるための……？
+223|Phi|Well, like I always say...|いつも言うようだが、あくまでも……
+224|Sig|It's just a possibility, right?|可能性の話、か……。
+229|Sig|When did you figure it out?|いつから気づいてた……？
+230|Sig|That she was a GAULEM, I mean.|俺たちの中にゴーレムがまぎれ込んでるって……。
+231|Phi|Right now.|今だよ。
+232|Phi|I didn't know until I saw this stuff.|今このデータを見て……。
+233|Sig|You're lying.|嘘だな。
+234|Sig|When I told you about what happened with G-OLM in the pantry, you said something about how this game might be sort of like the Chinese room.|俺が食料庫で５０６の話をしたとき、
+236|Phi|I don't know why I said that.|あのときはまだ、確信が持てなかったんだよ。
+237|Phi|It just...felt like it made sense.|ただなんとなく、そう思っただけで……。
+238|Sig|Like you just knew it?|なんとなく……？
+239|Phi|...Yeah.|そう、なんとなく……だ。
+242|Phi|Look, forget about that.|なあ、それよりも、もっと大事なことに気づかないか？
+243|Phi|See Luna's status?|ルナのステータス、もう一度よく見てくれ。
+244|Sig|Yeah, it says the same thing it did a minute ago.|何度見ても同じだよ。
+245|Sig|"Currently operational" ^ "Executing special mission."|【現在稼働中】【特殊任務実行中】……そう表示されて…………………………。
+248|Sig|Whoa!|おい！
+249|Sig|Wait, what the hell?!|どういうことだよ！
+250|Sig|Luna's de—|ルナは死んだはずじゃ―――。
+251|Phi|You think robots die?|ロボットが……死ぬのか？
+253|Phi|She was only injected with muscle relaxant...|筋弛緩薬を……投与されて？
+261|Sig|Of course!|そうか！
+262|Sig|Luna's the one who opened the AB Gate!|ＡＢゲートを開いたのはルナだったんだな！
+263|Phi|That might not be the only thing she did.|あるいは、それだけではないのかもしれん。
+264|Phi|Look...|彼女がやったことは……。
+266|Phi|What are the last three digits of her product ID?|ルナのプロダクトＩＤ――その末尾３桁の数字はなんだった？
+267|Sig|0 1 6...|【０１６】……。
+268|Phi|And where have we see that before?|【０１６】といえば……？
+270|Sig|No, I don't believe it...|嘘だろ……。
+271|Sig|Are you saying it was Luna who handcuffed Clover and Tenmyouji?!|四葉と天明寺に手錠をかけたのも、ルナだったって言うのかよ！
+272|Phi|We should go check her body.|とにかく、彼女の体を確認しに行こう。
+273|Phi|You remember where it is?|向かうべき場所はもちろん――
+274|Sig|The crew quarters, of course I remember!|キャビンの２号室――！
+277|Sig|We were right...|やっぱりか……。
+280|Sig|Why would Luna...?|どうしてルナが……。
+285|Phi|Let's go.|行くぞ、シグマ。
+286|Phi|The game hasn't stopped.|ゲームはまだ続いている。
+287|Phi|If we don't vote, we're going to get penalized.|我々が投票を行わなければ、例の【ペナルティ】だ。
+290|Sig|Right.|わかった……。
+291|Sig|Off we go, then.|行こう……。

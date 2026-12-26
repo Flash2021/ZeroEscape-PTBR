@@ -1,0 +1,128 @@
+2|Dio|You're late!|遅せぇーんだよ！
+3|Dio|What the fuck were you thinking?!|ふざけんじゃねえぞ、おめえら！
+4|Dio|You trying to kill me!?|俺を殺す気か！
+6|Sig|What about Quark?!|クォークは……！？
+7|Dio|What?|あ？
+8|Sig|Did they find Quark?!|クォークは見つかったか！？
+9|Dio|How the fuck would I know?!|知らねえよ、んなもん！
+10|Dio|I've been here!|俺はあれからずっとここにいたんだ！
+11|Dio|Look, forget about him. Where's Alice's bracelet?|それよりもアリスのバングルはどこだ！
+12|Dio|Which one of you has it?!|誰が持ってる！
+13|Sig|What about Tenmyouji and Clover?|天明寺と四葉は……！
+14|Sig|Have they come back yet?|まだ来てないのか！？
+15|Dio|Look around, asshole!|見りゃわかんだろうが、そのぐらい！
+16|Dio|What do _you_ think?!|誰も来ちゃいねえよ！
+17|Sig|Uh...|そんな……。
+19|Dio|Pay attention! The bracelet!|いいから早くバングルを寄越せよ！
+20|Dio|Do. You. Have. Alice's. Bracelet?|持ってんだろ！？
+21|Dio|Hand it over!|アリスのバングル！
+22|nov|Phi pulled it out of her pocket.|ファイがポケットからそれを取り出す。
+23|nov|The face still shone with blue light.|表示色が【青】のバングル――。
+24|nov|This had been Alice's bracelet.|アリスがはめていたバングルだ。
+25|nov|Phi's eyes never left Dio's as she carefully handed the bracelet to K.|ファイはディオのほうをまっすぐ見つめたまま、それを隣のＫに手渡した。
+26|Dio|Good!|よし！
+27|Dio|Let's go!|行くぞ、Ｋ！
+29|Dio|Hey! What is this?|おい、なにしてんだよ！
+30|Dio|What, you don't like this door?|この扉じゃ不満か？
+31|Dio|Fine, we can take a different one.|だったら別の扉に変えてやってもいいぜ？
+32|Dio|As long as we're in the right group, it shouldn't matter which door we take.|【白の扉】は３枚あるが、組み合わせさえ正しければ、どれを選んでもいいはずだからな。
+33|K|That's not the issue.|そういう問題ではありません。
+34|Dio|Then please, tell me, what the _fuck_ is the issue?!|じゃあ、どういう問題だっていうんだ！
+35|K|Being a human being.|人としての問題です。
+36|K|Three of us still haven't arrived. If we leave them behind...|あの３人を置き去りにして、先に進むわけには……。
+37|Dio|Oh come on! _Now_ you're gonna grow a heart?!|ふざけんなよ、テメエ！
+38|Dio|If you stay here, you're gonna kill _me_!|おまえがここにとどまれば、俺まで死んじまうんだぞ！
+39|K|But...|ですが……。
+41|Dio|All right...|わかった……。
+42|Dio|Fine.|わかったよ……。
+43|Dio|I'll be honest with you.|正直に言おう……。
+44|Dio|The truth is, I've got a kid. A baby.|実はな、俺には生まれたばかりの赤ん坊がいるんだ。
+45|Dio|I was told that if I didn't win this game, my kid's as good as dead.|『このゲームに勝たないとその子を殺す』……そう脅されてるんだよ。
+46|K|That's...|そんな……。
+47|Dio|You have to trust me.|嘘じゃない。
+48|Dio|I swear, it's God's honest truth.|本当のことだ。
+49|Dio|Zero told me to keep it under wraps, but...|ゼロに口止めされてて言えなかったんだよ。
+50|Dio|I figure I don't have a lot of choice right now.|だが、こうなった以上は仕方がない。
+51|Dio|I'll tell you more once we get inside.|詳しいことは中に入ってから教えてやる。
+52|Dio|Please...|だから……。
+53|nov|"It's a lie!|「嘘だ！
+54|nov|Don't listen to him!"|だまされるな！」
+55|nov|I wanted to scream: Dio was obviously lying, but it looked like K was buying it.|――そう叫びかけたが、直前で思いとどまった。
+56|nov|But he _had_ to go in. I couldn't try and stop him.|ここでＫを引き止めるわけにはいかない。
+57|nov|If I did, they'd both die.|それはすなわち、Ｋとディオのふたりを殺すことと同じだからだ。
+58|Dio|You have to believe me, K.|わかってくれ、Ｋ……。
+59|Dio|Please...|お願いだ……。
+60|Dio|If you won't do it for me, do it for my kid.|どうか俺の子どもを……見捨てないでくれ……。
+61|Dio|If I lose, it's all over...|助けてやってくれ……。
+62|Dio|Please...|頼む……。
+65|nov|K turned to look at me and Phi.|Ｋが俺とファイのほうを見る。
+66|nov|We both nodded silently back.|俺とファイはなにも言わずに、静かにうなずいて見せた。
+67|K|I understand.|わかりました。
+68|K|Let's go.|行きましょう。
+69|Dio|Really?!|本当か！？
+71|K|I have one condition, however.|しかし条件があります。
+72|Dio|A condition?|条件……？
+74|K|But it's not for you, Dio.|シグマさん、ファイさん。
+75|K|Sigma, I want you and Phi to go into one of the doors as well.|おふたりにも【白の扉】に入っていただきます。
+77|K|Dio and I cannot be the only survivors.|私とディオさんだけが生き残るなどということは、あってはならないことです。
+78|K|I would have the two of you join us.|おふたりにも付き合っていただきます。
+79|K|That is my condition.|それが条件です。
+80|Dio|Damnit. Couldn't make this easy, could you?|チッ、まためんどくせえこと言いやがって……。
+81|K|What do you say?|いかがでしょう……？
+82|K|The decision is yours.|シグマさん、ファイさん……。
+83|Sig|No.|無理だ……。
+84|Sig|I can't do that.|俺にはできない……。
+85|Sig|You're asking me to leave three people to die.|他の３人を見殺しにして、先に進むなんてことは……。
+86|Dio|Use your fucking head for once!|バカなこと言ってんじゃねえぞ、テメエ！
+87|Dio|You're going to get us killed!|その結果、ここにいる４人も全員死ぬことになるんだぞ！
+88|Dio|Is that what you want?!|命の重みを天秤にかけろ、シグマ！
+89|Sig|I can't just leave them behind!|そんなことはできない！
+94|Phi|Me either.|私もだ。
+95|Phi|I agree with Sigma.|私も同じ……。
+96|Phi|We can't just ditch them.|他の３人を見捨てるわけにはいかない。
+97|Phi|I'm staying.|シグマに従おう。
+98|Sig|Phi...|ファイ……。
+99|Dio|Bunch of fucking idiots...|おまえら……そろいもそろって……。
+102|K|I suspected that would be your answer.|おそらくそうおっしゃるのではないかと思っていましたよ。
+103|K|You leave me with no choice, then.|仕方がありませんね……。
+104|K|My apologies.|すみません、シグマさん、ファイさん……。
+107|Sig|Hurrgh... Guuh...|うっ……ううっ……あぁぁぁ……。
+108|Phi|Guuurkkkhh...|ぐっ……うぅぅぅ……。
+109|K|You have my sympathy.|申し訳ありません。
+110|K|I wish there was another way.|こうするしかなかったのです。
+111|Sig|Wh...why...?|ど……どうして……。
+112|Phi|Do you actually...believe Dio...?|ディオの話……真に受けたのか……？
+113|K|No, of course not.|いいえ、違います。
+114|K|I only wish to save you.|私はただ、あなたがたを、助けたかっただけです。
+115|K|If I had not...forced the issue, neither of you would have budged.|こうでもしない限り、あなたがたが、あの場を動くことはなかったでしょう。
+116|K|Such is your character.|そういう人ですからね、あなたたちは……。
+119|Sig|K...what are you...doing...?|Ｋ……おまえは……どうするつもりなんだ……？
+120|K|I confess I am not entirely sure.|さあ……わかりません……。
+121|K|I will think about it during the ten seconds that remain.|残りの10秒で、考えてみますよ。
+122|K|Goodbye.|では……。
+123|nov|K turned and left, quickly disappearing outside of our door.|Ｋはそう言い残して、視界から姿を消した。
+124|nov|Phi and I lay on the floor moaning, curled around our aching stomachs.|俺とファイは第１扉と第２扉のあいだで、双子の胎児のようにうずくまっていた。
+129|nov|Not quite able to walk yet, Phi and I crawled out of the secondary door.|俺とファイはもぞもぞと白の第２扉から這い出た。
+130|nov|The punch K had given me had been incredibly powerful, and my arms and legs still felt numb and tingly.|Ｋからもらったパンチは強烈で、いまだに手足の神経がビリビリと痺れていた。
+131|Sig|Can you stand?|ファイ、立てるか……？
+133|Phi|Can we just...sit here for a moment, though?|と言いたいところだが、少し休ませてもらえないか……？
+134|Phi|My body's going to be fine, but...|体のほうはどうでもいい……。
+135|Phi|I think I need a little time to get my feelings sorted out.|ただ気持ちの整理を……つけたいんだ……。
+136|nov|I nodded, and we sat there in silence.|それからしばらくのあいだ、俺とファイは無言の時を過ごした。
+137|nov|No matter what I did, I couldn't get their faces out of my head.|だがいつまで経っても３人の面影が、頭の中から消えることはなかった。
+138|nov|Tenmyouji... Clover... Quark...|天明寺、四葉、クォーク……。
+139|nov|I hoped they were all right, somehow, but...|ただ彼らの無事を、ひたすら祈るばかりだった。
+142|nov|I wasn't sure how much time had passed before Phi finally stood up.|ようやくファイが腰をあげたのは、それから数十分後のことだったと思う。
+143|Phi|We should go.|行こう……。
+144|nov|And that was it. She turned and headed for the end of the hallway, feet dragging as if she were carrying something heavy.|彼女はひとことだけそう言って、通路の先を目指した。
+146|nov|It was a moment or two before I followed.|その背中をしばらく見届けてから、俺は彼女の足跡をたどった。
+147|Sig|Did you see the plaque on the door?|表のプレート……見たか？
+149|Phi|It said "Security."|【モニタールーム】と書いてあったな。
+150|Phi|The footage from the surveillance cameras might run through here.|もしかしたら、監視カメラの映像がここに流れてきてるのかもしれない。
+151|Sig|Does that mean we'll be able to see what's going on in the rest of the facility?|ってことは、施設内の様子がここから見られると……？
+152|Phi|I'm not sure.|わからん。
+153|Phi|Right now all the screens are dark.|今のところ、どの画面も真っ暗でなにも見えないし、
+154|Phi|Even if we could activate them, I doubt Zero is just going to let us watch whatever we want.|仮にモニターを起動させることができたとしても、ゼロが私たちに監視カメラの映像を見せるとは思えないしな。
+155|Sig|Yeah... I'm just...I'm worried about them.|とにかく……あの３人のことが気がかりだ。
+156|Sig|We don't know what happened to K and Dio either.|Ｋとディオもどうなったのかわからないし……。
+157|Phi|Yeah. Well, let's see what we can do here.|ああ、やれるだけのことは……やってみよう。

@@ -1,0 +1,195 @@
+0|Esperem aí!
+1|Junpei gritou para as costas dos quatro, que já se afastavam.
+2|Os quatro pararam... ^E se viraram todos de uma vez.
+4|Me deixem entrar na porta [5] também.
+5|No mesmo instante, uma voz soou atrás dele.
+6|Quê?! Ei, o que você está dizendo, Junpei-kun?!
+7|Se é assim, eu também vou!
+8|Junpei se virou para ela.
+9|Não. Eu não posso levar você.
+10|P-Por que não...?
+11|A gente vai ter que passar por aquela cena, sabia? Você aguentaria ver aquilo?
+12|Bem...
+13|June ia dizer alguma coisa... mas engoliu as palavras.
+14|Baixou os olhos e ficou ali, em silêncio.
+15|Ao ver aquele jeito triste dela, Junpei sentiu um leve aperto no peito.
+16|Mas... não tinha jeito. ^Era a única coisa a fazer.
+17|Como quem corta um laço, Junpei deu as costas a ela e se dirigiu de novo aos quatro.
+18|Por favor. Me deixem entrar na porta [5].
+19|Seven coçou a cabeça antes de responder.
+20|Que beleza... Voltamos à estaca zero.
+21|O número da pulseira do Junpei-kun é (5), não é?
+22|Então, para incluí-lo, teremos que subtrair (5) de nós quatro.
+23|Dito isso, Snake se voltou para Ace...
+24|Ace-san... cuide da Clover, por favor.
+25|Ah, claro... Por mim... não há problema, mas...
+26|1 + 4 = 5
+27|I-Irmão!
+28|Apenas faça o que eu disse.
+29|Vá com os outros para a porta [4]...
+30|Não quero!
+31|Deixe de ser mimada!
+32|Snake a repreendeu com firmeza.
+33|Mas... isso...
+34|Os olhos de Clover foram se enchendo de lágrimas... ^Ela mordeu o lábio, lutando para segurar o choro.
+35|Foi então que as mãos de Snake se moveram.
+36|Ele puxou Clover para um abraço e, com uma voz doce, falou ao ouvido dela.
+37|Vai ficar tudo bem... Fique tranquila...
+38|...
+39|Pareceu sussurrar mais duas ou três palavras, que não chegaram aos ouvidos de Junpei.
+40|Hã...? O que foi que o Snake disse pra ela?
+41|O que será que ele tinha falado...?
+42|Pouco depois, Clover se afastou do peito de Snake...
+43|Tá bom... Eu entendi...
+44|Foi só o que ela murmurou.
+45|...
+46|E assim, as equipes foram refeitas.
+47|Vamos confirmar uma última vez.
+48|Quem entra na porta [5] é...
+49|⑳f1.Seven, Snake e eu.⑳f0.
+50|(7 + 2 + 5) dá (14).
+51|A raiz digital de (14) é 1 + 4, ou seja, (5).
+52|E quem entra na porta [4] é...
+53|⑳f1.Lotus, Santa, June, Ace e Clover.⑳f0.
+54|(8 + 3 + 6 + 1 + 4) dá (22).
+55|A raiz digital de (22) é 2 + 2, ou seja, (4).
+56|...É isso. Todo mundo de acordo?
+57|Nada contra.
+58|Sim. Vamos lá.
+59|Certo, então...
+60|Seven, Snake e Junpei fizeram a autenticação, um após o outro.
+61|Três asteriscos se acenderam no visor do RED.
+62|Agora é só baixar a alavanca, né?
+63|...Certo.
+64|Bom, a gente já vai.
+65|Disse Junpei, segurando firme a alavanca do RED.
+66|Tá... Tome cuidado, viu...?
+67|O rosto de June era pura preocupação...
+68|...Pode deixar.
+69|Olhando bem nos olhos dela, Junpei fez que sim com a cabeça.
+70|E então...
+71|Assim que ele baixou a alavanca, a porta se escancarou como uma boca enorme.
+72|Abriu...
+73|Do outro lado, os restos de um corpo cruelmente despedaçado...
+74|Ugh...
+75|Que estado horrível...
+76|Então esse é... o [9º homem]...
+77|Era impossível não hesitar. ^Por reflexo, Junpei parou onde estava.
+78|Ao lado dele, Seven também tinha travado, com o rosto tenso.
+79|Já para Snake, que não enxergava, era como se não houvesse nada ali... ^Sem se intimidar, ele entrou na poça de sangue com toda a calma.
+80|Ah...
+81|Andando no sangue como se nada fosse...
+82|Escutem...
+83|Vocês pretendem me matar? A porta só fica aberta por 9 segundos, lembram?
+84|Disse Snake, ainda de costas para eles.
+85|F-Foi mal...
+86|Vamos!
+87|Junpei e Seven se olharam, assentiram e se atiraram porta adentro.
+88|No mesmo instante, um som eletrônico e frio veio dos pulsos esquerdos...
+89|O quê...?!
+90|Nas pulseiras, uma caveira vermelha dançava.
+91|A contagem regressiva começou, droga...!
+92|No instante seguinte...
+93|Com um baque pesado, a porta numerada se fechou atrás deles.
+94|Merda, a porta...!
+95|Então não há mais como voltar...
+96|Agora, a menos que achemos o desativador...
+97|Ei! ⑳f2.Cadê⑳f0. o DEAD?!
+98|Bradou Seven, com a tensão estampada no rosto.
+99|E eu lá sei?!
+100|Calma. Olhem bem ao redor.
+101|Tá, eu sei!
+102|Junpei correu os olhos pelo lugar.
+103|Ah...!
+104|Achou logo. ^Estava instalado perto da porta [5], já fechada.
+105|Achei! Aqui!
+106|Gritou ele, batendo a mão no leitor.
+107|Os outros dois vieram atropelados logo atrás e puseram a palma da mão também...
+108|Por fim, Snake baixou a alavanca com um golpe.
+109|...
+110|...
+111|...
+112|Ufa... Parece que parou...
+113|Junpei enxugou o suor que brotava da testa.
+114|Pô, assim me matam de susto...
+115|Com um sorriso amarelo, Seven balançou a cabeça.
+116|Junpei-kun, vocês estão bem?!
+117|Irmão! Tá tudo bem?!
+118|Do outro lado da porta vieram vozes aflitas.
+119|Sim, estamos bem!
+120|Os detonadores pararam!
+121|Depois da resposta de Junpei e Snake, suspiros de alívio atravessaram a porta, como se vazassem pelo metal.
+122|Bom, a gente vai na frente! Se cuidem aí também!
+123|Está bem!
+124|Beleza!
+125|...
+126|...Já foram.
+127|Do outro lado da porta, não se ouvia mais ninguém.
+128|Bom, agora...
+129|Junpei olhou de novo ao redor.
+130|Este corredor... não tem saída.
+131|Uns 7 ou 8 metros adiante, uma grossa parede de ferro barrava o caminho.
+132|Será que esta parede se mexe...? Hunf!
+133|...Não dá, nem balança.
+134|Ei, tem uma porta aqui.
+135|Em compensação, à esquerda havia uma porta de madeira, que parecia até dizer "por aqui, por favor".
+136|Na placa dourada, lia-se [1ª Classe].
+137|Cabine de 1ª classe, é...?
+138|É o que parece...
+139|Vamos entrar.
+140|Bem, eu vou na frente.
+141|Certo.
+142|Sem hesitar, Snake abriu a porta e entrou.
+143|Seven foi logo atrás dele.
+144|Junpei ia segui-los também... ^Mas...
+145|...
+146|Um passo antes de cruzar a porta, ele parou.
+148|Eu não queria olhar, mas...
+149|Ali estava o cadáver do homem, com as entranhas arrancadas...
+150|Até então, ele tinha dado um jeito de desviar os olhos, mas... ^não dava. ^Por mais que tentasse, era impossível ignorar aquilo.
+151|Que horror... Não sobrou nada no lugar.
+152|Parecia o vômito de um monstro gigantesco. ^Restos mastigados, triturados e depois cuspidos num espasmo... ^Não havia outra palavra: era cruel.
+153|Nem dava para acreditar que, pouco antes, aquilo tinha forma humana. ^A poça de sangue escuro... ^Os pedaços de carne espalhados... ^As vísceras esparramadas para fora... ^A cabeça amassada e torta...
+154|Isto é... o que ele estava usando?
+155|Ao lado da cabeça, os óculos do homem estavam caídos. ^As lentes, trincadas. A armação, toda torta.
+156|E, junto deles, a pulseira, que ainda mostrava o (9)...
+157|A pulseira se soltou...
+158|É mesmo! O bilhete do Zero dizia...
+159|"Por fim, vou explicar [como remover a pulseira]. ^Só existem duas maneiras."
+160|"A primeira: escapar deste navio."
+161|"A segunda: os batimentos cardíacos chegarem a zero."
+162|"Ao sair do navio, ou quando o coração de quem a usa parar, a pulseira se solta automaticamente."
+163|...Ele morreu, por isso a pulseira se soltou.
+164|Mas de que adianta, se é pra acabar desse jeito...
+165|E pensar que ⑳f2.isso⑳f0. era uma pessoa...
+166|Urgh...!
+167|De repente, algo quente subiu do fundo do estômago.
+168|Só de imaginar, já me dá vontade de vomitar... Chega, vou sair daqui.
+169|Com a mão na boca, Junpei se enfiou na cabine de 1ª classe como quem foge.
+170|Arf... arf... arf...
+171|...
+172|Como era de se esperar da 1ª classe, o interior era mesmo luxuoso.
+173|Ué? Onde é que eles...
+174|Ele olhou ao redor. ^Nem sinal de Seven e Snake.
+175|À direita, havia duas portas.
+176|Por via das dúvidas, ele abriu a da direita.
+177|Será por aqui?
+178|Dava em um corredor curto.
+179|Ele abriu a porta no fim do corredor e espiou.
+180|Enfim avistou os dois, à direita.
+181|Hum...
+182|Hmm...
+183|Junpei foi até eles.
+184|O que foi...?
+185|Olha só isto... Tem um aparelho esquisito preso na porta.
+186|A luz vermelha está acesa... Será que está trancada?
+187|É o que parece.
+188|Tem alguma outra saída...?
+189|Demos uma olhada por cima e não achamos nenhuma.
+190|Ou seja, enquanto a gente não abrir esta porta...
+191|Exato. Não poderemos seguir adiante.
+192|Junpei se afastou da porta ^e olhou ao redor do cômodo.
+193|Aqui parece ser... o quarto de dormir.
+194|Então o primeiro cômodo em que entramos deve ser a sala de estar.
+195|Bom, vamos achar um jeito de abrir aquela porta.
+196|Vamos, mãos à obra!

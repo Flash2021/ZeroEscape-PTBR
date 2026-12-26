@@ -1,0 +1,155 @@
+756|O painel pra digitar o código também é parecido.
+757|Bom, vou mexer aqui pra ver...
+758|Conseguiu, Sigma-san! ^Parece que destrancou!
+759|Abra, por favor!
+760|Hum... ^Não sei.
+761|Tenho que apertar quatro botões...
+762|Aí eu aperto o Enter e, se os botões estiverem certos, acho que destranca...
+763|Não dá... ^Será que faltam pistas?
+764|Sigma-san.
+765|Em cima do painel estavam desenhados um relógio azul e um relógio vermelho, não estavam?
+766|Será que não é essa a pista...?
+767|Um relógio azul e um relógio vermelho, ^é...?
+768|Um relógio azul e um relógio vermelho... ^Parece que é essa a pista...
+769|Droga... ^Como é que se resolve isto?
+770|Sigma-san, ao lado dos relógios estavam escritos os símbolos "H" e "M", não estavam?
+771|Acho que esse "H" e esse "M" devem ser de "Hour" e "Minute", ou seja, horas e minutos. Então...
+773|Ah, saquei...!
+774|O relógio azul e o relógio vermelho que tinha na sala... É só passar os números deles pra horas e minutos, e essa é a resposta daqui, né?
+776|Sim, acho que é isso.
+777|Tá bom. Vou tentar mais uma vez.
+778|Sigma-san, por acaso...
+779|...você não sabe qual número corresponde a cada botão do painel?
+781|É simples. ^É só somar o número escrito à esquerda dos nove botões com o número escrito em cima.
+782|Então, os três botões da primeira linha, da esquerda para a direita, são...
+783|2 + 1 = 3, ^2 + 13 = 15, ^2 + 6 = 8. ^Certo?
+784|É só fazer a mesma conta na segunda e na terceira linha.
+785|17 + 1, 17 + 13, ^17 + 6¶4 + 1, 4 + 13, 4 + 6
+786|Acho que os resultados dessas somas são os números que correspondem a cada botão.
+787|E-Espere um pouco, Sigma-san, você ainda não entendeu?
+789|Se passarmos para horas e minutos os 510 minutos do relógio azul, que horas são?
+790|8h30...
+791|E se fizermos o mesmo com os 11.400 segundos do relógio vermelho...?
+792|Dá 3h10...
+793|Então quais são os botões para apertar, e em que ordem?
+794|8, 30, 3 e 10, né?
+795|Se você já sabe tudo isso, então é fácil, não é?
+796|É só apertar os botões nesta ordem: 2 + 6, 17 + 13, 2 + 1 e 4 + 6!
+797|A Luna falou que é só apertar os botões nesta ordem: 2 + 6, 17 + 13, 2 + 1 e 4 + 6.
+798|Ou seja, primeiro o de cima à direita, depois o do meio, o de cima à esquerda e o de baixo à direita...
+801|Primeiro vamos ver como isto funciona. Depois a gente pensa.
+802|Pronto, destrancou...
+803|Muito bem, Sigma. Vamos, abra a porta.
+804|Tsc... ^Não entendo nada disto...
+807|Tô perdido...
+808|Quais botões eu tenho que apertar, e em que ordem...?
+809|Estes botões são verdes.
+810|Talvez a cor verde queira dizer alguma coisa.
+811|Verde...
+812|Não sei quais botões apertar, nem em que ordem.
+813|A Phi falou que a cor verde dos botões talvez quisesse dizer alguma coisa...
+814|O código tem quatro números. ^A cor dos botões é verde.
+815|Falando nisso, acho que eu já vi em algum lugar quatro números em verde...
+816|Sigma, os quatro números que é para digitar aqui... você já sabe quais são, não sabe?
+817|Sei. ^São aqueles números verdes que apareceram no notebook, né?
+818|Então...!
+819|Eu sei, eu sei.
+820|Sigma, por acaso...
+821|...você não sabe qual número corresponde a cada botão do painel?
+823|É simples.
+824|É só fazer a conta com o número à esquerda dos nove botões e o número em cima deles, usando o sinal que está em cada botão.
+825|Então, os três botões da primeira linha, da esquerda para a direita, são...
+826|5 + 4 = 9, ^5 ÷ 1 = 5, ^5 + 2 = 7. ^Certo?
+827|Na segunda e na terceira linha é igual. É só fazer as contas com o sinal de cada botão.
+828|0 + 4, 0 x 1, ^0 + 2¶2 x 4, 2 + 1, 2 ÷ 2
+829|Os resultados dessas contas são os números que correspondem a cada botão. ^Eu acho.
+830|Ai, ai... ^Ainda não entendeu?
+832|Quais eram os números verdes que apareceram no notebook?
+833|7, 2, 1, 3...
+834|Ou seja...
+835|...é só apertar, na ordem, os botões cujas contas dão 7, 2, 1 e 3.
+836|Vamos, tente mais uma vez.
+837|A Phi falou que é só apertar, na ordem, os botões cujas contas dão 7, 2, 1 e 3.
+838|Resumindo, é pra apertar os botões 5 + 2, 0 + 2, 2 ÷ 2 e 2 + 1, nessa ordem...
+839|Uma prateleira.
+841|O estojo onde tava guardado o transferidor.
+843|Parece que tem alguma coisa dentro da caixa vermelha.
+844|Estendi a mão pra caixa e tirei com cuidado o que tinha dentro.
+845|O estojo onde tava guardado o compasso.
+847|Parece que tem alguma coisa dentro da caixa azul.
+849|Sigma-san, essa é a porta por onde nós entramos.
+850|Não adianta voltar. Por isso...
+851|É, eu sei.
+852|A porta por onde a gente entrou. ^Não adianta voltar.
+853|Sigma-san, o que você está fazendo?
+854|Destranque logo isso, por favor.
+855|Uma porta que parece ser a saída. ^Pra abrir isto...
+856|Uma porta que parece ser a saída. ^Tá trancada, não abre.
+860|Mas, no fim das contas, que sala era esta?
+861|Ué...? ^Por acaso você ainda não viu, Sigma-san?
+862|Não vi o quê...?
+863|Aquele aparelho do outro lado do vidro, que parece um senhor polvo.
+864|Aquele aparelho... Acho que é um reator de antimatéria.
+879|Bom, a esta altura, não importa o que é aquele monstro em forma de polvo...
+880|Já terminamos de explorar esta sala.
+881|Agora é só enfiar esta chave aqui...
+884|Bom, então lá vai.
+885|Certo.
+886|Por favor!
+888|Parece ser o aparelho que destranca a porta. ^Tá escrito "LOCK".
+889|Beleza, então lá vai!
+894|Sigma, por que está enrolando?!
+895|A chave nós já temos!
+896|Um aparelho com buraco de fechadura, que destranca a porta. ^Eu já tenho uma chave que parece servir aqui.
+897|É o aparelho que destranca a porta. ^Está escrito "LOCK".
+898|É igual ao que havia no alojamento. Tem um buraco de fechadura.
+899|Ou seja, é só procurar a chave que serve aqui, igual no alojamento, né?
+900|É, parece que sim.
+901|Parece ser o aparelho que destranca a porta. ^Tem um buraco de fechadura.
+902|Não tem mais nada aqui dentro.
+906|Isto é... um cofre.
+907|É igual aos que havia na Sala AB e na enfermaria que nós exploramos antes.
+908|É só digitar a senha no painel que ele abre...
+909|Parece que funciona do mesmo jeito.
+910|Heh... Moleza!
+911|Beleza! ^Abriu!
+915|Não dá... ^Não sei.
+916|Hum...
+918|Não adianta digitar qualquer coisa. ^Vamos procurar uma pista.
+919|Bom, vamos conferir o que a gente ganhou.
+920|Primeiro, isto aqui...
+921|É um mapa.
+922|Em cima, à esquerda, está escrito "FLOOR-B", andar B.
+923|No mapa que pegamos no alojamento estava escrito "FLOOR-A", andar A.
+924|No mapa da enfermaria também.
+925|Hum... ^Aliás, nós descemos para este andar de elevador...
+926|Então quer dizer que o andar de cima é o A, e o de baixo é o B?
+927|Que confuso...
+928|Acha? É só decorar: A de "Acima", B de "Baixo". Fácil.
+929|Acho que ficou ainda mais difícil...
+930|Bom, tanto faz. ^Vamos pro próximo.
+931|O próximo prêmio é... ^hum...
+932|São cartões-chave... não são?
+933|Têm o desenho de uma lua. Então...
+934|São os tais cartões-chave da Lua, de que o aviso falou!
+935|Então, com eles, dá para jogar o próximo Jogo AB...!
+936|São dois cartões, igual aos do Sol.
+937|Um deles fica comigo, que sou solo.
+938|Tudo bem para vocês, não é?
+939|Tá, faz como quiser.
+940|Bom, faltam duas coisas... ^Uma eu conheço, mas a outra... ^O que é isto?
+941|Será um terminal pequeno? ^As teclas estão todas em ordem, no padrão QWERTY.
+942|Tem um cabo saindo da parte de cima...
+946|Bom, isso fica pra pensar depois.
+947|Por enquanto, eu levo isto comigo...
+948|E o último que sobrou é...
+949|Uma chave...
+950|Esta é a chave da saída, não é? Com certeza!
+951|Sim.
+952|Com ela, deve dar para abrir aquela porta...
+953|Vamos, não temos tempo a perder! ^Vamos embora!
+869|Conhecimento geral, sei...
+887|3... ^2... ^1!
+890|Certo.
+891|Por favor!
+892|3... ^2... ^1!

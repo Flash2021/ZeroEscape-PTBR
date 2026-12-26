@@ -1,0 +1,330 @@
+242|HERO|A metal plate shaped like a shield.▼|盾のような形をした金属製のプレート。▼
+708|HERO|There's a cross engraved on it.▼|表面には十字のマークが刻まれている。▼
+751|HERO|This thing has a cross carved on it.▼|十字のマークが刻まれた紋章だ。▼
+239|HERO|A key card with a [0] in the middle of it.▼|中央に[０（ゼロ）]と記されたカードキー。▼
+844|淳平|Zero... ^Zero...▼|ゼロ・・。^ゼロか・・。▼
+350|HERO|Goddamnit... Zero's just screwing with us, isn't he?!▼|なんだか[ゼロ]にからかわれてるような気がした。▼
+676|HERO|The zero card. ^Maybe...▼|ゼロのカードキーだ。^これを使えばおそらく・・。▼
+468|HERO|It has some sort of weird pattern engraved on it... I don't know how to describe it.▼|表面には、なんとも形容のしがたい不思議な模様が刻まれている。▼
+306|HERO|Considering where I found it, it's probably a code.▼|発見場所から考えて、なにかの暗号を示しているのかもしれない。▼
+740|HERO|This has a pattern engraved on it that is probably a code of some sort.▼|暗号風の模様が刻まれた紋章だ。▼
+467|HERO|It has a sort of cross-hatch pattern on it, like a waffle.▼|表面には格子柄の模様が刻まれている。▼
+675|淳平|The waffle pattern looks just like the lid of the coffin...▼|この格子柄・・棺の表面にあったのと同じだな・・。▼
+752|HERO|This thing has a pattern just like the one on the coffin.▼|棺の模様が刻まれた紋章だ。▼
+717|HERO|There's a symbol that looks like a steering wheel engraved on it.▼|表面には舵輪のマークが刻まれている。▼
+753|HERO|This thing has what looks like a steering wheel engraved on it.▼|舵輪のマークが刻まれた紋章だ。▼
+481|HERO|It's just a pile of junk. ^I really don't need to mess with it.▼|ガラクタの山だ。^特に調べる必要はないだろう。▼
+693|HERO|There are piles of crap everywhere.▼|机の上やその周辺に用途不明なガラクタが散乱している。▼
+533|淳平|Man, this place is a mess...▼|それにしても、ひどい散らかりっぷりだな。▼
+486|四葉|It's so messy... I dunno where to start...▼|さすがにどこから手をつけていいのかわからないね。▼
+614|セブン|Some of this crap looks familiar...▼|よく見ると、見覚えのある部品がいくつか転がってるな。▼
+433|セブン|I think a lot of these are parts of the puzzles we've solved in the other rooms.▼|俺たちがこれまでにくぐり抜けてきた部屋の数々・・▼
+455|ニルス２|If that's true, then...▼|ここはゼロの研究室みたいなものなのかもしれないね。▼
+747|ニルス２|This room could be Zero's laboratory.▼|ゼロはこの部屋に閉じこもり、▼
+587|ニルス２|Perhaps Zero would shut himself in this room to devise the machines and puzzles he'd need to see his plan come to fruition.▼|計画を遂行する上で必要な様々な装置を設計していたんじゃないだろうか。▼
+759|淳平|Umm...▼|うーむ・・。▼
+482|HERO|It's just a pile of junk. ^There's nothing useful here.▼|ガラクタの山だ。^これといって役に立ちそうなものは見当たらない。▼
+644|HERO|The back side of the screen board. ^Don't really have time to be messing around with that...▼|スクリーンボードの裏側だ。^そんなことよりも・・。▼
+522|四葉|Look, Junpei! The rust on here looks like Elvis's face!▼|淳平、見て見て！　^カベヌリがいるよー！▼
+260|淳平|A-Ah... Yeah... ^How exciting...▼|ほぅ、カベヌリかぁ。^珍しいなぁ。▼
+641|HERO|The back of that huge machine. ^Clover says she can see Elvis's face in it.▼|大型の装置の裏側だ。^カベヌリのようにも見える。▼
+640|HERO|The back of that huge machine. ^Clover says she can see Elvis's face in it...▼|大型の装置の裏側だ。^カベヌリのようにも・・。▼
+642|HERO|The back of that huge machine.▼|大型の装置の裏側だ。▼
+130|淳平|...Okay, seriously, where the hell is it? I can't see it!▼|つーか、カベヌリってなんだよっ！！▼
+595|四葉|Really? See, there's the nose right there, and that's the hair...▼|んーとねー、んーとねー、壁みたいな妖怪のことだよー。▼
+809|淳平|Y-Yeah...sure...▼|そっかぁ、壁みたいな妖怪のことかぁー。▼
+725|HERO|There's nothing there...▼|意味わかんね・・。▼
+643|HERO|The back of the huge machine. ^I can't see the front from here.▼|大型の装置の裏側だ。^ここからでは正面は見えない。▼
+705|HERO|There's a big desk in the back of the room.▼|部屋の奥に大きめのデスクがある。▼
+353|四葉|Gosh, this desk is really big, and it feels really sturdy.▼|大きくてガッシリしたデスクだね。▼
+816|淳平|Yeah, it does seem pretty heavy-duty.▼|書斎机って感じだな。▼
+429|ニルス２|I suppose it belongs to whoever uses this room, wouldn't you say?▼|どうやら話を聞いていると、この部屋の主の机・・ということのようだね。▼
+483|HERO|It's just a pipe. ^Don't really think we need to worry about pipes at the moment.▼|パイプだ。^そんなことよりも・・。▼
+248|HERO|A pipe. Great.▼|パイプだ。▼
+690|HERO|There are a couple of old monitors on this desk. ^I don't really have time for that right now...▼|デスクの上にモニターがある。^そんなことよりも・・。▼
+703|四葉|There're some old computer monitors on this desk.▼|デスクの上にモニターがのってるね。▼
+833|セブン|You don't see CRT monitors that much anymore...▼|今どきブラウン管のモニターとは珍しいな。▼
+689|HERO|There are a couple of monitors on the desk. ^I can see their screens from here.▼|デスクの上にモニターがある。^ここからでは表示部分は見えない。▼
+389|HERO|I can see some sort of big machine on the other side of all this crap...▼|ガラクタの向こうに大きな装置が見える。▼
+256|HERO|A steel cabinet with a double-door.▼|扉のついたスチール棚だ。▼
+237|HERO|A drafting table. ^I really don't have the time to be screwing around with this right now.▼|製図台だ。^そんなことよりも・・。▼
+475|四葉|It's a chair.▼|椅子だね。▼
+623|四葉|That chair looks nice... Mind if I take a load off?▼|椅子に座ってもイイッすか？▼
+439|淳平|I think you'd be doing the opposite.▼|ダメっす。▼
+134|四葉|...▼|・・・・・・。▼
+235|HERO|A chair.▼|椅子だ。▼
+761|HERO|Ventilating fans, I'd guess. ^I don't really have time to be messing with these...▼|空調用のファンだ。^そんなことよりも・・。▼
+436|セブン|I think these fans are for ventilation.▼|空調のファンだな。▼
+738|セブン|They're probably there to circulate air.▼|こもった空気を入れ替えるために設置されてるんだろう。▼
+762|HERO|Ventilation fans. If only we needed to ventilate something, they'd be useful...▼|空調のためのファンだ。▼
+323|HERO|Don't need to mess with this thing anymore.▼|もう装置にさわる必要はない。▼
+394|HERO|I don't really think I need to go back to the desk.▼|もうデスクの前に戻る必要はないだろう。▼
+628|四葉|That's a pipe. ^There's a cabinet underneath it.▼|パイプだね。^下に棚があるよ。▼
+716|HERO|There's a small cabinet under the pipe.▼|パイプの下に小さな棚がある。▼
+234|HERO|A cabinet. ^Don't really need to worry about that right now...▼|棚だ。^そんなことよりも・・。▼
+735|HERO|These fans must be for ventilation. ^I can see walls on the other side of them...▼|空調用のファンだ。^その向こうは壁に囲まれた空間になっている。▼
+692|HERO|There are metal bars in front of the fan openings. ^I don't think we can get out that way.▼|ファンの手前には鉄の柵が嵌められている。^ここからは出られそうもない。▼
+763|HERO|Ventilation fans. ^There are metal bars over the openings, though. We can't go through them.▼|空調用のファンだ。^鉄の柵が嵌められていて、出られそうもない。▼
+393|HERO|I don't need to search this.▼|もう装置にさわる必要はないだろう。▼
+771|HERO|We don't have the time for screwing around here.▼|こんなどうでもいいところを調べている場合ではない！！▼
+307|セブン|C'mon, Junpei. Knock it off, all right? ^There's nothing over there.▼|執念深いな、淳平・・。^何もそんなところまで調べなくても・・。▼
+419|淳平|I just wanna be sure, okay? Geez...▼|念には念を入れてな。▼
+651|HERO|The desk. ^There are a couple of boxy-looking monitors sitting on it.▼|デスクだ。^上には箱型のモニターがのっている。▼
+250|セブン|A pipe. ^It's running into this box over here...▼|パイプだな。^下にある格納庫みてえなもんとつながってるが・・。▼
+249|HERO|A pipe. It's running into this box over here.▼|パイプだ。下の格納庫らしき物体と接続している。▼
+396|HERO|I don't think I need to search the coffin.▼|もう棺を調べる必要はないだろう。▼
+251|セブン|A pipe...▼|パイプだな・・。▼
+684|HERO|There are 3 pipes here.▼|パイプが３本並んでいる。▼
+347|セブン|Gimme a "P"!▼|パ！！▼
+348|四葉|Gimme an "I"!▼|イ！！▼
+349|ニルス２|Give me a "P" and an "E"!▼|プ！！▼
+800|淳平|What's that spell?! ^Pipe!▼|パイプだ！！▼
+796|淳平|What the hell are we doing...▼|って、何をやってるんだ、俺たちは・・。▼
+258|HERO|A steel cabinet.▼|スチール棚だ。▼
+257|HERO|A steel cabinet. ^There's nothing in here anymore.▼|スチール棚だ。^中にはもう何もない。▼
+247|HERO|A pile of junk.▼|ガラクタの山だ。▼
+741|四葉|This is a pretty impressive mess...▼|よくもまあ、ここまで散らかしたもんだね。▼
+458|セブン|If we try and search every one'a these, we're gonna be at it 'til the cows come home.▼|ひとつひとつ調べてたら、年が明けちまいそうだな。▼
+786|ニルス２|Well, that doesn't seem too bad. We won't have to go bring them in ourselves, then.▼|今年の除夜の鐘は、海の底で聞くことになりそうだね。▼
+324|セブン|Don't you get smart with me, kid!▼|おいおい、そんなのはごめんだぜ！？▼
+756|淳平|Uh, how 'bout we deal with this area later, okay guys? ^Maybe we should try something more...promising...▼|とにかく、ここは後まわしだ。^わかるところから片付けていこう。▼
+246|HERO|A pile of junk. ^We don't have the time to go through this.▼|ガラクタの山だ。^いちいち調べている時間はない。▼
+673|HERO|The side of the machine. ^The rust makes it feel rough.▼|装置の側面だ。^錆びが浮いていてザラザラしている。▼
+734|HERO|These are totally monitors.▼|モニターだ。▼
+743|HERO|This is the entrance. ^We don't wanna open this door.▼|入口の扉。^開くべき扉はあそこではない。▼
+634|セブン|That's the door we came in through. ^It's locked.▼|俺たちが入ってきた扉だ。^ロックがかかってる。▼
+395|セブン|I don't see anything around that looks like it'll unlock it. We probably shouldn't waste our time trying, you know?▼|解除装置みてえなもんは付いてねえから、あの扉を開こうとしても無駄だろう。▼
+635|HERO|That's the door we came through. ^It's locked now. We can't open it.▼|入ってきた扉だ。^ロックがかかっていて開かない。▼
+523|四葉|Look, Junpei. ^This is what I was talking about.▼|淳平、見て。^さっき言ったのはこれのこと。▼
+305|HERO|Clover's pointing at the drafting table.▼|四葉が指し示す先には製図台があった。▼
+730|HERO|There's something on it that looks a lot like a nautical table.▼|その上に、確かに航海図のようなものがのっている。▼
+518|淳平|Let's see...▼|どれどれ・・。▼
+368|四葉|Hey, Junpei, isn't this a nautical table?▼|ねえ淳平、これって航海図じゃない？▼
+812|淳平|Yeah, I feel like I've seen this before...▼|ああ、そう言えば、前にも見たことがあるような気が・・。▼
+241|HERO|A light that's attached to the drafting table. ^It's got this little metal arm that holds it up...▼|製図台を照らすライトだ。^細いアームで支えられている。▼
+238|HERO|A drafting table. ^Looks like it's been used quite a bit.▼|製図台だ。^だいぶ使い込まれたもののように見える。▼
+509|HERO|Just like she said, there's something on it that looks kinda like a nautical table.▼|その上に、確かに航海図のようなものがのっている。▼
+252|HERO|A ruler that's attached to the drafting table.▼|製図台に備え付けられた定規だ。▼
+556|HERO|Now the screen says "ALL", in green.▼|画面に浮かんだ『ＡＬＬ』の文字が、緑色の光を放っている。▼
+297|HERO|Before I try this again, I really should look over the instructions.▼|再挑戦する前に、操作方法をあらためて確認しておこう。▼
+440|HERO|I touch any of the 9 cells that aren't the "ALL" cells.▼|押せるのは『Ａ』『Ｌ』『Ｌ』を除いた９マスのみ。▼
+803|HERO|When I touch a cell, the cell I touch and the ones next to it change.▼|マスをタッチすると、そのマス、及び隣接しているマスの表示が切り替わる。▼
+611|HERO|So...I just have to touch the right cells to make the "ALL" cells "all" green!▼|この法則を上手く利用して、▼
+575|淳平|Okay, one more time!▼|よし、もう一度やってみよう！！▼
+748|HERO|This screen is huge. Wonder why it's blue...▼|何気なくその表面に触れてみた。▼
+537|HERO|Maybe if I touch it...▼|すると・・・。▼
+732|HERO|There's something on the screen now.▼|スクリーンに変化が現われた。▼
+801|淳平|What's this...▼|なんだ、これ・・。▼
+681|淳平|There are 15 cells here, with numbers and letters in them...▼|１５個のマス目に数字やアルファベットが表示されてるが・・。▼
+513|セブン|Lemme see that.▼|どれ、見せてみろ。▼
+268|セブン|Ah, I see...▼|そのマスと、隣接してるマスの表示が点いたり消えたりするみてえだ。▼
+610|セブン|So whenever you touch a cell, the ones next to it turn on or off.▼|この仕組みを利用して、右端と下にある『Ａ』『Ｌ』『Ｌ』の文字を、▼
+835|セブン|You just gotta use that to make the "ALL" cells on the right and the bottom green.▼|すべて緑色にすればＯＫってことらしい。▼
+362|四葉|Hey Junpei, I found this piece of paper under that thing. You wanna take a look at it?▼|ねえ淳平、装置の下にこんな紙切れが落ちてたよ？▼
+322|四葉|Do you think this might have something to do with the puzzle?▼|もしかしたらこれ・・このパズルと関係があるんじゃないかな？▼
+477|HERO|It's a piece of paper Clover gave me.▼|四葉から手渡された紙切れ・・。▼
+687|HERO|There are a bunch of numbers and letters connected by equals signs on it...▼|そこには、等号によって結ばれた、数字とアルファベットの表が載っていた。▼
+510|HERO|Just like she said, this is probably related to the puzzle on the screen somehow.▼|確かに、スクリーンに表示されたパズルと関係がありそうだ。▼
+622|淳平|Thanks, Clover. ^This really helps...▼|ありがとう、四葉。^助かるよ。▼
+359|四葉|He he he he...▼|えへへへへ・・。▼
+284|淳平|All right, let's go back and try again!▼|よし、それじゃあさっそくやってみよう。▼
+291|淳平|Anyway, it looks like I just need to make all of the cells "ALL" green.▼|とにかく『Ａ』『Ｌ』『Ｌ』のマスを全部緑色にすればいいんだよな。▼
+832|四葉|You did it, Junpei! ^You're so smart!▼|やったね、淳平！！　^あったまいい～！！▼
+838|ニルス２|You seem to have done an excellent job and solved the puzzle.▼|どうやら見事、パズルを解いたようだね。▼
+511|ニルス２|Just what I would have expected of you, Junpei.▼|さすがだよ、淳平くん。▼
+355|淳平|H-Hey, c'mon, you're embarrassing me...▼|そ、そんなにベタ褒めされると、なんだか照れくさいな・・。▼
+807|セブン|Whoa, whoa! Don't get cocky, kid. We don't got time for that.▼|おいおい、のん気なこと言ってる場合か。▼
+521|セブン|Look at this. ^Check out the right edge of the control panel.▼|そんなことよりも見ろ。^操作盤の右端のところ。▼
+661|セブン|The lid slid open, and somethin' came out.▼|フタがスライドして、何かが出てきたぜ？▼
+819|淳平|Yeah, okay...▼|ああ、ほんとだ・・。▼
+701|セブン|There was somethin' else...▼|それからもうひとつ・・。▼
+413|セブン|I heard some kinda noise from behind the shutter.▼|例のシャッターの奥のほうから音が聞こえてきた。▼
+841|セブン|You think maybe the coffin's unlocked now?▼|もしかしたら、ロックが解除されたのかもしれねえ。▼
+765|淳平|W-What?!▼|な、なんだって――！？▼
+410|セブン|I heard a noise from somewhere around here...▼|どっかから小さな音が聞こえてきた。▼
+473|セブン|It sounded kinda like metal on wood.▼|木製の何かにかかった留め金が、はずれるような音が・・。▼
+318|セブン|Didn't really seem important, though...▼|まあ、気にするほどのもんじゃねえかもしれねえが・・。▼
+321|淳平|Do you think maybe this puzzle...▼|この問題って、もしかして、さっき手に入れた・・▼
+461|淳平|Is an advanced verion of the ⑳f1.9-panel Cross Puzzle ・ Plan 1⑳f0.?▼|『９面計算パズル・第１案』ってやつの進化系なのかな？▼
+758|淳平|Um... This is a lot harder than I expected...▼|うーん、意外と難しいな・・。▼
+779|淳平|Well, according to the chart Clover gave me,▼|四葉からもらった表のとおりに、▼
+418|淳平|I just need to plug in a number for each letter...▼|各アルファベットに数字を代入すればいいと思うんだが・・。▼
+649|HERO|The control panel for this thing. ^Nothing happens when I press the buttons.▼|装置の操作盤。^どのボタンを押しても反応はない。▼
+731|HERO|There's something on the right edge of the control panel...▼|操作盤の右端に何かが・・。▼
+707|HERO|There's a control panel in front of the big screen here.▼|何気なくボタンのひとつに触れてみた。▼
+808|HERO|Wonder if any of these buttons do anything...▼|すると・・・。▼
+365|四葉|Hey, Junpei, I found this piece of paper under that thing. You wanna take a look at it?▼|ねえ淳平、装置の下にこんな紙切れが落ちてたよ？▼
+778|淳平|Well, according to the chart Clover gave me, ▼|四葉からもらった表のとおりに、▼
+655|HERO|The indentation where the emblem was.▼|紋章が嵌まっていた窪みだ。▼
+253|淳平|A sliding panel. ^It's just like the one we saw earlier.▼|スライド式のフタ・・。^さっきと同じだ。▼
+443|淳平|I wonder if there's a plate with an emblem engraved on it in here...▼|また紋章の刻まれたプレートが入ってるのか・・？▼
+714|HERO|There's a sliding panel on the right edge of the control panel.▼|操作盤の右端にスライド式のフタがある。▼
+727|HERO|There's some kinda panel on the right edge of the control panel.▼|操作盤の右端にフタのようなものが付いている。▼
+718|HERO|There's a whole buttload of drawers in this cabinet.▼|引き出しがたくさんついた棚だ。▼
+722|HERO|There's nothing in the drawer anymore.▼|引き出しの中にはもう何もない。▼
+652|HERO|The drawer on the right side. ^There's nothing in it.▼|右側の引き出し。^中には何もない。▼
+688|淳平|There are a bunch of skinny drawers lined up here.▼|細長い引き出しがたくさん並んでるな。▼
+472|四葉|It looks like one of those cabinets you see in the hospital to keep medical records in.▼|なんだか病院にあるカルテの収納棚みたい。▼
+680|HERO|There are 10 skinny drawers in this thing. ^Nothing in any of 'em, though.▼|細長い引き出しが１０段並んでいる。^中には何もない。▼
+723|HERO|There's nothing in the other drawers.▼|他の引き出しには何も入っていない。▼
+713|HERO|There's a piece of paper in here.▼|引き出しを開けると、中から１枚の紙切れが出てきた。▼
+554|HERO|Not sure without taking a closer look, but I think it might be a clue...▼|ざっと見たところ、何かの手がかりのようにも思えるが・・。▼
+507|四葉|Junpei, we don't need this anymore, do we?▼|淳平、これってもう必要ないんじゃない？▼
+551|淳平|No, I don't think so.▼|ああ、そうみたいだな・・。▼
+821|HERO|Yeah, this is for a puzzle we already solved.▼|どうやら、すでに解いてしまったパズルの資料だったらしい。▼
+793|ニルス２|What have you found in there, Junpei?▼|淳平くん、中に何が入っていたんだい？▼
+524|淳平|Looks like someone was working on a solution...▼|何かのアイディアをプリントアウトしたものらしい。▼
+480|淳平|It's got some handwriting on it too...▼|手書きのメモも書き添えられてるみたいだが・・。▼
+659|HERO|The keyboard. ^I don't think I need to mess with it anymore.▼|キーボードだ。^もう触る必要はないだろう。▼
+658|HERO|The keyboard. ^I can pound away on the keys all I want--nothing's happening.▼|キーボードだ。^キーを押しても反応はない。▼
+488|HERO|I'm a little curious about the drawer under it, though...▼|それよりも下の引き出しが気になる・・。▼
+283|淳平|All right, let's give this another shot!▼|よし、もう一度だ！！▼
+129|HERO|...Huh? Where did that noise come from...? ^Underneath the keyboard...?▼|最後の答えを入力すると、キーボードの下のほうから微かな音が・・。▼
+770|四葉|Way to go, Junpei! ^You answered all the questions!▼|すごいじゃん、淳平！！　^これで全問クリアだよ！！▼
+309|セブン|Damn, Junpei! Good job!▼|ああ、でかしたぞ、淳平！！　^やるな！！▼
+372|淳平|Hey, did you hear something just now?▼|なあ、それよりも今、音がしなかったか？▼
+829|ニルス２|Yes, I heard that as well.▼|ああ、確かに聞こえたね。▼
+345|ニルス２|From the...bottom left corner of the desk, I believe.▼|デスクの・・左下のほうから・・。▼
+314|淳平|Damnit, I just don't get this at all...▼|くそっ、ダメだ、さっぱりわかんねえ・・。▼
+669|HERO|The rules are displayed on this screen.▼|モニターにはルールが表示されている。▼
+536|HERO|Maybe I should read it again...▼|それをもう一度読んでみるのも手かもしれない。▼
+265|淳平|Agh... ^Geez, I just don't get this... ^I give up...▼|ああ・・。^ダメだ・・。^もうダメだ・・。^絶望的だ・・。▼
+366|四葉|Hey, Junpei, I just thought of something...▼|ねえ淳平、思ったんだけどさ・・。▼
+837|四葉|You know the rules on the screen?▼|モニターに表示されてるルール・・▼
+737|四葉|They never said you gotta put balls in both areas.▼|『必ず２つのエリアに玉を入れなければならない』▼
+608|四葉|So if you think about it...▼|・・なんて、どこにも書いてないんだよね。▼
+826|淳平|Yeah...yeah! ^I get it!▼|なるほど！　^そういうことか！▼
+633|HERO|That's right... The rules never said I have to put balls in both areas...▼|『必ず２つのエリアに玉を入れなければならない』とは書かれていない。▼
+331|ニルス２|Excellent work, Junpei!▼|すごいじゃないか、淳平くん！▼
+843|ニルス２|You've only got one left... I can see the light at the end of the tunnel!▼|あとひとつ――ゴールはもうすぐそこだ！▼
+606|淳平|Shit... ^I just don't get it...▼|ダメだ・・。^わからん・・。▼
+629|セブン|That's awesome, Junpei!▼|やるじゃねえか、淳平！▼
+726|セブン|There's only 2 left now! ^You can do it!▼|あと２つだ！　^気合入れていこうぜ！▼
+315|淳平|Damnit, I just don't get this...▼|くそっ、わからないなぁ・・。▼
+577|淳平|Okay, this is it... Right?▼|これで正解・・だよな？▼
+298|四葉|But... Nothing's happening...▼|でも・・何も起こらないみたいだけど？▼
+696|ニルス２|There are still 3 more indentations left empty.▼|窪みはあと３つ残ってる。▼
+415|ニルス２|I imagine something will happen when they are all filled. ^Doesn't that seem likely?▼|それらすべてを埋めたときに何かが起こる。^おそらくそういう仕組みなんだろう。▼
+240|HERO|A keyboard. ^Nothing happens when I hit the keys.▼|キーボードがある。^キーを押しても反応はない。▼
+405|HERO|I got a feeling something'll happen if I put the 4th emblem into the indentation on the desk...▼|おそらく、デスクの窪みに４つめの紋章を嵌め込めば・・。▼
+312|淳平|Damnit! Okay, this time I'm gonna get it!▼|くそっ、今度こそ！！▼
+404|HERO|I got a feeling something'll happen if I put the 3rd emblem into the indentation on the desk...▼|おそらく、デスクの窪みに３つめの紋章を嵌め込めば・・。▼
+403|HERO|I got a feeling something'll happen if I put the 2nd emblem into the indentation on the desk...▼|おそらく、デスクの窪みに２つめの紋章を嵌め込めば・・。▼
+660|HERO|The keyboard. ^Let's just tap a few keys, see if we can wake this thing up...▼|キーボードがある。^適当にキーをたたいてみた。^しかし・・。▼
+311|HERO|Damn. ^No dice...▼|なんの反応もない・・。▼
+244|HERO|A mouse. ^Nothing happens when I mess with it, though.▼|マウスだ。^操作してみたが反応はない。▼
+525|セブン|Looks like the mouse.▼|マウスだな。▼
+618|四葉|Squeak squeak...▼|チューチュー。▼
+420|淳平|I knew that was coming...▼|絶対言うと思った・・。▼
+749|ニルス２|This seems to be the sort of room where someone conducted experiments and research... Do you think perhaps this is a laboratory mouse?▼|そう言えば『ＭＯＵＳＥ』も『ＭＯＵＴＨ』も『チュー』つながりだね。▼
+435|淳平|I think that's the worst joke I've ever heard!▼|だからなんだよ！！　^関係ねえだろっ！！▼
+617|淳平|Squeak squeak... Squeak-squeak-squeak? ^I don't think it can hear me... ▼|マウスでチュー。^操作してみたけど反応はないでチュー。▼
+498|四葉|Junpei! ^Stop messing around!▼|淳平！！　^何ふざけてんのよ！！▼
+691|HERO|There are a couple of old-fashioned TV monitors here.▼|・　番号の振られた玉に触れると、その玉は青色のエリアに移動する。▼
+672|HERO|The screen's showing me the ball puzzle and the instructions for it.▼|・　ただし赤い色をした玉を動かすことはできない。▼
+861|HERO|・ When you touch a numbered area, that area will be selected, and it will turn blue to indicate this.▼|・　１つのエリアに入れられる玉の数は・『３～５個』まで。▼
+859|HERO|・ Touching a numbered ball after selecting an area will cause that ball to be moved to that area.▼|・　赤以外のすべての玉を移動したら『チェック』ボタンを入力。▼
+856|HERO|・ However, you cannot move the red balls.▼|・　エリア内にある玉の数字根と、そのエリアの数が合っていればクリア。▼
+862|HERO|・ You can only move ⑳f1.3 to 5⑳f0. balls into a single area.▼|ルールは以上だ。▼
+857|HERO|・ Press the "Check" button once you have moved all of the balls (except for the red ones, which you cannot move).▼|古めかしいブラウン管のモニターが並んでいる。▼
+858|HERO|・ The digital root of the balls in an area must match the number for that area.▼|画面には玉を使ったパズルの問題と、そのルールが表示されている。▼
+773|HERO|Well, I guess those are the rules.▼|ルールのところにはこうある。▼
+860|HERO|・ When you touch a numbered area, that are will be selected, and it will turn blue to indicate this.▼|・　ただし赤い色をした玉を動かすことはできない。▼
+683|HERO|There are 3 monitors here.▼|モニターが３つ並んでいる。▼
+668|HERO|The power's on, but there's nothing on any of the screens.▼|電源は入っているが、画面には何も表示されていない。▼
+729|HERO|There's something in the drawer...▼|引き出しの中に何かが・・。▼
+719|HERO|There's nothing in here anymore.▼|中にはもう何もない。▼
+316|セブン|Damnit... Looks like this thing's locked. ^It's not movin'.▼|チッ、この引き出し、ロックされてるみてえだ。^びくともしないぜ。▼
+783|HERO|Well, it's pretty obvious how we're supposed to open it...▼|どうすれば開くのかは、もはや考えるまでもなくわかった。▼
+653|HERO|The drawer's locked. ^Let's see, what do I need to do to get it open...▼|引き出しはロックされている。^おそらくこれを開くには・・。▼
+487|四葉|It's so small... ^I wonder what it is.▼|ちっちゃい機械だね。^なんだろう、これ。▼
+406|淳平|I got no idea.▼|さあ～。▼
+612|HERO|Some kind of little machine.▼|小型の機械だ。▼
+451|HERO|If I turn it upside down, it looks like a robot with its eyes popped out.▼|逆さにしてみると、びっくりして目が飛び出ちゃったロボットに見える。▼
+254|淳平|A small machine...▼|小型の機械・・。▼
+421|淳平|I messed around with it a bit, but I couldn't get it to do anything.▼|いろいろといじってみても、うんともすんとも言わないな。▼
+541|セブン|Messed around? Didn't know you were into that kinda thing...▼|うん。▼
+539|四葉|Maybe you'd have better luck if you got to know it first, Junpei....▼|すん。▼
+834|淳平|You guys are jerks, and it's still not working.▼|おまえらが言ってどうする・・。▼
+613|HERO|Some kind of small machine. ^I have no idea what this thing does...▼|小型の機械だ。^何に使う物なのかはよくわからない。▼
+399|HERO|I feel like something happened here...▼|ここで何かが起きたような気がする・・▼
+300|HERO|Can't remember what, though. ^Whatever. Back to searching...▼|ただ、何が起きたのかは思い出せない。^探索を続けよう。▼
+374|HERO|Hey, there's a key card under the picture!▼|写真の下からカードキーが出てきた。▼
+274|HERO|All of the emblems are in indentations.▼|窪みにはすべての紋章が嵌め込まれている。▼
+632|HERO|That's not important right now!▼|そんなことよりも・・！▼
+630|HERO|That's boring. Now, this drawer in the bottom left corner, on the other hand...▼|それよりも左下の引き出しが気になる・・。▼
+452|HERO|If I want to give the puzzle another shot, then the keyboard needs to be...▼|再度パズルに挑むには、キーボードを・・。▼
+516|HERO|Let's see what happens when I put the emblem of the coffin into this indentation...▼|窪みに棺の紋章を嵌めてみた。^すると・・。▼
+742|セブン|This is the 4th one. ^This puzzle looks a lot like that last couple...▼|これで４度目だな。^画面にまた同じようなパズルが・・。▼
+437|四葉|I think this is probably the last one.▼|でも、たぶんこれが最後だと思う。▼
+582|ニルス２|Once we solve this puzzle, I'm sure something will happen.▼|そのパズルさえ解けば、きっと何かが・・。▼
+276|淳平|All right! ^I'll solve it in no time!▼|よし！！　^やってやるぜ！！▼
+664|HERO|The only empty indentation is the one with the ⑳f1.waffle pattern⑳f0. on it.▼|唯一埋まっていない窪みには『格子柄』のマークが刻まれている。▼
+576|HERO|Okay, so I've inserted the emblems of the ⑳f1.steering wheel⑳f0., ⑳f1.cross⑳f0., and ⑳f1.secret code⑳f0..▼|窪みには『舵輪』『十字』『暗号』の紋章が嵌まっている。▼
+573|HERO|Okay, let's put in the emblem of the secret code...▼|窪みに暗号の紋章を嵌めてみた。^すると・・。▼
+310|セブン|Damn, this puzzle looks a lot like the last one.▼|チッ、また同じようなパズルが出てきたぜ・・。▼
+526|セブン|Looks like the rules are the same, though.▼|ルールも・・今までと同じみてえだな。▼
+326|四葉|Don't you think you should double-check it?▼|淳平、確認しなくてもいい？▼
+308|淳平|C'mon, this is the 3rd time I've done this. ^It'll be fine.▼|これで３度目だぞ？　^大丈夫だよ。▼
+609|淳平|So this...uh...um...▼|とにかく・・えーと・・えーと・・。▼
+459|ニルス２|If you can't think of anything clever, please don't strain yourself. You might hurt something.▼|思いつかないなら、何も言わなくてもいいんだよ？▼
+294|淳平|Arg! Shut up! ^Just gimme a break, all right?! ^I'll think of something!▼|えーい、うるさい！！　^ガタガタ言うな！！　^とにかくやってみるんだっ！！▼
+278|HERO|All right, I guess nothing happens if I put that in there.▼|窪みに紋章を嵌め込んでみた。^しかし何も起こらない。▼
+502|セブン|Junpei, don't you think maybe that's the wrong emblem?▼|淳平、嵌める紋章、間違ってるんじゃねえか？▼
+602|セブン|See how the symbols are engraved in each of the indentations?▼|窪みの上のところにマークが刻まれてるだろ？▼
+739|セブン|They've got numbers in there too...▼|番号も一緒に書いてあって・・▼
+867|セブン|⑳f1.1. steering wheel⑳f0., ⑳f1.2. cross⑳f0., ⑳f1.3. mysterious circle⑳f0., and ⑳f1.4. waffle patterns⑳f0..▼|『１．舵輪』『２．十字』『３．奇妙な円形』『４．格子柄』▼
+637|セブン|That's the order they're in.▼|って並びになってる。▼
+290|セブン|And you've already put the ⑳f1.steering wheel⑳f0. and ⑳f1.cross⑳f0. in, so the next would be...▼|このうち『舵輪』と『十字』の紋章はもう嵌め込んだから、次は・・。▼
+774|HERO|Well, I put the emblem into the indentation, but nothing's happening.▼|窪みに紋章を嵌めてみた。^しかし何も起こらない。▼
+656|HERO|The indentations are numbered 1 through 4...▼|窪みの上のところには（１～４）の番号とともに・・▼
+288|HERO|And there are symbols for a ⑳f1.steering wheel⑳f0., a ⑳f1.cross⑳f0., a ⑳f1.weird circle⑳f0., and some kind of ⑳f1.waffle pattern⑳f0. engraved on here.▼|『舵輪』『十字』『奇妙な円形』『格子柄』のマークが刻まれている。▼
+657|HERO|The indentations on the desk. ^They have the numbers 1 through 4 written above them...▼|窪みだ。^上のところには（１～４）の番号とともに・・▼
+697|HERO|There are symbols for a ⑳f1.steering wheel⑳f0., a ⑳f1.cross⑳f0., a ⑳f1.weird circle⑳f0., and some kind of ⑳f1.waffle pattern⑳f0. engraved on here.▼|『舵輪』『十字』『奇妙な円形』『格子柄』のマークが刻まれている。▼
+494|HERO|I've already put in the ⑳f1.steering wheel⑳f0. and the ⑳f1.cross⑳f0., so the next one would be...▼|このうち『舵輪』と『十字』はすでに嵌め込んだから、次は・・。▼
+495|HERO|I've already put in the ⑳f1.steering wheel⑳f0. and the ⑳f1.cross⑳f0..▼|窪みには『舵輪』と『十字』の紋章が嵌まっている。▼
+572|HERO|Okay, let's put in the emblem of the cross...▼|窪みに十字の紋章を嵌めてみた。^すると・・。▼
+369|セブン|Hey, Junpei, somethin' just showed up on the screen...▼|おい淳平、また画面に何か出てきたぞ。▼
+746|四葉|This puzzle sure looks a lot like the last one...▼|さっきと同じようなパズルだね・・。▼
+814|セブン|Yeah, but there's more'a those red balls you can't move.▼|だが、選ぶことのできない赤玉の数が増えてるな。▼
+663|四葉|The numbers for each area are different too.▼|移動先のエリアの数字も違うね。▼
+471|セブン|It looks like it's got the same rules as the last one, though.▼|ルールは・・さっきと同じみてえだが・・。▼
+840|セブン|You sure you don't wanna double-check that?▼|淳平、確認しなくてもいいか？▼
+552|淳平|No, I'll be fine. ^If I get confused, I can just look at the screen over there, right?▼|いや、大丈夫だ。^わからなくなったらモニターを見ればいい。▼
+293|淳平|Anyway, like they say, a picture is worth 1000 wards! ^Let's give it a shot!▼|とにかく、新聞は畳の裏に敷かずだ！　^やってみよう！▼
+465|ニルス２|Isn't that..."A picture is worth 1000 ⑳f2.words⑳f0."?▼|それを言うなら『百聞は一見にしかず』・・だろ？▼
+373|淳平|Hey, shut it! ^At least I'm trying, all right!?▼|えーい、うるさい！！　^ガタガタ言うな！！　^とにかくやってみるんだっ！！▼
+503|四葉|Junpei, don'tcha think maybe you put the wrong one in there?▼|淳平、嵌める紋章、それじゃないんじゃないの？▼
+698|四葉|There are symbols in each of those indentations, right?▼|ほら、窪みの上のところにマークが刻まれてるでしょ？▼
+702|四葉|There're numbers too...▼|番号も一緒に書いてあって・・▼
+831|四葉|You already put in the ⑳f1.steering wheel⑳f0. and the ⑳f1.cross⑳f0.... What comes after that?▼|このうち『舵輪の紋章』はもう嵌め込んだから、次は・・。▼
+777|HERO|Well, I've already put in the ⑳f1.steering wheel⑳f0., so...▼|このうち『舵輪』はすでに嵌め込んだから、次は・・。▼
+678|HERO|The ⑳f1.steering wheel⑳f0. is already in there.▼|窪みには『舵輪』の紋章が嵌まっている。▼
+514|HERO|Let's just drop the emblem of the steering wheel in here...▼|デスクに彫り込まれた窪み。^そこに舵輪の紋章を嵌めてみた。^すると・・。▼
+804|HERO|Whoa! ^Well, now we've got something on the monitors, at least.▼|うなるような響きとともに、モニターに画像が浮かび上がった。▼
+766|セブン|W-What's that?!▼|な――なんだ！？▼
+529|淳平|Looks like...some kinda puzzle...▼|どうやら何かのパズル・・みたいだな。▼
+445|四葉|I wonder if these are the rules...▼|隣の画面に表示されてるの、このパズルのルールかな？▼
+361|四葉|Here, I'll read them to you!▼|読んでみるね？▼
+131|四葉|...That's it.▼|・・だって。▼
+757|淳平|Uh... I still don't really get it.▼|うーん・・聞いただけじゃ、よくわからないな。▼
+798|淳平|Whatever! Like they say, practice makes prefects! ^Let's give it a shot!▼|とにかく、奈良うどんより京ソバだ！　^やってみよう！▼
+325|ニルス２|Don't you mean "practice makes ⑳f2.perfect⑳f0."?▼|それを言うなら『習うより慣れろ』・・だろ？▼
+363|淳平|Hey! ^Let's see you solve the next one! Then you can make fun of me!▼|えーい、うるさい！！　^ガタガタ言うな！！　^とにかくやってみるんだっ！！▼
+280|HERO|All right, I've put the emblems into the 4 indentations on the desk, but...▼|デスクに彫り込まれた４つの窪み。^そこに紋章を嵌めてみた。^だが・・。▼
+381|淳平|Huh? ^Nothing's happening.▼|ん・・？　^何も起こらないな・・。▼
+132|HERO|...Wait, what's Snake doing...?▼|するとニルスが、窪みの上のところを指先でなぞり・・▼
+400|ニルス２|I feel symbols engraved just above each indentation...▼|どうやらこの窪み、上のところにマークが彫り込まれているようだね。▼
+579|ニルス２|On the upper left is the ⑳f1.steering wheel symbol⑳f0....▼|左上には『舵輪のマーク』が・・▼
+580|ニルス２|On the upper right, the ⑳f1.cross symbol⑳f0....▼|右上には『十字のマーク』が・・▼
+578|ニルス２|On the bottom left, the ⑳f0.mysterious circle symbol⑳f0....▼|左下には『奇妙な円形のマーク』が・・▼
+287|ニルス２|And lastly, the ⑳f1.waffle pattern⑳f0. is engraved near the bottom right indentation.▼|そして最後、右下の窪みの上部には、斜めの『格子柄』が刻まれている。▼
+262|ニルス２|Additionally, each symbol seems to have been given a number.▼|さらにそれぞれのマークには番号も振られているようだ。▼
+589|ニルス２|Perhaps we need to insert the emblems in this order?▼|もしかしたら紋章は、この順番の通りに嵌めないといけないのかもしれない。▼
+627|淳平|That order, huh...▼|順番の通りに、か・・。▼
+686|HERO|There are 4 indentations on the desk.▼|デスクの一部に４つの窪みがある。▼
+367|セブン|Hey, Junpei, don't these indentations remind you of something...?▼|なあ淳平、この窪みの形・・何かに似てると思わねえか？▼
+625|四葉|That looks like it's just about the right size.▼|大きさ的にもピッタリって感じだね。▼
+818|淳平|Yeah, it should fit in there pretty good...▼|つまり、例のアレを、ここに嵌めるってことか・・。▼
+685|HERO|There are 4 indentations on the desk. ^I wonder if I'm supposed to put something into them...▼|デスクの一部に４つの窪みがある。^窪みは見覚えのある形をしている。▼
+671|HERO|The screen is showing the Morse code for "ICE".▼|スクリーンには『ＩＣＥ』を示すモールス符号が浮かんでいる。▼

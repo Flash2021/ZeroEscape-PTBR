@@ -1,0 +1,330 @@
+339|セブン|I guess nobody's got the guts to do it.|どうやらそんな度胸のある奴はいねえみてえだな。
+340|淳平|What are you talking about?|どういうことだよ？　
+341||Junpei didn't understand, and he wasn't the only one.|淳平は首をかしげた。^他の者たちも一様にとまどいの色を浮かべている。
+342|セブン|What? You guys didn't figure it out yet?|あ？　もしかしておまえら、気づいてなかったのか？　
+343|淳平|?|？？？　
+344|セブン|Ugh. Fine, fine. Lemme enlighten you.|ったく、しょうがねえなあ……。それじゃあ教えてやるよ。
+345|セブン|Clover was mostly right with her little explanation earlier, but she missed something.|さっきの四葉の説明にはな、ちょっとした『抜け』があったんだよ。
+346|セブン|She wasn't really ⑳f2.wrong⑳f0., she just...|間違いってわけじゃあねえんだが…………。
+347|セブン|Argh! Screw it! Lemme just write it out.|ああ、めんどくせえ！　とにかくこれを見ろ！　
+348||Seven snatched up the notebook and began to write in it.|セブンはそう言って、机の上に広げたままになっていた手帳に、なにやら書き加え始めた。
+349||Everyone else clustered around him, desperate for a look.|一同……ふたたびそれをのぞき込む。^そこにはこう記されていた。
+350|セブン|If you're trying to leave with a group of 3 and a group of 4, and get everybody out, Clover's right.|『３人と４人で分かれる』って条件付きなら、確かに四葉の言ったことは正しい。
+351|セブン|But there's another way... Only one combination, though.|だがな、それ以外にも方法はあるんだよ。たったひとつだけな。
+352|セブン|If you split us up into groups of 3, 3, and 1... You can make this combination.|『３人と３人と１人で分かれる場合』――。それが、ここに書いた組み合わせだ。
+353|淳平|Wait... This means...|そんな……。おまえまさか……。
+354|セブン|Don't get me wrong, here. I'm not tryin' to copy Ace or anything like that.|勘違いすんなよ？　俺はなにも一宮のジジイの真似をしようってんじゃねえんだ。
+355|セブン|Even if he hadn't been the hero back in the big hospital room, I'd still be saying the same thing.|大病室での一宮の件。あれがなかったとしても俺は同じことを言ってただろう。
+356|紫|The same thing...? Are you saying...|同じこと……？　同じことって……もしかして……。
+357|セブン|Yeah, I am.|ああ、だからそういうことよ。
+358|セブン|I'll stay behind.|俺が１人でここに残る。そう言ってんだ。
+359|八代|!⑳n|―――！！！　⑳n
+360|紫|!⑳n|―――！！！　⑳n
+361|四葉|!⑳n|―――！！！　⑳n
+362|一宮|!⑳n|―――！！！　⑳n
+363|淳平|!|―――！！！　
+364|八代|Wh-Why are you acting so heroic all of a sudden?!|な……なにカッコつけてんのよ！　⑳N
+365|八代|Are you some kind of idiot!?|あんたバカじゃないの！？　
+366||Lotus was the first to speak.|まず先陣を切ったのは八代だった。
+367||That in itself was a little strange. ^She'd reacted much differently when Ace had volunteered.|少し意外な気がする。^一宮のときとは真逆の反応を見せたからだ。
+368|八代|I'm completely against this! I'll be goddamned if I'm going to have to owe you for getting out of here!|私は絶対に反対だからね！　あんたなんかに借りを作ってまで生き延びたくないし！　
+369||The rest of them began to speak, all at once.|それをキッカケにして、他の者たちも次々と加勢を始めた。
+370|紫|I'm against it too! I didn't want to leave Ace behind, and I don't want to leave you either!|私も反対です！　一宮さんのときと同じこと、言わせないでください！　
+371|四葉|I don't like that idea. There's gotta be other options.|私も同じ。その提案は呑めないよ。もっと他にいい方法があると思うし。
+372|一宮|I disagree as well. I can't say I care much for you being the hero...|私も同意しかねるな。英雄の役を奪われたのではたまらないからね。
+373||Finally, they quieted down. Junpei looked at Seven.|そして最後……まとめるように淳平は言った。
+374|淳平|Well, there you go Seven. Proposal denied.|というわけだ、セブン。その意見は却下だ。
+375|淳平|Clover's right. There's gotta be a better way than this.|四葉が言ったとおり、他の方法を考えよう。
+376||Seven made some noise that was somewhere between a derisive snort and a cough.|セブンは顔の半分をくしゃりとゆがめて頭を掻いた。
+377|セブン|Hmph... Doesn't make any sense...|けっ……。どいつもこいつも……。
+378||He was doing his best to pretend they were making a foolish decision, but Junpei could see the twinkling of water at the corners of Seven's eyes.|吐き捨てるようにこぼしながらも、その瞳に薄っすらと光るものが浮かんでいるのを淳平は見逃さなかった。
+379||That was when Santa spoke.|と……そこに……
+380|サンタ|Whoa, hold on a minute. I haven't said anything yet.|なあ、待てよ。俺はまだなにも言ってないぜ？　
+381||Until then Junpei hadn't realized that Santa had stayed quiet for the whole discussion of Seven's fate.|遅ればせながらサンタが加わる。
+382||Something in his voice made Junpei uncomfortable.|言い方が少し気になった。^淳平は眉をひそめてたずねた。
+383|淳平|Are you...agreeing? You want to leave him here?|まさか……賛成なのか？　セブンの提案に。
+384||Santa shook his head.|サンタは首を振って答えた。
+385|サンタ|Nah. I'm against it. I don't want to leave Seven here alone.|いや。反対だね。セブン１人を置き去りにするわけにはいかねえ。
+386|淳平|Then I don't see how it matters--|だったら別に――
+387|サンタ|I said "alone".|『１人を』
+388|淳平|Huh...?|……え？　
+389|サンタ|I said I don't want to leave Seven ⑳f2.alone⑳f0..|『１人を置き去りにするわけにはいかねえ』……そう言ったんだ。
+390||There was a dull shine in Santa's eyes.|サンタの瞳が鈍い輝きを放つ。
+391||They were cold, and hard. ^Junpei felt himself shiver.|温もりの失せた冷たい眼光……。^思わずゾクリとするような……。
+392|淳平|Wh-What the hell are you...|お、おまえ……なにを……。
+393|サンタ|What, you don't get it?|わからねえのか？　
+394|サンタ|I can't leave just 1 person. I need 2 more.|１人じゃダメなんだよ。あと２人必要なんだ。
+395|サンタ|3 people, including Seven. I'll be leaving behind 3 people.|セブンを加えて３人。３人を置き去りにする。
+396|サンタ|That's my proposal. ...No...|それが俺からの提案――いや――
+397|サンタ|Those are my ⑳f2.orders⑳f0..|命令だ。
+398|淳平|What do you mean, "orders"?|命令って………………
+399|淳平|What the hell makes you think you can order us around?! Who the hell's gonna listen to you?!|勝手に決めんじゃねえよ！　誰がおまえなんかの命令に従うかよ！　
+400|サンタ|You all will. In 3 seconds, you won't have a choice.|従うさ。あと３秒も経てば、従わざるをえなくなる。
+401|淳平|Wh-What?!|な……なんだと……！？　
+402|サンタ|3... ⑳w60.2... ⑳w75.1...⑳w60.⑳n|３……。⑳w60.２……。⑳w60.１……。⑳w60.⑳n
+403||Santa was so fast, Junpei could barely see him.|次の瞬間だった――。
+404||When he moved, it was almost like watching a dance.|サンタの体が躍った。
+405||His feet moving like lightning.|目にもとまらぬ速さで軽やかなステップを刻む。
+406||He spun, and--|彼はくるりと身をひるがえして、ある人物の背後へとまわり込んだ。
+407|紫|Aaaah!|キャッ！　
+408||He had June.|捕らわれたのは紫だった。
+409|サンタ|See? I told you.|な？　言ったとおりになっただろ？　
+410||His lips curled into a cruel, mocking smile.|サンタはそう言ってニヤリとくちもとをゆるめた。
+411|淳平|Huh? Wha--?!|えっ、なっ――
+412||A shudder traveled the length of Junpei's spine. ^His chest froze, and he could feel his breath go stale in his lungs.|戦慄が駆け抜けていく――。^息ができない。^声を絞り出すこともできなかった。
+413||Nothing made sense. Junpei felt as though his head were about to explode.|とにかくわけのわからないことだらけで、淳平の頭は破裂しそうだった。
+414||Santa's sudden change in attitude... ^Saying that he needed ⑳f1.2 more⑳f0.... ^The gun in his right hand--a revolver...|唐突なサンタの豹変っぷり……。^『あと２人必要なんだ』という不可解な発言……。^それから右手に握りしめられた回転式の拳銃――リボルバーの存在……。
+415||Santa had grabbed June from behind, and pressed what Junpei's shaken brain identified as a revolver roughly against her temple.|そう……。^サンタは紫の体を背後から拘束し、そのコメカミにリボルバーの銃口を突きつけていたのだ。
+416|淳平|Why...?|なんだよ……。
+417|淳平|What the hell is that!|何なんだよそれはよ！　
+418||Where on Earth had Santa possibly found a gun!?|一体いつ、どこでそんなもんを手に入れたっていうんだ！　
+419||Junpei's questions roared in his mind, but his mouth refused to ask them.|淳平は心の中で強く叫んだ。
+420||Seven spoke, almost as though he had sensed Junpei's confusion.|するとセブンが答えるように言った。
+421|セブン|The gun's from the other room...|あの部屋で……見つけた銃だな。
+422|淳平|What room?|あの部屋……？　
+423|セブン|One of the rooms behind door [6].|[６]の扉の先にあった空間のことだ。
+424|セブン|I shoulda known he was gonna do this... I shoulda taken the gun...|こんなことになるなら、奪っておくべきだったぜ……。
+425|サンタ|Heh. Well, it's too late now, fatass.|ふっ、今さら遅せえんだよ、このデクノボーが。
+426|セブン|Damnit...|くっ……。
+427||A mixture of fury and frustration twisted Seven's face, and he glared at Santa.|セブンは苦虫を噛み潰すような顔をして、サンタを鋭く睨みつけた。
+428||Santa, for his part, didn't so much as flinch. ^The corner of his lip twitched into a slightly wider smile.|しかしサンタに動じる気配はない。^くちもとには薄っすらと不敵な笑みさえ浮かべていた。
+429|サンタ|...|…………。
+430||Then the smile faded, and he began to move.|その笑みが消えた。^と同時に彼は動き始めた。
+431||He walked backward, dragging June with him.|紫の体をズリズリと引きずるようにして、後ろへ後ろへと下がっていく。
+432||Before long, his back was resting against the door.|やがて彼の背中は[９]の扉へと達した。
+433||On the wall next to him was the RED.|そのかたわらにはＲＥ"――。
+434||He put his hand on the scanner panel, quickly, and then forced June to do the same.|彼はスキャナーパネルに手の平をのせ、続けて紫の手の平も力ずくでそこに押し当てた。
+435|サンタ|Now... Time for you to start following my orders.|さてと……。それじゃあ命令に従ってもらおうか。
+436|サンタ|Ace, Lotus, congratulations. I've chosen you to come with me.|一宮、八代、喜べ。選ばれたのはおまえら２人だ。
+437|サンタ|Put your hands on the RED.|さあ――認証を。
+438||3 + 6 + 1 + 8 = 18|３＋６＋１＋８＝１８
+439||That was what Santa had meant when he said he needed ⑳f1.2 more⑳f0....|ということは……サンタの言っていた『あと２人』というのは……。
+440|サンタ|Hey. You deaf? I gave you an order.|おい、聞こえなかったのか……？　
+441||Santa's eyes narrowed to slits. He glared at Ace and Lotus.|サンタが蛇のような目で一宮と八代をねめつける。
+442|一宮|...|…………。
+443|八代|...|…………。
+444||They stayed, frozen, like deer caught in the headlights of an oncoming car.|けれど２人は動かない。^まさに蛇に睨まれた蛙のごとく……。
+445|サンタ|...Right. Fine.|そうか……。仕方ねえな……。
+446|サンタ|I didn't want to waste any bullets, but you guys just don't get it.|弾を無駄にしたくはなかったんだが……。
+447||No sooner were the words out of Santa's mouth than his hand twitched--|そう告げるや否や、サンタはいきなり――
+448||And the gun roared.|引き金を絞った。
+449||A section of the floor exploded, scattering wooden splinters across the floor.|床の一部が砕け散り、細かい木片が舞い上がった。
+450||A thin plume of smoke snaked out of the hole in the floor.|うがたれた大きな穴からは、ゆらゆらと煙が立ち昇っている。
+451|淳平|!|……ッ！　
+452||There could be no doubt that the gun was real, and worked.|間違いない。^装填されているのは実弾だ。
+453|四葉|He really shot it...?|撃った……？　
+454|四葉|But...why...? Santa, why are you...|どうして……？　なんでサンタが……。
+455||Clover's voice spoke of betrayal and disbelief.|ふと、四葉がうわごとのようにこぼした。
+456|四葉|Santa... I thought... I thought you were one of us... I thought we were friends...|だってサンタは……私たちの……仲間だったはずで……。
+457|サンタ|What!?|あ？　
+458|四葉|You knew about the leaf words, and the 4-leaf clover...|クローバーのリーフワード、知ってたんでしょ？　
+459||Santa's cheek twitched, almost imperceptibly.|一瞬、サンタの頬がぴくりと震えた。
+460|サンタ|What the hell is that shit? I've got no idea--|なんのことだ……？　さっぱりわからねえな……。
+461|四葉|You're lying!|そんなはず――！　
+462|サンタ|Shut up! Just ⑳f2.shut up⑳f0., you stupid bitch!|うるせえ！　ガタガタ言ってんじゃねえよ、この糞ガキが！　
+463|サンタ|You want me to put a bullet in your fucking head?!|テメエの糞みたいな脳みそを糞みたいにぶちまけてやろうか！？　
+464||Flecks of spit flew from Santa's mouth, his face twisted with rage.|サンタは火を吐くように烈々と吠え立てた。
+465||Clover recoiled, her eyes wide. When she spoke, her voice was very small.|四葉が瞳をふらふらと揺らし……つぶやく。
+466|四葉|Santa...|サンタ……。
+467||He snorted, then shook his head vigorously and turned to face Ace and Lotus.|サンタは鼻を鳴らして首を振り、一宮と八代のほうに向きなおった。
+468|サンタ|All right, assholes. What're you still standing there for?|ほら、なにやってんだよ、ジジイ、ババア。
+469|サンタ|Get over here and scan those bracelets. I don't have all day.|さっさとこっちにきて認証しろや。
+470|サンタ|Oh, what's the matter? Your hearing starting to go? Goin' senile, maybe?|それともあれか？　モウロクして耳が遠くなってんのか？　あ？　
+471|一宮|...|…………。
+472|八代|...|…………。
+473||Ace and Lotus still didn't move. ^It almost seemed as if they ⑳f2.couldn't⑳f0. move.|一宮と八代は動かない。^頬を引きつらせて固まっている。
+474||June's face was pale behind Santa's arm.|紫はサンタの腕の中で青白い顔をしていた。
+475|紫|Uh...ah...|っ……ぁ……。
+476||Her eyes were wild and her chest heaved with every quick breath, like an animal cornered by a predator.|大蛇に巻きつかれた野兎のように、忙しなくぱくぱくと呼吸を繰り返している。
+477|淳平|Guh...|ぐっ……。
+478||Junpei's mind worked furiously. What were they going to do?|どうすればいいんだ……。^どうすれば……。
+479|淳平|...!|…………っ。
+480||Then he realized something...|ここで淳平は、はたと気づいた。
+481||There was nothing they needed to do. ^There was nothing to debate.|どうすればもなにもない。^悩むことなんてないじゃないかと……。
+482|淳平|That's it.|……そうだ。
+483||June's safety was the first priority. ^That much was obvious.|まず最優先に考えるべきなのは紫の身の安全――。^当然だ。
+484||Doing as Santa had commanded meant that she would be safe from at least 2 threats...|そして、サンタの言うとおりにすれば、紫は二重の意味で助かる可能性が高いのだった。
+485||She wouldn't be shot, and she would leave the ship alive, along with Santa, Ace, and Lotus.|頭に鉛玉を浴びずにすむばかりか、サンタ、一宮、八代、紫……この４人で[９]の扉をくぐり抜ければ、この船から生きて脱出することだって……。
+486||There was only one thing for Junpei to do.|ならば、今なすべきことはひとつじゃないか……。
+487|淳平|It's the only way...|……それしか、ない。
+488||He turned to Ace and Lotus.|淳平は思った。^一宮と八代に向かって告げる。
+489|淳平|Please. Go.|頼む。行ってやってくれ……。
+490|一宮|Huh?|え……？　
+491|八代|No way...|そんな……。
+492|紫|Jumpy! What are you saying!?|淳平くん……！　なに言ってるんですか……！　
+493|紫|If you stay here, you're gonna be stuck, Jumpy!|ここに取り残されたら、淳平くんは――！　
+494|紫|And so will Clover and Seven!|ううん、淳平くんだけじゃなくて、四葉ちゃんも、セブンさんだって――！　
+495|淳平|I know.|わかってる。
+496|淳平|But you don't need to worry about us. We'll figure something out.|だが……俺たちのことなら心配するな。なんとかしてみせる。
+497|淳平|Right, Seven?|なあセブン？　
+498|セブン|R-Right! You just leave it to us!|お、おうよ！　任せとけ！　
+499|セブン|It's gonna piss me off to do what Santa says, but...|サンタの野郎の言いなりになるのはヘドが出るぐらいむかつくけどな。
+500|四葉|Don't worry about me either...|私のことも、心配しなくて平気だから……。
+501|四葉|There's still something I have to take care of.|まだやらなきゃいけないことが、残ってるし……。
+502|紫|No... No! You can't!|そんな……。ダメです！　ダメ！　
+503|紫|Ace! Lotus! Don't come over!|一宮さん！　八代さん！　来ないで！　
+504|紫|Don't worry about me! Please!|私のことなんかかまわないで！　お願い！　
+505||June was almost crying.|紫は声を限りに強く叫んだ。
+506|淳平|...|…………。
+507||Junpei walked around behind Ace and Lotus.|淳平はなにも言わずに一宮と八代の背後にまわり込んだ。
+508||He gently placed a hand on each of their shoulders.|ふたりの肩に手をかける。
+509|淳平|...Please.|…………頼む。
+510||And pushed them toward the door.|その背中をそっと押した。
+511|一宮|...|……。
+512|八代|...|…………。
+513||They almost stumbled, then righted themselves and took another step. And another...|一宮と八代……よろめくように２、３歩前へ……。
+514|淳平|...|…………。
+515||They turned around, and Junpei nodded.|振り返るふたり。^うなずく淳平。
+516|淳平|Go...|行ってくれ……。
+517|一宮|A-All right.|あ、ああ……。
+518|八代|...Fine.|……うん。
+519||Ace and Lotus turned around again, and walked slowly toward the door where Santa was waiting for them.|ふたりはちらちらと後ろの様子を気にかけながらも、ゆっくりとゆっくりとサンタのもとに向かって近づいていった。
+520||After what seemed like an eternity, they stopped, in front of the door marked [9].|やがてその足が止まった。^ふたりの前には[９]の扉――。
+521||Santa smiled.|たどりついたふたりを見て、サンタはふっと笑みをこぼした。
+522|サンタ|All right, now let's get those hands on the scanner panel.|さあ、スキャナーパネルに手の平を。
+523|一宮|...|…………。
+524|八代|...|…………。
+525|サンタ|What's the hold-up?|おいおい、この期に及んでなにをためらう必要がある？　
+526|サンタ|What, you think I'm fucking around here? I don't give a shit about this girl.|俺は本気だぜ……？　この女を殺したって別にかまわねえんだ。
+527|サンタ|The RED doesn't need a person, you know.|ＲＥ"は生体認証を使ってるわけじゃねえからな。
+528|サンタ|All I need is the bracelet.|バングルさえありゃあ十分なんだよ。
+529|サンタ|You get it? Good. Now put your fucking hands on the scanner. ^I'm not gonna say it again.|さあ、わかったら認証を……。^これで最後だ。次はないと思え。
+530||He shoved the revolver harder against June's head, and she winced.|そう言ってサンタは、リボルバーの銃口をさらに深く紫のコメカミにめり込ませた。
+531|一宮|Fine...|わかったよ……。
+533||Ace sighed, defeated, and placed his hand on the scanner panel.|ＲＥ"のスキャナーパネルに力なく手の平をのせた。
+534||Lotus went next.|次に八代が動いた。
+535|八代|...!|…………っ。
+536||Lotus glared at Santa and slammed her hand onto the scanner panel.|八代はサンタをギロリと睨みつけてから、殴りつけるようにスキャナーパネルをたたいた。
+537||The 4th asterisk blinked on.|ＲＥ"の表示板に４つめのアスタリスクが灯った。
+538|サンタ|Good job.|上出来だ。
+539|サンタ|Now Lotus, pull that lever.|それじゃあ八代……レバーを下ろしてくれ。
+540|サンタ|Soon as the door opens, you get your ass in there.|扉が開いたらすぐに飛び込むんだ。
+541|サンタ|Try anything stupid, and you know what happens, right?|妙な真似はするなよ。わかってるな？　
+542|八代|Damnit...|くっ……。
+543||Junpei could almost hear Lotus's teeth grind.|八代は奥歯をギリギリと噛みしめてうなずいた。
+545||The door slid open. ^Door number [9], opened at last.|扉が開いた。^ついに[９]の扉がくちをあけたのだ。
+546||It opened with a low, powerful rumble--a drumroll to welcome the chosen few.|選ばれし者を称えるように、厳かな低音を響かせて……。
+547|サンタ|Good! Go!|よし！　行け！　
+548||Lotus and Ace walked through the door, their eyes furious but defeated.|サンタが鋭く声を放つ。^八代と一宮がゲートをくぐる。
+549||Santa waited until they were all the way inside, then hauled himself and June across the threshold as well.|それを確かめてから、サンタは紫の体を放り込み、続けて自分自身もゲートの中に飛び込んでいった。
+550||6... ⑳n⑳w60.7... ⑳n⑳w60.8... ⑳w60.⑳n|６……。⑳n⑳w60.７……。⑳n⑳w60.８……。⑳w60.⑳n
+551|サンタ|Later.|じゃあな。
+552||After exactly 9 seconds, the door swung shut.|きっかり９秒後のことだった。
+553||The gust of air it created caused the candles on the altar to flicker and die.|扉は一陣の風を巻き上げながら、吸い寄せられるようにバシャリと閉まった。
+555|淳平|...!|………………っ。
+556||...|……………………。
+557||...|…………。
+558||The room fell silent.|静まり返った部屋の中……。
+559||Junpei, Clover, and Seven had been left behind.|淳平、四葉、セブンの３人だけがその場に残された。
+560|四葉|...|…………。
+561||Clover looked down at her hand, and traced with her finger the faint blue veins that crisscrossed them.|四葉は視線をうつむけて、手の甲に浮かんだ青い血管に指先をはわせている。
+562|セブン|...|…………。
+563||Seven shoved his arms into the front of his overalls, and scratched his stomach.|セブンはオーバーオールの前当てに腕を突っ込みボリボリと腹を掻いていた。
+564||No one spoke. ^Silence made the air feel thick and oppressive.|沈黙……。^無言……。^静寂が重くのしかかる。
+565|淳平|...|…………。
+566||Desperate for something, anything, to occupy his mind, Junpei walked to the larger of the 2 [9] doors.|逃れるように淳平は、大きいほうの[９]の扉へと足を運んだ。
+567||He stood in front of it, and looked at the RED.|その前に立ち、ＲＥ"に目を向ける。
+568||It read "ENGAGED".|表示板には[ＥＮＧＡＧＥ"]の文字が浮かんでいた。
+569|淳平|...|…………。
+570||He moved to the smaller door...|続けて、小さいほうの[９]の扉の前へ……。
+571||The RED read "VACANT".|ＲＥ"の表示は[ＶＡＣＡＮＴ]になっている。
+572|淳平|...|…………。
+573||The digital root of the remaining people was (7).|今ここにいる３人の数字根は（７）だ。
+574||5 + 4 + 7 = 16　→　1 + 6 = 7|５＋４＋７＝１６　→　１＋６＝７
+575||There was no possible way for them to open a door with [9] on it.|当然のことながら[９]の扉を開くことはできない。
+576||Junpei touched the surface of the door.|淳平は扉の表面に触れた。
+577|淳平|June...|紫……。
+578||He thought about June... About Akane Kurashiki.|紫のことを――倉式茜のことを想った。
+579||Was she safe?|彼女は無事だろうか……。
+580||That was all that mattered to him. ^If she was alive, if she had escaped this horrible boat...|無事でいてくれればそれでいい。^生きて脱出してくれればそれで……。
+581|淳平|...|…………。
+582||That was what Junpei prayed for.|淳平はただひたすら、そのことだけを祈り続けた。
+583||Seven came up next to him.|そこにふらりとセブンが姿を現わす。
+584||He pulled off his hat, scratched his head, and sighed.|彼はニットキャップを脱いで頭を掻き、ため息まじりに言った。
+585|セブン|So... What do you wanna do, Junpei?|で、どうするよ、淳平。
+586|淳平|What do you mean, "What do I want to do"? What ⑳f2.can⑳f0. we do?|どうするもなにも……。
+587||Seven opened his mouth to respond, when--|言いかけた……次の瞬間だった――。
+588||A noise echoed through the room.|突如――けたたましく音が鳴り響いた。
+589||Someone was pounding on something, vigorously. ^It wasn't mechanical...it was certainly human.|なにかを激しくたたく音。^明らかに人為的な音だった。
+590||Junpei and Seven looked at one another.|淳平とセブンは顔を見あわせた。
+591|セブン|Wh-What the hell is that?|な……なんの音だ……？　
+592|四葉|Shh! Quiet!|しぃーっ！　黙って！　
+593||Clover motioned to Seven to be quiet.|すかさず四葉がセブンの言葉をさえぎる。
+594||She put one finger to her lips, and closed her eyes in concentration.|彼女はくちびるにひとさし指を添えて、そっとまぶたを閉じた。
+595||The 3 of them listened, trying to determine where the sound was coming from...|淳平たち３人……音のありかを探る。
+596|淳平|Where... Where is it coming from...|どこだ……！　どこから聞こえてくる……！　
+597|淳平|Could it be...|……ま……まさか……。
+598|*|⑳C5│Saw B route⑳C0|⑳C5│Ｂルートエンドみた⑳C0
+599|*|⑳C5│Didn't see B route end⑳C0|⑳C5│Ｂルートエンドみていない⑳C0
+600|*|⑳C5│Go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+601|セブン|H-Hey! I think it's coming from this coffin!|お、おい、この棺の中から聞こえてくるみたいだぜ！？　
+602|四葉|You're right!|わかってる！　
+603|淳平|Let's open it!|あけてみよう！　
+604|セブン|But how!?|あけるって……どうやって！　
+605|四葉|What are those muscles for!? For show!?|その筋肉は見せかけ！？　
+606|セブン|You're telling me to force it open!?|力ずくでこじあけろってえのか！？　
+607|淳平|Just shut up and try!|いいから、とにかく試してみよう！　
+608||Junpei and Seven grabbed hold of the coffin.|淳平とセブンは棺に食らいついた。
+609||They tried to get a good grip with what little purchase they could find, and pulled with all their strength.|わずかな出っ張りに指先をかけて力を込める。
+610|淳平|⑳f2.ARRRRRRRRRNNNNNNNNNNNGHHHHHHH!⑳f0.|うぅぅぅ―――っ！！　
+611|セブン|⑳f2.GAAAAAAAAAAAAAAAAAAAAAHHHHHHH!⑳f0.|ぐあぁぁぁ―――っ！！　
+612|淳平|Damnit!|くそっ！　
+613|セブン|Man, it won't even budge!|ダメだな、びくともしないぜ。
+614||There was some sort of keypad attached to the coffin. ^Its purpose would not have been difficult to determine.|棺には[暗証番号の入力デバイス]が設置されていた。^これ見よがしに……。
+615||Their eyes were almost immediately drawn to it.|３人の視線は自然とそこに集まった。
+616|セブン|Not another one...|やっぱこいつか……。
+617|淳平|Yeah... Looks like it...|みたいだな……。
+618|四葉|Do you think we have to put in the right password or it won't open?|暗証番号を入力しないと開かない。そういうこと？　
+619|淳平|I think so.|だと思う。
+620||The noise wasn't stopping.|音は依然として鳴り止まない。
+621||In fact, it was getting louder.|むしろさっきよりも激しさを増しているような気がした。
+622|淳平|Whoever or whatever's inside this thing wants out, and ⑳f2.now⑳f0..|中に誰がいるのかはわからないが、とにかく早く出してやらないと！　
+623|セブン|I know that...|って言っても……。
+624|セブン|But how...|どうすりゃいいんだか……。
+625|淳平|Without a passcode, I don't think there's much we ⑳f2.can⑳f0. do.|暗証番号がわからない限り、どうしようもない……か。
+626||They couldn't even tell how many numbers the passcode needed to be.|装置の表示板を見ても、正解が何ケタなのかさえわからなかった。
+627|四葉|Isn't there a hint somewhere?!|どこかにヒントがあるんじゃないの！？　
+628|セブン|Well, let's look for one!|ああ、探してみよう！　
+629||Unfortunately, there didn't seem to be anything near the coffin.|だが棺のまわりにはなにも見当たらず……。
+630||Clover ran to examine the pews, and Seven investigated the desk, but they turned up nothing.|四葉は長椅子のほうへ、セブンは机のほうへと飛んでいったが、やはりなにかが隠されているような気配はなかった。
+631|四葉|There's nothing here...|……ない、ね。
+632|セブン|Not making this easy, are they...|そう簡単にはいかないか……。
+633||The sound still wouldn't stop.|音は響き続けた。
+634||It wasn't a noise that belonged in that room.|静謐な空気を掻き乱すように……。
+635|淳平|...|…………。
+636|淳平|What's the passcode...|何番なんだ……。暗証番号はいくつなんだ……。
+637|淳平|What am I suppose to do...? How can we figure it out...?|どうすればいい……？　どうすればわかる……？　
+638|淳平|I need...something.|この番号を知るためには……いったい……どうすれば……。
+639|*|⑳C5│Saw B route⑳C0|⑳C5│Ｂルートエンドみた⑳C0
+640|*|⑳C5│Didn't see B route end⑳C0|⑳C5│Ｂルートエンドみていない⑳C0
+641|*|⑳C5│Go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+642||--The world blinked--|――刹那――
+643||Suddenly, there was a voice, inside of Junpei's head.|声が聞こえてきた。^それは淳平の頭の中に直接響いた。
+644|－－－|"Truth had gone truth had gone and truth had gone."|『真実は去り、真実は去り、真実は去った』
+645|－－－|"Ah now truth is asleep in the darkness of the sinister hand."|『ああ、真実は今、弓手の闇に眠っている』
+646|淳平|Wha...what the hell was that...? That voice...?|な……なんだ……今の声は……。
+647||Junpei was utterly and completely baffled.|淳平は思わずつぶやいた。
+648|セブン|Huh? What?|あ？　なんだ？　
+649|四葉|What's up?|どうしたの？　
+650||Seven and Clover ran over to him, but Junpei didn't know what to tell them.|セブンと四葉が駆け寄ってくる。
+651|淳平|...|……………。
+653||If he told them he'd heard a voice, they'd laugh--or worse, think he was going insane.|仮に説明したとしても、怪訝なまなざしで見つめられるか、一笑にふされるのがオチだろう。
+654||So all he said was...|だから淳平は……
+655|淳平|Oh...nothing...|いや、なんでもない……。
+656||He cleared his throat a little too loud, and looked pointedly down at his bracelet.|適当にはぐらかしてバングルに目を向けた。
+657||There were a pair of small buttons protruding from either side of it...|バングルの左右にはリューズのような突起物が付いている。
+658||Junpei...|淳平は……
+659|主観|《...He pressed the buttons...》|《バングルの左右に付いた突起を次の順番で押した》
+660|*|right→right→right→left→left→left|右→右→右→左→左→左
+661||right→⑳w25.⑳N⑳n|右→⑳w25.⑳N⑳n
+662||right→⑳w27.⑳N⑳n|右→⑳w27.⑳N⑳n
+663||right→⑳w37.⑳N⑳n|右→⑳w37.⑳N⑳n
+664||left→⑳w25.⑳N⑳n|左→⑳w25.⑳N⑳n
+665||left→⑳w27.⑳N⑳n|左→⑳w27.⑳N⑳n
+666||left|左。
+667|－－－|That's wrong. You should know that already.|違う。おまえはすでに知っているはずだ。
+668|－－－|You should know that "truth" means "right"...|『真実』とは『Ｒｉｇｈｔ』のことであると……。
+669|*|left→left→left→right→right→right|左→左→左→右→右→右
+670||left→⑳w25.⑳N⑳n|左→⑳w25.⑳N⑳n
+671||left→⑳w27.⑳N⑳n|左→⑳w27.⑳N⑳n
+672||left→⑳w37.⑳N⑳n|左→⑳w37.⑳N⑳n

@@ -1,0 +1,330 @@
+500|HERO|These look like the kinda pins you use for sewing.▼|まち針のような形をした太いピンだ。▼
+455|HERO|There are 9 of them, in total, and they have numbers on them that run from (1) to (9).▼|ピンは９本あり、頭の部分に（１）から（９）までの番号が記されている。▼
+187|HERO|A rusty key. ^Maybe I can use this...▼|錆び付いた鍵だ。^これを使えば、おそらく・・。▼
+169|HERO|A card with Ace's face printed on it.▼|カードには一宮の写真がプリントされている。▼
+323|淳平|It's Ace's card. ^You look like some kind of European lord...▼|一宮のカードだ。^無駄に凛々しいな。▼
+381|一宮|Oh, my head-shot...▼|ほう、私の顔写真か・・。▼
+605|淳平|You wanna see it? ^It's actually a pretty good picture.▼|見るか？　^結構よく撮れてるぜ？▼
+373|一宮|No, I don't need to see it.▼|いや、遠慮しておこう。▼
+307|一宮|In fact, we really ought to get back to our search.▼|それよりも探索を続けようじゃないか。▼
+331|HERO|It's the card with Ace's face on it.▼|一宮の写真が使われたカードだ。▼
+177|HERO|A card with Snake's face printed on it.▼|カードにはニルスの写真がプリントされている。▼
+417|淳平|Snake...▼|ニルス・・。▼
+312|一宮|Is that Snake's card?▼|それはニルスのカードかね？▼
+591|淳平|Yeah, you wanna see it?▼|ああ、見てみるか？▼
+375|一宮|No, that's fine.▼|いや、結構だ。▼
+507|HERO|This card has Snake's face on it.▼|ニルスの写真が使われたカードだ。▼
+175|HERO|A card with Santa's face printed on it.▼|カードにはサンタの写真がプリントされている。▼
+360|サンタ|Man, the guy on this card is one good-looking son-of-a-bitch! ^Way more class than that other chump...▼|こいつは色男のカードだな。^どこぞのアホ面とは格が違うぜ。▼
+255|淳平|Hey! What's that supposed to mean?!▼|アホ面とはなんだ、アホ面とは！▼
+271|サンタ|Huh? ^What's your problem? Didn't say I meant you, did I?▼|おや？　^俺はおまえだなんて言った覚えはないが？▼
+416|淳平|Shit...▼|くっ・・。▼
+174|HERO|A card with Santa's face on it.▼|サンタの写真が使われたカードだ。▼
+170|HERO|A card with Clover's face printed on it.▼|カードには四葉の写真がプリントされている。▼
+515|淳平|This is Clover's card.▼|これは四葉のカードか。▼
+601|淳平|You know, looking at this photo... She's kinda cute, isn't she?▼|こうやって見ると、結構かわいいな。▼
+86|紫|...▼|・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・。▼
+270|淳平|Huh? ^What's up?▼|ん？　^どうしたんだ・・？▼
+382|紫|Oh, nothing. ^Nothing at all.▼|いーえー、なんでもありませんよー。▼
+573|HERO|Why does her smile make me feel cold?▼|笑顔が逆に怖いな・・。▼
+171|HERO|A card with Clover's picture on it.▼|四葉の写真が使われたカードだ。▼
+523|淳平|This one's got me on it...▼|俺の写真が・・。▼
+377|淳平|Not cool, man... ^You took this picture without my permission.▼|チッ、俺の写真か・・。^勝手に使いやがって。▼
+321|紫|It looks pretty cool, though. ^You look really handsome in this picture...▼|かっこいいじゃないですか。^男前に写ってますよ。▼
+259|サンタ|Hey, knock it off, lovebirds.▼|おい、そこのバカップル！▼
+555|紫|Wh-Wh-What?!▼|カカカカ、カップルって！！！！▼
+553|紫|We're not a couple! Not at all! Not in any way!▼|絶対に、絶対に違います！！！！▼
+480|HERO|There's a pretty cool-looking dude on this card. ^I can't take my eyes off it.▼|イケメンが写ったカードだ。^ほれぼれする。▼
+482|HERO|There's a pretty cool-looking dude on this card. ^I feel...enraptured...▼|イケメンが写ったカードだ。^うっとりする。▼
+483|HERO|There's a pretty cool-looking dude on this card. ^I just wanna rub my face on it.▼|イケメンが写ったカードだ。^頬ずりしたい。▼
+484|HERO|There's a pretty cool-looking dude on this card. ^I wanna eat it.▼|イケメンが写ったカードだ。^食べてしまいたい。▼
+486|HERO|There's a pretty cool-looking dude on this card. ^It belongs in a shrine.▼|イケメンが写ったカードだ。^神棚に飾りたい。▼
+485|HERO|There's a pretty cool-looking dude on this card. ^It belongs in a museum!▼|イケメンが写ったカードだ。^原宿で売りたい。▼
+479|HERO|There's a pretty cool-looking dude on this card. ^I bet I could get quite a bit for this online...▼|イケメンが写ったカードだ。^巣鴨でも売りたい。▼
+481|HERO|There's a pretty cool-looking dude on this card. ^I feel kind of unfulfilled...▼|イケメンが写ったカードだ。^なんだか虚しくなってきた。▼
+531|淳平|Umm... ^My picture...▼|うーん・・。^俺の写真か・・。▼
+172|HERO|A card with June's face printed on it.▼|カードには紫の写真がプリントされている。▼
+522|淳平|This must be...▼|これは・・・。▼
+380|紫|Oh no! ^Don't look at it!▼|わわっ！　^あんまり見ないでください！▼
+333|紫|I'm not cute at all and I'm not photogenic, and I don't look sexy either...▼|私なんて全然かわいくないし、写真うつり悪いし、色気もないし・・▼
+371|紫|Next to Clover, my skin looks gross...▼|お肌も、四葉ちゃんに比べたら、かなり衰えてるっぽい感じだし・・▼
+212|紫|And I'm not sexy like Lotus...▼|八代さんみたいに魅力的な、セクシーなボディでもないし・・。▼
+286|紫|I know guys go for women who look like Lotus...▼|男の人って、八代さんみたいなスタイルに、惹かれるんですよね・・。▼
+222|紫|But! ^But, but!▼|でも！！　^でもでもでも！！▼
+336|紫|I'm trying too! ^I'm doing the best I can!▼|私だって、それなりにちゃんと努力してるんですよ！！　^わかってます！？▼
+421|紫|So please, don't call me a board, or a trash can, or a cutting board--▼|それをズンドウだの、ドラム缶だの、トイレットペーパーの芯だのって――！！▼
+532|淳平|W-Wait a minute... ^I haven't said anything like that... Have I?▼|ちょ、ちょっと待て・・。^そんなこと、ひとことも言ってないが・・？▼
+508|HERO|This card has a picture of June on it.▼|紫の写真が使われたカードだ。▼
+176|HERO|A card with Seven's face printed on it.▼|カードにはセブンの写真がプリントされている。▼
+516|サンタ|This is Seven's card...▼|セブンのカードか・・。▼
+300|サンタ|If this is supposed to be a trading card, it's not a very good one...▼|これがトレーディングカードだったら確実にハズレだな。▼
+254|サンタ|He looks like some kinda criminal.▼|それにしても、相変わらずというかなんというか、凶悪な人相してるよな。▼
+316|淳平|It looks like one of those photos you see on the bulletin board at a police station.▼|交番の前の掲示板に貼ってありそうだな。▼
+509|HERO|This card has a picture of Seven on it.▼|セブンの写真が使われたカードだ。▼
+173|HERO|A card with Lotus's face printed on it.▼|カードには八代の写真がプリントされている。▼
+478|淳平|There's a picture of Lotus on this card.▼|このカードには八代の写真か。▼
+358|サンタ|Man, her hair is ridiculous. ^It's like...clay, or something...▼|それにしても奇抜なヘアスタイルだよな。^粘土みてえだ。▼
+408|淳平|Says the pot to the kettle...▼|おまえが言うなよ・・。▼
+506|HERO|This card has Lotus's picture on it.▼|八代の写真が使われたカードだ。▼
+178|HERO|A card with the 9th Man's face printed on it.▼|カードには９番の男の写真がプリントされている。▼
+514|淳平|This guy... This card has the 9th Man on it.▼|こいつは・・あの９番の男のカードか。▼
+253|HERO|He is the first victim of this Nonary Game.▼|このノナリーゲームで、最初の犠牲者となったあの男。▼
+192|HERO|Actually, come to think of it, he was acting pretty weird.▼|思えばあいつの言動にはおかしなところが多かった。▼
+295|HERO|I wonder what his deal was...▼|一体何者だったのだろう、あの男は・・。▼
+510|HERO|This card has the 9th Man's picture on it.▼|９番の男の写真が使われたカードだ。▼
+499|一宮|These crates are quite large. ^They seem to be tied to one another with sturdy straps.▼|大きな木箱だね。^ベルトでしっかりと固定されているようだ。▼
+434|HERO|The 3 crates are tied to one another with several straps.▼|３つの木箱がベルトで固定されている。▼
+167|HERO|A box. ^There's nothing inside.▼|箱だ。^中には何もない。▼
+492|HERO|There's nothing in the bag anymore.▼|もう袋の中には何もない。▼
+456|淳平|There are a bunch of bags here... ^I wonder what's in 'em...▼|あちこちに袋が落ちてるな。^何が入ってるんだ？▼
+569|一宮|What's that?▼|なんだいそれは？▼
+324|淳平|It's a card. ^It has a head-shot on it...▼|カードだ。^顔写真の付いた・・。▼
+183|一宮|A head-shot...?▼|顔写真・・？▼
+593|淳平|Yeah. ^I'm...not really sure what purpose this could possibly serve.▼|ああ。^何に使うのかわからないが・・。▼
+186|HERO|A number of pipes stretch out toward the ceiling, behind the boxes.▼|箱の陰から天井に向かってパイプがのびている。▼
+439|HERO|The lights are shining with bright, white light.▼|ライトが白い光を放っている。▼
+466|一宮|There is some sort of liquid in these barrels.▼|樽だね。^中には何か液体が詰め込まれているようだよ。▼
+334|一宮|I'm not sure what it is, however.▼|なんの液体なのかは、わからないがね。▼
+460|HERO|There are a number of barrels full of some unidentified liquid near the wall.▼|壁際に液体の詰め込まれた樽が置いてある。▼
+512|HERO|This door leads to the steam engine room.▼|蒸気機関室へと続く入り口の扉だ。▼
+554|一宮|We've searched all the boxes. ^There's nothing in them.▼|そこにある箱はすでに調べたよ。^中は空っぽだ。▼
+493|HERO|There's nothing in the boxes.▼|箱の中には何もない。▼
+276|一宮|I don't know what's in these barrels.▼|樽だな。^中に何が入っているのかはわからん。▼
+340|一宮|Judging by their weight, perhaps a liquid of some sort...▼|かなり重いから、比重の大きな液体でも詰め込まれているのかな。▼
+451|HERO|There are 4 barrels next to the wooden crates.▼|木箱の横に４つの樽が置いてある。▼
+494|一宮|There's nothing in these crates.▼|立方体の木箱だな。^中には何も入っていないようだ。▼
+92|HERO|3 wooden crates.▼|立方体の木箱がある。▼
+272|HERO|I can see some metal boxes on the other side of the fence.▼|フェンスの向こう側に、鋼鉄製の箱が見える。▼
+498|一宮|These crates are a little smaller than the others.▼|この木箱は、他のものに比べて、ひとまわり小さいね。▼
+503|淳平|They look like they're the children of the other crates.▼|隣にある木箱の子どもみたいだな。▼
+344|一宮|Junpei, that sounds like some sort of fairy tale.▼|ずいぶんとメルヘンチックなことを言うね、淳平くん。▼
+404|淳平|Really?▼|そうか？▼
+280|淳平|I dunno man... You ever think about how crates would reproduce?▼|木箱と木箱がどんなことをして、この子どもたちが生まれたのか・・▼
+232|淳平|Doesn't sound like a fairy tale to me...▼|そう考えると、とたんにメルヘンチックじゃなくなるぞ？▼
+436|HERO|The crate triplets.▼|三つ子の木箱たちだ。▼
+489|HERO|There's a tall fence surrounding part of the cargo room.▼|高いフェンスが貨物室の一画をぐるりと取り囲んでいる。▼
+215|HERO|Apparently there's a high-voltage current running through the fence.▼|フェンスには高圧電流が流れているようだ。▼
+221|サンタ|Be careful, all right? ^There's a high-voltage current running through that fence.▼|淳平、気をつけろよ？　^そのフェンス、高圧電流が流れてるからな。▼
+557|淳平|Wh-What the hell?!▼|な、なんだって！？▼
+217|サンタ|Are you... Goddamn, you didn't even notice it, did you?▼|おいおい、知らなかったのかよ。▼
+534|HERO|Wait... What's he going to do with that screw...?▼|そう言ってサンタは、近くに転がっていた金属製のネジをつかみ取った。▼
+279|HERO|I don't see what throwing a screw at a fence is--▼|それをふわりと、フェンスに向かって放り投げる。▼
+266|HERO|Holy shit!▼|と――次の瞬間！！▼
+412|サンタ|See...?▼|な・・？▼
+517|紫|This is the only area with a fence around it.▼|このへんの一画だけフェンスで囲まれてますね。▼
+345|サンタ|Junpei, think you could go take a look at that?▼|淳平、ちょっと向こうの様子、見てきてくれないか？▼
+428|淳平|Sorry, but no thanks.▼|悪いが遠慮しとく。▼
+574|サンタ|Why...?▼|どうして・・？▼
+338|淳平|I've...uh...^got a bad feeling about it...▼|なんか・・^嫌な予感が・・^するんだ・・。▼
+402|サンタ|Pussy...▼|チッ、度胸のねえ奴だなぁ。▼
+389|サンタ|Okay. Fine. ^I'll go.▼|わかったよ。^それじゃあ俺が行ってくる。▼
+400|紫|Please be careful, Santa.▼|サンタさん、気をつけてくださいね。▼
+595|サンタ|Yeah... ^But, just in case...▼|ああ・・。^だが念のため・・。▼
+1|紫|!▼|――――――。▼
+526|紫|This...^ Oh man...▼|これって・・^もしかして・・▼
+497|淳平|There's...electricity running through that fence...▼|電流が・・^流れてる・・▼
+82|サンタ|...Looks like it...▼|・・みてえだな・・。▼
+448|紫|Then we can't get to the other side...▼|これじゃあ、向こう側には行けませんね・・。▼
+549|サンタ|Well, we could jump off those crates, but we wouldn't be able to get back.▼|詰まれた木箱の上からダイブしても、戻って来れなくなっちまいそうだしな。▼
+264|淳平|Hmm...▼|うーん・・。▼
+462|HERO|There are crates lined up in front of the coffin.▼|棺のもとに向かって木箱が一列に並んでいる。▼
+296|紫|I wonder what's inside all these crates...▼|木箱ですね。^中に何が入ってるんでしょう？▼
+459|HERO|There are a bunch of wooden crates on the inside of the fence.▼|フェンスの内側に木箱がある。▼
+472|HERO|There's a coffin over there.▼|棺がある。▼
+293|紫|I think we can get to the coffin.▼|これなら、あの棺のところまで行けそうですね。▼
+579|淳平|Yeah, I think you're right.▼|ああ、そうだな。▼
+527|HERO|Time to head over to the coffin.▼|棺のところに行ってみよう。▼
+341|紫|Jumpy, look at that crate over there... There's something on it, isn't there?▼|淳平くん、あそこの木箱の上・・何かのってますよね？▼
+594|淳平|Yeah... Looks like...▼|ああ、のってるな・・。▼
+179|淳平|A coffin...▼|棺だ・・。▼
+168|紫|A c-coffin?!▼|ひ――棺！！？▼
+585|淳平|Yeah, seems kinda weird to find a coffin here, right?▼|あんなところに棺が置いてあるなんて、どう考えても不自然だよな？▼
+218|紫|As if it's telling us ⑳f1.search here⑳f0....▼|まるで『ここを調べろ』って言ってるみたいですね・・。▼
+471|HERO|There's a coffin on the other side of the fence.▼|フェンスの向こうに棺がある。▼
+450|HERO|There are 3 crates here, stacked up like stairs.▼|３つの木箱が階段状に置かれている。▼
+292|淳平|I think we can get over the fence by jumping on those crates...▼|この木箱の上に登ればフェンスを越えられそうだが・・。▼
+556|紫|Wh-What are you saying, Jumpy?!▼|じゅ、淳平くん、何言ってるんですか！▼
+476|紫|There's a huge electrical current flowing through that fence!▼|フェンスには高圧電流が流れてるんですよ！？▼
+305|紫|If you do that, you won't be able to get back!▼|そんなことしたら、戻って来れなくなっちゃうかもしれないじゃないですか！▼
+541|淳平|Well, if I can move some of those crates over there...▼|だが、向こうにある木箱を移動すれば・・。▼
+216|紫|Are you even sure you can move them?!▼|移動できるっていう保証はあるんですか！？▼
+560|紫|What if they weigh too much?! Then what are you going to do!?▼|木箱の重さが１トンぐらいあったらどうするんですか！？▼
+384|淳平|Oh...yeah. Hmm. Hadn't thought of that...▼|確かに・・それもそうだな・・。▼
+449|HERO|There are 3 crates here, piled up like a set of stairs. ^It'd be easy enough to climb to the top of them, but after that...▼|３つの木箱が階段状に置かれている。^天辺まで登るのは容易だが、その後は・・。▼
+301|サンタ|If we climb up there, I think we can get over the fence.▼|天辺まで登りゃあ、フェンスを越えられそうだな。▼
+265|淳平|Hmmm...▼|うーん・・。▼
+327|HERO|It's a thin pipe.▼|細いパイプだ。▼
+180|HERO|A fence.▼|フェンスがある。▼
+513|HERO|This gate must be where they move cargo in and out.▼|おそらく貨物を搬入したり、搬出したりするためのゲートなのだろう。▼
+405|HERO|Right now it's shut tight with a metal plate.▼|今は分厚い鉄板が打ち付けられていて、開閉できないようだ。▼
+473|HERO|There's a coffin sitting on the crate over there.▼|木箱の上に棺がのっている。▼
+467|HERO|There sure are a lot of crates on the other side of the fence.▼|フェンスの向こう側にもいくつか箱が置いてあるようだ。▼
+487|HERO|There's a revolver in this coffin.▼|棺の中にはリボルバーと鍵が入っていただけだった。▼
+563|HERO|What was this thing for...▼|この棺は一体何だったのだろう・・。▼
+342|紫|Jumpy...▼|淳平くーん。▼
+287|淳平|I know, I'll be there in just a minute.▼|わかってる、今いくよ。▼
+379|HERO|Now's not the time to be thinking about the coffin. ^I need to focus on getting out of here.▼|棺のことはおいておこう。^今はこの部屋からの脱出だけに目を向けるべきだ。▼
+468|HERO|There was a revolver and a key in the coffin.▼|棺を開けると、中に入っていたのは鍵とリボルバーだった。▼
+281|HERO|I feel like something happened here...▼|それ以外に、ここで何かが起きたような気がする・・▼
+224|HERO|Can't remember what, though. ^Whatever. Back to searching...▼|ただ、何が起きたのかは思い出せない。^探索を続けよう。▼
+474|HERO|There's a crate underneath the coffin.▼|棺の台座になっている木箱だ。▼
+278|HERO|I don't remember what... Anyway, this box is open.▼|何が起きたのかは思い出せないが、この箱は解錠された。▼
+568|HERO|What's inside...▼|そして、中から出てきたものは・・▼
+464|淳平|There are some numbered boxes, and cards with pictures of all of us...▼|番号の振られた箱、そして参加者の写真がプリントされたカード・・。▼
+231|紫|Does that mean we need to collect the cards we don't have?▼|これってもしかして、私たち全員分のカードを集めろってことでしょうか。▼
+308|HERO|In order to open the crates, I'm going to need all 9 cards.▼|ボックスを開けるには９人全員のカードが必要みたいだ。▼
+329|淳平|It's locked. ^We need the key.▼|開かないな。^鍵が必要か。▼
+208|一宮|All the boxes have numbers on them. ^Do they-oh...?▼|箱には番号が振られているね。^これに関係するような物が・・おや？▼
+191|HERO|Ace bent down and picked up something that had been sitting next to the box.▼|一宮が箱のそばに置かれていた何かを拾い上げる。▼
+343|一宮|Junpei, take a look at this.▼|淳平くん、こいつを見てくれ。▼
+225|淳平|Cards...▼|カード・・だな。▼
+328|淳平|It's locked. ^I guess we need a key to open it, huh?▼|開かないな。^何か鍵が必要なのか？▼
+194|一宮|All of the boxes have numbers on them.▼|箱にはそれぞれ番号が振られているね。▼
+561|一宮|What if we need a different key for each--oh...?▼|この番号ごとに違う鍵が必要になるとしたら・・おや？▼
+326|淳平|It's a picture... ^No, wait...is that a card?▼|それは写真・・^じゃないな、カードか？▼
+185|HERO|A number of locked boxes. ^Each one has a number on it.▼|鍵のかかった箱。^それぞれに１から９までの番号が振られている。▼
+457|HERO|There are a bunch of barrels surrounding the 9 boxes.▼|９つの箱を囲むように樽が並べられている。▼
+230|一宮|Did you find something, Junpei?▼|淳平くん、何か見つけたのかい？▼
+189|一宮|A...head-shot...?▼|顔写真・・？▼
+596|淳平|Yeah...▼|ああ・・。▼
+491|HERO|There's nothing in here.▼|もう中には何も入っていないようだ。▼
+495|HERO|There's something inside this crate.▼|薄暗い木箱の中にカードが置いてある。▼
+332|HERO|It's the lid for the crate.▼|木箱のふただ。▼
+490|HERO|There's no card in this box.▼|もう箱の中にカードはない。▼
+470|HERO|There's a card in this box.▼|箱の中にカードが入っている。▼
+188|HERO|A small box with a lid on it.▼|ふたの付いた小さな箱だ。▼
+501|淳平|These stairs... They go up 3 stories...▼|この階段・・３階建てになってるんだな。▼
+558|サンタ|What are you waiting for Junpei? ^Whatever. I'm going.▼|何ボーッとしてんだよ、淳平。^先に行ってるぞ。▼
+475|HERO|There's a door between the two flights of stairs.▼|階段の途中のところに扉が見える。▼
+320|HERO|It looks like there's some sort of boxy device up at the top of the stairs.▼|階段の一番上には何か箱状の機械があるようだ。▼
+598|淳平|Yes! ^It's opening!▼|よし！！　^開くぞ！！▼
+352|HERO|Let's just put this key in here, and--yes! Sounds like that did it!▼|棺に隠されていた鍵を挿し込むと、小さな開錠音が響いた。▼
+576|紫|Yay! ^Looks like it's open, Jumpy!▼|やったぁー！！　^鍵があいたみたいですよ、淳平くん！！▼
+288|一宮|I see. ^This key should open this door...▼|ふむ。^これでこの扉を開けるな。▼
+260|サンタ|Hey, what're you waiting for?! Let's go!▼|さあ、ぐずぐずしてねえで、さっさと行こう！！▼
+518|サンタ|This is the only door here, 'cept for the one we just came in through.▼|入ってきたところを除けば、ここにしか扉はなさそうだな。▼
+447|淳平|Then this is the exit.▼|ここが出口ってことか・・。▼
+372|サンタ|No shit, Sherlock.▼|だと思う。▼
+228|サンタ|Course it's locked... ▼|例によって例のごとく、ガッチリとロックがかかってるが。▼
+311|淳平|Is it an electronic lock?▼|電子ロックか？▼
+374|サンタ|No, just a keyhole, right under the doorknob.▼|いや、ハンドルの下のところに小さな鍵穴が付いてる。▼
+424|淳平|So to open this door, we've gotta find the key that fits that keyhole.▼|じゃあこの扉を開くには、そこに合う鍵を見つける必要があるってことだな。▼
+597|サンタ|Yeah.▼|そうなるな。▼
+511|HERO|This door has to be the exit. ^There's a small keyhole under the doorknob.▼|出口と思しき扉。^ハンドルの下のところに小さな鍵穴が付いている。▼
+445|HERO|The scaffolding that supports the staircase.▼|階段の骨組みだ。▼
+182|HERO|A handrail that surrounds the platform with the control panel on it.▼|手すりが狭いスペースを囲っている。▼
+477|HERO|There's a metal panel over the outside of the window.▼|窓だ。^外側に鉄板が打ち付けられている。▼
+277|HERO|I don't need to use that thing anymore.▼|もうこの装置に触る必要はなさそうだ。▼
+330|HERO|It's some sort of boxy device.▼|箱型の装置がずっしりと鎮座している。▼
+354|HERO|Looks like some sort of control panel... ^Nothing happens when I press the buttons, though.▼|何かの操作盤らしきもの。^どのボタンを押しても反応がない。▼
+304|HERO|If we want to get any electricity through here, we might need to do something with the distribution board on the bottom of the device.▼|ここに電力を供給するには、下の配電盤をいじる必要がありそうだ。▼
+442|淳平|The monitor's off.▼|モニターが消えてるな。▼
+337|サンタ|I've got a green switch here, and a red one, and some kind of lever...▼|緑のスイッチ、赤いスイッチ、操作レバーらしきもの・・。▼
+376|サンタ|None of them seem to do anything, though.▼|どれをいじっても反応はなしだ。▼
+365|淳平|Maybe the power's off?▼|電源が入ってないのか？▼
+584|サンタ|Yeah, maybe.▼|かもしれねえな。▼
+488|サンタ|There's a single green light on the bottom, though...▼|だが、下のところには、緑色のランプが１個だけ点いてる。▼
+432|淳平|That means...▼|ってことは・・。▼
+427|HERO|Some kind of control panel. ^Looks like it's not powered right now.▼|何かの操作盤らしきもの。^電力が供給されていないようだ。▼
+465|HERO|There is a green light on the bottom, though...▼|だが下のところには、緑色のランプが・・。▼
+458|HERO|There are a bunch of crates lined up in the back.▼|木箱が手前から奥に向かって一直線に並んでいる。▼
+303|HERO|If we go across those, we might be able to reach the coffin.▼|あの上を渡れば、棺のところまで行けそうだ。▼
+452|HERO|There are 4 crates, lined up at equal intervals.▼|４つの木箱が等間隔に並んでいる。▼
+322|HERO|Its work finished, the machine is silent.▼|作業を終えた重機は定位置に戻り沈黙している。▼
+273|HERO|I can see the machine. ^The spinning light on top of its head looks kinda cute.▼|黄色い重機が見える。^頭に付いた回転灯が愛らしい。▼
+496|HERO|There's something that looks like a coffin sitting on top of the pile of crates.▼|積み重ねられた木箱の上に棺のようなものがある。▼
+461|HERO|There are a whole bunch of identical crates in a pile here.▼|木箱の上に同じ木箱が積み重ねられている。▼
+184|HERO|A heavy-looking metal box.▼|重そうな鉄の箱だ。▼
+195|HERO|All of the numbered lights are lit.▼|番号のついたランプは全て点灯している。▼
+463|HERO|There are several lights here, with numbers from (1) to (9). ^Only the light with a (9) on it is lit.▼|（１）から（９）までの番号が振られたランプだ。^（９）だけが点灯している。▼
+401|HERO|Probably don't really need to mess with that.▼|ここはもう触らなくていいだろう。▼
+454|淳平|There are 6 holes here... ^And it looks like the pins I just found would be a perfect fit for them.▼|穴が６つあいてるな・・。^さっき手に入れたピンを挿し込めそうだが・・。▼
+444|サンタ|The ones you found in the 9 boxes, right? ^Well, why don't you try it?▼|あの９つのボックスに入ってたやつだな。^試してみたらどうだ？▼
+204|HERO|All right, let's see what happens...▼|言われるがままにピンを突き刺す。▼
+290|HERO|I think (2), (4), and (6) should go here on the top part... And (3), (5), and (7) on the bottom part.▼|上段に（２）（４）（６）番、下段に（３）（５）（７）番のピンを挿入し、抜いてみた。▼
+551|淳平|Well... Some of them lit up...▼|ランプが・・点いた・・。▼
+578|サンタ|Yeah, (3) and (6). ^I wonder if there's some kinda rule that determines which lights go on...▼|（３）と（６）のランプだな。^どういう法則性があるんだろう。▼
+540|淳平|Well, I put the (2), (4), and (6) pins on the top part, and the (3), (5), and (7) pins on the bottom...▼|上段には（２）（４）（６）番のピンを挿し、下段には（３）（５）（７）番のピンを挿したが・・。▼
+263|サンタ|Hm... ^You think... ^You think maybe it's the digital root?▼|ん？　^もしかして・・^数字根か？▼
+437|淳平|The digital root...?▼|数字根・・？▼
+89|サンタ|2 + 4 + 6 = 12. ^The digital root of 12 is (3)... ^Therefore, light (3) turns on.▼|２＋４＋６＝１２^　１２の数字根は（３）・・。^だから（３）のランプが点いた。▼
+91|サンタ|3 + 5 + 7 = 15. ^The digital root of 15 is (6)... ^Therefore, light (6) turns on.▼|３＋５＋７＝１５^　１５の数字根は（６）・・。^だから（６）のランプが点いた。▼
+356|サンタ|Makes sense, right?▼|そういうことじゃねえか？▼
+289|淳平|I see... ▼|なるほど・・。▼
+440|淳平|The lights that match the digital root of the pins inserted on the top and lower parts will light up.▼|上段、下段、それぞれに挿したピンの数字根と同じランプが点灯する・・。▼
+422|淳平|So that's how it works...▼|そういう仕組みになってるってことか。▼
+548|サンタ|Well, there's one other thing I'd like to check.▼|あとは・・気になることといえば・・。▼
+542|HERO|Well, if he wants to try, he's certainly welcome to.▼|言いながら、サンタは６本のピンを手に取った。▼
+425|HERO|So... ^He'd put the (1), (2), and (3) pins on the top, and the (6), (7), and (8) pins on the bottom.▼|（１）（２）（３）のピンを上段に、（６）（７）（８）のピンを下段に挿し込む。▼
+84|HERO|...Oh...▼|すると・・・。▼
+504|淳平|They turned off...▼|ランプが・・消えた・・。▼
+94|サンタ|6 + 7 + 8 = 21. ^The digital root of 21 is (3)... ^Therefore light (3) turns off.▼|６＋７＋８＝２１^　２１の数字根は（３）・・。^だから（３）のランプが消えた。▼
+88|サンタ|1 + 2 + 3 = 6. ^The digital root of 6 is (6)... ^Therefore, light (6) turns off.▼|１＋２＋３＝６^　　６の数字根はそのまま（６）^だから（６）のランプが消えた。▼
+393|淳平|Ooooh... I get it now.▼|そっか、そういうことか。▼
+298|淳平|If the digital root for the pins you insert is the same as the number on the lights that are lit...▼|挿したピンの数字根が、点灯中のランプの番号と同じになったら、▼
+85|淳平|...Those lights turn off.▼|そのランプは消えちまうんだな。▼
+583|サンタ|Yeah, looks like that's the trick.▼|ああ、どうもそういうことらしい・・。▼
+205|サンタ|All right, now we know how it works. ^You wanna give it a try?▼|さあ、法則性はわかったんだ。^さっそくやってみようぜ？▼
+535|淳平|Wait... You mean you know what we're supposed to do with these lights?▼|やってみるって・・最終的にはどうすりゃいいんだ？▼
+545|サンタ|Well, no, but I figure we could try and see if we can turn them all on, you know?▼|わかんねえけど、ランプを全部点灯させりゃあいいんじゃねえか？▼
+282|サンタ|I figure something's gotta happen if we can manage that...▼|そうすりゃあ、何か変化が現れるだろう。▼
+529|淳平|Turn on the lights, huh...▼|ランプを全部点灯させる、か・・。▼
+385|HERO|Okay Junpei, let's make sure we know how this works, all right?▼|やり方を確認しておこう。▼
+396|HERO|Pick one of the 6 holes. ^Then pick one of the pins in your hand, and insert it into the hole.▼|６つある穴のいずれかを選択。^そして手元のピンを選ぶ。▼
+351|HERO|Keep it up until all 6 of the holes are filled.▼|すると穴にピンが挿さるので、これを繰り返して６ヶ所の穴をすべて埋める。▼
+392|HERO|Once all the holes are filled, the lights with the numbers that correspond to the digital roots of the pins in the upper and lower parts will turn on.▼|穴が埋まると、上段、下段・・▼
+268|HERO|However, if a digital root corresponds to a light that is already on, that light will be turned off.▼|それぞれの穴に挿したピンの数字根と、同じ番号の振られたランプが点灯する。▼
+438|HERO|The goal is to turn all the lights on.▼|ただし、そのランプが点灯中の場合は、それは逆に消えてしまう。▼
+198|淳平|All right, let's do it!▼|よし、やってみよう！！▼
+210|HERO|All the lights are on, and the shutter's opened up...▼|ランプがすべて点灯すると、真横のシャッターが素早く開いた。▼
+258|淳平|Hey, does that mean...▼|おいおい、これって・・。▼
+589|サンタ|Yeah, we gotta do it again.▼|もう一問解けってことだな。▼
+357|淳平|Man, and I thought I was doin' so well...▼|チッ、ぬか喜びさせやがって・・。▼
+547|サンタ|Well, there're 6 holes here.▼|穴が６つあいてるな。▼
+502|サンタ|They look like jacks for a headphone cable...▼|なんだかヘッドホンの端子を挿し込むピンジャックみたいに見えるが・・。▼
+339|淳平|Jacks, huh...▼|ピンジャック、か・・。▼
+446|淳平|Then maybe if we put something in them...▼|ってことは、ここに何かピンみたいなものを挿し込めば・・。▼
+586|サンタ|Yeah, something might happen.▼|ああ、何か変化が現れるかもな。▼
+453|HERO|There are 6 holes here. It looks like I could probably insert some kind of pin in them.▼|ピン状のものを挿し込むと思しき６つの穴。▼
+302|HERO|If we do that, then maybe something might happen.▼|それを挿せば、何か変化が現れるかもしれない。▼
+209|HERO|All the lights are lit. There's nothing for me to do here now.▼|装置が点灯しているし、もうここですべきことはないだろう。▼
+388|淳平|Okay, so we've got 9 holes...▼|今度は穴が９つか・・。▼
+213|淳平|And there's an ⑳f1.F⑳f0. up above them.▼|ピンを挿す穴の上に『Ｆ』って書いてあるが・・。▼
+275|サンタ|I don't know what the ⑳f1.F⑳f0. means, but I do know one thing...▼|『Ｆ』が何を指してるのかはわからねえが、ひとつだけわかったことがある。▼
+525|サンタ|This time, there're 9 holes. ^So we need to insert 9 pins.▼|今度は穴が９つ。^全部のピンをぶっ挿せってことだ。▼
+359|淳平|Man, that's boring.▼|チッ、そんなことかよ・・。▼
+550|サンタ|Well, why don't you just try it, all right?▼|まあ、とにかくやってみろよ。▼
+603|サンタ|You think maybe this ⑳f1.F⑳f0. means (15)...?▼|この『Ｆ』って文字・・もしかしたら（１５）って意味なんじゃねえか？▼
+76|淳平|(15)...?▼|（１５）・・？▼
+577|サンタ|Yeah, (15) in base-10 is ⑳f1.F⑳f0. in hex, right?▼|だから・・。▼
+607|淳平|You're right! Yeah, that's gotta be it!▼|なるほど、そういうことか・・！▼
+202|淳平|All right, let's give this one more shot!▼|よし、もう一度やってみよう！！▼
+413|HERO|Seems like the letter ⑳f1.F⑳f0. up there means (15).▼|上に記された『Ｆ』の文字は、どうやら（１５）を意味しているらしい。▼
+199|淳平|All right, let's give it one more shot!▼|よし、もう一度だ！！▼
+309|HERO|In other words, every line of 3 pins...▼|要するに、縦、横、斜め・・▼
+83|HERO|...Needs to add up to (15).▼|直線上に並んだ３つのピンの合計を（１５）にすればいいってことだろう。▼
+469|HERO|There we go! All pins inserted, all lights lit!▼|ピンを残らず挿し込むと、すべてのランプが点灯した。▼
+537|淳平|We did it. ^The power's on now.▼|やった。^これで電源が入ったぞ。▼
+319|サンタ|It looks like there's electricity going to the monitor on top now.▼|上部のモニターにも電力が供給されてるな。▼
+203|サンタ|All right, let's see if we can activate the device on the top.▼|次はこの上の装置を起動させようぜ。▼
+348|サンタ|Junpei... ^Do you know the sum of (10 + 5)?▼|なあ、淳平。^（１０＋５）って分かるか？▼
+581|淳平|Yeah, it's (15). Do you really think I'm that much of an idiot?▼|（１５）だろ、バカにすんなよ。▼
+206|サンタ|All right, so what are the sums of (1 + 9), (2 + 8), (3 + 7), and (4 + 6)?▼|じゃあ（１＋９）（２＋８）（３＋７）（４＋６）はそれぞれいくつだ？▼
+505|淳平|They're all (10).▼|全部（１０）だ。▼
+420|サンタ|So if you put the (5) in the middle, what's the sum going to be for each of those?▼|じゃあ中央に（５）を置いた場合、両隣はあわせていくつになればいい？▼
+543|淳平|Well, if they're (10) right now...▼|（１０）だな・・。▼
+580|サンタ|Yeah, I think you've got it. ^I'll just let you figure the rest out.▼|これだけ教えりゃもうわかるだろ。^じゃあ、あとは任せたぞ。▼
+361|淳平|Man, this is tough...▼|うーん、難しいなぁ・・。▼
+387|HERO|Okay, Santa said ⑳f1.put the (5) in the middle⑳f0....▼|サンタは『中央に（５）を置いてみろ』みたいなことを言ってたが・・。▼
+521|淳平|This looks like it's covering something.▼|なんかカバーがしてある感じだな。▼
+317|サンタ|It looks like some kind of little shutter. ^Maybe it'll open if we do...something.▼|小型のシャッターか。^何かすりゃあ開くのかもな。▼
+566|淳平|What's gonna come out of it if it does open?▼|開いたら、何が出てくるんだ・・？▼
+582|サンタ|Yeah, like I'd know that...▼|知らねえよ、そんなもん・・。▼
+325|HERO|It's a little shutter that looks like it's a cover for something.▼|小型のシャッターのようなカバーがしてある。▼
+285|HERO|I have a feeling it'll open up.▼|これまでの経験から、どうも開きそうな気配を感じる。▼
+538|HERO|We don't need to mess with this thing anymore.▼|もうこの装置に用はない。▼
+519|HERO|This is the reset button. ^It allows me to start over again.▼|こいつはリセットボタンだ。^命令の入力を最初からやり直すことができる。▼
+390|HERO|Once I want to activate the program, I just pull the lever...▼|その命令を入力するには、操作レバーを・・。▼
+520|HERO|This is the return button. It allows me to quit command.▼|こいつは命令の入力を中断するためのボタンだな。▼
+441|HERO|The monitor shows a top-down view of the area where we can move the machine.▼|モニターには機械を動かせる範囲の上面図が映し出されている。▼
+391|HERO|Once I want to send my orders to the Pushmaster 5000, I just pull the lever...▼|押し出しくんの移動経路を入力するには、操作レバーを・・。▼

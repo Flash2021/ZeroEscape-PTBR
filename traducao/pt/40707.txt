@@ -1,0 +1,382 @@
+506|A saída já está destrancada.▼
+320|Não preciso mais procurar pistas.▼
+305|Hm? ^Será que...▼
+601|Se eu enrolar o papel higiênico nesta vassoura...▼
+497|Um balde com água quente. ^Não preciso mais dele.▼
+381|Está cheio de água quente. ^Cuidado pra não derramar, hein?▼
+344|É, é pesado...▼
+442|Tá bom. ^Deixa que eu levo.▼
+350|Se a gente despejar esta água quente, talvez aquela sujeira saia...▼
+271|Aquela... sujeira...?▼
+498|Um balde com água quente.▼
+394|A June falou alguma coisa sobre "a sujeira sair"...▼
+517|O cartão-chave vermelho. ^Não devo precisar mais dele.▼
+376|Um cartão vermelho, hein? ^Deve ser um cartão-chave.▼
+273|Não tinha algum leitor de cartão por aqui...?▼
+518|O cartão-chave vermelho.▼
+385|O cartão-chave azul. ^Este aqui não serve pra mais nada.▼
+417|Murmurei isso e, quando ia jogar o cartão fora...!▼
+580|E-Espere um pouco, Junpei-kun!!▼
+570|Esse cartão-chave tem o símbolo de [Mercúrio]!!▼
+354|Se você jogar isso fora, a gente não vai conseguir usar aquele elevador...!!▼
+238|A-Ah... ^É... ^É verdade...▼
+508|O cartão-chave com o símbolo de Mercúrio.▼
+337|Parece que vai ser útil mais tarde. É melhor guardar.▼
+386|É o cartão-chave azul, não é?▼
+571|Este símbolo é... hã... o de [Mercúrio], né?▼
+543|Aquele elevador do lado de fora da enfermaria grande...▼
+338|Acho que o leitor de cartão dele também tinha este símbolo...▼
+484|Tinha, sim.▼
+329|Então este cartão-chave não é pra usar nesta sala?▼
+579|Hmm... Será que não?▼
+622|Ele pode servir aqui ⑳f2.e⑳f0. também no elevador, não pode?▼
+485|É o cartão-chave azul, não é?▼
+322|Acho que, por enquanto, não precisamos nos preocupar com o símbolo de Mercúrio.▼
+491|O cartão-chave azul.▼
+226|Uma chave de fenda. ^Pelo jeito, não vou mais precisar dela...▼
+396|Junpei, depois me empresta essa chave de fenda?▼
+578|Hm...? ^Pra quê...?▼
+437|Nada, não. Coisa minha.▼
+159|???▼
+522|A chave de fenda.▼
+277|Não entendi muito bem, mas depois eu entrego pro Seven.▼
+377|É uma chave de fenda, não é?▼
+585|Com ela, acho que dá pra tirar parafusos.▼
+584|Não tinha alguma coisa presa com parafusos por aqui?▼
+521|Uma chave de fenda. ^Parece que dá pra tirar algum parafuso com ela.▼
+496|Um balde. ^Não devo precisar mais dele.▼
+379|É um balde de lata.▼
+297|Falando nisso, Junpei-kun...▼
+272|No primário, você vivia de castigo, em pé no corredor, segurando um balde, lembra?▼
+295|Isso lá é hora de lembrar dessas coisas? ^Francamente...▼
+340|Eu já falei, é um balde de lata!▼
+621|Será que não dá pra pegar a água quente do chuveiro com ele?▼
+235|Um balde de lata. ^Acho que dá pra encher com a água quente do chuveiro...▼
+221|Uma vassoura de cabo comprido. ^Pelo jeito, não vou mais precisar dela...▼
+395|Junpei, depois me empresta essa vassoura?▼
+222|Uma vassoura de cabo comprido.▼
+307|Hm? ^Uma vassoura? ^O que você vai fazer com isso?▼
+625|Olhando bem de perto...▼
+620|O cabo tem umas "ranhuras em espiral", ó.▼
+223|Uma vassoura. ^No cabo, dá pra ver de leve umas "ranhuras em espiral"...▼
+569|A vassoura com o papel higiênico enrolado.▼
+323|Pelo jeito, não vou mais precisar dela...▼
+438|Opa, enrolou o papel higiênico nela?▼
+404|As marcas vermelhas se encaixaram direitinho.▼
+370|Tá escrito "634+"!▼
+369|No papel higiênico enrolado, está escrito "634+".▼
+383|É luminol. ^Pelo jeito, não serve pra mais nada.▼
+606|Que troço é esse? Um borrifador?▼
+563|Tem alguma coisa escrita no rótulo.▼
+656|L, U, M, I, N... O resto tá apagado, não dá pra ler.▼
+398|Deixa eu ver isso aí.▼
+296|O Seven arrancou o tal borrifador da mão do Santa.▼
+439|Ora, mas isto é ⑳f1.luminol⑳f0..▼
+624|Aquele negócio que a perícia usa nas séries policiais, sabe?▼
+435|Ah, aquilo que reage com sangue e brilha azulado, né?▼
+281|Mesmo que tenham limpado o sangue, a luz mostra onde ele tava.▼
+384|É luminol. ^Parece que ele brilha e mostra onde tinha sangue.▼
+526|O termômetro. ^Acho que não preciso mais dele.▼
+440|Ah, você tirou o termômetro da parede.▼
+372|Na temperatura máxima, está escrito "OPEN"...▼
+343|O que será que isso quer dizer...?▼
+414|Será que alguma coisa abre quando chega na temperatura máxima?▼
+527|O termômetro. ^Na temperatura máxima, está escrito "OPEN".▼
+525|A tampa do termômetro está aberta.▼
+315|Hm? ^A tampa do termômetro tá aberta. ^O que você fez?▼
+590|Coloquei na água quente do chuveiro.▼
+254|Aí o ponteiro passou do máximo e... ploc, abriu.▼
+300|Ei, parece que tem um papelzinho dentro do termômetro, não tem?▼
+557|Tem um papelzinho dentro do termômetro.▼
+512|O papelzinho que estava no termômetro. ^Está escrito "957+".▼
+649|"957+", é...?▼
+479|Não quer dizer que tem que somar alguma coisa a 957?▼
+588|Isso qualquer um percebe. ^O problema é [o que] somar.▼
+513|O papelzinho que estava no termômetro. ^Está escrito "957+". ▼
+575|Papel higiênico. ^Pelo jeito, não vou mais precisar dele.▼
+388|É papel higiênico. ^Tem umas marcas vermelhas nele.▼
+627|Será que não é a cifra da cítala?▼
+459|Cifra da cítala? ^Que diabo é isso?▼
+631|Você enrola uma tira de papel num bastão e escreve a mensagem por cima.▼
+536|Aí, quando desenrola, ninguém mais sabe o que tava escrito, certo?▼
+481|É esse tipo de cifra.▼
+535|Pra decifrar, precisa de um bastão da mesma grossura.▼
+456|Um bastão... da mesma grossura?▼
+617|É. ^Se enrolar nele, talvez dê pra ler.▼
+352|Se a gente enrolar este papel higiênico...▼
+415|...em alguma coisa parecida com um bastão, aposto que...▼
+528|É papel higiênico.▼
+468|O Seven disse pra enrolar em alguma coisa parecida com um bastão...▼
+503|A divisória. ^Do outro lado dela...▼
+423|Melhor parar. ^Não quero pensar nisso.▼
+502|A divisória. ^Não quero nem lembrar do que tem do outro lado.▼
+245|Girei o registro.▼
+118|Mas não saiu uma gota sequer do chuveiro.▼
+358|Será que o cano está entupido...?▼
+274|Parece que este chuveiro não funciona.▼
+603|Ei, Junpei, endoidou, foi?▼
+483|A saída não é por aí, não.▼
+336|Já falei que a saída não é por aí, caramba!▼
+487|É a porta por onde a gente entrou.▼
+328|Não tá trancada, mas não adianta sair por ela.▼
+250|No fim do corredor, só tem a porta numerada, que é de mão única.▼
+586|Não tem como voltar atrás.▼
+552|Não adianta sair por aqui.▼
+511|No fim do corredor, só tem a porta numerada, bem fechada.▼
+266|Há pedaços de carne rosada espalhados pelo chão.▼
+333|Juntei as mãos em silêncio.▼
+470|Snake... Por que isto foi acontecer...?▼
+269|Não aguentei e desviei o olhar.▼
+471|O corpo do Snake está caído no chão.▼
+317|Toda vez que olho, sinto um aperto insuportável no peito.▼
+486|O corpo do Snake, despedaçado de um jeito horrível...▼
+434|Quando penso na Clover, que ficou sozinha, meu coração se parte.▼
+539|Há ⑳f2.pedaços⑳f0. de carne espalhados por toda parte. ^Não quero mais ver isso...▼
+399|São letras escritas com sangue.▼
+504|É a divisória entre os vasos sanitários.▼
+229|É uma prateleira.▼
+227|É uma prateleira. ^Não tem nada em cima.▼
+572|Uma lâmpada ilumina a cabine. ▼
+577|Ah, esses três banheiros aí eu já olhei, tá?▼
+429|Não tinha nada de mais.▼
+268|Já falei que esses três banheiros eu olhei!▼
+607|Não tinha nada que prestasse. ^...Você não confia em mim, não?▼
+392|Eu-já-fa-lei que esses banheiros eu olhei, caramba!▼
+505|São as portas dos banheiros.▼
+457|O Santa já examinou estes três banheiros... ^Disse que não tinha nada de estranho.▼
+419|Acho que não preciso examinar estes banheiros. ^Vou confiar no Santa.▼
+565|A água está transbordando do ralo onde estava o cartão-chave.▼
+553|Não tenho mais nada pra fazer aqui, mas nem por isso vou tomar um banho tranquilo.▼
+411|Com este chuveiro, acho que dá pra encher o balde de água quente.▼
+299|Ei, Seven, pode abrir o registro do chuveiro?▼
+389|Eu fico segurando o balde embaixo.▼
+240|Tá, pode deixar.▼
+618|É isso... ^Se eu jogar a água quente do chuveiro neste termômetro, aí...▼
+248|Coloquei o termômetro bem embaixo do chuveiro e girei o registro.▼
+632|O ponteiro do termômetro foi rapidamente pra direita...▼
+117|...até chegar à área onde estava escrito "OPEN".▼
+306|Hm? ^A tampa do termômetro abriu.▼
+608|Dentro, havia um papelzinho. ^Peguei pra ver.▼
+255|É o chuveiro que solta água fervendo.▼
+452|É o chuveiro que solta água fervendo. ^Sinto que ainda pode servir pra alguma coisa...▼
+564|Da ponta do chuveiro, caem uns pingos d'água.▼
+402|Encostei a mão, e...▼
+469|Ai, tá quente!!▼
+453|Os pingos estavam absurdamente quentes.▼
+410|Em vez de água fria, parece que sai água fervendo.▼
+596|Já sei que deste chuveiro sai água fervendo.▼
+412|Mas, por enquanto, é melhor não abrir o registro.▼
+256|A água fervendo do chuveiro. ^Será que dá pra usar em alguma coisa...?▼
+275|Não devo precisar mais mexer no registro.▼
+373|Está escrito "OPEN".▼
+514|A senha tem 4 dígitos, hein...?▼
+330|Parece que a senha tem 4 dígitos.▼
+224|É um leitor de cartão.▼
+259|As duas luzes, a vermelha e a azul, estão acesas.▼
+321|Não preciso passar mais nenhum cartão-chave.▼
+499|O leitor de cartão. ^Já passei os cartões-chave que precisava.▼
+294|Conseguimos, Junpei-kun! ^As duas luzes acenderam!▼
+432|Agora é só digitar a senha...▼
+258|As duas luzes estão acesas. ^Agora falta digitar a senha.▼
+436|Opa, a luz azul acendeu.▼
+495|A luz azul está acesa. ^Agora só falta acender a vermelha...▼
+310|Ué?▼
+493|A luz azul estava acesa agora há pouco, mas... apagou...▼
+253|Em compensação, a luz vermelha acendeu...▼
+331|Pelo jeito, tem que passar primeiro o cartão vermelho e depois o azul.▼
+247|O cartão vermelho já foi. ^Agora...▼
+520|Ah, a luz vermelha acendeu, Junpei-kun!▼
+547|Tem uma fenda estreita pra passar cartões.▼
+375|É um leitor de cartão. ^É nessa fenda que se passa o cartão.▼
+595|Se passar os cartões-chave aqui, provavelmente...▼
+628|...os dois "LOCK" ali de cima destravam?▼
+451|Deve ser.▼
+347|Se eu passar os cartões-chave aqui...▼
+371|Está escrito "OK".▼
+249|Vermelha e azul. As duas luzes tão acesas.▼
+458|E tá escrito "OK"... Agora deve ser só digitar a senha.▼
+532|Tanto em cima quanto embaixo, está escrito "OK".▼
+242|Agora é só digitar a senha, e...▼
+519|A luz vermelha está acesa. ^E apareceu "OK".▼
+366|É uma luz vermelha. ^Parece que tá apagada.▼
+612|E está escrito "LOCK".▼
+629|Será que não tem que destravar esse tal de "LOCK" primeiro?▼
+475|A luz vermelha continua apagada.▼
+594|Os dois tão com "OK". ^E as duas luzes tão acesas.▼
+420|Agora é a senha.▼
+492|A luz azul apagou. ^E voltou a aparecer "LOCK".▼
+332|Pelo jeito, tem uma ordem certa pra passar os cartões-chave.▼
+494|A luz azul está acesa. ^E apareceu "OK".▼
+655|"LOCK", é...?▼
+545|Do lado, tem uma luz azul, mas tá apagada.▼
+611|A luz azul continua apagada.▼
+510|Já está destravado.▼
+257|As duas luzes acenderam... Agora deve dar pra digitar os números.▼
+609|Este "E" e este "C"...▼
+651|"E" deve ser "Enter"... e "C", "Clear", de apagar.▼
+472|Então digita a senha de 4 dígitos e aperta "E".▼
+353|Se errar, aperta "C". Deve ser isso.▼
+426|Aperto as teclas, mas não acontece nada.▼
+327|Pelo jeito, preciso acender as duas luzes, a vermelha e a azul.▼
+427|Não adianta. Aperto qualquer botão e não acontece nada.▼
+593|Bom, energia parece que tem...▼
+390|O que me intriga são esses "LOCK" aí em cima...▼
+339|Acho que tem que fazer alguma coisa antes, senão não dá pra digitar a senha.▼
+413|Vai ver, tem que destravar esses dois "LOCK" primeiro.▼
+425|Aperto os botões, mas não acontece nada.▼
+335|Primeiro, preciso destravar os dois "LOCK", o vermelho e o azul.▼
+319|Não preciso mais olhar aí dentro.▼
+541|Pode ter alguma coisa dentro da caixa d'água.▼
+401|Vou tirar a tampa...▼
+230|É uma prateleira estreita.▼
+473|É um cano. ^Está ligado à caixa d'água do vaso.▼
+554|Não tem nada dentro do vaso.▼
+348|Se tivesse, ia ser nojento.▼
+428|É um vaso sanitário. ^Não tem nada de estranho.▼
+523|A caixa d'água onde boiava o cartão vermelho. ^Não tem mais nada nela.▼
+301|Ei, tem um negócio boiando aqui.▼
+357|É um... cartão?▼
+549|Tem um cartão vermelho boiando na caixa d'água.▼
+509|É a tampa do vaso.▼
+551|Já usei toda a água quente. ^Não dá mais pra dar descarga.▼
+244|Muito bem, vou dar a descarga.▼
+598|A água quente desceu com força da caixa d'água pro vaso.▼
+546|Tem uma alavanca do lado da caixa d'água.▼
+119|Tentei puxar, mas...▼
+430|Não dá. ^A água não desce.▼
+450|Deve ser porque a caixa tá vazia, né?▼
+516|Vai ver, o cano que enche a caixa está entupido.▼
+591|Por que você não pega água em algum lugar e despeja direto aí?▼
+421|Puxo a alavanca, mas a água não desce. Deve ser porque a caixa está vazia.▼
+380|É a caixa d'água do vaso.▼
+391|O pessoal do C.O. adora esconder ferro e bagulho aí dentro.▼
+311|Hm? ^Ferro e bagulho eu até entendo, mas o que é "C.O."?▼
+445|Crime organizado.▼
+602|Isso é gíria de polícia?▼
+316|Hã?▼
+576|A-Ah, é... Deve ser.▼
+314|A expressão do Seven se fechou de repente.▼
+482|Bom, isso não interessa agora...▼
+400|Vamos dar uma olhada aí dentro.▼
+592|Dizendo isso, o Santa ergueu a tampa da caixa d'água.▼
+558|É papel higiênico, com uma pequena prateleira em cima.▼
+251|É a caixa d'água vazia do vaso.▼
+507|Já usei toda a água quente da caixa.▼
+406|Mas parece que ainda tem alguma coisa aí dentro.▼
+524|A caixa d'água está cheia de água fervendo.▼
+241|Agora é só puxar a alavanca. Deve estar em algum lugar da caixa d'água.▼
+246|Certo, é só despejar a água quente nesta caixa, e...▼
+407|Parece que encheu. ^Agora deve dar pra dar descarga, não?▼
+555|Junpei, acha a alavanca aí na caixa d'água e dá a descarga.▼
+630|Tem uma alavanca em algum lugar?▼
+463|Procura na caixa d'água que você acha.▼
+531|É a caixa d'água do vaso. ^Está vazia...▼
+120|E, claro, sem água na caixa, não tem como dar descarga.▼
+530|É a caixa d'água do vaso. ^Está vazia...▼
+529|A caixa tá vazia. ^Não tá vindo água do cano.▼
+302|Ei, parece que tem alguma coisa aí dentro, não tem?▼
+559|Tem alguma coisa dentro da caixa d'água.▼
+501|A sujeira que saiu ficou no fundo do vaso.▼
+560|Tem uma coisa parecida com piche grudada dentro do vaso.▼
+346|Se eu despejar a água quente do balde na caixa, acho que sai.▼
+600|O que será isso...?▼
+364|Parece piche...▼
+382|Tá bem grudado. Passando um pano, não sai, não.▼
+324|E só com água comum também não deve sair.▼
+599|Então... e com água quente?▼
+309|Água quente...?▼
+351|Com água fervendo, será que não sai?▼
+308|Talvez saia com água fervendo.▼
+363|Dentro do vaso, está escrito "185=".▼
+478|A água quente levou a sujeira, e o vaso ficou limpo.▼
+561|Tem alguma coisa escrita aí.▼
+562|Tem alguma coisa escrita dentro do vaso.▼
+556|Tem uma mancha estranha no vaso.▼
+318|Não tenho mais nada a tratar com isto.▼
+480|Aquela coisa parecida com piche saiu.▼
+403|Apareceram uns números, viu?▼
+648|"185="...???▼
+604|O que será isso?▼
+623|Só com isso, não dá pra saber.▼
+368|Dentro do vaso, está escrito "185=".▼
+589|Bom, fiz o que estava escrito naquela parede...▼
+341|Será que alguma coisa mudou em algum lugar...?▼
+365|Parece que estas alavancas controlam o fluxo da água.▼
+587|Só que não pode passar água pelo cano da ponta direita...▼
+349|Se passar, parece que a água transborda pelo ralo.▼
+540|Tem 6 alavancas pra ajustar os registros.▼
+362|Parece que cada alavanca tem 3 posições: ⑳f1.esquerda (L)⑳f0., ⑳f1.centro⑳f0. e ⑳f1.direita (R)⑳f0..▼
+243|São 6 alavancas. ^Cada uma tem 3 posições: ⑳f1.esquerda (L)⑳f0., ⑳f1.centro⑳f0. e ⑳f1.direita (R)⑳f0..▼
+474|São canos. ^Por que será que só o da ponta direita tem um formato diferente?▼
+548|Tem um bilhete preso a um dos canos com um arame fino.▼
+647|[Atenção: uso dos registros de escoamento]▼
+657|"Não deixe passar água por este cano."▼
+650|"A água pode transbordar pelo ralo."▼
+515|Este cano da ponta direita deve estar ligado ao ralo desta sala.▼
+355|Então, se a água passar com força por aqui, ela transborda pelo ralo.▼
+443|No bilhete, está escrito: "A água pode transbordar pelo ralo".▼
+303|Ei, o ralo tá uma loucura! ^O que foi que você fez?!▼
+334|Só mexi um pouco nos registros. ^Mas, olha...▼
+393|Junpei-kun, o cartão está boiando!▼
+405|Parece que a água que transbordou do ralo trouxe o cartão pra cima.▼
+489|O cartão azul está boiando.▼
+313|Opa! ^Tem um negócio preso na grade.▼
+345|É um cartão? ^É, sim, um cartão azul.▼
+263|Mas, fundo desse jeito, não dá pra alcançar.▼
+298|Ei, Junpei, esse cartão não é parecido com aquele vermelho?▼
+615|É, parece mesmo. ^Aquele que estava na caixa d'água do vaso, né?▼
+616|Isso. ^Aquele cartão vermelho tava boiando, não tava?▼
+613|É... E daí?▼
+597|E daí que este azul também deve boiar na água, não?▼
+285|Boiar na água, é...?▼
+490|É um cartão azul. ^Talvez ele boie na água.▼
+361|Parece algum tipo de cartão.▼
+342|Será que não tem um jeito de pegar?▼
+276|Não dá. ^A mão não alcança. ^Está bem lá no fundo.▼
+367|Parece algum cartão, mas não consigo alcançar por pouco.▼
+542|A água deve ter descido com força pelo cano da ponta direita.▼
+567|A água está transbordando do ralo.▼
+566|A água está transbordando do ralo. ^Não tem mais nada.▼
+387|É um ralo.▼
+312|Ué? ^Parece que tem alguma coisa lá no fundo...▼
+225|É um ralo... ^Tem um cartão azul lá no fundo.▼
+500|É um ralo... ^Em cima da grade, tem um cartão...▼
+233|Um cano grosso sai do chão.▼
+325|Tenho a sensação de que aconteceu alguma coisa aqui...▼
+264|Só não lembro o quê. ^Vou continuar a busca.▼
+231|Uma pilha de rolos de papel higiênico de reserva.▼
+234|Um cano grosso desce do teto.▼
+228|É uma prateleira. ^Em cima dela, tem papel higiênico e uma caixa de madeira.▼
+236|É uma caixa de madeira. ^Não tem mais nada de útil dentro.▼
+237|É uma caixa de madeira. ^Tem alguma coisa dentro.▼
+378|Um termômetro, hein...?▼
+262|Dá pra tirar?▼
+424|Não dá. ^Está preso com ⑳f1.parafusos⑳f0..▼
+232|É um termômetro. ^Está preso na parede com ⑳f1.parafusos⑳f0..▼
+533|É a parede onde estava o termômetro. ^Não tem mais nada.▼
+550|Tem um termômetro pendurado na parede.▼
+582|Hm? ^Vai borrifar o luminol aqui?▼
+614|É. Este produto não combina nada com um lugar destes.▼
+260|Então o melhor é usar onde pareça fazer sentido, né?▼
+326|Entendi.▼
+568|Então essas letras de sangue eram as posições das alavancas dos registros...▼
+488|As letras de sangue eram a dica pro mecanismo dos registros de escoamento.▼
+397|Heh, bem como você imaginou, hein, Junpei?▼
+544|Depois do "LLR", apareceram mais letras, viu?▼
+374|Está escrito "LLR... LRL".▼
+653|"LLRLRL".▼
+605|O que será que isso quer dizer...?▼
+652|"LLRLRL", é...?▼
+441|Já borrifei o luminol na parede. ^Agora...▼
+409|O luminol brilha e mostra onde tinha sangue.▼
+433|Claro que, com muita luz, não dá pra ver esse brilho...▼
+573|Parecem letras escritas com sangue.▼
+654|"LLR"... Será que é uma mensagem que o Snake deixou antes de morrer?▼
+422|Não, aí já é impossível.▼
+626|Naquele estado, ele não ia conseguir deixar mensagem nenhuma.▼
+538|Então, isto é...▼
+534|Pelo jeito que o sangue secou, é bem antigo.▼
+610|Uma coisa é certa: do Snake, esse sangue não é.▼
+537|Quer dizer que já estava escrito aqui faz tempo?▼
+619|Acho que sim.▼
+252|São letras antigas, escritas com sangue. ^Está escrito "LLR".▼

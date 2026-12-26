@@ -1,0 +1,320 @@
+2||There is a menu bar along the bottom of the screen with several useful buttons.|スクリーン（タッチスクリーン）下部の
+3||From left to right, they are as follows...|【MENUバー】を開くと
+5||[Archive]|ボタンは左から順に次のように並んでいます。
+6||Pressing this button will, shockingly, take you to the Archive.|
+7||The archive is where information you collect is kept.|【ARCH：アーカイブボタン】
+8||This includes game instructions, hints you've uncovered, and who-knows-what else.|今見ている『アーカイブ画面』を開くことができます。
+11||Pressing this button will, if all goes well, take you to your Notes. Once there, feel free to use the touchscreen and buttons to write down whatever you want. It'll stay until you erase it.|『メモ画面』を開くことができます。
+14||This button will take you to the Flowchart if you press it!|
+18||You want to play the game, of course, but sometimes life happens: Perhaps a spectral horse floats through your wall and demands your servitude. Perhaps a rival martial artist challenges you to a duel. If you find yourself interrupted, simply press the Save button and resume your game later.|ゲームをプレイ中に中断したくなったときは、
+37||*Touch anything on the screen that you want to get a better look at.|・スクリーン内の調べたい箇所をタッチします。
+38||*If you're not a touchy-feely person, you can also use the left stick to move the cursor and the X button to select.|・またはカーソルを『左スティック』で操作し、
+40||What happens when I touch something?|
+41||One of these things:|■調べることが可能な物体にタッチすると
+42||*Some things are suspicious enough for you to zoom in on them.|以下のような反応があります。
+43||*Other things will just provide you with hints.|・怪しそうなものに近づく＝『ZOOM状態』に移行する。
+44||*Certain objects are picked up and added to Item or File sections.|・調べたものからヒントを見つける。
+47||*Hold down on the screen and slide your finger left or right.|・スクリーンを『素早く左右にはじく（フリックする）』か
+48||*Or just press the L or R buttons.|または『Ｌボタン・Ｒボタン』を押します。
+50||*If something's important, the camera will zoom in automatically.|・重要な物体にタッチすると
+54||*Touch the screen and flick downward, or press the green triangle you see on that screen.|・スクリーンを『素早く下向きにはじく』か、
+55||*Pressing the circle button, L, or R buttons will also return you to the normal view.|スクリーン下部の『水色の三角形』にタッチします。
+56||*Whew.|・また『×ボタン・Ｌボタン・Ｒボタン』を押しても
+62||*Just press the Item icon in the top left corner of the screen, or press the triangle button.|・スクリーン左上にある『アイテムアイコン』を
+67||*Whatever item you're holding will be shown in the circle.|アイテム画面や、『右スティック左／右』などで
+68||*Use the Item Screen or right stick to change the item.|アイテムを持ち替えることができます。
+71||*Make sure you've got that item selected (it'll show up in the Item icon).|・そのアイテムを『選択状態＝手に持っている状態』にして
+72||Then just touch the area you want to use it on.|目的の場所にタッチしてください。
+74||Well, how do I _select_ an item?|■アイテム画面：アイテムを選択状態にするには……？
+75||*Head to the Item screen, and scroll through your items until you see the one you want.|・アイテムを最前面に配置すると、そのアイテムが
+76||*If you don't want to select an item, scroll until the screen is empty.|自動的に『選択状態＝手に持っている状態』となります。
+78||Item Screen: How do I scroll through items?|
+79||*The on-screen buttons, as well as the left button and right button, will scroll through your items.|■アイテム画面：アイテムを最前面に配置するには……？
+82||*Just touch the Examine button in the lower left corner of the screen, or tap the center of the screen.|・画面左下にある『調べるボタン』をタッチするか、
+83||*Or you can press the X button.|または画面中央の領域を軽くタップしてください。
+85||Item Screen: You said I could combine items...|■アイテム画面：アイテムを組み合わせるには……？
+86||*Yes, you can!|・まずアイテムを最前面に来るように配置し、
+87||*First, use the techniques we've already discussed to select one of the items you want to combine.|次に画面下部の『組み合せ』ボタンをタッチします。
+88||*Once you've done that, touch the Combine button (or the triangle button).|（または『△ボタン』を押します）
+90||*Then scroll through the rest of your items until you find the second half of your combination, and press Combine (or triangle button) again.|・続けて、組み合わせたいアイテムを『＋』記号の右側に
+91||*If the two items you've selected can be combined, they'll disappear and a new item will show up!|来るよう配置してから『組み合せ』ボタンをタッチ。
+98||*On the menu bar, you'll see a button that says "Arch." This is your Archive. Tap it, and then tap the green "File" tab.|・『MENUバー』『ARCH』内にある
+102||*No problem! Just touch the Difficulty button on right end of the menu bar, and change the difficulty to "Easy."|『難易度切り替えボタン』をタッチして
+112||*If you're having trouble with one of them, just touch the Back button, located on the bottom right. This will end the minigame and return you to the room you're in.|・どうしてもそのミニゲームが解けないときは、
+113||*Keep trying the minigame to get hints. They'll get more detailed the more you try (and fail).|ミニゲーム画面右下の『BACK』ボタンをタッチして
+130||*Just touch the screen! That's it! Touch it anywhere!|・スクリーンのどこかをタッチすると、
+131||*If you'd prefer a button-based approach, hit the X button.|物語を読み進めることができます。
+134||*Just touch the option that you want.|■選択肢を選ぶには……？
+135||*...Or use the directional buttons to select an answer and confirm it by pressing the X button.|・スクリーン内に表示された選択肢をタッチすることで、
+138||*If you're in Auto (or Skip) mode, tap the Auto Fast-Forward button on the right side of the menu bar until it changes to "Stop," and you'll be able to advance the story at your own pace.|・AUTO（またはSKIP）の状態で、
+139||*You can accomplish the same thing by pressing the square button.|『MENUバー』右端の『自動送りボタン』をタッチすると
+142||*If you're in Stop mode, then touch the Auto Fast-Forward button on the the right side of the menu bar until it changes to "Auto," and the story will begin to advance automatically.|・ボタン操作の場合は『□ボタン』を押します。
+143||*You can accomplish the same thing by pressing the square button.|■物語を自動で進行させるには……？
+149||*If you are in Auto mode, just press the Auto Fast-Forward button on the right side of the menu bar until it changes to "Skip." The game will begin fast-forwarding through text you've already read.|・そんなときは『SKIP』が有効です。
+150||*You can also accomplish this by pressing the square button.|・AUTOの状態で、
+151||§Note:§ You can only skip through text that you have already read.|『MENUバー』右端の『自動送りボタン』をタッチすると
+152||Buttons|共通のボタン操作
+153||Button actions common to both Escape and Novel sections:|■脱出パート・ノベルパート共通のボタン操作
+155||Select/Fast-forward\t: X button|決定／メッセージ送り：○ボタン
+156||Cancel/Return\t\t: Circle button|キャンセル／戻る：×ボタン
+158||Archive\t\t: Right button|アーカイブ画面：方向キー右
+159||Notes\t\t: Left button|メモ画面：方向キー左
+160||Flowchart\t: Down button|フローチャート画面：方向キー下
+161||Save\t\t: START button|セーブ画面：STARTボタン
+162||History\t\t: Up button|バックログ画面：方向キー上
+163||Escape Buttons|脱出パートのボタン操作
+164||Button actions for the Escape sections:|■脱出パートのボタン操作
+165||Examine/Fast-Forward\t: X button|調べる／メッセージ送り：○ボタン
+166||Move cursor\t\t\t: Left stick|カーソル移動＋加速：左スティック＋□ボタン
+167||Move cursor quickly\t\t: Hold down square button and left stick|カメラ移動：Ｌボタン・Ｒボタン
+168||Move camera\t\t\t: L and R buttons|ＺＯＯＭ状態から戻る：×ボタン
+169||Un-zoom\t\t\t\t: Circle button|アイテム画面：△ボタン
+170||Item screen\t\t\t\t: Triangle button|アイテム切り替え：右スティック左／右
+171||Item switch\t\t\t\t: Right stick|
+173||Button actions for the Item screen:|アイテム組み合わせ／実行：△ボタン
+174||Select items/Combine\t: Triangle button|アイテム選択：方向キー左／右
+175||Item select\t\t\t\t: Left/right directional buttons|アイテムモデルを回転：左スティック
+176||Rotate item in 3D\t\t: Left stick|-
+177||Novel Buttons|ノベルパートのボタン操作
+178||Button actions for the Novel sections:|■ノベルパートのボタン操作
+179||Fast-forward/Select option\t\t\t\t: X button|メッセージ送り／選択肢決定：○ボタン
+180||Move cursor\t\t\t\t\t\t\t: Directional buttons|選択肢のカーソル移動：方向キー
+181||Switch to automatic progression (Auto)\t: Square button¶\t\t\t\t\t\t\t\t\t\t  (During Stop mode)|自動送りに切替：□ボタン（STOP時）
+182||Switch to fast-forward (Skip)\t\t\t: Square button¶\t\t\t\t\t\t\t\t\t\t  (During Auto mode)|早送りに切替：□ボタン（AUTO時）
+183||Switch to manual progression (Stop)\t: Square button¶\t\t\t\t\t\t\t\t\t\t  (During Skip mode)|手動送りに切替：□ボタン（SKIP時）
+184||Other Buttons|その他の操作
+185||*Button actions for Archive screen:|■アーカイブ画面のボタン操作
+186||Switch section\t\t\t: L and R buttons|ジャンルの切替：Ｌボタン・Ｒボタン
+187||Select Archive\t\t\t: Up/down directional buttons|アーカイブ選択：方向キー上／下
+188||Switch page\t\t\t: Left/right directional buttons|ページ切替：方向キー左／右
+189||Display selected\t\t: X button|選択したアーカイブを表示：○ボタン
+190||Display Notes screen\t: Square button|メモ画面を表示：□ボタン
+191||*Button actions for Notes screen:|■メモ画面のボタン操作
+192||Write/Erase\t\t\t\t: X button|ペンで書く／消しゴムで消す：○ボタンを押し続ける
+193||Move pen\t\t\t\t: Left stick|ペンカーソルを移動：左スティック
+194||Switch between ¶Write and Erase modes\t: Square button|ペン／消しゴムの切替：□ボタン
+195||Erase all notes\t\t\t: Triangle button|メモ内容の全削除：△ボタン
+196||*Button actions for History screen:|■バックログ画面のボタン操作
+197||Scroll up/Scroll down\t: Up/down directional buttons|上スクロール／下スクロール：方向キー上／下
+201||Safe: Elevator|金庫のパス：エレベータ
+202||Safe: Lounge|金庫のパス：ラウンジ
+203||Safe: Infirmary|金庫のパス：医務室
+204||Safe: Quarters|金庫のパス：キャビン
+205||Safe: GAULEM Bay|金庫のパス：ゴーレム
+206||Safe: Rec Room|金庫のパス：娯楽室
+207||Safe: Pantry|金庫のパス：食料庫
+208||Safe: PEC|金庫のパス：減圧室
+209||Safe: Laboratory|金庫のパス：バイオラボ
+210||Safe: Treatment Center|金庫のパス：治療室
+211||Safe: B. Garden|金庫のパス：ビオトープ
+212||Safe: Archives|金庫のパス：資料室
+213||Safe: Control Room|金庫のパス：制御室
+214||Safe: Security|金庫のパス：モニター
+215||Safe: Director's Office|金庫のパス：所長室
+216||Safe: Q|金庫のパス：Ｑの部屋
+218||This is where you play the AB game. It appears to be an elevator car.|ＡＢゲームを行なう部屋のこと。エレベータの箱、いわゆるケージの部分を利用して作られた。
+220||There are six AB rooms in the warehouse on floor A. From the left, they're referred to as 1st, 2nd, 3rd, etc.|ＡＢルームはＡ階の倉庫内に６つあり、物語によっては左から順に【第１ＡＢルーム・第２ＡＢルーム・第３ＡＢルーム……】と呼ばれることもある。
+221||The interior of each room is identical to the others, with a voting device on the wall and a hatch in the ceiling.|各部屋の構造はまったく同じ。奥の壁際に投票装置があり、天井にはハッチがついている。
+222||AB Gate|ＡＢゲート
+223||This refers to the door of the AB Room. Most elevator doors open horizontally, but this one opens and closes vertically.|ＡＢルームの扉のこと。一般的なエレベータの扉に戸袋はついていないが、このエレベータは特殊な建造物から調達してきたためそれがついている。
+225||Most elevators also include a safety feature that prevents the door from closing if anything obstructs it. These doors have no such safety feature.|逆に一般的なエレベータの扉には『閉まりかけたときに障害物が挟まると、ばゆゆーんと震動する賢い装置』が備えつけられているが、このエレベータにはそれがない。
+226||Bracelet: 1|バングル：１
+227||Each participant has a bracelet attached to their left wrist. If a participant breaks the rules, or fails to fulfill certain conditions, then a set of four needles in the bracelet will inject them with two chemicals, in succession.|主人公たちの左手首にはめられた腕輪のこと。中には注射器が仕込まれていて、ルール違反を犯すか、またはある特定の条件を満たすと、内部に装填された２種類の薬剤が順番に投与される仕組みになっている。
+229||There are only two situations which will cause the bracelet to come off:|これがはずれるのは次の２つの場合のみ。
+230||1. The person wearing it completes the game and escapes.|１．はめている人間がこの建物から脱出したとき。
+231||2. The heart of the person wearing it stops beating.|２．はめている人間の心臓が停止したとき。
+233||Attempting to break the bracelet, or attempting to force it off, will be considered a violation of the rules.|上記以外の方法で、この腕輪を取り除くことはできない。もしも無理矢理はずそうとしたり、破壊を試みようとした場合には、即座にルール違反と見なされる。
+234||AI|ＡＩ
+235||AI is short for "Artificial Insemination," which is a process by which eggs are fertilized without the use of a male organ. It is commonly used in the breeding of dairy cattle and pigs, but has also been—|【Aitsu Ikiteru】の略で、人工知能のこと。古今東西、様々な研究者がその実現に取り組んでいるが、いまだ人間と同程度の思考能力を有する強いAIは誕生していない。
+236||...Oh, I'm being told that in this case "AI" stands for "Artificial Intelligence," which is another thing entirely.|そもそも『知能とはなんなのか』という哲学的な命題もはらんでおり、なにをもって人工知能とするかは意見の分かれるところだ。
+237||Have a nice ◯◯◯: 1|Have a nice ○○○：１
+238||Words Zero III says before he leaves.¶There are a few variations.|ゼロ３世が去り際に残していく言葉。/いくつかバリエーションがあるが、ここでは以下の３つについて、それぞれの意味を記す。
+240||・Have a nice trick!|・Have a nice trick～！
+242||・Have a nice trap!|
+244||・Have a nice traitor!|良き罠を～！
+245||Quantum computer|量子コンピュータ
+246||A device built by Tom Kwan, a Boise, Idaho commuter.¶That's actually a lie. A quantum computer is a highly advanced machine that uses quantum phenomena such as superposition and entanglement to perform calculations. Let's say, for example, that you want to determine the prime factors of 5183. A Van Neumann-style computer (let's call him Paul) would say, "Hmm. Can I divide it by 2? 3? 5?" and just run through numbers like that until it got the answer. Mr. Kwan, on the other hand (the computer, not the imaginary commuter), would just look at 5183 and say "Obviously it's 71 x 73." A traditional computer with _n_ bits can only be in one of 2ˆ_n_ states at once, but a quantum computer with _n_ qubits can be in up to 2ˆ_n_ states _simultaneously_! This means a quantum computer can complete calculations that are currently impossible.¶That's amazing, Mr. Kwan! Are you...seeing anybody?|大田区在住の家事手伝い、昆布田りょう子さんが慣れない秋葉原の街
+247||Floor A graffiti|Ａ階の倉庫の落書き
+248||Someone has written "TWO MILKMEN GO COMEDY" on the wall in the warehouse on floor A. Presumably it refers to a pair of milkmen visiting a comedy club.|Ａ階の倉庫の壁には、真っ赤なペンキでこう書き殴られていた。【TWO MILKMEN GO COMEDY！】――直訳すると【ふたりの牛乳配達人が喜劇に行く】となる。
+250||The sentence construction, however, is obviously wrong...|文法上は『GO COMEDY』という言い方は不自然で
+251||There must be a reason why.|『GO TO THE COMEDY』のようにするのが正しい。
+252||What is the Nonary Game?|ノナリーゲームとは？
+253||It's a deadly game that nine people have been forced to play.|閉じ込められた９人が強制的に参加させられることになったゲームのこと。
+254||The official name is: Nonary Game: Ambidex Edition.|正式名称は【Nonary Game Ambidex Edition：/ノナリーゲーム・アンビデックスエディション】
+256||As part of the Nonary Game, the participants must also play the Ambidex Game, or "AB Game."|このゲーム全体のことを【ノナリーゲーム】といい、/その中で個別に行なわれるゲームのことを/【ＡＢゲーム：アンビデックスゲーム】という。
+257||Nonary Game Rules|ノナリーゲームのルール
+258||*What is the purpose of the Nonary Game?|●【ノナリーゲーム】の目的とは？
+259||To escape by walking through the door marked with a number nine.|【９】の扉を開いて、この建物から脱出すること。
+260||*How do you open the number nine door?|●【９】の扉を開くには？
+261||You have to earn at least 9 BP.|【ＢＰ】を【９】以上にしなければならない。
+262||*How do you earn BP?|●【ＢＰ】を【９】以上にするには？
+263||Go to the AB Room and play the AB Game.|【ＡＢルーム】に入り【ＡＢゲーム】を行なう必要がある。
+264||*How do you enter the AB Room?|●【ＡＢルーム】に入るには？
+265||Next to the AB Gate is a card reader. Just slide the designated card key into it, and the door will open.|【ＡＢゲート】のわきに設置されたカードリーダーに、/専用の【カードキー】を滑らせれば扉が開く。
+266||*Where are these card keys?|●【カードキー】はどこにある？
+267||Behind the CDs.|【ＣＤ】の先にある。
+268||Supplementary Rules|ルールの補足
+269||Hare are a few more rules for you!|【ルールの補足】……なんだウサ。
+271||Once you've opened a door, you can hop through it as much as you like.|一度開いた扉は、内側からでも外側からでも自由に開くことができるんだウサ。
+272||The Chromatic Doors are like that too! Once you open them, even I carrot keep you from going in and out of them!|『ＣＤ＝カラードドア』も同様。一度開きさえすれば、何度でも出入りすることができる。
+273||Any color of bracelet can go through them, and as many people as you like.|またこのときには、人数制限や色の制限も解除されるんだウサ。
+274||But! But but but, you have to escape before you can take advantage of this Free Rein Rule!|ただしＣＤの先にある部屋を抜けた後じゃないと、この【自由開放ルール】は適用されないんだウサ。
+275||Once you've activated a Chromatic Door and gone through it to the puzzle beyond, it warren't let you go back until you've solved the puzzle.|部屋の出口を開ける前に来た道を戻ろうと思っても、扉は一方通行になったままだから注意するように……なんだウサ。
+276||pair/solo|ソロバン・ペアバン
+277||In addition to a number, each bracelet will say either "Solo" or "Pair."|バングルの数字の下には【SOLO】または【PAIR】という文字が表示されている。
+279||Each color will have three bracelets: One solo and two pairs.|
+281||The two people who have the same color "pair" bracelets will share the same fate, and must vote together as one.|
+282||BP|ＢＰ
+283||This refers to "Bracelet Points." The number of BP you have will be displayed on your bracelet.|【バングルポイント】のこと。この数値は、左手首にはめられたバングルに常に表示されている。
+285||If your BP is greater than 9, then you can open the number nine door and escape.|この【ＢＰ】が【９以上】になると【９】の扉を開いて、この建物から脱出することができる。
+287||However, if your BP drops below 0, then the needles built into the bracelet will activate...|逆に【ＢＰ】が【０以下】になってしまうと、バングル内に仕込まれた注射器が作動し……。
+288||Number nine door|【９】の扉
+289||This door is found in the warehouse on floor A. Anyone with 9 or more BP can open the door and escape the Nonary Game, so in a sense this door could be considered the ultimate goal of the participants. Once the number nine door closes after someone with 9 BP has opened it, there's no way to open it again. During his explanation, Zero III said¶"The number nine door carrot stay open more than nine seconds!"¶This is not strictly correct, however: The time period Zero III is referring to is the time when the door is fully open. That means that if one takes into account the time when the door is opening and when it's closing, it is "open" for somewhat more than nine seconds.|Ａ階の倉庫にある大きな扉。【ＢＰ】が【９以上】になった者は、この扉を開いて建物の外へと脱出することができる。ある意味、このゲームのゴールとも言うべき存在。【９】の扉は一度誰かが開放し、閉鎖されたあとは、いかなる手段をもってしても二度と開くことはできない。劇中、ゼロ３世は/『【９】の扉が開いてる時間は９秒間だけなんだウサ』/と一同に告げるが、これは正確に言うと『扉が完全に開き切ってから閉鎖の挙動が開始されるまで』のことで、実際には『扉が開き始めた瞬間から開き切るまでの時間』と『扉が閉まり始めた瞬間から閉まり切るまでの時間』があるため『扉と底面に隙間があいている時間』は、厳密に言うと９秒間よりもはるかに長いことになる。
+290||Total lunar eclipse|皆既月食
+291||At certain times, the Sun, Earth, and Moon align in such a way that the Moon is completely within the Earth's shadow. This causes the Moon to appear reddish-brown in color as light from the Sun passes through Earth's atmosphere and reflects off the Moon's surface. Incidentally, the game refers to a lunar eclipse on New Year's Eve in 2028, which is (or rather, will be) an actual event. It will be visible only in the eastern hemisphere at 16:52 UT.|宇宙空間において【太陽－地球－月】の並びになったとき、満月がすっぽりと地球の影に覆われ暗くなって見える現象。とはいえこのときの月は闇の中に呑み込まれてしまうわけではなく【赤銅色】に染まって見えるのが普通だ。これは地球の大気を通過した太陽光が月面に映えるため。簡単に言うと夕焼けの光が月面に投影される事によって赤く色づいて見えるのだ。ちなみに劇中で示される【2028年大晦日の月食】は、実際の予測に基づいたものである。この月食は欧州から太平洋上で観測することができ、この日本でも見ることができる。ただし日本時間では、この月食の開始は翌年元旦の午前０時10分、終了は午前３時36分、食の最大時、すなわち皆既月食が見られる時刻は午前１時52分となる。
+292||Soporil β|マンドレインβ
+293||One of the drugs used by the Nonary bracelets, and an extremely powerful anaesthetic. It is the first drug injected when a participant breaks one of the rules. This drug also appeared in _Virtue's Last Reward_'s sister title, _9 Hours, 9 Persons, 9 Doors_. It was created by Mr. H, who was the president of Cradle Pharmaceuticals and appeared in _999_. He developed it by extracting and purifying an alkaloid from a variety of mandrake. High usage can lead to some side effects, including severe memory loss. It can also be aerosolized and used as anaesthetic or "knock-out" gas.|バングルの中に仕込まれた薬剤のうちのひとつ――極めて強力な【麻酔薬】である。ルール違反を犯すか、またはある特定の条件を満たすと、バングルの内部に組み込まれた注射器が作動し、まず第１の薬剤として、これを投与する仕組みになっている。なおこの薬は、本作【善人シボウデス】の姉妹作にあたる【９時間９人９の扉】でも登場した。その作品内の登場人物であるクレイドル製薬社長のＨ氏が、ナス科の植物マンドラゴラの亜種から有効成分であるアルカロイドの一種を抽出、精製して作ったもの。副作用として、本薬剤の過剰投与を行なうと、重度の記憶障害を発症することがわかっている。また気化させると【麻酔ガス】として使用することもできる。
+294||Tubocurarine|ハイメトリン
+295||One of the drugs used by the Nonary bracelets, and an extremely powerful muscle relaxant. This is the second drug injected by the bracelets if a rule is broken. The tubocuarine is injected 9 minutes after the Soporil. It causes the respiratory muscles to cease functioning, and the body perishes from lack of oxygen. Tubcurarine is a component in some of the poisons used by indigenous populations in South America, who tip their arrows with poison when hunting. It can be counteracted with a cholinesterase inhibitor, but it's not clear if the Nonary Game facility has any of this antidote available.|バングルの中に仕込まれた薬剤のうちのひとつ――極めて強力な【筋弛緩薬】である。ルール違反を犯すか、またはある特定の条件を満たすと、バングルの内部に組み込まれた注射器が作動し、マンドレインに続く第２の薬剤として、これを投与する仕組みになっている。マンドレインが打たれてからハイメトリンが注射されるまでの時間は【９分間】……。これが注入されると呼吸筋の機能が麻痺し、文字通り息の根を止められることになる。ハイメトリンは、南米の先住民が古くから狩りなどに用いてきた矢毒に含まれる成分である。コリンエステラーゼ阻害薬の一種が解毒剤となるが、この施設内のどこかにそれが存在するかどうかは定かではない。
+296||ADAM|ADAM
+297||Acronym for the Automatic Diagnosis and Analysis Machine. ¶This device uses nuclear magnetic resonance imaging to examine and diagnose anyone put into it.|【Automatic Diagnosis Analysis Machine】の略。/核磁気共鳴現象を利用した生体の自動診断解析装置。
+299||It's similar to the MRI machines you might find in modern-day hospitals, only much smaller and more efficient. An advanced computer built into the device can automatically diagnose most issues and ailments.|要するに病院とかに置いてあるMRIを、おそろしく小型化・高性能化したもので、内部に組み込まれたコンピュータが勝手に診断まで行なってくれるという近未来科学の粋を結集した優れもの。
+301||If the subject of diagnosis is already deceased, the ADAM can perform a virtual autopsy to determine the cause of death.|解析の対象がすでに亡くなっている場合には、死因の特定など、解剖学的な見地からの診断も行なってくれる。
+302||Newspaper excerpt|新聞の切り抜き
+305||The Radical-6 virus continues to spread across the globe like wildfire.|現在、世界中で猛威をふるっている【ラジカル６ウイルス】――その感染拡大が止まらない。
+307||The WHO has confirmed that the death toll is estimated to have passed 100,000 victims.|先頃ＷＨＯ（世界保健機関）は、このウイルスによるものと見られる死亡者の数が、推定で十万人を超えたと発表した。
+309||Immediate quarantine of any infected patients is strongly advised.|ＷＨＯは各国の政府に対し、感染者の隔離を早急に行なうよう対応を求めている。
+310||Pandemic|パンデミック
+311||When an epidemic spreads beyond a certain area, it becomes a pandemic.|感染症の世界的な流行のこと。
+313||Some historical pandemics include cholera, typhoid fever, tuberculosis, the Black Plague, and smallpox.|これまでに世界中で猛威をふるった感染症はいくつもあるが有名なところでは、コレラ、チフス、ペスト、結核、天然痘などが挙げられる。
+315||Certain influenza outbreaks have also reached pandemic, or near-pandemic, levels of infection. In Spain in 1918, an influenza outbreak was said to have caused 40 to 50 million deaths.|またインフルエンザの世界的な流行もパンデミックのひとつと言え、1918年～19年にかけて発生したスペイン風邪では/4000～5000万人の死者が出たと言われている。
+316||Radical-6|ラジカル６
+317||A powerful virus whose wordwide spread is an integral part of this story.|劇中の世界で広まっている凶悪なウイルス。
+319||If you want to know what "Radical" and "6" mean, you'll just have to play the game and find out.|【Radical】とは『急進的な』という意味で、世界中へと急激に拡散していったことからこの名前がつけられたものと思われる。だがもしもそうだとすると後ろについている【６】とは一体なんだろう？実は【Radical】にはもうひとつ、別の意味があるのだが……。この件については物語の中で明かされていくことになるので、ここでは伏せておくことにしよう。
+320||Injection gun|注射銃
+321||A powerful syringe that uses easily-swapable vials.|英語でいうと【INJECTION GUN】――文字通り銃の形をした注射器のこと。
+322||Primary Chromatic Door|ＣＤの第１扉
+323||There are a total of seven varieties of Chromatic Doors in the Nonary Game facility, one for each of the following colors: cyan, magenta, yellow, red, green, blue, and white. The Primary Chromatic Doors will open at a specified time. Participants can see how much time is left until the primary doors open by pressing the buttons on both sides of their bracelets.|【ＣＤ】とは【Colored Door：カラードドア】の略称であり【色のついた扉】のこと。施設内には【水色・紫色・黄色・赤・緑・青・白】の計７種類の【ＣＤ】が存在する。/【ＣＤ】は第１扉と第２扉の２層構造になっていて、第１扉は所定の時刻が訪れると自動的に開放される仕組みになっている。第１扉開放までの残り時間はバングルの左右のボタンを同時に押すことによって文字盤に表示される。
+324||Secondary Chromatic Door|ＣＤの第２扉
+325||Several conditions must be met by the group that enters the primary door in order for the secondary door to open:¶There must be two pair bracelets and one solo bracelet.¶The colors of all three bracelets must together form either the color of the door they are trying to enter, or its complementary color.¶That's kind of hard to remember, though, so let's look at it like this instead:|【ＣＤ】の第２扉を開くには、第１扉と第２扉に挟まれた空間に次の/条件を満たした【同色のペアバン２つ】と【ソロバン１つ】が存在し/ている必要がある。その条件とは『ペアバンの表示色とソロバンの表/示色を合成したものが、扉の色と同じか、またはその補色（反対色）/になっていること』という文言で表現することができるが、これでは/あまりにも難解に過ぎるので、以下の式をもって説明に代えたい。
+327||Red + Blue = Open the magenta secondary door|・赤バングル＋青バングル＝紫色の第２扉を開放できる。
+328||Green + Green = Open the magenta secondary door|・緑バングル＋緑バングル＝紫色の第２扉を開放できる。
+329||Green + Red = Open the yellow secondary door|・緑バングル＋赤バングル＝黄色の第２扉を開放できる。
+330||Blue + Blue = Can open the yellow secondary door|・青バングル＋青バングル＝黄色の第２扉を開放できる。
+331||Blue + Green = Can open the cyan secondary door|・青バングル＋緑バングル＝水色の第２扉を開放できる。
+332||Red + Red = Can open the cyan secondary door|・赤バングル＋赤バングル＝水色の第２扉を開放できる。
+333||EU|エロリティ
+334||Stands for "Erotic Units."|エロさのクオリティのこと。
+335||EU is a system developed to measure a combination of physical, emotional, and situation attractiveness. It ranges from 0 to 20, where 20 might be Marilyn Monroe and 0 might be Gilbert Gottfried. For the curious, Danny Trejo rates 16 EU. Just being "sexy" does not guarantee a high EU rating.|単にエロいだけではエロリティが高いことにはならず、また芸術的な美しさが宿っていたとしても、同様にエロリティが高いことにはならない。
+337||Not to be confused with competing systems of "hotness" or "sexability," the EU system weighs a number of factors, such as practicality, sustainability, emotional investment, and the bias of the observer. Women with a high EU rating have usually mastered the art of the tease.|エロリティの高さは、実用的なエロであるかどうか、持続性の高いエロであるかどうか、エロの中に情緒や趣きが感じられるかどうか、作者の偏執的なエロスが込められているかどうか、によって決まる。
+338||Grandpa videos|すこッチなビデオ
+339||A collection of..._films_ that Tenmyouji has gathered.|少しエッチなビデオのこと。
+340||Their content isn't really explicit per se, but they still aren't really appropriate for someone Quark's age.|すごくエッチなビデオは『すごッチなビデオ』と呼ばれるため、聞き分けが難しい。
+342||It should be noted that the term does not imply the videos contain grandpas, or grandpa-like actors.|ちなみに３度使用可能なビデオは『さんどいッチなビデオ』という。
+343||Sigma's cat problem, part 1|シグマの猫語：１
+344||Sigma has a strange verbal (and possibly psychological) tic which causes him to make cat puns whenever he talks about cats. The cause of this behavior seems to be an experience he had a child. When Sigma was in preschool, there was a deserted house near his school that everyone called the Cat Mansion. He'd always loved cats, so every day he would visit the Cat Mansion and give the cats that lived there some of his lunch. One day, he realized that he could understand what the cats were saying to one another. A magical black cat appeared, and told him that it had given him this gift in exchange for giving food to its fellows. "But," the magical cat said...¶(To be continued...)|シグマには『猫に関する話をすると、どうしても猫語になってしまう』という変わった癖がある。これは彼が幼い頃に経験したとある出来事がキッカケとなっている。彼が通っていた幼稚園の近くには【猫屋敷】と呼ばれる一軒の廃屋があった。もともと猫好きだった彼はその屋敷に毎日のように足を運び、猫たちに自分の昼食の一部を分け与えていた。そんなある日のこと……彼はふと気づいた。「あれ？なんでだろう？ぼくニャンコたちの話してる言葉がわかるようになっちゃった」その能力は、１匹の黒い魔法猫からのプレゼントだった。いつも仲間たちに餌を運んで来てくれることに対するお礼だったのだ。「ただし」黒い魔法猫は言った。/（つづく……）
+345||Sigma's cat problem, part 2|シグマの猫語：２
+346||"You can never tell anyone about your gift," the magical black cat warned. "If you do, you'll be cursed." But young Sigma was so happy about his new-found ability that he slipped and told a girl about it, so the black cat cursed him. His curse was to speak only in cat puns for the rest of his life. Fortunately for him, a magical white cat came along soon afterward, felt the curse was a little too harsh and lessened it, so that he would only talk in cat puns when he talked about cats. And they lived happily ever after.|「このことは決して誰にも言っちゃあいけないよ。もしも誰かに話したら、そのときは呪いがかかることになるからね」しかし猫語がわかるようになったシグマは嬉しくて嬉しくてたまらず、ついうっかりと友達の女の子にそのことを話してしまったのだった。このため約束を破った罰として、彼には呪いがかけられることになった。それは「今後一生、猫の言葉しか話すことができない」という呪いだった。だが「それではあまりにも不憫だ」と言って、白い魔法猫が呪いを解いてくれた。この結果、シグマはふたたび人の言葉が話せるようになったのだが、その後遺症として、猫に関する話をするときだけは、どうしても猫語なまりが出てしまうようになったのである。とっぴんぱらりのぷぅ～。
+347||Phone|電話
+348||A device that converts sound into electrical signals, and¶transmits them over a wire so they can be decoded and¶played back on the other end. It's useful for speaking to¶people who are far away. The invention of the telephone is¶generally credited to Alexander Graham Bell in 1876, but¶there is dispute in some circles as to whether or not this¶is the truth.|音声を電気信号に変換して送信し、それを受け手のほうで音声へと再変換することによって、遠く離れた者同士の会話を可能とする道具。1876年アレクサンダー・グラハム・ベルが発明したとされているが、諸説ある。
+350||In the game, there is a phone in one of the cabins. It can't call outside the facility of course, but what if you try something like 5309 or 6969?|本作ではキャビンに電話が登場。もちろん外部との接続は断たれているが【4649】や【7974】に電話をかけてみると？
+351||Other numbers might do other things, so give it a try.|他にもいくつかつながる番号があるので、いろいろと試してみてほしい。
+352||Golem|GOLEM
+353||The golem is an anthropomorphic creature from Jewish folklore. Golems are made from clay, and will obey any orders given to them by their creators without question, although they tend to take instructions very literally.|中近東のとある宗教に伝わる儀式的な人形のこと。土をこねて作られた自動人形で、それを作った主人の命令には忠実に従うと言われている。ただし運用に際しては厳格な規約がいくつもあり、これを守らないとゴーレムは暴走する。
+354||A golem is created by performing a holy ritual, then kneading the clay into the shape of a person, chanting a spell, and writing the Hebrew word "emet"—"truth"—on the golem's forehead. Erasing the "e" changes the word to "met," which is Hebrew for "death." Doing this deactivates the golem.|ゴーレムは、この宗教の宗教的指導者（兼学者）のような立場の人物が、断食や祈祷などの神聖な儀式を執り行なったあと、土をこねて人形を作り、呪文を唱え【emeth：真理】という文字の書かれた羊皮紙を人形の額に貼りつけることで完成する。この【emeth】の最初の１文字である【e】を消す/と【meth：死んだ】となり、ゴーレムを破壊することがで/きるという。
+355||G-OLM|506
+356||One of the GAULEMs found in the Nonary Game facility. He is discovered lying on the maintenance table in the GAULEM Bay.|施設に存在するゴーレムのうちの一体。ゴーレムルームの整備台の上に横たわっていた。
+358||His product ID is GTM-CM-G-OLM. He asked to be referred to by "the last bit," which is, of course, G-OLM. Much to his surprise, this ends up being pronounced like "golem" anyway.|プロダクトIDは【GLTM-KM506】――。彼が自ら「IDの末尾３桁を使って呼んでほしい」と言ったことから、この呼び方【506】が用いられることになった。とはいえ、音で表現すると「ごぉ・れぇ・む」となるため、機械自体の呼び方とほぼ変わらないことになる。
+360||On a side note, GTM-CM-G-OLM stands for...|ちなみに【GLTM-KM506】とは……
+361||"§G§AULEM §T§ype §M§ale - §C§ockney §M§odel no. G-OLM"|【GauLem Type Male - Kawachi Model no.506】の意。
+362||Chinese room|中国語の部屋
+363||The Chinese Room is a thought experiment developed by American philosopher John Searle to contest some of the ideas about artificial intelligence. The experiment itself is explained in more depth in the game, but the general idea behind it is to pose the question: "Do intelligent responses indicate actual understanding?" Searle contests that a computer could be programmed to respond intelligently in conversation with humans—so much so that it would seem to be human itself—but that it would not necessarily, or perhaps _could_ not, actually understand what it was saying.¶Of course this raises the question: How can we know that human minds are not, in essence, Chinese rooms? Can we really say that we _understand_ the things we say, or are we just simulating understanding?|アメリカの哲学者ジョン・サールがチューリングテストに対する反論として提起した思考実験。詳しい内容については本編に譲るが、要するにこの思考実験の主旨は「一見、知的な受け応えができているように思える機械でも、それはもしかしたら質問に対応する答えをデータベースから引っぱってきているだけかもしれないわけで、だったらそれって本当の意味での『知的』とは言えないんじゃないの？」ってこと。ただ「それを言うなら俺たち人間だって同じじゃね？」という議論も当然成り立つことになる。自分以外の他者がどのようなプロセスで質問に対する受け応えをしているかなど知る由もないし、さらに言うと自分自身の思考活動さえも「中国語の部屋のそれとは絶対に違う」とは言い切れないからだ。
+364||Turing test|チューリングテスト
+365||The Turing test is designed to gauge a computer's ability to exhibit intelligent behavior, first developed by British mathematician Alan Turing. ¶The test has three participants: a human judge, a human subject, and a machine. The judge engages in conversation with the human and the machine, and if the judge cannot determine who is the machine and who is the human, the machine is considered to have passed the Turing test.|英国の数学者アラン・チューリングによって考案された『ある機械が知的であるかどうかを判定するためのテスト』のこと。概要は次のとおり。まず１台のAIと普通の人間を用意する。次に両者との問答（会話）を何度も何度も繰り返す。このときに返って来た答えがいずれも人間っぽくて、どちらがAIなのか判断がつかなかったとしたら『そのAIは十分知的であると言って差し支えない』というのが、このテストのざっくりとしたあらましだ。
+366||When Phi mentions that perhaps she and her companions have been captured to perform a test, she is referring to the Turing test.|なお本編において後にファイが『自分たちが閉じ込められたのはテストのためではないか？』という主旨の発言をすることになるが、このときの『テスト』とは、この【チューリングテスト】のことを指している。
+367||Supplementary AB rules|ルールの補足：ABゲーム編
+368||Hare are some more AB game rules for you!|【ルールの補足～ＡＢゲーム編～】……なんだウサ。
+370||Not voting is not an hoption. If both parties refuse to vote, then _everybunny_ gets penalized!|ＡＢゲームのあるラウンドにおいて、対戦相手となるペアバン・ソロバンの双方が【未投票】のまま締め切り時刻を迎えてしまった場合、その双方には【ペナルティ】が科せられちゃうんだウサ。
+372||In other words, one person out of every color group of three _has_ to vote.|言い換えると、ペアバン・ソロバンの両者のうち【少なくともどちらか一方は、必ず投票を行なわなければならない】ってことになるんだウサ。
+373||GAULEM|GAULEM
+374||An acronym for "General-purpose AUtonomous Labor Electronic Machine."|【General-purpose AUtonomous control type
+375||GAULEMs are robots developed and sold by an American corporation called Hephaestus Systems. Some of the units in this facility, however, have had their software significantly enhanced by Zero Sr. A portion of them have also been given ABT created by Zero Sr. Incidentally, "ABT" is short for Artificial Biological Tissue.|Labor Electronic Machine】の略。
+376||G-OLM's Story: The Point|506の話：要点
+377||The gist of G-OLM's somewhat rambling explanation is that the center of thought doesn't necessarily have to reside in the body. In the case of G-OLM, the "self" clearly resided in the mainframe, and operated the body remotely. Since a self-aware robot could exist this way, he theorized, what would prevent humans from doing the same? If humans are actually being controlled by an outside force, then is there actually any such thing as free will?|要するに506が言いたかったのはこういうことである。『自分の思考中枢は、この体にあるわけではない。それはメインコンピュータの中にあって、そこで下された指示に従ってこの体は動いている。ところで人間の場合はどうだろう？あるいは人間もそれと同じなのではないか？少なくとも「そうではない」と証明することなどできないだろう。また、他者に自我が存在するのかどうかも人間には判断することができない。それどころか自分自身に自我が存在するのかどうかさえ怪しい。「自分は自分の意思に従って自分の体を動かしている」というのはただの幻想・錯覚・思い込みに過ぎず、もしかしたらこの体を実質的に支配しているのは、自分以外の別の何者かなのかもしれない。だとしたら……？』
+378||Floor B graffiti|Ｂ階倉庫の落書き
+379||MEMENTO MORI|【MEMENTO MORI
+380||IF THE NINETH LION ATE THE SUN|IF THE NINETH LION ATE THE SUN.】
+381||It appears to have been written in some sort of weird paint. "Memento mori" is a Latin phrase that translates roughly to "remember death\\mortality."|これはＢ階の倉庫の壁に、赤いペンキで書き殴られていた言葉だ。直訳すると【死を思い出せ。もしも第９の獅子が太陽を食べたら】となる。
+383||"Nineth" clearly refers to "ninth," but seems to have been spelled wrong, likely on purpose. Why?|しかし【NINETH】のつづりは明らかにおかしい。【E】が余計なのだ。このことはなにを意味しているのだろう？
+384||Perhaps it's an anagram like the words on the wall in the floor A warehouse. If it is...what does this one mean?|もしかしてＡ階の倉庫にあった落書きと同じように、この文章も文字を入れ替えると別の意味が浮かび上がってくるようになっているのだろうか？だとすると……。
+385||Hourglass|砂時計
+386||The hourglass displayed in the background is actually a 4-second timer. It doesn't have much practical use, except maybe for really impatient people. If you were at a restaurant waiting for your food to come out, for instance...|背景に表示されている砂時計は【４秒計】である。実際には実用的ではないため【４秒計】なるものは存在しないと思われるが、せっかちな人にはいいかもしれない。たとえば飲食店に入って、注文した料理を待っているとき……。
+387||"Hey, how long are you going to make me wait! I've already flipped this hourglass 100 times!"|「ちょっと、いつまで待たせるつもり！もうこの砂時計、100回もひっくり返したんだからね！」
+388||Technically, 100 times would only be 400 seconds, which is 6 minutes and 40 seconds, but saying "100 times" is much more dramatic, and therefore much more likely to get a desirable response from the waitstaff.|たかだか100回ごときでは400秒＝６分40秒しか経ってい/ないことになるのだが『100回』という言葉の持つインパクトに、とにかく店員は震えおののき、あわてふためき、大急ぎで料理を運んで来ることになるだろう。さあ、今すぐせっかちなあの子に、この【４秒計】をプレゼントするのだ！
+389||Gentlepoints|ジェントル指数
+390||These are a measure of how much of a gentleman you are. Somewhere deep in the United Kingdom is an organization that tracks all gentlemen, determining their calibur based off an ancient and byzantine collection of rules and guidelines. Every year during the spring, a representative of this organization conducts a cursory investigation of each member's behavior (or at least appears to) and then awards gentlepoints based on what they saw. The following formula is used:|どれだけ紳士的であるかを示す指数。英国っぽいところのジェントル協会っぽい組織の会長であるジェーン・トルーマンっぽい名前の人物が独断と偏見で基準を定めている。毎年春ぐらいに協会の人間っぽい人が、抜き打ちっぽい形で会員の素行を調査しているふりをし、各会員のジェントル指数の算定らしきことをしている。なお、その算定の際に使用される式は以下のとおり。
+392||(Old ladies escorted across the street) x (tophats owned) x¶(puzzles solved) x (money given to gentleman-tracking¶organization) = Total gentlepoints|【ジェントル指数】＝（交差点を渡ることができずに立ち往生していたお婆ちゃんをおんぶしてあげた回数）×（シルクハットの保有数）×（協会への寄付金額）
+393||Knife|ナイフ
+394||A small survival knife.|小型のサバイバルナイフ。
+395||It has "Myrmidons" stamped into the flat of the blade.|よく見ると、刃の一部に【CLAY DOLLS】と彫られている/のがわかる。
+397||Blade length: 150 mm¶Base width: 30 mm¶Base thickness: 3 mm|刃渡り＝150mm元幅＝30mm元厚＝3mm
+399||There's blood on it, but whose blood?|刃の全体に血がこびりついているが一体誰のものだろう？
+400||Floor B hallway locks|Ｂ階通路のロック
+401||Several of the hallways on floor B use special locks, indicated on the map by arrows. On the far side of each arrow is a lever. Pulling these levers will unlock the locks. Once this had been done, you can explore the entire area at your leisure.|Ｂ階の通路には特殊な
+402||Principle of causality|因果律
+403||The law of cause and effect: Specifically that a cause must precede every effect. At the quantum level, however, things aren't quite as immutable. The principle of quantum superposition holds that any physical system, such as an electron, exists at least partially in all of its theoretical states, or configurations, but when measured gives a result corresponding to only one of them. A classic example of this is the double-slit experiment, where light appears to behave as both a wave and a particle.¶One of the interesting implications of this is that, in a sense, you are influencing the past: By observing a system, you are defining the cause of an effect you witness, and in a way "altering" the past. Normally I would comment here that the quantum level is where "shit gets real," but given the nature of this phenomenon, it seems like it would be more accurate to say that the quantum level is where shit gets _un_real.|原【因】と結【果】の【律＝法則】のこと。あらゆる結果は原因があって初めて生じるものであり、両者の関係は決して逆転しないという原理。要するに「原因から結果が生まれるのであって、結果から原因が生まれたりはしないのだ！」という万物に普遍の最高原理であり、全宇宙の法則を司る大原則……と、ついこのあいだまで思われていたのだが、実はどうやら「なにもかもがそういうわけではないらしい」ということが、前世紀からの量子論の研究によってわかってきた。量子の世界では、結果を観測することによって、過去に決まっていたはずの原因が変わってしまうのだ。なんとも奇妙な話だが、そういえばこのゲームでも……。
+404||Knox's Ten Commandments|ノックスの十戒
+405||Ronald Knox, a mystery writer from the UK, published the following as his rules for writing a mystery novel:¶¶1. The criminal must be mentioned early on.¶2. All supernatural or preternatural agencies are ruled out.¶3. No more than one secret room or passage.¶4. No hitherto undiscovered poisons may be used, nor any appliance which will need a long scientific explanation.¶5. No one with extra-sensory perception or similar powers can appear.¶6. No accident must ever help the detective, nor must he ever have an unaccountable intuition which proves to be right.¶7. The detective must not commit the crime.¶8. The detective must declare any clues he may discover.¶9.The stupid friend of the detective—the Watson—must conceal nothing from the reader.¶10. Twin brothers, and doubles generally, must not appear unannounced.|英国の推理作家であるロナルド・ノックスが自身の作品内で発表した/推理小説を書く際の規則。※ページの都合上、一部省略して記載する。//１．犯人は物語の当初に登場していなければならない。/２．探偵方法に超自然的な能力を用いてはならない。/３．犯行現場に秘密の抜け穴・通路が２つ以上あってはならない。/４．未発見の毒、難解な説明を要する機械を犯行に用いてはならない。/５．中国人（超能力を使う人物）を登場させてはならない。/６．探偵は偶然や第六感によって事件を解決してはならない。/７．探偵自身が犯人であってはならない。/８．探偵は読者に未提示の手がかりで事件を解決してはならない。/９．ワトスン役は自分の判断の全てを読者に開示しなければならない。/10．双子・１人２役はあらかじめ読者に知らされなければならない。
+406||Wound: 1|創傷：１
+407||●4th intercostal, left|●左胸部第４肋間
+408||Between the 4th and 5th ribs, on the upper left chest.|左胸の肋骨の上から数えて４本目と５本目の間のこと。
+409||●Stab wound|●刺創
+410||A wound caused by a knife or other sharp object.|先端の尖った刃物等で刺された傷のこと。
+411||●Wound margin: Clean, continuous|●創縁＝整
+412||The wound margins are consistent with a stab wound.|傷口のふちが整っているということ。
+413||●Wound angles: 1 sharp, 1 blunt|●創角＝鋭・鈍
+414||This is consistent with a knife wound: Most knives have one sharp cutting edge, and one flat edge, which would produce¶this wound profile.|傷口の両端のうち、片方は鋭く尖っているが、もう片方はそうではないことを表わしている。世の中に存在する刃物の大半は片刃であるため、刺創の多くはこの【創角＝鋭・鈍】の形状になる。いずれにせよ痛そう。
+415||Wound: 2|創傷：２
+416||●Wound cavity|●創洞長
+417||The depth of the wound. Frequently this will match the¶length of the blade used.|傷の深さのこと。たいていの場合、この刺創を作った刃物の【刃渡り】と一致する。
+418||●Wound length|
+419||The length, longways, of the wound left in the epidermis.¶Usually this corresponds to the height of the blade.|●創口長
+420||●Wound width (blunt angle)|表皮に刻まれた傷の長さのこと。たいていの場合、この刺創を作った刃物の【元幅】と一致する。
+421||The width of the blunt angle of the wound. Usually this¶corresponds roughly to the width of the knife blade, allowing¶for elasticity of the skin.|
+422||Coroner|検死医
+423||Not to be confused with a corner, a coroner is a government official who assists law enforcement by investigating the causes of death and dealing with the paperwork and logistics surrounding corpses.|実は日本語には『検死』という言葉は存在しない。当然のごとく『検死医』という職業もない。
+424||It can also be used colloquially to refer to someone who performs these duties, whether or not they are actually employed by the government.|『検視』という言葉なら存在するが、それを行なうのは検察官であり、司法解剖は行なわない。
+425||Autopsy|病理解剖
+426||An autopsy is a post-mortem surgery that examines a body in detail to determine the cause of death and evaluate any diseases or injuries that might be present. It is also _super_-gross.|本来『病理解剖』とは病気で亡くなった人を対象にして行なわれるものであり、作中の老婆のように明らかに病死ではないとわかる遺体に対しては『行政解剖』または『司法解剖』という言葉を使うのが適切である。しかしながら、劇中の登場人物たちは『行政』や『司法』の及ばぬところに監禁されているため、これらの言葉を使用するのは不自然であるような気がしてためらわれた。そこで『病理解剖』という表現を使用するに至ったわけだが、なんだが言い訳をしてるみたいで見苦しいような気がしてきたので、ここはひとつ謎かけでもしてお茶を濁すことにしよう。『解剖』とかけて『言葉の誤用を指摘されたライター』と解く。その心は？『身を切り刻まれるような思いです』……うむ、あんまり上手くない。
+427||Luminol mixture|ルミノール試薬
+428||Luminol is an organic compound with the chemical formula C8H7N3O2. When mixed with a hydroxide salt and hydrogen peroxide, it will glow blue when it comes in contact with blood and certain other substances. This property has made it a useful tool in criminal investigations, where it can reveal blood stains that have been cleaned up.|【ルミノール】とは化学式【C8H7N3O2】で表わされる有機化合物のこと。これと炭酸ナトリウムの水溶液に過酸化水素を加えたものが、科学捜査等で用いられる【ルミノール試薬】だ。この試薬を血痕が残された場所に噴霧すると、化学反応を起こして青白く発光する。
+429||Keep this in mind the next time you're contemplating how to deal with the neighbors listening to death metal at three in the morning.|ちなみに丸の内界隈のキャリアウーマンの中には、結婚という言葉に反応して赤黒く変色する者もいるという。
+430||Bracelet: 2|バングル：２
+431||At first glance K's bracelet seems different from the others—specifically, it appears to be attached to his suit. Although the design _is_ slightly different, it is not a part of his suit: The bracelet is attached directly to his wrist, with the face looking out through a hole in his armor. Just like the other bracelets, it will only come off when he escapes, or when his heart stops beating.|一見、Ｋのバングルは、他の８人のそれとは異なり、ボディスーツと一体化しているように見える。しかし実際にはそうではない。彼のバングルもまた、他の者たちと同じように生身の手首に巻きつけられているのだ。そしてその文字盤の部分だけが、ボディスーツにあいた穴から顔を出しているのである。したがって、仮にボディスーツが脱げたとしても、それと一緒にバングルまではずれてしまうわけではない。Ｋのバングルも他の者たちと同様に、この施設から脱出するか、心臓が停止しない限りはずすことはできないのだ。
+432||Generalized amnesia|全生活史健忘
+433||A memory condition where the sufferer retains knowledge such a language, social common sense, and so on, but memories of their own past and personality disappear. Its cause is usually psychological, but in rare cases it can be caused by serious head trauma.|記憶障害のうちのひとつで、言語や、社会的な常識、学習によって得られた知識、獲得した技能にまつわる記憶などは正常に保たれているのに、自分の過去に関する事柄だけはどうしても思い出すことができない。そういう疾患のこと。主に心因性によるもので、頭部の損傷などによる発症は極めて稀れであると言われている。
+434||K suggested that an extrememly painful breakup might have been the cause of his condition, but generalized amnesia usually requires a much more powerful trigger than breaking up with someone. In fact, a painful breakup often has the _opposite_ effect: You want desperately to forget, but find that to be impossible, which leads to all sorts of other mental disorders. Or so the person sitting behind me says.|Ｋは「よほどひどい失恋でもしたのかな」などと言っていたが、失恋のショックで全生活史健忘になる人はなかなかいないだろう。むしろ忘れたくても忘れられないことから、別の病を患う人のほうが多いのではないか？と後ろの席の人が言っていた。
+435||Cooked food: 1|各種料理：１
+436||●Twice-cooked pork|●ホイコウロウ
+437||A Szechuan dish. It is made by pan frying pork, cabbage, bellpeppers, and green onions with Doubanjiang or Tian mianjiang for flavor.|四川料理のひとつ。豚肉・キャベツ・ピーマン・長ネギ等を炒め、豆板醤や甜麺醤で味付けしたもの。
+438||●Paella|●パエリア
+439||A Spanish dish where one cookes rice, meat, seafood, andvegetables in a shallow pot. Seasoned with saffron.|スペイン料理のひとつ。底の浅い鍋に米・肉・魚介類・野菜等を入れ、サフランを加えて煮込んだもの。
+440||●Nasi Goreng|●ナシゴレン
+441||An Indonesian dish made with pan fried rice seasoned withsambal, kecap manis, and terasi.|インドネシア料理のひとつ。ご飯をサンバル・ケチャップマニス・トラシなどの調味料を加えて炒めたもの。
+442||●Schnitzel|●シュニッツェル
+443||A German dish. It is made by mixing together meat, flour,eggs, and bread crumbs, then frying the mixture in butter or lard.|ドイツ料理のひとつ。よく叩いた肉類に小麦粉・卵・パン粉をまぶしてバターやラードで揚げ焼きしたもの。
+444||Cooked food: 2|各種料理：２
+445||●Yukgaejang|●ユッケジャン
+446||A Korean dish. The process involves stewing beef, vegetables, namul, and powdered chili peppers together very slowly. The resulting meal is very spicy.|韓国料理のひとつ。牛肉・野菜・ナムル等に粉トウガラシを加えてゆっくり茹でたもの。とにかく辛い。
+447||●Borscht|●ボルシチ
+448||A Russian dish. Preparation is very simple: You just stew meat and vegetables together for a long time. The finished meal is garnished with beats and sour cream.|ロシア料理のひとつ。肉・野菜類を長時間煮込み、ビーツを入れて仕上げたもの。サワークリームを加えて食べる。
+449||●Tom kha gai|●トムカーガイ
+450||A Thai dish made by stewing chicken, chili peppers, ginger,and nampula in coconut milk. Very spicy.|タイ料理のひとつ。ココナッツミルクに赤唐辛子・生姜・ナンプラー等を加えて鶏肉を煮たもの。これも辛い。
+451||●Chef's pasta|●シェフの気まぐれパスタ
+452||Whatever the chef feels like making. Sometimes you don't¶know what it is until you take a bite. Sometimes you don't¶even know then.|気まぐれ料理のひとつ。食べるまでなんの味だかわからないが、食べてもなんの味だかわからないときがある。
+453||Have a nice ◯◯◯: 2|Have a nice ○○○：２
+454||Words Zero 3 says before he leaves.¶There are a few variations.|ゼロ３世が去り際に残していく言葉。/いくつかバリエーションがあるが、ここでは以下の３つについて、それぞれの意味を記す。
+456||・Have a nice trauma!|・Have a nice trauma～！
+458||・Have a nice trace!|
+460||・Have a nice trumpet!|良き手がかりを～！
+461||Free the Soul|フリー・ザ・ソウル

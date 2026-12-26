@@ -1,0 +1,330 @@
+506|HERO|The exit's already open.▼|すでに出口のロックは解除されている。▼
+320|HERO|I don't need to look around for clues anymore.▼|手がかりを探す必要はないだろう。▼
+305|淳平|Hm...▼|ん？　^もしかして・・。▼
+601|淳平|What if I wrap the toilet paper around the broom...▼|このホウキにトイレットペーパーを巻きつけると・・。▼
+497|HERO|The bucket's filled with hot water. ^I don't need to do anything else with it.▼|お湯の入ったバケツだ。^もう用はない。▼
+381|淳平|It's filled with water. ^Try not to spill it, okay?▼|お湯が一杯だ。^こぼさないように注意しろよ。▼
+344|紫|I-It's heavy...▼|お、重いです・・。▼
+442|淳平|Okay, okay. ^I'll carry it.▼|わかったよ。^俺が持つよ。▼
+350|紫|If we dump this hot water over it, then we might be able to wash the dirt off...▼|このお湯を流せば、あそこにあった汚れが落ちるかも・・。▼
+271|淳平|Dirt...?▼|あそこにあった・・汚れ・・？▼
+498|HERO|The bucket's filled with hot water.▼|お湯の入ったバケツだ。▼
+394|HERO|June said something about "washing dirt off"...▼|紫は『汚れが落ちるかも』みたいなことを言っていたが・・。▼
+517|HERO|The red key card. ^There's nothing else for me to do with it.▼|赤いカードキーだ。^もうこれは必要ないだろう。▼
+376|セブン|It's a red card. ^Probably a key card.▼|赤いカードだな。^おそらくカードキーだろう。▼
+273|セブン|Do you remember if you saw a card reader anywhere around here?▼|どこかにカードリーダーみたいなもんがなかったか・・？▼
+518|HERO|The red key card.▼|赤いカードキーだ。▼
+385|淳平|It's the blue key card. ^We don't need this anymore.▼|青いカードキーだ。^これはもう要らないな。▼
+417|HERO|Might as well toss it--▼|つぶやいて、カードキーを投げ捨てようとしたそのとき――！▼
+580|紫|W-Wait!▼|ちょ、ちょっと待ってください、淳平くん！！▼
+570|紫|This has the [Mercury] symbol on it!▼|そのカードキーには[水星]のマークが描かれています！！▼
+354|紫|If you throw it away, we wont't be able to use the elevator anymore!▼|それを捨ててしまったら、例のエレベータを動かすことが・・！！▼
+238|淳平|A-Ah... Right. ^That's...true.▼|あ、ああ・・。^そっか・・。^そうだよな・・。▼
+508|HERO|The key card with the Mercury symbol on it.▼|水星のマークが描かれたカードキー。▼
+337|HERO|I think I'll hang onto it. It might be useful later.▼|あとで役に立ちそうだから、これはキープしておくことにしよう。▼
+386|紫|It's the blue key card.▼|青いカードキーですね。▼
+571|淳平|This is...um...the symbol for [Mercury], isn't it?▼|このマークは・・えーと・・[水星]のシンボルマークだったよな？▼
+543|淳平|There was an elevator right outside of the big hospital room...▼|大病室の外にあったエレベータ――▼
+338|淳平|I think that same symbol was on the card reader next to it.▼|あのエレベータのカードリーダーにも、確か同じマークが・・。▼
+484|紫|That's right.▼|ですね。▼
+329|淳平|I guess that means we're not supposed to use this card in this room.▼|ってことは、このカードキーはこの部屋では使わないってことか？▼
+579|紫|Umm... Do you really think so?▼|うーん・・どうなんでしょう？▼
+622|紫|You don't think maybe we need it for this room, ⑳f2.and⑳f0. for the elevator?▼|ここでも使うし、エレベータのほうでも使うのかもしれませんよ？▼
+485|紫|That's the blue key card.▼|青いカードキーですね。▼
+322|紫|I don't really think you need to worry about the Mercury symbol part right now.▼|水星のマークのことは、今は気にしなくてもいいと思います。▼
+491|HERO|The blue key card.▼|青いカードキーだ。▼
+226|HERO|A screwdriver. ^I don't think we really need this anymore...▼|ドライバーだ。^もう使う必要はなさそうだが・・。▼
+396|セブン|Junpei, can I borrow the screwdriver later?▼|淳平、そのドライバー、あとで俺に貸してくれねえか？▼
+578|淳平|Um...? ^Why...?▼|ん・・？　^どうして・・？▼
+437|セブン|Oh, nothing important.▼|いや、ちょっとな。▼
+159|淳平|?▼|？？？▼
+522|HERO|The screwdriver.▼|ドライバーだ。▼
+277|HERO|Dunno why he wants it, but I guess I can give it to Seven when I'm done with it.▼|なんだかよくわからないが、あとでセブンに渡しておこう。▼
+377|紫|It's a screwdriver.▼|ドライバーですね。▼
+585|紫|We can unscrew things with this.▼|これを使えば、何かのネジをはずすことができると思います。▼
+584|紫|Was there something we needed to unscrew somewhere?▼|どこかに、ネジでとめられたものって、なかったでしたっけ？▼
+521|HERO|The screwdriver. ^It can unscrew things. ^Intense.▼|ドライバーだ。^何かのネジをはずすことができそうだ。▼
+496|HERO|The bucket. ^I don't really think I need this anymore.▼|バケツだ。^もう必要ないだろう。▼
+379|紫|It's a tin bucket.▼|ブリキのバケツです。▼
+297|紫|Hey, Jumpy...▼|そういえば淳平くん・・▼
+272|紫|Do you remember back in elementary school when you spilled all of our paint across the whole classroom? They made you clean it up, and all they gave you was a sponge and a bucket like this.▼|小学生の頃、よくバケツ持って立たされてましたよね。▼
+295|淳平|H-Hey, c'mon now... Can't we just leave the past in the past?▼|こんなときに余計なこと思い出すなよな。^まったく。▼
+340|紫|I told you, Jumpy. It's a bucket!▼|だからブリキのバケツですって！▼
+621|紫|You could probably put hot water from the shower in it.▼|それを使えば、シャワーのお湯がくめるんじゃないでしょうか。▼
+235|HERO|A tin bucket. ^June says I could put hot water from the shower in it.▼|ブリキのバケツだ。^シャワーのお湯をためられそうだが・・。▼
+221|HERO|A broom with the long shaft. ^I don't really think we need it anymore...▼|柄の長いホウキだ。^もう使う必要はなさそうだが・・。▼
+395|セブン|Junpei, can I borrow the broom later?▼|淳平、そのホウキ、あとで俺に貸してくれねえか？▼
+222|HERO|A broom with the long shaft.▼|柄の長いホウキだ。▼
+307|サンタ|Hm? ^What're you doing with the broom?▼|ん？　^ホウキじゃねえか。^そんなもん持ってどうしたんだ？▼
+625|サンタ|You know, if you look at it real close...▼|よく見ると・・▼
+620|サンタ|You can see it's got these lines cut in it that kinda spiral up the shaft...▼|柄のところに『螺旋状の切り込み』みたいなのが入ってるな。▼
+223|HERO|A broom. ^It has lines cut in it that spiral up the shaft.▼|ホウキだ。^柄のところに薄っすらと『螺旋状の切り込み』が・・。▼
+569|HERO|This broom is wrapped in toilet paper.▼|トイレットペーパーを巻いたホウキだ。▼
+323|HERO|I don't think we need it anymore.▼|もう使う必要はなさそうだが・・。▼
+438|サンタ|Oh, so you wrapped the toilet paper around the broom, huh?▼|おっ、トイレットペーパーを巻きつけたのか？▼
+404|サンタ|Looks like the symbols line up perfectly.▼|赤い印がぴったり合ってるな。▼
+370|サンタ|It says "634+"!▼|『６３４＋』って書いてあるぞ！▼
+369|HERO|It says "634+" on the toilet paper.▼|巻きつけたトイレットペーパーに『６３４＋』と書いてある。▼
+383|HERO|It's luminol. ^I don't really need it anymore.▼|ルミノール試薬だ。^もう使い道はなさそうだ。▼
+606|サンタ|What the hell is this thing? Some kinda spray bottle?▼|なんだこりゃ、霧吹きか？▼
+563|サンタ|There's somethin' written on it...▼|ラベルに何か書いてあるな。▼
+656|サンタ|"Lumin--...." Can't read anything else, the label's all faded.▼|Ｌ・Ｕ・Ｍ・Ｉ・Ｎ・・そのあとはかすれてて読めないな。▼
+398|セブン|Lemme see that.▼|どれ、貸してみろ。▼
+296|HERO|He just grabbed it from him... That wasn't very nice...▼|セブンはサンタの手元から、霧吹きのようなものを奪い取った。▼
+439|セブン|Oh, this is ⑳f1.luminol⑳f0..▼|なんだ、こいつは『ルミノール試薬』じゃねえか。▼
+624|セブン|You know, forensics guys use it at crime scenes.▼|ほら、刑事モノのドラマなんかで鑑識官が使う・・例のあれだ。▼
+435|サンタ|Oh yeah, that stuff that glows blue when you spray it on blood?▼|ああ、確か、血液の成分に反応して青白く光るんだったよな。▼
+281|サンタ|Even if the blood's been wiped off, it'll still glow.▼|たとえ血が拭われていたとしても、その痕跡を光によって教えてくれる。▼
+384|HERO|It's luminol. ^You can use it to detect blood.▼|ルミノール試薬だ。^血液の痕跡を光によって教えてくれるらしい。▼
+526|HERO|The thermometer. ^Don't really need to mess with that anymore, do I?▼|温度計だ。^もう要らないと思う。▼
+440|紫|Oh, you took the thermometer off.▼|あ、温度計、外したんですね。▼
+372|紫|It says "Open" at the bottom of the gauge...▼|なんか最高温度のところに『ＯＰＥＮ』って書いてありますけど・・▼
+343|紫|I wonder what it means...▼|何なんでしょう、これ・・。▼
+414|淳平|Maybe when it gets that hot, something will open?▼|温度が最高に達したら、何かが開くってことかな？▼
+527|HERO|The thermometer. ^It says "Open" at the bottom of the gauge...▼|温度計だ。^最高温度の部分に『ＯＰＥＮ』と記されている。▼
+525|HERO|The thermometer lid is open.▼|温度計のふたが開いている。▼
+315|サンタ|Huh? ^Why's the thermometer lid open?▼|ん？　^温度計のふたが開いてるじゃねえか。^どうしたんだ？▼
+590|淳平|Well, I put in the hot water from the shower...▼|シャワーの温水に当てたんだよ。▼
+254|淳平|And then when the gauge hit the top, it just...opened.▼|そうしたら、目盛りがＭＡＸを振り切って・・カパッと。▼
+300|サンタ|Hey, it looks like there's a piece of paper in here... ^You see it?▼|温度計の中に・・何か紙切れが入ってるみたいだぜ？▼
+557|HERO|There's some paper inside the thermometer.▼|温度計の中に紙切れが入っている。▼
+512|HERO|The paper from inside the thermometer. ^It says "957+".▼|温度計の中にあった紙切れ。^『９５７＋』と書いてある。▼
+649|セブン|"957+"...▼|『９５７＋』か・・。▼
+479|サンタ|That means you're supposed to add something to 957, doesn't it?▼|『９５７』に、何かを足すってことじゃねえか？▼
+588|セブン|Well yeah, doesn't take a genius to figure that out. ^The problem is...what to add?▼|そのぐらい誰でもわかる。^問題は『何を足すのか』だ。▼
+513|HERO|The paper from the thermometer. ^It says "957+". ▼|温度計の中にあった紙切れ。^『９５７＋』と書いてある。▼
+575|HERO|Toilet paper. ^I don't need this anymore.▼|トイレットペーパーだ。^もう使う必要はなさそうだ。▼
+388|サンタ|It's toilet paper with some kinda red symbols on it.▼|トイレットペーパーだ。^なんか赤い印がついてるな。▼
+627|セブン|You think maybe that's a scytale cipher?▼|もしかして・・スキュタレー暗号じゃねえか？▼
+459|サンタ|Scytale cipher? ^What the hell is that?▼|スキュタレー暗号？　^なんだそりゃ。▼
+631|セブン|You wrap a piece of paper around a stick, and then write several sentences on it, so that the whole paper is filled up.▼|それをスルスルッとほどけば、▼
+536|セブン|Then you unwrap the paper, and you can't tell what the original message was, right?▼|最初になんて書いてあったのかわからなくなるだろ？▼
+481|セブン|That's how it works, more or less.▼|そういう暗号のことだ。▼
+535|セブン|Then to decipher it, you gotta have a stick that's the same diameter as the original one.▼|解読するには、同じ太さの棒が必要になる。▼
+456|淳平|Same diameter as the original one, huh?▼|同じ太さの・・棒？▼
+617|セブン|Yeah. ^Then you just wrap the paper around that stick, and you can read the code.▼|そうだ。^そいつに巻きつければ解読できるかもしれん。▼
+352|セブン|If we wrap the toilet paper around a stick or something...▼|このトイレットペーパーを、▼
+415|セブン|Maybe...▼|何か棒みてえなもんに巻きつけりゃあ、きっと・・。▼
+528|HERO|The toilet paper.▼|トイレットペーパーだ。▼
+468|HERO|Seven said I should wrap it around a stick...▼|セブンは『何か棒みたいな物に巻きつければ・・』と言っていたが・・。▼
+503|HERO|The divider between the stalls. ^On the other side of this wall...▼|仕切り壁だ。^この向こう側には・・・・。▼
+423|HERO|No. ^I don't wanna think about that.▼|やめよう。^あまり考えたくない。▼
+502|HERO|The divider between stalls. ^I really don't want to think about what's over there.▼|仕切り壁だ。^向こう側のことは思い出したくない。▼
+245|HERO|All right, let's see if anything happens when I turn you...▼|バルブをひねってみた。▼
+118|HERO|...Nope, nothing. ^Not even a drop.▼|しかしシャワーヘッドからは１滴たりとも水は出てこない。▼
+358|HERO|Is the pipe clogged?▼|パイプが詰まっているのだろうか・・？▼
+274|HERO|Doesn't look like this shower works.▼|このシャワーは使えないようだ。▼
+603|サンタ|What is this, Junpei? You losin' it?▼|おい、ボケたのか？　^淳平。▼
+483|サンタ|That's not the exit, genius.▼|そっちは出口じゃねえぞ。▼
+336|サンタ|I said that's not the exit!▼|だからそっちは出口じゃねえっつってんだろーが！▼
+487|セブン|That's where we came in.▼|俺たちが入ってきた扉だな。▼
+328|セブン|I guess it's not locked, but there ain't really any point.▼|ロックはされてねえが、出たところで意味がない。▼
+250|セブン|All that's out there is the numbered door.▼|通路の先にあるのは一方通行のナンバリングドアだ。▼
+586|セブン|We can't go back through the numbered door, even if we wanted to.▼|引き返すことはできねえんだよ。▼
+552|HERO|There's no point to leaving.▼|ここから出ても意味がない。▼
+511|HERO|The only thing out there is the numbered door.▼|通路の先にあるのは、固く閉ざされたナンバリングドアだ。▼
+266|HERO|Chunks of pinkish meat are splattered across the floor.▼|桃色の肉片が散乱している。▼
+333|HERO|I hope you're in a better place now...▼|俺は静かに手を合わせた。▼
+470|HERO|Snake... Why did this happen to you...▼|ニルス・・どうしてこんなことに・・。▼
+269|HERO|Damn... I just can't--▼|俺は堪え切れなくなって目を背けた。▼
+471|HERO|Snake's body.▼|ニルスの死体が転がっている。▼
+317|HERO|I can barely stand to look at it...▼|目にするたびに、やりきれない想いが込み上げてくる。▼
+486|HERO|That's what's left of Snake's body...▼|無惨に砕け散ったニルスの体・・。▼
+434|HERO|Oh man, Clover... To lose your brother like this...▼|残された四葉のことを思うと、胸が絞めつけられるようだった。▼
+539|HERO|There are just...⑳f2.chunks⑳f0. of flesh all over the place... ^Shit, I can't look at this anymore.▼|肉の塊が飛び散っている。^もう見たくない・・。▼
+399|HERO|Letters, written in blood.▼|血文字だ。▼
+504|HERO|The dividing wall that separates the toilets.▼|トイレを仕切っている壁だ。▼
+229|HERO|A shelf.▼|棚だ。▼
+227|HERO|A shelf. ^There's nothing on it.▼|棚だ。^上には何もない。▼
+572|HERO|This light bulb provides light for this room. ▼|電球が個室を照らしている。▼
+577|サンタ|Uh, I already checked all 3 toilets, you know...▼|ああ、そこの３つのトイレなら、さっき俺が調べたぜ？▼
+429|サンタ|Nothing unusual there.▼|特に変わったところはなかったな。▼
+268|サンタ|C'mon man, I said I already checked 'em!▼|だから、そこの３つのトイレは俺が調べたって！▼
+607|サンタ|What, you don't trust me?!▼|使えそうなもんは何もなかった。^・・信用してねえのか？▼
+392|サンタ|Jesus Junpei, I said I checked 'em all!▼|だーかーらー、そこのトイレは俺が調べたって言ってんだろーが！▼
+505|HERO|The doors to the toilet stalls.▼|トイレのドアだ。▼
+457|HERO|Santa says he already checked 'em out. Didn't find anything, apparently.▼|ここの３つのトイレはサンタが調査済み・・。^異状はなかったらしい。▼
+419|HERO|Nah, I don't need to check the toilets. ^I'm just gonna trust Santa.▼|このあたりのトイレを調べる必要はなさそうだ。^サンタを信用しよう。▼
+565|HERO|There's water flowing out of the drain where we found the key card.▼|カードキーのあった排水口から水が溢れ出している。▼
+553|HERO|There's nothing else to do, but I don't really feel like taking a shower here.▼|もうすることはないが、のん気にシャワーを浴びようとは思わない。▼
+411|HERO|Maybe I can use the shower here to fill the bucket with hot water...▼|このシャワーを使えば、バケツにお湯をためることができそうだ。▼
+299|淳平|Hey, Seven, could you turn on the shower?▼|なあセブン、シャワーのバルブを開いてくれないか？▼
+389|淳平|I'm gonna put the bucket under the head.▼|俺はシャワーヘッドのそばでバケツを構えてるから。▼
+240|セブン|Ah. Okay, sure thing.▼|ああ、わかった。▼
+618|淳平|Yeah... ^If I can get this hot water on the thermometer, then maybe...▼|そうだ。^この温度計にシャワーのお湯をかければきっと・・。▼
+248|HERO|All right, thermometer, let's get this party started...▼|俺はシャワーヘッドの真下に温度計を添え、バルブをひねった。▼
+632|HERO|Yup, looks like that's doing the trick. ^There goes the gauge...▼|温度計の針はみるみるうちに右へと傾いていき・・▼
+117|HERO|...And now it's at the "Open" mark.▼|やがて『ＯＰＥＮ』と書かれたエリアに達した。▼
+306|淳平|Hm? ^Huh. It opened...▼|ん？　^温度計のふたが開いたぞ。▼
+608|HERO|What's this...? ^Looks like there's a piece of paper in here...▼|中には１枚の紙切れが入っていた。^それを手に取る。▼
+255|HERO|Boiling hot water comes out of this shower. ^There oughta be a warning label or something.▼|熱湯が出るシャワーだ。▼
+452|HERO|Really hot water comes out of this shower. ^I get the feeling it might still be useful for...something else...▼|熱湯が出るシャワーだ。^まだ何かの役に立ちそうな気もするが・・。▼
+564|HERO|There's water coming out of the showerhead.▼|シャワーヘッドの先端からポタポタとしずくが落ちている。▼
+402|HERO|Let's see if--▼|さわってみると・・▼
+469|淳平|Shit! That's hot!▼|熱っ！！▼
+453|HERO|Really hot!▼|しずくは異常なほど熱かった。▼
+410|HERO|Man, that water must be just about boiling...▼|水ではなく、熱湯が出るらしい。▼
+596|HERO|Well, now I know that really, really hot water comes out of that shower.▼|シャワーから熱湯が出るのはわかった。▼
+412|HERO|Maybe I should just leave it alone for now, though...▼|だが今はバルブをひねるのはやめておこう。▼
+256|HERO|Boiling hot water... ^Is there anything I might be able to use that for?▼|シャワーの熱湯。^何かに使えないだろうか・・？▼
+275|HERO|Don't need to mess with that anymore.▼|もうバルブを操作する必要はなさそうだ。▼
+373|HERO|It says "Open".▼|『ＯＰＥＮ』と表示されている。▼
+514|サンタ|The password is 4 digits...▼|暗証番号は４桁か・・。▼
+330|HERO|I guess the password is 4 digits long.▼|暗証番号は４桁のようだ。▼
+224|HERO|A card slot.▼|カードスロットだ。▼
+259|HERO|Both the red and blue lights are on.▼|ランプは赤と青、ともに点灯している。▼
+321|HERO|I don't need to slide any more key cards.▼|もうカードキーを滑らせる必要はない。▼
+499|HERO|The card slot. ^I've already done what I needed to do with the key cards.▼|カードスロットだ。^カードキーでの認証はすでにすませている。▼
+294|紫|Great job, Jumpy! ^Both of the lights are on now!▼|やりましたね、淳平くん！　^２つのランプが点きましたよ！▼
+432|紫|Now you just need to put in the password...▼|あとは暗証番号を入力すれば・・。▼
+258|HERO|Both of the lights are on. ^Now I just need to put in the password...▼|２つのランプが点いている。^次は暗証番号の入力だ。▼
+436|サンタ|Oh, hey, the blue light just came on.▼|おっ、青いランプが点いたな。▼
+495|HERO|The blue light's on. ^Now I've just gotta get the red light to turn on...▼|青いランプが点灯している。^あとは赤いランプを点ければ・・。▼
+310|紫|Huh...?▼|あれ？▼
+493|紫|The blue light was just on, but... It's off now...▼|さっきまで青いランプが点いてたのに・・消えちゃいましたね・・。▼
+253|紫|And the red light's on instead...▼|その代わり、赤いランプは点いてますけど・・。▼
+331|淳平|I guess we have to swipe the red card first, and then the blue card.▼|どうやら赤、青の順で、カードキーを滑らせないといけなかったみたいだな。▼
+247|HERO|All right, the red card is done. ^Next...▼|赤いカードはすでに認証させた。^次は・・。▼
+520|紫|The red light's on, Jumpy!▼|あっ、赤いランプが点きましたよ、淳平くん！▼
+547|HERO|There's a little slot here for swiping a card.▼|カードを滑らせるための細長い溝がある。▼
+375|セブン|It's a card slot. ^C'mon man, you know... For swiping a card.▼|カードスロットだな。^カードを滑らせる溝のことだ。▼
+595|セブン|Well, maybe if you swipe those key cards here...▼|ここにカードキーを通せば、おそらく・・。▼
+628|淳平|You think maybe the two locks would open?▼|上の２つの『ＬＯＣＫ』が解除される？▼
+451|セブン|Probably.▼|たぶんな。▼
+347|HERO|If I swipe these cards here...▼|ここにカードキーを通せば・・。▼
+371|HERO|It says "OK".▼|『ＯＫ』と表示されている。▼
+249|サンタ|All right, you've got the red and blue lights lit.▼|赤と青、ランプは両方とも点いてるな。▼
+458|サンタ|Says "OK"... I'm guessing now you just gotta put in the password.▼|表示も『ＯＫ』になってるし・・あとは暗証番号を入力すれば・・。▼
+532|HERO|The top and bottom displays both say "OK".▼|上段下段ともに『ＯＫ』と表示されている。▼
+242|HERO|All I have to do now is put in the password...▼|あとは暗証番号を入力すれば・・。▼
+519|HERO|The red light is on. ^The display says "OK".▼|赤いランプが灯っている。^表示も『ＯＫ』に。▼
+366|サンタ|It looks like the red light is off.▼|赤いランプだな。^今は消えてるみたいだ。▼
+612|淳平|Yeah, and it still says "LOCK".▼|表示も『ＬＯＣＫ』になってるな。▼
+629|サンタ|You think maybe we gotta disable the "LOCK" first?▼|この『ＬＯＣＫ』ってやつを解除しないといけないんじゃねえか？▼
+475|HERO|Still no love from the red light.▼|赤いランプは沈黙している。▼
+594|サンタ|Well, it says "OK" and both of the lights are on.▼|表示はふたつとも『ＯＫ』だ。^ランプも両方点灯してる。▼
+420|サンタ|Next you just gotta put in the password.▼|次は暗証番号の入力だな。▼
+492|HERO|The blue light turned off, and now it says "LOCK" again.▼|青いランプは消えてしまった。^表示も『ＬＯＣＫ』に戻った。▼
+332|HERO|I guess we need to run the key cards in a particular order...▼|どうやら順番にカードキーを認証させないといけないらしい。▼
+494|HERO|The blue light's on. Now the thing says "OK".▼|青いランプが灯っている。^表示も『ＯＫ』に。▼
+655|サンタ|"LOCK", huh...▼|『ＬＯＣＫ』か・・。▼
+545|サンタ|There's a blue light right next to it, but it's off.▼|隣には青いランプがあるが、光ってねえな。▼
+611|HERO|Wishing doesn't seem to be a very effective way of getting lights to turn on.▼|青いランプは沈黙している。▼
+510|HERO|The lock is disabled.▼|ロックは解除されている。▼
+257|サンタ|Both lights are on. We should be able to enter the password now...▼|ランプは両方とも点いたし・・これで番号を入力できそうだな。▼
+609|淳平|What's with these "E" and "C" keys?▼|この『Ｅ』と『Ｃ』って・・。▼
+651|サンタ|"E" means "Enter", and "C" means "Clear", I think.▼|『Ｅ』は『エンター』・・『Ｃ』は『クリア』だろう。▼
+472|サンタ|So after you put in the password, hit "E".▼|４桁の暗証番号を入力したら『Ｅ』を、▼
+353|サンタ|If you screw it up, hit "C".▼|間違って入力したら『Ｃ』を押せばいいんじゃねえかな。▼
+426|HERO|Nothing happens when I press the buttons.▼|キーを押しても何の反応もない。▼
+327|HERO|I guess I have to get the red and blue lights to turn on first.▼|赤と青、両方のランプを点けなければならないようだ。▼
+427|淳平|Nothing happens when I press these buttons...▼|どのボタンを押してもダメだ。^何の反応もない。▼
+593|サンタ|Well, it looks like the power's on...▼|上のほうにある『ＬＯＣＫ』って表示が気になるな。▼
+390|サンタ|I'm wondering what the deal is with those things that say "LOCK" up there, though...▼|まずは入力ができる状態に持ってく必要があるんじゃねえか？▼
+339|サンタ|I think we have to do something else before it's gonna let us enter a password.▼|もしかしたら、２つある『ＬＯＣＫ』ってやつを▼
+413|サンタ|Maybe we have to disable those 2 things that say "LOCK" first, you know?▼|解除しないといけないのかもな。▼
+425|HERO|Nothing happens when I press any of the buttons.▼|ボタンを押しても反応がない。▼
+335|HERO|I need to disable the "LOCK"s first.▼|まずは赤と青、２つの『ＬＯＣＫ』を解除する必要がありそうだ。▼
+319|HERO|I don't need to check that out.▼|もう中を覗き込んで調べる必要はない。▼
+541|セブン|There might be something in the tank, you know?▼|タンクの中に何か入ってるかもしれねえな。▼
+401|セブン|Let's open that shit up...▼|ふたを外してみるか・・。▼
+230|HERO|A skinny shelf.▼|細長い棚だ。▼
+473|HERO|Some pipes. ^They're connected to the tank on the toilet.▼|パイプだ。^トイレの貯水タンクに繋がっている。▼
+554|サンタ|There's nothing in the toilet.▼|便器の中には何もねえな。▼
+348|セブン|If there was, that would be...gross.▼|何かあったら最悪だろーが。▼
+428|HERO|Nothing unusual about this toilet. ^...Thank God.▼|洋式便器だ。^特に変わったところは見当たらない。▼
+523|HERO|The tank where the red card was. ^Nothing here now...▼|赤いカードが浮かんでいたトイレのタンク。^他にはもう何もない。▼
+301|セブン|Hey, there's something floating in here.▼|おい、なんか浮いてるぞ。▼
+357|セブン|Is that...a card?▼|カード・・か？▼
+549|HERO|There's a red card floating in the tank. Delightful.▼|タンクの中に赤いカードが浮いている。▼
+509|HERO|The lid for the toilet tank.▼|便器のフタだ。▼
+551|HERO|There's no more hot water. I can't flush it anymore.▼|タンクのお湯を使い切ってしまった。^もう何も流れない。▼
+244|淳平|All right, let's flush the hot water.▼|さてと、お湯を流してみよう。▼
+598|HERO|Well, there it goes. Just like a toilet should work.▼|タンクから便器内へと勢いよくお湯が流れ込んでいった。▼
+546|HERO|There's a lever over here on the tank...▼|タンクのわきにレバーが付いている。▼
+119|HERO|...Nothing happens when I pull it, though.▼|それをひねってみたのだが・・▼
+430|淳平|Nothing. ^It doesn't flush.▼|ダメだ。^水が流れない。▼
+450|サンタ|Probably 'cause the tank's empty, genius.▼|タンクが空だからだろ？▼
+516|淳平|The pipe that's supposed to fill it must be clogged.▼|注水用のパイプが詰まってるのかもな。▼
+591|サンタ|Well, couldn't you just get some water and pour it straight in there?▼|水かなんか汲んできて、タンクに直接注いでみたらどうだ？▼
+421|HERO|No water comes out when I pull the handle. Probably 'cause there's no water in the tank.▼|タンクが空だからだろう、レバーをひねっても水は流れない。▼
+380|サンタ|It's a water tank for a toilet.▼|トイレのタンクだ。▼
+391|セブン|I've seen a lotta OC guys try an' hide a piece in something like this. Usually for a 187 or something. Guess they think it's clever. Dunno when they'll figure out everybody else thinks it's clever too...▼|マルＢがよくこん中に隠すんだよな、チャカやらヤクやらをさ。▼
+311|サンタ|Huh? ^I mean, I know "piece", but...what's "OC"?▼|ん？　^チャカとヤクはなんとなくわかるが、マルＢってなんだ？▼
+445|セブン|Organized Crime.▼|暴力団のことだよ。▼
+602|淳平|What is that, some kinda police slang?▼|警察用語か何かか？▼
+316|セブン|Huh?▼|あ？▼
+576|セブン|U-Uh...probably...▼|あ、ああ・・たぶんな。▼
+314|HERO|Huh? ^What'd I say? Why's he look all sad now?▼|セブンの表情がにわかに曇った。▼
+482|サンタ|That's not really important right now, guys.▼|まあ、そんなことはどうでもいいとして・・▼
+400|サンタ|Let's just check it out, all right?▼|とにかく中を調べてみようぜ？▼
+592|HERO|Well, he's not wasting any time.▼|そう言ってサンタは、タンクのふたを持ち上げた。▼
+558|HERO|There's some toilet paper on this shelf.▼|トイレットペーパーと、その上の小さな棚だ。▼
+251|HERO|An empty tank.▼|空っぽになったトイレのタンクだ。▼
+507|HERO|The hot water's all gone.▼|タンクの中のお湯は使い果たした。▼
+406|HERO|Looks like there's still something in there, though...▼|しかし、まだタンクの中には何かがあるようだ。▼
+524|HERO|The tank's filled with boiling water.▼|タンク内は熱湯で満たされている。▼
+241|HERO|All I gotta do now is pull the handle.▼|あとはレバーを引くだけだが、トイレタンクを調べればどこかについてるはずだ。▼
+246|淳平|All right, so I just pour the hot water into this tank, and...▼|よし、このタンクの中にお湯を注いで、と・・。▼
+407|セブン|Looks like you filled it. ^Now you should be able to flush it, right?▼|入ったみてえだな。^これで便器にお湯が流れるんじゃねえか？▼
+555|セブン|There's probably a handle somewhere on the tank that you can pull.▼|淳平、トイレタンクをいじってお湯を流してくれ。▼
+630|淳平|You think so?▼|レバーがどこかにあるのか？▼
+463|セブン|Serious? Yeah, I'm pretty sure.▼|トイレタンクをいじってみりゃ、どっかについてるだろ。▼
+531|HERO|The toilet's tank. ^There's nothing in it.▼|トイレの貯水タンクだ。^中は空っぽ・・。▼
+120|HERO|...Which means we can't flush it. Kinda hard to flush a toilet without water.▼|当然のことながら、タンクに水が溜まっていないと水洗トイレは使えない。▼
+530|HERO|The toilet's tank. ^Nothing in it.▼|トイレの貯水タンクだ。^中は空っぽ・・。▼
+529|サンタ|The toilet's tank. ^It doesn't look like the pipes that are supposed to take water to it are working.▼|タンクが空っぽだ。^パイプから水が来てねえんだな。▼
+302|セブン|Hey, there's somethin' in there... You see it?▼|おい、中に何か入ってるみたいだぞ？▼
+559|HERO|There's something inside the tank.▼|タンクの中に何かが入っている。▼
+501|HERO|The dirt we flushed out has settled to the bottom of the bowl.▼|流れ落ちた汚れが便器の底にたまっている。▼
+560|HERO|There's something that looks like tar inside the toilet bowl.▼|便器の内側にタールのようなものがこびり付いている。▼
+346|淳平|If I flush the hot water from the bucket, that should clean it up...▼|バケツのお湯をタンクに注いでやれば流せそうだな。▼
+600|紫|What do you think this is...?▼|なんでしょう、これ・・？▼
+364|サンタ|It looks like tar...▼|タールみたいな感じだな・・。▼
+382|サンタ|It's kinda sticky. I don't think we can just wipe it off...▼|べっとりこびり付いてて拭えそうもないぜ。▼
+324|サンタ|I doubt just pouring some water on it's gonna help much either...▼|普通の水を流してもダメだろう。▼
+599|紫|What about...hot water?▼|じゃあ・・お湯だったら？▼
+309|サンタ|Hot water?▼|お湯・・？▼
+351|紫|If we had some really hot water, like boiling hot, then maybe that would wash it off.▼|熱湯を流せば、取れるんじゃないでしょうか。▼
+308|HERO|Hot water might be able to wash it off.▼|熱湯を流せば取れるかもしれない。▼
+363|HERO|It looks like it says..."185=".▼|便器の内側に『１８５＝』と書いてある。▼
+478|HERO|That hot water seemed to do the trick... All the dirt's gone.▼|便器の汚れがお湯で流されキレイになった。▼
+561|サンタ|There's something written in there...▼|何か書いてあるぞ。▼
+562|HERO|There's something written inside the toilet bowl.▼|便器の内側に何か書いてある。▼
+556|HERO|There's some kinda weird stain in the toilet bowl.▼|便器に不思議なシミがある。▼
+318|HERO|I don't need this anymore.▼|もうこんなものに用はない。▼
+480|セブン|That stuff's washed off...▼|タールみたいなやつが落ちてるな。▼
+403|セブン|Looks like that writing was numbers. See it?▼|数字が出てきたぜ？▼
+648|紫|"185="...?▼|『１８５＝』・・？？？▼
+604|紫|What is this?▼|なんでしょう、これ。▼
+623|セブン|You got me. Just looks like numbers...▼|これだけじゃわからねえな。▼
+368|HERO|It says "185=" on the inside of the toilet bowl. ^Huh.▼|便器の内側に『１８５＝』と書いてある。▼
+589|HERO|Well, I did what it said on the wall...▼|とりあえず、あの壁に書かれていた通りにしてみたが・・。▼
+341|HERO|I wonder if it actually did anything...▼|どこかに何か、変化はないだろうか・・？▼
+365|HERO|It looks like the flow of water can be controlled with these handles...▼|水の流れをハンドルで操作できるようだ。▼
+587|HERO|We can't put any water through the pipe on the right, though.▼|右端のパイプには、水は流してはいけないようだが・・。▼
+349|HERO|If we do that, it'll start overflowing from the drain.▼|そこに水を流すと、排水口から水が溢れてしまうらしい。▼
+540|HERO|There are size handles for adjusting the valves...▼|バルブの調節用のハンドルが６個ついている。▼
+362|HERO|It looks like each handle has 3 positions... ⑳f1.Left⑳f0., ⑳f1.center⑳f0., and ⑳f1.right⑳f0..▼|ハンドルは『左・中央・右』に動かすことができるようだ。▼
+243|HERO|All right, I've got 6 handles here. ^Each one's got 3 positions: ⑳f1.Left⑳f0., ⑳f1.center⑳f0., and ⑳f1.right⑳f0..▼|ハンドルは６個。^『左・中央・右』に動かすことができる。▼
+474|HERO|Some pipes. ^Why's the one on the right look different form the others, I wonder...▼|パイプだ。^右端だけ形状が違うのはなぜだろう。▼
+548|HERO|There's a piece of paper tied to this pipe with a wire...▼|パイプの１本に細い針金でメモ紙が留め付けられている。▼
+647|HERO|[Notice: Drainage Valve Operation]▼|[注意：排水バルブの操作について]▼
+657|HERO|"Please do not flush the water in these pipes."▼|『このパイプに水を流さないでください』▼
+650|HERO|"Doing so may cause the drain to overflow."▼|『排水口から水が溢れる恐れがあります』▼
+515|セブン|The pipe on the right here must be connected to the drain in the middle of the room.▼|この右端のパイプは、部屋の排水口と繋がってるのかもしれんな。▼
+355|セブン|If you turn on the water here, it'll probably come up through the drain.▼|だからここに勢いよく水を流すと、排水口から溢れちまうんだ。▼
+443|HERO|On the note, it said "Doing so may cause the drain to overflow."▼|メモ紙には『排水口から水が溢れる恐れがある』と書いてある。▼
+303|サンタ|Hey, this drain's acting up! ^What the hell did you do?!▼|おい、排水口が大変なことになってんぞ！　^おまえ何をしたんだ！？▼
+334|淳平|I just messed with the valves a little. ^Nothing big...▼|バルブをちょっといじっただけだよ。^それよりも・・。▼
+393|紫|Jumpy, the card is floating!▼|淳平くん、カードが浮いてますよ！▼
+405|HERO|Looks like the water floated the card up out of the drain.▼|排水口から溢れ出した水が、カードを浮き上がらせてくれたらしい。▼
+489|HERO|The blue card is floating in the water.▼|青いカードが浮かんでいる。▼
+313|セブン|Huh? ^It looks like there's something down there on that grate...▼|お？　^なんか金網に引っ掛かってるな。▼
+345|セブン|I...I think it's a card. ^Yeah, it's the blue card.▼|カードか？　^青いカードじゃねえか。▼
+263|セブン|Can't reach it though... ^It's too deep.▼|だがこの深さじゃ、手が届きそうもねえな。▼
+298|セブン|Hey, Junpei, isn't this card kinda like that red card?▼|なあ淳平、このカード、あの赤いカードに似てねえか？▼
+615|淳平|Yeah, it looks similar. ^You're talking about the one we found in the toilet, right?▼|ああ、似てるな。^トイレのタンクの中にあったやつだろ？▼
+616|セブン|Yeah. ^The red card floated, didn't it?▼|そうだ。^確かあの赤いカードは水に浮いてたよな？▼
+613|淳平|Yeah, it did. So?▼|ああ・・それが？▼
+597|セブン|Well, then this blue one probably floats too, right?▼|だとすると、この青いカードも水に浮くんじゃねえのか？▼

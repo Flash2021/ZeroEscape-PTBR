@@ -1,0 +1,107 @@
+0|一宮|I believe the box has reached the floor.|どうやら木箱は下までおりたようだな。
+1|淳平|Yeah.|ああ。
+2||He stuck his head out over the side of the catwalk, and looked down.|キャットウォークから首だけを突き出すようにして、真下をのぞき込んでみた。
+3||The box that had only recently hung just below the catwalk now sat on the floor.|宙にぶら下がっていた箱が、底辺へと達している。
+4||It had come to rest near the end of the tunnel that covered the conveyor belt.|そこはベルトコンベアーを覆ったトンネルの出入口付近だった。
+5|淳平|June's down over by there...|あそこは……ちょうど、紫がいるあたりか。
+6||Junpei could see her, still leaning against the wall as if she barely had the strength to sit up.|彼女は壁に背中をあずけて、ぐったりとへたり込んでいる。
+7||Even from so far away, it was not difficult to see that she had not improved.|上からでも、つらそうなその気配ははっきりと伝わってきた。
+8||He almost thought he could see heat rising from her body...|まるで彼女の体からゆらゆらと、熱が立ち昇ってくるようだった。
+9|一宮|She doesn't seem to be improving.|彼女、まだよくならないようだね。
+10||Ace's expression was inscrutable, but he'd said what they had all been thinking.|紫を見下ろしながら、一宮がつぶやく。
+11|淳平|Well, of course not. She's not gonna just get better right away, you know? It'll take time.|そう簡単に快復するわけないだろ？　
+12||He tried desperately to convince himself that what he'd said was true.|淳平はそう言った。
+13|一宮|What could be causing this, I wonder. Illness, perhaps?|原因はなんだろう？　……風邪か？　
+14|サンタ|Nah, it's gotta be exhaustion.|いや、疲れだろう。
+15||Santa's response was confident and certain.|答えたのはサンタだった。
+16|サンタ|She gets dropped into some weird-ass ship, forced to play some messed-up game...|突然こんなわけのわからないところに放り込まれて、こんな下らないゲームをさせられて……
+17|サンタ|If you think about it, it's a lot weirder that we aren't freakin' out just like her, you know?|疲れが出ないほうがどうかしてるんだよ。
+18|一宮|So you're saying we're...abnormal?|つまり、我々のほうが異常だと……？　
+19|サンタ|Yeah.|そうだ。
+20|サンタ|We're just running around this room, solvin' all these puzzles like it's just business as usual.|今もこんなふうに、室内に張りめぐらされたギミックを淡々と解いていってる。
+21|サンタ|How the hell could you call that "normal"?|疑うこともなく、当たり前のように……。異常だろ？　
+22|サンタ|We're just guinea pigs.|これじゃあまるでモルモットだ。
+23||Santa snorted in disgust.|サンタはうんざりした感じで肩をすくめて見せた。
+24|淳平|A guinea pig... You mean like a lab rat...|モルモット……。実験動物……。
+25|淳平|You mean we're being used for some sort of experiment?|要するに俺たちは、なにかの実験をさせられてるんじゃないかって……
+26|淳平|Is that what you're saying?|そういうことか？　
+27|サンタ|Dunno.|さあな。
+28|サンタ|But...it does seem like a possibility, you know?|だけどまあ……可能性としては、ないこともないかもな。
+29|*|⑳C5│（Passed through B1）&（Passed through B2）⑳C0|⑳C5│（Ｂ１を通った）＆（Ｂ２を通った）⑳C0
+30|*|⑳C5│（Didn't pass B1）or（Didn't pass B2）⑳C0|⑳C5│（Ｂ１を通ってない）or（Ｂ２を通ってない）⑳C0
+31|*|⑳C5│Go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+32||They stood there for a few more minutes, no one speaking, until Santa turned, and walked away from the winch.|そう言ってサンタはウインチの前を離れた。
+33||Junpei and Ace followed him.|淳平と一宮もそのあとに続く。
+34|サンタ|You know, speaking of experiments...|実験で思い出したけど、こんな話、知ってるか？　
+35||Santa suddenly stopped.|サンタはふいに足を止めて続けた。
+36|サンタ|There was this experiment some scientists did with rats...|ある研究者が、ラットを使ってこんな実験をしたらしいんだ。
+37|サンタ|First, they took a squarish C-shaped tank, and filled it with enough water that the rats could drown in it.|まず[コ]の字型の水槽を用意する。半分ぐらい水が溜められた水槽だ。
+38|サンタ|The tank has 2 exits.|この水槽には出口が２ヶ所ついている。
+39|サンタ|Just to make it easy, we'll call one (A), and the other (B).|そのうち上のほうの先端の出口を（Ａ）、下のほうの先端の出口を（Ｂ）とする。
+40|サンタ|Exit (A) is pitch black--so dark, even a rat can't see anything.|（Ａ）のほうは真っ暗で、さすがのラットと言えどもなにも見ることができない。
+41|サンタ|But exit (B) is electrified, which means the rat can't leave through it.|一方（Ｂ）のほうには電流が流れていて、実はここから脱出することはできないようになってる……。
+42|サンタ|So, what would a rat do if it was put in this situation?|さて、この状態で、水槽の真ん中のところにラットを放り込んだらどうなる？　
+43|サンタ|Which exit would the rat choose?|ラットは（Ａ）と（Ｂ）……どちらの出口から脱出しようとするだろう？　
+44||There was a moment of silence after Santa posed the question, and then Ace responded.|一宮が答えた。
+45|一宮|(B), of course. The rat has no way of knowing that exit (B) is electrified.|当然（Ｂ）だろうな。ラットには電流が流れているなんてわからないわけだし。
+46|サンタ|Exactly. The rat goes to exit (B).|そのとおり……。ラットは（Ｂ）へと向かってしまう。
+47|サンタ|Of course, like I said, it's electrified.|ところが、いま言ったように（Ｂ）には電流が流れている。
+48|サンタ|Which means the rat can't get out that way.|そこから脱出することはできない。
+49|サンタ|So, after a lot of trial and error...|そうして何度も何度も試行錯誤を繰り返しているうちに、
+50|サンタ|The rat finally finds exit (A).|やがてようやく、ラットは（Ａ）の道を発見することになる。
+51|一宮|Hmmm. I can't say that's very interesting, or relevant. It's simply the story of a laboratory experiment.|ふむ……。なんのことはない。ただの学習実験の話だな。
+52|サンタ|You're right, it isn't very interesting...yet.|いや、違う。面白いのはここからなんだ。
+53|一宮|...?|……？　
+54|サンタ|See, these scientists repeated this experiment over and over...|その研究者は、何十匹、何百匹というラットを使って、
+55|サンタ|Using hundreds of different rats over several generations.|さらに何十世代にも渡り、繰り返し繰り返し何度もこの実験を行なったらしい。
+56|サンタ|This produced some surprising results.|すると驚くべき結果が出た。
+57|サンタ|With each generation, the rats took less time to find the correct exit.|世代を経るにつれて、正解である（Ａ）の出口へとたどりつく時間がどんどんと短くなっていったんだ。
+58|サンタ|Eventually, a rat was put in the tank who instantly chose exit (A) without even attempting to go to exit (B)...|最終的には一発で（Ａ）から脱出してしまうラットも現れたとか……。
+59|サンタ|But that wasn't the most impressive part.|しかも、話はそれだけでは終わらない。
+60|サンタ|The same experiment was conducted in another laboratory, far from the original one, with the same results.|その実験が行なわれた研究所から、遠く離れた別の施設で検証を行なってみても、結果は同じだった。
+61|サンタ|...No, on second thought, the results weren't really the same.|いや、同じだったってだけじゃない。
+62|サンタ|The rats in this second experiment began the trials with significantly faster times than the first rats in the initial one.|ラットたちはなんと、実験１回目にして、続々と最短のクリアタイムをたたき出してしまったらしい。
+63|サンタ|These rats weren't related to the others, and had never even come in contact with them, and yet...|最初の実験で使われたラットたちとは、まったく血のつながりがないにもかかわらず……。
+64|サンタ|They all easily found their way to exit (A), as though they already knew.|彼らはこぞって、示し合わせたかのように、正解の（Ａ）から脱出していった。
+65|サンタ|What did it mean...?|これは一体どういうことなのか……？　
+66|一宮|Are you suggesting something like...telepathy?|テレパシー……か？　
+67|一宮|They were passing information to one another through some undetectable medium?|目には見えないなにかで、情報を伝え合っていたとでも……？　
+68||Ace looked skeptical. Santa snorted at him.|一宮が訝るようにたずねると、サンタはお手上げのポーズをして見せた。
+69|サンタ|How the hell would I know?|さあ～。どうだろうな。
+70|サンタ|I'm not any kinda scientist. I dunno what made 'em do that...|そんなもんが本当にあるのかどうかはわからねえが……。
+71|サンタ|...But I do know that story's true, and if you've got another explanation, I'd sure love to hear it.|まっ、世の中には、そういう奇妙な話もあるってことだ。
+72|一宮|...|…………。
+73|サンタ|C'mon, let's get going. There's still a lot here we haven't checked out.|さあ、探索を続けよう。
+74|サンタ|And we gotta get the hell out of here before June passes out.|紫がくたばっちまう前に、早くここから出ないとな。
+75||Without waiting for a response, he turned around and started walking.|言い残して歩き出すサンタ……。
+76||Junpei, however, wasn't quite ready to leave the topic alone.|淳平はすかさず呼び止めた。
+77|淳平|Hey, wait. There's something I wanna ask you.|なあ、待ってくれ。ひとつ聞きたいことがあるんだ。
+78|サンタ|What?|なんだ？　
+79||Santa stopped, and turned around.|サンタが足を止め、振り返る。
+81|淳平|Why did they use that ⑳f1.tank⑳f0. for the experiment?|どうしてその実験に使われたのは『水槽』だったんだろう？　
+82|サンタ|...Huh?|……は？　
+83|淳平|Well, I mean, it seems like you could conduct the same experiment without the water.|だって、水なんかなくたって、別にその実験はできたはずだろ？　
+84|淳平|They could have just used a dry box, you know?|普通の乾いた通路を使えばよかったじゃないか。
+85|淳平|If they needed to motivate the rats to escape, they could have...I dunno...|脱出へのモチベーションを与えるためなら、
+86|淳平|Put some bait by exit (B) or something.|電流の流れてる（Ｂ）の向こうに、エサか何かを設置しておけばよかったはず。
+87|淳平|I mean... Do they really have to make it so the rats can drown?|なのに、どうして溺れさせる必要があったんだ……？　ラットを。
+88||Santa gave a grim bark of a laugh.|するとサンタはニヤリと笑って言った。
+89|サンタ|You know the word "emergency" comes from the same root as the word "emerge"?|[EmergenceはEmergencyによって生み出される]
+90|サンタ|You ever think about that?|こんな言葉、聞いたことないか？　
+91|淳平|?|？？？　
+92|サンタ|Well, an emergency is something urgent--often something dangerous.|[Emergency]はわかるよな？　『緊急事態』のことだ。
+93|サンタ|And to "emerge" means to sort of come out or appear or rise out of something else.|一方[Emergence]ってえのは『出現・発生』のことで……
+94|サンタ|So what's going to "emerge" in an "emergency"? ⑳f1.Inspiration⑳f0..|広義では『ひらめき』のことも表わす。
+95|淳平|Inspiration...?|ひらめき……？　
+96|サンタ|Yeah.|そう。
+97|サンタ|Think about it. When the chips are down, either you crack, or your mind focuses, and pulls up what you need.|頭ん中のモヤモヤした塊が、ひとつの形を伴って発現する事象のことだ。
+98|淳平|So in an emergency, your real potential...emerges...? Is that what you're saying?|つまり[ひらめきは緊急事態によって生み出される]……そういうことか？　
+99|サンタ|Yeah.|ああ。
+100|サンタ|That's why the rats had to drown. They had to be in danger. There had to be an emergency for inspiration to emerge.|だから、ラットは溺れさせられたんだよ。ひらめきをもたらすためにな。
+101|淳平|...|…………。
+102||Junpei suddenly felt cold.|淳平はなんだか空恐ろしいものを覚えた。
+103||The back of his head was aching, and his stomach felt strange.|後頭部のあたりがチリチリとうずくようだった。
+104||...|……………………。
+105||...|…………。
+106||They stood there for a few more minutes, no one speaking, until Santa turned, and walked away from the winch.|そう言ってサンタはウインチの前を離れた。
+107||Junpei and Ace followed him.|淳平と一宮もそのあとに続いた。

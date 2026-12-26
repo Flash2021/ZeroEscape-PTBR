@@ -1,0 +1,195 @@
+0|Ao sair do porão de carga, um longo corredor reto se estendia em direção à popa.
+1|Depois da porta, um corredor comprido...
+2|Vamos em frente.
+3|Junpei e os outros três... ^caminharam por ele em silêncio.
+4|Depois de algum tempo, um espaço aberto surgiu à esquerda...
+5|Era um lugar que eles já conheciam.
+6|Entre os dois elevadores, erguia-se uma grade de ferro.
+7|Junpei e os outros pararam e trocaram algumas palavras.
+8|Estamos na frente daquele elevador.
+9|Agora há pouco, nós descemos pelo da esquerda, né?
+10|Depois, abrimos a porta [6] e fomos pra sala das máquinas a vapor...
+11|Então passamos pelo porão de carga...
+12|E agora voltamos pra cá...
+13|Ou seja, a gente deu a volta, como se desenhasse um U.
+14|Junpei se aproximou dos elevadores.
+15|Hmm...
+16|Pra descer, a gente precisou do cartão-chave...
+17|Aqui não tem nenhum leitor de cartão, né?
+18|Talvez isso signifique que não dá para acioná-lo daqui.
+19|Por que você não tenta apertar o botão?
+20|É...
+21|Ele apertou o botão triangular ao lado da porta.
+22|E então...
+23|...
+24|...
+25|Funcionou?!
+26|A porta que tinha se aberto voltou a se fechar pouco depois.
+27|Funcionou mesmo.
+28|Ao que parecia, apertar o botão tinha religado a energia do elevador, cortada até então.
+29|Se funciona, ótimo. Agora dá pra ir e voltar quando a gente quiser.
+30|O que fazemos? Voltamos ao Convés C?
+31|Não, parece que o corredor ainda continua.
+32|Mesmo que a gente volte, é melhor olhar pra lá antes.
+33|É verdade. Vamos.
+34|Eles voltaram ao corredor e seguiram andando, sem parar, rumo à popa.
+35|Até que...
+36|Parece que acaba aqui.
+37|Santa, que ia na frente, parou de repente.
+38|Só uma porta...
+39|Eles olharam ao redor.
+40|Não há mais nenhum lugar por onde seguir.
+41|A porta diante dos quatro... ^Ao que tudo indicava, o único caminho era abri-la.
+42|Certo, vou abrir.
+43|Junpei respirou fundo várias vezes e baixou devagar a maçaneta.
+44|Ele entrou na sala.
+45|No mesmo instante, um número saltou aos seus olhos, como se fosse perfurá-los.
+46|――[9]――
+47|A porta... [9]...
+48|Como sempre, o número estava rabiscado com tinta vermelha.
+49|A porta ficava na parede do fundo da sala retangular.
+50|Ha... Haha...!
+51|Junpei disparou até ela.
+52|Era uma grande porta de duas folhas.
+54|Ele segurou a maçaneta e a sacudiu.
+55|...É, claro que não ia abrir.
+56|Ao lado da porta, também havia um RED.
+57|Nem era preciso dizer o que a tela mostrava...
+58|[VACANT]... "vago", né...?
+59|Finalmente...
+60|Ele foi tomado por uma enxurrada de emoções. ^Um frio gelou o fundo do seu peito.
+62|E, naquele momento...
+63|J-Junpei-kun!
+64|Hm?
+65|Olha! Atrás de você!
+66|A voz de June veio de trás. ^Ele se virou.
+67|E então... não acreditou no que viu.
+68|O qu--
+69|Uma porta [9]...
+70|Tem mais uma...
+71|Por quê...?
+72|Junpei murmurou, atordoado, e começou a andar.
+73|Com passos incertos, como se algo o chamasse, foi se aproximando daquela porta.
+74|Era uma porta pequena, de uma folha só.
+75|Ficava no canto da sala, do lado oposto ao da porta por onde tinham entrado, a estibordo, na direção da proa.
+76|É um [9]... Não tem outro jeito de ler...
+77|E tem um RED também... Então essa também é de verdade...?
+78|Sacudindo a porta, Junpei repetia a mesma pergunta.
+79|Por quê...? Por que tem duas portas [9]...?
+80|Quem respondeu foi Santa.
+81|Não tem porquê. Desde o começo, sempre foram duas.
+82|Pra começar, Zero nunca...
+83|Ele nunca disse que só existia uma porta com o [9].
+84|"Embora escondida, há uma saída."
+85|"Procurem a saída... Procurem a porta com o [9]."
+86|E, mesmo assim, a gente tirou essa conclusão por conta própria.
+87|Sem nem perceber... que só existia uma porta [9].
+88|Não pode ser...
+89|Que droga...
+90|O Zero nos passou a perna...
+91|São duas portas [9].
+92|Então as 9 pessoas reunidas na escadaria principal podiam ter escapado, todas elas.
+93|Os números das nossas pulseiras são [1, 2, 3, 4, 5, 6, 7, 8 e 9].
+94|Se a gente divide em um grupo de 4 e outro de 5...
+95|...quando a raiz digital de um dá (9), a do outro também dá (9), sempre.
+96|Por exemplo, [1278] e [34569]... Nos dois, a raiz digital é (9).
+97|Ou [2349] e [15678]... Também dá (9) nos dois.
+98|Tem várias outras combinações, mas o resultado é sempre o mesmo.
+99|Se a raiz digital de um lado é (9), a do outro também é (9).
+100|E o que isso quer dizer...?
+101|...É simples.
+102|Quer dizer que, desde o começo--
+103|O Jogo Nonário ⑳f1.foi feito para que as 9 pessoas se salvassem⑳f0..
+104|É isso, não é...?!
+105|...De fato, o Zero não mentiu.
+106|Ele nunca disse que só existia uma porta [9].
+107|Mesmo assim, os jogadores presos aqui iam brigar entre si, como se fosse a coisa mais natural do mundo.
+108|Um grupo ia trair e enganar o outro... e dar um jeito de passar por cima dele.
+109|Talvez até corresse sangue...
+110|Talvez até se ⑳f2.matassem⑳f0....
+111|E, no fim, os sobreviventes chegariam a esta sala e perceberiam...
+112|⑳f1."Eram duas portas [9]... Não havia necessidade nenhuma de matar ninguém..."⑳f0.
+113|Eles ficariam arrasados e seriam tomados por uma culpa enlouquecedora.
+114|Deve ser esse tipo de jogo...
+115|O Jogo Nonário...
+116|Por sorte, a gente não chegou a disputar a porta [9].
+117|Mas um passo em falso, e a gente também podia ter sido dominado pela loucura...
+118|Só de pensar nisso, ele estremeceu. ^Um frio lhe percorreu a espinha.
+119|E aí...? O que a gente faz, Junpei?
+120|De repente, ouviu-se uma voz. ⑳N
+121|Era Santa.
+122|Hã...? Ah, é...
+124|Ei, ei, acorda, cara.
+125|...Foi mal.
+126|Francamente... E então, o que vai ser?
+127|Como assim...?
+128|A gente tem que pensar, né? No que fazer daqui pra frente...
+129|...
+130|Os nossos números são (1, 3, 5 e 6), e a raiz digital é (6).
+131|Mas, com ela, não dá pra passar pela porta [9]... Não em quatro.
+132|Não em quatro... Espera, não me diga que--
+133|Isso. Em três, existe só uma combinação que passa pela porta [9].
+134|É por isso que eu tô perguntando: o que a gente faz?
+135|O que a gente faz...
+136|Ele logo descobriu a resposta.
+137|Só havia uma combinação de três pessoas com raiz digital (9).
+138|1 + 3 + 5 = 9
+139|Ou seja...
+140|Não, nem pensar! Vamos voltar!!
+141|Junpei soltou a voz no instante em que percebeu aquilo.
+142|Santa e Ace responderam.
+143|É isso aí.
+144|Também concordo. Não podemos deixar a June para trás.
+145|Ao ouvir isso, Junpei respirou aliviado.
+146|T-Tem certeza...?
+147|Eu... não me importo... de ficar...
+148|Apesar do que dizia, os olhos de June estavam cheios de lágrimas.
+149|E as suas pernas tremiam de leve.
+150|Tudo bem. Não esquenta a cabeça com isso.
+151|...disse Santa. ^E Junpei completou:
+152|Do que escapar só com dois marmanjos, prefiro afundar no mar.
+153|Quem sabe eu até encontro a Atlanta.
+154|Você não quis dizer... "Atlântida"?
+155|...
+156|Ah... é mesmo...
+157|Haha, haha, ahahahahahahaha!
+158|Talvez porque a tensão tinha passado, Junpei riu alto, às gargalhadas.
+159|Contagiados, Santa e Ace também sorriram.
+160|Junpei-kun, Santa-san, Ace-san...
+161|Com os olhos marejados, June mordeu os lábios com força.
+162|Enfim, vamos pegar aquele elevador e voltar ao Convés C.
+163|Talvez Clover, Seven e Lotus já tenham voltado da porta [1].
+164|...disse Ace.
+165|Mas, mesmo que a gente se junte, em sete...
+167|Eles sabiam. ^Disso, todos eles já sabiam.
+169|Mas ficar parado aqui também não resolve nada, não é?
+170|Primeiro, vamos encontrar os outros três e, depois, achar uma saída.
+171|É... Tem razão.
+172|Muito bem, vamos.
+173|Assim que disse isso, Ace saiu apressado da sala.
+174|Beleza.
+175|...Sim!
+176|Santa e June foram atrás dele.
+177|...
+178|Junpei também... ^ia segui-los... ^mas...
+180|Pensando bem...
+181|...que sala ⑳f2.é⑳f0. esta, afinal?
+182|Só então aquela dúvida lhe passou pela cabeça.
+183|A gente só prestou atenção nas portas [9] e nem examinou direito...
+185|Pelo chão, enfileiravam-se longos bancos de madeira.
+187|...
+188|Parece um lugar pra algum tipo de cerimônia.
+189|Mas que cerimônia...?
+190|Da grande porta com o [9], um tapete seguia reto em direção à proa.
+191|Acompanhando a sua cor, ele se virou.
+192|Seria... um altar? ^Era um espaço quadrado, recortado na parede como uma caixa...
+193|E, sobre o degrau elevado, repousava um caixão.
+194|Um caixão...?
+195|Por que tem um caixão... num lugar destes...?
+196|E então...
+197|Ei, Junpei! O que você tá fazendo?! Anda logo!
+198|A voz apressada vinha do outro lado da porta...
+199|T-Tá, já entendi! Estou indo!
+200|Junpei deu meia-volta depressa e deixou para trás aquela sala sombria.
+201|...
+202|...

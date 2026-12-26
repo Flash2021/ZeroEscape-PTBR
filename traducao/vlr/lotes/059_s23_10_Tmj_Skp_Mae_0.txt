@@ -1,0 +1,67 @@
+0|Sig|Three doors...|扉が３枚あるな……。
+1|Sig|Which one should we take?|どっちに進めばいいんだ？
+2|Clo|That seems like kind of a silly question.|どっちもなにも……。
+3|Clo|I mean, they're all locked, aren't they? How can we go through any of them if they're locked?|全部ロックされてて開きそうもないよ？
+4|Ten|Well, this thing here's got a lever on it. Maybe that does something...|ここにレバーのついた装置があるが、もしや……。
+5|Clo|Why don't you pull it and find out?|天明寺さん、下げてみてくれる？
+6|Ten|Right.|うむ。
+7|Sig|Oh, hey, looks like one of them opened.|お、扉が開いたぞ？
+8|Clo|But _only_ one.|でも、開いたのはひとつだけだね。
+9|Clo|Why's that?|真ん中の扉……。
+10|Ten|They're probably telling us we should go that way.|こちらへ進めということか。
+11|Sig|Might as well, then.|とにかく、行ってみよう。
+12|Sig|So this is the exit, huh?|ここがこの部屋の出口か……。
+13|Sig|Nothing...|ダメだ……。
+14|Sig|Locked tight. Won't even budge.|ロックがかかっててびくともしない。
+17|Sig|So what the hell is this place?|ところで、この部屋は一体何なんだ？
+18|Ten|The door said "PEC."|【減圧室】じゃよ。
+19|Ten|Guessing it's not for working out, though.|入って来るとき、扉にそう書いてあったじゃろう？
+20|Sig|It looks like it's probably an acronym or abbreviation or something, but...for what? "Prepared Emergency Chocolate"? "Private Ecclesiastical Commode"?|減圧室って……なんでそんなもんが……。
+21|Clo|Oh, wait a sec...|あ、ちょっと待って。
+22|Clo|There's a manual here...|ここにマニュアルみたいなものが……。
+23|Clo|I think it explains what this room is for...|部屋の説明について書いてあるみたい……。
+24|Sig|What's it say?|読んでみてくれ。
+25|Clo|Hold on...|うん。
+26|Clo|"This facility is pressurized, maintaining much higher air pressure than the surrounding environment."|『当施設内の空気は、常に外部の気圧よりも高くなるよう高気圧状態として保たれています』
+27|Clo|"Airborne viral contagions—"|『これはウイルスによって……汚染……』
+28|Sig|Wh-What?|な――なんだって……？
+29|Ten|Quiet. Keep reading, Clover.|いいから、ひとまず先を続けるんじゃ。
+30|Clo|R-Right...|う、うん、わかった……。
+31|Clo|..."Airborne viral contagions have necessitated this step, which is intended to prevent contamination of the installation."|『これはウイルスによって汚染された外部の空気が、施設内へと侵入することを防ぐためのものです』
+32|Clo|"All persons wishing to exit the facility must do so through this pressure exchange chamber. Once the chamber has been sealed, the pressure can be lowered to match the surrounding environment."|『したがって外へ出るためには、一度【減圧室】に入り、外の気圧と同等になるまで減圧を行なう必要があります』
+33|Clo|"Before the PEC can be depressurized, all occupants must be wearing Level A hazmat suits to prevent infection."|『なお減圧室へ入る際には、必ず【ウイルス対策用の防護服】をご着用ください』
+34|Clo|"The PEC will not function unless all occupants are wearing appropriate protective equipment."|『この防護服の着用が認められない方は、減圧室に入ることはできません』
+37|Sig|Whoa whoa whoa... What's going on here?!|おい、どういうことだよ……！
+38|Sig|Are they trying to say the air out there's full of some horrible virus!?|この施設の外には、正体不明のウイルスが充満してるっていうのか！？
+39|Ten|I don't think it's just any virus...|正体は……わかっておるじゃろう……。
+40|Clo|It has to be Radical-6.|ラジカル６だよ、きっと……。
+41|Sig|Oh man...|そんな……。
+42|Sig|Then that newspaper article _was_ true.|あの新聞に書いてあったことは、やっぱり本当だったのか……。
+45|nov|Several long moments of silence crawled past.|その後しばらくのあいだ沈黙が続いた。
+46|nov|The three of us just stared at one another, our minds working to make sense of this new information.|四葉も天明寺も深刻な表情を浮かべたまま、ぴくりとも動かない。
+48|nov|Eventually, Clover shuffled to one of the lockers and opened it.|やがて……四葉が壁際に設置されたロッカーを開いてぽつりと言った。
+49|Clo|Is this one of those...hazmat suits the manual was talking about?|【ウイルス対策用の防護服】って……これのことかな？
+50|Ten|Yeah, I figure they are.|ああ、おそらくそうじゃろう……。
+51|Sig|We won't be able to get into the pressure exchange thing unless we've got those on, then.|これを着ないと、減圧室とやらには入れないってわけか。
+52|Clo|And getting that room to decompress is the only way we'll get outside.|さらに、そこに入って減圧をしないと、外には出られないみたいね……。
+53|Sig|So where is the actual decompression room?|で、その肝心の減圧室はどこに？
+54|Ten|Have a look.|見ろ。
+55|Ten|See that lift over there?|あそこにリフトのようなものがある。
+56|Sig|Oh, yeah...|リフト、か……。
+57|Sig|This room's divided into two floors; upper and lower.|この部屋は上の階と下の階、ふたつのフロアに分かれてるんだな。
+58|Clo|We're on the lower floor right now. Earlier we were on the upper one.|ここは下の階で、さっきまでいたのは上の階になるね。
+59|Ten|Then this is the actual pressure exchange chamber.|どうやら、こいつが減圧室の本体のようじゃな。
+60|Ten|...No good.|ダメじゃ……。
+61|Ten|This one's locked too.|ここにもロックがかかっておる。
+62|Sig|Won't open, huh?|開かないんだな……？
+63|Ten|Nope.|ああ……。
+64|Sig|Okay, it's probably pointless, but humor me on this...|なあ、しつこいようだが、もう一度確認させてくれ。
+65|Sig|Let's go put on those suits, come back here, and try the door again.|上の階にある防護服を着て、ここにある減圧室に入れば、もしかしたら外に……
+66|Sig|Maybe, just maybe...we can get out.|外に……出られるかもしれないんだよな？
+67|Ten|Well, it does seem like that's how this thing is supposed to work...|いちおうこの部屋の構造としては、そうなっておるようじゃな。
+68|Ten|But do you really think it'll be that easy?|しかし、そう簡単にいくかのぉ……。
+69|Clo|It's hard to believe Zero Sr. would make that big of a mistake...|ゼロボスが【９】の扉以外の出口を残しておくとは思えないよね……。
+72|Sig|Well, let's have a look around anyway.|とにかく――室内を調べてみよう。
+73|Sig|Maybe we'll find something about that virus.|もしかしたら、ウイルスに関する情報も見つかるかもしれないし。
+74|Clo|Yeah, good idea.|うん、そうだね。
+75|Ten|What're we standing around for, then? Get to it.|では、さっそくじゃが、捜索開始じゃ。

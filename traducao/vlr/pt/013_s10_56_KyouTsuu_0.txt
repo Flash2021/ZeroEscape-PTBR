@@ -1,0 +1,325 @@
+0|Ai, ai... Por que é que isso foi acontecer...?
+2|Quantas vezes eu já tinha murmurado as mesmas palavras?
+3|Mas ficar resmungando não ia resolver nada.
+4|Como o K disse, era melhor fazer tudo o que dava.
+5|Resolvi ir para o próximo lugar.
+6|Ah, Sigma...
+7|Chegou em boa hora.
+8|Quem examinou este lounge primeiro foram vocês, né, Sigma?
+9|É, isso mesmo.
+10|Eu, a Phi e a Luna, a gente examinou esta sala...
+11|Na hora, não acharam nada suspeito?
+12|Tipo um lugar com jeito de esconder uma passagem secreta...
+13|Se tivesse, eu já tinha contado faz tempo.
+14|E alguma outra coisa estranha...?
+15|Coisa estranha?
+16|Coisa estranha, hum...
+17|Se for ver, tudo nesta sala é estranho.
+18|E isto aqui?
+19|Não dá pra ver?
+20|É uma revista de astronomia.
+21|Tem uma matéria especial sobre eclipse lunar.
+22|Parece que vai acontecer um... em 31 de dezembro de 2028.
+23|Mas isso é na véspera de Ano-Novo deste ano.
+24|É mesmo.
+25|Daqui a seis dias.
+26|Hã...?
+27|Seis dias...?
+28|Hoje não é Natal?
+29|Então...
+30|P-Peraí.
+31|Em que dia sequestraram você?
+32|No Natal, ué.
+33|Na madrugada de 25 de dezembro.
+34|Com vocês... foi diferente?
+35|A-Ah, foi...
+36|Eu fui levada tarde da noite, em 22 de dezembro...
+37|E você, Dio?
+38|Eu...
+39|Acho que foi... no dia 20.
+40|Então cada um foi levado num dia diferente.
+41|E ficou dormindo até hoje...
+42|Vai ver ficaram dando aquele tal de Soporil na gente, no soro ou coisa assim.
+43|Acertando a hora de parar, dá para fazer todos acordarem mais ou menos juntos.
+44|Quer dizer que hoje pode nem ser dia 25?
+45|Eu diria que isso é o mais provável.
+46|Pode ter gente que foi levada depois de você, Sigma.
+47|Saquei...
+48|Por isso as minhas pernas tão bambas.
+49|As minhas também.
+50|Sinto o corpo meio travado.
+51|Deve ser de tanto a gente dormir.
+52|Os músculos ficaram fracos.
+53|Então...
+54|Então...
+55|Que dia... é hoje, afinal?
+58|Vai saber...
+59|Não sei...
+62|E vocês, como foi lá?
+63|Tinha alguma coisa estranha no alojamento ou na enfermaria?
+64|No alojamento, nada de mais...
+65|Só tinha um livro de gato lá...
+66|Livro de gato...?
+68|"O gato dentro da caixa está vivo ou morto?", uma coisa assim.
+69|Eu não entendi bulhufas.
+70|Hum...
+71|Bom... não me parece que esse livro seja uma pista.
+72|É, pois é...
+73|E na enfermaria, Alice?
+74|Enquanto examinavam, notou alguma coisa?
+75|Bem... na verdade, tem uma coisa, sim.
+76|O quê?
+77|Não é que eu quisesse esconder, viu?
+78|Só não tive oportunidade de contar.
+79|Pula a introdução e vai direto ao ponto. O que foi que você achou?
+81|Isto...
+82|Olhem.
+83|Um recorte... de jornal...?
+84|É. Estava no cofre da enfermaria.
+85|O título diz o seguinte:
+86|"Radical-6 se espalha, ainda sem sinal de fim".
+87|O-O que é isso?
+88|"Radical-6"...?
+89|Enfim, leia a matéria.
+90|Engoli em seco, concordei com a cabeça e comecei a ler a matéria em voz alta.
+91|"O vírus Radical-6 castiga o mundo todo, e o contágio não para.
+92|A OMS (Organização Mundial da Saúde) anunciou há pouco...
+93|...que o número estimado de mortes atribuídas ao vírus passou de cem mil.
+94|A OMS pede aos governos de todos os países que isolem com urgência os infectados."
+97|Não me diga que aqui é um desses lugares de isolamento...
+98|Você acha que a gente pegou esse tal de Radical-6?
+99|Para de brincadeira.
+100|Ainda não dá para afirmar nada.
+101|Porque...
+102|Olhem para nós. Estamos vendendo saúde.
+103|Não sei que sintomas o Radical-6 causa...
+104|...mas, se está matando gente no mundo todo, só pode ser um vírus terrível.
+105|Agora, olhem esta minha pele sedosa!
+106|Estas bochechas, macias e hidratadas!
+107|Isto por acaso tem cara de quem está com uma doença grave?
+108|Quer passar a mão?
+109|Quer passar a mão, né, safado?
+110|Hein? Hein?
+113|Mas, como eu falei, tô sentindo uma coisa esquisita no corpo.
+114|Já disse que é de tanto dormir.
+115|Ou então é efeito colateral do anestésico, sei lá.
+116|Pra começar, se aqui fosse lugar de isolar infectado, tem gente de menos.
+117|O vírus não tá castigando o mundo todo?
+118|Então por que só tem nove pessoas?
+119|É, isso é verdade...
+120|E pensem bem.
+121|Estão nos obrigando a jogar o Jogo Nonário.
+122|Por que raios um governo ia obrigar infectados a jogar uma coisa dessas?
+123|Também faz sentido...
+124|Não faz?
+125|Então o nosso sequestro não tem nada a ver com o vírus...?
+126|Acho que não.
+127|Hum...
+128|Mas não deixa de ser preocupante esse Radical-6...
+129|A gente tem família e amigos lá fora...
+131|É, tem razão...
+132|Também me preocupa...
+133|Ei, quando foi que esse vírus se espalhou, afinal?
+134|Eu nunca ouvi essa notícia, nem uma vez...
+135|Nem eu.
+136|Eu também não.
+137|Então a gente volta àquela pergunta de antes.
+138|Em que época a gente tá...?
+139|Quanto tempo a gente ficou apagado...?
+142|Não é o tipo de pergunta que se responde só pensando.
+143|Vamos procurar pistas.
+144|Não, pena que parece que não vai dar tempo.
+145|Ei, já passou da hora do encontro!
+146|É isso aí.
+147|Não tem jeito.
+148|Vamos depressa.
+151|Então eu vou procurar em outro lugar.
+152|Aqui eu já examinei.
+153|Eu e a Alice vamos continuar aqui...
+154|Pode ter algum lugar que você deixou passar.
+155|Não dá pra confiar muito nos seus olhos...
+156|Vai falando.
+157|Não dei bola para o Dio e segui para a saída da sala.
+158|Bom, para onde eu vou agora...?
+159|Se bem que só faltava examinar um lugar...
+160|Bom, para onde eu vou agora...?
+161|E aí?
+162|Acharam alguma coisa?
+163|Sigma-san.
+164|Não, ainda nada.
+165|Ah, é...?
+166|É que a Alice-san, a Clover-san e eu já examinamos esta sala a fundo.
+167|Não creio que vocês encontrem alguma passagem secreta.
+168|Então por que você voltou pra cá...?
+169|É que fiquei pensando naquela mulher...
+170|Quem faria uma crueldade dessas...?
+171|Pelos fatos que temos até agora, o mais suspeito é você, K...
+172|Phi-san, poderia parar com isso?
+173|Por que eu... teria que matar esta senhora?
+174|Não me entenda mal.
+175|Eu só falei por hipótese, "pelos fatos que temos até agora".
+176|Se surgirem novas pistas, é claro que a conclusão também muda.
+179|Ei, com essa correria, acabei nem perguntando: quem é aquela idosa, afinal?
+180|Vai saber...
+181|Nunca vi esse rosto.
+182|Eu também não conheço.
+183|Eu também não faço ideia.
+184|Se bem que, como perdi a memória, não posso garantir nada...
+185|Você ainda não lembrou nada?
+186|Não...
+187|Infelizmente, nem um pedacinho...
+188|K... essa sua amnésia é de verdade mesmo, né?
+189|Até você desconfia de mim, Sigma-san?
+190|E tem como não desconfiar?
+191|Você já se viu no espelho?
+192|Da cabeça aos pés, você é cem por cento suspeito.
+193|É do tipo que faz desmaiar quem encontra à noite na rua.
+194|De dia também.
+195|Entendo...
+196|Desculpem...
+197|Sinto muito por esta aparência sinistra.
+198|Não, nem precisa pedir desculpas...
+199|Não é culpa sua, né?
+200|Não.
+201|Eu acho que não.
+202|Só que...
+203|Só que...?
+204|Como posso dizer? Eu não sinto muito estranhamento.
+205|Mesmo usando esta máscara e este traje...
+206|É como se eles se ajustassem à minha pele...
+207|Chego a achar que ninguém os pôs em mim à força...
+208|Ei, não vá me dizer que essa é a sua aparência natural.
+209|Não, acho que não é bem isso...
+210|Posso perguntar uma coisa básica? Não dá para tirar isso de jeito nenhum?
+211|Não.
+212|Tentei várias vezes, mas foi impossível.
+213|Não sei nem por onde começar.
+214|Na verdade, eu é que gostaria de perguntar.
+215|Nos lugares que eu não alcanço ver, não há algum botão ou coisa parecida para tirar isto?
+216|O K disse isso, tirou o manto em silêncio e virou as costas para nós.
+217|Logo achamos um ponto que chamava a atenção.
+218|Ei, tem um buraco aqui na nuca, bem na covinha.
+219|Um buraco...?
+220|É um encaixe para alguma coisa... Parece um slot.
+221|Tem a palavra "OPEN" e uma seta vermelha também.
+222|É, parece um encaixe pra alguma coisa.
+223|Tá escrito "OPEN". Se a gente enfiar um plugue aqui e girar...
+224|Talvez dê para tirar... essa máscara e esse traje.
+225|Entendi...
+226|É uma ótima notícia.
+227|Então basta encontrar alguma coisa que encaixe aí.
+228|Acho que sim.
+229|Muito obrigado.
+230|Fiquei um pouco mais aliviado.
+231|Eu achava que teria que viver com isto pelo resto da vida.
+232|Ué?
+233|Mas agora há pouco você não disse que isso não incomodava?
+234|Sim, não me incomoda.
+235|Mas nunca mais poder tirar já é outra história.
+236|É como os óculos para quem enxerga mal.
+237|A pessoa não estranha usar, mas não seria desagradável se eles nunca mais saíssem?
+238|É isso.
+241|Bem, chega de falar de mim. Não é hora de irmos ao ponto de encontro?
+242|Ih...
+243|Tá de brincadeira.
+244|Já passou da hora.
+245|Mais um motivo, então.
+246|Vamos depressa!
+247|Rápido, para o elevador!
+248|Bem, chega de falar de mim. Que tal irmos para outro lugar?
+249|Não, ainda não examinamos esta sala por completo.
+250|Eu fico aqui.
+251|Eu também.
+252|Entendo.
+253|Então eu vou ver como estão os outros...
+254|E você, Sigma-san...?
+255|Hum, deixa eu ver...
+256|Eu também vou pra outro lugar.
+257|Aonde pretende ir...?
+258|Acho que eu vou pro lounge.
+259|Está bem.
+260|Então eu vou passar no alojamento.
+261|Até mais tarde...
+262|Com licença.
+263|O K saiu da sala, com o manto esvoaçando de leve.
+264|Fui atrás dele e também deixei a enfermaria.
+265|Acho que eu vou pro alojamento.
+267|Então eu vou passar no lounge.
+272|Saquei...
+273|Então este é o alojamento...
+274|Sigma, é...?
+275|O que veio fazer aqui...?
+276|Ei, ei, não precisa ser tão frio.
+277|Eu não sou seu inimigo nem nada.
+279|Será?
+280|Tenmyouji, o que foi que aconteceu, afinal?
+281|Desde que a gente achou o corpo daquela idosa, você tá claramente estranho.
+282|Estou, é?
+283|Não é impressão sua?
+286|Tá bom.
+287|Então vou mudar a pergunta.
+288|É sobre você e o Quark.
+289|O Quark é... seu neto?
+290|Para que você quer saber disso...?
+291|Pra quê? Pra nada.
+292|É normal eu querer perguntar.
+293|Trouxeram a gente à força, sem explicação...
+294|...trancaram a gente num lugar sem explicação e obrigaram a gente a jogar um jogo sem explicação.
+295|Eu só quero achar um pouquinho de "explicação" no meio disso tudo.
+296|É só isso.
+299|Tenmyouji, me conta.
+300|O Quark é... seu neto, não é?
+303|Clover.
+304|Luna.
+305|Ah, você também tava aqui, Sigma?
+306|Por quê, não pode?
+307|Não é que não possa...
+308|É que eu achei que só o Tenmyouji-san tava aqui.
+309|Eu vim para esta área do alojamento com a Clover-san e o Tenmyouji-san.
+310|E aí decidimos nos dividir para procurar.
+311|Hum.
+312|Saquei.
+313|E acharam o quê...?
+314|Zero.
+315|Qual dos dois Zeros?
+316|O de "nada", claro...
+317|Você também, Luna?
+318|Sim, não vi nada de estranho.
+319|Se bem que este prédio inteiro é uma coisa estranha...
+320|É verdade...
+321|Por que será que o Zero espalhou quebra-cabeças e engenhocas por tudo quanto é sala?
+322|Hum... Por que será...?
+323|Talvez resolver tudo isso também faça parte... do Jogo Nonário.
+324|Mas, pro Jogo Nonário acontecer, basta ter várias rodadas do Jogo AB, né?
+325|Não precisava resolver quebra-cabeça nenhum, eu acho...
+328|O que é o Jogo Nonário, afinal...?
+329|Por que o Zero obriga a gente a jogar isso...?
+330|Bem...
+331|Isto também é só um "talvez".
+332|Mas não poderia ser... um passatempo de milionários?
+333|Passatempo?
+334|Isso.
+335|Um grupo de ricaços reunido em algum lugar, se divertindo enquanto nos vê correr de um lado para o outro pelo monitor...
+336|Hunf, entendi...
+337|Então uma pessoa foi morta por passatempo.
+338|Assim, ela não descansa em paz.
+339|Mas a morte daquela senhora pode não ter relação com o jogo...
+340|Impossível.
+341|Como o K disse, se o assassinato dela fosse algo fora do previsto...
+342|...o Coelho Zero teria feito algum comentário.
+343|Mas ele não quis nem tocar no assunto.
+344|Seguiu com o jogo como se nada tivesse acontecido.
+345|E por quê...?
+346|Porque a morte dela já fazia parte do plano do Zero.
+347|Só pode ser isso.
+348|Então quem matou aquela senhora foi o Chefe Zero?
+349|Provavelmente.
+350|Se é assim, tem um assassino entre as sete pessoas presas aqui.
+351|Espera...
+352|Por que sete?
+353|É que eu e a Alice não somos o Zero.
+67|É.
+266|Está bem.
+268|Até mais tarde...
+269|Com licença.
+278|Hunf.

@@ -1,0 +1,320 @@
+0|Clo|What do you think this is?|なんだろう、これ？なにかの部品かな？
+1|Sig|It's got a sort of metal shaft here...|金属製の突起がついてるな。
+2|Clo|And it's got these grooves cut all the way down the side...|その反対側には、螺旋状の溝が切ってあるよ。
+3|Sig|Yeah, like a male screw.|いわゆる雄ネジってやつか。
+4|Clo|Maybe we need to combine it with something|なにかと合体させて使うのかもね。
+5||A metal...piece. Of something. ^Part of it looks like a screw.|金属製の部品のようだ。雄ネジが切ってある。
+6|Sig|"Male" and "female" sounds kinda dirty, doesn't it?|雄ネジと雌ネジって、なんだかやらしいよな？
+7|Clo|What do you mean?|どうして？
+8|Sig|Well, I mean, come on... ^One of them is _male_...the other one is _female_... The way they, uh...fit together... ^It's dirty no matter how you look at it.|だって、雄ネジと雌ネジだぜ？どう考えたってやらしいだろ。
+9|Clo|What are you, 13?|シグマって、中学生みたいだね……。
+11||Maybe I can combine it with a female nut or something.|雌ネジが切ってあるなにかと、結合させることができるのかもしれない。
+12|Ali|What is this...? ^A button?|なにかしら、これ……？機械のボタン？
+13|Sig|Looks like it.|みたいだな。
+14|Ali|Are these threads cut into the inside?|くぼんでるほうには、螺旋状の溝が切ってあるわね。
+15|Sig|So, like, a female screw.|いわゆる雌ネジってやつか。
+16|Ali|Maybe we can combine it with something else and make it a bit more...useful.|なにかと組み合わせて使うのかもしれないわ。
+17||This looks like part of a button. ^It has spiral grooves like screw threads cut into the inside of it.|ボタンのパーツのようだ。くぼんでいるほうに雌ネジが切ってある。
+19|Sig|A female screw, huh...|うーん、雌ネジか……。
+21||We might be able to combine it with something that has male threads.|雄ネジが切ってあるなにかと、結合させることができるのかもしれない。
+22|Ali|And now we've got a button. ^We probably need to attach it to a machine, though.|ボタンが完成したわね。なにかの装置のボタンだと思うんだけど……。
+23|Ali|Have you seen anything that looks like it needs a button?|ねえ、これを取りつけられそうなところ、どこかで見かけなかった？
+24||A button. ^Probably goes in some sort of currently-buttonless machine.|ボタンだ。おそらくなんらかの装置のボタンだと思われる。
+25|Clo|The button's got this...like...stick on the back, right?|ところでこのボタン、金属製の突起がついてるよね？
+27|Clo|Well, don't you think maybe that stick needs to go into a hole somewhere?|ってことは、この突起を、どこか装置の穴みたいなところに挿し込むんじゃないかな？
+28|Sig|You want to...stick it into a hole?|突起を……穴に？
+30|Sig|Let me get this straight... We already put the male and female parts together, and you _still_ want to stick it into something?!|雄ネジと雌ネジを結合させた物体の突起物を、さらにどこかの穴に挿入するって言うのか！
+31|Sig|Have you no shame?!|破廉恥にもほどがあるな！
+32|Clo|What is going on inside that head of yours...?|一体なにを想像してるの、あなたは……？
+33||A button. ^Probably goes in some sort of currently-buttonless machine.|ボタンだ。おそらくなにかの装置のボタンだろう。
+34||The shaft on the back probably needs to go into a hole somewhere.|突起物がついていることから、どこかの穴に挿し込むのではないかと思われる。
+35|Clo|That's a big ice cube.|氷のキューブだね。
+36|Clo|And it's got a...uh...|中に閉じ込められてるのは……えーと……。
+37|Ali|A card of some kind. ^Looks like it's about the same size as a credit card.|カードね……。クレジットカードと同じぐらいの大きさのカード。
+38|Clo|How do we get it out?|どうやって取り出す？
+39|Sig|Maybe we could throw it against a wall or something?|壁に投げつけて、氷を砕いてみるか？
+40|Ali|No, that might damage the card.|ダメよ……。中のカードが破損しちゃうかもしれないじゃない。
+41|Sig|So you just want to...what, wait until it melts?|じゃあ、溶けるまで待つっていうのか？
+42|Ali|There's got to be a faster way...|それ以外に、なにかいい方法があるといいんだけど……。
+43||An ice cube. ^There's a card inside of it.|氷のキューブだ。中にカードが閉じ込められている。
+44|Clo|Hey, what if we warmed it up somehow?|ねえ、この氷のキューブ、温めてみたらどうかな？
+45|Sig|What, are you going to sit on it like an egg?|卵みたいに懐に抱きかかえてか？
+46|Ali|I'm pretty sure all that's going to get you is a cold, wet butt.|おなか壊しちゃうわよ……？
+47|Clo|That's not that I meant!|そうじゃなくて！
+48|Clo|You've got something, don't you?! ^Something waaaaarm.|シグマ、持ってるでしょ！？温か～いもの！
+49||There's a card inside this ice cube. ^Clover thinks we should warm it up.|氷のキューブの中にカードが閉じ込められている。四葉は/『温めてみてはどうか？』と言っていたが……。
+50|Sig|Whoa, what the hell?! ^This drawer is warm!|うわっ、なんだ、この引き出し！あったかいぞ！？
+51|Ali|That's ridiculous. ^Why would a drawer just be—|そんなバカな……。引き出しがあったかいわけ――
+52|Ali|You're kidding! It really is warm!|って嘘！ほんとにあったかいわ！
+53|Sig|What's going on here...?|どういうことだ……？
+54|Ali|You took this out of the dolly, right?|この引き出し、台車の上にあった装置から取れたのよね？
+56|Ali|Then maybe it's for heating food up.|だとすると、もしかしたら食品を加熱するためのものなのかもしれないわ。
+57|Ali|Someone could have used it recently, so there's still some residual warmth.|その加熱機能はつい最近まで働いてて、それで余熱が残ってるんじゃないかしら？
+58||The drawer I took out of the dolly. ^It's pretty warm. Almost hot.|台車上の装置からはずれた引き出しだ。やけに温かい。
+60|Ali|You know, we could probably use this to thaw out frozen things.|私の推測が正しければ、ここに冷凍されたものを入れて装置に戻すと、解凍することができるはずよ。
+61|Sig|Hm...|解凍、か……。
+62||The waaaaarm drawer I got from the dolly.|台車上の装置からはずれた温か～い引き出し。
+63||If we put something frozen into it and put it back in the dolly, it would probably thaw it out.|ここに冷凍されたものを入れて装置に戻すと、解凍することができるらしい。
+64|Clo|You put the ice cube in the waaaarm drawer, right?|温か～い引き出しに、氷のキューブを入れたんだね？
+65|Sig|Yeah. ^It'll probably melt eventually...|ああ……。このまま放置しておいても、いずれ氷は溶けそうだが……。
+66|Ali|That's a waste of time. ^Just stick it back in the dolly.|でも、時間がもったいないわ。さっさと装置にセットして、解凍しちゃいましょう。
+67||An ice cube in a drawer.|引き出しの中に氷のキューブが入っている。
+68||An ice cube in a drawer. ^If I put the drawer back in the dolly, it should melt the ice.|引き出しの中に氷のキューブが入っている。装置に戻せば、氷を溶かすことができそうだ。
+70||A chemical for determining pH.|pH検査薬だ。
+71||It changes color depending on the acidity or basicity of the substance it's introduced to.|ビーカーの水にたらすと、酸性またはアルカリ性の度合いに合わせて色がつく。
+72|Clo|This is a chemical for testing pH.|これ、pH検査薬だね。
+73|Sig|Um...|pH検査薬？
+74|Clo|You can use it to test how basic or acidic something is.|酸性かアルカリ性かを調べることができる薬品のこと。
+75|Clo|Didn't you ever do that in school?|中学の頃、理科の実験でやらなかった？
+76|Clo|You put it in water, and the water changes color depending on the basicity or acidity.|ビーカーの水にこの薬品をたらすと、色がつくんだ。
+77||A chemical for determining pH. ^It changes color depending on the acidity or basicity of the substances it's put into.|pH検査薬。液体の中にたらすと、その液体が酸性かアルカリ性かを調べることができるらしい。
+78||A chemical that can be used to determine the acidity or basicity of a substance.|【酸性】か【アルカリ性】かを調べることができる薬品。/pH検査薬だ。
+79||A chemical for determining pH. ^It changes color depending on the acidity or basicity of the substances it's put into.|四葉は『ビーカーの水にこの薬品をたらすと色がつく』と言っていたが……。
+81||Clover says that it'll change color when you put it in water...|四葉は『ビーカーの水にこの薬品をたらすと色がつく』と言っていたが……。
+82||An empty beaker. ^I could pour water into it.|空のビーカーだ。水を注ぐことができる。
+83|Ali|This is a beaker. ^There's nothing in it.|ビーカーね。中にはなにも入ってないわ。
+84||An empty beaker.|空のビーカーだ。
+85|Ali|So what do you normally put in a beaker?|ところで、ビーカーと言えば、普通はなにを入れるもの？
+86|Clo|I dunno. Yams?|マリモとか。
+87|Ali|That's not normal!|普通じゃないでしょ、それは！
+88|Clo|It's not?|えー、そうかなぁ……。
+89|Ali|Whatever.|まあいいわ。
+90|Ali|Let's say you _did_ put a yam in it for...whatever reason. You'd put liquid in too, right?|いずれにせよ、仮にマリモを入れるとしても、そこには同時に液体も注ぐはずよね？
+91|Ali|Have you seen anywhere in this room where you can pour liquid?|この部屋のどこかになかったかしら？液体を注げそうな場所……。
+92||An empty beaker. ^I could put liquid into it.|空のビーカーだ。液体を注ぐことができそうだ。
+93||There's water in the beaker.|ビーカーの中に水が入っている。
+94|Sig|Mmm, water.|水だな。
+95|Ali|Yes. ^It's...just water.|そうね。どこからどう見ても、ただの水だわ。
+97||Actually...didn't the water machine have a bunch of buttons with numbers on them?|そう言えば、この水を注いだ装置には、数字の書かれたボタンがついていたが……。
+98|Sig|Oh, hey, look at that...|お、水に色がついたぞ。
+99|Clo|The pH detection chemical worked!|pH検査薬が反応したんだ！
+100|Ali|It's a deep blue...|水の色は【濃い青】――。
+101|Ali|Well, going by the pH color scale we got, it looks like the pH of this solution is 9.|さっき手に入れたファイル【pH検査薬資料】と照らし合わせてみると、pHの値は【９】ってことになりそうね。
+103|Clo|This is the water you got from the +3 button, right?|ところでシグマ、この水って【＋３】のボタンを押して注いだ水だったよね？
+104|Sig|Right.|そうだ。
+105|Clo|The water you got when you pressed the +3 button had a pH of 9, right?^¶That would mean...|【＋３】のボタンを押して注いだ水は【pH＝９】になる。/ってことは……。
+106|Ali|It'll be pH = 6 when you push the 0 button?|【０】のボタンを押したら【pH＝６】になるのかしら？
+107|Sig|Yeah, maybe.|ああ、そうかもしれないな。
+108|Ali|It's some sort of blue-green color...|水の色は【青と緑の中間色】って感じね。
+109|Ali|Well, going by the pH color scale we got, it looks like the pH of this solution is 8.|さっき手に入れたファイル【pH検査薬資料】と照らし合わせてみると、pHの値は【８】ってことになりそうね。
+111|Clo|This is the water you got from the +2 button, right?|ところでシグマ、この水って【＋２】のボタンを押して注いだ水だったよね？
+113|Clo|The water you got when you pressed the +2 button had a pH of 8, right?^¶That would mean...|【＋２】のボタンを押して注いだ水は【pH＝８】になる。/ってことは……。
+116|Ali|It's green...|水の色は【緑色】――。
+117|Ali|Well, going by the pH color scale we got, it looks like the pH of this solution is 7.|さっき手に入れたファイル【pH検査薬資料】と照らし合わせてみると、pHの値は【７】ってことになりそうね。
+119|Clo|This is the water you got from the +1 button, right?|ところでシグマ、この水って【＋１】のボタンを押して注いだ水だったよね？
+121|Clo|The water you got when you pressed the +1 button had a pH of 7, right?^¶That would mean...|【＋１】のボタンを押して注いだ水は【pH＝７】になる。/ってことは……。
+124|Ali|It's a sort of yellow-green...|水の色は【黄緑】――。
+125|Ali|Well, going by the pH color scale we got, it looks like the pH of this solution is 6.|さっき手に入れたファイル【pH検査薬資料】と照らし合わせてみると、pHの値は【６】ってことになりそうね。
+127|Clo|This is the water you got from the 0 button, right?|ところでシグマ、この水って【０】のボタンを押して注いだ水だったよね？
+129|Clo|The water you got when you pressed the 0 button had a pH of 6, right?^¶That would mean...|【０】のボタンを押して注いだ水は【pH＝６】になる。/ってことは……。
+130|Ali|So if you push the +1 button, then you'd get pH 7?|【＋１】のボタンを押したら……【pH＝７】になるのかしら？
+132|Ali|It's yellow...|水の色は【黄色】――。
+133|Ali|Well, going by the pH color scale we got, it looks like the pH of this solution is 5.|さっき手に入れたファイル【pH検査薬資料】と照らし合わせてみると、pHの値は【５】ってことになりそうね。
+135|Clo|This is the water you got from the -1 button, right?|ところでシグマ、この水って【－１】のボタンを押して注いだ水だったよね？
+137|Clo|The water you got when you pressed the -1 button had a pH of 5, right?^¶That would mean...|【－１】のボタンを押して注いだ水は【pH＝５】になる。/ってことは……。
+140|Ali|It's orange...|水の色は【オレンジ】――。
+141|Ali|Well, going by the pH color scale we got, it looks like the pH of this solution is 4.|さっき手に入れたファイル【pH検査薬資料】と照らし合わせてみると、pHの値は【４】ってことになりそうね。
+143|Clo|This is the water you got from the -2 button, right?|ところでシグマ、この水って【－２】のボタンを押して注いだ水だったよね？
+145|Clo|The water you got when you pressed the -2 button had a pH of 4, right?^¶That would mean...|【－２】のボタンを押して注いだ水は【pH＝４】になる。/ってことは……。
+148|Ali|It's red...|水の色は【真っ赤】――。
+149|Ali|That's not on the pH scale we found.|さっき手に入れたファイル――【pH検査薬資料】には載ってない色ね。
+150|Ali|Given how the colors are arranged, though, I'd guess it's pH is 3...|たぶん色の並びから考えて、pHの値は【３】ってことになりそうだけど……。
+152|Clo|This is the water you got from the -3 button, right?|ところでシグマ、この水って【－３】のボタンを押して注いだ水だったよね？
+154|Clo|The water you got when you pressed the -3 button had a pH of 3, right?^¶That would mean...|【－３】のボタンを押して注いだ水は【pH＝３】になる。/ってことは……。
+157||The beaker is full of water I got by pressing the +3 button.|ビーカーの中に【＋３】のボタンを押して注いだ水が入っている。
+158||After I put the pH detection chemical into it, the water turned deep blue.|ここにpH検査薬をたらしたところ、水の色は【濃い青】になった。
+159||This appears to be water with a pH of 9, like ionized alkaline water.|どうやらここには【pH＝９】の水（アルカリイオン水）が入っているようだ。
+160||The beaker is full of water I got by pressing the +2 button.|ビーカーの中に【＋２】のボタンを押して注いだ水が入っている。
+161||After I put the pH detection chemical into it, the water turned some kind of bluish-green.|ここにpH検査薬をたらしたところ、水の色は【青と緑の中間色】になった。
+162||This appears to be water with a pH of 8.|どうやらここには【pH＝８】の水が入っているようだ。
+163||The beaker is full of water I got by pressing the +1 button.|ビーカーの中に【＋１】のボタンを押して注いだ水が入っている。
+164||After I put the pH detection chemical into it, the water turned green.|ここにpH検査薬をたらしたところ、水の色は【緑色】になった。
+165||This appears to be water with a pH of 7, or potable water.|どうやらここには【pH＝７】の水（飲用水）が入っているようだ。
+166||The beaker is full of water I got by pressing the 0 button.|ビーカーの中に【０】のボタンを押して注いだ水が入っている。
+167||After I put the pH detection chemical into it, the water turned yellowish-green.|ここにpH検査薬をたらしたところ、水の色は【黄緑】になった。
+168||This appears to be water with a pH of 6.|どうやらここには【pH＝６】の水が入っているようだ。
+169||The beaker is full of water I got by pressing the -1 button.|ビーカーの中に【－１】のボタンを押して注いだ水が入っている。
+170||After I put the pH detection chemical into it, the water turned yellow.|ここにpH検査薬をたらしたところ、水の色は【黄色】になった。
+171||This appears to be water with a pH of 5.|どうやらここには【pH＝５】の水が入っているようだ。
+172||The beaker is full of water I got by pressing the -2 button.|ビーカーの中に【－２】のボタンを押して注いだ水が入っている。
+173||After I put the pH detection chemical into it, the water turned orange.|ここにpH検査薬をたらしたところ、水の色は【オレンジ】になった。
+174||This appears to be water with a pH of 4, like the water used in some beauty products.|どうやらここには【pH＝４】の水（美容液にも使える水）が入っているようだ。
+175||The beaker is full of water I got by pressing the -3 button.|ビーカーの中に【－３】のボタンを押して注いだ水が入っている。
+176||After I put the pH detection chemical into it, the water turned deep red.|ここにpH検査薬をたらしたところ、水の色は【真っ赤】になった。
+177||This appears to be water with a pH of 3.|どうやらここには【pH＝３】の水が入っているようだ。
+178|Clo|An empty plastic container.|空のポリタンクだね。
+179|Clo|It says "Basic Water."|【ALKALINE WATER】って書いてあるよ。
+180|Sig|So does that mean we're supposed to put basic water in here?|『アルカリ性の水を汲め』ってことか？
+181||A plastic container with nothing in it. ^It says "Basic Water" on it.|なにも入っていないポリタンク。【ALKALINE WATER】と記されている。
+182|Clo|Hm... ^Basic water, huh...|うーん……【ALKALINE WATER】か……。
+183|Clo|Isn't that what the ionized water stuff is?|【アルカリイオン水】とかって言葉、よく聞くけど、それと同じかな？
+184|Sig|Hm...|【アルカリイオン水】か……。
+185||A plastic container with "BASIC WATER" written on it. ^Does that mean I need to put ionized water in here?|【ALKALINE WATER】と書かれたポリタンク。この中に/【アルカリイオン水】を注げばいいのか？
+186|Clo|It's a plastic bottle.|ポリタンクだね。
+187|Clo|This one says "natural water"... Do you think that means we're supposed to put water from nature into it?|【NATURAL WATER】って書いてあるから、天然水を入れるためのものかな？
+188|Ali|No, Clover. ^Look at it again.|違うわよ、四葉。スペルをよく見なさい。
+189|Ali|It doesn't say "natural."|【NATURAL】じゃなくて……
+190|Sig|It says "neutral."|【NEUTRAL】だ。
+191|Clo|Whoa, you're right!|うわっ、ほんとだ！『ニュートラル』って書いてある！
+192|Ali|That means it's not acidic or basic, it's right in the middle.|要するに、酸性でもアルカリ性でもない【中性の水】ってことよ。
+193||A plastic container that says "NEUTRAL WATER" on it.|なにも入っていないポリタンク。【NEUTRAL WATER】と記されている。
+194|Clo|"Neutral" water would be like the water we drink, right?|【中性の水】ってことは、私たちがいつも飲んでる普通の水と同じってことだよね？
+195|Ali|Right.|そうね。
+196|Clo|So do you think we're supposed to put drinking water in this bottle?|要するに【飲用水】ってことか……。このタンクに、それを注げばいいのかな？
+197||A plastic container that says "NEUTRAL WATER" on it. ^I guess that means I'm supposed to put drinking water in it?|【NEUTRAL WATER】と書かれたポリタンク。この中に/【飲用水】を注げばいいのか？
+198|Sig|Does this icon here mean "don't drink this"?|このタンク……【飲んではいけません】みたいなマークがついてるな？
+199|Ali|It says "ACIDIC WATER," so I'm going to go out on a limb here and say we probably shouldn't drink it.|【SLIGHT ACID WATER】って書いてあるから、確かに飲用に適しているとは言えないわね。
+200|Ali|Then again, it's empty, so it's not like there's anything to drink anyway.|もっとも中は空っぽだから、飲みようがないけど……。
+201|Sig|Acid water... So what, like...vinegar or something?|【SLIGHT ACID WATER】って【弱酸性の水】のことだよな？
+202|Ali|Uh...I suppose. ^I think this is probably more like the water they use in beauty products.|ええ。美容液として用いられることもあるわね。
+203||An empty plastic container. ^It says "ACIDIC WATER" on it.|空のポリタンクだ。【SLIGHT ACID WATER】と記されている。
+204|Clo|So what's the pH of that beauty water stuff you were talking about?|ねえ、美容液に使われる【弱酸性の水】ってさ、pHにすると、だいたいどれぐらいになるのかな？
+205|Ali|Um... ^Usually around 4, I think.|えーと……確か【４】ぐらいだったと思ったけど。
+206|Clo|4? ^Isn't that kind of low?|【４】？それって低すぎじゃない？
+207|Ali|No, the pH of human skin and hair is usually around 5.|ううん。人間の肌や髪のpHは、だいたい【５】ぐらいだって言われてるから、
+208|Ali|You want something that's slightly more acidic than that.|美容液として使うには、それよりも少しだけ酸性度の強い/【pH＝４】ぐらいがちょうどいいのよ。
+209|Clo|Ooooooh, I see.|へぇ～、そうなんだ。
+210||An empty plastic container. ^It says "ACIDIC WATER" on it. Apparently girls put it on their skin?|【SLIGHT ACID WATER】と書かれたポリタンク。【弱酸性の水】は美容液として用いられることもあるようだ。
+211||I pressed the +3 button and got this water.|タンクの中に【＋３】のボタンを押して注いだ水が入っている。
+212|Ali|So...this is the water you got from +3 button?|この中に入ってるの……【＋３】のボタンを押して注いだ水よね？
+213|Ali|The pH is 9, which would make this ionized water, according to our chart.|pHは【９】――。資料によると【アルカリイオン水】ってことになるみたいね。
+214||There's ionized water in this container.|タンクの中に【アルカリイオン水】が入っている。
+217||I pressed the +2 button and got this water.|タンクの中に【＋２】のボタンを押して注いだ水が入っている。
+218|Clo|This is the water you got from the +2 button, right?|この中に入ってるのって【＋２】のボタンを押して注いだ水だよね？
+219|Clo|Does that make the pH of this 8?|pHは【８】になるのかな？
+220||The water in here is pH 8.|タンクの中に【pH＝８】の水が入っている。
+223||I pressed the +1 button and got this water.|タンクの中に【＋１】のボタンを押して注いだ水が入っている。
+224|Sig|This is water I got from the +1 button.|タンクの中に入ってるのは【＋１】のボタンを押して注いだ水だ。
+225|Sig|It has a pH of 7, which makes it neutral—not acidic or basic.|pHは【７】――。酸性でもアルカリ性でもない【中性】の水ってことになる。
+226||The water in here is neutral.|タンクの中に【中性】の水が入っている。
+229||I pressed the 0 button and got this water.|タンクの中に【０】のボタンを押して注いだ水が、入っている。
+230|Clo|This water is what you got from the pressing the 0 button, right?|タンクの中に水が入ってる。確か【０】のボタンを押して注いだ水だったよね？
+232|Clo|So that makes it pH 6, right? Just a little bit acidic.|ってことは【pH＝６】――。ほんの少しだけ酸性度の高い水ってことになるね。
+233|Sig|I guess 0 doesn't mean "neutral," huh.|【０】のボタンを押したからといって【中性】の水が出て来るわけじゃないんだよな。
+234|Clo|Didn't that rabbit call himself "Zero"?|そう言えば、例のウサギ――【ゼロ３世】って名乗ってたよね？
+235|Sig|Oh yeah... ^I guess he is slightly acerbic, huh?|ああ、なるほど……。だから【ゼロ】のボタンを押すと/【サンセイ】の水が出て来るのか……。
+236||The water in here is pH 6.|タンクの中に【pH＝６】の水が入っている。
+239||I pressed the -1 button and got this water.|タンクの中に【－１】のボタンを押して注いだ水が入っている。
+240|Sig|This is the water I got from the -1 button.|タンクの中に入ってるのは【－１】のボタンを押して注いだ水だ。
+241|Sig|It's pH 5... ^So I guess you'd say that's...mildly acidic?|pHは【５】――。若干酸性度の高い水ってことになる。
+242||The water in here is pH 5.|タンクの中に【pH＝５】の水が入っている。
+245||I pressed the -2 button and got this water.|タンクの中に【－２】のボタンを押して注いだ水が入っている。
+246|Ali|I pressed the -2 button and got this water.|タンクの中に【－２】のボタンを押して注いだ水が入ってるわ。
+247|Ali|This water is pH 4, like the stuff they use in beauty products.|pHは【４】――。美容液にも使える【弱酸性】の水よ。
+248||There's some slightly acidic water in here.|タンクの中に【弱酸性】の水が入っている。
+251||I pressed the -3 button and got this water.|タンクの中に【－３】のボタンを押して注いだ水が入っている。
+252|Clo|This is the water you got from the -3 button?|タンクの中に水が入ってるね。これって【－３】のボタンを押して注いだ水だったっけ？
+254|Clo|So that means the pH is 3. ^It's not on our chart, but that's pretty acidic.|ってことはpHは【３】――。資料には載ってないけど、明らかに酸性度の高い水ってことになるね。
+255||The water in here is pH 3.|タンクの中に【pH＝３】の水が入っている。
+258|Clo|I wonder what this box is...|なんだろう、この金属製の箱……。
+259|Clo|Is this a picture of...meat?|【肉料理】の絵が描いてあるけど……。
+260|Ali|I'd guess it's some kind of ration.|これ、たぶんレーションだわ。
+261|Clo|A ration?|レーション？
+262|Ali|They're preserved food that can keep for a very long time. Sometimes they hand them out in the army.|軍隊とかで配給される保存食みたいなもの。
+263|Ali|Given what's inside, it might be more accurate to call this a ration box.|それが箱に収められてるから【レーションボックス】って言ったほうがいいかもしれないけど……。
+264|Sig|So in here is some meat that's been processed and preserved...|つまりこの中には【肉料理】を加工して保存食のようにしたものが入ってると……。
+266|Clo|Hey, didn't we see something kinda like this somewhere else?|ねえ、ところでこれと同じようなもの、どこかで見かけなかった？
+267|Ali|You know, that reminds me of the machine on the dolly...|そう言えば、台車の上にのった装置に……。
+268|Ali|Maybe this needs to be put into one of the cubbies...|もしかしてこれ、あの装置の上段にセットするんじゃないかしら？
+269||A ration box with a picture of meat on it.|【肉料理】の絵が描かれた【レーションボックス】だ。
+270||Alice seems to think maybe we should insert it into the machine on the dolly...|アリスは『台車の上の装置にセットするのでは？』と言っていたが……。
+272|Clo|This picture looks like...fish?|【魚料理】の絵が描いてあるけど……。
+277|Sig|So in here is some fish that's been processed and preserved...|つまりこの中には【魚料理】を加工して保存食のようにしたものが入ってると……。
+282||A ration box with a picture of fish on it.|【魚料理】の絵が描かれた【レーションボックス】だ。
+285|Clo|There's a picture of some salad on it...|【サラダ】の絵が描いてあるけど……。
+290|Sig|So in here is a salad that's been processed and preserved...|つまりこの中には【サラダ】を加工して保存食のようにしたものが入ってると……。
+295||A ration box with salad on it.|【サラダ】の絵が描かれた【レーションボックス】だ。
+298|Clo|There's a picture of some soup on it...|【スープ】の絵が描いてあるけど……。
+303|Sig|So in here is a soup that's been processed and preserved...|つまりこの中には【スープ】を加工して保存食のようにしたものが入ってると……。
+308||A ration box with soup on it.|【スープ】の絵が描かれた【レーションボックス】だ。
+311|Clo|It's got a picture of pasta on it...|【パスタ】の絵が描いてあるけど……。
+316|Sig|So in here is some pasta that's been processed and preserved...|つまりこの中には【パスタ】を加工して保存食のようにしたものが入ってると……。
+321||A ration box with pasta on it.|【パスタ】の絵が描かれた【レーションボックス】だ。
+323|Sig|So what do you think the deal is with the card?|それにしても、こいつはなんのカードなんだ、一体？
+324|Clo|Well, it says "VISITOR ID" on it, so wouldn't it be for, like, autheticating or something?|【VISITOR ID】って書いてあるから、ゲスト用の認証カードみたいなものなんじゃない？
+325|Ali|We might be able to use it to activate...something.|これを使えば、なにかを起動させることができるかもしれないわね。
+326||An ID card. ^I think we can use it to activate something else.|ＩＤカードだ。これを使えば、なにか装置のようなものを起動させることができるかもしれない。
+328||An ID card. ^Is there something I can use it with?|ＩＤカードだ。これを挿せそうなところ、どこかになかっただろうか？
+333|Ali|These are some pretty impressive shelves. ^That's a lot of pre-packaged food...|それにしても大きな棚ね。ケースの中に、パック詰めになった食料がたくさん入ってるわ。
+334|Clo|There's a bunch of instant coffee and boxers of tea.|インスタントコーヒーとか、ティーバックもあるね。
+335|Sig|Uh... You mean "boxes," right?|『バック』じゃなくて『バッグ』……だろ？
+336|Clo|Gaaaah!|あー、もうっ！
+337||Large shelves. ^They're full of pre-packaged, preserved food.|大きな棚だ。パック詰めになった食料等々が大量に保管されている。
+338|Clo|Some of the pictures on these boxes look really tasty.|うーん……棚の中に食料がいっぱいあるけど、これだけあると逆にげんなりするね。
+339|Clo|I wonder what's under the wrapper...|見てるだけで吐きたくなっちゃう。
+340|Ali|Under where?|え？穿（は）きたくなっちゃうの？
+341|Sig|Under there!|無理だ。どうがんばっても穿（は）けはしまい。
+342|Clo|Shut up!|うるさいっ！
+343||Shelves full of preserved food...|食料が大量に保管された棚……。
+344||There's also a wheeled cabinet next to the wall. ^Looks like it could probably be moved...|奥の壁際にも【車輪のついた棚】がある。なんだか動かせそうだが……。
+345||Large shelves. ^There are a bunch of different kinds of meals here...|大きな棚だ。各種様々な食料が大量に詰め込まれている。
+346|Sig|What's this thing...?|こいつはなんだ……？
+347|Ali|Well, it's got a faucet, so...|蛇口がついてるわね。
+348|Clo|I think it's connected to the water storage tank up there...|上の貯水タンクとつながってるみたいだけど……。
+349|Sig|So you'd used it to pour water?|要するに水を注ぐための場所ってことか。
+350|Ali|Yeah. There's a drain too.|あとは、捨てることもできるみたいよ？
+351|Sig|Oh yeah, in the middle here.|ああ、真ん中のところに排水口らしきものがあるな。
+352|Clo|Uh, Sigma...|ところでシグマ……。
+353|Clo|Don't you think you could use that here?|今手に持ってるそれ……使えそうじゃない？
+354|Clo|So I guess you can use this to adjust the pH of the water that comes out?|これ、pHの値を調節できる機械だったんだ。
+355|Clo|Depending on what button you press, you get acidic water or basic water.|左側についてるボタンを押すと【酸性の水】や【アルカリ性の水】を注ぐことができるみたい。
+356|Ali|The value on each button determines the degree of acidity or the degree of basicity.|各ボタンには数値が設定されていて、それに合わせて【酸性の度合い】や【アルカリ性の度合い】が変わるのね。
+357|Sig|Right, the water from the 0 button had a pH of...6, for some reason.|確か【０】のボタンを押して水を注ぐと、その水のpHは……なぜか【６】になるんだったよな。
+358||A machine that dispenses acidic and basic water.|【酸性】または【アルカリ性】の水を注ぐことができる機械だ。
+359||I got pH 6 water when I pressed the 0 button.|【０】のボタンを押すと【pH＝６】の水が出て来る。
+360|Clo|That chart we found had something about pH 7 being neutral water, right?|ねえ、さっき手に入れた資料には『pH＝７だと中性になる』みたいな図が描いてあったよね？
+361|Clo|So why do you get pH 6 when you press the 0 button?|なのに、どうして【０】のボタンを押すと【pH＝６】……弱酸性の水が出て来るんだろう？
+362|Ali|Maybe it's broken.|壊れてるんじゃない？
+363|Clo|Broken?|壊れてる？
+364|Ali|Well, otherwise that means pH 6 is the standard for water in this place.|じゃなかったら、この施設では【pH＝６】の水が標準になってるとか……。
+365|Clo|Hm...|うーん……。
+366|Ali|Anyway...|とにかく――
+367|Ali|Now that we know the 0 button is for pH 6 water, we don't need to figure out the others.|『【０】のボタンは【pH＝６】に対応している』ということさえわかれば、私たちにはどうでもいいことだわ。
+368|Ali|If we want pH 7 neutral water, then we just need to push the +1 button.|【pH＝７：中性】の水が欲しかったら【＋１】のボタンを押せばいいだけのことだし……。
+369|Clo|And if we want pH 8, we push the +2 button.|ってことは【pH＝８】の水を注ぐには【＋２】のボタンを、
+370|Clo|Or the +3 button for pH 9...and so on.|【pH＝９】の水を注ぐには【＋３】のボタンを、それぞれ押せばいいってことになるね。
+372||The +1 gives you pH 7 water, pH 8 from the +2 button,|【＋１】のボタンを押すと【pH＝７】の水が……/【＋２】のボタンを押すと【pH＝８】の水が……
+373||pH 9 from the +3 button, and so on.|【＋３】のボタンを押すと【pH＝９】の水が……それぞれ蛇口から注がれるようになっている。
+374|Clo|Did you see these buttons over here?|左側にボタンがついてるね。
+375|Ali|+3, +2, +1...|【＋３】【＋２】【＋１】……。
+376|Sig|0...|【０】……。
+377|Clo|-1, -2, -3...|【－１】【－２】【－３】……。
+378|Sig|So seven buttons in all...|合計で７つのボタン、か……。
+379|Ali|I wonder if the numbers have anything to do with the water that comes out of the machine.|それぞれの数字と出て来る水に、なにか関係があるのかしら？
+380||A machine that dispenses water.|水を注ぐための機械だ。
+381||There are seven buttons on the left, with values running from -3 to +3.|左側には７つのボタンがついていて、それぞれのボタンには【－３】～【＋３】までの数値が記されている。
+383||I wonder if the buttons have any effect on the water that comes out of the faucet?|左側に設置されたボタンを押すと、出て来る水のなにかが変わるのだろうか？
+386||Let's fill this thing...|タンクに水を注いだ。
+387||Let's change the water.|タンクの水を入れ替えた。
+388||Let's fill this beaker...|ビーカーに水を注いだ。
+389||Let's change the water.|ビーカーの水を入れ替えた。
+390||A faucet. ^It dispenses water.|蛇口だ。水を注ぐことができる。
+391|Ali|Hey, Sigma...|ところでシグマ、さっきのアレは……？
+392|Sig|Yeah?|さっきのアレ？
+393|Ali|Didn't you just find something you can put water in?|アレを使えば、水を注ぐことができると思うんだけど……。
+394||A water faucet. ^Looks like I can get water from it.|装置の蛇口。水を注ぐことができるみたいだ。
+395||Down the drain with you...|排水口にタンクの水を捨てた。
+396||Down the drain with you...|排水口にビーカーの水を捨てた。
+397||A drain. ^I can get rid of water here.|排水口だ。水を捨てることができる。
+398||The drain. ^I could get rid of water here.|装置の排水口。水を捨てることができそうだ。
+399|Clo|What do you think this machine is? ^The bottom part looks like some kinda dolly...|これ……なんの装置だろう？台車の上にのってるみたいだけど……。
+400|Ali|It's got this 5x5 grid of metal boxes...|５×５マスの四角い穴に、金属製のボックスが収納されてるわ。
+401|Clo|The top row's empty, though.|でも、最上段の５マスだけは空っぽだよ。
+402|Ali|Yeah. ^Do you think we're supposed to put something in them?|そうね。ここになにかを入れるのかしら？
+403|Ali|Well, not something, I guess. Probably more boxes.|まあ、入れるとしたら、下にあるのと同じような【金属製のボックス】だと思うけど……。
+405|Ali|Why are you just standing there staring off into space? Snap out of it.|ところでシグマ、さっきからなにボケッと突っ立ってるの？
+406|Sig|Oh, I was just thinking about putting this tank on the bottom shelf.|いや、水を注いだこのタンクを、下のところにセットしようと思って……。
+407|Ali|Ah, I see. ^Sorry for getting in the way.|ああ、そうだったの。邪魔しちゃったわね、ごめんなさい。
+408|Ali|Go ahead and do your thing.|さあ、どうぞ。タンクをセットしていいわよ。
+409|Clo|Ah...^um...|っていうか……えーと……その……。
+410|Clo|Sigma? Aren't you holding one?|今シグマが抱えてるその【ボックス】は……。
+413|Sig|I was thinking of putting the heating drawer back into the dolly...|いや、氷を入れたこの引き出しを、元の場所に戻そうと思って……。
+415|Ali|Go ahead, then. ^Do what you've got to do.|さあ、どうぞ。引き出しをセットしていいわよ。
+416||It's full of all the things we've found around the room.|台車の上に装置がある。装置にはこれまでに集めてきた品々がセットされている。
+417|Clo|Look at the screen!|見て！モニターが……！
+418|Sig|Yeah...|ああ……。これは……。
+420|Sig|All right, now to put the drawer and the ice back inside...|【氷を入れた引き出し】をここに戻して、と……。
+421|Sig|Oh, you hear that?|お、なんか音が鳴り始めたぞ。
+422|Ali|It's probably warming up right now.|きっと加熱が始まったんだわ。
+423|Clo|We should probably keep an eye on it...|しばらく様子を見てみようか……。
+424|Sig|Sounds like it's done.|さて、どうなったかな。

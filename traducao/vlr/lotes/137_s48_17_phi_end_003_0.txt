@@ -1,0 +1,117 @@
+0|Newscaster|Today is April 13th, 2029, and this is the evening news.|【2029年４月13日】午後のニュースをお伝えします。
+1|Newscaster|Unfortunately, I...|しかし……申し訳ありません。
+2|Newscaster|I'm sorry. I don't have any news to read.|読むべき原稿が、もう手元にはないのです。
+3|Newscaster|All of our station's reporters have...have passed after contracting Radical-6.|同僚の記者たちは全員、ラジカル６に感染して命を失いました。
+4|Newscaster|So have my... Excuse me...|愛する者たちも、みんな……。
+7|Newscaster|I've managed to keep us on the air until now, but I'm out of tricks.|これまでどうにか放送を続けてきましたが、それも今日で終わりです。
+8|Newscaster|It's time for me to sign off.|みなさんとは、お別れしなければなりません。
+9|Newscaster|This concludes our broadcast day.|さようなら、みなさん……。
+10|Newscaster|I pray that someday our world can be cleansed of this horrible plague.|いつの日か、この忌まわしいウイルスが地球上から根絶されることを願っています。
+11|Newscaster|Goodbye.|それでは……。
+12|nov|For a moment I just stared at the TV.|目の前に古めかしいブラウン管のモニターがある。
+13|nov|The roar of the static seemed to fill the entire room, until with a click it disappeared too.|画面の中……耳ざわりなノイズを奏でて、砂嵐が吹き荒れている。
+15|nov|Had the power gone out...?|停電……だろうか？
+17|nov|I heard footsteps behind me, and turned around.|背後から足音……。
+19|Sig|You...|おまえは……。
+22|Sig|Akane...?|茜……？
+23|Aka|It looks like the first step was successful.|どうやら、計画の第１段階は上手くいったようですね。
+24|Sig|What the fuck!? You _killed_ me!|キサマ――よくも俺のことを殺してくれたな！
+25|Aka|Killed...?|殺した……？
+26|Sig|I guess technically you're going to kill me 45 years from now, but still!|45年後の未来でのことだ！
+27|Aka|H-Hey, no need to be rude about it.|ちょ、ちょっとシグマさん、人聞きの悪いことを言わないでください。
+28|Aka|I didn't kill you.|私は殺してなんかいませんよ。
+29|Aka|I hit you with the butt of the knife. You're fine.|あなたの腹部に当たったのはナイフの柄のほうです。
+30|Sig|...I'm okay?|……柄？
+32|Aka|You and Phi needed to experience a state of crisis. That was the only way.|あなたとファイさん、おふたりに危機感を抱かせるには、ああする以外になかったのです。
+33|Sig|Me _and_ Phi?|俺と……ファイに？
+35|Aka|I only told you about you, but...|あのときは、シグマさんのことについてのみ言及させていただきましたが、
+36|Aka|We also needed Phi to jump.|実際には、ファイさんにも時間を飛び越えていただく必要があったので……。
+37|Aka|Now...|さて……。
+38|Aka|You know what happens next, right?|ところでシグマさん、あなたがこれからなにをすべきなのかは、もうわかっていますね？
+39|Sig|Um... We go to the moon?|もしかして……月に行くのか？
+41|Aka|We will be leaving tomorrow: April 14th, 2029.|出発は明日――2029年４月14日――。
+42|Aka|We've nearly finished preparing your shuttle.|シグマさんには、我々の用意した宇宙船に乗っていただきます。
+43|Aka|Only a few last-minute checks and additions.|そして……
+44|Aka|You'll be traveling to Rhizome 9 along with three treatment pods.|あそこにある３台の治療用ポッドとともにリゾーム９へ。
+45|Sig|Alice and Clover, right?|ってことは、あの中にはアリスと四葉が……？
+47|Sig|What about the third one?|もう１台はなんだ？
+48|Sig|Who's in there?|中に誰が入ってる？
+49|Aka|Phi.|ファイさんですよ。
+50|Aka|We put her into cold sleep two days ago.|ファイさんがコールドスリープにかけられたのは、つい２日前のことです。
+51|Aka|She appeared at our headquarters and volunteered to be frozen.|彼女は自分の足でここ――私たちの組織のアジトへとやって来て、自らポッドの中に入りました。
+52|Aka|That wasn't the Phi who had jumped from point C, though.|と言っても、それは【点Ｃ】から飛んできたファイさんのことではありません。
+53|Aka|It was Phi before she jumped from point A to point D.|【点Ａ】から【点Ｄ】へと至る直前のファイさんだったのです。
+54|Aka|In other words, she was following the same path you are.|要するにファイさんも、シグマさんと同じようなルートをたどっているということです。
+55|Aka|And she still is...|現在進行形で……。
+56|Sig|Then that means that after you froze her, the point C version of her jumped back into her body?|じゃあ【点Ｃ】から飛んできた【ファイの意識】は……。
+57|Aka|Yes.|ええ。
+58|Aka|The point C version of Phi is sleeping in that pod.|今はあのポッドの中の肉体に収まっていることになります。
+59|Aka|She'll stay there for the next forty-five years...|これから45年間、彼女はあのポッドの中で眠り続けるのです。
+60|Aka|Sleeping in ice...|氷漬けになったまま……。
+61|Sig|Then when she gets to point B, her consciousness will jump to point A, right?|で【点Ｂ】へとたどりついた瞬間に、今度はあいつの意識は【点Ａ】へとさかのぼるわけだな？
+62|Aka|Correct.|はい。
+63|Sig|Huh...|なるほど……。
+64|Sig|So _that's_ why she didn't look old...|だからあいつの肉体は、年老いてなかったのか……。
+67|Sig|So why don't you just stick me in one of those pods?|だったら、俺の体にもコールドスリープを……。
+68|Aka|We can't do that.|それはできません。
+70|Aka|You haven't figured it out...?|どうしてって……まだわからないのですか？
+71|Aka|You have to spend the next forty-five years working on the AB Project.|あなたはこれから45年の歳月をかけて、ＡＢ計画の準備をしなければならないのですよ。
+72|Aka|After arriving at Rhizome 9, you must master genetic engineering and artificial intelligence programming, among other disciplines.|リゾーム９へ赴き、遺伝子工学やその他の学問を究め、
+73|Aka|Otherwise you will be unable to create Kyle, Luna and Lagomorph.|カイルや、ルナや、ラゴモルフを、あなたは生み出さなければなりません。
+74|Aka|And, of course, you will need to develop the chromatic doors and the bracelets.|カラードドアやバングルの仕掛けを作るのも、もちろんあなたです。
+75|Aka|You will also be the person who summons Tenmyouji and Quark.|天明寺さんとクォークくんを呼び寄せるのも、あなたが行ないます。
+77|Aka|Once you've completed all the preparations, then the project can actually begin.|そうしてすべての準備が整ってから、いよいよ計画は実行されることに……。
+78|Aka|January 25th, 2074.|【2074年１月25日】――。
+79|Aka|You will defrost Phi and carry her to the 3rd AB room.|あなたは解凍したファイさんの体を抱えて、第３ＡＢルームへ……。
+80|Aka|Once you've done that, the twenty-two-year-old version of you from point A will force you out...|そこで【点Ａ】から飛んできた【22歳の意識】に弾かれるようにして、
+81|Aka|And you'll just go back forty-five years, to your own body on December 25th, 2028.|45年前の過去――【2028年12月25日】の肉体へと戻るのです。
+82|Sig|And then I change history?|で、俺が歴史を変える……？
+83|Sig|Do you really think _I_ can keep the virus from getting out?|本当にこの俺が、ウイルスの漏洩を防ぐっていうのか？
+84|Aka|You have to.|そうしていただかなければ困ります。
+85|Aka|If you don't, billions of people will die.|すでにこの世界では、何十億もの人間が亡くなっているのですから……。
+88|Aka|Only you and Phi can save them.|人類を救うことができるのは、シグマさんとファイさん、おふたりしかいないのです。
+89|Sig|What about you?|茜……おまえは？
+90|Sig|Aren't you an esper too?|おまえだって能力者なんだろう？
+91|Aka|I can't do anything on my own.|私ひとりの力では、どうにもなりません。
+92|Aka|If this is going to work, I'll need your help.|あなたたちの協力が、どうしても必要なのです。
+95|Sig|So...what do I need to do?|それで……どうすればいいんだ？
+96|Aka|What do you mean?|どうすれば、というのは……？
+97|Sig|Like what specific actions do I need to take?|具体的な方法だ。
+98|Sig|When Phi and I jump to point A, what are we going to do then?|45年後の俺とファイの意識は【点Ａ】へと戻り、それからなにをすればいい？
+99|Aka|You'll both enter the Mars mission test site.|おふたりには、火星探査用のシミュレーション施設に入っていただきます。
+100|Sig|And after that...?|その後は……？
+103|Aka|I don't know.|わかりません。
+104|Sig|Wh-What?|わ、わからない？
+105|Aka|I'm sorry.|ええ。
+106|Aka|I really don't know anything about what happens in there.|原因が不明なのです。
+107|Aka|We don't know how the Radical-6 escaped.|あの施設から、なぜラジカル６が漏洩したのか……。
+108|Aka|We don't even know why it was there in the first place...|そもそもどうして火星探査用のシミュレーション施設にウイルスが存在したのかも謎のままで……。
+109|Sig|Aw crap...|そんな……。
+110|Sig|Then we're screwed!|それじゃあ手の打ちようがないじゃないか！
+111|Aka|That's why we need your help.|だからこそ、あなた方の力が必要なのですよ。
+112|Aka|You have the ability to jump through time and across parallel worlds.|おふたりには、歴史や世界を飛び越える不思議な能力があります。
+113|Aka|We need you to figure out what happened in that test facility.|それを駆使して、ぜひとも原因を突き止めていただきたいのです。
+116|Aka|Things will be difficult.|作戦は困難を極めるでしょう。
+117|Aka|And I'm sure you will find yourself in a great deal of danger.|施設の中には、数々の危機が待ち受けているかと思います。
+118|Aka|But I believe the two of you can overcome any obstacle.|それでもおふたりならば、必ずやそれらの危機を乗り越えてくれるものと信じています。
+120|Sig|How do you know it's so dangerous?|どうして施設の中が危険だと……？
+121|Aka|The sixty-seven-year-old version of you told me what happened.|【67歳のシグマさんの意識】から、そのようにうかがいました。
+122|Aka|He wasn't able to stop the virus.|ウイルスの漏洩を防ぐことのできなかった彼――。
+123|Aka|So I suppose you could say _you_ told me, after you failed...|作戦に失敗したほうの、未来のあなたということになりますが……。
+124|Sig|Um...what did he...what did _I_ say?|そいつは……未来の俺はなんて……？
+125|Aka|That the test facility is full of traps.|施設の中には、数々の罠が待ち受けていると……。
+126|Aka|There was one point... A woman's life was in danger.|その罠からひとりの女性を救うために、あなたは……。
+127|Aka|You risked yourself for her sake, and lost your arms, and your right eye.|あなたは……その腕と……右目を……。
+128|Sig|My arms and my...right eye...?|腕と……右目……？
+131|Sig|What the hell!?|な――なんだ、これは！
+132|nov|Suddenly, a low rumble shook the building.|次の瞬間――！
+133|Sig|Wh...what was that?!|な、なんだ……！
+134|Aka|Go have a look...|外を……ご覧ください。
+135|nov|I moved slowly to the window and peered outside.|俺はふらふらとよろめきながら窓へと駆け寄った。
+138|nov|On the horizon, I could see a massive mushroom cloud climbing slowly toward the sky.|天をつらぬかんばかりにそびえ立つ、巨大な黒いキノコ雲だった。
+140|nov|Would I...would _we_ really be able to change the course of history?|本当に俺は……【俺たち】は……/この歴史を変えることができるのだろうか？
+141|nov|No...that was the wrong way to look at it.|いや、違う……。そうじゃないんだ。
+142|nov|It couldn't be a question.^¶I _had_ to change history.|できるかどうかの問題ではなく――/やらなければ……ならないのだ。
+143|nov|We could save the world.|世界を救うことができるのは――/【俺たち】……だけなのだから……。
+144|nov|I'm going to change history.|////必ずこの歴史を変えてみせる。
+145|nov|I stared at the darkening skies above us, and steeled myself.¶I would succeed.|黒く染め上げられていく空を片目で睨みつけながら、/俺はそう強く……心に刻んだ。

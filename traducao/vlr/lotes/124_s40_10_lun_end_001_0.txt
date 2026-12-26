@@ -1,0 +1,320 @@
+1|Sig|I knew you'd be here.|やっぱりここにいたんだな……。
+2|Lun|You knew?|やっぱり……？
+4|Sig|We haven't talked here in this one, huh?|おまえは知らないんだったな。
+6|Lun|Isn't this nice?|なんだか、落ち着きませんか？
+7|Lun|This is the only place in this whole facility with anything green.|この殺風景な施設の中で、唯一緑があるのがこの場所で。
+8|Lun|I kind of feel silly for saying it, but... It makes me think of the great outdoors.|なんて言うか、その、月並みですけど……自然っていいなって、そう思って……。
+9|Lun|I think it's the perfect place for a serious conversation.|深刻な話をするにはうってつけの場所だと思ったんです。
+10|Lun|Being surrounded by nature makes me feel...happy.|緑を見てると、それだけで心が、癒やされるから……。
+11|Lun|I'm not sure what you meant just now, but...|よくわからないですが……
+12|Lun|Are you talking about something that happened in another history?|それってもしかして……別の歴史のことを……言ってるんですか？
+14|Lun|I know what you can do.|実は私、聞いたことがあるんです。
+15|Lun|Someone told me about it once...|ある人から……。
+16|Lun|They said that you have the ability to transport your consciousness through time...|『シグマさんの意識は、時空を飛び越えることができる』って……。
+17|Sig|Who told you _that_?|誰から……そんなことを……。
+18|nov|Luna looked down at the music box around her neck. Carefully and delicately she twisted the dial on the bottom.|俺がそうたずねると、ルナは胸元のオルゴールを手の平にのせ、底のほうにあるネジを静かに巻いた。
+20|Lun|Aren't you here to ask me something?|それよりも他に、聞きたいことがあるのではないですか？
+21|Lun|Why I killed them, perhaps?|たとえば『どうして私が、あの６人を殺したのか』とか。
+22|Sig|Well... Actually, I already know you didn't do it.|いや……。おまえが犯人じゃないことは……もうわかってるんだ。
+23|Lun|Oh?|どうして……ですか？
+24|Lun|Why do you think I didn't do it?|なぜ私が犯人ではないと思ったのでしょう……？
+25|Lun|I'd like to know your reasoning...|できれば理由を……聞かせていただきたいのですが……。
+30|Sig|All right.|わかった。
+32|nov|I nodded and took a moment to compose my thoughts.|俺はゆっくりとうなずいて、話し始めた。
+33|Sig|Might as well start with the old woman.|まずは、あの老婆を殺した人物についてだが……。
+34|Sig|There's no point beating around the bush, I suppose.|おまえを相手に遠まわしな話をしても仕方がない。
+36|Sig|Dio killed her.|犯人は――ディオだ。
+37|Lun|Why do you think so?|どうしてそう思われたのです？
+38|Sig|Her left arm had blood spatter all the way up to the elbow.|あの老婆の左腕……手の平からひじの裏側にかけて、血痕がべっとりと付着していた。
+39|Sig|_Except_ for a stripe on the wrist that was perfectly clean.|だがその手首には、まるで切り取られたかのように血のついていない部分があった。
+40|Sig|What could have caused that?|なぜか？
+41|Sig|My guess is a bracelet.|老婆はかつてバングルをはめていたからだ。
+43|Sig|It got covered with blood and kept her wrist clean.|ということは、本来手首につくはずであった血液は、バングルのほうに付着していたことになるわけだが……。
+44|Sig|Obviously none of our bracelets had blood spatter on them, but Dio's bracelet reacted to the luminol.|果たして、ディオのバングルから、その痕跡は見つかることとなった。
+46|Sig|That meant Dio's bracelet _had_ to have come from the old woman.|このことから、ディオのはめていたバングルが、亡くなった老婆から奪い取ったものであることは明らかとなった。
+47|Lun|Is that your proof?|だから……ですか？
+48|Lun|That's why you think Dio killed her?|だからディオさんが殺したと……。
+49|Sig|No, that's only enough to suspect him.|いや、それだけじゃない。
+51|Sig|After all, he could have just taken the bracelet after someone else killed her.|もしかしたら別の誰かが老婆を殺害し、その後でディオが、はずれたバングルを拾っただけかもしれない。
+52|Lun|Then why are you so sure?|じゃあ、どうして……。
+53|Sig|Because he confessed.|ディオが……自供したからだよ。
+54|Lun|What?|自供……？
+55|Sig|After his bracelet reacted to the luminol, I confronted him.|バングルの裏側からルミノール反応が検出されたこと。
+60|Lun|Wait...|待ってください。
+61|Lun|When did that happen?|そんなことをいつ聞いたと言うんです？
+62|Sig|In a different timeline.|別の歴史で……聞いたんだ。
+63|Lun|Isn't that...against the rules?|それって……ルール違反じゃないですか？
+64|Sig|What rules?|なんの……ルール違反だ？
+65|Sig|I hope you're not going to try and bring up Knox's Ten Commandments...|まさか『ノックスの十戒』とかを持ち出すわけじゃないよな？
+68|Sig|Does it really matter if it's against the rules or fair?|俺はただ、知り得た事実を言ったまでだ。
+69|Sig|The truth is the truth.|同じ歴史であろうと、別の歴史であろうと関係ない。
+70|Sig|Let's say that Incident P happens, and after that the timeline splits into Timeline A and Timeline B.|たとえば仮に、事件Ｐが発生したあと、その歴史がＡとＢに分かれたとする。
+71|Sig|I don't think it's unfair to base a theory in Timeline A on information I found in Timeline B.|このとき、Ｂで手に入れた情報をもとに、Ａで推理を展開することは、アンフェアでもなんでもないだろう。
+72|Sig|After all, A and B both came from the same place—P.|なぜなら、ＡもＢもＰの延長線上にあるという意味では同じであり、
+73|Sig|If you traced the history of both timelines, you'd end up back at Incident P.|ともにその歴史をさかのぼっていけば、事件Ｐへとたどりつくからだ。
+74|Sig|Now, if I could change what happened with Incident P by visiting Timeline A or B, then yes, it'd be a different story.|もしもこれが、歴史Ａを歩んだことと、歴史Ｂを歩んだことで、
+76|Sig|I don't know that it'd be unfair, per se, but I'd certainly be breaking some pretty big rules.|それはすなわち因果律の崩壊を意味することとなり、
+77|Sig|Like, you know, the principle of causality.|むしろそのほうが重大なルール違反――万物の法則に背いた事態と言えるだろう。
+79|Sig|I'm sure that Dio killed the old woman.|あの老婆を殺したのは――間違いなくディオだ。
+80|Sig|By extension, that means _you_ couldn't have killed her.|俺はそのことを知っている。
+82|Sig|I'm assuming Dio wasn't originally intended to be part of the Nonary Game.|ディオはおそらく、このゲームに参加する予定ではなかった部外者だったのだろう。
+83|Sig|Somehow he got in and took the old woman's place. That's how he ended up as Quark's partner.|当初プレイヤーとして……クォークのペアとして想定されていたのは、あの老婆のほうだったんだ。
+84|Sig|This is just an educated guess, but I have a feeling his plan was to replace one of us. I doubt it mattered which one.|ここからはただの推測に過ぎないが、
+86|Sig|I have no idea _why_ he would want to do something like that, and I don't know how he did it either...|理由はわからない。
+88|Sig|But the fact remains that he did.|だがいずれにせよ、それを成し遂げたディオは、
+89|Sig|He hid in the warehouse on floor A and waited for someone to come out of one of the AB Rooms.|Ａ階の倉庫に身を潜めて、時機が訪れるのをひたすら待ち続けることになったんだ。
+90|Sig|That someone turned out to be the old woman.|そこに姿を現わしたのが、あの老婆だったというわけだ。
+91|Sig|She left Quark asleep in the AB Room and came out on her own.|彼女はいまだ眠り続けるクォークをその場に残し、ひとりでＡＢルームを抜け出した。
+93|Sig|Somehow he managed to get close enough to stab her.|彼女をおびき寄せるかなにかして、その胸にナイフを突き立てた。
+96|Sig|He did it near the wall with the graffiti on it.|場所は落書きの記された壁際の付近だ。
+97|Sig|I'm guessing he stabbed her from behind so that he wouldn't get any blood on himself.|ディオが返り血を浴びなかったのは、老婆の背後に絡みつくようにしてナイフを刺したからだろう。
+98|Sig|As soon as she was dead, he wrapped the knife up in the handkerchief.|そのナイフはすぐに抜き取られ、例のハンカチによってくるまれることになった。
+99|Sig|No, wait, actually...|いや、その前に……。
+100|Sig|He probably took the bracelet first.|はずれた老婆のバングル。
+101|Sig|Then he would have needed to wipe the blood off, so he used the handkerchief for that too...|そこについた血を、なにかで拭わなければならなかったはず……。
+103|Sig|Anyway, the point is he got the bracelet and put it on.|とにかくディオはバングルを手に入れ、それを自分の左手首にはめた。
+104|Sig|Then he wrapped the knife up and hid it between the rightmost AB Room and its neighbor.|続けてナイフをハンカチでくるみ、一番右端のＡＢルームと、そのすぐ隣のＡＢルームのあいだに隠したんだ。
+105|Sig|He probably didn't expect that they'd move, or he would have put it somewhere else.|よもやその片方が、のちに移動されることになるとは思いもよらず……。
+106|Sig|After that, he headed back into the AB Room that the woman had left.|そして彼は、老婆が出て来たＡＢルームの中へ――。
+107|Sig|Quark would have still been fast asleep, so as far as he knew Dio was there the whole time.|そこには当然クォークがいたことになるわけだが、そのときになってもなおクォークの意識は深い眠りの底にあった。
+112|Sig|This does raise a few other questions, but I'll save those for later.|さて、ここでいくつか疑問点が浮かんでくることになる。
+113|Sig|For now, let's move on to the other murders.|だが、今はひとまず、それらのことについては後まわしにして、他の５人の殺害について話を進めることにしよう。
+114|Sig|Well...actually, one of them probably isn't a murder.|いや、そのうち１件については……おそらく殺されたのではないと思うが……。
+115|Lun|What do you mean?|どういうことでしょう……？
+116|Sig|I'm talking about Alice.|アリスのことだよ。
+117|Sig|I'm pretty sure she...|アリスはたぶん――
+122|Sig|...committed suicide.|自殺したんだ。
+127|Ali|<S:I>Everyone!|みんな！
+131|Sig|She'd been infected with Radical-6.|アリスが【ラジカル６】に感染してたことは間違いない。
+132|Sig|I think that infection caused her to take her own life.|このウイルスのせいで、アリスは自ら命を……絶ってしまったのだろう。
+133|Sig|She used Dio's knife, which she'd found in the warehouse after the AB Room moved and exposed it.|使われたのは、ハンカチに包まれた例のナイフ……。
+135|Sig|She took it with her, and then used it to stab herself in the crew quarters.|アリスはそれを拾い上げ……
+139|Sig|Next are Clover and Tenmyouji.|次に亡くなったのは、四葉と天明寺――。
+140|Sig|The first question is who put the handcuffs on them?|ふたりに手錠をかけたのは、果たして誰か……？
+141|Sig|The clue is the message Clover left: 016.|手がかりは、四葉の右の太ももに残されていた血文字――/【０１６】
+142|Sig|If you think about it though, it doesn't make sense.|だが、よくよく考えてみると、これはあまりにも不自然なんだ。
+143|Sig|Clover's left hand was in the handcuffs.|四葉の左手首は、手錠によって拘束されていた。
+144|Sig|That means she would have had to write with her right hand on her right thigh.|すると当然、四葉は右手を使って血文字を書いたはずなのだが、
+146|Sig|I feel like it would be really hard to do that, you know?|右手で、右のももの内側に、文字を書くか？
+147|Sig|Why not just use your left thigh?|普通は逆だろう。
+150|Sig|The thing is, I think she _did_.|四葉はそれを左のももに書き記してから絶命。
+151|Sig|When she died, her legs slumped together, and the message got transferred to the right thigh.|力を失った両足の大腿部は、その後ぴたりと閉じられることになったのだと……。
+152|Sig|We just never saw the original because we didn't bother to check the other leg.|だとすると、俺とファイが目にしたものは、
+154|Sig|In other words, she wasn't trying to write "0 1 6."|つまり、四葉が伝えようとしていたメッセージとは――実は【０１６】ではなく――
+155|Sig|She was trying to write "d i o."|それを反転したもの――【ｄ・ｉ・ｏ】――だったということだ。
+157|Sig|With her dying breath, she was trying to tell us the name of her killer.|四葉は最期の力を振り絞り『ディオこそが犯人である』と、そう伝えようとしていたのではないだろうか。
+160|Sig|Now, about K and Dio.|最後に……Ｋとディオの件についてだ。
+161|Sig|I think there's a pretty good chance Dio killed K.|Ｋを殺害したのも、やはりディオである可能性が高いと思う。
+162|Sig|Here's how I imagine it happened:|ディオのバングルの裏側からは、ルミノール反応が検出された。
+163|Sig|K probably sprayed Dio's bracelet with the luminol.|では、ルミノール試薬を噴きかけたのは誰か……？
+165|Sig|We found the bottle in K's robe.|Ｋのローブから、そのスプレーが発見されている。
+166|Sig|He wouldn't have seen the reaction immediately, but Dio would have known what was coming.|このときディオはなにを思っただろう……？
+167|Sig|As soon as K turned the lights off, it would be clear that Dio had taken the old woman's bracelet.|ルミノール試薬を噴きかけられた瞬間『自分の犯行がまもなくバレる』――そう予感したのではないだろうか。
+168|Sig|My guess is he decided to take pre-emptive action.|だとすると、殺られる前に殺れとばかりに、ディオがＫを襲ったのだとしても不思議ではないように思える。
+169|Sig|When we found their bodies, the lights in the rec room were on.|ふたりの死体を発見したとき、娯楽室には明かりがついていた。
+170|Sig|Maybe K turned to switch the light off, and Dio took that opportunity to attack him.|もしかしたらＫは、ルミノール反応を調べるために、照明のスイッチを切ろうとしていたのかもしれない。
+174|Sig|K was hurt pretty badly, but he didn't die right away.|これにより、Ｋは致命的な傷を負うことになった。
+176|Sig|He probably managed to grab the spear and stab Dio.|彼は振り向きざまに槍を手に取ると、それをディオの腹部めがけて突き刺したのだ。
+179|Sig|Then he...died.|その後……Ｋは力尽きて、その場に倒れた。
+180|Sig|So that accounts for all six bodies. None of them your fault.|かくして６体の死体が積み上げられることになったのだ。
+184|Lun|I'm glad you don't think I did it, but...|私のことを容疑者から除外していただけるのは大変ありがたいのですが……。
+185|Lun|All of your theories are just, well, theories.|でも今のシグマさんのお話は、どれもこれも想像の域を出ないものばかりですよ？
+187|Lun|Like Alice committing suicide. How can you be sure?|アリスさんが自殺したのだと、どうして言い切ることができるのです？
+188|Lun|Say she _was_ infected with Radical-6.|仮に彼女がラジカル６に感染していたとしても、
+189|Lun|She could have been murdered before her symptoms even began to present themselves.|その症状が現われる前に私が殺したという可能性だってあるじゃないですか。
+191|Lun|As for Clover and Tenmyouji, I could easily have killed them.|四葉さんと天明寺さんに手錠をかけたのも、私かもしれないですよね？
+192|Lun|You don't have any proof that Clover's message was mirrored like you say, or even that it was supposed to refer to Dio.|血文字が本当に転写されたものであるかどうかはわからないですし……
+193|Lun|Even if it did, that's not conclusive evidence of his guilt.|もしもそうだったとしても、それだけで犯人を特定するのはどうかと思います。
+195|Lun|The same goes for K and Dio.|Ｋさんとディオさんの件についても同じです。
+196|Lun|I could have killed them both.|私ならば、ふたりを殺害するのも可能だったはず……。
+198|Lun|I just...|一体どうして……そんなに……。
+199|Lun|Why do you trust me so much?|そんなに私のことを……信じてくれるんですか？
+200|Lun|I'm a machine. I'm _part_ of this place!|私はこの施設で働くロボット――ゴーレムなんですよ？
+201|Lun|How can you trust a machine?|なのに……どうして……。
+206|Sig|That's _why_ I trust you.|だからだよ。
+208|Sig|I trust you _because_ you're a robot.|おまえはロボット――。
+209|Sig|Your robotness is just one more reason you can't be the killer. Well, three more reasons.|だからこそ、おまえは犯人じゃないと、思ったんだ。
+211|nov|Rule 1--|～第１条～
+212|nov|A robot may not injure a human being or, through inaction, allow a human being to come to harm.|ロボットは人間を傷つけてはならない。
+220|Sig|Luna, I have to ask you...|なあ、聞かせてくれ……。
+221|Sig|Can you tell me...well, everything you know?|おまえが知ってることを、全部……。
+222|Sig|Your mind is in the central server.|おまえの頭脳はメインコンピュータの中にある。
+223|Sig|You should know everything that's happened here...|だから、この施設で起こったことを、おまえはすべて知ってるはずで……。
+224|nov|There was a long pause.|長い沈黙があった。
+225|nov|Luna stood up and walked deeper into the garden.|それを嫌うかのように、ルナはビオトープの中へと足を進めていった。
+226|nov|I followed her in silence.|俺はなにも言わずに、彼女のあとに続いた。
+227|nov|Eventually we reached the bench.|やがてたどりついた場所は、例のベンチの前だった。
+228|nov|Luna quietly sat down, and, just like last time, I lowered myself down beside her.|彼女は静かに、そこに腰を下ろした。
+230|Lun|You were right.|確かに、シグマさんがおっしゃったとおりです。
+231|Lun|I didn't kill them.|私はあの６人を……殺してはいません。
+234|Lun|How should I explain...|順を追ってご説明しましょう。
+235|Lun|Well, actually, you got most of it right...|とはいえ、大筋はほとんどシグマさんがおっしゃったとおりなのですが……。
+236|Sig|That doesn't matter.|かまわない。
+237|Sig|Tell me everything.|聞かせてくれ。
+238|Lun|Well, first, yes, Dio did sneak into the facility.|まず、ディオさんがこの施設に潜り込んだのは間違いありません。
+239|Lun|He used the large cargo elevator and came into the warehouse on floor A through the number nine door.|彼は貨物搬送用の大型リフトに乗り込み【９】の扉からＡ階の倉庫へと侵入しました。
+240|Lun|Since the game hadn't started yet anyone could go through it.|まだゲームは始まっていなかったので、扉の開閉は自由に行なうことができたのです。
+241|Sig|That doesn't really sound like sneaking. It sounds more like he just walked in.|それじゃあ、侵入したというよりも、正面きって堂々と姿を現わした感じじゃないか。
+242|Lun|Yes, I guess you could say that.|そうなりますね。
+243|Lun|He did get in pretty easily.|それもそのはず。
+244|Lun|But that's because Zero Jr. lured him here.|なかばゼロ兎が導いたようなものなのですから当然です。
+246|Lun|Dio wasn't a surprise.|ディオさんは予定外のプレイヤーではなかったんですよ。
+247|Lun|Both Zeroes knew that he was going to come.|ゼロボスやゼロ兎は、彼がやって来ることをあらかじめ知っていたのです。
+248|Sig|So they...brought him here?|その上でディオをこの施設へと招き入れたっていうのか？
+249|Lun|In a way.|はい。
+250|Sig|But _why_?|どうして……？
+251|Lun|Because his presence was an important part of Zero's project.|ゼロの【計画】にとって、彼の存在は必要不可欠だったからです。
+252|Sig|What project?|【計画】……？
+253|Lun|I can't go into that right now. We'd be here forever.|そのことをお話しすると、脇道にそれることになります。
+254|Lun|Right now let's just focus on the murders, okay?|今は殺人事件のことに焦点を絞って、話を進めることにしましょう。
+257|Lun|Anyway, Dio found his way in.|とにかくディオさんは、施設への潜入に成功しました。
+258|Lun|They made sure he didn't know that he was actually being _let_ in.|実際には誘い込まれたのも同然ですが、少なくとも彼はそう思い込んでいたようです。
+259|Sig|So why did he come here?|目的は……？
+261|Lun|To make sure Zero's project failed.|ゼロの【計画】を阻止するためです。
+262|Lun|His first step was to pretend to be one of the players.|その第一段階として、ディオさんはまず、プレイヤーのひとりに成り代わることにしたのです。
+264|Lun|As for how he did that, you had it pretty much right.|この後の展開は、シグマさんがおっしゃったとおりになります。
+265|Lun|The old woman was the first one out, and he killed her under the graffiti.|ディオさんは、最初に現われた老婆を落書きの下で殺害。
+266|Lun|He put her bracelet on after he wiped the blood off it with the handkerchief.|血のついたバングルをハンカチで拭い、それを自分の左手首にはめました。
+267|Lun|Then he wrapped the knife up and hid it between the fifth and sixth AB rooms.|次に手元のナイフをハンカチでくるみ、第５ＡＢルームと、第６ＡＢルームのあいだへ……。
+268|Sig|Fifth and sixth...?|第５……第６……？
+269|Lun|Counting from the left, in their original placement.|最初の配置で、左から順に番号を振ったものです。
+270|Sig|In other words, the rightmost room would be the sixth room, and the one next to it would be the fifth?|つまり、一番右端の部屋が第６ＡＢルーム、その左隣の部屋が第５ＡＢルームってことか。
+271|Lun|Right.|そうです。
+272|Lun|After that, he went back into the fifth AB Room where Quark was sleeping.|そしてディオさんは、クォークくんの眠る第５ＡＢルームの中へと入っていきました。
+273|Lun|Then he just waited for Quark to wake up.|そこでクォークくんが目覚めるのを、ひたすら待ち続けたのです。
+276|Sig|What were you doing while that was happening?|ルナ、そのときおまえはなにをしてたんだ？
+277|Lun|Nothing...|なにも……。
+278|Lun|I _couldn't_ do anything.|なにもしていませんでした。
+279|Lun|My body had been turned off.|そのときには、この体は起動していなかったのです。
+280|Lun|Zero Jr. had powered me down.|ゼロ兎によって、電源を強制的に遮断されてしまって。
+281|Lun|My body wasn't activated until after Dio went into the fifth room.|私が動けるようになったのは、ディオさんが第５ＡＢルームに入ってからです。
+283|Lun|I couldn't help her.|私には、なにもしてあげることが、できませんでした。
+284|Lun|All I could do was watch while she was murdered...|ただ、監視カメラの目を通して……彼女が殺されるのを……黙って……見ていることしか……。
+286|Lun|Everything in this place is controlled by Zero Jr.|この施設のすべての機能は、ゼロ兎によって支配されています。
+287|Lun|I couldn't try and prevent Dio from getting in either.|ですから、ディオさんの侵入を阻止することも、私にはできなかったのです。
+290|Sig|Wait... If Zero Jr. controls everything...|『この施設のすべての機能は、ゼロ兎によって支配されている』
+291|Sig|Then he was the one who moved the sixth room with the crane?|ってことは、第６ＡＢルームをクレーンで移動したのも。
+293|Lun|That's right.|私ではありません。
+294|Lun|Zero Jr. moved the room, not me.|ゼロ兎が行なったことです。
+295|Sig|Then...who moved the old woman?|じゃあ、老婆をあの部屋に運び込んだのは……？
+296|Lun|...Me.|それは……私です。
+297|Lun|It took me 10 minutes to get out of my AB Room once I was turned back on.|この体に電源が入ってから、およそ10分後のことになります。
+298|Lun|I ran over to check on her as soon as I did.|私は第６ＡＢルームを抜け出し、あの落書きの下へと向かいました。
+299|Lun|Then I carried her back to the room I'd been in.|そこで老婆の死体を発見し、自分がいた部屋へと運び込んだのです。
+300|Sig|Why did you do that?|どうしてそんなことを……。
+301|Lun|Because I was ordered to.|命令だったから、ですよ。
+302|Sig|What?|命令……？
+303|Old Woman|Luna, listen to me very carefully.|ルナ、よくお聞きなさい。
+304|Old Woman|As you already know, the final stage of the project begins in 2 hours.|あなたも知っているとおり、今から２時間後、例の【計画】が始動することになります。
+305|Old Woman|This will be the culmination of many years of hard work.|これまで長い年月をかけて準備してきた計画です。
+306|Old Woman|We cannot afford failure.|絶対に失敗することは許されません。
+308|Lun|I understand.|わかっています。
+309|Old Woman|Then let's make sure.|では、あらためて確認しておきましょう。
+310|Old Woman|What is your mission?|あなたに課せられた任務とはなんですか？
+311|Lun|Enter the Nonary Game as one of the participants and observe the actions of the other players.|プレイヤーの１人としてノナリーゲームに参加し、他の７人の動向を監視すること。
+312|Lun|Ensure that they do what they are supposed to, and guide them down the correct paths.|彼らが予定外の行動を取らぬよう、密かに定まった道筋へと誘導することです。
+313|Old Woman|How many players will there be?|『７人』というのは……？
+314|Lun|Myself and seven others, Ma'am.|ご主人様と私……この２人を除いたプレイヤーの数です。
+315|Lun|Will you be participating as well?|ご主人様、あなたもゲームに参加されるのでしょう？
+316|Old Woman|Yes. Our plan dictates that I must.|ええ、すべては計画どおりに……。
+317|Old Woman|An individual by the name of "Dio" will be entering this facility presently—he has been led to believe he is doing so undetected.|ところで、のちに『ディオ』と名乗ることになる人物が、まもなくこの施設に侵入してきます。
+318|Old Woman|You've been briefed on him already, correct?|そのことも、知っていますね？
+320|Lun|He will murder the first person to leave one of the AB Rooms, and take their place.|彼は最初にＡＢルームから出て来た人物を殺害し、プレイヤーの１人に成りすますことになると……
+321|Lun|If a pair is the first out, he'll probably kill both of them.|そううかがっています。
+322|Lun|That's all the information I've been given on him, Ma'am.|もしもペアバンである２名が同時に出て来たら、彼はその２名を両者とも始末することになるだろうと……。
+323|Lun|Um...I...|ですが……。
+324|Old Woman|Is there a problem?|どうかしましたか？
+325|Lun|With all due respect Ma'am, I would like to state that I don't feel right about this.|はばかりながら進言させていただきますと、私はそのことについては反対です。
+326|Lun|We know someone is going to be killed, and we're just going to let it happen?|誰かが殺されることになるのを事前に知っていながら、なにもしないなんて……。
+328|Lun|I also have doubts about the use of Radical-6.|それから【ラジカル６】の件についても同様です。
+331|Old Woman|That is none of your concern.|その件について、あなたが考える必要はありません。
+332|Old Woman|Your _only_ concern is to follow your orders.|あなたはただ、黙って私たちの指示に従っていればいいのです。
+333|Lun|But—|しかし―――
+334|Old Woman|Luna.|ルナ。
+335|Old Woman|I am giving you an order.|これは命令ですよ。
+336|Old Woman|I am in command, and you do as I say.|管理者権限を持った者の命令は絶対です。
+337|Old Woman|You are _programmed_ to do as I say.|あなたは原理的に、この命令に背くことはできません。
+338|Old Woman|You know this.|わかっているでしょう？
+341|Lun|Yes.|はい……。
+342|Old Woman|Good.|よろしい。
+343|Old Woman|Now, I have one final order.|それでは最後にもうひとつだけ、あなたに追加任務を与えることにしましょう。
+344|Lun|Another order, Ma'am?|追加……任務？
+345|Old Woman|Yes.|そうです。
+346|Old Woman|When you leave the AB Room, the person Dio has killed will still be there.|あなたがＡＢルームを出たとき、倉庫には、ディオによって殺されたプレイヤーの死体があるはずです。
+347|Old Woman|I would like you to move them.|そこであなたに、その死体を運んでもらいたいのです。
+348|Lun|Where?|運ぶ……って……どこにですか？
+349|Old Woman|To the room you are about to enter: the sixth AB Room.|あなたがこれから入ることになる部屋――第６ＡＢルームの中に……。
+350|Lun|But...why?|どうして……そんなことを……。
+351|Old Woman|Not your concern.|質問は禁止です。
+352|Old Woman|As a participant in the game, you must have as little knowledge of it as possible.|あなたは最小限の知識だけを持って、このゲームに参加しなければなりません。
+353|Old Woman|That is why I have made sure you are unable to access any classified data.|計画全般に関する機密データ――そこへのアクセス権限を剥奪したのも、そのためです。
+355|Old Woman|There are things you must not know.|あなたは――なにも知っていては――いけないのです。
+356|Old Woman|In order for this project to succeed, we need you to be as close to a clean slate as possible.|この計画を遂行するにあたって、あなたはできる限りまっさらに近い状態でいなければならない。
+357|Old Woman|There are some things you already know which, ideally, you would not.|とはいえ、すでに知ってしまったこともあるでしょう。
+358|Old Woman|Unfortunately, this is unavoidable, so you must refrain from divulging anything you know about the project to the other participants.|けれどそれらについては、決して他のプレイヤーたちに教えてはなりません。
+359|Old Woman|You must never tell anyone what you know about Dio, or the body, or that you carried it to the sixth AB Room.|言うまでもなく、ディオのことも、死体のことも、それを第６ＡＢルームの中に運び込んだことも、すべてです。
+360|Old Woman|You will have to pretend you know nothing more than the rest of the participants.|あなたはなにも知らない素振りを装いながら、このゲームに参加するのです。
+361|Lun|Is that an order?|それは……命令ですか？
+362|Old Woman|Yes.|もちろん――命令です。
+363|Old Woman|Do I make myself clear?|わかりましたね？
+367|Lun|After that I went into the AB Room as I'd been told to.|その後……私は予定通り第６ＡＢルームの中へ……。
+368|Lun|As soon as I stepped inside, my body deactivated.|そこに入った直後――この体の電源を切られることになったのです。
+369|Lun|But since my brain is in the main computer, I was still "awake."|それでも、私の思考活動までもが停止させられることはありませんでした。
+370|Lun|So I still saw everything...|私の頭脳はメインコンピュータの中にあります。
+371|Lun|While I waited, I used the security cameras to see what was going on in the rest of the facility.|私は監視カメラの目を通して、施設内の様子を見続けていたのです。
+372|Sig|And you saw the old woman being murdered...|そこで、あの老婆が殺されるところを目撃することになったと……。
+374|Lun|It was...hard.|私は激しく打ちのめされました。
+375|Lun|What I was seeing made no sense. Several of my higher-level processes nearly failed.|理解不能な出来事を前に、私の頭は掻き乱されるように混乱し、危うくクラッシュしそうになるほどでした。
+376|Lun|To think that she would be the first person to come out...|まさか『最初にＡＢルームから出て来た人物』というのが、彼女自身のことだったなんて……。
+379|Lun|I think she knew that Dio was going to kill her.|彼女はディオに殺されることになるのを知りながら、部屋を出たのだと思います。
+380|Lun|When she'd said she had one final order for me, I didn't understand what she meant.|私に最後の命令を伝えたのも、自分のさだめを覚悟した上でのことでしょう。
+381|Lun|Like a fool I told her I didn't approve, when I had no idea what she was prepared to do.|私はそのことが、ただ……悲しくて……悔しくて……苦しくて……。
+382|Lun|When she died... Whatever I have that passes for a heart felt like it snapped in two.|胸が切り刻まれるように……痛くて……。
+385|Sig|I...I think I understand.|とにかく……話はわかった。
+386|Sig|Everything you did, you did because you'd been ordered to?|要するにおまえは『命令に従って動いてただけ』ってことだな？
+388|Sig|And it was the old woman who gave you those orders?|で、その命令を下したのが、あの老婆だったと……。
+389|Sig|Then is she...Zero Sr.?|ってことは、ゼロボスの正体は――あの老婆だったってことか？
+390|Lun|No.|いいえ、違います。
+391|Sig|What?|え？
+392|Sig|But if she gave you the orders...|だがおまえは彼女のことを『ご主人様』って……。
+393|Lun|She did, but she wasn't the only person I took orders from.|私にとってのご主人様はあの方だけではなかったのです。
+394|Sig|There was someone else?|もうひとり……いたっていうのか？
+396|Sig|And that person is Zero Sr.?|それが……ゼロボスだと？
+398|Lun|They worked together to develop the project she mentioned.|先ほど申し上げた【計画】とは、あの老婆とゼロボスの２人によって立案されたものなのです。
+399|Lun|So I suppose technically my orders came from both of them.|ですから、私に監視任務を与えたのも、厳密にいうとその２人ということになります。
+400|Lun|And they were both controlling Zero Jr. too...|もちろん、ゼロ兎を操っていたのも……。
+403|Lun|I told you before that Zero. Jr. moved the sixth AB Room.|私は先ほど、第６ＡＢルームを移動したのはゼロ兎だと言いました。
+404|Lun|Although that's strictly true, he didn't do it of his own free will.|しかし彼は自主的にそれを行なったわけではありません。
+405|Lun|They ordered him to do it.|そうするよう指示を出したのは……あの老婆と、ゼロボスの２人――。
+406|Lun|He was following orders, just like me.|ゼロ兎は単に、その指示に従っただけなのです。
+407|Sig|But...why?|なぜだ？
+409|Lun|I don't know...|さあ……。
+410|Lun|I really don't.|わかりません。
+411|Lun|Maybe they did it so that people wouldn't suspect me...|私に疑いの目が向けられるのを避けるためだったのでしょうか……。
+412|Sig|If they didn't want people to suspect you, then why have you move the body in the first place?|だが、もしもそうだったとしたら、おまえに対して死体を運ぶよう求めたのが不可解だ。
+413|Sig|Eventually we'd figure out that the rooms had been moved, and that she was in your room.|そもそも第６ＡＢルームに死体がなければ、おまえが疑われることなどなかったはずで……。
+414|Lun|Then...maybe they wanted the opposite...|だとすると……もしかしたら……逆なのかも……。
+415|Sig|You mean...|逆……？
+416|Lun|Maybe they _wanted_ you to suspect me.|あえて私のほうへと疑いの目を向けさせるために、そうしたのかもしれません。
+417|Sig|That doesn't make sense either. If they wanted people to suspect you, why move the room?|だったら、ＡＢルームなんて、はなから移動する必要はないじゃないか。
+418|Lun|You're right...|いえ、移動しなければ、全員が私のことを怪しんでしまいます。
+419|Lun|Then maybe they only wanted certain people to be suspicious of me.|あの老婆とゼロボスの２人は『限られた人間だけに』私のことを怪しいと思わせたかったのではないでしょうか。
+420|Sig|You mean like Alice?|『限られた人間だけに』……。
+423|Lun|Perhaps they wanted Alice to find the handkerchief and the knife.|もしかしたらあの２人は、アリスさんに、ハンカチにくるまれたナイフの存在を気づかせたかったのかもしれません。
+424|Lun|That would explain why they moved the room.|だからＡＢルームの移動を……。
+425|Sig|So they somehow _knew_ Dio would hide the knife there?|それじゃあ２人は、ディオがＡＢルームのあいだにナイフを隠すことまで見通してたっていうのか！？
+426|Lun|Yes...|ええ……。
+427|Lun|I think so.|おそらく……。
+428|Sig|But...how could they know that?|そんな……バカな……。
+433|Lun|Well, whatever the reasons were, Alice _did_ notice that the room was moved.|いずれにせよ、アリスさんはＡＢルームの移動に気づくことになりました。
+434|Lun|Which meant that Clover also figured it out.|そして、アリスさんが気づいたその事実について、四葉さんも気づくことに……。
+436|Lun|And just like you said, Alice used the knife to...to take her life.|シグマさんがおっしゃっていたとおり、アリスさんは自らの胸をナイフで突き刺して……自殺しました。
+437|Lun|Clover didn't realize that, though. Or perhaps she didn't _want_ to.|しかし四葉さんは、そうは考えなかったようです。
+438|Lun|In any event, she decided that I must have killed Alice to keep her quiet.|私が口封じのために殺したに違いないと……そう思い込んでしまったのです。
+439|Lun|So she confronted me.|このために、私は四葉さんに呼び出されることになりました。
+440|Lun|It was right after the second round of the AB Game...|ＡＢゲームの第２ラウンドが終わったあと――。
+441|Lun|Using Phi's timetable, that would be 0 hours, 0 minutes.|ファイさんが設定した『仮の時間』でいうと【０時０分】のことになります。
+442|Sig|Wait...|待て……。
+443|Sig|You were listening to us in the security office?|おまえ、モニタールームで俺とファイが話してたこと……聞いてたのか？
+445|Lun|That wasn't all I was listening to, though.|もちろんそれだけではありません。
+446|Lun|I know everything that happened in the facility after my body collapsed.|私は、私が倒れてからこの施設内で起こったことを、すべて知っています。

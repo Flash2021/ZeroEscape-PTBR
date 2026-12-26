@@ -1,0 +1,330 @@
+0||They took the elevator up to C Deck.|エレベータを降りて、Ｃデッキに戻った。
+1||Once there, they headed back toward the main hall, and the central staircase.|大階段のわきをまわり込むようにして、ホールの中央へ……。
+2||It didn't take them long.|するとそこには――
+3|淳平|Look, it's...|あれは……。
+4|サンタ|Seven and Lotus.|セブンに八代じゃねえか。
+5||They didn't look happy.|ふたりは淳平たちの姿を見つけるなり、あわてた様子で駆け寄ってきて……
+6|セブン|We've got a problem.|困ったことになった。
+7|八代|Clover is gone!|四葉がいなくなっちゃったの！　
+8|淳平|What...?|えっ……？　
+9||Junpei and his 3 companions looked at one another.|淳平たち４人……顔を見あわせる。
+10||He turned back to Seven and Lotus.|ゆっくりと視線を戻し、淳平はたずねた。
+11|淳平|What do you mean...gone?|いなくなったって……どういうことだ？　
+12||Santa, Ace, and June had their own questions to ask.|さらに他の３人も次から次へと疑問の言葉を放った。
+13|サンタ|When?!|いつ……！　
+14|紫|Why?!|どうして……！　
+15|一宮|You 2 went into door [1] with Clover, didn't you?|きみたちは、四葉と一緒に[１]の扉に入ったんじゃなかったのか！？　
+16||Seven and Lotus responded as best they could.|セブンと八代は緊張した面持ちで答えた。
+17|セブン|Yeah, we went through the door together.|ああ、確かに一緒に……[１]の扉に入ったよ。
+18|八代|But Clover barely spoke to us...|でも、四葉はほとんどくちを利いてくれなくて……。
+19|セブン|She just did her own thing the whole time.|ずっと単独行動を続けてたんだ、あいつは……。
+20|淳平|...|…………。
+21|八代|There were 4 rooms on the other side of door [1]...|[１]の扉の先には、合計で４つの部屋があったんだけど……。
+22|セブン|She wouldn't let us into the 4th room.|最後の４部屋目に、あいつは入れてくれなくてな。
+23|八代|She just said "I'll take care of this one..."|『この部屋は、私ひとりで十分だから……』
+24|セブン|...And shut the door.|そう言って、ドアを閉めちまったんだ。
+25|八代|She must have blocked it with something on the other side.|内側には、なにかつっかえ棒のようなものまでされていて……。
+26|紫|...|…………。
+27|セブン|We waited for a while, but Clover didn't come out.|ところが、待てど暮らせど、四葉は出てこねえ。
+28|八代|We called for her, but she didn't answer...|声をかけても返事はなく……。
+29|セブン|So I kicked down the door, and we went into the room.|そこで俺は、ドアを蹴破ることにしたんだ。
+30|八代|But...|すると……。
+31|一宮|...|…………。
+32|セブン|It was empty.|中はもぬけの殻だった。
+33|八代|Clover wasn't there.|四葉の姿はなかったの。
+34|セブン|There was a door on the other wall...|正面の壁には１枚のドアが……。
+35|八代|...And it was open.|そのドアは開け放たれたままになってて……。
+36|サンタ|...|…………。
+37|セブン|We figure she opened the door and left by herself.|おそらく、たったひとりで脱出しちまったんだろう。
+38|八代|We ran after her, of course, but...|もちろん私たちは、すぐに彼女のあとを追ったわ。
+39|セブン|Well, obviously we didn't find her. You've figured that much out.|だが……ご覧のとおりだ。
+40|八代|Clover's gone.|四葉は完全に行方をくらましてしまったの……。
+41||Junpei thought for a moment.|淳平は親指の腹でさらりとくちびるをなぞり、たずねた。
+42|淳平|When did this happen?|それはいつのことだ……？　
+43|セブン|We got here just before you.|俺たちがここに戻ってきたのは、ついさっきのことだ。
+44|八代|You certainly have excellent timing.|そしたら、ちょうどタイミングよく、あなたたちが現れて……。
+45|紫|So you haven't searched anywhere other than near the staircase?|ということは、この大階段の周辺以外は、まだどこも……？　
+46|セブン|No, we haven't.|ああ、調べてねえ。
+47||Finally, Ace spoke.|すると一宮が言った。⑳N
+48||His voice had an edge of resolve and concern.|力強く拳を握りしめて……。
+49|一宮|Very well then. We'd best separate and look for Clover.|よし、それじゃあ手分けして、四葉を探すことにしよう！　
+50|一宮|We haven't much time left. Let's begin!|時間がない！　さっそくだが捜索開始だ！　
+51|淳平|Yeah...!|ああ……！　
+52||There were quick nods all around, and the 6 remaining players spread out.|その言葉を合図に、淳平たち６人はいっせいに散っていった。
+53||...|……………………。
+54||...|…………。
+55|*|⑳C5│Passed through B1 and B2⑳C0|⑳C5│B1とB2を通ってきた⑳C0
+56|*|⑳C5│Didn't pass through⑳C0|⑳C5│通ってきていない⑳C0
+57|*|⑳C5│Go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+58||Junpei and June ran to the large hospital room together.|淳平は紫とともに大病室へと駆け込んだ。
+59||As quickly as they could, they searched around and under the beds and in the corners.|あたりを見まわす。
+60|淳平|She's not here...|いないな……。
+61|紫|No, she isn't.|ええ、いませんね……。
+62|淳平|All right. Just in case, we should go take a look in the shower room.|念のため、シャワー室も見ておくか。
+63|紫|The shower room?|シャワー室？　
+64|淳平|That's where her brother is. She might have gone to...see him.|あそこには四葉の兄貴がいる。もしかしたら会いに行ったのかもしれない。
+65||June bit her lip. She knew, as Junpei did, that there was only one thing to see in the shower room, and it wasn't pleasant.|淳平がそう告げると、紫は悲しげに眉をひそめた。
+66|淳平|Well, we might as well check, right? Let's go.|とにかく、見るだけでも見ておこう。さあ、行くぞ。
+67||There was a screwdriver stuck between the door and the frame.|『数字の書かれていない扉』には、ドライバーが挟み込まれたままになっていた。
+68|淳平|...Good, we can still get in.|……よし、まだ入れるな。
+69|紫|We should thank Seven later.|セブンさんのおかげですね。
+70||Junpei and June slipped through the door, moved down the hallway, and stepped into the shower room.|淳平と紫はその扉を開いて通路を進み、ふたたびシャワー室の中へと踏み込んでいった。
+71|淳平|No luck...|無駄足か……。
+72|紫|Yeah... I don't think she's here...|そう……みたいですね……。
+73||June's voice was faint, and she placed her hands over her mouth. Her face looked a little green.|紫はくちもとを押さえて、苦しげな声をもらした。
+74|淳平|The smell is horrible...|しかし、ひどい臭いだな……。
+75||The stench in the room was almost unbearable. ^It had grown far more unpleasant since their last visit. If Junpei had eaten a lunch, he would have had difficulty retaining it.|室内には悪臭が満ちている。^それは数時間前に訪れたときよりも一段と濃度を増しているようだった。
+76||He wanted to leave the room as soon as possible, but...|一刻も早く退散したい……ところではあったが……。
+77||He had to be sure. ^And the only way to be sure was to check the other side of the divider.|念には念を入れて……。^淳平は一応、ついたての向こう側も確かめておくことにした。
+78|淳平|Let's check the back, just to be sure.|念のため、奥のほうも見てくる。
+79||June offered no resistance, and nodded weakly to Junpei as he headed around the divider.|紫を手の平で押しとどめ、現場へと足を向ける。
+80||He stopped at the corner and turned his head.|ついたての前で立ち止まり、淳平はその裏側をのぞき込んでみた。
+81|淳平|She's not here...|いない……よな。
+82||As he'd expected, Clover was nowhere to be seen.|やはり、四葉の姿はなかった。
+83||The only thing on the other side of the divider was a dead body, lying in a reddish-brown puddle of dry and drying blood.|赤茶けた血だまりの中、内臓をごっそりとえぐり取られた屍が転がっているだけだった。
+84|淳平|Snake...|ニルス……
+85|淳平|Just where did your sister go...?|どこにいるんだよ、お前の妹は……。
+86||Junpei whispered to what once was Snake.|もの言わぬ肉塊となったニルスに語りかけるように、呟く。
+87|淳平|...|…………。
+88||He'd asked rhetorically, of course, as there was no way he'd get an answer. He gave a deep sigh.|当然、返事など返ってくるはずもなく、淳平は小さくため息をついた。
+89|淳平|...It's such a horrible way to go.|……しかし、本当にひどいあり様だな。
+90|淳平|The skull's shattered, the left arm's hideously twisted...|顔なんて原型をとどめてないし、左腕も骨が飛び出て……
+91|淳平|...Huh? Wait...|ん……？　待てよ……。
+92||The bright white of the ulna was clearly visible through the remains of skin and muscle.|不自然にねじ曲がった左腕。そこから露呈している白い尺骨。
+93||...Bright white...|……白い尺骨……
+94||...Ulna...|………尺骨………
+95|淳平|[Bones].|――[骨]。
+96||The pieces fell into place.|瞬間――^淳平の頭の中でなにかが弾け飛んだ。
+97||Junpei remembered something Clover had told him in the laboratory.|そのあとに蘇ってきたのは、実験室で聞いた四葉の言葉だった。
+98|四葉|My brother's left arm is...um, it's not like a normal person's arm...|お兄ちゃんの左腕は……普通の人とは違うの……。
+99|四葉|The accident hurt him really bad...|事故のときに大ケガを負って……。
+100|淳平|Of course... Of course!|そうだ……。そうだよ……！　
+101|淳平|Why didn't I realize it earlier?!|どうして今までこんな大事なことに気づかなかったんだ……！　
+102||Clover had told Junpei that Snake's left arm was prosthetic.|四葉の話によると、ニルスの左腕は人工的に作られたものだという。
+103||But the left arm of the corpse behind the divider was quite clearly a real human arm--or at least it had been, once.|しかしここに転がっているのは、間違いなく生身の人間のそれだ。
+104||That meant...|ということは………………。
+105||The corpse...|この死体は……………。
+106|紫|Um... Jumpy?|あの……淳平くん？　
+107||June's unsure voice at Junpei's suddenly strange behavior drew his attention back to her.|背後からかけられた不安げな声に、淳平は思考を切り上げた。
+108|淳平|Oh, sorry for making you wait. Let's go.|すまん、待たせたな。行こう。
+109||...|……………………。
+110||...|………………。
+111||Junpei and June headed back toward the large hospital room.|淳平と紫は大病室に戻った。
+112||They stepped through the door, and out of the shower room.|入口側のドアを開き、外に出る。
+113||Down the hallway they went, searching for Clover in every corner.|四葉の姿を探し求めて、長い直線通路を進んだ。
+114||They had reached the stairs when--|その途中、階段の前に差しかかったときだった。
+115||Seven appeared, breathless and yelling.|セブンがバタバタと駆け下りてきて野太い声を放った。
+116|セブン|Junpei, June! Where were you guys?!|淳平、紫、一体どこに行ってたんだ！　
+117||He looked pale, and his face was drawn.|血の気の失せた表情……。^引きつったコメカミ……。
+118||Something terrible had happened.|なにか良からぬことが起こったのは明らかだった。
+119||Junpei's breath caught in his throat.|淳平はごくりと固唾を呑んでたずねた。
+120|淳平|Did... Did something happen?|なにか……あったのか……？　
+121||Seven drew a shaking hand across his face, and gulped down a breath of air.|セブンが答える。^顔にこびりついた絶望の色を拭うようにして……。
+122|セブン|Clover is... ^Clover is dead.|四葉が……。^四葉が……死んでたんだ……。
+123|セブン|I found her...in the 1st class bathroom...|１等船室の……バスルームで……。
+124||...|……………………。
+125||...|…………。
+126|淳平|*Pant* *Pant* *Pant*...|はぁはぁはぁ……。
+127|淳平|*Pant*... *Pant*... *Pant*...|はぁ…はぁ…はぁ……。
+128||All sound ceased for Junpei. The world was an empty, muffled expanse.|世界中から音が消え失せていた。
+129||Then he began to hear his own breathing.|ただ自分の吐き出す息の音だけが聞こえた。
+130|紫|...|　　　……。^　　　……。
+131||June's mouth moved, but he heard nothing.|すぐ隣で、紫がなにかを言ったようだった。
+133|紫|...!|…………っ。
+134||She tried once more, and then her energy was gone, and she collapsed against the wall.|ほどなく、紫は力を失い、壁にもたれかかるようにして、ずぶずぶと床の上に沈み込んでいった。
+135||He could have helped her, but he hadn't, and now she was dead.|それを支えてやることもできなかった。
+136||So he stood there, frozen in place.|淳平は心を失って茫然とし、凍りついたようにその場に立ち尽くしていた。
+137|淳平|Clover... Clover...|四葉……。四葉……。
+138|淳平|Why... Why did this happen?|なぜだ……。どうしてこんなことに……。
+139||He forced his body to move.|錆びた関節をきしませながら、無理やり足を動かす。
+140||Each step felt like another nail pounded into his heart.|一歩踏み出すごとに、胸に激痛が走った。
+141||Finally, he was in front of her.|その痛みを懸命にこらえて、やっとの思いで四葉の前へ……。
+142||He knelt, and placed 3 fingers against Clover's neck.|ひざまずき、三指をそろえて四葉の首筋に添える。
+143||No pulse. ^No breath.|脈はなかった。^当然息もしていない。
+144|淳平|...|…………。
+145||But she was still warm, and her eyes were closed peacefully. It would have been easy to think she was asleep.|ただ温もりはいまだ失われておらず、ひっそりとまぶたを閉じたその表情は、眠るように安らかだった。
+146||Easy, that is, were it not for the slowly-expanding puddle of blood beneath her.|床の上には大きな血だまり……。^ほんのわずかずつではあったが、依然としてじわりじわりと周囲に向かって侵食を続けていた。
+147||He traced its source to her back.|その流れをさかのぼると、彼女の背中にたどりついた。
+148||A gash just beneath her shoulder blade.|肩甲骨の下のあたりが、ざっくりと切り裂かれている。
+149||Was the weapon a knife, perhaps?|凶器はナイフだろうか……。
+150||If it was a knife, the killer had taken it when they left...|犯人はそれを持ち去ったらしく、あたりには見当たらなかった。
+151||When he closed his eyes, he saw Clover's smile.|目を閉じればまぶたの裏に、四葉の笑顔が浮かんでくる。
+152|淳平|Clover...|四葉…………。
+153||Her innocent smile... ^Her energy...|無邪気な笑み……。^はにかんだ仕草……。
+154||He would never see her smile again.|しかしもう、その笑顔を見ることはできない。
+155|淳平|No way...|うそだろ……？　
+156||He could have done something... He could have helped her... ^His stomach twisted itself into a sickening knot.|そう思うとやり切れなかった。^胸の底に熱くたぎるような想いが込み上げてきた。
+157|淳平|Let's...get out of here, June.|……ここを出よう、紫。
+158||Junpei lifted a limp June from the floor, and carried her from the bathroom.|淳平は紫を抱きかかえるようにして、バスルームをあとにした。
+159|淳平|Are you all right...?|大丈夫か……？　
+160||It was a foolish question, and he knew it.|たずねると……
+161|紫|Yes... I...I think so...|はい……。
+162||Her voice was weak.|弱々しい返事……。
+163||The fever had gone down, but the emotional scars she'd received were not likely to recede as quickly.|熱はだいぶ下がっていたが、心のほうには深い傷を負っているようだった。
+164||Junpei laid his hand on her shoulder, and they walked back to the bedroom.|淳平は彼女の肩に手を添えて、ベッドルームに戻った。
+165|淳平|You should get some rest.|しばらく休んだほうがいい。
+166|淳平|Here. The bed.|……ほら、このベッドだ。
+167|淳平|Can you sit?|座れるか？　
+168|紫|...Yes.|……はい。
+169||She nodded, once, and stared at the floor.|彼女は床の一点を見つめたまま、こくりと小さくうなずいた。
+170||There were 4 others in the room.|室内には他の４人の姿もあった。
+171||Ace, Lotus...|一宮、八代……。
+172||...Santa, and Seven.|サンタ、セブン……。
+173||They all stared at nothing, their faces drawn and tired.|全員、重く沈むような表情を浮かべて、深くうなだれていた。
+174||After a while, they drifted into the bathroom to see Clover's corpse themselves.|この様子からすると、セブン以外の他の３人も、すでに死体を確認しているのだろう。
+175||Once everyone was back in the bedroom, Junpei walked slowly to the center of it, and looked around as the slumped figures gathered there.|淳平は部屋の中央に向かってゆっくりと足を進め、たずねた。
+176|淳平|Who was the first to find the body?|死体の第一発見者は……？　
+177|セブン|Me...|俺だよ……。
+178||Seven spoke from behind Junpei. He turned around.|声は後ろから届いた。^振り返る。
+179||Seven's hand was up.|セブンが軽く片手をあげて、こちらを見ていた。
+180|淳平|Why'd you come to this room?|どうしてこの部屋に……？　
+181|セブン|To look for Clover. Why else?|決まってるだろ……。四葉を探すためだ。
+182|セブン|I found her body in the bathroom...|すると、バスルームの中に彼女の死体が……。
+183|セブン|Soon as I did, I ran outside.|俺はあわてて部屋を飛び出し、みんなを呼んだ。
+184|セブン|I got to the top of the stairs--by the casino--and yelled as loud as I could.|カジノバーのわきにある階段の上。そこから声を放ってな。
+185|セブン|"Hey! Guys! I found her but it's bad! ^She's in the bathroom in the 1st class cabin! Come quick!" ...Or something like that.|『おい！　みんな来てくれ！　大変なことになった！　^１等船室のバスルームだ！　さあ早く！』
+186|セブン|Then I went back to the bathroom.|俺はそれだけ告げて、もう一度バスルームに引き返した。
+187|セブン|Ace, Santa, and Lotus showed up real soon after that.|一宮、サンタ、八代の３人が飛び込んできたのは、それから間もなくのことだ。
+188|セブン|But I guess you 2 hadn't heard me, or something, 'cause you didn't show.|だが、いくら待っても、淳平と紫が姿を現わす気配はなかった。
+189|セブン|So I took off down the stairs to look for you.|そこで俺は、おまえら２人を探すべく、あの階段を駆け下りていって……
+190|セブン|After that... I mean, you know the rest, right?|あとは……言わなくてもわかるだろ？　
+191||Junpei nodded and closed his eyes. ^There was one more thing he needed to ask.|淳平はまぶたを閉じてうなずいた。^さらに問いかける。
+192|淳平|Seven, there's one more thing I'm worried about...|セブン、ひとつ気になってることがあるんだが……聞いてもいいか？　
+193|セブン|What...?|なんだ……？　
+194|淳平|You stuck one of those [plates] in between the door and the frame, right?|おまえ、この部屋の探索を終えて脱出したとき、ドアの隙間に[譜面のプレート]を挟み込んでたよな……？　
+195|淳平|Why'd you do that?|あれはなぜだ……？　どうしてあんなことを……？　
+196|セブン|C'mon, didn't I already tell you that? I did it so that the door wouldn't lock.|だから言っただろ？　ロックがかからないようにするためだよ。
+197|セブン|So we could come back to this room--|いつでもこの部屋に戻ってこれるように――
+198|セブン|Oh....You think I did it?|って…………おまえまさか、俺のこと疑ってんのか？　
+199|淳平|Well, I don't know.|さあ、どうだろうな。
+200|淳平|That kinda depends on what you say, doesn't it?|返答しだいによっちゃあ、容疑者の最有力候補にもなりかねないぜ。
+201|セブン|For crying out loud... Haa.|はぁ……ったくよ……
+202||Seven sighed, and shook his head.|淳平がそう告げると、セブンはため息をついて首を振り……
+203|セブン|Follow me.|仕方ねえ、ついて来てくれ。
+204||There were 2 doors standing next to one another. He opened the one on the right.|そう言って、２枚並んだドアのうち、右側のそれを開いた。
+205|淳平|A closet?|そこは……クローゼットか？　
+206|セブン|Yeah.|……ああ。
+207||Seven stepped inside.|中に踏み込んでいくセブン……。
+208||He stood in front of one of the shelves that filled it, and gestured toward a small box.|戸棚の前に立ち、その上に置かれた小さな箱を見下ろす。
+209||The box was a small, metal cube.|それはほぼ立方体に近い形をした、重厚な金属の箱だった。
+210||He looked at Junpei.|セブンはその頭をポンポンと軽くたたいて言った。
+211|セブン|This is the reason. This [safe].|理由はこいつにある。この[金庫]だ。
+212|セブン|We couldn't open it when we were getting through this room.|結局、部屋から脱出するまで、俺たちはこいつを開くことができなかった。
+213|セブン|I figured there might be something pretty important in it.|だがもしかしたら、中になにか、重要なもんでも隠されてるかもしれねえだろ？　
+214|セブン|I couldn't stop thinkin' about it.|そう思うと、気になって仕方がなくてな……。
+215|セブン|I figured eventually we might figure out what the [numbers] are for the safe.|ひょっとしたら、いつかどこかでこいつの[ダイヤル番号]が判明することになるかもわからねえ。
+216|セブン|And if we did, I didn't wanna screw around with door [5] again.|そうなったときに、わざわざ表の[５]の扉を開くのは面倒だ。
+217|セブン|So I put the plate in the exit door so we could get back in that way. You get it now?|だから、出口のほうの扉に譜面のプレートを……。わかったか？　
+218|淳平|Yeah.|……ああ。
+219||Junpei nodded, and looked at the safe.|淳平は小さく首を縦に下ろし、金庫の前へと近づいていった。
+220||He grabbed the handle and shook it.|取っ手をつかみ、揺すってみる。
+221|淳平|Figured it wouldn't would open...|まあ、開かないよな……。
+222||It was as locked as it had been when Seven found it.|状況は数時間前と変わらず……。
+224|淳平|Huh?|……ん？　
+225||There was one change, however.|だが、数時間前とは異なるものもあった。
+226|淳平|This is...|これは……。
+227||Just underneath the safe was a pile of fine reddish-brown powder.|金庫の下のところ……。^赤茶けた細かい鉄粉が、わずかに積もっている。
+228|淳平|Rust...|錆だ――。
+229||Junpei stared at it, considering.|淳平はそれを見逃さなかった。
+230|淳平|If there's rust here, that means...|ここに錆が落ちてるってことは……
+231|淳平|Has someone opened the safe...?|誰かが、この金庫の扉を開いたってことか……？　
+232||...|……………………。
+233||Junpei left the closet.|クローゼットを出た。
+234||Seven followed him back to the bedroom.|セブンも淳平のあとに続いてベッドルームに戻った。
+235|八代|...|…………。
+236|サンタ|...|…………。
+237|一宮|...|…………。
+238||It was cold and quiet.|部屋は冷たい静寂に満ちていた。
+239||No one spoke.|誰も、なにも言わない……。
+240||They sat, frozen in place by shock and grief and fatigue.|全員、野ざらしになった鉄くずのように、その場に固まっていた。
+241||The room felt tiny and oppressive, and the thick metallic smell of blood filled the room.|よどんだ空気……。^酸化した臭い……。^息が詰まりそうだった。
+242|淳平|...|…………。
+243||Junpei turned, and headed for the living room. ^Anything to get out of there.|淳平は逃れるようにリビングへと向かった。
+244|淳平|Maybe there's another clue...?|なにか、手がかりはないのかよ……。
+245|淳平|Anything that might lead us to discover who stabbed Clover.|犯人を突き止めるための手がかりは……。
+246||As quickly as they could, they searched around and under the beds and in the corners.|あたりを見まわす。
+247||His eyes caught on the door.|すると１枚のドアに目が止まった。
+248||The door that lead to the passageway of door number [5].|入口側の――[５]の扉のほうにつながった――ドアだった。
+249|淳平|Behind this door...|たしか、あのドアの向こうは……
+250|淳平|The 9th Man's body is behind there...|[９番の男]の死体がある場所だったか……。
+251|淳平|Maybe I should have another look at it, just in case...|念のため、調べておくか……。
+252||Quietly, he pushed open the door.|つぶやいて、淳平はそのドアを静かに開いた。
+253|淳平|Ugh...|うっ……。
+254||The smell hit him like a blow to the face.|瞬間――この世のものとは思えぬ臭気が鼻腔を鋭くつらぬいた。
+255|淳平|The hell... This smell is...|なんだよこれ……臭いで頭がおかしくなりそうだ。
+256||His lungs contracted, unwilling to inhale such fetid air.|肺胞のひと粒ひと粒が、ぷちゅぷちゅと音を立ててつぶれていくようだった。
+257||Acid boiled up from the base of his stomach, churning what little food was there into a violent froth.|胃の奥から、酸味を帯びた液体が間欠泉のごとく昇り詰めてくる。
+258|淳平|Hurp... BLUUURK...|ぉぇっ――
+259||It was too much for him, and he vomited. A thin stream of yellow water and bile spattered onto the floor.|その酸味がさらに発作を催させ、淳平はついにこらえ切れなくなって、黄色い液体をビシャリと吐いた。
+260|淳平|...|…………。
+261||He wiped his mouth weakly, and stared at the dead body.|荒々しく口元を拭い、死体をねめつける。
+262||Chunks of torn flesh lay in an arc around the body. ^What remained of its intestines had slid out onto the floor.|飛び散った肉片……。^だらしなくはみ出した臓物……。^カブトガニの足のように飛び出した肋骨……。
+263||The pool of blood that framed it was half dry, but so thick that it had taken on a texture not unlike that of an egg yolk prepared sunny-side up.|血だまりは半ば固体と化していて、あたかも半熟の卵のように、ぷるぷるとしたゲル状の質感を持って、あたりにぬらりと広がっていた。
+264||On the floor, next to the broken mass of the man's head, lay his glasses, cracks spidering across the lenses.|ひしゃげた頭部のかたわらには、ひび割れたメガネが転がっている。
+265||The bloodstains near them had already dried, like scabs on the floor.|こびりついた血痕は赤黒く変色し、かさぶたのように干からびていた。
+266|淳平|Wait.|……あ。
+267||That was when he noticed.|そのときふと……^淳平は気づいた。
+268|淳平|It's gone...|ない……。
+269|淳平|His bracelet... It's gone.|バングルが……なくなってる……。
+270|淳平|It was right next to the glasses...|間違いなく、メガネのわきに転がっていたはずなのに……。
+271||But now...|だが今は――
+272||It was gone. ^The number (9) bracelet was gone.|――ない。^（９）番のバングルが消えている。
+273|淳平|But...why?|なぜだ……？　どうして……？　
+274||Had someone taken it?|あのあと誰かが持ち去ったのか……？　
+275||He was turning it over and over in his mind when he heard Seven's voice.|考え始めたその矢先、ふいに声が届いた。
+277|セブン|Huh? Where'd Junpei go?|あれ？　淳平の野郎、どこ行っちまったんだ？　
+278||It had drifted out to him from the living room.|声はリビングのほうから聞こえてきた。
+279|淳平|...|…………。
+280||Junpei walked, slowly, out of the hallway.|淳平はゆっくりと後ずさりしながら、その場を離れた。
+281|セブン|Oh, there you are. Were you looking for something in the hallway?|おお、いたいた。通路のほうを調べてたのか？　
+282||Seven looked up as Junpei entered the room.|リビングに戻るなり、セブンが声をかけてきた。
+283|淳平|...Yeah.|……ああ。
+285|セブン|Did you find something?|なにか見つかったか？　
+286|淳平|...|……。
+287||He thought for a moment before he responded.|３秒だけ考えてから、淳平は答えた。
+288|淳平|No. Nothing.|いや。なにも。
+289||Technically, it wasn't a lie.|嘘ではなかった。
+290||He hadn't found anything. In a way, in fact, that was the problem. ^Something he'd expected to find hadn't been there... The 9th Man's bracelet.|見つかったのではなく、見つからなかったのだから。^９番の男の――バングルが。
+291|淳平|What's up?|それよりも、どうしたんだ？　
+292|セブン|Uh, well, I wanted you to take a look at something.|ああ、ちょっと見てもらいたいものがあってな。
+293|淳平|What is it?|見てもらいたい……もの？　
+294||...|……………………。
+295||...|…………。
+296||Seven lead Junpei back to the bathroom.|導かれた場所はバスルームの中だった。
+297|淳平|Clover...|……四葉。
+298||As Clover's corpse came into view, he felt his heart flip, and then fall to the bottom of his stomach.|ふたたび四葉の死体を目の当たりにし、胸が絞めつけられるようにミシミシと痛んだ。
+299|淳平|...|…………。
+300||Something between a sigh and a groan escaped his lips.|やり切れない想いが、熱い吐息となってくちびるからこぼれ落ちていく。
+301|淳平|What was it you wanted to show me?|なんだよ、見てもらいたいものって……。
+302||His voice was hollow and empty.|淳平は廃人のように空虚な言葉をもらした。
+304|セブン|I searched Clover's body again.|もう一度、あらためて四葉の死体を調べてみたんだ。
+305|セブン|A real shame. She was stabbed once, in the back... Probably by a knife or something.|無残なもんだった。背中からひと突き……ナイフかなにかで刺されたらしい。
+306|セブン|And... I found...this.|……それと、こいつを見つけてな。
+307||As he spoke, he moved around Clover's head...|言いながら、四葉の頭のほうにまわり込むセブン――。
+308||Then knelt down, and flipped open her right hand.|彼はそこに片ひざをつくと、四葉の右手をそっと表に返した。
+309|淳平|What...?|なんだ……？　
+311||She was holding a piece of paper.|彼女の右手に、なにか紙切れのようなものが握られていたのだ。
+312|セブン|I haven't actually looked at it yet. Didn't want to disturb the crime scene, you know? Basic stuff.|中はまだ見てねえ。現場保存は捜査の鉄則だからな。
+313|セブン|...Well, I did borrow one thing.|と言いつつ、実はひとつだけ、拝借させてもらったものもあったりするんだが。
+314|淳平|...?|……？　
+315||He wasn't sure what that meant, but it likely didn't matter.|意味がわからなかったが、とにかく――。
+316||The paper was more important.|とにかくこの紙切れを調べてみよう。
+317|淳平|I'm opening it.|……広げるぞ。
+318||He picked it up, and carefully opened it.|淳平はそれをつかみ取ると、慎重な手つきで丁寧に広げていった。
+319||There were 2 sentences written on it.|そこにはこんな言葉が記されていた。
+320|淳平|[Truth had gone, truth had gone, and truth had gone.]|[真実は去り、真実は去り、真実は去った]
+321|淳平|[Ah, now truth is asleep in the darkness of the sinister hand.]|[ああ、真実は今、弓手の闇に眠っている]――？　
+322|セブン|What is this? Some kinda secret code?|なんだ、こりゃ……。暗号か……？　
+323||Seven peered over Junpei's shoulder at the note.|わきからのぞき込むようにして、セブンがつぶやく。
+324||Junpei stepped away from Clover's body...|淳平はひとまず四葉のもとを離れ……
+325||...And into the living room. ^He began to pace, attempting to decode the note.|リビングの中をさまよいながら、じっくりと考えてみることにした。
+326|淳平|Hmm. A code...|暗号、か……。
+327||The first clue was likely the phrase "⑳f1.sinister hand⑳f0.".|まず取っ掛かりになりそうなのは[弓手]という言葉。
+328|主観|《⑳f1.Sinister hand⑳f0. means...》|《[弓手]とは――》
+329|*|The right hand.|右手のこと
+330|淳平|No... That's not right.|右手のこと……じゃないよな。
+331|淳平|In heraldry, the term "⑳f1.sinister⑳f0." was used to refer to the left side of a coat of arms.|右手は[馬手]――馬の手綱を持つほうの手のことだ。
+332|淳平|Or more accurately, it referred to things on the left side of a bearer of a coat of arms.|[弓手]はその逆――弓を持つほうの手のことだから――[左手]……。
+333|*|The left hand.|左手のこと
+334|淳平|⑳f1.Sinister⑳f0. was a term used in heraldry that meant "to the left of the bearer of a coat of arms".|弓を持つほうの手――[左手]のことだ。
+335|淳平|The left hand. The left hand... What does the left hand mean?|左手……。左手……。左手にはなにがある……？　

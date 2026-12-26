@@ -1,0 +1,70 @@
+4|Sig|Hey... Clover, can you choose "ally"?|なあ、四葉……【協力】を……選んでくれないか？
+7|Sig|We'll be stuck at 6 points if we both choose "betray."|ふたりで【裏切り】を選べば、ふたりとも【６点】のままだ。
+8|Sig|But if we both cooperate, we'll get 2 points, and then we'll have 8.|だが、ふたりで協力を選べば【６＋２】で【８】だ。
+9|Sig|That means it'll be pretty easy for us to get 9 in the next round.|次のＡＢゲームで一緒に【９】になる可能性がある。
+12|Sig|...Clover?|四葉？
+13|Clo|Yeah...?|なに……？
+14|Sig|I said I want you to choose "ally."|だから【協力】を選んでほしいんだ。
+15|Clo|Okay...|わかった……。
+16|Clo|You'll...choose "ally" too...right?|その代わり……シグマも【協力】を選んでくれる……？
+17|Sig|Of course.|当たり前だろ。
+20|nov|She gave me a strange sort of absent nod, and turned to shuffle into the closest AB Room.|四葉は俺の返事を聞くと、ふらりと一番近くのＡＢルームへと消えていった。
+21|nov|I wasn't sure if she'd actually understood me, but given the effect that Alice's death was having on her, I didn't think there was much else I could have done.|本当にわかっているのか不安になるが、四葉のアリスを失ったショックを思えば仕方がない。
+22|nov|I was preparing to enter an AB Room of my own when I heard Phi's voice at my elbow and turned.|すると、そこにやって来たのは……。
+23|Phi|Sigma, we need to talk.|シグマ、ちょっと話がある。
+24|Sig|Oh, hey Phi...|ファイか……。
+25|Sig|Something up?|どうかしたのか？
+26|Phi|How are you planning to vote?|おまえ、今度の投票はどちらを選ぶつもりだ？
+27|Sig|I was just talking to Clover about that. We're planning to both vote "ally."|四葉と一緒に【協力】を出そうって話してたところだ。
+28|Phi|Yeah, I thought so.|やはりな……。
+29|Sig|Huh?|なんだよ？
+30|Phi|Listen to me, Sigma.|よく聞け、シグマ。
+31|Phi|Because Luna is...because Luna's not voting in this round, her vote will default to "ally."|ルナがあんなことになってしまったため、ルナの投票先は【協力】に設定される。
+32|Phi|Her opponent is Dio and me.|ルナの対戦相手は私とディオだ。
+33|Phi|That means we're pretty much guaranteed to have 9 BP by the end of this round.|私たちは不戦勝で、次のラウンドは確実に【９】になる。
+34|Sig|You and Dio are going to choose "betray"?|つまり、おまえとディオは【裏切り】を選ぶと……？
+35|Phi|Luna's only got 1 BP left...|ルナのＢＰは【１】――。
+36|Phi|But she's not wearing her bracelet anymore.|しかしそのバングルは手首にはない。
+37|Phi|You saw that, right?|はずれている。
+38|Phi|That means it won't do anything if her BP goes negative.|彼女のＢＰがマイナスになったところで害はないんだ。
+39|Phi|Well, it's not like it can make her any deader anyway.|もっとも、はずれていなかったとしても、ルナはすでに亡くなってしまっているから……。
+42|Phi|You have to betray Clover.|だから……おまえも四葉を裏切るんだ。
+43|Phi|If you can get to 9 BP, then I'll take you with us.|うまくいったら一緒に連れてってやる。
+45|Sig|You mean you're planning to escape?|一緒にって、おまえ、脱出するつもりなのか？
+46|Phi|Of course.|当然だ。
+47|Phi|If you don't come with us, you're going to be stuck here for the rest of your life.|これを逃せば、一生ここに閉じ込められることになる。
+48|Sig|Why?|なんでだよ。
+49|Sig|If you just wait until everyone's got 9 BP—|みんなが【９】になるまで待てば……。
+50|Phi|I can't do that.|それはできない。
+51|Phi|You really think Dio's going to stick around once he's got enough points to split?|ディオは【９】になれば、すぐに脱出するだろうからな。
+54|Phi|You gotta make a choice here.|いいか、シグマ。
+55|Phi|The number nine door's only going to open once.|わかっているとは思うが【９】の扉は１度しか開くことはできないんだぞ？
+56|Phi|If you pick "ally" and Clover does too, then you only have 8 points.|もしもおまえが【協力】を出した場合、四葉が【協力】を出したとしても【６＋２】で【８点】だ。
+57|Phi|I promise you Dio's going to make a break for it as soon as he can.|ディオが先に脱出してしまったら、二度とおまえはここから出ることはできなくなる。
+58|Phi|If you want to have any chance at getting out, you need those 3 points, _now_.|【裏切り】を選んで【９点】にならない限りはな。
+59|Sig|So if I want to get out, I have to betray Clover?|そんな……。
+62|Sig|Why are you telling me this?|でも、どうしてファイが俺にそんなことを……。
+63|Sig|How do I know you didn't just tell Clover the same thing?|もしかして四葉にも同じことを言ってるんじゃ……。
+64|Phi|Talk to Clover? I'd have about as much luck talking to a potato right now.|そんなことをしたって意味がないだろう。
+65|Phi|The truth is I want you to come with me.|どうしてもおまえに、ついてきてもらいたいんだよ。
+66|Sig|Why?|なんでだよ？
+67|Phi|I just...know that you're important. Somehow.|なんとなく、おまえが必要な、気がするから……。
+68|Sig|You just know, huh?|なんとなくって……。
+71|Sig|Did you tell K?|じゃあＫには言ったのか？
+72|Sig|He's got 6 points right now too, you know.|Ｋも同じく【６点】だぞ？
+73|Phi|No, I haven't talked to him.|Ｋには声をかけていない。
+74|Phi|He's playing against Tenmyouji.|あいつの対戦相手は天明寺だ。
+75|Phi|Tenmyouji's only got 1 point left.|天明寺のＢＰは【１】だから、Ｋはさすがに【裏切り】を選べないだろう。
+76|Sig|So if he chooses "ally," he's going to get penalized...|もしも天明寺が【協力】を選んだら【１－２】で【ペナルティ】になるからか……。
+79|Phi|It's almost time.|そろそろ時間だ。
+80|Phi|Remember what I said.|いいな？
+81|Phi|You have to choose "betray."|【裏切り】を選ぶんだぞ？
+82|nov|She looked me in the eye until I nodded, then turned and jogged to her door.|ファイは強く念を押して、俺のもとを去って行った。
+85|sem|(Is Clover really going to choose "ally"?)|（四葉は本当に【協力】を選ぶんだろうか……）
+86|sem|(If she does, then all I have to do is choose "betray," and I'm out of here...)|（もし選んだとしたら、俺は【裏切り】を選べば、脱出できる……）
+87|sem|(No. I promised I'd choose "ally," so that's what I'm going to do.)|（いや、それよりも約束通り【協力】を選ぶべきなのか）
+88|sem|(...But Dio's almost certainly going to have 9 BP after this round...)|（しかし、ディオとファイのＢＰが【９】になることは、ほぼ確実で……）
+89|sem|(If he gets out, I'm going to be stuck here forever.)|（すると、俺は一生ここに……）
+94|sem|(Damnit...)|（俺は……）
+95|sem|(What the hell am I supposed to do?)|（俺は一体……どうしたらいいんだ……）
+98|Ann|One.|１……。

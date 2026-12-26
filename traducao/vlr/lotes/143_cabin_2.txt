@@ -1,0 +1,320 @@
+709||He he he he...|ムフフフ……。
+710|Phi|Wow, I don't think I've ever seen a lecherous smirk before. Thanks for this experience.|シグマ、くちもとがゆるんでるぞ……？
+711|Sig|H-Hey, come on now, don't make things up.|そ、そうか？気のせいじゃないか？
+713|Sig|All right you silvery bastard, time to meet your doom!|よーし！手に入れたコインを使って、このポスターの銀色の部分を削っちゃうぞ！
+714|Sig|Let's do this!|がんばろう！
+715|Sig|Yeeeaaaaaaaaaaaah!|おーっ！
+716|Phi|Damn you're excited...|それにしても、すごいはしゃぎっぷりだな、おまえ……。
+717|Sig|Hey, don't misunderstand me. ^I'm just...really anxious to...find a clue in there. Aren't you?|勘違いするな。俺はあくまでも脱出の手がかりを見つけるためにだなぁー。
+718|Phi|You want to let me do it, then?|じゃあ、代わろうか？
+721|Sig|I-I'm sorry... ^Please, just let me have this.|す、すみません……。やらせてください……。
+722|Phi|Then get on with it.|だったらさっさと始めてくれ。
+723|Sig|Let's get started.|よし、始めよう！
+724|Sig|*Wheeze* *Wheeze* *Wheeze*|ぜぇぜぇぜぇ……。
+725|Sig|*Pant* *Pant* *Pant*|はぁはぁはぁ……。
+726|Phi|Damn! ^I look away for a second and you've scratched it all off!|うわっ！ちょっと目を離した隙に、おまえ、全部削ったのか！？
+727|Sig|Yeah...|ああ……。
+728|Sig|I noticed some things that might be clues, so I kept going.|途中で手がかりらしきものが見えてきたから、他にもなにか隠されてるんじゃないかと思ってな。
+729|Phi|You mean these marks on her arms and legs?|手がかりって、この両手両足にある非日焼け痕的なものを利用したマークのことか。
+730|Sig|Yeah...|そうだ。
+731|Phi|There are four of them... A star, a circle, a diamond, and a triangle.|【星・丸・ダイヤ・三角】の図形の中に、４つの異なった数字が書かれてるな。
+732|Phi|Hey! What're you doing?!|っておまえ、なにやってるんだよ！
+733|Phi|You've already scratched it all off!|もう十分だろう？いい加減手を止めたらどうだ？
+734|Sig|No, I'm not done yet!|いや、まだだ……！
+735|Sig|This blue part still needs to go...!|まだこの水色の部分が……！
+738|Phi|Sigma...|シグマ……。
+739|Phi|I don't think that part's going to come off, no matter how hard you scrape.|そこはどうがんばっても、削れないと思うぞ？
+740|Phi|I think there's something hidden on this poster.|なあシグマ、このポスターには、なんらかの謎が隠されていると思うんだ。
+741|Phi|Just scraping at it isn't going to help, though.|だが、むやみやたらに削ったところで、その謎が解けるとはとても思えん。
+742|Phi|We need to look around for some clues.|なにかこう、手がかりになりそうなものを探したほうがいいんじゃないか？
+743||There's probably more to this poster than just scraping the silver off.|このポスター、ただ単に銀色の部分を削ればいいというだけのものではなさそうだ。
+744||If we're going to figure it out, we need to look for clues.|ここに秘められた謎を解くには、なにか手がかりが必要なのかもしれない。
+745|Sig|Hmm... ^I feel like I'm missing something...|うーむ……どうもしっくりこないな……。
+746||What am I missing...?|なんだろう……？なにか納得いかないな。
+747||I think I'll need to do more than just scrape the silver part off...|このポスター、ただ単に銀色の部分を削ればいいというだけのものではなさそうだが……。
+748|Phi|The big silver area isn't the only part you can scratch off...|なあシグマ、これ、削れるところは銀色の部分だけじゃないみたいだぞ？
+749|Phi|I think her accessories are scratchable too.|他の……たとえばアクセサリーみたいなところも削ることができそうだ。
+750|Phi|Why don't you just take off all the parts you think can come off?|思い切って、心当たりのある場所を片っ端からこすってみたらどうだ？
+751||It looks like there's more I can scratch off...|どうやらこのポスター、削れるところは銀色の部分だけではないらしい。
+752||I should remove her accessories too.|彼女が身につけているアクセサリーの類も、削ることができるみたいだ。
+753||There's a telephone on the table.|台の上に電話機がのっている。
+754|Ali|Are you trying to put that cassette into the telephone?|もしかしてシグマ、今握りしめてるそのカセット、電話機に入れようとしてる？
+755|Ali|You really might as well give up now. It's not going to work.|でも、ダメよ。あきらめたほうがいいわ。
+756|Ali|The lid to the cassette tray doesn't open.|その電話機のカセットを入れるところ……ふたが開かないから。
+757||I can't get the cassette into this phone.|この電話機にカセットは入れられないようだ。
+758||An old phone.|古めかしい電話機だ。
+759|Sig|When I called the internal line, the display there said something, right?|なあアリス、さっきここの電話に内線をかけたとき、液晶の部分になにかが表示されたんだよな？
+760|Ali|Yes. ^It said "25**"...|ええ。【25＊＊】って……。
+761|Ali|It's blank now, though.|今は消えちゃってるけどね。
+762|Sig|Perhaps the display only works when the phone is making or receiving a call?|電話がかかってきた時だけしか表示されないってわけか。
+763|Ali|Yes, I think so.|ええ、そうみたい……。
+764||When you make internal calls, the phone shows "25**."|この電話に内線かけると【25＊＊】という文字が表示されるみたいだ。
+765|Ali|A phone. ^It looks rather old.|電話機よ。ずいぶんと古いタイプのものみたいね。
+766|Ali|Look at the top, there. It's got a place for a small cassette tape.|ほら、上のところ、小型のカセットテープを入れる部分がついてるでしょう？
+767|Ali|I think the tape is actually for the answering machine part of the phone. ^That would make this phone decades old...|たぶん留守電用のものだと思うんだけど、だとしたら何十年も前のシロモノってことになるわ。
+768||An old-fashioned phone. ^It has a built-in answering machine that records messages onto a cassette tape.|かなり古いタイプの電話機だ。カセットテープ式の留守電機能がついているらしい。
+769||There's a small cassette tape inserted into the answering machine.|留守電機能のついた電話機に小型のカセットテープがセットされている。
+770|Sig|All right, I put the tape in. Now what do I do?|さてと、カセットを装着したはいいが、このあとどうすればいんだ？
+771|Sig|I want to hear what's on it.|できればテープの中身を聞きたいんだが……。
+773||If I want to _listen_ to the tape...|このテープの中身を聞くには……。
+776|Sig|Maybe I should call the phone from somewhere else?|どこかから、この電話機に向かって電話をかけてみればいいのか……？
+777|Sig|Then the answering machine will start, and I should be able to hear the message...|そうしたら、留守電機能が働いて、受話器越しにテープが再生されるんじゃ……。
+779||Maybe if I call it from somewhere else...|どこかからここに電話をかければ、きっと……。
+780||A phone. ^There's a spot in it that would fit a small cassette tape.|電話機だ。上のところに小型のカセットテープを入れる部分がある。
+781||The tape is probably for the answering machine.|おそらく留守電用のものだろう。
+782|Sig|But...^the lid's open.|ところでこれ……ふたが開いてるな。
+783|Sig|If the lid is open, then maybe I could put the cassette I've got in there...|ふたが開いているということは、
+785|Sig|I should give that a try.|よし、試してみよう。
+786|Sig|Putting the cassette in now...|えーと、ここにカセットを入れて、と……。
+787|Sig|All I have to do is close the lid...|あとはふたを閉めれば……。
+788||A telephone with an attached answering machine. The answering machine is the kind that uses a cassette tape. ^The cassette bay is open.|カセットテープ式の留守電機能がついた電話機だ。カセットを入れる部分のふたが開いている。
+789|Phi|Huh? ^Where'd you get that tape?|ん？シグマ、どうしたんだ、そのカセットテープ？
+790|Sig|This? ^I found it in the locker in room 2.|ああ、これか？２号室のロッカーに入ってたんだよ。
+791|Phi|Really... ^Well, that could be pretty important.|そうか……。そいつはなにか重要な手がかりになるかもしれんな。
+792|Sig|Yeah, I agree. I was thinking about putting it in the phone.|うむ。だからこうしてこの電話機にセットしようと……。
+793|Phi|I don't think that's gonna work.|いや、残念ながら、それはできそうもないぞ。
+794|Phi|The cassette bay won't open.|ふたが開かないんだ。カセットを入れる部分のふたがな。
+795|Phi|You could try and force it, but...|もちろん無理矢理こじ開けようと思えば、できないこともないと思うが……。
+796|Phi|Maybe you should check on other phones in other rooms before you do that.|だがその前に、他の部屋の電話機を調べてみてはどうだ？
+797|Sig|Hmm... You might be on to something.|うーむ、他の部屋の電話機か……。
+798||Looks like I can't put the cassette into this phone.|この電話機にカセットは入れられないみたいだ。
+800|Sig|Hey, when I called you, you said something showed up on the display, right?|なあファイ、さっきここの電話に内線をかけたとき、液晶の部分になにかが表示されたんだよな？
+801|Phi|Yeah. ^It said "**92."|ああ。【＊＊92】ってな。
+802|Phi|But as soon as the call was over it disappeared.|通話を終えたとたんに消えてしまったが……。
+803|Phi|I think the display only works when you're on the phone.|どうやら電話がかかってきたときにだけ、表示される仕組みになってるみたいだ。
+804||Apparently this phone shows "**92" if you call it.|この電話に内線かけると【＊＊92】という文字が表示されるみたいだ。
+805|Phi|An old phone. ^Pretty gnarly...|電話機だな。すこぶる旧式のものだが……。
+806|Sig|If we're talking old, who the hell says "gnarly" anymore?|旧式という意味では、おまえのその言葉づかいも、かなりのものだと思うが……。
+807|Phi|Shut it.|うるさい。
+808|Sig|Fine. ^Have you tried calling anywhere?|まあいい。ところでどこかにかけてみたか？
+809|Phi|Of course. I tried every number I could think of as soon as I found it...|もちろんだ。この部屋に飛び込むなり、思いつくところには片っ端からな。だが……。
+810|Sig|Didn't work?|かからなかったんだな？
+811|Phi|No. ^Which makes sense, I suppose.|ああ。そりゃそうだよな。
+812|Phi|Why would someone trap us in here and then let us make phone calls to the outside world?|私たちを閉じ込めた犯人が、外への連絡手段を残しておくはずがない。
+813|Phi|I don't think it's connected to the actual phone grid.|おそらくこの電話機は、ローカルエリア内でしか使用できないものなんだと思う。
+814|Sig|So it can only make internal calls is what you're saying.|要するに、内線だけしか使えないってことか……。
+815||An old-fashioned phone. ^It appears to only be able to make internal calls.|古ぼけた旧式の電話機。内線だけしか使えないようだ。
+816||There's a set of three connected panels behind the phone. It looks sort of like a mirror.|電話機の奥に、開いた三面鏡のような形をしたステンレス製の囲いがある。
+817||The surface is kind of matte, and it isn't very reflective, but the light is good so it's easy to see what's on it. Or it would be, if there was anything on it.|表面はくすんでいて反射率は悪いが、電話機の液晶部分の表示だけは、光が強いためかくっきりと映っている。
+818||Several plates are attached to one another. They look kind of like a mirror. ^There are some red dashes displayed on it.|三面鏡のような形をしたステンレス製の囲い。電話機の液晶部分の表示が映っている。
+819||There's no point to putting the cassette in here now.|今さらこのカセットを入れたところで意味はなさそうだ。/やめておこう。
+820||This is where the tape goes. ^There's nothing in there right now.|電話機のカセットテープを入れる部分だ。中にはもうなにもない。
+821|Sig|I already got that pin thing, so I can close the lid, right?|ピンみたいなものは入手したし、もうふたは閉じちゃっていいよな。
+822|Sig|This is the part where the tape goes.|電話機のカセットテープを入れる部分だな。
+823|Sig|It looks like there's a piece of metal in there...|中に金属製の物体が入ってるが……こいつはなんだ？
+824|Sig|Is this some kind of pin?|なにかのピンか……？
+825|Sig|It was obviously put here, so I'm guessing it's important somehow.|これ見よがしに置いてあるところをみると、なにか重要な意味を持ったアイテムなのだと思うが……。
+827|Sig|Well, whatever it is I can't get it out right now.|いずれにせよ、この状態じゃ取り出せそうもないな。
+828|Sig|I need to get that lid open...|どうにかして、ふたを開かないと……。
+829||There's something that looks like a metal pin in the tape deck.|電話機のカセットテープを入れる部分に、金属製のピンのような物体がある。
+830||I need to get the lid open to get it out.|取り出すにはまず、ふたを開かないと……。
+831||A phone.|電話機だ。
+833|Sig|Is it connected...?|使えるのか……？
+834|Sig|Hmm... ^Where should I call next...|えーと……次はどこに……。
+835||This is for the internal line. ^I'm dialing a number right now, so I can leave it alone.|これは内線用のボタンらしい。今はダイヤル番号のほうを入力中だから、押すのはやめておこう。
+836||The internal line button.|内線用のボタンだ。
+837||This appears to be the internal line button.|どうやら内線用のボタンらしい。
+838||"1" probably means "room 1"... ^That's the room I'm in right now, so it would probably call here.|【１】ってことは【１号室】――俺が今いるこの部屋の電話につながるのかもしれない。
+839|Sig|...Actually, that probably just wouldn't do anything.|って、そんなわけないよな……。
+840|Sig|I mean, it's not like you can call yourself with only one phone...|ひとつの電話から同じ電話に向かって電話をかけられるはずがない。
+841||But there's no harm in trying, right?|などとつぶやきながらも、俺は念のためそのボタンを押してみることにした。
+843||...Nope. Nothing.|やっぱりだ。受話器からはなにも聞こえてこない。
+844||Pressing the "1" button is probably pretty pointless.|この上のほうにある【１】のボタンは、押しても意味がないのだろう。
+845||I think it'll just try and connect to _this_ phone.|このボタンはおそらく、この電話機自体につながる内線用のボタンだ。
+846||There's no point to pushing that button.|押しても意味がない。やめておこう。
+847|Sig|Hello? ^It's Sigma.|ああ、もしもし？俺だよ、俺。
+848|Sig|"Oh, hey Sigma. ^How's it going?"|『なんだ、俺か……。元気だったか？』
+849|Sig|Terrible!|元気なわけないだろ！
+850|Sig|I've been kidnapped and now I'm trapped!|こんなところに閉じ込められてるんだぞ！
+851|Sig|"Gosh, I'm sorry."|『そうか、そいつは災難だったな』
+852|Sig|"You're not the only one, though. ^I'm trapped too."|『だが、閉じ込められたのはおまえだけじゃない。実は俺もなんだ』
+853|Sig|What?!|な、なんだって――！？
+854|Sig|"I'll always be with you. ^Don't you ever forget that."|『おまえのそばにはいつでも俺がいる。そのことを……忘れるな』
+855|Sig|Th-Thanks.|あ、ありがとう……。
+856|Sig|Man this is sad...|なんだか泣けてくるよ。あまりのバカバカしさに……。
+857||I'm only making myself more depressed. ^I really need to leave that button alone now.|ひとり芝居なんかしても虚しさが募るばかりだ。これ以上このボタンに触れるのはやめておこう。
+859||No use... ^No one's answering.|ダメだ……。誰も出ない。
+860||"2" must mean "room 2." ^Maybe this'll connect to Alice...|【２】ってことは【２号室】――アリスがいる部屋の電話につながるのかもしれない。
+861||Let's give it a shot.|押してみよう。
+862|Ali|"Who is this...?"|『誰……？』
+863|Sig|Oh, hey Alice. So you are there.|おお、やっぱりアリスが出たか。
+864|Ali|"...Sigma? Is that you?"|『その声は……シグマ？』
+866|Ali|"Where are you calling from?"|『どこからかけてるの？』
+867|Sig|Room 1.|１号室の電話機からだ。
+868|Ali|"That's right next door."|『１号室って、すぐ隣じゃない』
+869|Ali|"Why did you call me? You could just walk—"|『だったら電話なんかかけなくったって―――』
+870|Ali|"Wait a minute..."|『あ……ちょっと待って』
+871|Sig|What's wrong?|どうしたんだ？
+872|Ali|"There's something on the display..."|『電話機の液晶部分になにか表示されてるの』
+873|Ali|"It says 'twenty-five asterisk asterisk'."|『【25・アスタリスク・アスタリスク】って出てるわ』
+874|Sig|"25**"...|【25＊＊】か……。
+875|Ali|"Do you think it's a clue?"|『なにかの手がかりかしら……？』
+877|Ali|"Well, I'm going to look around this room a little more."|『とにかく、私はこの部屋をもう少しだけ調べてみるわ』
+878|Ali|"I'll see you later."|『それじゃあ、またあとでね』
+879|Sig|I think I'll call Alice again.|もう一度アリスにかけてみるか。
+880|Ali|"Sigma. ^What do you want?"|『シグマね。なんの用……？』
+881|Sig|How did you know it was me?|よく俺だってわかったな。
+882|Ali|"Who else is going to call me?!"|『あなたしかかけてくる人なんていないでしょう！？家の電話じゃないんだから！』
+884|Ali|"Why did you call me?"|『で、用はなに……？』
+885|Sig|Oh...I...uh... ^I...just wanted to hear your voice.|いや、ただ……おまえの声が……聞きたくてな。
+886|Ali|"Wh-what...? Sigma..."|『な、な、な、なに言ってるのよ、シグマ……』
+887|Ali|"I-I had no idea! Oh gosh..."|『と、と、と、突然そんなこと言わないでくれる？』
+888||(Shit. Guess that was a little _too_ convincing.)|（うっ、真に受けちまったみたいだぞ……）
+889||(She's more innocent than she lets on...)|（意外と純粋なところもあるんだな、こいつ……）
+890|Ali|"Look, if there's nothing else, I'm hanging up!"|『ちょっと、用がないなら切るからね！』
+891|Sig|Well, there is something...|用ならある。
+892|Ali|"What?"|『なによ？』
+893|Sig|Remember that number you saw earlier?|さっきの数字と記号の件についてだ。
+894|Sig|Is it still there?|また表示されてるか？
+895|Ali|"Yes."|『ええ、はっきりとね』
+896|Sig|Has it changed?|表示内容に変化は？
+897|Ali|"No, it still says the same thing."|『ないわ。さっきと同じく【25＊＊】のままよ』
+898|Ali|"I think it shows that when it gets a call from room 1."|『１号室から電話がかかってくると、表示される仕組みになってるみたい』
+900|Ali|"I wonder what it means..."|『それにしてもこの数字と記号、ほんとにどんな意味があるのかしら？』
+901|Ali|"I think those asterisks mean its hiding the latter half of the number."|『後半の【＊＊】は伏せ字の意味だと思うんだけど』
+902|Sig|If that's the case, then it's probably a four-digit number.|だとしたら下２桁が不明な４桁の数字ってことになるな。
+903|Ali|"Well, let's look for more clues. ^I'll talk to you later."|『とにかく手がかりを探してみましょう。またあとでね』
+904||The button for the internal line.|内線用のボタンだ。
+905||If I dial room 2, then it says "25**" on the display for the phone in room 2.|こいつを押して２号室に電話をかけると、先方の電話機の液晶部分に【25＊＊】と表示されるらしい。
+906|Sig|That's right... Phi told me when I called her room that her phone said "**92".|そう言えば、ファイのところに電話をかけたら【＊＊92】と表示されると言ってたな。
+907|Sig|Maybe if I combine those two numbers...|ってことは、両者の数字を組み合わせれば……。
+908||If I combine the numbers I got from Alice and Phi, then I'll get "2592"...|アリスから聞いた数字と、ファイから聞いた数字、両者を組み合わせると【2592】になる。
+909||Maybe that's a phone number...|もしかしてこれって電話番号なんじゃ……？
+910|Ann|"There is no phone number associated with this button."|『コノボタンニ…電話番号ハ…登録サレテイマセン』
+912||Maybe "3" connects to room 3.|【３】ってことは【３号室】の電話につながるのかもしれない。
+913||Might as well try pressing it.|押してみよう。
+916|Sig|That's weird.|おいおい、なんだよ、それは……。
+917|Sig|Why can't I call room 3?|だったら３号室に電話はかけられないってことか？
+919||Well, pressing the button over and over doesn't seem to be helping.|チッ、何度押しても同じか……。
+920||How am I supposed to hear what's on that tape, then? I put it in the phone in room 3...|だったら３号室の電話機にセットしたテープの内容は、どうやって確かめればいいんだ？
+921||I bet "4" means that one connects to room 4. ^That's the room Phi's in, right?|【４】ってことは【４号室】――ファイがいる部屋の電話につながるのかもしれない。
+923|Phi|"Who's this?"|『誰だ……？』
+924|Sig|Just me.|俺だよ、俺。
+925|Phi|"Better than 'justice,' I suppose."|『ミルクで割ったやつか？』
+926|Sig|Really? You can do better than _that_.|寒いな、おまえ……。
+927|Phi|"I'm hanging up."|『切るぞ』
+928|Sig|Come on, wait!|ああ、ちょっと待った！
+929|Phi|"What do you want? ^And where are you calling from?"|『用件はなんだ？というかおまえどこからかけてる？』
+931|Phi|"Ah. ^I guess they have some kind of internal line?"|『ふむ。内線を使ってかけてきているというわけか』
+932|Sig|Seems like it.|そうだ。
+933|Phi|"So what is it you—"|『それで一体なんの―――』
+934|Phi|"Huh? ^What's this..."|『ん……？なんだ、これは……』
+935|Phi|"'Agricola, Agricola, 9, 2.'"|『【アガリクス・アガリクス・92】』
+936|Sig|I didn't know you were into German-style boardgame farming simulations.|キノコがどうかしたのか？
+937|Phi|"Whoops. I meant '_Asterisk_, _asterisk_, 9, 2.'"|『間違えた。【アスタリスク・アスタリスク・92】だ。
+938|Sig|How on Earth could you get those two mixed up...?|どこをどうやったらそう間違える……。
+939|Phi|"That's what it says on the phone's display."|『電話機の液晶部分に、そう表示されててな……』
+940|Sig|Hm... ^**92...|ふむ。【＊＊92】か……。
+941|Phi|"Maybe it's a clue."|『なにかのヒントかもしれんな』
+943|Phi|"Anyway, I'm going to get back to searching this room."|『とにかく、私は引き続きこの部屋を調べてみる』
+944|Phi|"Call me if you find anything else."|『なにかわかったら連絡してくれ。それじゃあな』
+945|Sig|I think I'll give Phi another call.|もう一度ファイにかけてみるか。
+946|Phi|"Welcome to Good Burger, home of the Good Burger."|『はい、こちら来々軒』
+947|Sig|Oops, sorry, wrong number.|間違えました。
+948|Phi|"Wait! Don't hang up!"|『おい、ちょっと待て！切るな！』
+949|Sig|What?|なんだよ……？
+950|Phi|"Um... ^I forgot."|『えーと……なんだっけ？』
+951|Phi|"Hey, wait! _You_ were the one who called _me_!"|『って、おまえのほうからかけてきたんじゃないか！』
+952|Sig|Oh, right.|ああ、そうだったな。
+953|Phi|"So what do you want?"|『なんの用だ……？』
+954|Sig|Remember that number you saw earlier?|さっきの数字と記号の件についてだよ。
+955|Phi|"**92?"|『【＊＊92】のことか？』
+956|Sig|Yeah.|そうだ。
+957|Phi|"It disappeared about when you hung up, but when you called it showed up again."|『ついさっきまでは消えていたのに、今おまえから電話がかかってきたら、再度表示されるようになったな』
+958|Phi|"I'm guessing it only shows up when someone calls."|『そういう仕組みになっているのかもしれん』
+960|Phi|"I wonder what it means..."|『それにしてもこの数字と記号、一体どんな意味があるんだろうな？』
+961|Phi|"You see asterisks a lot for, like, passwords and stuff..."|『前半の【＊＊】は、PCなんかでパスワードを入力するときにしばしば見かけるものだが……』
+962|Sig|So maybe they're hiding something?|つまり伏せ字みたいな意味合いのものだと……。
+963|Phi|"Maybe."|『かもしれん』
+964|Sig|So if we knew the first two numbers...|だとすると、頭の２桁の数字さえわかれば……。
+965|Phi|"Yeah. ^We could get a full number. That might get us somewhere."|『ああ。【92】と組み合わせて、意味のある４桁の数字が作れそうだな』
+967|Phi|"All right, time for me to get back to searching."|『とにかく私は継続してこの部屋を調べてみる』
+968|Phi|"Good luck."|『おまえのほうもよろしく頼むぞ。じゃあな』
+970||If I call room 4 by pressing this button, then it shows **92 on the other end.|こいつを押して４号室に電話をかけると、先方の電話機の液晶部分に【＊＊92】と表示されるらしい。
+971|Sig|Actually... Alice said it showed "25**" on her end when I called that phone.|そう言えば、アリスのところに電話をかけたら【25＊＊】と表示されると言ってたな。
+972|Sig|If I just combine those two numbers...|ってことは、両者の数字を組み合わせれば……。
+973||Combining the numbers from Alice and Phi gives me "2592".|アリスから聞いた数字と、ファイから聞いた数字、両者を組み合わせると【2592】になる。
+974||Could this be a phone number?|もしかしてこれって電話番号なんじゃ……？
+975|Ann|"Congratulations."|『オメデトウゴザイマス』
+976|Ann|"The second passcode can be found on the left portion of the display above the phone."|『第２暗証番号ハ…電話機ノ…左斜メ…上方ニ…表示サレテイマス』
+977|Sig|Left...?|左斜め……上方？
+979|Sig|What the hell?!|っていうか、第２暗証番号ってなんだよ！
+980|Sig|It's not a phone number...?|電話番号じゃないのか……？
+981|Sig|That means this number has to be...|だとすると、この４桁の数字は……。
+984||If this isn't a phone number, then what is it?|これが電話番号じゃないとしたら、何なんだ？
+985||I can only think of one other thing that uses a four digit number...|他に４桁の数字を使うところと言えば……。
+987||I think it connected, but I don't hear anything...|つながったようだが受話器からはなにも聞こえてこない。
+988|？？？|"Buh-buduh-buh-buh-baaaaaah! ^Congraaaaaaatulations!"|『ぱんぱかぱぁーん！おめりんちょす♪』
+989|Sig|Th-That voice!|こ――この声は……！
+990|Zero|"Looks like you found the answer."|『どうやら正解にたどりついたみたいだね』
+991|Zero|"The number you just entered is the number for the phone in the third room."|『今きみが押した４桁の数字は、３号室の電話機に設定された正規の内線番号だったんだウサ』
+992|Zero|"The buttons hare on the top of the phone are just shortcuts."|『電話機の上のほうにあるのはただの短縮ボタンで、』
+993|Zero|"That means all the other phones have actual numbers too!"|『本当は他の部屋の電話機も、こんなふうに正規の内線番号を持ってるんだウサ』
+994|Zero|"...Though I guess that's not really important..."|『まあ、そんな話はどうでもいいか……』
+995|Zero|"Anyway, you're calling room 3 right now."|『とにかくきみは今３号室に電話をかけてるんだよ』
+996|Sig|Room 3...? ^Then that means...|３号室……？ってことは……。
+997|Zero|"Since you're so clever, I'm sure you've figured it out by now..."|『勘のいいきみのことだから、もうわかってるよね？』
+998|Zero|"But yes, you're right! I'm speaking to you from a pre-recorded tape!"|『そう、この声はカセットテープに録音されたものなんだウサ』
+999|Zero|"So you can grass me all the questions you like, but I won't be able to answer them."|『というわけで、なにか質問されても答えることはできないからね』
+1000|Zero|"I'm afraid this little talk is going to be a bit one-sided."|『悪いけど一方的にしゃべらせてもらうことにするよー』
+1001|Sig|Urgh...|くっ……！
+1002|Zero|"Then again, it's going to be a _very_ little talk, because I only have one thing to tell you."|『とはいえ、実はきみに伝えるべきことは、たったひとつだけしかないんだウサ』
+1003|Zero|"Have a look at the left screen above the phone. ^The answer you're looking for is hidden there."|『電話機の左斜め上のほうを見てごらん？そこに答えは隠されてる』
+1004|Zero|"What answer, you ask? ^Well I can't hop you with that one!"|『なんの答えかって？そのぐらいは自分で考えるといいんだウサ』
+1005|Zero|"Byeeeee! ^Have a nice trace!"|『ほいじゃあまた後で。Have a nice trace～！』
+1006|Sig|Left...?|電話機の……左斜め上？
+1007|Sig|Oh, there we are.|これか……。
+1008|Sig|All right, there's another four-digit number.|この左側に映った４桁の数字が……。
+1009|Sig|What am I supposed to do with this?|だが、こいつをどうすればいい？
+1010|Sig|I guess I need to enter it somewhere...|どこかに入力するのか……？
+1011|Sig|So...|だとしたら……。
+1012|Zero|"I knew it. ^You just can't get enough of me, can you?"|『やっぱりね。またかけてくると思ったよ』
+1013|Zero|"Well you're not going to get any more out of me."|『でも、何度かけてきても同じだよ』
+1014|Zero|"Above and to the left is all I'm going to tell you."|『【電話機の左斜め上のほうを見ろ】……きみに伝えられることはこれしかない』
+1015|Zero|"Good luck!"|『まあ、せいぜいがんばってよ』
+1016|Zero|"Have a nice trumpet!"|『ほいじゃあまた後で。Have a nice trumpet～！』
+1018||I guess his tape ran out...|もうゼロの声は聞こえてこない。
+1019||So I need to look above and to the left, huh?|確かあいつは『電話機の左斜め上のほうを見ろ』と言っていたはずだが……。
+1021||Hmm... ^I wonder what "2652" means?|うーむ……【2652】ってなんだろう？
+1022||Maybe I should call that number next.|もしかして、次はこの番号にかけてみろってことなのか？
+1023|Ann|"This is room 3."|『コチラハ…３号室デス』
+1024|Ann|"No tape has been inserted. The answering machine will not function."|『音声テープガ…セットサレテイナイタメ…留守電機能ハ…使エマセン』
+1025|Sig|What does that mean?|音声テープが……セットされてない？
+1026|Sig|Hm... ^Where should I call next?|うーむ……。
+1029||Damn... ^I get the same message every time I call.|チッ……。何度かけても同じか……。
+1030|Sig|Let's see if these do anything...|とりあえず、さっきの数字を入れてみたが……。
+1031||Let's see what happens if I plug these in...|４桁の数字を入力してみたが……。
+1032|Sig|Hey! It opened!|お、ふたが開いたぞ！
+1033|Sig|There's some kind of...pin in there.|中に金属製のピンみたいなものが入ってるな。
+1034|Sig|Let's see...|どれどれ……。
+1035||Putting in the numbers... ^No good.|例の４桁の数字を入力してみたが反応はない。
+1036||I guess it won't open anymore.|もうふたは開かないようだ。
+1037|Jenny|Hello, can I help you?|よろしくぅー！
+1038|Sig|Hey, I got your number on the wall—^ ...Huh? ^She hung up...|え？誰だ、今の……。
+1039|***|*Grotesque sounds of ravenous, gruesome consumption*|俺の後ろに立つな！
+1040|Sig|*Vomiting*|た、立ちません……。
+1041|Woman's Voice|Ready for the time of your life, sweetheart? Only $24.95 a minute.|んもぉ～、エッチ！
+1042|Sig|Uh, that's a little too rich for my blood, thanks...|す、すみません……。
+1043|46137.0|!378163771 51 34 4506|きみに涙は似合わないよ。
+1044|Sig|What in the name of...|うわっ、寒っ……！
+1045|Euler|The first examples appeared some time around 9500 BC—a time known as the Egyptian Neolithic period or the New Stone Age—when stone tools shaped by polishing or grinding were becoming common.|わしゃしゃしゃしゃしゃしゃ！
+1046|Euler|Often they took the form of galettes, with honey concealed inside a wrapping created from ground oats, wheat, rye, or—|わぁーしゃしゃしゃしゃしゃしゃ！
+1047|Sig|Do you ever stop?!|………………。/…………。
+1048|Automated Message|Thank you for volunteering to join the Aksys Test Group. Please indicate whether you prefer the mental or physical test battery. Warning: Mental tests carry a small risk of death.|はい、こちらチュンソフ党。ただ今党員を募集中。
+1050|Sig|Well, that's no good. I can't connect to anything.|ダメだ……。つながらない。
+1052||This is the door we came in through. ^No point in going back.|これは俺たちが入って来た扉だ。引き返しても意味がない。
+1053||The only thing that's on the other side is a closed Chromatic Door.|この扉を開いても、正面には閉ざされたカラードドア――/ＣＤがあるだけだからな。
+1054||This is the door we came in through. ^No point in going back.|俺たちが入ってきた扉だ。引き返しても意味がない。
+1055|Phi|What are you doing?|シグマ、なにをしてる……？
+1056|Phi|Hurry up and unlock the door.|早くロックを解除してくれ。
+1057||This is the exit. ^If we're going to open it...|出口と思しき扉。ここを開くには……。
+1058||This is the exit. ^It's locked.|出口と思しき扉。ロックがかかっていて開かない。
+1059||The lock for the door. ^Right now it says "LOCK."|扉の開錠装置のようだ。【LOCK】と表示されている。
+1060|Sig|You guys ready? ^I'm gonna open the door.|いいか？扉を開くぞ？
+1061|Phi|Okay.|ああ。
+1062|Ali|I'm ready. ^Go for it.|準備万端よ。よろしく頼むわ。
+1063|Sig|All right then...|それじゃあいこう。
+1066|Ali|What are you messing around for?!|シグマ、なにぐずぐずしてるのよ！
+1067|Ali|We have the key!|鍵はもう手に入れたでしょう！？
+1068||A lock with a keyhole. ^I have a key that looks like it fits.|鍵穴のついた開錠装置。これに合いそうな鍵を、俺はすでに持っている。
+1069||This looks like the door lock. ^It has a keyhole.|扉の開錠装置のようだ。鍵穴がついている。

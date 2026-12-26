@@ -1,0 +1,320 @@
+0|Lun|They're long, thin, pointy pieces of metal.|金属製の細長い板ですね。先端が尖ってます。
+1|Sig|Are they needles of some kind? Why are there two of them?|なにかの針か？２本あるが……。
+2||I think these two pieces of metal might be some sort of needles.|なにかの針のようだ。２本ある。
+3|Phi|Do you think they might be clock hands?|それ、もしかしたら【時計の針】ではないか？
+4|Phi|The short one would be the hour hand, and the long one would be the minute hand...|短いほうが短針で、長いほうが長針……。
+5|Sig|Hmm... ^That kind of makes sense.|なるほど。【時計の針】か。
+6||If these are clock hands, then...|もしもこれが【時計の針】だとすると……。
+7|Phi|"Sun" alcohol, huh? ^Maybe that means the alcohol content is so high it'll burst into flame in sunlight.|太陽の酒か……。火がつくほどアルコール度数が高いのかもな。
+8|Phi|*Drool* ^It looks good...|じゅるるるる……。美味そうだ……。
+9|Sig|Don't drink it!|飲むなよ！
+10||A bottle of alcohol. ^The label says "Sun."|酒のボトルだ。ラベルには【SUN】とある。
+13|Phi|Alcohol of the moon? ^It makes me think of Japanese sake for some reason...|月の酒だな。なんだか日本酒をイメージさせるが……。
+14|Phi|*Drool* ^It also makes me wanna drink it...|じゅるるるる……。よだれが出る……。
+16||A bottle of alcohol. ^The label says "Moon."|酒のボトルだ。ラベルには【MOON】とある。
+19|Phi|"Island" alcohol? ^I wonder if it comes from an island...|ふむ、島の酒……。どこかの地酒か？
+20|Phi|*Drool* ^How interesting...|じゅるるるる……。興味深い……。
+22||A bottle of alcohol. ^The label says "Island."|酒のボトルだ。ラベルには【ISLAND】とある。
+25|Phi|I wonder what "Ocean" alcohol would taste like? ^I hope it's not salty...|海の酒って、どんな味がするんだろう。まさかしょっぱいってことはないと思うが……。
+26|Phi|*Drool* ^Now I want to try it...|じゅるるるる……。味見したい……。
+28||A bottle of alcohol. ^The label says "Ocean."|酒のボトルだ。ラベルには【OCEAN】とある。
+31|Phi|"Planet" alcohol? ^That's a pretty weird name.|惑星の酒か……。変わった名前だな。
+32|Phi|*Drool* ^But with our powers combined...|じゅるるるる……。誘惑に負けそうだ……。
+34||A bottle of alcohol. ^The label says "Planet."|酒のボトルだ。ラベルには【PLANET】とある。
+37|Lun|What a powerful shade of red...|赤い色のついたリキュールですね。
+38|Lun|It feels so...passionate. ^Maybe this would be good for trying to woo a girl...|なんだか情熱的です。女の子を口説くときに効き目があるかも……。
+39|Sig|Wanna try some, Luna?|ルナ、飲んでみるか？
+40|Phi|Hey! I see what you're trying to do!|下心丸出しだろ！
+41||A bottle of liqueur. ^The label says "Red."|リキュールのボトルだ。ラベルには【RED】とある。
+44|Lun|That's a really bright yellow.|これは黄色のリキュールです。
+45|Lun|Some animals use yellow as a warning to predators, so maybe this is a warning to us to stay alert!|黄色は注意をうながす色ですよね。この先も気を引きしめていきましょう。
+46||A bottle of liqueur. ^The label says "Yellow."|リキュールのボトルだ。ラベルには【YELLOW】とある。
+49|Lun|This one is white.|白のリキュールでしょうか。
+50|Lun|White always makes me think of wedding dresses. ^I'd like to wear one some day...|白と言えばウェディングドレス。私も着てみたいなぁ。
+51|Sig|That means you're single, right?!|ってことは、ルナは独身なんだな！？
+52|Lun|Y-Y-Your face is s-scaring me...|シ、シグマさん、目が怖いです……。
+53||A bottle of liqueur. ^The label says "White."|リキュールのボトルだ。ラベルには【WHITE】とある。
+56|Lun|A green one!|緑色のリキュール……。
+57|Lun|You know, my favorite color is green. ^Just looking at it makes me feel happy and calm.|私、緑って一番好きな色なんです。見てるだけで落ち着くから。
+58||A bottle of liqueur. ^The label says "Green."|リキュールのボトルだ。ラベルには【GREEN】とある。
+61|Lun|This liqueur is blue.|これは青い色のついたリキュール。
+62|Lun|I think it matches you, Sigma.|シグマさんに似合いそうです。
+63|Sig|Why's that?|どうして？
+64|Lun|Well, you're wearing blue.|だってシグマさん、青い服を着てるから……。
+65|Sig|That's...pretty straightforward.|単純な理由だな……。
+66||A bottle of liqueur. ^The label says "Blue."|リキュールのボトルだ。ラベルには【BLUE】とある。
+68||Liqueur's a little sweet and girly for me, to be honest.|ちなみに『リキュール』とは、蒸留酒に糖分や果実エキス、香料や着色料などを加えた混成酒のことだ。
+70|Phi|Is this a model of the Earth? ^This looks like North America...|地球の模型か？北米大陸が描かれてるな。
+71|Phi|It looks like someone took the northern hemisphere and chopped it in half.|北半球をさらに半分にしたもののようだ。
+72|Phi|Why don't we just call it the northern hemi-hemisphere?|便宜的に【北半々球】とでも呼んでおくか。
+73||The northern hemi-hemisphere. ^It has part of North America on it.|北半々球だ。北米大陸が描かれている。
+74|Lun|This looks like a model of the Earth. ^Or at least part of one. This has Eurasia on it...|地球の模型でしょうか。ユーラシア大陸が描かれています。
+75|Lun|It's like someone sliced the northern hemisphere in half.|北半球をさらに２つに割ったものみたいですね。
+76|Lun|I guess we can call it the northern hemi-hemisphere for now.|ひとまず【北半々球】とでも呼んでおきましょうか。
+77||The northern hemi-hemisphere. ^It has part of Eurasia on it.|北半々球だ。ユーラシア大陸が描かれている。
+78|Lun|This looks like the southern tip of South America... ^Do you think this is a model of the Earth?|地球の模型みたいですね。南米大陸の南端が描かれています。
+79|Lun|I think this is half of the southern hemisphere.|南半球をさらに半分に分割したもの……。
+80|Lun|I suppose we could call this the southern hemi-hemisphere. For now, at least.|とりあえず【南半々球】と命名することにしましょう。
+81||The southern hemi-hemisphere.|南半々球だ。南米大陸の南端が描かれている。
+82|Phi|Part of a model of the Earth. ^It's got the southern end of Africa and all of Australia.|地球の模型だな。アフリカ大陸の南部とオーストラリア大陸が描かれている。
+83|Phi|Half of the southern hemisphere...|南半球をさらに２つに割ったもの……。
+84|Phi|I guess that would make this the southern hemi-hemisphere.|【南半々球】と名づけよう。
+85||The southern hemi-hemisphere. ^It has the southern tip of Africa, and all of Australia.|南半々球だ。アフリカ大陸の南部とオーストラリア大陸が描かれている。
+86|Sig|What's this thing? Some kind of top?|なんだ、この円盤は……。コマか？
+87|Sig|It's got these cones in the center...|中央の部分が円錐形になってるが……。
+88|Lun|Yes, but look at the edges... It looks like part of a map.|側面に地形のようなものが描かれてますね。
+89|Lun|Could this be part of the Earth?|これ、地球の一部なんじゃないでしょうか？
+90||A strange disk. ^Luna thinks it might be part of the Earth.|謎の円盤だ。ルナは『地球の一部ではないか』と言っていたが……。
+91|Phi|So you made this northern hemisphere by putting together the two hemi-hemispheres?|２つの北半々球を合体させて出来たもの――北半球だな。
+92|Phi|...Actually, it's missing some land here around the equator. I guess it's not really a complete hemisphere.|いや、正確には赤道の付近が存在しないから、完全な半球とは言えなさそうだが……。
+93||It's basically the northern hemisphere. ^More or less.|おおむね【北半球】と呼んでも差し支えないであろう物体だ。
+94||All it's missing is a chunk down near the equator.|赤道の付近が失われているため、完全な半球とは言えない。
+95|Lun|The southern hemisphere. ^You got this from putting together the two southern hemi-hemispheres.|南半球ですね。２つの南半々球を組み合わせて出来たものです。
+96|Lun|It's missing some near the equator, so I guess it's not the _entire_ southern hemisphere, though.|正確には赤道の付近が存在しないので、完全な半球とは言えませんが……。
+97||Pretty close to being the southern hemisphere.|おおむね【南半球】と呼んでも差し支えないであろう物体だ。
+98||All it's missing is some stuff near the equator.|赤道の付近が失われているため、完全な半球とは言えない。
+99|Lun|Interesting... ^You've attached the disk to the northern hemisphere.|なるほど。北半球に円盤をくっつけたんですね。
+100||I made this by attaching the northern hemisphere to the disk. Now all I need is to put on the southern hemisphere...|ほぼ北半球だったものと円盤を組み合わせたもの。あとは南半球をつければ……。
+101|Phi|Huh... ^So you hooked the southern hemisphere to the disk.|ふむ……。南半球に円盤を取りつけたのか。
+102||I made this by attaching the southern hemisphere to the disk. Now all I need is to put on the northern hemisphere.|ほぼ南半球だったものと円盤を組み合わせたもの。あとは北半球をつければ……。
+103||...Damn. ^I guess I can't connect the northern hemisphere directly to the southern hemisphere. This goes against everything I know about geography! Which, admittedly, isn't much.|上手く噛み合わない。【北半々球】と【南半々球】は直接的には組み合わせられないようだ。
+104||...This isn't working. ^I guess I can't combine the disk and a single hemi-hemisphere.|上手く噛み合わない。【半々球】だけでは【謎の円盤】とは組み合わせられないようだ。
+105||This isn't working very well. ^Looks like the northern and southern hemispheres won't really fit together with one another.|上手く噛み合わない。【北半球】と【南半球】は直接的には組み合わせられないようだ。
+106|Lun|Good work! ^You've made a globe.|お見事です。地球の模型が完成しましたね。
+107|Lun|And if you look closely at it, I think it's actually transparent.|よく見ると、半透明になってるような……。
+108||A model of the Earth. ^Appears to be a little transparent.|地球の模型だ。少しだけ透けているように見える。
+109|Lun|It's a very nice globe.|完成した地球の模型ですね。
+110|Lun|I think I can see some letters written very faintly along the equator...|なんだか赤道付近にうっすらと文字が……。
+111|Sig|Really? ^I can't see a thing.|そうか？俺には見えないが？
+112|Lun|I think they're written with a special sort of paint.|特殊な塗料で書かれているようです。
+113|Lun|We might be able to see them if we shine the right kind of light on them.|もしかしたら光を当てたら見えるようになるかも……。
+114||So, now I have a globe. ^Is there anywhere I can set this thing down...?|地球の模型だ。これを取りつけられそうな場所、どこかになかっただろうか？
+115|Phi|You did it! ^That key's just what we need!|やったな、シグマ！その鍵を使えばきっと―――
+116|Lun|Now we can get out!|出口の扉を開くことが――！
+117||Thank goodness we found this key in the safe! ^If I'm right, it should open the exit for us.|金庫の中に入っていた鍵。これを使えば、出口の扉を開くことができそうだ。
+118|Phi|What're you doing?!|おい、なにをしてるんだ、シグマ！
+119|Phi|Hurry up and unlock the stupid door!|その鍵を使って、さっさとここを出よう！
+121|Lun|A glass... ^Do you think it could be a cocktail glass?|グラス……カクテルグラスでしょうか？
+122|Lun|There's nothing in it.|中にはなにも入っていませんね。
+123||An empty glass.|空のグラスだ。
+124||An empty glass. ^I think it might be a cocktail glass.|空のグラスだ。おそらくカクテルグラスだろう。
+126||A cocktail made by mixing the Red liqueur with the Sun alcohol: ^A Red Sun.|【SUN】という酒に【RED】のリキュールを加えて作ったカクテル――【RED SUN】だ。
+128||A cocktail made by mixing the Red liqueur with the Moon alcohol: ^A Red Moon.|【MOON】という酒に【RED】のリキュールを加えて作ったカクテル――【RED MOON】だ。
+130||A cocktail made by mixing the Red liqueur with the Island alcohol: ^A Red Island.|【ISLAND】という酒に【RED】のリキュールを加えて作ったカクテル――【RED ISLAND】だ。
+132||A cocktail made by mixing the Red liqueur with the Ocean alcohol: ^A Red Ocean.|【OCEAN】という酒に【RED】のリキュールを加えて作ったカクテル――【RED OCEAN】だ。
+134||A cocktail made by mixing the Red liqueur with the Planet alcohol: ^A Red Planet.|【PLANET】という酒に【RED】のリキュールを加えて作ったカクテル――【RED PLANET】だ。
+136||A cocktail made by mixing the Yellow liqueur with the Sun alcohol: ^A Yellow Sun.|【SUN】という酒に【YELLOW】のリキュールを加えて作ったカクテル――【YELLOW SUN】だ。
+138||A cocktail made by mixing the Yellow liqueur with the Moon alcohol: ^A Yellow Moon.|【MOON】という酒に【YELLOW】のリキュールを加えて作ったカクテル――【YELLOW MOON】だ。
+140||A cocktail made by mixing the Yellow liqueur with the Island alcohol: ^A Yellow Island.|【ISLAND】という酒に【YELLOW】のリキュールを加えて作ったカクテル――【YELLOW ISLAND】だ。
+142||A cocktail made by mixing the Yellow liqueur with the Ocean alcohol: ^A Yellow Ocean.|【OCEAN】という酒に【YELLOW】のリキュールを加えて作ったカクテル――【YELLOW OCEAN】だ。
+144||A cocktail made by mixing the Yellow liqueur with the Planet alcohol: ^A Yellow Planet.|【PLANET】という酒に【YELLOW】のリキュールを加えて作ったカクテル――【YELLOW PLANET】だ。
+146||A cocktail made by mixing the White liqueur with the Sun alcohol: ^A White Sun.|【SUN】という酒に【WHITE】のリキュールを加えて作ったカクテル――【WHITE SUN】だ。
+148||A cocktail made by mixing the White liqueur with the Moon alcohol: ^A White Moon.|【MOON】という酒に【WHITE】のリキュールを加えて作ったカクテル――【WHITE MOON】だ。
+150||A cocktail made by mixing the White liqueur with the Island alcohol: ^A White Island.|【ISLAND】という酒に【WHITE】のリキュールを加えて作ったカクテル――【WHITE ISLAND】だ。
+152||A cocktail made by mixing the White liqueur with the Ocean alcohol: ^A White Ocean.|【OCEAN】という酒に【WHITE】のリキュールを加えて作ったカクテル――【WHITE OCEAN】だ。
+154||A cocktail made by mixing the White liqueur with the Planet alcohol: ^A White Planet.|【PLANET】という酒に【WHITE】のリキュールを加えて作ったカクテル――【WHITE PLANET】だ。
+156||A cocktail made by mixing the Green liqueur with the Sun alcohol: ^A Green Sun.|【SUN】という酒に【GREEN】のリキュールを加えて作ったカクテル――【GREEN SUN】だ。
+158||A cocktail made by mixing the Green liqueur with the Moon alcohol: ^A Green Moon.|【MOON】という酒に【GREEN】のリキュールを加えて作ったカクテル――【GREEN MOON】だ。
+160||A cocktail made by mixing the Green liqueur with the Island alcohol: ^A Green Island.|【ISLAND】という酒に【GREEN】のリキュールを加えて作ったカクテル――【GREEN ISLAND】だ。
+162||A cocktail made by mixing the Green liqueur with the Ocean alcohol: ^A Green Ocean.|【OCEAN】という酒に【GREEN】のリキュールを加えて作ったカクテル――【GREEN OCEAN】だ。
+164||A cocktail made by mixing the Green liqueur with the Planet alcohol: ^A Green Planet.|【PLANET】という酒に【GREEN】のリキュールを加えて作ったカクテル――【GREEN PLANET】だ。
+166||A cocktail made by mixing the Blue liqueur with the Sun alcohol: ^A Blue Sun.|【SUN】という酒に【BLUE】のリキュールを加えて作ったカクテル――【BLUE SUN】だ。
+168||A cocktail made by mixing the Blue liqueur with the Moon alcohol: ^A Blue Moon.|【MOON】という酒に【BLUE】のリキュールを加えて作ったカクテル――【BLUE MOON】だ。
+170||A cocktail made by mixing the Blue liqueur with the Island alcohol: ^A Blue Island.|【ISLAND】という酒に【BLUE】のリキュールを加えて作ったカクテル――【BLUE ISLAND】だ。
+172||A cocktail made by mixing the Blue liqueur with the Ocean alcohol: ^A Blue Ocean.|【OCEAN】という酒に【BLUE】のリキュールを加えて作ったカクテル――【BLUE OCEAN】だ。
+174||A cocktail made by mixing the Blue liqueur with the Planet alcohol: ^A Blue Planet.|【PLANET】という酒に【BLUE】のリキュールを加えて作ったカクテル――【BLUE PLANET】だ。
+176|Sig|So, uh, what am I supposed to do with this cocktail?|ところでこのカクテル、どうすればいいんだろう？
+177|Phi|Give it here. ^I'll, uh, dispose of it.|貸してみろ。飲み干してやる。
+178|Lun|N-No!|ダ、ダメですよ、ファイさん！
+179|Lun|I think we need to put it somewhere.|そのカクテルはたぶん、どこかに置くんだと思います。
+180|Sig|Uh... That's kind of vague.|どこかに……置く？
+181|Lun|Sorry...|ええ。
+183||Luna said we probably need to put it somewhere...|ルナは『どこかに置くんじゃないか』と言っていたが。
+184||A metal sheet that looks kind of like a door. It's been bolted to the wall.|扉のような鉄の板が壁に打ちつけられている。
+188|Sig|A table. Kinda rusty, I guess.|円形の錆びたテーブルだな。
+189|Lun|Yes, it seems like a perfectly normal table...|そうですね。テーブル自体に怪しい仕掛けはないみたいですけど……
+190|Lun|Aaaah!|って、うわっ！
+191|Sig|What's wrong?!|なにかあったのか！
+192|Lun|I thought I saw a face in the stains and I...I got scared...|シミが人の顔に見えて驚きました……。
+193||A circular table.|ただの丸いテーブルだ。
+194|Sig|Looks like a stool.|スツールだな。
+195||A stool.|スツールだ。
+196|Sig|A stool...|スツール……。
+197|Lun|Isn't a stool a chair without a back or armrests?|スツールって確か、背もたれやひじかけのない椅子のことですよね？
+198|Lun|This has a back...|これ、背もたれがありますけど……。
+199|Sig|You really call _that_ a back?|こんなもん背もたれとは言わんだろう。
+200|Sig|If you tried to lean on something like this you'd just fall over and crack your head open on the floor.|こんなもんにもたれかかったら、ぶっ倒れて後頭部を床にたたきつけることになるぞ？
+201|Lun|Then why do they put it there?|じゃあ、この背もたれ的な部分はなんのためについてるんです？
+202|Sig|To make it look classy.|おしゃれのためだろう。
+203|Lun|Look...classy? ^I don't get it.|おしゃれ……ですか……。うーん……難しいですね……。
+204|Lun|Maybe I need to go back to school.|スツールにすわーる。
+206|Lun|You don't need to get testy.|ただのおしゃれですよ。
+207|Sig|Look, professor...|おしゃれじゃなくて、ダジャレだろ？
+208|Lun|Profess or what?!|今ダジャレを言ったのはダレじゃー！
+209|Sig|Or you're gonna have to go stand in the corner!|おまえだよ！
+210||There are five stools placed around the table.|円形のテーブルを囲むように５脚のスツールが置いてある。
+211||A lighting fixture with a cover on it. ^There doesn't seem to be anything strange about it.|カバーに覆われた照明器具だ。特に変わったところは見当たらない。
+212||A lighting fixture.|部屋の照明だ。
+213||A glass rack. ^There are several cocktail glasses suspended from it.|グラスラックだ。カクテルグラスが吊り下げられている。
+215|Phi|Oh, I get it... ^The completed globe goes here.|なるほど。組み立てた地球の模型を、そこにはめるというわけか。
+216|Sig|Yeah. ^Just...like...^this.|ああ。こうやって……と。
+217|Sig|Perfect.|よし。できたぞ。
+218||A curved piece of metal shaped like a bow. ^The beam of light would be perpendicular to the string, if the "bow" was strung.|弓型の物体。その弦に相当する部分をつらぬくように白い光線がのびている。
+220|Sig|Are we supposed to put something here?|この弓型の物体、なにかをはめるんだろうか？
+221|Lun|If we did, that beam of light would hit it.|そうしたら、白い光線はそのなにかに突き刺さることになりそうですね。
+222||A curved piece of metal. ^Maybe we need to put something here...|弓型の物体。ここになにかをはめれば、きっと……。
+223|Sig|I wonder what this is?|なんだろう、これは……。
+224|Lun|It looks like a banana hanger.|バナナ用のハンガーに似てますね。
+225|Sig|...What? ^Is that even a thing?|え？そんなものがあるのか？
+226|Lun|Of course. ^You've never seen one?|ありますよ。知らないんですか？
+228|Lun|Well, anyway, it only looks like one. I think it's something else.|とはいえ形が似ているだけで、別の物だとは思いますけど。
+229|Sig|So we have no idea what it is after all.|結局なんなのかはわからないってことか。
+230||A curved piece of metal, shaped kind of like a bow. We don't know what it is.|よくわからない弓型の物体が置いてある。
+231|Sig|So what the heck _is_ this thing...|それにしても、何なんだろうな、こいつ……。
+232|Lun|Maybe it's part of a model or something?|模型かなにかの一部なんじゃないでしょうか？
+233|Lun|There might be other parts to it that we have to find.|だとしたら他の部品を加えれば、きっと全体像が……。
+234|Sig|What sort of other parts?|他の部品って……？
+235|Lun|Well...maybe a sphere?|たとえば……球体とか……。
+236|Lun|Doesn't it look like something round is supposed to fit into it?|ほら、なんだかすっぽりと収まりそうでしょう？丸いものが。
+237|Sig|Yeah, I guess it does...|【球体】か……。
+238||A curved piece of metal. ^A sphere would probably fit into it perfectly.|正体不明の弓型の物体。弓の内側に【球体】がすっぽりと収まりそうな気がする。
+239||This is a globe.|地球儀だ。
+240||A globe...|地球儀……。
+241|Phi|This is a semi-transparent globe. ^It looks like some very faint letters are written along the equator.|半透明の地球儀だな。赤道付近にうっすらと文字が書いてあるようにも見えるが……。
+242||A semi-transparent globe. ^There are some very faint letters written along the equator.|半透明の地球儀だ。赤道付近にうっすらと文字が……。
+243|Lun|It's a globe...|地球儀……ですね。
+244|Phi|Look, some letters appeared on it.|見ろ。地球儀の表面に文字が浮かんでるぞ？
+245|Phi|They say... "BLUE PLANET."|【BLUE PLANET】と書いてあるようだ。
+246||The beam of light seems to have caused the words "BLUE PLANET" to appear across the surface of the globe.|光線が照射されたせいだろうか。地球儀の表面には【BLUE PLANET】という文字が浮かび上がっている。
+251|Sig|It looks like the globe is refracting the light from the clock.|時計から放たれた光が、地球を貫通して壁の文字を照らしてる。
+252|Lun|Yes, into five different rays of light.|光線は５つに分かれてますね……。
+253|Sig|Only the one in the middle is red, though.|ああ……。中央にある円形の光だけが赤いな。
+254|Sig|What the hell does that mean...|一体どんな意味があるのか……。
+255|Phi|I think it's supposed to represent a total lunar eclipse.|こいつはおそらく【皆既月食】を表わしてるんだろう。
+256|Lun|What?|【皆既月食】……ですか？
+257|Phi|Don't you know what that is?|そうだ。
+258|Phi|During a total lunar eclipse, the Moon is entirely covered by the Earth's shadow.|皆既月食とは、満月が地球の影にすっぽりと覆われたときに観測される現象……。
+259|Phi|That doesn't mean the Moon just disappears or turns black, though.|だがそのときの月は、暗闇の中に呑み込まれてしまうわけではない。
+260|Phi|It actually reflects light that's passed through the Earth's atmosphere.|赤銅色（しゃくどういろ）に染まって見えるのが普通だ。
+261|Phi|...But this makes it appear to be red.|これは、地球の大気を通過した太陽光が月面に映えるためで、
+262|Phi|Essentially what's happening is that the Moon is reflecting the sunset.|簡単に言うと、夕焼けの光が月面に投影されることによって、赤く色づいて見えるんだ。
+263|Sig|So that red circle of light is supposed to be a total lunar eclipse?|つまり、あの円形の赤い光は【皆既月食】のときの月を表わしてると？
+264|Phi|Isn't that what I just said?|だからそう言ってるだろうが。
+265||Five beams of light are shining onto letters on the wall.|５つに分かれた光が壁の文字を照らしている。
+266||The one in the center is red, and Phi seems to think that it represents a total lunar eclipse because those make the Moon red.|中央の丸い光だけが赤いのは【皆既月食】を表わしているためらしい。
+268|Sig|Hm... ^So the red circle is the Moon?|うーん……あの赤い丸が月、か……。
+269|Sig|I dunno, I just can't see it.|どうもしっくりこないんだがな……。
+270|Phi|You don't believe me?|私の言ったこと、疑ってるのか？
+271|Sig|No, that's not what I meant...|別にそういうわけじゃないが……。
+272|Phi|Well, whatever you _did_ mean, I'm pretty sure that the red moon during a total lunar eclipse is part of this whole thing.|いずれにせよ、この仕掛けが【皆既月食の月＝赤い月】を意識して作られたのは間違いないと思うぞ？
+274|Phi|Look at the letters on the wall. ^Which ones is the light shining on?|壁に書かれた文字……光の当たっているものだけを拾い読みしてみろ。
+275|Sig|RL ^EDI ^M ^OON ^ON?|【RLEDIMOONON】？
+276|Lun|No, I don't think that's what she mean.|いいえ、違いますよ、シグマさん。
+277|Lun|Just read the black letters.|たぶんファイさんは、黒い文字だけを読むように言ってるんだと思います。
+278|Sig|Are you sure?|黒い……文字だけを？
+280|Sig|R ^ED ^M ^O ^ON...|【REDMOON】……。
+281|Sig|Red moon!|【RED MOON】……。レッドムーン！
+282|Phi|Finally figured it out.|やっとわかってくれたみたいだな。
+284|Sig|...Wait a second...|あれ？でも、待ってくれ。
+285|Sig|What about the red letters?|すると、残った赤い文字はどうなる？
+286|Lun|If you read just the red letters, you get L ^I ^ON.|赤い文字だけを拾っていくと【LION】になりますね。
+287|Phi|"Lion"...|【LION】……。ライオンだな。
+288|Sig|What does "lion" mean?|ライオンってなんだよ？
+289|Phi|You seriously don't know? ^A lion is a mammal, order carnivora, family felidae, genus panthera—|知らんのか？ライオンとは、ネコ目ネコ科ヒョウ属に分類される哺乳類で―――
+290|Sig|I know what a lion is!|そんなことは知ってる！
+291|Sig|What I _don't_ know is what the word "lion" means here!|俺が聞いてるのは、この仕掛けによって【LION】という文字が浮かび上がってきた意味だ！
+292|Phi|Well why would _I_ know that?|さあ～、そんなこと、私に聞かれてもなぁ……。
+293|Lun|A red moon and a lion... ^There has to be some sort of connection.|【赤い月】と【ライオン】――。このふたつには、なにかつながりがあるのかもしれませんね。
+294|Sig|Hmm... ^A red moon and a lion...|うーむ……。【赤い月】と……【ライオン】か……。
+295||If I read the red letters, they spell out "lion," while the black letters say "red moon."|光に照らされた文字のうち、赤文字だけを読むと【LION】に、黒文字だけを読むと【RED MOON】になる。
+296||"Red moon" probably refers to the color of the Moon during a total lunar eclipse.|【REDMOON＝赤い月】とは【皆既月食】のときの月のこと……。
+297||According to Phi, the Moon actually turns red during an eclipse.|ファイの話によると、そのときの月は赤く染まって見えるのだそうだ。
+298|Lun|There are some letters on the wall. Some of them are black, and some are red.|壁にアルファベットが書いてありますね。黒い文字と、赤い文字で……。
+299|Sig|RLRL ^OEDI ^IMLI ^OONR ^ONEN|【RLRLOEDIIMLIOONRONEN】
+300|Sig|Is this some kind of code?|暗号、か……？
+301||There are some letters written on the wall. I think they're a code. ^Some of them are red, and some of them are black.|壁に暗号と思しきアルファベットが記されている。文字には黒いものと赤いものの２種類がある。
+302|Phi|Sigma! I figured it out! ^I know what's written on the wall!|シグマ、わかったぞ！壁になんて書かれているのか！
+303|Sig|Wh-What?!|な、なんだって！？
+304|Phi|Real reel oh eddy I'm Lee owner ownen...|【れろれろえぢぃーむりおーんろねん】……。
+305|Sig|Goddamnit... ^You just sounded it out!|はったおすぞ、テメエ……。ローマ字風に読んだだけだろうが！
+306||Someone wrote RLRL OEDI IMLI OONR ONEN on the wall. ^Some of the letters are red, and some of them are black.|壁に【RLRLOEDIIMLIOONRONEN】と記されている。文字には黒いものと赤いものの２種類がある。
+307|Sig|The bar counter. ^You know, I was in a bar this one time—|バーのカウンターテーブルだな。略して……
+308|Phi|What are you, some kind of barconteur?|『バーカ』……とでも言うつもりだったのか？
+309|Sig|Ugh...|うぐぐっ……。
+310|Phi|Oh come on, that one was genius.|センスの欠片もないな。
+311||A counter.|カウンターテーブルだ。
+312||A shelf for alcohol.|酒を置く棚だ。
+314|Phi|You put alcohol on here.|酒を置く棚だな。
+315|Phi|The left side is empty though, since we took all the booze.|左側の酒は全部回収したから、今はガランとしているが。
+316||A shelf for alcohol. There's nothing left on the left. We took it all.|酒を置く棚。左側の棚にはもうなにもない。
+321||There's a glass on the coaster.|コースターの上にグラスがのっている。
+322|Sig|Huh? ^Hey, this thing lit up...|ん？コースターが光ったぞ。
+323|Phi|It looks like it's made to light up when you put a cocktail on it.|どうやらカクテルをのせると発光する仕組みになっているようだな。
+324|Lun|Let's try putting some on the other coasters!|他のコースターにものせてみましょう！
+325|Phi|Hey, good job!|おお、やるじゃないか、シグマ！
+326|Phi|All the coasters are green!|コースターに緑の光が灯ったぞ！
+327|Sig|Green means I got it right, right?|緑ってことは、正解ってことだよな？
+328|Lun|I think so.|どうやらそのようですね。
+329|Lun|Look, something happened on the screen...|見てください。右手に置かれたモニターにも変化が……。
+330|Phi|Huh? ^It's green this time...|ん？今度は緑か……。
+331|Sig|Yeah, it turned green when I put that drink on it.|ああ、コースターに緑の光が……。
+332|Lun|Oh! Look at the screen!|見てください。モニターの表示も……。
+333|Phi|Good job!|おお、やるじゃないか、シグマ！
+334|Phi|They're all blue!|コースターに青い光が灯ったぞ！
+335|Sig|Does that mean I got it right?|青ってことは、正解ってことだよな？
+336|Lun|I think so...|だと思いますけど……。
+337|Lun|...Huh?|……ん？
+338|Lun|Oh, look...|見てください、シグマさん、ファイさん。
+339|Lun|Something happened on the screen...|右手に置かれたモニターに変化が……。
+340|Phi|Huh? ^It's blue this time...|ん？今度は青か……。
+341|Sig|Yeah, they're all blue...|ああ、コースターに青い光が……。
+342|Lun|There's something happening on the screen...|見てください。モニターの表示も……。
+343|Lun|The coasters are...red.|コースターに……赤い光が……。
+344|Phi|It doesn't seem like anything else is happening.|それ以外に反応はないな。
+345|Lun|Red isn't usually...good...is it?|『赤』っていうのは警告色ですよね、普通……。
+346|Lun|Do you think we did something wrong?|なにかを間違ってるんじゃないでしょうか……？
+347||All the coasters are red... I don't like that.|コースターに赤い光が……。
+348||A coaster with some sort of electronics in it. ^It appears to be connected to the monitor to the right.|機械が組み込まれたコースター。右手にあるモニターと連動しているらしい。
+352||There must be some kind of electronics in these coasters than can detect the cocktails.|コースターの中には機械が組み込まれているようだ。カクテルをのせると反応する。
+356|Phi|Coasters, huh...|コースターか……。
+357|Sig|Yeah. ^This is where the booze goes.|うむ。酒を置くためのものだな。
+358|Phi|You mean this is where the _glass_ that the alcohol is in goes, right?|酒の注がれた『グラスを』……だろ？
+359|Sig|Details, details...|チッ、細かいな……。
+360|Sig|Nobody's gonna try and pick you up if you keep being so anal.|そういうこと言ってると、モテないぞ？
+361|Phi|I don't think you _can_ pick them up.|ああ、確かにモテそうもないな。
+363|Phi|These coasters. ^They're attached to the counter somehow.|このコースターのことだよ。テーブルにしっかりと固定されている。
+364|Sig|That's an odd thing to do with a coaster.|貼りついてて取れないってことか。
+365|Phi|Mm-hm.|うむ。
+366|Sig|So...why?|どうして……？
+367|Phi|Who knows. ^Maybe they're part of a puzzle?|さあな。なにか仕掛けでもあるんじゃないか？
+368||The coasters appear to be attached to the table somehow. ^They're probably part of a puzzle.|コースターがテーブルに貼りついている。なにか仕掛けがありそうだ。
+369|Lun|You know, these don't really look like normal coasters, do they?|そういえばこのコースター、なんだか普通のものとは見かけが違いますね。
+370|Lun|They're awfully thick, and they look like they're made of steel.|厚みもあるし、素材もステンレスみたいだし……。
+371|Phi|Yeah. ^There's probably something inside them.|確かに。内部に機械でも組み込まれているのかもしれんな。
+372|Sig|That sounds ominous...|機械って、なんの機械だよ……？
+373|Lun|Oh, I don't think it's anything like that.|たとえば……なにかの測定器とか。
+374|Lun|I would guess it just measures things that are put on top of it.|この上になにかを置いたら、自動的に計測されるようになってるんじゃないでしょうか？
+375|Lun|It could be measuring anything, though... Weight, color, radioactivity...anything.|計測されるのが、重さなのか、色なのか、それとも別のなにかなのかはわかりませんが……。
+376|Sig|So we need to put something on these coasters, right?|とにかくこのコースターの上に、なにかをのせりゃあいいんだな？
+378||A coaster with some sort of device built into it. ^I should try putting something on it.|機械が組み込まれたコースターのようだ。なにかをのせてみよう。
+379||There's a glass on it already.|グラスはすでに設置済みだ。
+380||A machine for making cocktails. ^All you have to do is attach two bottles, put a glass under the spout, and hit the button. It's like magic!|カクテル製造機。酒のボトルとグラスをセットすれば、ボタンひとつでカクテルを作れてしまう優れ物だ。
+382|Sig|A cocktail machine, huh...|うーむ、カクテル製造機か……。
+383|Phi|We just need to put two bottles in it, right?|酒のボトルを２本挿せばいいんだよな？
+384|Sig|Well, we'd need to put a glass under it too.|あとは下のところにグラスも置かなきゃダメだ。
+385|Phi|And then just push the button...|で、最後はボタンひとつで出来上がりと……。
+386|Lun|Gosh, that's really impressive! ^How much is it, sir?|とっても簡単ですね。ところで気になるお値段は？
+387|Sig|Buy today, and we'll include a set of glasses for only $9,800! ^What a bargain!|今回はグラスセットもおつけして、たったの9800ドル！9800ドルでのご奉仕です！
+388|Phi|If you buy now, we'll throw in another one for free!|今ならもう１台ついてくる！
+389|Lun|But I only need one!|うわぁー、すごく要らないですぅー。
+391||It looks like you can insert bottles of alcohol into this machine.|この機械には酒のボトルを挿し込むことができるようだ。
+395||This seems to be a machine for making cocktails.|どうやらカクテルを作る機械のようだ。
+396||It looks like you can attach a pair of bottles to the top.|上部に２箇所、酒のボトルをセットできそうな挿し込み口がついている。
+401|Sig|What the hell is this? ^A helmet?|なんだこりゃ？ヘルメットか？
+402|Phi|How on Earth does this look like a helmet?|どこをどう見たらヘルメットに見えると言うんだ。
+403|Sig|Well if it's not a helmet, what is it?|じゃあなんだよ？
+404|Phi|Maybe it's a bread maker... Or one of those automatic cat feeders...|湯沸かし器とか……。
+406||Some kind of machine.|なにかの機械のようだが……。
+407|Phi|What is this button for?|中央に青いボタンがついてるな。
+408|Sig|It's got an icon on it that looks like a letter Y.|ボタンにはＹの字型のマークが……。
+409|Phi|Why don't you try pushing it?|押してみたらどうだ？

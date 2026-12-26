@@ -1,0 +1,326 @@
+0|É uma chave velha.
+1|Talvez ela abra alguma coisa por aqui.
+2|Uma chave velha.
+3|Uma chave velha. ^Vou procurar um buraco de fechadura que combine com ela.
+5|O que é isto? Parece uma estaca pequena...
+6|É de metal, e tem umas saliências numa parte...
+7|Não é uma peça de alguma coisa?
+8|Talvez seja para usar junto com outro objeto.
+9|Com outro... objeto?
+10|Parece uma peça de metal. ^Tem a forma de uma estaca.
+11|Parece uma peça de metal. ^Será que é pra juntar com alguma outra coisa?
+13|O que é isto? ^Uma moeda?
+14|Não, tem umas saliências estranhas, então não deve ser.
+15|Não é uma peça de alguma coisa?
+16|Talvez essas saliências sirvam para encaixar em outra coisa.
+17|Parece uma peça de metal. ^Tem a forma de uma moeda.
+18|Parece uma peça de metal. ^Talvez seja pra juntar com alguma outra coisa.
+20|Hum... ^Parece que as duas peças de metal se encaixaram direitinho.
+21|E viraram uma chave, não é?
+22|Que chave bonita. ^Brilha como ouro.
+23|Uma chave bonita, polida e brilhante.
+24|Uma chave bonita. ^O buraco de fechadura que combina com ela deve ser...
+26|Parece um cartão de memória.
+27|É. O que será que tem gravado nele?
+28|Não havia em algum lugar um aparelho que lesse o que há nele?
+29|Parece um cartão de memória. ^Pra ler os dados...
+30|Normalmente, é preciso pôr o cartão de memória numa entrada de cartão para ler os dados.
+31|Seria bom se houvesse uma entrada dessas em algum lugar...
+32|Uma entrada de cartão, é...?
+33|Parece um cartão de memória.
+34|Se eu enfiar ele numa entrada de cartão, talvez dê pra ler os dados gravados.
+35|Um frasco de remédio... ^Tem um pó branco dentro.
+36|Um frasco de remédio. Tem um pó branco dentro.
+38|O que será este pó branco, afinal?
+39|Não será pó de Tappy?
+40|Pó de Tappy?
+41|É o pó que vem em cima do Tappy Hahn, um salgadinho japonês.
+42|Aquilo é tão gostoso que vicia...
+44|Um frasco de remédio. ^Tem um pó branco dentro, mas acho que não é pó de Tappy.
+45|Um frasco de remédio. Tem um pó branco dentro.
+46|O pó branco, eu já pus todo na bacia.
+47|Então, agora, não tem nada dentro deste frasco.
+48|Um frasco de remédio vazio.
+49|É um frasco de remédio. ^Não tem nada dentro.
+50|Tem ar.
+51|Você tá na terceira série, por acaso?!
+52|Ei, Sigma... ^Esse frasco vazio não parece servir para pegar alguma coisa?
+53|Pegar alguma coisa...?
+54|Estou dizendo que talvez dê para encher com algum líquido.
+55|Um líquido... Um líquido, é...?
+56|Um frasco de remédio vazio. ^Parece que dá pra pegar alguma coisa com ele...
+57|Um frasco de remédio vazio.
+58|O frasco tá cheio de água.
+60|O frasco tá cheio de água. ^Acho que, se eu puser esta água ali dentro...
+62|Um bisturi... Que coisa perigosa você arranjou.
+63|A lâmina está tão afiada que dá medo.
+64|Cuidado ao mexer com isso, Sigma.
+65|Um bisturi. ^A lâmina tá bem afiada.
+66|É uma bisturia.
+67|É _um_ bisturi! Masculino!
+68|Bom, sendo uma "coisa que se enfia no corpo das pessoas", até que faz sentido ser masculino mesmo...
+69|Um bisturi. ^Acho que dá pra cortar alguma coisa com ele...
+70|O que é isto...? ^Que sujeira horrível.
+71|Parece que há alguma coisa escrita no xadrez, mas assim não dá para ler.
+72|Um lençol quadrado, todo sujo. ^Parece que tem alguma coisa escrita no xadrez, mas a sujeira não deixa ver direito.
+73|Pra tirar esta sujeira...
+74|Mas que lençol imundo... ^Não toque em mim com a mão que segurou isso, está bem?
+75|Então, se eu não estiver segurando, posso tocar?
+77|Mesmo assim, o que será que está escrito neste lençol?
+78|Se conseguíssemos tirar esta sujeira, acho que daria para ler...
+79|Mas isto deve ser sujeira de óleo.
+80|Acho que não sai, a não ser com alvejante.
+81|Alvejante... Alvejante, é...?
+82|Um lençol quadrado, todo sujo. ^Acho que esta sujeira não sai, a não ser com alvejante.
+83|Ficou limpo.
+84|Hum, nem parece o mesmo.
+85|O lençol quadrado que ficou de molho no alvejante, sem a sujeira.
+86|No xadrez dele tem três símbolos e dois números.
+87|Aliás, esse lençol, pela forma e pelo tamanho, não parece encaixar direitinho naquele lugar?
+88|Naquele lugar...?
+91|A Phi falou que este lençol parecia encaixar direitinho "naquele lugar"...
+92|Um lençol quadrado, novinho. ^No xadrez dele tem os números de 1 a 5.
+93|Será que isto é...
+96|Parece que ele encaixa direitinho na parte cortada do lençol da mesa de exame...
+99|A chave que tava no cofre. ^Com ela, deve dar pra abrir a porta de saída...
+103|O que é isto? ^Tá escrito "AED"...
+104|Como o nome já diz, deve haver um AED aí dentro.
+105|O que é "AED"?
+106|É a sigla de "Adulta, Erótica e Doutora".
+108|É mentira.
+109|O nome oficial é "Automated External Defibrillator", ¶ou desfibrilador externo automático.
+110|É um aparelho que dá um choque elétrico no coração de quem teve uma parada cardíaca, para tentar salvar a pessoa.
+111|Hum... ^Será que dá pra tirar daí?
+112|Dá. Mas tirar para quê? Não temos onde usar.
+113|Se o seu coração estiver parado, aí é outra história.
+115|Um AED, ou seja, ^um desfibrilador. ^Serve pra fazer um coração parado bater de novo, mas agora não preciso dele.
+116|Tem um AED aqui. Não quer dizer "Adulta, Erótica e Doutora".
+118|A mesa de exame. ^O lençol de agora há pouco tá na parte cortada.
+119|Aliás, na cabeceira da mesa de exame tem um negócio que parece um scanner de mão...
+120|A mesa de exame. ^Cortaram um quadrado do lençol dela.
+121|Entendi...
+122|Você quer pôr esse lençol alvejado na parte cortada da mesa de exame, não é?
+123|É. ^A forma e o tamanho parecem encaixar direitinho, não parecem? ^¶Por isso...
+124|Hum. Então, por favor, ponha.
+125|Pode deixar.
+127|Eu pus o lençol novinho na parte cortada.
+129|Espere, Sigma.
+130|Você está pensando em pôr esse lençol sujo que tem na mão na parte cortada da mesa de exame?
+131|T-Tô... ^É que, olha só, a forma e o tamanho parecem encaixar direitinho, não parecem?
+132|Hum. ^Parecem mesmo.
+133|Mas, antes disso, que tal examinar um pouco melhor esse lençol sujo?
+134|Tenho a impressão de que, se você puser do jeito que ele está, nada vai mudar.
+136|A mesa de exame. ^O lençol sujo parece encaixar direitinho na parte cortada...
+137|A mesa de exame. ^A parte cortada é do tamanho exato do lençol que eu peguei.
+138|Uma mesa de exame... ^Cortaram um quadrado do lençol dela.
+139|O que será que isso quer dizer...?
+142|Será que não quer dizer "ponha alguma coisa aqui"?
+143|Alguma coisa... que coisa?
+144|É claro que é "alguma coisa da mesma forma".
+146|A Phi falou que talvez fosse pra pôr aqui "alguma coisa da mesma forma"...
+147|Um travesseiro.
+149|Uma grade... ^Assim dá pra ficar tranquilo se o Tenmyouji precisar se deitar aqui.
+150|Hunf. ^Não preciso que você se preocupe comigo.
+151|Tem uma grade aqui.
+152|O aparelho médico, já ligado. ^Em cima dele tem um pequeno scanner de mão.
+154|O que será este aparelho gigantesco...?
+155|Está escrito "ADAM".
+156|Como fica perto da mesa de exame, com certeza é algum aparelho médico...
+157|Parece que... tá desligado.
+158|Hum. Mas há uma coisa que parece ser o botão de ligar.
+159|Não sei os detalhes, mas parece um aparelho médico. Tem um botão de ligar.
+160|Hum? ^Isto é...
+161|Você também já viu isto, Tenmyouji...?
+162|Já... ^Vi naquela tal Sala AB, ^a Sala Ambidex.
+163|Bom, os símbolos e as posições eram diferentes.
+164|Vocês também?
+165|Sim.
+166|Na hora de abrir o cofre, a gente usou uma senha destas...
+167|Precisamos de alguma coisa para anotar.
+168|Não, não precisa disso. ^Uma coisinha destas eu decoro fácil.
+169|Quer dizer que vai decorar...?
+170|Deixa comigo. ^A minha memória é muito boa.
+171|Tem uma senha aparecendo. ^É a mesma que eu vi agora há pouco.
+172|Ora? ^Está mostrando uma coisa diferente de antes.
+173|Parece que os símbolos e as posições mudaram.
+174|De qualquer jeito, não há dúvida de que isto também tem a ver com o cofre.
+175|Sigma, você consegue decorar?
+176|Deixa comigo.
+177|Tem uma senha daquele tipo que eu já conheço aparecendo.
+178|O monitor tá brilhando, todo branco.
+180|Uah! A Sardako vai sair da tela!
+181|...Hã?
+182|É brincadeira.
+183|Quem é Sardako...?
+185|Um monitor... Não aparece nada nele...
+186|Deve ser porque está desligado.
+187|Tem um monitor aqui. Não aparece nada nele.
+188|O monitor tá apagado. Será que, se eu ligar, aparece alguma coisa?
+190|Já tá ligado. Não preciso mais apertar este botão.
+192|Parece o botão de ligar.
+193|Sigma, aperte.
+194|Por que eu...?
+195|Porque talvez seja alguma armadilha.
+196|Aí é que eu não quero apertar mesmo!
+197|Hum, não tem jeito. ^Então eu aperto.
+198|Não, deixem que eu...!
+199|Ah, tá bom! ^É pra apertar, né?! Eu aperto!
+200|À vontade.
+201|À vontade.
+202|Tsc...
+203|Tem um pequeno scanner de mão aqui.
+204|Ligar, eu liguei. Mas em que é que eu passo este scanner?
+205|Que tal passar no lençol que está na mesa de exame?
+206|No lençol...?
+207|É. Não custa tentar. Experimente.
+210|Há uma parte cortada, quadrada, na mesa de exame. Que tal passar ali?
+211|Na parte cortada...?
+212|É. Não custa tentar. Experimente.
+213|Beleza! ^Parece que deu certo!
+214|Hum. ^Muito bem-feito, Sigma.
+215|Olhem, o monitor mudou...
+216|Será que foi...?
+217|Oh, nada mau, Sigma!
+218|Parece que conseguiu.
+219|Olhem, o monitor, igual a antes...
+220|Aêêê! ^Resolvi!
+221|Grande Sigma. Belo trabalho.
+222|Olhem, o monitor mudou...
+223|Deu certo... né?
+224|Oh, impressionante, Sigma!
+225|Parece que deu certo.
+227|O mistério deste lençol eu já resolvi.
+229|Hum, não dá... ^Não sei.
+230|No lençol há dois números e três símbolos desenhados.
+231|É. Os números são 4 e 5...
+232|Os três símbolos são de remédio: acho que são cápsula, pó e líquido.
+233|Hum. ^Então, já que existem os números 4 e 5, talvez cada símbolo de remédio também tenha um número.
+235|Por exemplo, a cápsula é 1, o pó é 2, o líquido é 3... algo assim.
+236|Entendi...
+237|Aí é só passar o scanner na ordem: casa 1, casa 2, casa 3... né?
+238|Provavelmente.
+239|Mas qual é o número da cápsula, qual é o do pó e qual é o do líquido?
+240|Vá saber. Isso eu já não sei.
+241|Droga... ^O que é que eu faço, afinal?
+242|Parece que cada símbolo de remédio tem um número, de 1 a 3.
+243|E parece que é só passar o scanner nas casas, na ordem desses números...
+244|Não dá... ^Não faço ideia de qual é o número de cada remédio.
+245|Sabendo isso, é só passar o scanner nessa ordem...
+246|...e, no fim, passar no 4 e depois no 5. Acho que assim eu resolvo este mecanismo...
+247|Será que faltam pistas?
+248|Tsc, que problema... ^Eu desisto.
+249|O quê, você ainda não entendeu?
+250|E você, entendeu?
+251|Digamos que sim.
+252|Então me ensina. ^O que eu tenho que fazer pra resolver este mecanismo...?
+253|Cápsula, pó, líquido... Você não se lembra de ter visto esses três símbolos em algum lugar?
+254|Hum...
+255|Ah, nesse caso, foi nos blocos daquele quadro.
+256|Isso. ^Os símbolos dos três tipos de remédio são os mesmos desenhados nos blocos do quadro.
+257|Agora quero que você se lembre bem daquele quadro.
+258|De que cor era a cápsula?
+259|Azul.
+260|E o pó?
+261|Amarelo.
+262|E o líquido?
+263|Se bem me lembro, vermelho.
+264|Hum...
+265|Aliás, uma coisa que dava números às cores azul, amarelo e vermelho... Também vimos isso em algum lugar, não vimos?
+266|Uma coisa que dava números às cores azul, amarelo e vermelho?
+267|Ei, já chega, Sigma. ^Está brincando comigo?
+268|D-Desculpa...
+269|Agora há pouco você pegou uma coisa que dava números às cores azul, amarelo e vermelho.
+270|Não se lembra?
+271|Você diz... aquele papel?
+272|Isso mesmo!
+273|Naquele papel, que número tinha o azul?
+274|1...
+275|E o amarelo?
+276|3...
+277|E o vermelho?
+278|2...
+279|E, pondo tudo em ordem?
+280|O azul é 1, o vermelho é 2, e o amarelo é 3.
+281|Aliás, nos blocos do quadro, de que cor eram mesmo a cápsula, o líquido e o pó?
+282|A cápsula é azul, o líquido é vermelho, e o pó é amarelo.
+283|Ah, saquei! ^É isso!
+284|Cápsula = azul, líquido = vermelho, pó = amarelo. ^¶Azul = 1, vermelho = 2, amarelo = 3.
+285|...Aí é só resolver esta equação, né?
+286|Acho que não chega a ser uma equação...
+287|Cápsula = azul = 1, líquido = vermelho = 2, pó = amarelo = 3.
+288|Resumindo, é só passar o scanner nesta ordem: cápsula, líquido, pó, 4, 5.
+289|Ué? ^Que estranho...
+290|Eu achava que dava pra resolver passando o scanner nesta ordem: cápsula, líquido, pó, 4, 5...
+293|Hum, que difícil...
+294|Do que está falando? ^Isso não tem como ser difícil.
+295|É só passar o scanner nas casas, na ordem que está escrita no lençol.
+296|Ué? ^Que estranho...
+297|Eu achava que era só passar o scanner nas casas, na ordem que tá escrita no lençol...
+298|Passando o scanner nas casas, na ordem que tá escrita no lençol, com certeza...
+300|O que você está fazendo? ^Sem o lençol, não dá para saber nada.
+301|Tô só conferindo, só conferindo.
+302|Você gosta mesmo disso, hein?
+303|Hum, não tô entendendo direito...
+304|Só sei que, quando eu passo o scanner, aparece uma letra...
+305|Provavelmente há alguma coisa como uma chapa de ferro embaixo do colchão da mesa de exame.
+306|E o scanner de mão lê as letras gravadas nela, não é?
+307|Enfim, não adianta passar o scanner às cegas. ^Precisamos procurar alguma pista...
+308|Não adianta passar o scanner em qualquer lugar. ^Preciso procurar alguma pista...
+309|Não dá... ^É, acho melhor mesmo pôr o lençol na parte quadrada que foi cortada.
+310|Parece um pequeno scanner de mão.
+311|Parece que tá desligado...
+312|Talvez ele funcione junto com o aparelho que está embaixo.
+313|Então, se eu ligar o aparelho...
+314|É, talvez o scanner também funcione.
+315|Parece um pequeno scanner de mão. ^Tá desligado.
+317|* Lá, lá, lááá! Lu, lu, luuu! ^* ¶* Hoje também estou coberta de gatos! ^*
+318|Não canta!
+319|Isso não é microfone! É um scanner de mão!
+320|* Lá, lá, lááá! ^Lu, lu, luuu! ^* ¶* Eu atravessei o tempo! *
+321|Eu já falei que isso não é microfone!
+322|* Lá, lá, lááá! ^Lu, lu, luuu! ^* ¶* A salvadora que salva o mundo! *
+323|"Salvadora que salva" é que nem "dor de cabeça na cabeça"! ^Que música é essa, hein?!
+324|* Hey, yo! What's up, what's up! *
+325|* Velho estiloso, eu sou o Tenmyouji! ^¶O truque não sai, mas a rima está aqui! *
+326|Até você...? ^E ainda por cima é rap...
+327|Tem um pequeno scanner de mão aqui. ^Acho que ele funciona se eu ligar o aparelho.
+328|Sigma, há alguma coisa no monitor.
+329|É, um texto... ^Será pista de alguma coisa?
+330|Que monitor grande.
+331|Não aparece nada nele...
+332|Há um símbolo no canto de baixo, à direita...
+333|Tem um monitor grande na frente da escrivaninha. ^O símbolo no canto de baixo, à direita, me deixa curioso.
+336|Tem uma entrada de cartão do lado do monitor. ^O cartão já tá enfiado nela.
+337|Do lado do monitor tem um negócio que parece uma _entrada de cartão_.
+338|Acho que este cartão de memória dá pra enfiar aqui.
+339|Tente.
+340|Nem precisa falar, eu já sei... Opa, foi.
+341|Tem uma fenda do lado do monitor. ^Será que é pra enfiar alguma coisa?
+342|Se não me engano, na Sala AB também havia uma coisa parecida. Ficava ao lado do monitor.
+343|Só que o tamanho desta parece ser um pouco diferente do daquela...
+344|Quer dizer que isto é uma entrada de cartão?
+345|Provavelmente...
+346|Do lado do monitor tem um negócio que parece uma _entrada de cartão_.
+348|Acho que dá pra enfiar um cartão pequeno aqui.
+349|Ei, Sigma, esta entrada de cartão... Aquilo não caberia aqui?
+350|Aquilo?
+351|Aquilo que você pegou.
+352|Ah, saquei, aquilo.
+353|Do lado do monitor tem um negócio que parece uma _entrada de cartão_. ^Vou enfiar nele aquilo que eu peguei.
+354|Do lado do monitor tem um negócio que parece uma _entrada de cartão_.
+355|Acho que dá pra enfiar um cartão pequeno aqui.
+356|Uma escrivaninha. ^Não vejo nada de diferente nela.
+358|Uma escrivaninha... ^Quase não tem nada em cima.
+359|O que é esse objeto dourado?
+360|Objeto dourado...?
+361|Tem um objeto dourado em cima da escrivaninha.
+362|É um caderno.
+363|Será que não tem alguma coisa importante escrita nele...?
+364|Não, eu folheei agora há pouco, e todas as páginas estavam em branco.
+365|Ah, é...?
+366|Tem um caderno em branco, sem nada escrito.
+367|Uma cadeira. Deve ser para o médico se sentar.
+368|Não tem nada de suspeito...
+369|Tem uma cadeira com encosto aqui.
+370|Uma cadeira.
+291|O mistério deste lençol eu já resolvi.

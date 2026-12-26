@@ -1,0 +1,320 @@
+371|Phi|I'll give you fifty bucks if you chair what you're thinking.|椅子に座ってもイイッすか？
+372|Sig|Maybe, but I'll have to seat before I make any decisions.|ダメッす。
+373||A chair with a back. ^It seems perfectly normal.|背もたれのついた椅子だ。特に怪しいところはない。
+374|Ten|I bet this stool was for patients.|丸椅子じゃな。おそらく患者が腰かけるためのものじゃろう。
+375|Sig|Don't think we're going to have much use for it.|使い道はなさそうだな……。
+376||It's a stool.|丸椅子だ。
+378|Ten|A regular stool.|丸椅子は丸いっす。
+379|Sig|I guess a guy your age doesn't see that very often, huh?|あんたも、そういうこと言うんだな……。
+380||There's a stool here. ^I don't think there's anything we can do with it.|丸椅子が置いてある。使い道はなさそうだ。
+381||The top level of the cart. ^There's a wash basin on it.|ワゴンの上段だ。洗面器が置いてある。
+382||The top level of the cart. ^There's a wash basin and a scalpel on it.|ワゴンの上段だ。洗面器とメスが置いてある。
+384|Phi|Look, it's a carp!|おいシグマ、見ろ！ジュゴンだ！
+385|Sig|You mean "cart," right?|ワゴンだろ……？
+386|Phi|Carp denim, Sigma!|上段だけに冗談だ。
+387|Sig|This place is destroying her mind...|おまえ……正気か？
+390||I've got a jar.|俺は今、薬のビンを握りしめている。
+391||And into the basin you go...|その中身を、目の前の洗面器に入れてみることにした。
+392||A slightly dirty wash basin. ^It's empty.|薄汚れた洗面器。中にはなにも入っていない。
+393|Ten|Hey, do you remember seeing anything with a picture of a wash basin on it?|ところでシグマ、洗面器が描かれたもの……どこかで見かけなかったか？
+394|Sig|Um...maybe?|洗面器が描かれたもの……？
+395||An empty wash basin. ^Tenmyouji asked if I'd seen anything with a picture of a wash basin on it...|空の洗面器。天明寺は『洗面器が描かれたものをどこかで見かけなかったか？』と言っていたが……。
+396|Sig|Yeah, you know, I think there was a piece of paper on the clipboard...|ああ、そういえば、バインダーに挟まれてた紙に……。
+397|Ten|And it had a picture of a basin like this one, didn't it?|うむ。洗面器の絵が描いてあったじゃろう？
+398|Ten|I think it also had a little diagram that said something about mixing two things together.|さらにあの紙には『【Ａ】のなにかと【Ｂ】のなにかを混ぜ合わせると、
+399|Ten|It just called 'em "A" and "B," but it was showing how to get stains off clothes.|衣服の汚れを落とすことができる』というような図も描かれておったはずじゃ。
+400|Phi|So basically you could get some kind of laundry detergent by mixing this A stuff with the B stuff.|要するに『【Ａ】と【Ｂ】を混ぜ合わせると【漂白剤】になる』ということだな。
+401|Ten|Hn.|ふむ。
+402|Sig|But what are "A" and "B"?|だが【Ａ】のなにかと【Ｂ】のなにかって、何なんだろう？
+403|Phi|It said on the monitor.|それはデスクの前の【モニター】に表示されてたじゃないか。
+404|Sig|The one over the desk...?|【モニター】に……？
+405||Mixing something called "A" with something called "B" apparently makes a detergent.|この洗面器の中に【Ａ】のなにかと【Ｂ】のなにかを入れると【漂白剤】ができるらしい。
+406||The monitor over the desk should say what "A" and "B" are...|その【Ａ】と【Ｂ】がなんなのかは、デスクの前のモニターに……。
+407|Sig|A wash basin. ^It's empty.|洗面器か……。なにも入ってないな。
+408||A dirty wash basin. ^It's empty.|薄汚れた洗面器。中にはなにも入っていない。
+411|Sig|All right... ^Now I just need to pour the water in...|えーと……汲んできた水をここに注いで、と……。
+412|Sig|Hey, I've got bubbles!|お、泡が出て来たぞ！
+413||There's white powder in the wash basin. ^The next step should be...|洗面器の中に白い粉が入っている。次は……。
+415|Ten|C'mon, I really gotta tell you what to do? ^*Sigh*|シグマ、次になにをすべきなのかは、もはや言うまでもなくわかっておるじゃろうな。
+416|Ten|Fine. ^Just throw what you've got there into the basin.|そう、先ほど汲んできたものを、その洗面器の中にぶちまけるんじゃ。
+417|Ten|Think you can handle the rest on your own?|そうすれば、おそらく……。
+418||The white powder's in the wash basin now. ^I should pour in the water next.|洗面器の中に白い粉が入っている。空きビンを使って汲んできたものを、ここに注いでみよう。
+421|Phi|Okay, let's go over this again.|シグマ、念のため確認させてくれ。
+422|Phi|Remember the note you found on the clipboard?|例のバインダーに挟まれていた紙には、
+423|Phi|It said that if you mix "A" and "B" you'll get a cleaning solution.|『【Ａ】と【Ｂ】を混ぜ合わせると【漂白剤】ができる』というような図が描かれていた。
+424|Phi|Now, you've already got "A" set up...|で、そのうちの【Ａ】については、すでに準備済み……。
+425|Phi|So all you need is "B."|すると残るは【Ｂ】になるわけだが……。
+426|Phi|You know what "B" is, right?|この【Ｂ】がなんなのかは、もはや言うまでもないよな？
+427|Sig|Yeah, it says on the screen over the desk.|ああ、デスクの前のモニターに表示されていた、例のあれだろう？
+428||"A," the white powder, is in the wash basin.|洗面器の中に【Ａ＝白い粉】が入っている。
+429||All I need to do now is mix in "B."|あとは【Ｂ】を混ぜれば【漂白剤】ができるらしい。
+430||The screen said what "B" was...|その【Ｂ】がなんなのかはモニターに……。
+431||I need to put some "B" in the wash basin. ^I think the empty jar I've got might be helpful...|洗面器に【Ｂ】を入れよう。/空きビンを使えば、きっと……。
+436|Sig|If I just soak the stained fabric in this...|たぶん、この汚れたシーツをここに浸ければ……。
+437|Ten|Looks like you did it.|ふむ。【漂白剤】ができたようじゃのぉ。
+438|Ten|This has gotta be the cleaning solution that picture was describing.|バインダーの紙に描かれていた図、およびモニターに表示されていた内容から、
+440|Phi|So that white powder might have been sodium percarbonate....|だとすると例の白い粉の正体は、過炭酸ナトリウムだったのかもしれん。
+441|Phi|It becomes an oxygen-based cleaning agent when you mix it with water.|水と混ぜると、酸素系の漂白剤になるからな。
+442|Sig|So if you soak something dirty in it...|ってことは、この液体の中に汚れたものを浸せば……。
+443|Ten|Yeah, it'll clean it right up.|ああ、その汚れを落とすことができるじゃろう。
+444||The wash basin is full of bleach. ^It should be strong enough to get the stain off.|洗面器の中に【漂白剤】がたまっている。なにかの汚れを落とすことができそうだ。
+446|Phi|Hey, Sigma, how about putting the cleaner to good use?|なあシグマ、この【漂白剤】の中に、あれをひたしてみたらどうだ？
+447|Sig|With what?|あれを……？
+448|Phi|C'mon, are you gonna make me spell it out?|そう、あれを……。
+449||The wash basin is full of bleach. ^Anything dirty that I put in it should come out clean.|洗面器の中に【漂白剤】がたまっている。この中にあれを浸せば、汚れが落ちるかもしれない。
+451||Small bubbles are appearing in the clouded liquid...|白濁した液体から細かい気泡が……。
+453||Small bubbles are appearing in the clouded liquid... ^I think I could clean up stains with this.|白濁した液体から細かい気泡が……。なにか汚れたものをきれいにできそうな気がする。
+455||The wash basin is full of a black, dirty liquid. ^I don't need to do anything else with it.|洗面器の中に黒く濁った液体がたまっている。もう用はないだろう。
+457||The bottom level of the cart.|ワゴンの下段だ。
+458||The bottom level of the cart. ^There's an injection gun and something that looks like a key down here.|ワゴンの下段だ。１丁の注射銃と、鍵のようなものがのっている。
+459||The bottom level of the cart. ^There's something that's kind of gun-shaped, and another thing that looks like a key.|ワゴンの下段だ。銃のような形状をした物体と、鍵らしき物がのっている。
+463||There's a worn-out key in the keyhole.|古ぼけた鍵。鍵穴にしっかりと突き刺さっている。
+465|Sig|Oh my God... ^This is a laser gun, isn't it?|これはまさか……レーザーガン？
+466|Phi|No, it's an injection gun.|いや、注射銃だろう。
+467|Phi|Pretty much what it says on the tin: It's a gun-shaped thing that gives injections.|注射銃とは文字通り、銃の形をした注射器のことだ。
+468|Sig|Should we take it with us?|持って行くか……？
+469|Ten|Nah. ^It'll just ignite the fires of war.|やめておけ。そんなものを持って行ってなんになる？争いの火種が生まれるだけじゃ。
+471|Ten|Besides, all it's got in it is some saline solution.|それに、そもそもこの注射銃に装填されておるのは、ただの生理食塩水のようじゃ。
+472|Ten|You could inject someone with it if you want, but it won't do anything.|打ったところで毒にも薬にもならんよ。
+473||An injection gun. ^Tenmyouji's probably right, I don't think we need it.|注射銃だ。天明寺の言ったとおり、持って行くのはやめておこう。
+474||An injection gun. ^Hopefully we'll never need to use it.|ワゴンの下段に注射銃が転がっている。これを使うときが訪れないことを祈るばかりだ。
+475||A rack of medicine.|薬品棚だ。
+478||There are a bunch of bottles of medicine here. ^I've never heard of any of these names.|棚の上段に薬が並んでいる。難しい名前のものばかりで、なんの薬なのかはよくわからない。
+480|Phi|This thing is _full_ of medicine.|薬のビンがたくさん並んでるな。
+481|Phi|None of them have labels, though. I don't have any idea what's in them.|だがラベルが貼られていないから、どんな成分の薬なのかはさっぱりだ。
+482|Sig|Maybe we should just pick some and take them?|どれか適当に見つくろって持って行くか？
+483|Phi|No. It's dangerous to mess with medicine you don't understand.|いや、やめておいたほうがいいだろう。正体もわからぬままに手を出すのは危険だ。
+484|Sig|So we'd be committing a medi-sin?|薬だけにリスクがある？
+487|Phi|Sadly, Sigma's joke was critically trepanned.|残念。クスリともこんな。
+488|Sig|Not very generous with other people's are you?|おまえ、他人には厳しいんだな……。
+489||There are a bunch of jars of medicine here. ^I don't know what's in them.|薬のビンがたくさん並んでいる。成分は不明だ。
+492|Sig|What's this?|この薬は……。
+493|Phi|It say "Tubocurarine" on the label.|ラベルに【ハイメトリン】と書いてあるな。
+494|Sig|T-Tubocurarine? Isn't that...|ハ、ハイメトリンって、例の……。
+495|Phi|Yeah. ^The muscle relaxant in our bracelets.|ああ。バングルに仕込まれている薬剤のうちのひとつ――/筋弛緩薬だ。
+497||This jar says "Tubocurarine" on it. ^It's dangerous stuff. I should probably leave it alone.|ラベルに【ハイメトリン】と記された薬のビン。危険な毒薬だ。さわるのはやめておこう。
+498||A jar of medicine. ^The label says "Tubocurarine."|薬のビンだ。ラベルには【ハイメトリン】と記されている。
+499|Ten|This one says "Soporil β."|この薬のビン、ラベルには【マンドレインβ】と書いてあるのぉ。
+500|Sig|Where have I heard that before...|マンドレインって……。
+501|Ten|It's one of the drugs in our bracelets.|そうじゃ。ゼロが言っておったじゃろう？強力な麻酔薬のことじゃよ。
+502|Ten|Zero said it's a powerful anaesthetic.|バングルに仕込まれている薬剤のうちのひとつじゃ。
+503||A jar of medicine. ^The label says "Soporil β."|薬のビンだ。ラベルには【マンドレインβ】と記されている。
+504||There sure are a lot of jars of medicine here. ^I don't know what they are, though.|小さな薬のビンが大量に並んでいる。なんの薬なのかはよくわからない。
+506||I've already solved this puzzle. ^No reason to mess with it now.|ここの仕掛けはすでに解いた。もう解く必要はないだろう。
+507||I don't need to try and solve this again.|もう解く必要はない。
+508|Sig|There are three buttons on this drawer.|この引き出し、ボタンが３つついてるな。
+509|Phi|Well, there's no handle, so I'm guessing those buttons are how we get it open.|取っ手が存在しないところを見ると、どうやらそのボタンを操作して開くみたいだな。
+510|Ten|The thing over each one of 'em looks like some kind of counter.|それぞれのボタンの上には、カウンターのようなものも設置されておる。
+511|Sig|So that means...|つまり……。
+512|Sig|All right, I'll give it a shot!|よし、やってみよう！
+513|Sig|Awesome! ^Unlocked!|うしっ！ロック解除成功！
+514|Phi|Huh? ^Why'd the left drawer open?|ん？開いたのは左の引き出しか……。
+515|Ten|There's something in there.|中になにか入っておるな。
+516||There's nothing inside anymore.|もうなにも入っていない。
+517|Sig|Awwww yeeeeaaaaah! ^Open sesame!|うっしゃー！開いたぜ！
+518|Ten|Well done, Sigma!|でかしたぞ、シグマ！
+519|Phi|There's something in here...|中になにか入ってるな……。
+520||It's empty now.|もうなにも入っていない。
+521|Sig|Huh... Well damn. ^I don't get it.|うーん、ダメだ……。わからん。
+522|Phi|There are little icons that looks like the types of medicine on the buttons, right?|３つのボタンにはそれぞれ【薬のマーク】が描かれているな？
+523|Phi|A blue capsule, a yellow powder, and a red liquid... ^¶Have you see those anywhere before?|【青いカプセル剤・黄色の粉剤・赤い液剤】……。/この３種類のマークに見覚えはないか？
+524|Sig|Hmm...|見覚え……？見覚えかぁ……。
+525||Each button has a different type of medicine on it: either a blue capsule, a yellow powder, or a red liquid.|３つのボタンにはそれぞれ【青いカプセル剤・黄色の粉剤・赤い液剤】のマークが描かれている。
+526||Phi seems to think I've seen something like that before...|ファイは『この３種類のマークに見覚えはないか？』と言っていたが……。
+527|Sig|Damnit! ^How hell does this thing work?!|くそっ……！答えは一体何なんだ！
+528|Ten|You know, I think those medicine icons were on the blocks in the frame.|そう言えば、額装されたブロックにも【薬のマーク】が描かれておったな。
+529|Ten|I think I saw all three of 'em.|確かその中に【青いカプセル剤・黄色の粉剤・赤い液剤】のマークもあったはずじゃ。
+530|Phi|Get a hold of yourself, Sigma.|おいおい、しっかりしてくれ、シグマ。
+531|Phi|These are just like the icons on the blocks in the frame.|額縁に収められたブロックに、そのボタンにあるのと同じマークが描かれていたじゃないか。
+532|Sig|Oh... ^Yeah, of course.|あ、ああ、そう言えば……。
+533|Phi|_Finally_. ^Took you long enough.|やっと思い出してくれたみたいだな。では聞こう。
+534|Phi|So how many blocks did you see with the blue capsule on them?|あの額の中には【青いカプセル剤】が描かれたブロックはいくつあった？
+535|Phi|What about the yellow powder, or the red liquid?|【黄色の粉剤】が描かれたブロックの数は？/【赤い液剤】のマークが記されたものは？何個あった？
+537|Phi|If you add them up, enter the numbers, and hit "CHECK," the drawer should open.|それぞれの個数を入力して【CHECK】を押せば、その引き出しは開くはずだ。
+538|Phi|Okay, try it again.|さあ、もう一度やってみてくれ。
+539|Phi|Come on Sigma, get with the program!|おいシグマ、いい加減にしろよ！
+540|Phi|How many blocks had the blue capsule on them?!|あの額の中に【青いカプセル剤】が描かれたブロックはいくつあったんだよ！
+541|Sig|Uh...^five, I think.|確か……【５つ】だったはず……。
+542|Phi|And what about the yellow powder!?|では【黄色の粉剤】が描かれたブロックの数は！？
+543|Sig|Six...maybe...|【６つ】……だったかな。
+544|Phi|The red liquid!?|【赤い液剤】は……！？
+545|Sig|There should have been...2.|【２つ】……だったと思う。
+546|Phi|So plug that in!|ということは……！？
+547||Huh... ^¶The answer _should_ be 5, 6, 2...|うーん、おかしいな……。/左から順に【５・６・２】で合ってると思うんだが……。
+548||There's a picture of a different type of medicine on each button.|３つのボタンにはそれぞれ【青いカプセル剤・黄色の粉剤・赤い液剤】のマークが描かれている。
+549||Tenmyouji said that there were similar icons on the blocks in the frame...|天明寺は『額縁に収められたブロックに、同じようなマークが描かれていた』と言っていたが……。
+550|Phi|What're you doing? ^We solved that one already.|おい、なにをしてるんだ、シグマ？そこの仕掛けはもう解いたじゃないか。
+551|Sig|Yeah, I know...|ああ、わかってる。わかってるんだが……。
+552||I've already solved this puzzle, but for some reason I feel like there's more going on here...|ここの仕掛けはすでに解いた。だがなんとなく、別の答えもあるような気が……。
+554|Ten|There was something else that had those medicine icons on it too, wasn't there?|そういえば、薬のマークが描かれたものは、他にもあったな。
+555|Sig|You mean the dirty sheet?|あの洗ったシーツのことか？
+557|Ten|It had a five-by-five grid, didn't it?|ところであのシーツには５×５マスのグリッドが描かれておったじゃろ？
+558|Phi|Yeah, and so do these blocks.|額縁の中のブロックと同じだな。
+559|Ten|Hn. ^Don't you think there might be some kind of connection?|ふむ。なにか関係がありそうではないか。そう思わんかね？
+561|Ten|There are numbers that correspond to the medicine icons on the fabric square, right?|なあシグマ、洗ったあのシーツに描かれていた薬のマーク、それぞれには番号が割り振られておったな？
+562|Ten|What number was the blue capsule?|【青いカプセル】は何番だった？
+563|Sig|It was 1.|【１番】だ。
+564|Ten|What about the red liquid one?|【赤い液剤】は？
+566|Ten|And the yellow powder?|【黄色の粉剤】は？
+567|Sig|That was number 3.|【３番】が割り振られてたな。
+568|Sig|When we entered them with 4 and 5, we solved the puzzle.|その順番に【４】と【５】を加えた流れでスキャンしたから、あの仕掛けを解くことができたんだ。
+569|Ten|Mm-hm.|ふむ……。
+570|Ten|So how about applying those numbers and their positions to the block in the frame?|ではその数字と、それが存在するマス目の位置を、額の中のブロックにも当てはめてみてはどうじゃろう？
+571|Sig|Uh...|ブロックに？
+572|Ten|Well, think of it this way...|そうじゃ。
+573|Ten|Just imagine the sheet on top of the frame.|要するに、あの切り取ったシーツを縮小して、額の上に重ねてみるということじゃ。
+574|Ten|What would be in the 1 spot?|すると【１番】の位置にはなにがある？
+576|Phi|A blue capsule.|【青いカプセル】だな。
+577|Ten|What about the 2 spot?|【２番】の位置には？
+578|Phi|Another blue capsule.|同じく【青いカプセル】が……。
+579|Ten|And 3?|【３番】の箇所はどうじゃろう？
+580|Phi|That would be a yellow powder.|【黄色の粉剤】があるな。
+581|Ten|What would numbers 4 and 5 be, then?|続けて【４番】と【５番】は……？
+582|Phi|There's a red liquid on 4, and a yellow powder on 5.|【４】の位置には【赤い液剤】が、【５】の位置には【黄色い粉剤】が、それぞれ配置されている。
+583|Ten|So what are all the icons you got?|順番に並べると……？
+584|Sig|Blue capsule, blue capsule, yellow powder, red liquid, yellow powder...^right?|【青いカプセル・青いカプセル・黄色の粉剤・赤い液剤・黄色の粉剤】……か？
+585|Ten|And if you add them up?|つまり……？
+586|Sig|Two blue capsules, two yellow powders, three red liquids...^¶That's it!|【青いカプセル＝２・黄色の粉剤＝２・赤い液剤＝１】/これが、探していたもうひとつの答えってわけか！
+587||Huh, that's odd...|うーん、おかしいな……。
+588||Blue capsule = 2, yellow powder = 2, red liquid = 1 should be right...|【青いカプセル＝２・黄色の粉剤＝２・赤い液剤＝１】/これが、もうひとつの答えなんじゃないのか？
+589||This puzzle's already been solved, but I can't shake the feeling that there's more here.|ここの仕掛けはすでに解いた。だがなんとなく、別の答えもあるような気が……。
+590||This is a drawer. ^It's empty now, so I don't need to open it.|引き出しがある。中にはもうなにも入っていないはずだ。開く必要はないだろう。
+591||A drawer. ^I don't need to open it any more.|引き出しがある。もう開く必要はないだろう。
+592||A drawer. ^I can't get it open, so it's probably locked. It doesn't have a handle either.|引き出しがある。ロックがかかっているのか、開きそうもない。取っ手もついていないし……。
+593||There's a drawer here. ^I can't get it open, so it's probably locked.|引き出しがある。ロックがかかっているのか、開きそうもない。
+594|Sig|What's this? ^Some sort of clipboard?|なんだ、これ？バインダーみたいなものか？
+595|Phi|There's a memory card on here.|メモリーカードが挟まってるな。
+596|Sig|And a scrap of paper...|あとは紙切れが１枚挟まってるが……。
+597|Ten|What's this drawing supposed to be?|なにか図のようなものが描かれておるようじゃぞ。
+598||A clipboard with nothing to clip. ^It must be board.|バインダーがある。もうなにも挟まれていない。
+599||A frame.|額縁だ。
+603||A frame. ^There are keyholes in the bottom left and bottom right corners.|額縁だ。右下と左下に鍵穴らしきものがついている。
+605||There's a worn-out key in it.|鍵穴に古ぼけた鍵が刺さっている。
+607|Sig|Awesome! I unlocked it!|よし、解錠成功！
+608|Phi|Doesn't look like that key will fit.|その鍵、入らないようだな。
+609|Phi|There's another keyhole, though. Maybe it goes over there.|鍵穴はもうひとつついている。そっちのほうの鍵なんじゃないか？
+610||This key won't fit. That just means I gotta force it! ^No, wait...|この鍵は合わないようだ。だとすると……。
+611|Sig|A keyhole, huh...|鍵穴か……。
+612|Phi|You know what a keyhole needs?|鍵穴と言えば……？
+613|Sig|A key?|鍵だな。
+614|Sig|Hmm... I need a key that'll fit this...|えーと、ここに合いそうな鍵は……。
+615||A keyhole. ^I should probably put a key in it.|鍵穴がある。当然だが、鍵を挿し込むことができそうだ。
+618||There's a clean key in the keyhole.|鍵穴にきれいな鍵が刺さっている。
+620|Phi|Well, that went in easy enough.|ふむ。上手くいったようだな。
+621|Ten|Doesn't look like that's the right key.|どうやらその鍵ではなさそうだな。
+622|Ten|There's a keyhole on the other side, though. ^Maybe it'll fit that one?|反対側にも鍵穴はついておる。そちらの鍵ではないのか？
+623||This key won't fit. Story of my life. ^But maybe the other keyhole...|この鍵は合わないようだ。だとすると……。
+628|Sig|Whoa, what the hell just happened?|おいおい、なんだよ、この仕掛けは……。
+629|Phi|The whole thing just moved out from the wall a couple inches.|額の中のケースがせり出して来たな。
+630|Ten|Can you pull it out?|ケースごと抜き取れるのではないか？
+631|Sig|What do you mean, pull it out?|抜き取る……？
+632|Phi|It's a five-by-five grid, covered entirely by blocks.|５×５のマス目、すべてにブロックが埋まってるな。
+633|Phi|Each of the blocks has one of these medicine icons on it.|ブロックにはそれぞれ【薬のマーク】が……。
+634||The frame is filled with blocks, and each block has a medicine icon on it.|額縁の中【薬のマーク】が描かれたブロックが収められている。
+636|Ten|There are five blue capsules, six yellow powders, two red liquids, and twelve green tablets.|【青いカプセル】は５つ。【黄色の粉剤】は６つ。/【赤い液剤】は２つあり【緑の錠剤】は12個あるのぉ。
+638||There are five blue capsules, six yellow powders, two red liquids, and twelve green tablets.|【青いカプセル】は５つ。【黄色の粉剤】は６つ。/【赤い液剤】は２つあり【緑の錠剤】は12個ある。
+639|Sig|Huh... ^Yeah, it looks like I can pull the case out.|なるほど……。確かにこのケース、抜き取ることができそうだ。
+640|Ten|Well let's have a look at it, then.|では調べてみてくれ。
+641|Sig|Sure.|了解だ。
+642|Sig|Ha! That was a piece of cake!|ふん、こんなもん楽勝だぜ！
+643|Phi|I guess that was a passable performance. Good work.|まあ、割りとよくやったほうだな。褒めてやろう。
+644|Sig|Why do I get the feeling your heart wasn't in that?|なんだか全然褒められてるように聞こえないんだが……。
+645|Ten|Hey, did you guys see this?|ところでシグマ、ファイ。
+646|Ten|Moving those blocks seems to have filled in the empty spaces on the front.|今のパズルで３つのブロックを動かしたことによって、表側の空白になっていた部分が埋まったようじゃぞ。
+647|Sig|Oh yeah...|あ、ああ、確かに……。
+648|Sig|Damnit, I just don't get it...|ダメだ、よくわからん……。
+649|Phi|This is a puzzle, right?|抜き取ったケースの裏側がパズルになってたんだな？
+650|Sig|Yeah, it has to be, but I can't figure it out...|ああ、そうらしいんだが、解き方が……。
+651|Ten|You put the red block on the red square, the green block onto the green square, and the blue block onto the—|赤のブロックを赤のマスに、緑のブロックを緑のマスに、青のブロックを―――
+652|Sig|Blue square, right?|青のマスに配置すればいいんだろ？
+653|Sig|Yeah, I figured that much out, I just...|そんなことはわかってる。わかってるんだが……。
+654||So, this thing is a puzzle.|抜き取ったケースの裏側はパズルになっていた。
+655||I need to get the red block to the red square, the green block to the green square, and the blue block to the blue square.|赤のブロックを赤のマスに、緑のブロックを緑のマスに、青のブロックを青のマスに、
+656||That seems to be it, but...|それぞれ移動させればいいみたいなんだが……。
+657|Sig|Damnit! ^This thing is pissing me off!|くそっ……！イライラするな！
+658|Phi|A puzzle this simple has stumped you? ^¶I weep for our future.|やれやれ、こんなヘナチョコパズルに苦戦するとは……。/先が思いやられるな。
+659|Sig|Then you solve it!|だったらおまえが解いてみろよ！
+660|Phi|No. ^It'll get my hands dirty.|やだね。手が汚れる。
+661|Sig|Guh...|くっ……。
+662|Phi|Keeping quiet isn't going to help us either, though, so I'll give you a hint.|だが黙って傍観しているのもなんだから、ひとつヒントをやろう。
+663|Phi|Right, up, left, up, right, up... ^I think that should be enough.|【右・上・左・上・右・上】……。あとは自分で考えろ。
+664|Ten|Solve the damn thing already! ^It's not like we've got all day!|シグマ、いい加減にせんか！このままでは日が暮れてしまうわ！
+665|Ten|Well, I guess we don't actually know if it's day or not...|もっとも、今が昼なのか夜なのかはわからんが……。
+666|Ten|The point is you're never going to figure it out.|とにかく、このままおまえさんに任せておってもラチがあかん。
+667|Ten|Now hand it over.|次はわしがやるぞ。いいな？
+668|Sig|N-No! ^I'll figure it out! I want to solve it!|ダ、ダメだ！俺がやる！自力で解きたいんだ！
+669|Ten|There are bigger things at stake here than your ego!|そんなわがままを聞いている場合ではない！
+670|Sig|But—|だが――！
+671|Ten|Look, I'll just tell you how to do it, okay?! ^Right, up, left, up, right, up, left, down, right!|だったらわしの言ったとおりに動かせ！/【右・上・左・上・右・上・左・下・右】じゃ！
+672||Damn... ^This thing is a lot harder than it looks.|チッ……。簡単そうに見えて、意外と苦戦するな。
+673||Tenmyouji said I just need to go right, up, left, up, right, up, left, down, right...|天明寺は【右・上・左・上・右・上・左・下・右】の順で動かせば解けると言っていたが……。
+674||A number of cube-shaped blocks inside a frame.|額縁の中に立方体のブロックが収められている。
+675||There are a pair of small keyholes on the bottom two corners of the frame. One of them has been unlocked already.|額縁の右下と左下には小さな鍵穴がついているが、一方はすでに解錠済みだ。あとは……。
+676|Ten|Look at all those blocks...|額縁の中に立方体のブロックが収められておるのぉ。
+677|Ten|The cover's going to keep us from grabbing them, though.|ガラスケースに覆われておるから、ふれることはできそうもないが……。
+678|Sig|There are three empty spots...|３箇所だけ、ブロックの抜けたところがあるな。
+679|Phi|Five times five minus three is...twenty-two blocks.|合計で５×５－３＝22個のブロックか……。
+680|Ten|I can see four different icons.|ブロックにはそれぞれ４種類の【薬のマーク】が描かれておるようじゃ。
+681|Sig|There's the blue capsule, the yellow powder, the red liquid, and the green tablet.|【青のカプセル剤】【黄色の粉剤】【赤の液剤】と……/もうひとつは【緑の錠剤】か。
+682|Phi|Hey, check this out... ^There's a couple of keyholes on the bottom corners.|見ろ。額縁の右下と左下に鍵穴らしきものがついている。
+683|Sig|I'm not sure what this thing is, but I'm guess we'll need to unlock those keyholes before we can get much out of it.|なんだかよくわからんが、とにかくこの鍵を解除しないことには、先に進めそうもないな。
+684||There are several cubes inside the frame. ^There are small keyholes on the bottom left and bottom right corners.|額縁の中に立方体のブロックが収められている。額縁の右下と左下には小さな鍵穴がついている。
+687|Ten|This sink looks pretty old.|洗面台か。使い古されておるようじゃな。
+688||An old sink. ^If I twist the knob, water comes out of the faucet.|使い古された洗面台。蛇口をひねると水が出る。
+689|Phi|At least it's got a faucet. ^You wanna see if it works?|蛇口がついてるな。シグマ、ひねってみてくれないか？
+690||An old sink. ^It's got a faucet, but does it still work?|使い古された洗面台。蛇口がついているが、水は出るだろうか？
+691|Phi|Are you planning to wash that sheet with the water?|シグマ、その汚れたシーツ、水で洗うつもりか？
+693|Phi|I dunno, that looks like a pretty stubborn stain. I don't think water's gonna cut it.|頑固な汚れみたいだから、水洗いしたぐらいでは落ちないと思うが……。
+694|Sig|Well, we won't know unless we try.|やってみなきゃわからないだろう？
+695|Sig|...Damn. ^Guess it's not gonna be that easy after all.|くそっ……。やっぱりダメか。
+696|Phi|Told you so.|ほらな。
+697||The stain on this thing isn't gonna come out easily. I think I'm gonna need more than water.|シーツの汚れは、水洗いした程度では落ちそうもない。
+698|Ten|Gonna get some water with the empty jar, huh?|ふむ。その空きビンで、水を汲むというわけか。
+699|Sig|Yeah. ^Pretty clever, right?|そうだ。賢いだろう？
+700|Phi|Dunno if I'd call that "clever." I think a three-year-old could come up with that plan.|賢いというほどのことでもない。その程度のことなら３才児でも思いつく。
+702|Phi|Just do it.|いいからさっさとやれ。
+703|Sig|Fine.|わかったよ。
+704||This jar is already full. ^Pretty sure I can't put any more in here.|握りしめたビンの中にはたっぷりと水が……。これ以上は汲めそうもない。
+706|Phi|Oh my God! ^There's dihydrogen monoxide coming out of that faucet!|見ろ、シグマ！蛇口から一酸化二水素が！
+707|Sig|Can't you just call it "water" like a normal person?|普通に水って言えよ、水って。
+708||There's water coming out of the faucet. It's filling up the sink. Maybe the drain isn't very good.|蛇口から水が出ている。排水口の流れが悪いのか、水は洗面台にたっぷりとたまっている。
+709||Look at all that water...|水、水か……。
+710||You know, I think the message on the screen over the desk had something to do with water...|そういえば、デスクの前のモニターに、なにか【水】に関することが表示されていたような……。
+711||There's water coming out of the faucet.|蛇口から水が出ている。
+712|Ten|*Gulp* *Gulp* *Gulp*|ゴクゴクゴクッ……。
+713|Ten|Hm. ^This isn't bad.|うむ。意外といけるな。
+714|Sig|What are you doing?! ^You can't just drink that! Who knows what's in there?!|なんのためらいもなく飲むなよ！/汚いかもしれないだろ！？
+715|Ten|Calm down. ^I've got an iron stomach.|心配要らん。消化器系は丈夫なんじゃ。鍛えられておるからな。
+717||A mirror. ^I can't see anything in it. It's too dirty.|鏡がある。水あかがこびりついていて、なにも映らない。
+719|Ten|Mirror, mirror, on the wall... Who's the coolest-looking dude of all?|鏡よ、鏡よ、鏡さん。世界でいちばぁ～んダンディで男前なじいさんはだぁ～れ？
+720|Ten|"But of course it is _you_, Tenmyouji..."|『ソレハ…モチロン…テンミョージサン…デス』
+721|Sig|Idiot.|あほ。
+723||A partition.|ついたてだ。
+725||A partition.|ついたてだ……。
+726|Phi|What do you call someone who prepares dead golfers for burial?|月の初めは？
+727|Sig|A par-tician?|ツイタチだ。
+728||A partition.|ついたてがある。
+729||A bed. ^It looks spartan, but it's actually pretty comfortable.|右側のベッド。見た目とは裏腹に、意外と寝心地は良さそうだ。
+731||The right-most bed.|右側のベッドだ。
+732|Phi|Hey, there's something on here.|おい、ベッドの上になにかあるぞ。
+733||The right-most bed. There's something on it.|右側のベッドだ。上になにかのっている。
+734|Sig|Nice pillow.|枕か。
+735|Ten|Want to share it?|どうやら、わしと添い寝をしたいようじゃな。
+736|Sig|Not...particularly...|勘弁してくれ……。
+737||A pillow. ^Seems like every other pillow I've met.|枕だ。特に変わったところはないみたいだ。
+738||The center bed. ^The mattress seems firm, but not hard; soft, but not squishy.|真ん中のベッドだ。さわってみると、マットレスには適度な弾力があって心地いい。
+739||Probably that expensive memory foam stuff.|低反発素材とかいうやつだろうか。
+740||The bed in the center. ^It is perfect.|真ん中のベッドだ。ふにふにしている。
+741||The center bed.|真ん中のベッドだ。
+742|Ten|The foot of this one seems kind of...strange.|足元のほうが不自然じゃな。
+743||There's something odd at the foot of this bed.|真ん中のベッドだ。足元のほうに……。
+744|Sig|The pillow's got a cover that's the same material as the rest of the bed.|ベッドと同じデザインの枕だな。
+745|Ten|Isn't that normal?|特に問題はなかろう。
+746||A pillow. ^I see no reason to suspect this pillow.|枕だ。変わったところはないみたいだ。
+747||A piece of fabric has been sewn into this sheet.|シーツの上に、同じ材質のシーツが縫いつけられている。
+748|Sig|I think the scalpel might do the trick here...|このメスを使えば、たぶんこいつを……。
+749|Phi|There's a piece of fabric sewn in here. ^It's the same material as the bedsheets.|正方形の布が縫いつけられてるな。材質はベッドのシーツと同じ……。
+750|Sig|So someone attached a sheet to this sheet?|つまりシーツにシーツが縫いつけられてるってことか？
+751|Phi|I guess so.|そうらしい。
+752|Sig|Why would someone do that?|なんでそんなややこしいことを……。
+753|Phi|I dunno. ^Ask the mouse.|さあな。あのネズミにでも聞いてくれ。

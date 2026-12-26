@@ -1,0 +1,333 @@
+425|Abre, Sigma.
+426|Em cima do carrinho tem um aparelho especial.^¶Ainda falta alguma coisa...
+427|Em cima do carrinho tem um aparelho especial.
+428|Só na fileira de cima, das cinco, não tem CAIXAS DE METAL. ^Será que é pra pôr elas aqui...?
+429|Ei, tem alguma coisa dentro da gaveta.
+430|É. ^O que será isto...?
+431|Opa!
+432|E-Ei, Sigma, o que é que você tá fazendo?!
+433|A gaveta saiu inteira!
+434|A gaveta com água quente. ^Acho que não preciso mais dela.
+435|Oh, o gelo virou água... ^Não, virou água quente!
+436|No fundo da água, o cartão...
+437|Beleza. Vou pegar.
+438|Ai, tá quente!
+439|V-Você está bem?
+440|...É mentira.
+441|Francamente, que coisa...
+442|Os galões com água tão no lugar, na parte de baixo do aparelho.
+444|É a senha de sempre. Igual às que vimos na Sala AB e na enfermaria.
+445|Conseguimos!
+446|É só digitar isso, e o cofre vai...!
+447|Um monitor, é...?
+448|A tela está toda preta. Não aparece nada.
+449|Talvez não esteja ligado.
+450|Ei, embaixo do monitor tem uma coisa que parece uma entrada de cartão.
+451|Será que não tem alguma relação...?
+452|Um monitor desligado. ^Embaixo tem uma coisa que parece uma entrada de cartão.
+453|Um monitor desligado. ^Embaixo tem uma coisa que parece uma ENTRADA DE CARTÃO.
+455|A entrada de cartão. ^O cartão já tá enfiado nela.
+456|Embaixo do monitor tem uma coisa que parece uma entrada de cartão.
+457|Beleza. Vou enfiar aqui o cartão que tava preso no gelo.
+458|Isso!
+459|Por favor.
+461|É... Isto é...
+462|E-Ei, o que é que isso quer dizer?!
+463|O monitor parece que ligou...
+464|A tela tá... toda vermelha...
+465|Quer dizer que tem alguma coisa errada?
+466|Esperem. ^Apareceu uma mensagem na tela.
+468|Ei, Sigma, que tal usar aquilo de agora há pouco?
+470|Parece que dá pra enfiar aquilo de agora há pouco...
+471|Parece uma entrada de cartão. ^Não será que é pra enfiar algum cartão específico aqui?
+472|Um cartão, é...?
+474|Talvez seja pra enfiar algum cartão específico aqui.
+475|Aliás... ^que cartão será que eu tenho que pôr aqui?
+476|Não é um cartão de pontos de alguma loja?
+477|...Hã?
+478|Ou então... o cartão da melancia.
+479|Como é que uma melancia vai caber numa fresta destas?!
+480|Cabe, sim.
+481|Mas como?! ^Batendo no liquidificador até virar papa?!
+482|Cabe sem virar papa.
+483|Pra começar, melancia não é cartão!
+484|É cartão, sim.
+485|É fruta!
+486|É hortaliça. Para ser exata.
+487|<F:B>Já falei que é um cartão! Lá no Japão, o do trem tem nome de melancia!
+489|Como não parece que cabe uma melancia, vou procurar um CARTÃO.
+491|Se eu enfiar um CARTÃO aqui, com certeza...
+492|Faltam caixas de refeição.^¶Coloque as caixas de refeição corretamente.
+493|O galão "SLIGHT ACID WATER" não foi reconhecido.^¶Coloque o galão corretamente.
+494|O conteúdo do galão "SLIGHT ACID WATER" está incorreto.^¶Encha o galão com o tipo certo de água.
+495|O galão "NEUTRAL WATER" não foi reconhecido.^¶Coloque o galão corretamente.
+496|O conteúdo do galão "NEUTRAL WATER" está incorreto.^¶Encha o galão com o tipo certo de água.
+497|O conteúdo dos dois galões "ALKALINE WATER" está incorreto. ^Encha os galões com o tipo certo de água.
+498|O conteúdo de um dos galões "ALKALINE WATER" está incorreto. ^Encha o galão com o tipo certo de água.
+499|Os galões "ALKALINE WATER" não foram reconhecidos.^¶Coloque os dois galões corretamente.
+500|Falta um galão "ALKALINE WATER".^¶Coloque os dois galões corretamente.
+501|Frações...?
+502|Não. Acho que são folhas de calendário, daquelas de arrancar uma por dia.
+503|As de letra azul são sábados, e as de letra vermelha, domingos.
+504|Então as de letra preta são dias de semana, é...?
+505|São cinco folhas de calendário coladas, daquelas de arrancar uma por dia.
+506|Parece que são os dias 13 de janeiro, 27 de março, 7 de maio,¶30 de julho e 11 de novembro.
+507|Será que isto é pista de alguma coisa?
+508|Pista...?
+509|Por exemplo, digitando estas datas em algum lugar, acontece alguma coisa...
+510|Digitar as datas, é...?
+512|Será que, digitando estas cinco datas em algum lugar, acontece alguma coisa?
+513|Uma mesa. ^Deve ser só uma bancada de trabalho.
+514|Uma mesa.
+515|Isto é uma mesa.
+516|E eu sou da nobreza.
+517|Nobreza sem sutiã... Que beleza...
+518|Hã? ^Falou alguma coisa?
+519|Não, nada...
+521|E o meu cabelo é cor de framboesa.
+522|E daí?!
+523|O meu bisavô estudava a natureza: escreveu um livro sobre insetos.
+524|Era o Fabre?! Você é incrível, hein?!
+525|Tem uma mesa no canto da sala.
+526|A máquina de gelo. ^Tá friazinha.
+528|A máquina de gelo. ^É fria quando a gente toca.
+529|Alice, é melhor você não chegar muito perto.
+530|Por quê?
+531|É que, quando a temperatura do corpo dela cai, a Alice congela.
+532|Hi, hi, hi...
+534|Uma máquina de gelo enorme. ^Acho que não preciso mais dela.
+535|Eu sabia. Está aqui.
+536|É. É aquele cubo mesmo, o que caiu pelo buraco.
+537|O cubo de gelo caiu dentro da máquina.
+538|A parte de baixo da máquina enorme.
+539|A parte de baixo da máquina de gelo.
+540|A parte de baixo da máquina enorme. ^Tem um botão na frente.
+541|A parte de baixo da máquina de gelo. ^Tem um botão na frente.
+542|A parte de baixo da máquina enorme. ^Tem um buraquinho na frente.
+543|A parte de baixo da máquina de gelo. ^Tem um buraquinho na frente.
+544|Pronto! ^Encaixou direitinho!
+545|É. Parece que deu certo.
+546|Então, sem perder tempo... pode apertar esse botão?
+547|Ei, aquilo de agora há pouco não encaixa direitinho aqui?
+548|É. Tenta pôr, Sigma!
+549|Tem um buraco. ^Tenho a impressão de que já tenho uma coisa que encaixa aqui.
+550|Sigma, acho que desse jeito não vai dar certo. ^Primeiro você tem que completar o botão...
+551|Tem um buraco.
+552|Eu queria pôr um botão aqui, mas parece que não dá só com a peça que eu tô segurando.
+553|Tem um buraco.
+554|Do lado esquerdo tem uma marca verde e uma laranja.
+555|"UNLOCK" e "LOCK"... ^Destrancado e trancado. Será que isso não é de um botão?
+556|Quer dizer que, apertando ele, destranca, é...?
+557|Mas não tem botão nenhum aqui.
+558|Será que tá no fundo deste buraco...?
+559|Não pode ser...
+560|Ei, se não tem, que tal a gente pôr um?
+561|Um o quê?
+562|Não é óbvio? ^Um botão, ^ora.
+563|Tem um buraco. ^A Clover falou "que tal a gente pôr um botão?"...
+564|O botão tá na posição "UNLOCK".
+565|Apertei.
+566|Fez um barulho agora.
+567|É, destrancou.
+568|Então quer dizer que...
+569|...a parte de cima agora abre, não é?
+570|A parte de cima..., é?
+571|Tem uma marca verde e uma laranja.
+572|Tem uma marca verde e uma laranja.¶E, ^à direita, um buraquinho...
+573|A parte de cima da máquina de gelo. ^Acho que não preciso mais mexer nela.
+574|A parte de cima da máquina de gelo.
+576|O que será esta máquina?
+577|Tem uns cubos de gelo espalhados do lado de dentro do vidro.
+578|Não é uma máquina de fazer gelo?
+579|Que máquina de gelo mais gigantesca.
+580|Com certeza é de uso comercial...
+581|Aliás, isto não parece que abre? ^Se pegarmos naquele cano e levantarmos...
+582|Beleza, vou tentar.
+583|Tsc... ^Não dá. ^Nem se mexe.
+584|A parte de cima da máquina de gelo. ^Parece que é só levantar que abre, mas eu faço força e ela nem se mexe.
+586|Parece que tá trancada.
+587|A parte de cima da máquina de gelo. ^Destrancando, acho que dá pra levantar.
+588|Entendi... ^Agora abre mesmo, mas...
+589|Ué... ^Tá vazia.
+590|Não tem nada dentro. O que será que isso quer dizer?
+591|Esta parte de cima também abre pro outro lado.
+592|Olha...
+593|E não é só isso, parece que ela também abre pra trás e pra frente.
+594|Quer dizer que não tem dobradiça. A parte de cima só está apoiada na de baixo...
+595|Hum...
+596|Ei, aliás, não parece que tem alguma coisa presa dentro de um dos cubos de gelo?
+597|É, parece mesmo... ^Será que não tem um jeito de tirar?
+598|Direto não dá, não é? ^O vidro cobre tudo...
+599|Então e se a gente derrubar ele naquele buraco ali?
+600|No buraco...?
+601|Olha, aqui na frente tem um buraco quadrado, não tem? ^É só fazer o cubo de gelo deslizar até lá.
+602|Mas como...?
+603|Ora, é só...
+604|Beleza, já entendi. ^Vou tentar!
+605|Beleza, deu certo!
+606|Conseguiu, Sigma! Que incrível!
+607|Vamos, abra a parte de cima. O cubo que caiu agora deve estar aí dentro.
+608|Droga... ^Não dá certo.
+609|Força, Sigma.
+610|Hum... ^O que é que eu faço...?
+611|Ei, Sigma, parece que cada cubo congela depois de um número diferente de movimentos.
+612|Hã? É mesmo?
+613|Então, com certeza...
+614|Ei, Sigma, você é burro?
+615|Grrr...
+616|Isso é tão fácil.
+617|Então faz você!
+618|Você acha que eu consigo levantar um trambolho de ferro destes com estes bracinhos tão fininhos?
+620|Vamos, tenta mais uma vez.
+621|Ah, que coisa irritante!
+622|Se fosse o meu irmão, ele fazia isso brincando...
+623|O seu irmão?
+624|Presta atenção, Sigma.
+625|Os cubos de gelo que dão pra mover¶a gente vai chamar, de baixo pra cima, de gelo 1, gelo 2 e gelo 3, tá?
+626|E o cubo que tem que cair no buraco¶vai ser o gelo X. ...Certo?
+627|Tá...
+628|Então, primeiro, tenta deslizar o gelo 1 nesta ordem: direita, baixo, esquerda.
+629|Aí o gelo 1 congela, e você leva o gelo 2 pra cima dele...
+630|Levo e...?
+631|Agora que eu já falei até aqui, dá pra entender, né?
+632|Vamos, pode fazer.
+633|Já falei!
+634|Você desliza o gelo 1 pra direita, pra baixo e pra esquerda...
+635|...e, depois, é só deslizar o gelo 2 pra baixo e pra direita!
+636|Aí, nesse lugar, o gelo 2 fica encuecado, e...
+637|Encuecado? ^Por acaso você quis dizer... ^congelado?
+639|Mas você gosta mesmo de roupa de baixo, hein...?
+640|Ah, que droga! Que raiva!
+641|Enfim, o gelo 1 vai pra direita, ^pra baixo e pra esquerda!¶Depois, o gelo 2 vai pra baixo e pra direita!
+642|Tá?! Entendeu?!
+643|E-Ei, Sigma, você tá bem mesmo? ^Não tá passando mal...?
+644|Não enche! ^Fica quieta e me dá logo a resposta!
+645|Ah, é? ^Ah, é? ^Se é pra falar assim comigo, não vou dar, não.
+646|Desculpa... ^Me dá a resposta, por favor...
+647|Então fala "a Clover-chan é a mais linda do mundo!".
+648|...Hã?
+649|Vamos, fala logo!
+650|A-A... A Clover-chan é... ^a mais linda do mundo...
+651|Mais alto!
+652|A Clover-chan é a mais linda do mundo!
+653|Ai, que isso! ^Isso todo mundo já sabe! ^Hi, hi!
+654|Que idiota... Eu não imaginava que chegasse a esse ponto.
+655|Hã? ^Falou alguma coisa?
+656|Não, nada...
+657|Ah, deixa pra lá. ^Enfim, vou dar a resposta.
+658|Depois de levar o gelo 2 até aquele lugar,¶é só mover o gelo 3 pra baixo e pra esquerda.
+659|Aí ele fica encue... quer dizer, congelado ali mesmo, e depois é só bater o gelo X nele...
+660|E derrubar o X no buraco é fácil, não é?
+661|Vamos, tenta mais uma vez!
+666|A Clover-chan é a mais linda do...!
+667|Ah, tá bom, já entendi! ^É pra eu dar a resposta, né? Eu dou!
+668|Por favor.
+669|Agora já me cansei, então só vou falar a ordem dos movimentos, tá?
+670|Direita, baixo, esquerda... ^baixo, direita, baixo, ^esquerda... direita, ^baixo, esquerda, baixo.¶Com isso, o gelo X deve cair no buraco...
+671|Obrigado! ^Vou tentar!
+672|Direita, baixo, esquerda... ^baixo, direita, baixo, ^esquerda... direita, baixo, ^esquerda, baixo.¶Foi essa a ordem que a Clover me ensinou...
+673|O armário da esquerda, dos dois da parede do fundo. ^As portas são de correr, mas tem uma coisa na frente e não abrem.
+677|Tem alguma coisa dentro do armário.
+678|Muito bem, vamos ver o que tem aqui dentro.
+679|Parece que não tem mais nada.
+680|Deste lado, né?
+682|A gente só abriu a porta de correr da esquerda. A da direita a gente ainda não olhou, né?
+683|Então...
+684|Mas como vamos abrir a porta da direita?
+685|O armário da frente atrapalha, e ela não abre.
+686|Então é só mover ele.
+687|Mover?
+688|É. ^Este armário tem rodas, ora.
+689|Este armário tem RODAS. ^Se eu mover ele, talvez dê pra abrir a porta da direita...
+690|Parece que não tem mais nada.
+691|Mas este armário tem RODAS. ^Se eu mover ele, talvez dê pra abrir a porta da direita.
+694|Não precisavam pôr o armário bem neste canto...
+695|Isso não é nem um pouco prático.
+696|Nem me fale.
+697|Este armário tem porta de correr.
+698|É, por enquanto, vamos abrir.
+699|As rodas já tão destravadas.
+700|Esta roda já tá destravada.
+701|Tem um botão vermelho.
+702|É pra travar a roda, né?
+703|Quer dizer que, apertando, ela destrava, é...?
+704|Acho que, destravando as quatro, dá pra mover este armário.
+705|Tá bom. ^Então vou apertar.
+706|Apertando este botão, acho que dá pra mover o armário. ^Mas, antes disso...
+707|Com isso, todas as rodas estão destravadas.
+708|Beleza, vamos mover o armário.
+709|O que é isto? ^Um fichário?
+710|Parece que tem duas folhas presas nele. ^Não é algum documento?
+711|Deste lado também tem um fichário.
+712|E... o que será isto? Um remédio?
+713|Primeiro, por enquanto, vou pegar o fichário, e...
+714|Agora, o remédio.
+715|Parece que não precisamos mais abrir estas gavetas.
+716|Já pegamos cinco caixas. ^Acho que basta.
+717|Um monte de gavetas de metal, uma do lado da outra. ^Acho que não preciso mais abrir nenhuma.
+718|Um monte de gavetas de metal, uma do lado da outra. ^Tenho a impressão de que mais alguma ainda abre...
+719|Isto aqui, tudo enfileirado, são gavetas, né?
+720|É. Tem gaveta pra caramba.
+721|Hum... ^Quantas são ao todo?
+722|São 366...
+723|...Hã?
+724|Eu disse que são 366 gavetas...
+725|Você soube só de bater o olho?
+726|É claro que não. ^Eu calculei.
+727|A estante é dividida em quatro partes, mas, na ponta esquerda de todas,¶há números de 1 a 14, não há?
+728|Ou seja, ao todo são 14 linhas.
+729|As colunas vão de A a G, são 7 em cada parte.¶Como são quatro partes, dá 28 colunas...
+730|Só que, em cada parte, há lugares sem gaveta. ^No total, são 26...
+731|Então, em resumo, é só calcular 14 x 28 - 26...
+732|E isso dá 366?
+733|Isso mesmo.
+734|E você fez essa conta de cabeça?
+735|É claro. ^Isso é fácil.
+738|A estante é dividida em quatro partes. Em cima delas tá escrito:¶"1 2 3", "4 5 6", "7 8 9" e "10 11 12".
+740|E cada parte tem linhas numeradas de 1 a 14 e¶colunas marcadas de A a G.
+741|Tem uma gaveta saindo da estante. ^Vou pegar.
+742|Uma gaveta em outra parte da estante...
+743|Hum... ^366 gavetas, é...?
+744|366 é o número de dias de um ano bissexto, né?
+745|Falando nisso, os números em cima da estante vão de 1 a 12, igual aos meses.
+746|E tem também o de A a G. ^É igual aos dias da semana.
+747|Quer dizer que isto é um calendário dividido em trimestres, é...?
+748|Da esquerda pra direita, janeiro a março, abril a junho, julho a setembro e¶outubro a dezembro...
+749|Entendi. ^Por isso que as colunas A e G são de uma cor meio diferente das cinco do meio.
+750|A coluna A é vermelha porque é domingo...¶E a G é azul porque é sábado, ^não é?
+751|A parte da estante que vai de janeiro a março.
+752|Parece que as colunas, de A a G, são os DIAS DA SEMANA...¶E as linhas, de 1 a 14, são as SEMANAS.
+763|A parte da estante que vai de abril a junho.
+775|A parte da estante que vai de julho a setembro.
+787|A parte da estante que vai de outubro a dezembro.
+788|Parece que as colunas, de A a G, ^são os DIAS DA SEMANA...¶E as linhas, de 1 a 14, são as SEMANAS.
+789|Ei, isto aqui colado é um calendário, né?
+790|É... Mas parece que a disposição é um pouco diferente dos normais.
+791|Hum...? ^Parece que tem alguma coisa escrita atrás do calendário que você tirou.
+792|É, tem mesmo... ^Tá escrito.
+793|Eu toco no monitor, e ele não reage. ^Parece que não dá pra fazer mais nada nele.
+794|A caixa de refeição que eu pus na parte de cima do aparelho. ^Tá bem presa, não dá pra tirar.
+799|No alto da parede tem umas espécies de armários.
+800|Mas todos tão trancados, não abrem.
+801|Também não vejo buraco de fechadura. Deve ser impossível abrir.
+802|No alto da parede tem umas espécies de armários. ^Mas as portas tão bem trancadas, não abrem.
+803|Ei, aonde você pensa que vai?
+804|Essa é a porta por onde nós entramos. ^Não adianta voltar.
+805|Mesmo que você volte por onde viemos, lá adiante¶só tem a porta cromática fechada...
+806|Você sabe disso, não sabe?
+809|Destranca logo isso!
+815|Parece ser o aparelho que destranca a porta. ^Tá escrito "LOCK".
+816|Beleza, então lá vai!
+817|Pode ir!
+818|Por favor!
+819|3... ^2... ^1!
+821|Sigma, por que está enrolando?!
+822|A chave nós já temos!
+824|É o aparelho que destranca a porta. ^Tá escrito "LOCK".
+825|É igual ao que havia na enfermaria. ^Tem um buraco de fechadura.
+826|No lounge que eu explorei também tinha um igual.
+827|Quer dizer que, igual da outra vez, é só achar a chave que serve aqui.
+828|É, parece que sim.
+834|Isto é... um cofre, né?
+460|Olha! O monitor...!
+520|Isto é uma mesa.

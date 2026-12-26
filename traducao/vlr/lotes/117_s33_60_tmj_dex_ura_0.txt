@@ -1,0 +1,26 @@
+4|Sig|Hey, what's the deal?|おい、どういうことだ、天明寺、クォーク……。
+5|Ten|Quark had nothing to do with it.|クォークは関係ない。
+6|Ten|I entered the vote.|投票はわしが独断で行なったんじゃ。
+7|Sig|So why'd you choose "betray"?|なんで【裏切り】を選んだ……？
+8|Ten|Couldn't I ask you the same thing?|それはお互い様じゃろう？
+11|Ten|I don't think really this is the time for a fight, though.|じゃが今は言い争いをしている場合ではなさそうじゃな。
+14|Ten|Clover's over by the door.|四葉が【９】の扉の前に立っておる。
+15|Sig|Wh-What?!|な――なんだと！？
+17|K|Ah...the number nine door...|ああ……【９】の扉が……。
+18|Dio|Fuck! She opened it!|あの女――開きやがった！
+19|Phi|Rrgh...!|くっ……！
+20|Lun|Why...?|どうして……。
+21|Qua|Clover, wait!|待ってよ、四葉さん！
+23|Sig|What the hell do you think you're doing!?|一体どういうつもりなんだ！
+24|Clo|I'm going to call the others.|仲間を……呼んで来るの……。
+25|Sig|What...?|仲間……？
+26|Clo|I'll get justice for Alice...|アリスの仇を……取るためにね……。
+27|Sig|Justice...? Wait, do you mean—|仇って……。
+30|Clo|Time for me to go.|それじゃあ、私、行くから……。
+31|Qua|No!|四葉さん！
+32|Lun|Please Clover, wait!|待ってください、四葉さん！
+33|Dio|Like hell I'm gonna just let you walk out of here!|テメエ、させるか！
+34|nov|Dio leapt at Clover, his fists raised—|ディオが拳を握りしめて、四葉に向かって飛びかかっていく。
+35|nov|Clover easily avoided him and moved toward the door.|しかし四葉はそれをひらりとかわし……
+36|Clo|Goodbye...|さよなら……。
+37|nov|I caught one last glimpse of her face as she slid through the door. It was a mask of ice.|氷のように冷たい表情を浮かべて【９】の扉の先へと駆け込んでいった。

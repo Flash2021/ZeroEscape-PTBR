@@ -1,0 +1,320 @@
+364|Sig|They've got those patterns here too, huh?|この部屋の壁にも奇妙な模様が……。
+365||On the wall next to the desk are ten horizontal lines with what looks like a check mark in the middle.|机の前の壁に10本の横棒と、チェックマークのようなものが描かれている。
+366||There are a number of black lines on the wall in front of the desk.|机の前の壁に、横棒だけで構成された黒い模様が描かれている。
+367|Sig|What's the deal with this pattern?|なんだ、このわけのわからん模様は……。
+368|Phi|Yeah, I was wondering about that too.|ああ、私も気になってたんだ。
+369|Sig|You think it's, like, Morse code or something?|モールス符号か？
+370|Phi|If it was, it would just say "TTMTTM." ^...Which just sounds like nonsense to me.|だとしたら『TTMTTM』になるな。だがこれではまったく意味をなさない。
+371|Sig|Probably isn't Morse code, then.|ってことは、モールスとは無関係ってことか。
+372|Phi|Yeah.|だと思う。
+373|Sig|Hm...|うーむ……。
+374|Sig|That's interesting...|お、こいつは……。
+375|Phi|What? ^Have you seen this before?|なんだ？心当たりがあるのか？
+376|Sig|Yeah. ^Well, no, not _this_. But I've seen some similar patterns in the other rooms.|いや、他の部屋にも奇妙な模様が描いてあってな。
+377|Sig|They're all right next to a desk too, just like this one.|ここと同じように、机の前の壁に……。
+378|Phi|Have you figured it out yet?|解読は……？
+379|Sig|No, not yet.|いや、まだなにも……。
+380|Phi|Oh...|そうか……。
+381||The wall next to the desk has a bunch of lines on it, in some sort of pattern.|机の前の壁に、横棒だけで構成された不思議な模様が描かれている。
+382||Part of the bed has been ripped. ^I think it's supposed to indicate which part of the poster we scratch off.|ベッドの一部が破れている。どうやらこれは、例のポスターの削るべき箇所を示していたようだ。
+383|Sig|Huh? ^What's this...|ん？これはなんだ……？
+384|Sig|There's a human silhouette drawn in white on the bed.|ベッドに白い線で人型の模様が描かれてるな。
+385|Sig|The area where the left knee would be has been ripped out. I wonder if that means anything...|左ひざのあたりが破れてるのは、なにか意味があるのか？
+386|Sig|Hm... ^There's another silhouette here...|ん？ここにも人型の模様が……。
+387|Sig|And this one's ripped too!|一部が破れてるのも同じだな。
+388|Sig|But they ripped a different place this time...|だが、破れてる箇所は違うみたいだ。
+389|Sig|This one is messed up around the left knee.|こいつは左ひざの付近か……。
+390||The shape of a person is drawn on the cot.|粗末な簡易ベッドに人の形をした模様が描かれている。
+391||The area around the left knee seems to have been deliberately ripped.|その左ひざの付近は、故意にむしり取ったかのように破れている。
+393||The area around the left knee seems to have been deliberately ripped.|その【左ひざの付近】は、故意にむしり取ったかのように破れている。
+396|Sig|What is this...?|おいおい、何なんだ、これは……。
+397|Ali|You can't tell? ^It's a bed. A old cot.|見ればわかるでしょう？ベッドよ。粗末な簡易ベッド。
+398|Sig|I know _that_! ^I'm talking about what's on it.|そんなことはわかってる！俺が聞いたのは――！
+399|Ali|You mean this silhouette?|この白線で描いた人の形はなんなのか……ね。
+400|Sig|Yeah...|そ、そうだ……。
+401|Ali|Well, let's think about it...|えーと……そうね……。
+402|Ali|Isn't this just like the tape they put down when someone gets murdered?|よく殺人現場なんかで見かけるわよね？こんな感じの人型のラインを……。
+403|Sig|Aw, c'mon, don't say that. You're gonna freak me out.|よせよ、縁起でもない……。
+404|Ali|Heh. ^Afraid of the dark too?|ふっ……。冗談よ。
+406|Ali|Anyway, look at the area near the left arm... ^It looks like it was torn.|ところで、この人型の模様……左腕のところに破れた跡があるわね？
+407|Sig|Yeah. And it doesn't look like normal wear and tear either. I think someone did it on purpose.|ああ。自然に磨耗した感じには見えないな。故意にむしり取ったみたいだ。
+408|Ali|Do you think it means something, then?|ってことは、なにか意味があるのかしら？
+409|Sig|I dunno.|わからん……。
+410|Sig|Damn... ^Another one.|チッ……ここにもか……。
+411|Ali|What do you mean, another one?|ここにもって、どういうこと？
+412|Sig|I saw one of these silhouettes earlier.|他の部屋のベッドにも描かれてたんだよ。同じように人の形をしたラインが……。
+413|Sig|It had a torn part too, although it was a different part.|一部が破れてるのも一緒だ。ただ、破損してた箇所は違うけどな。
+414|Ali|The area around the left forearm has been torn... ^Do you think that's a clue of some sort?|これは左の前腕付近が破れてるわね。なにかのヒントになってるのかしら……？
+416||It looks like the left forearm has been torn. I wonder if that means anything...|左の前腕付近に破れた箇所があるが、なにか意味があるのだろうか？
+417|Ali|Maybe the left forearm is a hint of some sort...|もしかして、なにかの左の前腕付近に、手がかりが隠されてるんじゃ……。
+418|Sig|But a hint about _what_?|なにかって、なんだよ……？
+419|Ali|I don't know.|それはわからないけど……。
+420|Ali|Maybe...a doll?|たとえば……そうね……人形とか。
+421|Sig|A doll?|人形？
+422|Ali|Have you found any dolls?|どこかで見かけなかった？人形みたいなもの。
+423|Sig|No, nothing like that.|いや、見かけてないが……。
+424|Ali|What about a picture, then?|じゃあ、写真かしら……？
+425|Ali|Well, if you find something that's shaped like a human, maybe try examining the left forearm.|とにかく、なにか【人の形をしたもの】を見かけたら【左の前腕付近】を調べてみて？
+426|Ali|There might be something there.|そこになにか隠されてるかもしれないから……。
+427||A cot with a silhouette of a person. ^The left forearm is torn.|人型の描かれた簡易ベッド。その人型の【左の前腕付近】には破れた箇所がある。
+428||Alice said that if I found something shaped like a human, I should examine the left forearm, but...|アリスは『なにか【人の形をしたもの】を見かけたら【左の前腕付近】を調べてみて』と言っていたが……。
+429|Sig|What's this...?|こ、これはなんだ……？
+430|Sig|There's a silhouette of a person on this thing.|ベッドに白い線で人型の模様が描かれてる。
+431|Sig|The upper right arm is torn, though. I wonder if that means something...|右の上腕付近が破れてるのは、なにか意味があるのか？
+432|Sig|This is just like the other ones.|他の部屋で見たのと同じだ……。ここにも白線で描かれた人型が……。
+433|Sig|It's ripped too, but...|一部に破損箇所があるのも共通してるな。
+434|Sig|In a different place this time.|ただその箇所は、こいつの場合は右の上腕――二の腕の付近だが……。
+436||The area around the upper right arm seems to have been deliberately ripped.|その右の上腕付近は、故意にむしり取ったかのように破れている。
+438||The area around the upper right arm seems to have been deliberately ripped.|その【右の上腕付近】は、故意にむしり取ったかのように破れている。
+441|Sig|Oh my God...|こ、これは……。
+442|Phi|This is unpleasant.|気持ちが悪いな……。
+443|Sig|Yeah.|ああ……。
+444|Phi|It must have been really hot...|よっぽど暑かったんだろうな……。
+445|Sig|...What?|……は？
+446|Phi|You know how when you wear a baseball cap all summer and you sweat like crazy, it leaves this mark at the base of the brim?|真夏に野球帽をかぶって走りまわってると、ツバのところにこんな跡が……。
+447|Sig|Uh... I don't think this is a sweat stain.|お、おい、ファイ……。こいつは横たわってた人間の汗の跡じゃないと思うぞ？
+448|Phi|Oh, it's not?|違うのか？
+449|Sig|Of course it's not!|違うに決まってんだろ！
+450|Phi|Then what is it?|じゃあ、なんだよ……？
+451|Sig|I think it's some kind of hint.|こいつはたぶん、なにかの手がかりだと思う。
+452|Phi|Really?|手がかり……？
+453|Sig|Yeah. Look at the right ankle, where it's torn.|ほら、右のスネのあたりが破れてるだろう？
+454|Sig|Doesn't that look like it was done on purpose?|こいつはどこからどう見ても、自然に磨耗して出来たものとは思えん。
+455|Phi|Yeah, it does...|確かに。無理やり引き裂いて穴を開けたって感じだな。
+456|Sig|See?|だろう？
+457|Phi|That means there has to be some kind of meaning to all this.|ということは、この人型にはなにか意味が込められているということか……。
+458|Sig|Man...^not again...|やれやれ……。またかよ……。
+459|Phi|Again?|また……？
+460|Sig|This silhouette.|この人の形をふちどったラインのことだ。
+461|Phi|Oh, did you see one in another room?|ひょっとして、他の部屋にも同じものが……？
+462|Sig|Yeah, I saw another one just like this.|ああ、ベッドの上に描いてあった。一部が破れてるのも一緒だ。
+463|Phi|It had a hole torn around the ankle too?|じゃあその人型も、右のスネのあたりに穴が……。
+464|Sig|No, it had a hole, but it was somewhere else.|いや、破損してた箇所は違う。別の場所が破れてたんだ。
+465|Phi|Hm...|うーむ……。
+467||There's a torn area near the right ankle. Does it mean something?|右のスネの付近に破れた箇所があるが、なにか意味があるのだろうか？
+468|Phi|Sigma...I was thinking...|なあシグマ、これってもしかして……
+469|Phi|Maybe this means there's something hidden near the right ankle.|『右のスネのあたりに手がかりが隠されている』……そういう意味なんじゃないか？
+471|Phi|So if we search around the right ankle, maybe we'll find something.|だとしたら、右のスネのあたりを調べてみれば、なにかが見つかるかもしれん。
+472|Sig|Oh, I get it.|なるほど、そういうことか。
+473|Sig|Okay, take off your boots.|じゃあファイ、おまえが履いてるそのロングブーツ、脱いでくれ。
+474|Phi|Not _my_ ankle!|私のスネじゃない！
+475|Sig|Then whose?|だったら誰のスネだよ？
+476|Phi|Hers!|彼女のだ！
+477|Sig|Her?|彼女……？
+478||A cot with the silhouette of a person. ^The area around the right ankle is torn.|人型の描かれた簡易ベッド。その人型の【右のスネ付近】には破れた箇所がある。
+479||Phi thinks we might find something if we search near the right ankle...|ファイは『【彼女】の【右のスネ】を調べれば、なにかが見つかるかも』と言っていたが……。
+480||I don't think I need anything else from the locker.|このロッカーにもう用はなさそうだ。
+481||There's a small screen inside the locker.|ロッカーの中に小型のモニターがある。
+482|Sig|Huh? ^It's locked again...|あれ？またロックがかかってるぞ。
+483|Sig|The input thing is turned off too.|いつのまにか入力装置のランプも消えてるし……。
+484|Sig|Why'd that happen?|なんでだ……？
+485|Sig|Damn... ^It's locked.|くそっ……。ロックがかかってる。
+486|Sig|I think this panel here is what unlocks it, but nothing happens when I push the buttons.|暗証番号の入力装置らしきものがついてるが、ボタンを押しても反応がないな。
+487|Sig|Is that a keyhole on the top there...?|その装置の上のところにあるのは……鍵穴か？
+488|Sig|Maybe there's a key that fits—|ふむ……。なんだかよくわからんが、とりあえずここに合う鍵を―――
+489|Sig|Wait a second... What about that thing I found earlier?|って、待てよ……？もしかして、さっき手に入れたアレを使えば……。
+490|Sig|Hm... ^I probably need a key or something.|ふむ……。なんだかよくわからんが、ひとまずここに合う鍵を見つける必要がありそうだな。
+491||There's a keyhole on top of the panel.|入力装置の上のところに鍵穴らしきものがついている。
+492|Sig|I think a pin or something might fit in here...|たぶんこのピンが刺さると思うんだが……。
+493|Sig|Huh? ^What was that noise?|ん？なんだ、今の音は……。
+494|Sig|Maybe I can type stuff in now...|もしかして、暗証番号が入力できるようになったのか？
+495|Sig|The hole's a circle, though...|この入力装置の上にある鍵穴、よく見ると、挿し込み口が丸い形をしてるんだよな。
+496|Sig|I don't think a normal key would go in here.|ギザギザのついた普通の鍵を挿すわけじゃないみたいだ。/ということは……。
+497||What about that pin I found earlier? I think that might fit...|さっき手に入れたあの【ピン】はどうだろう？上手くはまりそうな気がするが……。
+498|Sig|Shoot. I guess that wasn't it.|ダメか……。この鍵じゃないみたいだ。
+499||A locked locker.|鍵のかかったロッカー。
+500||This thing has a keyhole, but the key I've got doesn't fit. ^I need to find a different one.|入力装置の上部に鍵穴らしきものがついているが、俺が今握りしめているこの鍵は合わない。別の鍵を探そう。
+501||A locked locker. ^I need to find a key that will fit the keyhole.|鍵のかかったロッカー。まずは鍵穴に合う鍵を探そう。
+502|Sig|All right! ^Let's do this!|よし！やってみよう！
+503|Sig|Yes! ^It opened!|よっしゃー！開いたぜ！
+504|Sig|Whoa, so this number works too...|おお、この番号でもＯＫなのか。
+505|Sig|The color is different, though.|だが、さっきとはモニターの色が違うような……。
+506|Sig|Huh? ^I put in the right number but it won't open...|あれ？正解を入力したはずなのに開かないぞ。
+507|Sig|Maybe it won't take the same number twice...|同じ番号は受けつけないのか……。
+508|Sig|Damnit. ^I don't know.|ダメだ……。わからん。
+509||What should I do?|うーん、弱ったな……。一体どのボタンをどの順番で押せばいいんだ？
+510||Which buttons do I press? And in what order?|うーん、まいったな……。一体どのボタンをどの順番で押せばいいんだ？
+511||There's no point to just pressing random buttons.|デタラメにボタンを押しても無駄か……。
+512||I need to find a clue.|とにかく手がかりを探そう。
+513||There are four different shapes on the aluminum that I put in the drawer.|机の引き出しに設置したアルミ箔、その表面には４つの図形が並んで見えた。
+514||Those shapes are probably a hint to help me unlock this lock.|おそらくあの図形が、このロックを解除するための手がかりになっていると思うのだが……。
+515|Sig|Hmm...^No good, huh?|うーん……だからなんだって感じだよな。
+516|Sig|Just looking at the shapes isn't going to help me.|４つの図形を見ただけじゃ、どうにもならない。
+517|Sig|I guess I need more information...|まだ手がかりが足りないってことか……。
+518||I can see four shapes through the glass...|机のガラス越しに見えた４つの図形……。
+519||If there was a number that corresponded to each shape, the answer would be easy.|あの図形のそれぞれに数字が割り振られているとしたら、答えは簡単なんだが……。
+520||There are four shapes on the aluminum in the drawers.|机の引き出しに設置したアルミ箔、その表面には４つの図形が見えた。
+521||A circle, a star, a diamond, and a triangle...|【丸・星・ダイヤ・三角】――。
+522||I'm sure this is telling me how to open the lock.|これらがおそらく、このロックを解除するための手がかりになっているのだろう。
+523||Now where have I see these shapes before...?|ところで、これら４つの図形には見覚えがある。
+524||Of course! They're the same as the shapes on that pin-up poster!|そう、あの【グラビアポスター】に隠されていたものと同じなのだ。
+525||I think each of _those_ shapes had a number...|確かそれぞれの図形には数字が書かれていたはずだが。
+526|Sig|Wait a minute...|あれ？おかしいな……。
+527||On the poster, each of the shapes had a number...|ポスターから現われた４つの図形には、それぞれ次の数字が書かれていた。
+528||The circle was 1, the star was 6, the diamond was 8, and the triangle was 9.|【丸に１】【星に６】【ダイヤに８】【三角に９】
+529|Sig|Oh... ^Wait a minute.|あ……でも待てよ？
+530|Sig|The star and the triangle were flipped on the poster.|確かポスターに描かれていた【星】と【三角】は、上下が逆転していたはず……。
+531|Sig|Then that means...|ということは……。
+534||But the star and the triangle were flipped...|だが【星】と【三角】については、アルミ箔に映ったものとは向きが逆で……。
+535|Sig|I get it!|なるほど、そういうことか！
+536|Sig|I just have to flip the numbers for the star and the triangle!|【星】と【三角】に記されていた数字については、上下を反転させればいいんだ！
+537|Sig|That means the numbers are...^1, 9, 8, 6!|するとここに入力すべき４桁の数字は――【1986】ってことに……！
+538||All right. Now I know what the passcode is: 1, 9, 8, 6.|さて、入力すべき４桁の暗証番号が【1986】であるということはわかった。
+539||Now I just need to figure out which buttons to push to get those numbers.|問題はこの４つの数字がどのボタンに対応しているかだ。
+540||It probably works like the one on the locker.|おそらく仕組みは、前に開いたロッカーのものと同じだろう。
+541||Since there's a + button, I probably need to use addition.|おそらくボタンに【＋】記号があることから、足し算を使うのだと思われる。
+542||There are nine buttons. If I add the numbers on the left with the numbers on the top...|９つのボタンの左側に記されている数字と、上に記されている数字……
+543||...I should be able to get the number I need.|それらを足したものが、各ボタンに割り振られた番号になっているのだ。
+544||So let's say I press the button in the top right corner...|たとえば、最上段右端のボタンには……
+545||That would add the line number, which is 1, with the column number, which is 6. So I'd get 7 in total.|その行番号である【１】と、列番号である【６】を足して/【７】という番号が割り振られていることになる。
+546|Sig|All right, let's try again.|よし、もう一度やってみるか。
+547||I have to enter 1, 9, 8, 6...|入力すべき４桁の暗証番号は【1986】――。
+548||That means I have to get all those numbers by added up row and column numbers.|従って、行番号と列番号を足したものが【1・9・8・6】/になるよう順番にボタンを押していけば……。
+549||Why did it lock itself up again?|ところで、どうしてこの扉にはふたたびロックがかかっちまったんだろう？
+550||Maybe I need to put in another passcode.|もしかして、別の暗証番号で開くとか……。
+551|Ali|There's something in there...|中になにかあるわね……。
+552|Sig|A cassette tape...|カセットテープ、か……？
+553|Ali|Doesn't look like there's anything else.|他にはなにもないみたいだけど……。
+554|Sig|Yeah.|うむ……。
+555||A locker. ^There's nothing else inside.|ロッカーだ。もうなにも入っていない。
+556|Sig|Hmm... I wonder what's in here...|ロッカーか……。中にはなにが……。
+557|Ali|Well, keep wondering. It's locked.|無駄よ。ロックがかかってて開かないわ。
+558|Ali|See? ^I told you so.|ね？言ったでしょう？
+559|Sig|There's a panel over here where you can put in a passcode.|暗証番号の入力装置みたいなもんがついてるな。
+560|Sig|If I can just get it to work...|ってことは、こいつを操作すれば……。
+561|Sig|Well, let's give it a try...|とにかくやってみよう！
+562|Sig|Ha! ^Piece of cake.|ふっ……。楽勝だな。
+563|Ali|Wow. Good job. ^That was pretty impressive.|へぇ～、やるじゃない。見直したわ。
+564|Ali|Do you have any ideas?|ねえ、あてはあるの？
+565|Sig|Ideas for what?|なんのあてだ……？
+566|Ali|How to use this thing.|ここに入力すべき暗証番号のあてよ。
+567|Sig|Well...|それは……。
+569|Sig|Of course I do.|もちろんない。
+570|Ali|Hmph. ^You really think you're going to open it by just pressing random buttons?|ったくもう、なによ……。適当にボタンを押して開こうと思ってたってわけ？
+571|Sig|Well, I thought maybe I'd just get lucky...|運が良ければ、なんとかなるんじゃないかと……。
+572|Ali|It doesn't work like that!|そんなの無理に決まってるじゃない！
+573|Ali|There's no way you're going to get this thing open unless you _know_ what to enter.|手がかりがない限り、開けっこないわ。
+574|Sig|Hm...|うーん……手がかり。手がかりか……。
+575||Just pressing buttons randomly isn't going to open the lock. I need to find some clues.|やみくもにボタンを押しても、扉のロックは解除できそうもない。まずは手がかりを探そう。
+576|Sig|Man... ^I dunno how to do this...|ダメだ……。わからん。
+577|Ali|Ugh. ^Get it together, Sigma.|もう、しっかりしてよ、シグマ。
+578||Which buttons am I supposed to press?|うーん、弱ったな……。一体どのボタンをどの順番で押せばいいんだ？
+579|Ali|You know what numbers to put in, right?|ねえシグマ、この装置に設定された暗証番号は、もうわかってるわよね？
+580|Ali|Remember the numbers you got from combining the pattern on the wall with the pattern on the aluminum foil?|壁の模様とアルミ箔の模様が組み合わさって出来た４桁の数字――。
+581|Ali|Those are what you should be putting in here.|きっとあれが、ここに入力すべき番号よ。
+582|Ali|Now try it again.|さあ、もう一度やってみて？
+583|Ali|Are you kidding me?|ちょ、ちょっと冗談はやめてよ、シグマ。
+584|Ali|You don't know which number each button stands for?|もしかして『入力装置のどのボタンにどんな番号が割り振られてるのか』……それがわからないの？
+585|Ali|Well, it's really easy.|だとしたら、簡単なことよ。
+586|Ali|All you have to do is add the number to the left of that button with the number above the button.|９つのボタンの左側に記されてる数字と、上に記されてる数字を、足せばいいの。
+587|Ali|That means the three numbers in the first row would be...|すると１行目にある３つのボタンは、左から順に……
+588|Ali|2 + 6 = 8, ^2 + 3 = 5, ^2 + 0 = 2 ^¶Get it?|１＋０＝【１】１＋３＝【４】１＋６＝【７】/ってことになるでしょう？
+589|Ali|Now just calculate that for the other two rows.|２行目と３行目も、同じように計算していけばいいのよ。
+591|Ali|You see? ^Easy.|ね？簡単でしょう？
+592||I'm guessing the number I need to put in here is the number I got off the aluminum.|おそらくここに入力すべき暗証番号は、例のアルミ箔に並んでいた４桁の数字だろう。
+593||The number for each button is the number I get from adding the number to the left of it and the number above it.|あとは行番号と列番号を足したときの答えが、それぞれの数字になるようなボタンを順番に押していけば……。
+594|Sig|Whoa. ^That opened really easily.|お、なんだ？あっさり開いたぞ。
+595|Sig|I guess it wasn't locked.|ロックがかかってなかったのか……。
+596|Sig|There's nothing inside.|他には……なにもないみたいだな。
+597||Nothing here.|中にはもうなにもない。
+598|Sig|I think there's something in the locker.|ロッカーの中になにかが立てかけられてるな。
+599|Sig|What is this...|なんだ、こいつは……。
+600||There's a big...tube of something in here.|ロッカーの中に筒状の物体が立てかけられている。
+601|Sig|Yes! ^Check it out! A wallet!|お、ラッキー！こいつは財布だぞ、ファイ！
+602|Phi|You probably shouldn't get your hopes up.|あまり期待しないほうがいいと思うが……。
+603|Sig|Why not?|なんでだよ……？
+604|Phi|Just a feeling...|なんとなく……。
+605|Sig|Yeah, fine, whatever. ^I'm not gonna let you bring me down.|うむ。まあいい。とにかく中身をあらためさせてもらうとしよう。
+606|Sig|Let's see what's in here...|どれどれ……。
+607|Sig|What the hell!|おいおい、なんだよ、これは……。
+608|Phi|What is it?|どうしたんだ？
+609|Sig|There's only one coin in here.|コインがたったの１枚だけしか入ってなかったんだ。
+610|Sig|And it's not even real money! ^Just a toy coin.|しかも本物の硬貨じゃない。おもちゃのコインだ。
+611|Phi|See? ^Didn't I tell you?|ほらな……？だから言っただろう？期待しないほうがいいって……。
+612|Sig|Damn...|チッ……。
+613|Phi|Looks like there isn't anything else in there.|他には……なにもないみたいだな。
+614|Sig|Yeah, it's empty.|ああ、空っぽだ。
+616||There's something in the locker.|ロッカーの中になにかある。
+618|Sig|Damnit... ^It won't open.|ダメだ……。開かない。
+619|Phi|Yeah, looks like it's locked.|ああ、ロックがかかってるみたいだな。
+620|Phi|I think that thing on the door can unlock it.|扉には暗証番号の入力装置みたいなものがついてるから、おそらくそいつをクリアすれば……
+621|Phi|We just need to figure out _how_.|ロックを解除できるんだろう。
+622|Sig|All right, let's give this a try.|わかった。やってみよう！
+623|Phi|Whoa, good job! You opened it!|おー、開いたぞ、シグマ！なかなかやるじゃないか！
+624|Sig|Heh... ^Yeah, I'm pretty great.|ふっ……。まあな。
+625|Phi|Looks like there's something in there...|ところで、中になにか入ってるみたいだが……。
+626|Phi|I don't think plugging in random numbers is going to be very helpful.|なあシグマ、デタラメに入力しても無駄だと思うぞ？
+627|Phi|You need to get a clue.|なにか手がかりを見つけないと……。
+628|Sig|A clue, huh...|うーん……手がかり。手がかりか……。
+629||Just hitting random buttons isn't going to cut it. ^I need some answers.|デタラメにボタンを押しても、扉のロックは解除できそうもない。まずは手がかりを探そう。
+630|Sig|Gah! ^I don't get this!|くそっ……！わからん！
+631|Phi|What are you doing? ^Focus.|なにをしてるんだ、シグマ。しっかりしてくれ。
+632||Which buttons am I supposed to press, and in what order?|うーん、弱ったな……。一体どのボタンをどの順番で押せばいいんだ？
+633|Phi|You know which numbers to punch in, right?|なあシグマ、この装置に設定された暗証番号は、もうわかってるよな？
+634|Phi|Remember the four numbers you got from the aluminum?|壁の模様とアルミ箔の模様が組み合わさって出来た４桁の数字――。
+635|Phi|Use those.|きっとあれが、ここに入力すべき番号なんだと思う。
+636|Phi|Now try it again.|さあ、もう一度やってみてくれ。
+637|Phi|Stop screwing around, Sigma.|シグマ、なにをぐずぐずしてる。
+638|Phi|Wait... Don't tell me... ^You don't know which buttons are for which numbers, do you?|もしかして『入力装置のどのボタンにどんな番号が割り振られてるのか』……それがわからないのか？
+639|Phi|Heh. ^Fine, let me explain it.|だとしたら、簡単なことだ。
+640|Phi|For each button just add the number to the left with the number above it.|９つのボタンの左側に記されてる数字と、上に記されてる数字を、足せばいいんだよ。
+641|Phi|That means the three buttons on the first row are...|すると１行目にある３つのボタンは、左から順に……
+642|Phi|3 + 3 = 6, ^3 + 6 = 9, ^3 + 0 = 3 ^¶Get it?|３＋３＝【６】３＋６＝【９】３＋０＝【３】/ってことになるだろう？
+643|Phi|Same thing for the next two rows.|２行目と３行目も、同じように計算していけばいい。
+644|Phi|That should allow you to put in the numbers you need to enter.|そうして導き出された足し算の答えが、それぞれのボタンに割り振られた番号になってるんだよ。たぶんな。
+645||The four numbers I got off the aluminum should be the passcode I need.|おそらくここに入力すべき暗証番号は、例のアルミ箔に並んでいた４桁の数字だろう。
+647||There's a pin-up poster on the wall.|壁にグラビアポスターが貼られている。
+649|Sig|*Stare*|ジィ――――ッ……。
+650|Sig|*Stare*|ジィ――――――ッ…………。
+651|Sig|*Stare*|ジィ――――――ッ………………。
+652|Phi|What're you doing?|おいシグマ、なにをしてる？
+653|Sig|Oh, nothing. Just thought maybe I could see though it.|いや、どうにか透視できないもんかと思って……。
+654|Phi|Idiot...|あほ……。
+656||I can't see through it, no matter how hard I try. Time to be a man and move on.|いくらがんばっても見えないものは見えない。いさぎよくあきらめよう。
+657|Phi|What do you think these four shapes mean?|それにしても、このあらわになった４つの図形はなにを意味してるんだろうな？
+658|Phi|The star has a 6... ^The circle has a 1...|【星】には【６】……。【丸】には【１】……。
+659|Phi|The diamond has an 8 and the triangle has a 9...|【ダイヤ】には【８】と記されていて【三角】の中には/【９】と書かれているが……。
+661|Phi|Do you know what this is?|なあシグマ、心当たりはないか？
+662|Phi|Star, circle, diamond, triangle... ^Have you seen these anywhere before?|【星・丸・ダイヤ・三角】――この４つの図形をどこかで見た覚えは？
+663||There are four shapes and four numbers on the woman's arms and legs.|ポスターの中の女性の手足に４つの図形と４つの数字が書いてある。
+664||The star has a 6, the circle has a 1, the diamond has an 8, and the triangle has a 9.|【星】には【６】 【丸】には【１】 【ダイヤ】には【８】 【三角】には【９】と記されている。
+665|Phi|Huh? ^Wait a second...|あれ？でも……ちょっと待てよ。
+666|Phi|I'm not sure about the numbers on the star and the triangle...|【星と三角】については、もしかしたら中に書き込まれているのは別の数字かもしれないな。
+667|Phi|Don't the shapes look like they're upside down?|ほら【星も三角】も、よく見る一般的な形とは、上下の向きが逆になってるだろう？
+668|Phi|That would mean the numbers are upside down too...|だとしたら、それぞれに対応する数字は……。
+670||The star has a 6, the circle has a 1, the diamond has an 8, and the triangle has a 9.|【星】には【６】 【丸】には【１】 【ダイヤ】には【８】 【三角】には【９】と記されて……
+671||But the star and the triangle might be flipped...|いるように見えるが、もしかしたら【星と三角】については上下の向きが逆になっているのかもしれない。
+672|Sig|By the gods! I never thought I'd see one...!|ぬおぉ――っ！これは伝説の――！
+673|Phi|Uh...what?|伝説の……なんだ？
+674|Sig|You scratch off the silver part with a coin so you can see the naughty stuff.|銀色の部分をコインとかでスクラッチすると、あんなところやこんなところまで見えてしまうという、
+675|Sig|It's the ultimate in interactive poster technology! ^What teenage boy doesn't dream of something like this? ^The excitement! The anticipation! And finally...the reveal!|青少年の心を激しく揺さぶる魅惑的で扇情的な非常にけしからんグラビアポスターではないか！
+676|Phi|You look pretty excited...|めちゃくちゃうれしそうだな、おまえ……。
+677|Sig|And what's this?! In my hand, a coin!?|そして今、俺の手元には１枚のコインが――！
+678|Sig|Could this be God's love shining down on me? ^Or perhaps this is karma?|これは神の思し召しか？はたまた仏の情けか？
+679|Phi|Just scratch the damn thing already.|いいからさっさと削れよ……。
+680|Phi|Didn't you grab a coin from that wallet a little bit ago?|ところでシグマ、さっきおまえ、財布の中から１枚のコインを抜き取ってたよな？
+682|Sig|Oh yeaaaaaaaah!|あ゛ぁぁぁぁぁぁ――――――っ！！！
+683|Sig|My God, you're right!|そうだそうだ、そうだった！！！
+684|Sig|The coin is the answer! With that coin, I can—|あのコインを使えば、きっと――！！！
+685|Phi|Stop yelling!|うるさい！大声を出すんじゃない！
+686||There's an awesome pin-up poster on the wall. ^Maybe if I had a coin or something I could scrape the silver part off.|壁に伝説のグラビアポスターが貼られている。あのコインを使えば、銀色の部分を削ることができそうだ。
+687|Sig|All right, the box cutter should do the trick here...|えーと……このカッターを使って、と……。
+688|Phi|Hold on! ^You're just going to tear the poster if you do that!|バカ！やめろ！ポスターが傷つくだろうが！
+689|Sig|You can't make an omelete without breaking some eggs.|背に腹は代えられん。
+690|Phi|I really don't see how that makes any sense...|なにか使い方をまちがってないか、その言葉……。
+692|Phi|Anyway, what I'm saying is that this poster might have a clue in it somewhere.|とにかく、このポスターにはなんらかの重要な手がかりが隠されているのかもしれん。
+693|Phi|Cutting it up with that thing is out of the question.|カッターで傷つけるなどとは言語道断だ。
+694|Sig|Awww man...|ちぇっ……。
+695||There's an awesome pin-up poster on the wall. ^I need something to scrape off the silver stuff, but the box cutter probably isn't going to cut it.|壁に伝説のグラビアポスターが貼られている。銀色の部分を削りたいのだが、カッターでは傷がついてしまいそうだ。
+696|Sig|Of course! ^This chunk of metal ought to do it!|そうだ……！俺が今握りしめているこの金属製の物体を使えば……！
+698|Sig|Damnit... ^It's too slippery.|くそっ……。ツルツルと滑って上手くいかないな。
+699|Sig|I think I'm going to need a coin to deal with that silver menace.|やっぱりコインじゃないと、銀色の部分は削れないのか。
+700||There's an awesome pin-up poster on the wall. ^I think I need a coin to scrape off the silver stuff.|壁に伝説のグラビアポスターが貼られている。コインを使わないと、銀色の部分は削れないようだ。
+701||There's an awesome pin-up poster on the wall. ^Maybe if I had a coin or something I could scrape the silver part off.|壁に伝説のグラビアポスターが貼られている。コインのようなものを使えば、銀色の部分が削れそうだ。
+702|Sig|I wonder if I can just scrape it off with my fingernail...|この銀色の部分、爪でなんとか削れないかな……。
+703||*Scratch* *Scratch* *Scratch*|カリカリ……。カリカリ……。
+704|Sig|Gah... ^Guess not.|くそっ……。やっぱりダメか……。
+705|Phi|Hey! Why're you sneaking around?!|おい、なにをこそこそとやってるんだ！
+706|Sig|U-Um... ^Well, you see... ^I...uh...|い、いや、これは、その、あわわわわわ……。
+707|Phi|You're acting way too suspicious|うろたえすぎ……。
+708||There's an awesome pin-up poster on the wall. ^Maybe if I had a coin I could scrape the silver part off.|壁に伝説のグラビアポスターが貼られている。【コイン】のようなものを使えば、銀色の部分が削れそうだ。

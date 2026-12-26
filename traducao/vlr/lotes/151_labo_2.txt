@@ -1,0 +1,120 @@
+701|Clo|You're Turkey!|イラク！
+702|Sig|What in the hell...?|なんだよ、それ……。
+703|Dio|Stop screwing off. We don't have time for that.|おいおいおまえら、じゃれあってる場合じゃないぞ。
+704|Dio|Now get over here and look at this.|隣のモニターを見てみろ。
+707|Sig|Huh...|なにか……
+708|Clo|There's something on it.|表示されてるね……。
+709|Sig|Damn. This is pretty hard...|うーむ、意外と難しいな……。
+710|Clo|You can do it!|がんばって、シグマ！
+711|Clo|You can't spell Sigma without "G" and "A"!|シグマのシはシトシンのシ！シグマのグはグアニンのグ、なんだからね！
+712|Sig|Uh...what on Earth...?|意味わかんねえよ……。
+713|Dio|Maybe, but without the "T" and "C" all you'll get is total crap.|マが足りないから『マ抜け』ってことなんじゃないか？
+714|Sig|Ooooooh, I get it.|ほぅ～、なるほどな。
+715|Sig|...Damnit!|くそっ……！
+716||Shoot.. ^I don't get it.|ダメだ……。わからん。
+717|Dio|Looks like you're having some trouble.|どうやら手こずってるみたいだな。
+718|Sig|Yeah. When I move one row, another row moves with it. ^It's driving me nuts.|ああ、ある列をスライドさせようとすると、他の列もあわせて移動しちまう。そいつが厄介でな。
+719|Dio|Well, they don't all move, do they?|全部が、じゃないだろ？
+721|Dio|There should be some rows that you can move without affecting other rows.|他の列が釣られて移動しない、単独でスライドできる列もあるはずだ。
+722|Dio|I'd save that row for last.|俺だったらそいつは、一番最後に残しておくがね。
+723|Sig|Hm...|なるほど……。
+724|Sig|So I should wait to move the row that can move by itself until the very end...|『単独でスライドできる列は一番最後に』か……。
+725|Dio|You still don't get it?|おいおい、まだわからないのか？
+726|Dio|God you're hopeless...|ったく、しょうがないな……。
+727|Dio|Okay, try moving the top row first.|まずは１番上の列をスライドさせてみろ。
+728|Dio|Try and get the first and second rows so that their A and T pairs and G and C pairs stick together.|で、１列目と２列目の【ＡとＴ】【ＧとＣ】がくっつくようにするんだ。
+729|Dio|Now for the third row... Actually, just leave the third row alone.|そしたら次は３列目……と言いたいところだが、ここで３列目には決して触れてはならない。
+730|Dio|If you move it, you're going to mess up the second row.|なぜなら３列目を動かしたら、せっかくそろえた２列目が、一緒にスライドしちまうからだ。
+731|Dio|So move down to the fourth row, and line up all the letters between the third and fourth row like you did with the first and second.|そこで４列目を操作して、３列目と４列目の【ＡとＴ】/【ＧとＣ】が結合するように並べてみる。
+732|Dio|Once you've done that, what's left?|するとどうなる？この状況で残るのは……。
+733|Sig|Just the fifth and sixth rows...|５列目と６列目、だけだな……。
+734|Dio|Right. ^The rest should be easy, okay?|ふむ。さあ、ここまでいけば、あとはもう簡単だろ？
+735|Dio|Just make sure to slide the row that moves on its own last.|さっきも言った通り『単独でスライドできる列』を最後に動かしてやればいいんだよ。
+736||Okay, let's go over what Dio told me...|ディオに教えてもらった攻略法は次の通りだ。
+737||First I should move the first row, and get the A and T pairs and G and C pairs lined up correctly.|まずは１列目を動かして、１列目と２列目の【ＡとＴ】/【ＧとＣ】がくっつくようにする。
+738||Then I move the fourth row to match up its pairs with the third row.|次に４列目を動かして、３列目と４列目の【ＡとＴ】/【ＧとＣ】がくっつくようにする。
+739||Finally, I move the row that can slide on its own to get the fifth and sixth rows to line up.|そして最後に『単独でスライドできる列』を動かして、５列目と６列目のそれらを……。
+740||This time I'm gonna get it!|よし、もう一度やってみよう！
+742|Clo|This is the safe password!|金庫のパスワードだ！
+743|Dio|Perfect. This is just what we need...|ってことは、こいつを金庫のパネルに入力すれば……。
+744|Clo|Yeah! ^Now we can get in the safe!|うん！金庫を開くことができるはずだよ！
+745|Clo|Huh? ^It's different now...|あれ？さっきとは表示が違うね。
+746|Dio|The shapes are in different places.|図形と配置も変わってるな。
+747||The screen is glowing white.|モニターが白い輝きを放っている。
+748|Clo|It's full of chicken!|見て！モニターからサバ子が！
+750|Clo|C'mon... It's poultry, guys!|♪食ぅ～うぅ～、きっと食うぅ～、きっと食うぅ～、/♪ウオへんに青ぉ～。
+753|Sig|It's black. ^There's nothing going on here.|モニターか……。画面は真っ黒。完全に沈黙してるみたいだな。
+754||There's nothing on the screen. ^Maybe it's connected to the machine next to it...?|モニターにはなにも映っていない。隣の装置となにか関係があるのだろうか？
+755|Sig|That's the door we came in through.|俺たちが入ってきた扉だな。
+756|Dio|Are those huge water tanks?|右側のほうは壁一面が水槽みたいになってるな。
+757|Clo|Nothing's swimming in them...|なにも泳いでないけどね……。
+758|Sig|They're not _fish_ tanks.|魚の水槽じゃないだろ。
+760|Clo|What're you doing, Sigma?!|ちょっとシグマ、なにやってるの！
+761|Clo|Hurry up and unlock the door!|早くロックを解除してよ！
+765|Sig|You guys ready?|四葉、ディオ、準備はいいか？
+766|Clo|Yeah! Let's do it!|うん！ＯＫだよ！
+767|Dio|Just get it over with.|ああ、さっさとやってくれ。
+768|Sig|Okay, here we go!|よし、それじゃあ行こう！
+771|Dio|What the hell are you waiting for?!|おい、なにをもたもたしてるんだ！
+772|Dio|You've got the key, right!?|鍵はもう手に入れただろう！？
+773|Clo|You better not said you're all drained from using that drain earlier or something.|さっきまで塩基をいじってたから『扉を開くのは延期だね』とか言わないでよ？
+774|Sig|Why the hell would I say something like that!?|言わねえよ、そんなくだらないこと！
+776|Clo|So this is the lock for the door?|これ、扉の開錠装置かな？
+777|Dio|Well, it _does_ say lock on it.|表示は【LOCK】になってるな。
+778|Sig|It looks just like the one in the infirmary. ^There's a keyhole and everything.|医務室にあったものと同じだ。鍵穴がついてる。
+779|Clo|There was one in the crew quarters too.|キャビンにも同じものがあったよ。
+780|Dio|Yeah, I saw one in the lounge.|ラウンジにもだ。
+781|Sig|So to get out of here we need to find a key that fits this lock, right?|要するにこの部屋を出るためには、前と同じようにここに合う鍵を探せばいいってわけだ。
+782|Clo|It looks that way.|うん、そうみたいだね。
+786|Clo|This is a safe, right?|これ……金庫だよね？
+787|Sig|Yeah. ^It's just like the one in the AB Room. I saw one in the infirmary too.|そうだな。ＡＢルームや、前に探索した医務室にあったものと同じだ。
+788|Sig|If we punch in the right password, it'll open up. ^At least it should...|パネルにパスワードを入力すれば開く。おそらく仕組みも同じだろう。
+789|Sig|Yes! It opened!|よし、開いたぞ！
+790|Clo|You did it!|やったね、シグマ！
+792|Clo|Awesome! The suspense was killing me!|よっ、待ってました！
+798|Sig|Okay, what've we got here...|さてと、なにが入ってるんだ……？
+799|Sig|First is...|えーと……まずこれは……。
+800|Dio|A map?|マップか？
+802|Sig|The one I found in the infirmary said "FLOOR A."|医務室で手に入れたマップには【FLOOR-A】――/【Ａ階】って書いてあったな。
+803|Dio|So did the one from the lounge.|ラウンジにあったマップも同じだ。
+804|Clo|Then that would make floor A the top floor, right?|ってことは、上の階のほうが【Ａ階】で、下の階のほうが【Ｂ階】ってことになるのかな？
+805|Clo|I mean, we rode the elevator down to get here...|だって私たち、エレベータに乗ってこのフロアに下りてきたわけで……。
+806|Dio|Yeah, I guess so.|ああ。どうやらそういうことみたいだな。
+807|Sig|All right, let's keep looking. ^There's a lot of stuff in here.|続けよう。他にもまだいろいろと入ってる。
+808|Sig|These are...|こいつはたぶん……。
+809|Dio|The key cards.|【カードキー】だな。
+810|Clo|Each one's got a picture of a moon on it.|月のマークが描いてある。ってことは……。
+811|Sig|Then these have to be the cards the announcer was talking about.|例のアナウンスで言ってた――【月のカードキー】ってやつか。
+812|Dio|Looks like they gave us two, just like with the sun cards.|太陽のときと同じで、カードは２枚あるな。
+813|Dio|I'm a solo, so I'll hang on to one.|１枚はソロバンである俺があずかっておこう。
+814|Dio|Cool?|別にかまわないよな？
+815|Sig|Sure. Fine.|ああ、好きにしろ。
+816|Sig|Next up... ^We've got a notebook. Hm.|次だ。この手帳みたいなもんはなんだ？
+817||Anything interesting...?|ペラペラとページをめくってみる。
+818||...I can't read any of this. Are these even letters?|するとそこにはびっしりと意味不明なアルファベットの羅列が……。
+819|Sig|What the heck is this?|なんだ、こりゃ……？
+820|Clo|Isn't it a journal? ^It's got dates and stuff.|日記じゃない？日付が書いてあるし。
+821|Sig|Maybe, but I can't read any of this...|だが、書いてある内容はさっぱりわからないぞ。
+822|Dio|What langauge is it?|何語だ……？
+823|Clo|Who knows. ^Maybe it's Brazilian?|さあ～？ブラジル語じゃない？
+824|Sig|They speak Portuguese in Brazil.|ブラジルの公用語はポルトガル語だ。
+826|Sig|...Anyway...|まあいい。
+827|Sig|What else have we got here?|とにかくこいつも持って行くことにして、と……。
+828|Sig|Looks like two more things...|残った物体は２つ。こいつは……。
+829|Clo|Is that medicine?|薬の……
+830|Sig|Hm.|ビンだな。
+831|Clo|What's it say on the label?|ラベルになにか書いてあるよ？
+832|Sig|Uh...|ええと……。
+833|Sig|A ^X ^E ^L ^A ^V ^I ^R...|Ａ・Ｘ・Ｅ・Ｌ・Ａ・Ｖ・Ｉ・Ｒ……。
+834|Sig|Axel...ehvur?|アクセラ……
+835|Clo|Axe lever?|ビル……？
+836|Sig|Wait... Didn't Luna say something about...um...Axelavir?|アクセラビルって確か、ルナが言ってた……。
+839|Clo|You're right!|うん、間違いないと思う！
+840|Clo|This is it! This is Axelavir! It's the cure for Radical-6!|アクセラビルは――ラジカル６の抗ウイルス薬だよ！
+841|Dio|Whoa, hold on! ^Let me see that!|おい、ちょっと待て！俺にもよく見せろ！
+842|Sig|Later! ^We need to get out of here as quick as possible!|あとでな！それよりも今は一刻も早くここを出るほうが先だ！
+843|Clo|Yeah, we need to get this stuff to Quark!|そうだね。早くクォークのところへ行かないと――！
+844|Sig|First we've gotta get out of this room.|そのためにはまず、この部屋を出る必要があるわけだが。
+845|Clo|Yeah, but that's easy! You're got it, right?|大丈夫だよ！最後に残ったこれを使えば……！
+846|Sig|Yeah! Let's go!|よし、行こう！
+847|Sig|Okay. Looking good.|よし、こんなもんか。

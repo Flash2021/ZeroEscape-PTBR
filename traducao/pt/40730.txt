@@ -1,0 +1,528 @@
+0|Eles pegaram o elevador e voltaram ao Convés C.
+1|Contornaram a escadaria principal e foram para o centro do salão...
+2|E lá estavam...
+3|Aqueles ali são...
+4|O Seven e a Lotus.
+5|Assim que viram o grupo de Junpei, os dois correram até eles, aflitos...
+6|Temos um problema.
+7|A Clover sumiu!
+8|Hã...?
+9|Junpei e os outros três... se entreolharam.
+10|Voltando o olhar devagar, Junpei perguntou:
+11|Como assim, sumiu...?
+12|Os outros três também foram disparando perguntas.
+13|Quando...?!
+14|Por quê...?!
+15|Vocês não entraram na porta [1] com a Clover?!
+16|Seven e Lotus responderam, com o rosto tenso.
+17|É, a gente entrou junto na porta [1], sim.
+18|Mas a Clover quase não falou com a gente...
+19|Ficou agindo sozinha o tempo todo...
+20|...
+21|Depois da porta [1], havia quatro salas no total...
+22|Na quarta e última, ela não deixou a gente entrar.
+23|"Desta sala eu dou conta sozinha..."
+24|Falou isso e fechou a porta.
+25|Do lado de dentro, ela até travou a porta com alguma coisa...
+26|...
+27|Só que a gente esperou, esperou, e nada de ela sair.
+28|A gente chamava, e ela não respondia...
+29|Aí eu resolvi arrombar a porta.
+30|E então...
+31|...
+32|Não tinha ninguém lá dentro.
+33|A Clover não estava lá.
+34|Na parede da frente, tinha uma porta...
+35|E essa porta estava escancarada...
+36|...
+37|Ela deve ter escapado sozinha.
+38|É claro que a gente foi atrás dela na mesma hora.
+39|Mas... é isso aí que você tá vendo.
+40|A Clover desapareceu por completo...
+41|Junpei passou o polegar pelos lábios e perguntou:
+42|Quando foi isso...?
+43|A gente acabou de voltar pra cá.
+44|E, bem nessa hora, vocês apareceram...
+45|Então, tirando aqui perto da escadaria, vocês ainda não procuraram em lugar nenhum...?
+46|É, em lugar nenhum.
+47|Então Ace falou.
+48|Cerrando os punhos com força...
+49|Muito bem, vamos nos separar e procurar a Clover!
+50|Não temos tempo! Comecem a busca já!
+51|Certo...!
+52|Àquele sinal, os seis se espalharam de uma só vez.
+53|...
+54|...
+55|⑳C5│Passed through B1 and B2⑳C0
+56|⑳C5│Didn't pass through⑳C0
+57|⑳C5│Go with the flow⑳C0
+58|Junpei e June entraram correndo na enfermaria.
+59|Olharam em volta.
+60|Ela não está aqui...
+61|Não, não está...
+62|Por via das dúvidas, vamos olhar os chuveiros também.
+63|Os chuveiros?
+64|O irmão dela está lá. Pode ser que ela tenha ido... vê-lo.
+65|Quando Junpei disse isso, June franziu a testa, triste.
+66|Enfim, não custa nada olhar. Vamos.
+67|A "porta sem número" continuava com a chave de fenda encaixada nela.
+68|...Bom, ainda dá pra entrar.
+69|Graças ao Seven-san, né?
+70|Os dois abriram a porta, seguiram pelo corredor e entraram de novo na sala dos chuveiros.
+71|Perda de tempo...
+72|É... Parece que sim...
+73|June tapou a boca e soltou uma voz sufocada.
+74|Que cheiro horrível...
+75|O fedor enchia a sala. ^Estava bem mais forte do que horas antes, quando tinham estado ali.
+76|A vontade era sair dali o quanto antes... mas...
+77|Só para garantir... ^Junpei resolveu conferir também o outro lado da divisória.
+78|Vou dar uma olhada lá no fundo também.
+79|Ele fez sinal com a mão para June esperar e foi até lá.
+80|Parou diante da divisória e espiou atrás dela.
+81|Não está... É claro.
+82|De fato, não havia sinal de Clover.
+83|No meio da poça de sangue escurecido, só havia aquele corpo, com as vísceras arrancadas.
+84|Snake...
+85|Onde está a sua irmã, hein...?
+86|Junpei murmurou, como se falasse com Snake, reduzido a um amontoado de carne que já não dizia nada.
+87|...
+88|É claro que não houve resposta, e Junpei soltou um pequeno suspiro.
+89|...Mas que estado horrível...
+90|O rosto está irreconhecível, e o osso do braço esquerdo está pra fora...
+91|Hm...? Espera aí...
+92|O braço esquerdo, torcido de um jeito nada natural. E, exposta nele, a ulna, branca.
+93|...A ulna, branca...
+94|......A ulna......
+95|――Um [osso].
+96|Naquele instante... ^algo estalou dentro da cabeça de Junpei.
+97|E o que lhe voltou à memória foram as palavras de Clover, no laboratório.
+98|O braço esquerdo dele... não é como o das outras pessoas...
+99|Ele se machucou feio no acidente...
+100|É isso... É isso mesmo...!
+101|Como é que eu não percebi uma coisa tão importante até agora...?!
+102|Segundo Clover, o braço esquerdo de Snake era artificial.
+103|Mas o que estava caído ali era, sem dúvida, um braço de carne e osso.
+104|Então...
+105|Este corpo...
+106|Hã... Junpei-kun?
+107|A voz aflita atrás dele interrompeu os seus pensamentos.
+108|Desculpa a demora. Vamos.
+109|...
+110|...
+111|Os dois voltaram à enfermaria.
+112|Abriram a porta da entrada e saíram.
+113|Seguiram pelo longo corredor reto, à procura de Clover.
+114|E foi no meio do caminho, quando passavam diante da escada.
+115|Seven desceu correndo, com passos pesados, e gritou com o seu vozeirão:
+116|Junpei, June, por onde é que vocês andavam?!
+117|O rosto sem uma gota de sangue... ^As têmporas repuxadas...
+118|Era evidente que algo ruim tinha acontecido.
+119|Junpei engoliu em seco e perguntou:
+120|Aconteceu... alguma coisa...?
+121|Seven respondeu, ^passando a mão pelo rosto, como se quisesse limpar dele o desespero...
+122|A Clover... ^A Clover tá... morta...
+123|No banheiro... da cabine de primeira classe...
+124|...
+125|...
+126|Arf, arf, arf...
+127|Arf... arf... arf...
+128|Todos os sons do mundo tinham desaparecido.
+129|Ele só ouvia a própria respiração.
+130|...
+131|Ao seu lado, June pareceu dizer alguma coisa.
+133|...!
+134|Pouco depois, ela perdeu as forças, se apoiou na parede e foi deslizando até o chão.
+135|E ele não conseguiu nem ampará-la.
+136|Fora de si, Junpei ficou parado ali, como se tivesse congelado.
+137|Clover... Clover...
+138|Por quê...? Por que isso foi acontecer...?
+139|Rangendo as juntas enferrujadas, ele forçou as pernas a se mexerem.
+140|A cada passo, uma dor aguda lhe atravessava o peito.
+141|Aguentando a dor com todas as forças, finalmente chegou até Clover...
+142|Ajoelhou-se, juntou três dedos e os encostou no pescoço dela.
+143|Não havia pulso. ^Nem respiração, é claro.
+144|...
+145|Mas o corpo ainda estava quente, e o rosto, de olhos fechados, era sereno, como se ela dormisse.
+146|No chão, uma grande poça de sangue... ^Bem aos poucos, ela ainda continuava a se espalhar em volta.
+147|Seguindo o sangue até a origem, ele chegou às costas dela.
+148|Logo abaixo da omoplata, havia um corte profundo.
+149|A arma teria sido uma faca...?
+150|O culpado devia tê-la levado, pois ela não estava ali por perto.
+151|Bastava fechar os olhos, e o sorriso de Clover aparecia.
+152|Clover...
+153|O sorriso inocente... ^O jeitinho tímido...
+154|Mas ele nunca mais veria aquele sorriso.
+155|Não pode ser verdade...
+156|Pensar nisso era insuportável. ^Um sentimento ardente fervia no fundo do seu peito.
+157|...Vamos sair daqui, June.
+158|Junpei amparou June nos braços e deixou o banheiro.
+159|Você está bem...?
+160|...perguntou ele.
+161|Sim...
+162|Foi uma resposta fraca...
+163|A febre tinha baixado bastante, mas o seu coração parecia muito ferido.
+164|Com a mão no ombro dela, Junpei voltou ao quarto.
+165|É melhor você descansar um pouco.
+166|...Aqui, nesta cama.
+167|Consegue se sentar?
+168|...Consigo.
+169|Com os olhos fixos num ponto do chão, ela fez que sim de leve com a cabeça.
+170|Os outros quatro também estavam no quarto.
+171|Ace, Lotus...
+172|Santa, Seven...
+173|Todos de cabeça baixa, com uma expressão pesada e abatida.
+174|Pelo jeito, além de Seven, os outros três também já tinham visto o corpo.
+175|Junpei caminhou devagar até o centro do quarto e perguntou:
+176|Quem encontrou o corpo primeiro...?
+177|Fui eu...
+178|A voz veio de trás. ^Ele se virou.
+179|Seven olhava para ele, com uma das mãos um pouco erguida.
+180|Por que você veio pra este quarto...?
+181|Por que mais seria...? Pra procurar a Clover.
+182|E aí, dentro do banheiro, dei com o corpo dela...
+183|Saí correndo do quarto e chamei todo mundo.
+184|Gritei lá do alto da escada, do lado do cassino.
+185|"Ei! Venham todos! Aconteceu uma desgraça! ^No banheiro da primeira classe! Rápido!"
+186|Foi só isso que eu falei, e voltei pro banheiro.
+187|Pouco depois, o Ace, o Santa e a Lotus chegaram correndo.
+188|Só que eu esperei, esperei, e nada de você e a June aparecerem.
+189|Aí desci aquela escada pra procurar vocês dois...
+190|O resto... nem preciso contar, né?
+191|Junpei fechou os olhos e assentiu. ^E fez outra pergunta.
+192|Seven, tem uma coisa me incomodando... Posso perguntar?
+193|O que é...?
+194|Quando a gente terminou esta cabine e saiu, você prendeu a [placa da partitura] na porta, não foi...?
+195|Por que você fez aquilo...?
+196|Eu já falei, não falei? Pra porta não trancar.
+197|Pra gente poder voltar aqui quando quisesse--
+198|Espera aí... Você tá desconfiando de mim?
+199|Sei lá.
+200|Dependendo da resposta, você pode virar o suspeito número um.
+201|Haa... Fala sério...
+202|Seven suspirou, balançou a cabeça e disse:
+203|Não tem jeito. Vem comigo.
+204|E abriu a porta da direita, das duas que ficavam lado a lado.
+205|Isso aí é... um closet?
+206|...É.
+207|Seven entrou...
+208|Parou diante da prateleira e olhou para a pequena caixa que estava em cima dela.
+209|Era uma caixa maciça de metal, com um formato quase cúbico.
+210|Seven deu uns tapinhas em cima dela e disse:
+211|O motivo é este aqui. Este [cofre].
+212|A gente acabou saindo da cabine sem conseguir abrir ele.
+213|Mas podia ter alguma coisa importante escondida aí dentro, né?
+214|Eu não conseguia parar de pensar nisso...
+215|Vai que um dia, em algum lugar, a gente descobrisse o [segredo] do cofre.
+216|Se isso acontecesse, ia dar trabalho ter que abrir a porta [5] de novo.
+217|Por isso eu prendi a placa na porta da saída... Entendeu?
+218|...Entendi.
+219|Junpei assentiu de leve e se aproximou do cofre.
+220|Segurou a maçaneta e a sacudiu.
+221|É, não abre mesmo...
+222|Nada tinha mudado desde horas antes...
+224|...Hm?
+225|Mas havia, sim, uma coisa diferente.
+226|Isto é...
+227|Embaixo do cofre... ^tinha se juntado um pouco de um pó de ferro, fino e avermelhado.
+228|Ferrugem...
+229|Aquilo não escapou aos olhos de Junpei.
+230|Se tem ferrugem caída aqui...
+231|...é porque alguém abriu a porta deste cofre...?
+232|...
+233|Ele saiu do closet.
+234|Seven também voltou ao quarto, logo atrás.
+235|...
+236|...
+237|...
+238|Um silêncio frio enchia o quarto.
+239|Ninguém dizia nada...
+240|Estavam todos imóveis, como sucata largada ao relento.
+241|O ar parado... ^O cheiro de ferrugem... ^Era sufocante.
+242|...
+243|Como se fugisse dali, Junpei foi para a sala.
+244|Será que não tem alguma pista...?
+245|Alguma pista que leve ao culpado...
+246|Olhou em volta.
+247|Seus olhos pararam numa porta.
+248|Era a porta da entrada, a que dava para o lado da porta [5].
+249|Se não me engano, atrás daquela porta...
+250|...está o corpo do [9º homem]...
+251|Vou dar uma olhada, só pra garantir...
+252|Murmurando isso, Junpei abriu a porta em silêncio.
+253|Ugh...
+254|Na mesma hora... um fedor que não parecia deste mundo lhe atravessou as narinas.
+255|O que é isso...? Esse cheiro vai me deixar louco.
+256|Era como se cada alvéolo dos seus pulmões fosse estourando, um por um.
+257|Do fundo do estômago, um líquido ácido subiu como um gêiser.
+258|Urgh--
+259|A acidez provocou outra ânsia, e, sem conseguir mais segurar, Junpei vomitou um líquido amarelo.
+260|...
+261|Limpou a boca com um gesto brusco e encarou o corpo.
+262|Pedaços de carne espalhados... ^Vísceras para fora... ^Costelas saltadas, como as patas de um caranguejo...
+263|A poça de sangue, já quase sólida, tinha virado um gel trêmulo, como um ovo malcozido.
+264|Ao lado da cabeça esmagada, havia um par de óculos com as lentes rachadas.
+265|As manchas de sangue tinham escurecido e secado, como casca de ferida.
+266|...Ah.
+267|E foi então... ^que Junpei percebeu.
+268|Sumiu...
+269|A pulseira... sumiu...
+270|Ela estava bem ao lado dos óculos, com certeza...
+271|Mas agora...
+272|...não estava mais. ^A pulseira número (9) tinha desaparecido.
+273|Por quê...? Como...?
+274|Será que alguém a tinha levado depois daquilo...?
+275|Ele mal tinha começado a pensar quando ouviu uma voz.
+277|Ué? Onde é que o Junpei se meteu?
+278|A voz vinha da sala.
+279|...
+280|Junpei foi recuando devagar e saiu dali.
+281|Ah, aí tá você. Tava examinando o corredor?
+282|Seven falou com ele assim que voltou à sala.
+283|...É.
+285|Achou alguma coisa?
+286|...
+287|Junpei pensou por três segundos e respondeu:
+288|Não. Nada.
+289|Não era mentira.
+290|Ele não tinha achado uma coisa, e sim dado pela falta dela. ^A pulseira... do 9º homem.
+291|E você, o que foi?
+292|Ah, é que eu queria te mostrar uma coisa.
+293|Me mostrar... uma coisa?
+294|...
+295|...
+296|Seven o levou até o banheiro.
+297|...Clover.
+298|Ao ver de novo o corpo dela, ele sentiu o peito se apertar, a ponto de doer.
+299|...
+300|Uma angústia sem remédio escapou dos seus lábios, num suspiro quente.
+301|O que você queria me mostrar...?
+302|A voz de Junpei saiu vazia, como a de um homem acabado.
+304|Eu examinei o corpo da Clover mais uma vez.
+305|Uma crueldade. Uma única punhalada nas costas... de faca, ou coisa parecida.
+306|...E achei isto aqui.
+307|Enquanto falava, Seven deu a volta até a cabeça dela...
+308|Pôs um joelho no chão e, com cuidado, virou a mão direita de Clover.
+309|O que é isso...?
+311|A mão direita dela segurava uma espécie de pedaço de papel.
+312|Ainda não li. Preservar a cena do crime é a regra número um da investigação.
+313|...Se bem que, pra falar a verdade, eu peguei uma coisinha emprestada.
+314|?
+315|Junpei não entendeu o que ele quis dizer, mas, enfim...
+316|O importante agora era aquele papel.
+317|...Vou abrir.
+318|Junpei o pegou e, com todo o cuidado, foi desdobrando.
+319|Nele, estavam escritas as seguintes palavras:
+320|[A verdade se foi, a verdade se foi, e a verdade se foi.]
+321|[Ah, agora a verdade dorme na escuridão da mão sinistra.]
+322|O que é isso...? Um código...?
+323|...murmurou Seven, espiando do lado.
+324|Junpei se afastou de Clover, por ora...
+325|...e resolveu pensar com calma, andando de um lado para o outro da sala.
+326|Um código...
+327|A primeira pista parecia ser a expressão [mão sinistra].
+328|《A [mão sinistra] é...》
+329|A mão direita
+330|A mão direita... Não, não é.
+331|Direita é "destra". Na heráldica, "⑳f1.sinistra⑳f0." é o lado contrário de um brasão...
+332|Ou seja, o lado esquerdo de quem carrega o escudo. Então é... a [mão esquerda].
+333|A mão esquerda
+334|Na heráldica, "⑳f1.sinistra⑳f0." é o lado esquerdo de quem carrega o escudo. Ou seja, a [mão esquerda].
+335|Mão esquerda... Mão esquerda... O que é que tem na mão esquerda...?
+336|Junpei levantou o braço esquerdo. ⑳N
+337|A pulseira estava presa no seu pulso.
+338|Será que a "⑳f1.escuridão da mão sinistra⑳f0." tem alguma coisa a ver com esta pulseira...?
+339|Examinando a pulseira de perto, ele reparou em duas saliências.
+340|Parecem coroas de relógio, dos lados ⑳f1.esquerdo e direito⑳f0. do mostrador.
+341|Esquerda e direita...
+342|Esquerda e direita...
+343|Direita e esquerda...
+344|A verdade se foi...
+345|Verdade... Se foi...
+346|Hm...?
+347|《"⑳f1.Verdade⑳f0."... ^"⑳f1.Se foi⑳f0."... ^Será que essas duas expressões...》
+348|...devem ser lidas em voz alta?
+349|Será que é pra ler em voz alta?
+350|"Verdade"... "se foi"...
+351|...
+352|Hmm, não dá...
+353|Mesmo em voz alta, não parece significar nada.
+354|《Então...》
+355|E se eu trocar a ordem da frase?
+356|E se eu trocar a ordem da frase?
+357|"Se foi a verdade"...
+358|...
+359|Hmm, e daí...?
+360|Trocar a ordem não ajuda em nada a decifrar o código.
+361|《Nesse caso...》
+362|E se eu passar para o inglês?
+363|E se eu passar para o inglês?
+364|E se eu ler de trás para a frente?
+365|E se eu ler de trás para a frente?
+366|"⑳f1.Se foi⑳f0." e "⑳f1.verdade⑳f0."...
+367|"⑳f1.Iof es⑳f0."... e "⑳f1.edadrev⑳f0."...
+368|O que é que eu estou falando...?
+369|...
+370|Isso nem são palavras. E não tem nada a ver com a escuridão da mão sinistra.
+371|Vou pensar em outro jeito de decifrar.
+372|《"⑳f1.Verdade⑳f0."... ^"⑳f1.Se foi⑳f0."... ^Essas duas expressões...》
+373|Se "⑳f1.verdade⑳f0." quer dizer aquilo que é "certo"... em inglês, seria "⑳f1.right⑳f0.".
+374|Já "⑳f1.se foi⑳f0.", numa palavra só, a primeira que vem à cabeça é "⑳f1.left⑳f0.".
+375|É o passado de "leave", "ir embora"... "⑳f1.Left⑳f0."...
+376|Só que "right" e "left" também querem dizer "direita" e "esquerda"...
+377|Então dá pra ler assim: ⑳f1.verdade = direita⑳f0. e ⑳f1.se foi = esquerda⑳f0..
+378|Junpei olhou de novo para a pulseira.
+379|A esquerda e a direita da pulseira...
+380|Seriam estas saliências?
+381|Se eu apertar isto...
+382|《Ele as apertou nesta ordem:》
+383|dir→dir→dir→esq→esq→esq
+384|direita→⑳w25.⑳N⑳n
+385|direita→⑳w27.⑳N⑳n
+386|direita→⑳w37.⑳N⑳n
+387|esquerda→⑳w25.⑳N⑳n
+388|esquerda→⑳w27.⑳N⑳n
+389|esquerda.
+390|Errado... O que é que eu estou fazendo...?
+391|[A verdade se foi, a verdade se foi, e a verdade se foi.]
+392|"⑳f1.Verdade⑳f0." deve ser "⑳f1.right⑳f0."...
+393|esq→esq→esq→dir→dir→dir
+394|esquerda→⑳w25.⑳N⑳n
+395|esquerda→⑳w27.⑳N⑳n
+396|esquerda→⑳w37.⑳N⑳n
+397|direita→⑳w25.⑳N⑳n
+398|direita→⑳w27.⑳N⑳n
+399|direita.
+400|Errado... Tem alguma coisa errada...
+401|[A verdade se foi, a verdade se foi, e a verdade se foi.]
+402|"⑳f1.Se foi⑳f0." deve ser o passado de "⑳f1.leave⑳f0."... "⑳f1.left⑳f0."...
+403|dir→esq→dir→esq→dir→esq
+404|direita→⑳w35.⑳N⑳n
+405|esquerda→⑳w27.⑳N⑳n
+406|direita→⑳w34.⑳N⑳n
+407|esquerda→⑳w28.⑳N⑳n
+408|direita→⑳w34.⑳N⑳n
+409|esquerda.
+410|E... foi logo em seguida.
+411|esq→dir→esq→dir→esq→dir
+412|esquerda→⑳w35.⑳N⑳n
+413|direita→⑳w27.⑳N⑳n
+414|esquerda→⑳w34.⑳N⑳n
+415|direita→⑳w28.⑳N⑳n
+416|esquerda→⑳w34.⑳N⑳n
+417|direita.
+418|Errado... A ordem não é essa...
+419|[A verdade se foi, a verdade se foi, e a verdade se foi.]
+420|A "⑳f1.verdade⑳f0." vem primeiro.
+421|dir→dir→esq→esq→dir→esq
+422|direita→⑳w27.⑳N⑳n
+423|direita→⑳w35.⑳N⑳n
+424|esquerda→⑳w26.⑳N⑳n
+425|esquerda→⑳w36.⑳N⑳n
+426|direita→⑳w33.⑳N⑳n
+427|esquerda.
+428|Errado... Onde é que eu estou com a cabeça...?
+429|"⑳f1.Right⑳f0." quer dizer "⑳f1.direita⑳f0."...
+430|esq→esq→dir→dir→esq→dir
+431|esquerda→⑳w27.⑳N⑳n
+432|esquerda→⑳w35.⑳N⑳n
+433|direita→⑳w26.⑳N⑳n
+434|direita→⑳w36.⑳N⑳n
+435|esquerda→⑳w33.⑳N⑳n
+436|direita.
+437|Errado... Não dá. Assim eu não decifrei nada.
+438|"⑳f1.Left⑳f0." quer dizer "⑳f1.esquerda⑳f0."...
+439|No mostrador da pulseira, oito números foram aparecendo, um após o outro.
+440|O que foi isso...?
+441|Ele tentou de novo, para ter certeza...
+442|(1)⑳n⑳N
+443|(4)⑳n⑳N
+444|(3)⑳n⑳N
+445|(8)⑳n⑳N
+446|(3)⑳n⑳N
+447|(4)⑳n⑳N
+448|(2)⑳n⑳N
+449|(1)⑳n
+450|⑳f1.14383421⑳f0....
+451|Hã...? Ei... Que números foram esses...?
+452|...
+453|Junpei não respondeu. ^Não conseguia responder.
+454|Nem ele mesmo estava entendendo nada...
+455|Além disso, se dissesse qualquer outra palavra, ia acabar esquecendo a sequência.
+456|⑳f1.14383421⑳f0....
+457|Murmurando os números, Junpei voltou ao quarto.
+458|⑳f1.14383421⑳f0....
+459|⑳f1.14383421⑳f0....
+460|⑳f1.14383421⑳f0....
+461|⑳f1.14383421⑳f0....
+462|O lugar aonde ele chegou foi a frente do cofre.
+463|Se aqueles números serviam para alguma coisa, só podia ser para o segredo do cofre.
+464|Além disso, havia sinais de que alguém já o tinha aberto...
+465|Talvez Clover tivesse vindo ao quarto justamente para isso.
+466|...
+467|Junpei começou logo a girar o disco, seguindo os números.
+468|Para a direita... 1.
+469|Para a esquerda... 4.
+470|Para a direita...
+471|...
+472|E então...
+473|...Na mosca. Era isso mesmo.
+474|Ouviu-se o pequeno estalo da tranca se abrindo.
+475|Junpei segurou a maçaneta, respirou fundo várias vezes e a puxou.
+476|Isto é... uma espécie de bilhete?
+477|Dentro dele, havia um pedaço de papel.
+478|Era mais ou menos do mesmo tamanho do que Clover segurava...
+479|Vamos ver...
+480|Ele o pegou e baixou os olhos. ^Estava escrito o seguinte:
+481|――Verdade nº 1――
+482|O Jogo Nonário já foi realizado uma vez, há 9 anos.
+483|――Verdade nº 2――
+484|O portador da pulseira número (2) também participou daquele jogo.
+485|――Verdade nº 3――
+486|Ele foi planejado pelas quatro pessoas abaixo:
+487|・　O CEO da Farmacêutica Cradle――
+488|[Hongou Gentarou]
+489|・　O seu braço direito――
+490|[Nijisaki Nagisa]
+491|・　O chefe de pesquisa e desenvolvimento――
+492|[Kubota Teruaki]
+493|・　O acionista majoritário da empresa――
+494|[Musashidou Kagechika]
+495|Eu preciso fazer cair sobre eles o castigo divino.
+496|Pelas vidas inocentes que foram sacrificadas...
+497|Este é o aviso do crime e, ao mesmo tempo, a sua confissão.
+498|Para salvar as almas puras, registro aqui a verdade. ^――Zero
+499|...
+500|...
+501|Junpei saiu do closet.
+502|...
+503|No quarto, estavam os outros cinco.
+504|Ace... ^Lotus...
+505|Santa... ^Seven...
+506|E June...
+507|Junpei olhou bem para cada um deles, enfiou as mãos nos bolsos do colete e disse:
+508|Pessoal, desculpa, mas vocês podem vir comigo um instante?
+509|Ir com você...?
+510|Eu quero que vocês vão até a enfermaria.
+511|Por quê...?
+512|Tem uma coisa que eu quero confirmar.
+513|Confirmar... o quê...?
+514|Se a pessoa que eu acho que é a culpada... é mesmo a culpada.
+515|Culpada... Você...
+516|É, isso mesmo.
+517|Acho que eu descobri.
+518|Quem matou o Snake e a Clover...
+519|Foi ele dizer isso, e a tensão tomou conta do ar.
+520|Todos ficaram como se tivessem levado um prego no meio da testa.
+521|Olhos injetados se voltaram para Junpei.
+522|Sem se deixar intimidar, ele prosseguiu, com calma.
+523|Enfim, vamos para a enfermaria.
+524|Lá eu conto tudo.
+525|E, naquele momento...
+526|...ouviram-se badaladas. ^Era o relógio da escadaria principal.
+527|Ele soou cinco vezes e se calou, como se o som tivesse sido engolido.
+528|São 5 horas...
+529|Faltava apenas uma hora para o fim do prazo.
+530|Vamos, não temos tempo.
+531|À frente dos outros cinco, Junpei foi para a enfermaria.
+532|...
+533|...

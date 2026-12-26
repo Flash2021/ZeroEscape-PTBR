@@ -1,0 +1,272 @@
+666|淳平|No, we don't have the time for that. Sorry. Let's keep going...|いや、時間がない。さくさく進めよう。
+667||He opened the second one.|続けて２枚目を広げてみる。
+668|淳平|Next is Santa. He wants door [6].|次はサンタだな。[６]の扉が希望と……。
+669|サンタ|Yeah, that's what I wrote.|ああ、書いてあるとおりだ。
+670||Junpei continued with the 3rd, 4th, and 5th pieces of paper.|さらに３枚目、４枚目、５枚目の紙切れを開いて、淳平はそれを順番に読み上げていった。
+671|淳平|Clover wants [1]... Lotus wants [2]...and Seven also wants [2].|四葉は[１]……八代は[２]……セブンも同じく[２]の扉を希望してるな。
+672|八代|Eh!? W-W-Wait a minute!|えっ！？　ちょ、ちょ、ちょ、ちょっと待ってくれる！？　
+673|八代|There's no way I'm going anywhere with the Elephant Man!|私は嫌よ！　そこの豊年祭のご神体みたいな男と同じ扉に入るなんて！　
+674|淳平|No. There'd be no point to the voting if we let people change their choices because of stuff like that.|ダメだ。そんなことをいちいち許してたら、この投票の意味がなくなっちまうだろ？　
+675|八代|But--!|でも――！　
+676|セブン|Just give it up, Lotus.|あきらめろ、八代。
+677|セブン|It's not like I wanna hang out with some exhibitionist grandma.|俺だってテメエみてえな露出狂のババアとつるみたくねえんだからよ。
+678|八代|I'm not an exhibitionist! I'm wearing clothes!|露出狂じゃないわよ！　ちゃんと服着てるじゃない！　
+679|セブン|Barely.|ほとんど裸みてえなもんじゃねえか。
+680|八代|So?! Last I checked, that's not a crime!|だったら何なのよ！　それのなにがいけないっていうの！？　
+681|セブン|Maybe, but what about common decency?|公衆道徳的にいけないに決まってんだろーが。
+682|セブン|Nobody wants to hafta look at a chick who looks like a half-naked raisin...|ババアの干し柿みてえな体なんざ、誰も見たくねえんだよ。
+683|八代|RrrrrrrrRRRRGH! I'm going to ⑳f2.kill you⑳f0.!|ムキィィィ――――ッ！！！　ゴロヂデヤルゥゥゥ――――ッ！！！　
+684||Lotus's hair flared out like the mane of an angry lion, and she roared with a voice that shook the walls. ⑳n|髪を振り乱して暴れ狂う八代……。⑳n
+685|一宮|Oh! Not good!|むっ……いかん！　
+686|八代|Let go! Let go of me! I'm killing him!|離せー！！　離しなさいよーッ！！　殺してやるからよおおおお！！！　
+687||With some difficulty, Ace managed to restrain her.|一宮がそれを組み伏せて言った。
+688|一宮|Junpei! Read the rest!|淳平くん……！　さあ、今のうちに続きを……！　
+689|淳平|U-Uh...right...|あ……ああ、わかった……。
+690||Junpei tore his eyes away and looked down at the 6th piece of paper.|淳平は気を取り直して、６枚目の紙切れに手をのばした。
+691||He opened it.|広げてみる。そこにはこうあった。
+692|淳平|June wants door [6]...|『紫――[６]の扉を希望』か……。
+693|紫|Yes. I don't really have a reason, I just felt like it.|はい。特に理由はないんですけど、なんとなく……。
+694||All of the papers, save Junpei's, had been read.|これで淳平以外の６人の希望が出そろったことになる。
+695||He did some quick calculations in his head.|淳平はそれらを素早く頭の中で整理した。
+696|淳平|So this was everyone's vote...|ということは全員の希望をまとめると……
+697|淳平|Ace and Clover requested door [1].|[１]の扉の希望者は、一宮と四葉。
+698||(This was the door on [A Deck], near the central staircase.)|（その扉は大階段エリアの[Ａデッキ]にある）
+700|淳平|Seven and Lotus requested door [2].|[２]の扉の希望者はセブンと八代。
+701||(This was the door on the [Bottom Deck] and could be reached by taking the elevator to the bottom of the ship.)|（その扉は目の前のエレベータを降りていった先の[ボトムデッキ]にある）
+703|淳平|Santa and June requested door [6].|[６]の扉の希望者はサンタと紫……
+704||(This was the door on [E Deck] and could be reached by taking the elevator near the central staircase down.)|（その扉は大階段のエレベータを降りていった先の[Ｅデッキ]にある）
+705|淳平|Then the door I should choose is...|ってことになる。なら、俺が選ぶべきはあれだろう……
+706||It took him less than a second to run the numbers. He opened the 7th piece of paper and spoke.|淳平はそれらの情報を瞬時にまとめ終えると、７枚目の紙切れを開いて言った。
+707|淳平|Okay, the last one is mine.|さてと、最後は俺だな。
+708|淳平|I want to go through...|俺の希望は……
+709|*|Door [1].|[１]の扉だ。
+710|*|Door [2].|[２]の扉だ。
+711|*|Door [6].|[６]の扉だ。
+712||The squeal of tortured metal made Junpei's teeth curl.|地の底からわきあがるように、鉄のきしむ音が聞こえてきた。
+713||It sounded like the noise a ghost would make. ^No matter how many times he heard it, he never got used to it.|亡霊のうめき声のようなその響き……。^何度耳にしても慣れない。
+714||Every time, it put him on edge.|いつまで経っても、不愉快であることに変わりはなかった。
+715||It didn't help that there was a girl nearby who looked far more like a ghost than a living human should.|そして今、同じく亡霊のようなたたずまいを見せているひとりの少女の姿があった。
+716||It was Clover.|四葉だった。
+717|四葉|...|…………。
+718||She sat on the edge of the bed, her head drooping listlessly onto her chest.|四葉はベッドのふちに腰をあずけて、深くうなだれていた。
+719||Her eyes were blank, and stared across the room at nothing. Her breathing was slow and mechanical.|どんよりと濁った虚ろな瞳はどこも見ておらず、ただ機械的な呼吸を繰り返すばかりで、あとは一切の反応を見せなかった。
+720||Aside from the rise and fall of her chest, she didn't move.|彼女は砂像のように動かなかった。
+721||Junpei felt as if even a nudge might cause her to shatter into a thousand pieces.|触れれば壊れてしまいそうなほど、その姿はあまりにももろく、はかなげに見えた。
+722|セブン|Snake was probably murdered.|おそらくニルスは殺されたんだろう。
+723|セブン|Chances are he was killed the same way the 9th Man was.|あの９番の男が死んだときと、同じような状況に追い込まれてな。
+724||Seven lowered his voice, likely in an effort to keep Clover from hearing what he had to say.|四葉のことを気づかったのか、セブンは声をひそめてそう言った。
+725||There were 4 other people in the room with Junpei and Seven.|まわりには淳平と、他の４人の姿もあった。
+726||Ace, Santa, June, and Lotus.|一宮、サンタ、紫、八代……。
+727||Seven looked at each one of them in turn, and continued.|それら全員を見わたすようにして、セブンは淡々と続けた。
+728|セブン|It's pretty straightforward. Not that hard to figure out how they did it.|殺った方法は実に単純明快だ。簡単に説明することができる。
+729|セブン|First, the killers got Snake to authenticate on the RED to open door [3].|まず犯人たちは、ニルスとともにＲＥ"で認証を行ない[３]の扉を開いた。
+730|セブン|Then they shoved him into it, alone...|で、その奥へと、ニルスだけをぶち込んだんだ。
+731|セブン|...And waited 9 seconds for the door to shut.|その９秒後……自動的に扉が閉鎖。
+732|セブン|Once that door shut, it was all over for Snake, but he didn't give up.|孤立したニルスになす術はない。それでも奴はあきらめなかった。
+733|セブン|He probably knew it wouldn't do him any good, but he probably ran into the shower room looking for the DEAD.|無駄だとは知りながらも、"ＥＡ"を求めてシャワー室へと飛び込んでいった。
+734|セブン|It was a small chance, but it wasn't like he had anything to lose.|わらにもすがる思いでな……。
+735|セブン|Unfortunately, it didn't work.|だが、つかんだわらは所詮はわらだ。
+736|セブン|The detonator is only deactivated if everybody who authenticated when they went in uses the DEAD.|"ＥＡ"で認証を行なってもバングルの起爆タイマーが停止するわけはなかった。
+737|セブン|Snake was the only one who went through the door.|止めるには、ＲＥ"で認証を受けた者、全員が"ＥＡ"に触れなければならない。
+738|セブン|And then 81 seconds after he was shoved in...|そして、ゲートをくぐってから８１秒が経過……。
+739|セブン|⑳f2.That⑳f0. happened.|その結果が……あれだ。
+740|淳平|I see... So that's what you meant by killer⑳f2.s⑳f0., huh.|なるほど……。だから犯人『たち』なんだな？　
+741|淳平|You need at least 3 people to open one of the numbered doors, including Snake.|ナンバリングドアを開くには、ニルスを含めて３人以上は必要だ。
+742|淳平|It wouldn't open for Snake and a single killer.|犯人１人とニルスだけでは、扉は絶対に開けない。だから……。
+743|セブン|Yeah.|そういうことだ。
+744|セブン|That means we're looking at multiple perps here.|要するに単独犯じゃなくて、複数犯ってことになる。
+745||Junpei crossed his arms and grunted.|淳平は腕を組んで低くうなった。
+746|淳平|Well, just in case, I wanna make sure.|念のため確認しておきたい。
+747|淳平|Let's say you're right... When do you think Snake was killed?|もしも今の推理が正しいとするなら、ニルスが殺されたのはいつだろう？　
+748|セブン|When we all split up to look for the parts for the REDs... I think.|全員で分かれて、ＲＥ"の基盤を探してたとき……だろうな。
+749|セブン|Right after that was when we noticed he was gone.|ニルスがいなくなってるのに気づいたのは、そのあとのことだ。
+750|淳平|Then that means none of us have alibis.|ってことは、全員のアリバイが、なかったことになるよな。
+751|淳平|We were all off searching the rooms we'd been assigned, looking for those parts...|みんなそれぞれ、自分の担当箇所に分かれて基盤を探してたわけで……。
+752|セブン|Yeah... ^That means anybody could be a killer.|だな……。^つまり犯人の可能性は、俺たち全員にあるってことだ。
+753|紫|W-Wait a minute! What are you talking about?!|ちょ、ちょっと待ってください！　ふたりともどうかしてますよ！　
+754||June seemed shocked.|紫があわてた様子でくちを挟む。
+755|紫|How can you say that so casually?!|なんだか当たり前みたいに平然と言ってますけど……
+756|紫|You're implying that 1 of us is a killer!|それって、私たちの中に犯人がいるってことでしょう！？　
+757|セブン|Well, not just 1 of us. If I'm right, then at least 2 of us are murderers.|ああ。しかも１人だけじゃない。２人以上は確実にいることになる。
+758|一宮|Why don't you calm down a bit, Seven...|よさないか、セブン……。
+759|一宮|What are you going to gain by being so suspicious? That's what Zero wants, you know.|こんなところで猜疑心をあおってどうする？　それこそゼロの思う壺だろう。
+760|セブン|What...Zero wants?|ゼロの……思う壺？　
+761|一宮|Exactly. This game was set up by Zero, wasn't it?|そうとも。これは奴の仕掛けてきたゲームなんだぞ？　
+762|一宮|Any game has a winner and loser.|ゲームであるからには、必ず勝者と敗者が生まれる。
+763|一宮|Whoever makes it through door [9] is a winner, and those who don't are the losers.|[９]の扉に入れた者が勝者、あぶれた者が敗者だ。
+764|一宮|Zero is trying to make us fight against one another for that victory.|奴はその勝敗を、我々に競わせようとしてるんだ。
+765|紫|Then you're saying that Zero is trying to split us up by making us fight each other?|つまり、意図的に内部分裂を起こさせようと……。
+766|一宮|Yes.|そういうことだ。
+767|一宮|That is why we can't let ourselves fall prey to suspicion.|だからこそ、我々は疑心暗鬼におちいってはならないんだ。
+768|一宮|We have to trust one another, and form a strong bond of friendship.|互いを信頼し、結束を固めなければならない。
+769|一宮|Otherwise, we'll end up ensnared by Zero's manipulations.|そうしなければ、ゼロの思惑どおりになってしまうからね。
+770|八代|Then, does that mean that...the person who killed Snake...|ってことは……ニルスを殺したのも？　
+771|一宮|Yes. Almost certainly Zero himself.|ああ、おそらくゼロだろう。
+772|一宮|If there's anyone we should doubt, it should be Zero.|というか、だな……。そもそも、まず真っ先に疑うべきなのはゼロだろう。
+773|一宮|He masterminded this game, and kidnapped all of us.|奴はこのゲームの首謀者なんだぞ？　我々を拉致してきたのもゼロだ。
+774|一宮|Doesn't it seem reasonable that he would have killed Snake as well?|そいつがニルスを殺したと考えるほうが、自然じゃないかね？　
+775|淳平|Hmm... Good question...|うーん……どうなんだろう……。
+776||Junpei hadn't really considered that.|淳平は考えた。
+777|淳平|If Zero killed Snake, then Zero is on the ship with us.|もしもニルスを殺したのがゼロだとするなら、ゼロはこの船の中にいることになるが……。
+778||Junpei...|淳平は……
+779|主観|《Was Zero still on the ship with them...?》|《ゼロが船内にいるという話を……》
+780|*|Junpei wasn't sure.|疑問に思う
+781||He wasn't sure.|疑問に思った。^たずねてみる。
+782|淳平|Something's still strange...|やっぱり、なんかおかしいよな……。
+783|一宮|Hm? What was that?|ん？　　何か言ったかい？　
+784|淳平|Well, I'm just wondering about 1 thing...|いや、ひとつだけ確認しておきたいことがあるんだが……。
+785|一宮|And what's that?|なんだね？　
+786|淳平|How can you be so sure that Zero's on this ship?|ゼロって……この船の中に……いるのか？　
+787||Ace's eyebrows shot up.|すると一宮は驚いたような顔をして……
+788|一宮|Really, Junpei? I confess, I'm a little disappointed. Usually you're rather sharp.|おいおい、淳平くんともあろう者がどうしたんだね？　
+789|一宮|Isn't it obvious?|そんなことは当然じゃないか。
+790|淳平|Wait, it is?|当然？　なんでだ？　
+791|一宮|"⑳f1.This ship⑳f0.."|[この船]――。
+792|淳平|...Huh?|……は？　
+793|一宮|Zero said "⑳f1.this ship⑳f0." several times when he addressed us.|[この船]という言葉を、ゼロは最初のアナウンスのときに三たびくちにしたんだよ。
+794|ゼロ|I am Zero... The captain of ⑳f1.this ship⑳f0..|我が名はゼロ……[この船]の船長を務めている。
+795|ゼロ|The purpose of the game is simple... Leave ⑳f1.this ship⑳f0. alive.|ゲームの目的は……[この船]から生きて脱出すること。
+796|ゼロ|As you have no doubt surmised ⑳f1.this ship⑳f0. has begun to sink.|諸君らもすでに気づいているとは思うが[この船]は今、沈みつつある。
+797|一宮|If he weren't here, he wouldn't say "⑳f1.this ship⑳f0." would he?|ゼロがここにいないのなら[この船]などという表現を使うはずはないだろう？　
+798|一宮|He'd be saying something like "⑳f1.that ship⑳f0." or "⑳f1.the ship⑳f0.".|どこか別の場所にいるんだったら[その船]と言うはずだ。
+799|淳平|Oh... Yeah, I guess that makes sense.|なるほど……。確かにそれもそうだな……。
+800||Ace's explanation made perfect sense. Junpei felt a little foolish that he hadn't seen it himself.|淳平は納得して首を垂れた。
+801||Still, he was left with a question, and it was one of no small importance.|続けてつぶやく。
+802|淳平|If Zero's on the ship...where is he?|だが、だとしたら、ゼロは一体この船の中のどこにいるんだろう？　
+803|*|Of course.|当然だと思う
+804||Of course he was. ^That was obvious.|当然だと思った。^当たり前のことだ。
+805|淳平|But I don't...|そうだよな……。
+806||Zero was somewhere on the ship, but...|ゼロはこの船の中にいる――。
+807||Junpei had no idea where.|だが、船内のどこにいるのかまではわからなかった。
+808||Junpei mumbled to himself, lost in thought.|淳平はその疑問を、何気なく口に出してつぶやいた。
+809|淳平|...Where could Zero be hiding...?|それにしてもゼロの奴……いったいどこに隠れてんのかな……？　
+810||Suddenly, everyone went very quiet.|ふと……あたりに沈黙が宿った。
+811||The silence was cold and clammy, and Junpei could feel it crawling across his back and around his throat.|静寂がひたひたと足もとを這うように忍び込んでくる。
+812||Again, he heard the ghosting moaning noise.|亡霊のうめき声がふたたび耳に届いた。
+813||And moments later, a person who looked more ghost than human appeared.|直後――同じく亡霊のように、ふいに姿を現した者があった。
+814||It was Clover.|四葉だった。
+815||She looked at the floor as she spoke, and her voice was a cold monotone.|四葉は視線をうつむけたまま、ぼそぼそと錆びた言葉を吐いた。
+816|四葉|I think...|たぶん……
+817|四葉|I think Zero is...^one of us...|たぶんゼロは……^この中に……いると思う……。
+818|主観|?!|―――！！？　
+819||Every human body in the room froze. The only sound was the muffled rustling of breath.|全員、杭で打ち付けられたようにその場に固まっていた。
+820||Eyes darted from face to face. One of those faces was the face of their jailer.|ただ瞳だけが忙しなくぎょろぎょろと動いた。^互いの心を探りあうように……。
+821||...But who?|その視線が重なるたびに、ぎくしゃくとした気まずい空気が流れた。
+822|主観|《Was he one of them?》|《何か、何か言わないと……》
+823|*|"Hmm... Well that's possible."|『確かに……そうかもしれないな』
+824|淳平|Hmm... Well, that's possible.|確かに……そうかもしれないな。
+825|紫|...Huh?|……え？　
+826|淳平|Like Clover said, Zero might be one of us.|四葉の言ったとおり、この中にゼロがいるのかも……。
+827|紫|W-What are you saying, Jumpy?!|な……なにを言ってるんですか、淳平くん！　
+828|紫|Didn't you hear what Ace said?!|さっきの一宮さんの話、聞いてなかったんですか！？　
+829|一宮|Exactly. I said we shouldn't suspect one another for no reason--|ああ、そうだ。むやみに疑いあうのはやめようと、あれほど――
+830|淳平|No reason? I've got a great reason.|むやみ？　むやみなんかじゃないさ。ちゃんと根拠はある。
+831|サンタ|And what's that?|何なんだ、その根拠ってえのは……。
+832|淳平|The bracelets.|バングルだよ。
+833||He held out his left arm.|淳平はそう言って、左腕を突き出して見せた。
+834|淳平|Why are the bombs in our bodies connected to the [bracelets]?|どうして体内にある小型爆弾は[バングル]と連動してるんだ？　
+835|淳平|You're all thinking Zero's hiding somewhere, watching us, right?|ゼロはどこかで俺たちの行動を監視してるんじゃなかったのか？　
+836|淳平|If he's doing that, then he could just detonate the bombs by remote control if someone did something they weren't supposed to.|だったらルール違反を犯した場合は、遠隔操作か何かで爆破すればすむことだろ。
+837|淳平|It would be a lot more precise, and a lot easier. But...|そのほうが確実だし、手間もかからない。なのに――
+838|淳平|If that's the case, then why is the bomb set off by the detonator in the bracelet?|なんでバングルの送信機を介して、爆発するような仕組みになってるんだよ？　
+839|サンタ|Huh... You got a point.|確かに……それもそうだな……。
+840|淳平|I'm not done. Try applying the same ideas to the Nonary Game.|それだけじゃないぜ？　これはノナリーゲームのすべてについて言えることだ。
+841|淳平|All of the puzzles here run all by themselves.|船内にある数々の仕掛けは、全部自動的に機能するようになってる。
+842|淳平|In other words...|つまりゼロの手を一切介することなく、
+843|淳平|...Zero doesn't have to be controlling them for the game to move forward.|なにもかもが勝手に進行するようになってるってことだ。
+844|淳平|Why's that? Why would Zero bother to do something like that?|なぜだ？　どうしてゼロは、そんなめんどくさい仕掛けを施したんだ？　
+845||Junpei let the question hang in the air, and looked at the others.|一同を見まわすようにして、淳平はたずねた。
+846||It was Santa who answered.|答えたのはサンタだった。
+847|サンタ|So let's say you and Clover are right. Zero's one of us.|ゼロは俺たちの中に紛れ込んでいる……。
+848|サンタ|If that's the case, then it'd be really hard for him to keep track of all of us, or control anything remotely.|だとすると、逐一行動を監視したり、遠隔操作で何かを動かしたりするのは難しい。
+849|サンタ|That's why all the puzzles run by themselves.|だから船内の仕掛けは、全て自動的に動くようにしておかなければならなかった。
+850|サンタ|...That's what you're getting at, right?|……そういう、ことだな？　
+851|淳平|Yeah.|そうだ。
+852||Junpei nodded.|淳平はうなずいて、さらに続けた。
+853|淳平|Seven, when we were talking earlier...|セブン、確かおまえはさっき……
+854|淳平|You said any one of us could be Snake's killer, right?|『ニルス殺しの犯人は俺たちの中にいる』みたいなことを言ってたよな？　
+855|セブン|Yeah, something like that.|ああ、言ったな。
+856|淳平|All right then, I've got a question for you, Ace.|次は一宮、あんたに聞きたい。
+857|淳平|You said something like "Zero must be the one who killed Snake" right?|あんたは確か『ゼロこそがニルス殺しの犯人だ』って、そう思ってるんだったよな？　
+858|一宮|Yes, something like that. I can't think of any other explanation.|ああ、そのとおり……。それしか考えられないだろう。
+859|淳平|So what do we get if we combine those?|じゃあ、この２つの主張を合わせてみると、どうなる？　
+860|淳平|They fit together pretty well, I think. Something like this...|連立方程式みたいなもんだ。解くとこうなるだろ？　
+861|淳平|(Whoever killed Snake) = (Zero), hence (Zero) = (one of us)|（ニルス殺しの犯人）＝（ゼロ）＝（俺たちの中にいる）
+862|淳平|Seven and Ace's theories aren't mutually exclusive. They actually complement each other pretty well.|要するに、セブンと一宮の言ってることは、矛盾せずに共存できるってことだ。
+863|淳平|At least they do if Zero is one of us.|ゼロがこの中に……いるとするならな。
+864||No one spoke.|反論は返ってこなかった。
+865||Their faces were grim, but Junpei wasn't sure if they believed him or not.|納得したのかどうかはわからないが、全員、険しい表情を浮かべてじっと押し黙っていた。
+866||Finally, Lotus spoke up.|ただひとつだけ質問が出た。^それは八代からのこんな質問だった。
+867|八代|What were his motives?|で、動機は何なのよ……？　
+868|淳平|His motives?|動機……？　
+869|八代|Yes. Isn't that pretty important?|そう。大事なことでしょう？　
+870|八代|Why would Zero want to hide as one of us?|どうしてゼロは、私たちの中に紛れ込む必要があったのか……。
+871|淳平|Oh... Well, that's because...um...|それは……えーと……その……。
+872||Junpei choked.|淳平は言いよどんだ。
+873||He hadn't thought of that, and he had to be honest with himself... He had no idea.|答えを求めて頭の中を引っ掻きまわした。
+875|淳平|I...don't know...|わからない……。
+876||Lotus sighed.|淳平がぽつりとひと言だけこぼすと、八代は深くため息をついた。
+877|八代|Well, so much for making a persuasive argument, Junpei.|はぁ……。説得力が大幅にダウンね……。
+878|一宮|In other words, you only had circumstantial evidence.|つまり、状況証拠だけってことか……。
+879|セブン|I don't really think that's enough to go on, you know...?|それだけじゃあ、なんともなぁ……。
+880|淳平|Guh...|うっ……。
+881||Junpei was painfully aware of their eyes on him, and their disapproval.|全員の視線が痛かった。
+882||He tried to find something else--anything else--to look at.|淳平は逃れるように目をそらした。
+883||Then, in that horrible silence--|と――そのときだった。
+884|*|"That's crazy!"|『そんなバカな！　^ありえない！』
+885|淳平|That's crazy!|そんなバカな！　ありえない！　
+886|淳平|Isn't this ship going to sink in a few hours?|だってそうだろう！？　あと数時間でこの船は沈むんだぞ！？　
+887|淳平|If Zero was here with us, he'd be putting himself in danger!|俺たちと一緒に行動をともにしてたら、自分の身が危うくなるじゃないか！　
+888|淳平|Why the hell would he do something like that?!|そんな危険をおかしてまで、俺たちの中に紛れ込んでる理由はなんだ！？　
+889|淳平|There's no motive!|動機がないだろう、動機が……！　
+890||Clover looked up at Junpei, and her face fell.|たたみかけるようにそう告げると、四葉は切なそうな表情を見せて言った。
+891|四葉|You...don't believe me...|信じて……くれないんだね？　
+892|淳平|...|……………………。
+893|四葉|...|……………………。
+894|淳平|Guh...|うう……。
+895||Her eyes were so pitiful...|彼女のなげくような瞳……。
+896||The moment Junpei's met them, he felt his heart tighten.|それを見た瞬間、淳平はたちまち強い罪悪感にとらわれた。
+897||He didn't think what he said was wrong...|むろん言ったことが間違いだったとは思っていない。
+898||...But perhaps the way he'd said it had been. ^He'd been too insensitive.|けれど言い方はまずかった。^あまりにも無神経に過ぎた。
+899||Clover had just lost her brother.|四葉は実の兄を失っているのだ。
+900||His death would have been bad enough, but she'd also seen the blasted wreck of his body.|しかもただ失っただけではなく、爆殺されたその遺体を彼女はじかに見ているのだった。
+901||Junpei barely knew him, and the sight had been enough to make him sick. ^What Clover had felt...he couldn't begin to imagine.|その胸中たるや如何ばかりか……。^察するのもはばかられるほどだ。
+902||In the mental state she must have been in, it was understandable that she would look at those around her with suspicion.|そんな精神状態では、誰かれかまわず疑念の目を向けたとしても無理はなかろう。
+903||She felt everyone was against her. ^The least Junpei could have done was try to understand what she was feeling.|彼女にしてみれば全員が敵なのだ。^少なくともそのぐらいはわかってやるべきだった。
+904||He felt ashamed of what he'd said.|淳平は自らの軽率な発言を恥じた。
+905||Perhaps, he thought, I should apologize.|謝ろう……。^そう思った。
+906||But before that apology could begin--|だがその言葉を告げる前に……
+907|淳平|Clover, I--|四葉、そのっ……。
+908|一宮|Clover, I understand what you're feeling. You don't feel that you can trust any of us.|四葉、気持ちはわかるよ……。きみがみんなを疑いたくなる気持ちはね。
+909||Ace had beaten Junpei to the punch.|一宮に先を越されてしまった。
+910||As he spoke to Clover, his face was calm and friendly.|彼は四葉に向かって、穏やかな声色で語りかけた。
+911|一宮|But you have to understand...|だが、どうかわかってほしい……。
+912|一宮|The more we distrust one another, the further we fall into our true foe's trap.|我々が不信感を募らせれば募らせるほど、敵の術中にはまっていくことになるんだ。
+913|一宮|Zero was the one who did those horrible things to your brother.|ニルスをあんな目にあわせたのは、おそらくゼロだろう。
+914|一宮|Do you want to let yourself be manipulated by someone who would do such a horrible thing?|そいつにいいように操られて……きみは満足かね？　
+915|四葉|...|…………。
+916||Clover didn't answer. ^She didn't even look at Ace.|四葉は答えなかった。^一宮のほうに目を向けることさえなかった。
+917||The whole time, her eyes were on Junpei.|そのまなざしは、ずっと淳平のほうへと向けられたままだった。
+918||He could feel Clover's eyes boring into him.|視線が痛かった。
+919||They were the color of a deep winter lake. Junpei saw no suspicion in them...only sadness.|彼女の瞳は真冬の湖のような色をたたえて、悲しげに揺れていた。
+920||Then, in that horrible silence--|と――そのときだった。
+921||They heard a bell begin to ring. ^It was the clock at the central staircase.|鐘の音が聞こえてきた。^大階段の時計の音だ。
+922|サンタ|It's 3 in the morning...|あの時計の鐘の音だな……３時か。
+923|八代|That means we have 3 hours left...|タイムリミットまで、あと３時間ね……。
+924|一宮|Then we need to move, now.|とにかく今は動くしかあるまい。
+925|一宮|Seven, Clover, Junpei...|セブン、四葉、淳平くん……３人の言いたいことはわかったが、
+926|一宮|I know how you feel, but you do understand that, right now, it's important we trust one another, don't you?|今はそれよりも、お互いを信じることのほうがはるかに大事だ。そうだろう？　
+927|淳平|You're right, but...|それは……そうだが。
+928||Junpei couldn't bring himself to respond.|なにも言い返すことができなかった。
+929||He swallowed the words he wanted to say, and sighed.|淳平は喉元まで出かかった言葉をぐっとこらえて、熱い吐息を小さくこぼした。
+930||Seven and Clover remained similarly silent.|セブンも四葉も、あらがう気配を見せなかった。
+931||Their eyes were looking at something somewhere else, very far away.|ふたりは固く口を閉ざして、どこか遠くのほうをじっと見ていた。
+932|一宮|Then we need to move, now.|とにかく今は動くしかあるまい。
+933|一宮|Seven, Clover...|セブンや四葉の言いたいことはわかったが、
+934|一宮|I know how you feel, but you do understand that, right now, it's important we trust one another, don't you?|今はそれよりも、お互いを信じることのほうがはるかに大事だ。そうだろう？　
+935||Seven and Clover remained silent.|セブンと四葉は、あらがう気配を見せなかった。
+936||Their eyes were looking at something somewhere else, very far away.|ふたりは固く口を閉ざして、どこか遠くのほうをじっと見ていた。
+937|一宮|We must go! We have very little time left!|さあ、時間がない、行こう！　
+938||Ace's words put their feet to moving.|一宮の掛け声とともに、全員の足が動き始めた。
+939||They all knew where they were going.|目的地はすでに決まっていた。
+940|淳平|Our next destination is...[Mercury].|次に目指すべき場所は――[水星]、か。

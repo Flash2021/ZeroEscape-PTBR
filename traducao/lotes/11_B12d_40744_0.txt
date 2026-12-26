@@ -1,0 +1,28 @@
+0||Suddenly, Seven began to speak.|と、そのとき――。^ふいにセブンが言った。
+1|セブン|Ahhh, baccarat...|ここにあるのはバカラテーブルなわけだが……。
+2|セブン|You ever played, Junpei?|ところで淳平、バカラのルールって知ってるか？　
+3||Junpei shook his head. He'd barely even heard of the game.|淳平は首を振った。
+4|淳平|No, never.|いや、知らないな。
+5|セブン|All right then, how about I explain the rules to you a bit.|うし、それじゃあ説明してやろう。
+6|セブン|See, baccarat is kind of an unusual game.|バカラってやつは、ちょっと変わっててな。
+7|セブン|You've got the ⑳f1.Banker⑳f0. and the ⑳f1.Player⑳f0., and the whole point is that you guess which one's gonna win.|『バンカー』と『プレイヤー』……どっちが勝つかを当てるゲームなんだ。
+8|セブン|And whether the ⑳f1.Banker⑳f0. or the ⑳f1.Player⑳f0. wins...|じゃあその『バンカー』と『プレイヤー』の勝敗は、
+9|セブン|It all depends on their hands.|どうやって決まるのかっつーと……これはそれぞれの手札によって決まる。
+10|セブン|The way each hand works is different from other games, too.|使われるのは言うまでもなく、トランプのカードだ。
+11|セブン|See, you take the number from the ones place after you add up the value of all your cards.|その手札の合計数の下一桁――
+12|セブン|Whoever gets the number closest to (9) wins. If your number is smaller than your opponent's you lose.|一の位が（９）に近いほうが勝ち。相手よりも数が小さければ負けになる。
+13|セブン|And that's it. That's the explanation. Got it?|以上、説明終わり。
+14|セブン|Well, actually, there's a lot more to it--strategy, details, that sort of stuff...|いや、本当はもっと細かいルールがたくさんあるんだがな。
+15|セブン|But what I just told you sums up the core of the game pretty well.|簡単に概略だけをいうと、今のような感じになる。
+16|セブン|The single digit of the sum of all the cards you have--|カードの合計数の下一桁が――
+17|セブン|The strongest hand is a (9)...|（９）なら最強――
+18|セブン|...And the weakest hand is a (0).|（０）なら最弱――。
+19|セブン|You just ignore the number in the tens spot.|十の位は使わずに、切り捨てられる。
+20|セブン|Do you get it...?|わかったか……？　
+21|淳平|Y-Yeah...|お、おう……。
+22||He hadn't been asked for it, but Seven's explanation--rushed though it had been--was helpful.|誰も聞いてないのに、セブンは得意気にそう言った。
+23|淳平|Well, maybe half of it. Enough. I got a chance at winning the game if I played now.|まあ、なんだ。おかげでバカラの勝敗の決まり方についてはなんとなくわかったよ。
+24|ニルス|However...|とは言え……
+25|ニルス|We have no way of knowing if the puzzle in the baccarat table makes use of those rules, and if it does, in what manner.|このバカラテーブルに組み込まれた『仕掛け』らしきものとそのルールが関係あるかどうかはわからないけどね。
+26|淳平|Then I guess we try everything.|とりあえず、いろいろと試してみるか……。
+27||Feeling more confident, if only slightly, Junpei approached the baccarat table.|淳平は一歩、さらにバカラテーブルのそばへと近づいた。

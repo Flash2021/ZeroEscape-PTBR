@@ -1,0 +1,47 @@
+0|Sig|I'm thinking we'll go through the yellow door with Tenmyouji.|俺は天明寺と組んで【黄色の扉】に入ろうと思う。
+1|Sig|That sound good to you guys?|ファイ、天明寺、それでいいか？
+3|Ten|Fine.|かまわんよ。
+4|Qua|That means Dio and I will go with Alice.|ってことは、ぼくとディオさんのペアはアリスさんと組むってことだね。
+5|Ali|And we'll be going through the magenta door.|【紫色の扉】ね。
+6|Ali|All right then.|わかったわ。
+7|Dio|Better than getting stuck with that crusty old fart, I guess.|ま、むさい野郎と組むよりはマシだな。
+8|K|So Clover, Luna, and I will be going through the cyan door.|すると、私と四葉さんはルナさんと組んで【水色の扉】の先へと進むことになりますが……。
+9|Clo|I don't get to go with Alice...|アリスと一緒じゃないんだ……。
+10|Lun|I'm sorry...|すみません、四葉さん。
+11|Lun|I'll try and stay out of the way.|私でもいいですか？
+12|Clo|I don't really mind you...|別に、ルナはいいんだけど……。
+13|Clo|But the K guy seems really suspicious.|よりによって、こんな怪しいのと一緒に行かなきゃいけないなんて……。
+14|K|We're all meeting one another for the first time.|我々は初対面同士。
+15|K|Aren't we equally suspicious?|怪しいのはお互い様ではないですか。
+16|Clo|Hey! I'm nothing like _you_!|あなたのその怪しさと一緒にしないでくれる！？
+21|Ten|We need to go! The doors are closing!|さあ、扉が閉まるぞ！
+22|Sig|C'mon guys!|行こう！
+23|Sig|Move!|みんな！
+29|Ten|So this is the...infirmary?|ここは……【医務室】か？
+30|Phi|Looks like it.|そうみたいだな。
+31|Phi|That's what it said on the door, after all.|表のドアに【DISPENSARY】と書いてあった。
+32|Sig|What the hell?!|一体何なんだ、ここは……！
+33|Sig|Why is there an infirmary right next to a warehouse?!|どうして倉庫の先に医務室なんてもんがある！
+34|Phi|Well, it's probably here if any of the workers get sick or hurt.|作業員がケガをしたり、具合が悪くなったときに、適切な処置を施すためだろう。
+35|Sig|What workers?|作業員ってなんだよ？
+36|Ten|Did you see the size of that place?|あれだけの広さを持った倉庫だ。
+37|Ten|Little big to just be somebody's garage.|当然、個人所有のものではなかろう。
+38|Sig|Then...you're saying people _work_ here?|つまり、ここで働いてる人間がいるっていうのか……？
+39|Phi|Maybe not now, but...|『いる』……もしくは『いた』だな。
+40|Phi|Judging by the lack of dust, _someone_ was here until recently.|埃の積もり方からすると、最近まで使われていたようではあるが……。
+43|Sig|There's a door in the back.|奥にも扉があるな……。
+44|Phi|Think it'll open?|開きそうか？
+45|Ten|No way.|無駄じゃよ。
+46|Sig|How can you be so sure?|なんでわかるんだよ？
+47|Ten|Just look at it.|見ろ。
+48|Ten|You see that thing next to the door? What's it say?|扉のわきに取りつけられた装置……なんと表示されておる？
+49|Phi|"LOCK"...|【LOCK】……だな……。
+50|Sig|Guh...|チッ……。
+51|Sig|No dice.|ダメだ。
+52|Sig|It's not moving.|びくともしない。
+53|Ten|Are you blind? It says "LOCK" right there.|じゃから【LOCK】がかかっておると言っておるじゃろうが。
+54|Sig|Yeah, yeah, I just thought, you know, maybe I could force it open...|わかってるが、もしかしたら力づくでどうにかなるかもって思ったんだよ。
+55|Phi|...Right. Let's have a look around, okay?|とにかく、室内を調べてみよう。
+56|Ten|Good idea.|そうじゃな。
+57|Ten|Maybe there's one of those card keys around here somewhere.|この部屋のどこかに【ＡＢルーム】とやらの【カードキー】があるのかもしれんし……。
+58|Sig|Then let's get started!|よし、捜索開始だ！

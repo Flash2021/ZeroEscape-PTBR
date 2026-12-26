@@ -1,0 +1,315 @@
+0|A paisagem desolada que se estendia à minha frente...
+1|Ela não me espantou. Porque eu já a tinha visto, em outra história.
+3|Olhei para os outros. Os visores dos capacetes não me deixavam ver a expressão de cada um. Pelo alto-falante, junto ao meu ouvido, só chegava o som de algumas pessoas prendendo a respiração.
+6|Por um tempo, ficamos ali parados, atônitos.
+7|Não demorou para eu sentir uma leve vibração no pulso esquerdo.
+8|Pelo visto, a trava da pulseira tinha se soltado.
+9|O traje de proteção era relativamente folgado por dentro. Ergui o ombro, puxei a mão para fora da luva, e a pulseira escorregou pelo pulso e caiu na altura da manga.
+11|A pulseira...
+12|Parece que saiu, não é...?
+13|Ei, que lugar é este, afinal?!
+14|Não é... um deserto?
+15|Um deserto onde?!
+16|Isso eu não sei... mas...
+17|...acho que já dá pra ter uma ideia de quando é agora.
+19|Olha a Lua.
+20|Ela tá toda vermelha, não tá?
+21|Acho que aquilo é um eclipse lunar total.
+22|E daí...?
+23|O próximo é no dia... 31 de dezembro de 2028.
+24|Tava escrito... naquela revista de astronomia do lounge...
+25|Então...
+26|E-Espere um pouco.
+27|O que você quer dizer?
+28|Que nós ficamos dormindo por mais de uma semana, desde que fomos sequestrados?
+29|Acho que sim...
+30|No céu da noite brilhavam incontáveis estrelas.
+31|O ar era tão límpido que dava para ver com clareza até a forma das nebulosas.
+32|E, bem no meio delas, flutuava uma Lua redonda...
+33|Tingida de cobre, ela brilhava, muito maior do que a Lua que eu estava acostumado a ver. Era tão grande e tão imponente que parecia prestes a cair. E, nesse momento...
+36|...uma mancha preta surgiu na borda esquerda da Lua.
+37|O contorno era borrado e não dava para ver bem, mas ela parecia ser redonda.
+38|Devagar, bem devagar, a mancha se movia para a direita, como se atravessasse a superfície da Lua.
+39|O-O que é aquilo...?
+40|É uma sombra.
+41|A sombra da Lua.
+42|A sombra... da Lua???
+43|Eu não entendia o que ele estava dizendo.
+44|Inclinei a cabeça dentro do capacete.
+45|Até agora, o Zero tinha me proibido de falar.
+46|Que eu não contasse a verdade a ninguém, de jeito nenhum.
+47|Senão, não só eu como até o Quark perderíamos a vida... Foi o que ele me disse.
+48|Foi com essa condição que eu trouxe o Quark e participei deste jogo.
+49|Só... para encontrar aquela pessoa...
+50|Só para isso...
+52|Mas acho que agora já posso contar.
+53|O que vocês não sabem... A verdade...
+54|A minha pulseira, a pulseira do Quark... já saíram.
+55|Por isso, acho que agora já posso contar.
+56|Vou dizer mais uma vez.
+57|Aquilo é a sombra da Lua.
+58|"A sombra da Lua"... O que quer dizer isso?
+59|Quer dizer exatamente isso.
+60|Se aquilo é a sombra da Lua, em que astro vocês acham que ela está projetada?
+63|Não me diga que é... a Terra?
+64|Isso mesmo.
+65|Aquilo não é a Lua tingida de vermelho por um eclipse lunar.
+66|O eclipse não é lunar, é solar...
+67|Dentro daquela sombra preta, na Terra, está acontecendo agora mesmo um eclipse solar total.
+68|Não pode ser...
+69|Que absurdo, não pode ser!
+70|Se aquilo é a Terra, então que lugar é este onde a gente tá pisando?!
+71|É claro que é... a Lua.
+72|Aqui é a superfície da Lua...
+73|O lugar onde nós estávamos até agora há pouco era uma base construída aqui.
+74|Mentira...
+75|É mentira, né...?
+76|Não dá pra acreditar numa coisa dessas!
+77|Aqui é a Lua? Isso não...
+78|Sim, isso mesmo...
+79|Isso é ridículo demais, está longe demais da realidade.
+80|Para começar, e a gravidade?!
+81|A gravidade da Lua é mais ou menos 1/6 da gravidade da Terra...
+82|E então... como você explica isto?
+83|A Alice disse isso, apanhou uma pedra que estava aos seus pés e a deixou cair.
+84|Vocês viram, não viram?
+85|Caiu na mesma velocidade em que as coisas caem na Terra.
+86|Não, deve ter havido uma pequena diferença.
+87|Luna...
+88|Sobre a gravidade, deixem que eu explique.
+89|Eu também sou... uma das pessoas que sabiam que aqui é a Lua...
+90|Se bem que não sei se é certo dizer "pessoa"...
+91|Do que você está falando...?
+92|Enfim, ouçam, por favor.
+93|Alice-san, você foi infectada por um vírus chamado Radical-6.
+94|O Axelavir eliminou o vírus do seu corpo...
+95|...mas acredito que a sequela no cérebro ainda continue.
+96|Sequela...?
+97|Sim.
+98|O Radical-6 tem a característica de reduzir a velocidade de processamento do cérebro a 1/√6.
+99|É essa a sequela.
+102|E há mais: esse vírus infectou todos os que estão aqui.
+103|Ou seja, a velocidade do pensamento de todos vocês caiu a 1/√6.
+104|Em números decimais, 1/√6 dá mais ou menos¶0,408.
+105|Portanto, vocês estão pensando a menos da metade da velocidade normal...
+108|Bem, como a Alice-san disse há pouco, a aceleração da gravidade na Lua é mais ou menos 1/6 da que existe na Terra.
+109|E o tempo que um objeto leva para cair de certa altura até o chão é inversamente proporcional à raiz quadrada dessa aceleração.
+110|Em resumo, na Lua um objeto leva para cair mais ou menos √6 vezes o tempo que levaria na Terra.
+111|...Só com palavras não dá para entender bem, não é?
+112|Vou explicar com um exemplo concreto.
+113|Digamos que, na Terra, uma maçã caia de uma altura de 4,9 metros.
+114|Ela levaria cerca de 1 segundo para chegar ao chão.
+115|Na Lua, pelas contas, isso daria √6 vezes 1 segundo...¶cerca de 2,45 segundos.
+116|Para facilitar, eu disse 4,9 metros...
+117|...mas, seja qual for esse valor, o tempo de queda na Lua continua sendo √6 vezes maior.
+118|Com 10 centímetros ou com 10 metros, é a mesma coisa.
+119|Vou repetir.
+120|O tempo de queda na Lua é √6 vezes o da Terra...
+121|Então, se nessa hora a velocidade do pensamento de quem observa tivesse caído a 1/√6, o que aconteceria?
+122|Para essa pessoa, 2,45 segundos pareceriam 1 segundo, 4,9 segundos pareceriam 2, e 7,35 segundos pareceriam 3.
+125|É isto... que está acontecendo dentro do cérebro de vocês.
+126|Como foram infectados pelo Radical-6, vocês percebem o tempo real como se ele fosse 1/√6 do que é.
+127|Não acredito...
+128|Quer dizer que é por isso que a gente não notou que a gravidade tava mais fraca?!
+129|Não notaram... mesmo?
+130|É verdade?
+131|...Hã?
+132|Mas, no lounge, você, o Sigma-san e a Phi-san não disseram?
+133|Que estavam sentindo uma coisa esquisita no corpo...
+134|Como se o meu corpo não fosse meu...
+136|Eu não tinha como não aceitar aquilo...
+137|Porque assim também se explicava a capacidade sobre-humana da Phi de saltar. Ali era a superfície da Lua... A gravidade era só 1/6 da gravidade da Terra. Por isso a Phi conseguia voar tão alto...
+143|Ei, esperem.
+144|Isto continua estranho.
+145|Não consigo acreditar que aquele astro seja a Terra.
+146|A Terra que nós conhecemos é muito mais azul, ela brilha, cheia de frescor!
+147|E então... por que está vermelha daquele jeito?!
+148|Hum...
+149|Antes de falar disso, acho melhor contar a vocês em que época estamos.
+150|Hoje não é o último dia de 2028.
+151|É 27 de janeiro.
+152|De 2029...?
+153|Não.
+154|Não me diga que é... de 2030?
+155|Também não.
+156|Então é 27 de janeiro de que ano, afinal?!
+159|De 20... 74.
+160|É impossível...
+161|Que absurdo...
+162|Tá dizendo que já se passaram 45 anos e 1 mês desde que sequestraram a gente?!
+163|Bem, é natural que vocês não acreditem.
+164|Mas é a mais pura verdade.
+165|Como você sabe...?
+166|Não há "como".
+167|Eu e o Quark partimos da Terra no dia 23 de janeiro de 2074.
+168|E este eclipse solar...
+169|Já se sabia que ele aconteceria no dia 27 de janeiro.
+170|É a lei que rege o movimento dos astros.
+171|Ninguém pode mudá-la.
+172|Mas o que isso tem a ver com a Terra ficar vermelha?
+173|Foi há uns 45 anos...
+174|No dia 13 de abril de 2029, uma quantidade assustadora de energia foi liberada em vários pontos da Terra.
+175|Os 18 reatores de antimatéria que existiam na época, espalhados pelo mundo, explodiram todos ao mesmo tempo.
+176|A potência foi umas 180 mil vezes maior que a da bomba atômica de Hiroshima...
+177|C... Como é que isso foi acontecer...?
+178|A história começa alguns meses antes.
+179|31 de dezembro de 2028... O último dia do ano.
+180|Naquele dia houve um acidente num centro construído no deserto de Nevada, que simulava a exploração de Marte.
+181|Ou talvez eu deva dizer que foi um crime.
+182|Desse centro vazou o Radical-6.
+183|A partir daí, num piscar de olhos, o vírus se espalhou pelo mundo inteiro.
+184|Como a Luna disse, o Radical-6 reduz a velocidade do pensamento de quem se infecta.
+185|Mas, ao mesmo tempo, ele também desperta no hospedeiro o impulso de se matar.
+186|Logo o mundo ficou coberto por uma quantidade imensa de cadáveres.
+187|Havia quem se jogasse do alto dos prédios, quem desse um tiro na cabeça...
+188|Veneno, fogo, gás de carvão, forca...
+189|Não parava de aparecer gente que se atirava na frente dos trens...
+190|...e até pilotos de avião apontavam o manche para baixo, com a cabine cheia de passageiros.
+191|Por isso, todos os transportes pararam...
+192|A comida não chegava às cidades, e em pouco tempo até quem não tinha o vírus começou a morrer de fome.
+193|Era o próprio retrato do inferno, só gritos e desespero.
+194|Nas cidades só ficaram os corvos e os ratos amontoados sobre os cadáveres, e um sem-número de moscas.
+197|Algum tempo depois, as pessoas que tinham escapado da infecção começaram a se reunir em vários pontos do mundo.
+198|Pelo rádio, davam instruções de onde se encontrar, por exemplo.
+199|E os que se juntaram assim pensaram:
+200|"O que podemos fazer para eliminar o vírus que se espalhou pelo mundo?"...
+201|A conclusão a que chegaram foi... a purificação.
+202|Decidiram queimar o mundo inteiro com um calor intenso.
+203|E foi assim que... no dia 13 de abril de 2029, puseram o plano em prática.
+204|Entraram em contato com os companheiros do mundo todo e explodiram ao mesmo tempo os 18 reatores de antimatéria.
+205|Mas isso não passa de um boato que corre entre os sobreviventes.
+206|Eu acho que a verdade foi outra.
+207|Acho que, na realidade, os que fizeram a explosão também estavam todos infectados pelo Radical-6...
+208|Foi, por assim dizer, um suicídio que arrastou junto bilhões de pessoas...
+209|"Se eu morrer, morre todo mundo", sabe?
+210|Se não fosse isso, não teriam feito uma estupidez dessas.
+211|Com certeza, eles tinham perdido a razão.
+212|Por causa do Radical-6.
+215|De todo modo, seja como for, aquilo aconteceu.
+216|A poeira que as explosões levantaram chegou à estratosfera e cobriu a Terra com uma fumaça preta.
+217|Depois disso, por 7 anos, o mundo ficou mergulhado na escuridão.
+218|As plantas secaram, quase todos os animais morreram...
+219|...e os poucos que conseguiram sobreviver foram levando a vida como podiam, dividindo o pouco de comida em conserva que restava...
+220|...ou brigando por ela.
+221|Mas o pó e a poeira não iam flutuar no ar para sempre.
+222|Pouco a pouco, eles foram descendo ao chão, e o céu começou a clarear de novo.
+223|Das plantas brotou um verde novo, e o número de animais também foi aumentando, ainda que devagar.
+224|Mesmo assim...
+225|Hoje, 45 anos depois, ainda há uma grande quantidade de pó e poeira flutuando na estratosfera.
+226|E o resultado é... aquilo.
+227|O princípio é o mesmo do pôr do sol.
+228|As luzes azul e verde, de onda curta, batem nas partículas da atmosfera, refletem para todo lado e se espalham.
+229|Mas a luz vermelha, de onda longa, passa por entre elas e consegue chegar longe.
+230|É por isso que a Terra parece vermelha...
+231|Só a luz vermelha chega aos nossos olhos, então a vemos daquele jeito.
+234|Nada...
+235|Eu não conseguia dizer nada.
+236|Era impossível achar que a história do Tenmyouji fosse inventada. Eu não tinha como não acreditar.
+238|Aquilo era... a Terra...
+239|E ali era...
+240|...a Lua...
+241|A superfície da Lua... em 2074...
+242|Mas... por quê...?
+243|Por que nós estávamos num lugar daqueles...?
+246|Foi nesse momento. De repente, a Phi falou comigo.
+248|Escute, Sigma...
+249|Descobri uma coisa.
+250|Na borda da janela que tinha surgido diante dos meus olhos aparecia "WHISPER".
+251|Pelo visto, a Phi estava usando um canal que só eu podia ouvir.
+252|O que é?
+253|O que foi que você descobriu...?
+254|O motivo de haver um "E" a mais.
+255|Um "E"... a mais?
+256|Por acaso é...
+257|Sim, na pichação que havia no armazém do andar B.
+258|Acho que, assim como a do andar A, ela devia ser interpretada como um anagrama.
+259|Ana Grama? Quem é essa?
+260|Anagrama!
+261|De novo com essa?!
+264|"MEMENTO MORI, IF THE NINETH LION ATE THE SUN."
+265|Se trocarmos a ordem dessas letras...
+266|"THE MAN ON THE MOON RULES THE INFINITE TIME."
+267|Dá para formar esta frase.
+268|Se a frase original não tivesse seis letras "E", essa troca não daria certo.
+269|Foi por isso que puseram de propósito um "E" a mais em "NINTH".
+270|"THE MAN ON THE MOON RULES THE INFINITE TIME."
+271|"O homem na Lua (ou o ser humano) reina sobre o tempo infinito"...
+272|Acho que isso é uma mensagem do Chefe Zero e da Akane para nós.
+273|A Akane não disse?
+276|E... no fim, o que é que você quer dizer?
+277|Mas como você é lento!
+278|Não entende?
+279|O Chefe Zero e a Akane estão dizendo que nós "reinamos sobre o tempo infinito".
+280|"O tempo infinito"...
+281|Ou seja, o intervalo de tempo que eles tinham em mente não era de umas míseras horas.
+282|Eles queriam lançar a nossa consciência a um passado muito, muito mais distante...
+283|E-Espera aí.
+284|Esse "muito mais distante", por acaso, é... ^o passado de 45 anos atrás?
+286|Sim, provavelmente...
+287|Resumindo, o objetivo final do Projeto AB era fazer a nossa consciência¶voltar 45 anos...
+288|Acho que sim.
+291|Só que ainda tem uma coisa que não me convence...
+292|A gente já tava lá, no passado de 45 anos atrás...
+293|Então... por quê...?
+296|Enfim, quem sabe toda a verdade é a Akane.
+297|Vamos falar com ela.
+298|Você sabe onde ela tá?
+299|Tenho... uma ideia.
+301|Lembre-se.
+302|Das palavras que a Akane disse quando entregou a chave a você...
+303|"Tu fui, ego eris."
+304|O túmulo!
+305|O túmulo que tem no biotopo! Lá também tava escrita a mesma frase em latim...!
+307|Vamos, Sigma!
+308|Vamos voltar lá para dentro!
+309|Quando entramos correndo na câmara de descompressão, os outros vieram atrás e entraram aos tropeços.
+310|Puf, puf, puf...
+311|O que... pretendem fazer...?
+312|Por que voltaram assim, de repente...?
+313|A gente vai... acertar as contas.
+314|Com quem...?
+315|Não é óbvio?
+316|Com quem planejou tudo isto.
+317|Por acaso seria a Akane-san?
+318|...Hã?
+319|Pelo visto, acertei.
+320|Então deixem que eu também vá com vocês.
+321|Espere.
+322|Por que você conhece a Akane?
+323|Os detalhes eu conto depois que entrarmos.
+324|Portanto...
+325|Se é assim, eu também vou junto.
+326|Ouvi o nome da Akane, não posso ficar de braços cruzados.
+327|Então eu também vou!
+328|Deixem que eu vá também.
+329|Escuta, por acaso... essa Akane é...
+330|Sim, isso mesmo.
+331|É a Akane que você conhece muito bem.
+332|Hã?
+333|Hã?
+334|Hã?
+335|O que é isso?!
+336|O que tá acontecendo, afinal?!
+337|Aaaaah, mas que saco!
+338|Então vem todo mundo junto!
+339|É só apertar a Akane que tudo vai ficar claro!
+340|E foi assim que voltamos todos para dentro.
+343|Depois de três pressurizações...
+344|...tiramos os trajes de proteção, ou melhor, os trajes espaciais... e subimos na plataforma elevatória.
+346|Entendi, foi uma boa ideia.
+347|A porta de número 9 do andar A, quando o jogo termina, nunca mais se abre.
+348|Foi o que o Coelho Zero disse.
+349|Mas, com esta porta do andar B...
+350|Sim, achei que ela talvez abrisse pelo lado da plataforma, e foi o que aconteceu.
+351|E então, vocês têm ideia de onde a Akane está?
+352|No túmulo.
+353|Acho que ela tá no túmulo.
+354|S-Será o túmulo do biotopo?
+355|É.
+356|Mas pode ficar tranquilo.
+357|Não é que ela tenha morrido e sido enterrada.
+358|Com certeza, ela... tá viva.
+359|Dentro do túmulo...
+362|Bom, de qualquer jeito, vamos lá!
+363|Pro biotopo!
+274|O Projeto AB é...

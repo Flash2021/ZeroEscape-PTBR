@@ -1,0 +1,58 @@
+0|Zero|Okay then.|さてと。
+1|Zero|I think that about does it for the basic rules.|以上で基本的なルール説明は終了なんだウサ。
+2|Zero|Well, actually there's a little bit more, but...|本当はもうちょっとだけ言わなきゃいけないことがあったんだけど……。
+3|Zero|That'll just have to wait, I guess.|まあ、仕方ないよね。
+4|Zero|After all, it's almost time!|そろそろ時間だし。
+6|Sig|Wait!|待てよ、ゼロ！
+7|Zero|No.|待たない。
+8|Zero|I won't wait and I can't wait.|待たないし待てない。
+9|Zero|Didn't you hear me? It is time.|時間だって言ったでしょ？
+10|Ann|One minute remains until Ambidex Game polling closes.|投票ノ…締メ切リマデ…残リ…１分…デス。
+11|Zero|You see? It's time for me to be hopping on out of here.|というわけだから、そろそろぼくは失礼するよ。
+12|Zero|See you later!|ほいじゃあまた後で。
+13|Zero|Have a nice trouble!|Have a nice trouble～！
+16|Phi|We don't have time to talk about this.|シグマ、時間がない。
+17|Phi|Choose "betray."|【裏切り】を選べ。
+18|Sig|What?!|はあ～！？
+19|Sig|Y-You're kidding!|なんでだよ！
+20|Sig|You really want me to betray Luna?!|ルナを裏切るっていうのか！？
+21|Phi|We don't know if she'll ally or not.|奴が【協力】を選ぶとは限らん。
+22|Phi|If we choose "ally," and she chooses "betray," we're screwed.|もしも我々の選択が【協力】で、向こうが【裏切り】だったとしたら、
+23|Phi|That's a loss of 2 points.|我々のＢＰからは【２点】が引かれることになる。
+24|Phi|You tell me, Sigma: What's three minus two?|（３－２）はいくつだ、シグマ。
+25|Sig|What kind of idiot do you think I am?|バカにしてんのか？
+26|Sig|It's one, obviously.|（１）だよ。
+28|Phi|If our BP gets down to 1, it's over.|ＢＰが【１】になったらもう後がない。
+29|Phi|So—|だから―――
+30|Sig|Wait.|待てよ。
+31|Sig|What do you mean by "it's over"?|『後がない』って……どういう意味だ？
+32|Ann|Thirty seconds remain until Ambidex Game polling closes.|投票ノ…締メ切リマデ…残リ…30秒…デス。
+33|Phi|Just press the damn button!|いいから早くしろ！
+34|Sig|You're hiding something.|おまえ、やっぱりなにか隠してるんだな？
+35|Sig|Yeah...you've been suspicious from the get-go.|思えば最初からおまえの言動はおかしかった。
+36|Sig|I mean, how'd you know my name?|そもそも俺の名前を知ってたのはなぜなんだ？
+37|Sig|Or how about when we found that old lady's body?|この部屋で老婆の死体を発見したときもそうだ。
+38|Sig|You didn't even blink.|あのときおまえは動じる素振りさえ見せなかった。
+39|Sig|Almost like you knew she would be here...|まるで初めから、ここにそれがあることを知っていたかのように……。
+40|Sig|Look, I don't want to believe it, but did you... Are you...?|まさかとは思うが、おまえ……。
+43|Phi|Fine.|わかった。
+44|Phi|If you won't do it, then I—|おまえがやらないなら私が―――
+45|Sig|Don't think so!|そうはさせるか！
+46|Sig|I'm not gonna move until you give me some answers!|おまえが答えるまで、俺はこの装置の前を一歩も動かないからな！
+47|Sig|If I don't do anything, it'll just vote "ally" for us anyway.|どっちにしろ、投票しなければ自動的に【協力】が選ばれるんだ。
+50|Sig|So let's hear it!|さあ、答えろ、ファイ！
+51|Sig|What're you hiding?!|おまえはなにを知ってる！
+52|Sig|What's "it's over" supposed to mean?!|『後がない』ってどういう意味なんだ！
+53|Ann|Ten seconds remain until Ambidex Game polling closes.|投票ノ…締メ切リマデ…残リ…10秒…デス。
+58|Ann|Six...|６……。
+59|Ann|Five...|５……。
+60|Ann|Four...|４……。
+62|Ann|Three...|――３――
+63|Ann|Two...|――２――
+64|Phi|When your BP hits 0, you die.|ＢＰが【０以下】になれば死ぬ。
+65|Phi|_That's_ what I meant.|そういう……意味だ。
+66|Ann|One.|――１――
+67|Ann|Round one of the Ambidex Game has been completed.|アンビデックスゲーム…第１ラウンド…終了。
+68|Ann|Results will be displayed in the warehouse.|結果ハ…倉庫内ノ…ディスプレイニ…表示サレマス。
+69|Ann|Thank you for your participation.|オツカレサマデシタ。
+70|Ann|Ambidex Gates now opening.|アンビデックスゲートヲ…開放シマス。

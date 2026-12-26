@@ -1,0 +1,45 @@
+0|nov|The moment I entered the crew hallway, I made straight for the door to the number 2 room.|キャビン区画の通路――。
+2|Sig|Alice should be in here...|確か……アリスはここに……。
+3|nov|I swallowed and threw open the door.|息を整えているひまなどなかった。
+5|Sig|Alice...|アリス……。
+6|Sig|So you were here.|やっぱりここに……。
+7|nov|As I spoke, her eyes turned toward mine, but I didn't get the feeling that they were looking at me.|アリスは片手にメスを握りしめて茫然とたたずんでいた。
+8|nov|Her skin was pale and sickly, and one of her hands held the scalpel like I'd caught her in the middle of something.|虚ろな瞳は相変わらずどんよりと濁ったまま……。
+10|Ali|What are you doing here?|なにしに来たの……？
+11|Sig|It's okay...|なにしにって、それは……。
+12|Sig|I'm just here to help you.|おまえを……助けに来たんだよ……。
+13|Ali|Help me...?|助けに……？
+14|Ali|What do you mean?|どういうこと……？
+15|Sig|Just let go of that scalpel.|いいから、そのメスを渡してくれ。
+16|Ali|No...|いやよ……。
+17|Ali|I need it to get this bracelet off.|このメスがなかったら、バングルをはずせなくなっちゃうじゃない。
+19|Ali|Remember what Zero Jr. told us...?|ゼロ兎はこう言ってたわ……。
+20|Ali|The bracelet comes off when your heart stops...|『心臓が止まれば、バングルははずれる』って……。
+21|Ali|So I just have to—|だから……このメスで――。
+22|Sig|Stop!|やめろ！
+23|nov|Before I even finished the word I was running.|ひと声放つと同時にフロアを蹴った。
+26|nov|I grabbed both her arms and wrenched them back, pulling the blade away from her chest.|その鋭利な切っ先が肌に食い込むまぎわ、俺は彼女の手首をつかんで、強引にそれをひねりあげた。
+27|Ali|Nooo!|やめて！
+28|Ali|Let me go!|放して！
+29|Ali|I have to do this!|放してよ！
+30|Ali|I can't take it anymore!|もう嫌なの！
+31|Ali|This whole thing is like a nightmare I can't wake up from!|こんなところにいるのは、もうたくさんなのよ！
+32|Ali|The only way I'm going to get out of here is to die—!|だったらいっそ、死んでしまったほうが――！
+33|Sig|Knock it off!|バカなことを言うな！
+34|nov|With a grunt, I tore the scalpel from her hands.|鋭く一喝して、メスを奪い取る。
+36|Ali|*Pant* *Pant*|はぁはぁはぁ……。
+37|Sig|*Pant* *Pant*|はぁはぁはぁ……。
+38|nov|It was a second before I felt a burning pain in my left hand.|左の手の平に燃えるような痛みを覚えた。
+39|nov|I'd apparently cut myself getting the damn thing away from her.|どうやらメスを奪い取った拍子に、切りつけられてしまったらしい。
+40|nov|Very quickly it progressed from a dull throbbing to a hot line of pain across my palm.|傷口に右手を重ねて、ぐっと押さえつける。
+41|nov|I clenched my teeth and squeezed my hand tight.|奥歯をきつく噛みしめて、俺はどうにか痛みをこらえた。
+42|nov|I was so focused on my pain that I barely heard Alice collapse.|物音が耳に届いたのは、それからまもなくのことだった。
+44|nov|She didn't respond when I shook her.|あわてて駆け寄り、肩を揺さぶる。
+45|Sig|Hey, are you all right?!|おい、大丈夫か！
+46|Sig|Alice! Say something!|しっかりしろ！
+49|nov|There was a moment of terror before I realized she was still breathing.|返事はなかったが、息をしていることだけははっきりとわかった。
+50|nov|I didn't know why, but it seemed she'd only passed out.|気を失っているだけのようだ。
+51|Sig|Shit... What am I supposed to do now...|えーと……どうすりゃいいんだ……。
+52|Sig|Oh man...|とにかく……。
+53|Sig|Maybe the infirmary...? It's got all those medical things...|とにかく――医務室へ！
+54|nov|Buoyed by adrenaline, I hefted Alice's body and took off toward the infirmary.|俺はアリスの体を抱きかかえると、大急ぎで医務室へと向かった。

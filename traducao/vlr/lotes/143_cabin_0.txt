@@ -1,0 +1,320 @@
+0|Sig|Is that a huge roll of aluminum foil...?|巨大なアルミ箔の……ロールか？
+1||A stick with three rings on it. ^Am I supposed to...insert it somewhere?|３つの輪っかがついた棒だ。なにかに挿し込むのか？
+2||A metal rod with three rings on it. ^Maybe I'm supposed to combine it with something.|３つの輪っかがついた金属の棒。なにかと組み合わせて使うのかもしれない。
+3||A metal rod with three rings on it. ^I'm probably supposed to combine it with something.|３つの輪っかがついた金属の棒。なにかと【組み合わせて】使うのかもしれない。
+4|Sig|Hey... I think this stick should fit in that thing I found earlier...|そう言えば、さっき手に入れたアレ……中が筒状になってたな。
+6||A metal stick with three rings on it. ^I should be able to put it into that cylindrical thing.|３つの輪っかがついた金属の棒。アレの筒状になった部分に突き刺すことができそうだ。
+7||Time to combine!|【組み合わせて】みよう。
+8|Ali|It has some bumps on one of its sides. ^I'm sure this is a key.|片方の先端に凹凸がついてるわね。これはどこからどう見ても鍵の一部だと思うわ。
+9|Sig|It's too slippery right now, though. I don't think we can use it.|だが、このままじゃツルツルと滑って使えなさそうだ。
+10|Ali|Yeah, you're right.|そうね。
+11|Ali|Well, the inside is hollow... Maybe you can insert something into it.|中がストローみたいに筒状になってるから、もしかしたらなにかを挿し込むのかもしれないわ。
+12|Phi|There's a bump on one side. This has to be part of a key.|片方の先端に凹凸がついてるな。こいつはどこからどう見ても鍵の一部だろう。
+14|Phi|True...|確かに……。
+15|Phi|The inside's hollow, though. Maybe you can put something into it?|中がストローみたいに筒状になってるから、もしかしたらなにかを挿し込むのかもしれないな。
+16|Sig|There's a bump on the side here. ^It's gotta be part of a key.|片方の先端に凹凸がついてる。こいつはどっからどう見ても鍵の一部だろう。
+17|Sig|It's too slippery to use, though.|だが、このままじゃツルツルと滑って使えなさそうだ。
+18|Sig|Maybe I'm supposed to put something inside it...|中がストローみたいに筒状になってるから、もしかしたらなにかを挿し込むのかもしれないな。
+19||Probably party of a key. I can't use it right now, though.|おそらく鍵の一部だろう。このままでは使えそうもない。
+20||A metal thing that's part of a key. ^It's got a sort of tube inside of it.|鍵の一部と思しき金属製の物体。中が筒状になっている。
+21|Sig|Hey...remember that stick I found earlier?|そう言えば、さっき手に入れたアレ……棒みたいになってたな。
+22|Sig|I think it might be the perfect fit for this hole here...|この筒の部分にちょうど刺さりそうだが……。
+23||A metal thing that looks like part of a key. ^I think the other piece would fit right in _here_...|鍵の一部と思しき金属製の物体。アレを突き刺すことができそうだ。
+25||A small key.|小さな鍵だ。
+26||A small key. ^I bet I can unlock something with it...|小さな鍵だ。これを挿し込めそうな鍵穴は……。
+27|Ali|I think I might know what that's a key for...|これってもしかして、あそこの鍵なんじゃない？
+28|Ali|Remember room 3?|ほら、３号室の……。
+29|Phi|A small key. Nice.|小さな鍵だな。
+30|Phi|I don't think there's anything in here you can use it on, though.|だが、この部屋に鍵穴らしきものは見当たらない。
+31|Phi|Maybe somewhere else?|別の場所で使うんじゃないか？
+32|Sig|Like where?|別の場所って……？
+33|Phi|Well...like room 3, maybe.|たとえば……３号室の……。
+34||A small key. ^Where might I use a small key?|小さな鍵だ。これを挿し込めそうな鍵穴は……。
+35||A small key. ^Could I use it in room 3?|小さな鍵だ。３号室の……？
+36||A large box cutter. ^I can use it to cut the aluminum foil.|大型のカッターナイフだ。アルミ箔を切ることができる。
+37||A large box cutter. ^It's pretty heavy, actually.|大型のカッターナイフだ。ずっしりとした重量感がある。
+38||A large box cutter. ^It's sharp enough to cut a lot of things, as long as they're thin.|大型のカッターナイフ。薄手のものなら、なんでも切れそうだ。
+39|Ali|Hey! Where'd you get that thing? It looks dangerous.|ちょっと、そんな物騒なもの、どこで手に入れたのよ！
+40|Sig|Room 3...|３号室で……。
+41|Ali|Well, just be careful with it. You'll put someone's eye out.|変なことに使わないでよ？
+42|Sig|Don't worry, I'll be careful.|使わないよ。
+43|Ali|It's pretty big, though...|それにしてもそのカッター、かなり大ぶりね。
+44|Ali|Do you think maybe it's some sort of industrial box cutter? ^You could probably cut just about anything with that.|業務用のカッターかしら？それならなんでも切れちゃいそうだわ。
+45|Sig|Anything? ^What about the exit?|なんでもって……出口の扉も？
+46|Ali|What are you, a child?|あなた小学生？
+47|Phi|Hey, watch where you're swinging that thing.|おい、そんな物騒なもん、振りまわすなよ。
+48|Sig|I wasn't swinging it...|別に振りまわしてないが……。
+49|Phi|Where did you get that?|どこで手に入れたんだ……？
+50|Sig|Uh...|えーと……。
+51|Phi|You better not tell me you cut it out of a box, or something stupid like that.|カッターだけに『買ったんだ』とか言うなよな？
+52|Sig|Of course I won't! ^I found it in room 3.|言わねえよっ！３号室で見つけたんだ。
+53|Phi|Hmm... ^It sure is big.|ふむ……。それにしても大きなカッターだな。
+54|Phi|That blade looks pretty sharp. I bet you could cut a sheet of copper with that.|刃も鋭いし、薄手の銅板ぐらいならさっくりと切れてしまいそうだ。
+55|Sig|Copper?|薄手の銅板……？
+56|Phi|That's just an example.|ただのたとえだよ。
+59||There are still some patterned bits left. ^I should cut them out too.|模様の描かれた部分はまだある。もっと切ってみよう。
+60|Ali|Wh-What's that?!|な、なによ、それ……！
+61|Ali|Is it a scroll of powerful magic written by a legendary sorcerer?|魔導師が使う伝説の巻物？
+62|Sig|I wish. ^Then maybe we could just teleport out of here.|だったらいいな。今すぐここから出してもらいたいぜ。
+63|Sig|Unfortunately, there aren't any spells here.|だが残念なことに、こいつは呪文の書かれた巻物なんかじゃない。
+64|Sig|As far as I can tell, it's just an ordinary roll of aluminum foil.|たぶん……ただのアルミ箔のロールだ。
+65|Ali|It looks awfully big to be _ordinary_ aluminum foil.|ただのって言う割りには、異様に大きいけど……。
+66|Ali|It's at least twice as big as normal aluminum foil.|普通のアルミ箔の２倍以上はありそうだわ。
+67|Sig|You want to spread it out and see how much there is?|ちょっと広げてみるか。
+68|Ali|Yes. ^Try rolling it out across the floor.|ええ。床の上に転がしてみて？
+69|Sig|Here goes...|コロコロコロと……。
+70|Sig|Whoa... There's something all over it.|お、これ、表面になにかプリントされてるぞ？
+71|Ali|Some parts have shapes on them, but others look like they're just lines.|図形やシマ模様みたいなものが描いてあるわね。
+72|Ali|Maybe it _is_ some kind of spell...|やっぱりこれって呪文の……。
+73|Sig|I'm pretty sure it's not a spell. ^I think this is some kind of clue.|んなわけないだろ。こいつはおそらくなにかのヒントに違いない。
+74|Ali|Do you really want to carry this huge thing around with you?|でも、このままじゃ持ち運ぶのが不便よね？
+75|Sig|Good point.|そうだな。
+76|Sig|If only I could just cut off the parts I need...|せめて図形やシマ模様の描かれている部分だけでも、切り取ることができるといいんだが……。
+77|Phi|Oh my God, what is that?!|なんだ、その巨大な物体は……！
+78|Phi|It is an amberjack?|ブリか？
+79|Sig|How in the hell does this look like a fish?|どこをどう見たらこいつがブリに見えるんだよ！
+80|Phi|Because it's shiny...?|いや、テカテカしてるもんだから……。
+81|Sig|I'm pretty sure it's aluminum foil.|こいつはたぶんアルミ箔のロールだ。
+82|Sig|It is huge, though. ^I think it's probably some sort of commerical-grade foil.|恐ろしくデカいけどな。業務用のものなのかもしれん。
+83|Phi|That's way more that you'd ever use in the kitchen.|キッチンで使うものの２倍、いや３倍はありそうだな。
+84|Phi|Can you try rolling it out?|ちょっと広げてみてくれないか？
+85|Sig|Sure, I'll just put it on the floor.|わかった。床の上に転がしてみよう。
+87|Phi|Hmm... There's something printed on it.|お、これ、表面になにかプリントされてるぞ？
+88|Phi|Shapes and lines...|図形やシマ模様みたいなものが描いてある。
+89|Sig|You're right... ^You think maybe it's some kind of clue?|確かに……。なにかのヒントか？
+90|Phi|Could be.|かもしれん。
+91|Sig|Carrying this whole thing around is gonna be a pain, though.|だが、このままじゃ持ち運ぶのがあまりにも不便だよな。
+92|Sig|I wish I could cut off just the parts with the patterns on them...|せめて図形やシマ模様の描かれている部分だけでも、切り取ることができるといいんだが……。
+93|Sig|What's this...|なんだ、こいつは……？
+94|Sig|It's all shiny.|表面がやたらとぴかぴかしてるな……。
+95|Sig|Is this...aluminum foil?|もしかして……アルミ箔のロール？
+96|Sig|There's so _much_ of it though. Must be some kind of industrial size roll.|恐ろしくデカいが、業務用のものなのかもしれないな。
+97|Sig|This is way more than you'd use in any normal kitchen.|キッチンで使うものの２倍、いや３倍はありそうだ。
+98|Sig|I wonder how much there is? ^Maybe if I roll it out...|ちょっと広げてみるか。床の上に転がしてみよう。
+99|Sig|Here goes!|コロコロコロと……。
+100|Sig|Huh? ^There's something printed on it.|ん……？表面になにかプリントされてるな。
+101|Sig|Looks like...shapes and lines.|図形やシマ模様みたいなものが描いてあるぞ。
+102|Sig|Is this some kind of clue?|なにかのヒント、なのか……？
+103|Sig|I can't carry this around with me, though.|だが、このままじゃ持ち運ぶのがあまりにも不便だよな。
+104|Sig|Maybe I can cut out the important parts somehow...|せめて図形やシマ模様の描かれている部分だけでも、切り取ることができるといいんだが……。
+105||A roll of aluminum foil with lines and shapes on it.|図形やシマ模様の描かれたアルミ箔のロール。
+106||I don't want to carry it around. If only I could take just the important parts...|このままでは使い勝手が悪いため、せめて手がかりが記された部分だけでも切り取りたいのだが……。
+108||I don't want to carry it around. If only I could cut out the important parts...|このままでは使い勝手が悪いため、せめて手がかりが記された部分だけでも【切り取りたい】のだが……。
+109||Wait... Cut?|ん？切り取る？
+110||That's right...|もしかして、アレを使えば……。
+111||A large roll of aluminum foil.|巨大なアルミ箔のロール。
+112||Yeah, I _can_ cut out the parts I need.|アレを使えば、図形やシマ模様の描かれた部分を切り取ることができそうだ。
+113||Aluminum foil with some sort of design on it. ^If I put this in the desk drawer...|４つの不思議な図形が描かれたアルミ箔。これを机の引き出しに設置すると……。
+114||There are four strange shapes on the aluminum.|アルミ箔の表面に４つの不思議な図形が描いてある。
+115||Aluminum foil with some sort of design on it. ^It's shiny, like a mirror.|４つの不思議な図形が描かれたアルミ箔。表面は鏡のようにぴかぴかしている。
+117||Aluminum foil with some sort of design on it. ^Maybe I'll try putting it in the drawer...|４つの不思議な図形が描かれたアルミ箔。机の引き出しに置いてみるか……。
+118||Aluminum foil with stripes on it. ^If I just put this in the desk drawer...|表面にシマ模様の描かれたアルミ箔。これを机の引き出しに設置すると……。
+119||There are stripes on this piece of aluminum foil.|アルミ箔の表面に奇妙なシマ模様が描いてある。
+120||Aluminum foil with stripes on it. ^It's shiny, like a mirror.|奇妙なシマ模様の描かれたアルミ箔。表面は鏡のようにぴかぴかしている。
+122||Aluminum foil with stripes on it. ^Maybe if I put this in the drawer...|奇妙なシマ模様の描かれたアルミ箔。机の引き出しに置いてみるか……。
+123||Aluminum foil with stripes and slanted lines on it.|表面にシマ模様と斜線が描かれたアルミ箔。これを机の引き出しに設置すると……。
+124||There are stripes and slanted lines on this piece of foil.|アルミ箔の表面にシマ模様と斜線が描いてある。
+125||Aluminum foil with stripes and slanted lines on it. ^The surface is shiny, like a mirror.|シマ模様と斜線が描かれたアルミ箔。表面は鏡のようにぴかぴかしている。
+127||Aluminum foil with stripes and slanted lines on it. ^Maybe if I put this in the drawer...|シマ模様と斜線が描かれたアルミ箔。机の引き出しに置いてみるか……。
+129||There are stripes on this piece of aluminum foil.|アルミ箔の表面に謎のシマ模様が描いてある。
+130||Aluminum foil with stripes on it. ^It's shiny, like a mirror.|謎のシマ模様が描かれたアルミ箔。表面は鏡のようにぴかぴかしている。
+132||Aluminum foil with stripes on it. ^Maybe if I put this in the drawer...|謎のシマ模様が描かれたアルミ箔。机の引き出しに置いてみるか……。
+133|Sig|What are these stripes...?|なんだろう、この意味不明な模様は……。
+134|Ali|This is reflective, right?|ねえ、これって鏡みたいにぴかぴかしてるわよね？
+135|Sig|Well...yeah.|ああ。
+136|Ali|When don't you try putting it in the desk drawer?|だったら机の引き出しに置いてみたらどうかしら？
+137|Sig|...Why?|机の……引き出しに？
+139|Phi|This stuff is pretty shiny, right?|なあ、これって鏡みたいにぴかぴかしてるよな？
+140|Sig|Yeah...|ああ。
+141|Phi|Why don't you try putting it in the desk drawer?|だったら机の引き出しに置いてみてはどうだろう？
+142|Sig|Okay...|机の……引き出しに？
+143||A small cassette tape.|小さなカセットテープだ。
+144||A small cassette tape. ^I wonder if there's anything recorded on it...|小さなカセットテープだ……。なにか録音されているのだろうか？
+145|Ali|That looks like a cassette tape. Do you think there's anything recorded on it?|小さなカセットテープね。なにか録音されてるのかしら？
+146|Sig|If there is, I'd sure like to know what.|だとしたら、当然のごとく聞きたいな。
+147|Ali|Me too. ^Maybe there's a cassette deck or something around here...|そうね……。どこかにこれを再生できる機械があるといいんだけど……。
+148|Phi|That looks like one of those...cassette tapes, right? ^Don't old people record stuff on those?|小さなカセットテープだな。なにか録音されてるんじゃないか？
+149|Sig|I'd sure like to hear what's on it.|だとしたら、当然のごとく聞きたいな。
+150|Phi|So would I. ^Maybe there's a cassette player around here somewhere...|そうだな……。どこかにこれを再生できる機械があるといいんだが……。
+152||A small cassette tape. ^How can I play it...|小さなカセットテープだ。これを再生するには……。
+153||A coin.|コインだ。
+154||A coin with a relief of a woman.|女性のレリーフが彫り込まれたコインだ。
+155|Ali|The woman on that coin is awfully beautiful.|コインね。きれいな女性のレリーフが彫られてるわ。
+156|Ali|Not as beautiful as _me_, of course...|まあ、私ほどじゃないけど……。
+158|Phi|You're right. It's a coin.|ふむ。確かにコインだな。
+159|Phi|Maybe we could use it to scratch off the silver part.|これを使えばあの銀色の部分が……。
+160|Sig|Silver part?|銀色の……部分？
+163||A metal pin.|金属製のピンだ。
+165|Sig|Hey, what do you think this is for?|なあ、これ、なにに使うものだと思う？
+166|Ali|Well, I can't be sure, but...|さあ……わからないけど……。
+167|Ali|Why don't you try inserting it into a keyhole?|鍵穴にでも挿してみたらどう？
+168|Sig|Oh...|鍵穴に……？
+170|Phi|Hmmm...|さあ……わからないが……。
+171|Phi|Maybe try inserting it into a keyhole?|鍵穴にでも挿してみてはどうだ？
+172|Sig|Hm...|鍵穴に……？
+173||A metal pin. ^I'm not sure what it's used for.|金属製のピンだ。なにに使うものなのかわからない。
+174||Phi or Alice might know...|ファイかアリスにでも聞いてみるか……。
+175||A metal pin. ^It might go in a keyhole, but...|金属製のピンだ。彼女は『鍵穴にでも挿してみてはどうか』と言っていたが……。
+176||A key I found in the safe. ^I should be able to use this to open the exit...|金庫に入っていた鍵。たぶんこれを使えば出口の扉を開くことが……。
+180|Ali|Sigma! What are you doing?!|ちょっとシグマ、なにしてるのよ！
+181|Ali|Let's get out of here!|早く出口へ向かいましょう！？
+182||I have the key. We should get going.|鍵はもう手に入れた。出口へ向かおう。
+183|Ali|We've already searched this whole room.|その部屋なら隅々まで調べ尽くしたわ。
+184|Ali|Let's just go already!|早く出口へ……！
+186|Sig|I think Alice is investigating this room...|この部屋は確かアリスが調べているはずだが……。
+187|Sig|Ah well, I don't think she'll mind if I go in.|とにかく入ってみよう。
+188|Ali|Sigma? ^What are you doing here?|あら、シグマ……。なにしに来たの？
+189|Sig|Just thought I'd come check up on you.|ちょっと様子を見に来ただけだよ。
+190|Ali|Oh. ^Well, I haven't found anything interesting...|そう。こっちは特に進展はないけど……。
+191|Phi|Is there a reason you're just standing around?|シグマ、その部屋に名残惜しいものでもあるのか？
+192|Sig|N-No...|い、いや……。
+193|Phi|Well let's get out of here, then.|そうか。だったらさっさと出口へ向かうんだ。
+195|Sig|Phi should be checking this room out.|この部屋にはファイがいるはずだ。
+196|Sig|I think I'll see how she's doing...|中をのぞいてみよう。
+197|Phi|Oh. Hello, Sigma.|ああ、シグマか。
+198|Sig|Find anything?|なにか見つかったか？
+199|Phi|Not really...|いや、特になにも……。
+200|Sig|Oh.|そうか……。
+201|Phi|Hey! What're you doing?!|おい、なにをしてるんだ、シグマ！
+202|Phi|The exit is _that_ way! Let's _go_!|出口は向こうだ！行こう！
+204|Sig|Damn... ^There are handcuffs on the door.|くそっ……。手錠がかかってる。
+205|Sig|I can't open it.|これじゃハンドルがまわせないじゃないか。
+206|Sig|Huh? ^Wait a minute...|ん？待てよ……。
+207|Sig|This key...|俺が今握りしめてるこの鍵は……。
+208|Sig|Yes! Goodbye handcuffs!|よし、手錠がはずれたぞ。
+209|Sig|Shouldn't have any more door problems now.|これでハンドルをまわすことができそうだ。
+210||There are handcuffs on the door. ^¶Maybe the key I have can help with this predicament.|扉のハンドルに手錠がかかっている。/もしかして【あの鍵】を使えば……。
+211||There are handcuffs on the door. ^Hmm... It looks like there's a keyhole on the handcuffs...|扉のハンドルに手錠がかかっている。手錠には【鍵穴】がついているが……。
+212||Oooh! Someone left a book about cats sitting meowt...|金庫の上に【猫の本】がのってるにゃ。
+213|Sig|There's a book on top of the desk.|机の上に本が置いてあるな。
+214|Sig|Lemme see here... ^It's called... ^How the hell do I pronounce that?|タイトルは……えーと……なんて読むんだ、これ？
+215|Sig|"Schrödinger's Cat"?|『スクロエディンジャーズ・キャット』？
+216|Sig|There's a kitty on the cover... Isn't that just purrrrrecious.|表紙には猫の絵が描いてあるにゃ。
+217|Sig|Whoops, there it goes...|おっと、いかんいかん。いつもの癖が……。
+218|Sig|Still can't help talking like a cat when I talk about a cat.|俺、猫に関係のある話をすると、どうしても猫語になっちまうんだよにゃー。
+219||Let's see what's in here...|その後、俺は本を手に取ってページをペラペラとめくってみた。
+220||Looks like all sorts of science-y stuff. I have no idea what any of this means.|だが中身は専門用語だらけで、なにが書いてあるのかさっぱりわからなかった。
+221||I don't think this is part of any kind of puzzle so I'm just gonna...leave it here...|特に重要な手がかりになるとも思えず……俺は本を金庫の上に置くと、室内の探索を再開した。
+222||A desk. ^The top is made of glass.|机だ。天板がガラスになっている。
+223||The aluminum acts like a mirror and reflects the images drawn on the wall.|アルミ箔がちょうど鏡のようになって、壁に描かれた図形を反射している。
+224||The image and the pattern on the aluminum are overlayed, but...|その図形と、アルミ箔自体に描かれた模様が重なって見えるが……。
+225|Sig|This doesn't make sense.|なんだかよくわからんな……。
+226||Let's give this another shot...|つぶやいて、俺はふたたび引き出しを開いた。
+227||The image on the wall and the image on the aluminum are overlayed...|壁の図形と、アルミ箔に描かれた模様が重なって見える。
+228||Still doesn't look like anything. ^Shoot.|だが、なにがなんだかよくわからない。俺はふたたび引き出しを開いた。
+229||The image on the wall is reflected on the aluminum.|壁の図形がアルミ箔に反射して見える。アルミ箔の表面が鏡のようになっているのだ。
+230||The image is on top of the image on the aluminum...|そうして映し出された図形は、アルミ箔自体に描かれた図形と重なり……。
+231|Sig|It looks like a circle, a star, a diamond, and a triangle...|【丸・星・ダイヤ・三角】に見えるな……。
+232|Sig|Huh. ^What does that mean?|ふむ……。一体どんな意味が……。
+234|Sig|Wait a minute...|ん？待てよ？
+235||Circle, star, diamond, triangle... ^I've seen these before...|【丸・星・ダイヤ・三角】――もしかして、この４つの図形って、あの部屋の……。
+237|Sig|Yes! That's it!|ああ、そうだ！間違いない！
+238|Sig|Those are the same four shapes that were hidden on the pin-up poster!|この４つの図形は、あのグラビアポスターに隠されていたものと同じなんだ！
+239|Sig|I think each shape had a number written on it...|確かそれぞれの図形には数字が書かれていて……。
+240|Sig|Hold on... ^Two of the symbols aren't facing the same way.|いや、待て。４つの図形のうち、２つは向きが違うな。
+241|Sig|The star and triangle are upside-down...|ポスターに描かれていた【星】と【三角】は、ここにあるのとは違って上下が逆転していた。
+242|Sig|I'll need to flip the numbers on the star and the triangle.|ということは、星と三角に割り振られた数字については【逆さまにする】必要がありそうだな。
+243||The poster in room 4 had the same four shapes.|４号室に貼られていたポスターには、ここにあるのと同じ４つの図形が描かれていた。
+244||Each of the four symbols had a number on it, but the star and triangle were upside-down.|それら４つの図形には数字が書かれていたが、そのうち/【星】と【三角】については向きが逆さまで……。
+245||The images on the wall are reflected on the aluminum, which is acting as a mirror.|壁の図形がアルミ箔に反射して見える。アルミ箔の表面が鏡のようになっているのだ。
+246||Both images are overlayed...|そうして映し出された図形は、アルミ箔自体に描かれた図形と重なり……。
+249||I can see four shapes through the glass. ^¶It looks like a circle, a star, a diamond, and a triangle...|天板のガラス板を透過して４つの図形が見える。/【丸・星・ダイヤ・三角】か……。
+250|Sig|Circle, star, diamond, triangle... ^Is it some kind of password?|【丸・星・ダイヤ・三角】……。もしかしてこれらは、なにかの暗証番号を示してるんじゃ……。
+251|Sig|That would mean each of these symbols should have a number associated with it...|だとしたら、これらの図形のそれぞれには、なんらかの数字が割り振られていることになりそうだが……。
+252||I have a feeling each of these symbols should have a number associated with it...|【丸・星・ダイヤ・三角】――４つの図形のそれぞれには、なんらかの数字が割り振られているような気がする。
+253||All right, the aluminum foil's in place. ^Just gotta shut this...|引き出しの上に、切り取ったアルミ箔をのせてみた。閉じてみよう。
+254||There is a drawer sticking out from the desk, but there's nothing in it.|机から平べったい引き出しが出ているが、上にはなにも置かれていない。
+255||Since the top of the desk is made of glass, I should be able to see a pattern on the aluminum.|天板がガラスになっているので、引き出しにアルミ箔を置いて閉めると、上から模様が確認できる。
+257||Since the top of the desk is made of glass, I should be able to see anything I put in the drawer.|天板がガラスになっているので、引き出しになにかを置いて閉めると、上から透過して見ることができそうだ。
+258||Maybe if I put that foil in here...|もしかして、あの【アルミ箔】をここにのせたら……。
+259|Sig|A desk, huh... ^Looks like the top's made of glass.|机か……。天板がガラスになってるな。
+260|Sig|What's the deal with this drawer, though?|あとは、平べったい引き出しがついてるが……。
+261|Ali|There's something on top of the desk.|机の上になにかあるわね。
+262|Ali|It's a...little piece of metal.|金属製の……小さな部品みたいなものが……。
+263|Ali|The pattern on the wall is being reflected in the aluminum.|壁に描かれた模様が、アルミ箔に映ってるわね。
+264|Sig|It's acting like a mirror.|アルミ箔の表面が、ちょうど鏡みたいになって壁の模様を反射してるんだな。
+265|Ali|Now we can see both images overlapping...|で、その模様と、アルミ箔自体に描かれた模様が重なって見えるけど……。
+266|Sig|Hm... ^No, I still don't get it...|うーむ……なんだかよくわからんな……。
+267||Let's try this again...|つぶやいて、俺はふたたび引き出しを開いた。
+268||The pattern on the wall is overlayed on the pattern on the aluminum.|壁の模様と、アルミ箔に描かれた模様が重なって見える。
+269||It doesn't make any sense, though. ^Let's try that again...|だが、なにがなんだかよくわからない。俺はふたたび引き出しを開いた。
+270||The pattern on the wall is being reflected in the aluminum.|壁の模様がアルミ箔に反射して見える。アルミ箔の表面が鏡のようになっているのだ。
+271||The pattern is being overlayed on the aluminum pattern...|そうして映し出された模様は、アルミ箔自体に描かれた模様と重なり……。
+272|Ali|4, 9, 8, 5...?|【４・９・８・５】……？
+273|Sig|Yeah. That's what it looks like.|確かに……そう見えるな。
+274||I can see four number though the glass... ^4, 9, 8, 5.|天板のガラス板を透過して４つの数字が見える。/【４９８５】か……。
+275|Ali|Wait a minute! What if this is a password?!|あ、ちょっと待って……！これってもしかして、暗証番号なんじゃない！？
+276|Sig|A password for what, though?|暗証番号って、なんのだよ？
+277|Ali|Oh come on! ^There's only one thing in here that needs a four-digit password!|決まってるでしょう！？この部屋に４桁の暗証番号を入れるところなんて、ひとつしかないじゃない！
+278||I can see the numbers 4, 9, 8, 5 through the glass.|天板のガラス板を透過して【４９８５】という４桁の数字が見える。
+279||Alice seems to think it might be a password...|アリスは『暗証番号ではないか』と言っていたが……。
+280||There's a drawer sticking out of the desk, but there's nothing in it.|机から平べったい引き出しが出ているが、上にはなにも置かれていない。
+282|Sig|I've never seen a drawer like this before. ^It's so...flat.|それにしても変わった引き出しだよな。真っ平らな引き出しなんて、見たことがないぞ。
+283|Ali|True, but it's probably handy for examining things.|そうね。なにかを見ながら作業するのに便利なのかもしれないけど……。
+284|Sig|How do you figure that?|なにかを見ながら？
+285|Ali|Well, look at the table. The top's made of glass, right?|ほら、天板のところ、ガラスになってるでしょう？
+286|Ali|If you put something in the drawer and closed it, you could see it through the glass.|ここになにかを置いて引き出しを閉めると、それを上から透かして見ることができるのよ。
+289|Ali|That aluminum foil you have... ^¶Doesn't it look like there's something written on it?|ところでシグマ、あなたが持ってるその【アルミ箔】……/なにか書いてあるみたいだけど……。
+290||There's a drawer sticking out of the desk... ^¶If I put the foil on it...|机から平べったい引き出しが出ている。/もしかして、ここに【アルミ箔】をのせれば……。
+291|Ali|Look at this desk... The top is made of glass.|机ね……。天板がガラスになってるわ。
+292|Sig|It's also got this flat drawer.|あとは、平べったい引き出しもついてるな。
+293|Sig|...There's something on here.|机の上になにかあるな……。
+294|Sig|A box cutter...?|カッターか……？
+295||It looks like the two patterns spell out "LOCKER" when they're put on top of each other.|壁の模様とアルミ箔に描かれた模様が重なり【LOCKER】と書いてあるように見える。
+296|Sig|Yeah... You know, there were other puzzles like this in the other rooms.|そう言えば、他の部屋にも同じような仕掛けがあったな。
+297|Sig|The stuff I found with the glass desk helped me open the locker.|天板のガラス越しに見えたものがヒントになっていて、それで俺はロッカーを開くことができたんだ。
+298|Sig|So I guess this is like...a clue for another clue.|するとこいつは、そのヒントのヒントみたいなものってことか。
+299|Sig|Maybe they're trying to say that this puzzle and the locker are related.|『この仕掛けとロッカーには関係がある』……そう伝えたかったのかもしれない。
+301||The pattern on the wall is reflecting off of the aluminum.|壁の模様がアルミ箔に反射して見える。アルミ箔の表面が鏡のようになっているのだ。
+302||The two patterns are overlayed on one another...|そうして映し出された模様は、アルミ箔自体に描かれた模様と重なり……。
+303|Sig|It looks like it says "LOCKER."|【LOCKER】――そう書いてあるように見えるな。
+304|Sig|Huh.|うーん……【ロッカー】か……。
+305||I can see the word "LOCKER" through the glass. ^Hmm.|天板のガラス板を透過して【LOCKER】という文字が見える。一体どんな意味が……？
+306|Sig|Look, there's something on top of the desk.|おい、机の上になにかあるぞ？
+307|Phi|Yeah, it's a...piece of metal.|金属製の小さな部品みたいだな。
+308|Phi|Kind of cylindrical...|筒状になっているようだが……。
+309|Phi|The aluminum is reflecting the pattern on the wall.|壁に描かれた模様が、アルミ箔に映って見えるな。
+310|Sig|Just like a makeshift mirror, huh?|アルミ箔の表面が、ちょうど鏡みたいになって壁の模様を反射してるのか。
+311|Phi|They're overlayed on top of one another, but...|で、その模様と、アルミ箔自体に描かれた模様が重なって見えるが……。
+312|Sig|Yeah... ^It just seems like nonsense.|うーむ……なんだかよくわからんな……。
+315||...It doesn't make any sense, though. ^Let's try that again.|だが、なにがなんだかよくわからない。俺はふたたび引き出しを開いた。
+318|Phi|3, 4, 7, 2...|【３・４・７・２】……？
+319|Sig|Yeah...|ふむ。確かにそう見えるな。
+320||I can see four numbers. ^¶3, 4, 7, 2.|天板のガラス板を透過して４つの数字が見える。/【３４７２】か……。
+321|Phi|Is this some kind of password?|もしかしてこれは暗証番号か……？
+322|Phi|If it is...|だとすると……。
+323||I can see the numbers 3, 4, 7, 2 through the glass.|天板のガラス板を透過して【３４７２】という４桁の数字が見える。
+324||Phi seems to think it might be a password...|ファイは『暗証番号ではないか』と言っていたが……。
+327|Phi|The top's made of glass...|それにしても、天板がガラスになっているとは、奇妙な机だな。
+328|Phi|I've seen plenty of tables like that, but why the drawer?|引き出しがついていなければまだわかる。そういうタイプのテーブルなら、よくあるからな。
+329|Phi|All you can see through the glass is what's in the drawer.|だが、これでは引き出しの上が丸見えに……。
+331|Phi|Hey, wait a minute... ^Maybe you're supposed to put something in this drawer.|ん？待てよ……。もしかして、この引き出しの上になにかをのせるのか？
+334|Phi|Hey, Sigma...|なあ、ところでシグマ……。
+335|Phi|Doesn't it kind of look like there's something written on that aluminum foil you've got?|おまえが持ってるその【アルミ箔】だが……なにか書いてないか？
+336||There's a drawer sticking out of the desk.^¶Maybe if I put the foil in there...|机から平べったい引き出しが出ている。/もしかして、ここに【アルミ箔】をのせれば……。
+337|Phi|A desk with a glass top.|机だな……。天板がガラスになった机だ。
+338|Sig|There's a drawer too.|あとは、平べったい引き出しもついてるな。
+339||There are four different patterns on the wall in front of the desk.|机の前の壁に４つの図形が描かれている。
+340|Sig|What's this? ^I don't think it's a stain...|なんだ、こりゃ？壁のシミってわけじゃないよな。
+341|Sig|A triangle, a...leaf...thing, and another triangle...|三角に、クサビみたいな形に、また三角……。
+342|Sig|What's that thing on the right? ^It looks like the silhouette of a fox...|一番右端はなんだ……？キツネのシルエットみたいな形をしてるが……。
+343|Sig|They're in this room too...|この部屋もか……。
+344|Sig|More shapes on the wall in front of the desk...|机の前の壁に変な模様が描いてあるな。
+345||There are four shapes on the wall in front of the desk. ^¶What do they mean?|机の前の壁に奇妙な形をした４つの図形が描かれている。/一体どんな意味があるのだろう？
+346||There are lines on the wall in front of the desk.|机の前の壁に破線のような模様が描かれている。
+347|Sig|What's the deal with these lines?|なんだ、このへんてこなシマ模様は……。
+348|Ali|Yes, I was curious about them too.|ああ、私も気になってたのよね。
+349|Sig|Maybe they're a barcode?|バーコードか？
+350|Ali|I don't think so.|違うと思うけど……。
+351|Sig|Then what are they?|じゃあなんだよ？
+352|Ali|Who knows. ^Don't ask me.|さあ～。私に聞かないでくれる？
+354|Sig|Hey, there're some weird shapes in this room, too.|お、この部屋にも変な模様が描いてあるな。
+355|Ali|What do you mean "too"? Did you see something like this in the other rooms?|この部屋にもって、他の部屋にもあったの？
+356|Sig|Yeah. ^Just like this. Symbols on the wall, desk, everything.|ああ。同じように、机の前の壁にな。
+357|Ali|Really... ^What could they mean?|そう。一体どんな意味があるのかしら？
+358||There are lines on the wall in front of the desk. ^Are they some kind of code?|机の前の壁に破線のような模様が描かれている。なにかの暗号だろうか？
+359||There's a pattern on the wall in front of the desk.|机の前の壁に模様が描かれている。
+360|Sig|What's this? ^I'm guessing it's not just someone screwing around with a pen.|なんだ、こりゃ？ただの落書きってわけじゃないよな。
+361|Sig|There are ten of these horizontal lines, and then something that looks like a...check mark in the middle.|横棒が10本と、真ん中付近にはチェックマークみたいなものが記されてるが……。
+362|Sig|Huh. ^Damn...I have no idea what this could be.|うーん……ダメだ、わからん。解読不能だ。
+363|Sig|Whoa...|なんだ、ここもかよ……。

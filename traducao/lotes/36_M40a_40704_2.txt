@@ -1,0 +1,330 @@
+673||right→⑳w25.⑳N⑳n|右→⑳w25.⑳N⑳n
+674||right→⑳w27.⑳N⑳n|右→⑳w27.⑳N⑳n
+675||right|右。
+676|－－－|That's wrong. You should know that already.|違う。おまえはすでに知っているはずだ。
+677|－－－|Gone" means you "leave" so it means "left"."|『去り』とは『Ｌｅａｖｅ』の過去形――『Ｌｅｆｔ』のことであると……。
+678|*|right→left→right→left→right→left|右→左→右→左→右→左
+679||right→⑳w35.⑳N⑳n|右→⑳w35.⑳N⑳n
+680||left→⑳w27.⑳N⑳n|左→⑳w27.⑳N⑳n
+681||right→⑳w34.⑳N⑳n|右→⑳w34.⑳N⑳n
+682||left→⑳w28.⑳N⑳n|左→⑳w28.⑳N⑳n
+683||right→⑳w34.⑳N⑳n|右→⑳w34.⑳N⑳n
+684||left|左。
+685||That was it.|と――その直後のことだった。
+686|*|left→right→left→right→left→right|左→右→左→右→左→右
+687||left→⑳w35.⑳N⑳n|左→⑳w35.⑳N⑳n
+688||right→⑳w27.⑳N⑳n|右→⑳w27.⑳N⑳n
+689||left→⑳w34.⑳N⑳n|左→⑳w34.⑳N⑳n
+690||right→⑳w28.⑳N⑳n|右→⑳w28.⑳N⑳n
+691||left→⑳w34.⑳N⑳n|左→⑳w34.⑳N⑳n
+692||right|右。
+693|－－－|That's wrong. You should know that already. You should know everything...|違う。おまえはすでに知っているはずだ。すべてを……。
+694|－－－|If you don't, then why did you bother to look at the bracelet?|そうでないなら、なぜバングルを見た？　
+695|－－－|You already know that the "darkness of the sinister hand" is telling you to look at the "bracelet on your left hand".|『弓手の闇』が『左手の腕輪』のことを指していると、おまえは知っていたのだ。
+696|－－－|That's why you looked at your bracelet. Right?|だからおまえはバングルを見たのだ。そうだろう？　
+697|*|right→right→left→left→right→left|右→右→左→左→右→左
+698||right→⑳w27.⑳N⑳n|右→⑳w27.⑳N⑳n
+699||right→⑳w35.⑳N⑳n|右→⑳w35.⑳N⑳n
+700||left→⑳w26.⑳N⑳n|左→⑳w26.⑳N⑳n
+701||left→⑳w36.⑳N⑳n|左→⑳w36.⑳N⑳n
+702||right→⑳w33.⑳N⑳n|右→⑳w33.⑳N⑳n
+703||left|左。
+704|－－－|That's wrong. You should know that already.|違う。おまえはすでに知っているはずだ。
+706|*|left→left→right→right→left→right|左→左→右→右→左→右
+707||left→⑳w27.⑳N⑳n|左→⑳w27.⑳N⑳n
+708||left→⑳w35.⑳N⑳n|左→⑳w35.⑳N⑳n
+709||right→⑳w26.⑳N⑳n|右→⑳w26.⑳N⑳n
+710||right→⑳w36.⑳N⑳n|右→⑳w36.⑳N⑳n
+711||left→⑳w33.⑳N⑳n|左→⑳w33.⑳N⑳n
+712||right|右。
+713|－－－|That's wrong. You should know that already.|違う。おまえはすでに知っているはずだ。
+715||8 numbers blinked on and then off on the bracelet display.|バングルの文字盤に８つの数字が次々と表示されていった。
+717||Junpei checked one last time...|もう一度、確かめてみる。
+718||(1)⑳n⑳N|（１）⑳n⑳N
+719||(4)⑳n⑳N|（４）⑳n⑳N
+720||(3)⑳n⑳N|（３）⑳n⑳N
+721||(8)⑳n⑳N|（８）⑳n⑳N
+722||(3)⑳n⑳N|（３）⑳n⑳N
+723||(4)⑳n⑳N|（４）⑳n⑳N
+724||(2)⑳n⑳N|（２）⑳n⑳N
+725||(1)⑳n⑳N|（１）⑳n⑳N
+726|淳平|⑳f1.1・4・3・8・3・4・2・1⑳f0....|『１・４・３・８・３・４・２・１』……。
+727|セブン|Huh...?|……あ？？？　
+728|四葉|Eh...?|……え？？？　
+729|セブン|Hey... What the hell were those numbers!?|おい……なんだよ、今の数字は……！　
+730|四葉|Oh my gosh... Are those--?!|もしかして……それって……！　
+731|淳平|...|…………。
+732||Junpei didn't answer. ^He simply walked straight to the coffin.|淳平は答えなかった。^なにも言わずに棺へと駆け寄る。
+733||He knelt down in front of the keypad, running over the numbers in his head so that he wouldn't forget.|入力装置の前にひざまずき、忘れないようにそらんじた。
+734|淳平|⑳f1.1・4・3・8・3・4・2・1⑳f0....|『１・４・３・８・３・４・２・１』……。
+735|淳平|⑳f1.1・4・3・8・3・4・2・1⑳f0....|『１・４・３・８・３・４・２・１』……。
+736||With trembling fingers, he punched them in.|震える指先に力を込めて、そのとおりにキーを押していく。
+737||(1)(4)(3)(8)(3)(4)(2)(1)|（１）（４）（３）（８）（３）（４）（２）（１）
+738||That was all of them.|そして……
+739||He punched the (E) button.|最後に（Ｅ）のボタンを押した。
+740||There was a moment of complete silence.|すると……
+741||Then there was the sound of the coffin lid unlatching.|重々しい音を響かせて、棺のふたが倒れた。
+742||Someone sat up out of it--|その中から姿を現したのは――――
+743|淳平|No way?!|なっ……！　
+744|セブン|Why...!|なんで……。
+745|淳平|Why are you--|どうしておまえがそんな所に――
+746|四葉|A-Aaaaaaaaaahhh!|――――お兄ちゃん！！！　
+747|ニルス|Oh... Is that you, Clover? I apologize for worrying you.|ああ、その声は四葉か。心配かけてすまなかったね。
+748|淳平|Snake!|ニルス……！！　
+749|セブン|You... Why...?|おまえ……どうして……！！　
+750|ニルス|Junpei... And Seven? Is that you? Is everyone else there as well?|淳平くんに、それからセブンもいるのか。他のみんなはどうしたんだい？　
+751||Just like Rip Van Winkle.|さながら浦島太郎といったところか。
+752||Still, it was very much like Snake to simply cut to the heart of the matter and ask.|なにも知らないニルスはあっさりとたずねてきた。
+753|淳平|Ha, haha...|は、はは……。
+754|セブン|Geez...|ったく……。
+755||Junpei and Seven shared a wry smile.|淳平とセブンは視線を重ねて、苦笑いを浮かべた。
+756||Clover's eyes were filled with tears.|そんな中、ただひとり四葉だけは目にいっぱいの涙を浮かべて……
+757|四葉|Y-You're back!|お兄ちゃん！！！　
+758||With a cry of joy, she leapt into Snake's arms.|ひと声放ったかと思うと、いきなりニルスの胸に向かって飛び込んでいった。
+759|ニルス|Gently now!|おいおい、そんなに強く抱きしめないでくれよ。
+760|ニルス|My body's still a little weak...|まだ体があまり言うことを聞いてくれないんだから。
+761|四葉|Ohhh... You're back...|お兄ちゃん……！　お兄ちゃん……！　
+762||Clover looked like nothing so much as a lost child who had finally found her home.|まるで迷子になった幼い子どもが、ようやく家にたどりついたときのように……。
+763||She cried and cried and cried.|四葉ははばかることなくわんわんとわんわんと声をあげて泣きじゃくった。
+764||Her eyes were red, and her nose was running. She hiccuped and gasped, as if she were about to begin hyperventilating.|顔をくしゃくしゃにして、鼻水をたらたらと垂らして、呼吸困難におちいるのではないかと不安になるぐらいの嗚咽をひっくひっくと忙しなく奏でながら……。
+765|四葉|You're back... You're really here...|お兄ちゃん……！　お兄ちゃん……！　
+766||Her voice was happy, but almost desperate--as if she feared he would disappear again if she stopped talking to him.|何度も何度も彼女はその名を呼んだ。^兄の存在を確かめるように……。
+767||Tear after tremendous tear rolled its way down her face.|その瞳からは大粒の涙……。^ぽろぽろとぽろぽろとこぼれ落ちていく。
+768||Her small arms strained as she clutched Snake's body as tightly as she could.|そのままぐずぐずに溶けて、ニルスの体の中に呑み込まれてしまいそうだった。
+769||Perhaps she had to convince herself he was real.|いや、あるいはそれこそが四葉の望みだったのかもしれない。
+770||Perhaps she was worried he would be gone the moment she let go.|彼女はむさぼるように匂いを嗅いでいた。
+771||Perhaps she simply didn't know what else to do.|その瞳に恍惚の色が浮かぶ。^兄の匂いに溺れ、酔い痴れているのだとわかった。
+772|四葉|Ohhh... You're back...|お兄ちゃん……！　お兄ちゃん……！　
+773|ニルス|Come now, what's gotten into you?|やれやれ、まいったな……。一体どうしたっていうんだい……？　
+774|ニルス|You're acting as though I've returned from the grave.|まるでぼくが死んでしまったみたいな泣き方じゃないか。
+775|四葉|Not as "though"! You did! I really thought you were dead!|まるでじゃないよ！　ほんとに死んじゃったって思ったんだから！　
+776|ニルス|Huh...?|……え？　
+777|四葉|You jerk! Idiot, idiot, ⑳f2.idiot⑳f0.!|バカ！　バカバカバカ！　お兄ちゃんのバカ！　
+778|ニルス|...|…………。
+779||Clover broke into sobs so great, she could no longer talk.|その後しばらくのあいだ、四葉は泣き続けた。
+780||It was a touching reunion between brother and sister.|感動の兄妹の再会――。
+781||Even though Junpei knew they had little time, and every minute they waited was a minute they wasted, it felt cruel to pull them apart.|タイムリミットは迫っていたが、無理やり引き剥がすわけにもいかず……。
+782||Junpei and Seven sat down on one of the pews, waiting for Clover to calm down before explaining to Snake what had transpired.|淳平とセブンは長椅子に腰を下ろして、ただひたすら四葉が落ち着きを取り戻すのを待ち続けたのだった。
+783||...|……………………。
+784||...|…………。
+785|ニルス２|I see. I believe I understand things rather well now, thank you.|なるほどね。話はわかったよ。
+786|ニルス２|In the shower room there is a dead body wearing my clothes.|シャワー室にぼくの服を着た死体が転がっていた。
+787|ニルス２|Because of that, you thought that I was dead. Correct?|だからきみたちは、ぼくが死んだものと勘違いしてしまった。そういうことだね？　
+788||He had quickly and neatly summarized the events of several hours.|淳平からの報告を聞き終えて、ニルスはそう言った。
+789|淳平|Yeah.|ああ。
+790||Junpei nodded.|淳平は深くうなずいて見せた。
+791|ニルス２|You also discovered a corpse in the captain's quarters, and Santa turned on you here, in this room.|そのあとのこともおおむね了解だ。
+792|ニルス２|Do I have it straight?|船長室の死体のこと……。サンタがこの部屋で暴走したこと……。
+793|セブン|Well, the dead body in the captain's quarters is a surprise.|船長室の死体に関しちゃ、俺の方が驚かされたがな。
+794|淳平|...Sorry. There wasn't a good time to tell you.|……悪いな。話すタイミングがなかなか見つからなくて。
+795|セブン|Don't worry about it.|まあ、いいけどよ。
+796|ニルス２|Well then...|とはいえ……
+798|ニルス２|I've got a pretty decent idea of what happened while I was indisposed, but...|ぼくが意識を失っている間に何が起こったのかについては、大体わかったけれど、
+799|ニルス２|It's still something of a mystery who did all this, and why.|誰が、なぜ、それを行なったのかについては、依然として謎だらけだね。
+800|ニルス２|The corpse in the shower room that looked like me... ^And the corpse in the captain's quarters...|ぼくに見せかけたシャワー室の死体……。^船長室の死体……。
+801|ニルス２|Why were they killed in the way they were?|一体誰が、何のために、そんな殺し方をしたのだろう？　
+802|セブン|You don't know?|心当たりはねえのか……？　
+803|ニルス２|No. Why would I?|ないよ。どうしてぼくに聞くんだい？　
+804|セブン|The guy in the shower room... We don't know who he is, so let's just call 'im [Mr. X].|シャワー室の男――面倒だから['男]とでも呼ぶことにしようか。
+805|セブン|Anyway, this Mr. X is wearin' Snake's clothes.|その'男はニルスの服を着てたんだ。
+806|セブン|But you're wearin' some kinda weird robes...|一方、おまえは今、怪しげな儀式服のようなものを身にまとってる。
+807|セブン|That means someone took your clothes and put 'em on Mr. X.|誰かがニルスの服を脱がして、'男に着せたことは間違いないだろう。
+808|セブン|We need to figure out who that was...|だから、そいつの正体さえわかれば……。
+809|ニルス２|I apologize, but I have no idea who might have done this to me.|いや、悪いけどぼくはなにも知らないよ。
+810|ニルス２|I only just now woke up.|なにしろ目覚めたのはついさっきのことなんだからね。
+811|ニルス２|I was unconscious during all the events you just described to me.|それまでぼくは、ずっと意識を失ってたんだ。
+812|ニルス２|They must have undressed me and changed my clothes during that time.|たぶんそのあいだに服を着せ替えられたんだと思う。
+813|四葉|When were you knocked out?|意識を失ったのはいつ？　
+814|ニルス２|When we split up to look for the RED.|みんなで手分けをして、ＲＥ"の基盤を探してたときだよ。
+815|淳平|Where did they get you? Do you remember?|場所は？　
+816|ニルス２|It was a small room in one of the hallways on C Deck.|Ｃデッキの通路に並んだ個室の中だ。
+817|セブン|What happened?|どうして意識をなくしたんだ？　
+818|ニルス２|The same thing that happened to every one of us when we were abducted.|この船に拉致されてきたときと同じだよ。
+819|ニルス２|A cannister releasing some sort of gas was thrown into the room.|突然、部屋の中に、気体の噴出する缶のようなものが投げ込まれたんだ。
+820|ニルス２|I believe the gas is some sort of incapacitating agent.|例の麻酔ガスの缶だと思う。
+821|四葉|Then, that means it was...|ってことは……犯人は……。
+822|淳平|...Zero.|ゼロか……。
+823|セブン|Looks that way, huh.|みてえだな。
+824|ニルス２|There's nothing else I have to tell you.|あとは……ぼくから話せることはなにもないよ。
+825|ニルス２|When I woke up, I was in this coffin.|気がついたら、そこにある棺おけの中だった、というわけさ。
+826|淳平|...Hmm.|……ううむ。
+827||Junpei crossed his arms and thought.|淳平は腕を組んで考えた。
+828|淳平|Why...?|なぜだ……？　
+829|淳平|Why did Zero make Mr. X wear Snake's clothes...?|ゼロはどうして、'男にニルスの服を着せたりしたんだ……？　
+830|淳平|How would that benefit Zero?|'男をニルスに偽装することによって、一体ゼロにどんなメリットがあったっていうんだ……？　
+831|淳平|I don't get it... What the hell does any of it mean?|わからない……。わからない……。わからない……。
+832|淳平|And I have no idea how I got the passcode for the coffin either...|わからないと言えば、俺があの棺の暗証番号を当てることができた理由も……まったくわけがわからない。
+833|淳平|"Truth had gone, truth had gone, and truth had gone"...|『真実は去り、真実は去り、真実は去った』――
+834|淳平|Where did those words come from?|あの謎の言葉は一体なんだったんだ？　
+835|淳平|Why did I feel compelled to push the buttons on the bracelet after hearing them?|どうして俺は、あの言葉を聞いたあと、バングルの突起を押したんだ？　
+836||Seven had asked him about it while they waited for Clover to finish crying.|そのことについては、四葉が泣きやむのを待っているあいだに、セブンからも突っ込みを受けていた。
+837||He'd had no answer for him then, and he still didn't.|けれど、どうにも答えようがなかった。
+838|淳平|All I know is my fingers moved on their own. It was like...I did it subconsciously...|『無意識のうちに……。指が勝手に動いて……』そうとしか言いようがなかった。
+839|淳平|I don't get it... What the hell does any of it mean?|わからない……。わからない……。わからない……。
+840||His mind was a maelstrom of mysteries, clues, theories, and more mysteries. He could barely think.|とにかくわからないことだらけで、頭の中に嵐が吹き荒れていた。
+841|淳平|...|…………。
+842|淳平|And also, Snake and Clover had been subjects in a similar experiment 9 years ago...|そういえば、ニルスと四葉が被験者となった９年前の実験のことも……。
+843|四葉|The ability to access a morphogenetic field is affected by a couple of things...|形態形成場にアクセスする能力は、ふたつの要素によって増強されるの……。
+844|四葉|The first is "epiphany"... And the other is "danger"...|ひとつは『ひらめき』……。もうひとつは『危機』……。
+845|四葉|And... And...|それで……。それで……。
+846|四葉|Someone did...actually die... ^A girl...|実際に……ひとり亡くなっちゃったの……。^女の子が……。
+847|四葉|Her name was... ^Um...|その子の名前は……。^名前は……確か………………。
+848|淳平|There had been another experiment conducted on this same ship, 9 years ago. ^And a girl had died during it...|この船で行なわれたっていう９年前の実験……。^その実験の犠牲となったひとりの少女……。
+849|淳平|Morphogenetic field theory...|形態形成場仮説……。
+850|淳平|The 2 murders...|２つの殺人事件……。
+851|淳平|Switching clothes...|すり替えトリック……。
+852|淳平|The Nonary Game...|ノナリーゲーム……。
+853||And whatever strange thing was happening to Junpei himself...|そして我が身をもって体験した奇妙奇天烈な現象……。
+854||The maelstrom in his head spat out words and ideas that disappeared back into it almost as soon as he grasped them.|嵐渦巻く頭の中、キーワードのカケラが脈略なく通り過ぎては消え去っていった。
+855|淳平|...|………………。
+856||But as he struggled through them, Junpei began to realize something...|だが……淳平はおぼろげながら気づき始めていた。
+857||There was something that tied all of them together...|それらのキーワードが、やがて１本のラインで結ばれていくであろうことに……。
+858||And the point connecting the dots...|その接点にいるのはもちろん――
+859|淳平|...⑳f1.Zero⑳f0..|――[ゼロ]。
+860|淳平|He's the ringleader, the person who trapped 9 of us on this sinking ship...|このゲームを画策した首謀者。俺たち９人を閉じ込めた張本人……。
+861|淳平|Zero should know everything.|ゼロは、すべてを知っているはずだ。
+862|淳平|If we can uncover Zero's identity, all of our questions will be answered...|ゼロの正体を暴けば、すべての謎は明らかになる……。
+863|淳平|...|…………。
+864|淳平|...|………………。
+865||Who was Zero...|ゼロとは果たして何者なのか……？　
+866||Junpei had the beginnings of a theory.|実は淳平には、あるひとつの考えがあった。
+867||If he could only test it... ^Or...perhaps...|それを確かめることができれば、あるいは…………。
+868|ニルス２|At any rate, we'll have plenty of time to decipher the details later. For now, it is of utmost importance that we escape.|とにかく考えるのは後まわしだ。それよりも早くここから出よう。
+869|ニルス２|Junpei, it was 4:30 the last time you checked the clock, yes?|淳平くんが最後に時計を見たときには『４時半』だったんだろう？　
+870|ニルス２|That means we have less than an hour.|だとすると、タイムリミットまでもう１時間を切ってるかもしれない。
+871|ニルス２|We must hurry!|だからさあ、早く！　
+872|セブン|H-Hey... Uh, how are we gonna get out of here?|ちょ、ちょっと待ってくれ。ここから出るって……どうやって？　
+873|ニルス２|Isn't that obvious? Through the other number [9] door.|決まってるだろう？　もう一枚の[９]の扉を開いて、だよ。
+874||5 + 4 + 7 + 2 = 18　→　1 + 8 = 9|５＋４＋７＋２＝１８　→　１＋８＝９
+875|セブン|Oh! Oh yeah! Yeah, you're right!|あ、ああ、そうか！　そうだよな！　
+876|セブン|With Snake, we can open the door!|ニルスがいりゃあ[９]の扉を開けるんじゃねえか！　
+877|四葉|Don't tell me you hadn't figured that out...?|もしかして……気づいてなかったの？　
+878||As they sniped back and forth, Junpei glanced at Snake's left hand.|３人がそんなやり取りを交わしているあいだに、淳平はニルスの左手首をのぞき込んでみた。
+879||He was wearing a bracelet with a (2) on it.|そこには確かに（２）と表示されたバングルが嵌められていた。
+880|セブン|C'mon, you gotta tell me these things!|そういう大事なことはもっと早く言えよな！　
+881|ニルス２|I, ah, assumed you'd figured it out...|いや、当然気づいてるものだとばかり思ってたから……。
+882|セブン|Gah! Forget it! Let's just get goin'!|ああ、もういい！　とにかく行くぞ！　
+883||Seven stomped off toward the smaller number [9] door.|セブンが小さいほうの[９]の扉へと向かう。
+884||Clover, Snake, and Junpei followed.|続けて、四葉、ニルス、淳平の３人が彼のあとを追った。
+885||Seven quickly laid his hand on the RED. An asterisk appeared on the screen.|そこに着くなり、セブンは素早くＲＥ"への認証をすませた。
+886||Junpei and the others followed suit, and laid their hands on the scanner panel.|次に淳平たち３人がスキャナーパネルをたたいていく。
+887||Soon, there were 4 asterisks on the screen.|表示板には４つのアスタリスクが……。
+888||Seven glanced at them, then laid his hand on the lever of the RED.|それを確かめてから、セブンはＲＥ"のレバーに手をかけて言った。
+889|セブン|All right! You guys ready to go?!|うし、それじゃあ行こう！　準備はいいか！？　
+890|ニルス２|Yes!|ああ！　
+891|四葉|Yup!|うん！　
+892|淳平|...|……。
+893||Junpei paused for a moment.⑳w30.⑳n|淳平は少し間をあけてから答えた。
+895|淳平|Not yet.|まだだ。
+896|セブン|Huh...?|……え？　
+897|淳平|Before we go in, I'd like to check something.|ここをくぐり抜ける前に、どうしてもひとつ確かめておきたいことがあるんだよ。
+898|ニルス２|You want to...check something?|確かめて……おきたいこと？　
+899|淳平|Yeah, but before I do... Seven, could you pull the lever?|そうだ。だがその前にセブン、レバーを引いてくれないか。
+900|淳平|I want to make sure we can verify with just the 4 of us.|この４人の認証で、ちゃんと扉が開くかどうかを確認しておきたい。
+901|セブン|Wadda you mean? We don't need--|んなもん、確認するまでもなく――
+902|淳平|Just do it, all right?|いいから頼むよ。
+903|淳平|But if the door opens, don't go in yet, okay?|ただし扉が開いても、絶対に先には進まないこと。いいな？　
+904|セブン|...|…………。
+905|淳平|Please. This is really important.|頼むよ。とても重要なことなんだ。
+906|淳平|I really need to check this, okay? Work with me here.|どうしても調べなければならないことがあるんだよ。協力してくれ。
+907||Junpei looked directly into Seven's eyes.|淳平は真剣なまなざしで切々と訴えた。
+908||The older man looked back for a moment, then nodded.|その想いが通じたのか、セブンはしぶしぶうなずいて見せた。
+909|セブン|Fine.|わかったよ。
+910||Seven pulled down on the lever and door [9] creaked open.|セブンがレバーを下げると[９]の扉は音を立てて開いた。
+911||Then they waited.|そして……。
+912||6...^7...^8...|６……。^７……。^８……。
+913||After 9 seconds, the door closed.|９秒後――扉は自動的に閉まった。
+914|淳平|...|…………。
+915|淳平|All right, that means the 4 of us can go into door [9].|さて、これで俺たち４人で[９]の扉を開けることがわかった。
+916|セブン|So? We knew that already. It's obvious.|だからなんだっていうんだよ。そんなの当然だろ？　
+917|淳平|Obvious... Yeah, you're right. It is.|当然……。ああ、確かに当然だ。
+918|淳平|Now, what happens if we add Zero's bracelet?|じゃあ、この４人にゼロのバングルを加えたら、どうなるだろう？　
+919|セブン|....What?|……は？　
+920|ニルス２|Zero's...bracelet?|ゼロの……バングル？　
+921|淳平|Why don't you take it out, Clover?|四葉、出してくれ。
+922||For a moment, Clover looked surprised, but she recovered quickly, and stuck her tongue out at Junpei.|淳平がそう告げると、四葉はチロリと舌をのぞかせて言った。
+923|四葉|Hehe. So you ⑳f2.did⑳f0. know I had it...|あはっ、やっぱりバレてたんだ……。
+924|四葉|I picked it up 'cause I thought it might be useful sometime.|なにかの役に立つんじゃないかと思って、持ってきておいたんだけど……。
+925||She reached into one of the pockets of her voluminous jacket and produced a bracelet.|四葉がポケットからバングルを取り出す。
+926||Junpei took it from her and turned to Seven.|淳平はそれを受け取り、セブンのほうに文字盤を向けて言った。
+927|淳平|This was on the left hand of the corpse in the captain's quarters.|こいつは、船長室にあった死体の左手首に嵌められていたものだ。
+928|淳平|If you look at it, you can see it's got a (0) on the face.|ご覧のとおり、文字盤には（０）と表示されている。
+929|淳平|Just to make this a little easier to talk about, I'm gonna call the guy we found dead in the captain's quarters "Cap".|以降は便宜的に、船長室で殺されていたあの男のことを――[船長]と、そう呼ぶことにしよう。
+930|淳平|Then I should be able to open door [9] with just me, Clover, and his bracelet.|さて、もしも本当に船長が[ゼロ]なら、俺と四葉にこのバングルを加えて認証しても[９]の扉は開くはずだ。
+931||5 + 4 + 0 = 9|５＋４＋０＝９
+932|淳平|Though the big question is: If Cap is the mastermind of this game, would he really put one of these bracelets on?|もっとも、船長がこのゲームの首謀者なら、わざわざ自分の手首にバングルなんて嵌めるはずがないんだが……。
+933|淳平|Anyway, let's just give it a shot. Clover, give me your hand.|まあ、とにかく試してみよう。四葉、手を貸してくれ。
+934|四葉|O-Okay...|う、うん……わかった。
+935|淳平|Now the captain's bracelet...|あとはこの船長のバングルを押し当てて……
+936|淳平|And pull the lever...|……レバーを下げる。
+937||However...|しかし……。
+938||The door didn't open.|扉は開かなかった。
+939||The RED's display read "ERROR".|ＲＥ"の表示板には『ＥＲＲＯＲ』の文字が浮かんでいる。
+940|淳平|I knew it.|やっぱりな。
+941|淳平|Now... What does this tell us?|さて……このことからなにがわかるだろう？　
+942|セブン|Maybe the bracelet has to be on your wrist in order for it to work...?|バングルは、手首に嵌めてねえと認証されねえんじゃねえのか？　
+943|淳平|No, that's impossible.|いや、それはありえない。
+944|淳平|Did you see how the panel showed a 3rd asterisk when I scanned Cap's bracelet?|船長のバングルをパネルにのせたとき、３つめのアスタリスクが灯っただろ？　
+945|淳平|Whether or not it's on your wrist doesn't matter.|手首に嵌めているかどうかは関係ないんだ。
+946|淳平|All you have to do is put the bracelet near the panel for it to register.|バングルがパネルに接近すれば、割り振られた数字が入力される。
+947|セブン|Hm...|む……。
+948||Seven waved his bracelet in front of the scanner panel.|セブンはスキャナーパネルには触れずに、手首に嵌められたバングルだけを装置の前にかざした。
+949||Sure enough a single asterisk appeared on the RED.|すると小さな電子音を奏でて、ＲＥ"の表示板にアスタリスクがひとつ灯った。
+950|セブン|Huh... Looks like you're right.|なるほど。確かに……そうみてえだな……。
+951|淳平|See? So, what does that mean? ^There's only one possibility.|だろ？　ということは、どういうことか？　^可能性はひとつしかない。
+952|ニルス２|That bracelet isn't the number (0).|そのバングルに割り振られている数字は（０）じゃない。
+953|ニルス２|Is that what you're saying?|そういう……ことだね？　
+954|淳平|That's right.|そうだ。
+955|四葉|Then...what number is it...?|じゃあ、一体何番なのかな……？　
+956|淳平|Let's find out.|確かめてみよう。
+957||Junpei...|淳平はまず……
+958|主観|《Scanned the bracelets with this combination...》|《次の組み合わせで認証を行なってみることにした》
+959|*|Snake + Junpei + Cap|ニルス＋淳平＋船長
+960|淳平|Let's try Snake, me, and Cap.|ニルス＋俺＋船長の組み合わせでやってみよう。
+961||Snake + Junpei = 2 + 5 = 7|ニルス＋淳平＝２＋５＝７
+962|淳平|If this combination opens the door, then Cap's bracelet is number (2).|この組み合わせで[９]の扉が開いたら、船長のバングルには（２）が割り振られていることになるわけだ。
+963||However...|しかし……。
+964|セブン|...It didn't open.|……開かないな。
+965|ニルス２|Cap's number must not be (2).|つまり、船長は（２）番ではないということになるね。
+966|淳平|Then...|……ってことは。
+967||Junpei proceeded to...|淳平はさらに……
+968|主観|《Scanned the bracelet with this combination...》|《次の組み合わせで認証を行なってみることにした》
+969|*|Snake + Clover + Cap|ニルス＋四葉＋船長
+970|淳平|Let's try Snake, Clover, and Cap.|ニルス＋四葉＋船長の組み合わせでやってみよう。
+971||Snake + Clover = 2 + 4 = 6|ニルス＋四葉＝２＋４＝６
+972|淳平|If this combination opens the door, then Cap's bracelet is number (3).|この組み合わせで[９]の扉が開いたら、船長のバングルには（３）が割り振られていることになるな。
+973||However...|しかし……。
+974|四葉|Nope, It didn't open.|……開かないね。
+975|ニルス２|Then the number isn't (3)...|つまり、船長は（３）番ではない、と……。
+976|淳平|Then...|……ってことは。
+977||Junpei proceeded to...|淳平はさらに……
+978|主観|《Scanned the bracelet with this combination...》|《次の組み合わせで認証を行なってみることにした》
+979|*|Snake + Junpei + Seven + Cap|ニルス＋淳平＋セブン＋船長
+980|淳平|Let's try Snake, me, Clover, and Cap.|ニルス＋俺＋セブン＋船長の組み合わせでやってみよう。
+981||Snake + Junpei + Seven = 2 + 5 + 7 = 14　→　1 + 4 = 5|ニルス＋淳平＋セブン＝２＋５＋７＝１４　→　１＋４＝５
+982|淳平|If this combination opens the door, then Cap's bracelet is number (4).|この組み合わせで[９]の扉が開いたら、船長のバングルには（４）が割り振られていることになるわけだが……。
+983||However...|しかし……。
+984||The door didn't open.|扉は開かなかった。
+985|ニルス２|...It didn't open.|……開かないね。
+986|セブン|So Cap's number isn't (4).|つまり、船長は（４）番じゃないってことだな。
+987|淳平|How about...|……ということは。
+988||Junpei proceeded to...|淳平はさらに……
+989|主観|《Scanned the bracelet with this combination...》|《次の組み合わせで認証を行なってみることにした》
+990|*|Snake + Clover + Seven + Cap|ニルス＋四葉＋セブン＋船長
+991|淳平|Let's try Snake, Clover, Seven, and Cap.|ニルス＋四葉＋セブン＋船長の組み合わせでやってみよう。
+992||Snake + Clover + Seven = 2 + 4 + 7 = 13　→　1 + 3 = 4|ニルス＋四葉＋セブン＝２＋４＋７＝１３　→　１＋３＝４
+993|淳平|If this combination opens the door, then Cap's bracelet is number (5).|この組み合わせで[９]の扉が開いたら、船長のバングルには（５）が割り振られていることになるわけだ。
+994||However...|しかし……。
+995||The door didn't open.|扉は開かなかった。
+996|セブン|...It didn't open.|……開かないな。
+997|四葉|So it's not (5).|船長は（５）番じゃなかったってことだね。
+998|淳平|Then...|……ということは。
+999||Junpei proceeded to...|淳平はさらに……
+1000|主観|《Scanned the bracelet with this combination...》|《次の組み合わせで認証を行なってみることにした》
+1001|*|Seven + Junpei + Cap|セブン＋淳平＋船長
+1002|淳平|Let's try Seven, me, and Cap.|セブン＋俺＋船長の組み合わせでやってみよう。
+1003||Seven + Junpei = 7 + 5 = 12 →　1 + 2 = 3|セブン＋淳平＝７＋５＝１２　１＋２＝３
+1004|淳平|If this combination opens the door, then Cap's bracelet is number (6).|この組み合わせで[９]の扉が開いたら、船長のバングルには（６）が割り振られていることになるわけだが……。
+1006|*|Seven + Clover + Cap|セブン＋四葉＋船長
+1007|淳平|Let's try Seven, Clover, and Cap.|セブン＋四葉＋船長の組み合わせでやってみよう。
+1008||Seven + Clover = 7 + 4 = 11　→　1 + 1 = 2|セブン＋四葉＝７＋４＝１１　→　１＋１＝２

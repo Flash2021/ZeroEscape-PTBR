@@ -1,0 +1,224 @@
+0|⑳C5│Did you try going in [3] once?⑳C0
+1|⑳C5│If you directly chose[7]⑳C0
+2|⑳C5│Go with the flow⑳C0
+3|Tá bom... Não tem jeito...
+4|Então eu escolho a porta [7].
+5|Certo... a [7].
+6|É.
+7|Aí, por eliminação, a June tem que ir pra [8]...
+8|...Hã? ...Por quê?
+9|Perguntou June, sem entender.
+10|Com cara de preguiça, Santa olhou para Junpei.
+11|Junpei, você já sacou, né? Explica pra ela.
+12|June, escuta. Pra nós 6 seguirmos em frente...
+13|Escolhendo bem as palavras, Junpei contou a June o que tinha acabado de perceber.
+14|...
+15|Quando ele terminou, June o olhou como se fosse chorar a qualquer momento...
+16|Não...
+17|Então eu vou ficar longe de você, Junpei-kun, daqui pra frente...
+18|Eu...
+19|Eu quero... entrar na porta [7].
+20|Certo... a [7].
+21|É.
+22|Aí, por eliminação, a June tem que ir pra [8]...
+23|...Hã?! ...Por quê?!
+24|Por que isso...?!
+25|Diante da pressão dos dois, Santa respondeu com cara de preguiça:
+26|Pra nós 6 seguirmos em frente todos juntos...
+27|...só tem três jeitos de se dividir.
+28|--Plano A--
+29|(358) entram na [7] e (467) entram na [8].
+30|--Plano B--
+31|(457) entram na [7] e (368) entram na [8].
+32|--Plano C--
+33|Ou então (367) entram na [7] e (458) entram na [8].
+34|Não tem outra opção.
+35|Resumindo: 3 e 4, 5 e 6, 7 e 8 nunca podem entrar na mesma porta.
+36|Entendeu, né...?
+37|Ao ouvir isso, June olhou para Junpei como se fosse chorar a qualquer momento...
+38|Não...
+39|Então eu vou ficar longe de você, Junpei-kun, daqui pra frente...
+40|...
+41|Junpei sentia o mesmo. ^Se pudesse, ficaria ao lado dela.
+42|Mas... não tinha jeito.
+43|Para os seis seguirem em frente, os dois teriam que se separar ali.
+44|Junpei segurou a emoção que subia pelo peito e forçou um sorriso.
+45|Ei, ei, não fala como se a gente nunca mais fosse se ver.
+46|A gente se separa, mas é só por um tempo.
+47|Foi assim nas portas [4] e [5], lembra?
+48|O grupo se dividiu em dois, mas no fim todo mundo se encontrou aqui.
+49|Com as portas [7] e [8] vai ser igual, aposto.
+50|Você acha que elas se ligam em algum lugar lá na frente...?
+51|Acho... Provavelmente.
+52|"Provavelmente"...
+53|A voz de June era de puro desespero.
+54|Foi Seven quem veio em socorro.
+55|Pra mim, elas se ligam, com certeza.
+56|Por que... você acha isso?
+57|Porque, se não se ligarem, nenhum dos dois grupos vai poder entrar na porta [9].
+58|Ou seja, o jogo acabaria aqui mesmo.
+59|O Zero preparou tudo com tanto cuidado até agora. Não acho que ele ia acabar com tudo num ponto destes.
+60|Esse cara quer se divertir com o jogo até o último minuto.
+61|Até que alguém chegue... na porta [9].
+62|June não disse nada.
+63|...
+64|Só olhava fixo para Junpei, com os olhos molhados de tristeza.
+65|Junpei retribuiu o olhar e pôs a mão de leve no ombro dela.
+66|Vai dar tudo certo. A gente vai se ver de novo. Com certeza.
+67|June mordeu o lábio e fez que sim com a cabeça...
+68|Tá... Promete...?
+69|Disse ela, num sussurro.
+70|Foi então que Santa se intrometeu...
+71|Uaaah... Até que enfim acabou, hein?
+72|Espreguiçando-se todo, ele continuou:
+73|Bom, com isso, tá quase tudo resolvido.
+74|Eu e a Clover ficamos com o que sobrar.
+75|Deixa eu ver... Eu vou pra [8] e a Clover pra [7], é isso?
+76|Clover, alguma objeção...?
+77|Clover desviou o olhar e pareceu pensar um pouco...
+78|Tanto faz...
+79|Respondeu, seca.
+80|Beleza, então tá decidido.
+81|Vamos nessa!
+82|Ao comando de Santa, os seis se dividiram, cada um para o seu lado.
+83|Clover, Seven e Junpei foram para a porta [7]...
+84|Santa, Lotus e June, para a porta [8].
+85|Pararam diante da porta.
+86|Depois de respirar fundo algumas vezes, Seven perguntou:
+87|Prontos?
+88|Pronto...
+89|Uhum...
+90|Lá vai, hein?
+91|Abriu...!
+92|Do outro lado, havia um corredor estreito.
+93|Seven e Clover se lançaram para dentro dele.
+94|É agora...!
+95|Vamos!
+96|Assim que cruzaram a porta, as pulseiras dos dois emitiram um som eletrônico.
+97|Os detonadores de tempo tinham sido ativados.
+98|Junpei ia correr logo atrás deles...
+99|Mas...
+100|...Ngh!
+102|Ele olhou para a direita. ^Para a porta [8]...⑳n⑳w15.
+103|Lá estava June, sozinha.
+104|Ela também tinha parado, bem em frente à porta aberta.
+105|Os olhos dos dois se encontraram. ^E eles assentiram.
+107|June...
+108|Junpei-kun...
+110|Tudo isso... durou apenas 1,5 segundo.
+112|O que é que você tá fazendo, Junpei?!
+113|Um puxão violento no braço, e Junpei foi arrastado porta adentro.
+114|Atrás dele, veio o som da porta numerada se fechando.
+115|E, em seguida, da pulseira no pulso esquerdo, um som eletrônico, gelado...
+116|Faltam 81 segundos!
+117|Não dá nem tempo de ficar falando! Vamos!
+118|Seven disparou pelo corredor.
+119|Clover correu logo atrás dele, e Junpei a seguiu.
+120|Até que chegaram ao fim do corredor.
+122|Olha! A porta da esquerda!! O DEAD tá lá!
+123|Não havia tempo nem para recuperar o fôlego.
+124|Um após o outro, os três bateram a palma da mão no leitor do DEAD.
+125|Arf, arf, arf...
+126|Arf... arf... arf...
+127|Arf... arf... arf...
+128|Seven engoliu em seco e murmurou:
+129|Parou... Parou, pô...
+130|Haha, haha, hahahahahaha...
+131|O sorriso dele era puro nervosismo.
+132|Já é a segunda vez que passo por uma porta numerada, mas...
+133|Ufa... Dá um frio na barriga do mesmo jeito...
+134|Com as costas da mão, Seven enxugou o suor do pescoço.
+135|Clover abriu um sorrisinho de deboche...
+136|Desse tamanho todo e com tão pouco peito, hein, tiozão?
+137|Quêêê?! Que foi que você disse?! Repete ⑳f2.isso⑳f0., se for capaz!
+138|DESSE TAMANHO TODO E COM TÃO POUCO--
+139|O-Ora, sua... Tá querendo morrer, é...?
+140|Vem, então! Quero ver!
+141|É pra já, sua pirralha!
+142|Ei, ei, não vão brigar num lugar destes.
+143|Ninguém ganha nada com isso, pô.
+144|Tsc.
+145|Hunf.
+146|Pô...
+147|Junpei suspirou, sem paciência.
+148|E avisou:
+149|Esperem um pouco aqui. Vou ver se não tem outra porta.
+150|Ninguém respondeu, mas ele não ligou e voltou pelo corredor.
+151|A porta numerada... é, por este lado não abre mesmo. A gente acabou de entrar por ela.
+152|Aqui à esquerda... tem uma passagem...
+153|Uma parede de ferro... Não tem jeito de abrir isto.
+154|Junpei desistiu e voltou. Seven dava batidinhas numa porta de madeira.
+155|Só sobrou abrir esta aqui, né?
+156|É, pelo jeito, sim.
+157|Tem uma coisa escrita em cima da porta. ^Dá pra ler? Naquela placa de metal.
+158|[Operating Room]...
+159|Pelo jeito, aí dentro é uma [sala de cirurgia].
+160|Sala de cirurgia... Não é bem o nome que eu queria ouvir agora.
+161|Junpei teve um péssimo pressentimento...
+162|Bom, não adianta ficar enrolando.
+163|Vamos logo ver o que tem aí dentro.
+164|Seven segurou a maçaneta de latão.
+166|O rangido da dobradiça soou como o gemido rouco de uma velha.
+167|Ugh...
+168|O que foi?
+169|Não, não é nada.
+170|Um calafrio lhe correu pela espinha.
+171|...Vamos entrar.
+172|Criando coragem, Junpei deu o primeiro passo.
+173|Seven e Clover vieram atrás dele.
+174|Hm...?
+175|Mesmo lá dentro, não dava para ver a sala inteira.
+177|Que biombo é este?
+178|É só olhar que a gente descobre!
+179|E-Ei! Clover!
+180|Vencida pela curiosidade, Clover passou à frente de Junpei e correu para trás do biombo.
+181|KYAAAAAAH!!
+182|Logo em seguida, ouviu-se um grito agudo.
+183|O quê...?!
+184|Clover!
+185|Junpei e Seven correram atrás dela.
+186|Ei, o que foi?!
+187|Os dois irromperam do outro lado do biombo.
+189|O q-que é isto?!
+190|Não me diga que... é um cadáver?!
+191|Deitada em uma cama, havia alguma coisa... em forma de gente.
+192|Não, em vez de cama, talvez fosse melhor chamar aquilo de ⑳f1.mesa de cirurgia⑳f0..
+193|A base tinha um elevador de ferro enferrujado, e, do teto, um refletor cirúrgico despejava uma luz forte sobre a mesa.
+194|...Vamos conferir?
+195|Tá...
+196|Com cautela, eles se aproximaram.
+197|Só ao olhar de cima perceberam que aquilo não era feito de carne.
+198|Isto aqui é...
+199|Pô, é só um boneco...
+200|Um... boneco???
+201|Mesmo assim, Clover continuava insegura.
+202|Bem devagar, ela se aproximou da mesa e, meio de lado, olhou para ⑳f1.ele⑳f0..
+204|Ufa...
+205|Um suspiro de alívio escapou de seus lábios.
+206|É mesmo... É um boneco...
+207|Poxa, que susto que me deram...
+208|Clover relaxou os ombros e enxugou o suor da testa.
+209|Vendo aquilo, Seven disse:
+210|Heh, quem é que ⑳f2.tem⑳f0. pouco peito agora? Vai ver é tudo mini, que nem o tamanho.
+211|Chega! Cala a boca, seu monte de músculo!
+212|Opa, vai encarar, tampinha?
+213|Pode vir, seu porco gordo!
+214|Ei, ei, de novo...? Chega disso, por favor.
+215|Tsc.
+216|Hunf.
+217|Ai, ai...
+220|Aliás, pelo visto, quem tem peito de sobra é ele aqui.
+221|...Com coração e tudo.
+222|Hã? Isto aqui? Isto no peito dele...?
+223|É.
+224|Parecia alto demais para o lugar certo, mas, pela forma e pela cor, era sem dúvida um coração.
+225|Por que um coração...?
+226|Não deve ser um boneco qualquer.
+227|Um modelo anatômico?
+228|Ou vai ver é um amiguinho pras noites solitárias, hein?
+229|Seven abriu um sorriso indecente.
+230|...
+231|Clover o fuzilou com o olhar.
+232|⑳f2.Bom⑳f0., vamos examinar a sala. Mãos à obra!
+233|Uhum...
+234|Beleza.

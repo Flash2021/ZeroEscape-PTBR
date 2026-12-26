@@ -1,0 +1,71 @@
+0||Junpei, Clover, and Lotus leapt out of the laboratory, slamming the door shut behind them.|ほうほうの体で実験室を転がり出た淳平たち３人――。
+1|八代|*Pant* *Pant* Thank God we got out of there...|はぁ、はぁ……。なんとか……。
+2|四葉|Yeah, finally... *Cough*|出れたね……ケホッ。
+3|淳平|Yeah...|ああ……。
+4||All 3 collapsed against the wall, breathing heavily.|背後のドアを急いで閉めると、大きく息を吐いた。
+5|淳平|Phew...|ふぅー……。
+6||Junpei's heart was pounding in his chest, and his whole body felt weak.|壁にもたれかかり、呼吸を整える。
+7||He inhaled gulps of clear air, and with each one, he could feel his body begin to calm down.|暴れるように脈打っていた心臓……。^それが落ち着くのを待ってから……
+8|淳平|All right, let's go.|よし、行こう。
+9|四葉|...Okay.|……ん。
+10||They nodded to each other, and started off down the hallway.|視線を重ねてうなずきあい、通路の彼方に向かって歩き始めた。
+11|八代|Damn. None of these open... They're all locked.|どの扉もだめね……。鍵がかかってる。
+12||Before long, they found a few new doors, but all of them were locked.|途中、何枚かの扉を見つけたが、いずれも鍵がかかっていて開かなかった。
+13|四葉|How about that one...?|次の扉はどうかな？　
+14||The final door sat in a corner of the hallway.|その扉は通路の角にあった。
+15|淳平|Let's hope this is the door with the prize.|今度こそ、開けばいいんだけど――
+16||Junpei grabbed the door handle, and was about to pull it open, when--|淳平はその取っ手に指をかけると、勢いよく――――
+17||A voice cried out behind him.|開こうとしたところで、ふいに声が届いた。
+18||It was neither Clover, nor Lotus, but he recognized it...|後ろから……。
+19||There was no doubt, the voice belonged to--|それは四葉の声でも八代の声でもなかった。
+20|紫|Jumpy!|淳平くん！！　
+21|淳平|Huh...?|えっ……？　
+22||He spun around.|竜巻のように振り返る。
+23||There, at the other end of the hall, Junpei saw human figures running toward him.|すると通路の向こうから駆け寄ってくる人影が見えた。
+24||3 of them.|３人いる。
+25|淳平|June...?|紫……？　
+26|淳平|Santa! Seven!|それに、サンタとセブンも！　
+27||They stopped short in front of Junpei and his companions, gasping for air.|彼らは淳平たちの前でバタバタと足を止めると、息を切らして言った。
+28|サンタ|Hey! What're you guys doing here?!|おい！　なんでおまえらがここにいるんだよ！　
+29|淳平|What...? But...we didn't...|なんでって……言われても……。
+30||Before he could finish, Clover spoke.|と、そこに届いたのは四葉の声……。
+31|四葉|Hey, guys... Could you come take a look at this?|ねえ、ちょっとみんな、こっち来てもらえる？　
+32||She was standing near the end of a small hallway that branched off to the right.|彼女は通路を右に折れた突き当たりのところに立っていた。
+33||The rest of them ran over to her, curious as to what she'd found.|駆け寄る一同……。
+34|サンタ|Hey, on the wall...|おい、この壁に貼ってあるのって……。
+35|淳平|A map of the ship's interior...|船内マップだ……。
+36|紫|It says [C Deck] .|左上のところに、[Ｃ－ｄｅｃｋ]とありますね。
+37|八代|So it's the map for this floor then?|このフロアのマップだってことかしら。
+38|淳平|Door [7] and... ⑳N|[７]の扉と⑳N
+39|淳平|Door [8]... Yup, they both eventually end up at this hallway.|[８]の扉……それぞれのルートをたどると、いま俺たちがいる通路に出るようになっているのか。
+40||In fact...|要するに……
+41|セブン|Yeah, isn't that what I said?|要するに、俺の言った通りだったってことだよ。
+42|セブン|We aren't gonna be split up permanently 'til we find door [9].|[９]の扉を見つけるまで、俺たちが離れ離れになることはないんだ。
+43|セブン|We might get separated for a little while, but we'll see each other again.|一時的に分離したとしても、必ずどこかで合流するようになってる。
+44|セブン|Otherwise, we won't be able to open door [9].|そうしないと、誰も[９]の扉を開けなくなっちまうからな。
+45|セブン|That's how the Nonary Game works.|そういうふうにできてんだよ、このノナリーゲームってやつは。
+46||Junpei looked at the map of the ship's interior again.|淳平はもう一度、船内マップに目を向けた。
+47|淳平|Wait a sec. This leads to...|お、おい、これって……。
+48||As he looked more closely, his surprise and excitement gave way to weariness.|すると信じがたい……というよりは、脱力するような事実に気がついた。
+49|紫|Oh...!|ええ……。
+50|サンタ|You've gotta be kidding me...|マジかよ……。
+51||One by one, the others saw what he'd seen.|他の者たちもそれに気づいたらしい。
+52|八代|...We may as well go.|……とにかく、いきましょ。
+53|四葉|Yeah...|そうだね……。
+54||As one, they all moved back toward the door Junpei had only a moment ago been ready to open.|全員、いっせいにさっきの扉の前へと向かう。
+55|淳平|Oops, almost forgot... We should keep this.|っと、忘れるところだった……。こいつは取っておかないとな。
+56||He pulled the [map of the ship's interior] off of the wall, put it in his pocket, and followed the others.|淳平は[船内マップ]を剥がしてポケットにねじ込み、彼らのあとを追った。
+57||The 6 of them stood in front of the door, arrayed in a semi-circle.|６人……弧を描くようにその扉を囲んだ。
+58||Santa stepped forward.|サンタが一歩前に出る。
+59||He took hold of the door and spoke, without looking back at the other 5.|扉の取っ手に指をかけて、彼は言った。
+60|サンタ|Ready...? I'm gonna open it.|いいか……？　開くぞ……？　
+61||They nodded their silent assent.|５人の首がゆっくりと縦に振れる。
+62||With a deep breath, Santa threw open the door.|それを確かめてから、サンタはぶち破るような勢いで、その扉を力強く開け放った。
+63||They poured through the doorway, and into the room.|淳平たち６人……開かれた扉の先へと駆け込んでいく。
+64||Even without looking around, each one of them knew where they were.|あたりを見まわすまでもなく、そこがどこなのかはすぐにわかった。
+65|淳平|I knew it...|やっぱり、か……。
+66||They were just where the map had said they would be...|マップに描いてあったとおりだ。
+67|淳平|We're back...|戻ってきたんだ……。
+68|淳平|...In the hospital room.|……この、大病室に。
+69||...|……………………。
+70||...|…………。

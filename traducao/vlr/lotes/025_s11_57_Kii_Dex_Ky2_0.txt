@@ -1,0 +1,126 @@
+0|Sig|So, how do we want to pair up?|さて、どうやって組む？
+1|Ali|I think the people who have the greatest disadvantage should get to choose.|こういうのは、状況が不利な人間にこそ選択権が与えられるべきだわ。
+2|Sig|What do you mean?|不利な人間って？
+3|Ali|The people who have 1 BP.|ＢＰが【１】の人間ってことよ。
+4|Ten|So you, Phi, Luna, and Sigma?|アリス、ファイ、ルナ、シグマ……この４人ということじゃな？
+5|Ali|Yes, exactly.|そうなるわね。
+6|Ten|All right then.|では聞こう。
+7|Ten|Who do you want to go with, Alice?|アリスは誰と組みたいと……？
+8|Ali|Anyone but Dio.|私はディオ以外なら誰でもいいわ。
+9|Ali|I'd rather die than get paired up with that prick.|ディオだけは絶対に嫌なの。
+10|Ali|Just...anyone but him.|死んでも嫌。
+11|Dio|Damn, that's a lotta hate...|おいおい、嫌われちまったな、しかし……。
+12|Ali|What did you expect?!|当然でしょ！
+13|Ali|You betrayed me!|あなたがさっきのＡＢゲームで【裏切り】を選んだからよ！
+14|Dio|Hey, I told you already...|だから何度も言ってるじゃないか……。
+15|Dio|That was Quar—|あれはクォークが―――
+16|Ali|I don't believe you.|信用できないわ。
+17|Dio|What, you're telling me you trust him more than me?|じゃあ、クォークのことは信用できるのかよ？
+18|Dio|"Anybody other than Dio" could mean Quark, you know. You willing to pair up with _him_?|俺以外ってことは、クォークと組む可能性だってあるんだぜ？
+19|Ali|He's asleep.|クォークは今眠ってるじゃない。
+20|Ali|I don't really think I need to worry about him voting.|だから安心できるのよ。
+21|nov|I glanced over at Quark.|そのクォークは今、Ｋの腕の中にいる。
+22|nov|He looked tiny, cradled in K's arms, fast asleep.|顔色は悪くない。
+23|nov|If I didn't know better, I'd think he was just a kid who'd tired himself out from playing too hard.|遊びつかれた子どものように、すやすやと寝息を立てていた。
+24|Clo|All right, Phi.|じゃあ、次はファイだね？
+25|Clo|Who do you want to go with?|ファイは誰と組みたいの？
+26|Phi|Anyone other than Tenmyouji is fine.|私は天明寺以外なら誰でも……。
+27|Phi|My reasoning is the same as Alice's.|理由はアリスと同じだ。
+28|Phi|He betrayed me last time.|さっき天明寺には裏切られているからな。
+29|Ten|I guess that's fair...|まあ、仕方がないな……。
+30|K|If we want to honor Alice and Phi's requests, then we can go with any option besides C.|すると、アリスさんとファイさんの希望を反映するなら【パターンＣ】以外の組み合わせということになりますね。
+31|K|So, A or B.|つまりＡかＢのどちらかということに……。
+32|Ten|Hold on.|まあ待て。
+33|Ten|We've got two other people with 1 BP.|ＢＰが【１】の者はあと２人いる。
+34|Ten|How about you, Luna?|ルナはどうなんじゃ？
+35|Lun|I...|私は……。
+36|Lun|I don't really have a preference.|私は誰でもかまいません。
+37|Lun|Clover and K did betray me last time, but...|さっきは四葉さんとＫさんに裏切られましたが……。
+38|Sig|They're both pairs now, though.|ふたりはペアバン。
+39|Sig|And since you're a pair too, there's no way you'd end up going through the same door as them.|ルナも同じくペアバンだから、組む可能性はないってことか。
+40|Lun|Yeah.|ええ……。
+41|Ten|All right then, Sigma.|それでは最後はシグマじゃ。
+42|Ten|What about you?|おまえさんの希望は……？
+43|Sig|Um...|俺は……。
+44|Sig|I... Let's see...|えーと……そうだな……。
+45|nov|Clover and I were a pair.|俺と四葉はペアバン。
+46|nov|That meant that I had to choose one of the three solos...|だから組むとしたら、ソロバンの３人のうちの誰かということになるのだが……。
+47|Sig|I want to take Quark, and go through the green door.|俺はクォークを連れて【緑の扉】に入りたい。
+48|Sig|So, Option C, I guess.|要するに【パターンＣ】ってことになるな。
+49|Phi|No.|ダメだ。
+50|Ali|I don't think so.|却下よ。
+51|Ali|Were you even listening?|あなた、私たちの話、聞いてなかったの？
+52|Phi|I'm not going to pair up with Tenmyouji.|私は天明寺とは組みたくないと言った。
+53|Phi|That means Option C is out of the question.|したがって【パターンＣ】は容認できない。
+54|Ali|I agree.|私も同じ。
+55|Ali|Option C is a no-go.|【パターンＣ】はありえないわ。
+56|Ali|You'll have to kill me before I'll go anywhere with Dio.|ディオと組むぐらいなら死んだほうがマシだもの。
+57|Dio|*Sigh*|やれやれ……。
+58|nov|That was that, then.|仕方がない……。
+59|nov|I might have been able to argue down one person, but two...|ひとりだけならまだしも、ふたりにここまで拒絶されてはどうにもならないだろう。
+60|nov|Besides, there was no way I'd be able to overpower K, grab Quark, and force Clover through the green door.|クォークの体をＫから奪い、なおかつ四葉の手を引いて、無理矢理【緑の扉】へ……なんてことはできそうもないし……。
+62|Sig|If you guys are that determined, I'll pick another door.|そこまで言うなら、別の扉を選ぼう。
+63|nov|I had two choices:|残るはふたつ――。
+64|nov|The blue door...|【青の扉】か……。
+65|nov|Or the red door.|【赤の扉】か……。
+66|nov|I...|俺は……。
+67|Sig|I'll take Tenmyouji, so we'll go through the blue door.|俺は天明寺と組んで【青の扉】へ……。
+68|Ten|Me?|わしと？
+69|Ten|But...I picked "betray" last time.|わしはさっき【裏切り】を選んだんじゃぞ？
+70|Sig|Exactly.|だからこそだ。
+71|Sig|So I'll just make you pick "ally" this time.|次こそは必ずあんたに【協力】を選ばせてみせる。
+72|Sig|Well, I guess I should say you won't have a choice.|いや、あんたは【協力】を選ばざるをえないんだ。
+73|Ten|Is that so?|ほぅ……すごい自信じゃな。
+74|Ten|Mind telling me how you'll do that?|その根拠は？
+75|Sig|Heh.|ふっ……。
+76|Sig|I'd love to, but we don't really have time.|今は時間がない。
+77|Sig|Ask me again later, okay?|あとで聞かせてやるよ。
+80|Ten|Fine.|まあよい。
+81|Ten|You're on.|ならばその挑戦、受けて立とうではないか。
+82|Phi|So we're doing Option A.|では【パターンＡ】ということでいいか？
+83|Phi|That means Luna, Dio and I will go through the green door.|私とルナのペアは、ディオと組んで【緑の扉】の先へと進む。
+84|Ali|Which leaves the red door for Quark, K, and me.|私とＫは、クォークを連れて【赤の扉】ね？
+85|Phi|Any objections?|異論のある者は……？
+88|Phi|Good.|よし。
+89|Phi|Let's go.|ならばこれで決まりだな。
+90|Ten|Listen...|Ｋ、アリス。
+91|Ten|Take care of Quark, all right?|クォークのこと……よろしく頼むぞ。
+92|K|You needn't worry.|心配は無用です。
+93|Ali|I'll watch out for him.|任せといて。
+95|Sig|Hurry up, guys!|さあ急げ、天明寺、四葉！
+96|Sig|The door's closing!|扉が閉まるぞ！
+97|Ten|Right!|了解じゃ！
+98|Clo|I'm going, I'm going!|言われなくてもわかってるって！
+99|nov|With only seconds to spare, we dashed through the blue door.|俺はふたりとともに【青の第１扉】の先へと駆け込んで行った。
+104|Sig|I'll take Dio. That means the red door for us.|俺はディオと組んで【赤の扉】へ……。
+105|Dio|Whoa. Betting on the dark horse, huh? Feels kinda weird to say that about myself...|おやおや、自分で言うのもなんだが、物好きもいるもんだな。
+106|Dio|Anyway, might as well be polite.|だが、いちおう礼だけは言っておこうか。
+107|Dio|Thank you.|ありがとよ。
+108|Sig|Are you okay with that, Clover?|四葉も、それでかまわないか？
+109|Clo|Well, I don't really trust him, but...|まあ、信用できる相手とは言えないけど……。
+110|Clo|If Alice really wants to go with Option B...|アリスがこの組み合わせ――【パターンＢ】でいいって言うなら……。
+111|Ali|Yes, this works fine.|私は別にいいわよ。
+112|Ali|K, Tenmyouji, and I will take the green door.|私とＫのペアは、ソロである天明寺さんと組んで【緑の扉】の先へと進むのね。
+113|Ali|It's not great, but it's better than Dio.|ディオなんかと組むよりは全然マシ。
+114|Ali|I'm good.|問題ないわ。
+115|Dio|Hmph...|ケッ……。
+116|Ten|I'm willing to do Option B.|わしも異議なしじゃ。
+117|Ten|Quark should be fine if he's with Luna.|ルナがクォークのそばについていてくれれば安心じゃからな。
+118|Lun|Okay.|はい。
+119|Lun|I'll take good care of him, I promise.|クォークくんのことなら、任せておいてください。
+120|Sig|What about Phi and K?|ファイとＫはどうだ？
+121|Phi|No problems here.|まったく問題ない。
+122|Phi|I'll take Quark and Luna and we'll do the blue door.|ルナと一緒にクォークを連れて【青の扉】へと進もう。
+123|K|I also approve of Option B.|私も【パターンＢ】で結構です。
+124|K|I will take the...green door, correct?|【緑の扉】ですね。
+125|Sig|Yeah. Good.|よし。
+126|Sig|Looks like we're all set.|それじゃあこれで決まりだな。
+127|nov|K nodded, and handed Quark gently to Luna.|俺がそう告げると、Ｋは胸元に抱いたクォークの体をそっとルナにあずけた。
+129|Sig|Come on, guys! Hurry!|さあ急げ、ディオ、四葉！
+130|Sig|The door's already closing!|扉が閉まるぞ！
+131|Dio|Coming!|了解だ！
+132|Clo|I know, I know!|わかってるって！
+133|nov|With seconds to spare, we leapt across the threshold.|俺はふたりとともに【赤の第１扉】の先へと駆け込んで行った。
+138||Go through the blue door with Tenmyouji.|天明寺と組んで【青の扉】に入る
+139||Go through the red door with Dio.|ディオと組んで【赤の扉】に入る
+140||Go through the green door with Quark.|クォークと組んで【緑の扉】に入る

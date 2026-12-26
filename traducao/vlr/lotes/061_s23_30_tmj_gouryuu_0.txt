@@ -1,0 +1,255 @@
+0|nov|We returned to the floor A warehouse to find only two people waiting for us.|Ａ階の倉庫に戻ると、そこには２人の姿があった。
+1|nov|K, who'd gone through the red door...|【赤の扉】のほうへと進んだＫと……
+2|nov|...And Dio, who'd gone through the green door.|【緑の扉】のほうへと進んだディオだった。
+3|Ten|Where's Quark!?|クォークはどこじゃ！
+4|K|We took him to the infirmary.|医務室に運びました。
+5|K|At the moment Alice, Phi, and Luna are looking after him.|今はアリスさんとファイさん、それからルナさんがそばに付き添って看ています。
+6|Ten|Is he all right?!|容態は……！？
+7|K|I don't know if I would describe him as "all right," but apparently his condition has not worsened, if that's what you mean.|良くもなく、悪くもなくといったところでしょうか。
+8|K|He is still resting.|依然として小康状態が続いています。
+9|K|However, we—|ただ―――
+10|Ten|Good.|わかった。
+11|Ten|I'm going to the infirmary.|ではわしは医務室へ！
+12|K|Ah! Tenmyouji, please, wait!|あ、天明寺さん、お待ちください！
+13|nov|Tenmyouji ignored K, and took off at a run through the yellow door.|Ｋが呼び止めるのも聞かずに天明寺は素早く振り返り……
+17|K|Oh dear...|やれやれ……。
+18|K|He's gone.|まいりましたね。
+19|K|There was something I needed to tell him...|天明寺さんに伝えなければならないことがあったのですが……。
+20|Dio|Well, it's not like it matters.|まあ、問題ないんじゃねえか？
+21|Dio|The girls'll just tell him when he gets there.|医務室にはアリスとファイとルナがいる。
+22|Dio|He oughta calm down once he's seen the kid.|事情なら、３人が説明してくれるだろう。
+23|nov|Clover and I looked at one another, eyebrows raised.|俺と四葉は顔を見合わせ……
+25|Sig|Um...|一体……
+26|Clo|_What_ are they going to tell him?|なにがあったの……？
+27|K|Well, you see...|実は……。
+31|Clo|You found virus medicine in the laboratory?!|その【バイオラボ】ってところに、抗ウイルス薬があったって言うの！？
+33|K|Unfortunately, we found only a single vial.|ただし、発見された薬のビンはひとつだけですが……。
+34|Sig|Then we can cure Quark's Radical-6!|じゃあ、クォークの病気――ラジカル６の感染症は治るんだな！？
+35|K|So it would seem.|おそらく。
+36|Sig|Well, I guess we should head over to the infirmary and see how he's doing.|よし、とにかく医務室に行って様子を見て来よう。
+37|Sig|C'mon, let's go.|四葉、行くぞ！
+38|Clo|Right behind you!|う、うん、わかった！
+39|Lun|He should be fine now.|これでもう、大丈夫なはずです。
+40|Lun|It might take some time for him to recover fully, but the worst is over.|じきにクォークくんは快復すると思います。
+41|nov|Luna's voice was quiet as she stepped back from Quark.|ルナは静かにそう言って、クォークのもとを離れた。
+42|nov|She held an injection gun with an empty vial.|その手には使い終わった注射銃……。
+43|nov|Delicately, she placed it back in the cabinet.|ルナはそこから空になった薬のビンを抜き取ると、棚の中にそっとしまった。
+44|nov|Quark had been laid out on a crude cot, and was still sound asleep.|今、クォークの体は粗末な簡易ベッドの上にある。
+45|nov|His breathing was even, and his expression was peaceful.|クォークはそこで、すやすやと小さな寝息を立てていた。
+46|nov|He looked like any other child, sleeping soundly after a long day of doing whatever it is children do to amuse themselves.|遊び疲れた子どものように安らかな寝顔……。
+47|nov|Any trace of the insanity he'd shown earlier was nowhere to be found.|この部屋で見せた狂気の表情は、きれいさっぱりと拭われていた。
+48|Ten|Is...is he really going to be okay?|本当に……大丈夫なんじゃな？
+50|Lun|We analyzed the vial and confirmed that it was definitely Axelavir.|解析の結果、見つかった薬は間違いなくアクセラビルだと判明しました。
+51|Lun|Now that I've administered it...|それを今、クォークくんに投与したので……。
+52|Phi|The Axelavir should eradicate the virus completely, given enough time, right?|しばらく経てば、体内のウイルスは駆逐される、というわけだな？
+53|Lun|Yes, that should be the case.|そのはずです。
+54|Ali|Thank goodness.|よかったわね、本当に……。
+55|Clo|Yeah, what a relief...|うん、ホッとしたよ……。
+56|Phi|Things were looking pretty sketchy there for a while, that's for sure...|一時はどうなることかと思ったが……。
+57|nov|I felt some of the tension disappear from my shoulders, and I let out a breath I hadn't realized I'd been holding.|安堵の表情を浮かべるアリス、四葉、ファイの３人……。
+58|nov|We weren't out of the woods yet, but at least Quark was safe.|俺も小さく口もとをゆるめて３人と軽く握手を交わした。
+59|Ten|Phew...|ふぅ……。
+60|nov|Tenmyouji let out a long, shaky sigh, and lowered himself onto one of the empty beds.|天明寺が大きく息を吐き、空いていた中央のベッドに腰を下ろす。
+61|nov|He rubbed his hands wearily across his face, and I thought I saw the glint of tears.|両手で顔を拭ったあとの天明寺の目には、あふれんばかりの涙が浮かんでいた。
+62|Ten|Alice, you and K, I... I don't know what to say other than "thanks."|とにかく、アリス、Ｋ……ふたりには心から感謝するぞ。
+63|Ten|You saved his life. I don't know the words to tell you how much that means to me.|ふたりが薬を見つけてくれたおかげで、クォークは助かったんじゃからな。
+64|Ali|Oh, please.|やめてよ。
+65|Ali|It was nothing. Really.|お礼を言われるほどのことはしてないわ。
+66|Ali|We just happened to be the ones who went through the red door...|たまたま私たちが【赤の扉】の先へと進んだだけのことで……。
+67|Ten|Where is K?|そういえば、Ｋはどこじゃ？
+68|Ten|He's not in here...|姿が見当たらんが……。
+69|Clo|He's still in the warehouse.|倉庫に残ってる。
+70|Clo|Dio and K stayed behind.|ディオと一緒にね。
+71|Phi|They went there to wait for you guys while we came back here.|あの２人は倉庫で待機してたんだ。
+72|Phi|We figured someone should explain what was going on so you wouldn't come back to an empty warehouse.|おまえらが戻って来たときに事情を説明するためにな。
+73|Sig|So Dio and K were the ones who opened the AB Gates?|ってことは、ディオとＫのふたりが、ＡＢルームの扉を開いたってことか。
+74|Clo|Not both of them.|ううん。
+75|Clo|There was only one door open.|開いてた扉はひとつだけだったから、２人のうちのどっちかだと思う。
+77|Ali|Well, we should get back and tell them how Quark's doing.|とにかく、あのふたりにも報告しないとね。
+78|Ali|K will want to know, at least.|クォークへの薬の投与は、無事に終えたって……。
+79|Sig|Yeah, you're right.|ああ、そうだな。
+80|nov|I nodded, and headed back toward the other side of the room.|つぶやいて、ついたての向こう側へと戻る。
+81|nov|I was nearly there when Tenmyouji suddenly spoke.|出口に向かって足をのばしかけたとき、ふいに天明寺が言った。
+82|Ten|That's right!|ああ、思い出したぞ！
+83|Sig|Huh?|なにを……？
+84|Ten|You know that memory card we found?|さっきの部屋で見つけた【メモリーカード】のことじゃ。
+85|Sig|This thing?|メモリーカードって……これのことか？
+86|Ten|Yeah.|そうじゃ。
+87|Ten|I think I know how we can take a look at what's on it.|そいつの中身を見る方法を、思い出したんじゃよ。
+89|Ten|What, you don't remember?|覚えておらんか？
+90|Ten|There was a memory card just like it that we used to solve the puzzles in here.|この医務室の仕掛けを解いたとき、同じ形状のメモリーカードを使ったじゃろうが。
+91|Phi|Yeah, he's right.|ああ、確かに。
+92|Phi|There's a slot next to the screen. It should work for this one too.|デスクの前にあるモニター、そこにメモリーカードの挿し込み口があって……。
+95|Sig|Oh yeah... There it is...|そうか、そういうことか……。
+96|Sig|...Right! Yeah!|俺も思い出したぞ！
+97|Sig|Well let's give it a shot!|だとすると、このメモリーカードをそこに挿し込めば！
+98|Clo|Yeah! I wanna see what's on it!|調べてみようよ！
+99|Sig|Okay, just gimmie a minute here.|ああ、了解だ。
+100|nov|I slid the card into the slot next to the screen.|俺はモニターのスロットにメモリーカードを挿入した。
+101|nov|No sooner had I done so than an image of a waveform popped up on the screen.|するとまもなく、なにやら波形のようなものが画面に表示された。
+102|Lun|Is there an audio file on here?|これは……なにかの音声データでしょうか？
+103|Lun|Why don't we turn up the volume a bit...|ボリュームを上げてみましょう。
+104|nov|Luna tapped a few things on the screen, and a bar began to move across the screen.|言いながら、ルナがタッチ式のモニターに触れて手早く操作を行なう。
+105|nov|Before long, a voice drifted out of the speakers.|声はすぐに聞こえてきた。
+106|Operator|This is Control. How's it going over there?|こちら管制塔、調子はどうだい？
+107|Operator|Bet you missed the sound of my voice, huh?|長いこと俺の声が聞けなくて寂しかっただろう。
+108|Operator|Well, I gotta be honest, it's getting pretty lonely over here too.|俺もだよ。
+109|Operator|Feeling kinda like howling at the moon, lone wolf style.|月に向かって遠吠えしたい気分だった。
+110|Operator|Speaking of which...I'm looking at it right now and the old girl is _beautiful_.|そうそう、月といえば、いま窓の外にきれいな満月が浮かんでる。
+111|Operator|Never seen a moon this full, and that color...|真っ赤な月だ。
+112|Operator|Tonight's that eclipse, remember? What a way to end 2028, huh?|今日は2028年最後の日、大晦日――ちょうど月食の時刻なんだよ。
+113|Operator|The moon's this amazing red... If it wasn't so beautiful, it'd be kind of ominous.|妖しくてうっとりするぜ。
+114|Operator|Wish you guys could see it too, but—|おまえらにも見せてやりたいところだが……。
+115|Operator|Ah, sorry, forgot.|って、いけね。
+116|Operator|You're supposed to be on Mars, aren't you.|おまえらは設定上、火星にいることになってるんだったな。
+117|Operator|So, uh, how are Phobos and Deimos looking right now?|火星の衛星、フォボスとダイモスはどんなふうに見えるんだ？
+118|Operator|Sure hope I'll get to look up at them someday too...|俺もいっぺん拝んでみたいぜ。
+119|Operator|Anyway... Over.|OVER。
+122|Operator|Hey, something wrong? Talk to me, guys.|なあ、どうしたんだよ、応答してくれ。
+125|Operator|What, you gonna play hard to get 'cause we haven't talked in so long?|長いこと連絡が取れなかったもんだから、すねちまってるのか？
+126|Operator|Enough jokes, all right?|冗談はよせよ。
+127|Operator|Knock it off.|いい加減答えてくれ。
+128|Operator|Where are you guys?|頼む。
+131|Operator|Is there something wrong with the radio...?|おい、通信系統のほうはどうなってる！
+132|Operator|...You're saying everything's green?|異常なし？
+133|Operator|Well then what the hell's going on here!?|だったらこいつはどういうことなんだ！
+134|Operator|Why aren't they responding?!|どうしてあいつらは答えない！
+137|Operator|No, the video feed's online.|いや、映像のほうは生きてるぞ。
+138|Operator|Look, you can see all nine of them, three at each table.|テーブルを囲んだ９人の姿がしっかりと映ってる。
+139|Operator|...What?!|あ！？
+140|Operator|Someone hacked our feed!?|映像回線が乗っ取られてるだと！？
+141|Operator|What do you mean, this isn't live?|リアルタイムのものじゃない！？
+142|Operator|...An old clip on repeat? Who would do that?|つまり、記録された映像が割り込んで送信されてるっていうのか！？
+143|Operator|What in the _hell_ is happening here...|おいおい、一体なにがどうなってるって言うんだ……。
+146|Operator|This is Control, I repeat, this is Control. Please come in. I'm asking you to respond!|こちら管制塔、こちら管制塔、頼むから応答してくれ！
+149|Woman|This is—|こちら――――――です。
+150|Operator|Oh, thank God!|ああ、よかった。
+151|Operator|You really had me worried there.|心配したぞ。
+152|Operator|What happened?|なにがあった？
+155|Woman|Six of us are...dead.|６人が……死亡しました。
+158|Operator|...What?|……え？
+159|Woman|Counting myself, there are only three left.|現在生存中なのは、私を含めて３名のみです。
+160|Operator|How... Why are...?|どうして……そんなことに……。
+161|Woman|They were killed.|殺されたのです。
+162|Operator|Wh-What?!|な――なんだと！？
+163|Woman|I...I guess you could say I killed them.|結果的には……私が……殺したことになるかと……。
+165|Woman|No...no, that's not quite right. Not just them. Not just these six...|いえ、正確に言うと、私が殺したのは６人だけではありません。
+166|Woman|All of them...|６人じゃなくて……。
+167|Woman|All six billion...|60……億人。
+168|Woman|Soon I will have killed six billion people—|私はこれから……60億の……人々を――――。
+171|Operator|Are you there?!|おい、どうした！
+172|Operator|Respond!|応答しろ！
+175|Operator|Damnit...|チッ……。
+176|Operator|This is Control, I repeat, this is Control. We have an emergency situation!|こちら管制塔、こちら管制塔、緊急事態発生！
+177|Operator|We have an unconfirmed report of six deceased test subjects!|被験者６名が死亡したとの報告あり！
+178|Operator|Deploy rescue and escort teams to the test site immediately!|救護班、警護班はただちに現場へと向かってくれ！
+179|Operator|Shit...|くそっ……。
+180|Operator|What the hell happened in there...|なんてことだ……。
+183|Sig|Is...is that it?|データはこれで……終わりか？
+184|Lun|Yes.|ええ。
+185|Ali|What on Earth was that?|一体なんだったのよ、今のは……。
+186|Sig|Any ideas...?|心当たりがある者は……？
+187|nov|I got only frowns and shaken heads in response.|俺がたずねると、集まったみんなは一様に首を振った。
+188|nov|Only one person showed a reaction other than stunned confusion...|いや、その中にひとりだけ、なんの反応も示さない人物がいた。
+189|nov|Tenmyouji.|天明寺だった。
+190|nov|Long after the audio ended, he stared at the screen, deep in thought.|天明寺はなにか思い詰めるような表情を浮かべて、じっとモニターを見つめていた。
+191|Clo|Do you know something, Tenmyouji?|天明寺さん、なにか知ってるの……？
+192|Ten|Yeah, I think I know what that was.|ああ、これは……。
+193|Ten|It's probably a transmission from the Mars mission test site.|これはおそらく、火星への有人探査計画を前提とした【シミュレーション実験施設】の通信記録じゃと思う。
+194|Lun|Mars...?|火星への……
+195|Phi|I'm sorry, what?|有人探査計画を……
+196|Clo|You mean some kind of space travel?|前提とした……？
+197|Ali|What kind of test site was it?|シミュレーション実験施設って……なんなのよ……？
+198|Ten|Hmmm...|ふむ……。
+199|Ten|Did you know that the government is developing spaceships with particle annihilation engines?|今、政府のほうで、対消滅エンジンを搭載した宇宙船の開発が進められておるのを知っておるか？
+200|Ten|These ships would be able to get humans to Mars a lot faster than old chemical rockets.|それが完成すれば、現在よりも遥かに容易に、火星へと人類を送り込むことができるようになる。
+201|Ten|But they don't want to just send a manned Mars mission off half-cocked.|しかし当然のごとく、なんの準備もせずにいきなり人類を、というわけにはいかん。
+202|Ten|That was the idea behind this test.|そこで政府は、その前段階として、シミュレーション実験を行なうことにしたんじゃ。
+203|Ten|They built a whole complex on this old Air Force base in Nevada.|ネバダ砂漠の空軍管轄地域に、専用の施設を建ててな。
+204|Ten|The idea was that it would be a simulation of a manned mission to Mars, with a crew of nine men and women. They'd monitor the whole thing and use that data to plan the real mission.|そこに男女９人の被験者を収容して、諸々のデータを採取することにしたんじゃよ。
+205|Sig|So what we just listened to was a transmission from that project?|そのときの通信記録が、メモリーカードの中に……？
+207|Clo|Why is something like that here?|どうしてそんなものが、ここに……。
+208|Ten|Dunno why.|詳しい理由はわからん。
+209|Ten|We found it in the safe, no explanation.|ただメモリーカードは金庫の中にあったんじゃ。
+210|Ten|Dollars to donuts it's got something to do with Zero's plan.|ゼロの思惑が絡んでおることは間違いなかろう。
+211|Phi|You mean we were meant to hear what was on that card.|つまりゼロは、我々にこの音声データを聞かせるために、メモリーカードを配置しておいたということか。
+212|Ten|Yeah.|そうなるじゃろう。
+213|Ali|That's all very interesting, but how exactly do you know about all this?|ねえ、その前に天明寺さん、どうしてあなたがそんなことを知ってるの？
+214|Ten|About the simulated Mars mission?|シミュレーション実験のことか？
+215|Ali|Yes.|ええ。
+216|Ten|I was involved with the project.|わしは、その実験の、関係者だったからじゃ。
+217|Sig|Involved...?|関係者……？
+218|Ten|The intent was to create as accurate a simulation as possible.|実験の趣旨は、実際の有人探査計画を想定して、それを忠実に再現することにあった。
+219|Ten|That meant we'd need to simulate the radio silence we'd experience during conjunction.|このため、当然のごとく『合』による通信途絶期間もシミュレートされることになったんじゃ。
+220|Clo|What's a "conjunction"?|『合』っていうのは……？
+221|Ten|It means two things in space are close to each other. In this case, we're talking about a superior conjunction, where Mars and Earth are on the exact opposite sides of the sun.|地球から見て、火星が太陽の真後ろに入ってしまったときのことを『合』と言うんじゃよ。
+222|Ten|So unless we've got some sort of relay, there'll be a period of time where we won't be able to communicate with each other.|このとき、中継衛星が存在しない場合は、地球と火星は互いに連絡を取り合うことができなくなる。
+223|Ten|What we heard on that card was when the simulated conjunction was scheduled to end.|音声データの中にあった『2028年の大晦日』とは、その通信途絶期間が明ける日のことだったんじゃ。
+224|Lun|That's when they died...|事件はその日に起こったと……。
+225|Ten|No, we don't know that. They could have died long before that conversation.|その日に起こったのか、あるいはそれよりももっと前に起こったのかはわからん。
+226|Ten|All we know is that's when it was discovered.|いずれにせよ、発覚したのはその日ということになる。
+227|Phi|So six of the test subjects died, right?|音声データによると、その実験施設で６人の被験者が……殺されたようだな？
+228|Ten|Yeah.|ああ、そうじゃ。
+229|Sig|Well...do you remember what she said?|だが、途中から出て来た女性の声は、こんなことも言ってたぞ？
+230|Sig|There was something about how she didn't just kill six people...|『私が殺したのは６人じゃない』
+231|Sig|She said six _billion_.|『６人じゃなくて……60億人……』
+232|Sig|What the heck did she mean by that?|どういうことなんだ、これは……？
+233|Ali|Just what the hell happened there?|施設でなにが起こったって言うの……？
+234|nov|Tenmyouji frowned and looked down at the floor.|俺とアリスがたずねると、天明寺は腕を組んで深くうなだれた。
+235|nov|We were all silent as he paced slowly back and forth across the room.|そのまま室内をうろうろと歩き始める。
+236|nov|At last he stopped, raised his head, and spoke.|やがて……その足がぴたりと止まった。
+238|Ten|The truth is that there's a chance a virus escaped from the test site.|実はな、この実験施設から、とあるウイルスが漏洩したのではないかという疑いが持たれておるんじゃ。
+239|Clo|A virus...? Wait, you don't mean...|とあるウイルスって……まさか……。
+240|Ten|Yeah. Radical-6.|そのとおり――【ラジカル６】じゃよ。
+241|Lun|Wh-What? How can that be?|ど、どういうことですか、それは……。
+242|Ten|I'm just telling you what I know, okay?|どういうこともなにも……いま話したとおりじゃよ。
+243|Ten|Nobody's sure how Radical-6 got in there in the first place, but...|どうやらパンデミック――世界的なウイルスの感染拡大は、この実験施設を起点として発生したもののようなんじゃ。
+244|Ten|One of the subjects might have been infected when they entered, or the virus itself might have been an intentional part of the simulation.|なぜ、施設の中にラジカル６が存在していたのかはわからん。
+245|Ten|The test site deaths became the index case for a pandemic.|被験者の誰かが感染していたのか、あるいはシミュレーショ/ンの一環として、ウイルスが事前に準備されていたのか。
+248|Ten|Anyway, prevailing wisdom says it got out somehow, and once it was out it spread pretty quick. All across the planet.|とにかく、それはこの施設から漏れ出し、世界中へと広まっていったのではないかと考えられておるんじゃ。
+249|Phi|And it killed six _billion_ people?|その結果、60億もの人間が……亡くなったと？
+250|Ten|Well, not directly.|いや、厳密に言うと、そうではない。
+251|Ten|Best numbers put only a third or so of those deaths as directly caused by Radical-6.|ラジカル６の感染症によって死亡したのは、そのうちの３分の１程度ではないかと言われておる。
+252|Ten|The other four billion died from the collapse caused by the deaths of that first third. The whole world just...fell apart.|残りの３分の２は、そのことを原因として間接的に引き起こされた災害――人災によって、命を失ったんじゃ。
+257|Sig|Wow. Um... Damn. I have...a lot of questions. I don't even know where to start.|なあ、えーと……聞きたいことは山ほどある。
+258|Sig|I don't even know where to start knowing where to start.|今にも崩れ落ちて来そうなぐらいに、山ほどな。
+259|Sig|Well, no, take that back.|だが、まずは最初に、このことから聞かせてくれ。
+260|Sig|Explain that date.|【日付】に関することだ。
+261|Sig|Unless I heard this wrong, the day the Radical-6 got out was December 31st, 2028.|ラジカル６が実験施設から漏洩したのは【2028年の大晦日――12月31日】ということで、間違いないな？
+263|Sig|But the day I got grabbed by the guy in the gas mask was December 25th, 2028.|だが、俺がガスマスクをかぶった人物に襲われたのは/【2028年12月25日】のことだ。
+264|Phi|Me too. Christmas Day.|私も同じ、クリスマスのことだった。
+265|Lun|I was kidnapped on Christmas too.|私もです。
+266|Ali|Clover and I were taken three days earlier, on the 22nd.|私と四葉はその３日前――【22日】のことだったわ。
+267|Clo|Yeah.|うん、そうだね。
+268|Sig|Then you see what I'm saying, right?|だとすると、さっき聞いた音声データは、
+269|Sig|That recording was made close to a week after we were all picked up.|俺たちがさらわれてから１週間近く経った後に記録されたものということになる。
+270|Sig|What the hell is going on here?|これは一体どういうことなんだ……？
+271|Sig|That thing is from the future!|なんで未来のデータがここにある……？
+272|Ten|You see...|それは……。
+278|Ten|We're out of time.|時間じゃ。
+279|Ten|We need to go back to the warehouse.|そろそろ倉庫に戻ったほうがいいじゃろう。
+280|Sig|Wait!|待てよ！
+281|Sig|You haven't answered—|話はまだ――！
+282|Ten|Don't care.|いいから、わしの言ったとおりにするんじゃ。
+283|Ten|I'd need more than 10 minutes to explain everything.|この話は10分やそこらで伝え切れるようなものではない。
+284|Ten|Half-assing it is just going to make you more confused. Now get moving.|中途半端に話したところで、余計な誤解を招くだけじゃ。
+285|Sig|But—|だが――！
+286|Ten|That's enough!|うるさい！
+287|Ten|Shut your damn hole or I'm picking "betray"!|ガタガタ言っておると次のＡＢゲームで【裏切り】を選ぶぞ！
+288|Clo|H-Hey, c'mon now...|ちょ、ちょっと、それは勘弁してよ……。
+291|Ten|Fine. Do what you want, but I need to get back to the AB Rooms.|とにかく、わしは行かせてもらうからな。
+292|Ten|I'd like to stay with Quark, but he seems to be doing all right...|クォークのことは気がかりじゃが、すでに快方へと向かっておると言うし……。
+293|Lun|I'll stay here with him.|では、私がここに残ります。
+294|Lun|Phi can do the voting for our pair.|投票は、私のペアであるファイさんに任せて……。
+295|Lun|I can trust her.|いいですよね？
+296|Lun|Is that all right with you?|ファイさん。
+297|Phi|Yeah, sure.|ああ、わかった。
+298|Ten|Well, if you'd be willing to do that, I'd be much obliged.|ふむ、そうしてもらえると、さらに安心じゃ。
+299|Ten|Thanks, Luna. Take good care of him.|それではルナ、クォークのこと、頼んだぞ。
+300|Lun|Of course. I'll make sure everything goes fine.|はい、任せてください。
+301|nov|Tenmyouji gave her one last nod, then turned and dashed out of the infirmary.|ルナの返事を聞くと、天明寺は逃げるように医務室を飛び出していった。
+302|Sig|Well, that's that, I guess.|仕方ない……。
+303|Sig|We should probably be going too.|俺たちも行くか。
+305|Ali|We'll just have to wait to hear the rest of what he has to say later.|話の続きは、またあとで聞かせてもらうことにしましょう。
+306|Phi|I'd rather just get it all out in the open now, but there's not much we can do.|どうもすっきりとしないが……やむをえんな。
+307|Clo|Let's get going, then!|うん、行こう！

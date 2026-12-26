@@ -1,0 +1,72 @@
+5|Mova o cursor com o analógico esquerdo e aperte A para examinar o que chamar a sua atenção na tela.
+6|Use os botões LB e RB para mudar a direção da câmera.
+7|Quando a palavra "ZOOM" aparecer em ciano no canto superior direito da tela,¶você está no modo zoom.
+8|Para voltar à visão normal, aperte B.
+9|Para sair do modo zoom, aperte B.
+10|Se tiver dúvida sobre os controles, aperte o direcional para a direita para abrir o Arquivo.
+11|A aba "AJUDA" traz as instruções básicas de cada tela.
+14|Para abrir a tela de itens durante a busca, aperte Y.
+17|Para combinar, primeiro deixe um dos itens na frente dos outros. Depois, aperte Y.
+18|Em seguida, deixe o segundo item à direita do sinal de + e aperte Y de novo.
+19|Se a combinação for possível, um novo item será criado.
+21|Para usar um item, deixe-o na mão e examine o lugar onde quer usá-lo.
+25|Para ler os documentos, aperte o direcional para a direita para abrir o Arquivo.
+26|Troque de aba com LB e RB até chegar em "DOCS" para ver os documentos obtidos.
+29|Se empacar na busca, escolha o botão de dificuldade, na ponta direita da barra de menu, e mude para "Fácil".
+35|Se não conseguir resolver um minijogo de jeito nenhum, escolha o botão "VOLTAR", no canto inferior direito, para sair dele.
+47|Para ler o documento obtido, aperte o direcional para a direita.
+51|Para conferir, aperte o direcional para a direita para abrir o Arquivo e vá até a aba azul "SENHAS".
+58|Para ver o conteúdo, aperte o direcional para a direita para abrir o Arquivo e vá até a aba vermelha "SECRETO".
+63|Para ver a senha, aperte o direcional para a direita para abrir o Arquivo e vá até a aba azul "SENHAS".
+73|Use o direcional para mover os blocos verde e vermelho em qualquer direção.
+76|Se não conseguir resolver este minijogo de jeito nenhum, escolha o botão "VOLTAR", no canto inferior direito, para sair dele.
+83|Segure A para pegar uma moeda e leve-a até o prato com o analógico esquerdo. Solte A para largá-la.
+89|Examine a seta ciano da tela para passar para a área ao lado.
+94|Mova o cursor com o analógico esquerdo e aperte A para examinar o que chamar a sua atenção na tela.
+95|Use os botões LB e RB para mudar a direção da câmera.
+98|Para sair do modo zoom, aperte B.
+99|Para voltar à visão normal, aperte B.
+100|Se tiver dúvida sobre os controles, aperte o direcional para a direita para abrir o Arquivo.
+109|Se a combinação for possível, um novo item será criado.
+130|Para ler os documentos, aperte o direcional para a direita para abrir o Arquivo.
+144|Raspe o pôster para achar as dicas.¶Segure A e mova o cursor em um ponto para "raspar" essa parte.
+145|Escolha os triângulos verdes à esquerda para mover a tela para cima e para baixo.
+150|Para conferir, aperte o direcional para a direita para abrir o Arquivo e vá até a aba azul "SENHAS".
+165|O botão "Girar/Mover", no canto inferior esquerdo, alterna entre os modos girar e mover.
+166|Segure A e mexa o analógico esquerdo para girar a peça, no modo girar, ou para movê-la, no modo mover.
+170|No modo girar, puxe uma peça para girá-la.¶No modo mover, puxe uma peça para mudá-la de lugar.
+177|Escolha um cartão e depois outro para trocar os dois de lugar.
+180|Escolha um anel-guia amarelo. Vão aparecer outros anéis nos pontos até onde dá para traçar uma linha.
+181|Escolha um desses anéis para ligar os dois pontos com uma linha.
+199|Segure A e mova o analógico esquerdo para cima ou para baixo sobre a imagem da raiz para mudar a camada do corte.
+200|A última camada mostra oito círculos coloridos com números. Quatro deles estão em branco. Preencha com os números que achar corretos.
+201|Os números que podem ser usados aparecem embaixo do corte.¶Pegue um número com A e mova com o analógico esquerdo.
+216|Coloque os números certos para abrir a tranca. Cada toque gira o disco em uma posição.
+218|Segure A para pegar os dados e os pesos e leve-os até os pratos com o analógico esquerdo.
+219|Escolha o botão "CONFERIR" da balança para comparar o peso do que está nos pratos.
+220|A cada pesagem, o botão "CONFERIR" vira "REINICIAR". Escolha "REINICIAR" para fazer a próxima pesagem.
+221|Para encerrar a pesagem, escolha o botão "VOLTAR".
+224|Escolha o dado que quer mover.
+225|Use o direcional para rolar o dado em qualquer direção.
+244|Escolha isto para escanear e ler as cores pintadas na barriga do boneco.
+265|Escolha um objeto do outro lado do vidro para dar instruções à Clover.
+282|Examine o lençol para escanear e ler as letras escondidas na maca.
+295|Use o direcional para mover os três blocos em qualquer direção.
+304|Como achar os painéis certos: escolha um painel do cubo, e vão aparecer números nele e nos painéis em volta. Cada número indica quantos painéis certos existem ao todo no próprio painel e nos quatro vizinhos dele.
+306|Nota 1:¶A dica que aparece no cubo é diferente em cada lado.
+319|Esta mensagem só vai aparecer mais uma vez. Para rever, examine o chão da sala.
+326|Esta mensagem não vai aparecer mais depois desta vez. Para rever, examine o chão da sala.
+350|Escolha os hexágonos e triângulos para deixar as cores como indicado.¶Mas só dá para escolher cinco vezes.
+354|Pegue o dardo com A e solte em cima da área desejada para lançá-lo.
+359|Primeiro, coloque as duplas A e B nos espaços vazios de "DUPLA", à esquerda. Depois, coloque os solos C, D e E nos espaços vazios de "SOLO". Pegue as letras com A para movê-las.
+379|Pode começar em qualquer ponto da esquerda e terminar em qualquer ponto da direita. Escolha um quadrado para girar o fio dele.
+391|Pegue uma semente com A e solte em cima de outra para trocar as duas de lugar.
+401|Pegue uma sequência com A e deslize para os lados com o analógico esquerdo.
+420|Escolha os hexágonos e triângulos para deixar as cores como indicado.¶Mas só dá para escolher quatro vezes.
+450|Pegue uma bola com A e solte em cima da caçapa desejada para encaçapá-la.
+451|Escolha o triângulo amarelo à direita das bolas para alternar entre as bolas de 1 a 8 e as de 9 a 15.
+462|Use o direcional para deslizar os cubos de gelo.
+481|Pegue uma caixa com A e solte em cima de outra para trocar as duas de lugar.
+495|Use o direcional para mover as três águas-vivas.
+229|Lá, o botão "NOTAS", no canto inferior esquerdo, permite fazer anotações enquanto você olha os documentos.
+231|Lá, o botão "NOTAS", no canto inferior esquerdo, permite fazer anotações enquanto você olha os documentos.

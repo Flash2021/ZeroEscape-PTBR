@@ -1,0 +1,232 @@
+0|Sig|The garden...|ビオトープ、か……。
+1|Lun|You know this place?|ご存知なんですか……？
+2|Sig|Yes. Well, sort of.|ああ、まあな。
+3|Sig|I came here once when I was looking for Alice...|アリスを捜索しているときに一度来たことが……。
+4|Lun|Oh. I see...|そう……ですか……。
+5|Sig|So, uh... What brings you here?|ところで……どうしてこんなところに？
+7|Lun|This is the only place in the whole facility with anything green.|この殺風景な施設の中で、唯一緑があるのがこの場所で。
+8|Lun|I feel kind of silly saying it, but... It makes me think of the great outdoors.|なんて言うか、その、月並みですけど……自然っていいなって、そう思って……。
+13|Lun|Oh, there's a bench over there.|あそこにベンチがありますね。
+14|Lun|Would you like to sit down with me?|座りませんか？
+15|nov|She sat down softly and gently, and I lowered myself down next to her.|ルナはそう言って、ベンチの片隅に静かに腰を下ろした。
+17|Sig|So... What did you want to talk to me about?|それで……話っていうのは？
+18|nov|Instead of answering, Luna lifted the tiny birdcage pendant she wore into the palm of her hand.|俺がたずねると、ルナは胸元にぶらさがった鳥かごをそっと手の平にのせ……
+19|nov|She was silent for a moment, and then began to talk.|そしてふいに……こう言った。
+20|Lun|Can I tell you something?|知ってました？
+21|Lun|This is actually a music box.|実はこれ……オルゴールなんですよ？
+22|Sig|Really?|オルゴール……？
+24|nov|She twisted the key on the bottom, and it made an almost imperceptable winding noise.|ひとこと答えて、ルナは底にあるネジをひねった。
+25|nov|When she released it, soft, clear notes drifted out.|手を放すと、優しい旋律が流れ始めた。
+26|Sig|It's a nice song...|いい曲だな……。
+27|Sig|Why'd you bring that up, though?|だが、どうして突然オルゴールのことなんか……。
+28|Lun|Because I...wanted you to know, I guess...|知ってもらいたかったから、かな……？
+29|Lun|I wanted you to know more about me...|シグマさんにも、私のことを……。
+31|Lun|Maybe it's because I'm so shy, but I don't really have any friends. Or even any acquaintances, really...|私、内気な性格のせいか、友だちとか、知り合いとか、全然いなくて……。
+32|Lun|So I've sort of always been alone.|それで、ずっとひとりぼっちで、生きてきたんです。
+33|Lun|It was really hard.|そのことが、とてもつらくて……。
+34|Lun|I felt so lonely a lot of the time...|寂しくて……。
+35|Lun|And it...it hurt.|苦しくて……。
+36|Lun|It felt like I was just kind of going to...collapse from the inside out.|孤独に押し潰されてしまいそうで……。
+39|Lun|That was when I got this music box.|そんなとき、大切な人がこれを……。
+40|Lun|Someone...very important gave it to me.|このオルゴールをくれたんです。
+41|Lun|They didn't say anything, but I felt like there was an unspoken message behind it.|言葉はありませんでしたが、私はこんなメッセージが込められてるんじゃないかと思いました。
+42|Lun|"Luna, happiness is closer than you think."|『ルナ、幸せとは、案外すぐ近くにあるものなんだよ』
+45|Lun|Do you know Maeterlinck's "The Blue Bird"?|シグマさん、メーテルリンクの【青い鳥】の話って、知ってます？
+47|Sig|Well, I know the jist of it.|あらすじぐらいなら……。
+48|Sig|I think it starts on Christmas Eve. This brother and sister named Tyltyl and Mytyl get asked to find a blue bird by this old woman, and they travel to the dream world...|確か、クリスマスイブの夜、幼い兄妹のチルチルとミチルが、
+49|Sig|Or...something...|ひとりの老婆から『青い鳥を探してきてほしい』と頼まれて、夢の世界を旅する話……だったよな？
+50|Sig|Anyway, supposedly if you can catch this bird, then you can make a wish come true.|その【青い鳥】というのが、捕まえたらなんでも願い事が叶うという伝説の鳥で……。
+51|Sig|So they visit all these different places, but they can't find it.|だが、いろんな国を訪れてみたものの、結局その鳥を捕まえることはできず……。
+52|Sig|Eventually they give up and go home, but when they wake up...|あきらめて家に帰り、夢から覚めてみると、
+53|Sig|The bird is in a birdcage in their hut.|なんとその【青い鳥】は、ふたりが住んでいた粗末な小屋の鳥かごの中にいましたよ、と……。
+54|Lun|That's right.|ええ、そうですよね。
+55|Lun|It's a well-known story.|一般的に知られている童話の【青い鳥】は、確かにそんな結末で終わっています。
+56|Lun|And it teaches a simple lesson...|そしてその教訓が、さっき言ったとおりのもので……。
+57|Sig|Yeah, like you said... Happiness is closer than you think.|『幸せとは、案外すぐ近くにあるものだ』ってやつだな。
+58|Lun|Right.|ええ……。
+59|Lun|It got me thinking.|だから私は、思ったんです。
+60|Lun|Maybe the person who gave me this music box was trying to tell me just that...|このオルゴールをくれた人は、きっとそんなメッセージを私に伝えたかったんだろうって……。
+61|Lun|I don't know if that's true.|正しいかどうかはわかりません。
+62|Lun|Maybe all of this is just in my head, but...|私の勝手な思い込みに過ぎないのかも……。
+63|Lun|I really felt like that was what they'd meant.|でも、なんだかそんなふうに言われてるような気がして。
+64|Lun|It was so...kind.|とても……嬉しくて……。
+65|Lun|I kept it with me all the time, like a kind of good-luck charm.|そのときからこのオルゴールは、私にとっての宝物――お守りみたいなものになったんです。
+66|Lun|But...|けれど……。
+69|Lun|One day I realized something.|あるときふと、気づいちゃったんですよね。
+70|Lun|There was another meaning to the blue bird...|この【青い鳥】の……もうひとつの意味に……。
+72|Lun|In Maeterlinck's original story, it doesn't end with them waking up.|メーテルリンクが書いた原作には、実は続きがあったんです。
+73|Sig|There's more?|続きが……？
+75|Lun|When Tyltyl and Mytyl try to feed the bird, it leaves the cage and flies away.|チルチルとミチルが餌をあげようとしたとき【青い鳥】は、かごの中から逃げ出してしまうんですよ。
+76|Lun|And _then_ the story ends.|それが、原作の、本当のラストなんです。
+77|Sig|Whoa...|そんな……。
+78|Sig|What about the moral, then?|それじゃあ、さっきの教訓はどうなるんだよ？
+79|Lun|It changes.|もちろん、変わることになりますね。
+80|Lun|Now the message is that just when you think you've found happiness, you'll lose it again.|『幸せとは、手に入れたと思ったとたん、はかなく消え去ってしまうものだ』というように……。
+83|Lun|I thought about that for a while...|とはいえ、そのことに気づいてもなお、
+84|Lun|But in the end, it didn't change how I felt.|この【青い鳥】が、私にとっての宝物であることに変わりはありませんでした。
+85|Lun|I don't know what they intended it to mean when they gave it to me...|あの方が、本当はなにを伝えたくて、これを私に授けてくださったのかはわかりません。
+86|Lun|But I decided how I was going to look at it...|でも、私はこんなふうに解釈することにしたんです。
+87|Lun|It means that happiness is something you should always be looking for.|『幸せとは、常に追い求めるべきものである』
+88|Lun|And it's only when you're pursuing happiness that you're truly happy.|『それを追い求めているときこそが、本当の幸せなのである』と……。
+91|Lun|You know Sigma...|ところでシグマさん……。
+92|Lun|I think you might be Tyltyl.|ひょっとしてシグマさんは、チルチルみたいな存在なのではないでしょうか。
+94|Lun|You know, the boy who the old lady asked to find the blue bird on Christmas Eve.|クリスマスの前夜、老婆から『青い鳥を探して来てほしい』と頼まれた、あの幼い少年のことです。
+95|Sig|Wh-What are you trying to say...?|な、なにを言ってるんだ、おまえ……。
+98|Lun|Can I ask you something?|シグマさん、ひとつ聞いてもいいですか？
+99|Sig|U-Um...? Sure...|な、なんだ……？
+100|Lun|Where did you find Alice?|シグマさんはアリスさんをどこで発見されたのでしょう？
+101|Sig|What does that have to do with anything?|どうして急にそんなことを―――
+102|Lun|Just answer me.|いいから答えてください。
+103|Lun|Where did you find Alice?|アリスさんを見つけた場所は、どこですか？
+106|Sig|Room 2, in the crew quarters.|キャビンの……２号室だ。
+107|Lun|Where were you before that?|じゃあ、その前はどこに……？
+108|Sig|I was in the lounge.|ラウンジにいたよ。
+109|Sig|That was after we'd split up to go look for Alice.|みんなでアリスを捜索することになって……。
+110|Sig|The first place I went was the lounge...|それで、最初に訪れたのがラウンジで……。
+111|Lun|So you went from the lounge to the crew quarters, where you found Alice.|つまりシグマさんは、ラウンジからキャビンの２号室に行き、そこで倒れたアリスさんを発見――。
+112|Lun|And then you rushed her to the infirmary, right?|あわてて医務室に運び込んだ、というわけですね？
+114|Lun|Okay, tell me this, then...|では、おたずねします。
+115|Lun|How do you know about the garden?|どうしてシグマさんは、このビオトープのことをご存知だったのでしょう？
+116|Lun|Just now you said you'd come here when you were looking for Alice.|ここにやって来たとき、あなたは確かにこう言いましたよね？
+117|Lun|Didn't you?|『アリスを捜索しているときに一度来たことが』って。
+120|Lun|That doesn't make any sense.|おかしいじゃないですか。
+121|Lun|There wouldn't have been any time for you to visit the garden while you were looking for Alice.|時系列的に考えれば、シグマさん、あなたがこのビオトープを訪れる機会などあったはずがないのです。
+122|Lun|So tell me, Sigma...|なのに、どうして……。
+123|Lun|How do you know about this place?|なんでこの空間のことを、あなたは知っていたのですか？
+124|Sig|Well...|それは……。
+126|nov|I didn't know what to say.|返答に窮した。
+127|nov|I couldn't even explain it to myself.|自分でも、よくわからなかったのだ。
+128|nov|Why had I told her I knew about the garden?|どうして俺はこのビオトープのことを知っていたのか。
+129|nov|Why had I told her I'd been there before?|なぜ『一度来たことがある』などと言ってしまったのか。
+133|Lun|Are you...are you a robot? Have you always been here?|もしかしてあなたは、この施設に最初から存在した――/【ロボット】なんじゃないですか？
+134|Sig|Uh...what?|ロボッ……ト？
+135|Lun|See...|ええ。
+136|Lun|It would make so much sense if you were.|そう考えれば、説明がつくのです。
+137|Lun|That would explain why you knew about the garden and...|あなたがこのビオトープのことを知っていた件についても、それから……
+138|Lun|And it would explain that cut on your left hand...|左手の……傷のことについても……。
+141|Sig|Damn... So you _did_ see it, huh?|やっぱり……気づいてたんだな……？
+143|Lun|I've been told that robots these days have what's called Artificial Biological Tissue, or ABT, on top of a metal skeleton.|最新のロボットは、金属製の骨格にＡＢＴと呼ばれる人工的な生体組織を外装することによって、
+144|Lun|It makes them look almost exactly like a human.|見た目を人間と、ほぼ変わらないものにすることができると言われています。
+145|Lun|And ABT uses this white liquid instead of blood...|そのＡＢＴ――人工生体組織に、血液の代わりとして使われているのが【白い液体】で……。
+148|nov|For some reason when Luna had called me a robot, it hadn't really fazed me.|ルナのくちから【ロボット】という言葉を聞いても、俺はさほど衝撃を覚えることはなかった。
+149|nov|Maybe because it was just so...out there.|あまりにも現実味の失せた響きだったからだ。
+150|nov|It didn't sound like a real possibility—it sounded more like a theory you'd get from someone in a nuthouse.|説得力も、信憑性も、まるで感じられない。
+152|nov|Still...|だがその一方で……
+153|nov|My hand was still oozing white liquid...|現実的に、実際に、俺の手の平からは【白い液体】が、いまだなおあふれ続けていて……。
+156|nov|Was I really a robot...?|俺は本当に……ロボットなのか……？
+157|nov|No!|バカな！
+158|nov|That was impossible!|そんなはずがない！
+159|nov|I needed to stop doing that.|同じ問答の繰り返し……。
+160|nov|Questioning myself so much was giving me heart palpitations.|否定と肯定、抵抗と諦念のはざまで、俺の心は揺れ動いていた。
+161|Sig|Luna...|なあ、ルナ……。
+162|Sig|Aren't you a little scared?|おまえ……怖くないのか？
+163|Lun|Scared...?|怖い……？
+164|Lun|Why would I be scared?|どうしてですか？
+165|Sig|Well, let's say I am a robot. That means there's a pretty good chance Zero's pulling my strings.|もしも本当に俺がロボットだったとしたら、俺はゼロボスに操られている可能性が高いということになる。
+166|Sig|That would make me your enemy.|つまり、おまえたちの敵ということに……。
+167|Lun|Oh... I guess so.|敵、ですか……。
+168|Lun|Well, even if you were, I wouldn't be scared.|仮にそうだとしても、怖くはないですね。
+170|Lun|Hmm...|さあ、どうしてでしょう……。
+171|Lun|Maybe _because_ you're a robot.|もしかしたらロボットだからこそ、なのかもしれません。
+174|Lun|They were a set of rules created by the science fiction author Issac Asimov that he used in several of his stories...|ＳＦ作家のアシモフが、とある小説の中で示した指針のことなのですが……。
+176|nov|A robot may not injure a human being or, through inaction, allow a human being to come to harm.|ロボットは、人間を傷つけてはならない。
+178|nov|Rule 2--|～第２条～
+179|nov|A robot must obey any orders given to it by human beings, except when such orders would conflict with the First Law.|ロボットは、人間に与えられた命令に服従しなければならない。
+181|nov|Rule 3--|～第３条～
+182|nov|A robot must protect its own existence as long as such protection does not conflict with the First or Second Laws.|ロボットは、第１条または第２条に反する恐れのない限り、自己を守らなければならない。
+183|Sig|Oh, yeah, I've heard those before.|ああ、それなら、聞いたことが……。
+184|Sig|That's just an ideal, though.|だが、それはあくまでも理想論だろう？
+185|Sig|You could work toward that, but I don't think you could ever actually achieve it.|そうであるべきだという指針であって、絶対的なルールじゃない。
+186|Sig|I mean, depending on how you program them, robots could do pretty much whatever they wanted to...|ロボットなんて、書き込まれたプログラム次第で、どうとでも動けるわけだし……。
+187|Lun|Yes, you're right.|ええ、確かにおっしゃるとおりです。
+188|Lun|But...I believe in them. In you.|でも……私は信じてるんです。
+189|Lun|However you're programmed...|たとえどんなプログラムが書き込まれていようと、
+190|Lun|I don't think you'd break any of the three laws.|シグマさんは、３原則に背いて行動するような方ではないって……。
+194|Lun|That's not you.|シグマさんは、そうじゃない。
+195|Lun|You have a heart...|あなたには心がある……。
+196|Lun|You're a good person. It's in your eyes.|だってそうじゃなければ、こんなにも、きれいな目をしているはずがないから……。
+199|Lun|Well, I guess I'm just kind of assuming you're a robot...|って、なんだか断定口調で話してしまいましたが、
+200|Lun|There's still a chance you're not.|まだシグマさんがロボットだとは、決まったわけじゃないですよね。
+201|Lun|We should run some tests.|調べてみないことには、なんとも……。
+202|Sig|...Tests?|調べる……？
+204|Sig|Um...how?|どうやって……？
+205|Lun|Well, the ADAM should be able to tell us...|医務室にある……機械を使って……。
+206|Sig|Oh yeah! That thing in the infirmary!|【ADAM】――自動診断解析装置か！
+207|nov|I heard the crunch of dried leaves behind us—|と、そのときだった――。
+208|nov|But when I turned, there was nothing.|背後から、枯れ枝の弾ける音が響いた。
+209|Sig|Who is it?|誰だ――！
+210|Lun|Is...is someone there?|誰か……いるんですか？
+213|Phi|Just me.|私だよ。
+214|Sig|Phi!?|ファイ――！？
+215|Phi|Sorry, but can you guys come over here?|すまんが、こっちに来てくれないか。
+216|Phi|I need you to see something.|見てもらいたいものがある。
+219|nov|Luna and I looked at one another, shrugged, and stepped into the bushes.|俺とルナは顔を見あわせ、すぐに茂みの中へと飛び込んでいった。
+220|Phi|Welcome.|ようこそ。
+221|Sig|What... How long have you been here?!|ようこそって、おまえ……いつからここにいたんだ！
+222|Phi|I just got here a little while ago.|ついさっき来たばかりだよ。
+223|Lun|Did you...hear what we were saying?|じゃあ、私たちの会話は……。
+224|Phi|No.|聞いてない。
+225|Phi|Were you talking about something you didn't want me to know about?|なにか聞かれちゃまずいことでも話してたのか？
+228|Phi|Whatever. Just have a look at this.|そんなことよりも、こいつを見てくれ。
+229|nov|I followed the line of her finger...|ファイが指差した先を目でたどる。
+231|Sig|Shit!|な――マジかよ……。
+232|Sig|This...this is...|これは……これは……例の――
+233|Lun|An antimatter bomb...|反物質……爆弾……。
+237|Phi|Look at the number on the side.|見ろ、ここに番号が記されている。
+239|Lun|And the one in the crew quarters said..."03," right?|キャビンにあったのは、確か【03】でしたよね……？
+240|Lun|Then, that must mean...|ということは……。
+245|Lun|You're saying there's a "02" bomb out there somewhere!|【02】も……どこかにあると？
+248|Sig|That means we're dealing with a combined explosive power equal to three tons of TNT.|３つ合わせたら、ＴＮＴ換算で３ｔ分の爆弾ってことになるじゃないか。
+250|Lun|Who planted them?|仕掛けたのは誰でしょう……？
+251|Phi|Was it you guys?|シグマとルナ、おまえらなんじゃないのか？
+252|Phi|I mean, you've been in here quite a while...|どうやらおまえら、ずっとここにいたみたいだし……。
+253|Sig|Hey! Don't give me that!|バカなことを言うな！
+254|Sig|You're way more suspicious than we are!|だったらファイ、おまえのほうが断然怪しいだろうが！
+255|Sig|What were you doing in the bushes anyway?!|そもそもおまえ、こんなところでなにしてたんだよ！
+256|Phi|Well, uh...|まあ、ちょっと……。
+257|Phi|I was...taking a walk.|散歩を……。
+258|Sig|Taking a walk?!|散歩～！？
+259|Sig|You really think I'm gonna buy that?|おまえ、そんなこと言って、信じてもらえるとでも思ってんのか！？
+263|Phi|Fine.|わかったよ……。
+264|Phi|You got me.|正直に言おう。
+265|Phi|I heard you two were off talking in secret.|実は他の連中から、なにやらおまえらが密談らしきものをしてるって聞いてな。
+266|Phi|So I got curious and went back to the floor A warehouse.|それで気になって、Ａ階の倉庫に行ってみたんだよ。
+267|Phi|Of course, you weren't there.|ところがおまえらの姿は見当たらなかった。
+268|Phi|That seemed pretty suspicious to me, so I headed here...|ますます怪しさを感じた私は、すぐにその足でここ――ビオトープへ……。
+269|Phi|And just as I'd suspected, there you were, talking on the bench.|来てみると案の定、ベンチに座って話し込むふたりの姿が遠くのほうから見えた。
+270|Phi|I snuck up from behind so you wouldn't notice me.|そこで気づかれないようにこっそりと背後にまわり込み、
+271|Phi|Then, just as I was getting close enough to hear...|ゆっくりとゆっくりと近づいていったその矢先――
+272|Phi|I found the bomb.|この反物質爆弾を……見つけたってわけだ。
+273|Phi|So?|どうだ？
+274|Phi|Believe me now?|少しは信じてもらえたかな？
+277|Sig|So...who planted the bomb?|それじゃあ一体……誰がこの爆弾を……。
+278|Phi|Honestly? It could have been any one of us.|可能性なら、全員にあることになるだろう。
+279|Phi|Anybody could have come here while we were all looking for Alice...|アリスを探していたときなら、誰だってここを訪れることはできたはずだし……。
+282|Lun|We need to tell everyone about this, then.|とにかく、このことをみんなに知らせないと……。
+283|Sig|Yeah, you're right.|ああ、そうだな。
+284|Sig|Let's head back to the infirmary.|――医務室に戻ろう！
+285|nov|Everyone else was already there when we arrived.|医務室には全員の姿があった。
+286|nov|Clover, and Tenmyouji...|四葉、天明寺……。
+287|nov|K and Dio...|Ｋ、ディオ……。
+288|nov|...And of course Alice and Quark.|それからもちろんアリスと……
+289|nov|Both seemed to be sleeping peacefully.|クォークの姿もあった。
+290|nov|You'd never think to look at them that they'd been completely insane not so long ago.|ふたりとも、安らかな寝息を立てて眠っている。
+292|Sig|All right everybody, listen up.|みんな、聞いてくれ。
+294|nov|I told them how we'd found the number one bomb in the garden.|俺は、ビオトープで爆弾【01】が発見されたこと――
+295|nov|And how, judging by the numbering on the two bombs we'd found so far, there was probably a number two bomb out there somewhere, too.|【03】と【01】が見つかったことから【02】もどこかに隠されている可能性が高いことについて、みんなに伝えた。
+298|Ten|This is bad...|なんということじゃ……。
+299|Ten|What are we going to do?|一体どうすれば……。
+300|Clo|Well, I think Alice mentioned something...|確か、アリスはこんなことを言ってたよね？
+310|Phi|Yeah...|確かに……。
+311|Phi|That's why I want all of you to let me search you.|そこでみんなには、これからボディチェックを受けてもらおうと思う。
+312|K|I beg your pardon?|ボディ……チェック？
+313|Phi|You heard me.|ああ、そうだ。
+314|Phi|Chances are whoever planted those bombs is in this room.|爆弾を仕掛けた犯人は、おそらくこの中に存在する。
+315|Phi|There's also a good chance they've also got the device we need to deactivate the bombs.|だとすると、そいつが【専用の端末】――緊急解除用の入力装置を持っている可能性は高い。
+316|Dio|So you're planning to search us for it?|そいつをこれから……見つけようっていうのか？
+320|Phi|If you refuse, then I'll assume it's because you've got it, and you planted the bombs.|もしも拒否したら、即座にそいつを犯人と見なす。
+321|Phi|Unless you want that, I suggest you cooperate.|疑われたくなかったら、素直に従うことだ。
+322|Phi|Clear?|……いいな？
+325|Phi|Good.|さてと、それではさっそくだが、始めさせてもらうことにしよう。
+326|Phi|Now, who's going to be first...|まず最初にチェックを受けてもらうのは……。
+327|Phi|Hmm...|えーと……そうだな……。

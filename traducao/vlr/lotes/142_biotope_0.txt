@@ -1,0 +1,320 @@
+0|Ali|A metal shaft. ^The tip has an octagonal hole.|金属製の棒ね。先端に正八角形の穴が開いてるみたい。
+1|Lun|It looks kind of like a wrench.|スパナのようにも見えますね。
+2||A metal shaft with an octagonal hole at one end.|正八角形の穴のあいた金属製の棒だ。
+3|Ali|There's probably something that fits into this hole.|先端の穴に、なにかがぴったりとはまるはずなのよね。
+4|Lun|Maybe you need to combine it with something else?|もしかして、なにか拾ったものと【組み合わせる】んじゃないでしょうか。
+5|Sig|Hm...|【組み合わせる】か……。
+6||A metal shaft with an octagonal hole at one end. ^Am I supposed to combine it with something...?|正八角形の穴のあいた金属製の棒だ。なにかと【組み合わせる】のかもしれない。
+7|Lun|A steel-colored shovel. ^It's not rusty at all. Maybe keeping it in the shed kept it from rusting.|銀色のシャベルですね。納屋で保管していたおかげか、全然錆びてませんよ。
+8|Sig|This had to be for digging stuff up. I can't think of any other use for it.|土を掘り起こすくらいしか、使い道が思い浮かばないな。
+9||A large shovel.|大きなシャベルだ。
+10||A nice, big shovel. ^I can use it to shovel stuff. Like dirt!|大きなシャベル。土を掘るのに使えそうだ。
+11||A nice, big shovel. ^I dig it.|大きなシャベル。土を掘るのに使えそうだ。
+12|Ali|This is a metal detector. ^It's pretty much what it says on the tin. You use it to detect metal.|これは金属探知機よ……。名前のとおり金属を探すための機械ね。
+13|Lun|What sort of a range do you think it has?|こういうものって、どれぐらい離れてても見つけてくれるんでしょうか？
+14|Ali|It depends on the amount of metal. ^Large objects can be detected even if they're several meters underground...|それはもののサイズによるわね。大きいものなら地中でも数メートル先まで発見してくれるけど……。
+15|Lun|That's amazing!|すごいじゃないですか！
+16|Lun|But what about small things, like a ring or a screw?|でも大きさが指輪とかネジみたいなものだとどうなのでしょう？
+17|Ali|Yeah...^unfortunately sometimes you can't find that sort of thing even if it's only a few centimeters underground.|残念なことに……地中50cm程度でもお手上げだったりするわ。
+18|Lun|Oh. ^So you need to be pretty close to it for the metal detector to work, then.|なるほど。調べたいものに近づいて使わないとダメってことですね。
+19||A metal detector. ^It doesn't work very well unless you get it pretty close to whatever you're trying to detect.|金属探知機だ。探したいところでピンポイントに使わないと効果を発揮しない。
+22||A reddish coin I found in a tomato.|トマトの中に隠されていた赤いコインだ。
+25||A reddish coin I found in a tomato. ^Too bad it wasn't hidden in a raddish.|トマトの中に隠されていた赤いコインだ。
+26||A white coin I found in an onion.|タマネギの中に隠されていた白いコインだ。
+30|Sig|I didn't think a colored coin would be made of metal...|色がついてるからてっきりプラスチックかと思ったが、このコインは金属製か。
+31|Lun|You can get lots of different colored coins by using different alloys. I saw a five cent coin made from brass once, and a ten cent coin made from bronze.|黄銅を使った５円硬貨、青銅を使った10円硬貨など、濃い色のついた合金の硬貨は結構ありますからね。
+32|Lun|I've seen people using a metal detector to search for coins on those shows where they hunt for treasure.|『埋蔵金を探せ！』みたいなトレジャーハント番組で、金属探知機を使って硬貨を探したりしてますよ。
+33|Sig|Yeah, I guess if coins are metal that would make sense...|へえ、硬貨ってのは金属探知機に反応するのか。
+34||A yellow coin.|金属製の黄色いコインだ。
+35||A yellow coin. ^Since it's metal, a metal detector would probably detect it.|金属製の黄色いコイン。金属探知機に反応するらしい。
+37||A greenish coin I found in a cucumber.|キュウリの中に隠されていた緑色のコインだ。
+41||A small, copper key. ^Probably goes in a keyhole. I mean, what else do you do with a key?|小さな銅の鍵だ。鍵穴に使う以外の用途はなさそうだが。
+45||A small, silver key. ^Probably goes in a keyhole. I mean, what else do you do with a key?|小さな銀の鍵だ。鍵穴に使う以外の用途はなさそうだが。
+49||A small, golden key. ^Probably goes in a keyhole. I mean, what else do you do with a key?|小さな金の鍵だ。鍵穴に使う以外の用途はなさそうだが。
+53|Lun|This looks like a paring knife.|刀身が小さい包丁ですね……。まるでペティナイフみたいです。
+54|Sig|What's that?|ペティナイフ？
+55|Lun|It's a knife you use for small, delicate work, like deveining shrimp, but you can use it to cut pretty much anything.|お野菜の面取りに使ったりするのが普通ですけど、単純に切ることもできる包丁ですよ。
+56|Sig|That's awesome...|いいな……。
+57|Lun|Um...?|え？
+58|Sig|You know all about cooking and stuff. ^I bet Alice just cuts things with her bare hands.|ルナは実に家庭的でいいな。アリスなんかは包丁どころか手刀でたたき切りそうだ。
+59|Ali|I guess it's time I showed you just how good I am at cooking things!|じゃあ私も家庭的なところを見せたほうがいいかしら？
+60|Ali|I think I'll start by cooking _you_!|まずはシグマを料理するところから！
+61|Sig|Sorry...|ご、ごめんなさい……。
+62||A paring knife.|小さめの刃がついたペティナイフだ。
+63||A paring knife. ^It would probably be good for cutting up vegetables and stuff.|小さめの刃がついたペティナイフだ。【野菜のようなもの】を切るのに使えそうだ。
+65|Sig|I think this is part of something. ^This part here kind of looks like a butterfly.|金属製の部品のようだな。太い方の先端は蝶みたいな形をしてる。
+66|Ali|Yeah, I can see that... Like the wings.|なるほど、確かに蝶の羽に見えなくもないわ。
+67|Lun|The other side is a sort of octagon shape.|反対側の先端は正八角形になってるみたいですね。
+68||A piece of metal. ^One end has a thing that looks kind of like a butterfly, and the other end has an octagon.|金属製の部品だ。端がそれぞれ、蝶の形と正八角形になっている。
+69|Ali|This thing has a pretty unique shape.|この金属製の部品、両端とも独特の形をしてるわよね。
+70|Ali|Maybe it's made like that so that we can attach the ends to something...|両端とも特別ななにかに挿し込むために、こんな形をしてるんじゃないかしら？
+71|Lun|Why don't we look for things that have holes shaped like the tips, then?|では、その端と同じ形のものに対して、いろいろと試してみませんか？
+72|Ali|Yeah, that's a good idea. ^In fact, we might have something already that we can combine it with.|そうね。どこかに挿すだけじゃなくて、持ってるものと【組み合わせる】とかね。
+74||I think we might be able to insert it into something, or combine it with something else.|この端と同じ形の穴などに、挿し込んだり【組み合わせ】たりできないだろうか？
+75||I made this by combining some things I'd found. ^It looks like some kind of handle.|金属の部品を組み合わせて作ったものだ。レバーハンドルのような形をしている。
+76|Ali|This looks like somebody just tore the handle off a door.|まるで、ひっこ抜けたドアレバーみたいだわ。
+77|Lun|If you put the butterfly end into something, you could probably use it just like a handle.|丸い棒のほうがグリップで、蝶のような形をした末端がどこかに挿す部分になるわけですね。
+78||A piece of metal. ^The tip looks like a butterfly.|金属製のハンドルだ。末端が蝶のような形をしている。
+79|Lun|It's a handle.|レバーハンドルですね。
+80|Lun|The round part is the grip, I think. The butterfly part probably gets inserted into something.|丸い棒のほうがグリップで、蝶のような形をした末端をどこかに挿し込めそうです。
+81|Ali|That means there should be a hole around here that looks just like this.|となれば、どこかにその末端とそっくりな形をした穴があるはずよ？
+82|Lun|The handle is pretty big... I don't think this is for something small enough to hold.|これだけ大きなハンドルですから、手に持てるような小さなものには挿し込めませんよね？
+83|Ali|Yeah. ^Judging by the size, I'd guess it plugs into a wall or something.|そうね。どこかの壁とか、大きさ的に目立つものに挿し込むことになると思うわ。
+84||A large handle. ^If we can find a hole that looks like a butterfly...|大きなレバーハンドルだ。蝶のような形をした穴に挿し込めそうだが……。
+85|Sig|The metal detector reacted to something inside this tomato, right?|このトマトに、金属探知機が反応したんだよな。
+86|Lun|There must be some metal in there, then.|中に金属が入っているということですね。
+87||This is the tomato the metal detector reacted to.|金属探知機が反応したトマトだ。
+90|Sig|The metal detector went off when I waved it over this onion, right?|このタマネギに、金属探知機が反応したんだよな。
+91|Lun|That must mean there's metal in there.|中に金属が入っているということですね。
+92||This is the onion the metal detector reacted to.|金属探知機が反応したタマネギだ。
+95|Sig|This cucumber is the one that the metal detector reacted to, right?|このキュウリに、金属探知機が反応したんだよな。
+96|Lun|Then there must be something inside it!|中に金属が入っているということですね。
+97||This is the cucumber the metal detector reacted to.|金属探知機が反応したキュウリだ。
+100||The piece of paper I got out of the copper box. ^One edge is rough, like it was torn.|銅色のふたがついた箱から出てきた紙きれだ。破られた紙の端のように見える。
+101||A torn piece of paper.|破れた紙の切れ端だ。
+104||The piece of paper I got out of the silver box. ^Two opposing edges on it are torn.|銀色のふたがついた箱から出てきた紙きれだ。両端が破られたように見えるが……。
+105||A piece of paper that's ripped on two opposing edges.|両端が破れた紙きれだ。
+106|Sig|Seems like a lot of work to go through for a torn piece of paper.|どうしてこんなもんが大事そうに箱にしまわれてたんだ？
+107|Lun|It's probably something important.|大事なものだから、ですよ、きっと。
+108|Lun|There isn't much there now, but maybe if we combine it with another piece of paper...|このままではなんなのかよくわかりませんが、別の破れた紙切れと組み合わせれば……。
+109||A piece of paper that's torn on two opposing edges. ^Maybe I can combine it with another piece of paper...|両端が破れた紙きれ……。同じように破れた紙と【組み合わせる】ことができれば……。
+110||The piece of paper I got out of the gold box. ^It looks like it was torn off of another piece of paper.|金色のふたがついた箱から出てきた紙きれだ。破られた紙の端のように見える。
+114|Sig|Well, two pieces of paper make...this.|２枚の紙の切れ端をつないでできたメモだ。
+115|Ali|But it looks like there's still a piece missing.|でもまだ破れてる部分があるのよね。
+116||I combined two small pieces of paper to make this slightly larger piece of paper. ^Part of it is still missing, though.|２枚の紙の切れ端を組み合わせたもの。まだ破れている部分がある。
+117|Ali|Well, if these two fit together, then maybe there's another piece out there.|２枚の切れ端がつながったなら、まだ他にもつながる切れ端があるんじゃないの？
+118|Sig|Yeah.|そうだな。
+120||This piece of paper has seven red dots on it, and an arrow running down the left edge.|赤い７つの点と、赤い矢印が描かれた紙だ。
+121|Ali|Maybe we're supposed to read this in the direction of the arrow.|このメモの向き、矢印が縦になるように見るのかしら？
+122|Ali|It looks like the dots are all either in the middle, on the left, or on the right.|そうすると、赤い点が左・中央・右に分かれて描いてあるように見えるわね。
+124||It looks like I need to read it in the direction of the arrow.|矢印を縦の向きにして見るのが正しい見方のようだ。
+126|Ali|If I you the paper in the direction of the arrow, then the dots all fall into either the left, center, or right column.|矢印を縦に向けると、左・中央・右の３列に赤い点がまばらに記されてるように見えるのよね。
+127|Sig|Dots to the left of me, dots to the right, here I am, stuck in the middle with...dots.|左・中央・右に赤い点、か……。
+128|Sig|I feel like I've seen something like this before...|なんだかどこかで見たことがあるような……。
+129|Ali|Oh, right. The control panel in front of the waterfall had some buttons, remember?|滝の前にあった制御盤ね。あそこに、赤いボタンが３つ横に並んでたはずよ。
+130|Sig|So you think I'm supposed to push the buttons in this order?|つまりこのメモ紙を縦にして、矢印の順番のとおりに赤いボタンを押していけばいいのか。
+131|Ali|Exactly.|そういうこと。
+132|Ali|There's one other thing, though.|このメモの向きについてもうひとつ。
+133|Ali|When you read a book, do you read from top to bottom? Or bottom to top?|シグマは横書きの本を読むときは、上の行から読む？それとも下の行から読む？
+134|Sig|Top to bottom, of course.|上から読むに決まってるだろ。
+135|Ali|Right. That's how books work.|そう、本は上の行から読んでいくものよ。
+136|Ali|I told you we should read this in the direciton of the arrow, right?|このメモ紙は『矢印を縦にして見る』って、私は言ったわよね。
+137|Ali|So which way should the arrow point?|じゃあ矢印の指す方向は上下どっちを向くべきだと思う？
+138|Sig|...Down?|下だろう？
+139|Ali|Correct. ^So point the arrow down, and read from top to bottom.|そう。だからこのメモも上から下に向かって読み進められるよう、矢印が下を向いてないといけないのよ。
+140|Ali|Otherwise you're going to end up getting the order backwards.|もし矢印の向きを上下間違えた場合、左右のボタンが逆になっちゃうからね。
+141|Sig|So...arrow down, right?|赤い矢印の指す方向を、下に向けて見ればいいんだよな。
+142|Ali|Yes. ^How do the dots read?|そうよ。すると赤い点の並び順はどうなるかしら？
+143|Sig|Left, right, right, left, middle, middle, right.|【左・右・右・左・中・中・右】だ。
+144|Ali|Right. That's the order you should press the buttons in.|それが、滝の前にある制御盤の答え。赤いボタンを押す順番のはずよ。
+145||This should help me figure out the control panel next to the waterfall.|このメモは、滝の前にある制御盤のヒントになっているらしい。
+146||I guess I'm supposed to press the buttons in the order of left, right, right, left, middle, middle, right.|赤い３つのボタンを【左・右・右・左・中・中・右】の順で押していけばいいようだ。
+148||This doesn't remind me of anything I've seen so far... ^I wonder what it's about?|これに関係しそうなものを俺はまだ見ていない。一体なにを表わしたものなのだろう？
+151||This is the key from the safe. ^I can use it to open the exit door...|金庫に入っていた鍵。たぶんこれを使えば出口の扉を開くことが……。
+155|Sig|Hey, it's a box with a copper lid. ^...Looks like it's locked.|銅色のふたがついた箱か。ふたは開かないみたいだな。
+156||A box with a copper lid. ^It's locked, so I can't open it.|銅色のふたがついた箱だ。鍵がかかっていて開かない。
+159|Sig|This box has a silver lid. ^...Hm, can't get it open.|銀色のふたがついた箱か。ふたは開かないみたいだな。
+160||A box with a silver lid. ^It's locked, so I can't open it.|銀色のふたがついた箱だ。鍵がかかっていて開かない。
+163|Sig|A box with a gold lid, huh? Snazzy. ^...Isn't opening, though.|金色のふたがついた箱か。ふたは開かないみたいだな。
+164||A box with a gold lid. ^It's locked, so I can't open it.|金色のふたがついた箱だ。鍵がかかっていて開かない。
+167||A large Japanese Zelkova tree.|ケヤキの大木だ。
+169|Lun|Is that a Japanese Zelkova? ^They can grow to over twenty meters, so this one is probably still pretty young.|ケヤキでしょうか？成長すると20ｍ以上になりますからまだ若木だと思います。
+170|Ali|Does that mean it'll break through the ceiling eventually?|それって、いつか天井を突き破るかもしれないってこと？
+171|Sig|Then maybe we can use it to escape!|だとしたら、ずっと待ってれば、その開いた穴からみんなで脱出することが――！
+172|Ali|Hey, that's a great idea! Why didn't I think of that?|なるほど、確かにそれは名案ね！
+173|Ali|Oh, I know. Because it's _idiotic_!|って一体何年かかると思ってるのよ！バカじゃないの？
+175||A young Japanese Zelkova. ^It's green and smells nice and fresh.|ケヤキの若木だ。緑が生い茂っている。
+176|Sig|When we make it night, the sky gets dark.|夜にすると、空は暗くなるんだな。
+177|Lun|Too bad it's not a planetarium...|プラネタリウムみたいになってたらよかったのに……。
+178|Sig|Yeah, I know. ^Being out under the sky at night always makes me think of love...|そうだな。恋を語らうにはうってつけだしな。
+179|Lun|That's rather romantic of you.|恋、ですか……。確かにロマンチックですよね。
+180|Sig|A boy, a girl, a sky full of stars...|あの天の川の織姫と彦星も、俺たちのことを優しく見守っていてくれるはずさ。
+181|Lun|B-But there aren't any stars here...|シ、シグマさん、星なんて出ていませんが……。
+182|Sig|Maybe not, but we've still got the boy and the girl. All alone...|それでも今は俺たちふたりきりなんだ。
+183|Sig|C'mere...|さあ、もっとこっちに……。
+184|Ali|Hey! Am I invisible?!|私もいるわよ！
+185||I think this is supposed to be replicating nighttime. ^The sky's gone dark.|おそらく夜を表わしているのだろう。空が暗い。
+186|Sig|There's...a sky... But we're indoors...|室内に……空があるのか。
+187|Ali|I think the ceiling dome is made up of a bunch of hexagonal screens. They're playing a video that looks like the sky.|六角形のモニターを天井に敷き詰めて、映像を流してるみたいね。
+188|Sig|Then that means it won't even rain or get stormy or anything, huh?|この雲はただのイメージで、雨も降らなければ、雷に怯えることもないのか。
+189|Ali|Probably not, although I imagine they have some kind of system in place to water the plants.|でもここの植物たちが生きていくために、快適な環境が作られてるはずよ。
+190|Sig|Sounds pretty boring...|なんだかつまらない生き方だよな、それって……。
+191||The ceiling is lined with hexagonal screens that play a video of the sky.|天井に敷き詰められた六角形のモニターが、空の映像を映し出している。
+192||The handle fits perfectly into the hole on the wall.|手に持っていたレバーハンドルは、鉄板の穴にぴったりとはまった。
+193|Ali|Good. Now try turning it.|さあ、まわしてみてくれる？
+194|Sig|I think this thing goes in there.|俺がいま握りしめてるこの部品は、ここに挿し込めるんじゃないか？
+195|Lun|Probably, but what do you do after you've put it in?|確かに形はぴったりだと思いますけど、挿し込んだあとはどうするんです？
+196|Sig|Well, I could turn it, or I could push it...|押すか、まわすか、倒してみるか……。
+197|Ali|If we just needed to push it, we'd just need a stick, not this wierd thing.|押すだけなら細い棒でいいし、倒せそうな形でもなさそうよ。
+198|Ali|I don't think you'd be able to get a good enough grip to turn it either.|まわすにしても、手が滑りそうだし……。
+199|Ali|Attaching some kind of bar to the end there would give you the leverage you need, though.|なにかグリップみたいなものと組み合わせることができるといいんだけど……。
+200||Even if I do insert this thing, I won't be able to do anything with it.|俺がいま握りしめてる部品、このまま穴に挿し込んでも意味がなさそうだ。
+201|Ali|I don't think that'll fit.|シグマが手に持ってるその棒じゃ、その穴には挿さらないでしょう？
+202|Ali|You need something that's the right shape to fit in that hole.|穴に挿し込むには穴の形状にあった突起物が必要なのよ。
+203|Sig|Oh. Shoot, I thought it looked like it was about the right size.|そうか、サイズ的には近いと思ったんだけどな。
+204||This piece of metal has an octagonal hole in one end.|手に持った金属製の棒には、正八角形の穴しかついていない。
+205||The hole on the wall is shaped like a butterfly, though. ^I don't think this is going to fit.|一方鉄板には蝶の形をした穴があいている。この穴に棒を挿し込むのは無理なようだ。
+206|Ali|There's a circular indentation in this panel...|鉄板のようなものの中央に丸い模様の溝があるわ。
+207|Lun|And there are two fan-shaped holes inside it...|そこに扇状の穴が２つあいてますね。
+208|Ali|Look carefully. ^Those fans are connected.|よく見て。扇状の穴はつながってるみたいよ。
+209|Sig|It looks like a butterfly.|蝶の形に似てるな。
+210||There's a hole in the middle of the panel that looks like a butterfly.|鉄板の中央に【蝶のような形】をした穴があいている。
+211|Lun|I wonder what this hole is for.|この穴に挿さるものって、どんな形でなにをするためのものなのでしょうか？
+212|Ali|Well, judging by the shape, I'd guess you put something in here and turn it.|形はわからないけど、たぶんなにかを取りつけてまわすんじゃない？
+214||Is there some kind of handle we can put in here?|なにかハンドルのようなものでも挿し込んで、まわすのだろうか？
+215|Sig|Turning the handle back made the room bright again.|レバーハンドルを戻したら、部屋全体が明るくなったな。
+216|Ali|The light that went down when you turned the night on came back up.|夜にしたときに沈んでいった照明が、今度は昇っていったわ。
+217|Lun|So now the sun is out, and it's gone from night to afternoon.|太陽が出て、夜から昼へと変わったんですね。
+218||When I turned the handle, it got dark.|レバーハンドルを操作すると、あたり一面が暗くなった。
+219|Lun|It looks like the light up there went down.|吊り下げられていた照明が沈んでいったようでしたが。
+220|Ali|Maybe that light was a sort of surrogate sun.|その照明っていうのは、太陽の代わりなのかしら。
+221|Ali|If that's the case, it didn't just get dark, it became nighttime.|だとしたら暗くなったというより、この空間的には夜になったと言うほうが正しいわね。
+222|Lun|So the garden needs nighttime?|ビオトープにも夜が必要なんですね。
+223|Ali|I guess so.|そうね。
+224|Ali|Or maybe there's some hidden meaning in switching from night to day...|もしくは仕掛けとして、昼夜を切り替えることになにか意味があるのかもしれないけど……。
+225|Sig|Let's go see if anything's changed now that it's dark.|とにかく、暗くなったことで、なにか変化が現われてないかどうか調べてみよう。
+226|Lun|If we want it to be afternoon again, all we have to do is turn the handle, right?|昼に戻したくなったら、レバーハンドルを操作すればいいんですよね。
+227|Sig|Aren't you guys tired? ^Why don't we rest on this bench for a while...|なあ、ふたりともクタクタだろう？少しだけこのベンチで休んでいかないか？
+228|Ali|The water from the waterfall splashes all over it, though.|このベンチ、滝壺からの水しぶきで湿ってるんじゃない？
+229|Lun|If we sit here won't...um...our butts get wet?|ここに座ると……その……お尻が濡れてしまうのではないでしょうか？
+230|Sig|Damnit... ^I've been made.|くっ……。気づかれたか。
+231||A wooden bench. ^The spray from the waterfall makes it wet.|ウッドベンチだ。滝の水しぶきで湿っている。
+232||There's something on the bench.|ベンチの上になにかある。
+234|Ali|Look, Luna, it's Sigma's house!|ルナ、これがシグマの実家よ！
+235|Lun|Is that true, Sigma? Is this shed your house? ^You must be going through a rough time.|本当ですか、シグマさん？こんな納屋が実家だなんて、苦労されたんですね……。
+237||A shed near the waterfall.|滝の近くに建てられた納屋だ。
+238|Sig|Huh? ^There's something next to my foot...|ん……？足もとに落ちてるのは……。
+239||This panel controls the flow of the waterfall.^¶I don't need to mess with it anymore.|この制御盤は滝の水を調節するためのものだったようだ。/もう触る必要はないだろう。
+240||I don't need to mess with this anymore.|もうこの制御盤に触る必要はなさそうだ。
+241|Lun|A control panel with three red buttons.|赤いボタンが３つ並んだ制御盤ですね。
+242|Lun|Don't you have something with red buttons on it...?|そういえばシグマさん、この仕掛けのヒントになりそうなもの、なにか持ってませんでしたっけ？
+243||A control panel with three red buttons on it. ^I think I've got a clue for this around here somewhere...|赤いボタンが３つ並んだ制御盤。確かヒントになりそうなものを持っていたような……。
+246|Ali|I think maybe you need to press the buttons in a specific order...|もしもこのボタンを……特定の順番で押す必要があるとしたら……。
+247|Lun|Do you think maybe the order is written down somewhere?|その順番というのは、どこかに書いてあるのでしょうか？
+248||A control panel with three red buttons on it. ^I need to figure out what order I'm supposed to push them in.|赤いボタンが３つ並んだ制御盤。先にボタンを押す順番のヒントを見つけ出さなければ……。
+251||There are three red buttons on the panel.|操作盤には赤い色をした３つのボタンが並んでいる。
+252|Ali|I pushed them, but nothing happened.|ボタンを押しても、なんの反応もないわね。
+253|Lun|Do you think they're broken?|壊れているのでしょうか？
+254|Ali|Maybe you just need to press them in a specific order...|もしくは、特定の順番で押さないと反応しないか……。
+255|Sig|The waterfall stopped...|滝が……止まった。
+256|Lun|I guess that was the waterfall control panel.|制御盤は、滝から流れる水をせき止めるためのものだったんですね。
+257||The door in the rock is already open.|岩肌に取りつけられた扉はすでに開いている。
+258||There are four indentations in the metal plate that look like they would fit the coins.|岩肌にとりつけられた鉄板には、コインをはめるくぼみが４つついている。
+259|Lun|I'm guessing just putting coins in holes randomly won't do us much good.|ところで、この穴へ適当にコインをはめ込んでもダメですよね？
+260|Ali|There are less-than signs in between all of the indentations. ^I'd bet that has something to do with which coins go where.|あいだに描かれた不等号……これにあわせてコインを正しい順に並べる必要がありそうだけど。
+261|Lun|Our coins are all the same shape and size, though. ^How are we supposed to compare them?|でも集めたコイン、形も大きさも一緒じゃないですか。一体なにを比べれば……。
+262|Ali|Weight.|重さよ。
+263|Lun|Weight...?|重さ……？
+264|Ali|I think I saw a scale around here somewhere. ^We can use that to compare weights.|確かどこかに天秤があったわよね。あれを使えば重さを比べることができるんじゃない？
+265||It seems like the coins need to be lined up in order of weight.|重さが不等号の通りになるように、正しい順番でコインをはめ込まなければならないようだ。
+266||There's a scale in here that we can use to compare them.|どこかにあった天秤を使えば、コインの重さを比べられそうだが。
+267|Lun|It looks like we put coins into those indentations.|このくぼみには、金属製のコインがはまるようですね。
+268|Lun|There are four of them... ^Do you have four coins?|くぼみは４つありますけど……シグマさんはコインを４枚も持ってないですよね？
+269|Sig|Not yet...|先に４枚のコインを見つけ出さないといけないのか……。
+270||There are four indentations for coins. ^Unfortunately, I don't have enough coins.|コインをはめるくぼみが４つついている。しかし手持ちのコインでは数が足りない。
+271||I need four of them...|コインを４枚集めなければ……。
+272|Lun|The indentations are small and circular, so we probably need something that matches that description.|鉄板のくぼみに小さな円盤状のものがはまりそうですね。
+273|Lun|Do you have anything like that?|シグマさん、ここにはまりそうなもの、なにか持ってませんでしたか？
+274|Sig|Small and circular, huh...|小さな円盤状のものか……。
+275||The metal plate in the rock has four indentations.|岩肌に取りつけられた鉄板に４つのくぼみがついている。
+276||It looks like the indentations are made for four small, circular things.|くぼみには小さな円盤状のものがはまりそうだ。
+278||We still haven't found anything that seems like it would fit in here.|このくぼみに使えそうなものを、俺たちはまだ手に入れていない。
+281|Sig|A metal panel. ^It looks like it's built into the rock wall.|これは鉄板か。岩肌に取りつけられているようだが……。
+282|Lun|There are four indentations.|４つのくぼみがありますね。
+283|Sig|Do you think we're supposed to put something into them?|このくぼみになにかをはめていけってことなのか？
+284|Sig|Wh-What's that noise?!|な、なんの音だ！
+285|Ali|It sounded like something unlocking.|ロックがはずれたような音に聞こえたけど……。
+286|Sig|Huh? ^Wait, this is...|ん？これは……。
+287|Lun|The safe password!|金庫のパスワードです！
+288|Ali|Whoa, what's going on? ^The screen's changed.|なによこれ。さっきとは表示が変わってるわ。
+289|Sig|I guess it wasn't just a panel... It was actually a door.|鉄板じゃなくて、扉だったのか。
+290|Lun|And there's a screen inside of it.|中で光ってるのはモニターのようですね。
+291|Sig|It's showing...nine stars.|星のマークが９つ並んでるぞ。
+292|Lun|What are we supposed to do with them?|この星をどうするんでしょうか？
+293|Ali|Well, why don't you try touching them?|とにかく適当にさわってみたらどう？
+294|Sig|Awesome! ^Solved it!|やった！解けたみたいだ！
+295|Lun|Good work!|さすがです、シグマさん！
+296|Sig|Look at the screen...|それよりも見ろ。モニターの表示が……。
+297|Sig|Heh. Thought so.|ふっ、やはりな……。
+298|Lun|You did it!|やりましたね、シグマさん！
+299|Sig|Hey, check out the screen...|それよりも見ろ。モニターの表示が……。
+300||I put in the same password as before, but it doesn't seem to have changed.|いちおうクリアはしたようだが、入力したのはさっきと同じ順番だ。
+301||The screen looks the same.|画面に変化はない。
+304|Sig|Huh... ^That's odd.|うーん……わからん。
+305|Lun|Hm? ^What's wrong?|ん？どうしたんですか、シグマさん。
+306|Lun|I though you already solved this one...|ここの仕掛けはすでに解いたはずじゃ……。
+307|Sig|Yeah, but I just...have a feeling there's something else to it...|ああ、そうなんだが……もうひとつ別の解き方があるような気がして……。
+308||I've already solved this one, but I can't shake the feeling that there's more I'm missing...|ここの仕掛けはすでに解いた。だがもうひとつ別の解法があるような気も……。
+309||Maybe the size of the stars are somehow significant...|たとえば星の大きさが関係してるとか……。
+310|Sig|Ugh... ^I can't figure it out.|うーん……解けない。
+311|Lun|You can do it!|がんばりましょう、シグマさん！
+312||It might look easy, but it sure isn't...|簡単そうに見えて、意外と難しいな……。
+313|Lun|So once you touch a star, you can't choose it again.|この仕掛け、一度押した星は二度と押せないようですね。
+314|Lun|That means if you touch five stars, you have to start over. ^So...|そして５回押したらやり直し。ということは……。
+315|Sig|So...what?|ということは？
+316|Lun|You need to press the stars five times!|たぶん星のボタンは５個押す必要があるんだと思います！
+317|Sig|Oh... ^Uh, yeah... ^I guess...|あ、ああ……うん。そうだな……。
+318|Lun|So you know what you're supposed to do, but you don't know what order to do it in?|やることはわかりますけど、どのボタンをどの順番で押せばいいのかがわからないんですよね。
+319|Lun|Have you seen any kind of hint for this anywhere?|シグマさん、これを解くヒントみたいなもの、どこかで見かけていませんか？
+320|Sig|Not that I can remember...|いや、特になにも……。
+321|Lun|Then maybe there's something we still haven't found yet.|ということは、私たちの知らない情報がまだあるのかもしれませんね。
+322|Sig|So you're saying I need to look around some more.|そいつを探すほうが先ってことか……。
+323||It looks like we don't have enough clues to solve this puzzle.|この仕掛けを解くには、まだ手がかりが足りないようだ。
+324|Lun|So we can only press the star buttons five times, right?|確か星のボタンを押せるのは【５回まで】でしたよね。
+325|Sig|Yeah. And once you touch a star, you can't touch it again.|ああ、それに一度押した星は二度と押せない。
+326|Lun|Then that means you have to press the right five stars, in order.|ということは、９色の星のうち【５色の星を順番に押す】ことになるわけです。
+327|Lun|How are we supposed to know which of the nine colors to choose, though?|ですが９色のうち、どれがその５色なのかがわからないんですよね……。
+328|Sig|I guess we need to find a clue or two, huh?|つまり、その５色の星のヒントになりそうなものをすべて見つければいいんだな？
+329|Lun|Yes, I think that would be a good idea.|はい、まずはそれを探したほうが良いと思います。
+330||I need to find five colored stars. ^You know, I think I saw some in the stream...|５色の星を探そう。色のついた星といえば、確か夜の川で見かけた気がするが……。
+331|Lun|You have to press five stars in order to solve this one.|シグマさん、この仕掛けは５つの星のボタンを順番に押していけばいいんですよ。
+332|Ali|Remember the stars we saw in the river when we turned the night on? I think there were five of them.|５色の星といえば、夜の川で見つけた星の数も全部で５つだったわよね。
+333|Ali|Each one was a different color too.|川に現われた５つの星はひとつひとつが違う色をしてたはずよ。
+334|Lun|Do you remember what the colors were?|その５つの星って、何色だったか覚えてますか？
+335|Ali|I think they were red, yellow, blue, green, and purple.|確か【赤・黄・青・緑・紫】の５色よ。
+336|Lun|Red, yellow, blue, green, and purple... ^Now we just need to figure out the order.|【赤・黄・青・緑・紫】の５色ですか……。あとは順番ですね。
+337|Lun|Sigma... ^You need to press the red, yellow, blue, green, and purple stars in the right order.|シグマさん……【赤・黄・青・緑・紫】の５色の星を順番に押すんですよ。
+338|Sig|But I don't know what the right order is.|その順番がわからないんだが……。
+339|Ali|The right order, huh... ^Too bad the stream doesn't have an arrow or something.|星を押す順番のヒントねぇ。川に順番を表わす矢印でも書いてあればいいのに……。
+340|Lun|Well, you've probably already thought of this, but... Doesn't the stream only flow in one direction?|当然ですけど、川って上流から下流に向かって水が流れてますよね？
+342|Ali|That's it! ^The river flows downstream!|それだわ！上流から下流への水の流れ！
+343|Ali|The current is our arrow!|あの川の流れにそって星の色を確認していけばいいのよ！
+344|Lun|You should press the stars in the order they show up in the river! Just start at the beginning, and work your way downstream.|シグマさん、夜の川に映る【赤・黄・青・緑・紫】の５つの星を、上流から順に押せばいいんですよ！
+345|Lun|*Sigh* ^Sigma... ^Let's go look at the stars again.|はぁ……。シグマさん……一緒に５つの星を見に行きましょう。
+346|Sig|What?|え？
+347|Lun|This is going nowhere. ^Turn the night on and we can go look at the stars again.|このままじゃ、ラチがあきません。部屋を夜にして、上流からの星の順番を見に行くんです。
+348|Lun|Alice can flip the switch for us.|すでにアリスさんがレバーハンドルのところで待機してくれていますから、すぐ夜になりますよ。
+349|Lun|Just let her know. We can't go look until it's dark, remember?|アリスさんも準備が済んだみたいです。じゃあ、暗くなったら行きますからね。
+350|Sig|All right... That's done.|ふぅ……。やっと戻って来られた。
+351|Lun|You've got it this time, right? ^It's purple, blue, yellow, green, red. Okay?|わかりましたか？【紫・青・黄・緑・赤】の順ですよ？
+352|Sig|Yeah, I got it.|ああ、よくわかった。
+353|Lun|We just follow them downstream. ^Come on, let's go look at it again.|川の上流から順番に星を追っていけばいいんですよ。シグマさん、もう一度見に行きましょう。
+354|Lun|Have you got it? ^It's purple, blue, yellow, green, red.|わかりましたか？【紫・青・黄・緑・赤】の順です。
+355|Sig|A bird's-eye view of the garden. It's kind of like a map.|ビオトープマップ。つまりこのビオトープを真上からみた地図ってことか。
+356|Ali|What's that on the right? ^It looks like a box...|右側に書いてあるのはなに？なんだか箱みたいなものが描いてあるけど……。
+357|Lun|I think...it's a treasure chest.|宝箱……みたいですね。
+358|Sig|It's connected to the drawing above it. See?|宝箱とその上に描かれた絵がワンセットになってるみたいだな。
+359|Sig|We've already gathered all the boxes on the map, right?|この地図に描かれてる宝箱って、もう全部集めたよな？
+360|Ali|Yes. ^This just shows where they are, so I don't think we have any further use for it.|ええ、そうね。この地図が宝箱の位置を表わしてるだけならもう用はないわ。
+361||We've gathered all the treasure chests already. ^There's no reason to be hanging around this map now.|地図に載っている宝箱はすべて集めた。もうこの地図に用はなさそうだ。
+362|Ali|Finally, the hint for the gold chest.|最後は金の宝箱のヒントね。
+363|Sig|This looks like a flower... ^It's white, with green leaves around it.|これは花っぽいな……。緑色の葉に白い花が包まれてるような……。
+364|Ali|Okay, let's go find a white flower.|じゃあ、その白い花っていうのを探しましょう。
+365||The clue for the gold treasure chest is a white flower with green leaves.|金の宝箱のヒントは、緑色の葉に包まれた白い花だ。
+366|Ali|This flower... ^I've seen it before.|この白い花……そういえばどこかで見かけたわね。
+367|Ali|I saw a bunch of them when I was walking along the stream.|確か、川に沿って下流に歩いてたときに群生してるのを見つけたのよ。
+368|Sig|Where did you see them?|下流ってことは、滝があるほうを上流として……。
+369|Ali|Just keep going downstream. They're hard to miss.|そう、滝が上流だからその反対方向ね。
+370||So the gold treasure chest and its flowers are downstream from the waterfall...|金の宝箱のヒントであるこの花は、川の下流――滝の反対側に群生している。
+371|Lun|So the hint for the silver one is a...strawberry?|えーと、銀の宝箱がある場所のヒントはイチゴ……じゃないですよね？
+372|Ali|Oh, you mean the mushroom.|水玉模様の赤いキノコね。
+373|Sig|So I need to look for a red, spotted mushroom.|キノコの生えている場所か。そこを探してみよう。
+374||The silver treasure chest appears to be buried near a red, spotted mushroom.|銀の宝箱は、水玉模様の赤いキノコの近くに埋まっていそうだ。
+375|Sig|Every guy's got a mushroom, but they don't have spots like that. ^...Right?|キノコといえば男にとって実に身近な存在ではあるが、普通はあんなに毒々しくないよな。
+376|Lun|What are you talking about?|シグマさん、なにを言ってるんですか？
+377|Sig|Forget I said anything.|ルナ、いま聞いたことは忘れるんだ。
+378|Lun|Um...okay...|はい？それよりシグマさん、水玉模様の赤いキノコのことですけど、
+379|Lun|I think I saw a mushroom like that one near the entrance, though.|入口のほうで、なにか赤いものをチラっと見かけたような気がするんですよね。
+380|Sig|That so...|入口に近い場所か……。
+381||The hint for the silver treasure chest is a red, spotted mushroom.|銀色の宝箱のヒントは水玉模様の赤いキノコだ。
+382||Luna said she saw one near the entrance.|ルナは『入口のほうで見かけた』と言っていたが……。

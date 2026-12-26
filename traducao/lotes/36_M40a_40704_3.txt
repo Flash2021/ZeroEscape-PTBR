@@ -1,0 +1,165 @@
+1009|淳平|If this combination opens the door, then Cap's bracelet is number (7).|この組み合わせで[９]の扉が開いたら、船長のバングルには（７）が割り振られていることになるな。
+1010||However...|しかし……。
+1011||The door didn't open.|扉は開かなかった。
+1012|四葉|Nope, It didn't open.|……開かないね。
+1013||Then...|したがって
+1014|セブン|It ain't (7) then.|船長は（７）番じゃなかったってことか。
+1015|淳平|How about...|……ということは。
+1016||Junpei proceeded to...|淳平はさらに……
+1017|主観|《Scanned the bracelet with this combination...》|《次の組み合わせで認証を行なってみることにした》
+1018|セブン|H-Hey! It opened! The door opened!|おい！　開いたぞ！　扉が開いた！　
+1019|四葉|What!? Why?! What does that mean!?|なんで！？　どういうこと！？　
+1020||Both Seven and Clover seemed rather shaken.|激しくうろたえるセブンと四葉……。
+1021||As they turned to look at Junpei for answers...|そうこうしているあいだに……
+1022||The door slid heavily shut.|扉はズシリと閉まった。
+1023||Junpei raised an eyebrow.|淳平は淡々と告げた。
+1024|淳平|Isn't it obvious?|要するに――
+1025|淳平|Cap's bracelet is number (6).|船長のバングルに割り振られた数字は（６）だったってことだ。
+1026||7 + 5 + (6) = 18　→　1 + 8 = 9|７＋５＋（６）＝１８　→　１＋８＝９
+1027|セブン|But...doesn't it say (0)...?|文字盤に（０）って表示されてるのに……か？　
+1028|淳平|This isn't a (0).|いや、これは（０）じゃないんだ。
+1029|淳平|The symbol on here isn't a number (0)...|この文字盤に表示されてるのは、数字の（０）ではなく――
+1030|淳平|It's a "letter O".|アルファベットの『Ｏ（オー）』だったんだ。
+1031|セブン|"O"...?|『Ｏ（オー）』……？？？　
+1032||...|……………………。
+1033||...|…………。
+1034|四葉|Whoa, wait a minute... I don't get it.|ねえ、ちょっと待ってよ……。よくわからないけど――
+1035|四葉|I mean, we figured out that Cap's bracelet is (6), right?|とにかく船長のバングルには（６）が割り振られてたんだよね？　
+1036|淳平|Yeah.|ああ。
+1037|四葉|Does that mean there are 2 people with (6)s?|それじゃあ（６）番はふたりいたってこと？　
+1038||Before Junpei could answer, Snake spoke up.|淳平が答える前に、ニルスが言った。
+1039|ニルス２|There is, most likely, only one person with a (6).|いや、たぶんひとりだけだ。
+1040|四葉|But... I don't get it... What about June?|どうして……？　紫がいるじゃん。
+1041|ニルス２|Well, this is only an educated guess, but...|これはあくまでも、ぼくの仮説に過ぎないけれど、
+1042|ニルス２|I think June's number was never (6) to begin with.|おそらく紫の番号は（６）じゃなかったんだよ。
+1043|ニルス２|Her bracelet...^was flipped.|彼女のバングルは――^上下逆に嵌められてたんだ。
+1044|ニルス２|In other words...|つまり……
+1045|ニルス２|June's real number is...|紫の本当のバングルナンバーは――
+1046|セブン|...(9)?|（９）だった……と？　
+1047|ニルス２|That seems the most likely.|たぶんね。
+1048|四葉|Then all this numbered door stuff was just a load of crap?|じゃあ今までのナンバリングドアの仕組みは、全部デタラメだったの？　
+1049|ニルス２|Why would you say that?|どうしてそうなるんだい？　
+1050|四葉|Because! If June is (9), then the numbers wouldn't match up.|だってそうじゃん。紫が（９）だったら、計算が合わなくなっちゃうもん。
+1051||Clover grabbed Junpei's notebook and began to write furiously in it.|四葉はそう言って、淳平の手帳にペンを走らせた。
+1052|四葉|Here, look.|ほら、これ。
+1053||Junpei leaned over to look at it.|のぞき込むと、そこにはこんなことが書かれていた。
+1054|淳平|"List of all the numbered doors June's gone through:"|『紫がこれまでに通ってきたナンバリングドアのリスト』……？　
+1055|四葉|I'll let you know what I'm writing okay, Snake?|うん。お兄ちゃんにもわかるように、ひとつずつ読み上げてくね。
+1056|四葉|...|……。
+1057|四葉|...|…………。
+1058|四葉|...And that's everything.|……以上だよ。
+1059|四葉|I wrote down which door she went into, and with whom.|リストには、誰と一緒にその扉に入ったのかも書いてある。
+1060|四葉|And I wrote what all the numbers were.|数式もあわせてね。
+1061|四葉|So if you switch (9) in wherever there's a (6), the numbers don't work.|で、その式の（６）のところが（９）に変わっちゃったら計算が合わなくなるでしょ？　
+1062|四葉|If the digital root is (7), then you can't open door [4].|数字根が（７）じゃ[４]の扉は開けないはずだし、
+1063|四葉|If the digital root is (2), then you can't open door [8]...|数字根が（２）じゃ[８]の扉は開けないはずだし――
+1064|ニルス２|Clover... Do you notice anything interesting on that list?|四葉、そのリストを見て、なにか気づかないかい？　
+1065|四葉|What do you mean?|なにかって……なに？　
+1066|セブン|You're talking about (3), right?|（３）だな？　
+1067|四葉|(3)?|（３）？？？　
+1068|セブン|Santa's always in the room with her. That's what you're saying, isn't it?|サンタが常に一緒にいる。そういうことだろ？　
+1069|ニルス２|Yes, that's right.|ああ。そうだ。
+1070|四葉|What about it...?|それが……なんだっていうの？　
+1071|ニルス２|That's quite simple, really.|だから……そういうことさ。
+1072|ニルス２|You told me that the first time you came to this room...|聞くところによると、サンタは初めてこの部屋を訪れたとき、
+1073|ニルス２|...Santa was the first to refuse to leave June behind.|紫を置き去りにすることに対して、先頭を切って反対したそうじゃないか。
+1074|ニルス２|Now, doesn't that beg the question "why?" Why would Santa do such a thing?|なぜだろう？　どうしてサンタはそんなことを？　
+1075|ニルス２|The answer is easy.|答えは簡単だ。
+1076|ニルス２|Because Santa can't open door [9] with only Seven and Lotus.|サンタは、セブンと八代の２人と組んでも[９]の扉を開けなかったんだよ。
+1077|ニルス２|Of course, there's only one reason for that... ^His number isn't actually (3).|なぜなら――^彼の本当の数字は（３）じゃなかったからだ。
+1078|ニルス２|Santa's real number...|サンタの本当の数字は……。
+1079|ニルス２|Seven, would you be so kind as to modify my sister's equations?|セブン、悪いけど、代筆してもらえないかな？　
+1080|セブン|Yeah, sure.|ああ、わかった。
+1081||Seven took the pen from a confused Clover, and began to adjust her calculations.|セブンはうなずいて、手帳の記述に修正を加えていった。
+1082|セブン|This is what you were getting at, right Snake?|つまり、ニルスが言いたいのはこういうことだろ？　
+1083|セブン|...|……。
+1084|セブン|...|…………。
+1085||He read out the changes he'd made. When he finished, he looked at Snake.|書いたばかりの数式を読み上げていくセブン……。
+1086||Snake smiled.|それを聞き終えてから、ニルスは言った。
+1087|ニルス２|Thank you. That is exactly right, Seven.|ありがとう。その通りだよ、セブン。
+1088|ニルス２|Santa's true number wasn't (3).|要するに、サンタの本当の数字は（３）ではなく――
+1089|ニルス２|It was Zero.|――[ゼロ]だったんだ。
+1090|四葉|No way...|そんな……。
+1091|四葉|Santa is...Zero...!?|サンタが……ゼロ……！？　
+1092|ニルス２|And June was (9), not (6).|紫は（６）じゃなくて（９）だった。
+1093|ニルス２|Conversely, Santa was (0), not (3).|逆にサンタは（３）じゃなくて（０）だったんだ。
+1094|ニルス２|(+3) and (-3)...|（＋３）と（－３）……
+1095|ニルス２|They cancel one another out. Nothing appears out of order.|相殺されて、計算式の答えはトントンになっていたというわけだ。
+1096|セブン|Santa was still playing by the rules of the Nonary Game this whole time.|サンタは首謀者のくせに、律儀にも、終始ノナリーゲームのルールに則って行動してたってわけだな。
+1097|ニルス２|Precisely.|そうなるね。
+1098|四葉|So you're saying Santa planned this whole thing?!|ってことは、サンタがなにもかも画策したっていうの！？　
+1099|ニルス２|I'm not sure if he acted alone or not.|単独犯かどうかはわからない。
+1100|ニルス２|But I think it is safe to conclude that he is Zero.|けれど、彼がゼロだってことは間違いないと思う。
+1101|ニルス２|If...my hypothesis is correct.|ぼくの仮説が……正しければね。
+1102|四葉|...|………………。
+1103||Clover bit her lip. She seemed to be having some difficulty believing her brother's explanation.|四葉は信じられないというような顔をしてくちびるを噛んでいる。
+1104||Junpei...|淳平は……。
+1105|淳平|...|…………。
+1106||Junpei remained silent, and thought.|淳平はひとり、じっと押し黙ったまま、考えをめぐらせていた。
+1107|淳平|Snake's hypothesis... Something doesn't seem right.|ニルスの話……どうも釈然としないな。
+1108|淳平|June's bracelet being flipped...|紫のバングルが逆に嵌められていたなんて、そんなこと……。
+1109|淳平|Even if that were possible, that would mean that there are 2 number (9) bracelets...|もしも仮にそうだったとしたら、今度は（９）のバングルが重複することになってしまうわけで……。
+1110|淳平|And if that's the case...|だとすると………。
+1111||...|………………。
+1112||...|…………。
+1113|ニルス２|All right, that's enough talking!|さあ、話はこれで終わりだ。
+1114|ニルス２|Let's go! It's high time we went through that door!|行こう！！　扉の外へ！！　
+1115||Door [9] opened.|[９]の扉が開いた。
+1116||They leapt through.|淳平たち４人は開け放たれたゲートの奥へと飛び込んでいった。
+1117|淳平|It's right there!|すぐそこだ！　
+1118||The DEAD was directly in front of them as they came through the door.|"ＥＡ"は[９]の扉を抜けた先のすぐ近くに設置されていた。
+1119||Quickly, they scanned their bracelets...|淳平たち４人は素早く認証をすませ……
+1120||...And the detonator stopped.|バングルの時限起爆送信機を停止させた。
+1121|淳平|Phew...|ふーっ……。
+1122||After pausing for a moment to catch their collective breath, Junpei and his companions headed down the long hallway in front of them.|ひと息ついてから、淳平たちは長い直線通路へと踏み込んでいった。
+1123|淳平|All right, let's keep going.|よし、行こう。
+1124||At the end was a set of stairs leading down into the ship.|通路をまっすぐ進むと下り階段があった。
+1125|四葉|I think these stairs go to the Bottom Deck.|この階段、ボトムデッキにつながっているみたいだね。
+1126||They leaned out and looked over the side.|眼下の様子をうかがってみる。
+1127|セブン|Looks dry.|……浸水はしてないようだな。
+1128|淳平|Let's head down.|下りるか。
+1129||After deciding it was safe, they headed down the stairs.|それを確かめてから、淳平たちは階段を駆け下りていった。
+1130||Before long, Junpei and his companions found themselves on the bottom deck.|そのボトムデッキに降り立つ。
+1131||They turned left, into another hallway, at the end of which they found another door.|通路を左に進むと、突き当たりのドアに鍵穴を見つけた。
+1132|セブン|Hey, it's a...|こいつは……。
+1133||And of course, there was a symbol engraved over the keyhole.|そこには例によって例のごとく、惑星のマークが刻まれていた。
+1134||It looked like the sort of harpoon one would use to hunt fish, the kind with 3 prongs.|魚を突くモリのようなマーク……。
+1135|ニルス２|...Hm.|……ふむ。
+1136||Snake traced the shape of it with his fingers.|それを指先でなぞって、ニルスは言った。
+1137|ニルス２|This is the Neptune symbol. There must be a key around here somewhere.|海王星のマークだね。どこかに鍵があるんだろう。
+1138|淳平|⑳f1.Neptune key⑳f0....|『海王星の鍵』か……。
+1139|淳平|I only have the ⑳f1.Uranus key card⑳f0..|今、俺が持ってるのは『天王星のカードキー』だけだな……。
+1140||Clearly, it wasn't going to open this door.|当然のことながら、それでは扉を開くことはできない。
+1141|四葉|It's a different planet, plus it's the wrong kind of key...|惑星も違うし、鍵って言っても種類が違うんじゃね……。
+1142|淳平|Let's turn around and go back for now.|ひとまず引き返すか。
+1143|セブン|Yeah.|だな。
+1144||After examining the door for a few more minutes, they gave up and headed back the way they'd come.|あきらめて淳平たちは来た道を引き返した。
+1145|セブン|...Hey, another door.|……お、また扉だ。
+1146||With a little more searching, they found a metal door.|すると、しばらく進んだところで両開きの鉄扉を見つけた。
+1147|セブン|And a card reader this time.|今度はカードリーダーか。
+1148||A symbol was engraved onto the card reader.|装置にはマークが刻まれていた。
+1149|四葉|It's the ⑳f1.Uranus symbol⑳f0..|『天王星のマーク』！　
+1150|淳平|This is the place...|ここだな……。
+1151||He muttered to himself, and slid the card through the reader.|淳平はつぶやいて、装置のスリットにカードキーをすべらせた。
+1152||It beeped once, and the light on it turned green.|小気味のいい電子音を奏でて装置のランプが緑色に変わる。
+1153||With a heavy metal groan, the door creaked open.|続けて……重厚な金属音を奏でながら鋼鉄の扉が開いた。
+1154|淳平|...|…………。
+1155|セブン|...|…………。
+1156|四葉|...|…………。
+1157|ニルス２|...|…………。
+1158||Junpei, Clover, Snake, and Seven looked at one another, nodded, and stepped through.|淳平たち４人は互いにうなずきあい、そのゲートの奥へと踏み込んでいった。
+1159||The room they found themselves in was full of books.|そこは大量の書物に取り囲まれた図書室だった。
+1160|四葉|Wow...|わぁ……。
+1161|四葉|It's totally full of books...|すごい、本だらけ……。
+1162|セブン|There's so many, I don't know where to look.|ここまでくると壮観だな……。
+1163||It looked remarkably like a ⑳f1.library⑳f0..|いや、この感じからすると『書庫』といったほうが近いかもしれない。
+1164||Not the sort of library where large numbers of people came to read books--more the sort of library that was simply a place to store books.|不特定多数の人々が本を閲覧するための場所ではなく、どちらかと言えば、本を保管することを目的とした場所のようだった。
+1165||He felt a little overwhelmed by the sheer number of books, but Junpei did his best to speak with authority.|あまりの本の多さに圧倒されながらも、淳平は力強く言った。
+1166|淳平|All right, if we want to get through that door out there, we need the ⑳f1.Neptune key⑳f0..|とにかく、さっきの通路の先に進むためには『海王星の鍵』が必要だ。
+1167|淳平|I say we split up and look for it.|手分けしてそれを探そう。
+1168|四葉|Okay.|うん。
+1169|ニルス２|Very well.|わかった。
+1170|セブン|Sure thing.|了解だ。
+1171|淳平|Good. Let's get started, then! We don't have a lot of time! Hurry!|よし、それじゃあ探索開始だ！　時間がないぞ！　急げ！　
+1177||"Alice sleeps in a small chamber past the forest of knowledge"...|『知識の森を抜けた小部屋にアリスは眠っている』
+1178||As he began his search, for reasons he didn't fully understand, Junpei felt those particular words float through his mind.|動き始めるまぎわ、ふと、例の言葉が淳平の脳裏をかすめた。

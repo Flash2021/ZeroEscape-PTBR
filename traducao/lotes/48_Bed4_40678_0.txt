@@ -1,0 +1,330 @@
+0|一宮|Well... I believe I've finished with my confession. Why don't we get moving?|さてと……。これで私の告白は終わりだ。そろそろ移動しないかね？　
+1||He sounded as if he'd just finished doing nothing more exciting than describing the weather.|ふいに一宮が言った。
+2||For Santa, it was the last straw.|サンタが青筋を浮かべて高く吠える。
+3|サンタ|What the hell is this shit?!|なにを寝ぼけたこと言ってんだ！！　
+4|サンタ|You aren't going anywhere, you son-of-a-bitch! We're gonna leave your ass here to rot!|テメエなんざ置き去りにしていくに決まってんだろうが！！　
+5|一宮|Why? Because I killed Clover? ^That's ridiculous.|なぜ？　私が四葉を殺したからか？　^バカバカしい……。理解できんな。
+6|一宮|Why are you so upset that I killed the little bitch?|あんなくそガキ１匹殺したぐらいで、なにをそうムキになる必要がある？　
+7|一宮|She was nothing to you. A stranger you only met a few hours ago. Am I wrong?|ただの他人じゃないか。ほんの数時間前に会ったばかりの……。そうだろう？　
+8|セブン|You ⑳f2.bastard⑳f0.!|くっ――この野郎！！　
+9||Seven roared, and lifted a fist that would likely have shattered Ace's jaw--|セブンが怒声を響かせて殴りかかっていく。
+10||But someone else was faster.|が……それよりも先に動き出した人影があった。
+11|八代|...!|…………っ。
+12||It was Lotus.|八代だった。
+13||She stepped toward Ace, raised a fist of her own...|八代は一宮の前に向かってつかつかと歩み寄っていくと、いきなり―――
+14||...And drove it straight into his nose.|握りしめた右の拳で、一宮の鼻っ柱を思い切り殴りつけた。
+15|一宮|Blindsiding me with a punch, huh... You've got some fire, don't you?|いきなりグーとは……ふっ、いい度胸をしてるな。
+16|一宮|I confess, I rather like a tough woman...|だが嫌いじゃないぜ？　おまえみたいな気の強い女は……。
+17||He sniffed, and wiped a small trickle of blood from his nose with a raised eyebrow.|一宮は目に涙を浮かべてそう言った。
+18|八代|Well, maybe you'd like another one then?|だったら、もう一発お見舞いしてあげましょうか？　
+19|一宮|Ah, before that...|いや、その前に――。
+20|一宮|Let me give you one of my own.|もしかしたら私のほうからも一発、ぶち込ませてもらうことになるかもしれん。
+21|八代|Huh?|……え？　
+22||Lotus scarcely had time to blink.|次の瞬間だった――！　
+23||Ace snaked his arms around her and pulled Lotus's back up against him.|一宮は八代の腕をつかんでぐんっとたぐり寄せると、そのまま彼女の背後にぺたりとへばりついた。
+24||In the same motion, he reached into his coat pocket--|続けて、コートのポケットからなにかを取り出す。
+25||It was a gun. ^The revolver.|銃だった。^古めかしいデザインをしたリボルバーだ。
+26||Almost lazily, he tilted it to point at Lotus's head.|一宮はその銃口を八代の頬骨のあたりにぴたりとつけて言った。
+27|一宮|If any of you so much as blink, I won't hesitate to pull this trigger.|いいか、指先ひとつでも動かしてみろ。私はまよわず引き金をひく。
+28|一宮|I've already killed 2--no, 3--people. Don't think I'm not ready to make it 4.|もうすでに２人も――いや、３人も殺してるんだ。ためらうことなど何もない。
+29|紫|3 people...? What do you mean?|３人……？　３人って……どういうことですか？　
+30|一宮|Hm... Very well. Let me take this opportunity to illuminate you.|ふっ……。いいだろう。この際だから教えてやろう。
+31|一宮|The person who killed the 9th Man was me.|実は[９番の男]を殺したのも――私なんだよ。
+32|一宮|Although I suppose to be more accurate, I encouraged him to get himself killed.|まあ、正確にいうと『爆死するように仕向けた』だけだが。
+33|淳平|...|…………。
+34|一宮|While we were examining the main staircase, he came to me and told me his name.|最初に大階段の付近を探索していたとき、あの男はこっそりと私のそばに近づいてきて、自らの名前を名乗ったんだ。
+35|一宮|I recognized it at once.|その名前には聞き覚えがあった。私は奴のことを知っていたのだ。
+36|一宮|So I gave him a little...push. Just a little white lie...|そのことに気づいた私は、奴の耳元に向かってこうささやいた。
+37|一宮|"It seems the settings for the DEAD were altered. "|『どうやら"ＥＡ"の設定が変えられているらしい。』
+38|一宮|"Now it only requires a single person to deactivate the detonator in the bracelet."|『ひとりで認証を行なっても、バングルの起爆タイマーは停止できるようだ。』
+39|一宮|"Investigate what's beyond door [5]. We'll meet again later."|『あとで落ち合おう。おまえは先に[５]の扉の向こうを調べておいてくれ。』
+40|一宮|And...|……とね。
+41|一宮|With that...|そして…………。
+42|鳥の巣|O-O-Okay, have a good one, guys.|そ、そ、そ、それじゃあ皆さんお達者で。
+43|鳥の巣|I'm going off ahead now. Well then...|ぼくはひと足お先に、失礼させてもらうことにするよ。では……。
+44|鳥の巣|Shit! Why isn't it stopping?! Goddamnit!|くそっ！！　なんでだ！！　なんで止まらないんだ！！　
+45|鳥の巣|Y-Y-You l-lied!|は、は、は、話が違うじゃないか！！　
+46|鳥の巣|O-O-O-Open the door! Please! I'm begging you!|あ、あ、あ、あけてくれ！！　あけてくれ！！　頼む！！　
+47|鳥の巣|Help me! Please, get me out of here! Get me out of here!|助けてくれ！！　ここから出してくれ！！　出してくれぇぇぇ――っ！！　
+48|鳥の巣|A-Ah... Oh my God, oh my God, there's no time left...!|あ、ああ……ダメだ、もうダメだ、時間がない……！！　
+49|鳥の巣|Listen! I was lied to! He lied to me! He put me in here!|聞いてくれ！！　ぼくはだまされたんだ！！　あいつに！！　
+50|鳥の巣|It was him! He killed me! It was him!|あいつに！！　あいつに！！　あいつにぃぃぃ――っ！！　
+51|鳥の巣|Gyaaaaaaaaaaaaaaght--! ⑳n|うゎあああぁぁああぁああぁぁあああぁあぁぁぁああ――――――っ！！！！　⑳n
+52||...|……………………。
+53||...|…………。
+54|一宮|I had 4 reasons for killing him.|あの男を始末した理由は４つある。
+55||--1--|――１――
+56|一宮|As I said before, in the Nonary Game the number (9) bracelet is of utmost importance.|まず、このノナリーゲームにおいて（９）がオールマイティな存在になることは、さっきも言ったとおりだ。
+57|一宮|If I had allowed him to keep such a useful tool, he--or it--would have become a threat to me.|そんな都合のいい存在を生かしておいては、いずれ脅威にもなりかねない。
+58|一宮|As such, I decided that he should be eliminated early on.|そこで私は、奴を序盤の段階で排除しておくことにしたのだ。
+59||--2--|――２――
+60|一宮|I wanted the number 9 bracelet.|そして、同じくさっきも言ったとおり、私は９番のバングルを欲していた。
+61|一宮|If I could manage to obtain it, I would be able to manipulate the game as I saw fit.|それが手に入れば、このゲームを有利に展開することができるからだ。
+62|一宮|I would be unable to acquire the bracelet unless its owner was dead.|そのためには、奴に死んでもらわなければならなかった。
+63|一宮|That's the second reason.|これが２つめの理由になる。
+64||--3--|――３――
+65|一宮|Even setting aside his number, he would have been nothing but trouble for me.|さらに、番号うんぬんを抜きにしても、私にとってあの男の存在は邪魔者以外の何ものでもなかった。
+66|一宮|He was aware of my past. He knew what happened here 9 years ago.|あの男は私の過去を――。９年前の出来事を知っているからだ。
+67|一宮|It was important that I eliminate him before he was able to disseminate this information.|そのことを他の者たちに告げられる前に、早めに始末しておく必要があった。
+68||--4--|――４――
+69|一宮|Lastly, I wished to conduct a simple test.|最後の動機はテストのためだ。
+70|一宮|A test to see if this Nonary Game was serious, or a poor attempt at a joke.|このノナリーゲームが本気なのか、単なる悪ふざけなのか……
+71|一宮|I needed to be quite sure.|私はそれを確かめたいと思った。
+72|一宮|As such, I encouraged him to act against the rules so that I might observe the outcome.|そこで奴がルール違反を犯すように仕向け、その結果を見ることにしたのだ。
+73||Junpei glared at him.|淳平は彼を鋭く睨みつけてたずねた。
+74|淳平|I don't get your third motive.|３番目の動機だけ、よくわからない。
+75|淳平|What the hell happened 9 years ago?!|一体９年前になにがあったっていうんだ……！　
+76|一宮|Didn't I say? The Nonary Game was played.|だから言っただろ？　ノナリーゲームが行なわれたんだよ。
+77|一宮|I planned it out, and I conducted its execution.|私が企画して、行なわせたんだ。
+78|淳平|Why?! What on Earth was it supposed to do!?|なぜ……！？　目的はなんだ……！？　
+79|一宮|I don't really think I have any obligation to tell you that.|さあな。そこまで教えてやる義務はない。
+80||Ace smirked.|一宮はそう言って、デロリと舌を垂れ下げた。
+81||He was trying to provoke them, and it was working.|まるでこちらを挑発するかのように……。
+82||Although Ace had paid very little attention to Lotus after catching her, the gun had never wavered from her temple.|その腕に抱かれた八代は緊張の色を浮かべている。
+83||She looked quite pale, and when she spoke, her voice shook.|ごくりと唾を呑み、彼女はかすれた声をもらした。
+84|八代|H-Hey, what's with this gun...?|ね、ねえ、なんなのよ、この銃は……。
+85|八代|Where did he...get this...?|一体いつの間に……こんなものを……。
+86|一宮|Why don't you tell her, Santa?|サンタ、教えてやってくれ。
+87||Santa ground his teeth and glared at Ace.|サンタがギリギリと奥歯を噛みしめて答える。
+88|サンタ|On the other side of door [6]. We found the gun in the coffin in the cargo room... Right?|[６]の扉の先――。あの貨物室の棺の中にあった……銃だな？　
+89|サンタ|The bastard must've grabbed it when we weren't looking.|俺たちが目を離してる隙に、こっそりと抜き取ったんだろう……。
+90|一宮|Indeed I did. That was a pretty serious mistake, you know...|そのとおり。うかつだったな。
+91|一宮|Just saying you intended to leave it behind...|置いていくなんて言い出さなければよかったものを……。
+92||Ace laughed--a short, derisive snort--and gave Junpei a sickingly pitying look.|クックックと笑みを殺して首を振り、一宮は哀れむようなまなざしを向けた。
+93|一宮|Well, there isn't much time left. I'll be off then.|さて、時間がない。そろそろ私は失礼させてもらうことにするよ。
+94|紫|Wh-Where are you going?!|ど……どこに行くつもりですか！　
+95|一宮|Do I really need to explain? I had assumed it would be obvious.|決まってるだろう？　わからないのかい？　
+96|一宮|I have the number 9 bracelet. And now I have Lotus.|私は９番のバングルを持っている。そして今、八代の体を手に入れた。
+97||9 + 8 + 1 = 18 → 1 + 8 = 9|９＋８＋１＝１８　１＋８＝９
+98|セブン|Wasn't there a door with a [9] on it in the room that looked like a church?|確か、礼拝堂みてえな場所に[９]の扉があったとかなんとかって言ってたな。
+99|セブン|That's where you're goin', isn't it?|そこに向かうつもりか……？　
+100|一宮|And how do ⑳f2.you⑳f0. know that?|ほぅ～、よく知ってるな？　
+101|セブン|Santa told me about it while we were lookin' for Clover.|さっき四葉を捜索してるときに聞いたんだよ、サンタから。
+102|一宮|I see.|なるほどな。
+103|一宮|Well, you are correct, that is my destination, but now I must say good-bye to all of you.|まあ、とにかくそういうわけだから、きみたちとはここでお別れだ。
+104|一宮|Ah, and please, don't forget my warning.|おっと、さっき言ったこと、忘れるなよ？　
+105|一宮|Move, and I'll pull the trigger. I don't need her alive to open the door, you know.|少しでも動けば、私はまよわず引き金をひく。……いいな？　
+106||As he spoke, Ace began backing toward the door, practically dragging Lotus behind him.|言い残し、後ずさりを始める一宮……。
+108|淳平|Shit...!|くっ……。
+109|サンタ|He's getting away!|このままじゃ逃げられるぞ！　
+110|セブン|But we can't risk it...|だが、奴は本気だ……。
+111||Junpei, Santa, June, and Seven stood, frozen.|淳平、サンタ、紫、セブンの４人は、身動きひとつできずに固まっていた。
+112||Ace had the face of a man gone mad.|あの狂気に満ちた一宮の顔――。
+113||They had no doubt he would pull the trigger.|脅しではないと思った。^奴は本気で引き金をひくつもりだ。
+114||Ace had reached the exit.|そうこうしているあいだに、一宮の背中が出口の扉に達した。
+115|一宮|Now Lotus. Open the door for me, if you would.|さあ、八代。私に代わって扉を開けてもらおうか。
+116|八代|...Ugh.|……くっ。
+117||He forced Lotus to open it, then turned and addressed them once more.|彼は八代にそのドアを開かせると……
+118|一宮|Good-bye.|それじゃあな。
+119||Then he stepped through the door.|ひとことだけそう言って、開いた扉の隙間に体をすべり込ませた。
+120||It fell shut.|扉が閉まった。
+121||In the blink of an eye, they were gone.|ふたりの姿はたちまちにして、視界の中から消え失せた。
+122|淳平|Damnit!|くそっ……！　
+123||As soon as Ace and Lotus were gone, Junpei and the others leapt for the door, in pursuit of Ace.|淳平たち４人……一宮のあとを追うべく、出口の扉へと駆け寄る。
+124||But as Junpei laid his hand on the doorknob--|ところが、その取っ手を握りしめた直後―――。
+125|紫|Ah...!|あっ……。
+126||There was a noise behind him.|背後から物音が……。
+127||He looked over his shoulder--|振り返るとそこには―――
+128||June was kneeling on the floor, breathing heavily.|床の上にひざをついた紫の姿があった。
+129|サンタ|Hey! June, what happened?! Are you all right?!|おい！　どうしたんだ、紫！　しっかりしろ！　
+130||Santa ran to June and wrapped his arm around her before she could collapse all the way.|サンタが駆け寄って手をまわす。
+131|サンタ|Jesus, you're burning up! Your fever's back... Are you okay?!|アツッ！　すごい熱じゃないか！　大丈夫か！？　
+132||June's fever had returned, again for no apparent reason.|まただ……。^またしても原因不明の発熱……。
+133||Her eyes were watery and her eyelids drooped. Her breath came in dry, shallow gasps.|とろんと垂れ下がった瞳は熱っぽくうるみ、くちびるからこぼれる吐息は弱々しくかすれていた。
+134|紫|I'm okay... Really, I'm fine...|大丈夫です……。私なら……大丈夫ですから……。
+135|紫|You should... Be worrying about...Lotus...|それよりも……。八代さんを……。
+136||She was breathing hard now, and she could barely summon the strength to talk.|紫は苦しそうに肩で息をしながら、絞り出すようにそう言った。
+137|淳平|But...!|いや……でもっ！　
+138||Junpei was torn. ^He couldn't leave June alone in the state she was in...|淳平は激しく逡巡した。^紫をこのまま置いてはいけない。
+139||...But every moment they waited, Ace was farther away, Lotus's life in his hands.|しかし一宮は、今こうしているあいだにも、八代の手を引いてぐんぐんと遠ざかっているのだった。
+140||What was Junpei supposed to do?!|どうする……！　^どうすればいい……！　
+141||June's eyes drifted to Junpei's. She managed to muster a weak smile.|その想いを見透かすかのように、紫が言った。
+142|紫|Jumpy... Don't...worry about me.|淳平くん……。私のことなら……気にしないでください……。
+143|紫|I just need...a little rest. I'll be fine.|ちょっと休めば……きっと……よくなると思います……。
+144|紫|Don't you...remember? I just needed to rest a...little bit...last time.|ほら……さっきだって……その前だって……そうだったでしょ？　
+145|紫|So...please... Please save...Lotus...|だから……お願い……。八代さんを……。彼女を……助けてあげて……。
+146|セブン|Think about what Ace's already done, Junpei. When he's got what he needs from Lotus, you really think he's just gonna let her walk away?|あの一宮のことだ。おそらく用済みになったら、八代のことを…………。
+147|淳平|Damnit!|くそっ――！　
+148|サンタ|You guys go on ahead!|淳平！　セブン！　先に行っててくれ！　
+149|サンタ|Soon as June starts feeling better, we'll follow you! ⑳f2.Go!⑳f0.|紫が快復したらすぐにあとを追う！　だから――！　
+150|淳平|...|…………。
+151||Junpei looked at June.|淳平は紫のことをまっすぐ見つめた。
+152|紫|...|……。
+153||She nodded, once. She couldn't manage much more...|こくり……彼女の首が縦に揺れる。
+154||...But it was all the confirmation Junpei needed. His resolve was set.|それを見て、淳平は力強く言った。
+155|淳平|All right! C'mon Seven, we're going after Ace!|よし、わかった！　行こう、セブン！　一宮のあとを追うんだ！　
+156|セブン|Hell yeah!|おう！　了解だ！　
+157|淳平|Santa, you take good care of June! I'm trusting you!|サンタ！　紫のこと……頼んだぞ！　
+158|サンタ|Got it...!|ああ……！　
+159||Santa nodded.|サンタは深くうなずいた。
+160||Junpei turned, before he had a chance to change his mind, and started running toward the door.|淳平は未練を断ち切るように振り返ると、そのまま素早く扉の前へと駆け寄った。
+161||He could hear Seven's heavy footsteps behind him.|そのあとをセブンがドカドカとついてくる。
+162|淳平|Let's go!|よし、それじゃあ行こう！　
+163||Junpei and Seven exploded into the hallway, their feet pounding the metal floor as they ran.|淳平とセブンはうなずきあい、まっすぐのびた直線通路へ先を争うように飛び込んでいった。
+164||...|……………………。
+165||...|…………。
+166|淳平|*Pant* *Pant* *Pant*|はぁはぁはぁ……。
+167|セブン|*Pant* *Pant* *Pant*|はぁはぁはぁ……。
+168||Junpei and Seven had finally arrived at the church, exhausted and out of breath.|淳平とセブンは礼拝堂へとたどりついた。
+169||As their lungs struggled to catch their breath, their eyes frantically scanned the room.|肩で息をしながら室内を見まわす。
+170|セブン|Where are they...?|一宮と八代は……？　
+171|淳平|...I don't see them.|……見当たらないな。
+172|セブン|You think they already went through?|先に進んじまったのか……？　
+173||He reached up to wipe a palm-full of sweat from his brow.|汗を拭いながらセブンがたずねてくる。
+174|淳平|Maybe.|かもな。
+175||Even as he spoke, Junpei was already on his way to the larger of the number [9] doors.|ひと言だけそう答えて、淳平は大きいほうの[９]の扉に飛びかかっていった。
+176|淳平|Let's check the RED!|ＲＥ"を確認するぞ！　
+177||The display panel read "VACANT"...|表示板には[ＶＡＣＡＮＴ]の文字……。
+178||He spun around and headed toward the smaller door--|すかさず身をひるがえし、今度は小さいほうの[９]の扉へ――。
+179||This RED would tell him if Ace and Lotus had moved to another room--|さっきと同じようにＲＥ"に目を向けた。^すると……。
+180|淳平|"ENGAGED". It's occupied.|[ＥＮＧＡＧＥ"]――入室中……。
+181|セブン|That means Ace and Lotus went through here.|つまり一宮と八代は、こっちの扉から入ってったってことか。
+182|淳平|Yeah, it seems like it.|らしいな……。
+183||Junpei and Seven stepped away from the door.|淳平とセブンは扉の前を離れた。
+184||They retreated to the center of the room, and began to talk.|部屋の中央にたたずみ、やり取りを交わす。
+185|セブン|What do we do now...?|どうするよ……？　
+186|淳平|Yeah...what should we do...|どうするもなにも……。
+187|淳平|Well, the big door is still vacant, but--|あっちの、デカイほうの[９]の扉は確かに残ってる。だが――
+188|セブン|The 2 of us can't do anything with it.|ふたりじゃ、どうにもならねえしな。
+189|淳平|Yeah. Not even counting how our digital root isn't (9)...|そうだ。だいいち俺たちの数字根は（９）じゃないし……。
+190||Just then, as they were pondering what to do next--|と、次の瞬間――！　
+191||There was a noise.|ふと……音が聞こえてきた。
+192||A noise like someone hitting a thick, wooden panel.|なにか分厚い木の板をたたくような音が……。
+193|淳平|Wh-What's that sound?|な、なんだ？　なんの音だ……？　
+194||Junpei looked up, surprised.|淳平はきょろきょろとあたりを見まわした。
+195||Seven followed suit, his eyes jumping around the room, looking for the source of the sound.|同じくセブンも、音のありかを探って首をめぐらせている。
+196|セブン|It's comin' from over there...|あのあたりから聞こえてきてるな……。
+197||It wasn't long before they found the altar.|やがて、ふたりの視線は吸い寄せられるように祭壇の前へ……。
+198||Or, more precisely, what was on it.|その交点に横たわっていたものは……。
+199|淳平|The coffin...|棺……。
+200|セブン|Yeah...|だな……。
+201|淳平|Let's open it!|あけてみよう！　
+202|セブン|How?!|どうやって！　
+203|淳平|By force!|力ずくで！　
+204|セブン|I don't think that's gonna happen...|無理だろう、どう考えても……。
+205|淳平|Well, you never know 'til you try, right?|試してみなきゃわかんないだろ！？　
+206|淳平|"The only necessity for success is the willingness to suffer 1000 failures!"|『成功の唯一の条件は９９の失敗に対して恐れぬ勇気を持つことだ』
+207|セブン|Who said that?|誰の言葉だよ……？　
+208|淳平|I forget...|忘れた……。
+209|セブン|...|……………。
+210|淳平|Anyway, we've gotta try!|いいから、とにかく試してみようぜ！　
+211||Junpei and Seven leapt at the coffin.|淳平とセブンは棺に食らいついた。
+212||They grabbed hold of what purchase they could find, and pulled.|わずかな出っ張りに指先をかけて力を込める。
+213|淳平|Uuuuuuuuugh!|うぅぅぅ―――っ！！　
+214|セブン|Hrrrrrgh!|ぐあぁぁぁ―――っ！！　
+215|淳平|Damnit!|くそっ！　
+216|セブン|See? Didn't I tell ya?|ほらな？　やっぱりダメだろ？　
+217|セブン|If you could just pull it open, why would it have something like that?|そう簡単に開くんだったら、こんなもん、付いてるわけがねえんだよ。
+218||Seven pointed at a [keypad] on the side of the coffin.|セブンの指し示した先には[暗証番号の入力デバイス]があった。
+220|淳平|Right... So unless I put in the right passcode, it's not gonna open.|ここに番号を入力しないと開かない。そういうことか……。
+221||The noise hadn't stopped.|音は依然として鳴り止まない。
+222||In fact, as it continued, it had only gotten louder, and more forceful.|むしろさっきよりも激しさを増しているようだった。
+223||What were they supposed to do, Junpei wondered.|一体どうすればいいんだ……。^どうすれば……。^どうすれば……。
+224|淳平|Was there some sort of clue somewhere?|なにか手がかりになるようなものはないのか……？　
+225||They stood there for a few moments, staring at the coffin, and then Seven spoke.|と、そのとき――。
+227|セブン|Hey, Junpei...|なあ淳平……。
+228|セブン|I remember you mumblin' about some weird numbers over by the bathroom in the 1st class cabin...|おまえ１等船室のバスルームの前で、妙な数字をつぶやいてたよな？　
+229|セブン|You got those numbers by solving the secret message Clover was holding, right.|あれって、四葉が持ってた暗号文を解いたもんだろ？　
+230|セブン|"Truth had gone..." or something like that...|『真実は去り……』とかなんとかっていう……。
+231|淳平|Yeah, that's right... What about it?|ああ、そうだが……。それが？　
+232|セブン|Well, maybe that number's the passcode for this thing too.|もしかしたらその数字が、この装置の暗証番号になってるんじゃねえか？　
+233|淳平|C'mon, that's impossible.|いや、セブン、それはありえないよ。
+234|淳平|Those numbers were the code to unlock that safe.|あの数字は、クローゼットの中にあった金庫を開錠するためのものだったんだ。
+235|セブン|Yeah, but the person who set up that safe and this coffin is the same person, right? Zero set up both of these.|だが、あの金庫も、この棺も、用意したのは同じ人物――ゼロだろ？　
+236|淳平|Yeah, probably.|ああ、おそらくな。
+237|セブン|Well, then they might've set the same passcode for both of them.|だったら、同じ暗証番号を設定してるかもしれねえじゃねえか。
+238|淳平|That's ridiculous...|そんなバカな……。
+239|セブン|Why don't you just try it? I mean, it's not like you'll make things any worse.|念のため、試してみたらどうだ？　
+240|淳平|It'd just be a waste of time. There's no way they're the same number.|無駄だよ。同じなわけない。
+241|セブン|How do you know that? You never know until you try.|なんで言い切れんだよ。やってみなきゃわかんねえだろうが。
+242|セブン|"The only necessity for success is the willingness to suffer 1000 failures!"|『成功の唯一の条件は９９の失敗に対して恐れぬ勇気を持つことだ』
+243|淳平|...|…………。
+244|セブン|...|…………。
+245|淳平|Who said that?|誰の言葉だ……？　
+246|セブン|You.|おまえの言葉だよ。
+247|淳平|Ugh... Fine.|チッ……。わかったよ。
+248||He knelt down in front of the keypad and looked at it.|淳平はそう言って、入力装置の前にひざまずいた。
+249||Perhaps because he'd repeated them so many times before, the numbers came easily to Junpei's mind.|あのとき何度も暗誦したからだろう、例の８ケタの数字はハッキリと覚えていた。
+250|淳平|"14383421"...|『１４３８３４２１』……。
+251||Quickly, he typed them in.|そのとおりにキーをたたいていく。
+252||(1)⑳n⑳N|（１）⑳n⑳N
+253||(4)⑳n⑳N|（４）⑳n⑳N
+254||(3)⑳n⑳N|（３）⑳n⑳N
+255||(8)⑳n⑳N|（８）⑳n⑳N
+256||(3)⑳n⑳N|（３）⑳n⑳N
+257||(4)⑳n⑳N|（４）⑳n⑳N
+258||(2)⑳n⑳N|（２）⑳n⑳N
+259||(1)|（１）
+260||He checked that he'd entered the right numbers, took a deep breath, and pressed the (E) button.|そして……最後に（Ｅ）のボタンを押した。
+261||It only took a moment.|すると……
+262|淳平|Wha... You've gotta be kidding me...|うっ――――マジかよ……。
+263||There was a click...|さらにその直後――
+264||And with a heavy clunk, the lid of the coffin slid off, onto the floor.|重々しい音を響かせて、棺のふたが倒れた。
+265||Someone sat up from inside--|その中から姿を現したのは――――
+266|淳平|Snake...!|ニルス……！！　
+267|セブン|You... Why...!?|おまえ……どうして……！！　
+268|ニルス２|Ah, those voices... Junpei and Seven, unless I'm mistaken?|ああ、その声は……淳平くんと、セブンだね？　
+269|ニルス２|Where are the others? Are they elsewhere?|他のみんなは？　ここにはいないのかい？　
+270||Of course, there was no reason Snake would have known anything about where anyone else would be.|なにも知らないニルスは、あっさりとそんなことをたずねてきた。
+271|淳平|...|…………。
+272|セブン|...|…………。
+273||Junpei and Seven looked at one another. There was a great deal he needed to know, but...|淳平とセブンは顔を見あわせ、互いに曇った表情を浮かべてうつむいた。
+274||...|……………………。
+275||...|…………。
+276||They had to tell him something, however, so they began to talk.|その後……。^淳平とセブンはニルスとの情報交換を行なった。
+277||Snake explained to them how he came to be locked in the coffin--apparently, he'd been hit with some sort of knock-out gas--and Junpei and Seven explained what had happened to the rest of them.|ニルスは『なぜ棺の中に閉じ込められてしまったのか』^その経緯について淳平たちに伝え、一方淳平たちは『彼が意識を失っているあいだに^（どうやら彼は麻酔ガスを嗅がされたらしいのだが）^なにが起こったのか』についてニルスに報告した。
+278|ニルス２|Hm... I see. I believe I got the gist of everything.|ふむ……。なるほど、だいたい理解したよ。
+279|ニルス２|Have I been sufficiently caught up?|他には特に大きな事はなかったんだよね？　
+280||No, there was one thing they kept from him.|違う。たったひとつだけニルスに伝えなかった事実があった。
+281||There was one thing, however, that neither Seven nor Junpei could bring themselves to say...|その事実とはもちろん――四葉のことだった。^言えない……。^言えるわけがなかった。
+282||...That Ace had killed Clover.|彼の妹が、一宮に、殺されただなんて……。
+283||They feared that if Snake knew, he might well go insane.|そんなことを告げたら、ニルスは本当に気がふれてしまうかもしれない。
+284|淳平|Y-Yeah...|あ、ああ……。
+285|セブン|...|…………。
+286||They'd decided as much by a look the moment Snake had climbed out of the coffin.|だから、淳平とセブンは互いに目配せをして、その事実については伏せておくことにしたのだった。
+287|淳平|But that still doesn't explain why you were trapped in here.|しかし、ニルスが閉じ込められた経緯を聞いても未だに謎が残るな。
+288|セブン|We've still no clue about Zero's true identity, let alone why the hell he's doing all this.|ああ。特にゼロの正体とその意図が、まったく不明のままだ。
+289|セブン|Why did he put Guy X in Snake's clothes?|なんだってゼロは、シャワー室の男にニルスの服を着せたりしたんだ？　
+290|セブン|Is all this stuff somehow related to that Nonary Game that was played 9 years ago?|９年前に行なわれたというノナリーゲームとなにか関係があるのか？　
+291|淳平|Hmm... Hey Snake, do you know anything?|うーん……。なあ、ニルス。なにか知らないか？　
+292||Junpei put the question to Snake.|淳平はその件についてニルスにたずねてみた。
+293||His answer was less than illuminating.|すると返ってきたのは……
+294|ニルス２|Um... What are you talking about? I apologize, but I have no idea what you're saying.|さあ～、なんのことだい？　ぼくにはよくわからないな。
+295||It seemed as though Snake was, perhaps, not being entirely honest, but that knowledge did Junpei and Seven little good.|とぼけた返事……。
+296|淳平|Oh come on, just tell us if you know.|はあ？　なあ、いいから教えてくれよ。もういいだろう？　
+297|ニルス２|I don't know what to tell you. How can I know something I don't?|そんなことを言われても、知らないものは知らないからねえ。
+298||No matter how many times they asked, he insisted that he knew nothing.|いくら激しく詰め寄ってみても、ニルスは知らぬ存ぜぬを繰り返すばかりだった。
+299||It was becoming clear that Snake wouldn't give in, and every second they spent asking him was a second wasted.|そうしているあいだにも、時間は刻々と過ぎ去っていった。
+300|セブン|This is bad... We're running out of time.|まずいな……。タイムリミットはもう間もなくだろう。
+301|淳平|We need to go after Ace...!|一刻も早く一宮のあとを追わないといけないってのに……！　
+302||However...|だが…………。
+303||They stood in silence, the overpowering atmosphere of the chapel almost stifling...|荘厳な気配漂う礼拝堂のただなか……。
+304||Junpei, Seven, and Snake simply stood, at a loss for what they should do next.|淳平、セブン、ニルスの３人はなす術もなく立ち尽くしていた。
+305|淳平|What do we do now?|一体どうすればいいんだ……。
+306||He glanced over at Snake's wrist.|つぶやいて、ニルスの左手首を確かめる。
+307||Sure enough, he could see the (2) on the bracelet on Snake's wrist.|そこには（２）と表示されたバングルが巻きつけられていた。
+308|ニルス２|The 3 of us can't make a digital root of (9).|今ここにいる３人では、数字根は（９）にはならないね。
+309|淳平|Yeah... We'd just get (5).|ああ……（５）だな。
+310|ニルス２|We're stuck here, then.|つまり、この３人では先には進めないということになるが……。
+312|セブン|Oh... Hey, I just remembered something.|あっ……。そういやぁ……。
+313||Seven began patting his pockets, as if he were checking to see if any of them held anything.|セブンがふいにつぶやいた。
+314|淳平|What...?|なんだ……？　
+315|ニルス２|What is it...?|どうしたんだい……？　
+316|セブン|I, uh... I found something earlier...|いや……。実はあることを思い出してな。
+317|淳平|What did you find?|あることって……？　
+318|セブン|This.|これだよ。
+319||He'd finally found the pocket he wanted, and his hand dove into it.|セブンはそう言って、ポケットの中からなにかを取り出した。
+320||Seven pulled out something round, and metal--|ずっしりとした重厚感のある物体――。
+321||A bracelet.|バングルだった。
+322||There was no mistaking the number glowing at them from the face like a cartoon eye.|文字盤には怪しげな数字が輝いている。
+324|淳平|(0)...|（０）……。
+325|淳平|[Zero]'s bracelet...|[ゼロ]の……バングル……。
+326|ニルス２|What did you say...?|なんだって……？　
+327|ニルス２|Are you saying that Seven has the number (0) bracelet?|セブンは今……（０）のバングルを持ってるっていうのか？　
+328|淳平|Y-Yeah...|あ、ああ……。
+329|ニルス２|Where did you get that?|そんなもの……一体どこで……。
+330||Snake's question was innocent enough, but... If he learned the truth...|問いかけるニルス。
+331||If he'd been able to see, he would have noticed Seven look away.|セブンはちらりと視線をそらしてから、こう答えた。
+332|セブン|Clover...gave it to me.|四葉から……もらったんだ。
+333|ニルス２|She did?|四葉から……？　
+334|セブン|Yeah...|ああ。

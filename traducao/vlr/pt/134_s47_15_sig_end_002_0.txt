@@ -1,0 +1,167 @@
+0|Tsc...
+1|A luz vermelha está piscando.
+2|Pelo visto, não há dúvida de que o timer foi acionado.
+3|Mas... o que fazemos...?
+4|Sem o aparelho para digitar a senha, não há como...
+7|Não há outro jeito.
+8|Por ora, vamos nos separar e procurar.
+9|Eu vou vasculhar este alojamento inteiro. Você, Sigma, procure em outro lugar...
+10|Tá, pode deixar.
+11|Se até 5 minutos antes não o acharmos, vamos nos encontrar no armazém do andar B...
+12|Está bem?
+15|Não consegui responder na hora.
+16|Se até 5 minutos antes não o achássemos...¶Aí...
+17|Aí... nós...
+20|Ei, que cara é essa...?
+21|Tudo bem...
+22|Vai dar tudo certo.
+23|Não dizem que a esperança é a última que veste maiô escolar?
+24|Ninguém diz isso!
+25|Ninguém diz, e eu nem entendi o que quer dizer...
+26|Como é que você consegue fazer uma piada tão sem graça numa hora destas?
+27|Mas pelo menos deu esperança de viver, não deu?
+28|Afinal, se sairmos vivos desta, você vai poder me ver de maiô escolar.
+29|Ah, era isso que queria dizer...
+30|(Até que eu fiquei um pouquinho interessado, admito...)
+31|Vamos, se entendeu, vá logo!
+32|Ache... o aparelho!
+35|Tá bom.
+36|Você também... toma cuidado.
+37|Só disse isso e saí do quarto 2 do alojamento.
+38|Cheguei ao corredor e conferi o tempo que faltava.
+40|Droga...
+41|15 minutos, né...?
+42|Tenho que correr...
+43|Corri direto para a porta, rumo ao próximo lugar.
+44|Parei em frente à enfermaria.
+45|Eu tinha estado ali até pouco antes, mas às vezes o que a gente procura está bem debaixo do nariz.
+46|Talvez o Dio tivesse escondido o aparelho em algum canto daquela sala.
+47|De todo modo, eu só podia procurar em todos os lugares que me viessem à cabeça.
+48|Movido pela aflição, empurrei a porta com força e entrei.
+49|Luna...
+50|Você... ainda tava aqui...?
+51|Sim...
+52|Deixei as três pessoas que estavam dormindo com os outros...
+53|...e resolvi ficar aqui sozinha.
+54|Porque achei que talvez você voltasse para cá, Sigma-san...
+55|Por que é que você achou isso...?
+56|Porque é aqui que está o ADAM, o aparelho de diagnóstico automático.
+57|Você veio aqui para usá-lo...
+58|Não foi?
+59|D-Do que é que você tá falando...?!
+60|É verdade que eu tô preocupado com o meu corpo.
+61|Tô tão preocupado que não consigo pensar em outra coisa.
+62|Parece até que o meu estômago vai virar do avesso!
+63|Mas agora não é hora disso, né?!
+64|No aperto em que a gente tá, eu até tinha esquecido da minha mão esquerda!
+65|Ah... é...?
+66|Então... por que você veio aqui...?
+67|Isso não é óbvio?!
+68|Pra achar o aparelho que desarma as bombas!
+69|É verdade...?
+70|É!
+71|Pra que é que eu ia mentir?!
+76|Está bem.
+77|Então parece que foi engano meu.
+78|Para operar o ADAM, você ia precisar da minha ajuda...
+79|Por isso eu tinha ficado aqui, achando que poderia ser útil, mas...
+80|Pelo visto, me preocupei à toa.
+81|Peço desculpas.
+82|Com licença.
+83|A Luna disse isso e baixou de leve a cabeça... Passou ao meu lado e foi andando em direção à porta.
+85|Espera...
+86|Sem pensar, acabei detendo a Luna.
+87|Soltei um suspiro fundo e disse:
+88|Quanto tempo... leva o exame...?
+89|Uns 5 minutos bastam...
+90|É verdade...? Em 5 minutos acaba mesmo...?
+91|Sim...
+96|Tá bom.
+97|Então faz, por favor.
+98|Examina... o meu corpo...
+99|Eu me deitei na mesa de exame.
+100|A Luna foi passando o terminal do ADAM por todo o meu corpo, sem deixar nada de fora.
+103|Depois de um tempo, a mão dela parou.
+104|Terminei.
+105|Já pode se levantar.
+106|Fiz o que ela dizia: eu me sentei e pulei da mesa de exame.
+107|Quando me virei, vi no monitor do aparelho o que parecia ser o resultado.
+108|E aí... o que foi que deu...?
+109|Perguntei com medo, meio que sondando.
+110|A Luna se inclinou para o monitor, leu com calma a fileira de letras que aparecia ali e respondeu:
+111|Vou lhe dizer... o resultado.
+112|Sigma-san... você não é um robô.
+113|É um ser humano.
+114|No instante em que ouvi aquilo, senti se desfazer, de leve, o nó que eu tinha no peito. Soltei um suspiro enorme, do fundo da alma.
+116|Mas o alívio não durou nada...
+117|Só que... não é o corpo todo.
+118|...Hã?
+119|Uma parte do seu corpo é feita de máquina.
+120|O que... quer dizer isso...?
+121|Veja isto, por favor.
+123|O material é uma liga de titânio...
+124|E, por cima, há aquele ABT, o tecido orgânico artificial.
+126|"Braços cibernéticos"...? O que é isso...?
+127|São braços mecânicos, feitos, como o nome diz, com a tecnologia da cibernética.
+128|Em volta do esqueleto há uma coisa parecida com raízes de planta, toda ramificada, está vendo?
+129|São nervos artificiais, também feitos pela mão do homem.
+130|É porque eles estão ligados aos nervos de verdade que você consegue mover os dois braços à vontade.
+131|E acredito que também seja por isso que você sente normalmente a dor e o toque.
+132|Que absurdo!
+133|É impossível!
+134|Eu não me lembro de ninguém ter posto um negócio desses nos meus braços!
+135|Quando eu era criança, quebrei o braço e até tirei radiografia!
+136|Na hora, o médico me disse assim: "Pra quebrar um osso grosso destes, você deve ter aprontado uma boa, hein?"!
+138|E aí... como é que pode?!
+139|Quando foi que trocaram os meus braços por um negócio desses, e quem foi?!
+142|Não, espera...
+143|Vamos dizer, com um milhão de concessões, que os meus braços sejam mesmo esses tais braços cibernéticos.
+144|Então eu não preciso mais ter medo da pulseira...? Mesmo que ela me espete com uma agulha... ^se o braço é de máquina...
+146|Não...
+147|Infelizmente... acho que não é assim.
+148|Por quê...?
+149|Porque a agulha da pulseira foi feita para atravessar diretamente o nervo artificial.
+150|A droga injetada corre pelo tubo fino do nervo e, num instante, chega ao corpo...
+151|Como é que você sabe disso?!
+152|Eu sei... porque sei.
+153|Isso não é resposta!
+154|Sim, é verdade...
+155|Mas neste mundo existem coisas assim.
+156|Coisas que a gente sabe, mesmo sem ter como explicar...
+157|O quê...?
+158|Você também não passou por isso, Sigma-san?
+159|Por que você já conhecia o biotopo?
+160|E como descobriu que foi o Dio-san quem plantou as bombas?
+161|É que...
+162|É que... bom...
+167|Desculpe, Sigma-san...
+168|Eu gostaria muito de ouvir o resto, mas, infelizmente, parece que o tempo acabou.
+169|O tempo...?
+170|Afobado, apertei os botões dos dois lados da pulseira. Fiquei estarrecido... Porque o número que aparecia ali era...
+173|1... 1 minuto...
+175|Quer dizer que só falta... 1 minuto...?
+178|Sigma-san...
+179|No fim, há só mais uma coisa que quero lhe dizer.
+180|Na verdade, uma pessoa me pediu que lhe transmitisse isto, sem falta...
+181|Senti um calafrio me correr pela espinha.
+182|Não era medo da morte que se aproximava.
+183|Era a Luna... aquela calma dela...
+184|A presença dela, sem emoção nenhuma, como a de uma boneca, era o que me apavorava.
+185|Como ela conseguia ficar tão tranquila...?
+186|Se, dali a pouco, nós íamos deixar de existir...
+187|Está bem...?
+188|É muito importante.
+189|Guarde isto na memória, sem falta.
+190|Guardar na memória...?
+191|Como assim, guardar na memória...? Alheia à minha enorme confusão, a Luna começou a falar, em voz serena.
+193|"Se encontrar o leão de duas cabeças que devora o Sol, lembre-se destas letras:
+194|GTF-DM-L-016.
+195|Com esta chave, o primeiro portão se abrirá."
+196|O recado... é só esse.
+199|Sigma-san, tomara que um dia a gente se encontre de novo, em algum lugar.
+200|Eu... vou estar esperando...
+201|Por você, Sigma-san...
+202|...Hã?
+203|Logo depois...
+204|...a minha consciência foi engolida pelo caos e desapareceu.
+205|Quando dei por mim, eu flutuava no meio de um vazio sem nada.

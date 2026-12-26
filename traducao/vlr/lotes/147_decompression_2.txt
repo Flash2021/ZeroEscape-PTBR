@@ -1,0 +1,219 @@
+749|Ten|Looks like the pressure's back to normal...|ひとまず気圧はもとに戻ったが……。
+750|Ten|Don't think we can get out until we unlock the door, though.|扉のロックを解除しないことには、外には出られん。
+751|Sig|Yeah, good point.|ああ、そうだな……。
+753|Ten|M-My God...|こ、これは……。
+754|Sig|What's wrong?!|どうしたんだ……！？
+755|Ten|The needle's all the way to the left...|気圧計の針が、左側に振り切れておる……。
+756|Ten|The pressure in here is 0!|どうやら今、この室内の気圧は【０気圧】になっておるようじゃ。
+757|Sig|0?! That means we're in a vacuum!|【０気圧】って、真空ってことじゃないか！
+758|Ten|Yeah. That's about the size of it.|ああ、一切空気がない状態ということになる。
+759|Sig|Shit...|そんな……。
+760|Ten|Without these suits, we'd be toast.|この防護服を脱いだら一巻の終わりじゃな……。
+762||The barometer's needle is at 0. ^We need to get the pressure back to normal.|気圧計の針は【０気圧】を指している。どうにかして、もとの気圧に戻さないと……。
+763|Ten|Looks like a barometer.|どうやら気圧計のようじゃな。
+764|Ten|The needle's in the middle. ^Looks like it's at 1.5 atmospheres in here.|メーターの針はちょうど真ん中――1.5気圧のところを指しておる。
+765|Ten|I'm guessing that's the pressure for this whole facility.|おそらくこれが、この建物内部の平常気圧なのじゃろう。
+766|Ten|Remember what Clover read in that manual?|四葉が読み上げたマニュアルには……
+767|Ten|Something about the pressure inside behind higher than the pressure outside.|『この施設内の気圧は外よりも高めに設定されている』と記載されておったからな。
+768||Looks like a barometer. ^The needle is indicating a pressure of 1.5 atmospheres.|気圧計のようだ。針は1.5気圧のところを指している。
+769|Clo|This is the decompression button, right?|これって減圧用のボタンだよね？
+770|Clo|Let's see what happens if I press it...|押してみよっかなぁ～。
+771|Sig|What?! ^No! Don't!|バカ！やめろ！
+772|Clo|He he... ^Oh come on. I'm not gonna do that.|くくくっ……。押すわけないでしょ？
+773|Sig|Damn... Don't scare me like that...|はぁ……。ひやひやさせないでくれ、頼むから……。
+774||The decompression button. ^No need to push it.|減圧用のボタンがある。当然のことながら、触る必要はない。
+775|Ten|Hey! ^Don't touch that!|おい、よさんか！そいつに触るんじゃない！
+776|Ten|That's the decompression button!|それは減圧用のボタンじゃぞ！
+777|Ten|We just got the air back! You wanna let it all out again?!|せっかく気圧がもとに戻ったというのに、また空気を抜くつもりか！？
+778||The decompression button, apparently. ^I probably shouldn't touch it.|減圧用のボタンらしい。触るのはやめておこう。
+779|Ten|What the hell are you doing?!|おい、なにをしておるんじゃ、シグマ！
+780|Ten|That's the decompression button! ^It's not gonna do us any good now!|それは減圧用のボタンじゃ！押しても意味はない！
+781||The decompression button, apparently. ^No point to pushing it.|減圧用のボタンのようだ。押したところでどうにもならない。
+782|Ten|Hm...|ふむ……。
+783|Ten|Looks like this is the decompression button...|見たところ、減圧用のボタンのようじゃが……。
+784|Clo|Wanna try pressing it?|押してみる？
+785|Ten|No rush. ^We still haven't taken a good look around the room.|早まるな。まだ室内を十分に調べ尽くしたわけではない。
+786|Ten|We can always decompress later.|減圧を行なうのはそれからじゃ。
+787|Clo|Aw...|ちぇっ……。
+788||There's a blue button on the panel. ^It looks like it decompresses the chamber.|装置に青いボタンが設置されている。減圧用のボタンのようだ。
+789||There's a red button on the panel. ^It looks like it increases the pressure.|装置に赤いボタンが設置されている。加圧用のボタンだ。
+791|Ten|What're you doing?! ^There's no point to raise the pressure any higher!|シグマ、なにをしておる！これ以上気圧を高めても意味はない！
+792|Ten|Let's get the hell out of here before something else happens!|またよからぬことが起こる前に、さっさとここを出るんじゃ！
+793||Pressurization button. ^I can leave it alone now.|加圧用のボタンだ。もうこれを押す必要はないだろう。
+794|Ten|All right! ^Press it!|よし！押せ！
+795|Ten|Press the damn pressurization button!|その加圧用のボタンを押すんじゃ、シグマ！
+796|Sig|On it!|わかった！いくぞ！
+797|Ann|Repressurization preparation complete.|加圧準備ガ…完了…シマシタ。
+798|Ann|Repressurizing...now.|コレヨリ…加圧ヲ…開始シマス。
+800|Ten|Look! ^The needle's back to normal!|見ろ！気圧計の針がもとに戻っておる！
+801|Sig|Thank goodness... ^Looks like we did it...|ふぅ……。とりあえず加圧は成功か……。
+802|Ten|That should be the pressurization button!|それはおそらく加圧用のボタン！
+803|Ten|Hit it!|シグマ、押してみるんじゃ！
+804|Sig|Right!|了解！
+806|Ann|Insufficient power for repressurization.^¶Please route additional power.|エネルギー不足ノタメ…加圧不能。/エネルギーヲ…供給シテクダサイ。
+809|Ten|...Well, that's that I guess.|……だそうだ。
+810|Sig|Damnit!|くっ……！
+811||We found a button to repressurize the room, but it looks like we need to get the power on first.|加圧用のボタンがあるが、どうやらエネルギーを供給しなければならないようだ。
+812|Clo|This button increases the pressure, right?|これって加圧用のボタンだよね。
+813|Clo|So if I press this, it'll make me thinner?|押したらやせられるかなぁ？
+814|Ten|Won't work. ^Not while you're in that suit.|無駄じゃ。わしらは防護服を着ておるんじゃぞ？
+815|Sig|Uh, is that really the issue here...?|そういう問題か……？
+816||There's a red button on the panel. ^It looks like it increases the pressure.|装置に赤いボタンが設置されている。加圧用のボタンのようだ。
+817||This wall is mostly made up of a thick pane of glass, or possibly plexiglass. ^I can see the other side of the room through it.|壁に分厚い窓ガラスが嵌め込まれている。ガラス越しに、向こうの様子が見える。
+819||Clover is on the other side of the glass, wearing her protective suit. ^She's sitting in front of the elevator, hugging her knees.|ガラス越しに防護服を着た四葉の姿が見える。四葉はリフトの前でひざを抱えて座っている。
+821||Clover is on the other side of the glass, wearing her protective suit.|ガラス越しに防護服を着た四葉の姿が見える。
+822|Sig|Hey! ^Clover! ^Clover! Can you hear me?!|おい、四葉！四葉！聞こえないか！
+823|Clo|You don't need to yell!|そんな大きな声出さなくても聞こえてる！
+825|Ten|These helmets must have a radio.|通信機じゃよ。このヘルメットには通信機が搭載されておるんじゃ。
+826|Ten|We should have realized that earlier. How else would we have been able to talk to each other after we put them on?|というか、これを着てから今までずっと、それを使って話しておったじゃろうが。
+827|Sig|Oh...yeah...|あ、そうか……。そうだったよな……。
+828|Sig|I guess the excitement of the moment and everything...|この緊急事態のせいで、ついうっかりと……。
+829|Clo|It looks like you guys are locked in there.|なんかふたりとも、そこに閉じ込められちゃったみたいだね。
+830|Clo|I tried to open the door, but...|さっきアナウンスがあった後、扉を開けてみようとしたんだ。
+831|Clo|It wouldn't budge.|だけど、びくともしなくて……。
+834|Clo|So what should I do?|で、私はどうすればいい？
+835|Ten|Can you look around to see if there's anything useful?|なにか役に立ちそうなものを探してくれんか。
+836|Clo|You mean over here?|こっちの部屋で？
+840|Ten|All right, we've restored pressure. ^We should be able to use the door panel now.|加圧は完了した。これでパネルの操作ができるはずじゃ。
+841|Sig|Just like when we came in, right?|やることは入って来たときと同じみたいだな。
+842|Sig|Let's go!|とにかく、やってみよう！
+843|Ten|Good work!|ふむ、でかしたぞ、シグマ！
+844|Clo|What's going on?! ^Did you guys unlock it?!|なになに！？もしかして扉のロック、解除できたの！？
+845|Sig|Yeah, looks like it.|ああ、上手くいったみたいだ。
+846|Sig|Hold on, I'm opening it now.|待ってろ。今開くからな。
+847|Clo|Okay!|うん！
+848|Clo|Welcome back! ^I'm glad you're okay!|おかえりなさい、ふたりとも！よくぞご無事で！
+849|Ten|Thanks to you, Clover.|四葉のおかげじゃよ。
+850|Sig|We would've been toast without you. Thanks.|助かったよ、四葉。ありがとう。
+851|Clo|Aww... ^That's okay, you don't need to thank me.|えへへへへ……。お礼なんていいって。
+852|Sig|Shit! ^This is harder than I thought.|くそっ……！意外と難しいな……。
+853|Ten|Come on, Sigma!|しっかりしてくれ、シグマ！
+854|Ten|My eyesight's not what it used to be, I can barely see the damn thing!|わしは視力が衰えておるから操作ができん。
+855|Ten|If you can't figure it out we're screwed!|おまえさんだけが頼りなんじゃ！
+856|Sig|Damn... ^I don't get it.|ダメだ……。わからん。
+857|Sig|Which colors am I supposed to connect?!|一体何色と何色を線で結べばいいんだ！
+858|Ten|Looks like we don't have all the information.|どうやら手がかりが足りないようじゃな。
+859|Ten|There's nothing in here, though...|とはいえ、この部屋にはそれらしきものは見当たらんし……。
+860|Sig|If it's not in here then where the hell is it?!|この部屋にないなら、どこにあるって言うんだよ！
+861|Ten|Well...|それは……。
+862||We need more information to get this door open.|これを解くためには手がかりが必要だ。
+863||If that information isn't in here, then...|この部屋には見当たらないが、だとすると……。
+864|Ten|You remember that paper Clover showed us?|なあシグマ、ガラス越しに四葉に見せてもらったあの紙切れ、どんな図が描かれておったか覚えておるか？
+865|Ten|The one with the colored dots.|ほら、色のついた丸と丸が……線でつないであったやつじゃよ。
+866|Ten|I think that's the key here.|あの組み合わせの通りにラインを結べば、おそらく……。
+867|Ten|Is your radio working?!|シグマ、さっきのわしの話、聞いておったか？
+868|Ten|Try to remember that picture Clover showed us!|四葉に見せてもらったあの図、もう一度よく思い出してみてくれ。
+869|Ten|There was a white dot with a purple dot, a yellow dot with a red dot, and a cyan dot with a green dot.|【白い丸と紫の丸】【黄色の丸と赤い丸】/【水色の丸と緑の丸】が、線でつないであったじゃろう？
+870|Ten|I'm guessing those are the colors we've gotta connect.|あれがおそらく、結ぶべき色の組み合わせなんじゃ。
+871|Ten|You got it? White with purple, yellow with red, and cyan with green.|要するに【白と紫】【黄色と赤】【水色と緑】を、それぞれつないでやればいいということになる。
+872|Ten|And make sure you don't cross the lines.|もちろんラインが交差しないように気をつけながらな。
+873|Ten|Now get to it!|さあ、もう一度やってみるんじゃ！
+874||Right, I need to connect white with purple, yellow with red, and cyan with green.|確か【白と紫】【黄色と赤】【水色と緑】を、それぞれ線で結んでやればいいんだったよな。
+875||Okay, let's give this another shot!|よし、もう一度やってみよう！
+876|Sig|Shit! ^It won't budge!|ダメだ！びくともしない！
+877|Ten|Just use the panel! Remember? Like you did to get us in here!|入って来たときと同じように、パネルを操作するんじゃ！
+878|Sig|Okay, I'll give it a shot!|わかった！やってみよう！
+879|Ann|Pressure differential is too great to open door.|現在…減圧中デス。/コノ扉ヲ…開クコトハ…デキマセン。
+880|Sig|Shit!|くそっ……！
+881|Ten|Damn... ^I guess we're going to have to equalize the pressure before we can get it open.|まいったな……。まずは部屋の気圧をもとに戻さなければならないようじゃ。
+882||There's an input panel on the door, but it won't work until we've equalized the pressure.|扉には円形の入力パネルがついているが、今は操作を受けつけてくれない。
+884|Ten|Where are you going?|シグマ、どこに行くつもりじゃ？
+885|Ten|That's where we came in. ^There's nothing out there.|それはわしらが入って来た扉じゃ。引き返しても意味がない。
+886|Ten|All you're gonna find is a locked Chromatic Door.|来た道をたどっていっても、その先にあるのは閉ざされた/ＣＤだけじゃからな。
+887|Ten|You know that, right?|わかっておるじゃろう？
+888||The door we came in through. ^No point in going back out.|俺たちが入ってきた扉だ。引き返しても意味がない。
+889|Clo|Hey! ^What are you doing?!|ちょっとシグマ！なにしてるの！？
+890|Clo|Hurry up and unlock it!|早くロックを解除してよ！
+891||The exit, presumably. ^If I want to open it...|出口と思しき扉。ここを開くには……。
+892||The exit, presumably. ^Locked, of course.|出口と思しき扉。ロックがかかっていて開かない。
+896||The lock for the door. ^It says "LOCK."|扉の開錠装置のようだ。【LOCK】と表示されている。
+897|Sig|Let's go!|よし、それじゃあいくぞ！
+898|Clo|Okay!|ＯＫだよ！
+899|Ten|Right. ^Let's do this.|ふむ。よろしく頼む。
+900|Sig|Three...^Two...^One!|３……２……１！
+902|Ten|What are you sititng around for?!|シグマ、なにをぐずぐずしておる！
+903|Ten|We've got the key!|鍵はもう手に入れたじゃろうが！
+904||The lock for the door. ^I have a key that probably goes to it.|鍵穴のついた開錠装置。これに合いそうな鍵を、俺はすでに持っている。
+905||The lock for the door. ^It has a keyhole.|扉の開錠装置のようだ。鍵穴がついている。
+911|Clo|This is the safe...right?|これ……金庫だよね？
+912|Ten|Yeah. ^It's just like the ones I saw in the AB Room and the infirmary.|そうじゃな。ＡＢルームや、前に探索した医務室にあったものと同じじゃ。
+913|Sig|So we just type a password in here, and it should open...|パネルにパスワードを入力すれば開く……。
+914|Sig|Everything else looks the same.|仕組みも同じみたいだな。
+915|Clo|Hooray! ^It opened!|やったね、シグマ！開いたよ！
+916|Ten|Hm. ^Good job.|ふむ。お手柄じゃ、シグマ。
+917|Sig|Phew... ^Looks like that did it.|ふーっ……。開いたぜ。
+924||No point punching in random guesses. ^I should go look for hints.|デタラメに入力しても無駄だろう。手がかりを探そう。
+925|Ten|Looks like there's a lot in there.|なにやらいろいろと入っておるようじゃな。
+926|Clo|Whoa, what is all that stuff...?|ねえ、なにが入ってるの？
+927|Sig|Hold on. ^I'll take everything out, just be patient.|待ってろ。順番に取り出すから……。
+928|Sig|Let's see... ^First off...|えーと……まずこれは……。
+929|Ten|A map.|マップじゃな。
+931|Ten|The one we found in the infirmary said "FLOOR A."|医務室で手に入れたマップには【FLOOR-A】――/【Ａ階】と記されておった。
+932|Clo|So that means floor A must be the top floor, huh?|ってことは、上の階のほうが【Ａ階】で、下の階のほうが【Ｂ階】ってことになるのかな？
+933|Clo|I mean, we took an elevator down to get here...|だって私たち、エレベータに乗ってこのフロアに下りてきたわけで……。
+934|Sig|Yeah, seems like it.|ああ。どうやらそういうことみたいだな。
+935|Ten|Keep going. ^There's more in there.|続けよう。他にもまだなにか入っておる。
+936|Ten|This looks like...|これはたぶん……。
+937|Sig|Key cards.|【カードキー】……だな。
+938|Clo|They've got moons on them.|月のマークが描いてある。ってことは……。
+939|Sig|That means these must be the moon keys the announcer was talking about.|例のアナウンスで言ってた――【月のカードキー】ってやつか。
+940|Ten|There's two of them, just like with the sun key.|太陽のときと同じく、カードは２枚あるのぉ。
+941|Sig|You take one, Tenmyouji.|天明寺……１枚持っていけ。
+942|Ten|Huh? ^Why?|ん？なぜじゃ……？
+943|Sig|You're a solo. ^Clover and I only need one.|だってあんたはソロバンだろう？俺と四葉で１枚持っておくから、あんたはもう１枚を……。
+944|Ten|Ah, right. ^Thanks.|なるほど。では遠慮なくもらっておくことにしよう。
+945|Sig|Okay, got a couple more things... ^What's this?|さてと、残る物体はふたつ……。こいつはなんだ？
+946|Clo|Looks like a memory card.|メモリーカード……みたいだね。
+947|Ten|I feel like I've seen something like that before...|どこかで見たことがあるような気がするのぉ……。
+948|Ten|But...where...?|えーと……どこじゃったかな……。
+949|Clo|I wonder what's on it...|ねえ、中にはなにが記録されてるんだろう？
+950|Sig|Well, unless we can find something to stick it into we won't be finding out any time soon.|確かめようにも、ここにはこいつを挿し込めそうなところはないしな。
+951|Ten|Hm...|ふむ。どうするか……。
+955|Sig|Well, we can figure that out later.|まあ、考えるのは後にしよう。
+956|Sig|For now we'll just take it with us.|とりあえずこいつは持って行くとして……。
+957|Sig|All we've got left is...|最後に残ったのは……。
+958|Ten|The key.|【鍵】じゃな。
+959|Clo|Is that the key to the exit?!|これってもしかして、出口の【鍵】！？
+960|Ten|What else would it be?|ああ、間違いなさそうじゃ。
+961|Ten|We should be able to get that door open now...|これを使えばおそらく、あの扉を開くことが……。
+962|Ten|C'mon, there's no time to waste! ^Let's move!|さあ、のんびりしている時間はない！行くぞ！
+963||There's a red cable coming out of the box.|壁に箱が設置されている。箱の頭のところからは真っ赤なケーブルがのびている。
+966|Sig|A box on the wall.|壁に箱が設置されてるな。
+967|Clo|What sort of a box?|なんの箱？
+968|Sig|Well, it's not a treasure chest, that's for sure. ^Maybe it's full of, like, electrical circuits and stuff?|宝箱じゃないことだけは間違いない。なにか電気系統の回路を収めた箱じゃないか？
+969|Ten|Forget about that box. Look at that door.|それよりもシグマ、四葉、左手にある扉を見てみろ。
+970|Ten|Do you notice anything?|なにか大事なことに気づかんかね……？
+971|Sig|Like...what?|大事な……こと？
+972||There's a box on the wall that's probably full of circuits and stuff.|壁に電気系統の回路を収めたと思しき箱が取りつけられている。
+973||Tenmyouji was saying something about the door, though...|だがそれよりも、天明寺の言ったことが気になる。確か/『左手にある扉を見てみろ』と言っていたはずだが……。
+974|Sig|A sheet of metal...|壁に鉄板が貼りつけられてるが……。
+975|Sig|...No good. ^It's not going anywhere.|ダメだ。引き剥がせそうもない。
+976||There's a metal plate on the wall. ^It looks like I should be able to pull it off, but it won't budge.|壁に鉄板が貼りつけられている。引き剥がせそうで、引き剥がせない。
+977|Sig|Hey, the plate's rattling!|お、この鉄板、ガタガタいってるぞ！
+978|Ten|Zero Jr's explosion probably knocked it loose.|ゼロ兎が破裂した衝撃で、ゆがんだんじゃな。
+979|Sig|I think maybe we can get it off now!|ふたりで協力すれば、引き剥がせそうだ！
+980|Sig|Give me a hand!|天明寺、手伝ってくれ！
+981|Ten|Fine.|了解じゃ。
+982||I've removed the metal plate.|壁からはずした鉄板だ。
+984|Sig|There's something in here...|なにか転がってるな……。
+985|Ten|There's a yellow one and a purple one.|黄色のものと紫色のものがあるのぉ。
+986|Ten|Looks like they're part of some kind of machine.|金属製の機械部品のようじゃが……。
+987|Ten|There's more over here...|シグマ、こっちにも転がっておるぞ。
+988|Ten|They look just like the other ones we found.|さっき拾ったものと同じ部品じゃ。
+989|Sig|One's yellow and one's purple.|やっぱり黄色と紫色がひとつずつ、か……。
+990|Sig|Hey. ^This won't fit!|あれ？このパーツ、嵌らないぞ！
+991|Ten|Take a close look at the color of the fitting.|シグマ、ジョイントの色をよく見るんじゃ。
+992|Ten|If the colors don't match, you can't connect it. ^At least that's my guess.|違う色のパーツは接続できん。おそらくそういう仕組みになっておるのじゃろう。
+993||Looks like I have have to match the colors or they won't connect.|どうやらジョイントと同じ色をしたパーツじゃないと、取りつけることはできないようだ。
+994|Ten|A cable fitting. ^It's yellow.|ケーブルのジョイントじゃ。黄色に塗られておる。
+995||A yellow fitting.|黄色のジョイントだ。
+996|Ten|A purple cable fitting.|紫色をしたジョイントじゃな。
+997||A purple fitting.|紫色のジョイントだ。
+998||Some thick cables.|太いケーブルがのびている。
+999||This cable is red.|ケーブルが赤く色づいている。
+1000||This is a powerful beam of light.|強力な光線が空間を横切っている。
+1001||We can leave that alone now.|もう触らなくてもいいだろう。
+1002|Sig|Wh-What was that?!|な――なんの音だ！？
+1003|Ten|Maybe it's the pressurization system starting up.|圧力制御装置の始動音かもしれん。
+1004|Ten|It should have enough power now...|ラインがつながったことによって、装置にエネルギーが供給されるようになったんじゃ。
+1005|Sig|Good, maybe now we can get out of here...|ってことは……。

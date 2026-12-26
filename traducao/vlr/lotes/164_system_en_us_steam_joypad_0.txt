@@ -1,0 +1,70 @@
+5||Move the cursor with the left stick and press the A button to examine anything on the screen that catches your attention.|まずは『左スティック』でカーソルを動かし、/背景の気になるところを『Ｂボタン』で調べてみて下さい。
+6||You can change the camera angle by pressing LB button and RB button.|部屋を見渡したい場合は、/『ＬＢボタン』か『ＲＢボタン』で/カメラの向きを変えることができます。
+7||When you see the word "ZOOM" in cyan in the top right corner of your screen,¶the game is in "zoom mode."|画面の右上に水色のZOOMという/表示があるときは【ZOOM状態】です。
+8||To return to your normal view from zoom mode, press the B button.|もとに戻るには『Ａボタン』を押してください。
+9||To exit zoom mode, just press B.|【ZOOM状態】からもとに戻るには/『Ａボタン』を押してください。
+10||If you need help with the controls, press the right directional button to open the "Archive."|操作方法がわからなくなったときは/『方向キー右』でアーカイブ画面を開いてください。
+11||Refer to the "HELP" tab for a list of basic controls.|このアーカイブ画面の【HELP】から/各画面の操作説明を閲覧することができます。
+14||To access the item screen during an escape, press the Y button.|探索中に【アイテム画面】を開くには/『Ｙボタン』を押してください。
+17||To combine items, start by navigating to the first item you want to combine. Then press the Y button.|アイテムを組み合わせるには/まずひとつのアイテムを画面の最前面に配置し、/『Ｙボタン』で【組み合せ】を開始して下さい。
+18||Once you've done that, navigate to the second item, so that it appear to the right of the + symbol. Then press the Y button again.|続けて、組み合わせたいアイテムを/【＋】記号の右側に配置してから/『Ｙボタン』で組み合わせを実行します。
+19||If it's possible to combine the two items you've selected, a new item will be created.|このとき、組み合わせが可能な場合には/自動的に新たなアイテムが生成されます。
+21||In order to use an item, examine whatever you want to use it on while holding the item.|アイテムを使用する時は、そのアイテムを/【選択状態＝手に持っている状態】にして/目的の場所を調べてください。
+25||To look at and review them, press the right directional button to open the Archive.|【FILE】を閲覧するには/『方向キー右』でアーカイブ画面を開きます。
+26||Toggle between "FILE" tabs with the LB button and RB button to review the files you've collected.|タブを『ＬＢボタン・ＲＢボタン』で切り替え、/【FILE】タブに切り替えることで/入手した【FILE】を閲覧することができます。
+29||If you get stuck, you can switch the difficulty level to Easy by opening the menu and selecting the difficulty button.|探索に行き詰まったら/【MENUバー】の右端にある/【難易度切替ボタン】を選んで/難易度を【EASY】に設定してください。
+35||If you can't solve a minigame, just quit by pressing the "BACK" button in the bottom right corner of the minigame screen.|どうしてもそのミニゲームが解けない時は/カーソルで右下にある【BACK】を押して/ミニゲームを終了してみてください。
+47||To view the document you've acquired, press the right directional button.|入手した【FILE】を閲覧するには/『方向キー右』を押してください。
+51||To view it, press the right directional button to visit the Archive and navigate to the blue "PASS" tab.|確認するにはアーカイブ画面を/『方向キー右』で開いてください。/青色の【PASS】タブから確認することができます。
+58||To see what's inside, press the right directional button to visit the Archive and navigate to the red "Secret" tab.|アーカイブ画面を『方向キー右』で開いてください。/隠しアーカイブは赤の【SECRET】タブから/確認することができます。
+63||To view it, press the right directional button to visit the Archive and navigate to the blue "PASS" tab.|アーカイブ画面を『方向キー右』で開いてください。/パスワードは青の【PASS】タブから/確認することができます。
+73||You can move the green and red blocks up and down as well as sideways by using the directional buttons.|緑と赤のブロックは/『方向キー』を操作することによって/上下左右に移動します。
+76||If you can't solve this minigame, just quit by examining the "BACK" button in the bottom right corner of the minigame screen.|どうしてもこのミニゲームが解けない時は/『左スティック』でカーソルを【BACK】に合わせ/『Ｂボタン』で抜けることができます。
+83||Hold the A button to grab coins and use the directional buttons to place them on the plate. Release the A button to release the coin.|コインの上で『Ｂボタン』を押し続け、/つかんだコインを『左スティック』でお皿に移動させます。/『Ｂボタン』を離すとコインを置くことができます。
+89||Selecting the blue arrow will move you from the current area to an adjacent one.|スクリーン内の水色の矢印を調べると/今いるエリアから隣のエリアへと/移動することができます。
+94||Move the cursor with the left stick and press the A button to examine a spot that catches your attention.|まずは『左スティック』でカーソルを動かし、/背景の気になるところを『Ｂボタン』で調べてみて下さい。
+95||You can change the camera angle by pressing the LB button and RB button.|部屋を見渡したい場合は、/『ＬＢボタン』か『ＲＢボタン』で/カメラの向きを変えることができます。
+98||To exit zoom mode, just press B.|もとに戻るには『Ａボタン』を押してください。
+99||To return to your normal view from zoom mode, press the B button.|【ZOOM状態】からもとに戻るには/『Ａボタン』を押してください。
+100||If you need help with the controls, press the right directional button to open the "Archive".|操作方法がわからなくなったときは/『方向キー右』でアーカイブ画面を開いてください。
+109||If the two items you've selected can be combined, they'll disappear and a new item will show up! Only some items can be combined.|このとき、組み合わせが可能な場合には/自動的に新たなアイテムが生成されます。
+130||To look at and review them, press the right directional button to visit the Archive.|【FILE】を閲覧するには/『方向キー右』でアーカイブ画面を開きます。
+144||Search for hints on the poster.¶Hold the A button and move the cursor across areas of interest to "scratch" them.|ポスターをこすってヒントを見つけてください。/『Ｂボタン』を押しながら『左スティック』でカーソルを動かすと/その部分を『こする』ことができます。
+145||Select the green triangle on the left to move your view up and down.|左にある緑色の三角形をカーソルで調べると/画面を上下移動させることができます。
+150||To view it, press the right directional button to visit the Archive and navigate to the blue "PASS" tab.|確認するには『方向キー右』で/アーカイブ画面を開いてください。/パスワードは青色の【PASS】タブから/確認することができます。
+165||Selecting the rotate/move button will allow you to switch between move and rotate mode.|カーソルで左下の【回転・移動】ボタンを調べる/ごとに【回転モード】と【移動モード】が/切り替わります。
+166||Press the A button and move the left stick to rotate a piece while in rotation mode or move a piece while in movement mode.|『Ｂボタン』と『左スティック』でピースを引っ張ると/回転モード時には図形を【回転】させ、/移動モード時には図形を【移動】させる事ができます。
+170||You can rotate a piece by dragging it while in rotation mode.¶Dragging while in movement mode will move the piece in question.|『Ｂボタン』と『左スティック』でピースを引っ張ると/回転モード時には図形を【回転】させ、/移動モード時には図形を【移動】させる事ができます。
+177||By selecting one business card and then another, you can swap their positions.|『左スティック』と『Ｂボタン』で名刺を選び/さらに別の名刺を同じように選ぶと/両者の位置を入れ替えることができます。
+180||When you select the yellow guide ring, other rings will appear at other points that you can draw lines to.|黄色いガイドリングを『Ｂボタン』で選択すると/そこから線を引くことが可能な地点に/別のガイドリングが表示されます。
+181||Select one of these other rings to draw a line connecting the two.|続けてリングを選択することで/最初の地点とその地点を/線で結ぶことができます。
+199||Hold the A button and press the left stick up and down where the image of the root is displayed to scroll between layers.|根っこの断面をスキャンします。/根っこの図を上下に引っ張ると、/スキャンする位置を切り替えられます。/『Ｂボタン』を押しながら、『左スティック』の上下で操作します。
+200||The bottom layer has eight circles of different colors. Four of those circles are blank. Assign an appropriate number to each circle.|一番下の位置でスキャンすると、/断面図に８つの円が現れます。/数字のない円に正しい数字を置いてください。
+201||The numbers you can use are displayed below the cross section.¶Grab a number with the A button and move it with the left stick.|１から１０までの数字の玉は、/『Ｂボタン』と『スティック』で引っ張ることで/断面図の空欄に置くことができます。
+216||Enter the correct numbers to open the lock. Select the dial once to advance it by one notch.|正しい番号に合わせて開錠してください。/ダイヤルを『Ｂボタン』で調べると/１目盛りずつ回転させることができます。
+218||Press the A button and use the left stick to place the dice where you want them.|サイコロと分銅は『Ｂボタン』を押してつかみます。/『左スティック』で運び、皿の上へとのせることができます。
+219||Selecting the "CHECK" button on the scale will compare their weight.|天秤についた【ＣＨＥＣＫ】ボタンを/『Ｂボタン』で調べると、皿にのせたもの同士で/重さを量ることができます。
+220||When the scale is activated, the "CHECK" button switches to the "RESET" button. Select the reset button to move on to another measurement.|計量するたびに【ＣＨＥＣＫ】ボタンは/【ＲＥＳＥＴ】ボタンに切り替わります。/【ＲＥＳＥＴ】でもとに戻してから/次の計量に移ってください。
+221||Once you are done weighing things, select the "BACK" button to leave.|計量を終えたい場合は【ＢＡＣＫ】を/『Ｂボタン』で選択してください。
+224||Choose which die you would like to move by selecting it.|サイコロは『Ｂボタン』で選択すると/『方向キー』で上下左右に動かせるようになります。
+225||You can roll it vertically or horizontally using the directional buttons.|<nil>
+244||Select it to scan the pattern, so the device can read the colors in the pattern.|これを『Ｂボタン』でスキャンすると/ヌイグルミの腹部にペイントされていた色/を読み取ることができます。
+265||You can direct Clover by selecting objects on the other side of the glass.|『Ｂボタン』でガラス越しに対象物を指すと/四葉に指示を出すことができます。
+282||Examining the bedsheet will activate the scanner so that you can read the hidden letters.|シーツを『Ｂボタン』で調べると、/スキャナの機能によって診療台に仕込まれている/【文字】を読み取ることができます
+295||You can move the three blocks up and down as well as sideways by using the directional buttons.|『方向キー』を上下左右に入力すると/３つのブロックは入力した方向にすべっていきます。
+304||Here is how to find the "winning" panels: When you select a panel on the cube, it will display a number. Each surrounding panel will also display a number. This number indicates the number of winning panels that border each panel.|【当たり】の見つけ方は次の通りです。/『Ｂボタン』でキューブのパネルを調べると/パネルとその周囲に数字が表示されます。/この数字は『調べたパネル自身と/そのパネルに隣接する四方のパネルに/【当たり】がいくつ存在するか』/を表わしています。
+306||Note 1:¶The hint that appears on the cube is different for each side.|※補足１/キューブを調べたときに表示される/ヒントは【各側面】ごとに異なります。
+319||Examine the floor to view this message one more time. After that it will be gone forever.|なお、このメッセージは/あと【１回だけしか】表示されません。/もう一度確認する場合は、室内の【床】を/『Ｂボタン』で調べてください。
+326||Examine the floor to view this message one more time. After that it will be gone forever.|なお、このメッセージが表示されるのは/これで最後になります。/もう一度確認する場合は、室内の【床】を/『Ｂボタン』で調べてください。
+350||Change the colors to the correct ones by selecting the hexagons and triangles.¶Remember that you only have five "moves" to complete this puzzle.|六角形や三角形に『Ｂボタン』でさわり/配色を所定のものに変更してください。/ただし、さわれる回数は５回までです。
+354||To throw a dart at a particular area, grab it by pressing the A button and then release the dart on the area where you'd like it to land.|ダーツの矢は『Ｂボタン』でつかみ/目的のエリア上で放すと/そこに向かって投げることができます。
+359||First, move the pairs A and B to the blank areas on the left under "Pair." Next, move solos C, D, and E to the blank areas on the left over "Solo." Press the A button to grab and move the letter icons.|まずはペアバンである【Ａ】と【Ｂ】を/左側のPAIRの空欄に移動させて下さい。/次にソロバンである【Ｃ・Ｄ・Ｅ】を/左側のSOLOの空欄に移動させて下さい。/アルファベットの各アイコンを/『Ｂボタン』でつかむと/任意の空欄に移動させることができます。
+379||You can begin anywhere on the left, and finish anywhere on the right. You can rotate a wire by selecting its corresponding square.|始点は左端のどこでもよく/また終点は右端のどこでもかまいません。/正方形のマス目を『Ｂボタン』で調べると/その配線を回転させることができます。
+391||Press the A button to grab a seed, then place it on top of another seed to switch them.|種子を『Ｂボタン』でつかみ/別の種子の上で放すと/両者の位置を入れ替えることができます。
+401||Press the A button to grab a row, then move it with the left stick until the letters match up.|動かしたい配列を『Ｂボタン』でつかみ/『左スティック』で左右どちらかに引っ張ると、その配列を/左右へとスライドさせることができます。
+420||Change the colors to the correct ones by selecting the hexagons and triangles.¶Remember that you only have four "moves" to complete this puzzle.|六角形や三角形に『Ｂボタン』でさわり/配色を所定のものに変更してください。/ただし、さわれる回数は４回までです。
+450||Press the A button to grab a ball, then drag the ball to the desired pocket and release it to drop it.|ボールを『Ｂボタン』でつかみ/目的のポケット上で放すと/ボールをそこに落とすことができます。
+451||Selecting the yellow triangle will allow you to switch which ball group is displayed—either 1-8 or 9-15.|またボール右側の【黄色い三角形】を押すと/【１番～８番のボール】と【９番～15番のボール】を/入れ替えることができます。
+462||You can slide the ice cubes by using the directional buttons.|『方向キー』を操作することによって/氷のキューブを滑らせることができます。
+481||Press the A button to grab a box, then place it on top of another box to switch them.|ボックスを『Ｂボタン』でつかんで移動し、/別のボックス上で放すと/両者の配置を交換することができます。
+495||You can move the three jellyfish by using the directional buttons.|『方向キー』を操作することによって/３匹のクラゲを移動させる事ができます。

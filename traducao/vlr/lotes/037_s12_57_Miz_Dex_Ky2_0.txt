@@ -1,0 +1,74 @@
+2|Ali|The doors have opened!|第１扉が開いたわよ！
+3|Clo|We need to figure out who's going where, and fast!|早く誰がどこに入るのかを決めないと！
+4|Sig|Um... So our options this time are...uh...|えーと……今回の組み合わせはどうなるんだ？
+5|Phi|We don't have time to wait for you to figure it out.|時間がない。
+6|Phi|Just pay attention.|前と同じように私から説明しよう。
+7|Phi|I'm only going to say this once.|考えられうる組み合わせの数は前回と同じく３つになる。
+8|nov|Phi laid out our options.|そう言ってファイは、次の３通りのパターンについて教えてくれた。
+10|nov|Luna and I (yellow) pair up with Clover (cyan) to open the green door.|【黄ペアの『俺』・ルナ】と/【水ソロの 四葉 】が組んで【緑の扉】を開く。
+11|nov|Tenmyouji and Dio (magenta) pair up with Alice (yellow) to open the red door.|【紫ペアの天明寺・ ディオ 】と/【黄ソロのアリス】が組んで【赤の扉】を開く。
+12|nov|K and Quark (cyan) pair up with Phi (magenta) to open the blue door.|【水ペアのＫ・クォーク】と/【紫ソロのファイ】が組んで【青の扉】を開く。
+14|nov|Luna and I (yellow) pair up with Phi (magenta) to open the red door.|【黄ペアの『俺』・ルナ】と/【紫ソロのファイ】が組んで【赤の扉】を開く。
+15|nov|Tenmyouji and Dio (magenta) pair up with Clover (cyan) to open the blue door.|【紫ペアの天明寺・ ディオ 】と/【水ソロの 四葉 】が組んで【青の扉】を開く。
+16|nov|K and Quark (cyan) pair up with Alice (yellow) to open the green door.|【水ペアのＫ・クォーク】と/【黄ソロのアリス】が組んで【緑の扉】を開く。
+18|nov|Luna and I (yellow) pair up with Alice (yellow) to open the blue door.|【黄ペアの『俺』・ルナ】と/【黄ソロのアリス】が組んで【青の扉】を開く。
+19|nov|Tenmyouji and Dio (magenta) pair up with Phi (magenta) to open the green door.|【紫ペアの天明寺・ ディオ 】と/【紫ソロのファイ】が組んで【緑の扉】を開く。
+20|nov|K and Quark (cyan) pair up with Clover (cyan) to open the red door.|【水ペアのＫ・クォーク】と/【水ソロの 四葉 】が組んで【赤の扉】を開く。
+22|Sig|Okay...|さてと……。
+23|Sig|How are we going to do this?|どうするか……。
+24|Phi|We need a system here, or we'll never have time to argue it out.|全員が希望を主張しては収拾がつかなくなる。
+25|Phi|Why don't we let the people who are at the most disadvantage right now decide?|ここは、現段階で一番不利な者に、選択する権利を与えるというのはどうだ？
+26|Sig|The most what?|一番不利な者……？
+27|Phi|The people who only have 1 BP.|ＢＰが【１】の人間だ。
+28|Sig|Oh, so that would be me, you, and Tenmyouji.|俺と、ファイと、天明寺か……。
+29|Ali|No way! I refuse!|そんな理由、納得いかないわ！
+30|Sig|Well then what would _you_ suggest?!|じゃあどうやって決めるんだよ？
+31|Ali|We'll be fair and take a vote.|平等に多数決で。
+32|Sig|A vote?|多数決？
+33|Sig|So we all just, like, raise our hands for the option we want?|希望するパターンをそれぞれ選ぶってことか？
+34|Ali|Exactly.|そうよ。
+35|Phi|So which one do you want, Alice?|アリス、おまえはどのパターンがいいんだ？
+36|Ali|Option C. I want to go with Sigma and Luna.|【パターンＣ】――シグマとルナのペアと組みたいわ。
+37|Sig|Tough. Pick something else.|俺はごめんだ。
+38|Ali|My my, looks like you're not so fond of me anymore.|あら、嫌われちゃったわね。
+39|Ali|Do you agree with him, Luna?|ルナも同意見ってことでいいの？
+40|Lun|I-I'll just let Sigma decide...|は、はい……シグマさんにお任せします。
+41|Ali|Fine.|あ、そっ。
+42|K|I'd like Option C too.|私はアリスさんと同じく【パターンＣ】がいいですね。
+43|K|Clover and I were a pair for the first round, so I feel that I can trust her.|四葉さんとは１回目でペアだったので、他の人よりも安心です。
+44|K|What about you, Quark?|クォークくんはどうですか？
+45|Qua|That's fine with me.|ぼくもそれでいいよ。
+46|Ali|So that's three votes for Option C, counting mine.|これで、私を含めて【パターンＣ】に３票ね。
+47|Ali|How about the rest of you?|他の人はどう？
+48|Phi|I'd like to pair up with Sigma and Luna too.|私もアリスと同じようにシグマとルナのペアと組みたい。
+49|Sig|So, Option B then.|【パターンＢ】だな。
+50|Sig|I'd like to go with Phi.|俺もファイと組みたい。
+51|Sig|You good with that, Luna?|ルナもそれでいいか？
+52|Lun|Um...sure.|あ、はい。
+53|Lun|I really don't mind.|かまいません。
+54|Ten|Then we've got three votes for Option B.|すると【パターンＢ】も３票か。
+55|Dio|I'd like to go with Option A.|俺は【パターンＡ】を希望する。
+56|Sig|You want to pair up with Alice?|アリスと組む……？
+57|Sig|You're a strange duck.|物好きもいるもんだな。
+58|Ali|Hmph.|ふんっ……。
+59|Dio|How about you, Tenmyouji?|天明寺はどうだ？
+60|Ten|I don't mind going with Option A.|ああ、わしも【パターンＡ】でかまわんよ。
+62|Sig|So two votes for A, and three votes for B and C.|【パターンＡ】が２票……【パターンＢ】と【パターンＣ】がそれぞれ３票か。
+63|Sig|If Clover's vote doesn't decide this thing, we're gonna have to figure something else out.|四葉の意見で決まらなければ、別の方法を考えないとな。
+64|Ali|Which one do you want, Clover?|四葉はどれがいいの？
+65|Clo|I...|私は……。
+66|Clo|Um...I want to go with...Option C.|私は……えーと……【パターンＣ】がいい。
+67|Clo|Quark chose "ally" in the first round and I was with K in the first round.|クォークは第１ラウンドで【協力】を選んでるし、Ｋとは１回目でペアだったから……。
+68|Ali|Then that's what we're doing.|これで決まりね。
+69|nov|Option C had won four votes.|【パターンＣ】が４票――。
+70|nov|We were almost out of time, and I didn't exactly have a convincing argument.|制限時間も差し迫っていたし、多数決をくつがえすだけの説得力を持った代案も見当たらなかった。
+71|nov|I was going to have to go with the majority.|俺は素直にうなずかざるをえなかった。
+76|Ali|The doors are closing!|さあ、扉が閉まるわよ！
+77|Ali|Let's go!|行きましょう！
+78|Sig|C'mon Luna! Hurry up!|ルナ、急げ！
+79|Sig|We've gotta get to the blue door!|――【青の扉】だ！
+80|Lun|Right!|わかりました！
+81|nov|Luna, Alice, and I dashed toward the blue door.|俺、ルナ、アリスの３人は、ほぼ同時に【青の第１扉】の先へと駆け込んだ。
+82|nov|I looked over my shoulder in time to see the others disappearing into their doors.|振り返ると他の６人も、それぞれの扉の奥へと消えていくのが見えた。
+83|nov|Clover, Quark, and K had ended up with the red door.|四葉、クォーク、Ｋの３人は【赤の扉】へ――。
+84|nov|And Phi, Dio, and Tenmyouji had gone to the green door.|ファイ、ディオ、天明寺の３人は【緑の扉】へ――。

@@ -1,0 +1,332 @@
+373|Será que eu aperto mais uma vez...?
+374|Então... ^Por acaso... ^este não é o botão que liga aqueles robôs...?
+375|Para com isso... Fico arrepiado só de pensar neles todos se mexendo ao mesmo tempo.
+376|Se eles nos atacassem todos juntos, não teríamos a menor chance.
+377|Ei! ^Eu estou dizendo que pode ser o botão que liga os robôs! Por que você aperta?!
+378|Ué... ^fazer o quê?
+379|A gente precisa de pistas pra sair desta sala. ^O jeito é tentar de tudo e seguir em frente...
+380|Eu apertei o botão, mas só dá pra ouvir um som misterioso. Não muda nada.
+381|Será que falta alguma coisa...?
+382|E-Ei, você! ^O que é que está fazendo?!
+383|Não tem problema. ^Um botão tão perigoso assim não estaria em um lugar destes.
+384|Eu acho que o objetivo do Chefe Zero é nos fazer jogar até o fim.
+385|Então não aconteceria de morrermos aqui, em um acidente bobo...
+386|E você pode garantir isso?!
+387|Garantir... eu não posso...
+388|Então por que apertou sem perguntar...?!
+389|Calma, calma, calma... ^Não aconteceu nada, então tá tudo certo, né?
+390|Hunf...!
+391|Mas deu para ouvir um som, não deu?
+392|Como se alguma coisa fosse começar a funcionar...
+393|De novo. ^Deu pra ouvir aquele som de novo.
+394|Que som será esse, afinal...?
+395|Não parecia o som de uma coisa funcionando direito.
+396|Como direi... Parece que falta algo...
+399|Uma estante com gavetas.
+400|Em cima dela tão o monitor do computador, o teclado e o rádio, que eu liguei no cabo.
+401|Uma estante com gavetas. ^Em cima dela estão o monitor de um computador e um teclado.
+402|E cadê o computador?
+403|Não está embutido no monitor?
+404|Hum...
+405|E também... Está escuro, não dá para ver bem, mas tem um cabo saindo lá do fundo.
+406|Será um cabo de energia?
+407|Acho que sim.
+408|Então talvez dê para ligar nele alguma coisa que tenha entrada de energia.
+409|Sigma, você não viu em algum lugar...¶alguma coisa que tenha entrada de energia?
+410|Ei, você já está com ela na mão, Sigma!
+411|Então ligue isso de uma vez!
+412|Acho que dá pra ligar este rádio no cabo que sai lá do fundo...
+413|Beleza, perfeito!
+414|Uma estante com gavetas. ^Em cima dela tão o monitor de um computador e um teclado.
+415|E, lá do fundo, sai um cabo de energia...
+416|O rádio. ^Acho que não preciso mais dele.
+417|Aliás, tudo bem que eu liguei este rádio no cabo de energia, mas e agora, o que é que eu faço?
+418|Que tal sintonizar?
+419|Sintonizar?
+420|É ajustar para uma frequência específica. ^Assim, talvez dê para ouvir alguma coisa.
+421|É mesmo. ^Se der certo, talvez até pegue algum sinal de fora...
+422|Tá bom. ^Vou tentar!
+423|O quê?! ^Que som é esse?
+424|Olhem! ^O monitor...!
+425|Bom, tentar eu tentei, mas, pra começar, em que frequência é que eu tenho que pôr isto?
+426|Sem saber isso, não há o que fazer.
+427|Não tem jeito. ^Vamos procurar uma pista.
+428|Não sei em que frequência tenho que pôr. ^Parece que faltam pistas.
+429|Não dá... ^Não sei.
+430|Hum... Que problema...
+431|Sigma-san, acho que isto não é só um rádio. Deve servir também como comunicador.
+432|E daí...?
+433|Se for isso mesmo, cada pessoa com quem se quer falar deve ter uma frequência específica.
+434|E quem é a pessoa com quem a gente quer falar? ^O Chefe Zero?
+435|Acho que é... o Harold-san.
+436|O Harold...?
+437|Ei, Sigma, você se lembra do que a Luna falou agora há pouco?
+438|Que a pessoa com quem a gente tem que falar é o Harold?
+439|Sim, isso.
+440|Se for isso mesmo, não basta ajustar para a frequência do Harold?
+441|E que frequência é essa...?
+442|Do que está falando? ^Estava escrito naquele papel que nós achamos.
+443|Sigma-san, qual é o número de ID do Harold-san?
+444|Hum...
+445|É 11010. ^Estava escrito atrás do crachá.
+446|Então agora ficou simples.
+447|É só olhar a lista de frequências que achamos...
+448|...e ver qual é a frequência do ID 11010, não é?
+449|Isso mesmo.
+450|Vamos, Sigma-san, mais uma vez, por favor!
+451|Sigma, assim eu vou acabar me irritando!
+452|Qual é a frequência que corresponde ao ID 11010?!
+453|É só olhar a lista de frequências! Não tem como não saber!
+454|Isso... eu até sei...
+455|O que eu não sei é qual botão apertar, e quantas vezes...
+456|Sigma-san, falta só um pouquinho. ^Força!
+457|Sigma-san, qual é a frequência do Harold-san?
+458|400 Hz...
+459|Então agora é só ajustar para esse número, não é?
+460|É o que eu tô dizendo: isso eu já sei...
+461|Hum... ^É mais difícil do que parece...
+462|Como é que se chega em 400 Hz...?
+463|Errei de novo, é...? Droga...
+464|Sigma, a esta altura, que tal apertar um botão qualquer várias vezes seguidas?
+465|Aperte o mesmo botão quatro vezes.
+466|Aí, provavelmente...
+470|Apertar quatro vezes o botão do meio e "CHECK"...
+471|...Hã?
+472|N-Não, não é nada. ^Só estou falando sozinha.
+473|Como é que se chega em 400 Hz, afinal...?
+474|Tenho a impressão de que a Luna resmungou "apertar quatro vezes o botão do meio e 'CHECK'"...
+475|O monitor apagou...
+476|Não tem problema. ^A planta de antes eu já guardei muito bem na cabeça.
+477|Parece que ele ligou com o som do rádio!
+478|Tipo um reconhecimento de voz, é...?
+479|Sim, acho que é isso.
+480|Aliás, parece que tem alguma coisa aparecendo na tela.
+481|Isto é...
+482|Uma planta... desta sala?
+483|O monitor continua todo preto.
+484|Hum...
+485|Liguei o rádio no cabo, mas nada mudou no monitor.
+486|É o monitor de um computador. ^Não aparece nada nele...
+487|Não tô vendo nenhum botão de ligar...
+488|O monitor do computador. ^Continua em silêncio.
+489|Sigma-san, olhe!
+490|A Sardako vai sair da tela!
+491|Quem é Sardako...?
+492|Bem, a Sardako é uma mulher de 38 anos, uma sardinha com braços e pernas.
+493|Que nojo...
+494|Mas, na verdade, esses 38 anos são mentira...
+495|Era história de pescador!
+496|Estou puxando a brasa para a minha Sardako!
+497|Chega disso!
+498|O monitor do computador. ^A Sardako não sai dele.
+499|O monitor do computador que tá em cima da estante. ^A tela tá toda preta.
+500|Um teclado dos velhos tempos. ^Parece que foi muito usado.
+501|Eu digito, e nada acontece...
+502|Um teclado. ^Eu aperto as teclas, e nada acontece.
+503|Não dá... ^Não abre.
+504|Está trancada?
+505|Tá.
+506|Tem um buraco de fechadura. Se enfiar aqui uma chave que sirva, talvez dê para abrir.
+507|Ei, Sigma-san! ^Você já está com uma que parece ser essa!
+508|Vamos, enfie logo!
+509|Isso! ^Destranquei!
+510|Abra, por favor!
+511|Calma, calma, sem pressa.
+512|Não dá. ^Parece que não é esta chave.
+513|Não abre. ^Esta gaveta tem um buraco de fechadura...
+514|O bloco em forma de estrela tá encaixado no buraco de dentro da gaveta.
+515|Ei, o que está fazendo?!
+516|Dá para fechar logo essa gaveta?
+517|Desse jeito, fica difícil examinar a de baixo.
+518|Quando eu encaixei o bloco em forma de estrela, ouvi um som na gaveta de baixo. ^Vou examinar.
+519|Isso! ^Encaixou direitinho!
+520|Vocês não ouviram alguma coisa... agora?
+521|Ouvi, sim... ^Veio da gaveta de baixo...
+522|Da gaveta de baixo, é...?
+523|Mas o que é isto? ^Não tem nada dentro.
+524|Bem... ^Se não tem nada dentro, não será, ao contrário, para pôr alguma coisa?
+525|Pôr?
+526|Sim. Pôr alguma coisa neste buraco em forma de estrela...
+527|Dentro da gaveta tem um buraco em forma de ESTRELA. ^Será que é pra encaixar alguma coisa aqui?
+528|Em resumo, é só encaixar uma coisa que sirva direitinho neste buraco em forma de estrela, né?
+529|Pelo jeito, sim.
+530|Ah... Vai ser uma grande es-treia...
+531|Brincadeirinha...
+533|Dentro da gaveta tem um buraco em forma de ESTRELA. ^Parece que é pra encaixar aqui alguma coisa do mesmo formato...
+534|Parece que não abre...
+535|É, acho que tá trancada...
+536|Não estou vendo nenhum buraco de fechadura...
+537|Não abre. Esta gaveta não tem buraco de fechadura...
+538|Não tem mais nada aqui dentro.
+539|Olhe, Sigma-san!
+540|Tem uma máquina do tempo no fundo da gaveta!
+541|Não tem, não...
+544|Olhe, Sigma!!!
+545|Não tem mais nada!!!
+546|Eu sei...
+548|A manivela não gira mais.
+549|Luna, você também usa um jaleco destes no trabalho?
+550|...Hã?
+551|É que você falou que tinha um diploma da área médica, né?
+552|Ah, bem... ^Sim, é verdade...
+554|Tem um jaleco pendurado dentro do armário. ^Parece que não tem mais nada.
+555|Tem um jaleco pendurado.
+556|Parece que tem alguma coisa presa no peito dele...
+557|Será um crachá...?
+559|Um jaleco, é...?
+560|Opa, tem alguma coisa no bolso!
+561|Um jaleco. ^Quer que eu vista para você?
+562|Hã? ^Pra quê?
+563|É que você tem cara de quem gosta desse tipo de brincadeira.
+564|Q-Que conversa é essa?!
+565|Olhe só, acertei em cheio.
+566|Ficou todo sem graça. ^Até que você também tem um lado fofo.
+568|Tem um jaleco pendurado dentro do armário. ^Não vejo nada de diferente nele.
+569|Isto é... um fichário?
+570|Só tem uma folha de papel dentro.
+571|Parece uma lista... de frequências...
+572|Tem um jaleco pendurado dentro do armário.
+573|Um pôster, é...?
+574|Que pôster mais sinistro...
+575|Talvez seja alguma pista...
+576|É mesmo. ^Por enquanto, vou tirar da parede.
+577|Tem um monte de coisas em cima da prateleira.
+578|Que bagunça... ^Tem um monte de coisas amontoadas em cima da prateleira.
+579|Ei, o que será aquela coisa amarela...?
+580|Será um pedaço... de alguma coisa?
+581|Em cima da prateleira tem uma coisa que parece um pedaço amarelo.
+582|Hum, quanta coisa tem aqui.
+583|Hum? ^Acho que me deu uma tontura agora...
+584|É impressão sua.
+585|Ah, é impressão minha, é...? ^Bom, deixa pra lá.
+586|Aliás, o que é isto aqui, afinal?
+587|É uma pena, mas acho que não serve para nada.
+588|Hum...
+589|Com isto, com certeza...
+590|Vai usar para quê?
+591|E este aqui?!
+592|Não. ^Também não parece ser pista de nada.
+593|Será que eu bato com isto?
+594|Bater em quê...?
+595|Provavelmente, dentro disto aqui...
+596|Não tem nada.
+597|E se eu fizer isto aqui rolar?
+598|Acho que não vai acontecer nada...
+599|Vou subir em cima disto!
+600|Subir para fazer o quê?
+601|Toma! ^Toma!
+602|Você empurra, e não muda nada.
+603|Isto aqui não dá pra aproveitar bem...?
+604|Como?
+605|Carinho, carinho...
+606|Você faz carinho, e não sai nada.
+607|Já sei! ^É pra jogar isto aqui!
+608|Acho que só vai quebrar.
+609|Hum... ^Hummm...
+610|Não adianta usar a força do pensamento.
+611|Oh, isto aqui parece uma delícia...
+612|E onde é que tem alguma coisa que pareça uma delícia aí no meio?!
+613|Vou comer! ^Nhac, nhac, nhac...
+614|O S-Sigma-san! ^O Sigma-san!
+615|Que delícia! ^Isto aqui é uma delícia!
+616|Acorde, Sigma!
+617|Tem uma caixa de ferramentas em cima da prateleira.
+618|Que estante velha. ^Embaixo está entulhada de tralhas.
+619|Na prateleira mais alta tem uma caixa de ferramentas...
+620|E também... tem uma coisa azul ali.
+621|Em cima da prateleira tem uma caixa de ferramentas e uma coisa azul.
+622|Tá vazia. ^Não tem mais nada dentro.
+623|Tem um monte de coisas aqui.
+624|Bom, tudo bem. Vou levar tudo.
+625|Parece que deu certo.
+626|A chave abriu!
+627|É.
+628|Então vamos ver logo o que tem dentro...
+629|Sigma-san, enfie neste buraco aquilo que você lambuzou agora há pouco!
+630|En... Enfiar... aquilo que eu lambuzei... no buraco...?
+631|Isso mesmo! ^Aquilo que está lambuzado! ^No buraco! ^Enfie!
+632|Não, mas...
+633|Ai! ^Não me deixe esperando! ^Rápido!
+634|Rápido! Aquilo todo lambuzado...!
+635|Ah, chega! ^Já tá bom! ^Entendi. ^Já entendi, então não fala mais nada. ^...Tá?
+637|A caixa de ferramentas trancada. ^Usando aquilo que eu lambuzei agora há pouco, com certeza...
+638|Droga... ^Não dá mesmo.
+639|A chave está enferrujada e não gira, não é?
+640|É, parece que sim...
+641|Não adianta tentar de novo. ^A chave é a certa, mas, enferrujada desse jeito, não vai abrir.
+642|Parece uma caixa de ferramentas. Tá trancada, não abre.
+643|Uma caixa de ferramentas, é...?
+644|A chave está na fechadura.
+645|Ué? ^Que estranho...
+646|O que foi?
+647|A chave... ^tá enfiada no buraco, mas não gira de jeito nenhum.
+648|Que tal tirar?
+649|É, boa ideia. Opa...
+650|A tela tá brilhando, toda branca. ^Acho que não preciso mais mexer nisto.
+651|Acho que não preciso mais mexer nisto.
+652|Tenho a impressão de que o aviso falou pra apertar o botão de energia do painel de controle...
+653|Este monitor desceu junto com aqueles robôs, né?
+654|Sim, é verdade.
+655|Tem uns canos grossos que vão dele até os robôs.
+656|Então quer dizer que este aparelho tem alguma coisa a ver com eles.
+657|Beleza. ^Vou tocar nele!
+658|Conseguiu, Sigma! O mérito é seu!
+659|Que incrível, Sigma-san! ^Eu me apaixonei por você de novo!
+660|E-Ei, ei, como assim, "de novo"...?
+661|Fornecimento de energia... ^confirmado. Preparação... ^concluída.¶Aperte... o botão de energia... do painel de controle.
+662|O-O que foi esse aviso...?
+663|Não sei, mas, de qualquer forma...
+664|Parece que o jeito é obedecer...
+665|Droga... ^Que difícil...
+666|Força, Sigma-san!
+667|Que problema. ^Como é que se ligam estes fios, afinal...?
+668|Sigma, você sabe em quantos volts tem que deixar, não sabe?
+669|Sei. ^O número que tava gravado naquela mesa, ^120V, né?
+670|Então... ^o resto é simples. ^Deve dar para resolver com uma soma bem básica.
+671|Vamos, tente mais uma vez.
+672|Ei, Sigma, são oito pontos com números por onde o fio pode passar. Quais deles, somados, dão 120?
+674|Para começar, o 100 não pode ser. ^Com os outros números, não dá para formar 20.
+675|E o 60?
+676|Para a soma dar 120, precisaríamos formar 60 com os números que restam...
+677|Não dá. ^Não importa como eu junte os outros seis números, nunca dá 60.
+678|Pois é.
+679|Então já sabemos que não se pode passar de jeito nenhum pelos pontos 100 e 60, não é?
+680|Restam seis números: ^5, 10, 30, 35, ^35 e 40.¶Quanto dá a soma de todos?
+681|Hum... ^Dá 155?
+682|E quanto nós temos que formar?
+683|120.
+684|Quanto está sobrando?
+685|35.
+686|E então? Já entendeu, não entendeu?
+687|É só tirar o que está sobrando e ligar o fio passando pelos cinco números que restam.
+688|Entendi. Vou tentar.
+689|Hum... ^Isto dá mais trabalho do que parece...
+690|5, 10, 30, 35 e 40... Parece que é só ligar o fio passando por esses cinco pontos...
+691|Hum... ^Não dá. ^Não sei.
+692|Aliás, pra começar, em quantos volts é que eu tenho que deixar isto?
+693|Sem saber isso, também não dá para saber como ligar os fios.
+694|Em resumo, precisamos de uma pista.
+695|Não tem em algum lugar alguma coisa com um V de volts escrito?
+696|Sem saber em quantos volts tem que deixar, não dá pra fazer nada.
+697|Enfim, vamos procurar uma pista.
+698|S-Sigma-san, você alcança um lugar desses?! Que salto incrível!
+699|É, bom, sabe como é...
+700|A lâmpada da sala. ^Que luz forte.
+701|A manivela tá encaixada no buraco da parede.
+702|Tem um buraco na parede.
+703|Um buraco em forma de estrela.
+704|Não será para encaixar alguma coisa aqui?
+705|Alguma coisa do mesmo formato, é...?
+706|Por exemplo, essa... manivela.
+707|...Hã?
+708|Ora, você está segurando, não está?
+709|A base dela parece encaixar direitinho aqui.
+710|Vamos, tente.
+711|Beleza, encaixou direitinho!
+712|Dá para girar?
+713|Dá, espera aí.
+714|E-Ei, o que é aquilo...?!
+715|Tem alguma coisa descendo lá de cima!
+716|A-Aquilo é...
+717|O... O que é isto...?
+718|São iguais ao que está deitado na mesa...

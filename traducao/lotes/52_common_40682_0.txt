@@ -1,0 +1,324 @@
+0|淳平|WHOA! Agh, gah...!|おわあぁっ！？　わっ、ぷっ……！　
+1||Accompanied by a wall of angry water, Junpei shot out of the room and into the opposing wall.|大量の水とともに室内から吐き出された。
+2|淳平|Ow...!|痛ってぇ……！！　
+3||The water tossed and turned him like a washing machine, and he only stopped rolling when he hit his head on the wall.|流され、転倒し、頭を壁に打ち付ける。
+4|淳平|Ugh...! My head...!|くぅ～……！　頭が……割れるうぅ……！　
+5|淳平|Wait... I-Is it...over?|う……？　た、助かった……のか？　
+6|淳平|Phew... ^That felt too much like being flushed down a toilet... Damn.|よかった……。^けど、便所にでも流された気分だ、まるで……くそっ。
+7||Junpei struggled to his feet in the still rushing water.|水の流れに逆らい、なんとか立ち上がる。
+8|淳平|Well, better than drowning I guess...|まあ、溺れ死ぬよりはずっとマシだが……っと
+9|淳平|Am I in...a hallway?|ここは……通路か？　
+10||The water that had followed him out of the room was rapidly pouring out of the door. It flowed quickly down the hallway, and slammed into the foot of the short flight of stairs.|部屋からあふれ出した水がなめるようにその幅の狭い通路を駆け抜けていき、突き当たりの階段にぶつかって大きな白波をほとばしらせたのが見えた。
+11|淳平|...Oh?|……ん？　
+12||Just 5 steps in fact.|それは５段程度の短い階段だった。
+13||And at the top of this short staircase...|そのすぐ上のところには――
+14|淳平|A door! Another door!|ドアだ！　ドアがある！　
+15|淳平|Damn this water... Let...me...⑳f2.go⑳f0.!|くそっ、水が……邪魔だ、このっ！　
+16||Junpei leapt up the stairs, straight for the door.|淳平は足もとの水を蹴散らしながら、そのドアめがけてまっしぐらに走っていった。
+17|淳平|Y-Yes, it opened...!|よ、よしっ、開くぞ……！　
+18||The door burst open, and Junpei exploded out of it, only to freeze in his tracks.|突き当たりのドアを開け放つ。
+19||What other possible response could there have been to what he saw?|すると信じがたい光景が目に飛び込んできた。
+20|淳平|Wha...what the hell...?|な……なんだよ、これ……。
+21||His voice trailed off, and all he could do was stare.|思わず声をもらさずにはいられなかった。
+22||A polished floor stretched out before him, ornate staircases rising up from the edges, each one of them equidistant from the others.|吹き抜けになった広いフロア。^シンメトリーに配置された大階段。
+23||The stairs and pillars were solid wood, and Art Nouveau embellishments and decorations covered the walls and pillars.|階段や柱はすべて木でできていて、それらのところどころにはアールヌーヴォー調のデコレーションが施されていた。
+24||It looked like nothing so much as the entrance to a luxurious mansion from the early 1900s.|まるで２０世紀初頭に建造された豪華な洋館のエントランスのようだった。
+25|淳平|This is the inside of a ship...?|ここは本当に船の中なのか……？　
+26||Junpei couldn't help but wonder...|戸惑いの言葉が思わず口からこぼれた。
+27|淳平|Well...|うーん……。
+28||The water quickly filling the hallway behind him suggested that yes, he was.|けれど一段低くなった背後の通路には、なみなみと水がたまっている。
+29||As he looked, a fresh wave rolled out of the room he'd been in, gathering speed as it moved toward the stairs.|しかもその向こうからは、巨大な水の塊が怒涛のごとく押し寄せてきていた。
+30|淳平|Yeah, that's what I thought...|いや、そうだよな……。
+31|淳平|This is totally a--|やっぱりここは船の――――
+32|淳平|Wait, what the hell?!⑳n|って、ちょっと待て！！　⑳n
+33|淳平|A wave?!⑳n|巨大な水の塊が……押し寄せてきている！！？？　⑳n
+34|淳平|Sh-Shit! I gotta get outta here!⑳n|や……やばい！！！　逃げないと！！！　⑳n
+35||Junpei spun around, his wet shoes squeaking in protest on the polished floor, and ran toward the tremendous staircase in front of him.|淳平は素早く身をひるがえし、大階段の頂きめがけて駆け上っていった。
+36|淳平|C Deck--|Ｃデッキ――
+37|淳平|*Pant* *Pant* *Pant*|はぁ……はぁ……！　
+38|淳平|B Deck--|Ｂデッキ――
+39|淳平|Hurry... Hurry...!!|急げ……急げ……っ！！　
+40||As he ran, he glanced quickly at the plates mounted on the wall, denoting the decks of the ship.|壁に打ち付けられたプレートを横目に確かめながら、淳平はすかさず次のひと足を踏み出した。
+41|淳平|A Deck's next!|次がＡデッキか！　
+42||He took the stairs 2 at a time, not entirely sure where he would find himself.|中央の階段をまわり込むようにして、正面へ……。
+43||Just as he began to wonder where, in fact, the stairs did lead...|すると――――
+44|淳平|What...?|えっ……？　
+45||Junpei saw another person out of the corner of his eye.|突如ひとの姿が視界の中に飛び込んできた。
+46|淳平|People...?|人が……
+47||He stopped short, nearly tripping over the next stair, and looked. It wasn't just 1 person he'd seen...|それも１人や２人ではない。
+48||On the landing to the left of the stairs, there were 4 people staring at him...|階段の左翼に４人――。
+49|淳平|A lot of people...|こんなに……
+50||And on the right side, 3 more.|右翼に３人――。
+51||All told, there were 7 of them.|合計で７人もの人間がそこに立っていた。
+52||It looked as though they had been on their way down the stairs.|どうやらこちらに向かって駆け下りてくる途中だったらしい。
+53||They'd stopped short when they saw Junpei, their eyes wide.|彼らは淳平の姿を見つけて足を止め、大きく目を見開いていた。
+54||He'd done the same of course, and now they stood there staring at one another.|もちろん淳平も同じだった。
+55|淳平|Um...|えっと……
+56||Junpei didn't move, one foot placed awkwardly on the next step, in the middle of a stride.|階段の１段目に足をのせたまま、凍りついたように固まっていた。
+57||Who were these people?|誰なんだ、こいつらは……！　
+58|淳平|...|…………。
+59||This entire interaction lasted only a matter of seconds.|とはいえ、そうして見つめあっていたのは、ほんの数秒のことだった。
+60||The woman spoke to Junpei, and time began to move again.|ひとりの女性の言葉を合図に、止まっていた時間はたちまちにして動き始めた。
+61|踊り子|I guess there's another one of us now.|仲間が１人増えたわね。
+62|淳平|Eh...? A-A dancer...?|え……？　お、踊り子……？　
+63||The woman was dressed, Junpei thought, rather like a [dancer].|言ったのは[踊り子のような]身なりをした女だった。
+64||Her clothes covered very little, and her prodigious jewelry little more.|ほとんど半裸に近い格好で、全身にジャラジャラと装飾品をつけていた。
+65|踊り子|No, I'm not. You better get moving!|違うわよ。それより、あなたも早く！　
+66||With no further ceremony, she ran, straight past Junpei and toward the doors behind him.|彼女は淳平のわきをすり抜けて、背後の扉へと向かった。
+67|淳平|Well okay, then...|違うとか言われても……。
+68||The sudden proximity of a woman with such striking assets left Junpei momentarily stunned...|その奇抜なスタイルに目を奪われることしばし……。
+69||...But the others wasted no time, and quickly followed the strange woman.|そうしているあいだに、他の者たちも次々と階段を駆け下りてきては、淳平の前を通り過ぎていった。
+70|淳平|S-Silver hair?!|ぎ、銀髪っ！？　
+71|銀髪|Eh?|あぁっ？　
+72||The first to pass Junpei was a young man with [silver hair].|まず目の前をよぎったのは[銀色の髪をした]男だった。
+73||He threw a quick glance in Junpei's direction as he ran, muttering...|彼はさげすむようなまなざしを向けて言った。
+74|銀髪|Hmph. One of us, huh...?|ふぅん……仲間……。こいつがねえ……。
+75|淳平|Wh-What?|な、なんだよ。
+76|銀髪|Nothing...|別に……。
+77||Following him was an older man, his face calm and without fear.|次に視界にすべり込んできたのは、精悍な顔つきをした年配の男――。
+78||Soft wrinkles sprouted from his eyes, and he came close enough as he passed for Junpei to see wisps of grey in his hair. His composure and shock of hair struck Junpei as rather like that of an elderly [lion].|目尻のしわは深く、髪にも白いものが混じっていたが、その威風堂々たるたたずまいには[年老いた獅子のごとき]たくましさと勇ましさが感じられた。
+79|獅子翁|Going up won't do you any good! There are 2 doors, but neither of them will open!|上はダメだ！　扉は２枚あるが両方とも開かない！　
+80|淳平|H-Hold on, the doors won't open...?|と、扉？　開かないって……
+81||The next to speak to Junpei was a girl with [pink hair] and a high voice.|続けて淳平に向かって甲高い声を放ったのは[桃色の髪をした]少女で……。
+82|桃色髪|Come on! Aren't you coming? You gotta hurry!|だからほら！　あなたも一緒にきて！　早く！　
+83||Her small hand was wrapped around the wrist of another man...|その手の平は、別の誰かの手首をしっかりとつかんでいた。
+84||His eyes were closed, almost as though he were sleeping.|つかまれたその人物は、眠るようにまぶたを閉じていた。
+85||His features were graceful, almost serene... ^And he was dressed rather elegantly for someone his age.|端整な顔立ち……。^優雅な身のこなし……。
+86||Something about his posture seemed very refined, and Junpei couldn't help feeling he was noble and dignified, somehow.|立ち居振る舞いのすべてが洗練され、格調高い気品を感じさせた。
+87||He'd certainly never seen one, but this man seemed like what Junpei had always imagined a [prince] would be like.|さしずめ眠れる森の美女ならぬ[眠れる森の王子]といったところか。
+88|王子|That's 9 of us, then.|これで９人か……。
+89|王子|All of the cards are in hand.|どうやらカードはそろったみたいだね。
+90||What does ⑳f2.that⑳f0. mean?|カードがそろった……？　^どういう意味だ……？　
+91||Junpei opened his mouth to ask what the other man had meant, but the girl with pink hair rushed past him.|問い返す間もなく、彼は桃色髪の少女に腕を引かれて去っていった。
+92|淳平|Wait!|……えっ、ちょっとっ！？　
+93|淳平|They're gone...|行っちまった……。
+94|淳平|Just what is going on...|なんなんだ、さっきから。
+95|淳平|There's an old man like a lion, a girl with pink hair, and a prince, and I have no idea what they're talking about...|ライオンみたいな爺さんに、ピンクの頭の女の子、意味の分からない言葉を残していった王子様にと……。
+96||He turned just in time to see 2 more people running toward him.|さらにふたりの人影が淳平の前をよぎった。
+97||One of them had hair like a [bird's nest], and looked as though a stiff breeze might topple him...|ひとりは[鳥の巣頭の]メガネをかけた男で……
+98||...And the other was a veritable [mountain] of a man.|もうひとりは[岩のような体格をした]人相の悪い巨漢だった。
+99|鳥の巣|...!|…………っ！　
+100|淳平|Um?|ん？　
+101|鳥の巣|...|…………。
+102|淳平|...|…………。
+103|鳥の巣|Hee...!|ひっ……！　
+104|淳平|Huh?!|えっ！？　
+105||The scrawny one scuttled past Junpei as though he were running from something.|鳥の巣男のほうは、なにも言わずに逃げるようにその場を離れていった。
+106|淳平|What was that all about...|何も言わずに行っちまった……。
+107|岩男|Hey! What the hell're you just standing there for!?|おい！　なにボケッと突っ立ってんだ！　
+108|岩男|Didn't you hear him?!|さっきのおっさんの話、聞いてなかったのか！？　
+109|淳平|...|…………。
+110|岩男|The doors on A Deck are no good!|上のフロア――Ａデッキの扉は開かない！　
+111|岩男|We gotta check the doors on B Deck!|だからこのフロア――Ｂデッキの扉をこれから調べるんだ！　
+112|岩男|Got it!? Now ⑳f2.go⑳f0.!|わかったな！？　わかったらさっさと動け！　
+113||Before he had a chance to respond, the man laid a massive hand on Junpei's shoulder.|有無を言わさず、淳平は肩をつかまれた。
+114||With no more effort than Junpei would have used to brush aside a fly, the man shoved him out of the way.|そのまま、投げ捨てられるように背後へ――。
+115|淳平|Whoa...!|うわっ……とっとっとっと……！　
+116||Thrown off-balance by the man and recent events, it took Junpei a few steps to get his bearings.|前のめりになって２、３歩よろめく。
+117||He finally regained his balance and looked up, at what the other 7 had been running toward.|倒れ込みそうになったところで手をついて、どうにか体勢を立てなおした。
+118|淳平|Hey man, that was dangerous!|あっぶねえな、あの岩男！　
+119|淳平|...Huh?|……ん？　
+120||There were 2 pairs of large iron doors set into the wall in front of him.|顔をあげると、正面に２枚の鉄の扉があった。
+121||They looked quite sturdy, and each had handles jutting from them.|頑丈そうな観音開きの扉で、コの字型の取っ手が付いている。
+122||Written across the surface of each door in red paint was a number.|表面には真っ赤な塗料で、それぞれ別々の数字が書き殴られていた。
+123||The door on the right--|右の扉には――
+124|淳平|[4]?|[４]？　
+125|淳平|And this one says...|じゃあこっちの扉には……
+126|淳平|[5].|[５]。
+128|銀髪|They're the same...|同じだ……。
+129||The guy Junpei had decided to call Silver was mumbling to himself.|ふと、銀髪がつぶやいた。
+130|銀髪|The room I woke up in had a number on the door, just like that.|俺が閉じ込められてた部屋にも、同じように数字の書かれた扉があったんだ。
+131|獅子翁|You too, eh.|そうか、きみの部屋もか。
+132||With an arched eyebrow, the lion looked over at Silver.|獅子翁が銀髪のほうをちらりと見て続ける。
+133|獅子翁|My cell was the same. A number upon the door.|私がいた部屋も同じだ。ドアに数字が記されていた。
+134|獅子翁|I opened it, ran down the hallway outside, and found myself in the rather grand room full of stairs, as, I suspect, did the rest of you.|それを開いて通路を抜け、この大階段のある広間へとやってきたんだ。
+135||It was as though the floodgates had been opened--they all began to talk at once.|その言葉をきっかけにして、他の者たちも次々とくちを開き始めた。
+136|桃色髪|M-Me too...|わ、私も……。
+137|岩男|Same for me...!|俺も同じだ……！　
+138|岩男|There was a door with a number on it...|確かに、数字の書かれたドアがあった……。
+139||It soon became clear that each one of them had awoken in a room with a locked door, and solved a puzzle to escape. They'd all ended up in the same room... ^Almost as though they'd been guided there...|どうやらここにいる者たちは全員、同じような仕掛けの施された部屋から脱出し、この大階段のある広間へとたどり着いたらしい。^まるでなにかに導かれるように……。
+140|踊り子|Yes, we all saw the same thing! That's not important! We need to hurry!|ねえ、そんなことよりも早く――！　
+141|銀髪|Ya think I don't know that, lady!?|わかってるよ！　
+142||Before the dancer had time to finish--⑳N⑳n|踊り子が言い終わる前に、⑳N⑳n
+143||Silver was already running.|銀髪は駆け出していた。
+144|銀髪|U-Ugh... Open...dammit...!|ぐ、ぐぐぐっ……ひら、け……よっ……！　
+145||He grabbed hold of the door labeled [5] and pulled.|[５]と書かれた扉に喰らいつき、それを開こうとする。
+146||However...|だが……。
+147|銀髪|Fuck! It's not opening! This damn thing won't even budge!|チッ！　ダメだ！　びくともしないぜ！　
+148|岩男|Outta my way.|邪魔だ。どけ。
+149||The mountain grabbed Silver's shoulder and tossed him aside.|岩男が銀髪の肩をつかんで押しのけた。
+150||His path cleared, he took a few steps back, then threw himself at the door.|そのまま何歩か退いて距離を取り、扉に向かって猛然と突き進んでいった。
+151|岩男|URAHHHHH!|うぉおおおおお！！　
+152||Once...⑳n|１回……。⑳n
+153||Twice...⑳n⑳N|２回……。⑳n⑳N
+154||3 times...⑳n⑳N|３回……。⑳n⑳N
+155||4 times...|４回……。
+156|岩男|Hunnn! Urgh!|フンッ！　　フゥンッ！！　
+157||The door shook as his body slammed into it, but showed no signs of breaking or opening.|巨体を揺らして何度も何度も体当たりを食らわす。
+158||The mountain threw himself at the door again.|しかし鉄の扉は微動だにしない。
+159|淳平|A body slam from a guy that big didn't even budge it.|あの体当たりでもダメなのかよ……。
+160|淳平|There must be some other way...|なにか方法は……
+161||Junpei turned toward door [4].|その様子を横目に見ながら、淳平は[４]の扉へと駆け寄った。
+162||Next to the door, on the wall, was a small box.|扉のわきには認証装置と思しき無骨なデバイスが設置されている。
+163|淳平|This looks just like the device next to the door in that room earlier.|この装置……あの三段ベッドがあった部屋のものと同じだな。
+164|淳平|So that means this door is probably locked too...|ってことはつまり、この扉も施錠されてるってことか……。
+165|淳平|But still...|いや、それでも……
+166||He had to check.|それでも、確かめずにはいられない。
+167||Junpei grabbed a handle and threw all of his weight onto it.|淳平はコの字型の取っ手を握りしめ、全体重をかけて開こうとした。
+169|淳平|RRRRRRRRRRRRGGGGGGGGHH!|ぐあぁぁぁ――――っ！！！　
+170|淳平|Gah...!|くっ……！　
+171||It was locked as tight as the door next to it, as he'd suspected.|案の定と言うべきか、やはり結果は隣のそれと同じだった。
+172|淳平|Damnit!⑳n|くそっ！　⑳n
+173||Junpei punched the door. It did not respond.|淳平は握りしめた拳で扉を打った。
+174|淳平|Are there any other doors?|他に……他に扉はないのか？　
+175||He'd barely finished the thought when the C Deck plate he'd passed on his way up sprang, unbidden, to his mind.|そう言えば、さっきＣデッキを通りがかったときに見かけたような気が……。
+176||His body moved before he had time to think.|思うよりも先に体が動き出していた。
+177||Junpei turned, and ran back toward the stairs.|淳平はくるりときびすを返し、大階段へと向かった。
+178||He had scarcely taken a step, when--|と――そのときだった。
+179||At the top of the stairs, next to an ornate clock embedded in the wall, he saw a person.|時計の埋め込まれた大階段の踊り場……そこにたたずむ人影を見つけた。
+180||It was a girl. ^She looked to be the same age as Junpei.|女性だった。^年齢は淳平と同じぐらいだろうか。
+181||He froze, unable to look away from her face.|その透明感のある顔立ちに、淳平はしばし釘付けとなった。
+182||He wasn't confounded by her beauty, or something equally silly...|見とれていた……というわけではない。
+183||No, there was another reason he couldn't take his eyes off the girl.|釘付けになった理由は他にあった。
+184||Junpei had seen her somewhere before.|淳平は彼女に……見覚えがあったのだ。
+185||He couldn't quite remember where, but he knew... He knew he'd met her before.|なぜだろう、どこかで彼女に、会ったことがあるような気が……。
+186||The girl, too, stared at Junpei, similarly stunned.|一方彼女のほうも、淳平のことをじっと見つめたまま、石化呪文でもかけられたかのように立ち尽くしていた。
+187||Her response suggested she'd seen him before as well.|その反応からすると、どうやら向こうにも見覚えがある様子で……。
+188|？？？１|...|…………。
+189|淳平|...|…………。
+190||Without saying a word, Junpei walked slowly toward her.|淳平はなにも言わずに、一歩、また一歩と彼女に向かって近づいていった。
+191||She didn't move. ^It was almost as though she was held in place by some sort of magic spell.|彼女のほうは動かない。^呪文が解けずに固まっている。
+192||As Junpei stepped onto her landing, the spell broke.|それが解けたのは、淳平が階段の真下へとたどりついたときだった。
+193||No sooner had he set his foot down, than the whole ship shook a second time.|突如――２度目の激震が船を襲ったのだ。
+194|？？？１|Aah!|キャッ！　
+195||The quake caught the girl unprepared, and she fell--|彼女はバランスを崩し、足をすべらせた。
+196|淳平|Watch out...!|危ない……！　
+197||Moving on instinct, Junpei leapt to catch her...|淳平はとっさに手をのばして、彼女の体を抱きとめた……
+198||Or so he thought.|……つもりだった……
+200|？？？１|Oh...|あっ…………。
+201||Her face was far closer than it should have been; mere inches from his own.|気がつくと、淳平のすぐ目の前に彼女の顔があった。
+202|淳平|...!|…………っ。
+203||He was flat on his back, and she had landed squarely on top of him. The girl seemed as confused as he did, and her face suggested she still hadn't fully recovered from seeing him.|彼女は淳平の上に覆いかぶさったまま、なにが起こったのかわからないといった感じで茫然としていた。
+204||For a moment that seemed to stretch for a very long time, they stared at one another.|しばらくのあいだ、淳平と彼女は見つめあった。
+205||The ship stopped shaking. ^Everything was quiet.|いつしか震動は止んでいた。^あたりは不気味なほど静まり返っている。
+206||Water could be heard from the bottom of the ship, lapping faintly at walls and ceilings, but eventually that faded as well.|階段の下のほうからかすかに水の流れる音が聞こえてきたが、やがてそれも止まった。
+207||The silence was complete, a thick, muffling blanket...|張りつめるような静寂……。
+208||At last, the girl opened her mouth.|その静けさの中、ふいに彼女がくちを開いた。
+209|？？？１|Oh my gosh... Is that you, Jumpy!?|もしかして……淳平くん！？　
+210||Jumpy... ^Jumpy...|淳平くん……。^淳平くん……。
+211||Her words echoed through Junpei's head, and suddenly, his memory returned.|その響きが、埋ずもれていた記憶を呼び覚ました。
+213|淳平|A-Akane!?|お、おまえ、もしかして……茜か！？　
+214||Why hadn't he realized it before?!|そうだ、そう――間違いない！　
+215||The girl was [Akane Kurashiki].|彼女の名前は[倉式茜（クラシキアカネ）]
+216||She and Junpei had been friends in childhood--they'd gone to elementary school together for 6 years.|小学校の６年間をともに過ごした幼なじみだった。
+217||But...what was she doing on the ship?!|だが、どうして茜がこんなところに……！？　
+218||Her soft eyes were only inches away from his own... ^He could feel the warmth of her face...|澄み切った彼女の瞳……。^すぐ間近で揺れている。
+219||Feelings he'd thought long-forgotten began to work their way to the surface...|封印していたあわい想いが、じわじわとあふれるように込み上げてきた。
+220|淳平|...!|……っ。
+221||He could feel his face heating up.|淳平は耳たぶに、燃えるような熱を覚えた。
+222||At that moment...|と――そのとき――。
+223||A speaker crackled to life, and a cold, eerie voice filled the room.|フロアをつらぬくように不気味な声が響き渡った。
+224|？？？|Welcome aboard.|Welcome aboard．．．
+225|？？？|I welcome you all, from the bottom of my heart, to this, my vessel.|諸君らの乗船を心から歓迎する。
+226|淳平|What...?!|なんだ……！？　
+227|茜２|What's that voice...?!|なに、今の声……！？　
+228||They hurriedly untangled themselves from one another, and struggled to their feet.|淳平と茜は顔を見あわせ、あわてて身を起こした。
+229||Their 7 companions had heard the voice as well, and many of their faces had gone pale.|他の７人は息を呑んで、その場に立ち尽くしている。
+230||They looked around frantically, desperate to locate the source of the voice.|皆、ただ首だけをめぐらせて、声のありかを探っていた。
+231||At last they found it... ^A speaker set in the ceiling.|それはどうやら頭上から……。^天井に設置されたスピーカーから聞こえてくるようだった。
+232|？？？|I am [Zero]... The captain of this ship.|我が名は[ゼロ]……この船の船長を務めている。
+233|ゼロ|I am also the person who invited you here.|諸君らをここに招いたのは他でもない、この私だ。
+234||The voice was harsh, obscured occasionally by the crackle of static...|ザラザラと錆びついたノイズ混じりの声……。
+235|淳平|This is...!|この声は……！　
+236||Junpei recognized it. ^How could he have forgotten it?|聞き覚えがある。^忘れるわけがない。
+237|淳平|That guy in the gas mask...!|あの、ガスマスク男の……！　
+238|銀髪|Hey! Asshole! What the hell is this?! C'mon out here! I wanna get a look at you!|テメエ、どこにいやがる！　出て来い！　
+239|獅子翁|What do you mean to do to us?!|一体私たちをどうするつもりだ！　
+240|ゼロ|I mean to have you participate in a game.|これから諸君らにはゲームをしてもらう。
+241|ゼロ|Some of you, I know, are familiar with this game.|すでに知っている者もいるだろう。
+242|ゼロ|The [Nonary Game]. ^It is a game...where you will put your life on the line.|[ノナリーゲーム]――^生死をかけた運命のゲームだ。
+243|踊り子|Nonary Game...?|ノナリー……ゲーム……？　
+244|岩男|What the hell's that?!|何なんだ、そいつは……！　
+245||The voice continued, implacable.|声の主――[ゼロ]と名乗ったその男は淡々と続けた。
+246|ゼロ|The rules of the [Nonary Game] can be found upon your persons.|
+247|ゼロ|They are simple rules. Read them.|
+248|踊り子|What is he talking about!?|
+249|銀髪|Hey... There's something in my pocket... Check this out.|
+250||Silver reached into his pocket, and pulled out a small slip of paper.|
+251||The rest of them reached into their own pockets, and pulled out similar slips of paper.|
+252||Junpei followed suit, and dug into the pocket of his pants.|
+253||He felt the tell-tale crumple of paper, slightly damp from his earlier ordeal.|
+254|淳平|Hey, I got one too!|
+255|獅子翁|Then it would seem Zero has seen fit to grace us each with a letter.|
+256|獅子翁|Would you mind terribly reading it to us, young man?|
+257||His request had been delivered to Junpei who, after a short moment of surprise, did as he'd been asked.|
+258|淳平|"On this ship, you will find a handful of doors emblazoned with numbers."|
+259|淳平|"We will call them the [numbered doors]."|
+260|淳平|"The doors in front of you are a pair of the same."|
+261|淳平|"The key to opening these numbered doors are the [numbered bracelets] that each of you possess."|
+262|淳平|"Should you total the numbers on your [numbered bracelets]..."|
+263|淳平|"...and find that the [digital root] of that number is equal to the number of that door, the door will open."|
+264|淳平|"Only those who have opened the door may pass through."|
+265|淳平|"There are, however, limits."|
+266|淳平|"Only [3-5] people can pass through one numbered door."|
+267|淳平|"All those who enter must leave, and all who enter must contribute."|
+268|淳平|So this thing on my arm is a [bracelet]...?|[バングル]ってのは、この腕輪のことか……？　
+269||He glanced around. It looked like everyone else had one as well, and had come to much the same conclusion.|見ると、他の者たちの手首にも、同じように腕輪が嵌められているのがわかった。
+270|淳平|"The purpose of the game is simple."|
+271|淳平|"Leave this ship alive."|
+272|淳平|"It is hidden, but an exit can be found."|
+273|淳平|"Seek a way out... Seek a door that carries a [9]. "|
+274|ゼロ|There is one last thing I must tell you.|最後に制限時間について言っておこう。
+275|ゼロ|As you have no doubt surmised, this ship has begun to sink.|諸君らもすでに気づいているとは思うが、この船は今、沈みつつある。
+276|ゼロ|On April 14th, 1912...the famous ocean liner Titanic crashed into an iceberg.|１９１２年４月１４日……かの有名なタイタニック号は、
+277|ゼロ|After remaining afloat for 2 hours and 40 minutes, it sank beneath the waters of the North Atlantic.|氷山に激突してから２時間４０分後、北大西洋に没した。
+278|ゼロ|I will give you more time.|諸君らにはもう少し時間をやろう。
+279|ゼロ|[9 hours]. That is the time you will be given to make your escape.|[９時間]――それが脱出までのタイムリミットだ。
+280||The voice finished, and the speaker went silent.⑳n|そのとき――⑳n
+281|踊り子|I hear a bell...?|鐘の音……？　
+282|桃色髪|I think it's coming from over by the stairs.|階段の、踊り場のほうから聞こえてきてるみたい。
+283|王子|...It's the clock telling us the time.|……時計が、時を告げているんだ。
+284||Everyone had their eyes on the antique clock inbedded in the wall.|壁に埋め込まれたアンティークの時計に、全員が釘付けとなる。
+285||7...⑳w100. 8...⑳w100.9...⑳w100.⑳n|７……⑳w100.８……⑳w100.９………………。⑳w100.⑳n
+286||The sound of the 9th bell faded away. The 10th never came.|１０回目の音は鳴らなかった。
+287|岩男|It rang 9 times... So 9 o'clock then?|鐘の音が、９回……９時ってことか。
+288|淳平|I think it's 9 PM.|それもたぶん、午後の９時だ。
+289|淳平|I couldn't see anything when I tried looking out the window earlier.|あの三段ベッドの部屋、窓の向こうは真っ暗でなにも見えなかった。
+290|淳平|It has to be nighttime.|だから今が夜であることは間違いないと思う。
+291|獅子翁|If that is the case, then we would need to escape by [6 AM] tomorrow...|だとすると、タイムリミットは明日の[午前６時]ということになるが……。
+292|ゼロ|Now, it is time. Let our game begin.|さて、時間だ。ゲームを始めよう。
+293|ゼロ|I wish you all the best of luck.|諸君らの健闘を心から祈る。
+294||The speaker went silent, and did not speak again.|その言葉を最後にスピーカーは沈黙した。
+295|銀髪|Hey! You bastard! What do you mean by that?! Come out here, you asshole!|やい！　てめぇ！　何様のつもりだ！！　出てこいこのやろう！！！　
+296|淳平|That guy won't stop shouting...|銀髪の奴……ずっと怒鳴り続けてるな……
+297|淳平|And the others...|他の奴らは……
+298|岩男|...|…………。
+299|獅子翁|...|…………。
+300|踊り子|...|…………。
+301|茜２|...|…………。
+302|淳平|...Phew.|…………ふう。
+303||Junpei, too, was consumed by his thoughts.|淳平もひとり、考えをめぐらせる。
+304|淳平|I have way too many questions.|わからない……わからないことだらけだ。
+305|淳平|Who is Zero...?|ゼロってのは、一体何者なんだ……？　
+306|淳平|What's the Nonary Game? What is it for?|ノナリーゲーム？　何のためにそんなことを？　
+307|淳平|Is he some nutjob doing this just to mess with us? Or does he have some other purpose?|愉快犯的なものなのか？　それともなにか別の目的があるのか？　
+308|淳平|And why pick me to be part of this insane game?|そもそも、どうしてそんなわけのわからないゲームに俺が選ばれたんだ？　
+309|淳平|And the others. Why are these 8 people here?|他のやつらもそうだ。この８人が選ばれた理由は何だ？　
+310|淳平|And the most confusing of them all...|そして、なによりも……
+311|淳平|Why is Akane here?|――どうして、茜が。
+312|淳平|I haven't seen her since elementary school.|茜とは小学校を卒業して以来、一度も会っていない。
+313|淳平|Why her...? Why now?|その茜が、どうしてこんなところにいる……？　
+314|淳平|Coincidence...? No. There's no way. There has to be a reason.|偶然……なんてことはありえない。必ず意味があるはずだ。
+315|淳平|I don't know what exactly, but... There has to be...|彼女がここにいる……意味が……。
+316|獅子翁|Very well!|とにかく――！　
+317||The lion's voice seemed oddly loud in the silence.|獅子翁が力強く言った。
+318|獅子翁|Standing around here won't do us any good. Best we get moving, don't you think?|このままじっとしていても仕方がない。動こう。
+319|淳平|...Get moving?|動く……？　
+320|茜２|Are you planning to open the numbered doors?|ナンバリングドアを開くつもりですか？　
+321|踊り子|H-Hey! Wait!|ちょ、ちょっと待ちなさいよ！　
+322|踊り子|Don't tell me you're actually going to do what this...this Zero says?!|あのゼロとかって奴の言ったことに従うつもり！？　
+323|獅子翁|No, no, that's not what I mean.|違う、そうじゃない。
+324||The lion shook his head, mildly annoyed.|獅子翁はうんざりした感じで首を振り……
+325|獅子翁|I'm saying, let's find another way.|別の道を探しに行こうと言ってるんだ。
+326|獅子翁|After all, we haven't really examined this place yet.|まだ調べてない場所が残ってるだろう？　
+327|踊り子|We...what...?|調べて……ない場所？　

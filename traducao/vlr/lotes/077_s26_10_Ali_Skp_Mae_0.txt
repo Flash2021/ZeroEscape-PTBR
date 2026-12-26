@@ -1,0 +1,44 @@
+0|Sig|Huh?|ん……？
+1|Sig|There're three doors here...|扉が３つ……？
+2|Lun|It looks like they're all locked, though.|ええ、でも全部ロックされているみたいですね。
+3|Ali|Does that mean this is just a dead end?|行き止まりってこと？
+4|Sig|Well, there's a weird lever thing over here.|変なレバーがあるぞ。
+5|Ali|Try pulling it.|シグマ、下げてみてよ。
+6|Sig|How about _you_ try pulling it?|自分でやったらどうだ？
+7|Ali|Hey, what's with all this hostility?|なによ、その言い方……。
+8|Ali|Are you still mad about the last AB Game?|まださっきのＡＢゲームのこと、根に持ってるの？
+9|Sig|Of course I am!|当然だろ！
+10|Lun|P-Please don't fight...|ちょ、ちょっとふたりとも、こんなところで仲たがいはやめてくださいよ。
+11|Lun|We need to work together or we're really going to be in trouble...|これからは、みんなで協力してやっていかなきゃいけないんですから……。
+12|Lun|...Please?|……ね？
+13|Sig|Urgh...|チッ……。
+14|Ali|Hmph...|ふんっ……。
+15|Lun|Very well.|仕方がありませんね。
+16|Lun|I'll pull the lever, then.|とりあえず、レバーは私が下げますよ？
+17|Lun|Is that okay?|いいですね？
+18|Ali|Yeah, go right ahead.|ええ、どうぞ。
+19|Ali|See if I care.|好きにして。
+20|Sig|One of the doors opened...|扉が……開いたな……。
+21|Lun|But _only_ one.|でも、ひとつだけですね。
+22|Lun|I wonder how you open the other ones?|他の扉はどうやって開くんでしょう？
+23|Ali|Who cares? We should get moving.|とにかく、先に進んでみましょう。
+24|Sig|Wh-What is this place?|な――なんだ、ここは……。
+25|Sig|Don't tell me we somehow managed to get outside...|まさか、外に出られたってわけじゃ……。
+26|Ali|I doubt it.|残念ながら、違うみたいね。
+27|Ali|Look up.|ほら、見て？
+28|Ali|There's a ceiling up there.|ドーム型の天井があるもの。
+29|Sig|Yeah... I remember the door said "B. Garden" or something...|そういや扉には【BIOTOPE：ビオトープ】って表示が出てたな。
+30|Sig|What's a "B. Garden"?|何なんだ、ビオトープって……？
+31|Lun|It probably stands for something. M-Maybe "beautiful"...?|ある一定の生き物を使って生態系を再現した特殊な空間のことです。
+32|Sig|Huh...|うーむ……。
+33|Ali|This feels like a whole other little world.|なんだかここだけ別世界って感じね。
+34|Sig|Like an oasis in the middle of all this metal.|無味乾燥とした施設の中に、突如現われたオアシス、か。
+35|Lun|I feel kind of weird saying this, considering where we are, but...|閉じ込められてるのに、こんなことを言うのもなんですけど、
+36|Lun|This place feels so...liberating. All of this green... It's wonderful.|開放感があって、緑があふれてて、気持ちのいい場所ですね。
+37|Ali|It's huge, though... We'll wear ourselves ragged trying to search the whole thing.|でも、これだけ広いとなると、探索するのは骨が折れそうね。
+38|Sig|This must be the exit...|出口はここか……？
+39|Sig|Damn. Well, so much for this being easy.|やっぱりダメだな……。
+40|Sig|It's locked.|ロックがかかってる。
+41|Lun|We should split up and look around.|とにかく、手分けして調べてみましょう。
+42|Ali|Agreed.|そうね。
+43|Sig|Well let's get to it, then.|さっそくだが、始めるとするか。

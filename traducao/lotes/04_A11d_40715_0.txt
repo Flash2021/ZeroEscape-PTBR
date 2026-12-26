@@ -1,0 +1,330 @@
+0||Junpei took one last look at the map, then folded it up and slid it back into his pocket.|淳平は手元の地図をひと通り眺め終えると、小さく折りたたんでポケットにしまった。
+1||June looked up as he closed it.|それを脇からのぞき込んでいた紫が、顔をあげてつぶやく。
+2|紫|This ship is bigger than I thought.|思ってたよりも、ずいぶん大きい船なんですね。
+3|淳平|Yeah, it's probably about 900 feet long.|ああ、全長３００ｍ近くはありそうだな。
+4|紫|Must be one of those fancy cruise ships.|豪華客船ってやつでしょうか……。
+5|淳平|Course, it doesn't really look like a cruise ship.|といっても、ただの豪華客船じゃあなさそうだけどな。
+6|淳平|Everything in here is really retro. Even if it's just some sorta style choice, there's just too much.|内装がレトロすぎるし……。懐古趣味にしてはやりすぎだろう。
+7|紫|Do you remember what Zero said?|あ、そういえば、ゼロがこんなことを言ってましたよね？　
+8|ゼロ|On April 14th, 1912...the famous ocean liner Titanic crashed into an iceberg. After remaining afloat for 2 hours and 40 minutes, it sank beneath the waters of the North Atlantic.|１９１２年４月１４日……かの有名なタイタニック号は、氷山に激突してから２時間４０分後、北大西洋に没した。
+9|紫|Do you think maybe this boat and the Titanic have something to do with each other?|この船とタイタニックには、なにか関係があるってことでしょうか？　
+10|淳平|Hmmm... That's a good point.|なるほど、確かに気になるな。
+11|淳平|I doubt he would've mentioned it if there wasn't a reason...|なにも関係がなければ、タイタニックを引き合いに出したりはしないだろうし。
+12||Junpei took a moment to look around the room.|淳平は室内をぐるりと眺めまわして続けた。
+13|淳平|Hm...|ふむ……。
+14|淳平|Do you think this boat is...|もしかしたらこの船……
+15|*|A replica of the Titanic?|タイタニックのレプリカなんじゃないか？　
+16|淳平|A replica of the Titanic?|タイタニックのレプリカなんじゃないか？　
+17|紫|A replica...?|レプリカ……？　
+18|淳平|Yeah. You know, like a copy of the actual boat.|ああ。実物大の模型みたいなもんだ。
+19|紫|Who on Earth would make something like that?|誰がそんなものを……。
+20|淳平|Fans. Crazy Titanic fans.|マニアだよ。タイタニックの熱狂的なマニアだ。
+21|紫|No way! Do you even know how much money that would take?|そんな……ありえないですよ！　一体いくらかかると思ってるんですか！？　
+22|淳平|No idea.|さあ～、見当もつかないが……。
+23|淳平|But all they've gotta do is break even, you know?|だがとにかく元が取れればいいわけだろ？　
+24|紫|Break even...?|元……？　
+25|淳平|Yeah. They could use it as a cruise ship.|そうだ。実際に客船として運用してみるとかな。
+26|淳平|"Climb aboard a piece of history! Sail 'round the world in the resurrected Titanic!"|『現代に蘇った豪華客船――復刻版タイタニック号、世界一周の旅！』
+27|淳平|Hell, with marketing like that, they'd probably have more customers than they'd know what to do with.|こんなキャッチフレーズだけでも、かなり集客が見込めると思うが。
+28|紫|Do you really think people would want to ride on a ship with such an ominous past?|そんな縁起の悪い船、好き好んで乗る人がいるでしょうか？　
+29|紫|It's the site of the worst accident in history...|史上最悪の海難事故を起こした船ですよ？　
+30|紫|Over 1500 people died... I wouldn't be surprised if you'd get cursed just for going.|犠牲者の数は１５００名以上――。なんだか祟られそうじゃないですか。
+31|淳平|A curse, huh...|祟りねえ……。
+32|紫|Jumpy, do you believe in that sort of thing? You know...curses and stuff?|淳平くんは信じてないんですか？　祟りとか、呪いとか。
+33|*|I do.|信じてる
+34|淳平|Yeah, well, I guess so. To a certain extent.|うん、まあ、信じてるよ、それなりには。
+35||Junpei scratched his temple.|淳平はコメカミのあたりをぽりぽりとかいて言った。
+36|*|No, they're a load of crap.|信じてない
+37|淳平|Sorry, but I can't really say I believe in that kind of stuff.|ああ、悪いがまったく信じてないな。
+38||Tact was not one of Junpei's many better qualities.|淳平はぶっきらぼうにそう答えた。
+39|淳平|What about you...?|そういうおまえはどうなんだよ……？　
+40|淳平|Nah, I guess that's kind of a dumb question.|って聞くまでもないか。
+41|紫|Yes, I do believe in curses.|ええ、私は信じてますよ。
+42|紫|In fact, I think it was a curse that sunk the Titanic.|タイタニックが沈んだのも、そのせいだと思ってますし。
+43|淳平|What?|そのせい……っていうのは？　
+44|紫|A curse sank the Titanic.|呪いのせいですよ。
+45|紫|The curse of the Egyptian mummy.|エジプトの、ミイラの、呪いです。
+46|*|The actual Titanic?|
+47|淳平|The actual Titanic?|本物のタイタニックなんじゃないか？　
+48|紫|The actual...Titanic?|本物の……タイタニック？？？　
+49|紫|You mean it, like, slipped through time and ended up here?|それってひょっとして、タイムスリップしたってことですか？　
+50|紫|Before the ship sunk on April 14, 1912...|船が沈む前の――１９１２年４月１４日よりも前の世界に……。
+51|淳平|...|…………。
+52|紫|...|…………。
+53|淳平|Huh...? What the hell are you smoking?|……は？　なに言ってんだ、おまえ……。
+54|紫|Huh? Did I get it wrong?|あ、あれ？　違いました？　
+55||Junpei grinned and shook his head.|淳平は冷ややかに笑って首を振り……
+56|淳平|No, no, that's not... I mean, come on... "Slipped through time"? Seriously...|違う。全然違う。タイムスリップなんてあるわけないだろ？　
+57|淳平|I was talking about the controversy surrounding the Titanic.|俺が言いたかったのは、タイタニック沈没にまつわる陰謀説のことだ。
+58|紫|Controversy? What do you mean?|陰謀説？　なんですか、それ……。
+59|淳平|Haven't you heard of it? It's pretty famous, you know.|知らないか？　結構有名な話だぞ？　
+60|淳平|The Titanic had a sister ship that was essentially identical.|タイタニック号には、外観も内装もうりふたつの姉妹船――
+61|淳平|It was called the ⑳f1.Olympic⑳f0..|『オリンピック号』という船が存在してだな。
+62|紫|Oh! Yes, I have heard of that!|ああ、それなら知ってます！　
+63|紫|I think I heard it was troubled by a lot of problems.|確か、オリンピック号は何度も事故を起こしている欠陥船で、船主の会社はその船の処分に困ってたんですよね？　
+64|紫|And the company that owned it didn't know what to do with it, right?|そこでその会社は、欠陥船であるオリンピック号を、
+65|紫|So they made the Olympic up to look just like the brand-new Titanic.|新たに造られたタイタニック号であるかのように偽装して、故意に沈めたとか何とか。
+66|淳平|That's right. They also took out a huge insurance policy on it, before it set sail.|そうだ。莫大な保険金をかけた上でな。
+67|紫|That would mean that the real Titanic never sank.|だとすると、本物のタイタニック号は沈没していなかったことになりますよね。
+68|淳平|Yeah. The ships got swapped.|ああ、２隻はすり替えられたんだ。
+69|淳平|The real Titanic was renamed the ⑳f1.Olympic⑳f0. in secret.|本物のタイタニック号のほうは『オリンピック号』と名前を替え、
+70|淳平|They used it as a passenger ship for more than 20 years.|その後２０年以上ものあいだ、現役の客船として活躍し続けたらしい。
+71|紫|Hey...wait a minute.|あれ？　ちょっと待ってください。
+72|紫|Wouldn't that mean it retired in 1935?|それって逆に言うと、１９３５年頃には現役を引退したってことになりません？　
+73|淳平|Huh? Well yeah, I guess sometime around then, yeah.|ん……？　うん、まあ、そうなるな……。
+74|紫|Well...what happened to it after that?|そのあとは……どうなったんでしょう？　
+75|淳平|I heard it was dismantled.|解体されたらしい。
+76|紫|Dismantled... Then it doesn't matter, does it?|解体って……。だったらどっちにしろ同じじゃないですか。
+77|紫|Whichever boat the real Titanic was, it doesn't exist anymore...|どっちが本物のタイタニック号だったとしても、現存はしていないわけで……。
+78|紫|It was either retired and dismantled, or sunk in the Atlantic by the [curse].|１隻は現役を引退して解体され、もう１隻は[呪いのせいで]海の藻屑と化した。
+79|紫|But then that would mean that this ship is--|だったらやっぱりこの船は――
+80|淳平|Wait! What did you just say!?|待て！　今なんて言った！？　
+81|紫|...Huh?|……へ？　
+82|淳平|Sank in the Atlantic because of ⑳f2.what⑳f0.?|もう１隻は、なんのせいで海の藻屑と化したって？　
+83|紫|The...curse...|呪いのせい……ですけど……。
+84|淳平|What do you mean, a curse?|なんだよ、呪いって……。
+85|紫|A curse is a curse.|呪いは呪いですよ。
+86|紫|This one is the curse of the Egyptian mummy.|エジプトの、ミイラの、呪いのことです。
+87||Junpei couldn't understand how June had maintained a straight face to say that.|紫は真剣な表情を浮かべて続けた。
+88|紫|Supposedly the Titanic carried the mummy of the Priestess Amon-Ra...|タイタニックには、ピラミッドの中から盗掘された、
+89|紫|...Which was stolen from a pyramid.|アモン・ラー神殿の[王女のミイラ]が積まれてたそうなんです。
+90|紫|And they say that the mummy had a history...|そのミイラがいわくつきで……。
+91|紫|Everyone involved with it died mysterious deaths...|関わった人たちは、次から次へと謎の死を遂げていったと言われています。
+92|紫|Come on, I'm sure you've heard of it before...|ほら、よく言うじゃないですか……。
+93|紫|"Those who open the coffin will be forever cursed"... Haven't you ever heard that one?|『墓をあばく者には災いがもたらされるであろう』とかなんとか……。あれですよ。
+94|淳平|So you're saying the Titanic sunk because of that curse...?|そのミイラのせいで、タイタニックは沈んだと……？　
+95|紫|That's right!|そうです！　
+96||June's eyes had lit up with excitement, like a child with a new toy.|紫は子どもみたいに目を輝かせて言った。
+97|*|⑳C5│I do believe in curses.⑳C0|⑳C5│呪い信じてる⑳C0
+98|*|⑳C5│I don't believe in curses.⑳C0|⑳C5│信じてない⑳C0
+99|*|⑳C5│Go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+100|紫|That mummy, the priestess...|ところで、その王女のミイラなんですけど、
+101|紫|Supposedly, she was...special.|とても不思議な……信じられないような特徴があったみたいなんですよね。
+102|淳平|...What do you mean?|というと……？　
+103|淳平|Hmph. That's stupid. I don't buy it.|バカバカしい……。そんなことあるわけねえだろーが。
+104|紫|It's true!|あります！　
+105|淳平|How can you be so sure...?|なんで断言できるんだよ……。
+106|紫|That mummy wasn't just a normal mummy.|その王女のミイラは、普通のミイラじゃなかったんですよ。
+107|紫|It was really mysterious...totally unbelievable...|とても不思議な……信じられないような特徴があって……。
+108|淳平|What is so unbelievable about it?|なんだよ、その特徴っていうのは……。
+109|紫|Well, supposedly, she was really pretty.|彼女……驚くほどきれいだったみたいなんです。
+110|淳平|Pretty?|きれい？　
+111|紫|Yes.|はい。
+112|淳平|But...she was a mummy.|ミイラなのに？　
+113|紫|That's right.|そうです。
+114|紫|She wasn't all shriveled up or rotten or anything. She almost looked alive...|干からびていたわけでも、腐っていたわけでもなく、まるで生きているようだったとか……。
+115|淳平|Ohhh. I get it. Okay, it's that thing... I don't remember the name... Where your body turns into some kind of wax? Yeah?|ああ、それってあれだろ？　死蝋化……だったっけ？　
+116|淳平|The fat in it turns into something kinda like candle wax, right? And--|死体がある特定の環境下に置かれると、体内の脂肪分が文字通りロウソクのロウのように変わって――
+117|紫|Yes, saponification. But that's not what it was.|違います。
+118|淳平|Huh?|……え？　
+119|紫|That's not it. She wasn't wax.|違うんです。死蝋化とか、そういうんじゃなくて……。
+120|淳平|Then what is it?|じゃあなんだよ？　
+121|紫|They say...that she was frozen.|彼女……凍ってたみたいなんです。
+122|淳平|What...? Frozen?|……は？？？　……凍ってた？？？　
+123|紫|That's right. The whole body was frozen solid...|はい。全身がガチガチに……。
+124|紫|You know how a human body is more than 60 percent water?|人間の体って、およそ６０％が水分で出来てるって言われてるじゃないですか。
+125|紫|Well, all of that water was frozen.|その水分が全部、氷結してたんですよ。
+126|紫|The story says that from the time of its discovery, all the way through to when it got put on the Titanic...|発見されたときから、タイタニックに積み込まれるまで、ずっと……。
+127|紫|Even though it was carried through the desert...her body never melted...|凍りついたその体は、砂漠の上を運ばれているときでさえ、決して溶けることはなかったと言われています。
+128|淳平|That's crazy...|そんな、バカな話……
+129|紫|I think so too. But maybe it's true and we just didn't know about it before.|信じられませんよね。でも淳平くんが知らないだけで、もしかしたら本当にあるかもしれませんよ？　
+130|淳平|I didn't know?|俺が知らないだけ？　
+131|紫|Yep. Maybe it's common sense to eat shaved ice in the desert because it lasts forever.|ええ。砂漠でカキ氷とか、実は常識かもしれません。
+132|淳平|Huh? ...Naw, that seems too silly to be true.|えっ？　……って、さすがにそれはないだろ。
+133|紫|But maybe it isn't? It just appears that way because you didn't know it was true.|わかりませんよ？　それもまた、淳平くんが知らなかっただけかもしれませんし。
+134|淳平|W-Well...|う、うーん……。
+135||June and Junpei talked a little more, and then went back to their investigation.|その後、いくつかやり取りを交わしてから、淳平と紫は探索に戻った。
+136||But even as they did, his mind went back to what she'd told him.|手を動かしながらも、淳平は考え続けていた。
+137|淳平|Ice that doesn't melt, even in the desert... Does something like that really exist?|砂漠の上でも溶けない氷って……そんなもの存在するのか？　
+138|淳平|No, even if it did, it wouldn't really be "ice" anymore would it?|いや、仮に存在していたとして、それはもう『氷』とは呼べないんじゃないか？　
+139|淳平|Hmm...|う、うーん……。
+140||The more he thought about it, the more his head hurt.|考えれば考えるほど、コメカミのあたりがキンキンと痛んだ。
+141||Like he'd eaten his ice cream too fast...|まるでカキ氷でもほおばっているかのように……。
+142||Junpei looked down blankly at what he was holding, then up at June.|淳平は手にしたそれをぼんやりと眺めた。
+144|淳平|Oh, yeah... How's your fever? You feeling better now?|なあ、そういえばおまえ……熱のほうは大丈夫なのか？　
+145|紫|Yes. I'm fine.|はい。もう全然。
+146||June certainly looked fine.|けろりとした顔を見せる紫。
+147|淳平|Let me see your forehead.|む……。ちょっとおでこ、見せてみろ。
+148||Junpei held his hand on her forehead for a few seconds...|そのひたいに、淳平は手の平をのせた。
+149|紫|Oh!|ひゃっ。
+150|淳平|...Guess it really has gone down.|……確かに、熱は下がってるようだな。
+151|紫|Are you...worried about me?|心配……してくれてるんですか？　
+152|*|Yeah, I guess I am.|まあ、いちおうな
+153|淳平|Yeah, I guess I am.|まあ、いちおうな。
+154|紫|*Giggle*|ふふっ。
+155||June blushed and giggled.|紫は頬を染めてくすりと笑った。
+156|*|Hey, c'mon, it's not like that.|ばーか、そんなんじゃねえよ
+157|淳平|Hey, c'mon, it's not like that.|ばーか、そんなんじゃねえよ。
+158||Junpei did his best to act as though he didn't care. ^His best wasn't very good.|淳平は突き放すようにそう告げた。
+159|紫|I guess you haven't changed at all, Jumpy.|淳平くん、あの頃となにも変わらないですね。
+160||She giggled.|紫はそう言ってくすりと笑った。
+161|紫|By the way...Jumpy...?|ところで淳平くん……？　
+162|淳平|Hm?|ん？　
+163|紫|How did you end up here?|淳平くんは、なんでこんなところにいるんですか？　
+164|淳平|What do you mean? I told you earlier, didn't I?|なんでって……みんながいるときに話しただろ？　
+165|紫|There was a man with a gas mask when you got home at night.|夜、家に帰るとガスマスクの男がいた。
+166|紫|You inhaled some white smoke and passed out.|白い煙を吸い込んで意識を失った。
+167|紫|When you woke up, you were on D Deck...|気がつくと、"デッキの船室に……。
+168|淳平|Damn straight.|そうだ。
+169|紫|But is that really the truth?|でも、それって本当なんですか？　
+170|淳平|What...?|……は？　
+171|紫|Jumpy, are you hiding something from me?|淳平くん、私になにか隠し事してません？　
+172|淳平|No! Why would I!?|してねえよ！　なんでだよ！　
+173|紫|Well, if you think about it, this is awfully suspicious.|だって、どう考えてもおかしいじゃないですか。
+174|紫|I mean, why would 2 childhood friends bump into each other in a place like this...?|なんで小学校の同級生が、こんなところに……。
+175|淳平|Hey, I could ask you the same thing!|それはこっちのセリフだ！　
+176|淳平|Are ⑳f2.you⑳f0. hiding something?|おまえこそなにか隠してるんじゃないのか！？　
+177|紫|What would I hide...?|なにかって……なにをですか？　
+178|淳平|Well, I dunno. Anything. I mean, you're hiding it. How would I know?|なにかをだ。
+179|紫|You mean, like...the number of men I've dated?|今までに付き合ってきた男性の数とか……？　
+180|淳平|...!|……っ！　
+181||Junpei's heart stumbled over itself.|ちょっとだけ、ドキッとした。
+182|紫|Do you want to know?|知りたいですか？　
+183|淳平|...|……。
+184||He had to admit, he was a little curious.|ちょっとだけ、知りたかった。
+185|紫|Don't worry.|安心してください。
+186||She smiled at him.|彼女はゆったりとした笑みを浮かべて言った。
+187|紫|Only 18...|１８人――
+188||!?|！！！　
+189|淳平|?!|！？　
+190|紫|...Times 0.|かける０人です。
+191|紫|Yeah... I guess I just haven't met Mr. Right yet...|なんだか出会いがなくって……。
+192||June looked a little embarrassed, and scratched the back of her head in a desperate attempt to seem nonchalant.|紫はそう言って、照れくさそうに頭をかいた。
+193|淳平|I-I see...|そ、そっか……。
+194||Junpei coughed quietly in much the same way.|淳平は気づかれないように小さく息を吐いた。
+195|紫|Anyway, I'm not hiding anything.|とにかく、私はなにも隠し事なんてしてませんよ。
+196|紫|Just like you, Jumpy.|淳平くんと同じです。
+197|紫|When I woke up, I was on D Deck...|目が覚めたら、"デッキの船室に……。
+198|淳平|Well, you do have a point.|じゃあ、これは一体どういうことなんだよ。
+199|淳平|I mean, why ⑳f2.did⑳f0. Zero pick us? We haven't seen each other since elementary school.|なんでゼロは、同じ小学校の出身者である俺とおまえを選んだんだ？　
+200|紫|Hmm... I wonder.|んー……そうですねえ。
+201||June nodded, and for a few moments she had the faraway look of someone in deep thought.|紫は視線をさまよわせて考え込み……
+202|紫|"Look for what connects the victims. That will lead you to the culprit."|『被害者の接点をたどれば容疑者に繋がる』
+203|紫|Do you remember Seven saying something like that?|確かセブンさんが、そんなことを言ってましたよね？　
+204|淳平|Yeah, I do. So?|ああ、言ってたな。……それで？　
+205|紫|Well, that's what I'm saying.|だから要するに、そういうことですよ。
+206|紫|I think this must all have something to do with a classmate of ours...|やっぱり同級生の誰かが関係してるんじゃないかと……。
+207|淳平|You got any ideas who it might be?|心当たりでもあるのか？　
+208|紫|No, nothing...|いいえ、さっぱり……。
+209|淳平|Oh...|なんだよ……。
+210|紫|Well, if it had something to do with school, then it could be one of our teachers, or maybe the principal...|他に学校の関係者っていったら、担任の先生とか、校長先生とか……
+211|淳平|Or the janitor or the lunch lady?|用務員のおじさんとか、給食のおばちゃんとか？　
+212|紫|No... I can barely remember any of them...|うーん……どれもピンときませんね……。
+213|淳平|Yeah, I know...|だよなぁ……。
+214||...|……………………。
+215||...|…………。
+216||Junpei went back to searching feeling unpleasant and confused.|淳平はモヤモヤとした塊を胸に抱きながら、ふたたび探索に戻った。
+217||Elementary school... ^Elementary school...|小学校……。^小学校……。
+218||Was there anything strange that had happened in elementary school?|あの頃なにか、変わった出来事はなかっただろうか……？　
+219||As he searched the room, he continued to wrack his brain.|ぼんやりと考えながら、淳平は黙々と手足を動かし続けた。
+220|サンタ|Hey, Junpei, you got a minute?|なあ淳平、ちょっといいか？　
+221||Santa had shown up out of nowhere, and gave Junpei no small start.|ふいにサンタの声が届いた。
+223|淳平|Hm?|ん？　
+224|サンタ|Here, take this.|これ、やるよ。
+225||Santa pulled something out of his pocket.|サンタがなにかを差し出してくる。
+226|淳平|A bookmark...?|しおり……？　
+227||It looked like a bookmark.|見るとそれは、本に挟むしおりのようだった。
+228||It had a [4-leaf clover] in it.|[四つ葉のクローバー]がペタリと貼り付けられている。
+229|淳平|What is this for...? Do you want me to read a book?|なんだよ、これ……。本でも読めっていうのか？　
+230|サンタ|I found it in-between some of the cushions on the sofa.|ソファの隙間に挟まってたんだ。
+231|サンタ|Pretty sure it ain't gonna be any help to us, but I figured we might as well hang onto it anyway.|なんの役にも立ちそうもないが、かと言って捨てちまうのもなんだろ？　
+232|淳平|Then why don't ⑳f2.you⑳f0. hold onto it?|だったら、おまえが持ってればいいじゃないか。
+233||Santa gave him a wry smile.|淳平がそう告げると、サンタはニヤリとくちもとをゆるめて言った。
+234|サンタ|Heh...|フッ……。
+235|サンタ|You know what I hate most in the world?|俺が世界中で最も嫌いなことばを知ってるか？　
+236|サンタ|I got 4 things:|それは４つある。
+237|サンタ|⑳f1.Hope⑳f0., ⑳f1.Faith⑳f0., ⑳f1.Love⑳f0., and ⑳f1.Luck⑳f0..|『Hope・Faith・Love・Luck』だ。
+238|淳平|"Hope", "Faith", "Love", and "Luck"...?|『希望・信頼・愛・幸運』……？　
+239|サンタ|Damn straight.|そうだ。
+240|淳平|And you...hate these things?|それが嫌いなことばなのか……？　
+241|サンタ|Yeah, you got a problem with that?|ああ、悪いか？　
+242|淳平|Uh, not really, but...|別に悪くはないが……。
+243||Junpei tried to figure out how best to phrase what he wanted to say.|淳平は眉をひそめてたずねた。
+244|淳平|What does a bookmark have to do with any of that?|で？　それとこれとどういう関係があんだよ。
+245||Santa scratched the back of his ear, and looked awkward.|サンタは耳の裏をぽりぽりとかいて答えた。
+246|サンタ|Well, see, each leaf on the 4-leaf clover has a meaning to it, okay?|四つ葉のクローバーの葉っぱにはな、１枚ずつ意味が込められてるんだよ。
+247|サンタ|And that meaning is pretty much those 4 words.|それが、いま言った４つのことばなんだ。
+248|サンタ|It's like...a flower language.|要するに、花ことばみたいなもんだな。
+249|サンタ|Well, I guess it's not a flower is it? So leaf language, I guess. Yeah, you could call 'em leaf words.|ああ、花じゃないから葉ことばか……。リーフワードとでも言うのかね。
+250|淳平|Leaf words...|リーフワードねえ……。
+251||Junpei looked at the bookmark.|淳平は何気なくそうつぶやいて、サンタの手元のしおりをもう一度眺めた。
+252|淳平|⑳f1.Hope⑳f0., ⑳f1.Faith⑳f0., ⑳f1.Love⑳f0., and ⑳f1.Luck⑳f0....|『Hope・Faith・Love・Luck』
+253|淳平|The meaning of the leaves on a 4-leaf clover.|『希望・信頼・愛・幸運』か……。
+254|サンタ|So...yeah. I want you to take it, okay?|まあ、とにかくそんなわけで、こいつはおまえにやるよ。
+255|サンタ|Just touchin' it gives me the creeps.|持ってるだけで、寒気がしてくるからな。
+256|サンタ|Take the damn thing, all right!?|うぅ～っ、寒む寒むっ！　
+257||Santa pretended to shiver with disgust and shoved the bookmark into Junpei's confused hands.|サンタが凍えたふりをしながら、ふたたびしおりを差し出してくる。
+258|サンタ|Here.|ほれ。
+259|主観|《What do you want to do?》|《しおりをどうする？》
+260|*|Take it.|受け取る
+261||...Decided to take it. ^After all, why shouldn't he?|受け取ることにした。^特に断る理由もないし……。
+262|淳平|All right, sure, I'll take it.|じゃあ、ありがたくもらっておくよ。
+263||He shoved the thing into his pocket, and gave Santa a last, confused look.|そう言ってしおりを手に取り、ベストの内ポケットにしまった。
+264|*|Don't take it.|受け取らない
+265|淳平|Thanks, but no thanks.|悪いが俺も要らないよ。
+266|淳平|It's kinda weird to be getting presents from another dude, you know?|なんかそういうの、男からもらうのもキモイし……。
+267||Santa's eyebrows went up. Apparently, he hadn't thought of that.|するとサンタは……
+268|サンタ|Well...hm. I guess you do have a point.|まあ……それもそうだな。
+269|サンタ|I won't force it on ya...|だったら無理にとは言わないが……。
+270|サンタ|...Sure you don't want it?|ほんとに要らないんだな？　
+271|*|I don't want it.|要らない
+272|淳平|Yeah, I don't want it.|ああ、要らないよ。
+273|淳平|Why don't you give it to Lotus?|八代にでもやったらどうなんだ？　
+274|サンタ|Ahh. Good idea. Will do.|なるほど。そうするか。
+275||Santa turned and headed off to the other room.|サンタはそう言ってくるりときびすを返し……
+276|サンタ|Hey, you old bag!|おーい、ババアー！　
+277|サンタ|I just found the perfect thing for a woman in her 40s!|４０代のおまえにふさわしいアイテムが見つかったぞー！　
+278||He walked into the next room, waving the bookmark...|しおりをふらふらと揺らしながら、隣の寝室へと飛び込んでいった。
+279||Junpei turned back to his work...|次の瞬間――！　
+280||...And heard a faint sound from the other room... The sound of bones breaking.|なにやら骨が砕けるような音が聞こえてきた。
+282|淳平|...|………………。
+283|淳平|Yeah, I'm just gonna pretend I didn't hear that...|まあ、聞かなかったことにしておこう……。
+284||Junpei returned to his search with renewed vigor.|淳平はボソリとつぶやいて探索に戻った。
+285|*|Actually, I'll take it.|やっぱりもらっておく
+286||If Santa wanted him to have it that much, Junpei couldn't see any harm in taking it.|なんだかそう言われると、断るのが惜しいような気がしてきた。
+288|淳平|Actually...I...I guess I'll take it.|や、やっぱり……もらっておこうかな。
+289|サンタ|Geez. Just make up your mind, all right?|なんだよ、ったく……。
+290||Before Junpei could change his mind again...|サンタはめんどくさそうに顔をゆがめながらも……
+291|サンタ|Here.|ほらよ。
+292||Santa shoved the bookmark into his hand.|そう言ってしおりを押しつけてきた。
+293|淳平|O-Okay...|お、おう……。
+294||He took it, clumsily, and stuffed it into the inside pocket of his vest.|淳平はそれを受け取ると、ベストの内ポケットにしまった。
+295|サンタ|Phew. Man, I feel a lot better now.|ふーっ、スッキリしたぜ。
+296|サンタ|That thing was a real pain, you know?|なんか厄介払いができたって感じだ。
+297|淳平|Do you really hate those 4 words that much?|そんなに嫌いなのかよ、さっきの４つの言葉。
+298|サンタ|Yeah, well, they can all betray you, you know?|ああ、どれも裏切るもんだろ？　
+299|サンタ|Hope, Faith, Love... Even your destiny...|希望も、信頼も、愛も、それから運命も……。
+300||What had happened to Santa, Junpei wondered. How had he become such a bitter person?|いったい彼の過去にはなにがあったというのだろう？　
+301||For a moment, they looked at each other.|淳平は渋い顔をしてサンタのことを見つめた。
+302|サンタ|Well, that's not my only reason.|まあ、理由はそれだけじゃないんだけどな。
+303|淳平|What?|理由……？　
+304|サンタ|That's not the only reason I hate the 4-leaf clover.|四つ葉のクローバーが嫌いな理由だよ。
+305|サンタ|I just can't bring myself to like the number (4).|（４）っていう数字が、どうも好きになれねえんだ。
+306|淳平|What, worried about the Four Horsemen?|まさか、死人の『シ』だから……とか言わないよな？　
+307|サンタ|Nah. C'mon man, that's just silly.|あほか。言わねえよ。
+308|サンタ|Maybe back in the Dark Ages that kinda crap scared people.|今日び、小学生でも、田舎のババアでも、
+309|サンタ|But this is the 21st century, and I'm a 21st century guy.|すぴりちゅあるナントカにはまってるロハスなセレブでも、
+310|サンタ|I'm a little insulted.|そんなこと言わねえだろ。
+311|淳平|Then why do you hate (4) so much?|じゃあ、なんで（４）が嫌いなんだよ……。
+312|サンタ|'Cause it's a half-ass number.|中途半端だからだ。
+313|サンタ|Not the best or the worst. That's why.|最強でもねえし最弱でもねえ。だから嫌いなんだよ。
+314|淳平|...What.|？？？　
+315|サンタ|(9) is a way better number.|逆に好きなのは、なんといっても（９）だな。
+316|サンタ|So what if it's last place, right? Least it's not some lameass middle number.|もしくは開きなおって（ブタ）でもいい。負け方が潔いだろ？　
+317|淳平|What are you...|なんの話だよ、そりゃ。
+318||Santa's explanation made no sense. ^Junpei was even more confused than before.|意味がわからない。^淳平は首をかしげた。
+319|サンタ|You play?|おまえ、カブとかってやんねえの？　
+320|淳平|Play?|カブ……？　カブってあの……
+321|*|You mean like...gambling?|おいちょかぶの？　
+322|淳平|You mean like...gambling?|おいちょかぶの？　
+323|サンタ|Uh, yeah. Of course. What else would I mean?|そうだよ。話の流れ的にそれ以外にねえだろーが。
+324|淳平|...|…………。
+325|サンタ|In baccarat, the best possible hand totals (9). They call it "Le Grande."|おいちょかぶではな、（９）は『カブ』っつって、最強の数字なんだよ。
+326|サンタ|But the lowest, most worthless cards, the 0s, they call "monkey."|逆に（０）は『ブタ』――最弱の数字になる。
+327|淳平|Just like the guy in charge of this game, huh?|ゼロはブタか……。
+328|淳平|Zero's a monkey...|このゲームの首謀者と同じだな。
+329||Santa blinked, utterly stunned.|淳平がそう告げると、サンタは目をぱちくりとしばたいて……
+330|サンタ|Wha...?|は……？　
+331||Then he began to laugh.|それからすぐにケタケタと笑い始めた。
+332|サンタ|Ahahahahahahahahaha! Ha...! Oh man, you're totally right!|ははははははっ！　確かにそうだな！　
+333|サンタ|The guy who trapped us in here sure is one hell of a monkey...|俺たちを閉じ込めた犯人――[ゼロ]はブタ野郎に違いねえ！　

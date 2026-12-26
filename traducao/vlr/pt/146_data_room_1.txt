@@ -1,0 +1,324 @@
+390|Prateleira 5 da estante D. ^É a "D-05".
+391|A prateleira "D-05".
+392|A prateleira 6 da estante que, na tabela, fica na ponta direita.
+394|Prateleira 6 da estante D. ^É a "D-06".
+395|A prateleira "D-06".
+396|A prateleira 7 da estante que, na tabela, fica na ponta direita.
+398|Prateleira 7 da estante D. ^É a "D-07".
+399|A prateleira "D-07".
+400|A prateleira 8 da estante que, na tabela, fica na ponta direita.
+402|Prateleira 8 da estante D. ^É a "D-08".
+403|A prateleira "D-08".
+404|A gente já pegou tudo que tinha em cima da mesa.
+405|Só resta a própria mesa. ^Olhei em volta dela, e parece que não há nada de suspeito...
+406|Embaixo da mesa... também não parece ter nada de suspeito...
+407|I-Isto é! ^Clover, não se mexe! Fica assim!
+408|Hã? ^Tem alguma coisa aqui?
+409|Quem diria que eu ia poder ver a pose da pantera por trás... ^Glup.
+410|Sigma, o que é que tem? ^Já posso sair daqui de baixo?
+411|Pode. A vista tava muito boa.
+412|Hã? Do que você tá falando?
+413|N-Não, nada. É coisa minha.
+414|Uma escrivaninha de metal. ^Parece que não tem nenhum mecanismo nela.
+415|É uma escrivaninha de metal.
+416|Tem umas coisas em cima dela.
+417|Uma escrivaninha de metal. ^Tem umas coisas em cima dela.
+418|Parece uma caixa de ferro... Tá trancada com uma corrente com cadeado de segredo.
+419|Não acho que dê pra abrir na força, mas... ^não custa tentar.
+420|É, não deu mesmo.
+421|Se a gente não tirar esse cadeado de segredo, parece que não dá pra abrir a caixa.
+422|Com licença... É que... parece que há um dado em cima da caixa...
+423|Um dado em cima da caixa? ^Este aqui?
+424|Não tem mais nada dentro.
+425|Não tem nada dentro da caixa.
+426|É um livro. Vai ver é o diário de alguém.
+427|Oba, isso eu quero ver.
+428|Pra abrir a caixa, primeiro tem que tirar o cadeado de segredo.
+429|É só pôr os cinco números certos que ele se solta fácil, fácil.
+430|Beleza, destranquei.
+431|Conseguiu, Sigma! ^Vai, vamos ver o que tem dentro da caixa!
+432|Tsc... ^Não deu.
+433|Capricha, Sigma.
+434|Hum... ^Que problema...
+435|Estes dados desenhados no lado da caixa... O que será que são?
+436|Tem uns sinais de conta entre os dados. ^Parece uma conta de matemática.
+437|Será que é para calcular com os números dos dados?
+438|Mas os dados tão todos na mesma posição, com os mesmos números. ^De diferente, acho que só tem a cor.
+439|Falando em cor, um dos dados desenhados no lado da caixa é verde. ^Você não pegou um dado verde agora há pouco, Sigma-san?
+440|Peguei, tá aqui comigo.
+441|Se o desenho for desse dado, então a pista deve tá nos dados de verdade: o azul, o verde e o vermelho.
+442|E que pista é essa...?
+443|Talvez... o peso?
+444|Saquei, o peso dos dados.
+445|Acho que, sem examinar os dados de verdade, não dá pra saber os cinco números, né?
+446|A Luna falou que devia ter a ver com o peso, mas como é que a gente pesa eles?
+447|Primeiro eu preciso pesar os dados...
+448|Sigma, você já pesou os dados, não pesou?
+449|Pesei...
+450|Então não é só usar esses números e resolver a conta desenhada na caixa?
+451|Hum... Se cada desenho de dado for o peso daquele dado...
+452|"Soma o peso do azul com o do verde, e depois multiplica pelo peso do vermelho"... É isso?
+453|E-Ei, o que você tá falando? ^A multiplicação vem antes da soma, não vem?
+454|Primeiro você multiplica o peso do dado verde pelo peso do dado vermelho, e depois soma o peso do dado azul.
+455|Entendeu?
+456|Vou calcular primeiro "peso do dado verde x peso do dado vermelho" e depois somar o peso do dado azul.
+457|Sigma-san, você pesou os dados e já se esqueceu?
+459|O dado vermelho tem 50 g. ^¶O dado verde tem 100 g.
+460|E o dado azul tem 150 g...
+461|Aí, pondo isso na conta e calculando dado verde x dado vermelho...
+462|100 x 50 = 5000...
+463|Então dado verde x dado vermelho dá 5000, né?
+464|É só somar esses 5000 com os 150 do dado azul!
+465|Sigma, você esqueceu?
+466|Dado verde x dado vermelho dá 5000. ^Aí você soma os 150 do dado azul!
+467|5000 + 150 = 5150. ^Mas assim são só quatro algarismos, não são?
+468|O cadeado tem cinco. ^Mas, se encostar o número na esquerda, vira 51500, que é uma resposta diferente.
+469|Então ele tem que ficar encostado na direita... ou seja, o primeiro da esquerda fica em 0, não é?
+470|É. ^Por isso a resposta deve ser 05150.
+471|A Clover falou que os cinco números do cadeado são 05150.
+472|Esta balança... será que não era pra pesar os dados?
+473|Se for isso, não preciso pesar mais nada.
+474|O cadeado já abriu, então não preciso pesar mais nada.
+475|Uma balança. ^Não preciso pesar mais nada.
+476|Pondo alguma coisa de cada lado desta balança, dá para comparar os pesos.
+477|O jeito de mexer nela é um pouco diferente, então experimente primeiro.
+478|Beleza, deixa comigo!
+479|Pondo alguma coisa de cada lado desta balança, dá para comparar os pesos...
+480|Mas nós temos alguma coisa para comparar?
+481|No começo tinha um dado e um peso nesta balança, né?
+482|Agora nós temos três dados. ^Com o peso de balança, acho que dá para descobrir quanto eles pesam...
+483|Parece que, nesta balança, não tem isso de "fez assim, acertou!".
+484|Parece que ela não é esse tipo de mecanismo.
+485|Acho que serve só para pesar as coisas mesmo.
+486|Parece que esta balança não tem uma resposta certa.
+487|Ela só deve servir pra pesar as coisas mesmo.
+488|Sigma-san, você está pesando os dados, não está?
+489|Se está com dificuldade para descobrir como se pesa, eu posso ajudar um pouco...
+490|Claro, por favor.
+491|Então vamos ver o peso dos dados, um de cada vez.
+492|Para pesar, usamos o peso de balança. ^De um lado, pomos só ele.
+493|E, no outro prato, pomos o dado que queremos pesar...
+494|Então pode ser o dado vermelho primeiro?
+495|Pode. Vamos pôr nos pratos o dado vermelho e o peso, e ver qual é o mais pesado.
+496|Os dois lados ficam perfeitamente equilibrados. ^Ou seja, o peso de balança e o dado vermelho pesam a mesma coisa.
+497|No peso tava escrito "50 g". Quer dizer que o dado vermelho também pesa 50 g, né?
+498|Sigma-san... Vamos pesar também os outros dados.
+499|Primeiro, pomos o peso de um lado e o dado verde do outro.
+500|A balança se inclina para o lado do dado verde.
+501|O dado verde é mais pesado que o peso, né?
+502|Agora pomos o peso e o dado vermelho no mesmo prato e, no outro, o dado verde...
+503|A balança fica perfeitamente equilibrada.
+504|Então "peso + dado vermelho" pesa a mesma coisa que o dado verde?
+505|Antes, nós descobrimos que o dado vermelho tem 50 g, não foi?
+506|Então quanto pesa o dado verde?
+507|50 + 50... 100 g, né?
+508|Sigma-san, o peso do dado vermelho e o do verde você já sabe, não sabe?
+509|Sei. Só falta o dado azul.
+510|Parece que o dado azul é mais pesado do que o peso, do que o dado vermelho e do que o verde.
+511|Então pusemos o dado vermelho e o dado verde em um dos pratos...
+512|...e eles ficaram equilibrados com o dado azul.
+513|Então quanto pesa o dado azul?
+514|100 + 50... 150 g!
+515|Isso mesmo. ^Agora já sabemos o peso dos três dados.
+516|O dado vermelho tem 50 g. ^¶O dado verde tem 100 g.
+517|E o dado azul tem 150 g.
+518|Se não me engano, na caixa de ferro estavam desenhados dados de três cores, não é?
+519|Os dados das três cores nós já temos. Agora só falta alguma coisa para pesar...
+520|Ah, mas está bem na nossa frente!
+521|Sigma-san, pode pegar o peso que está no prato da balança.
+522|Uma balança de pratos pendurados. ^Vou pegar o peso que tá no prato da esquerda.
+523|Uma balança... ^A Luna tava pensando no peso dos dados. Usando isto aqui...
+524|Mas, Sigma, na caixa tinha dados de três cores desenhados.
+525|Mesmo que seja pra pesar, não adianta nada se a gente não juntar os dados das três cores, né?
+526|É mesmo. Primeiro a gente tem que juntar os dados das três cores.
+527|Com esta balança, dá pra pesar os dados. Mas acho melhor juntar os dados das três cores primeiro.
+529|Pondo alguma coisa em cada prato, acho que dá para saber qual é a mais pesada.
+531|Parece que não tem mais nada aqui dentro.
+532|Não tem nada dentro da gaveta.
+533|Tem uma balança em cima.
+534|Uma mesa redonda. Tem uma balança em cima.
+535|Um monitor. ^Acho que não preciso mais mexer nisto.
+537|Hum? ^Isto é...
+538|A senha do cofre.
+539|No monitor aparece a senha. ^É a mesma que eu vi agora há pouco.
+540|Ué? Parece que mudou, não é a senha de antes.
+541|No monitor aparece uma senha daquele tipo que eu já conheço.
+542|O que é esta tela...?
+543|O que aparece nela são... dados, não são?
+544|Como será que funciona?
+545|Bom, se eu não mexer, não vou sair do lugar...
+546|Beleza, passei!
+547|Conseguiu, Sigma!
+548|Você é demais, Sigma-san!
+549|Bom, se a cor da tela mudou...
+550|Será que é aquilo de sempre?
+551|Vai, vamos ver logo.
+552|Mandou bem, Sigma!
+553|Que maravilha!
+554|Parece que passei, mas o que eu fiz foi a mesma coisa de antes.
+555|Nada mudou na tela.
+558|Não dá... ^Não sei.
+559|Que problema... ^O que é que eu faço...?
+560|Antes disso, a gente nem sabe onde tem que pôr cada dado, né?
+561|Parece que precisamos de uma pista.
+562|Não sei onde tenho que pôr cada dado. ^Vou procurar uma pista.
+563|Hum... ^Que difícil...
+564|Ei, você viu direito as duas pistas que a gente achou agora há pouco?
+565|Uma é o marcador, com os quadrados de três cores.
+566|A outra é a folha pautada, que a gente fez com o cilindro da caixinha de música.
+567|Sabe, eu acho que as duas formam uma coisa só.
+568|As duas formam... uma coisa só?
+569|Quer dizer que é pra pôr os pontos da folha pautada em cima dos quadrados do marcador.
+570|Entendi. ^Juntando o marcador e a folha pautada, os pontos entram nos quadrados, e...
+571|Aí parece que tem seis dados, um do lado do outro, né?
+572|Você tentou juntar o marcador com a folha, como eu falei agora há pouco?
+573|Juntar é modo de falar. É pra fazer isso de cabeça, viu?
+574|Pondo os dois virados pro mesmo lado, deve ficar parecendo seis dados vistos de cima...
+575|Fazendo como a Clover-san disse...
+576|...os quadrados vermelhos ficam com 2 e 5, ^os verdes, com 3 e 4...
+577|...e os azuis, com 1 e 6.
+578|Aí você compara essa figura, que parece um monte de dados, com as linhas do tabuleiro.
+579|Girando 90 graus no sentido do relógio, encaixa certinho.
+580|Sigma... Você tentou juntar o marcador com a folha pautada?
+581|Girando essa figura 90 graus no sentido do relógio, ela fica quase na mesma posição do desenho do tabuleiro.
+582|Agora é só pôr os dados onde a figura mostra, com a cor e o número de cima certos.
+583|Mas, às vezes, o dado para uma casa ao lado de onde devia, não é?
+584|Aí é só fazer assim, ó!
+585|Dizendo isso, a Clover me ensinou o que fazer.
+586|Beleza, vou tentar mais uma vez!
+587|Sigma... você ainda não entendeu?
+588|Não tem jeito. ^Vou te ensinar a versão avançada daquilo de agora há pouco.
+589|O que a Clover me ensinou foi...
+590|Juntar o marcador com a folha pautada, pra formar a figura de seis dados vistos de cima.
+591|Girando essa figura 90 graus no sentido do relógio, ela deve ficar quase na mesma posição do desenho do tabuleiro.
+592|Aí é só pôr os dados como na figura, com a cor e o número de cima certos.
+593|Ela também me ensinou uns truques.
+594|Sigma, você ainda não resolveu...?
+595|Eu... tava só olhando, distraída, e saquei qual é a solução.
+596|O tabuleiro tá meio torto, então eu vou explicar chamando de "cima" o lado de cima, à direita.
+597|Primeiro, com tudo na posição do começo, move o dado verde que tá com o 6 em cima, assim:
+598|Baixo, direita, baixo, direita, cima.
+599|Depois, o dado verde que tá com o 4 em cima, assim:
+600|Direita, direita, direita, cima, cima, direita.
+601|O terceiro é o dado azul com o 3 em cima... ^Ah, é o que tá mais pro alto.
+602|Baixo, esquerda, baixo, direita, baixo.
+603|O quarto é o dado azul com o 2 em cima...
+604|Cima, esquerda, cima, direita, direita, cima.
+605|Faltam os dois vermelhos. ^Move o dado vermelho com o 5 em cima.
+606|Esquerda, esquerda, cima, cima.
+607|O último é o dado vermelho com o 1 em cima.
+608|Baixo, esquerda, esquerda, cima, esquerda, baixo.
+609|E acabou...
+610|A solução que a Clover me ensinou é esta:
+611|Dado verde com o 6 em cima: ¶baixo, direita, ^baixo, direita, cima.
+612|Dado verde com o 4 em cima: ¶direita, direita, ^direita, cima, cima, direita.
+613|Dado azul com o 3 em cima: ¶baixo, esquerda, ^baixo, direita, baixo.
+614|Dado azul com o 2 em cima: ¶cima, esquerda, ^cima, direita, direita, cima.
+615|Dado vermelho com o 5 em cima: ¶esquerda, ^esquerda, cima, cima.
+616|Dado vermelho com o 1 em cima: ¶baixo, esquerda, ^esquerda, cima, esquerda, baixo.
+617|É só mover nessa ordem.
+618|Beleza, agora vai!
+619|Ei, Sigma. Você ainda vai mexer neste aparelho?
+620|Vou. Não sei por quê, mas parece que ele ainda funciona.
+621|Bom, se você ainda tem alguma coisa para fazer aí, eu não vou impedir...
+622|Já consegui a senha deste aparelho, mas, não sei por quê, parece que ele ainda funciona.
+623|E se agora eu esquecer os números e acertar só as cores, igual no marcador?
+624|É a tabela da estante que fica na frente do monitor.
+625|Agora que a estante afundou, acho que não adianta mais olhar para ela.
+626|A tabela da estante que fica na frente do monitor.
+627|Tem alguma coisa no monitor. ^Parece uma tabela...
+628|Está escrito "MANAGEMENT NUMBER". ^¶Será que não é a tabela de controle da estante?
+629|Ué? Se não me engano, esta forma é...
+630|A estante afundou e virou uma escada, mas aquela figura é igualzinha a como ela era antes de afundar.
+631|Será que não era uma pista para arrumar os livros da estante?
+632|Então esta figura não serve pra mais nada?
+633|A tabela da estante.
+634|Parece que aquela tabela mostra esta estante da frente.
+635|Esta tabela é da estante da frente, né?
+636|Se as quatro partes da estante correspondem à tabela...
+637|...então as letras são os nomes delas, da esquerda pra direita: A, B, C e D, né?
+638|Quer dizer que a mais estreita, na esquerda, é a A... e, indo pra direita, vêm a B, a C e a D?
+639|E, do mesmo jeito, eu acho que os números da tabela mostram qual é a prateleira, contando de cima.
+640|Então a primeira lá de cima, à esquerda, é a prateleira 01 da estante A?
+641|É, mas é mais curto e melhor falar "A-01", com um tracinho.
+643|Da esquerda pra direita, as estantes da frente se chamam A, B, C e D. De cima pra baixo, as prateleiras são 01, 02 e assim por diante.
+644|Então a primeira lá de cima, à esquerda, é a prateleira 01 da estante A... ¶Ou seja, a "A-01".
+645|Ei, Sigma, esta tabela mostra as prateleiras com uma letra e um número, né?
+646|Acho que, nos livros que a gente pegou na estante da frente, tinha alguma coisa escrita desse jeito...
+647|Ah, falando nisso, se não me engano...
+648|Era tipo "letra, número, número"...
+649|Isso é muito parecido com o que tem nesta tabela, né?
+650|Mas o que será que mostra o segundo número, que tá atrás dos livros?
+651|Se a letra e o primeiro número são a prateleira... ^será que o último é a ordem dos livros?
+652|Aí você conta da ponta esquerda da prateleira: livro 01, livro 02...
+653|Então...
+654|O primeiro livro da esquerda, na primeira prateleira de cima da estante da ponta esquerda...
+655|...é o livro 01 da prateleira 01 da estante A. ¶Ou seja, é o "A-01-01".
+656|A tabela da estante da frente.
+657|Ela mostra as quatro estantes com letras e números: ¶estantes de A a D, prateleiras de 01 a 08.
+658|Por exemplo, a primeira prateleira da estante da ponta esquerda é a "A-01".
+659|O que aparece no monitor... ^parece uma tabela.
+660|Está escrito "MANAGEMENT NUMBER". ^Será algum número de controle?
+661|Se tem uma coisa pra controlar nesta sala, são os livros.
+662|Tem quatro letras na horizontal, A, B, C e D, ¶e números de 01 a 08 na vertical.
+663|Isto não será a estante da frente?
+664|A estante... da frente?
+665|Esta estante tem oito prateleiras, não tem? A tabela do monitor também tem oito linhas.
+666|Estantes estreitas nas duas pontas, e largas no meio...
+667|A forma também é igualzinha à da tabela.
+668|O cartão de memória azul tá enfiado aqui.
+670|O que eu tô segurando agora é um cartão de memória azul.
+671|E, na frente da mesa, há uma entrada azul...
+672|Beleza, vou enfiar aqui.
+673|Uma entrada azul. ^A gente não tinha uma coisa que dava pra enfiar aqui?
+674|Uma coisa que dê pra enfiar nesta entrada azul... Falando nisso, acho que eu tenho alguma coisa...
+675|Tem uma entrada azul. ^Se não me engano, eu já tenho uma coisa que dá pra enfiar aqui.
+676|Ei, tem uma entrada azul aqui, viu?
+677|Quer dizer que é pra enfiar alguma coisa?
+678|É um buraco muito pequeno... ^Será que é para enfiar alguma coisa mais ou menos desse tamanho?
+679|Na frente da mesa tem uma entrada azul.
+680|Ei, não tem alguma coisa ali?
+681|O que será? ^É alto demais, não consigo ver direito.
+682|Parece que tem alguma coisa em cima da estante, mas é alto demais e não dá pra ver direito.
+683|Sigma, aonde você vai?
+684|Fiquei olhando pra esse monte de livros e me deu tontura...
+685|Você está bem?
+686|Acho que, se você e a Clover me sacrificarem, eu melhoro.
+687|Sacrificarem, não...
+688|Socorrerem... não é?
+689|A porta por onde a gente entrou. ^Não adianta voltar.
+690|H-Hum... ^Sigma-san...
+691|Destranque logo isso, por favor...
+692|Uma porta que parece ser a saída. ^Pra abrir isto...
+693|Uma porta que parece ser a saída. ^Tá trancada, não abre.
+694|Parece ser o aparelho que destranca a porta. ^Tá escrito "LOCK".
+695|Prontas? ^Vou abrir a porta, hein?
+696|Por favor!
+697|Tô. Prontíssima!
+698|Então vamos lá.
+700|Parece ser o aparelho que destranca a porta. ^Tá escrito "LOCK".
+701|Sigma, por que você tá enrolando?!
+702|A chave a gente já tem!
+703|Um aparelho com buraco de fechadura, que destranca a porta. ^Eu já tenho uma chave que parece servir aqui.
+704|Parece ser o aparelho que destranca a porta. ^Tem um buraco de fechadura.
+705|Não tem mais nada aqui dentro.
+707|Isto é... um cofre, né?
+708|É. ^É igual aos que tinha na Sala AB e no alojamento que a gente explorou antes.
+709|É só digitar a senha no painel que ele abre. ^Deve funcionar do mesmo jeito.
+710|Beleza, abriu!
+711|Conseguiu, Sigma!
+712|Pronto! ^Abriu!
+713|Muito bem, muito bem, tá de parabéns!
+714|A porta do cofre tá bem trancada.
+715|Não dá... ^Não sei.
+716|Hum...
+718|Não adianta digitar qualquer coisa. ^Vamos procurar uma pista.
+719|Bom, o que será que tem aqui dentro?
+720|Hum... Primeiro, isto aqui...
+721|É um mapa.
+722|Em cima, à esquerda, tá escrito "FLOOR-B", andar B.
+723|No mapa que a gente pegou no alojamento tava escrito "FLOOR-A", andar A.
+724|O mapa da enfermaria também é assim.
+725|Então quer dizer que o andar de cima é o A, e o de baixo é o B?
+726|Porque a gente desceu pra este andar de elevador...
+699|3... ^2... ^1!

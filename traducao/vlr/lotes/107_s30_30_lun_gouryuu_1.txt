@@ -1,0 +1,123 @@
+412|Sig|No, wait.|いや、待て。
+413|Sig|Hold on a second.|待ってくれ。
+414|Sig|I'm getting confused here.|なんだか混乱してきたぞ。
+415|Sig|Alice would've had that knife first, right?|そもそもこのナイフって、アリスが持ってたはずだよな？
+416|Sig|She picked it up when she found it wrapped in the handkerchief next to the AB Room.|ＡＢルームのわきに、ハンカチにくるまれて放置されていたものを、アリスは拾ったはずで……。
+418|Sig|So Dio took it from her and stabbed her?|それをディオが奪い取って、アリスの胸に突き立てた。
+421|Sig|If that's what happened, why didn't he just take the knife then?|だとしたら、ディオはどうしてそのときにナイフを抜き取らなかったんだろう？
+422|Sig|Why leave it there for us to see, then come back and get it later?|あとになってから回収するなんて、不自然じゃないか？
+427|Phi|Well, we can look into that more later.|とにかく、この件について考察するのはあとにしよう。
+428|Phi|First I want you to have a look at something else.|その前にもうひとつの物体についても検証しておきたい。
+429|Sig|What?|もうひとつの物体？
+430|Phi|Don't you remember what I said?|さっき言っただろう？
+431|Phi|I found _two_ things.|ディオの服から見つかったものはふたつあるんだ。
+432|Phi|There was the knife, and...|ひとつはさっきのナイフで、もうひとつは……
+433|Phi|This.|これだ。
+436|Sig|Hey, this is that key.|おい、これってあのときの――【プラグ】じゃないか。
+437|Phi|What do you mean, "that key"?|『あのときの』？
+438|Sig|We found it in the GAULEM bay.|ゴーレムルームの中で見つけたんだ。
+439|Sig|Didn't have any idea what it was for then, though...|俺、アリス、ルナの３人で部屋を探索したときに……。
+441|Sig|But Alice said it might be important, so she'd hang on to it, just in case...|そしたらアリスが、
+443|Phi|So Alice should have had this, right?|じゃあ、これは本来アリスが所持しているはずのものだったのか？
+445|Phi|And now Dio's got it...|それをディオが持っていたと……。
+446|Sig|Yeah...|そうらしいな。
+447|Phi|So when Dio took the knife, he also took K's key...|するとディオは、ナイフを抜き取ったときに、あわせてこの【Ｋのプラグ】も持ち去ったというわけか。
+449|Sig|_K's_ key?|【Ｋのプラグ】？
+451|Phi|You couldn't figure it out from the shape?|この形状を見て気づかないとはな。
+452|Sig|What do you mean?|どういうことだよ？
+453|Phi|Get over here.|来い。
+454|Phi|A picture's worth a thousand words.|百聞は一見にしかずだ。
+455|Phi|Let me show you.|見せてやる。
+456|nov|She walked over to K's head, knelt down on one knee, and pointed to the back of it.|ファイはそう言ってＫの頭の付近に歩み寄ると、そこに片ひざをついて、後頭部のあたりを指さした。
+457|Phi|You remember this, right?|これ……覚えてるよな？
+458|Sig|Oh, yeah!|そうか！
+459|Sig|So _that's_ it!|そういうことだったのか！
+460|Sig|It unlocks the suit, right?|そのプラグは、Ｋのボディスーツを脱がすためのものだったんだな！？
+461|Phi|Yeah.|ふむ。
+462|Phi|Let's give it a shot.|試してみよう。
+463|nov|Before I had time to prepare myself, Phi shoved the key into the slot and twisted.|心の準備もなにもあったものではなかった。
+468|Phi|Argh!|うぅ――っ！
+470|Phi|Nnnngh!|んぅ――っ！
+474|Phi|It's no good.|ダメだ……。
+475|Phi|I can't get it open.|開かない……。
+476|Sig|Why not?|なんでだよ……？
+477|Phi|Maybe the suit is powered, and it needs to be on in order to open.|もしかしたら、ボディスーツのロックを解除するには電力が必要なのかもしれん。
+478|Phi|But with this axe in here...|だが、背中に食い込んだ斧のせいで……。
+479|Sig|You're saying it shorted the suit out or something?|なにか電気系統がイカレちまったっていうのか？
+480|Phi|I think so.|だと思う。
+481|Phi|At any rate, the key fits perfectly.|いずれにせよ、プラグは挿し込み口にしっかりとはまったんだ。
+482|Phi|I don't have any doubt it's for removing K's suit.|Ｋのボディスーツを脱去するためのものであったことは、間違いないだろう。
+483|Sig|Do you think Dio knew that when he took it?|ディオはそれを知ってて、プラグを持ち去ったのか？
+484|Phi|Hmmm.|さあ……。
+485|Phi|I wonder...|どうだろう。
+488|Sig|So I guess we'll never know what his face really looks like...|結局……Ｋの素顔を拝むことはできなかったな。
+490|Phi|No way we can get that mask off with our bare hands...|素手じゃとても引き剥がせそうもないしな、このマスク……。
+491|Sig|I wonder who he was...|一体、何者だったんだろう、こいつは……。
+492|Phi|Well, I still haven't checked him over.|そういえば、Ｋのボディチェックはまだだったな。
+493|Phi|Let's have a look.|調べてみよう。
+494|Phi|Maybe we'll find something that'll tell us who he is.|なにか正体を突き止めるための手がかりが見つかるかもしれん。
+495|nov|She'd only been searching a few seconds before she stopped and pulled something out of K's robes.|ファイは身を屈めて、Ｋのローブを探り始めた。
+498|Phi|Look.|見てくれ。
+499|Sig|What is it?|なんだ？
+500|Phi|A spray bottle with luminol in it.|ルミノール試薬が入った……スプレーだ。
+501|Sig|That's the one Tenmyouji had!|天明寺が持ってたやつだな！？
+503|Sig|Then...does that mean K was the one who handcuffed them to the sink?|ってことは、四葉と天明寺に手錠をかけたのは……。
+504|Phi|We don't know yet.|まだわからん。
+506|Phi|K might have taken the spray from Tenmyouji after he died.|Ｋがこのスプレーを手に入れたのは、四葉と天明寺が亡くなった後かもしれないだろう？
+507|Phi|It's possible he made it through the white doors before we did, went to the infirmary, and got this.|私たちと同じように【白の扉】の先にある部屋を抜け、その後で医務室に行ってからこれを……とも考えられる。
+508|Sig|Hm...|う、うーむ……。
+509|Phi|Anyway, there's something I want to see.|とにかく、調べてみたいことがある。
+510|Phi|Turn off the lights.|シグマ、明かりを消してくれ。
+511|Sig|Are you going to check for a luminol reaction?|ルミノール反応を……調べるのか？
+513|Phi|If K used the spray before he died, we might still be able to see it.|もしもＫが亡くなる前にこのスプレーを使っていたとしたら、どこかに血液反応が現われるかもしれん。
+514|Sig|There's blood everywhere in here, though...|部屋中、血液だらけだけどな……。
+515|Phi|That's okay.|大丈夫。
+516|Phi|If he didn't spray it, there won't be a reaction from any of it.|試薬を噴きかけていなければ反応が現われることはない。
+517|Phi|C'mon.|当たり前だろう？
+519|Phi|All right, do it.|さあ、頼む。
+520|Sig|Done.|消したぞ。
+521|Phi|Thanks.|ありがとう。
+522|Phi|Hmmm...|ふむ……。
+523|Phi|Just as I thought.|思ったとおりだ。
+525|Phi|Dio's left wrist...|ディオの左手首――。
+526|Sig|The underside of his bracelet is glowing.|バングルの裏側が……光ってる……。
+528|Sig|But...why?|でも……なんでだ？
+529|Phi|Because there are traces of blood on it.|血液の痕跡があったから、だろうな。
+530|Sig|Whose blood?|誰の血だよ……？
+531|Phi|We've seen five people with serious bleeding.|これまでに大量の出血が見られた人物は５人いる。
+532|Phi|The old woman, Alice, Tenmyouji, and these two here.|老婆、アリス、天明寺と、それからここにいる２人だ。
+533|Phi|I'm disinclined to think this is Dio or K's blood, though.|とはいえディオかＫの血液であるというのは考えにくい。
+534|Phi|See, if you look, it's been wiped off—except for the luminol, the bracelet looks clean.|バングルについた血は、きれいさっぱりと拭われているからな。
+535|Phi|Why would someone wipe blood off a bracelet after being hit with an axe or stabbed with a spear, and then spray it with luminol?|槍や斧が突き刺さってから、バングルを拭い、その後でルミノールスプレーを噴きかけた……
+536|Phi|It doesn't make sense.|なんていうのは現実的ではなかろう。
+537|Sig|Then that leaves the old woman, Alice, and Tenmyouji...|すると残るは３人……。
+540|Sig|Do you remember what Tenmyouji said to us in this room?|そういえば、天明寺はこの部屋で、俺とファイに向かってこんなことを言ってきたよな？
+543|Sig|Do you think Tenmyouji had figured out that one of the bracelets would have blood on it?|天明寺はあの時点で、気づいてたのかな？
+545|Phi|That would have meant he was looking for either Alice's blood, or the old woman's.|だとすると、ディオのバングルに付着した血は、老婆かアリスのものってことになるな。
+546|Sig|Hm. I wonder which it was?|どっちだろう？
+547|Phi|No idea.|どちらかはわからない。
+548|Phi|But whatever the case, Tenmyouji seemed to think that whoever had this bracelet was Zero Sr.|だがいずれにせよ、天明寺は『そのバングルをはめている人物がゼロボスである』……そう考えていたようだ。
+553|Phi|Are you saying that because there wasn't any reaction from the luminol?|バングルからルミノール反応が検出されなかったから……/か？
+555|Sig|Whoa, wait...|おい、待てよ……。
+556|Sig|Are you saying that Dio is Zero Sr.?!|それじゃあディオがゼロボスだったっていうのか！？
+557|Phi|I don't know...|わからん……。
+558|Phi|The only thing I can say for sure is that there's a possibility that Dio killed the other six victims.|ただひとつ言えるのは、ディオならば、他の６人を殺すのも可能だっただろう、ということだ。
+559|Sig|Then who killed Dio?!|だったら、ディオ自身を殺したのは誰だよ！
+560|Phi|K, perhaps.|Ｋかもしれん。
+561|Phi|After he was attacked, he used the last of his strength...|最期の力を振り絞って……。
+564|Sig|Another descendent of species B...|生物種Ｂの末裔だから、か……。
+566|Sig|Nothing.|いや、なんでもない。
+567|Sig|Forget about it.|気にしないでくれ。
+569|Sig|Anyway, if Zero Sr. _was_ Dio...|とにかく、もしもディオがゼロボスだったとしたら……。
+570|Sig|Then...|だとしたら……もう……。
+571|Phi|All of this would be over...|なにもかも終わり……。
+572|Phi|This awful game would be over...|この忌まわしいゲームは……終了ってことになるな……。
+580|Sig|Wh-What?!|くっ――！
+581|Sig|What the hell is happening?!|なんでだよ――！
+583|Sig|That's impossible!|ありえねえだろうが！
+584|Phi|Quark...|クォーク……。
+585|Sig|Quark!?|クォーク！？
+586|Sig|Quark opened a gate?!|クォークがゲートを開けたっていうのか！
+589|Phi|Whatever, we need to get back to the floor A warehouse!|とにかく――Ａ階の倉庫に戻ろう！
+590|Phi|Hurry!|急げ、シグマ！
+591|Sig|I know! I'm coming!|わかってるよ！

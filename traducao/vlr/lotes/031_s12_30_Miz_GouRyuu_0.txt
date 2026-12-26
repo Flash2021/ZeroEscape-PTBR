@@ -1,0 +1,30 @@
+0|nov|K, Quark, and myself each gave one card to Luna, Alice, and Tenmyouji.|俺、Ｋ、クォークの３人は、それぞれカードキーのうちの１枚を、アリス、天明寺、ルナに手渡した。
+2|nov|There wasn't really any discussion about who'd go into which door, but Phi and I found ourselves heading toward the leftmost room.|『誰がどの部屋に入ってもいい』とのことだったので、俺たちは適当に分かれて扉の前に向かった。
+5|Sig|Think we should head in, too?|俺たちもいくぞ？
+12|Sig|This game's got a time limit too...?|このゲームにもタイムリミットが――って……。
+13|Sig|Wait...|あれ……？
+14|Phi|Something wrong?|どうしたんだ？
+15|Sig|No, nothing, I just... There's no one here...|いや……誰もいないなぁと……思って……。
+16|Phi|What are you talking about?|なにを言ってるんだ、おまえ。
+17|Phi|Of course there isn't anyone here.|誰もいないのは当然じゃないか。
+18|Sig|Well, yeah... I know, I just...|まあ……確かに……そうなんだが……。
+19|Phi|Let's get inside.|とにかく中に入ってみよう。
+20|Sig|Y-Yeah. Right.|あ、ああ、わかった。
+21|Phi|This looks just like the room we woke up in...|同じだな、私たちが閉じ込められていた部屋と……。
+22|Sig|Yeah...|うむ……。
+23|Sig|Well, there's one thing that's different.|だが１ヶ所だけ、さっきとは違うところがある。
+24|Phi|That screen?|奥の……モニターか。
+26|Sig|Looks like there's something on it...|なにか表示されてるみたいだ。
+27|Phi|Shit!|バカ！
+28|Phi|The hell are you doing, you idiot?!|なにをしてるんだ、おまえ！
+29|Sig|What? I just pressed the start button.|なにって……【START】ボタンを押したんだが？
+30|Phi|Did you even read what it said!?|モニターの説明文、読まなかったのか！？
+31|Phi|Once you press that button, it locks the door for 40 minutes!|【START】ボタンを押したら、このラウンドが終了するまで扉は開放されない！
+32|Phi|Now thanks to your stupid ass, we're stuck in here for almost an hour.|つまり――40分以上もここから出られないことになるんだぞ！？
+33|Sig|Oh... Really?|そう……なのか？
+34|Phi|Yes! Really!|そう――なんだよ！
+35|Phi|*Sigh*...|はぁ……。
+38|Zero|Hey hey hey! Looks like everybunny's closed their AB Gates!|やあやあ、やっとみんな【ＡＢゲート】を閉めてくれたみたいだね。
+39|Sig|AB Gate?|【ＡＢゲート】……？
+40|Zero|That's the door to the AB Room, silly! You're in the AB Room right now!|今きみたちがいる部屋――ＡＢルームの扉のことだよ。
+41|Zero|Now if you'll excuse me, I'll be continuing my earlier explanation...|というわけで、さっきの説明の続き、させてもらうことにするんだウサー。

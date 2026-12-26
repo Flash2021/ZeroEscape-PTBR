@@ -1,0 +1,29 @@
+0|nov|Luna and I stepped out of the AB Room.|俺とルナはＡＢルームを出た。
+1|Sig|All right, let's go have a look at the results.|さあ、結果を見に行こう。
+9|Sig|...What?|……え？
+10|nov|It wasn't possible.|俺は我が目を疑った。
+11|nov|I blinked, rubbed my eyes, and looked again.|何度もまばたきを繰り返し、あらためて結果の表をじっと見つめる。
+12|Sig|No...|嘘だ……。
+13|Sig|That's...that's not possible...|嘘だろ……。
+15|Sig|How can Alice's vote be "betray"...?|どうしてアリスの投票先が……【裏切り】に……。
+16|nov|It was a question I would never know the answer to.|かすれた声をもらしたその直後――！
+18|nov|I couldn't feel anything flowing into my veins, but I knew it was there.|注射を……打たれたのだ……。
+22|nov|My legs began to wobble, then gave out entirely as I crumpled to the floor.|体から力が失せていき、俺はついにこらえ切れなくなって、その場にバタリと倒れ伏した。
+24|Phi|Sigma!|シグマ！
+26|Clo|Oh no!|ねえ！
+30|Dio|Sigma!|シグマ！
+31|Lun|No...|そんな……。
+32|Lun|Why...?|どうして……。
+33|nov|My eyelids felt like they were made of lead, but I forced them open.|俺は鉛のように重いまぶたを無理矢理こじ開けた。
+34|nov|Everything was growing blurry, but I noticed that the door of the second AB Room was...open.|ぼんやりとかすんだ視界の彼方……左から２番目のＡＢルームが見えた。
+36|nov|No one had gone into that room. I'd watched them all...|誰も入らなかったはずの……部屋……。
+37|nov|And yet, there she stood: An apparition that couldn't possibly be real...|その奥に……亡霊のようにたたずんでいたのは……。
+38|Sig|Al...ice...|アリ……ス……。
+39|nov|The world was gradually going black, and my mouth refused to form words, but my head echoed with questions.|薄れゆく意識の中……/俺は何度も何度もアリスに問いかけた。
+40|nov|How...|なぜ……。
+41|nov|Why...|どうして……。
+42|nov|What was she doing there?|なんでおまえがそこにいる……？
+43|nov|Had she run in at the last moment, after Luna and I entered our room...?|俺とルナがＡＢルームに入ってから……/素早く駆け込んだのか……？
+44|nov|But even if she had...|だとしても……。
+45|nov|...Why choose "betray"?|だとしても……どうして……【裏切り】なんか……。
+47|nov|Then the darkness closed over my mind as well, and my questions were gone forever.|俺の意識はこつ然と途絶えた。

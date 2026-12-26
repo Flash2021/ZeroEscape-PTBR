@@ -1,0 +1,90 @@
+0||He came out of the door, and into a long, straight hallway.|部屋を出ると、そこは長い直線通路になっていた。
+1|淳平|Another hallway...?|また通路か……。
+2|淳平|Hm?|ん？　
+3||He paused for a moment, and turned around to look behind him.|振り返る。
+4|セブン|...That should do it.|……これでよし、と。
+5||Seven was bent over, apparently doing something to the door.|セブンが身を屈めて、なにやらドアに細工を施しているのが見えた。
+6|淳平|What's he up to...?|なにやってるんだ……？　
+7||Junpei had spoke more or less to himself, but apparently Seven had heard anyway.|淳平はその背中に向かって声をかけた。
+8||The larger man stood up and turned to Junpei.|セブンが立ち上がって答える。
+9|セブン|I was just putting one of those plates in there.|ドアの隙間に、譜面のプレートを噛ませておいたんだ。
+10|セブン|It oughta keep the door from locking again.|せっかく開いたロックが、もう一度かかっちまわないようにするためにな。
+11|セブン|Now we can come back here any time we want, right?|こうしておきゃあ、いつでもこの部屋に戻ってこれるだろ？　
+12|ニルス|Ah... Why would you want to come back here?|戻ってきて……どうするんだい？　
+13||Snake was a reasonable one. ^Seven thought about it for a moment before he answered.|ニルスがたずねる。^セブンはとぼけるように答えた。
+14|セブン|I might like to play a little piano.|ピアノを弾くんだよ。
+15|淳平|Piano...?|ピアノ……？　
+16|セブン|C'mon, let's get moving. We aren't outta this yet.|さあ行こう。先に進むんだ。
+17||Without waiting for an answer, Seven started off down the hallway.|言い残し、歩き始めるセブン……。
+18|ニルス|Well, then...|……やれやれ。
+19||Snake shrugged, sighed, and quietly followed Seven.|ニルスは肩をすくめて首を振り、黙ってセブンのあとを追った。
+20|淳平|...|……。
+21||That's a lie, Junpei thought to himself.|嘘だ……。^淳平は思った。
+22|淳平|Can't say I could ever imagine Seven playing the piano...|セブンのやつ、どう見てもピアノなんて弾けるようなタイプじゃないだろ……。
+23|淳平|He couldn't use the piano in there anyway. The keyboard's a mess...|仮に弾けたとしても、あのピアノの鍵盤の配置はデタラメなわけだし、ピアノが目的で戻ってくるとは思えない……。
+24|淳平|But why would he want to leave the door unlocked then...?|じゃあ、どうしてロックがかからないようにしておいたんだ……？　
+25|淳平|...I have no clue.|……さっぱりわからん。
+26|淳平|Hey! Wait for me!|って、おーい！　待ってくれー！　
+27||Junpei frowned, took one last look at the door, and then walked away toward his companions.|淳平は疑問を抱きながらも、彼らのあとを追った。
+28||After some time in the hallway, they emerged into a larger, more open area.|通路を抜けると、やや開けた空間に出た。
+29|淳平|Whoa, a metal grate?|鉄格子？　
+30||A large, metal grate, like the door of a jail, divided it in half.|その空間を分断するように、鉄格子が嵌められている。
+31|淳平|Why is this thing...! AGH!|なんでこんなものが……！　ンンッ！　
+32||They shook it for a while, but as they had expected, it did not move.|喰らいついて揺すってみたが、もはや当然というべきか、びくともしなかった。
+33|淳平|Figures.|……まあ、無理だよな。
+34|セブン|Are those...elevators over there?|あれは……エレベータか？　それっぽい扉が見えるぞ！　
+35|淳平|No way to know if they're working or not from here.|エレベータが２基……か。稼動しているかどうかは……ここからじゃわかんないな。
+36|淳平|Oh, there's a door just to the left of this grate.|鉄格子の左手の方にもドアがあるぞ。
+37||Unfortunately, however, it was locked, and refused to open.|しかし鍵がかかっていて開かなかった。
+38|ニルス|...Sounds like it's locked.|……カギがかかっているみたいだね。
+39|淳平|Yep...|だな……。
+40||Junpei took a moment to examine the left side of the room.⑳n|視線を左に振り向けてみる。⑳n
+41|淳平|Stairs leading down.|あっちの奥は下りの階段か。
+42|セブン|They're blocked by the grate though.|鉄のゲートで塞がれてるみたいだがな。
+43|ニルス|But this here seems accessible.|でも、向こうの鉄格子と違って、こっちは可動式のようだね。
+44|淳平|So we can open it!?|つまり、開閉が可能ってことか！　
+45|セブン|Naw, I think it's locked too. Look.|これ、鍵がかかってるんじゃないか？　ほら。
+46||In the center of the door was a small keyhole. ^Next to the keyhole, a small symbol had been carved into the metal...|中央のところに鍵穴が付いている。^その鍵穴にはひとつのマークが刻まれていた。
+47|淳平|What's this mark... The ⑳f1.female symbol⑳f0....?|なんだ、このマークは。『メス』……？？？　
+48||He wasn't quite sure what to make of it.|つぶやいて首をかしげる淳平。
+49||Snake, naturally, was somewhat more sure.|するとニルスが言った。
+50|ニルス|Ah... The [Venus symbol], I imagine.|ああ……。それはたぶん[金星のマーク]だと思うよ。
+51|ニルス|Do you recall the similar symbols near the large central stairway?|ほら、大階段の近くにも、同じようなマークがあっただろう？　
+52|ニルス|They reference many of the solar bodies...|太陽系の星を示すマークが……。
+53|淳平|Oh, that's right...|ああ、そういえば……。
+54|淳平|The Sun...|太陽――
+55|淳平|Saturn...|土星――
+56|淳平|And... Earth.|それに……地球もあったな。
+57|ニルス|So, as you can see, that one is likely...|だから、それもたぶん……
+58|淳平|...Not the woman symbol, but a [Venus symbol].|メスじゃなくて太陽系の――[金星のマーク]ってことか。
+59|ニルス|So I assume.|だと思う。
+60|淳平|Hmm...|ふむ……。
+61|淳平|Hold on. Where's Seven?|あれ、セブンは……？　
+62||While they had been discussing the symbols, Junpei now realized, Seven had slipped away.|そんなやり取りを交わしているあいだに、いつの間にかセブンの姿が消え失せていた。
+63||His absence now felt, Snake and Junpei turned to look for their missing companion.⑳n⑳w15.|あたりを見まわす。⑳n⑳w15.
+64|淳平|Ah, there he is, down that hallway.|お、いたいた。あっちの通路の方か。
+65||Seven had left them to head down the hallway extending to the right of the stairs.|下り階段の右手にのびた通路……。^その先をセブンは歩いていた。
+66|淳平|This way Snake, follow me.|こっちだ、ニルス。ついてきてくれ。
+67||Junpei grabbed Snake to lead him in the right direction, and they both headed off after Seven.|淳平はニルスを導くようにして、セブンのあとを追った。
+68||Before long, the 3 of them stood in front of a door.|３人……１枚のドアの前に立つ。
+69|淳平|Hmm, I wonder if ⑳f2.this⑳f0. door will...|このドアは……。
+70||It was a French door.⑳n|観音開きのドアだ。⑳n
+71|セブン|How 'bout that. It opens.|お、開くぞ。
+72||Junpei tested the door, and realized that, unlike so many others that they'd encountered, it was unlocked.|軽く押してみると、鍵はかかっていないことがわかった。
+73||Almost as though he was afraid it would suddenly lock itself, Junpei threw the door open.|それを確かめてから、淳平は勢いよくドアを開け放った。
+74||He stepped inside...|そして中へ――――。
+75|淳平|Oh wow...|ここは……
+76||It took only a moment for Junpei to take in his new surroundings.|ひと通り室内を眺めまわしてから、淳平はつぶやいた。
+77|淳平|Is this some kind of casino...?|カジノバー、か……？　
+78|セブン|Sure looks like one.|そうみてえだな。
+79||Before Junpei could comment further, a noise from behind made him turn around.|そのときふと、背後から音が……。
+80|ニルス|Well this is troubling...|参ったな……。
+81||Snake was shaking the door they'd just come through.|振り向くと、ニルスが入ってきたドアを揺さぶっているのが見えた。
+82||As Seven and Junpei watched, he threw up his hands in frustration, and then kicked the door for good measure.|彼はそこから手を離してこちらを向き、お手上げのポーズをして見せた。
+83|ニルス|It seems we are once again locked in.|どうやらぼくたちは閉じ込められてしまったらしい。
+84||There was no reason to panic, however.|とはいえ……さしてうろたえることはなかった。
+85|淳平|Even if that door was open, it's not like we had anywhere to go that way.|まあでも、どっちにしろ、戻ったところで八方塞がりであることに変わりはないしな……。
+86|ニルス|So we must find another exit then.|この部屋を捜索して、先に進む方法を見つけるしかないね。
+87|セブン|All right guys, let's split up and search this room.|とにかく、手分けして調べてみよう。
+88|セブン|C'mon no dawdling! Let's go! Quickly now!|ほら、ぐずぐずするな。さっさと動け。
+89||Spurred to action by Seven's words, Junpei and Snake began to examine the room.|セブンの言葉を合図に、淳平たち３人は部屋のあちこちへと散っていった。

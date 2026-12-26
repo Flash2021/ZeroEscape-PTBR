@@ -1,0 +1,80 @@
+4|Phi|Chose "betray," huh...|【裏切り】を選んだか……。
+5|Phi|That's messed up.|ひどい奴だな、おまえ……。
+6|Sig|What?! _You_ said I should!|おまえが――【裏切り】を選べみたいなことを言ったからだよ！
+7|Phi|Hey, I didn't say that.|私はそんなことはひとことも言っていないが？
+8|Phi|I just asked you a question:|もしも天明寺に裏切られたら、私たちのＢＰはどうなる？
+9|Phi|What would happen to our BP if Tenmyouji chose to betray us?|と聞いただけだ。
+10|Sig|It was a leading question!|完全に誘導してんじゃねえか！
+11|Phi|Heh...|ふっ……。
+12|Sig|Ooooh. I get it.|わかったぞ。
+13|Sig|I was wondering why you were so happy to let me choose after you lost in rock-paper-scissors.|ジャンケンに負けたぐらいで、やけにあっさりと投票権をゆだねると思ったら、そういうことだったのか。
+14|Sig|You were planning to use me as a scapegoat all along.|おまえ、俺ひとりに責任を押しつけるつもりだな？
+15|Phi|Was I?|さあ～、どうだかな。
+16|Sig|Goddamnit...|くそっ……。
+24|Phi|Anyway, we need to go have a look at the results first.|とにかく今は結果を確かめるほうが先だ。
+25|Phi|C'mon.|行くぞ、シグマ。
+26|Sig|H-Hey! Wait!|あ、おい、ちょっと待てよ、ファイ！
+27|Sig|Shit...|チッ……。
+37|Ten|I got betrayed...?|まさか、裏切られるとはな……。
+38|Sig|He chose...^"ally"?|天明寺が……【協力】？
+39|Sig|Why...?|なんでだよ……。
+40|Sig|He chose "betray" last time...|前回は【裏切り】を選んでたはずなのに、どうして……。
+42|Ten|What are you talking about?|なんの話じゃ？
+45|nov|The words had just appeared in my mouth before I knew I was saying them.|どうしてそんな言葉が、くちをついてあふれたのか……。
+46|Ten|You're the one who chose "betray."|【裏切り】を選んだのは、おまえさんたちのほうではないか。
+47|Ten|I should be asking _you_ why.|理由を聞きたいのはこちらのほうじゃ。
+48|Sig|Sorry... I just...|すまない、つい……。
+49|Phi|I told him you might choose "betray."|天明寺は裏切るかもしれないと、私が言ったんだ。
+50|Sig|Phi, you...|ファイ、おまえ……。
+51|Ten|I can't believe you.|心外じゃな。
+52|Ten|I'd never choose "betray."|わしが【裏切り】を選ぶはずがなかろう。
+53|Ten|I trusted you two...|わしはおまえさんたちを信じておったんじゃぞ？
+54|Ten|And this is what I got.|なのに、この仕打ちとは……。
+55|Phi|Ah.|悪かったよ。
+56|Phi|I apologize.|謝る。
+57|Sig|Ph-Phi... You don't need to apologize.|ファ、ファイ、おまえが謝る必要はないだろう？
+58|Sig|I was the one who did it.|悪いのは俺だ。
+59|Sig|I pushed the button.|投票のボタンを押したのは、この俺なんだから……。
+60|Phi|Oh.|そうか。
+61|Phi|Yeah, I guess you've got a point.|それもそうだな。
+62|Sig|Huh...?|……え？
+63|Sig|W-Wait—_what_?!|――ええ！？
+64|Phi|It's Sigma's fault.|悪いのはシグマだ。
+65|Phi|You want to blame someone, blame him.|恨むならシグマを恨んでくれ。
+66|Sig|What the hell, Phi?!|な、お、おまえ――！
+67|Ten|Bah.|ふんっ。
+68|Ten|What, you gonna fight each other now?|ついに仲間割れをしおったか。
+69|Ten|I don't care which one of you pushed the button.|まあ、そんなことはどうでもよい。
+70|Ten|I'm never trusting either of you again.|とにかく、わしはもう二度と、おまえさんたちを信じることはないじゃろう。
+71|Ten|This isn't over.|この借りは、必ず返させてもらうからな。
+72|Ten|Just you wait.|よく覚えておくんじゃ。
+73|nov|I tried to think of something to say, but before I could come up with the right words, he was gone.|天明寺はそう言って、俺たちのもとを去っていった。
+74|nov|I spun around—|その背中を見送ってから、俺はくるりと振り返って言った。
+75|Sig|Phi!|ファイ！
+76|Sig|What the fu—|テメエ――！
+77|nov|But she was gone too.|しかしそのときにはもう、ファイの姿は消え失せていた。
+78|Sig|Gah! Where the hell...|チッ、逃げやがったな……。
+79|Sig|How'd she just disappear like that...?|どこ行った……？
+80|nov|As I looked around the room for Phi, I noticed that Clover, K, and Luna seemed to be having some kind of an argument as well.|つぶやいてキョロキョロとあたりを見まわす。
+82|nov|I moved closer and did my best to listen surreptitiously.|四葉、Ｋのペアと、ソロバンであるルナのチームだった。
+84|Lun|Why did you do it?|どうして……【裏切り】を……。
+85|Clo|Sorry... I guess I wanted to get out of here as soon as possible, you know?|悪いとは思うんだけど、やっぱり早く脱出したいから。
+86|K|I apologize, but I felt the same way.|申し訳ありませんが、私も同じ意見です。
+87|Lun|But...|そんな……。
+88|Lun|If we all choose "ally," then we could all escape together!|みんなで【協力】を選べば、一緒に脱出できたんですよ！？
+89|Lun|It only takes three turns to get 6 points...|【協力】同士で【２点】を獲得して、それを３回繰り返せば【＋６点】に……。
+90|Lun|That would be enough to get us out.|ＢＰの初期値は【３】だったから、その【６点】が加われば【９】になります。
+91|Lun|Why...?|なのに、どうして……。
+92|Clo|Well of course we know that.|それはもちろんわかってるよ。
+93|Clo|But if we betray then it's...faster...|でも【裏切り】を成功させたほうが早いし……。
+94|K|If your opponent chooses "ally" and you choose "betray," then you gain 3 points.|相手が【協力】で、こちらが【裏切り】なら【３点】を獲得できます。
+95|K|Do that twice, and you get six points.|それを２回繰り返せば【＋６点】に……。
+96|K|You see?|つまり……
+97|Clo|If you ally, then you have to play the AB Game three times...|【協力】同士で脱出するには、ＡＢゲームを３回やる必要があるけど……
+98|K|But if you betray somebody, you only have to do it twice.|【裏切り】を成功させれば、２回で脱出できるということです。
+99|Lun|Wh-Why are you acting like that's the right thing to do!?|そんなふうに当たり前みたいに言わないでください！
+100|Lun|I almost feel like you're...blaming me or something!|まるで……まるで私のほうが責められてるみたいじゃないですか！
+108|nov|Luna walked off with her head buried between her shoulders.|ルナは寂しげにそう言って、ふたりのもとを離れた。
+109|nov|Her back trembled as if perhaps she were crying, but I couldn't see her face.|その背中は微かに震えているようだった。
+110|nov|Alice, Dio, and Quark, however, seemed to be having some issues of their own...|一方……。/残りの１チームのほうでもひと悶着あったらしく……。
+116|nov|They exchanged dark looks, then stomped off in different directions.|３人はぶつぶつと文句を言いながら、それぞれ別々のほうへと散っていった。

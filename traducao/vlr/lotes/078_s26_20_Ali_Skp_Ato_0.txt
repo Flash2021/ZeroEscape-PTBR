@@ -1,0 +1,136 @@
+0|nov|No sooner had we stepped out of the garden than I saw the three people I'd watched leave through the green door some time earlier.|ビオトープを出たとたん、いきなり目に飛び込んできたのは【緑の扉】の先へと進んだ３人の姿だった。
+1|Sig|Whoa!|ファイ、ディオ、それから天明寺……！
+2|Sig|What're you guys doing here?|おまえら、こんなところでなにを……。
+3|Dio|We oughta be asking you the same thing.|それはこっちのセリフだ。
+4|Dio|How'd _you_ get here?|おまえらこそ、どうしてこんなところにいるんだよ？
+5|Ali|Sigma, hand me the map.|シグマ、さっきのマップを。
+6|Sig|Map?|マップ……？
+7|Sig|Oh, right...|ああ、あれか……。
+8|nov|I dug the map out of my pocket and spread it out in front of us.|俺は短く答えて、ビオトープで入手したマップを目の前に広げた。
+10|Ten|You three came in through the blue door, right?|確か、シグマ、アリス、ルナの３人は【青の扉】の先へと進んだのじゃったな？
+12|Ten|And which room did you go into?|入った部屋はどこじゃ？
+13|Sig|This fan-shaped one. It's called the "B. Garden."|この扇形をしたところ――ビオトープだよ。
+14|Phi|B. Garden...?|ビオトープ……？
+15|Sig|It's this big dome with a bunch of plants in it...|草木が生い茂ったドームみたいな空間で……。
+16|Sig|Look, you can go see it yourself later, all right?|まあ詳しいことは、あとで自分の目で確かめてみてくれ。
+17|Lun|What about you guys?|それで、天明寺さんたちは……？
+18|Ten|Well, after we went through the green door we ended up in the treatment center.|ああ、わしらは【緑の扉】からここ――【治療室】に。
+19|Sig|Hmm.|なるほど。
+20|Sig|And then we met up...|それでこの部分で……
+21|Sig|...Right here.|合流したってわけか。
+22|Ali|So...what's the treatment center?|ところで……治療室ってなに？
+23|Ali|It sounds a lot like the infirmary.|医務室とは違うの？
+24|Dio|You wanna have a look?|見てみるか？
+25|Dio|We can go back to any of the rooms we've already visited...|一度通り抜けた部屋なら、自由に出入りすることが可能なはずだから……。
+26|Dio|So?|ほらな？
+27|Sig|Sure, let's have a look.|よし、入ってみよう。
+28|nov|After a few moments of brisk walking we found ourselves in the treatment center.|俺たち６人は治療室の中へと踏み込んでいった。
+29|Sig|What are those...?|これはなんだ……？
+30|Phi|They're why this is called a treatment center.|治療用のポッドらしい。
+31|Phi|Those pods can cure a number of illnesses, and even repair certain injuries.|この中に入ってシステムを起動させれば、ある程度の病気やケガなら治すことができるみたいだ。
+32|Sig|Whoa... That's nuts...|ほぅ……そいつはすごいな……。
+33|Ali|How about you climb in one of them, Dio?|だったらディオも、この中に入ったらどう？
+34|Dio|Why?|なんでだよ？
+35|Ali|Well maybe it can fix whatever's wrong with your brain.|あなたの頭、イカレてるみたいだから……。
+36|Dio|H-Hey!|テ、テメエ！
+37|Dio|You wanna start something, lady?!|ケンカ売ってんのか、ゴルァ！
+38|Ten|Calm down now, son.|まあまあ、そう熱くなるな、ディオ。
+39|Ten|You don't cool off a bit and I'll have to throw you in one of these pods here.|それこそ、このポッドのお世話にならなければならなくなるぞぃ。
+40|Dio|Huh?|あ……？
+41|Dio|Why?|どういう意味だよ……？
+42|Ten|Weren't you paying attention?|さっき調べたときに教えたじゃろう？
+43|Ten|They have a cold sleep function.|このポッドには――/【コールドスリープ】の機能もついておる。
+44|Ten|I figure that ought to cool your head a—|じゃから、この中に入って頭を冷やせば―――
+45|Sig|Wait.|待て。
+46|Sig|Did you say "cold sleep"?|コールドスリープ？
+47|Sig|That's where they freeze you, right? And you can stay that way for a really long time?|それって人間を長期間冷凍保存するっていう……あれか？
+51|Phi|According to some records we found in here, until about 8 hours ago there were three frozen people in these pods.|記録によると、およそ８時間前まで、このポッドでコールドスリープにかけられていた人間が３人いるようだ。
+52|Ali|Three people? Who?|３人って、誰よ……？
+53|Lun|You mean three of us were...?|私たち９人の中に、その３人がいると……？
+54|Phi|We don't know.|詳しいことはわからない。
+55|Phi|All we found was what was in the logs for the pods.|ただ、ここにある３台のポッド、いずれにもそのデータが残されていて……。
+56|Sig|How long were they here?|その３人は、いつからコールドスリープに……？
+57|Ten|No idea.|さあな。
+58|Ten|Part of the logs were erased.|開始されたときのデータが、きれいさっぱりと消されておるんじゃよ。
+59|Ten|All that's left is when the cold sleep function turned off.|残されておったのは、終了時のデータのみ……。
+60|Ten|It records them thawing out, getting up...and that's it.|つい最近まで、３人がこのポッドの中で眠っていたという記録だけなんじゃ。
+61|Ali|Then they could be anyone...|一体誰なのかしら、その３人って……。
+62|Ten|Well, anyone but you.|少なくともアリスは違うじゃろう。
+63|Sig|What? Why not Alice?|どうして？
+64|Ten|Because you don't need a device like this to freeze Alice.|アリスはコールドスリープするのに、こんな装置なんぞ必要ないからじゃ。
+65|Ten|Am I wrong?|違うかね……？
+66|Ali|Huh?|は……？
+67|Ali|What are you talking about?|なに言ってるの……？
+68|Ten|You don't need to play dumb.|とぼけなくてもよい。
+69|Ten|The water in your body isn't normal water. It's something called Ice-9.|アリス……おまえの体内の水分は/【Ice9】で構成されておる。
+70|Ten|It freezes at 96.8 degrees.|Ice9とは、36度以下で凍ってしまう特殊な水のこと。
+71|Ten|That means all you have to do to put yourself in cold sleep is drop your body temperature below 96.8.|したがって体温を36度以下に下げれば、
+72|Ten|No fancy machine needed.|コールドスリープなどという面倒なことをせずとも、おまえは体をカチンコチンに凍らせることが……。
+73|Ali|Wh-Where on Earth did you hear that?|な――なんでそんなこと……あなたが知ってるのよ……？
+74|Ten|From Clover.|四葉から……聞いてな。
+75|Ali|Clover?|四葉から？
+76|Ten|When we were exploring the lounge during the first round.|最初にラウンジを探索したときのことじゃ。
+80|Ali|Heh...|ふふっ……。
+81|Ali|Heh heh...|ふふっ……。
+82|Ali|Ah ha ha ha ha ha ha ha!|あははははははははっ……！
+83|Ten|Wh-What's so funny?|な、なにがおかしい？
+84|Ali|Oh man, you fell for that one hook, line, and sinker, didn't you?|だって、天明寺さん、真に受けちゃってるみたいだったから。
+86|Ali|Clover was messing with you.|あなたは四葉にからかわれたのよ。
+87|Ali|That is if she even said anything to you at all.|もしも四葉が本当にそんなことを言ったんだとしたらね。
+88|Ali|It was a lie. A joke.|つまり嘘、冗談ってこと。
+89|Ten|A joke...?|冗談……？
+90|Ten|No, there's no way it was a joke!|冗談なわけがあるか！
+91|Ten|I'm sure about it! Your body is made of Ice-9!|おまえの体の中には確かにIce9を主成分とした液体が！
+92|Ali|Well, you're mistaken.|それはただの誤解なのよ。
+93|Ali|It's a ridiculous misunderstanding. An urban legend...|誤解っていうか、ひとつの噂話、都市伝説をもとにした、バカバカしいほどの勘違いなんだけど……。
+94|nov|With seemingly no other prompting, Alice launched into a lengthy explanation.|そう言って、アリスは語り始めた。
+95|nov|It went something like this:|それはこんな話だった。
+96|nov|At some point in the past, someone found a frozen, mummified Egyptian queen.|昔々あるところで、凍りついたエジプトの王女のミイラが見つかった。
+97|nov|What was curious about this mummy, however, was that it remained frozen at room temperature.|けれどそれは、不思議なことに、常温でも溶けないという変わった特徴を持っていた。
+98|nov|People began to refer to her as "All Ice," which eventually became simply "Alice." Rumors that her body was made of Ice-9 began to circulate, and her bizarre refusal to thaw only compounded them.|このことから、いつしか彼女は【ALL-ICE】――【アリス】と呼ばれるようになり『もしかしたら彼女の体内にある水分は、すべてIce9で出来ているのでは？』などと、まことしやかにささやかれるようになった。
+99|Ali|They say that the mummy finally thawed, and when it did, it began to move...|で、どういうわけか、私がその【アリス】なんじゃないかって疑われることになったのよ。
+100|Ali|And ever since then, I've had people say they thought _I_ was her.|凍りついたミイラが36度を超えて溶け出し、自由に動きまわれるようになったんじゃないかって……。
+101|Ali|I mean really...how could anyone believe something so ridiculous?|それが私だって言うんだから……ふふふっ、ほんと、笑っちゃうわよね。
+102|Ali|The existence of this mysterious "Alice" and of this ice that doesn't melt are just urban legends.|【アリス】の存在も、常温では溶けない水のことも、ただの都市伝説に過ぎないのに……。
+105|Sig|But why would people make that mistake about you in particular?|だが、どうしておまえがそんなヘンテコなもんに間違われたりしたんだ？
+106|Dio|It can't just be because your name is "Alice."|名前が『アリス』だったから……じゃあねえよな。
+107|Dio|There are tons of Alices.|『アリス』なんて名前の奴はごまんといるわけだし……。
+108|Lun|Is it because of your face, and how you look?|顔立ちや身なりからそう思われたのではないでしょうか？
+109|Ali|Well, it is true that I am both beautiful _and_ elegant.|確かに私のたたずまいには気品が満ちあふれてるものね。
+110|Ali|Can I really be blamed if people think I'm an Egyptian queen?|エジプトの王女様だと勘違いされたとしても、不思議じゃないわ。
+113|Ali|I don't think that's the only reason, though.|でも、理由はそれだけじゃないみたいなのよね。
+114|Ali|Someone who made that mistake said something to me once...|私のことをそんなふうに誤解した人物は、こんなことを言ってたの。
+115|Ali|They claimed they'd seen me before...|『見たことがある』って……。
+116|Ali|Of course I immediately pressed the issue.|もちろん私はすかさず問いただしたわ。
+117|Ali|"Do you mean the mummy, Alice?" I said.|『あなたはミイラの【アリス】を見たって言うの？
+118|Ali|"When?|だとしたら、それはいつ？
+119|Ali|Where?"|どこで？』
+120|Ali|Of course, they were at a loss.|そしたらその人、とたんにくちごもっちゃって……。
+121|Ali|In fact, I began to feel a little sorry for them.|なんだかその姿を見たら、かわいそうに思えてきて……。
+122|Ali|So I told them something...|だから私、こんなふうに言ってあげたの。
+123|Ali|"If you're so convinced, then maybe I _am_ actually Alice."|『もしもあなたがそう思うのなら、もしかしたら私はその【アリス】なのかもしれないわ』
+124|Ali|"But maybe I've lost my memory and can't remember who I am..." and so on and so on...|『今はただそのときの記憶を失ってしまってるだけで……』/って……。
+127|Ali|I'm still not sure why Clover would tell you something like that, though.|それにしても四葉ったら、どうしてそんなことを天明寺さんに話したりしたのかしら？
+128|Ali|Even if she was just messing with you, it seems a little out of left field.|からかうにしても、ちょっと唐突な気がするんだけど。
+129|Dio|You really think she put that much thought into it?|ネタはなんでもよかったんじゃねえか？
+130|Dio|She was probably just screwing with him, and it was the first thing that came to mind.|きっと天明寺を試したんだよ。
+131|Dio|Maybe she wanted to see if she could get him to believe something completely ridiculous.|どんだけバカ正直に、自分の話を信じ込むかってさ。
+132|Ali|Heh... Yeah.|ふふっ、なるほど。
+133|Ali|I could see her doing something like that.|あの子ならやりかねないわね。
+136|Ali|Well, I think that's enough idle gossip for now.|さてと、無駄話はこれでおしまい。
+137|Ali|The cold sleep business is interesting, but I don't think it's terribly useful.|コールドスリープの件はもちろん気になるけど、今は先に進みましょう。
+138|Ali|We should go see if the other team has returned to the warehouse yet.|もう１チーム――【赤の扉】を抜けた３人は、もう倉庫に戻ってるかもしれないし……。
+139|nov|At Alice's request, we made our way out of the treatment center.|俺たちはアリスにうながされるようにして治療室をあとにした。
+141|Lun|It looks like another warehouse...|倉庫……みたいですね。
+142|Ali|It looks like the _same_ warehouse...|上の階の倉庫と同じような作りね。
+143|Dio|Hey, look!|おい、あそこ、見てみろ！
+144|Phi|Three more doors...|扉が３枚あるな……。
+145|Ten|They're all glowing white. You think...?|表面が白く輝いておるが、もしや……。
+146|Sig|These might be the next set of Chromatic Doors.|これが、次の【ＣＤ】――カラードドアか？
+147|Phi|I'd bet on it.|そのようだな。
+149|Phi|They've got the same boxes next to them as the other doors.|他のＣＤと同じような装置がわきについてる。
+150|Lun|So the next set of doors are...white?|つまり次のＣＤは【白の扉】ということですね。
+151|Ali|They haven't all been the same color before...|今までとは違って、全部同じ色なのね……。
+152|Ten|We definitely need to tell the others about this.|とにかく、このことを他の３人にも知らせてやらんと。
+153|Sig|Right.|そうだな。
+154|Sig|Let's head back to floor A.|いったんＡ階に戻ろう。

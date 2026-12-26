@@ -1,0 +1,198 @@
+336||Junpei looked at his own left arm. ⑳N|淳平は左のかいなを持ち上げた。⑳N
+337||At the bracelet on his wrist.|その手首にはバングルが嵌められている。
+338|淳平|Does "⑳f1.the darkness of the sinister hand⑳f0." have something to do with the bracelet...?|もしかして[弓手の闇]というのは、このバングルとなにか関係があるんじゃないのか……？　
+339||He examined the bracelet closely.|そう思って、ためつすがめつバングルを眺めてみると、ふたつの突起物に目がとまった。
+340|淳平|There's 2 things sticking out on either side of the face. The ⑳f1.left and right⑳f0. sides of the face.|文字盤の[左右]に付いているリューズ……らしきものか。
+341|淳平|Left and right...|左右……。
+342|淳平|Left and right...|左と右……。
+343|淳平|Right and left...|右と左……。
+344|淳平|Truth is gone...|真実は去った……。
+345|淳平|Truth... Gone...|真実……。去った……。
+346|淳平|Hmm...|ん……？　
+347|主観|《"⑳f1.Truth⑳f0."... ^"⑳f1.Gone⑳f0."... ^Maybe those 2 words...》|《[真実]……^[去った]……^もしかして、このふたつの言葉――》
+348|*|How about reading it out loud?|ひらがなにするんじゃないのか？　
+349|淳平|Maybe there's something about how they sound out loud?|ひらがなにするんじゃないのか？　
+350|淳平|"Truth"..."gone"...|[しんじつ][さった]
+351|淳平|...|……………………。
+352|淳平|Hmm... Nope.|うーん、ダメだ……。
+353|淳平|They sounded the same in my head.|ひらがなにしても、特に意味はなさそうだ。
+354|主観|《Time for a different idea...》|《だとすると――》
+355|*|How about switching the sentence around?|ローマ字にするんじゃないのか？　
+356|淳平|How about switching the sentence around?|ローマ字にするんじゃないのか？　
+357|淳平|"Gone had truth"...|[SHINJITSU][SATTA]
+358|淳平|...|……………………。
+359|淳平|Well that makes even ⑳f2.less⑳f0. sense.|うーん、だからなんだって感じだな……。
+360|淳平|Clearly, switching the words isn't going to help.|ローマ字に変換しても、暗号を解く手がかりにはならなそうだ。
+361|主観|《Time for a different idea...》|《ならば――》
+362|*|What else could "⑳f1.gone⑳f0." and "⑳f1.truth⑳f0." mean?|英語にするんじゃないのか？　
+363|淳平|What else could "⑳f1.gone⑳f0." and "⑳f1.truth⑳f0." mean?|英語にするんじゃないのか？　
+364|*|How about reading them backwards?|逆から読むんじゃないのか？　
+365|淳平|How about reading them backwards?|逆から読むんじゃないのか？　
+366|淳平|"⑳f1.Gone⑳f0." and "⑳f1.truth⑳f0.".|[たっさ][つじんし]
+367|淳平|"⑳f1.Enog⑳f0."...and "⑳f1.hturt⑳f0."...|[たつさつじんし]
+368|淳平|What am I saying...|[立つ殺人死]――？　
+369|淳平|...|……………………。
+370|淳平|Those aren't even words. I doubt that's what the riddle is trying to say.|うーん、確かに意味はありそうだが[弓手の闇]とどう関係があるのかがわからないな。
+371|淳平|It wasn't a bad idea, though.|とりあえず保留として、別の解読方法も考えてみよう。
+372|主観|《"⑳f1.Truth⑳f0." ^"⑳f1.Gone⑳f0."... ^Those two words...》|《[真実]^[去った]……^このふたつの言葉――》
+373|淳平|"⑳f1.Truth⑳f0." of course means something that is "correct"; something that's "fact". In other words... Something that is ⑳f1.right⑳f0..|[真実]は『正しさ、真相』という意味で解釈するなら、それを英訳したものは――[ｒｉｇｈｔ]になる。
+374|淳平|You could then safely assume that "⑳f1.gone⑳f0." means "⑳f1.left⑳f0.".|一方[去った]は１語で表すとすると、まず真っ先に思い浮かぶのは[ｌｅｆｔ]だ。
+375|淳平|After all, after someone "⑳f1.left⑳f0.", they were "⑳f1.gone⑳f0.".|『去る＝ｌｅａｖｅ』の過去形の――[ｌｅｆｔ]……。
+376|淳平|But in this case, they clearly refer to their directional homonyms.|当然、[ｒｉｇｈｔ][ｌｅｆｔ]にはそれぞれ[右][左]という意味もあるから……
+377|淳平|Then ⑳f1.Truth=Right⑳f0. and ⑳f1.Gone=Left⑳f0..|真実を右、去ったを左としても解釈できるな。
+378||Junpei looked at the bracelet again...|淳平はもう一度バングルに目を向けた。
+379|淳平|The left and right of the bracelet...|バングルの左と右……
+380|淳平|These 2 things sticking out?|もしかしてこの突起物か？　
+381|淳平|So if I...|こいつを――
+382|主観|《...pressed them in the following order:》|《次の順番で押してみた》
+383|*|Right→Right→Right→Left→Left→Left|右→右→右→左→左→左
+384||Right→⑳w25.⑳N⑳n|右→⑳w25.⑳N⑳n
+385||Right→⑳w27.⑳N⑳n|右→⑳w27.⑳N⑳n
+386||Right→⑳w37.⑳N⑳n|右→⑳w37.⑳N⑳n
+387||Left→⑳w25.⑳N⑳n|左→⑳w25.⑳N⑳n
+388||Left→⑳w27.⑳N⑳n|左→⑳w27.⑳N⑳n
+389||Left.|左。
+390|淳平|No... That was wrong. What was I thinking.|違う……。なにをやってるんだ……。
+391|淳平|[Truth had gone, truth had gone, and truth had gone.]|[真実は去り、真実は去り、真実は去った]
+392|淳平|"⑳f1.Truth⑳f0." has to mean "⑳f1.right⑳f0."...|[真実]とは、おそらく[ｒｉｇｈｔ]のことで……。
+393|*|Left→Left→Left→Right→Right→Right|左→左→左→右→右→右
+394||Left→⑳w25.⑳N⑳n|左→⑳w25.⑳N⑳n
+395||Left→⑳w27.⑳N⑳n|左→⑳w27.⑳N⑳n
+396||Left→⑳w37.⑳N⑳n|左→⑳w37.⑳N⑳n
+397||Right→⑳w25.⑳N⑳n|右→⑳w25.⑳N⑳n
+398||Right→⑳w27.⑳N⑳n|右→⑳w27.⑳N⑳n
+399||Right.|右。
+400|淳平|No... That wasn't right...|違う……。なにかが違う……。
+401|淳平|[Truth had gone, truth had gone, and truth had gone.]|[真実は去り、真実は去り、真実は去った]
+402|淳平|"⑳f1.Had gone⑳f0." is a way of talking about someone "⑳f1.leaving⑳f0." and the past tense of "⑳f1.leave⑳f0." is "⑳f1.left⑳f0."...|[去り、去った]とは、たぶん[ｌｅａｖｅ]の過去形――[ｌｅｆｔ]のことを表しているはずで……。
+403|*|Right→Left→Right→Left→Right→Left|右→左→右→左→右→左
+404||Right→⑳w35.⑳N⑳n|右→⑳w35.⑳N⑳n
+405||Left→⑳w27.⑳N⑳n|左→⑳w27.⑳N⑳n
+406||Right→⑳w34.⑳N⑳n|右→⑳w34.⑳N⑳n
+407||Left→⑳w28.⑳N⑳n|左→⑳w28.⑳N⑳n
+408||Right→⑳w34.⑳N⑳n|右→⑳w34.⑳N⑳n
+409||Left.|左。
+410||And then...|と――その直後のことだった。
+411|*|Left→Right→Left→Right→Left→Right|左→右→左→右→左→右
+412||Left→⑳w35.⑳N⑳n|左→⑳w35.⑳N⑳n
+413||Right→⑳w27.⑳N⑳n|右→⑳w27.⑳N⑳n
+414||Left→⑳w34.⑳N⑳n|左→⑳w34.⑳N⑳n
+415||Right→⑳w28.⑳N⑳n|右→⑳w28.⑳N⑳n
+416||Left→⑳w34.⑳N⑳n|左→⑳w34.⑳N⑳n
+417||Right.|右。
+418|淳平|No... That's the wrong order.|違う……。この順番じゃない……。
+419|淳平|[Truth had gone, truth had gone, and truth had gone.]|[真実は去り、真実は去り、真実は去った]
+420|淳平|"⑳f1.Truth⑳f0." came first.|[真実]のほうが先なんだ。
+421|*|Right→Right→Left→Left→Right→Left|右→右→左→左→右→左
+422||Right→⑳w27.⑳N⑳n|右→⑳w27.⑳N⑳n
+423||Right→⑳w35.⑳N⑳n|右→⑳w35.⑳N⑳n
+424||Left→⑳w26.⑳N⑳n|左→⑳w26.⑳N⑳n
+425||Left→⑳w36.⑳N⑳n|左→⑳w36.⑳N⑳n
+426||Right→⑳w33.⑳N⑳n|右→⑳w33.⑳N⑳n
+427||Left.|左。
+428|淳平|No... What was I thinking.|違う……。どうかしてるぞ……。
+429|淳平|⑳f1.Right⑳f0.. I need to go to the ⑳f1.right⑳f0..|[ｒｉｇｈｔ]は[右]っていう意味じゃないか。
+430|*|Left→Left→Right→Right→Left→Right|左→左→右→右→左→右
+431||Left→⑳w27.⑳N⑳n|左→⑳w27.⑳N⑳n
+432||Left→⑳w35.⑳N⑳n|左→⑳w35.⑳N⑳n
+433||Right→⑳w26.⑳N⑳n|右→⑳w26.⑳N⑳n
+434||Right→⑳w36.⑳N⑳n|右→⑳w36.⑳N⑳n
+435||Left→⑳w33.⑳N⑳n|左→⑳w33.⑳N⑳n
+436||Right.|右。
+437|淳平|No... This is all wrong...|違う……。ダメだ。これじゃあ解読になってない。
+438|淳平|⑳f1.Left⑳f0.. I need to go to the ⑳f1.left⑳f0..|[ｌｅｆｔ]っていうのは[左]のことなわけで……。
+439||One after another, 8 numbers flashed on, then off, of the face of Junpei's bracelet.|バングルの文字盤に８つの数字が次々と表示されていった。
+440|淳平|Wait, did it just...|今のは……。
+441||He checked one more time, to be sure...|もう一度、確かめてみる。
+442||(1)⑳n⑳N|（１）⑳n⑳N
+443||(4)⑳n⑳N|（４）⑳n⑳N
+444||(3)⑳n⑳N|（３）⑳n⑳N
+445||(8)⑳n⑳N|（８）⑳n⑳N
+446||(3)⑳n⑳N|（３）⑳n⑳N
+447||(4)⑳n⑳N|（４）⑳n⑳N
+448||(2)⑳n⑳N|（２）⑳n⑳N
+449||(1)⑳n|（１）⑳n
+450|淳平|⑳f1.14383421⑳f0....|『１４３８３４２１』……。
+451|セブン|Huh...? Hey, what are those numbers?|あ……？　おい……。なんだよ、今の数字は……。
+452|淳平|...|…………。
+453||Junpei didn't answer. ^He couldn't answer.|淳平は答えなかった。^答えることができなかったのだ。
+454||He had no idea what they were either.|淳平自身、なにがなんだかわけがわからなくて……。
+455||Besides, he was sure he would forget the numbers, and the order they came in, if he said anything.|それに、ひとことでも他の言葉を発したら、今の数列を忘れてしまいそうだった。
+456|淳平|⑳f1.14383421⑳f0....|『１４３８３４２１』……。
+457||Muttering the numbers to himself, over and over, Junpei headed toward the bedroom.|つぶやきながら、淳平はベッドルームに戻った。
+458|淳平|⑳f1.14383421⑳f0....|『１４３８３４２１』……。
+459|淳平|⑳f1.14383421⑳f0....|『１４３８３４２１』……。
+460|淳平|⑳f1.14383421⑳f0....|『１４３８３４２１』……。
+461|淳平|⑳f1.14383421⑳f0....|『１４３８３４２１』……。
+462||Before long, he found himself in front of the safe again.|やがてたどりついた場所は、金庫の前だった。
+463||Its lock was the only device he could think of that required a sequence of numbers such as the ones he'd just discovered.|この数字が意味をなすとしたら、こいつのダイヤル番号以外には考えられない。
+464||Besides, someone had opened the safe at least once already.|誰かが金庫を開けた形跡もあったし……。
+465||Had Clover come to the bedroom to open it?|あるいは、四葉はそれを開くために、この部屋を訪れたのかもしれなかった。
+466|淳平|...|…………。
+467||Junpei slowly dialed in the numbers the bracelet had given him.|淳平はさっそく、その数字の通りにダイヤルをまわしてみることにした。
+468|淳平|1--to the right.|右に――１。
+469|淳平|4--to the left.|左に――４。
+470|淳平|And...|右に――
+471|淳平|...|…………。
+472||...Finished.|すると……。
+473|淳平|Bingo. I knew it was for this.|……ビンゴだ。やっぱりこれだったのか。
+474||A small, tell-tale sound of a lock opening.|開錠の音が小さく響いた。
+475||He grabbed the handle, took a deep breath, and pulled it up.|淳平は取っ手をつかみ、大きく深呼吸を繰り返してから、それを手前に向かって引き寄せてみた。
+476|淳平|Is this some sort of note...?|こいつは……なにかのメモか？　
+477||Inside was a piece of paper.|中に入っていたのは１枚の紙切れだった。
+478||It was roughly the same size as the one Clover had been holding.|さっき四葉が握りしめていたものと同じぐらいの大きさの紙切れ……。
+479|淳平|Let's see...|どれどれ……
+480||Junpei picked it up. ^This is what it said:|取り出して、視線を落とした。^そこにはこう書かれていた。
+481|主観|――Fact #1――|――真実１――
+482|主観|The Nonary Game was played once before, 9 years ago.|ノナリーゲームは今から９年前にも行なわれたことがある。
+483|主観|――Fact #2――|――真実２――
+484|主観|The person with the number (2) bracelet attended the game 9 years ago.|バングルナンバー（２）番の者は、当時のゲームにも参加している。
+485|主観|――Fact #3――|――真実３――
+486|主観|It was planned by the following 4 people:|それを画策したのは以下の４名である。
+487|主観|・　Cradle Pharmaceuticals CEO--|・　クレイドル製薬ＣＥＯ――
+488|主観|[Gentarou Hongou]|[本郷源太郎（ホンゴウ・ゲンタロウ）]
+489|主観|・　Cradle Pharmaceuticals Chief of Staff--|・　その参謀――
+490|主観|[Nagisa Nijisaki]|[虹崎渚（ニジサキ・ナギサ）]
+491|主観|・　Cradle Pharmaceuticals R&D Supervisor--|・　同社研究開発部部長――
+492|主観|[Teruaki Kubota]|[窪田輝昭（クボタ・テルアキ）]
+493|主観|・　Majority Shareholder in Cradle Pharmaceuticals--|・　同社大株主――
+494|主観|[Kagechika Musashidou]|[武蔵堂景親（ムサシドウ・カゲチカ）]
+495|主観|I must punish them.|私は彼らに天誅を下さねばならない。
+496|主観|For the innocent lives they sacrificed.|犠牲となった無垢な命のために……。
+497|主観|This is the only warning they will receive.|これは私からの犯行予告であると同時に犯行声明でもある。
+498|主観|That innocent souls might be saved, I now state the truth. ^--Zero|穢れなき魂を救済すべく、今ここに真実を記す。^――ゼロ　
+499||...|……………………。
+500||...|…………。
+501||Junpei left the closet.|淳平はクローゼットを出た。
+502|淳平|...|…………。
+503||There were 5 people waiting for him in the bedroom.|ベッドルームには５人の姿があった。
+504||Ace... ^Lotus...|一宮……。^八代……。
+505||Santa... ^Seven...|サンタ……。^セブン……。
+506||And June.|そして紫……。
+507||He looked at each one of them in turn, then slowly placed his hands in the pockets of his vest.|淳平は全員の姿をじっくりと眺めまわすと、ベストのポケットに手を突っ込んで言った。
+508|淳平|Sorry, but do you think you could all come with me?|みんな、悪いがちょっと付き合ってもらえないか？　
+509|一宮|Come with you...?|付き合う……？　
+510|淳平|I want all of you to go to the big hospital room.|大病室に移動してもらいたいんだ。
+511|八代|Why...?|どうして……？　
+512|淳平|There's something I want to be sure of.|確かめておきたいことがあるんだよ。
+513|サンタ|What...do you want to be sure of?|確かめるって……なにを……？　
+514|淳平|I want to know if the person I suspect is really the culprit.|俺が思ってる人間が、本当に犯人なのかどうかを、だ。
+515|セブン|Wait... Then, you're saying--|犯人って……おまえ……。
+516|淳平|Yeah.|ああ、その通り。
+517|淳平|I think I've got it figured out.|もしかしたら、わかっちまったかもしれないんだ。
+518|淳平|I know who killed Snake and Clover.|誰が、ニルスと四葉を、殺したのか……。
+519||The atmosphere in the room changed.|告げたとたん、あたりに緊張が走った。
+520||Grief was suddenly gone, replaced by a tension like a strap of leather stretched to its limit.|全員、ひたいの中心に釘を打ち付けられたような顔をしている。
+521||5 sets of eyes stared at Junpei.|血走った目が、ギョロリと淳平のほうに向けられた。
+522||He pretended not to notice.|その視線に臆することなく、淳平は淡々と続けた。
+523|淳平|Anyway, if you could all please move to the big hospital room...|とにかく、大病室に移動してくれ。
+524|淳平|I'll explain everything as soon as we get there.|すべてはそこで話そう。
+525||Then, almost as if on cue, the bell began to ring.|と、そのとき――。
+526||They all heard it. ^It was the bell from the clock in the main staircase.|鐘の音が聞こえてきた。^大階段の時計の音だ。
+527||The bell rang 5 times, then ceased.|音は５回鳴ってから、吸い込まれるように消え失せた。
+528|淳平|It's 5 o'clock--|５時だ――。
+529||We've only got an hour left.|タイムリミットまであと１時間ということになる。
+530|淳平|We don't have a lot of time left. Let's go.|さあ、時間がない。行こう。
+531||Slowly, one by one, they followed Junpei out of the bedroom.|淳平は５人を導くようにして、大病室へと向かった。
+532||...|……………………。
+533||...|…………。

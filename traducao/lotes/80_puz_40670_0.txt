@@ -1,0 +1,330 @@
+339|HERO|All right. The dry ice is all in pieces now.▼|よし、ドライアイスが砕けたぞ。▼
+558|HERO|I'm gonna put these pieces of dry ice into the water bottle...▼|砕いたドライアイスをペットボトルの中に入れてみよう。▼
+170|HERO|...And let's just tie a rope on here...▼|ペットボトルに紐を巻きつけて、と・・。▼
+608|HERO|Maybe I'll use the whetstone to sharpen the knife...▼|砥石で包丁を研いでみるか・・。▼
+725|HERO|The blade of the knife is getting sharper by the second.▼|包丁の刃がみるみるうちにきれいになっていく。▼
+476|HERO|I should be able to cut something pretty good with this.▼|これで何かを切ることができそうだ。▼
+650|紫|Oh look, cooking oil.▼|料理用の油ですね。▼
+948|紫|You could probably use this to make something slippery.▼|何か、すべりをよくするためにも使えそうですけど・・。▼
+290|HERO|A bottle of oil, originally intended for cooking. ^It also might be useful for lubrication.▼|料理用のオイルビン。^潤滑油としても使えそうだ。▼
+728|サンタ|The bottle's old, but we might be able to use the oil inside for something.▼|ビンは古いが、中に入ってるオイルはまだ使えそうだな。▼
+619|サンタ|Maybe we could put it on the old hag's face. Might help moisturize a little; get rid of some of those wrinkles.▼|ババアの顔に塗りたくればハリが戻るんじゃねえか？▼
+443|八代|How about we put it on your face and then light it on fire?▼|あんたの頭に振りかけて、火ダルマにしてあげましょうか？▼
+289|HERO|A bottle of oil for cooking.▼|料理用のオイルビン。▼
+851|HERO|We could probably use it to make stuff slippery too, though.▼|何かスライドさせる物のすべりをよくするためにも使えそうだ。▼
+386|紫|Dry ice...?▼|ドライアイスですか・・。▼
+362|サンタ|Can't you make that stuff cause an explosion if you seal it in something that's airtight?▼|確か密閉した状態でそれが気化すると、爆発するんだよな。▼
+395|淳平|Explode...?▼|爆発、か・・。▼
+931|サンタ|Yeah, didn't you do that in school? ^You should never underestimate the power of expanding gas.▼|授業でやらなかったか？　^気体の膨張ってバカにならねえぞ。▼
+387|HERO|Dry ice.▼|ドライアイスだ。▼
+859|HERO|We might be able to cause an explosion if we put it in something airtight and make it melt.▼|密閉した容器の中で気化させれば、破裂させることができるかも。▼
+923|紫|Wow, you crushed it up really good. ^You should be able to get it into anything you want now.▼|ずいぶん細かくなりましたね。^これなら何にだって入れられそうです。▼
+735|HERO|The dry ice is all broken up into pieces.▼|粉砕されたドライアイスだ。▼
+701|紫|So you put the dry ice in the water bottle, Jumpy?▼|淳平くん、ペットボトルの中に、砕いたドライアイスを入れたんですね。▼
+494|紫|If it explodes, it could probably blast away the ice on the door.▼|それを破裂させれば、ドアに付着した氷を取り除くことができるかも・・。▼
+703|サンタ|So...how are we gonna get it to stay against the doorknob?▼|問題は、どうやってドアノブのところに固定するか、だが・・。▼
+316|HERO|A water bottle with dry ice in it.▼|ドライアイス入りのペットボトル。▼
+301|HERO|A little water in there will make it explode.▼|水を入れ、ドアノブのところに固定し、破裂させる。▼
+490|HERO|If I can attach it to the doorknob, then it should blow the ice off the door.▼|そうすれば、ドアに付着した氷を取り除くことができるかもしれない。▼
+471|HERO|I need to attach it to the doorknob somehow...▼|まずはドアノブのところに固定したいのだが・・。▼
+317|サンタ|A water bottle...▼|ペットボトルか・・。▼
+944|紫|Yes, it is...▼|ですね・・。▼
+539|HERO|It's an empty water bottle. ^The neck is pretty small. ^I don't think I could fit anything very big in there.▼|空のペットボトル。^口の部分は小さい。^大きなものは入らないだろう。▼
+433|サンタ|Hey, why don't we use that rope to tie that bottle onto the doorknob.▼|それなら、ドアノブのところにくくりつけられそうだな。▼
+858|サンタ|We just have to put some water in it and then if we can give it a good whack with something--▼|あとは水を入れて、衝撃を加えれば――▼
+586|サンタ|KABOOM!▼|ボムッ！！▼
+524|サンタ|It'll explode, and break the ice off the door.▼|ペットボトルは破裂して、ドアに付着した氷を粉砕してくれるだろう。▼
+754|紫|Then what are we waiting for!?▼|だったら、早く設置しましょうよ！▼
+450|紫|I can't take this cold any longer!▼|この寒さ、もう限界です！▼
+315|HERO|A water bottle bomb.▼|ペットボトル爆弾だ。▼
+328|HERO|All I gotta do is put a little water in it, and give a good whack.▼|水を入れ、衝撃を加えれば、▼
+744|HERO|The pressure of the gas inside should make it explode.▼|気化した二酸化炭素の圧力で、破裂させることができそうだ。▼
+314|HERO|A water bottle bomb. ^Time to set it...▼|ペットボトル爆弾だ。^とりあえずドアに設置してみよう。▼
+888|紫|Wh-What's wrong Jumpy!?▼|どどど、どうしたんですか、淳平くん！▼
+908|紫|Why did you just pull out a knife?!▼|いきなり包丁なんか取り出して！▼
+656|淳平|Oh, I was just thinking I might be able to use it to open the door...▼|いや、これでドアをこじ開けられないかと思って。▼
+367|サンタ|C'mon man, all you're gonna do is break your knife.▼|そんな包丁使ったって折れるのがオチだろ。▼
+510|サンタ|Is the cold in here startin' to mess with your head?▼|寒さで思考が鈍ってるんじゃねえのか？▼
+465|HERO|I guess this rusty knife is pretty useless at the moment.▼|今は錆びた包丁は役に立たなそうだ。▼
+884|紫|We're really in trouble...▼|それにしても、ひどいですね・・。▼
+468|紫|I know I'm just repeating myself, but this is really a "Futility" moment.▼|繰り返しになっちゃいますけど、まさに『フューティリティ』ってやつです。▼
+715|紫|That blade is so rusty...▼|刃の部分がボロボロに錆びついちゃってて・・。▼
+929|淳平|Yeah, I know. ^We can't cut a damn thing with a knife like this.▼|ああ。^この状態のままじゃ何も切れなさそうだな。▼
+501|紫|If we're going to cut anything, we probably have to sharpen the knife.▼|何かを切るためには、刃の部分を研ぐ必要がありそうですね。▼
+491|HERO|If I can sharpen this knife, I should be able to cut stuff with it.▼|刃の部分を研げば、何か切れるようになるかもしれない。▼
+605|サンタ|Man, I think there's more rust on this knife than metal.▼|汚ねえ包丁だな。^これじゃ錆びの塊にしか見えねえぜ。▼
+459|八代|I doubt you'll be able to cut anything as long as it's like that.▼|この状態じゃ何も切れなさそうね。▼
+507|八代|If you want to cut anything, you'll need to sharpen it.▼|何かを切るためには、刃の部分を研ぐ必要がありそうだわ。▼
+474|HERO|I need to sharpen this knife if I want to cut anything.▼|刃の部分を研げば、何か切れるようになるかもしれない。▼
+555|紫|It's...^a rope.▼|紐・・^ですね。▼
+879|サンタ|Well, we could use it to attach something to something else, I suppose.▼|何か、物を固定するのに使えそうだな。▼
+310|HERO|A sturdy rope. ^I could probably tie things together with this.▼|丈夫な紐。^しっかりと物を固定できそうだ。▼
+432|サンタ|Hey, what're you lookin' for, Junpei?▼|おいおい、淳平よ、こんなときに何見てやがる。▼
+661|淳平|Oh. ^Um, I was just wondering if I could sharpen this one something...▼|いや。^これで研げる物がないかと思って。▼
+915|サンタ|Why the hell are you doing that? ^We don't have time for this crap.▼|研いでどうすんだよ。^今はそれどころじゃねえだろ。▼
+593|紫|Let's try and find a way out of here first.▼|それよりも今はここから出る方法を考えましょう。▼
+878|HERO|Well, this whetstone would be perfect if I needed to sharpen something, but I don't, so...▼|刃物を研ぐのに最適な砥石。今は使い道がなさそうだ。▼
+319|紫|A whetstone! Where did you find that!?▼|砥石ですか、よくそんな物を見つけてきましたね！▼
+407|紫|Good job, Jumpy! ^I'm sure it'll be really useful!▼|さすが淳平くんです！　^それはきっと役に立ちますよ！▼
+444|淳平|How is it going to be useful...?▼|どう役に立つっていうんだ・・？▼
+949|紫|You could use it to sharpen a knife or something!▼|それを使えば、刃物を研ぐことができるじゃないですか！▼
+691|淳平|Sharpen a knife, huh?▼|刃物を研ぐ、か・・。▼
+320|HERO|A whetstone. I could probably use it to sharpen a knife...▼|砥石だ。刃物を研ぐのに使えそうだが・・。▼
+321|サンタ|A whetstone? ^What're you planning to do with that?▼|砥石か。^そんなもんいきなり持ち出してどうしたんだ？▼
+354|サンタ|Aw shit, don't tell me you're gonna try and smash open the card reader...▼|まさかそれを使って、出口のカードリーダーをぶっ壊そうってんじゃ。▼
+352|八代|Are you an idiot?!▼|あんたバカじゃないの！？▼
+502|八代|If you do that, then we'll ⑳f2.never⑳f0. get out of here!▼|そんなことしたら、永遠にこの部屋から出られなくなっちゃうじゃない！▼
+662|サンタ|Oh... ^Yeah, I guess that would be bad, huh...▼|そうか・・。^それは困るな。▼
+837|八代|This whetstone's only gonna be useful if we need to sharpen something.▼|砥石の使い道といったら、刃物を研ぐぐらいしかないと思うわ。▼
+300|HERO|A key card with a Saturn symbol.▼|土星のマークが記されたカードキーだ。▼
+561|HERO|I'm pretty sure there was a card reader with the same mark on it next to the elevator over by the main staircase.▼|大階段のエレベータの隣に、同じマークの刻まれたカードリーダーがあった。▼
+807|HERO|This card probably goes to that reader.▼|おそらくこのカードキーは、あの装置にも使えるはず・・。▼
+562|HERO|I'm pretty sure this'll be important. I need to be sure to hang onto it.▼|大事なものだから、捨てずにキープしておくことにしよう。▼
+284|HERO|A Saturn key card. ^I think it probably goes to the elevator next to the main staircase.▼|土星のカードキーだ。^大階段のエレベータのところでも使えると思う。▼
+824|サンタ|This looks like a lower case "h", but the line through it is throwing me off.▼|小文字の『ｈ』に似てるが、横線が余計だな。▼
+821|紫|This is the symbol for [Saturn].▼|これは[土星]を表す記号ですよ。▼
+677|紫|Remember? There was an elevator next to the main staircase...▼|ほら、大階段のエレベータのところ・・▼
+848|紫|Wasn't there a mark like this on the card reader next to it?▼|わきに取り付けられたカードリーダーに、同じマークがあったでしょう？▼
+653|サンタ|Oh yeah. I remember that.▼|ああ、確かにあったな。▼
+464|サンタ|I guess that means that card ain't gonna help us get out of this room, then.▼|ってことは、このカードは、部屋を出るのには無関係ってことか？▼
+560|紫|I'm not sure...▼|さあ、どうでしょう・・。▼
+911|紫|Why don't we try it out?▼|念のため、試してみたらどうですか？▼
+286|HERO|A Saturn key card.▼|土星のカードキーだ。▼
+475|HERO|I saw the same symbol on a card reader next to the elevator by the main staircase.▼|大階段のエレベータの隣に、同じマークの刻まれたカードリーダーがあった。▼
+806|HERO|This card might be useful here too, though.▼|だがもしかしたら、この部屋の出口の装置にも使えるかもしれない。▼
+360|HERO|Can't hurt to give it a shot.▼|試してみよう。▼
+285|HERO|A Saturn key card. ^Let's try it on the card reader near the exit.▼|土星のカードキーだ。^出口のカードリーダーに通してみよう。▼
+553|紫|It's really hard. ^It's frozen stiff.▼|すごく硬いですね。^ガチガチに凍っちゃってます。▼
+424|淳平|Hey, June, can you say that again?▼|なあ紫、もう一回言ってもらえないか？▼
+171|紫|...Eh?▼|・・えっ？▼
+682|淳平|Say it again.▼|今の、もう一回言ってくれよ。▼
+554|紫|It's...really hard.▼|すごく・・硬いです。▼
+327|淳平|Again.▼|もう一回。▼
+713|淳平|Th... ^Thanks.▼|あ・・^ありがとう。▼
+705|サンタ|Somethin' wrong Junpei? ^Your face is bright red.▼|淳平、どうしたんだ？　^顔が真っ赤だぞ？▼
+632|淳平|N-Nothing. I'm fine.▼|いや、別に・・。▼
+495|紫|If it's that hard, you can probably use it as a hammer.▼|その硬さならハンマー代わりになりそうですね。▼
+932|サンタ|Yeah, good point. ^Maybe we can use it to break something.▼|そうだな。^そいつを使えば、何かを砕けるかもしれない。▼
+573|紫|Jumpy... ^It's...really hard. ^It's like a hammer.▼|淳平くん・・。^すごく・・硬いです・・。^ハンマーみたい。▼
+618|HERO|Maybe we can use this to crush something.▼|これを使えば、何かを砕けるかもしれない。▼
+572|紫|Jumpy, ^your chunk of meat... ^It's rock solid.▼|淳平くんの・・^肉の塊・・^ガチガチですね。▼
+639|紫|Nom nom...▼|むぐむぐ・・。▼
+384|淳平|Don't eat it!▼|食うなよっ！！▼
+541|HERO|It's chicken. ^Might as well be a rock though, for how hard it's frozen.▼|鶏肉だ。^ハンマーのようにガチガチに凍っている。▼
+981|紫|"C + 10 + F"... Do you think it's some kind of code?▼|『Ｃ＋１０＋Ｆ』・・何かの暗号でしょうか？▼
+440|淳平|Hmm...▼|うーん・・。▼
+523|HERO|It says "C + 10 + F" on the note.▼|メモには『Ｃ＋１０＋Ｆ』と記してある。▼
+373|サンタ|Damnit! They're just screwing around!▼|チッ、まわりくどいことしやがって。▼
+577|八代|Junpei, do you know what C and F stands for?▼|『Ｃ』と『Ｆ』が何を意味するか、淳平くんはわかる？▼
+956|淳平|You think maybe it means "Corporate Finance"?▼|『コマーシャル・フィルム』の略じゃないか？▼
+176|八代|...▼|・・・・・・。▼
+485|淳平|I thought it was "Clever ⑳f2.and⑳f0. Funny".▼|『Ｃｙｏｔｔｏ・Ｆｕｚａｋｅｔｅ』みただけだ。▼
+570|紫|Jumpy, is there a slip of paper in that meat?▼|淳平くん、そのお肉、紙が挟まってませんか？▼
+483|淳平|I think there's something written on here, but I can't read it like this...▼|何か書いてあるみたいだが、これじゃ読めないな。▼
+500|淳平|If we try and pull it out, it'll probably rip...▼|無理に引っぱると破けそうだし・・。▼
+954|サンタ|You need to defrost that.▼|肉を解凍しなきゃ無理だろ。▼
+385|サンタ|Don't think we're gonna be doing that in this room.▼|少なくともこの部屋じゃ、そいつはできそうにないが。▼
+528|HERO|It's a chunk of pork with paper inside of it.▼|紙きれが挟まった豚肉。▼
+862|HERO|We should be able to take it out once it's been defrosted.▼|解凍すれば、紙切れを引き抜くことができそうだ。▼
+751|紫|Then we need to find a way to melt it.▼|肉を解凍する必要がありそうですね。▼
+717|八代|That is a frozen piece of pork.▼|凍った豚肉ね。▼
+438|八代|Hey...what's that? ^It looks like there's a piece of paper inside it...▼|何かしら・・？　^紙切れが挟まってるようだけど・・。▼
+506|紫|If you try to pull it out, it might tear.▼|無理に引っぱったら、破けちゃいそうですね。▼
+621|紫|Maybe you can melt it if you put it on something warm.▼|どこか温かい物の上に置いておけば、解凍できるんじゃないでしょうか。▼
+704|八代|Something warm? ^Something....warm...▼|温かい物・・。^温かい物か・・。▼
+655|八代|Oh yeah... Didn't someone burn themselves on something earlier?▼|そう言えばさっき、誰かが『熱っち！』とか何とかって叫んでなかった？▼
+428|淳平|Hey, guys, take a look THIS!▼|見ろよ二人とも。▼
+712|淳平|Tadaaa! ^THE 　KNIFE!▼|ババーン！　^ザ・包丁だ！▼
+867|サンタ|Well, I guess the cold finally got to him.▼|ついに冷気で頭がイカれたか。▼
+388|淳平|Eeeehehehehehehehe...▼|ウヘヘヘヘヘヘヘヘ・・。▼
+571|紫|Jumpy, you're scaring me...▼|淳平くん、怖いです・・。▼
+530|HERO|It's a knife. ^Haven't got any use for it right now. ^Might as well hang onto it, though.▼|包丁だ。^今は何の役にも立たなそうだ。^しまっておこう。▼
+925|紫|Wow... ^It's so shiny.▼|あれ？　^刃の部分がピカピカになってますね。▼
+378|紫|Did you sharpen it, Jumpy?▼|淳平くん、研いだんですか？▼
+962|淳平|Yup.▼|ああ。▼
+644|紫|Now we can use it to cut something soft...▼|それを使えば、やわらかい物なら切れそうですね。▼
+822|HERO|This knife is nice and sharp again. ^I could probably cut something soft with it.▼|輝きを取り戻した包丁。^やわらかい物を切るのに使えそうだ。▼
+702|八代|So, I guess you managed to sharpen the knife, Junpei?▼|淳平くん。^ちゃんと包丁が研げたみたいじゃない。▼
+906|サンタ|Who're you gonna stab with that?▼|それで誰を刺すつもりだ？▼
+637|淳平|No one!▼|誰も刺さねえよっ！▼
+441|八代|Hmmm. You could probably cut something soft with that...▼|それを使えば、やわらかいものなら切れそうね。▼
+293|サンタ|A countertop.▼|調理台だな。▼
+885|サンタ|We've got a rolling pin and...a colander. Nothing useful, in other words.▼|麺棒とザルが置いてあるが、役に立ちそうもないな。▼
+318|HERO|A well-kept countertop. ^Doesn't seem to be anything useful on it, though.▼|手入れの行き届いた調理台。^使えるものはなさそうだ。▼
+303|HERO|A partition. ^There's nothing special about it.▼|仕切りだ。^特に変わったものは見当たらない。▼
+798|HERO|These plates are for soup.▼|これはスープ用の皿だ。▼
+755|HERO|There are 10 soup plates. ^10 is A in hexadecimal.▼|スープの皿は１０枚。^１０は１６進数ではＡになる。▼
+179|淳平|1, 2, 3... There's 10 of 'em.▼|１、２、３・・この皿は１０枚あるな。▼
+505|淳平|If you flip these over, they look like hats. ^The middle is super deep for a plate...▼|ひっくり返した麦わら帽子みたいだ。^真ん中だけ妙にくぼんでる。▼
+803|八代|They're soup plates. ^They're made that way so that the soup doesn't spill.▼|スープ用のお皿よ。^こぼれないように配慮して作られてるの。▼
+498|八代|If we ever get out of here, you should treat yourself to a nice dinner out.▼|外に出られたら自分へのご褒美として、高級レストランに行ってみなさい。▼
+895|淳平|What makes you think a poor college student has the money to do something like that?▼|貧乏学生にそんな金あるかっつーの。▼
+295|HERO|A deep soup bowl. ^There's 10 of 'em in a stack here.▼|底のあるスープ用の皿だ。^１０枚きっちり重ねられている。▼
+536|HERO|It's a tank with a pipe coming out of it. ^Nothing really that special about it.▼|パイプの付いたタンクだ。^特に変わったところは見当たらない。▼
+429|淳平|Hey, is that a boiler over there?▼|なあ、そこにあるのってボイラーか？▼
+903|サンタ|Who knows.▼|さあ～、なんだろうな。▼
+743|淳平|The pipe goes up into the ceiling.▼|パイプが天井に向かってのびてるな。▼
+623|淳平|Maybe, just maybe, we could climb into that pipe, and get out of there.▼|もしかして、あのパイプの中に潜り込めれば、この部屋を脱出することが――▼
+489|サンタ|Idiot. ^How the hell are you supposed to get into a pipe that size?▼|アホか。^あの細いパイプにどうやって潜り込むっつーんだよ。▼
+869|HERO|Well, at least he kind of got my joke. ^That makes me kinda happy.▼|突っ込まれた。^ちょっと嬉しい。▼
+311|HERO|A tank with a pipe coming out of it. ^There's nothing special about it.▼|パイプの付いたタンク。^特に変わったところは見当たらない。▼
+773|HERO|There's a light hanging from the ceiling.▼|天井からライトがぶら下がっている。▼
+765|HERO|There isn't a whole lot to say about these plates.▼|他と見比べると、特徴のない皿だ。▼
+756|HERO|There are 15 of these seafood plates. ^It says "F" on the voucher.▼|魚料理用の皿は１５枚。^伝票にはＦと書かれている。▼
+482|八代|I think there are 15 of these plates.▼|このお皿、全部で１５枚あるわね。▼
+556|八代|I'm assuming they're for seafood...▼|たぶん魚料理用のお皿だと思うけど・・。▼
+445|淳平|How the hell can you tell that?▼|よくわかるな。▼
+799|淳平|They look just like any other plate from the 99-cent store...▼|俺にはスーパーとか１００円ショップにある丸皿にしか見えないけどな。▼
+504|八代|If you ever take a lady out to dinner, you're going to embarrass yourself. ^I feel sorry for June.▼|あなた、女の子と食事に行ったら恥かくわよ。^紫さんが可愛そうね。▼
+889|淳平|Wh...^wh...^wh...^why the hell are you bringing up June!?▼|な、^な、^な、^なんで紫が出てくるんだよっ！！▼
+739|八代|The lady doth protest too much, methinks. ^You are not terribly subtle.▼|うろたえすぎ・・。^バレバレよ。▼
+305|HERO|A round plate for seafood. ^There are 15 of them, in a pile.▼|魚料理用の丸皿だ。^１５枚積み上げられている。▼
+827|HERO|This pile is all square plates.▼|四角い皿が重ねられている。▼
+758|HERO|There are 9 plates for appetizers. ^9 is 9 even in hexadecimal and decimal.▼|前菜の皿は全部で９枚ある。^９は１６進数でも９のままだ。▼
+838|淳平|Those 9 plates look pretty expensive.▼|高そうな皿が９枚あるな。▼
+802|八代|They're plates for appetizers. ^Remember, appetizers usually come on square plates.▼|前菜のお皿よ。^四角いものはそうだって覚えておきなさい。▼
+663|淳平|Okay, okay. Well excuuuuuuse me, princess.▼|へいへい、料理にうとくてすいませんね。▼
+351|HERO|Appetizer plates. ^There are 9 of them, in total.▼|前菜用の皿だ。^全部で９枚ある。▼
+544|淳平|It's kinda far away... I can't really tell, but...is that a ladle?▼|遠目でよく見えないが・・おたまか？▼
+452|サンタ|I don't really think a ladle is going to be very useful.▼|おたまなんて、なんの役にも立たないと思うぜ？▼
+583|HERO|Just an ordinary ladle. ^No reason to hang onto it.▼|何の変哲もないおたまだ。^持っていても役に立ちそうもない。▼
+588|HERO|Ladle, Ladle, Ladle, I made you out of clay...▼|ただのおたまだ。^育てればカエルになるかもしれない。▼
+652|HERO|Oh wait...▼|ならねーよっ！▼
+817|HERO|This is sad... ^I can't even remember a simple children's song...▼|と心の中で突っ込んでみる。^むなしい・・。▼
+584|HERO|Just an ordinary ladle. ^Remember, Junpei, ladle, not dreidel...▼|ただのおたまだ。^育ててもカエルにはならないだろう。▼
+538|HERO|It's a voucher.▼|伝票が置いてある。▼
+418|八代|Hexadecimal... ^I wonder if it's some kind of hint.▼|１６進数・・。^何かのヒントなのかしら。▼
+934|淳平|Yeah, maybe.▼|ああ、そうかもしれないな。▼
+578|八代|Junpei, do you remember what I told you about hexadecimal code earlier?▼|ところで淳平くん、さっきの１６進数の説明、ちゃんと覚えてる？▼
+930|淳平|Yeah, course I do.▼|ああ、バッチリだ。▼
+330|八代|All right then, here's a little quiz for you.▼|じゃあ問題――。▼
+900|八代|What would （9 + F） be in base-10?▼|（９＋Ｆ）を１０進数に変換するといくつになる？▼
+881|淳平|Well, （F = 15）, so it'd be 9 + 15, which would be 24...right?▼|（Ｆは１５）だから『９＋１５＝２４』だろ？▼
+721|八代|That's right. ^Good job, you're a fast learner.▼|正解よ。^さすがね。^呑み込みが早いわ。▼
+282|HERO|A = 10, B = 11, C = 12, D = 13, E = 14, and F = 15.▼|Ａ＝１０　　　Ｂ＝１１　　　Ｃ＝１２　　　Ｄ＝１３　　　Ｅ＝１４　　　Ｆ＝１５▼
+748|HERO|Then once you hit 16, it's 10, so 10 = 16.▼|で、１６まで達したら初めて『１０』に繰り上がる。▼
+168|HERO|...8 9 A B C D E F 10 11...▼|・・８・９・Ａ・Ｂ・Ｃ・Ｄ・Ｅ・Ｆ・１０・１１・・▼
+720|HERO|That's how you count in hexadecimal.▼|これが１６進数の数え方らしい。▼
+280|HERO|A = 10, B = 11, C = 12, D = 13, E = 14, F = 15, and 10 = 16.▼|Ａ＝１０　　　Ｂ＝１１　　　Ｃ＝１２　　　Ｄ＝１３　　　Ｅ＝１４　　　Ｆ＝１５　　　１０＝１６▼
+313|HERO|A voucher. It says...▼|伝票だ。▼
+980|HERO|"Appetizer 9, Meat dish 10, Soup A, Seafood dish F"▼|『前菜９　スープＡ　魚料理Ｆ　肉料理１０』伝票にはそう記されている。▼
+668|HERO|Out of the 4 types of plates here, this one is the most abundant.▼|４つ並んだ皿の中で、この皿が最も多い。▼
+757|HERO|There are 16 meat plates. ^16 is written as 10 in hexadecimal. That is ⑳f2.nuts⑳f0..▼|肉料理用の皿は１６枚。^１６は１６進数では１０と表記される。▼
+771|淳平|There's a bunch of little wavy ridges on this plate.▼|皿の周りがギザギザしてるな。▼
+839|八代|Those plates are for serving meat. ^Ugh. You really are ignorant, aren't you?▼|肉料理用のお皿よ。^まったく、あきれるほど無知ね。▼
+369|淳平|C'mon, it's not like I need to know this crap... ^Geez...▼|そんな知識は大して必要ないだろ。^ったく・・。▼
+670|HERO|Plates for meat. There's 16 of 'em.▼|肉料理用の皿。１６枚ある。▼
+825|八代|This looks like a serving table.▼|配膳台ね。▼
+487|八代|I would imagine food is put here after it's prepared so that the waiters and waitresses can take it out to the customers.▼|できた料理をウェイターやウェイトレスに渡すための台だと思うわ。▼
+357|八代|But...^ Something doesn't seem right here.▼|でも・・^何か不自然ね。▼
+907|八代|Why are there so many plates?▼|どうしてこんなにお皿を並べる必要があるのかしら？▼
+307|HERO|A serving table. ^There's a voucher sitting on it, along with 4 different types of plates.▼|配膳台。^伝票と４種類の皿がのっている。▼
+722|サンタ|That's the exit. ^There's a big old iron plate over the door.▼|出入口だな。^分厚い鉄板で覆われてる。▼
+456|淳平|I don't think we can open it.▼|開きそうもないな・・。▼
+782|HERO|There's an iron plate over the exit. ^I don't think we can open it while it's like that.▼|出入口には鉄板が打ち付けられている。^開きそうもない。▼
+427|八代|Hey, Santa. ^Could you open that door, please?▼|ちょっとサンタ。^そこの扉、開けてくれない？▼
+899|サンタ|What the hell?! ^There's no way I could open that thing!▼|あ～ん？　^どっからどう見たって開くわけねえだろ！▼
+412|サンタ|Guess you're gettin' to that age where your eyes start to go, huh?▼|老眼かよ、くそババア。▼
+958|八代|You'd better watch your mouth, boy, or someone won't live long enough to see that door opened.▼|あんた、その減らず口をなんとかしないといずれ命を落とすわよ。▼
+812|HERO|This has got the 2 of them on edge.▼|ふたりは極限状態でイラついているようだ。▼
+854|HERO|We gotta get out of here, and fast...▼|早く脱出しないと・・。▼
+781|HERO|There's an iron plate over the door. ^There's no way it'll open.▼|出入口には鉄板が打ち付けられている。^開きそうもない。▼
+534|淳平|It's a partition that splits the room.▼|向こうとこっちの境界にある仕切りだ。▼
+664|淳平|On the right side of the wall...▼|右隣の壁際にあるのは・・▼
+549|紫|It's one of those swinging doors. ^You see them a lot in-between kitchens and dining areas in restaurants.▼|スイングドアですよ。^配膳エリアと厨房の境によく使われるものです。▼
+919|紫|Without this door, you'd need to run all the way around the partition to get to the other side.▼|これがないと、向こう側に行くのにぐるっと半周しなくちゃいけませんね。▼
+719|淳平|That'd really be a pain in the ass, huh? ^Well, I guess it's not really important, but still...▼|そいつは面倒だな。^まあ、気にするほどの物でもないか。▼
+302|HERO|A partition. On the right side of the wall, there's a swinging door.▼|仕切りだ。右隣の壁際にはスイングドアが設置されている。▼
+924|淳平|Wow. ^This pot looks like it's made out of silver.▼|すごいな。^このポット、銀でできてるみたいだぜ？▼
+448|紫|I bet drinking tea from this pot would be really yummy.▼|これで紅茶とかを飲んだら美味しそうですね。▼
+707|HERO|Spending a day off with June, drinking tea... ^Could such a day ever happen for me?▼|紫と紅茶を飲んで過ごす休日・・。^俺にそんな日は訪れるのだろうか。▼
+575|紫|Jumpy?▼|淳平くん？▼
+660|淳平|Oh, nothing.▼|いや、何でもない。▼
+853|淳平|We don't really need hot water, so we should be moving on.▼|特にお湯が必要ってわけでもないし、他を探そう。▼
+778|HERO|There's a silver pot here.▼|純銀製のポットがある。▼
+921|紫|Wow Jumpy, you can reach really high.▼|淳平くん、そんなところ、よく手が届きますね。▼
+416|淳平|Heh. Yeah. ^I can jump pretty high.▼|まあな。^ジャンプ力には自信があるんだ。▼
+417|淳平|Here we go!▼|よっと！▼
+823|HERO|This light is pretty high up. It's hard to get to.▼|とても触りにくいところにライトがある。▼
+531|サンタ|It's a lot of notes.▼|メモが貼ってあるな。▼
+804|サンタ|They've got a bunch of stuff written on them, but it doesn't look like a code or anything like that.▼|色々書いてあるが、謎が隠されてるって感じじゃないぜ。▼
+599|淳平|Looks like a bunch of instructions for using the cooking utensils...▼|料理のレシピに、調理器具を使用する際の注意事項、か・・。▼
+641|淳平|Nothing really suspicious about that.▼|これといって怪しいものはないな。▼
+787|HERO|There's notes here, but they don't look very important.▼|メモが貼られているが、内容は他愛ないものばかりだ。▼
+731|HERO|The door to the pantry. ^I don't need anything else from there.▼|食料庫の扉だ。^もうここに用はない。▼
+831|紫|This table looks really old-fashioned.▼|この配膳台もずいぶん古めかしいデザインですね。▼
+674|淳平|Probably means this is an old boat.▼|船自体がそれだけ年代モノってことだろ。▼
+830|HERO|This table is old enough to be an antique. It probably ⑳f2.is⑳f0. an antique.▼|骨董品と言っても差し支えない配膳台だ。▼
+419|サンタ|Hey Junpei, where do you think you're goin'?▼|おい、淳平、どこに行くつもりだ？▼
+657|淳平|Oh, I was just thinking I'd check and see if we missed anything in the freezer.▼|いや、冷凍庫に調べ忘れがないかと思ってな。▼
+917|サンタ|Why would we have missed anything?▼|あるわけねえだろ。▼
+861|サンタ|We searched that whole damn place. We put our lives on the line, man.▼|死にそうな思いまでして、さんざん探しまわったんだからな。▼
+938|紫|Yeah...yeah, I guess you're right.▼|私も・・そう思います。▼
+451|紫|I don't need to go back there.▼|もうその部屋に入る必要はないんじゃないでしょうか。▼
+887|HERO|We've looked around in the freezer enough already.▼|冷凍庫の中はさんざん調べた。▼
+850|HERO|We can't afford to get in that kinda trouble again. ^Probably better if we don't go back in there.▼|また同じ目にあってはたまらない。^入るのはやめておこう。▼
+849|HERO|We already searched that damn freezer top to bottom. ^I should go somewhere else.▼|冷凍庫の中は捜索済みだ。^他を当たろう。▼
+175|HERO|...Whoa... I have...^no idea...^what's going on...▼|その後、何があったのかは上手く思い出せない・・。▼
+410|HERO|Guess I should go meet up with Lotus and start looking around the kitchen.▼|俺たちは八代と合流し、厨房の探索を再開することになった。▼
+890|HERO|What am I... ^Why am I holding a frozen hunk of pork...?▼|気がつくと俺は、凍った豚肉の塊を抱きしめていた。▼
+658|淳平|Oh, a countertop.▼|調理台だ。▼
+777|サンタ|There's a rolling pin and colander here. ^Nothing useful.▼|麺棒とザルが置いてあるな。^役に立ちそうもないが。▼
+304|HERO|A rolling pin and colander. ^Nothing useful.▼|調理台。^役に立ちそうな物はない。▼
+533|HERO|It's a partition that splits the room. ^Nothing suspicious about that.▼|向こうとこちらを分けている仕切り。^特におかしなところはない。▼
+312|淳平|A trashcan. ^There's nothing inside of it.▼|ゴミ箱か。^中は空っぽだな。▼
+870|サンタ|Well, better than being full of rotten food, I suppose.▼|生ゴミだらけよりかは、はるかにマシだろ。▼
+287|HERO|A big bucket made of tin. ^There's nothing inside.▼|ブリキでできた大きなバケツ。^中には何もない。▼
+374|サンタ|Damnit, there's nothing in here.▼|チッ、何も入ってねえな。▼
+421|八代|Hey Santa, digging through the trash really suits you.▼|ゴミ箱をあさる姿が板についているわね、サンタ。▼
+896|サンタ|What the hell did you say?!▼|んだと！▼
+597|サンタ|Listen lady, I did you a favor! I knew you'd just piss and moan, so I did it for you!▼|おまえがやりたがらないと思って、俺がやってやってるんじゃねえか！▼
+651|八代|Oh my. ^I don't recall asking you to do anything...▼|あら。^私は別に頼んだ覚えなんてないけど？▼
+679|サンタ|Rrrrggh... ^I oughta throttle you...▼|くっ・・。^このゴミ女め・・。▼
+393|八代|Ex-squeeze me.▼|ゴミんなさい。▼
+383|HERO|Does...does it feel colder in here?▼|ぴゅーと北風が通り過ぎていった・・^ような気がした。▼
+801|サンタ|They're lights, buddy. ^Nothin' weird about that.▼|照明だな。^特に怪しいところはないぜ？▼
+596|HERO|Lights to...light up the room. ^They're doing a good job.▼|部屋を照らすライトだ。^白い輝きを放っている。▼
+922|八代|Wow, what a nice dish rack. ^I'd love to have that in my kitchen.▼|立派な食器棚ね。^うちのダイニングに置きたいぐらい。▼
+914|淳平|Why don't you take it back with you?▼|持って帰ったらどうだ？▼
+353|八代|Are you offering to carry it for me?▼|運んでくれる？▼
+913|淳平|Why don't you ask Seven?▼|セブンに頼めよ。▼
+960|八代|You're kidding.▼|冗談でしょ？▼
+952|八代|You don't honestly think I'd let a beast like that into my home, do you?▼|あんなゴリラみたいな男、うちに上げるわけにはいかないわ。▼
+296|HERO|A dish rack. ^It's filled with plates and cups.▼|食器棚。^皿やグラスが整然と並んでいる。▼
+617|HERO|Maybe this table is for preparing food... ^There are plates everywhere.▼|盛り付けをするための台だろうか。^皿がまばらに置いてある。▼
+550|八代|It's only a partition. ^There's nothing else worth noting here.▼|ただの仕切りよ。^特に変わったものは見当たらないわ。▼
+659|八代|Oh, lights. ^It's nice to have something finally go our way.▼|ライトね。^電力が生きてるのが唯一の救いだわ。▼
+759|HERO|There are a bunch of lights, um, lighting up the room.▼|電球が室内を照らしている。▼
+776|八代|There's a pot on top of the stove.▼|コンロに鍋が置いてあるわね。▼
+496|八代|If there are some ingredients around here, I could cook something up for us...▼|食材があれば、料理ができるんだけど・・。▼
+604|淳平|Lotus, you can actually cook?▼|八代、おまえ料理なんてできるのか？▼
+904|八代|Who the hell do you think I am?▼|あんた、私を誰だと思ってんの！？▼
+957|八代|You'd better believe I know how to boil hot water and put in my instant noodles!▼|カップラーメンにお湯を注ぐぐらいなら余裕でできるわ！▼
+349|八代|And...and...I can boil eggs too!▼|それからそれから、えーとえーと、ゆで卵だってできるもん！▼
+767|HERO|There're 2 pots and a pan on top of the stove.▼|コンロの上に鍋やフライパンが置いてある。▼
+762|HERO|There are some bottles of seasoning in here.▼|調味料のビンが並んでいる。▼
+344|淳平|All we've got here is a pot and frying pan... ^Oh, and a pressure cooker.▼|鍋にフライパン。^それと圧力鍋。▼
+868|淳平|Well, I guess we could use some of those as weapons...▼|武器ぐらいにはなりそうだな。▼
+894|サンタ|What kind of an idiot are you? ^You're gonna run around holding that thing while you're looking for the DEAD?▼|アホか。^ＤＥＡＤの認証のときも、そんな物持って走る気かよ。▼
+422|淳平|Hey man, it was just a joke. ^Why so serious?▼|言ってみただけだろ。^本気にするなよ。▼
+298|HERO|A frying pan and 2 kinds of pots.▼|フライパンと２種類の鍋が置いてある。▼
+377|淳平|Did you see that action movie that came out last week?▼|パンはパンでも食べられないパンてな～んだ？▼
+633|サンタ|Nah, I heard it was critically panned.▼|パンダ。▼
+460|淳平|I dunno, it's pretty enjoyable with a little pot.▼|正解っ！！▼
+819|サンタ|This is the door we came in through.▼|俺たちが入ってきたドアだな。▼
+547|サンタ|It's not locked, so we could go back out, but...▼|鍵はかかってねえから出ることはできるが・・。▼
+901|淳平|What's the point, right?▼|出ても意味がないな。▼
+342|淳平|All that's out there is an iron gate and a dead-end hallway.▼|鉄格子の嵌められた空間と、その先には行き止まりになった通路があるだけだ。▼
+625|サンタ|Might as well be locked, for all the good going back out there'd do.▼|要するに、この部屋にあるもうひとつのドアを開くしかないってことだ。▼
+732|HERO|The door we came in through. ^It's not locked, but it'd be pointless to go back out.▼|入ってきたドア。^鍵はかかっていないが、出ても意味がない。▼
+865|サンタ|Well, I can move the doorknob.▼|ドアノブ自体は問題なく動くな。▼
+747|淳平|Then I'll bet all we need to do is get this bolt off.▼|ってことは、カンヌキをはずせばいいだけか。▼
+733|HERO|The doorknob works. ^That damn bolt is the problem...▼|ドアノブはちゃんと動く。^問題はカンヌキの方だが・・。▼
+340|淳平|All right... ^Let's open it!▼|よし！　^開けるぞ！▼
+297|HERO|A door. ^There's a bolt keeping us from opening it.▼|扉だ。^カンヌキがかかっていて開かない。▼
+805|HERO|This bolt is rusted in place. ^It won't budge.▼|カンヌキが錆びている。^動かない。▼
+648|淳平|Of course! ^Maybe if I put some oil on it...▼|そうだ・・！　^このオイルをたらせば、きっと・・！▼
+413|サンタ|H-Hey!▼|お、おいっ！▼
+581|HERO|Just a little bit of oil, and... ^Come on! ^Come on, you little son of a bitch!▼|錆びた部分にオイルを垂らし、カンヌキを思いきり引いてみた。▼
+905|HERO|Whoa! ^...Ha! Yes! Got you, you little bastard!▼|すると・・。▼
+950|紫|You did it, Jumpy! ^You're so smart!▼|やりましたね、淳平くん！　^かしこいです！▼

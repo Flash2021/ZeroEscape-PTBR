@@ -1,0 +1,42 @@
+0||The door opened...|開け放たれた鋼鉄の扉――。
+1||...And Junpei and the others leapt through it.|淳平たち４人はいっせいにその奥へとなだれ込んだ。
+2|セブン|All right! This is the next--|よし！　ここが次の……
+3||Just as Seven was about to finish his sentence...|セブンが周囲を見渡しながら声を上げた。
+4||Their attention was drawn to--|だがその直後――
+5||--The clang of metal on metal ringing out behind them.|背後からたたきつけるような金属音――。
+6|淳平|The door...!|扉が……！　
+7||They spun around. ^The door they'd just come through had slammed shut.|振り返ると、入ってきた鉄の扉が閉まっていた。
+8|四葉|Did that just close on its own?|勝手に閉まったの？　
+9|セブン|Don't tell me we can't go back!|まさか、戻れなくなった訳じゃねえよな？　
+10|淳平|I don't know. Let's see...|そんな事は無いと思うが……。
+11||Junpei grabbed hold of it with both hands and pulled with all his strength--|ハンドルに喰らいついて力を込める。しかし……。
+12|淳平|Hrrrrrrrrrrrrrrrrgggggggh!|うぅぅぅ―――っ！　
+13|淳平|Damnit!|くっ！　ダメだ……。
+14|淳平|It looks like it locks automatically...|自動的にロックがかかる仕組みになってたみたいだ。
+15|ニルス２|Is there any other way out?|他に出口は……？　
+16|淳平|Well, there's another door over on the right. There's a card reader next to it...|右側にもう１枚扉があるな。わきにカードリーダーが付いてる。
+17|淳平|It's got a red light on it, though, so I'm pretty sure it's locked too.|赤いサインが点いてるから、あっちも施錠されてるのは間違いなさそうだ。
+18|ニルス２|But there ⑳f2.is⑳f0. a card reader, right?|でも、カードリーダーはあるんだね？　
+19|淳平|Yeah.|ああ。
+20|ニルス２|Then perhaps if we find a key card, we could open the door and leave?|それじゃあカードキーを見つければ、この部屋から出られるんじゃないかな？　
+21|淳平|Well... Yeah, that might work, but--|それは……そうかもしれないが……。
+22|四葉|H-Hey! Wait a minute!|ちょ、ちょっと待ってよ！　
+23|四葉|Are you saying we're gonna have to search through this room for 1 little card?!|それじゃあ、また探索しなきゃいけないっていうの！？　
+24|セブン|Oh man...|この部屋を………………………か？　
+25||They took a second look at the room they'd found themselves in.|あらためて室内を見まわしてみる。
+26||It was filled with piles upon piles of all manner of things. ^The only word that could describe it was "chaotic".|部屋の中にはありとあらゆる物体があふれ返っていて、渾沌としていた。
+27||It was like a tornado had passed through, followed by a giant who had picked up and shaken the entire room a few times.|まるで嵐が通り過ぎていったあと、巨人が部屋をつかんで５、６回シェイクしたようなあり様だった。
+28|淳平|...Looks that way.|そういう……ことみたいだな。
+29||Junpei's heart fell.|淳平は途方に暮れた。
+30|四葉|No way.|うえぇ……。
+31|セブン|For real...?|マジか……。
+32||Clover and Seven looked as though they were about to cry.|隣の四葉とセブンも、涙袋の周辺をひくひくと引きつらせている。
+33|ニルス２|Well, we can sit down and wait to die, if that's what you'd prefer.|とにかく、死にたくなかったら動くしかないだろう。
+34|ニルス２|I rather doubt that, however, so it would be wise to start looking.|時間はもうほとんど残されてないんだからね。
+35|ニルス２|We haven't much time. Let's find that [key card].|さあ、早く[カードキー]を探そう。
+36|ニルス２|Oh, and the [Neptune key] as well.|ああ、それから[海王星の鍵]もだ。
+37|ニルス２|We won't be able to get through the hallway without it.|[海王星の鍵]がないと、通路の先に進めないからね。
+38|淳平|...|…………。
+39|四葉|...|…………。
+40|セブン|...|…………。
+41|ニルス２|All right then! Let's begin!|よし、それじゃあ探索開始だ！　

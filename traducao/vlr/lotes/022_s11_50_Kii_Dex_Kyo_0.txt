@@ -1,0 +1,80 @@
+0|nov|As Phi and I stepped out of the AB Room, I could see the others running toward the projection, shoving and pushing to get closer.|俺とファイはＡＢルームを出た。
+4|Phi|So, you chose "ally," huh?|シグマ……【協力】を選んだんだな？
+5|Sig|You don't get to complain.|文句言うなよな。
+6|Sig|I won, remember?|俺はジャンケンで勝ったんだから。
+7|Phi|Not complaining.|別に文句をつけるつもりはない。
+8|Phi|I just think you're being a little soft-hearted.|ただ、あまりにもお人好しな奴だと、そう思ってな。
+9|Sig|Aw, you worry too much.|大丈夫だ。
+10|Sig|I'm sure Tenmyouji chose "ally" too.|天明寺はきっと【協力】を選んでる。
+11|Phi|See? That's what I'm talking about. You don't have any facts, just misguided optimism.|その根拠のない自信が、お人好しだって言ってるんだよ。
+19|Sig|Let's go.|行くぞ、ファイ。
+20|Sig|We should have a look at those results.|とにかく結果を見てみよう。
+21|Phi|Fine.|ああ、わかったよ。
+28|Zero|If everybunny would please direct their eyes to this monitor...|みなさん、画面にご注目ください！
+31|Ten|Sigma...Phi...|シグマ、ファイ……。
+32|Ten|I'm sorry...|すまんな……。
+33|Sig|Tenmyouji chose...^"betray"?|天明寺が……【裏切り】？
+34|Sig|Why...|なんでだよ……。
+35|Sig|He chose "ally" last time...|前回は【協力】を選んでたはずなのに、どうして……。
+36|Ten|Last time...?|前回……？
+37|Ten|What are you talking about?|なんのことじゃ？
+38|Sig|Oh, uh, nothing...|あ、いや……。
+39|nov|The truth was I didn't know why I'd said that either.|自分でもよくわからなかった。
+40|nov|The words had just appeared in my mouth before I knew I was saying them.|どうしてそんな言葉が、くちをついてあふれたのか……。
+41|Ten|Right... Look, I'm sorry.|まあ、いずれにせよ……もう一度謝っておくべきかもしれんな。
+42|Ten|I swear.|本当に、すまなかった。
+43|Sig|Why...|そんな……。
+44|Sig|Tenmyouji, why...|なんでだよ、天明寺……。
+45|Sig|I trusted you...|信じてたのに……。
+46|Ten|Look, I said I was sorry...|じゃから、すまんと言っておろうが……。
+49|Phi|See?|ほらな？
+50|Phi|I told you.|だから言っただろう？
+51|Phi|A soft heart is the easiest to break.|お人好しはバカを見る。
+52|Phi|Do you understand what kind of game this is now?|そういうゲームなんだよ、このゲームは。
+53|Sig|Just tell me one thing, Tenmyouji...|なあ、天明寺、ひとつ聞かせてくれ。
+54|Sig|Why did you do it?|どうして【裏切り】を……選んだりしたんだ？
+55|Ten|Are you serious?|いちいち説明が必要か？
+56|Ten|Someone's dead, and not just dead—_murdered_.|人がひとり、殺されておるんじゃぞ？
+57|Ten|I got no reason to think that murderer wasn't one of you.|その犯人がおまえさんたちではないという保証など、どこにもない。
+58|Ten|Only an idiot trusts someone he's never met when there's a killer on the loose.|この状況で相手を信じるなどとは愚の骨頂じゃ。
+59|Ten|You think I had a choice?|そうは思わんかね？
+62|Ten|Right. I think that's enough for me.|とにかく、わしは行かせてもらうぞ。
+63|Ten|I'm old and I'm tired.|疲れたんじゃ。
+64|Ten|So tired...|身も心もな……。
+65|nov|Tenmyouji shuffled off, the same weight I'd seen earlier sitting heavy on his shoulders.|天明寺は相変わらず暗い表情を浮かべたまま、俺たちのもとを去って行った。
+66|nov|It was only then that I noticed an angry voice nearby.|と、そのとき、ふいに刺々しい声が聞こえてきた。
+68|Ali|Hey!|ちょっと！
+69|Ali|What the hell is this!?|どういうことなのよ！
+70|Dio|Hey, look lady, I-I was gonna choose "ally," I swear to God.|いや、俺はもちろん【協力】を選ぼうとしたんだぜ？
+71|Dio|But just as I'm about to do it, this little bastard runs in and hits the "betray" button.|なのにこのガキが、突然わきからしゃしゃり出て来て、勝手に【裏切り】のボタンを……。
+72|Qua|What?|……え？
+73|Dio|Oh come on.|え？
+74|Dio|Really gonna just try and play it dumb, huh?|じゃないだろ。
+75|Dio|You're a manipulative little twerp, aren't you?|しらばっくれようなんて、怖いガキだな。
+76|Ali|Quark, is he telling the truth?|クォーク、今の話、本当なの？
+77|Ali|Were...were you the one who chose "betray"?|あなたが……【裏切り】を……。
+78|Qua|N-No!|ち、違うよ！
+79|Qua|I didn't do anything!|ぼくはなにもしてない！
+80|Qua|I didn't have a _chance_ to do anything before Mr. Dio pressed the button!|気がついたら、ディオさんが勝手に投票のボタンを押してたんだ！
+81|Qua|I'm telling the truth! I promise!|ほんとだよ！嘘じゃない！
+82|Dio|Heh. Sure kid. Whatever.|よく言うぜ。
+83|Dio|The cute and innocent act isn't gonna work.|今さらかわいこぶったって通用しねえからな。
+84|Qua|No!|違う！
+85|Qua|I-I—!|ぼくは――！
+86|Ali|Hmph.|ふんっ。
+87|Ali|Fine.|もういいわ。
+88|Ali|You just wait.|覚えてなさい。
+89|nov|Alice turned on her heel and stormed off before Quark could reply, leaving him alone with Dio.|アリスがふたりに背中を向けて歩き出す。
+91|Dio|Man... This's all your fault, Quark.|チッ、おまえのせいだからな、クォーク。
+92|Qua|M-My fault?! Why are you blaming _me_?!|な、なんでぼくのせいにするんだよ！
+93|Qua|How could you do that, Mr. Dio?|ひどいよ、ディオさん！
+94|Qua|You're a jerk!|ひどすぎるよ！
+95|nov|I moved away silently to let them stare daggers at one another.|互いに悪態をつきながら、尖った視線を向け合っていた。
+96|nov|It seemed that theirs wasn't the only team facing some friction, however...|一方ひと悶着あったのは、もう１チームのところも同じだったらしく……。
+97|K|We aren't trying to blame you.|なにも責めているわけではありませんよ。
+98|Clo|But, I mean, if you just think about it, wouldn't it make sense to choose "betray"?|ただ、普通に考えたら【裏切り】を選ぶよねって話。
+101|Lun|Forget it.|もう、いいです……。
+102|Lun|I understand now.|わかりました。
+103|Lun|It was silly of me to trust you guys...|信じた私がバカだったんです……。
+104|nov|The air in the room seemed to turn thick and sour, hanging over us like a brooding, angry cloud.|あたりには不穏な空気が満ちていた。
+105|nov|It was a grim omen of darker times to come.|それはまがまがしい予感を抱かせるのに十分な、殺伐とした気配だった。

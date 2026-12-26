@@ -1,0 +1,109 @@
+0|Ten|Oh. Looks like you're awake.|おお、どうやらふたりとも、気がついたようじゃな。
+1|Sig|Is this the infirmary...?|医務室……？
+2|Phi|Why are we here?|どうしてこんなところに……？
+3|K|Do you know what happened at the AB Gate?|ＡＢゲートを開いたときのこと、覚えていますか？
+4|Lun|K and I went back to the infirmary, but...|あのあと、私とＫさんは医務室へと戻ったのですが……
+5|K|We waited and waited, and the two of you never returned.|いつまで経っても、シグマさんとファイさんがやって来ないので……
+6|Lun|So we went to the warehouse to check on you...|それで、様子を見に、倉庫へと引き返したのです。
+7|K|We found you passed out in front of the AB Rooms.|するとＡＢルームの前に、おふたりが倒れているではありませんか。
+8|Lun|K and I hurried back here with you.|そこで、私とＫさんはあわててふたりをこの医務室へと運び込んだというわけです。
+9|nov|I looked over at Phi, and met her eyes.|俺はファイのほうを向いた。
+11|Sig|Do you remember what happened just now?|なあ、さっきのこと、覚えてるか？
+12|Phi|You mean what happened a long time ago?|さっきって……かなり昔の、さっきのことか？
+13|Sig|Yeah.|ああ、そうだ。
+14|Sig|You got him pretty good, huh?|おまえが奴の……
+16|Phi|Heh.|ふっ……。
+17|Phi|Yeah, I remember all right.|覚えてるよ。
+18|Qua|Hey, what're you guys talking about?|ねえ、ふたりとも、なんの話してるの？
+19|Sig|Q-Quark!|ク――クォーク！
+20|Ali|What am I, chopped liver?|私もいるわよ。
+21|Sig|Alice!|アリスもか！
+22|Phi|Back among the conscious and not psychotic, huh?|ふたりとも、復活したんだな。
+23|Ali|Yeah. Thanks.|ええ、おかげさまで。
+24|Qua|Grandpa told me what you did.|そういえば、シグマさんとファイさんが抗ウイルス薬を見つけてくれたんだよね、じっちゃんと一緒に。
+25|Qua|Thanks for finding the medicine for us.|ありがとう。
+26|Sig|No problem. All in a day's work.|いや、礼なんていいんだよ。
+27|Sig|Although... I wouldn't mind a little swimsuit action...|それよりも……スク水的なものを見せてくれないか？
+28|Phi|Really grabbing at straws here, aren't you?|おまえ……本当に見さかいがないな。
+29|Sig|Hey, I wasn't talking to Quark.|クォークに言ったんじゃない。
+30|Sig|That was an offer for Alice.|アリスに言ったんだ。
+31|Phi|Not really my point...|どっちにしろ同じだろうが……。
+32|Clo|Whatever. Forget about that.|ねえ、そんなことよりも、早くここを出ようよ！
+33|Clo|Now that you guys are awake, all we've gotta do is open the number nine door!|シグマとファイも目覚めたことだし、あとは【９】の扉を開けば……！
+35|Phi|What are you talking about?|どういうことだ？
+36|Ten|Look at your bracelet.|バングルを見てみろ。
+37|Sig|Um...|バングル……？
+38|Sig|It...it says 10...|【10】……だ……。
+39|Sig|I have 10 BP!|ＢＰが【10】になってる！
+40|Phi|I've got 15 BP?|私のＢＰは【15】――？
+41|Phi|That means I got 6 more points while I was out.|意識を失う前は【９】だったから【６点】も加算されてることになるな。
+43|K|You've been asleep for more than two hours.|あなたたちをここに運び込んでから、すでに２時間以上経過しています。
+44|K|We've played the AB Game three times.|その間に私たちは３回のＡＢゲームを行なったのです。
+45|Sig|Three times?!|３回も……！？
+47|Lun|Of course, the color and group assignments were shuffled around each time.|もちろんひとつのラウンドが終了するごとに、バングルの表示はシャッフルされました。
+48|Lun|But no matter who voted, everyone chose "ally."|ですが、いずれの場合も代表者が【協力】に投票したため、私たちのＢＰはすべて――
+49|Lun|And now all of us have enough to leave.|目標値に達したのです。
+50|nov|I was stunned.|俺は考えた。
+51|nov|How had everyone cooperated long enough to raise all of our BP past 9?|どうしてこの歴史では、みんなが一致団結してＢＰを【９以上】にすることができたのかと……。
+52|nov|Was it because Akane hadn't been killed?|茜が殺されなかったからか……？
+53|nov|Without a death to start things off, maybe we'd been less suspicious of one another.|そのために、互いに対する疑心暗鬼の心が芽生えなかったのかもしれない。
+54|nov|Or could the bombs have had something to do with it?|あるいは、爆弾のことが関係しているのか……。
+55|nov|We'd all joined forces against Dio, and Phi and I had been able to disarm all of them.|みんなで協力してディオを取り押さえ、俺とファイは爆弾の解除にも成功した。
+56|nov|All of us had banded together against a common enemy and overcome a tremendous threat. Perhaps that had strengthened our bond.|そうして共通の敵を倒し、共通の危機を乗り越えてきたことが、みんなの結束を強めた大きな要因になっているのかもしれなかった。
+57|nov|...Which, I had to admit, would be somewhat ironic.|だとしたら……皮肉なものだ。
+58|nov|After all, Dio had planted the bombs that forced us all to work together against him.|ディオが爆弾を仕掛けてくれたからこそ、俺たちはひとつにまとまり、団結できたということになるのだから……。
+59|nov|This must have been what Akane was talking about...|これが茜の言っていた『運命（さだめ）』というやつか。
+63|Qua|Come on, let's go!|とにかく――早く行こうよ！
+64|Qua|Let's open the door and get out of here!|【９】の扉を開いて脱出するんだ！
+65|Sig|Wait...|待て……。
+66|Sig|What about him?|こいつはどうする……？
+69|nov|After some discussion, we decided to leave Dio behind.|相談の結果、ディオはこの場に置いていくことになった。
+70|nov|Alice was the only holdout. She'd complained about wanting to take him back to her superiors, but after I mentioned they'd come back to investigate after we escaped and deal with Dio then, she reluctantly complied.|アリスだけは、ディオの正体を四葉から聞いたらしく『一緒に本部に連れて行かなければ気が済まない』と言ってごねたが……『脱出しても、どのみち捜査のために戻って来るんだろう？だったらディオをしょっぴくのはそのときでもいいじゃないか』と俺が告げると、しぶしぶ放置の案を受け入れた。
+71|Clo|All right!|よし！
+72|Clo|Let's get going!|それじゃあ行こう！
+73|Sig|Everybody ready?|みんな、準備はいいか！
+74|Sig|I'm gonna open it.|開くぞ！
+75|Ali|Yes! Just get on with it!|ええ、頼んだわ。
+76|nov|Everyone else swallowed and nodded.|アリスが答える。
+78|nov|I grabbed the lever and pulled it down.|それを確かめてから、俺は力強くレバーを下ろした。
+81|Sig|All right everybody! Let's move!|さあ！行こう！
+82|nov|I didn't need to tell them twice.|みんながいっせいに中へと駆け込む。
+83|nov|The room inside was clearly a loading elevator. It looked sort of like a large plate on top of a huge pedestal.|そこは、貨物を搬入するためのものだろうか、台座だけで形成された巨大なリフトになっていた。
+84|nov|We ran to the center of the plate and turned around.|その中央に立ち、振り返る。
+85|nov|The number nine door stood wide open.|【９】の扉がぱっくりと、大きな口を開けていた。
+89|Ann|The number nine door is closing.|【９】ノ扉……閉鎖。
+94|Ten|Looks like we did it.|どうやら着いたようじゃな。
+96|Lun|We should keep moving.|先に進んでみましょう。
+97|nov|Beyond the door was a wide hallway that ended in a very solid wall.|扉の向こう側は幅の広い通路になっていた。
+100|nov|To the left we found a very familiar-looking door.|あきらめてあたりを見まわすと、左手に馴染みのあるいつもの扉を見つけた。
+101|nov|We pushed it open and went in.|俺たちはそれを開いて、中へと踏み込んだ。
+103|Sig|The pressure exchange chamber...|減圧準備室……。
+104|Ali|You know what this place is?|知ってるの？
+105|Sig|Y-Yeah, sort of.|あ、ああ、まあな。
+106|Sig|This whole facility is pressurized, apparently.|この施設内の気圧は、外よりもかなり高くなってるようなんだ。
+107|Sig|I think the idea is to keep the air outside, and consequently the virus, from getting inside.|そうすることによって、ウイルスを含んだ外界の空気を、内部に侵入させないようにしてるらしい。
+108|Sig|That means that if we want to go out, we have to decompress so we match the outside air pressure.|だから外に出るには、その前に、外の気圧と同じになるまで減圧を行なう必要があるみたいで……。
+109|Sig|This room here is where you prepare for going into the actual pressure exchange room.|ここはそのための準備室なんだよ。
+110|Sig|You see all those suits along the wall?|ほら、壁にずらりと防護服が並んでるだろう？
+111|Sig|I figure we need to put those on and head to the decompression room downstairs.|あれを着て、下の階にある減圧室に入らないと、外には出られないみたいなんだ。
+112|Clo|W-Whoa! Hold on a minute!|ちょ、ちょっと待ってよ！
+113|Clo|You're saying the air outside is full of that horrible virus?!|それじゃあ外の世界には、ウイルスがウヨウヨと充満してるっていうの！？
+114|Sig|Yeah... That's what it seems like.|ああ、たぶんな……。
+115|nov|Of course, according to Akane we were all already infected with Radical-6, so the whole room seemed a little pointless...|もっとも茜の話によると、すでに全員がラジカル６に感染しているようだから、この部屋の存在意義はあまりないことになるが……。
+116|Ali|Why...?|どうして……。
+117|Ali|How did all this happen...?|なんでそんなことに……。
+118|Clo|Did...did they...?|もしかして……テロはもう……。
+119|Ali|No!|そんなバカな！
+120|Ali|That's not possible!|ありえないわ！
+121|K|We've come this far, we can't turn back now.|とにかく、ここまで来た以上、引き返すわけにはいきません。
+122|K|Let's go outside.|外に……出てみましょう。
+123|K|There's no way to know what's really going on until we do.|そうすれば、外の世界でなにが起こっているのかは、おのずと明らかになるはずです。
+126|Ali|All right.|わかったわ……。
+127|nov|No one else objected.|異議を唱える者はなかった。
+128|nov|We all donned the protective suits and headed downstairs to the decompression room.|俺たち８人は防護服を装着し、階下の減圧室へと向かった。
+129|nov|As soon as we were all inside, the process began.|そして減圧が始まる。
+130|nov|Through my helmet I could hear the soft hiss of air being sucked out of the room.|ヘルメット越しに、空気の抜けていく音が微かに届いた。
+131|nov|We stood there for several minutes, waiting for the process to finish.|全員その場にたたずんだまま、ただ時が過ぎゆくのを静かに待ち続けた。
+132|nov|At last it did, and we heard the door begin to open.|やがて……音が止まった。
+134|nov|Beyond it was another decompression chamber.|さらにその先には同じような減圧室があった。
+135|nov|We repeated the process two more times before we reached the final door and opened it.|俺たちはこれを２回ほど繰り返してから……/ついに最後の扉を――開いた。

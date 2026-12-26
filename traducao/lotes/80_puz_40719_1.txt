@@ -1,0 +1,99 @@
+315|HERO|I wonder what the deal is with the drawer on the bottom of the machine...▼|下のところにある配当の受け取り口が気になる・・。▼
+181|ニルス|A slot machine, I see.▼|スロットマシンの筐体だね。▼
+519|ニルス|There seems to be a coin slot on the upper left corner.▼|左上のところにコインの投入口が付いているみたいだ。▼
+487|HERO|The slot machine stand.▼|スロットマシーンを置くための台座だ。▼
+531|HERO|There's nothing in the drawer.▼|受け取り口にはもう何も入っていない。▼
+537|HERO|There's something inside...▼|中に何か入っている・・。▼
+587|淳平|Well, usually the way these things work is that if the reels match, a whole bunch of coins come out.▼|こういうのって、目がそろえばコインが大量に吐き出されるよな。▼
+247|淳平|Exchanging those coins for prizes is the best part, though.▼|それを景品と交換するのが、スロットゲームの醍醐味っていうか。▼
+177|ニルス|A prize, eh... ^I wonder what might happen if we were to match all the reels.▼|景品か・・。^このスロットで目をそろえたらどうなるんだろうね。▼
+310|ニルス|I imagine the prize would be the tools that would lead to our escape.▼|ぼくらが望む景品といえば、脱出に繋がる道具だけど・・。▼
+522|HERO|There's a plate on it that says (2).▼|貼り付けられたプレートに（２）と記されている。▼
+360|HERO|It's the coin slot.▼|コインの投入口だ。▼
+614|ニルス|You got the coin stuck in the machine on the left.▼|一番左端の台で、きみはコインを詰まらせた。▼
+233|ニルス|Do you intend to lock us in here?▼|きみはぼくらをこの部屋に閉じ込めるつもりかい？▼
+195|淳平|All right, let's put the coins from that bag in here...▼|さっきの袋に詰め込まれたコイン・・ここに入れてみるか。▼
+407|淳平|Oh. ^...Looks like the coins got stuck.▼|すまん・・。^どうやらコインが詰まったみたいだ。▼
+492|HERO|The third reel doesn't match. ^In other words, I lose.▼|３つの目は揃っていない。^俗に言うハズレというやつだ。▼
+400|HERO|Now that the coin's stuck, the reel won't even move.▼|コインが詰まってリールも動かない。▼
+558|ニルス|This is the main body of the slot machine.▼|スロットマシンの筐体だ。▼
+378|ニルス|Junpei... You do know what to do, yes?▼|淳平くん・・わかってるね？▼
+294|ニルス|I believe I felt a coin slot on the upper left corner...▼|さっき触れてみたら、左上の所にコインの投入口が付いているようだった。▼
+376|ニルス|Junpei... ...Why don't you try?▼|淳平くん・・試してみたらどうだい？▼
+561|HERO|This slot machine looks pretty old-fashioned.▼|時代を感じさせるスロットマシーンだ。▼
+530|HERO|There's no rust, though, so I guess it probably still works...▼|錆びひとつ付いていないところを見ると、まだ動きそうだが・・。▼
+398|HERO|Nothing suspicious here.▼|特に変わったところは見当たらない。▼
+482|HERO|The plate says (3).▼|貼り付けられたプレートに（３）と記されている。▼
+373|セブン|Junpei, were you gonna try and take those cards back?▼|淳平、ここの仕掛けに使ったカードを持っていこうとか考えたか？▼
+330|セブン|It ain't gonna work. ^Just give it up.▼|だとしたら・・無駄だ。^あきらめろ。▼
+563|セブン|Those cards are stuck in there pretty damn good.▼|カード置き場に置いた３枚のカードな・・▼
+544|セブン|They aren't going anywhere.▼|びっちりと貼り付いてて、剥がれなくなっちまってるんだ。▼
+307|セブン|I figure when we disabled the lock, it locked those cards in.▼|ガラスケースのロックを解除したときに、固定されたんだろう。▼
+291|淳平|Huh... ^Guess we won't be using those cards for any more puzzles, then...▼|そうか・・。^仕掛けに使ったカードはもう取れないのか・・。▼
+543|HERO|These cards are stuck in here pretty good. ^They aren't going anywhere.▼|カード置き場のカードはガッチリと固定されている。^取れない。▼
+363|HERO|I've got 3 cards here.▼|手元には３枚のカードがある。▼
+316|HERO|I won't be needing them for this puzzle.▼|あの装置を攻略するのに、ここのカードは不要だろう。▼
+573|HERO|We got the (8) card. ^Don't need to hang around here anymore.▼|（８）のカードは手に入れた。^もうここに用はないだろう。▼
+359|HERO|It's the baccarat table. ^There is the glass case in the center of it.▼|バカラテーブルだ。^中央にガラスケースが埋め込まれている。▼
+602|淳平|Wow, this place is, like super amazing! ^What's this place for?▼|ここだけやけに仰々しいな。^何をする場所なんだ？▼
+419|セブン|Probably for playing baccarat...▼|おそらくバカラをするためのもんだろうが・・▼
+334|セブン|It looks a little off, though...▼|ちょっとばかし違う造りになってるな。▼
+607|セブン|Yeah, look at the middle of the table. ^There's something mounted on it, see?▼|テーブルの中央を見てみろ。^何か埋め込まれてるみたいだぜ？▼
+538|HERO|There's something mounted in the center of the table.▼|テーブルの中央に何かが埋め込まれている。▼
+540|HERO|There's something on the table.▼|テーブルの上に何かある・・。▼
+517|HERO|There is nothing in the frame anymore.▼|フレームの中にはもう何もない。▼
+305|HERO|I feel like something happened here...▼|ここで何かが起きたような気がする・・▼
+216|HERO|Can't remember what, though. ^Whatever. Back to searching...▼|ただ、何が起きたのかは思い出せない。^探索を続けよう。▼
+460|HERO|The 3 cards I put down are stuck to the table.▼|３枚のカードがテーブルにびっちりと貼り付いている。▼
+547|HERO|They won't be going anywhere any time soon.▼|取れなくなってしまったようだ。▼
+271|淳平|Hey Seven, are we really supposed to play baccarat?▼|なあセブン、ここでやらなきゃいけないのは本当にバカラなのか？▼
+348|セブン|It's a baccarat table. What the hell else would we do?▼|バカラテーブルなんだから、バカラをするに決まってるだろ。▼
+285|淳平|Hmm...▼|うーん・・。▼
+184|セブン|Aah, stop worryin' about it. ^It's real simple.▼|何を悩む必要がある？　^簡単なことじゃねえか。▼
+600|セブン|What's the opponent's hand?▼|相手の手札はなんだ？▼
+585|淳平|Well, there's an (8) in that glass case...▼|ガラスケースの中には（８）のカードが・・。▼
+198|セブン|All right, then that's your opponent's number.▼|じゃあ、それが敵の数だ。▼
+318|セブン|If that's the case, what 3 cards do we need to get that number?▼|だとしたら、俺たちは３枚のカードでいくつを作れば、敵に勝てる？▼
+104|淳平|3 cards?▼|３枚のカード？▼
+508|セブン|There are a couple of indentations with white lines around 'em, right?▼|カード置き場に、白線で囲まれた枠が３つあるだろ？▼
+564|セブン|Those mean we gotta put down 3 cards. ^So...▼|枠が３つあるってことは、３枚置けってことに違いねえ。^だから――▼
+644|淳平|⑳f1.Place 3 cards here and defeat the opponent's （8）⑳f0..▼|『３枚のカードをここに置いて、相手の（８）に勝てばいい』▼
+459|淳平|That's what I've gotta do, I guess.▼|そういうことか・・。▼
+603|セブン|Yeah, I think so.▼|だと思う。▼
+439|HERO|Something tells me those aren't the only rules.▼|どうもルールはそれだけじゃないような気がするんだけどな・・。▼
+210|HERO|Before I start, I'd better make sure I've got the rules straight.▼|挑戦する前に、やり方を確認しておこう。▼
+273|セブン|Hey, Junpei...▼|なあ淳平、おまえさっき・・▼
+616|セブン|You just asked me "are we really supposed to play baccarat", right?▼|『ここでやるのは本当にバカラなのか？』って聞いてきたよな？▼
+575|セブン|Well, I was thinkin' and... You might be right.▼|で、思ったんだが・・もしかしたらおまえの言った通りかもしれねえ。▼
+426|セブン|See, in baccarat, players calculate their score by taking the sum of all the cards they've got and just play using the single-digit numbers. ^Just ignore the stuff in the tens place, is what I'm saying.▼|バカラは手札を合計した数の下一桁で勝負する。^十の位は切り捨ててな。▼
+95|セブン|...But this game seems a little different.▼|だが、このゲームはちょっと違うみてえだ。▼
+362|セブン|I'll bet it uses the ⑳f1.digital root⑳f0..▼|たぶん『数字根』を使うんだと思う。▼
+437|セブン|So you take the sum of your 3 cards, and your play is the ⑳f1.digital root⑳f0. of your cards.▼|３枚のカードの数字を足して、その『数字根』で勝負するんだ。▼
+325|セブン|In other words...▼|要するに・・▼
+591|セブン|We'll win if the ⑳f1.digital root⑳f0. of the sum of 3 cards is larger than （8）.▼|出したカードの『数字根』が（８）よりも大きけりゃあ勝ちってことになる。▼
+283|淳平|Hmm... ^All right, let's give that a shot.▼|なるほど・・。^その線で攻めてみるか。▼
+209|HERO|Before I start, I'd better make sure I've got the rules right.▼|挑戦する前に、もう一度やり方を確認しておこう。▼
+503|HERO|There are 3 empty indentations. ^I just gotta pick a card and play it.▼|枠は３つ。^空いている枠を選んでから、手持ちのカードを選ぶ。▼
+306|HERO|I figure if I put them in the right spots, something oughta happen.▼|配置したカードによって勝利すれば、きっと何かが起こるのだろう。▼
+193|淳平|All right, let's give this a try.▼|よし、やってみよう。▼
+190|HERO|All right, if I just put down these 3 cards...▼|バカラテーブルに３枚のカードを置くと、▼
+611|HERO|Yes! Open for me!▼|小さな音とともにガラスケースが開いた。▼
+264|セブン|Great! ^You did it, Junpei!▼|うしっ！！　^でかしたぞ、淳平！！▼
+619|セブン|You think it's telling us to take the (8) card?!▼|どうやらこの（８）のカードを持って行けってことみたいだぜ！？▼
+227|セブン|C'mon, let's grab it!▼|さあ、さっそく回収だ！！▼
+226|セブン|C'mon Junpei, what the hell're you doing? ^Stop screwin' around.▼|淳平、さっきから何してやがる？　^遊んでんのか？▼
+613|セブン|You get it? ^If we wanna win (8), we gotta have (9).▼|いいか？　^（８）に勝つには（９）しかねえ。▼
+453|セブン|That means we gotta make (9) with the digital root of 3 cards.▼|３枚のカードで数字根を（９）にするには、▼
+94|セブン|...An' there's only two ways we can do that: Either we get (9), or we get (18) when we add 'em up.▼|足したときの数が（９）になるか（１８）になるかの２通りしかねえんだよ。▼
+617|セブン|You see what I'm sayin'? We gotta make (9) or (18) with 3 cards.▼|要するに３枚のカードで（９）か（１８）を作りゃあいいんだ。▼
+637|淳平|（9）or （18）, huh...▼|（９）か（１８）か・・。▼
+309|HERO|I gotta make either (9) or (18), and I've only got 3 cards...▼|３枚のカードで（９）か（１８）を作ればいいようだが・・。▼
+232|淳平|Do I put cards here...?▼|ここにトランプのカードを置くのか・・？▼
+427|セブン|Seems like it, but...▼|そうみてえだが・・。▼
+236|セブン|Do you...even have any cards?▼|おまえ・・カードなんて持ってたか？▼
+397|淳平|No...not a single one...▼|いや・・１枚も・・。▼
+300|HERO|I don't have any cards to play. ^We gotta find some cards first.▼|置けるカードが１枚もない。^まずはカードを集める必要がありそうだ。▼
+532|HERO|There's nothing in the glass case anymore.▼|ガラスケースの中にはもう何もない。▼
+196|淳平|All right, let's take this card.▼|よし、カードを取ってみよう。▼
+296|HERO|I can see the playing card behind the thick glass case.▼|分厚いガラスケースの向こうにトランプのカードが見える。▼
+358|HERO|It's the (8) of spades.▼|スペードの（８）のカードだ。▼

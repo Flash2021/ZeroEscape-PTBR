@@ -1,0 +1,224 @@
+1|Sig|Where's Tenmyouji's team?|天明寺たちは？
+2|Sig|Are they not back yet?|まだ戻ってきてないのか？
+3|Phi|Nope.|ああ。
+4|Phi|We were the first.|私たちが一番だった。
+5|Ali|Then wait a little longer before you open the AB Gate!|だったら、ＡＢゲートを開けるのは、もうちょっと待ちなさいよ！
+6|Clo|It wasn't us.|私も止めたんだよ。
+7|Clo|I tried to stop him, but...|だけど……ディオが……。
+8|Dio|C'mon, it's not like when we open the door really affects the matches, right? It's cool.|ゲートをいつ開こうと、勝負には関係ないんだからいいだろう。
+9|Ali|No, it's not cool!|いいわけないでしょう！？
+10|K|Your team returned quite early, Dio.|ディオさんたちのチームは、ずいぶんと戻って来るのが早かったんですね。
+11|K|Did your investigation go smoothly?|探索は順調に進んだんですか？
+12|Dio|I guess.|まあな。
+13|Sig|Which room did you guys go to?|おまえたちはどこの部屋を通ったんだ？
+14|Dio|The treatment center.|【治療室】だ。
+15|Sig|Treatment center?|治療室？
+16|Sig|How is that different from the infirmary?|医務室とは違うのか？
+17|Dio|There were these pod things...|治療室には【治療用のポッド】ってやつが置いてあって。
+18|Dio|Look, just go see for yourself, all right?|まあ、百聞は一見にしかず。
+19|Dio|I don't feel like explaining it.|詳しいことは、あとであの部屋に行って、自分の目で確かめてみてくれ。
+21|Phi|You took something from the treatment center, didn't you?|そういえばディオ、部屋を出るときに……なにか隠しただろう？
+22|Dio|Huh?|は？
+23|Dio|What're you talking about?|なんのことだ？
+24|Clo|You did. I saw it too.|私も見たよ。
+25|Clo|After we opened the safe, you grabbed something out of it and put it in your pocket.|金庫を開けたとき、中に入ってた物をポケットに……。
+26|Clo|Show us what you took!|出しなさいよ！
+27|Dio|Aaah!|うわ！
+28|Dio|Get away from me!|なにすんだよ、やめろ！
+29|nov|Clover shoved her hand into Dio's pocket and began to dig around.|四葉は強引にディオのポケットに手を突っ込むと、中を探り始めた。
+30|Clo|It should be in this one—|確か、このポケットに――。
+31|Dio|Let go!|放せよ！
+32|nov|Before Dio could push her away, Clover found what she was looking for.|ディオが四葉を突き放すよりも早く、四葉がディオのポケットからなにかを引っ張り出した。
+33|Clo|I knew it!|ほら、やっぱり……！
+34|Sig|An injection gun...? The label on the vial says "neostigmine"...|注射銃、か……？装填されたビンのラベルには【ステログミン】って書いてあるな。
+35|Sig|What's this stuff for?|なんの薬だ……？
+36|Clo|I dunno, but...|わかんない……けど……。
+37|Clo|I feel like I've heard that name before somewhere...|この名前……どこかで聞いたことがあるような……。
+38|Dio|Give it back!|返せよ！
+39|Dio|I found it, so it's mine!|そいつは俺が見つけたんだから俺のものだ！
+40|Clo|Hey!|あ、ちょっと！
+41|nov|With a desperate lunge, Dio managed to grab the gun back from Clover.|ディオはあわてたように四葉の手から薬を奪い返した。
+42|nov|But before she had a chance to protest...|四葉が文句を言おうとした、そのとき――。
+44|Lun|*Pant* *Pant* *Pant*|はぁはぁはぁ……。
+45|Ten|Have any of you seen Quark?!|お、おまえさんたち！
+46|Ten|Anyone! Please!|クォークを見なかったか！？
+47|Sig|Quark?|クォーク？
+48|Sig|Did something happen to him?|クォークが……どうかしたのか？
+49|Lun|We found a pantry on the other side of the red door, but...|【赤の扉】の先には【食料庫】があったんですけど……。
+50|Lun|After we left he just...disappeared...|そこを出て、通路をしばらく進んでいったら、突然姿が見えなくなってしまって……。
+51|Ten|We've looked everywhere, but we can't find him.|行けるところはすべて探したんじゃが見つからなくてな。
+52|Sig|You think he's lost?|迷子ってことか？
+53|Dio|Don't you think you're being a little optimistic there?|おいおい、そんなのんきな話か？
+54|Sig|What?|どういう意味だよ……？
+55|Dio|C'mon, that little jerk's probably dead by now.|あのガキも、今頃どっかで殺されちまってるかもってことだよ。
+56|Dio|We've already found one corpse, right?|死体がすでに１体発見されてること、忘れたわけじゃないだろ？
+57|Ten|What the hell is wrong with you?!|バカなことを言うな！
+58|Lun|How could you!?|そうですよ！
+59|Lun|Why would you say such a horrible thing!?|そんな縁起でもないこと言わないでください！
+60|Dio|Whoa, simmer down there. Just sayin' it's a possibility.|俺は……可能性の話をしたまでだ。
+61|Sig|Well, even if it is we should all be looking for him.|とにかく、みんなでクォークを探しに行こう！
+62|Ten|Yes!|ああ、頼む！
+63|nov|As we began to file out, I saw Alice staring intently into the corner of the warehouse.|みんなでＡ階の倉庫を出ようとしたとき、ふと、アリスがひとり、倉庫の奥を見つめているのが目の端に映った。
+64|nov|It seemed strange, but looking for Quark was my priority.|少し気にかかったが、今はクォークを探すのが先決だ。
+65|nov|I turned and headed toward the magenta door.|俺は【紫色の扉】へと駆け込んだ。
+66|Sig|Quark!|クォーク！
+67|Sig|Are you in here?|いないのか！？
+70|Sig|Guess not.|このあたりには来てないのか……。
+71|Sig|Damn...|仕方がない。
+72|Sig|Let's try floor B then.|Ｂ階に行ってみよう。
+73|Sig|Tenmyouji's team took the red door...|天明寺のチームは【赤の扉】の先に進んだんだよな……。
+74|Sig|They've probably already searched that area pretty thoroughly, then. Maybe I'll try the blue door.|そっちはよく探しただろうから【青の扉】の先を確認してみよう。
+76|Sig|Where are you!?|どこにいる！
+79|Sig|He's not here either...|ここもダメか……。
+80|Sig|Where the hell did he go...|一体どこに……。
+81|K|Ah, Sigma.|あ、シグマさん。
+82|K|Any luck?|……どうですか？
+83|Sig|Nothing.|ダメだ。
+84|Sig|I can't find him anywhere.|見つからない。
+85|K|I see.|そうですか……。
+86|Sig|What about you?|Ｋ……おまえのほうは……？
+87|Sig|...Never mind. If you'd found him, you'd have said something already.|って、見つかってたら、すぐに報告してるよな……。
+88|K|Indeed.|ええ……。
+89|K|I went to the treatment center, as well as the floor B warehouse, but he was not there.|治療室やＢ階の倉庫に行ってみたのですが、クォークくんの姿はどこにも……。
+92|Sig|Oh well.|仕方がない。
+93|Sig|Let's head back to the floor A warehouse.|一度Ａ階の倉庫に戻ってみよう。
+94|K|Good idea.|そうですね。
+95|K|Perhaps the others have had more luck.|もう誰かが見つけたかもしれませんし。
+96|Ten|Well!? Did you find him?!|シグマ、Ｋ、どうじゃった！？
+97|Sig|Sorry...|ダメだ……。
+98|Sig|We couldn't find him anywhere.|どこにもいない……。
+99|Ten|I-I see...|そ、そうか……。
+100|K|Are the three of you the only others to have returned?|戻って来ているのは、天明寺さんと、ファイさんと、四葉さんだけですか？
+101|Phi|Yeah, we're it.|ああ、他の連中はまだだ。
+102|Sig|I'm guessing you guys didn't have any luck either.|その様子だと、そっちも収穫はなかったみたいだな。
+103|Clo|Yeah...|うん……。
+104|Clo|No clues or anything...|残念だけど……。
+107|Phi|I don't get it.|しかし解せんな。
+108|Phi|With this many people looking, it seems like we'd be able to find him pretty fast.|これだけの人数で探せば、すぐに見つかりそうなものだが……。
+109|K|Quark is only a child.|クォークくんは私たちと違って子どもです。
+110|K|It's possible he's become trapped in a small, enclosed space.|どこか小さな隙間に潜り込んで、出られなくなったのかもしれません。
+111|Sig|Well, wouldn't we at least be able to hear him calling for help?|それでも助けを求める声くらいは聞こえるんじゃないか？
+112|Clo|Yeah... You're right.|確かに……そうだよね……。
+115|Ten|Quark...|クォーク……。
+116|nov|Tenmyouji's shoulders slumped. He looked old, much older than he had when we'd met.|憔悴しきった様子で肩を落とす天明寺……。
+117|nov|I could see tears glistening at the corners of his eyes.|その姿は、初めて出会ったときよりもずっと年老いて見えた。
+118|nov|For just a moment I saw in them all of his pain, fear, and despair, and it felt like someone had put my heart in a vise.|目にはあふれんばかりの涙が浮かんでいる。
+120|nov|Then Dio appeared, and the mood suddenly changed.|と、そのとき――。
+121|Dio|Hey!|おい！
+122|Dio|You guys! C'mere!|誰か来てくれ！
+123|Sig|Dio?|ディオ……。
+124|Dio|What are you standing around for!?|みんな！
+125|Dio|They're in the crew quarters!|早くキャビンに！
+126|Sig|What...?|どうしたんだよ……？
+127|Dio|Just come on!|とにかく早く！
+128|Clo|N-No...|そんな……嘘……。
+129|Sig|How...|まさか……。
+133|nov|There was a roaring in my ears—Breathing? Heartbeat?—but my footsteps sounded muffled, as if I was hearing them through layers of cotton.|俺は茫然としながらゆっくりとふたりに近づいていった。
+134|nov|I pressed a shaking hand to Alice's neck.|まずはアリスの首筋に手を当てる。
+135|nov|Her skin was still warm, but the only pulse I felt was my own.|温もりは残っているのに……脈はなかった。
+136|nov|Looking down it was clear why.|それも当然かもしれない。
+137|nov|Something had been driven into her chest so far that only the hilt was visible, and the entire front of her body was covered in blood.|胸に突き刺さった凶器を中心に、おびただしい量の血液が流れている。
+138|nov|No one could survive something like that.|生きていられるはずがない。
+139|nov|I forced myself to swallow the stinging lump in my throat and turned toward Luna.|俺は震える足を叱咤し、今度はルナに近づいた。
+140|nov|Unlike Alice, at first glance she seemed unharmed.|アリスと違って、一見すると外傷はない。
+141|nov|As I reached for her neck to check for a pulse, however, I saw a red mark near her jawline.|しかし、首筋に手を当てようとしたとき、あごのあたりに注射を打たれたような跡があるのに気づいた。
+142|nov|Nearby on the floor sat an injection gun.|目の端に、床に転がった注射銃が映る。
+143|nov|I already knew what I would find, but pressed my fingers to her neck and waited. Nothing.|絶望的な予感に答えを出すかのように、ルナの鼓動はいくら待っても伝わってこなかった。
+146|Sig|They're...they're dead.|ふたりとも……死んでる……。
+147|Ten|My God...|な、なんということじゃ……。
+148|K|What on Earth happened here?|一体ふたりに……なにが……。
+149|Dio|That bastard killed them!|あいつが殺したんだ！
+150|Sig|Who?|あいつ……？
+151|Dio|Whoever it was that killed the old lady in the AB Room!|あのＡＢルームのババアを殺した犯人だよ！
+152|Sig|You're saying this mystery person killed Luna and Alice?|そいつが……ふたりを同時に殺したと……？
+153|Phi|Maybe only one of them was supposed to be killed, but the murderer had to kill the other to keep them quiet.|ひとりを殺害している現場を見られて、口封じにもうひとりを殺害したのかもしれん。
+154|K|Or perhaps they killed one another...|あるいは相打ちという可能性も……。
+155|K|Luna stabbed Alice in the chest, after which Alice attacked her with the injection gun...|ルナさんがアリスさんの胸に凶器を突き立て、アリスさんが注射銃をルナさんに……。
+156|Phi|That's pretty far-fetched.|それは考えにくいだろう。
+158|Phi|Look at Alice's clothes... No sign of a struggle.|アリスの死体……着衣の乱れがまったくない。
+159|Phi|I don't think they fought.|もみあったとはとても思えん。
+160|Ten|Then were they killed somewhere else and then brought here?|では、ふたりは別の場所で殺害され、ここに運び込まれたというのはどうじゃ……？
+161|K|No. If that were the case there would be much less blood.|いえ、もしもそうならば、ここにこんなにも大量の血が残っているはずはないでしょう。
+162|Ten|I guess that's true...|確かに、それもそうじゃな……。
+165|Phi|Whatever the case, we have too few clues to figure it out right now.|なんにせよ、今の時点では手がかりがなさすぎて、犯人を推測するのは不可能だ。
+166|Phi|We'd all separated to look for Quark.|私たちはクォークを探すために、単独行動をしていた。
+167|Phi|Any one of us could have done it.|誰にでも犯行の機会はあったはず……。
+168|Sig|You mean the killer is one of us?|俺たちの中に、犯人がいるっていうのか……？
+169|Phi|Do you think there's someone else in here?|この施設の中に、私たち以外の人間がいると思うのか？
+170|Sig|Well...|それは……。
+171|K|Do you think that Zero Sr. killed these two as well as the old woman?|やはりゼロボスが、老婆とこのふたりを殺害したのでしょうか……？
+172|Phi|Hmmm...|うーむ……。
+175|Dio|Oh gimmie a break!|チッ、冗談じゃないぜ。
+176|Dio|How can you just sit around here talking?!|こんなところ、もう１秒だっていられるか！
+177|Ten|No point in making a fuss.|騒いでも仕方がないじゃろう。
+178|Dio|Are you fucking kidding me!? One of us is a _killer_!|殺人犯がこの中にいるんだぞ！？
+179|Dio|I can't think of a better reason to make a <S:N>fuss<S:N>!|落ち着いてるほうがおかしいだろう！
+180|Phi|You do realize you're the most likely suspect, don't you?|さも自分は犯人ではないというくちぶりだが、一番怪しいのはディオ……おまえだぞ？
+181|Dio|Excuse me?|なんだと……？
+182|Phi|You wait until the rest of us have gathered in the warehouse, then you kill Alice and Luna.|みんながＡ階の倉庫に集まったのを見計らって、アリスとルナを殺害。
+183|Phi|You pretended to be the first to find them, and—|それから、第一発見者のふりをして―――
+184|Dio|Are you saying I did this!?|俺がやったって言うのかよ！？
+185|Phi|I'm just saying it's a possibility.|可能性の話だ。
+186|Phi|You don't need to get so worked up about it.|他人事だと思わないことだな。
+189|Ann|If no vote is recorded before the deadline has passed...|所定ノ…時刻マデニ…投票ヲ…行ナワナカッタ…場合…
+190|Ann|...Any non-voting parties will automatically ally.|未投票者ノ…選択ハ…【協力】ニ…設定…サレマス。
+191|Sig|So if you don't vote, your choice is set to "ally"?|未投票者の選択は【協力】に設定……。
+192|Sig|I guess that means Luna's vote will be "ally" for this round.|ルナは【協力】に設定されるってことか。
+193|K|Yes it does.|そういうことですね。
+194|K|Perhaps that outcome is what the killer was after.|もしかしたら、それが犯人の狙いでは……？
+195|Sig|They killed Alice and Luna for _that_?|【協力】を選ばせるために殺したっていうのか？
+196|Sig|Who would Luna's opponent be?|ルナの対戦相手は誰だ？
+197|Ten|Quark and myself.|わしとクォークじゃ。
+198|Dio|One person is missing and the other's bought the farm.|チームの中のひとりは行方不明、ひとりは死亡か。
+199|Dio|I'd say this old fart's the most suspicious one here.|このジジイが一番怪しいじゃねえか。
+200|Ten|You want to say that to my face!?|なんじゃと！
+201|Dio|Yeah! You killed her so you could get a few more points in the AB Game!|ＡＢゲームを都合よく進めるために、殺したんじゃねえのか？
+202|Ten|Are you an idiot?!|バカなことを言うな！
+203|Ten|How do you explain Alice?!|だったらアリスのことはどうなるんじゃ！
+204|Ten|She's playing against K, not me!|アリスの対戦相手はＫじゃろう！
+205|K|Ah, not quite.|私の場合は当てはまりませんよ。
+206|K|Even without his partner Alice, Sigma will still be able to cast a vote as he wishes.|アリスさんがいなくても、ペアのシグマさんが投票できますから。
+207|Ten|Then maybe that's why Luna died.|だから、ルナが死んだんじゃないのか？
+208|Ten|Maybe they meant to kill Sigma, but something went wrong and they...|本来であればシグマを殺すつもりだったところが、手違いでルナを……。
+209|K|True, I suppose that is a possibility.|それを言われては、なんとも返す言葉がありませんね。
+210|K|But we are engaging in pure speculation here. There is little to no evidence to support any of this.|憶測でなら、なんとでも推理できますよ。
+213|Sig|Well, we should probably head back to the warehouse.|とにかく、そろそろ倉庫に戻ったほうがいいだろう。
+214|K|We should take their bracelets with us, then.|でしたら、おふたりのバングルを持っていきましょう。
+215|Sig|Huh?|バングル？
+216|Sig|Do they really matter any more?|今さらバングルなんて……。
+217|K|Without their bracelets, some of us would be unable to open the secondary Chromatic Doors.|バングルがなければ、この先のＣＤが開けられません。
+218|Dio|You're pretty calm, pal... _Too_ calm.|こんなときに、よくそんな冷静でいられるな。
+219|Dio|You did it, didn't you?|やっぱり、おまえがやったんじゃねえのか？
+220|K|A sterling deduction.|キリがありませんね。
+221|K|I await your further insight.|次はなんですか？
+222|K|"He wears a mask; therefore he is guilty," perhaps?|仮面を被ってるから犯人だ、ですか？
+223|Dio|What did you just say?|なんだと？
+224|Dio|Are you fucking with me?|バカにしてんのか？
+225|Sig|Knock it off.|やめろよ。
+226|Sig|Is there really any point to arguing about this?|そんなことで言い争っても意味がないだろ？
+227|Phi|Agreed.|同感だ。
+228|Phi|We aren't getting any younger here.|時間ばかりが過ぎていくぞ。
+231|K|I apologize.|失礼しました。
+232|K|We should return to the warehouse.|では、倉庫に戻りましょう。
+233|Clo|Alice...|アリス……。
+234|Sig|C'mon Clover, we gotta go.|四葉も……さあ、行こう。
+235|Clo|No!|嫌だ！
+236|Clo|I'm not going anywhere!|私は行かない！
+237|Clo|I can't just...leave her here...|アリスのそばにいる！
+239|Phi|If you don't vote, Dio might get out.|四葉が投票しなければ、ディオが脱出してしまうかもしれないんだぞ。
+240|Clo|Huh?|え……？
+241|Phi|He's got 6 BP right now.|現在のディオのＢＰは【６】だ。
+242|Phi|If you don't vote, you'll automatically ally.|四葉が投票を棄権すれば、自動的に【協力】が選ばれる。
+243|Phi|And I'd bet my left arm he'll pick "betray."|ディオは当然【裏切り】を選ぼうとするだろう。
+244|Phi|That'd be 3 points, which'll put him at 9.|そうなれば【６＋３】で【９】――。
+245|Phi|Once he's got that, there's nothing stopping him from opening the number nine door.|脱出することができる。
+246|Phi|I'll try and pick "ally," of course...|もちろんディオのペアである私は【協力】を選ぶつもりでいる。
+247|Phi|But Dio's not an idiot.|しかし、ディオだって馬鹿じゃない。
+248|Phi|He'll try and stop me or get in my way somehow.|なんとかして私を妨害しようとするはずだ。
+249|Clo|Dio will have 9 points...?|ディオが【９】に……？
+250|Phi|What are you going to do, Clover?|どうするんだ？
+251|Phi|If you stay here, you might be letting Alice's killer get away.|容疑者のひとりが逃げてしまうかもしれないんだぞ。
+254|Clo|...Fine.|わかったよ……。
+255|Clo|I'll do it.|投票……する。
+256|Clo|There's no way I'm going to let him get 9 points.|【９】になんて――絶対させない。
+258|Phi|Let's go.|では行こう。

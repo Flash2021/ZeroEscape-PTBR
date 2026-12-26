@@ -1,0 +1,172 @@
+0|主観|[The restraining device is unlocked. Please seat subject in device.]|[拘束具ロック解除。被験者をセットしてください]
+1||The message on the screen was disturbingly detached.|画面にメッセージがあらわれた。
+2|淳平|Well, like we thought, it's not going to work unless someone sits in it.|やっぱり誰かが座らないと動かなそうだな。
+3|八代|How ironic that ⑳f2.this⑳f0. would be the situation in which this slim, beautiful body is useful.|こんなところでスリムな体が役に立つとは皮肉なものね。
+4|淳平|Lotus... Are you sure? ^I can sit in it, and you can solve--|八代……本当にいいのか？　^俺が座って、おまえが解いた方が……。
+5|セブン|Junpei's right. If we screw it up...|そうだぜ。もし失敗でもしたら……。
+6||Seven couldn't bring himself to finish the thought. His eyes fell to the floor.|セブンはそこで言葉を切り、ガラス張りの床の上へと視線を落とした。
+7||Junpei followed them...|つられて淳平も目を向ける。
+8|淳平|...|…………。
+9||Beneath them was the dead shark, floating underneath the glass.|そこにはぷかぷかと浮かんだサメの死体が……。
+10||Perhaps it had been killed by an electric shock.|もしかしたら電気ショックによって絶命したのかもしれない……。
+11|八代|I'll be fine. Even if I fall in, the shark is already dead.|平気よ。たとえ落ちたとしても、サメはもう死んでるじゃない。
+12|淳平|But--!|だけど――！　
+13|八代|No one likes an indecisive man, Junpei. I can still give you advice from the chair too, you know.|決断が鈍い男は格好悪いわよ。アドバイスはそこからでもできるわ。
+14|八代|I just don't want to stay in this room any longer than we have to... Go over to that screen and let's get this over with.|こんな部屋に長居したくないし……さっさとモニターの前に着きなさい。
+15||After her words had made it clear that Lotus would book no argument, she turned and walked toward the chair without hesitation.|それだけ言い終えると、八代は迷うことなく椅子に…………
+16||...But she did not sit down.|……腰かけなかった。
+17|八代|Ugh...|うっ……。
+18|八代|...|…………。
+19||Despite what she had said, she did indeed feel hesitation.|やっぱり、なんだかんだ言ってもためらっているようだ。
+20||Her legs shook.|彼女の足はガクガクと震えていた。
+21|八代|Look... Do you think you could do me one last favor?|ねえ、最後にひとつだけ、聞いてもらえる……？　
+22|淳平|Don't say last...|最後とか言うなよ……。
+23|セブン|You're makin' me nervous...|縁起でもねえ……。
+24|八代|Just listen.|いいから聞いて。
+25|八代|If something happens to me, I want you to tell my daughters...|もしも私の身になにかあったら、娘たちにこう伝えてほしいの。
+26|八代|Tell them that I loved them very much.|『お母さんはあなたたちのことを愛してた』
+27|八代|...No. Tell them that I will always love them.|ううん……『ずっと愛してる』って……。
+28|淳平|Daughters...?|娘たち？？？　
+29|セブン|You...you've got kids?|おまえ……子どもがいるのか？？？　
+30|八代|Yes, I do. I suppose they're about your age, Junpei.|ええ。ちょうど淳平くんと同じぐらいの年齢かしら……。
+31|八代|They're twins... I had them when I was young after...after some things happened.|双子でね……。いろいろあって、若い頃に生んだの。
+32|八代|Their names are [Nona] and--|名前は……[ノナ]と……それからもうひとりは――
+33|淳平|Wait! ^Nona!?|待て！　^――ノナ！？　――ノナだって！？　
+34||Junpei's words shot out before he even realized what he was saying.|淳平は驚いて頓狂な声を放った。
+35||He remembered the story Seven had told him--|思い出したのは、ついさっき聞いたばかりのセブンの言葉――。
+36|セブン|Aoi, Light, and Nona...|『アオイ・ライト・ノナ……』
+37|セブン|Those were their names. Well, some of them. The kids that were there, in the experiment, I mean...|『実験の被験者となった子どもたちの名前だ』
+38|八代|Wh-What the hell? What's wrong with you?|な、なによ、突然大声あげたりして……。
+39||Lotus took a step back from Junpei.|八代はたじろいだ様子で、一歩、片足を後ろに引いた。
+40|セブン|O-Ohh...|お、おおう……。
+41||Seven looked just as shocked as Junpei.|隣のセブンも、淳平と同じく動揺の色を浮かべている。
+42||He blinked his eyes rapidly, as if he weren't sure if he was completely awake.|彼はつぶらな目をぱちくりとしばたいて言った。
+43|セブン|No way... It couldn't...|まさかとは思うが……。
+44|セブン|Lotus... Is your last name...^Kashiwabara?|八代……おまえの本当の苗字は――^柏原じゃねえよな？　
+45||Lotus's eyes went wide.|告げたとたん、八代はびくんっと身を震わせた。
+46|八代|H-How do you know that...|な、なんで知ってんのよ……。
+47|セブン|Are you serious...? What the hell is this?|おいおいおいおい、マジかよ……。こいつは一体どういうことだ……？　
+48|セブン|There's no way you're that kid's mom...|まさか八代が、あの子の母親だったとは……。
+49|八代|"That kid"?! What do you mean "that kid"?!|『あの子』！？　『あの子』ってなに！？　
+50|八代|Why are you acting like you've met her!?|まるで会ったことがあるようなくちぶりじゃない！　
+51||Seven's brow furrowed.|セブンは眉間にしわを寄せて答えた。
+52|セブン|I have...|あるんだよ……。
+53|八代|What!?|――えっ！？　
+54|セブン|Yeah, I... ^I met one of your kids.|だから、あるんだ……。^おまえの娘のうちのひとりに会ったことが……。
+55|八代|When?!|いつ――！？　
+56|セブン|9 years ago.|今から９年前に。
+57|八代|Where?!|どこで――！？　
+58|セブン|On this ship.|この船の中で。
+59|八代|Why were you--?!|どうして――！？　
+60|セブン|It's not a short story...|話せば長くなる。
+61|八代|I don't care how long it is! Tell me, please! What happened here?!|長くなったってかまわないわ！　聞かせて！　一体なにがあったっていうの！　
+62|セブン|...Fine. I'll tell you.|……わかったよ。話そう。
+63||Seven glanced at Junpei, then turned back to Lotus and began to speak.|セブンは淳平のほうにちらりと目を向け……そして話し始めた。
+64||It was the same story Junpei had heard only minutes before. Every detail...|さっきの部屋で聞かせてくれた内容……。^取り戻した記憶に刻まれていた事柄を……すべて……。
+65|セブン|I'm...|俺は………………
+66|セブン|...But...|…………だったんだが……
+67|セブン|And then...|そして…………
+68|セブン|...That was when...|……だがその時…………
+69|セブン|From there...|それから…………
+70|セブン|It looked like...|どうやらそこは…………
+71|セブン|...Just as if...|……まるで…………
+72|セブン|...Finally...|…………そうして……
+73|セブン|...|……………………。
+74|セブン|...That's all I remember from 9 years ago.|……これが９年前、俺が体験したことのすべてだ。
+75||At last, Seven finished. ^Lotus shook her head...|セブンが話し終えると、八代は大きくかぶりを振って言った。
+76|八代|Oh my God...|そんな……。なんてこと……。
+77|八代|Everything I've been looking for... For the last 9 years...|私が９年ものあいだ、探し求めていた情報――
+78|八代|The person who had all the answers was right here...|それを知っている人間が、こんなにも近くにいたなんて……。
+79|淳平|Looking for...?|探し求めていた……？　
+80|八代|Yes, that's right. 9 years ago, my daughters disappeared.|ええ、そうよ。――娘たちは確かに９年前に行方不明になった。
+81|八代|Then, 9 days later, they came back.|それから９日経って、私のところに戻ってはきたんだけど……。
+82|八代|They never told me what had happened to them over those 9 days...|でも、その９日間になにがあったのかは、まったく教えてくれなくて……。
+83|八代|I took them to the doctor, but I was told they hadn't been hurt in any way...|精密検査の結果、乱暴をされたわけじゃないってことだけはわかってた。
+84|八代|Still, I was sure that they had been through something terrible.|それでも、なにか恐ろしいことを経験してきたことは確かで……。
+85|八代|...So I couldn't bring myself to force them to talk about it.|だからこそ、深く追及することはできなかったの。
+86|八代|If I did, then I'd force them to relive whatever horrors they'd been through.|そんなことをしたら、思い出させてしまうことになるでしょう？　
+87|八代|I didn't have any choice. I had to try and ignore it and move on...|そっとしておいてあげるしかなかったのよ……。
+88|淳平|...|…………。
+89|セブン|...|…………。
+90|八代|A few months passed...|それから１ヶ月が経ち、２ヶ月が経ち……
+91|八代|Gradually they started to act like they always had, before they disappeared.|しだいに娘たちは、いつもの様子を取り戻していったわ。
+92|八代|They smiled, and made jokes, and did all the silly things kids do.|明るい笑顔を見せるようになって、冗談を言ったり、おどけて見せたり……。
+93|八代|It got harder and harder for me to ask them about what happened. How could I ask them to remember that?|もうそうなってしまうと、なおさらなにも聞けなくて……。
+94|八代|Eventually, I knew there was no way I could do it.|いつしかその件について触れるのは、タブーになってしまったの。
+95|淳平|...|…………。
+96|セブン|...|…………。
+97|八代|But I'm still a mother. I couldn't simply forget that something terrible had happened to my children.|だけど……。それでも気になるじゃない？　母親としては……。
+98|八代|So I decided I would investigate what happened on my own.|だから、私は独自に調査を始めることにしたのよ。
+99|八代|I would find out what happened during those 9 missing days!|その空白の９日間になにがあったのか、それを突き止めるために……。
+100|セブン|...What did you find out?|それで……なにかわかったのか？　
+101|八代|Nothing.|いいえ、なにも……。
+102|八代|The police pretended to be concerned, but they didn't do anything.|警察は捜査をしているふりをしながら、ほとんどまともに動いてくれなかったし、
+103|八代|Once the 16 children who'd gone missing came back, things were just...|マスコミも、１６人の子どもたちが戻ってきてからは、
+104|八代|Even the media didn't talk about what had happened.|まるでウヤムヤにするかのように、事件については一切報道しなくなってしまって……。
+105|八代|I figured someone was probably paying or threatening them to keep their mouths shut.|たぶん、どこかの組織から圧力がかかったんだと思うわ。
+106|セブン|Cradle Pharmaceuticals.|クレイドル製薬の……
+107|セブン|...No, probably something even bigger than that...|いや、それよりももっと上にある組織からの圧力だろうな。
+108|八代|Cradle Pharmaceuticals...|クレイドル製薬、か……。
+109|淳平|Have you heard of them before?|なにか心当たりが……？　
+110|八代|No, that's the first time I've ever heard that name.|いえ、その名前を聞いたのも、今が初めてよ。
+111|八代|Seven, how did you find out that Cradle Pharmaceuticals was connected to the kidnappings in the first place?|ねえセブン、どうしてクレイドル製薬が事件に関与してるってわかったの？　
+112|セブン|I figured finding out whatever the victims had in common would lead me to the culprit. That's what any good cop does.|被害者の接点をたどれば、容疑者につながる。犯罪捜査の常識だ。
+113|淳平|What did they have in common?|その接点っていうのは……？　
+114|セブン|Every single one of the kids who disappeared had gone to this one hospital at some point.|行方不明になった子どもたちには全員、ある病院への通院歴があったんだよ。
+115|セブン|The hospital was one of a bunch that were under the control of Cradle Pharmaceuticals... After that, it was just about connecting the dots.|その病院の経営母体がクレイドル製薬のグループ企業でな……。それでだ。
+116|八代|The hospital...|病院……。
+117|淳平|The hospital...|病院か……。
+118|セブン|For a while I was trying to get some kinda information outta the kids at the hospital.|ああ、そういや、その病院で聞き込みをしているあいだに、
+119|セブン|One of 'em told a weird story...|何人もの子どもたちから、奇妙な証言が……。
+120|淳平|What was it?|というと……？　
+121|セブン|Have you heard about the [Ganzfeld experiment]?|[ガンツフェルト実験]って知ってるか？　
+122|セブン|I guess all these kids had to go through it while they were at the hospital.|どうやら子供たちは、診療中にその実験をさせられたことがあったらしいんだ。
+123|セブン|I think it was passed off as some sort of counseling.|カウンセリングと称して、半ば強制的にな。
+124|淳平|What did you call it again?|……教えてくれ。それは一体どんな実験なんだ？　
+125|セブン|Oh... The [Ganzfeld experiment]...|ああ、[ガンツフェルト実験]ってのはな……
+126|セブン|This is how it's set up...|[ガンツフェルト実験]ってのは、こんな内容だ……
+127|セブン|First, subjects Q and A are put into separate rooms, far away from one another.|まず被験者ＱとＡを、それぞれ遠く離れた別々の部屋に隔離する。
+128|セブン|Then a series of video images are shown to subject Q, who is told to send the images to subject A by thinking about them.|次にＱに対してある映像を見せ、それを思念によってＡに送るよう要請する。
+129|セブン|Subject A, on the other hand, is put in a large reclining chair and given a blindfold.|一方その頃Ａは、ゆったりとしたリクライニングシートに座らされ、視界を覆うように目隠しをされている。
+130|セブン|With their senses cut off, A is asked to guess ⑳f1.what images Q is looking at⑳f0..|そうしてすべての感覚が遮断された状態で、Ａは『Ｑがどんな映像を見ているのか』を当てるんだ。
+131|八代|Oh, yes, I've heard of that.|ああ、それなら知ってるわ……。
+132|八代|It's a famous telepathy experiment, isn't it?|確か、有名なテレパシーの実験よね……？　
+134|淳平|Telepathy...|テレパシー……。
+135|淳平|That's how the experiment on this ship was supposed to work.|それって、この船で行なわれた実験と、なにか関係があるんじゃないのか……？　
+136|八代|The experiment to control people, right?|『人を意のままに操る実験』ってやつね？　
+137|淳平|Yeah.|そうだ。
+138|淳平|I don't know if any of the telepathy stuff really exists...|テレパシーなんて、そんな荒唐無稽な現象が実在するかどうかはわからない。
+139|淳平|But maybe someone from Cradle Pharmaceuticals bought into it...|だが、クレイドル製薬の連中は、それを信じてたのかも……。
+140|八代|Hmph...|うーん……。
+141||Lotus grunted.|八代がうなる。
+142||Seven had been thinking hard for the last several minutes, and finally spoke.|次にセブンが言った。^顔をしかめて……。
+143|セブン|Even if that is the case...|もしも仮にそうだとしても……
+144|セブン|I still don't get how that has anything to do with any of ⑳f2.this⑳f0..|今俺たちが巻き込まれている状況と、どういう関係があるのかがわからねえな。
+145|セブン|The Nonary Game, Zero, why we were kidnapped...|ノナリーゲーム……。ゼロ……。俺たちが拉致されてきた理由……。
+146|セブン|What does any of that have to do with telepathy?|それとテレパシーと、一体どんなつながりがあるっていうんだ……。
+147|セブン|I know I brought all this up, but... I have no idea.|自分から話を振っといてなんだが、まったくわけがわからねえ。
+148|セブン|Maybe none of this stuff is connected after all...|なにも関係がないとは、思えないんだが……。
+149|淳平|...|…………。
+150|八代|...|…………。
+151|セブン|...|…………。
+152||Then, in that moment of silence--|と――そのときだった。
+153||A cold voice echoed down from the ceiling.|天井からアナウンスが降り注いできた。
+154|放送|No subject has been detected. Unless a subject is detected within 60 seconds, all power will be shut down.|被験者の設置が認識できません。１分後、電力の強制遮断を行ないます。
+155|放送|System recovery is estimated to take 1 hour.|なお復旧には１時間のインターバルを要します。
+156|放送|If you wish to proceed with the experiment, please seat subject in the restraining device.|実験を開始する場合は、すみやかに被験者のセットを完了してください。
+157|セブン|Whoa, that doesn't sound good...|おいおい、やばいんじゃねえか……？　
+158|淳平|Yeah...|だな……。
+159|八代|Okay. I'm going, I'm going.|わかったわよ。座ればいいんでしょ、座れば。
+160|セブン|Oh, no, that's not what we--|いや、別にそういう意味で言ったわけじゃ……。
+161|八代|Just hurry up and get it over with!|いいからさっさと動く！　
+162|八代|Junpei! I'm counting on you!|淳平くん！　頼んだわよ！　
+163|淳平|R-Right!|あ、ああ、わかった！　
+164||Lotus sat down on the chair.|八代が椅子に腰かける。
+165||Junpei looked at her one last time, then made his way to the monitor.|それを見届けてから、淳平はモニターの前に向かった。
+166|淳平|Lotus, please, tell me right away if you feel anything...weird...|八代、おかしなことがあったらすぐに言ってくれよ。
+167|八代|You worry too much. Now get on with it and be a man, or June's going to leave you.|心配性ね……。男を上げないと紫に愛想つかされるわよ。
+168||Lotus was putting on the best act she could manage, but her legs were shaking so much that if she hadn't been sitting, she likely would have fallen down.|そんな軽口をたたきながらも、八代の足は震えていた。
+169|淳平|Lotus...|八代……。
+170||Failure was not acceptable.|失敗は絶対に許されない。
+171|淳平|...Okay, let's do this.|……やってやるさ。
+172||Junpei took one last deep breath and stared at the monitor.|淳平は静かに息を呑むと、まっすぐモニターを睨みつけた。

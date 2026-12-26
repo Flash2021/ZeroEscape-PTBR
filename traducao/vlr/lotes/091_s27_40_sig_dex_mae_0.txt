@@ -1,0 +1,171 @@
+0|Dio|Everything's coming up Sigma, huh?|まあ、よかったじゃねえか、シグマ。
+1|Dio|What a lucky, lucky man you are.|おまえにとっちゃあ、願ったり叶ったりだろ？
+3|Dio|You two are going to be playing against Clover.|シグマとルナ、次のＡＢゲームでこのふたりの対戦相手になるのは四葉だ。
+4|Dio|If she doesn't vote, then she'll default to "ally."|その四葉が投票を棄権した場合、彼女の選択は自動的に【協力】に設定される。
+5|Dio|That means if she stays here, the two of you are going to be sitting pretty.|だから、ふたりにとっては好都合なわけだ、四葉がここにとどまってくれたほうが……。
+6|Dio|...Especially you, Sigma.|特にシグマにとってはなおさら……。
+7|Dio|After all, you've got 6 BP right now.|なにしろ、おまえの現在のＢＰは――【６】だからな。
+8|Sig|Are you saying I'm gonna choose "betray"?|俺が【裏切り】を選ぶって言うのか！
+9|Dio|If you do, you'll get what you need to escape.|そうすりゃあ、おまえのＢＰは目標値に達する。
+10|Sig|You bastard...|テメエ……。
+11|Sig|There's no way I'd do that!|俺がそんなことするわけないだろう！
+12|Dio|Is that so?|そうかな？
+13|Sig|Yes, it _is_ so!|そうだよ！
+14|Sig|For one, I'm not the only one making this decision!|だいいち、俺はひとりでＡＢルームに入るわけじゃないんだぞ！
+15|Sig|Luna's my partner, and she'll be in the AB Room with me.|隣にはペアバンのパートナーであるルナもいる。
+16|Sig|You really think she'd just stand by and let me do something like that?|そのルナが、俺の勝手な行動を黙って見てるわけないだろう。
+17|Sig|Back me up here, Luna.|なあ、ルナ……？
+18|Lun|U-Um, well...|いえ……私は……。
+19|Lun|Actually I was planning to let you make the decision...|私は……すべてをシグマさんにお任せしようと思っていたので……。
+20|Dio|See?|ほらな？
+21|Dio|Told you.|言わんこっちゃない。
+22|Dio|You can lie to us if you want, but you can't lie to yourself!|これでますますおまえが【裏切り】を選ぶ可能性は高まったことになる。
+23|Sig|Shut up!|バカなことを言うな！
+24|K|Um...|あの……。
+26|K|If I might make a suggestion... What if Sigma and Luna both remained here?|でしたら、シグマさんとルナさんも、ここにとどまってはいかがでしょうか……？
+27|K|Should all three of you abstain, then you would all be guaranteed to ally, correct?|四葉さん、シグマさん、ルナさん……３人が一緒に投票を棄権すれば、万事解決すると思うのですが……。
+28|Sig|Nope. Doesn't work like that.|いや、残念だが、それはできない。
+29|K|Why not?|どうしてですか……？
+30|Sig|Here.|これだ。
+31|Sig|Take a look at this.|このメモを見てくれ。
+32|nov|I pulled the scrap of paper we'd found out of my pocket.|言いながら俺はポケットから１枚の紙切れを取り出した。
+33|Dio|Huh?|あ？
+34|Dio|What's this...?|なんだよ、そいつは……。
+35|Sig|We found it when we went to the archives.|俺たち３人が訪れた場所――【資料室】にあったものだ。
+36|Dio|There wasn't anything like this in the pantry...|そんなもん【食料庫】にはなかったぞ？
+37|K|Nothing in the garden either.|【ビオトープ】にもありませんでした。
+38|Sig|Hm...|そうか……。
+39|Sig|I guess they only put one in the archives...|だとすると、このメモは【資料室】にしか置いてなかったのかもしれないな。
+40|Sig|Whatever.|まあいい。
+41|Sig|I'll just read it for you.|とにかく文面を読み上げてみよう。
+43|Sig|"Hare are some more AB game rules for you!"|『【ルールの補足～ＡＢゲーム編～】……なんだウサ』
+44|Sig|"Not voting is not an hoption."|『ＡＢゲームのあるラウンドにおいて、
+45|Sig|"If both parties refuse to vote,|対戦相手となるペアバン・ソロバンの双方が【未投票】のまま締め切り時刻を迎えてしまった場合、
+46|Sig|then _everybunny_ gets penalized!"|その双方には【ペナルティ】が科せられちゃうんだウサ』
+47|Sig|"In other words, one person out of every color group of three _has_ to vote."|『言い換えると、ペアバン・ソロバンの両者のうち
+49|Sig|Get it?|わかったか？
+50|Sig|The whole team can't abstain.|要するに、さっきチームを組んだメンバー、その３人全員が投票を棄権することはできないってことだ。
+51|Phi|That means either Dio or Tenmyouji's going to have to vote, then.|では、天明寺とディオのいずれかは、必ず投票をしなければならないことになるな。
+52|Phi|And they're playing against Alice—|ふたりの対戦相手はアリス――。
+53|Phi|Oh...|そのアリスは今……。
+54|Phi|I guess "playing against" is a little generous...|あんな状態だしな……。
+57|Sig|So Alice is guaranteed to vote "ally," which means that if Dio picks "betray"...|ってことは、アリスも【協力】で決まりってわけか……。
+59|Dio|Knock it off.|よせよ。
+60|Dio|You trying to get back at me for what I said earlier?|さっきの仕返しか？
+61|Dio|No way am I gonna choose "betray."|俺が【裏切り】を選ぶなんて、ありえないことだ。
+62|Dio|You _do_ know her BP's at 1, right?|アリスの今のＢＰは【１】なんだぜ？
+63|Dio|What do you think would happen to her if I did that?|もしも俺が【裏切り】に投票したら、どうなるよ？
+65|Sig|I wouldn't put it past you.|おまえなら……やりかねないだろう。
+66|Dio|What?!|なんでだよ！
+67|Ten|Cool it, boys.|大丈夫じゃよ、シグマ……。
+68|Ten|Don't worry.|安心せい。
+69|Ten|I'm gonna be in that room too.|ディオと同じ部屋の中には、わしもいる。
+70|Ten|I'd planned to stay here with Quark, just to make sure he was safe...|ついさっきまでは、クォークのことが気がかりじゃから、わしもここにとどまろうかと思っておったのじゃが……
+71|Ten|But it doesn't look like I'm gonna have that luxury.|そうもいかんようじゃしな。
+72|Ten|I can't trust Dio to make a decision for all three of us.|チームメンバーのうち、誰か１人が必ず投票をしなければならないのであれば、それをディオに託すわけにはいかん。
+73|Ten|That means we're gonna be sharing a room, bucko.|わしはディオと一緒に部屋に入る。
+74|Ten|I've got my eye on you.|入ってこやつを見張っておる。
+75|Ten|Happy now, Sigma?|じゃから……。
+76|Sig|Yeah. Thanks. That's a relief.|安心しても、いいんだな……？
+78|Dio|Oh man, everybody's against me...|やれやれ……まいったね……。
+79|Dio|Whatever shall I do?|よっぽど信用されてないんだな、俺は……。
+80|Ten|Can't be too careful.|念のためじゃよ。
+81|Ten|I wouldn't want to see Alice killed by an unfortunate accident.|うっかりとアリスを殺されては、かなわんからな。
+82|Dio|What do you mean, "accident"?|うっかりとって……。
+85|Lun|Oh...|ところで天明寺さん。
+86|Lun|Tenmyouji, before we went into the CDs, you told Alice there was something you wanted to tell her...|さっき３つのＣＤに分かれて入る前に、アリスさんに『話しておきたいことがある』って言ってましたよね？
+87|Lun|Um...what was it?|あれ……なんだったんです？
+88|Ten|Huh?|ん？
+89|Ten|Oh, that, ah... Well, I mean...|まあ、それは、その……なんだ。
+90|Ten|Look, it wasn't important.|たいしたことではない。
+91|Ten|Forget about it.|気にするな。
+94|Phi|Time's running out, people.|さあ、いよいよ時間がなくなってきたぞ。
+95|Phi|Clover and I will stay here and keep an eye on Alice and Quark.|私と四葉はここに残って、アリスとクォークのことを看ている。
+96|Phi|Everyone else needs to go.|だから、他のみんなは投票を……。
+98|K|You're staying too?|ファイさんも、残るのですか……？
+100|Phi|If something _does_ happen, Clover might need a hand.|なにかあったときに、四葉ひとりだけでは対処できないかもしれないだろう？
+101|Sig|Aren't you a solo?|確か、ファイはソロバンだったよな？
+102|Sig|You're playing against K and Quark, but with Quark...out...that means K would get to decide this whole round.|対戦相手はＫとクォークのペア……。
+106|K|Are you saying that you...trust me?|私を……信用してくださっているということですか？
+108|K|Even though I have 6 BP?|私のＢＰは……【６】なのに？
+109|Phi|Yes.|ああ。
+110|Dio|Whoa whoa whoa! Are you _nuts_?!|おいおい、なにをイカレたこと言ってるんだ、おまえは！
+111|Dio|What happens when he gets 9 BP?!|こいつのＢＰが【９】になっちまったらどうするんだよ！
+112|Phi|I'm not worried.|大丈夫だ。
+113|Phi|K won't betray me.|Ｋは決して裏切らない。
+114|Dio|How can you know that?!|どうして言い切れる！
+115|Phi|I just know, I guess.|まあ、なんとなく……。
+116|Dio|You _just know_!? What the fuck is wrong with you?!|なんとなくって、おまえなぁ――！
+117|nov|Had something happened between Phi and K while they were out exploring?|さっきの探索のときに、なにかあったのだろうか……？
+119|K|I understand.|わかりました。
+120|K|I can hardly betray trust like that, can I?|そこまでおっしゃっていただけるのなら、その期待に応えないわけにはいきません。
+121|K|I will vote for our team.|私がチームの代表として、投票を行なってきましょう。
+122|Phi|Good. We're counting on you.|ああ、頼んだぞ。
+123|Dio|Guh...|チッ……！
+124|Dio|I've had enough of this bullshit...|どうなっても知らねえからな、俺は！
+126|Lun|Come on!|さあ、みなさん！
+127|Lun|We need to hurry!|とにかく行きましょう！
+128|Ten|Hmph.|ふむ。
+129|Ten|All right you kids.|それではファイ、四葉。
+130|Ten|Take care of those two, okay?|クォークとアリスのこと、頼んだぞ。
+131|Phi|Of course.|ああ。
+132|Clo|We promise.|わかった。
+133|nov|With that we were off.|その言葉と同時に、俺たちはいっせいに走り出した。
+134|nov|I gave one last quick nod to Phi and Clover before heading back for the warehouse at a dead run.|ディオ、天明寺、Ｋ、ルナ――４人が開け放たれた扉から、次々と部屋を飛び出していく。
+136|Sig|Everybody ready?|みんな、準備はいいか？
+137|Sig|I'm going to open my AB Gate.|ＡＢゲートを開くぞ？
+138|Sig|Although I guess that doesn't really matter... Dio already opened one earlier.|と言っても……ディオと天明寺のペアは、すでに開いてるから……。
+139|K|Then only you and I remain.|あとは私と、シグマさん、ルナさんのペアが開けばいいということになりますね。
+140|Lun|Right.|ええ、そうですね。
+141|Sig|Okay!|よし！
+142|Sig|Let's go!|それじゃあ行こう！
+143|nov|Two more AB Gates slid open.|２つのＡＢゲートがくちをあけた。
+145|nov|We all shared one last look at each other before ducking into our respective rooms.|俺たち３チームは互いにうなずきあうと、それぞれが開いたＡＢルームの中に飛び込んでいった。
+146|Ann|Two minutes remain until Ambidex Game polling closes.|投票ノ…締メ切リマデ…残リ…２分…デス。
+147|Lun|What are you going to do?|シグマさん、どうするんですか？
+148|Lun|I mean, how are you going to vote?|投票先……。
+149|Sig|No question.|どうするもなにもない。
+150|Sig|If Clover isn't voting, then she's defaulting to "ally."|対戦相手の四葉は未投票のため【協力】が確定している。
+151|Sig|Betraying someone who isn't even playing hardly seems fair.|この状況で【裏切り】なんて、選べるはずがないだろう。
+152|Lun|Of course, I think so too.|ですよね。
+153|Lun|I'm just glad to hear you say it.|安心しました。
+154|nov|Luna's face broke into a warm, happy smile.|ルナはそう言って、にっこりと微笑んだ。
+157|nov|For a minute, the Nonary Game didn't seem so scary.|俺は照れくさくなって、左手でポリポリと頭を掻いた。
+158|nov|Then she spoke.|と――そのときだった。
+161|Sig|Huh...?|……え？
+163|Sig|There's what...?|白い……もの……？
+164|Sig|Wh-What...? What the hell is this?|な――なんだ……これは……。
+165|nov|For the first time since I'd found Alice in the crew quarters, I looked down at my hand.|軽く開いた左の手の平――そこには白い液体がべっとりと付着していた。
+166|nov|Across the palm was some sort of strange white liquid.|うまく状況を把握することができない。
+167|nov|For a moment I thought I'd somehow touched some white paint or something similar...|最初は、どこかで気づかないうちに、白いペンキかなにかに触れてしまったのかと思った。
+168|nov|But the truth was far stranger.|だが、そうでないことはすぐにわかった。
+169|nov|The liquid was coming _from my hand._|白い液体は【傷口から】――あふれ出していたのだ。
+170|nov|It was coming from the cut I'd given myself when I grabbed the scalpel away from Alice.|その傷口は、アリスの手からメスを奪い取ったときにできたものだった。
+171|nov|But...why?|だが……どうして……。
+172|nov|Where was the _blood_?|なんで傷口から……白い液体が……。
+175|nov|I felt a very odd sort of fear begin to wrap its hand around my throat.|恐怖はじわじわと足もとから這い上がってくるように昇りつめてきた。
+176|nov|Quickly I held my palm against my chest.|俺はあわてて手の平を握りしめ、それを懐に抱えた。
+177|nov|I shouldn't have let Luna see that.|なんだかルナに見られてはいけないものを、見られてしまったような気がして……。
+180|Lun|Are you all right?|大丈夫……ですか……？
+181|Sig|Yeah, it's nothing.|ああ、なんでもない……。
+182|Sig|I went to the pantry while I was looking for Alice.|さっきアリスを探してたときに食料庫に行ってな。
+183|Sig|There was some milk, and I spilled it...|そこでうっかりと牛乳をこぼしちまって……。
+184|nov|It sounded even stupider as I said it.|我ながら、苦しい言い訳だと思った。
+185|Lun|Really...?|本当に……？
+186|Sig|...Yeah.|ああ……。
+187|Lun|But—|でも―――
+188|Sig|Just shut up!|うるさいな！
+189|Sig|It's fine, all right?! I'm fine! Leave me alone!|いいからほっといてくれよ！
+190|nov|I regretted the words the moment they were out of my mouth, but something was wrong—very wrong—and my head was spinning.|思わず怒鳴り声をあげてしまう。
+195|Sig|Oh man...|すまん……。
+196|Sig|I'm so sorry...|怒鳴ったりして……。
+197|Sig|I just... It's...|本当に……なんでもないんだ……。
+198|Sig|Just don't worry about it, okay?|気にしないでくれ……。
+202|nov|There was no time left.|時間がない。
+203|nov|I had to vote.|とにかく投票を済ませよう。
+204|nov|I turned and faced the machine.|俺はくるりと振り返り、例の装置のほうへと向かった。
+206|nov|I took a few deep breaths, but the chaos in my mind refused to calm itself.|大きく深呼吸を繰り返す。
+208|sem|(Calm down... Just calm down...)|（落ち着け……落ち着け……）
+209|sem|(You need to think about the AB Game right now.)|（今はＡＢゲームのことだけを考えろ……）
+210|sem|(Just...forget about your hand.)|（手の平のことは……ひとまず忘れるんだ……）
+212|nov|Who was I kidding? There was no way I could forget about something like that.|忘れられるわけが……なかった……。

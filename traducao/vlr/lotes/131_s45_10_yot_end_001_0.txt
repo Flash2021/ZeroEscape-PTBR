@@ -1,0 +1,320 @@
+0|Sig|So...this is the pressure exchange chamber.|ここが……減圧室か。
+1|Phi|No, this is the prep room.|いや、正確に言うと、減圧準備室だな。
+2|Phi|There are two levels. The actual pressure exchange chamber is downstairs.|この部屋は２層構造になっていて、減圧室は下のほうにあるらしい。
+3|Clo|How do you know that?|どうして知ってるの？
+4|Phi|Alice told me.|アリスから聞いたんだよ。
+5|Phi|She was one of the people who investigated this room.|アリスはこの部屋を探索した３人のうちの１人だからな。
+6|Sig|Did you talk to her when you were waiting for us back in the warehouse?|Ａ階の倉庫で、俺と四葉が来るのを待ってたときに、か。
+8|Sig|Well, let's head downstairs then.|とりあえず、下に降りてみるか。
+9|Clo|Good idea.|そうだね。
+10|Sig|So this is the real thing...|で、こいつがその減圧室ってわけか。
+11|Phi|Seems like it.|そうらしいな。
+12|Sig|Why do they have something like this here?|なんでこんなもんがこの施設に……。
+13|Phi|Well, this is just what Alice told me, but...|これもアリスからの受け売りなんだが……。
+15|nov|Apparently the pressure inside the facility was a lot higher than the pressure outside.|どうやらこの施設内の気圧は、外よりもかなり高く設定されているらしい。
+16|nov|That was part of a system designed to keep the virus from getting in.|そうすることによって、ウイルスを含んだ外界の空気を、内部に侵入させないようにしているのだそうだ。
+17|nov|It did mean, however, that we'd need to go through a decompression process in order to get outside.|したがって外に出るには、その前に、外の気圧と同じになるまで減圧を行なう必要があるようで……。
+18|Phi|Remember all those suits along the wall of the prep room?|ほら、準備室の壁際にずらりと防護服が並んでただろう？
+19|Phi|Those keep you from getting infected. We won't even be able to enter the pressure exchange chamber if we don't have them on.|あれはウイルスの感染を防ぐためのもので、あれを着て、この減圧室に入らないと、外には出られないんだとさ。
+20|Sig|I see...|ふーん、なるほどねぇ～。
+21|Sig|Whoa! Whoa whoa whoa!|って、ちょっと待て！
+22|Sig|Then that newspaper article was right?!|それじゃあやっぱり、あの新聞記事に書いてあったことは事実なんだな！？
+23|Phi|Unfortunately that seems pretty likely.|残念ながら、その可能性は高いと言わざるをえないな。
+24|Sig|So the air out there is teeming with Radical-6...|一歩外に出たら、ラジカル６がウヨウヨと充満してるっていうのか……。
+26|Clo|Something's been bothering me...|ねえ、もうひとつ気になったことがあるんだけど、聞いてもいい？
+27|Phi|What is it?|なんだ？
+28|Clo|Aren't you saying that if we put on those suits, we can go into the pressure exchange chamber and go outside, right?|さっきのファイの話によると、防護服を着て、この減圧室に入れば、外に出られるってことにならない？
+29|Phi|Oh, no, we can't do that.|ああ、それはダメらしい。
+30|Phi|The door beyond the pressure exchange chamber is locked up tight.|減圧室の奥のほうにある扉、がっちりと溶接されてて開かないみたいなんだ。
+31|Sig|Damnit...|くそっ……。
+32|Sig|Just one door between us and freedom...|なんだか歯がゆいな……。
+34|Phi|Well, if you look at it that way, it's the same as the number nine door.|それを言うなら【９】の扉だって同じだろう？
+35|Sig|Okay, yeah, but...|確かにそうだが……。
+38|Phi|Whatever. We need to be focusing on finding that Axelavir.|まあとにかく、今はアクセラビルを探すほうが先だ。
+39|Phi|Quark needs it.|クォークを助けてやらないと……。
+40|Clo|Yeah, you're right.|うん、そうだね。
+41|Phi|I'll go look around upstairs.|それでは私は、上の準備室のほうを調べてみる。
+42|Phi|You two take this floor, all right?|シグマと四葉は、この階を頼む。
+45|nov|We looked everywhere we could think of, but turned up nothing.|その後、しばらく捜索を続けたが、抗ウイルス薬のようなものが見つかる気配は一向になく……。
+46|nov|Eventually I couldn't keep my mouth shut any longer.|俺はあきらめて手を止めると、四葉に向かって言った。
+47|Sig|Hey... What do you think the deal is with this stuff about the world being infested with some crazy virus?|なあ、外の世界にウイルスが蔓延してるって、どういうことかな……？
+48|Sig|A pandemic seems like it would make the news, but I don't remember hearing anything...|そんなニュース、俺は聞いたことがないし……。
+51|Sig|Wait a minute... You mentioned it, didn't you? Back when Dio was asking questions?|そういえば四葉、おまえ、ディオがそのことについてたずねたとき、なにか言いかけてくちごもったよな？
+52|Sig|We were in the infirmary...|場所は医務室――。
+53|Sig|It was right after Quark lost it.|クォークが暴れたあとのことだ。
+57|Sig|And then Alice said...|で、それを受けて、アリスはこう続けた。
+59|Sig|So what's the rumor she was talking about?|情報ってなんだよ……？
+60|Sig|I got the feeling you and Alice were talking about the same thing.|あの会話の流れからすると、四葉が言いかけたことと、アリスが言ったことは同じのはず……。
+63|Sig|Clover... What do you know?|なあ、おまえら一体なにを知ってるんだ？
+64|Sig|What _are_ you and Alice anyway?|そもそもおまえらは何者なんだよ？
+65|Sig|I heard you guys belong to some sort of organization, but what is it?|『同じ組織に所属する仲間だ』っていうのは聞いたが、その『組織』っていうのは何なんだ？
+66|nov|Clover was quiet for a long time.|しばしの沈黙があった。
+67|nov|She bit her thumbnail and looked down at the floor.|四葉は親指の爪を噛んで視線をうつむけ……
+68|nov|Then finally she lifted her head and met my eyes.|やがてゆっくりと顔をあげて言った。
+69|Clo|Fine.|わかったよ……。
+70|Clo|I think I can trust you.|シグマは信用できる人みたいだし……教えてあげる。
+71|Clo|Just... Don't tell Alice, okay?|その代わり、私が言ったってこと、アリスには絶対ナイショだからね。
+72|Sig|All right.|ああ。
+73|Clo|Promise?|約束してくれる？
+74|Sig|Promise.|もちろん。
+76|nov|Clover nodded and began to talk.|俺がそう告げると、四葉は静かに語り始めた。
+78|nov|I listened with rapt attention, at a complete loss for words.|というよりも、言葉が出なかったと言ったほうが的確だろうか。
+80|nov|Here is what she said.|それはこんな中身の話だった。
+81|nov|Alice and I are agents of the SOIS, which is under the jurisdiction of the Department of Defense.|まず、私とアリスについてだけど、私たちは国防総省に設置された特務機関の捜査官なの。
+82|nov|SOIS stands for "Special Office of Internal Security," and we're an elite intelligence division that investigates potentially disruptive or dangerous elements, such as domestic or foreign terrorists, radical political splinter groups, and religious organizations with extreme agendas that could pose a threat to the state or citizenry.|特務機関っていうのは、テロリストや危険な思想を持つ団体を極秘で捜査する諜報組織のこと。
+83|nov|Our existence hasn't been made public, so there are only a few people who even know we exist.|表向きには公表されてない組織だから、たぶんその存在は一部の限られた人間しか知らないと思う。
+84|nov|You're probably wondering how I even got involved in something like that, huh?|ところで、なんでこの私がそんな怪しげな組織に所属することになったのか……？
+85|nov|Well, it started when I met Alice.|キッカケは、アリスと出会ったことにあるの。
+86|nov|I told you that I've played the Nonary Game twice before, right?|私が過去に２回もノナリーゲームに参加させられたことについてはもう話したよね？
+87|nov|Well, this was after the second time... So, about a year ago.|その２回目のあとのこと――今からおよそ１年前のことだった。
+88|nov|We'd just escaped, and we were all stuffed into this SUV barreling across the desert.|閉じ込められた施設から無事に脱出を果たした私たちは１台のＳＵＶに乗って、砂漠のど真ん中を走ってたの。
+89|nov|I was driving...|ハンドルを握ってたのはこの私……。
+90|nov|And that's when I saw her.|するとフロントウィンドウの彼方に人影が……。
+91|nov|Alice.|アリスだった。
+92|nov|She was standing next to the road with her thumb out.|アリスは親指を立てて、道の片隅に立ってたの。
+93|nov|She was already working for the SOIS, and she'd been on her way to the building we'd been trapped in as part of her investigation.|アリスはそのときすでに特務機関のエージェントとして働いていて、捜査のために、私たちが閉じ込められていた施設に向かう途中だったんだって。
+94|nov|But on the way there her car had broken down...|そこで突如エンジントラブルが発生……。
+96|nov|We offered to give her a ride, of course.|私たちはもちろん彼女を車に乗せた。
+97|nov|After she got in we started talking and it turned out that Alice had gotten a tip that the terrorists she was after were in the building we'd been trapped in.|それからいろいろと情報交換をしてみると、どうやらアリスは『追跡中のテロリストの一味がその施設に潜伏している』という情報を聞きつけて、そこに向かってる最中だったらしいってことがわかったの。
+98|nov|We couldn't see how us playing the Nonary Game had anything to do with the terrorists...|でも、私たちがゲームをさせられたことと、そのテロリストには、なんのつながりも関係性も見当たらなくて……。
+99|nov|But Alice had a suggestion.|そしたらアリスがこう言ったの。
+100|nov|"Maybe the two people who trapped you in there _are_ the terrorists..."|『もしかしたら、あなたたちを閉じ込めた犯人２人が、そのテロリストなんじゃないか』って……。
+101|nov|That didn't seem very likely to us, but we were chasing after them anyway, so we decided to bring Alice with us.|私たちは『そんなはずはない』って思ったけど、ちょうどそのとき犯人の２人を追ってるところだったから、とりあえずアリスを乗せたまま、追跡を再開することにしたんだ。
+102|nov|Unfortunately, we didn't find them.|だけど、結局犯人たちを見つけることはできなくて……。
+103|nov|As far as we know, they're still out there now, on the run.|ふたりはいまだ行方をくらましたまま、しぶとく逃亡を続けてるの。
+104|nov|Anyway, we were taken back to SOIS headquarters and put into custody.|その後、私たちの身柄は、特務機関の本部へと移送されることに……。
+105|nov|I guess they thought there had to be some kind of connection between us being kidnapped and the terrorist group they were investigating.|私たちが巻き込まれた事件と、特務機関が調査中だったテロリスト絡みの一件、この両者には必ず接点があると、本部はそう睨んでたみたい。
+106|nov|But they must not have found anything, because after a few days of questioning they let us go.|そこで数日間の事情聴取を受けてから、私たちはようやく解放されることになったんだ。
+107|nov|We all went home and returned to our lives...|待ちに待っていたごく普通の、平穏な、日常生活へと、戻っていったの。
+110|nov|But things didn't go back to the way they'd been.|でもここからが大変だった。
+111|nov|My mom got real worried about me and my brother, since we'd gotten kidnapped twice now, so she hired bodyguards for us.|ママは二度もさらわれた私とお兄ちゃんのことを心配して、ボディガードをつけたの。
+112|nov|Oh, I haven't told you about my brother, have I? He's super awesome, for one.|あ、そういえば、お兄ちゃんの話、まだしてなかったね。
+113|nov|And he was in both of the last two Nonary Games, too.|過去２回のノナリーゲーム――その参加者の中には私の大好きなお兄ちゃんもいたんだ。
+114|nov|So anyway, we'd been grabbed twice...|つまり兄妹そろって２度も拉致られたってこと。
+115|nov|But the people behind the two Nonary Games were totally different.|と言っても１回目と２回目では、犯人は違うんだけどね。
+116|nov|That didn't matter to my mom though, so after that all these huge men in black suits followed me and my brother everywhere.|とにかくそんなわけで、私とお兄ちゃんの背後には、黒づくめのスーツにサングラスをかけた男たちが常にまとわりつくようになったの。
+117|nov|It was awful.|これは本当に最悪だった。
+118|nov|We were always being watched. People would look at us funny because we were being followed around by a bunch of creepy-looking guys. I couldn't stand it.|逐一行動を監視されるし、怪しげな連中がいつでもぴったりと張りついてるから、まわりからは好奇の目にさらされるしで、もううんざりだったんだ。
+119|nov|Just when I'd thought I'd finally be free, all that was waiting for me was another kind of prison.|せっかく自由になれたと思ったら、待っていたのは監禁状態に等しいほどの束縛で……。
+120|nov|The only time I was really happy was when I was hanging out with my brother.|そんな中、お兄ちゃんといるときだけは、唯一安らぎを覚えることができて……。
+121|nov|So we were talking it over one day, and we decided to leave.|だからそれで、私とお兄ちゃんは相談して、あるとき家を飛び出すことにしたの。
+122|nov|Like, run away.|要するに家出ってやつ。
+123|nov|So we did it! After that we lived on our own.|その日から、私とお兄ちゃんはふたりきりで暮らし始めたんだ。
+124|nov|I worked in a cafe, and he composed music.|私は近くのカフェバーでアルバイト、お兄ちゃんは主に作曲をして生計を立ててた。
+125|nov|He plays the harp, and he started writing this kind of new-agey music. It got kinda popular, so we didn't have to worry _too_ much about surviving.|お兄ちゃんが作る曲はハープを使った曲が多いんだけど、スピリチュアルミュージックって言うのかな、熱狂的なファンがたくさんいて、その人たちのおかげで収入には特に困らなかったんだ。
+126|nov|Sometimes he'd play at little venues like coffee houses and stuff, and his fans would show up and listen to him play and cry.|たまに小さなホールでコンサートをすると、ファンの人たちが号泣しながら聴いてるの。
+127|nov|Or some of them would meet on their own and recite stuff from the book he'd written and play his songs.|自主的に集会とかも開かれて、お兄ちゃんの曲を流しながら、お兄ちゃんの書いた本を朗読するんだって。
+128|nov|I know that sounds kind of, like, weird and cult-y, but they just do that stuff on their own, okay? My brother doesn't have anything to do with it.|この話をすると、たいていは『宗教みたいだね』って言われるけど――そういうのとは絶対に違うんだからねっ！
+129|nov|Anyway, we did that for a while, and then one day Alice showed up.|それからしばらく経ったある日のこと、アリスから突然連絡が……。
+130|nov|"I need your help," she told us.|「力を貸してほしい。
+131|nov|"We need people who can do what you can do."|あなたたち兄妹の力がどうしても必要なの」そう言われて……。
+134|nov|So we went to the location she gave us, and it turned out to be the headquarters of the SOIS, where they'd taken us after the second Nonary Game.|指定されたオフィスに行ってみたら、そこは一度訪れたことのある場所だった。
+136|nov|They put us in a room with about a dozen or so other people who were all about the same age as us.|その中の一室。
+138|nov|A bunch of them looked familiar, too.|そのうち半分ぐらいは見覚えのある顔で。
+139|nov|It only took a moment to realize how we knew each other...|そう、彼らと私たちは知り合いだったの。
+140|nov|They were the kids from the first Nonary Game.|ともに１回目のノナリーゲームで協力し合った仲間たちだったんだ。
+141|nov|We were all excited to see each other again, and we were hugging and shaking hands and stuff...|私たちは久しぶりの再会に感激し、抱き合ったり、互いに肩をたたいたり……。
+142|nov|And then Alice walked in.|そんなふうにして喜びを分かち合ってたところ、ふいにアリスが姿を現わしたの。
+143|nov|The whole room went quiet.|しーんと静まり返る室内――。
+144|nov|She walked up to the podium and looked around the room, making eye contact with each one of us.|アリスは部屋の前に置かれた壇上に立つと、集まったみんなを眺めまわすようにして、こう言ったんだ。
+145|nov|"Right now a terrorist organization is preparing for a major attack.|「今、とあるテロ組織によって、大規模なテロ計画が実行されようとしています。
+146|nov|They plan to trigger a viral pandemic.|それは極めて致死性の高い凶悪なウイルスを世界中にばら撒くというバイオテロです。
+147|nov|If they succeed, they will strike a massive blow against all of humanity—not just any one country.|この計画が実行されれば、人類は壊滅的な打撃を蒙ることになるでしょう。
+148|nov|It's possible that we, as a species, will die out completely.|下手をすれば――絶滅してしまうかもしれません。
+149|nov|We are doing our best to prevent this, but we need your help.|これを阻止するためにあなたたちの力がどうしても必要です。
+150|nov|You are what we call 'espers.' You have the ability to access the morphogenetic field. We need that."|あなたたちが持っている……『形態形成場へのアクセス能力』が……」
+151|nov|I'm guessing you don't know what any of that is, but basically we can do this thing that's kind of like telepathy.|突然こんなことを言ってもわけがわからないと思うんだけど、その能力っていうのは要するに『テレパシー』みたいなもののこと。
+152|nov|I mean, it isn't _really_ telepathy, but that's probably the closest thing, okay?|厳密に言うとちょっと違うんだけど、イメージとしては、そういうふうに考えてもらっていいと思う。
+153|nov|Espers can resonate their consciousness with another person through this thing called the morphogenetic field.|この能力の持ち主は、形態形成場っていう目には見えない特殊なフィールドを介して、別の誰かと意識を共鳴させることができるんだ。
+154|nov|The purpose of the first Nonary Game was to research that ability.|１回目のノナリーゲームは、その能力を実験するために行なわれたものなの。
+155|nov|So they kidnapped kids who had the potential to do it, and threw them into the game...|犯人が、能力の素養を持った子どもたちをさらってきて、無理やり被験者に……。
+156|nov|Alice had gathered up all the kids from that experiment.|アリスが集めたのは、そのときの子どもたちだったんだ。
+157|nov|Well, I mean, it had been nine years since it happened, so we weren't really _kids_ anymore...|まあ１回目のノナリーゲームからは９年も経ってたから、もう『子どもたち』じゃなかったけど……。
+158|nov|Anyway, everybody she'd brought in was an esper.|とにかくそんなわけで、そこに集められてたのは全員が能力者だったんだよ。
+159|nov|That included me and my brother, of course.|もちろんその中には、私も、お兄ちゃんも含まれてる。
+160|nov|I bet you think I'm just making all this up, huh?|信じられないって？
+161|nov|I don't blame you.|そりゃそうだよね。
+162|nov|It is pretty crazy.|信じられないとしても当然だと思う。
+163|nov|I mean, I was even starting to forget I could do that stuff...|だって私自身、そんな能力のことは忘れかけてたから……。
+164|nov|So when I heard Alice's story I was like "Screw that!"|私はアリスの話を聞いたとき、まず冗談じゃないって思ったよ。
+165|nov|I was trying to move on with my life and now some shady government creeps wanted me to use some weird ability I had for them? No way.|今さら能力だのなんだの、バカバカしくてやってられない。
+166|nov|I wasn't even sure I could do it anymore.|そんな能力、日常生活で使うことなんて滅多にないし、さっきも言ったとおり、すでに忘れかけてたし……。
+167|nov|Some of the others felt differently, though, and they told Alice they'd do it.|ただ集められたみんなの中には、すんなりと承諾しちゃう人もいたりして……。
+168|nov|It was a job, after all, and most people wouldn't turn down a salary like that.|就職先としては安定してるし高収入だから魅力的だもんね。
+169|nov|Oh, right, I forgot to tell you, she told us how much they'd pay us if we helped.|そうそう、アリスはそのとき報酬の話もしたんだ。
+170|nov|It was a lot. More wealth than you can imagine.|目ん玉がひっくり返るぐらいの金額だったよ。
+171|nov|But I was still totally against doing it.|それでも私はアリスの要請をかたくなに拒んだの。
+172|nov|My brother told me he'd go along with whatever I decided, so I decided we were leaving.|お兄ちゃんも『四葉がそういうなら』って言ってくれたし。
+174|nov|A couple days passed, and then Alice showed up at our apartment.|でも、それから何日か経ったある日のこと、アリスが家まで押しかけて来て……。
+175|nov|She didn't waste time.|アリスは単刀直入に、事件の黒幕について知りたくないかって聞いてきたんだ。
+176|nov|The people behind the first Nonary Game might have been part of the terrorist organization Alice and the SOIS were after.|私たちが子どもの頃に巻き込まれた事件（１回目のノナリーゲームの事件）の裏には、例の組織が絡んでたのかもしれないんだって。
+177|nov|Wasn't that, she asked, something that I might want to know more about?|例の組織っていうのは、アリスや特務機関が追い続けてるテロ組織のこと。
+180|nov|That got me curious.|私はすごく興味を惹かれた。
+181|nov|My brother too.|隣で聞いてたお兄ちゃんも、同じく興味を持ったみたい。
+182|nov|But the clincher was what Seven said to us.|それに加えてダメ押しで、セブンっていう人からもお願いされたの。
+183|nov|He was one of the guys that got abducted with us for the second Nonary Game.|セブンっていうのは２回目のノナリーゲームで一緒に脱出した仲間のこと。
+184|nov|She called him on her phone right then and there, and handed it to us.|アリスがその場で携帯から連絡して代わったら、こんなことを……。
+185|nov|"You guys are the only people who can do this.|「四葉、ニルス、世界を救えるのはおまえらしかいない。
+186|nov|We don't know where Junpei is.|淳平は行方知れずだ。
+187|nov|He's gone off to travel the world, looking for Akane.|どうやら茜（あかね）を追って世界中をさまよってるらしい。
+188|nov|I haven't been able to get ahold of him.|奴とは一切連絡が取れねえんだよ。
+189|nov|Please.|だから頼む。
+191|nov|Just do me a favor, and help Alice out."|アリスの願いを……聞いてやってくれ」
+193|nov|(*Junpei = Like Seven, another participant from the second Nonary Game.)|（※淳平＝セブンと同じく２回目のノナリーゲームの仲間）
+194|nov|(*Akane = One of the people behind the second Nonary Game.)|（※茜＝２回目のノナリーゲームの犯人のうちのひとり）
+195|nov|Seven was a Japanese policeman, which was probably how Alice got in touch with him.|セブンは日本の警察官だったから、その関係でアリスとつながりを持ったみたい。
+196|nov|Anyway, that did it. My brother and I agreed to join the SOIS.|とにかくそれが決め手になって、私とお兄ちゃんは特務機関に入ることを承諾したの。
+199|nov|For the next couple months, all we did was train.|それからの数ヶ月間は、研修、研修、研修に明け暮れる日々だった。
+200|nov|Half of the time it was general knowledge and technical skills an SOIS agent needed, and the other half was learning to strengthen our esper abilities.|研修っていうのは主にふたつに分かれてて、ひとつは特務機関の捜査官としての知識や技能を身につけるためのもので、もうひとつは私たちに備わってる特殊能力を強化するためのものだったの。
+201|nov|They'd actually known about espers for quite a while, and had a lot of techniques that helped us get better and stronger.|特務機関は前からその能力に関する研究を行なっていて、力を強化するための独自のノウハウを持ってたんだ。
+202|nov|After several months of hard work, we were finally ready for our first field missions.|で、長かった研修期間も無事に終わり、私たちはいよいよ現場へ……。
+203|nov|Mine was an infiltration.|私に与えられた最初の任務は潜入捜査だった。
+204|nov|My brother stayed at the base, so I could relay information back through him.|お兄ちゃんはオペレーターとして拠点に待機。
+205|nov|I was supposed to sneak into a research facility, posing as one of their workers, and then use the morphogenetic field to transmit what I found back to my brother.|私は敵の研究所に作業員として潜り込み、そこで得た情報を、能力を使ってお兄ちゃんに送信するの。
+207|nov|But...|でも……。
+208|nov|Everything went wrong.|結果は見事に失敗……。
+209|nov|It was a trap.|罠だったの。
+210|nov|The whole research facility was fake, and I got captured.|研究所はダミー施設で私はあっけなく敵の一味に捕まっちゃったんだ。
+211|nov|Alice had to come and rescue me.|助けてくれたのはアリスだった。
+212|nov|I'd been sending information about the inside of the facility to my brother, and Alice used that information to come and find me.|そのとき私はお兄ちゃんに向かって研究所の内部構造に関する情報を送ってたんだけどその情報を頼りにして、アリスはひとりで現場へと乗り込んで来てくれたの。
+213|nov|As soon as she got there, she picked me up and carried me out.|私の居場所を突き止めると、アリスはすぐに私のもとへと駆け寄り、手足の拘束を解いてくれた。
+215|nov|I was relieved and happy to be alive and free, but I also felt ashamed and miserable...|アリスの背中に揺られているあいだ、ありがたくて、嬉しくて、情けなくて、申し訳なくて……。
+216|nov|While she was carrying me back out, I started to cry.|ただひたすら涙があふれてきて……。
+217|nov|She was just so _cool_, and I wasn't...|アリスのこと、純粋にかっこいいなって思った。
+218|nov|I wanted to be just like her.|こういう女性に、私もなりたいなって……。
+219|nov|So from that day onward, I did everything I could to be more like Alice.|その日から私はアリスに対して憧れを抱くようになったの。
+222|nov|Our infiltration ended in failure, but we did manage to get something useful.|結局、潜入捜査自体は失敗に終わったけど、とはいえ収穫はゼロってわけじゃなかったんだ。
+223|nov|In fact, we were able to figure out where their headquarters was.|実はそのときに見つかったものがキッカケになって、敵のアジトを突き止めることができたの。
+225|nov|The directors decided that December 25th, 2028 would be the day we would strike.|2028年12月25日――今年のクリスマスに、そのアジトへと踏み込むことが決定。
+226|nov|This time, I promised myself, we wouldn't screw it up.|次こそは失敗できないって思った。
+227|nov|I was finally going to get some answers about something that had been with me for most of my life.|子どもの頃巻き込まれたあの事件――必ず黒幕を突き止めてやるって、そんなふうに決意を新たにして……。
+228|nov|But then, on December 22nd, three days before the raid...|なのに……その強制捜査を３日後に控えた12月22日――。
+229|nov|Alice and I were attacked by people in gas masks while we were going over our plans.|私とアリスが作戦の最終確認をしてたところに、突如ガスマスクをかぶった何者かが現われて……。
+232|Sig|And when you woke up, you were in the warehouse.|で、気がついたらＡＢルームの中だったってわけか……。
+234|nov|All of that talking seemed to have tired Clover out.|話し疲れたのか、四葉は大きく息を吐いて肩を落とした。
+235|nov|She sighed, and her long hair swayed as she moved.|彼女の長いポニーテールがゆらゆらと揺れる。
+236|Sig|Hey, uh, I've got a few questions...|なあ、聞きたいことがいくつかあるんだが……いいか？
+237|Clo|What are they?|なぁに？
+238|Sig|Well... First off...|まずは……えーと、そうだな……。
+239|Sig|Your, uh, powers, I guess.|能力について聞かせてもらおうか。
+240|Sig|I'm guessing you can't use them right now?|そのわけのわからん不思議な能力、今は使えないのか？
+242|Clo|I'm not really sure why.|どういうわけか、ここではダメみたい……。
+243|Clo|I've been sending my brother messages ever since I woke up, but...|最初に目覚めたときから、お兄ちゃんに向かって必死にメッセージを送り続けてるんだけど……。
+244|Sig|No response?|反応がないのか？
+246|Clo|If there was another esper here, they could make me stronger, but that's just wishful thinking.|近くに能力者がいれば、共鳴作用を起こして力が増幅されるんだけど、ここではそれも期待できないしね。
+247|Clo|Wait...|あ、でも……。
+248|Sig|What?|でも……なんだ？
+249|Clo|Well, if there's someone else who's stronger than me, then they kind of absorb my powers.|私よりも能力の強い人がそばにいると、力はその人に吸収されちゃったりもするんだ。
+250|Clo|Maybe...|だから、もしかしたら……。
+253|Clo|No, never mind. That's probably not it.|って思ったけど、そんなわけないよね。
+258|Sig|...Right. Whatever.|まあいい。
+259|Sig|I have some other questions, so...|質問はまだある。
+260|Sig|Moving on.|続けよう。
+261|Sig|I think I understand what Alice was talking about now.|おまえの話を聞いて、アリスが言った意味についてはなんとなくわかった。
+262|Sig|They were trying to spread that virus, right?|『ウイルスがばら撒かれる』っていうのは、そのテロ組織が画策してることなんだな？
+264|Sig|Okay.|じゃあ聞かせてくれ。
+265|Sig|So who are they?|そのテロ組織っていうのは一体何なんだ？
+266|Clo|Well...|それは……。
+267|Clo|I can't tell you that.|そこまでは、さすがに言えないよ。
+268|Sig|What?! Why not!?|なんでだよ！
+269|Sig|You told me all that other stuff, but _this_ is too much?!|ここまで話しといてそれはないだろ！
+270|Clo|Well...Alice would be mad at me...|だって……アリスに怒られちゃうし……。
+271|Sig|I already told you I wouldn't tell her!|だからアリスには黙ってるって約束しただろうが！
+278|Sig|Let me rephrase.|それじゃあ質問を変えよう。
+279|Sig|When are they going to do it?|そのバイオテロが実行されるのはいつなんだ？
+280|Clo|Well, if we knew that we wouldn't have gone to all that trouble...|それがわかれば苦労はしないって……。
+281|Sig|So you don't know?|知らないのか？
+282|Clo|No...|うん……。
+283|Clo|All we know is "soon."|判明してるのは『近々行なわれる』ってことだけで……。
+284|Sig|But that could mean just about anything.|近々って言ったって、幅があるぞ？
+285|Clo|Yeah.|そうだね。
+286|Clo|It could be next week, or next month, or even next year...|来週のことかもしれないし、来月のことかもしれないし、来年のことかもしれないし……
+287|Clo|Or it could have happened already.|もしかしたら、過去のことかも……。
+288|Sig|Wait.|過去？
+289|Sig|You mean they might have already released the virus?|すでにバイオテロは実行されてるってことか？
+290|Clo|Wouldn't that make the most sense?|だって、そう考えたら辻褄が合うじゃん。
+291|Clo|Like, how about this room?|この減圧室のことも……。
+292|Clo|Or that newspaper article?|新聞記事のことも……。
+293|Clo|And...|それから……
+294|Clo|The three people who were put in cold sleep...|『３人がコールドスリープにかけられてた』って記録のことも……。
+295|Sig|Are you saying you, me, and Alice were frozen, and the pandemic happened while we were on ice?|つまり、俺と四葉とアリスの３人が、氷漬けにされてたってことか？
+299|Sig|Wait...|いや、待てよ……。
+300|Sig|No, that doesn't make sense.|それはおかしい。
+301|Sig|Nobody else has heard of Radical-6 either.|だって、他の奴らもみんな、ラジカル６については初耳だったみたいじゃないか。
+302|Clo|Maybe they're lying...|嘘をついてるのかも……。
+303|Sig|Really? All six of them?|６人――全員がか？
+304|Clo|Well, if K really does have memory loss, then it's only five.|Ｋの記憶喪失が本当だとしたら、５人ってことになるね。
+305|Clo|Quark is out too.|あ、あとそれからクォークも、除かないと……。
+306|Sig|So you're saying Tenmyouji, Dio, Phi, and Luna are all lying?|天明寺、ディオ、ファイ、ルナ……４人が嘘をついてるってわけか。
+307|Sig|Hmm...|ふむ……。
+308|Sig|I guess they are a little suspicious...|なんとなく怪しい顔ぶれではあるな……。
+310|Sig|And what's their motive?|目的はなんだ？
+311|Clo|For lying?|４人が嘘をついた目的？
+312|Clo|How would I know?|知らないよ、そんなの……。
+313|Sig|Then what's the motive for a terrorist organization to start a pandemic?|じゃあ、テロ組織がウイルスをばら撒いた目的は？
+314|Clo|I heard it was something about...purifying the unclean...|愚民どもを浄化するためだって聞いたことがあるけど。
+315|Sig|Purifying the...unclean....?|愚民どもを……浄化？
+316|Clo|Oh! _Oh_!|あ、ちょっと待って！
+317|Clo|Unclean...|愚民……。
+320|Clo|Unclean...|愚民……。
+321|Sig|Wh-What...?|な、なんだ……？
+322|Sig|What are you doing?|どうしたんだ……？
+323|Clo|Shut up!|うるさい！
+324|Clo|Just...hold on a minute!|黙ってて！
+325|Clo|I'm _this_ close to remembering!|なにか……思い出しそうなの……。
+329|Clo|Clean...|愚民……。
+330|Clo|Ean...|愚民……。
+331|Clo|Ean...|愚民……。
+332|Clo|Een!|グミン――！
+333|nov|She leapt up, suddenly excited!|突如、四葉は顔をひらめかせて叫んだ。
+334|Clo|Neostigmine!|ステログミン――！
+335|Sig|Neo-what?|ステロ……グミン……？
+336|Clo|Ugh! Did you forget it already?!|もう、忘れちゃったの！？
+337|Clo|I'm talking about this stuff!|これのことだよ！
+338|nov|As she spoke, she pulled something out of her pocket.|そう言って四葉がポケットから取り出して見せたもの――
+339|nov|It was the injection gun, complete with a vial of medication.|それは薬のビンが装填された注射銃だった。
+340|Sig|Oh, right, I remember that.|ああ、思い出したぞ。
+341|Sig|It was in the safe in the treatment center, right?|これって、治療室の金庫に入ってたやつだよな？
+342|Clo|Yeah.|そう！
+343|Sig|I didn't have any idea what it was, though, so I gave it to you.|ビンのラベルには【ステログミン】と記されていたが、結局なんの薬なのかわからなくて……。
+345|Clo|Exactly!|うん！
+346|Sig|Are you saying you've heard about this neostigmine stuff before?|あのときおまえ『聞き覚えがある』とかなんとかって言ってなかったか？
+347|Clo|Yeah! That's what I'm saying! I just remembered!|だから――それを思い出したんだよ！
+348|Sig|You _remembered_?|思い……出した？
+354|Sig|Um... Sorry, but I still don't get it.|あの……すまんが、もっとわかりやすい言葉で説明してくれないか？
+355|Clo|How easy do I have to make it?!|これ以上わかりやすくしようがないでしょーが！
+358|Clo|Ugh! Okay, fine!|あー、もう、わかったよ。
+359|Clo|I'll start at the top, all right?|それじゃあもう１回言うからね。
+360|Clo|The stuff I've got in here is neostigmine, which counteracts the muscle relaxant tubocurarine!|この注射銃に装填されてる薬――【ステログミン】は、筋弛緩薬【ハイメトリン】の解毒剤になるの！
+361|Clo|Following me?|理解した？
+362|Sig|Tubocurarine is the poison in our bracelets, right?|【ハイメトリン】って確か、バングルに仕込まれてる毒薬のことだよな？
+363|Clo|Right.|そう……。
+364|Clo|It's the second thing we get injected with if we're penalized.|ペナルティを科せられた人に注射される２番目の薬。
+367|Sig|So you're saying this neostigmine keeps it from working?|で、ステログミンは、その解毒剤になると……。
+368|Clo|Yes! Oh my God! How many times are you going to make me say it?!|だから何度も言わせないでよ！そうだってば！
+369|Sig|So we can just inject ourselves with this if we get penalized!|だとすると、ペナルティを受けたあとにそいつを打てば！
+370|Clo|Yeah!|うん！
+371|Clo|We don't have to die!|死ななくても済むんだ！
+372|Clo|We're gonna be okay!|助かるんだよ！
+373|Clo|We can only pull the trigger once, though...|ただし、トリガーを引けるのは１回だけだから……。
+374|Sig|That means we can only use it on one person.|使えるのは１度きりってわけだな。
+375|Clo|Yeah.|そうなるね。
+378|Sig|Well, it's still good news.|いずれにせよ、こいつは朗報だな。
+379|Sig|This means one of us can break the rules, once.|そいつを持ってさえいれば、１度だけならルール違反を犯すことができるわけで……。
+380|Sig|Like...let's see...|たとえば……たとえば……そうだな……。
+381|Clo|The best way to use it would be for sneaking through the number nine door.|一番有効なのは【９】の扉に潜り込むことだよ。
+382|Clo|If somebody gets 9 points, they can open it, right?|誰かが目標値に達したときに【９】の扉を開くでしょう？
+383|Clo|With this stuff, somebody who doesn't have 9 points could still leave with them.|そのときにこの薬を持っていれば、自分のＢＰが【９】に満たなかったとしても、扉の先に進むことができるんだ。
+384|Sig|Hm...|なるほど……。
+385|Clo|Anyway, I'm gonna go tell Alice!|とにかく、このことをアリスに伝えてくる！
+388|Sig|Clover, wait!|ちょっと待てよ、四葉！
+389|Sig|Clover!|四葉――！
+390|nov|It was too late.|引き止めたときにはもう遅かった。
+391|nov|Clover was already on the lift and gone.|四葉はリフトに飛び乗り、上の階へとのぼっていった。
+392|Sig|Damn.|チッ……。
+393|nov|I was, I think understandably, upset.|思わず舌打ちが出る。
+394|nov|With no stairs, my only choice was to wait for the lift to come back down.|階段を求めてあたりを見まわしてみたが、そんなものはどこにもなかった。
+395|nov|As soon as it was back, I jumped on and headed upstairs.|俺はリフトが下りて来るのを待ってから、急いで上の階へと向かった。
+396|Sig|Phi!|おい、ファイ！
+397|Sig|Where did Clover go?|四葉はどっちから出て行った！
+400|Sig|Phi! Can you hear me?|なあ、聞こえないのか！？

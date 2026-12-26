@@ -1,0 +1,40 @@
+4|Sig|Damnit...|くっそ、最悪だな……。
+6|Sig|...Wait.|つーか…………。
+9|Girl|No.|違う。
+10|Girl|This is one of the AB Rooms.|ＡＢルームの中だ。
+13|Sig|And what the hell's an AB Room?|ＡＢルームってなんだ……？
+14|Girl|*Sigh*|はぁ……。
+15|Girl|Damn...|やれやれ……。
+16|Girl|I guess you did lose your memory after all.|やはり記憶を失ってしまったか。
+17|Sig|Memory...?|記憶……？
+20|Sig|Memory...|記憶……？？？
+23|Sig|I remember!|思い出した！
+24|Sig|You're Phi!|思い出したぞ、ファイ！
+25|nov|She grinned.|俺がそう告げると、ファイはニヤリと口もとをゆるめた。
+26|Sig|When is this?!|一体今はいつなんだ！？
+27|Phi|Check your bracelet.|バングルの表示を確かめてみろ。
+28|Sig|It's a red...pair.|【赤】の……【ペア】だ。
+29|Sig|BP is 3...|ＢＰは【３】……。
+30|Phi|Mine's the same.|私のバングルも同じだ。
+31|Sig|Does this mean this is the beginning of the game?|つまり初期状態ってことだな？
+32|Sig|We've gone back to when we first woke up in the AB Room?|要するに今は、最初にＡＢルームの中で目覚めた時刻だと……。
+33|Phi|No, not quite.|いや、少し違うな。
+34|Phi|I think we woke up a little earlier this time.|今回は、前に経験した歴史に比べて、いくらか目覚めるのが早かったらしい。
+35|Sig|How do you know?|どうしてわかる？
+36|Phi|Push the buttons on the side of your bracelet.|バングルの左右のボタンを、押してみたからだ。
+37|Sig|Two hours...^15 minutes...|２時間と……15分……。
+38|Phi|We didn't wake up this long before the primary doors opened last time.|前の歴史では、目覚めてから最初の第１扉が開放されるまでに、そんなに時間はかかっていないはず。
+39|Phi|I think we're about an hour early.|おそらく１時間は早いと思う。
+40|Sig|Wait a minute...|おい、待てよ……。
+41|Sig|If you're right...|もしもそうだとすると……。
+43|Phi|Akane might still be alive.|茜はまだ生きている可能性が高い。
+44|Phi|We got back before Dio killed her.|我々は、ディオが彼女を殺害する前の時間に飛んできたんだよ。
+45|Phi|I think.|たぶんな。
+46|Sig|Then...|だとしたら……。
+47|Phi|Right. We're here for one reason.|だとしたら――そう、我々がやるべきことはひとつだ。
+48|Sig|To stop her from getting killed.|茜が殺されるのを――阻止すること。
+49|Phi|Exactly.|そのとおり。
+50|Sig|Let's move!|急ごう！
+51|Sig|We need to get out of here, fast!|早くここを出るんだ！
+52|Phi|Don't need to tell me twice.|ああ、言われなくてもわかってるよ。
+53|Phi|Let's go!|さあ、行動開始だ！

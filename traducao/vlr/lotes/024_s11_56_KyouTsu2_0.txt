@@ -1,0 +1,223 @@
+0|nov|The whole process took only a few minutes.|ルナは手慣れた動作で端末をあやつり、クォークの全身をスキャンした。
+1|nov|The machine scanned Quark's body, and within seconds his results lit up the screen.|結果はまたたく間に表示された。
+2|nov|Words too complicated for me to understand scrolled across it, and as she read them Luna's face grew dark.|装置のモニターを埋め尽くすように、難解な専門用語が流れていく。
+4|nov|She bit her lip and just stood there for a moment, looking down at Quark, before she spoke.|ルナはくちびるを噛み、深刻な表情を浮かべて言った。
+5|Lun|Well, I...I know what's wrong with him.|わかりました……。
+6|Lun|I feel so terrible saying this, but...Quark is...|大変申し上げにくいのですが、クォークくんは……
+7|Lun|Quark has an...infection. A viral infection.|クォークくんは……とあるウイルスに感染しているようです。
+8|Phi|Oh no...|ウイルス……？
+9|sem|(I felt my stomach lurch.)|（嫌な予感がした……）
+10|Sig|Don't tell me...|まさか……そのウイルスって……。
+12|Lun|He's been infected with a virus called Radical-6.|【ラジカル６】と呼ばれる……ウイルスです……。
+13|nov|By then everyone had pushed their way into the infirmary and gathered around Quark's bed.|室内には全員が集まっていた。
+14|nov|K beckoned to Alice and Clover.|アリスと四葉の姿もある。
+16|Sig|Have you heard of this virus?|アリスと四葉も、知ってるのか？
+17|Sig|Radical-6, I mean.|ラジカル６のこと。
+18|Phi|Yeah, they have.|ああ。
+19|Phi|I told them about it before we went to the lounge.|ラウンジへ行く前に、私が話を……。
+20|Ten|Wh-What...|そ、そんな……。
+21|Ten|No...no, that can't be right.|まさか……。
+22|Ten|Quark can't be...|まさかクォークがあのウイルスに感染してしまったとは。
+25|Ten|There must be something we can do!|教えてくれ！
+26|Ten|How can we cure him?!|どうすればクォークは助かるんじゃ！
+27|Lun|W-Well, the ADAM says that there's an anti-viral serum called Axelavir.|ADAMの解析結果によると、ラジカル６に効き目のある【抗ウイルス薬】――
+28|Lun|It's the only way to counteract Radical-6. If we can inject him with some, he should...he should be okay.|【アクセラビル】という薬を投与すれば、治療できるようです。
+29|Ten|Where is it?!|そいつはどこにある！
+30|K|Was there none in the infirmary?|この医務室にはないのですか？
+31|Phi|Sigma, Tenmyouji, and I looked everywhere.|ここは私とシグマと天明寺の３人で隅々まで調べた。
+32|Phi|We didn't find anything.|だが、そんなものはどこにも……。
+33|Clo|We didn't find anything like that in the crew quarters either...|残念だけど、キャビンにもなかったよ……。
+34|Dio|No luck in the lounge.|同じく、ラウンジにもだ。
+35|Ten|Oh God...|ああ、なんということじゃ……。
+36|Ten|Then he's...he's going to...|それではクォークは……。
+37|Ten|Oh God no...|クォークは……。
+38|nov|Tenmyouji's voice broke as he spoke.|天明寺は力を失い、がくりとその場にくずおれた。
+39|nov|With a tortured sigh, he collapsed to his knees.|と――次の瞬間――。
+40|Ali|Q-Quark...?|ク、クォーク……。
+41|Ten|Quark!|ああ、クォーク！
+42|Ten|Oh, thank God!|よかった！
+43|Ten|You're awake!|気がついたんじゃな！
+44|Qua|Get away from me!|近寄らないで！
+45|Ten|Wh-What...? Quark, what are you—?|な……なんの真似じゃ、クォーク……。
+46|Qua|Sorry...Grandpa...|ごめんね……じっちゃん……。
+47|Qua|I can't... I... I...have to...|ぼくには……どうしても……やらなきゃいけないことが……あるんだ……。
+48|Ten|Have to what?|やらなきゃ……いけないこと……？
+49|Ten|What are you talking about?|なんじゃ、それは……。
+50|Qua|Isn't it obvious?|決まってるじゃないか……。
+51|Qua|I have to...escape...|ここから……脱出するんだよ……。
+52|Ten|But...how?|どうやって……。
+55|Qua|Like...<F:B>this!|こうやって――。
+56|nov|Quark's hand moved like lightning.|直後――クォークの右手が動いた。
+57|nov|He'd grabbed hold of the scalpel, and was driving it straight toward his heart—!|クォークは握りしめたメスを逆手に持ちかえると、自分の心臓めがけて――！
+58|Sig|Stop—!|やめろ――！
+59|Qua|Nooo! Let go! Let go of me!|くそっ！放せ！放せ！
+60|Sig|Hnngh!|チッ……。
+61|Sig|Pretty tough for a kid.|ガキのくせにすごい力だ。
+62|Sig|Hey! Guys!|おい、みんな！
+63|Sig|I could use a hand here!|手を貸してくれ！
+65|Dio|Y-Yeah!|お、おう！
+66|Dio|Right!|了解だ！
+67|K|On it!|わかりました！
+68|Phi|Me too!|私も手伝おう！
+69|Qua|Stop it!|やめろ！
+70|Qua|Let go of me you jerks!|やめろって言ってんだろ、この野郎！
+71|Sig|Tenmyouji!|おい、天明寺！
+72|Sig|What the hell are you doing?!|なにをボケッと突っ立ってる！
+73|Sig|Get over here!|あんたも手を貸してくれ！
+76|Sig|Tenmyouji!|天明寺！
+77|Sig|Can you even hear me!?|聞いてるのか！？
+78|Ten|O-Oh...|あ、ああ……。
+79|Ten|Right...|わかった……。
+80|Qua|Damn you!|くそぉ――っ！
+81|Qua|Bastards!|くそぉ――っ！
+82|Qua|Why won't you let me go!|なんで邪魔するんだよ！
+83|Qua|I have to get out of this body!|ぼくはここから――この肉体から脱出するんだ！
+84|Qua|They can't lock away the soul! Once my body's gone, my soul can escape!|魂になって肉体を捨てれば、この建物からも出ることができる！
+85|Qua|Please!|だから！
+86|Qua|You have to let me go!|だから！
+87|Qua|Let me goooooo!|お願いだよ！
+88|Qua|I'm trapped here!|放してくれ！
+89|Qua|Let me die!|死なせてくれ！
+90|Qua|I have to die!|ぼくを――！
+91|Qua|Kill me!|殺してくれ！
+92|Qua|Somebody!|誰か――！
+93|Qua|Anybody!|誰か！
+94|Qua|Kill me! Kill me!|誰か！
+95|Qua|Kill meeeeeeeeee!|ぼくを！
+96|Qua|AAAAAAAAAAAAAAAAHHHHHHHHHHHHHHHHHHHHHHHH!|わぁぁあぁぁああぁぁぁああぁあああぁぁぁぁぁぁああぁ――――――――――――っ！！！！！！
+97|Sig|Jesus, this kid's lost it...|くそっ、完全に正気を失ってやがる……。
+99|Sig|Somebody get that scalpel away from him!|誰かクォークの右手からメスを取り上げてくれ！
+100|Clo|R-Right!|うん！
+101|Clo|I've got it!|わかった！
+102|Sig|Good job, Clover!|ありがとう、四葉！
+104|nov|Quark barely even seemed to notice the loss of the scalpel.|だが依然としてクォークは暴れ続けていた。
+105|nov|He continued to scream and writhe like he was possessed.|まるでなにかに取り憑かれたかのように……。
+106|Sig|What are we going to do?|一体どうすりゃいいんだ？
+107|Sig|We've gotta calm him down somehow...|こいつをおとなしくさせるには……。
+108|Phi|Luna!|ルナ！
+109|Lun|Y-Yes?|はい！
+110|Phi|Are there any tranquilizers in here?|この部屋に鎮静剤は！？
+111|Lun|N-No...|あ、ありません……。
+112|Lun|W-Well I mean...|ですが……。
+113|Phi|What?!|なんだ！
+114|Lun|There's Soporil β...|【マンドレインβ】なら……。
+115|Dio|Soporil?|マンドレイン……？
+116|Clo|That's the anesthetic!|例の麻酔薬のことだよ！
+117|Clo|The one that's in our bracelets!|バングルに仕込まれてる……。
+118|Phi|Good! Perfect!|だったらそれでかまわん！
+119|Phi|Hit him with some of that!|打て！
+120|Ten|Wh-What?!|な、なんじゃと……？
+121|Phi|He'll be fine!|大丈夫だ！
+122|Phi|It's just an anesthetic, Tenmyouji!|ただの麻酔薬だよ！
+123|Phi|It won't hurt him, I promise!|命に危険はない！
+124|Ten|But...|しかし……。
+125|Phi|Just hurry up and do it!|いいから早く！
+126|Phi|C'mon Luna!|打つんだ、ルナ！
+128|Lun|Let me just...|わかりました！
+129|Lun|Okay! I've got it!|準備完了です！
+130|Phi|Good!|よし！
+131|Phi|Wait until he's...|今だ！
+132|Phi|Now! Do it now!|打て！
+133|Lun|Right!|はい！
+134|Qua|No!|やめろ！
+135|Qua|Stop!|やめろ！
+136|Qua|STOOOOOOOOOOOOOOOOOOO—|やめろぉぉぉおおぉおぉぉぉぉおおぉぉおぉぉぉおおぉぉ―――――――――――――っ！！！！！
+139|Sig|*Pant* *Pant* *Pant*|はぁはぁはぁ……。
+140|Phi|*Pant* *Pant* *Pant*|はぁはぁはぁ……。
+141|Lun|Respiration, blood pressure, brainwaves... Everything's normal.|呼吸数、血圧、脈拍、脳波、いずれも正常……。
+142|Lun|According to these readings, he's in a very deep sleep.|現在クォークくんは、深い睡眠状態にあります。
+143|Sig|All right. I guess we're good for now.|とりあえず、ひと安心ってところか。
+145|Phi|What about the anesthetic?|麻酔が効いてる時間は？
+146|Phi|How long will it last?|どれぐらい持ちそうなんだ？
+147|Lun|He shouldn't wake up for a few hours.|おそらく数時間は目覚めることはないかと……。
+148|Dio|Man, he sure was strong for such a little guy.|それにしても、すごい馬鹿力だったな。
+149|Lun|I think that might be the virus's fault.|たぶん、ウイルスのせいだと思います。
+150|Lun|It probably attacks the part of the brain that governs reason. Without anything to hold it back, his body was using every ounce of strength it had.|脳内の理性を司る部分が麻痺してしまったため、抑制がきかなくなって、あんな怪力を……。
+151|Dio|Yeah? How do you know?|なんでわかるんだよ？
+152|Lun|H-Huh?|……え？
+153|Lun|Oh, um, well...|それは……その……。
+154|Dio|How much do you know about this Radical-6?|もしかしておまえ、ラジカル６のこと、詳しく知ってるんじゃないのか？
+155|Lun|O-Oh, not much.|そ、そんなわけないじゃないですか。
+156|Lun|I-I probably know about as much as you do.|シグマさんに見せてもらった新聞記事――。
+157|Lun|All I've seen about it is that newspaper article Sigma showed me.|あそこに書かれていたこと以外はなにも知らないですよ。
+158|Dio|You better not be lying.|本当だろうな？
+159|Lun|Why would I lie about that?|嘘なんかついてどうするんですか。
+160|Lun|I've seen other viruses that do the same thing. I was just making a guess...|さっきのは、他のウイルスの場合でも同じような症例が報告されているので、そう言っただけです。
+163|Clo|So when Quark tried to kill himself... Are you saying that was because of Radical-6 too?|ねえ、だったらさ、クォークが自殺しようとしたのも、ラジカル６のせいなの？
+165|Lun|At least, I think so.|おそらくそうだと思います。
+166|Sig|So what kind of virus is Radical-6?|一体どんなウイルスなんだ、ラジカル６って……。
+167|nov|I pulled the newspaper article out of my pocket and looked at it again.|俺はもう一度、例の新聞記事を取り出し、そこに視線を落とした。
+168|nov|Everyone else crowded in.|他のみんなも、確認するようにそれをのぞき込む。
+169|Phi|Look at this last line.|やはり、この最後の１行が気になるな。
+170|Phi|"Immediate quarantine of any infected patients is strongly advised."|『ＷＨＯは各国の政府に対し、感染者の隔離を早急に行なうよう対応を求めている』
+171|Clo|Are you saying this is some kind of quarantine zone?|つまり、ここは感染者の隔離施設だって言うの？
+172|Dio|I already explained this. That's not possible.|だからそれはありえないって……。
+174|nov|Dio ran through what he'd told the rest of us in the lounge.|ディオはラウンジで話したことを、そっくりそのまま四葉に伝えた。
+175|Clo|Then...you're saying the newspaper article was faked?|じゃあ、新聞の記事は作り物ってこと？
+176|K|But the virus is clearly real.|しかしウイルスの存在は、実証されましたよ？
+177|K|That "ADAM" machine told us he was infected with Radical-6.|あそこに置いてある【ADAM】――自動診断解析装置によって……。
+178|Dio|So? Do you know how that thing works? I bet there's a thousand ways to hack it.|そんなもんはいくらでも細工の施しようがあるだろう。
+179|Dio|Zero Sr. probably just programmed it so that it would spit out whatever he wanted.|あらかじめそういう結果が出力されるように、ゼロボスが仕組んでおいたのかもしれん。
+180|Dio|Besides, there was something Sigma mentioned...|だいいち、これはシグマが言ってたことだが……
+181|Dio|Have any of you guys heard anything about any sort of viral pandemic?|おまえら『ウイルスが蔓延してる』なんてニュース、聞いたことがあるのか？
+182|Clo|Well...no...|それは……ないけど……。
+183|Clo|But...|でも……。
+184|Ali|I have heard rumors about a virus being used as a bioweapon...|『ウイルスがばら撒かれる』という情報なら、耳にしたことがあるわ。
+185|Phi|What?|……え？
+186|K|What did you say?|なんですって……？
+187|Sig|Whoa whoa whoa! Alice, what the hell?|おい、どういうことだ、アリス！
+188|Sig|Explain.|ちゃんと説明しろ！
+189|Ali|As much as I would love to, I'm sorry.|教えてあげたいのは山々だけど、残念ね。
+190|Ali|Time's up.|もう時間だわ。
+191|Sig|Time?|時間？
+192|Ali|Hit the buttons on your bracelet.|バングルの左右のボタン、押してみて。
+193|Sig|Shit...|くっ……。
+194|Sig|Five minutes.|あと５分か……。
+195|Lun|Then we only have five minutes until the Chromatic Doors open downstairs.|５分経ったら下の階にあるＣＤが開放されるんですね。
+196|Ali|Exactly.|そういうこと。
+197|Ali|I'm sorry, but I'd really need more than five minutes to explain this.|悪いけど、５分じゃとても伝え切れるような内容じゃないわ。
+198|Sig|As if you'd tell us even if there _was_ time, right?|どうせ時間があったって、教えてはくれないんだろう？
+199|Ali|Or would I? Who knows...|さあ～、それはどうかしらね。
+202|Phi|Fine.|仕方がない。
+203|Phi|We'll deal with this later.|この話の続きはあとだ。
+204|Phi|Right now we need to get to the elevator and head down to floor B.|ひとまずエレベータに乗って、Ｂ階に向かおう。
+205|Clo|What are we going to do about Quark?|クォークはどうするの？
+206|Ten|I'll carry him.|むろん、わしが運んでいく。
+207|Clo|Are you sure?|天明寺さんが？
+208|Ten|I can't just leave the boy here.|クォークをこのまま置いて行くわけにはいかんからな。
+209|Ten|Besides, if we don't have Quark's bracelet, there'll be one team who can't open their secondary door.|それに、クォークのバングルがなければ、ＣＤの第２扉を開けないチームが出てくる。
+210|Ten|If that happens...|そうなったら、クォークも含めてその３人は……。
+211|Phi|...They'll get penalized.|【ペナルティ】……だな。
+212|Ten|Exactly.|そうじゃ。
+213|K|Very well then.|わかりました。
+214|K|I will carry Quark.|それでは私がクォークくんを運びましょう。
+215|K|I will be able to move much faster than Tenmyouji.|天明寺さんが抱えていくよりは、そのほうが早いでしょうから。
+216|Ten|Hn. You make a good point.|う、うーむ……やむをえん。
+217|Ten|Look...are you sure about this?|本当に、大丈夫なんじゃろうな？
+218|Ten|Can I trust you?|任せても……。
+219|K|You have nothing to worry about.|安心してください。
+220|Ten|Fine. Just...be careful.|くれぐれも慎重に頼むぞ。
+221|K|Of course.|ええ、わかっています。
+222|Phi|All right. Let's go!|よし、では行こう！
+223|Phi|We're running out of time, people!|のんびりしている時間はない！
+224|Phi|Move!|走れ！
+225|nov|At Phi's command we all began to run.|ファイの号令に従って、俺たちはいっせいに駆け出した。
+226|nov|The door opened, and we spilled out into the warehouse.|扉を開き、次々と部屋を飛び出して行く……。
+229|Clo|They're open!|扉、開いちゃったよ！？
+230|Clo|We need to hurry!|どうするの！？
+231|Lun|Who's going to go in which door?|誰がどのＣＤに入るのか、決めないといけませんね。
+232|Sig|Uh... What are our options?|えーと……組み合わせはどうなるんだ？
+234|Phi|Pay attention, we've only got time to do this once.|前と同じように私から説明しよう。
+235|Phi|Just like before, there are only three possible combinations.|考えられる組み合わせの数は、前回と同じく３つになる。
+237|nov|--Option A--|――パターンＡ――
+238|nov|Clover and I (magenta) pair up with Tenmyouji (cyan) to go through the blue door.|【紫ペアの 俺 ・ 四葉 】と【水ソロの 天明寺 】が組んで【青の扉】を開く。
+239|nov|Luna and Phi (cyan) pair up with Dio (yellow) to go through the green door.|【水ペアのルナ・ファイ】と【黄ソロの ディオ 】が組んで【緑の扉】を開く。
+240|nov|K and Alice (yellow) pair up with Quark (magenta) to go through the red door.|【黄ペアの Ｋ ・アリス】と【紫ソロのクォーク】が組んで【赤の扉】を開く。
+241|nov|--Option B--|――パターンＢ――
+242|nov|Clover and I (magenta) pair up with Dio (yellow) to go through the red door.|【紫ペアの 俺 ・ 四葉 】と【黄ソロの ディオ 】が組んで【赤の扉】を開く。
+243|nov|Luna and Phi (cyan) pair up with Quark (magenta) to go through the blue door.|【水ペアのルナ・ファイ】と【紫ソロのクォーク】が組んで【青の扉】を開く。
+244|nov|K and Alice (yellow) pair up with Tenmyouji (cyan) to go through the green door.|【黄ペアの Ｋ ・アリス】と【水ソロの 天明寺 】が組んで【緑の扉】を開く。
+245|nov|--Option C--|――パターンＣ――
+246|nov|Clover and I (magenta) pair up with Quark (magenta) to go through the green door.|【紫ペアの 俺 ・ 四葉 】と【紫ソロのクォーク】が組んで【緑の扉】を開く。
+247|nov|Luna and Phi (cyan) pair up with Tenmyouji (cyan) to go through the red door.|【水ペアのルナ・ファイ】と【水ソロの 天明寺 】が組んで【赤の扉】を開く。
+248|nov|K and Alice (yellow) pair up with Dio (yellow) to go through the blue door.|【黄ペアの Ｋ ・アリス】と【黄ソロの ディオ 】が組んで【青の扉】を開く。

@@ -1,0 +1,141 @@
+0|Assim que saímos do biotopo, demos de cara com os três que tinham ido pela porta verde.
+1|Phi, Dio, Tenmyouji...!
+2|O que é que vocês tão fazendo aqui...?
+3|Eu é que pergunto.
+4|E vocês, por que tão num lugar destes?
+5|Sigma, aquele mapa.
+6|Mapa...?
+7|Ah, aquele...
+8|Respondi só isso e abri o mapa que tínhamos achado no biotopo. Os outros se juntaram em volta para olhar.
+10|Se não me engano, o Sigma, a Alice e a Luna foram pela porta azul, não é?
+12|Em que sala entraram?
+13|Nesta aqui, em forma de leque. O biotopo.
+14|Biotopo...?
+15|É um lugar que parece um domo, cheio de plantas...
+16|Bom, depois vão lá e vejam com os próprios olhos.
+17|E vocês, Tenmyouji-san...?
+18|Ah, nós viemos da porta verde até aqui, a sala de tratamento.
+19|Saquei.
+20|E aí, nesta parte...
+21|...a gente se encontrou.
+22|Aliás... o que é essa sala de tratamento?
+23|É diferente da enfermaria?
+24|Quer ver?
+25|Numa sala por onde a gente já passou, dá pra entrar e sair à vontade...
+26|Viu só?
+27|Beleza, vamos entrar.
+28|Nós seis entramos na sala de tratamento.
+29|O que é isto...?
+30|Parece que é uma cápsula de tratamento.
+31|Basta entrar e ligar o sistema, e ela cura doenças e ferimentos até certo ponto.
+32|Uau... que incrível...
+33|Então por que você não entra aí, Dio?
+34|Por que eu?
+35|Porque a sua cabeça não parece bater bem...
+36|S-Sua desgraçada!
+37|Tá querendo briga, porra?!
+38|Calma, calma, não esquente a cabeça, Dio.
+39|Senão aí é que você vai precisar mesmo desta cápsula.
+40|Hã...?
+41|Como assim...?
+42|Eu não expliquei quando examinamos a sala?
+43|Esta cápsula também tem a função de sono criogênico.
+44|Então é só entrar aqui e esfriar a cabeça...
+45|Espera.
+46|Sono criogênico?
+47|É aquilo de... conservar uma pessoa congelada por muito tempo?
+51|Segundo os registros, até umas oito horas atrás, três pessoas estavam em sono criogênico nestas cápsulas.
+52|Três pessoas? Quem...?
+53|Essas três pessoas estão entre nós nove...?
+54|Não sabemos os detalhes.
+55|Só sabemos que esses dados ficaram gravados nas três cápsulas daqui...
+56|E desde quando elas tavam em sono criogênico...?
+57|Quem sabe?
+58|Os dados de quando ele começou foram completamente apagados.
+59|Só sobraram os do fim...
+60|Só o registro de que, até pouco tempo atrás, três pessoas dormiam nestas cápsulas.
+61|Quem serão essas três...?
+62|Pelo menos a Alice não é.
+63|Por quê?
+64|Porque a Alice não precisa de um aparelho destes para entrar em sono criogênico.
+65|Estou errado...?
+66|Hã...?
+67|Do que está falando...?
+68|Não precisa se fazer de desentendida.
+69|Alice... a água do seu corpo é toda Ice-9.
+70|O Ice-9 é uma água especial, que congela abaixo dos 36 graus.
+71|Portanto, basta baixar a sua temperatura para menos de 36...
+72|...e o seu corpo congela por inteiro, sem precisar de nada tão trabalhoso quanto o sono criogênico...
+73|C-Como... você sabe disso...?
+74|A Clover... me contou.
+75|A Clover?
+76|Foi quando examinamos o lounge, no começo.
+80|Hihi...
+81|Hihi...
+82|Hahahahaha...!
+83|Q-Qual é a graça?
+84|É que você parece ter acreditado mesmo, Tenmyouji-san.
+86|A Clover estava zombando de você.
+87|Se é que ela disse mesmo uma coisa dessas.
+88|Ou seja, é mentira, uma piada.
+89|Piada...?
+90|Isso não pode ser piada!
+91|Dentro do seu corpo há mesmo um líquido feito principalmente de Ice-9!
+92|Isso é só um mal-entendido.
+93|Um engano ridículo, que nasceu de um boato, de uma lenda urbana...
+94|Dizendo isso, a Alice começou a contar.
+95|A história era assim:
+96|Há muito, muito tempo, em algum lugar, acharam a múmia congelada de uma princesa egípcia.
+97|Mas, estranhamente, ela tinha uma característica peculiar: não derretia nem em temperatura ambiente.
+98|Por isso, um dia, passaram a chamá-la de "ALL-ICE", "toda de gelo"... ou seja, Alice. E começou a correr o boato de que toda a água do corpo dela talvez fosse Ice-9.
+99|E, por algum motivo, começaram a suspeitar que essa Alice fosse eu.
+100|Que a múmia congelada tinha passado dos 36 graus, derretido e voltado a se mexer...
+101|E que ela era eu... Hihihi, é mesmo de rir.
+102|Tanto a tal Alice quanto a água que não derrete em temperatura ambiente são só uma lenda urbana...
+105|Mas por que foram confundir você com uma coisa esquisita dessas?
+106|Porque você se chama Alice... Não, não pode ser só isso.
+107|Tem um monte de gente chamada Alice por aí...
+108|Não teria sido pelo rosto e pelo jeito de se vestir?
+109|Realmente, a minha presença transborda elegância.
+110|Não é de se estranhar que me confundam com uma princesa egípcia.
+113|Mas parece que não foi só por isso.
+114|A pessoa que se confundiu desse jeito me disse uma coisa:
+115|"Eu já vi você."
+116|É claro que na mesma hora eu perguntei:
+117|"Está dizendo que viu a Alice, a múmia?
+118|Então quando foi?
+119|Onde?"
+120|Aí, de repente, a pessoa começou a gaguejar...
+121|Vendo aquilo, acabei ficando com pena...
+122|E respondi assim:
+123|"Se você acha isso, talvez eu seja mesmo essa Alice."
+124|"Vai ver eu só perdi a memória daquela época..."
+127|Mesmo assim, por que será que a Clover foi contar uma coisa dessas ao Tenmyouji-san?
+128|Mesmo para zombar dele, acho meio repentino.
+129|Vai ver qualquer história servia.
+130|Ela devia tá testando o Tenmyouji.
+131|Pra ver até onde ele era bobo de acreditar no que ela falava.
+132|Hihi, entendi.
+133|Aquela menina seria bem capaz disso.
+136|Bom, chega de conversa fiada.
+137|É claro que o sono criogênico me intriga, mas agora vamos em frente.
+138|A outra equipe, a que foi pela porta vermelha, já pode ter voltado para o armazém...
+139|Levados pela Alice, saímos da sala de tratamento.
+141|Parece... um armazém.
+142|Foi construído como o lá de cima.
+143|Ei, olhem ali!
+144|São três portas...
+145|Elas brilham em branco... Será que...
+146|São as próximas portas cromáticas?
+147|É o que parece.
+149|Do lado há o mesmo aparelho das outras.
+150|Ou seja, as próximas portas cromáticas são brancas.
+151|Ao contrário das outras vezes, são todas da mesma cor...
+152|Enfim, temos que contar isto aos outros três também.
+153|É, tem razão.
+154|Vamos voltar pro andar A.
+11|Isso.
+48|Isso.
+77|Ah, é...?
+140|Aqui é...
+148|Olhe.

@@ -1,0 +1,320 @@
+0|nov|Once Clover had woken up, Alice explained everything we knew so far.|その後、アリスは四葉にこれまでの経緯を説明した。
+1|nov|She listened silently until Alice mentioned Zero and the Nonary Game, and then her eyes went wide...|四葉は黙って聞いていたが、話の最後に『ゼロ』や『ノナリーゲーム』のことを告げると……
+2|Clo|What...?|そんな……。
+3|Clo|No...no, that can't...|嘘……。
+4|nov|The blood drained from her face, and she wrapped her arms tightly around herself.|大きく目を見開いてそう言った。
+5|nov|What did she know?|彼女はなにか知っているのだろうか……？
+6|nov|As Alice continued to console Clover, the rest of us turned to questioning the mysterious man in the mask.|アリスが四葉に対して事情を説明する一方で、例の謎の男、仮面をかぶった男への追及も執拗に行われていた。
+7|Ten|When did you lose your memory?|一体いつから記憶がないと言うんじゃ。
+8|Masked Man|When? That's a difficult question...|いつからと言われましても……。
+9|Masked Man|I suppose...when I was born? I don't remember anything of my life. Assuming I had one...|初めから……生まれたときからとしか言いようがありません。
+10|nov|We asked him everything we could think of—birth date, address, occupation, family, childhood... But all he did was shake his head.|その他、生年月日や住所、職業、家族構成、生い立ちや幼い頃の想い出などについても聞いてみたが、いずれの質問に対しても、彼は静かに首を振るばかりだった。
+11|Lun|I think he has generalized amnesia.|『全生活史健忘』ですね。
+12|Lun|It's a type of memory loss.|記憶障害のうちのひとつで、
+13|Lun|People affected by it retain knowledge like...language, social common sense, memorized facts, abilities they've learned...|言語や社会的な常識、学習によって得られた知識、獲得した技能にまつわる記憶などは正常に保たれているのに、
+14|Lun|...But anything that has to do with, um, themselves, is just...lost.|自分の過去に関する事柄だけはどうしても思い出すことができない。
+15|Lun|It's a very serious condition.|そういう疾患のことです。
+16|Lun|Most research suggests that it's mainly psychological, not physiological, but in very rare instances it has been shown to result from severe head trauma.|主に心因性によるもので、頭部の損傷などによる発症は極めて稀れであると言われています。
+17|Sig|Do you have any idea what might have caused it?|なにか思い当たることは……？
+18|Masked Man|Hmm...|さあ、なんでしょう……。
+19|Masked Man|Maybe I had a really bad breakup? Ha ha ha...|よほどひどい失恋でもしたのかな、ハハハッ。
+20|nov|He was making a laughing sort of noise...|彼はそう言って笑った。
+21|nov|but his expression didn't change.|表情を少しも崩さずに……。
+22|nov|With the mask on, there was no way we could tell if he was smiling or not, but his voice sure didn't make it sound like he was.|それはむろん彼が仮面をかぶっているせいだったが、その向こう側に貼りついているはずの素顔も、とてもほころんでいるようには思えなかった。
+23|Dio|Bullshit!|デタラメだ！
+24|Dio|This guy's obviously full of it!|嘘に決まってる！
+25|Dio|Don't tell me you're actually buying this?!|おまえらこいつの言ってることを信じてるのか！？
+26|nov|Dio's outburst was greeted with an awkward silence.|ディオは高く吠えたが、答える者は誰もいなかった。
+27|nov|It wasn't that we _trusted_ the robot man, per se...|信じているから……ではないだろう。
+28|nov|Only that it seemed clear he was in the same boat we were:|少なくとも俺はそうだった。
+29|nov|There was a bracelet on his wrist too.|ただ話の真偽は別として、男が『こちら側の人間』であることだけは確かなように思えた。
+31|nov|Close inspection revealed that his armor fit around the bracelet—in other words, the bracelet was attached to his arm like ours, and not simply part of his suit.|よく見ると、腕輪の文字盤とボディスーツのあいだには、微かに隙間があいているのがわかった。
+33|nov|And, just like ours, his had a 3 on it.|数字は俺たちと同じく――【３】――。
+34|nov|It said "PAIR" below the 3, and all the text was bright green.|色は【緑】で、そのすぐ下のところには【PAIR】と表示されていた。
+35|nov|Clover's bracelet was exactly the same.|一方、四葉の手首にもそれはあった。
+39|nov|How long had we been there?|それからどれぐらい時間が経っただろう。
+40|nov|I still hadn't entirely shaken the last traces of sleep out of my head, and my brain felt foggy and cluttered.|長いこと眠り続けていたせいか、頭の中はぼんやりとかすんでいた。
+41|nov|Had I been asleep for hours? Days? There was no way to know.|俺は時間の感覚を完全に失っていた。
+42|nov|They'd taken my favorite watch when they grabbed me and given me the bracelet instead, and unless it happened to be 3:00 right now, it wasn't going to be very useful for telling time.|お気に入りの腕時計も奪い去られ、代わりにはめられた武骨な腕輪は、ただかたくなに数字の【３】を示すばかり。
+43|nov|With no windows in the warehouse, it was impossible to even guess what time of day—or night—it was. Time could have stopped, and we wouldn't have had the first idea.|日の光も射さぬこの静的な空間の中にあっては、時の流れを知る術などなにひとつなかった。
+46|Sig|Damnit!|くそっ！
+47|Sig|No dice...|やっぱりダメか……。
+48|Sig|This thing won't open.|開かないな。
+49|Qua|Didn't I tell you that?|ぼくの言ったこと、信じてなかったの？
+50|Sig|Yeah, well, I just thought...|そういうわけじゃないが……。
+51|Lun|There's a box here.|ここにも装置がついてますね。
+52|Lun|Maybe it's some sort of locking thing, like the ones next to the elevators?|あのエレベータと、同じように……。
+53|Lun|I don't think it's a card reader, though...|ただ、カードリーダーではないようですけど……。
+54|Sig|Huh.|ふむ……。
+55|Qua|Hey... What do you think that is?|ねえ、それよりもあれ……なんだと思う？
+56|Sig|What?|あれ……？
+57|Qua|That graffiti over there.|あの落書きのことだよ。
+58|Qua|See? On the wall?|ほら、向こうの壁に書いてあるでしょ？
+59|Lun|Oh, yes, that... I was wondering what that was.|あ、私もずっと気になっていました。
+60|Lun|"Two milkmen go comedy."|【TWO MILKMEN GO COMEDY！】
+61|Lun|I'm...not sure what that's supposed to mean.|って書いてありますよね。
+62|Sig|Maybe it's saying that a pair of milkmen decided to become comedians?|【ふたりの牛乳配達人が喜劇に行く】か……？
+63|Sig|Still just kinda sounds like nonsense, though...|なんだか文法的に不自然な気もするが……。
+64|Ten|I think it's somebody's way of saying hello.|あれはおそらく、歓迎のメッセージじゃろう。
+65|Sig|Uh...what?|歓迎の……メッセージ？
+66|Ten|You heard me.|そうじゃ。
+67|Sig|Yeah, I did, I just...|すまん、意味がわからないんだが……。
+68|Sig|What the hell was that supposed to _mean_?|どういうことだ？
+69|Phi|It's an anagram.|アナグラムだよ。
+70|Sig|An Anna-Gram?|穴熊くん？
+71|Phi|Yeah, they tried a lot of names before they worked it down to "tele."|そうそうそう、寒さが厳しくなってきたからそろそろ冬眠しなくちゃねっ！
+72|Phi|C'mon, seriously?|ってバカ？
+73|Phi|You've never heard of an anagram?|アナグラムだ。
+74|Lun|It's a kind of, um, wordplay where you move the letters around to create something else. Right?|『文字を入れ替えて別の単語や文章を作る言葉遊びのこと』ですね？
+75|Phi|Exactly.|そのとおり。
+76|Phi|...Watch.|……見ろ。
+77|nov|With the tip of her boot, Phi spelled out two sentences in the dust on the floor.|ファイはそう言って、埃の積もったフロアの片隅につま先でふたつの文章を書いた。
+78|nov|"TWO MILKMEN GO COMEDY!"|『TWO MILKMEN GO COMEDY！』
+79|nov|"WELCOME TO MY KINGDOM!"|『WELCOME TO MY KINGDOM！』
+82|Sig|Oh...okay.|なるほど……。
+83|Sig|If you switch it around...|『TWO MILKMEN GO COMEDY！』
+84|Sig|Yeah, that makes sense.|の文字を入れ替えると『ようこそ、我が王国へ！』
+85|Sig|Huh...|になるわけか……。
+86|Ten|Mm.|ふむ。
+87|Ten|Exactly.|そういうことじゃ。
+88|Ten|Seems like somebody was expecting us, doesn't it?|これが歓迎のメッセージでなくてなんだと？
+89|Sig|Yeah, but...|だが……。
+93|Sig|Where are they?|肝心のあるじはどこにいる？
+94|Sig|Pretty rude to invite somebody over and not even offer them a drink.|ひとを勝手に招いといて、客人にお茶の一杯も出さないとは無礼極まりない奴だ。
+95|Phi|True.|確かにそうだな。
+96|Phi|But you're assuming that Zero isn't one of us.|ただしこの中に……【ゼロ】がいないとすれば……の話だが。
+97|Sig|Wh...What?|な……なんだって？
+98|Zero|He he he...|くくっ……。
+99|Zero|Eee he he he he he he...|くくくくっ……。
+100|Zero|Eee he he he he he he he he he...|くくくくくくくくくっ……。
+101|Ali|Huh?|なに……？
+102|Dio|Look!|おい、見ろ！
+103|Dio|Over there!|あそこだ！
+104|Zero|Shame on you, Phido!|困るんだよなぁー、ファイくん。
+105|Zero|You can't say what I'm about to say before I say it.|ぼくの言おうとしていたことを先に言ってもらっちゃあ。
+106|Sig|Zero...|ゼロ……。
+107|Zero|I've got a plan, you know. I can't just tell you everything at once.|こっちにだって、色々と段取りってものがあるわけで。
+108|Zero|Although things _are_ starting to get exciting...|まっ、面白くなってきたからいいんだけどね。
+109|Zero|Eee he he he...|くくくくくくくくくっ……。
+110|Dio|Where are you, you little bastard!?|キサマ――どこにいやがる！
+111|Dio|Too scared to come out and face me like a man?!|隠れてないで出て来たらどうだ！
+112|Zero|Are you an idiot?|きみ……頭悪いの？
+113|Zero|I'm a rabbit.|ぼくはウサギだよ……？
+114|Zero|You really think a talking rabbit is a real thing?|しゃべるウサギなんて実在すると思う？
+115|Dio|Of course I don't!|そんなことはわかってる！
+116|Dio|You're some kind of CG rabbit or something, probably.|おまえがＣＧかなにかで、作られたものだってことぐらいはな！
+117|Dio|That's not what I meant, though!|俺が言ってるのはそういうことじゃなくて――！
+118|Zero|Ooooh, you meant you want to see the person who's controlling me?|『ぼくを操ってる人間はどこにいるのか』ってこと？
+119|Zero|I guess God touched this one a little too hard.|だとしたら、頭だけじゃなくて、耳も悪いことになるね。
+120|Dio|_What?!_|なんだと～！？
+121|Zero|Weren't you listening to Phido? She's clever, you know.|さっきのファイの発言に対するぼくの言葉、聞いてなかったの？
+122|Sig|Wait...|まさか……。
+123|Sig|Then...you're saying...|まさか本当に……ゼロがいるっていうのか……。
+124|Sig|Zero _is_ one of us?|この中に……。
+125|Zero|Well, yes, I guess that's one way to put it.|うん、まあ、そういうこと。
+126|Qua|Are you really sure?|だけど……それってなんか変じゃない？
+127|Qua|You're responding to our questions and stuff right now.|きみは今、ぼくらの質問に対してちゃんと答えてる。
+128|Qua|That means you're not just, like, a video somebody made.|ってことは、きみの姿や音声は、あらかじめ記録されたものじゃないってことになるわけで……。
+129|Qua|Wouldn't _that_ mean that Zero would have to be controlling you and sending you answers right now?|だとすると、本当のゼロは、きみをリモコンかなにかで操ってるの？
+130|Qua|Because it doesn't look like anyone's doing that...|でも、そんな怪しげな素振りを見せてる人は、ここには誰もいないし……。
+131|Zero|Well of course they aren't.|そりゃそうだよ。
+132|Zero|I'm an AI.|だってぼくは――ＡＩなんだから。
+133|Sig|What?!|ＡＩ……！？
+134|Zero|I'm an artificial intelligence powered by a quantum computer.|量子コンピュータの中に再現された人工知能なんだ。
+135|Zero|Zero is the one who built me, of course.|作ったのはもちろん本当のゼロ。
+136|Zero|So I guess that makes one of you my parent!|つまりきみたち９人の中に、ぼくの生みの親がいるってことになるね。
+137|Zero|Now, are you a mommy or a daddy...? Ah ah ah! That would be telling!|その親がパパなのか、ママなのかは、ご想像にお任せするけど……。
+138|Zero|He he he...|くくくくくっ……。
+141|Zero|Now, with that said, I guess I should probably tell you that I'm not the one who brought you here.|というわけで、きみたちをここに連れて来たのはぼくじゃない。
+142|Zero|I mean, obviously.|当然だよね。
+143|Zero|I don't even have a body...|ぼくには実体がないんだから……。
+144|Zero|I'm just the...facilitator for this facility.|ぼくはただの進行役。
+145|Zero|I just do what I'm told to do!|命令に従って動いてるだけなんだ。
+146|Lun|And what do you...facilitate?|進行役……？
+147|Zero|Didn't I say?|言ったでしょう？
+148|Zero|The game, of course!|ゲームの、進行役だよ。
+149|Sig|Oh, the...Nonary Game, Ambidex Edition...?|『ノナリーゲームアンビデックスエディション』ってやつか……。
+150|Zero|Correct!|うん。
+151|Zero|It's my job to make sure it runs smooooooothly.|それを円滑に進めるのが、ぼくの役目なんだ。
+152|Clo|No...|どうして……。
+153|Clo|It's supposed to be over...|あれはもう……終わったはずなのに……。
+154|sem|(There she goes again...|（やっぱりだ……。
+155|sem|She knows something.)|彼女はなにか知っているらしい）
+156|Qua|So...what is the "Nonary Game"?|それで……その『ノナリーゲーム』っていうのは一体なんなの？
+157|Masked Man|"Nonary" refers to a base-9 numeral system, but can also mean something that is, in some way, related to the number nine.|『Nonary』は『９つからなる～』という意味の形容詞ですね。
+158|Masked Man|"Nona" can be used as a prefix as well, where it means essentially the same thing.|『Nona』だけだと【９】を表わす接頭辞になります。
+159|Masked Man|Therefore it stands to reason that the "Nonary Game" is a game that deals with the number nine in some way.|したがって『ノナリーゲーム』は、数字の【９】をテーマにしたゲームなのではないかと……。
+160|Zero|Exactly.|そのとおり。
+161|Zero|Nine is a very, very important number in this game.|【９】はこのゲームにとって、とても大切な数字なんだ。
+162|Zero|After all, nine is your goal!|なにしろゴールを示す数字だからね。
+163|Ali|Goal?|ゴールって、もしかして……。
+164|Zero|Yes, goal!|そう。
+165|Zero|You see that door in front of you?|きみたちの目の前にある――
+166|Zero|That's your door.|あの扉がそれだ。
+167|Zero|If you can open the door with a nine on it...you can escape.|【９】と書かれた扉――そこを開けば～脱出することが～できる。
+168|Lun|Wh-What do we have to do to open it?|ど、どうすれば開くんですか……？
+169|Zero|Yes yes yes.|うむ。
+170|Zero|Let me explain.|説明しよう。
+171|Zero|Look at your left wrists.|今、きみたちの手首には腕輪がはめられてるよね。
+172|Zero|You see the bracelet? Of course you do.|この腕輪――【バングル】っていうんだけど……。
+173|Zero|Now tell me Phido, what number is on yours?|ファイくん、そこに示されてる数字はなにかな？
+174|Phi|A 3.|【３】だ。
+175|Zero|What about the rest of you?|他のみんなは……？
+176|Phi|They're all the same.|同じだよ。
+177|Phi|We've all got 3s.|数字の【３】が表示されてる。
+178|Zero|Exactly.|だよね。
+179|Zero|I'm going to call those numbers "Bracelet Points"! If you're feeling lazy, you can just call them "BP."|この数字のことを【ＢＰ＝バングルポイント】と呼ぶことにしよう。
+180|Zero|Only the people who can get their number to 9 or more will be able to open the door with the nine on it and escape.|で、これを【９以上】にした人だけが【９】の扉を開いて脱出することができるんだ。
+181|Zero|See the box on the wall?|ほら、扉のわきにロックの解除装置みたいなやつがついてるでしょ？
+182|Zero|That's how you'll get out.|あれを使うんだよ。
+183|Zero|Anyone with greater-than-or-equal-to 9 BP can pull that lever and the door will open.|ＢＰが【９以上】の人がレバーを下げると、扉は開くようになってる。
+184|Zero|HOOOOOOOOOOOOOOOOOOOOOWEVER!|ただぁ――し！
+185|Zero|There are three rules you carrot forget!|ここで注意してもらいたい点が３つあるんだウサ。
+186|Zero|One!|ひとぉ――つ！
+187|Zero|The number nine door will only stay open for 9 seconds.|【９】の扉が開いてる時間は９秒間だけなんだウサ。
+188|Zero|When your time is up, it'll close automatically! So be careful.|９秒経ったら、扉は自動的に閉まるようになってるから気をつけるんだウサ。
+189|Zero|Two!|ふたぁ――つ！
+190|Zero|The number nine door only opens once.|【９】の扉はたった一度だけしか開放できないんだウサ。
+191|Zero|Once that hoppens, it's allllll over. It'll close for good after 9 seconds, so if you're not careful you could get stuck.|ひとたび閉まったが最後、二度と開くことはできないので、そのときは覚悟するように……なんだウサ。
+192|Zero|Three!|みぃ――っつ！
+193|Zero|Now, maybe some of you are thinking.|もしかしたら、きみたちのうちの誰かはこう考えるかもしれない。
+194|Zero|You're thinking, "Oh ho...|『なぁーんだ。
+195|Zero|If my BP is too low, then I'll just have someone with enough BP open the door...|だったら自分のＢＰが【８以下】だったとしても、
+196|Zero|and I'll just slip through when it's open..."|【９以上】の誰かが扉を開いてるあいだに、素早くその向こう側へと駆け込めばいいじゃないか』って……。
+197|Zero|Well that's not gonna lapin!|でも、それはできないんだウサ。
+198|Zero|If you think you can be sneaky, well...|なぜなら、そんなことをしたら、その人は……。
+199|Sig|Well _what_?|その人は……？
+200|Zero|Oh...I, um, really shouldn't say that yet.|あー、えーと……今はまだ言うべきときじゃないかな。
+201|Zero|All you need to know is that anybunny who tries to sneak out gets hit with a biiiiiig penalty.|とにかくその人には、重大な【ペナルティ】が科せられることになっちゃうんだウサ。
+202|Dio|And what the hell does that mean!?|おい、何なんだよ、その【ペナルティ】ってぇのは！
+203|Zero|Down in front!|だからぁ！
+204|Zero|I'll tell you later!|あとで教えてあげるって！
+205|Lun|Um...|あのぉ……。
+206|Zero|Yeeeeees?|なーに？
+207|Lun|Why did you start making...rabbit...puns?|どうして途中から、語尾に『ウサ』がつくようになったんですか？
+208|Zero|Uh...well... Um... 'Cause I felt like it?|んーと……それは……その……なんとなく。
+209|Zero|I thought it might make me sound cute...|そのほうがかわいく聞こえるかなぁ～って……。
+212|Ten|Never mind that.|そんなくだらないことはどうでもよい。
+213|Ten|You still haven't told us what we need to know most.|肝心の話を聞かせてくれ。
+214|Ten|How do we get BP?|どうすればＢＰを【９以上】にできるんじゃ。
+215|Zero|Oh, that's easy! Just use the Ambidex Room.|【アンビデックスルーム】を使うんだよ。
+216|Zero|If you like abbreviations, you can always call it the AB Room instead.|長ったらしくてめんどいから、ぼくは【ＡＢルーム】って呼んでるけどね。
+217|Qua|You mean those...uh...|それってあの……
+218|Qua|Elevators?|エレベータのこと？
+219|Zero|Gold star!|うん、そうだよ。
+220|Ali|So how do we go about using them?|使うって、どうやって使うのよ？
+221|Zero|How else do you use a room? You go in.|もちろん……中に入って。
+222|Sig|You mean through those hatches?|天井からか？
+223|Zero|No.|ううん。
+224|Zero|I had a hutch you might try that, so I closed those up tight while you were talking.|天井のハッチは、きみたちが話し込んでるあいだに閉めさせてもらった。
+225|Zero|So don't be hatching any hatch plans, you understand?|だからもう、あれを開くことはできない。
+226|Zero|I live in the master computer.|ぼくはこの施設を司るメインコンピュータの一部でもあるからね。
+227|Zero|That means all the electronic doors in this whoooooole warren are under my control.|電子制御された扉なら、閉じたり開いたりするのはたやすいことなんだウサー。
+228|Dio|How do we get in, then?|だったらどうやって中に入る……？
+229|Dio|We tried the doors on the front. They're all locked.|正面のドアはロックがかかってて開かなかったぜ？
+230|Zero|There's a card reader next to each one, isn't there?|わきにカードリーダーがついてたでしょ？
+231|Zero|All you've got to do is slide a card through, and there you go!|スリットにカードキーをすべらせれば～、ロックは解除される～。
+232|Masked Man|Where do we find those key cards?|そのカードキーはどこにあるのでしょう？
+233|Ten|Well, we don't got 'em, and there weren't any in the warehouse...|わしらは持っておらんし、この倉庫の中にも……。
+234|Zero|Oh, well, no, of course there wouldn't be any there.|うん、そこにはないね。
+235|Lun|Then where are they?|じゃあ、どこにあるんですか？
+236|Zero|I think you'll find what you're looking for behind the Chromatic Doors.|【ＣＤ＝カラードドア】の先に……あるんじゃないかな？
+237|Sig|Chromatic Doors?|カラードドア？
+238|Zero|Right hare! You see the three pretty doors just to your right?|きみたちの右手にある、色の着いた３枚の扉のこと。
+239|Qua|Huh?|え？
+240|Qua|Hold on...|ちょっと待ってよ。
+241|Qua|I thought those doors were locked...|あの扉も同じように、ロックがかかってて開かなかったはずだけど……。
+242|Zero|Quirk.|クォークくん。
+243|Qua|What?|なに？
+244|Zero|You see those buttons on the sides of your watch?|バングルの左右にポッチがついてるね？
+245|Zero|Can you press them at the same time?|それを同時に押してみてくれないかな？
+246|Qua|Why?|どうして？
+247|Zero|To make little boys ask questions. Just press them, please.|いいから頼むよ。
+248|Zero|In fact, why doesn't everybunny press their buttons as well!|他のみんなも同じようにやってみて。
+249|Sig|Hey... What's this number?|おい、なんだよ、この数字は……。
+250|Zero|The two digits on the left show hours, and the two on the right show minutes.|左側のふた桁は『時間』を、右側のふた桁は『分』を表してる。
+251|Ali|Does that mean it's 12:10 in the morning?|つまり今の時刻は『午前０時10分』ってこと？
+252|Zero|No.|ううん、そうじゃない。
+253|Qua|Oh! The numbers are going down...|あ、減った……。
+254|Masked Man|It's gone from 10 minutes to 9.|分のところが『10』から『09』に変わりましたね。
+255|Lun|So...|つまりこの数字は、なにかの残り時間を示してる。
+256|Lun|That would mean this must be counting down to something, right?|そういうことですか？
+257|Zero|Correct.|うん。
+258|Zero|I don't even need to explain the rest, do I?|あとは……言わなくてもわかるよね？
+259|Ten|I'm guessing this is the time until the Chromatic Doors unlock?|もしや【ＣＤ＝カラードドア】のロックが解除されるまでの時間か……？
+260|Zero|Ding ding ding ding!|ご名答！
+261|Zero|Very impressive, Tenmyoldy!|さすがだね、天明爺さん！
+262|Ten|Hmph.|ふんっ……。
+263|Zero|All right! Lettuce review what we've learned: In 9 minutes the Chromatic Doors will open automatically.|というわけで、あと９分経ったらＣＤは自動的に開くようになってるから。
+264|Zero|_However!_|ただぁ――し！
+265|Zero|Just like the number nine door, they won't stay open forever.|【９】の扉と同じように、ＣＤが開放されてる時間にも限りがあるんだウサ。
+266|Zero|You have 5 minutes.|５分間――。
+267|Zero|Once your time is up, the doors will close no matter what, so I hop you've gone through by then!|５分経ったら扉は容赦なく閉まっちゃうので注意するんだウサ。
+268|Zero|That's just the primary door...|とはいえ、これは手前にある【第１扉】の話で……。
+269|Ali|...What?|第１扉……？
+270|Zero|Each door in this warren has a twin! Isn't that nice?|この建物のすべての扉は【二重扉】になってるんだウサ。
+271|Zero|The Chromatic Doors aren't any different.|あのＣＤも同じ。
+272|Zero|There's one door on this side... One door on the other side.|こっち側と向こう側の２枚によって構成されてる。
+273|Zero|Unfortunately, the secondary Chromatic Door on the other side is locked too.|んで、奥の【第２扉】のほうなんだけど、残念ながらこれにもロックがかかっちゃってたりするんだウサー。
+274|Ten|Couldn't make it easy for us, could you...|どうしてそんなめんどくさいことを……。
+275|Zero|Of course you'll all have to split up.|きみたちに分かれてもらうためだよ。
+276|Qua|Split up?|分かれる……？
+277|Zero|Yep.|そう。
+278|Zero|Cleaver, can you tell me what the three primary colors are?|四葉くん、光の３原色って知ってるかな？
+279|Clo|Wh-Why are you asking me?|な……なんで私に聞くの？
+280|Zero|Because you're the only person who hasn't talked to me.|きみだけちっとも話してくれないからさ。
+281|Zero|I try to communicate with as many people as I can.|ぼくはできるだけ多くの人とコミュニケーションが取りたいんだウサ。
+282|Zero|It helps me improve, you see. I'm trying to get into the rabbit of doing it all the time.|それがぼくを成長させる糧になるから……。
+283|Zero|Now, answer my questions.|さあ、答えて。
+284|Zero|Do you know what the three primary colors are?|光の３原色……。
+285|Zero|Well?|知ってる？
+286|Clo|Y-You mean red, green, and blue?|【赤・緑・青】の３色のことでしょ……？
+287|Clo|You're supposed to be able to make any color by mixing them, right...?|この３色の組み合わせ方によって、ほとんど無限の色を表現することができるっていう……。
+288|Zero|So which colors would you mix to get magenta?|じゃあ【紫色】は、何色と何色を組み合わせればいい？
+289|Clo|Red and blue...|【赤】と【青】……。
+290|Zero|How about yellow?|【黄色】は……？
+291|Clo|...Green and red.|【緑】と【赤】……。
+292|Zero|What if you wanted cyan?|【水色】は……？
+293|Clo|Blue and green.|【青】と【緑】……。
+294|Zero|That's right!|正解なんだウサ～。
+295|Zero|Now take another look at the nice bracelets you're all wearing.|ところで、きみたちがはめてるバングルの表示。
+296|Zero|Notice how they come in three vibrant colors?|その色も３つに分かれてるよね？
+297|Phi|Yeah, yeah.|もう十分だ。
+298|Phi|We get it already.|言わなくてもわかる。
+299|Phi|The red and blue bracelets can open the secondary magenta door together.|バングルの表示が【赤の者】と【青の者】が組めば【紫色の第２扉】を開くことができる。
+300|Phi|Green and red can open the yellow one...|【緑の者】と【赤の者】が組めば【黄色の第２扉】を。
+301|Phi|...And blue and green can open the cyan door.|【青の者】と【緑の者】が組めば【水色の第２扉】を開くことができる。
+302|Phi|I miss anything?|そういうことだろう？
+303|Zero|Wonderful!|素晴らしい！
+304|Zero|I think you rabb-it.|そのとおりなんだウサ～。
+305|Zero|There is one other little thing, though...|だけど、ちょびっとだけ、説明不足な点もなきにしもあらずで……。
+306|Ten|You're talking about what happens if you've got two of the same color, right?|同じ色の者同士が組んだ場合のことじゃな？
+307|Zero|Yep.|うん。
+308|Zero|What do _you_ think happens?|どうなると思う？
+309|Ten|How the hell would I know?|どうなると言われても……。
+310|Zero|If you want to open a door but all you've got is one color, then you can use that to open a door with the complementary color to the one you've got.|その場合は例外的に、その色の補色――反対色の扉を開くことができるんだウサ。
+311|Ten|Hm...|ふむ。
+312|Ten|I see.|なるほど……。
+313|Ten|So if you've got red and red, then you can open the cyan door...|【赤】と【赤】なら【水色の扉】を……。
+314|Ten|Blue and blue can open the yellow door...|【青】と【青】なら【黄色の扉】を……。
+315|Ten|...And green and green can open the magenta door.|【緑】と【緑】なら【紫色の扉】を……それぞれ開くことができるというわけか。
+316|Zero|Right again!|これまた大正解なんだウサ～。
+317|Zero|Looks like your brain hasn't rotted away yet, Tenmyoldy!|天明爺さん、まだまだ頭のほうは衰えてないみたいだね。
+318|Ten|Just what the hell's that supposed to mean?|どういう意味じゃ……？
+319|Zero|It means exactly what it says!|そのまんまの意味だよ。
+320|Zero|I was trying to compliment you, you know...|これでも褒めてるつもりなんだけどなぁ……。
+322|Zero|Ah well.|まあいいや。
+323|Zero|Let's continue, shall we?|とにかく続けよう。
+324|Zero|There are two types of bracelets: Pairs and solos.|バングルには【PAIR】と表示されてるものと【SOLO】と表示されてるものの２種類があるよね？
+325|Zero|That means there's two types of players too! Pairs and solos.|以降は前者を【ペアバン】後者を【ソロバン】と呼ぶことにしようか。
+326|Zero|In this game, the two members of a pair are considered to be a single entity, which means they share the saaaaame destiny.|このゲームでは、表示が同じ色の【ペアバン】２名は、一心同体、運命共同体と見なされるんだウサ。
+327|Zero|Isn't that a good deal? I mean, you get two for the price of one!|ふたりでひとり。
+328|Zero|Unfortunately, it also means they carrot split up. Aww...|別行動は許されない。
+329|Zero|Both members of a pair have to go through the same Chromatic Door.|だからこのふたりがペアであるあいだは、必ず同じ色の扉に入らなくちゃならないんだウサー。
+330|Zero|Solos don't have any restrictions like that, though.|一方【ソロバン】のほうには、これといった制約はない。
+331|Zero|I mean, why would they?|当然だよね。
+332|Zero|They're forever alone.|もともとひとりなんだから。
+333|Zero|But that means that they can go whereeeeever they want! Yaaay!|自由に行動できるんだウサー。
+334|Zero|Now, let's take another look at all of your bracelets.|さて……ここできみたちのバングルの種類を再確認しておこう。
+335|Zero|We'll start with you, Siggy.|まずはシグマくんからだ。
+336|Zero|What color is your bracelet?|きみのバングルの表示は何色だったかな？

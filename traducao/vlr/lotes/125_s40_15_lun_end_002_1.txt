@@ -1,0 +1,25 @@
+414|Sig|No!|違う！
+415|Sig|No you don't!|それは違うぞ、ルナ！
+416|Sig|Even if you _had_ done something, you would have been killed anyway!|おまえが初期段階で【計画】を阻止していたとしても、どのみちおまえの存在は抹消されることになっていたはず。
+417|Sig|You can't blame yourself! You did what you could. You're not wrong!|だとしたらこれは報いなんかじゃない！
+418|Sig|This game is what's wrong! Forcing you to watch your friends die is what's wrong!|罪のない人間に対する横暴な処刑だ！
+421|Lun|Oh Sigma...|シグマさん……。
+422|Lun|Thank you.|ありがとうございます。
+423|Lun|I'm...I'm really glad I met you...|私、シグマさんと出会えて……本当に……よかった……。
+424|Sig|Luna!|ルナ！
+425|Sig|_Luna_!|ルナ！
+426|Sig|It's going to be okay!|大丈夫だ！
+427|Sig|I'm not gonna let them do this!|俺が守ってやる！
+428|Sig|You're gonna be fine, I promise!|心配するな！
+429|Sig|Just please don't—|俺が絶対に守ってやるから！
+431|Lun|I'm sorry... My time's up...|残念ですが……もう時間が来てしまったみたいです……。
+432|Lun|At least I get to...|こんなふうに、あなたの胸に抱かれて死ねるなんて……。
+433|Lun|...Die in your arms...|私……幸せです……。
+434|Sig|Luna!|ルナ！
+437|Lun|And...goodbye...|そして……さようなら……。
+438|Lun|...Doctor...|……博……士……。
+439|Sig|...Doctor...?|ハカ……セ……？
+440|nov|...But she couldn't answer.|問い返したが、彼女が答えることはもうなかった。
+441|nov|I squeezed my eyes shut and held her, unable to bear the thought of letting any more of her slip away.|俺はいつまで経ってもその場を離れることができず、ただ静かに彼女の体を抱きしめ続けた。
+442|nov|With one last, quiet chime, the music box wound down.|やがてオルゴールの音が……途絶えた。
+443|nov|I was left with nothing but silence and the cold pool of tears over my heart.|あとに残されたものは冷たい静寂と、胸に沁みるようなしずくの感触だけだった。

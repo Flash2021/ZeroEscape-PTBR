@@ -1,0 +1,67 @@
+0||This is the key from the safe.|金庫に入っていた鍵だ。
+1||It can unlock the door above the buttons on the control panel.|操作盤の上部に設置された小さな扉、そのロックを解除することができる。
+2||A screen. ^There's nothing on it.|モニターがある。画面にはなにも映っていない。
+4||The door is open.|扉が開いている。
+5|Phi|What are you doing?!|おいシグマ、なにをしている！
+6|Phi|We've got the key!|鍵はもう手に入れただろう！？
+7|Phi|Hurry up and unlock it!|早くロックを解除してくれ！
+8||I've got the key already.|この扉を開くための鍵は入手済みだ。
+9||All I need to do is use it...|あとはそれをここに使えば……。
+10||A small door with a keyhole.|鍵穴のついた小さな扉。
+11||There's a small, circular plastic window in the center of it.|中央のくりぬかれた部分に、透明のプラスチック板がはめ込まれている。
+14|Phi|You forget what you're supposed to do already?|おいシグマ、忘れてしまったのか？
+15|Phi|That door needs to open before you can push the button.|そのボタンを押すためには、小さな扉を開く必要がある。
+16|Phi|To open the door, you need—|そしてその扉を開くには―――
+17|Sig|Yeah, yeah, I know.|ああ、わかってるよ。
+18|Sig|The key from the safe, right?|金庫の中の鍵を使えばいいんだろう？
+19||A small door with a keyhole. ^I need to unlock it, pronto.|鍵穴がついた小さな扉。早くロックを解除しよう。
+20|Sig|All right, let's just put this key in here...|よし、それじゃあこの鍵を使って、小さな扉を開くぞ。
+21|Phi|For God's sake, just do it already!|いいから早くしろ！
+22|Sig|No need to yell.|怒鳴らなくったっていいだろ。わかってるよ。
+23|Sig|All right!|ＯＫだ！
+24|Phi|Good. ^Looks like that worked.|うむ。ロックが解除されたようだな。
+25||A keyhole. ^I think I know what key goes here...|鍵穴だ。ここに例の鍵を挿し込めば……。
+27|Sig|Ready Phi?|ファイ、準備はいいか……？
+28|Phi|What do you think...?|お、おまえ……。
+29|Sig|I know, I know. ^I don't need to ask every time, right?|ああ、わかったわかった。『いちいち聞かなくてもいい』って言いたいんだろう？
+30|Phi|Then why the hell are you asking?! Hurry up and—|わかってるんだったら、さっさと――！
+31|Sig|Right! Right! ^I'm going, I'm going!|了解だ！それじゃあいくぞ！
+32|Sig|Ten! ^Nine! ^Eight!|10！９！８！
+33|Phi|One! ^Done!|１！ポチッとな。
+34|Sig|H-Hey! ^You pushed the button!|お、おまえ……ボタン、押しやがったな！
+35|Phi|Bite me! You were taking too long.|うるさい！おまえがぐずぐずしてるからだ！
+36|Phi|We're on a schedule here!|いいから行くぞ！
+37|Sig|Ugh...|チッ……。
+38||There's nothing inside anymore.|中にはもうなにもない。
+40||It's empty...|なにも入っていない……。
+42||We've got the key already. ^There's no point to opening the safe anymore.|鍵は手に入れた。もう金庫を開く必要はないだろう。
+43|Phi|You need to remember the password for the safe!|シグマ、思い出すんだ、金庫のパスワードを！
+44|Phi|We figured it out last time.|おまえはすでにそれを知ってるはずだ！
+45|Sig|There! It's open.|よし、開いたぞ！
+46|Phi|Good work!|ふむ、でかしたぞ、シグマ！
+47|Phi|Hurry up and grab the cracker!|さあ、早くナマコを――！
+48|Sig|...Cracker?|ナマコ……？
+49|Phi|Aah! ^Damn, I meant key!|ああ、間違えた！ナマコじゃなくて、鍵だ、鍵！
+50|Sig|How the hell...?|どこをどう間違えたら鍵がナマコになるんだよ……。
+51|Phi|Just shut up and do it!|いいから早く――！
+52|Sig|Okay, I opened it...|とりあえず開いてみたが……。
+53|Phi|No! ^That's the wrong password!|違う！こっちのパスじゃない！
+54|Phi|We need the other one to get the key!|鍵が出現するのはもうひとつのほうだ！
+55|Phi|We don't need to look there!|シグマ、そんなところを調べる必要はない！
+56|Phi|This is our past, remember?|私たちは過去にさかのぼって来たんだ！
+58|Phi|That means we're just repeating history.|同じ歴史が繰り返しているはずだってことだよ！
+59|Phi|You see what I'm getting at?|要するに――！
+60|Sig|The password for the safe should be the same one we got earlier?|金庫のパスワードは、前の歴史と同じってことか？
+61|Phi|Exactly! ^Now hurry up and open it!|そうだ！さあ、早く金庫を――！
+62|Phi|Are you deaf or just an idiot?!|おまえ、私の話、聞いてなかったのか！？
+63|Phi|Right not I'm leaning toward idiot!|というか、自分自身で言ってたじゃないか！
+64|Phi|The password for the safe is—|金庫のパスワードは――！
+65|Sig|Right, right, the same password it was when we did it the first time.|わかってる。前の歴史と変わらないんだろう？
+66|Phi|Then hurry up!|だったら早く――！
+67||I don't have time to mess around with this right now! ^We need to get that safe open!|こんなところを調べる必要はない。早く金庫を――！
+68|Phi|Sigma! ^What are you doing?!|シグマ！なにをしてるんだ！
+69|Phi|We have the key, open the door!|早く手に入れた鍵を使って、あの小さな扉を開いてくれ！
+70|Phi|Hey! ^Sigmaaaaa!|おーい！シグマくーん！
+71|Phi|Can you even hear me?!|もしもーし！聞こえてますかー！
+72||I don't have time for this right now.|こんなところを調べている場合ではない。
+73||I've got the key. I should be opening that door on the control panel.|早く手に入れた鍵を使って、あの操作盤の上にある小さな扉を開けよう。

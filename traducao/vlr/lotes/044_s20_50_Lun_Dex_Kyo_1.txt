@@ -1,0 +1,110 @@
+380|Sig|I'm guessing from your face that Quark is still missing.|その様子だと、クォークはまだ……。
+381|Phi|No sign of him, huh?|見つかっていないようだな。
+382|Ten|Happy?|嬉しいか？
+384|Ten|I'm asking if you're happy Quark's still missing?|クォークが見つからなくて嬉しいかと聞いておるんじゃ。
+385|Sig|N-No, of course not. Why would I be?|そ、そんなわけ……。
+386|Ten|Then does it hurt?|では苦しいか？
+387|Ten|Are you so terrified about whether or not he's safe that it feels like someone's got your chest in a vice?|不安で不安でたまらなくて、胸が押しつぶされてしまいそうか？
+390|Ten|Hmph. Didn't think so.|ふんっ、そんなわけがなかろう。
+391|Ten|Quark's got 9 BP.|クォークの現在のＢＰは【９】――。
+392|Ten|If I find him first, I might make him escape.|わしに見つかれば、クォークを先に脱出させられてしまうかもしれん。
+393|Ten|So it's better for you if I haven't found him yet.|じゃから、あの子が見つからないほうが、おまえさんたちにとっては好都合なわけじゃ。
+394|Ten|Am I wrong?|……違うか？
+395|Sig|Tenmyouji... What's going on here?|おい、どうしちまったんだよ、天明寺……。
+396|Sig|This doesn't sound like you.|あんた本当は、そんなこと言うような奴じゃないだろう？
+397|Sig|I know you're worried about Quark, but—|クォークがいなくなって、精神的にまいっているのはわかるが……。
+398|Ten|And just what the hell do you know?!|おまえになにがわかると言うんじゃ！
+401|Ten|He's all I've got left.|あの子はわしにとって、残された最後の希望なんじゃ。
+402|Ten|If something happens to him, I'll...I'll...|もしもあの子の身になにかあったら……もうわしは……わしは……。
+403|Sig|Tenmyouji...|天明寺……。
+406|Ten|It's all my fault.|全部わしのせいなんじゃ……。
+407|Ten|It wasn't supposed to be like this.|まさかこんなことになるとは思いもよらず……。
+408|Ten|I never should have brought him here...|わしはあいつを……クォークを……こんなところに連れて来てしまった。
+409|Sig|Did you say...brought?|連れて……来た？
+410|Ten|Yes.|ああ、そうじゃ。
+411|Ten|Zero made me an offer.|ゼロにそそのかされてな。
+412|Sig|W-Wait a minute!|ちょ、ちょっと待ってくれ！
+413|Sig|I thought you said you and Quark were abducted like the rest of us!|あんたとクォークは――さらわれて来たんじゃなかったのかよ！？
+414|Phi|You mean you came here voluntarily?|自らの意思で、この施設に足を運んだということか……？
+417|Sig|Hey! Answer me!|おい、答えろよ！
+418|Sig|What the hell is going on here?!|一体どういうことなんだ！
+421|Ten|Can I see the other side of your bracelets?|バングルの裏側を見せてくれ。
+422|Sig|Huh?|は？
+423|Phi|Why?|どうして？
+424|Ten|Please, just do it.|いいから頼む。
+425|nov|Phi and I looked at one another.|俺とファイは顔を見あわせた。
+426|nov|Neither of us knew what was going on, but there was no reason to refuse. We shrugged, and did as we'd been told.|わけがわからなかったが、とりあえず、言われたとおりに左の手首を差し出してみせる。
+427|nov|Then suddenly—|すると……。
+428|Sig|Aaah!|うわっ！
+429|Phi|Eiyaaa!|きゃゆんっ！
+430|nov|In the blink of an eye Tenmyouji had pulled some kind of can from his pocket and sprayed both our wrists with it.|突然の出来事だった。
+432|Sig|Hey!|テメエ！
+433|Sig|What the hell, man?!|なにしやがる！
+434|Ten|Calm down.|安心しろ。
+435|Ten|It's not going to hurt you.|人体に害はない。
+436|Phi|Is this some kind of chemical?|なにかの薬品か？
+437|Ten|Yeah.|ああ。
+438|Ten|I found it when I was searching this room.|この部屋を探索しているときに見つけたんじゃ。
+439|nov|He walked toward the door and flipped the light switch.|言いながら、天明寺はドアのほうに向かって歩いていくと、そのわきに設置された照明のスイッチを静かに押した。
+440|Sig|Um...|明かりが……。
+441|Phi|Good work. It's dark now.|消えたな。
+442|Ten|Show me your bracelets again.|もう一度、バングルの裏側を見せてくれ。
+443|Ten|Hmm...|ふむ……。
+444|Ten|Hmph.|そうか……。
+445|Phi|That stuff you sprayed us with was luminol, wasn't it?|もしかしてさっき噴きつけたのは【ルミノール試薬】か？
+446|Ten|Yeah. How'd you figure that out?|よくわかったな。
+447|Phi|I guessed when you turned off the light.|明かりを消したときにピンときたよ。
+448|Sig|Isn't that the stuff they use on cop shows to find blood and...uh...other stuff?|【ルミノール試薬】って、確か血液反応を調べるときに使うやつだよな？
+450|Sig|Why did you spray _us_?|なんのためにそんなものを……？
+451|Ten|Just relax, okay?|もうよい……。
+452|Ten|That's all I needed to know.|わかった。
+453|Sig|What?|なにがわかったんだ？
+454|Ten|Neither one of you is Zero Sr.|おまえさんたちがゼロボスではないということがじゃ。
+455|Phi|Are you saying that because there wasn't any reaction from the luminol?|バングルから【ルミノール反応】が検出されなかったから、か？
+456|Ten|Yup.|そうじゃ。
+457|Sig|Uh, someone mind explaining this to me?|おいファイ、どういうことだ？
+458|Phi|Well, you know as much as I do now.|私にもわからん。
+459|Phi|I was just making guesses based on what he was doing.|今のは、天明寺の言動から推察しただけで……。
+462|Sig|Hey, Tenmyouji...|なあ、天明寺……。
+463|Ten|Sorry, but I've got to go.|すまんが、わしはもう行かせてもらうぞ。
+464|Ten|I need to go look for Quark.|クォークを探さなければならんからな。
+466|Sig|I'm sorry, but I can't let that happen.|悪いがそういうわけにはいかない。
+467|Sig|You dropped a real bomb back there, and I'm not about to just ignore it.|さっきの話が途中じゃないか。
+468|Sig|What did you mean when you said that Zero made you an offer?|『ゼロにそそのかされた』ってどういうことだよ……？
+469|Sig|Why are you here?|一体どんな経緯があって、あんたはここに……。
+472|Ten|I can't tell you.|言えんのじゃ。
+474|Sig|I don't really understand how, but you seem to have decided that neither of us is Zero Sr., right?|なんだかよくわからないが、とにかく俺たちがゼロボスじゃないってことは判明したんだろ？
+475|Ten|Yeah.|ああ。
+476|Sig|Then why—|だったら――！
+477|Ten|You don't get it.|だからこそ、なんじゃ。
+478|Ten|I can't tell you no matter who you are.|だからこそ、おまえさんたちにはなにも話すことができんのじゃよ。
+479|Ten|Right now we might as well assume Quark is a hostage.|今のこの状況では、クォークを、人質に取られているに等しい。
+480|Ten|Zero Jr. seems to be aware of everything that goes on here.|ゼロ兎は館内のすべてを監視しているようじゃからな。
+481|Ten|If I tell you, he'll know, and then God only knows what Zero Sr. will do.|うかつに話せば、ゼロボスになにをされるか……。
+484|Ten|Please, I'm asking you...|頼む……。
+485|Ten|Put yourself in my shoes.|わかってくれ……。
+486|nov|I looked him in the eyes for the first time since we'd entered the room, and saw nothing but years of loneliness and regret. Before I could speak, he'd turned and left the room.|天明寺は苦渋に満ちた顔つきでそう言うと、俺たちの視線から逃れるように部屋を飛び出していった。
+487|Sig|Hey... Can I ask you a question?|なあファイ、ひとつ気になったことがあるんだが、聞いてもいいか？
+488|Phi|It won't do you any good.|無駄だよ。
+489|Phi|Whatever you want to know, I don't know anything about it.|私にもなにがなんだかさっぱり……。
+490|Sig|No, it's not about what just happened.|いや、今の話に関することじゃないんだ。
+491|Phi|Yeah? Then what is...|じゃあ、なんだ？
+492|Phi|Oh, I see.|ああ、そうか。
+493|Phi|You mean his bracelet, right?|天明寺のバングルのことだな？
+494|Phi|Chill, man.|だとしたら問題ない。
+495|Phi|He's a red solo.|【赤】の【ソロ】だよ。
+496|Phi|I had a look while he was talking.|奴が話しているあいだに確かめたんだ。
+497|Sig|Oh.|そうか。
+498|Sig|Good job.|そいつは助かる。
+499|Sig|That, uh, wasn't what I wanted to ask either.|だが、俺が聞きたかったのは、バングルのことでもないんだな。
+500|Phi|Well what is it then?|だったらなんだよ……？
+501|Sig|When he sprayed us...|おまえ、あのスプレーを噴きかけられたとき……
+502|Sig|You, uh, you screamed, didn't you?|『きゃゆん！』って言ったよな？
+505|Phi|No.|言ってない。
+506|Sig|Yeah, you did.|言った。
+507|Phi|No, I didn't.|言ってない。
+508|Sig|No, I'm pretty sure you did.|いいや、絶対に言った。
+509|Sig|Not quite so tough when you're scared, huh?|おまえ、驚くとあんな声出すんだな。
+510|Phi|Sh-Shut up!|う、う、う、うるさい！
+511|Phi|We've got stuff to do! Get going! Move!|いいからさっさと行くぞ！
+512|Sig|Eiyaaa!|きゃゆ～んっ！

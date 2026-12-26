@@ -1,0 +1,274 @@
+681||Junpei could recognize it, but he certainly couldn't read it.|当然、勉強したことのない淳平には読めるはずもない。
+682|淳平|Sorry guys, I can't read this... Here, have it back.|悪いが、お手上げだ……返すよ。
+683||Junpei handed the card back to Snake, who nodded at him with a small smirk.|淳平はそう言って、ニルスにカードを渡した。
+684|八代|Okay, that was fun. What's so important about that card?|で？　それは一体なんなのよ？　
+685|ニルス|I found it in my pocket.|気がついたらポケットの中に入ってたんだ。
+686|ニルス|I can only assume it is a message from Zero.|おそらく……ゼロからのメッセージだと思う。
+687|一宮|F-From Zero?|ゼ、ゼロからの――
+688|サンタ|A message?!|メッセージだと――！？　
+689|紫|W-What does it say?!|な、なんて書いてあるんですか！？　
+690||Suddenly, everyone was crowding around Snake, desperate to hear what the message said.|全員、血相を変えてニルスのもとへと詰め寄る。
+691||Santa especially looked as if he were about to grab hold of Snake and shake the answers from him.|特にサンタは、今にもつかみかからんばかりの勢いだった。
+692||Snake raised his hand.|ニルスはそれを手の平で制して……
+693|ニルス|Calm down now. No need to panic.|まあ待てよ。そうあわてるな。
+694|ニルス|You don't need to force me, I'll read it.|急かさなくても、これから読み上げてやる。
+695||Junpei swallowed hard and waited for him to start.|淳平は固唾を呑んで次の言葉を待った。
+696||He was not the only one.|他の者たちも緊張の色を浮かべて身構えている。
+697||Presently, Snake began to read, his voice calm.|ほどなく、ニルスのくちびるから落ち着いた声がこぼれた。
+698||His fingers glided over the tiny bumps as he spoke.|ニルスはカードの凹凸を指でなぞりながら、淡々とそれを読み上げていった。
+699|ニルス|"Bracelet number (2)..."|『バングルナンバー（２）番の者――』
+700|ニルス|"Since you are not blessed with sight"|『きみは目が見えないというハンデを負っている』
+701|ニルス|"I shall bless you--and only you--with information."|『そこできみだけに、特別にこの情報を伝えよう』
+702|ニルス|"I shall tell you of the function of the RED, of the DEAD, and of the bracelet."|『ＲＥ"（レッド）、"ＥＡ"（デッド）、及びバングルの仕組みについてだ』
+703|ゼロ|The [RED] is the ⑳f1.Recognition Device⑳f0..|[ＲＥ"]とは――
+704|ゼロ|It will verify your number.|Recognition Device――認証装置のことをいう。
+705|ゼロ|Beside every numbered door, you will find a RED.|ナンバリングドアのそばには、必ずこの装置が取り付けられている。
+706|ゼロ|The [DEAD] is the ⑳f1.Deactivation Device⑳f0..|一方["ＥＡ"]とは――
+707|ゼロ|It does exactly what it says.|Deactivation Device――解除装置のことだ。
+708|ゼロ|Once you have passed through the numbered door...|これはナンバリングドアの向こう側に設置されていて、
+709|ゼロ|...You must use the DEAD to stop the [detonator] in your bracelet.|バングルに仕込まれた[時限起爆送信機]を停止させるときに使う。
+710|ゼロ|But perhaps you are wondering... What does this detonator detonate? I am afraid this might be something of a surprise.|ああ、すまない。突然こんなことを言って驚かせてしまったかもしれないね。
+711|ゼロ|I have placed a [small bomb] inside of you, and the people whom you are about to meet.|実は今、きみ（及びきみがこれから出会うであろう者たち）の体内には[カプセル型の小型爆弾]が存在している。
+712|ゼロ|You swallowed it while you were unconscious.|意識を失っているあいだに、私が呑ませたのだ。
+713|ゼロ|I have no doubt that by the time you read this note, the bomb will have passed your stomach and found its way to your small intestine.|目覚めた頃には胃袋を通過し、小腸のあたりへと達していることだろう。
+714|ゼロ|In other words, you will be unable to regurgitate it. I suggest you do not try.|したがって吐き出そうと思っても無駄だ。あきらめたまえ。
+715|ゼロ|As I mentioned before, the bracelet on your left hand contains a detonator.|一方、左手首のバングルには、さっきも言ったとおり[時限起爆送信機]が仕込まれている。
+716|ゼロ|Think of it as a remote fuse, or [timer], for the bomb in your body.|これは、体内の小型爆弾を炸裂させるための[タイマー]のようなものだ。
+717|ゼロ|There is only 1 condition which will cause it to detonate.|それが作動する条件はたったひとつ――
+718|ゼロ|That condition is that you enter a numbered door.|ナンバリングドアを通過すること。
+719|ゼロ|Once you have done so, the timer will activate, no matter who you may be.|誰であれ、このゲートをくぐれば、無条件にタイマーは作動を始める。
+720|ゼロ|You will have [81 seconds].|タイムリミットは――[８１秒]
+721|ゼロ|If, after that time, the detonator has not been deactivated, it will send a signal to the bomb in your body, instructing it to explode.|なにもしなければ、それは８１秒後に体内の小型爆弾に向かって起爆命令を発信する。
+722|ゼロ|In order to deactivate the detonator, [every person who verified their number at the RED] must also verify their numbers at the DEAD.|停止させるには[ＲＥ"で認証を受けた者全員]が"ＥＡ"でも同じように認証を行なわなければならない。
+723|ゼロ|Once all numbers have been verified by the DEAD, you need only pull the lever at its side...|"ＥＡ"での認証後、装置のわきに取り付けられたレバーを下げれば、タイマーはただちに停止し……
+724|ゼロ|And the countdown will cease.|カウントも初期状態へとリセットされる。
+725|ゼロ|Anyone who does not verify their number at the RED will find themselves unable to verify their number at the DEAD.|むろんＲＥ"で認証を受けていない者が、"ＥＡ"で認証を行なうことはできない。
+726|ゼロ|That is to say, if you should pass through a numbered door without first verifying your number at the RED, in 81 seconds you will be dead.|したがってその人物がゲートをくぐれば、それから８１秒後には確実に爆死することになる。
+727|ゼロ|You must also keep in mind that the numbered doors will close automatically after [9 seconds] have passed.|ところでナンバリングドアは、それが開かれてから[９秒経過すると]自動的に閉まる仕組みになっている。
+728|ゼロ|So long as the door is open, the DEAD will not function. You would do well to remember this.|この扉が閉まらない限り"ＥＡ"は機能しないので注意するように。
+729|ゼロ|Lastly, let us discuss [how to remove the bracelets].|最後に[バングルをはずす方法]について教えよう。
+730|ゼロ|There are only 2 ways to do so.|それはふたつしかない。
+731|ゼロ|One: You escape from this ship.|ひとつは――この船から脱出すること。
+732|ゼロ|Two: Your heart rate reaches zero.|もうひとつは――心拍数がゼロになること。
+733|ゼロ|In other words, once the bracelet is taken outside the confines of the ship, or detects that its wearer's heartbeat has fallen to zero, it will shut down automatically.|外に出るか、嵌めている人間の心臓が停止すれば、バングルは自動的にはずれるようになっている。
+734|ゼロ|There is no other way to remove your bracelet.|これ以外のいかなる方法によっても、バングルをはずすことはできない。
+735|ゼロ|If you attempt to force it off, or disable the detonator, the bomb within you will immediately explode.|無理矢理はずしたり、送信機を破壊したりした場合には体内の小型爆弾はすみやかに炸裂する仕組みになっている。
+736|ニルス|"This is all the information which I can impart to you."|『さて、きみに教えられる情報は以上となる』
+737|ニルス|"How you choose to use it is for you to decide."|『この情報を生かすも殺すもきみしだいだ』
+738|ニルス|"If used wisely you can eliminate those who might be a danger to you. For a time you would be able to control your fate."|『上手く活用すれば、序盤の段階で邪魔者を排除することも可能だろう』
+739|ニルス|"I wish you the best of luck."|『健闘を祈る』
+740||Snake finished reading, and carefully returned the card to his pocket.|読み終えると、ニルスはカードをポケットに戻した。
+741|淳平|So it's saying--|要約すると、つまり――
+742|淳平|[Only those who verify their numbers at the RED can pass through the numbered doors].|[ＲＥ"で認証を受けたチームだけが、ナンバリングドアの先へと進める]……ということか。
+743|淳平|Teams can't add or subtract people after they're scanned in.|チームメンバーは１人欠けてもいけないし、もちろん増えてもいけない。
+744|淳平|The [REDs], [DEADs], and [bracelets] enforce the rules. They're judge, jury, and executioner.|[ＲＥ"]["ＥＡ"][バングル]は、そのルールを守らせるための装置――いわばジャッジのような存在なんだろうな。
+745|セブン|Hurrrg!|ウゥエッ、オェッ……！！　
+746|サンタ|S-Shit! A fucking bomb?! Come out... Come out damnit...!|く、くそっ、爆弾だなんて、冗談じゃねえ！　出ろっ、出てこいよ、くそがっ……！　
+747||In defiance of Zero's suggestions, both Santa and Seven put fingers down their throats and began to gag.|セブンとサンタは喉に指を突っ込んで、ゲェーゲェーとえずいている。
+748||The rest stiffened. Some touched their stomachs--some simply stared at their bracelets.|他の５人は顔をこわばらせて、腹を押さえたり、手首のバングルをじっと見つめたりしていた。
+749||Junpei gingerly touched his stomach.|淳平もヘソのあたりに手を添えた。
+750|淳平|There's...a bomb inside me...|この腹の中に爆弾が……。
+751||The thought of it made him queasy.|そう思うと生きた心地がしなかった。
+752|淳平|...|…………。
+753||His stomach felt oddly hollow, and his legs were weak.|淳平は足もとから干上がっていくような感覚をおぼえた。
+754|淳平|What made Zero think creating this horror-show of a game was a good idea?|それにしても、ゼロはどうしてこんなバカげたゲームを……。
+755||Junpei looked over at the others.|淳平は他の者たちをぐるりと眺めまわして言った。
+756|淳平|All right, I'm gonna ask one more time.|なあ、もう一度だけ聞かせてくれ。
+757|淳平|Do any of you know anything about Zero?|本当にゼロについて心当たりがあるやつはいないのか？　
+758||They were all silent, each person waiting to hear what the others would say.|無言のまま、互いの出方をうかがう一同……。
+759||Finally, Santa spoke.|するとサンタが言った。
+760|サンタ|Actually, I...I saw him. I saw Zero when I got grabbed.|実は俺……ゼロの姿を見たんだよな、拉致られたときに……。
+761|サンタ|I didn't see his face, though...|だが顔はわからなかった。
+762|サンタ|Son of a bitch was wearing some kinda gas mask.|あの野郎、ガスマスクを被ってやがって……。
+763||...|……………………。
+764|サンタ|...What the hell? ^C'mon guys, gimme something...|……って……あれ？　^なんだよ、そのシラけた反応は……。
+765|サンタ|You know, like...surprise or something.|もっとこう、なんかないのか？　驚いたりとか、そういうの……。
+766||Instead, it was Santa who looked surprised.|サンタは拍子抜けした感じで、きょとんとした顔つきをして見せた。
+767||There was a moment of silence, and then everyone spoke at once.|それをキッカケに、他の者たちも次から次へと口を開き始めた。
+768|八代|I saw that too.|それなら私だって見たわよ。
+769|一宮|I did as well.|ああ、私もだ。
+770|四葉|Me too. I didn't see inside the mask though...|私も見たよ？　マスクの中はわかんなかったけど……。
+771|紫|That mask... It was really scary.|あのガスマスク……心臓に悪いですよね。
+772|サンタ|H-Huh...?|えっ、え……？　
+773|淳平|So--|つまりは――
+774|淳平|All of our abductions were the same.|全員、拉致されたときの状況はほぼ同じだった、ってことだな。
+775|淳平|We were taken from home, at midnight.|場所は自室。時刻は深夜。
+776|淳平|The person claiming to be Zero had a mask on.|ゼロと思しき犯人はガスマスクを被っていた。
+777|淳平|There was white smoke, and then each of us passed out.|白い煙を吸い込んで意識を失った。
+778|淳平|We woke up to find ourselves on D Deck, in a room with a 3-level bunk bed.|そして、気がつくと"デッキの船室……三段ベッドのある部屋に横たわっていた、と。
+779|サンタ|How about you, Seven? Did the same happen to you?|セブンは？　そういえば、セブンはどうだったんだよ？　
+780||Only Seven's story seemed to lack the detail of the others.|８人の中で、セブンの証言だけがあいまいで、要領を得ないものだった。
+781|セブン|Oh... Me...?|あ……？　俺か……？　
+782|セブン|Yeah, well, mine was just like the rest'a yours...|俺もまあ、おまえらと同じようなもんだよ……。
+783||That was all he had said.|セブンはそれだけしか言わなかった。
+784||It had occurred to Junpei at the time that it sounded somewhat strange, but he didn't press the issue.|淳平は疑問に思いながらも、深く追及したりはしなかった。
+785|淳平|Okay. That's good enough for now.|……それはまあ、ひとまず、いいとしよう。
+786||He hadn't done so, because there was something that struck him as even stranger.|なぜならそれよりも、もっと気になる発言があったからだ。
+787|淳平|So I have a question...|それよりも……
+788||That was the mystery of the relationship between Snake and Clover.|それはニルスと四葉に関することだった。
+789|淳平|Snake and Clover. You were both kidnapped from the same room, and you woke up together.|ニルス、四葉。２人同じ部屋で拉致されて、同じ船室で目覚めたって、どういうことだよ。
+790||Junpei looked at them, thoughtfully.|淳平は眉をひそめてたずねた。
+791|淳平|So what's the deal with the 2 of you, anyway?|おまえら一体、どういう関係なんだよ？　
+792||It was Clover that answered.|答えたのは四葉だった。
+793||Clearly, she felt she had nothing to hide.|彼女はためらうことなくこう言った。
+794|四葉|We're siblings.|私たち、兄妹なの。
+795|淳平|⑳f2.Siblings!?⑳f0.|――兄妹！？　
+796|四葉|Uh...yes?|そう、兄妹。
+797|四葉|Snake is my older brother, obviously. That means I'm his little sister.|ニルスがお兄ちゃんで、私が妹。
+798|四葉|That really so hard to understand?|って、言わなくてもわかるよね？　
+799||Junpei was taken aback.|淳平は呆気に取られて目をしばたいた。
+800||The others seemed just as surprised.|他の者たちも同様にくちを半開きにしている。
+801|ニルス|She is correct, of course.|まっ、そういうことだ。
+802||He laid his hand on Clover's shoulder.|ニルスが四葉の肩に手をかけて言った。
+803|ニルス|Are you...surprised?|そんなに驚くことかな……？　
+804|セブン|Well, yeah, but...|そりゃあ驚くだろーが……。
+805|ニルス|Why? There are other people here with connections to one another.|どうして？　顔見知りだったら他にもいるじゃないか。
+806|ニルス|Those 2, for instance...|ほら、そこに……。
+807||Snake pointed at Junpei and June.|そう言ってニルスは、淳平と紫のほうを指差した。
+808|紫|Oh, you mean between Jumpy and me...?|私と、淳平くんの、ことですか……？　
+809|一宮|Ah, yes. You did say you were childhood friends, didn't you.|ああ、そういえば言ってたな。ふたりは幼なじみだとか何だとか……。
+810|八代|You went to school together?|確か小学校が同じなのよね？　
+811|紫|Y-Yeah...|え、ええ……まあ……。
+812||June glanced at Junpei, uncomfortable with the sudden attention.|紫が困った顔をして淳平のほうを見る。
+813|淳平|Well, yeah...|それは、そうだが……。
+814||Junpei felt somewhat nervous as well, and tried to scratch his head as casually as possible.|淳平もどう対処していいのかわからず、コメカミのあたりをポリポリと掻いた。
+815|サンタ|Hey... You think maybe we could figure out who Zero is this way?|なあ、それって、ゼロの正体を突き止めるための手がかりになるんじゃないのか？　
+816|セブン|Yeah, you're right.|ああ、そうだな。
+817|セブン|You connect the dots between the victims, and that leads you to the perp. Textbook stuff.|被害者の接点をたどれば容疑者に繋がる。犯罪捜査の常識だ。
+818|八代|Junpei, June, does any of this ring a bell?|淳平くん、紫さん、なにか思い当たることはないの？　
+819|淳平|Ring a bell...|思い当たること……。
+820|紫|Ring a bell...?|思い当たること……ですか？　
+821||They looked at one another.|淳平と紫は顔を見あわせた。
+822||And like it was staged, they both tilted their neck at the same time.|互いに示し合わせたかのように首をかしげる。
+823|八代|Well, perhaps you went to school with the son of a multi-millionaire...|たとえば、大富豪の御曹司が生徒の中にいたとか……。
+824|紫|A millionaire...?|大富豪の……
+825|淳平|Son...?|御曹司……？？？　
+826|八代|Well, someone bought this boat, and set up all of...this.|船を丸ごと一隻使って、こんなゲームを仕掛けてきたんだもの。
+827|八代|Whoever Zero is, they must be incredibly rich.|ゼロにはよほど財力があるとしか思えないわ。
+828|一宮|Well, we can't be sure of that.|うーん、それはどうだろう……？　
+829|一宮|To me, this seems as though it's the work of an organization, not an individual.|私は何らかの組織による犯行だと思うがね。
+830|一宮|Most likely, Zero is simply the representative of a larger group.|ゼロというのは、その代表者か、象徴みたいなもので……。
+831|セブン|What sort of organization?|組織ってえのは……？　
+832|一宮|It could be a number of things. An army, perhaps, or a research group.|軍だとか、研究機関だとか、いろいろあるだろう？　
+833|一宮|Perhaps this is all some sort of psychological experiment.|これはもしかしたら、なにか心理学的な実験なのかもしれない。
+834|サンタ|If it is, then it's a pretty fucked up experiment!|だとしたら、よっぽど狂った実験だな。
+835|サンタ|I mean, c'mon! A guy's dead!|人がひとり死んでるんだぜ――！？　
+836||The word "dead" hung in the air heavy and ominous.|『死』という言葉が重くのしかかる。
+837||The room went quiet again.|たちまち深く沈むような空気があたりを満たした。
+838|サンタ|I dunno who the hell this Zero asshole is, but I know for sure he's gotta be pretty fucked up in the head to do all this.|ゼロが何者なのかはわからねえが、頭のイカレタ野郎だってことは間違いない。
+839|サンタ|If this was all 1 guy, then he's got some ⑳f2.serious⑳f0. issues.|仮に複数なら、もちろんそいつら全員がだ。
+840||Even with the spectre of death hanging over them, their discussions continued for some time.|重苦しい空気の中、その後しばらくのあいだ議論は続いた。
+841|一宮|...I thought we were finished with that topic.|……だから、それはもう終わった話だろう？　
+842|セブン|But then what should we do...|だが、それなら一体どうすれば……。
+843|八代|W-We should talk it through...|そ、それは……ちゃんと話し合ってから……。
+844|サンタ|Oh my god, enough. All we're doing is talking.|……これ以上、なにを話し合うってんだよ。
+845||Santa threw up his hands, his voice with filled with irritation.|苛立ちを含んだサンタの声が、ぐだぐだになりつつあるその場の流れを断ち切った。
+846|サンタ|Talking won't solve anything! It can't help us find our way out of here!|ここであーだこーだ言い合っても、結局なにひとつ脱出への手がかりなんざ見つかってねえじゃねーか！　
+847|サンタ|You really sure you want to just sit around?|なあ、ほんとにいいのかよ、このままで……。
+848|サンタ|We've only got 7 and a half hours left... We already wasted an hour and a half of our 9 hours.|俺たちに残されたのはあと７時間半……与えられた９時間のうち、すでに１時間半も使っちまったんだぞ。
+849||Everyone there was already on the edge of panic. What Santa told them only made that feeling more intense.|焦りに支配されそうになっていた全員に、その言葉はずっしりと重く、のしかかる。
+850||No one was willing to argue this time.|もはや異議を唱える者は現れなかった。
+851|八代|...You're right.|……そう、ね。
+852|一宮|Very well then. There's only one way for us to proceed.|やむをえんな。先に進むしかあるまい。
+853|セブン|Sure not gonna be fun running around knowin' we gotta jump when Zero says "Jump".|ゼロの言いなりになるなんて、はらわたが煮えくり返るほどムカつくが……。
+854|四葉|Well, it's stupid to just sit around here doing nothing.|まあ、このままじっとしてても、しょうがないしね。
+855|八代|Thanks to Snake's card, at least we have some idea of how this all works.|ニルスのカードのおかげで、どうすればいいかもわかったし……。
+856|ニルス|Correct. And so long as we follow the rules, we should...ah...we will most likely be all right.|ああ、ルールさえ守っていれば、きっと大丈夫……なにも起こらないだろう。
+857|紫|But...|でも……。
+858|淳平|But...what?|でも……なんだ？　
+859|紫|Who's going to go in which door?|誰が、どっちの扉に入るんですか？　
+860||June looked toward the numbered doors.|紫はナンバリングドアのほうに目を向けて言った。
+861|淳平|Oh yeah... That's right. We can't have any more than 5 people in one door.|ああ、そうか。１ヶ所に入れるのは最大でも５人まで。
+862|淳平|All 8 of us can't go in the same door...|８人全員で入ることはできないから……
+863|一宮|Then it would seem we will have to split up.|ふた手に分かれるしかなさそうだ。
+864|八代|W-Wait!|ちょ、ちょっと待って！　
+865||Lotus looked terrified.|八代があわてた様子で続ける。
+866|八代|I'm telling you now, there is no way in ⑳f2.hell⑳f0. that I'm going into door [5]!|先に言っとくけど、私は[５]の扉には入らないからね！　
+867|一宮|Come now, don't be selfish--|おいおい、わがまま言うなよ……。
+868|八代|Call me whatever the hell you want, I'm not going in there!|わがままだろうと何だろうと、絶対に嫌！　
+869|八代|If I'm going to have to walk through all that blood, then I'd rather stay here!|あの血だまりの上を歩くぐらいなら、私はここに残るわ！　
+870|一宮|*Sigh* And we were doing so well...|やれやれ……。せっかくみんなでまとまりかけたってときに……。
+871||Ace shook his head sadly.|一宮は深くため息をついて首を振った。
+873|サンタ|Sorry, but I ain't goin' in there either. Someone else can go into door [5].|悪いが俺もごめんだな。[５]の扉はパスだ。
+874|一宮|Oh, Santa not you too...|おいおい、サンタまでなにを言い出すんだ……。
+875|サンタ|Hey man, I just bought these shoes.|この靴、買ったばっかなんだよ。
+876|サンタ|If you think I'm getting some creepy dude's blood all over 'em, you got another think comin'.|あのキモイおっさんの血で汚したくないんだ。
+877||That was the last straw.|さすがに頭にきて、淳平は言った。
+878|淳平|What the hell, man?!|お、おまえなぁ……！　
+879|淳平|Weren't you the one who kept saying we should get going!?|そもそも最初に先に進もうって言い出したのは、おまえなんだぞ！？　
+880|サンタ|Yeah? So?|あ？　知らねえよ、そんなもん。
+881|サンタ|Doesn't mean I wanted to go into door [5].|俺は最初から[４]の扉に入るつもりだったし。
+882|一宮|Oh God...|まいったな、こりゃ……。
+883||There was an awkward silence.|束の間の沈黙――。
+884||Finally Seven spoke.|振り払ったのはセブンだった。
+885|セブン|Fine. I'll go into door [5].|わかったよ。それじゃあ俺が[５]の扉に入ろう。
+886|セブン|I can't go in there alone, though.|といっても、１人だけじゃあどうにもならねえ。
+887|セブン|Anyone else willing to come with me?|誰か一緒にきてくれる奴はいないか？　
+888||There was another long silence.|再び訪れた沈黙――。
+889||This time Snake was the one to break it.|次にそれを拭ったのはニルスだった。
+890|ニルス|I'll go.|ぼくが行こう。
+891|四葉|W-What?!|お、お兄ちゃん！　
+892|ニルス|Don't worry. You'll be fine.|大丈夫だよ、心配要らない。
+893|ニルス|We may part now, but I'm certain we'll meet again later.|いったんは離れ離れになってしまうけど、もう一度どこかで合流できるはずだ。
+894|四葉|How do you know that?!|どうしてわかるの！？　
+895|ニルス|Because I do.|わかるから……わかるんだ。
+896|四葉|That's not an answer!|答えになってないよ！　
+897|四葉|If you're going, I'm going too! I'm going into door [5]!|だったら私も一緒に行く！　[５]の扉に入る！　
+898|ニルス|What am I going to do with you...|弱ったな……。
+899|一宮|There's nothing you have to do.|なにも弱る必要はないだろう。
+900||Ace stepped forward.|一宮が前に出て告げる。
+901|一宮|If I join you, the problem is solved, correct?|私が加わればいいだけのことだ。違うかね？　
+902|一宮|Seven is (7) and Snake is (2).|セブンの（７）とニルスの（２）……
+903|一宮|And if you add Clover's (4) and my (1), the digital root will be [5].|これに四葉の（４）と私の（１）を足せば、数字根は[５]になる。
+904|サンタ|7 + 2 + 4 + 1 = 14|７＋２＋４＋１＝１４
+905|サンタ|The digital root of 14... 1 + 4 = [5]|１４の数字根は……１＋４＝[５]　か。
+906|四葉|Oh! It works perfectly!|なんだ、だったらそれでいいじゃん！　
+907|四葉|The 4 of us can go into door [5]--|その４人で[５]の扉に入れば……！　
+908|セブン|Wait.|待ってくれ。
+909|セブン|What about the other 4? What's their digital root gonna be?|残った他の４人はどうなる？　数字根はいくつだ？　
+910||Junpei did a quick mental calculation.|淳平は素早く暗算を始めた。
+911|淳平|Lotus, Santa, June, and me...|残ったメンバーは八代、サンタ、紫、そして俺……。
+912|淳平|Our bracelet numbers are (8), (3), (6), and (5).|この４人のバングルナンバーはそれぞれ（８）（３）（６）（５）だ。
+913|淳平|《(8365) ...What would our digital root be?》|《（８３６５）――この数字根はいくつになるだろう？》
+914|*|[2]|[２]
+915|淳平|[2]-- It'd be 2.|[２]――答えは[２]だ。
+916|*|[3]|[３]
+917|淳平|[3]-- It'd be 3.|[３]――答えは[３]だ。
+918|*|[4]|[４]
+919|*|[5]|[５]
+920|淳平|[5]-- It'd be 5.|[５]――答えは[５]だ。
+921|淳平|That means there's no way we can pass through door [4]...|すると、この４人では[４]の扉に入れないことになるが……。
+922|淳平|...|……………………。
+923|淳平|Wait... Hold on a second...|ん……？　あれ……？　ちょっと待てよ……。
+924|淳平|Something's off.|なんか違う気がするぞ……。ええっと……。
+925||Junpei ran the numbers again.|淳平は再度計算しなおした。
+926|淳平|8 + 3 + 6 + 5 = 22, so...|８＋３＋６＋５＝２２　だから……
+927|淳平|The digital root of 22... 2 + 2 = [4]|２２の数字根は……　２＋２＝[４]　か。
+928||He repeated what he'd determined.|淳平は導き出した数字を告げた。
+929|淳平|It's [4].|[４]だ。
+930|淳平|Add up our 4 bracelet numbers, and the digital root is [4].|残った４人のバングルナンバーを足すと、数字根は[４]になる。
+931|紫|Then we can go into door [4].|じゃあ、その４人で[４]の扉に入れるってことですね。
+932|サンタ|Yeah. Huh, that worked out well.|ああ、上手い具合に分かれたな。
+933|淳平|So the team assignments will be like this.|……もう一度まとめてみよう。
+934|淳平|⑳f1.Seven, Snake, Clover, and Ace.⑳f0. They would go through door [5].|[５]の扉に入るのは『セブン・ニルス・四葉・一宮』の４人――。
+935|淳平|⑳f1.Lotus, Santa, June, and me.⑳f0. We'll go through door [4].|[４]の扉へは『八代・サンタ・紫・俺』の４人で入ることになる。
+936|淳平|Are these really the teams I want...?|だが……本当にこれでいいのか？　
+937|淳平|Beyond door [5] is...what remains of the 9th Man.|[５]の扉の先には９番の男の死体が転がっている。
+938|淳平|I never want to see that...⑳f2.thing⑳f0. again, but... Something's telling me that it'd be a good idea to examine the corpse, even just a little closer.|二度と見たくない光景ではあるんだが、奴の死体をこの目で確かめておいたほうがいいような気もするんだよな……。
+939|淳平|Of course, if I went through door [5], I wouldn't be going with Lotus and Santa.|だが[５]の扉を選べばそれを嫌っている八代やサンタとは必然的に別れることになる……。
+940|淳平|I could bring June with me through door [5], but that'd mean she'd have to see the...body...in there. I don't want to put her through that.|当然、紫ともだ。あいつをあの凄惨な現場に連れて行くわけにはいかない。
+941||Junpei was torn.|淳平は悩んだ。
+942|淳平|Should I stay silent, and go through door [4]?|この流れのままに[４]の扉へと入るべきか……？　
+943|淳平|Or should I stop them, and insist on door [5]?|あるいは待ったをかけて[５]の扉に入りたいと伝えるべきなのか……？　
+944||As he turned his options over and over in his mind Ace spoke up.|考えているあいだに一宮が言った。
+945|一宮|All right then...|さてと……。
+946|一宮|It seems we've reached a conclusion. Shall we go?|それでは決まりだな。行こう。
+947||He began to walk toward door [5]...|[５]の扉に向かって歩き出す一宮……。
+948|一宮|I'm going through door [5].|私は[５]の扉へ行こう。
+949||Clover and Snake followed, with Seven a short distance behind.|続けて四葉とニルスがその後を追い、最後に少し遅れてセブンが彼らの足跡をたどった。
+950|四葉|We're over there too right, Snake?|私たちもそっちだね。いこ、お兄ちゃん！　
+951|ニルス|The door's not going anywhere, slow down.|こらこら、そんなに強く引っ張らなくても扉は逃げないよ。
+952|淳平|I--|俺は――
+953|淳平|《Which door...?》|《どっちの扉に……？》
+954|*|...decided that door [4] would be fine.|このまま[４]の扉でかまわない
+955|*|...decided that it had to be door [5].|やはり[５]の扉に入ろう

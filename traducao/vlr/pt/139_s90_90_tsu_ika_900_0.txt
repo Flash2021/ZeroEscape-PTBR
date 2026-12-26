@@ -1,0 +1,329 @@
+0|Aqui é...
+1|Parece que finalmente acordou, Kyle-san.
+2|Kyle...?
+3|Ah, é mesmo...
+4|É claro.
+5|Nesta história, você acabou de acordar.
+6|É natural que tenha perdido a memória.
+7|Ao ouvir aquelas palavras, saí correndo. Passei para o outro lado da divisória e me agarrei à pia.
+9|Na minha frente havia um espelho manchado pela água.
+10|Passei a manga da roupa nele e olhei bem para o fundo.
+11|Não havia dúvida.
+12|O rosto refletido ali era mesmo o de...
+13|...Kyle Klim...
+14|Ou seja, eu sou um clone do doutor Klim... do Chefe Zero?
+15|E-Espere um pouco, por favor...
+16|Como você sabe disso?
+17|Kyle-san... você não devia estar com amnésia global?
+18|Por que seria? Nem eu mesmo entendia direito.
+19|Eu sabia quem era Kyle Klim.
+20|Sabia que, em outra história, ele era chamado de "K" e que usava aquele traje...
+21|Se bem que o traje não era só de outra história. Pelo visto, ele era obrigado a usá-lo desde pequeno...
+22|Ele tinha nascido e crescido nesta base lunar... o Rizoma 9.
+23|Querendo bem à Akane como a uma mãe...
+24|Eu sabia de tudo aquilo.
+25|Sabia e, mesmo assim, não sei por quê, não me parecia real.
+26|Será que eu era mesmo Kyle Klim?
+27|Por mais que olhasse no espelho, o resultado era o mesmo...
+28|O rosto refletido ali, sem dúvida nenhuma, era idêntico ao de Sigma Klim quando jovem.
+29|De repente, olhei para os meus pés.
+30|Ali estava o Dio, preso por algemas.
+31|Eu me virei e perguntei:
+32|Luna-san, que dia é hoje...?
+33|27 de janeiro de 2074.
+34|27 de janeiro... É o último dia do Projeto AB, não é?
+35|No biotopo, a Akane-san revelou o projeto inteiro...
+36|...sacou a faca e avançou contra a Phi-san.
+37|Quanto tempo se passou desde então?
+38|No tempo real, umas 5 horas.
+39|No tempo que vocês sentem, pouco mais de 2 horas.
+40|Quer dizer que o Radical-6 ainda não foi tratado...
+41|Não, o antiviral já foi aplicado em todos.
+42|Só que ainda vai demorar bastante para fazer efeito...
+43|Entendi. Está bem.
+44|Enfim, a consciência do Sigma-san jovem voltou ao passado, uns 45 anos atrás...
+45|...e agora estamos depois disso, não é?
+46|Sim.
+47|Por que eu estou aqui...?
+48|O doutor trouxe você.
+49|Tirou da cápsula que apareceu ao lado da lápide, no biotopo...
+50|Esse doutor é o doutor Klim, já com a consciência do Sigma-san idoso, não é?
+51|S-Sim, mas...
+52|Como você pode saber disso...?
+55|Pelo visto, o Dio-san continua inconsciente.
+56|Sim.
+57|Porque eu apliquei mais uma dose de Soporil nele.
+58|E os outros... onde estão?
+59|Cada um está num lugar.
+60|Primeiro, o Tenmyouji-san e o Quark-kun...
+61|Ah, é... hum...
+62|Kyle-san!
+63|Parece que acordou, não é?
+64|O que estão fazendo num lugar destes?
+65|Não sabe onde estamos?
+66|É o andar de cima da câmara de descompressão, não é?
+67|A que fica na superfície...
+68|Hum.
+69|Nós íamos vestir os trajes de proteção agora mesmo e sair.
+70|Por acaso pretendem voltar?
+71|Para a Terra...
+72|Isso mesmo.
+73|O Sigma-san contou para nós onde está a nave em que viemos.
+74|Ah, não é o Sigma-san. É melhor dizer o doutor Klim... o Chefe Zero, né?
+75|Por quê...?
+76|"Por quê" o quê?
+77|Não, é que...
+78|Não seria mais sensato ficar aqui do que voltar agora para a Terra devastada...?
+79|Ficar para quê?
+80|Não vai me vir com a asneira de que "é só esperar o Sigma mudar o passado", vai?
+82|Para começar, o verbo "esperar" só se aplica ao que ainda está para acontecer.
+83|"Esperar que alguma coisa aconteça no passado"...
+84|...não existe, de jeito nenhum, nem na gramática nem nas leis do universo.
+85|Entende o que isso quer dizer?
+86|O tempo que corre aqui, agora...
+87|...é a continuação da história em que o Sigma não conseguiu impedir, no passado, o vírus de vazar.
+88|Há uns 45 anos, o Radical-6 se espalhou pelo mundo inteiro, e os reatores de antimatéria explodiram, sem sombra de dúvida.
+89|Por mais que o Sigma lute no passado, a história que está diante de nós não muda.
+90|Aliás, é justamente porque o Sigma não conseguiu fazer nada que esta história existe.
+91|Vou contar uma parábola.
+92|Digamos que um grupo, com 100 motos, corra por uma estrada que não acaba nunca.
+93|No meio do caminho, o grupo chega a uma bifurcação.
+94|A estrada se dividia em duas.
+95|Uma seguia para o noroeste, e a outra, para o nordeste.
+96|Então um deles... o senhor S, diz:
+97|"Vamos para o noroeste!"
+98|Ouvindo isso, o grupo pega o caminho do noroeste. Mas, a 1 quilômetro da bifurcação, acontece uma tragédia.
+99|Uma carreta enorme, que vinha no sentido contrário, avança sobre a fila de motos.
+100|Dos 100, morrem 90.
+101|Os 10 que sobrevivem ficam com feridas profundas no corpo e na alma.
+102|Mesmo assim, eles não podiam parar.
+103|Continuaram correndo pela estrada, sempre em frente, até chegar a uns 10 mil quilômetros do local do acidente.
+104|Então, de repente, acontece um fenômeno sobrenatural, que ninguém podia prever.
+105|A consciência do senhor S, um dos 10 sobreviventes, é lançada ao passado.
+106|Ela se encaixa direitinho no corpo dele mesmo, que corria um pouco antes da bifurcação.
+107|E, dali a pouco, o grupo chega à bifurcação...
+108|E então, o que faz o senhor S?
+109|É óbvio.
+110|"Vamos para o nordeste!"
+111|E foi assim que o grupo chegou são e salvo ao destino, sem perder nem um dos 100.
+112|E viveram felizes para sempre...
+113|...Você acha que acaba assim?
+114|Para os 100 que foram para o nordeste, tudo bem.
+115|Mas e os 10 que foram para o noroeste, sofreram o acidente e escaparam por pouco? O que acontece com eles?
+116|Hã?
+117|Não são 9?
+118|A consciência do senhor S não voltou para o passado?
+119|Ah, é verdade.
+120|Então, para simplificar, digamos que são 9.
+121|O que acontece com a existência deles?
+122|Desaparecem, porque o senhor S mudou o passado?
+123|Mas, nos 10 mil quilômetros depois do acidente, não deve ter havido só desgraças.
+124|Um deles talvez tenha se apaixonado pela moça de um posto de gasolina do caminho e tido um filho com ela.
+125|Outro talvez tenha achado uma criança sem família e seguido viagem com ela, os dois muito unidos.
+126|Naqueles 10 mil quilômetros, deve ter havido muitas histórias.
+127|Houve encontros, houve despedidas, nasceram amizades, brotaram amores.
+128|É claro que a morte daquelas 90 pessoas é uma desgraça, uma calamidade que nem há palavras para descrever.
+129|Mas não é porque se reescreveu aquela história...
+130|...que se pode apagar tudo o que nasceu nesses 10 mil quilômetros: as histórias, os encontros insubstituíveis, as amizades, os amores, os milagres...
+132|Aqueles 9 superaram a dor profunda do acidente e viveram com bravura, com afinco, dando tudo de si.
+133|Isso não é mais precioso do que qualquer outra coisa?
+134|Não é aí que está o que o ser humano tem de mais belo?
+135|Basta que o mundo transborde de felicidade, e só?
+136|Quem se esforça é tolo?
+137|Aguentar a adversidade, sofrer com a desgraça e, mesmo assim, se debater desesperadamente para agarrar a felicidade...
+138|...é uma coisa patética, ridícula e sem valor?
+140|Se reescrever uma história fizesse desaparecer todas as outras...
+141|...eu amaldiçoaria, do fundo da alma, o deus que criou essa lei.
+142|Porque...
+143|Porque também desapareceria... a história em que o Tenmyouji-san e o Quark-kun se encontraram.
+144|Se o Sigma-san mudasse o passado...
+145|V-Vovô, é verdade...?
+146|Não.
+147|Estou dizendo justamente que isso não acontece.
+148|A prova é que nós estamos aqui, bem firmes, neste mundo.
+149|Mesmo que o Sigma mude o passado, nós não vamos desaparecer.
+150|Ah, é...
+151|Então eu vou poder ficar com o vovô para sempre, né?
+152|Que bom.
+153|Heh, Quark...
+154|Enfim, com essa explicação, eu entendi.
+155|O motivo de os dois voltarem para a Terra...
+156|É lá que está a vida de vocês, não é?
+157|E provavelmente também as pessoas que esperam a volta dos dois.
+158|Isso.
+159|É.
+160|Já se despediram dos outros?
+161|A Phi-san, a Luna-san, a Alice-san e a Clover-san se despediram de nós com muito carinho.
+162|Nós prometemos que um dia vamos nos encontrar de novo, sem falta.
+163|Só se despediram das quatro?
+164|Do Dio não há por que me despedir.
+165|E ele continuava dormindo, né?
+166|Ah, e você também, Kyle-san...
+167|Desculpe, Kyle, mas nós não conhecemos você direito.
+168|É verdade.
+169|Nesta história, quem vestia o traje era a Akane-san...
+170|E do Sigma-san...?
+171|O Sigma-san já não era mais o Sigma-san que nós conhecemos...
+172|Entendi.
+173|Agora, com a consciência idosa de volta ao corpo, ele é o doutor Klim em pessoa.
+174|E, além disso, foi ele quem nos trancou aqui.
+175|Por que eu me despediria de um sujeito desses...?
+176|E... da Akane-san?
+179|Não fale disso...
+180|Com ela é a mesma coisa.
+181|Ela também já não era mais a Akane que eu conhecia.
+182|Neste meio século, deve ter passado por muita coisa que nem dá para imaginar.
+183|Talvez ela já nem seja mais humana.
+184|A Kurashiki Akane daquele tempo... não está mais aqui.
+185|Nem aqui... nem em lugar nenhum...
+186|No fim, eu e a Clover não passávamos de peças de um jogo.
+187|Peças descartáveis.
+188|É claro que não sinto só rancor, sabe?
+189|Para mudar o passado, a nossa presença era indispensável.
+190|Isso eu entendo muito bem.
+191|Mas...
+192|Mesmo assim é maldade, né?
+193|Pro Sigma e pra Phi, tudo bem.
+194|Uma hora eles voltam pra 25 de dezembro de 2028...
+195|...impedem o vírus de vazar no último dia do ano e vão viver um futuro feliz.
+196|Resumindo, eles podem seguir pela linha da história que sai do ponto E pra direita.
+197|Mas conosco, que estamos aqui agora, não é assim.
+198|Nós só podemos seguir pela linha que sobe a partir do ponto C.
+199|Você contou a história que o Tenmyouji-san falou agora há pouco, né?
+200|A das motos.
+201|Nessa comparação, é como se tivessem sequestrado eu e a Alice de repente, antes da bifurcação...
+202|...e levado a gente à força pra 10 mil quilômetros adiante, no caminho do noroeste.
+203|Vou me repetir, mas entendo que nós éramos necessárias.
+204|Sem nós, a consciência do senhor S não poderia voltar para antes da bifurcação...
+205|...e aí não ia dar pra impedir o acidente que matou os 90 motoqueiros.
+206|Mas...
+207|E nós, que ficamos no noroeste, o que vai ser de nós?
+208|Para nós, o fato de que os 90 motoqueiros morreram não muda em nada.
+209|Querem que a gente viva assim, na Terra toda destruída?
+210|Esquecendo os amigos, a família, todo mundo que a gente ama e que ficou lá, 45 anos atrás?
+211|Por mais nobre que seja a causa...
+212|...isso não é...
+213|...cruel demais?
+214|Foi isso que a gente falou praquela idosa... pra Akane.
+215|E ela disse que existe um único jeito...
+216|Um jeito de mandar eu e a Alice pro passado...
+217|Mas, mesmo que vocês voltem ao passado...
+218|...de que adianta, se a consciência da Clover-san e a da Alice-san de lá forem lançadas para cá?
+219|Se não me engano, é assim que funcionava o salto no tempo do Sigma-san e da Phi-san...
+220|Sim, é verdade.
+221|Mas não é isso que eu tô falando.
+222|Não é...? E o que é, então?
+223|Parece que há um jeito de voltar ao passado com o corpo e tudo.
+224|Que absurdo!
+225|Isso causaria um paradoxo!
+226|Existiriam ao mesmo tempo duas Alice-san e duas Clover-san!
+227|Não, parece que isso não acontece.
+228|A Akane disse que existe um único jeito.
+229|E qual seria...?
+230|O gato...
+231|...de Schrödinger.
+232|Ah, é o Kyle?
+233|Eu sabia que você viria.
+234|Onde está o doutor Klim?
+235|A Luna-san me disse que ele estava com você, por isso eu vim...
+236|Ele disse que estava cansado e foi descansar.
+237|Saindo daqui, no fim do corredor, há um dormitório.
+238|Está lá.
+240|Ah, falando nisso, ele pediu que ligássemos aquele aparelho de holograma quando você viesse.
+241|Vamos ligar?
+242|S-Sim...
+243|Olá, que bom que você veio.
+244|Não tenho nada em especial a lhe dizer.
+245|Mas você deve ter uma montanha de perguntas para me fazer.
+246|Eu gostaria de responder a todas, mas, infelizmente, há um motivo que me impede.
+247|Perdoe-me por essa indelicadeza.
+248|Tudo o que eu sei, a Phi, que está aí, também sabe.
+249|Se quiser perguntar alguma coisa, pergunte a ela.
+250|A você, que não é o Kyle... e sim outra pessoa.
+251|N-Não sou o Kyle...? O que ele quis dizer com isso?
+252|Quem sabe?
+253|Em vez disso, você não tem coisas a perguntar?
+254|S-Sim... tenho...
+255|Então vou direto ao ponto.
+256|Phi-san, quem é você, afinal?
+257|Monstro eu não sou, isso é certo.
+258|Nem assombração, nem ladrão, nem macarrão...
+259|Também não sou dragão, nem bicho-papão, nem ninja de plantão. Pode ficar tranquilo.
+260|Não fuja da pergunta, por favor.
+262|Phi-san, há umas 5 horas, no biotopo, a Akane-san atacou você com uma faca...
+263|...e isso serviu de gatilho para você voltar ao passado, não foi?
+264|Você foi lançada ao ponto D... 13 de abril de 2029.
+265|O lugar era o esconderijo da organização que a Akane-san comanda.
+266|Só que, naquele momento, o seu corpo já estava em sono criogênico, dentro da cápsula.
+267|Ou seja, você não chegou a recobrar a consciência.
+268|Depois disso, por uns 45 anos...
+269|...você continuou congelada na cápsula, num sono profundo, sem acordar nem uma vez.
+270|E então, em 25 de janeiro de 2074... finalmente descongelaram o seu corpo.
+271|Mesmo assim, você ainda não acordou.
+272|Desmaiada, foi levada para dentro da Sala AB.
+273|Aí uma outra consciência entrou naquele corpo.
+274|A que veio de 25 de dezembro de 2028.
+275|Empurrada por ela, a sua consciência voltou para 25 de dezembro de 2028.
+276|E foi aí que você finalmente acordou.
+277|Recobrada a consciência, você e o Sigma-san, que também tinha vindo do futuro, "idoso na alma e jovem no corpo"...
+278|...se infiltraram no centro que simulava a exploração de Marte.
+279|Mas a operação falhou...
+280|Vocês sabiam que o Radical-6 vazaria no último dia do ano e, mesmo assim, não conseguiram impedir.
+281|Por isso, vocês...
+282|...não puderam seguir pela linha que sai do ponto E para a direita. Continuaram em frente e chegaram ao ponto D.
+283|Já no dia 13 de abril do ano seguinte.
+284|Nesse dia, você foi ao esconderijo da organização da Akane-san e, por vontade própria, entrou na cápsula de tratamento.
+285|Então, no seu corpo adormecido ali, entrou uma outra consciência, vinda do futuro.
+286|Sim, aquela que foi lançada há pouco, quando a Akane-san atacou você no biotopo.
+287|E, trocando de lugar com ela, a sua consciência veio para o seu próprio corpo, no biotopo...
+288|E... a continuação disso...
+289|...é você, aqui, agora.
+290|Portanto, descontando o tempo de sono criogênico...
+291|...para a sua consciência, na verdade, só se passaram três meses e meio desde aquilo.
+292|"Aquilo" é o momento em que você foi lançada ao passado, no biotopo.
+293|O que eu entendi está correto?
+294|Bem, por enquanto...
+295|"Por enquanto"? O que quer dizer com isso?
+296|Eu sou as regras que você conhece "e mais alguma coisa".
+297|Foi o que descobri nestes três meses e meio...
+298|E eu não descobri nada nestes três segundos e meio.
+299|Explique, por favor.
+300|Em resumo, é como a relação entre a mecânica clássica e a física moderna.
+301|A rigor, a soma de duas velocidades não é (v1 + v2).
+302|(v1 + v2) / (1 + (v1 x v2) / cˆ2)... Esta é a verdadeira fórmula.
+303|Mas, com as velocidades do nosso dia a dia, v1 vezes v2 não chega nem perto de cˆ2, o quadrado da velocidade da luz.
+304|Portanto, (1 + (v1 x v2) / cˆ2) dá um valor quase igual a 1...
+305|...e, por isso, usar só (v1 + v2) não causa problema nenhum.
+306|Em resumo, o que você entendeu...
+307|...está correto dentro das regras que se conhecem hoje. Mas, a rigor, não está.
+308|Só que, mesmo assim, "por enquanto" isso não causa problema nenhum.
+309|Você pode continuar pensando desse jeito, sem dificuldade.
+310|Não entendo...
+311|Tenho a impressão de que você desconversou.
+312|E então, era só isso que queria perguntar?
+313|Não.
+314|O que eu mais queria saber é o que aconteceu entre o Natal e o último dia de 2028.
+315|Você e o Sigma-san se infiltraram no centro que simulava a exploração de Marte, não foi?
+316|Sim.
+317|O que houve lá?
+318|Por que o Sigma-san perdeu um olho e os dois braços...?
+319|Também não se sabe por que o Radical-6 estava naquele centro.
+320|Por que aquele vírus...?
+321|Desculpe, mas sobre isso eu não posso contar.
+322|Por quê...?
+323|Porque a história... mudaria.
+324|"A história em que se impediu o vírus de vazar naquele centro" existe, sem dúvida.
+325|É a linha que sai do ponto E para a direita.
+326|Na continuação dessa história, a humanidade não corre o risco de ser extinta, nem a Terra fica vermelha.
+327|Em resumo, um futuro feliz está à espera.
+328|Mas, se eu contar a verdade a você agora, essa história pode desaparecer.
+329|Por isso não posso dizer.
+330|Não faz sentido.
+331|Por que um futuro feliz desapareceria se você me contasse a verdade?
+332|Você não pretende voltar ao passado agora?
+333|Ao passado?
+334|Só pode ser brincadeira.
+335|Eu não tenho uma habilidade dessas...
+336|Então o que foi tudo isso que você recitou até agora?!
+337|Você não tinha como saber de nada disso, nada mesmo!
+131|Não se pode fazer tudo isso sumir.

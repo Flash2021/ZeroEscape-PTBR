@@ -1,0 +1,64 @@
+338|Phi|You were sleeping in the pod in the garden. You just woke up!|おまえはビオトープのポッドの中で眠り続けていて、ついさっき目覚めたばかりのはず！
+339|Phi|So how can you know all this?|なのに、どうして知ってる！
+340|Phi|You know my past! Sigma's past!|私やシグマの過去を！
+341|Kyle|I-I...|そ、それは……。
+342|Aka|I shall give you your answer.|答えをお教えしましょう。
+343|Aka|You are not Kyle Klim.|あなたはカイル・クライムではないのです。
+344|Aka|Your body is Kyle's, but your consciousness is not.|肉体は確かにカイルのものですが、意識は別人のもの。
+345|Aka|Think about it.|だってそうでしょう？
+346|Aka|Do you _really_ believe you are Kyle?|あなたは本当にカイルですか？
+347|Aka|Or could you be someone else entirely?|カイルではない、別の何者か、ですよね？
+348|?|Then...where is the real Kyle's consciousness?|それでは……本当のカイルの意識は……。
+349|Aka|He was thrown out when you entered.|あなたの意識が飛び込んできたことによって、彼の意識は弾き飛ばされました。
+350|Aka|Right now—in a manner of speaking—he has arrived at December 25th, 2028.|着地点は2028年のクリスマス――。
+351|Aka|His consciousness has gone into a body from that time.|その時間に存在していた『ある肉体』の中に、彼の意識は潜り込んだのです。
+353|Aka|I doubt you know how much the doctor loves Kyle.|博士がどれだけカイルのことを愛していたか、あなたはご存知ないでしょう。
+354|Aka|He raised him on his own.|博士は男手ひとつでカイルを育てあげました。
+355|Aka|Kyle is irreplaceable.|彼にとってカイルはかけがえのない存在だったのです。
+356|Aka|Do you really think he would go back to the past and leave Kyle behind here?|そんなカイルをこの歴史に置き去りにしたまま、博士がひとりで過去に戻ると思いますか？
+357|Aka|I know what I told the others...|私はかつてこう言いました。
+358|Aka|That Kyle was Doctor Klim's spare...|『カイルはクライム博士のスペアとしての存在だった』と……。
+359|Aka|But that was not his only purpose.|しかしカイルが作られた理由は、なにもそれだけではなかったのです。
+360|Aka|Kyle's consciousness is integral to what we are trying to accomplish.|カイルの意識は、作戦にとっても不可欠な存在でした。
+361|Aka|This new mission begins on Christmas, and ends on New Year's Eve, 2028.|作戦というのは、2028年のクリスマスから大晦日にかけてのそれのことです。
+362|Aka|It's purpose will be to infiltrate the test facility and prevent the spread of the virus.|目的は、シミュレーション実験施設に潜入し、ウイルスの漏洩を阻止すること。
+363|Aka|For this to happen, Kyle is absolutely necessary.|その作戦に、彼の意識がどうしても必要だったのです。
+364|?|And that is why he created him?|そのために、博士はカイルを……？
+366|?|So now that my consciousness has entered his body, the doctor has achieved his objective...|そして今、私の意識が彼の肉体へと乗り移ったことによって目的は完遂されたと……。
+367|?|Kyle has gone back to 2028, to participate in his mission.|カイルの意識は2028年の肉体へと憑依し、作戦に参画することになった。
+369|?|There's one thing that troubles me...|しかし、待ってください。
+370|?|Kyle was created before reaching point B from point D.|カイルが作られたのは点Ｄから点Ｂへと至るまでのあいだで、
+371|?|That means his body did not exist on Christmas in 2028.|2028年のクリスマスには、彼の肉体は存在していなかったのでは？
+372|?|Does that mean he has entered my body?|もしかして、私の肉体に入り込んだということですか？
+373|?|Have we just...switched places?|私の意識と、彼の意識は、時空を超えて入れ替わったと？
+374|Aka|I...suppose you could put it that way, yes.|そう解釈してもらってもかまいません。
+375|?|That's ridiculous!|そんなバカな――！
+376|?|Wh-What's going to happen to me?!|それでは、ここにいる私はどうなるんです！？
+377|?|Are you telling me I have to spend the rest of my life here in this box, living in a borrowed body?!|このままこの施設で、彼の肉体を借りたまま、一生暮らしていけと言うんですか！？
+378|Aka|No, not at all.|いいえ、違います。
+379|Aka|You can travel freely through time and space.|あなたは時間や空間を自由に行き来することができる存在です。
+380|Aka|You are an...uncontrolled variable that entered our closed system.|あなたはこの閉鎖系の外側から飛来したイレギュラーな異分子。
+381|Aka|As such, the rules of this world do not apply to you.|ですからあなたには、この世界の法則は適用されません。
+382|?|I-I have no idea what you—|な、なんのことを言っているのか、さっぱり……。
+383|Aka|Please don't try to play dumb.|とぼけないでください。
+384|Aka|I know what you are.|あなたはすでに気づいているはずです。
+385|Aka|Surely you must know by now too.|自分が何者なのか……。
+387|Aka|You are about to go into the past, and save the world.|あなたはこれから過去へとさかのぼり、世界を救います。
+388|Aka|Phi and Sigma, even with all of his future knowledge, will need your help.|ファイさんや、年老いた意識が乗り移ったシグマさんとともに。
+390|Aka|Only you can right the horrible wrongs of our past.|本当の意味で、この忌まわしい歴史を変えることができるのは、あなたしかいないのです。
+391|Aka|Only you can save the world.|あなただけが、この世界を救えるのです。
+392|?|Th-There's no way I—|そ、そんな大それたこと、私には……。
+393|Aka|Yes there is!|できます！
+394|Aka|You have to!|やってもらわなければ困るのです！
+395|Aka|Don't you want to know the truth?!|真実が知りたくはないのですか！？
+396|Aka|Don't you want to know what happened in-between Christmas and New Year's Eve in 2028?!|2028年のクリスマスから大晦日にかけて、例の施設でなにが起こったのか、知りたくはないのですか！？
+397|?|Well, yes, I do, but...|そ、それは、もちろん……。
+398|Aka|Then you must believe.|では、そう強く信じてください。
+399|Aka|Reality is shaped by what we believe reality should be.|現実とは、人の信念によって形作られていくものです。
+400|Aka|If observation can change the motion of a particle...|量子の振る舞いが観測という行為によって変わるのなら、
+401|Aka|Then how is it odd to think that human thought can shape reality?|人の想いによって現実が形作られていくと考えるのは、なにも不自然なことではないでしょう。
+402|Aka|Your will can change history!|あなたが強く信じれば、現実は変わります！
+403|Aka|The world will be reshaped into the one you imagine!|あなたが思ったとおりに世界は作られていくのです！
+404|Aka|Remember what I've told you.|最後にもう一度だけ言います。
+405|Aka|Only you can change history.|歴史を変えることができるのは、あなたしかいません。
+406|Aka|Only you...can save the world.|あなただけが――この世界を救えるのです。

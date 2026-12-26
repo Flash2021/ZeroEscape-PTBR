@@ -1,0 +1,22 @@
+0|Ten|No!|いかん！
+1|Ten|Damnit!|しまった！
+2|Qua|What's wrong?|どうしたの、じっちゃん？
+3|Ten|I left something in the director's office!|所長室に、大事なものを忘れてきてしまったんじゃ！
+4|Qua|What was it?|大事なものって？
+5|Ten|The picture!|写真じゃよ！
+6|Ten|Argh, how could I forget it?!|あの写真じゃ！
+7|Sig|Oh yeah. We must have set it down after using the face recognition thing.|ああ、顔認証装置のところに使って、そのままに……。
+9|Ten|I'm going back.|わしはあれを取りに引き返す。
+10|Ten|You two go on ahead to the warehouse.|ふたりは先にＡ階の倉庫へと戻っていてくれ。
+11|Qua|I wanna come with you.|じゃあ、ぼくも所長室に戻るよ。
+12|Sig|Me too.|だったら俺も……。
+13|Ten|No, that's fine.|いや、ふたりもついて来る必要はない。
+14|Ten|Why don't you head back to the warehouse, Sigma?|ひとりは倉庫に向かうんじゃ。
+15|Ten|The others are probably already waiting.|他の者たちがすでに倉庫で待っているかもしれんからな。
+16|Sig|All right.|わかったよ。
+17|Sig|I'll see you two later, then.|じゃあ俺がひとりで倉庫に向かおう。
+18|Ten|Right.|ふむ、頼んだぞ。
+19|Qua|Bye Mr. Sigma!|また後でね、シグマさん。
+20|nov|I watched them jog off toward the blue door...|ふたりはそう言って【青の扉】へと駆け寄り……
+21|nov|And then they were gone.|その向こう側へと消えていった。
+24|Sig|Guess I should be getting back, then...|それじゃあ俺は、倉庫に戻るとするか……。

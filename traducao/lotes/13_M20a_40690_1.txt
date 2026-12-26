@@ -1,0 +1,330 @@
+337|一宮|Still, there are a great many siblings who do not look like one another.|だが……いろいろと似てない兄妹なんて、この世界にはごまんといるだろう。
+338|一宮|It certainly isn't rare.|別に不思議なことでもなんでもないさ。
+339||Junpei wasn't sure why, or even if he was seeing what he thought he was, but he could have sworn that Ace's face tightened as he spoke.|なぜだろう、そう言った一宮の表情は、心なしか硬くこわばっているように見えた。
+340|一宮|At any rate, we really must find Snake as soon as possible.|とにかく、一刻も早くニルスを見つけ出さないと……。
+341|一宮|The clock is ticking. We really can't afford to waste any time.|時間はどんどん過ぎていく。無駄話をしている場合じゃないぞ。
+342|淳平|...|…………。
+343|一宮|Very well, let's get back to the search, shall we?|さあ、捜索再開だ。
+344|一宮|You can leave this area to me.|ここは私に任せて、きみたちは別の場所を頼む。
+345|紫|All right.|わかりました。
+346|紫|Let's go, Jumpy.|淳平くん、行きましょう？　
+347||At June's urging, they left.|紫にうながされるようにして、淳平はその場を離れた。
+348||They found themselves back at the stairs, but Junpei's mind was in turmoil.|階段の前に戻る。
+349|淳平|Something about that was... Eh, I'll think on it later.|……いろいろと気になることはあったが、とりあえず考えるのは後まわしだ。
+350|淳平|Like Ace said, finding Snake is our top priority.|一宮の言ったとおり、まずはニルスを見つけないと……。
+351||Junpei did his best to clear his mind.|淳平は気持ちを切り替えて考えた。
+352|淳平|All right... Where should we go next...|えーと……次に向かうべき場所は……。
+353|*|Let Ace handle it.|ここは一宮に任せよう
+354|淳平|Why don't we just leave this area to Ace. We can go somewhere else.|なあ、ここは一宮に任せることにして、俺たちは他の場所を調べてみないか？　
+355|紫|I don't mind...|べつにかまいませんけど……。
+356|紫|But...where?|他の場所って……どこですか？　
+357|淳平|Well...let's see...|えーと……そうだなぁ……。
+358|*|The casino (B Deck)|カジノバー付近（Ｂデッキ）
+359|淳平|Let's go take a look around the casino.|カジノバーのほうにでも行ってみるか。
+360|紫|Okay. Let's go.|わかりました。行きましょう。
+361||They quickened their pace and headed for B Deck.|淳平と紫はＢデッキへと向かった。
+362|*|The 1st class cabin (B Deck)|１等船室方面（Ｂデッキ）
+363|淳平|Let's go check out the 1st class cabin.|１等船室のほうを探してみよう。
+364|紫|Okay. I'm coming with you.|わかりました。ついて行きます。
+365||They quickened their pace and headed for B Deck.|淳平と紫はＢデッキへと向かった。
+366|*|Back to the large hospital room (C Deck)|大病室（Ｃデッキ）に戻る
+367|淳平|Why don't we go back to the big hospital room?|大病室に戻ってみないか？　
+368|紫|Okay. Let's go then.|わかりました。戻ってみましょう。
+369||They turned, and headed back toward the large hospital room.|淳平は紫とともに大病室へと向かった。
+370||...|……………………。
+371|淳平|I don't think anyone is here...|人の気配がないな……。誰もいないみたいだ。
+372|淳平|Hmm... What next...|ううむ、どうするか……。
+373|淳平|Hey wait, that's...|あれは……
+374||On their way to the large hospital room Junpei and June noticed Santa, standing next to the number [3] door.|大病室に入ると、サンタの姿が目に飛び込んできた。
+375|淳平|Santa?|サンタ？　
+377||Junpei paused.|淳平は……
+378|主観|《What should Junpei do?》|《どうする……？》
+379|*|Talk to him.|声をかける
+380||Junpei and June walked up to Santa.|紫とともに彼のもとへと近づき、声をかけた。
+381|淳平|What are you doing?|なにをしてる……？　
+382|サンタ|What, you can't tell? I'm checking out the RED.|見りゃわかんだろ？　ＲＥ"を調べてんだよ。
+383|紫|Why, is there something bothering you?|なにか気になることでも……？　
+384|サンタ|What, it's not bothering you?|おいおい、おまえは気にならねえのかよ？　
+385|紫|...Huh?|……え？　
+386|サンタ|This... The guts of this RED.|こいつの……ＲＥ"の基盤のことだ。
+387|サンタ|Why wouldn't you wonder who the hell put it back in here?|突き刺したのは誰かって、普通は気になるだろうが。
+388|紫|Y-Yeah, that's true.|あ、ああ、そうですね。
+389|紫|Well, I'm curious too, but...|確かに……気になりますけど……。
+390|サンタ|Who do you think did it?|おまえは誰だと思う？　
+391||Santa's eyes narrowed as he looked at June.|サンタが目を細めて問いかける。
+392||She shook her head.|紫は困った顔をして首を振り……
+393|紫|I don't know.|わかりません。
+394|サンタ|Well, what about you, Junpei? Who do you think fixed this thing for us?|じゃあ、淳平はどうだ？　誰が基盤を挿したと思う？　
+395|*|Snake|ニルス
+396|淳平|Well, it seems like it would have to be Snake, wouldn't it?|やっぱりニルスなんじゃないか？　
+397|淳平|Maybe he got back here before any of us.|もしかしたらあいつは、ひとりで抜け駆けしたのかもしれない。
+398|淳平|He found the parts somewhere, put 'em back, and then went through one of the numbered doors...|どこかで基盤を見つけてきて、たったひとりでナンバリングドアの先へ……。
+399|サンタ|No, that's not possible.|いや、それはありえねえな。
+400|サンタ|You have to authenticate with at least 3 people, or the RED won't open the door.|３人から５人で認証を行なわない限り、ＲＥ"は扉を開けてくれない。
+401|サンタ|There's no way a single person could get through there by themselves.|１人では絶対に……不可能だ。
+402|淳平|Y-Yeah... Uh, I guess you're right...|あ、ああ……そうだったな。
+403||It was a stupid mistake, and Junpei knew it.|うっかりしていた……。
+404||How had he made such a foolish miscalculation? And how had Santa noticed it so quickly?|サンタに突っ込まれるとは、焼きがまわったもんだ。
+405||Perhaps he just wasn't as clever as he used to be...|どうも頭の回転が鈍っているらしい。^いかんいかん……。
+406|*|Lotus|八代
+407||Junpei shook his head sadly.|淳平はぷるぷると首を振った。
+408|淳平|You think maybe it was Lotus? They say the 1st person at the scene is the most suspicious...|八代じゃないか？　第一発見者が一番怪しいって言うし……。
+409|サンタ|Hm... Yeah, that's possible.|なるほど。確かにその可能性はあるな。
+410|サンタ|You don't have anything else to suggest she did it, though. You might as well just suspect everybody.|だが彼女を疑うんなら、他の奴らも疑ってやらないと不公平じゃねえか？　
+411||Junpei furrowed his brow.|淳平はコメカミのあたりをトントンとたたいて言った。
+412|*|Zero|ゼロ
+413|淳平|I think it was probably Zero.|おそらくゼロだろう。
+414|サンタ|Why?|どうして？　
+415|淳平|Isn't that obvious? He's the guy who set this whole thing up.|決まってるだろ？　奴はこのゲームの首謀者だからだ。
+416|サンタ|You don't think that should mean the opposite? Seems to me like that means he ⑳f2.didn't⑳f0. do it.|だからこそ、奴である可能性は低いんじゃねえか。
+417|サンタ|I mean, who do you think took that stuff out in the 1st place?|そもそも最初に基盤を抜き取っておいたのは誰だ？　
+418|淳平|Probably Zero.|ゼロだろう。
+419|サンタ|Yeah, exactly.|ああ、そうだよな。
+420|サンタ|Then why the hell would he put them back in, after he'd taken them out himself?|だったらどうして奴は、
+421|サンタ|It just doesn't make sense.|わざわざ自分で抜き取った基盤をもう一度挿したりしたんだ？　
+422|サンタ|Why do all that work?|なんでそんな二度手間みたいなことを……。
+423|淳平|...|…………。
+424|サンタ|...|…………。
+425|淳平|Yeah... I guess that makes sense.|確かに……それもそうだな……。
+426|サンタ|So what happened then? Who put that stuff back in the REDs?|するとどうなる？　ＲＥ"に基盤をぶっ刺したのは誰だ？　
+427||Junpei furrowed his brow.|淳平はコメカミのあたりをトントンとたたいて言った。
+428|*|Someone other than the 8 of them.|淳平たち８人以外の何者か
+429|淳平|Maybe there's someone else on this ship with us.|もしかしたら、この船には俺たち以外の誰かが存在するのかもしれない。
+430|サンタ|You mean someone hiding here?|この船内に隠れ潜んでると……？　
+431|淳平|Yeah. Well, I mean, it's just an idea.|そうだ。あくまでも可能性だがな。
+432|サンタ|And you're saying this mystery person fixed the REDs?|そいつが基盤を突き刺したっていうのか？　
+433|淳平|Yeah.|ああ。
+434|サンタ|Why?|なんのために……？　
+435|淳平|That's... Um... I don't know.|それは……その……わからないが……。
+436||Santa shoved his hands into his pockets and cracked his knuckles.|サンタはズボンのポケットに手を突っ込み、首の関節をポキポキと鳴らした。
+437|サンタ|Seems unlikely.|可能性は低いな。
+438|淳平|Why...?|どうして……？　
+439|サンタ|I dunno, just a feeling. Hard to believe Zero'd bring in a secret 10th player.|なんとなくだ。ゼロが１０番目のプレイヤーを用意したとは思えねえんだよ。
+440|サンタ|I mean, the name of the game is "The Nonary Game" for Christ's sake.|ノナリーゲームはその名の示す通り、
+441|サンタ|You know what "nonary" means right? It means "9".|数字の（９）をテーマにしたゲームなんだからな。
+442|淳平|No, that's not what I meant.|いや、プレイヤーとか何とかって問題じゃなくてだな。
+443|淳平|I mean more like someone who's been living here for a long time.|そもそも最初から、ずっとこの船に棲みついてるような、
+444|淳平|Or someone who...like...stayed here...|居座ってるような、そんな存在なんじゃないかと……。
+445|サンタ|Seriously? That's even more ridiculous.|はあ～？　そんなもんますますありえねえだろーが。
+446|サンタ|Why do you think Zero would leave them alone?|ゼロがそんなやつを野放しにしておくと思うか？　
+447||Junpei furrowed his brow.|淳平はコメカミのあたりをトントンとたたいて言った。
+448|淳平|So, in other words...|つまりおまえが言いたいのは、こういうことか……？　
+449|淳平|One of us is the person who fixed the RED.|俺たちの中に……基盤を挿した人間がいると……。
+450||Santa grinned.|サンタのくちもとがニヤリとゆるむ。
+451|サンタ|Bingo. We have a winner.|ビンゴ。ご名答だ。
+452|淳平|But if that's true...|だが、もしもそうだとすると、
+453|淳平|...Then the person who did it doesn't want the rest of us to know that they fixed it.|そいつは基盤を挿したことを、俺たちに隠してることになるよな？　
+454|サンタ|Yeah.|ああ。
+455|淳平|But...why?|なぜだろう……？　
+456|サンタ|No idea. Maybe if they come clean on that, it means we'd find out something else, something bad.|さあな。バレるとなにかマズイことでもあるんだろう。
+457|淳平|Something bad?|マズイことって？　
+458|サンタ|Dunno. But whatever it is, it's gotta be worth hiding.|知らねえよ。知られないようにするために隠してんだろうが。
+459|淳平|Hm...|ふむ……。
+460|サンタ|Of course...|だがもしかしたら……
+461|サンタ|It could have something to do with Snake's disappearance.|ニルスが消えちまったことと、なにか関係があるのかもしれない。
+462|淳平|You think maybe they did something to Snake?|ニルスの、ことと？　
+463|サンタ|Yeah.|そうだ。
+464|淳平|...|…………。
+466||Junpei stared at Santa.|淳平はサンタのことをまっすぐ見つめた。
+467||There was something about him that made Junpei wary...|どうもこいつは食えないな……。
+468||At first, he'd assumed the other man wasn't terribly clever, but Junpei was beginning to think he would need to re-evaluate that assessment.|最初はあまり賢そうには見えなかったが、どうやら考えを改めたほうがよさそうだ。
+469||When Santa spoke again, his voice was quiet.|やがてひっそりとサンタは言った。
+470|サンタ|Look, if you trust anybody in this game, you're gonna lose.|とにかく、このゲームは誰かを信じたら負けになる。
+471|サンタ|You've gotta be careful.|おまえらも気をつけるといい。
+472|サンタ|The person you trust the most could turn out to be the one who stabs you in the back.|一番信頼してる相手が、裏切り者かもしれないぜ？　
+473||With that depressing suggestion, he turned and quietly walked away.|そんな不穏な言葉を残して、彼は静かに去って行った。
+474|淳平|...And that's that I guess.|……だとさ。
+475|紫|Ah, ahaha...|あ、あはは……。
+476||Junpei and June looked at one another and smiled awkwardly.|淳平と紫は顔を見あわせ、ぎこちない笑みを浮かべた。
+477||...|……………………。
+478||...|…………。
+479|*|Walk away without saying anything.|なにも告げずに立ち去る
+480||Junpei turned around and walked away from Santa.|なにも告げずに立ち去ることにした。
+481|淳平|...I doubt we'd learn anything from him anyway.|……まあ、どうせあいつと話したって有益な情報は得られないだろ。
+482|紫|Jumpy...?|淳平くん……？　
+483|淳平|No, nothing. Let's go, June.|いや、なんでもない。行こう、紫。
+484||Junpei took June and left the large hospital room.|淳平は紫の手を引いて、大病室をあとにした。
+485|主観|《Where would they go next?》|《さて、次はどこに向かおう……？》
+486|*|The casino (B Deck)|カジノバー付近（Ｂデッキ）
+487|淳平|Let's go take a look around the casino.|カジノバーのほうにでも行ってみるか。
+488|紫|Okay.|はい。
+489||They quickened their pace and headed for B Deck.|淳平と紫はＢデッキへと向かった。
+490|*|The 1st class cabin (B Deck)|１等船室方面（Ｂデッキ）
+491|淳平|Why don't we go check out the 1st class cabin?|１等船室のほうをのぞいてみよう。
+492|紫|All right. Let's go.|了解です。行きましょう。
+493||They quickened their pace and headed for B Deck.|淳平と紫はＢデッキへと向かった。
+494|*|The hallway with all the rooms (C Deck)|個室が並んだ直線通路（Ｃデッキ）
+495|淳平|Let's go have a look at the hall with all the rooms.|あの個室が並んだ通路のほうを見てみよう。
+496|紫|I'll go wherever you do. Let's go.|どこまでもついていきますよ。行きましょう。
+497||They quickened their pace and headed for the bow.|淳平と紫は船首方向へと向かった。
+498|*|Finish searching.|捜索を終了する
+499||They looked everywhere they could think of, but Snake was nowhere to be found.|その後、行けるところは手当たり次第、すべて探してみたが、結局ニルスの姿はどこにも見当たらなかった。
+500||...|……………………。
+501||...|…………。
+502|八代|Snake hasn't been anywhere we've searched...|これだけ捜してもみつからないなんてね……。
+503||Lotus looked around at 6 frustrated faces and spoke.|集まった６人を見まわすようにして八代は言った。
+504|八代|We can't keep looking for him. Wherever he is, it's not here. ^We need to get moving.|このままニルスを探し続けてても仕方がないわ。^先に進みましょう。
+505||Junpei couldn't disagree with what she was saying.|淳平は異議を唱えることができなかった。
+506||Snake seemed to have completely disappeared.|どこを探してもニルスは見つからなかったのだ。
+507||There was no point to wasting any more time.|このまま時間を無駄に費やしていても仕方がない。
+508||The others seemed to be having similar thoughts, but they stayed silent.|他の者たちも同じ考えのようだった。
+510||Finally, Seven spoke.|そんな中、セブンがぽつりと言った。
+511|セブン|We don't got a choice... Lotus is right.|やむをえんな……。八代の言ったとおりだ。
+512|セブン|We're not gonna find Snake.|ここにいる７人で先に進むしかねえだろう。
+513|セブン|There's a problem, though.|だが問題がひとつある。
+514|セブン|We've gotta figure out who's gonna go through which door.|誰と誰が組んで、どの扉に入るかだ……。
+515|八代|Yes. I have a proposal.|そうね。そこでひとつ提案があるんだけど……。
+516||She walked back and forth across the floor, her heels clicking against the wood.|八代はヒールの音をカツカツと響かせて歩いた。
+517||Finally, she stopped.|やがてその足をぴたりと止め……彼女はこう続けた。
+518|八代|Why don't we decide on 1 person to sacrifice?|ひとり……犠牲になってもらう人間を決めない？　
+519|サンタ|Sacrifice?!|犠牲……！？　
+520|八代|Well, perhaps that's a bit of a harsh word, but yes.|そう、犠牲。
+521|八代|You've all figured it out by now, haven't you? ^We can't all make it through those doors.|みんなもう気づいてるんでしょ？　^全員でこの先に進むことはできないって……。
+522|八代|If we split into 2 teams, of ⑳f1.4 and 3 people⑳f0. respectively, then ⑳f1.3 people⑳f0. will be left behind.|『４人と３人』のチームに分かれたら『３人』が脱落することになるし、
+523|八代|If we split into 2 teams, of ⑳f1.5 and 2 people⑳f0. respectively, then ⑳f1.2 people⑳f0. will be left behind.|『５人と２人』なら『２人』が取り残されることになるわ。
+524|八代|But, if we split into ⑳f1.2 groups of 3, and leave 1 person out⑳f0., then only ⑳f1.1 person⑳f0. will be left behind.|でも『３人と３人と１人』だったら、犠牲は『１人』ですむのよ。
+525|主観|《Leaving behind 3 people with 2 teams of 4 and 3...》|《『４人と３人のチームに分かれたら３人が脱落する』――そのことを……》
+526|*|Not sure.|疑問に思う
+527||Junpei wasn't quite sure that was true.|疑問に思った。^すかさず口を挟む。
+528|淳平|Wait a minute.|ちょっと待ってくれ。
+529|八代|?|……？　
+530|淳平|⑳f1.2 people⑳f0. get left behind if we split into ⑳f1.5 and 2⑳f0..|『５人と２人』なら『２人』が取り残される。
+531|淳平|And ⑳f1.1 person⑳f0. is left behind if we split into ⑳f1.3, 3, and 1⑳f0..|『３人と３人と１人』だったら『１人』が犠牲に……。
+532|淳平|I got that part. You can't go through the numbered doors with any less than 3 people.|それはわかるんだ。２人や１人じゃ、ナンバリングドアの先には進めないからな。
+533|淳平|But if we split into ⑳f1.4 and 3⑳f0., then why do ⑳f1.3 people⑳f0. have to be left behind?|だが『４人と３人』だと、どうして『３人』が脱落することになるんだ？　
+534|八代|Just run the numbers.|計算してみればわかるわ。
+535|八代|Let's say we go through door [7] with (1456).|たとえば（１４５６）で[７]の扉に入ったとしましょうか。
+536|八代|Who's left over?|すると残るのは何番？　
+537|淳平|That would be (378).|（３７８）だな。
+538|八代|What's the digital root for that?|その数字根はいくつになる？　
+539|淳平|(3 + 7 + 8 = 18), so add (1) and (8)...(9).|（３＋７＋８＝１８）だから（１）と（８）を足して――（９）だ。
+540|八代|Exactly. But door [9] isn't here, right?|正解よ。でもここには[９]の扉はないでしょう？　
+541|八代|That means (378) won't be going anywhere.|だから、残った（３７８）は、どこにも行けないってことになるのよ。
+542|八代|That was just an example, of course.|もちろん、今のはあくまでも一例よ。
+543|八代|There are a lot of different combinations, but the result will always be the same.|他にも組み合わせの数はたくさんあるわ。
+544|八代|It doesn't matter which 4 it is--the 3 that are left over can't go through any of the doors.|だけど、どの４人で、どの扉に入っても、結果は同じ。
+546|八代|Go ahead and calculate it, if you have the time. You'll see.|時間があったら計算してみるといいわ。絶対に不可能だってわかるから。
+547|淳平|...|……………………。
+548|八代|Anyway, that's how it is.|とにかく……そういうことなのよ。
+549|八代|Now, if we can get back to my proposal...|横やりが入ったから、もう一度言うわね。
+550|八代|We only have to sacrifice ⑳f1.1 person⑳f0. if we split into ⑳f1.3, 3, and 1⑳f0..|『３人と３人と１人』だったら、犠牲は『１人』ですむの。
+551|*|She was right.|特に疑問には思わない
+552||It wasn't pleasant, but she was right.|特に疑問には思わなかった。
+553||There wasn't any way that the numbers worked out... If one group was 4, the other group would always have a digital root that didn't match a door.|組み合わせを考えてみれば『３人』のほうが脱落するのは自明だ。
+554||When Seven spoke, his voice was strained.|するとセブンが声を絞り出すようにして言った。
+555|セブン|Then... You're saying we gotta decide who's gonna stay behind?|その……犠牲となる１人を……決めようっていうのか？　
+556|八代|Yes, we do.|ええ、そう。
+557|八代|Given our circumstances, it's logically and morally the best solution.|この状況においては、それが最も道義的かつ理性的な選択だと思うの。
+558|八代|If the other 6 are to survive, then 1 person has to sacrifice themselves.|他の６人が生き延びるためには１人に身を捧げてもらうしかないのよ。
+559|紫|No! That's too cruel!|そんな――ひどすぎます！　
+560|八代|What's so cruel about it?!|なにがひどいって言うのよ！　
+561|紫|To...to just sacrifice someone like that...|１人を犠牲にするなんて、そんなこと……。
+562|八代|Then what's your plan?!|だったらなに！？　
+563|八代|Maybe we should sacrifice 2 people, instead of just 1!|犠牲者は１人よりも２人、２人よりも３人の方がいいって言うわけ！？　
+564|紫|That's not what I meant!|そんなことは言ってません！　
+565|紫|We shouldn't sacrifice anyone!|１人よりも０人のほうがいいに決まってるじゃないですか！　
+566|八代|I told you, that's impossible!|だからぁ！　それは無理だって言ってるじゃないのよ！　
+567|八代|Wake up!|夢みたいなことばっかり言ってないで、現実を見なさい！　
+568|サンタ|Whoa, whoa, calm down you 2.|まあまあまあ、ふたりとも落ち着けよ。
+569||Santa stepped between Lotus and June.|サンタが仲裁に入った。
+571|サンタ|Look, what Lotus is trying to say is...|とにかく八代が言わんとしていることは、
+572|サンタ|You should aim to bring the greatest amount of happiness to the greatest amount of people, right?|『最大多数の最大幸福を追求すべきだ』って、そういうことだよな？　
+573|八代|Exactly. That's how democracy works.|その通り。民主主義の原理原則よ。
+574|八代|And for that reason, I think the only fair way to decide who'll be sacrificed is through a vote.|だからそれに則って、犠牲となる１名も投票で決めようと思うんだけど……
+575|八代|What do you think?|どうかしら？　
+576|紫|No, that's terrible.|私は反対です。
+577|八代|I'm not asking you! Shut up!|あんたには聞いてないわ！　黙ってて！　
+578|八代|What about you, Santa?|サンタはどう？　
+579|サンタ|Me? Well...I agree, I guess.|俺か？　俺は……まあ……賛成かな？　
+580|八代|All right, that's 1 vote for. Counting mine, that's 2.|はい１票ね。私を加えて２票。
+581|八代|Seven?|セブンは……？　
+582|セブン|I can't say I agree with you, but...|もろ手を挙げて賛成ってわけにはいかねえが……
+583|セブン|We don't exactly have a choice.|まっ、仕方ねえだろうな。
+584|セブン|If we don't do somethin', we're ⑳f2.all⑳f0. gonna die.|このままじゃあ全員がお陀仏になっちまうわけで……。
+585|八代|Glad to see you get it.|よくわかってるじゃない。これで３票ね。
+586|八代|If I can get 1 more vote, then it's decided.|あと１票獲得すれば、この法案は成立よ。
+587|八代|What about you, Clover?|四葉はどうかしら……？　
+588|四葉|...|…………。
+589||Clover had moved away from the group, and was sitting on one of the beds.|四葉は集団から少し離れたところに立っていた。
+590||Her whole body drooped. Junpei didn't know if she'd even heard Lotus's proposal.|ベッドに腰をあずけて、うなだれている。
+591|八代|Hey Clover.|ねえ、四葉。
+592||Lotus walked over to Clover, and gently laid a hand on her shoulder.|八代は彼女のもとに向かって歩み寄ると、その肩にそっと手をのせ、ささやくように言った。
+593|八代|Your brother has to be behind 1 of the numbered doors.|あなたのお兄さん、ニルスはたぶんナンバリングドアの向こう側にいるはずよ。
+594|八代|We searched everywhere, but we didn't find him. Doesn't that mean he has to have gone through 1 of them somehow?|これだけ探しても見つからなかったんだもの、そう思わない？　
+595|四葉|...|……。
+596||Clover slowly lifted her face.|四葉がふっと顔をあげる。
+597|八代|Let's go look for him together, okay?|一緒に探しに行きましょう……？　
+598|八代|If we sacrifice 1 person, then we can go look for him.|たった１人を犠牲にするだけで、それが可能になるの。
+599|八代|You...agree with me, ^right?|だから……ね？　^賛成……してもらえるわよね？　
+600|四葉|...kay.|…………ん。
+601||Clover nodded once.|四葉の首がこくりと垂れた。
+602|八代|*Giggle* The motion carries.|ふふっ、これで決まりね。
+603||Lotus spun around, and walked toward Junpei.|八代が勢いよく振り返る。
+605|八代|Now, let's start a vote to--|さてと、それじゃあさっそくだけど、投票を――
+606|一宮|That won't be necessary.|そんなものは必要ないよ。
+607||Ace had barely spoken for Lotus's entire speech, and everyone jumped a little.|一宮がふいに言った。
+608||6 pairs of eyes turned to look at him.|全員の視線がいっせいに彼のもとへと集まる。
+609||He didn't seem to notice, or even care.|その視線をものともせずに、彼は平然と続けた。
+610|一宮|I will stay. That should solve our problem, yes?|私がここに残る。それでいいだろ？　
+611|サンタ|!|――――！　
+612|四葉|!|――――！　
+613|セブン|!|――――！　
+614|淳平|!|――――！　
+615|紫|A-Ace! What are you saying?!|い……一宮さん！！　な、なにを言ってるんですか！！　
+616|紫|No, you can't do that! That won't solve anything!|そんなのダメです！！　ダメに決まってるでしょう！？　
+617||June's voice shook, and she looked around desperately for someone to agree with her.|紫があわてて一宮をいさめる。
+618||Ace simply looked at her.|すると一宮は目尻のしわを深くして……
+619|一宮|June, I'm afraid you may have misunderstood me.|紫くん、きみはなにか勘違いしているようだね。
+620|一宮|I said I would stay, but I never said I would sacrifice myself.|私は『ここに残る』とは言ったが『犠牲になる』とはひとことも言ってないんだよ。
+621|紫|...Huh?|……え？　
+622|一宮|I trust you, each and every one of you. ^I believe you'll come back for me.|私はきみたちを信じてるんだ。^必ず戻ってきてくれるとね。
+623|セブン|Whoa whoa whoa, there's optimistic and then there's just nuts.|おいおいおいおい、なにを寝ぼけたこと言ってるんだ、おまえは。
+624|セブン|Those doors only go 1 way--you go in, you don't come out.|ナンバリングドアは一方通行。入ることはできても出ることはできない。
+625|セブン|If we go through 'em--|だから俺たち６人がこの先に進んじまったら――
+626|一宮|You won't be able to return, correct?|戻ってくることなんてできない、か？　
+627|セブン|Yeah.|そうだ。
+628|一宮|True, but that will not be the case once you've escaped from the ship.|だがこの船から脱出したら、話は別だろう。
+629|セブン|What...?|なんだと……？　
+630|一宮|Please, I beg you, once you've escaped, come back and rescue me.|私からのお願いだ。頼む。ぜひとも救助を連れて戻ってきてほしい。
+631|一宮|Ideally within the time limit Zero has given us...|ゼロの言っていたタイムリミットが訪れるまでに……。
+632|淳平|No, that's ridiculous! There's no way we could get back in time!|無茶だ！　無理に決まってる！　
+633||Finally, Junpei could hold his tongue no longer.|たまらずに淳平は声をあげた。
+634|淳平|We've only got 5 hours left.|タイムリミットまで５時間を切ってるんだぞ！　
+635|淳平|We don't even know where the hell we are.|ここが洋上のどこに位置するかもわからないっていうのに、
+636|淳平|How on Earth are we gonna find someone to come and rescue you?!|どうやって救助を連れて戻ってくるって言うんだ！　
+637|一宮|Then...|だったら……。
+638|一宮|Perhaps you would prefer to stay, instead of me?|だったらきみが、私の代わりになってくれるとでも言うのかね？　
+639|一宮|Or perhaps you would be willing to leave June behind?|それとも紫くんを置き去りにするか……？　
+640||Ace's voice was dignified, and without a hint of cruelty or malice.|一宮の声色は威厳に満ちていた。
+641||Junpei had no rebuttal.|淳平はなにも言い返すことができずに言葉を呑んだ。
+642|一宮|You see? There's no other choice.|さあ、これでもうわかっただろう？　
+643|一宮|Then I see we've come to our conclusion.|結論はすでに出ている。こうするより他に仕方がないんだ。
+644|一宮|Go on. Don't worry yourselves about me.|行きたまえ。私のことはかまわずに……。
+645|一宮|Go, quickly!|さあ、早く！　
+646||Junpei stood frozen by indecision, unable to move.|淳平はなす術もなく立ち尽くしていた。
+647|紫|...|…………。
+648|サンタ|...|…………。
+649|セブン|...|…………。
+650||June bit her lip so hard that Junpei feared she would break the skin.|隣の紫はくちびるを噛んでうなだれている。
+651||Santa stood against a wall, calm and aloof.|サンタは壁に背中をあずけて黙想の様子……。
+652||Seven tore his beanie from his head, and turned it over anxiously in his hands. ^Only Clover stared at Ace, with an expression Junpei was unable to decipher.|セブンはニットキャップの上からくしゃりと髪をつかみ、四葉は複雑な表情を浮かべて一宮のことをじっと見ていた。
+653||Lotus's attitude, however, was different from the others.|ただ八代だけは少し様子が違っていて……
+654|八代|Good. Let's accept his kind offer, then.|そうね。それじゃあ、お言葉に甘えさせてもらおうかしら。
+655||She smiled, her eyes bright.|彼女は瞳を爛々と輝かせて言った。
+656||Ace answered with a smile of his own.|一宮がそれに笑顔で答える。
+657|一宮|Good. I think this is the best for me.|ああ、そうしてもらえると助かるよ。
+658|一宮|Perhaps I'll be able to take a nap.|私はここでひと休みさせてもらおう。
+659|一宮|It may be my age, but I get tired so easily these days.|年のせいか、最近疲れやすくてね。
+660||As he spoke, Ace lowered himself down to the floor next to one of the beds.|そう言って一宮は、近くにあったベッドのわきにすとんと腰を下ろした。
+661||From somewhere deep in the ship, Junpei suddenly heard the screeching of metal on metal.|どこか遠くのほうから鉄の軋む音が聞こえてくる。
+662||It was almost as if the ship were screaming.|船が悲鳴をあげているのだろう。
+663||Would it really hold until their time limit was up?|本当にタイムリミットまで持ちこたえることができるのだろうか？　
+664||Already, D Deck was flooded...|すでに"デッキまで水没しているというのに……。
+665||In the sudden silence, the only sound was the sad metal wail of the ship.|沈黙が続く中、船の嘆き声だけが悲しげに響いていた。
+666||Unsurprisingly, it was Lotus who spoke first.|その沈黙を破ったのは、やはり八代だった。
+667|八代|Well, what are you waiting for?|ねえ、ちょっとみんな、なにしてるのよ？　
+668|八代|We're wasting time. Why don't we hurry it up?|時間がもったいないわ。早く行きましょう？　
+669||As if a spell had been broken, the others all began to talk at once.|彼女の言葉を合図にして、他の者たちが次々とくちを開き始めた。
+670|セブン|You're right. We should get goin'. That's all we can do right now.|ああ、そうだな、行こう。今はそうするしかあるまい。
+671|紫|Seven...|セブンさん……。
+672|サンタ|Seriously. Honestly, I was getting kinda sick of listening to you guys talk.|俺も賛成だぜ？　正直、長話にうんざりしてたところだ。

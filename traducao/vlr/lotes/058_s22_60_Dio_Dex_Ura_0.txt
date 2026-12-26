@@ -1,0 +1,129 @@
+4|nov|Phi's voiced echoed hollowly across the room.|ファイの鋭い声が広い空間に響いた。
+7|Sig|Dio...|ディオ……。
+8|Sig|No...|あいつ……まさか……。
+9|nov|I shook my head.|ぼんやりとつぶやいてから、すぐに我を取り戻した。
+10|nov|I had to get to that door.|俺はあわててディオのもとへと向かった。
+11|Clo|What are you doing, Dio?!|ディオ、なにをするつもり！
+13|Dio|Damn right I am.|ああ、そうとも。
+14|Clo|But the results...!|だけど……結果発表はまだ……。
+15|Dio|Ha...|ふっ……。
+16|Dio|Like I need to wait for that.|そんなもん、見るまでもないさ。
+17|K|Ah...|なるほど……。
+18|K|Dio's BP was at 6.|ディオさんの現在のＢＰは【６】――。
+19|K|His opponent was Luna, and she is...well, she is as she is.|その対戦相手であるルナさんは……あのようなことに。
+20|K|Her vote would have defaulted to "ally."|したがって、ルナさんの投票先は自動的に【協力】に設定され……。
+21|Ten|All he had to do was pick "betray"...|ディオが【裏切り】を選べば……。
+22|Clo|And he'd have 9 points, right?|ＢＰに【３点】足されて……【９点】に……？
+23|Dio|Excellent answer! I hope you remembered to show your work.|まっ、そういうこった。
+24|Clo|But...|でも、待って……。
+25|Clo|Phi was Dio's partner...|ディオのペアはファイだったはずだけど……。
+26|K|And her BP was the same as Dio's.|ファイさんのＢＰも、ディオさんと同じく【６】――。
+27|K|That means she has 9 now as well.|いや、もはや【６】というよりは【９】というべきかもしれませんが……。
+28|Phi|Exactly.|そのとおり……。
+29|Phi|It was 9 the moment we stepped out of the AB Room.|私のＢＰも【９】になることは、すでに確定している。
+30|Ten|Why?|なぜじゃ、ファイ……？
+31|Ten|Why didn't you stop Dio from choosing "betray"?|どうしてディオが【裏切り】を選ぶのを止めなかった。
+32|Dio|You got the wrong idea, old man.|勘違いすんな。
+33|Dio|This wasn't just my decision.|俺が勝手に【裏切り】を選んだわけじゃない。
+34|Dio|We both decided to vote this way.|ふたり合意の上で、今回の投票先を決めたんだよ。
+35|Ten|Is that true?|ファイ、本当か……？
+37|Phi|I didn't have a choice.|やむをえなかったんだ……。
+38|Clo|You didn't...|やむをえないって……。
+39|Clo|Because of you, Luna's BP is -1!|そのせいでルナのＢＰは【－１】に――！
+40|Dio|So?|だからなんだって言うんだ？
+41|Dio|What, she's going to die again?|ルナはすでにあの世に逝っちまってるんだぜ？
+42|Dio|Zero can pump all the poison he wants into her, it's not going to make a difference now.|今さら毒薬を注入されたところで、どうってことはない。
+43|Dio|Besides, her bracelet's already fallen off.|というか、そもそもバングルははずれてるしな。
+44|Clo|You—!|くっ……！
+45|K|Then why did you try and stop Dio, Phi?|では、ファイさんはどうして先ほど、ディオさんを引き止めようとしたのです？
+46|K|I believe I heard you cry out "wait" as he headed toward the number nine door.|ディオさんが、この【９】の扉に向かっているとき『待て』と大声をあげましたよね？
+47|Ten|Are you planning to wait for the rest of us?|もしや、この場にとどまるつもりなのか……？
+48|Ten|Did you just want to get your BP up to 9 to reduce your own risk...?|ひとまずリスクを減らすために、ＢＰを【９】にしておいたというだけで……。
+49|Phi|Sorry, but no.|いや、悪いがそういうわけではない。
+50|Phi|The only reason I stopped Dio is because I needed to know what someone else voted.|ディオを引き止めたのは、もうひとりの結果を確かめたかったからだ。
+51|Clo|Someone else...?|もうひとり……？
+52|K|But that would be...|それは……もしかして……。
+57|Clo|That...|そんな……。
+58|Clo|No...|嘘……。
+59|Clo|You betrayed me, Sigma...|裏切ったんだね、シグマ……。
+62|Clo|Why...?|どうして……。
+63|Sig|I... What other choice did I have?|仕方が……なかったんだ……。
+64|Clo|To keep your promise, you jerk!|なにが仕方がなかったよ！
+65|Clo|You _liar_!|嘘つき！
+66|Clo|You're a coward!|卑怯者！
+67|Clo|You don't care about anybody but yourself!|結局他人のことなんかどうでもいいんだ！
+68|Clo|All you wanted was to get out of here!|自分さえ脱出できればそれでいいんでしょ！
+69|Clo|You're horrible! I hate you!|最低！
+70|Sig|Wait a minute.|待て、待ってくれ、四葉。
+71|Sig|Just listen to me for a second...|聞いてくれ。
+72|Sig|Whatever I did, Dio and Phi were going to get 9 BP.|俺のＢＰが【９】になろうとなるまいと、
+73|Sig|The door would have been opened whether I had 9 points or not.|いずれにせよディオとファイが、今回のラウンドで【９】になることは決まっていた。
+74|Clo|So?!|だからなによ！
+75|Clo|All that means is that you picked "betray" because you didn't wanna get left behind!|取り残されるのが嫌で【裏切り】を選んだってわけ！？
+76|Sig|No, that's not it.|違う。
+77|Sig|How could we know if they would go get help once they escaped?|もしもふたりが脱出した場合、ちゃんと助けを呼んでくれるかわからないと思ったんだ。
+78|Sig|I can trust Phi.|ファイは信用できる。
+79|Sig|But Dio is different.|だがディオは別だ。
+80|Sig|I didn't know what Dio might do to Phi after they went through the door. What if he turned out to be Zero Sr.?|ディオがゼロボスだったとしたら【９】の扉を出た後、ファイになにをするかわからない。
+81|Sig|So I figured that if they were going to escape anyway, I should go with them and make sure they—|だから、もしもふたりが脱出するようなら、俺も一緒に付き添って、助けを呼んでくるのがいいと思って―――
+82|Clo|Is that it? Is that your excuse?!|そんな言い訳通用すると思ってるの！？
+83|Clo|Liar!|嘘つき！
+84|Clo|_Liar_!|嘘つき！
+85|Clo|You're just like Dio!|シグマだってディオと同じじゃない！
+86|Clo|You're a coward!|この裏切り者！
+93|Clo|Whatever...|もういいよ……。
+94|Clo|Just...fine.|もういい……。
+95|Clo|I was stupid to trust you.|信じた私が……バカだったんだ……。
+96|Sig|Clover, I...|四葉……。
+99|nov|I heard a clang, and turned—|と、そのとき――。
+100|Dio|Sorry.|悪いな。
+101|Dio|I went ahead and opened it.|さっさと開かせてもらったよ。
+102|Dio|Gonna have plenty of time to watch soaps on the outside, so I didn't feel like I needed to stick around to see how this little drama played out.|くだらん三文芝居に付き合ってるひまはないんでね。
+103|Ten|Dio!|ディオ……！
+104|K|Dio!|ディオさん！
+105|Dio|All right lady and gentleman. Shall we?|さっ、行くぞ、ファイ、シグマ。
+108|Dio|Why so serious?|おい、どうした？
+109|Dio|This really isn't the time for hesitation.|この期に及んで、なにを尻込みする必要がある？
+110|Dio|You both crossed a line you weren't supposed to cross.|おまえらはもう、越えてはならない一線を越えちまったんだ。
+111|Dio|You betrayed your friends.|仲間を……裏切った。
+112|Dio|Am I right? I'm right.|そうだろう？
+113|Dio|But you didn't have a choice, did you? You had to survive!|それは理性を持たない獣の所業に等しい。
+114|Dio|Isn't that the way an animal thinks, though?|だが、獣には獣なりの道理がある。
+115|Dio|Don't get me wrong, I see the logic, but it's kind of...animal logic.|それはそれでひとつの正義だ。
+116|Dio|Still, you made your bed.|おまえらはその道を選んだ。
+117|Dio|Now you've gotta lie in it.|もう後戻りはできない。
+118|Dio|If you're gonna be an animal, _be an animal_. Own it!|だったら……獣なら獣らしく堂々と振る舞え。
+119|Dio|The losers, the weak? Throw 'em away!|敗者を――弱者どもを切り捨てるんだ。
+120|Dio|That's how nature works, my friends—that's life at its most pure!|それがこの世界の摂理であり、本来の、自然界を生きる獣の掟というものだ。
+121|Dio|You get me?|わかったか？
+122|Dio|Now c'mon, hurry up and—|わかったらさっさと――。
+125|Dio|Welp, stay if you want. No skin off my back.|まあ、とどまるならとどまるで、好きにすればいい。
+126|Dio|Anyway, I'm out.|とにかく俺は、行くからな。
+127|Dio|Peace!|あばよ。
+128|Ten|Wait!|待て！
+129|Ten|Goddamnit, Dio!|待たんか、ディオ！
+130|nov|Tenmyouji leapt forward.|天明寺がディオに向かって飛びかかっていく。
+131|nov|Dio faked left, then dashed right, slipping around Tenmyouji and through the door—|それをひらりとかわして、ディオは【９】の扉の先へ――。
+132|Ann|Three...two...one...|３……２……１……。
+133|Ann|Zero.|――０――。
+134|Ann|The number nine door is closing.|【９】ノ扉……閉鎖……。
+135|Phi|Let's _go_ Sigma!|行くぞ、シグマ！
+137|Phi|Shut up!|うるさい！
+138|Phi|Just do it!|いいから私の言ったとおりにするんだ！
+139|nov|I looked at her, slightly confused.|甲高い叫び声が耳をつらぬいた直後――。
+140|nov|But before I could respond, her hand closed around my arm like a vise, and she hauled me bodily through the open door.|俺の腕は暴力的なまでの勢いで、後方に向かって手繰り寄せられた。
+145|Ten|Sigma!|シグマ！
+146|Ten|Phi!|ファイ！
+147|Ten|Dio!|ディオ！
+148|Ten|Open up!|開けろ！
+149|Ten|Open this goddamn door!|ここを開けるんじゃ！
+150|nov|Tenmyouji's voiced was muffled by the thick steel, but I could still hear his desperation and anger.|天明寺の悲痛な叫び声が、あたりに冷たく響いた。
+151|nov|I tried to ignore it.|それから、まもなく……。
+152|Dio|All righty then.|うし。
+153|Dio|Here we are.|着いたみたいだぞ。
+154|Phi|Is that a hallway?|扉の向こうは……通路か？
+155|Dio|Only one way to find out!|とにかく行ってみようぜ。
+156|nov|Just as Phi had guessed, on the other side of the door was a wide hallway.|ファイの言ったとおり、扉の向こう側は幅の広い通路になっていた。
+157|nov|Unfortunately, it seemed to stop in a dead end.|しかしその先は行き止まり……。
+159|nov|It took only a second to find a familiar-looking door on the left side of the hallway.|あきらめてあたりを見まわすと、左手に馴染みのあるいつもの扉を見つけた。
+160|nov|We opened it, and stepped inside.|俺たちはそれを開いて、中へと踏み込んだ。

@@ -1,0 +1,170 @@
+2|Phi|Well, you chose what I wanted you to choose.|シグマ、私が言ったとおりの手を選んでくれたな。
+3|Phi|I guess I should say thanks.|いちおう礼を言っておこう。
+4|Phi|So...uh...thanks.|ありがとう。
+5|Sig|Aw, c'mon.|よせよ。
+6|Sig|You don't need to do that.|礼なんて要らない。
+7|Sig|I just made the obvious choice.|俺はただ、当然のことをしたまでだ。
+8|Phi|Obvious...?|当然……？
+9|Sig|Well, I'm sure Alice chose "betray."|アリスは間違いなく【裏切り】を選んでる。
+10|Sig|That meant we pretty much had to choose "betray," right?|だからこっちも【裏切り】を……。
+11|Phi|How do you know what she's going to choose?|なぜわかる……？
+15|Phi|Are you making fun of me?|私の真似か……？
+19|Sig|I...did the right thing, right?|これで……よかったんだよな？
+20|Phi|What do you mean?|なにが……？
+21|Sig|You know what I mean.|すぐそばで見てたじゃないか。
+22|Sig|You were right there. You watched me choose "betray."|俺が【裏切り】のボタンを押したところ。
+23|Phi|Oh...|ああ……。
+24|Phi|Well, what choice did you have?|仕方ないだろう？
+25|Phi|That's the kind of game this is.|そういうゲームなんだ。
+47|Ali|...What?|……は？
+48|Sig|You chose "betray" last time!|おまえは前回のこのラウンドで【裏切り】を選んだじゃないか！
+49|Sig|So I...I chose "betray" too...|だから……だから俺も【裏切り】を選んだっていうのに。
+56|Sig|Um, can you tell me one thing?|なあ、ひとつだけ聞かせてくれないか？
+57|Ali|What?|なによ？
+58|Sig|When exactly did you...press the button...?|おまえが【協力】のボタンを押したのは……いつだ？
+59|Ali|Five minutes before the deadline.|投票締め切りの５分前――。
+60|Ali|There's that announcement, right?|アナウンスがあったでしょ？
+61|Ali|I pressed it right after that.|そのすぐあとで押したわ。
+62|Ali|Why?|でも……それがどうしたっていうの？
+63|Sig|What...? No, that can't...|そんな……バカな……。
+64|nov|What was going on?|一体どういうことだ……？
+65|nov|When Phi and I chose "ally," Alice picked "betray"...|俺とファイのペアが【協力】を選んだとき、アリスの投票先は間違いなく【裏切り】だったはず……。
+70|nov|But this time I chose "betray," and her vote changed to "ally."|にもかかわらず、今回俺が【裏切り】を選んだら、アリスの投票先は【協力】に変わっていた。
+71|nov|Why...?|なぜだ……？
+72|nov|What was different?|どうしてこんなことが起こった……？
+73|nov|Had history somehow changed because of my choice?|俺の選択によって、歴史が変わったから……か？
+74|nov|No, that was insane.|いや、それは変だ。
+76|nov|If Alice had somehow known that I had chosen "betray" and chosen "ally" in response, at least that would have followed the principle of cause and effect.|『俺が【裏切り】を選んだことにアリスが気づき、そのために彼女は【協力】を選んだ』というのなら、まだわかる。
+78|nov|But what had just happened was something entirely different.|だが今回起こった現象は、それとはまったく異なる。
+79|nov|There was no way Alice could have known what we would choose when she made her decision.|アリスが【協力】か【裏切り】かの選択を行なうよりも前に、こちらの投票先を知りえたはずがないのだ。
+80|nov|Besides, if she _had_ known we intended to betray her, there's no way she would have chosen "ally."|というか、そもそもこちらの投票先が【裏切り】であることをアリスが知っていたとするなら【協力】なんて選ぶわけがないだろう。
+81|nov|In other words, she must have made her decision without any knowledge of ours.|つまり、こちらの選択とは一切関係なく、アリスは自主的に【協力】を選んだということ……。
+82|nov|Let's say we're talking about a game of rock, paper, scissors.|たとえばジャンケンでいうなら、こういうことだ。
+83|nov|I throw out a rock.|俺がまず【グー】を出した。
+84|nov|Right after that, Alice throws down paper.|その１秒後に、アリスが【パー】を出した。
+85|nov|Obviously I lose.|結果は言うまでもなく、俺の負け。
+86|nov|So I go back in time and decide to whip out the scissors this time.|そこで俺は敗れた歴史を改変すべく、時間をさかのぼって【チョキ】を出すことにした。
+87|nov|This time Alice chooses rock.|するとその１秒後、今度はアリスは【グー】を出してきた。
+88|nov|I lose again.|またしても結果は俺の負け。
+89|nov|But that's fine 'cause it still makes sense.|だが……これはこれでいいのだ。
+90|nov|My actions in the past caused Alice's actions in the future. Easy.|『俺の過去の選択＝原因が、アリスの未来の行動＝結果を変えた』という意味で、理解可能だから。
+91|nov|But what had just happened in the AB Game wasn't like that.|しかし、繰り返しになるが、今回起こったことは、それとはまったく事情が異なるのだった。
+92|nov|Let's go back to that innocent game of rock, paper, scissors.|再度ジャンケンの例で説明しよう。
+93|nov|This time, Alice is the one who threw out her hand first.|まず最初に手を出したのはアリスのほうだ。
+94|nov|But in this situation, there's no way for me to know what it is.|だが俺には彼女の手がわからない。
+96|nov|So I decide to go with rock.|仕方がないので俺は【グー】を出すことにした。
+97|nov|Now Alice's choice is revealed.|ここで初めてアリスの手が判明することになる。
+98|nov|Turns out she went with...|彼女が出したのは――
+99|nov|...Paper.|【パー】だった。
+100|nov|Damnit!|「くそぉー！」
+101|nov|I lose, and I'm pissed off.|……悔しがる俺。
+102|nov|So once again I go back in time to try and change history and erase my loss.|そこで俺は負けた歴史を改変すべく、時間をさかのぼることに……。
+103|nov|What will I choose this time?|次はなにを出すか。
+104|nov|That's not even a question.|考えるまでもなく決まっている。
+105|nov|Scissors, obviously.|【チョキ】だ。
+106|nov|After all, last time Alice went with paper...|理由はもちろん、前回の歴史でアリスが【パー】を出しているから……。
+107|nov|Here's the important part: When I make this choice, Alice has already made her choice.|さて、ここからが重要なポイントなのだが、この時点ですでにアリスはなんらかの手を出している。
+109|nov|Sure of my victory, I throw out a pair of scissors.|というわけで俺は勝利を確信しながらＶサインの【チョキ】を出すことにする。
+110|nov|But...|ところが……。
+111|nov|What the hell?!|「おい、なんでだよ！」
+112|nov|My rage would be white-hot.|……俺は理不尽な展開に吠えることになる。
+113|nov|How could this have happened?!|なぜだ……！
+114|nov|Why?!|なぜ……！
+115|nov|Alice's hand had been paper before—how did it change to rock?!|アリスの手――前回は【パー】だったはずなのに、どうして今回は【グー】に変わっている！？
+116|nov|Obviously there's no cause and effect here.|当然のごとく『俺の過去の選択＝原因が、アリスの未来の行動＝結果を変えた』という図式は当てはまらない。
+117|nov|Since Alice's choice was in the past, and mine was in the "future."|なぜなら時系列的には、アリスの行動のほうが【過去】のことであり、俺の選択のほうがそれよりも【未来】のことになるからだ。
+119|nov|How could that even happen? How could the future influence the past?|『未来の選択が過去の出来事を変える』などということは、この世の中にあってはならないことなのだ。
+120|nov|But...|だが……。
+121|nov|It wasn't theoretical now.|実際にこうして、その理不尽な現象は起こってしまった。
+122|nov|This had actually happened.|一体なにがどうなっているというのか。
+123|nov|What the hell was going on?|いや、待て……！
+124|nov|...No, wait...wait!|待て待て待て……！
+125|nov|Wait wait wait wait _wait_!|待て待て待て待て待て待て待て……！
+126|nov|Why the fuck was I talking so casually about going back in time?!|そんなことよりもなによりも――/『時間をさかのぼる』って何なんだよ！
+127|nov|That kind of stuff doesn't happen in real life!|どうして俺は、そんな荒唐無稽な発想を抱いたりしたんだ！？
+129|nov|Right...of course.|そうだよ、そう……。
+130|nov|Time travel is impossible.|ありえない。
+133|nov|There is absolutely, positively, no way to travel through time...|絶対に――『時間をさかのぼる』なんて……。
+134|nov|But...|じゃあ……
+135|nov|If that was true...|だとしたら……
+142|Ali|Hey!|ねえ、ちょっと！
+143|Ali|Did you have a stroke or something?!|なにボケッと突っ立ってんのよ！
+144|Sig|O-Oh... ^ Sorry...|あ、ああ……すまん……。
+145|Ali|Besides, why do _I_ have to answer _your_ questions?!|だいたい、なんで私があなたに問い詰められなきゃいけないわけ！？
+146|Ali|I should be the one yelling at you!|責めたいのは私のほうよ！
+147|Ali|Because of you two, I've only got 1 BP left!|あなたとファイのせいで、私のＢＰは【１】になっちゃったんだからね！
+148|Sig|Yeah... You're right.|ああ、そうだな……。
+149|Ali|"You're right"?!|『そうだな』ってなによ！
+150|Ali|What is God's name is _wrong_ with you?!|よくも平気な顔してそんなこと言えるわね！
+151|Sig|I'm sorry...|悪かったよ……。
+152|Sig|Really, I seriously feel terrible about this...|本当に……申し訳ないと思ってる……。
+153|Ali|Forget it.|もういいわ。
+154|Ali|I'm never going to trust you or Phi again.|今後一切あなたとファイのことは信用しないから。
+155|Ali|You'll pay for this...|よく覚えておきなさい。
+156|Sig|Ouch...|痛って……。
+157|Phi|Huh...|ふむ……。
+158|Phi|That was quite a smack.|なかなか強烈な平手打ちだな。
+159|Ali|What the hell is wrong with you?!|な、なんなのよ、その平然とした態度は！
+160|Ali|Don't you realize what you've done!?|自分たちがなにをしたのか、わかってないの！？
+161|Phi|Of course.|わかってるさ。
+162|Sig|We chose "betray."|俺たちは【裏切り】を選んだ。
+163|Phi|Hence the slaps.|だからぶたれた。
+164|Sig|Right?|そういうことだろう？
+165|Phi|Come on now, I think once was enough.|おいおい、２度も殴ることはないだろうに……。
+166|Ali|A _thousand_ times wouldn't be enough!|何度殴ったって気が済まないわ！
+167|Ali|I don't think you understand just how bad this is!|あなたたち、自分の犯した罪の重さ、自覚してるとは思えないもの！
+169|Ali|This isn't the kind of thing you can just apologize for!|謝って済む問題じゃないでしょう！
+170|Sig|Then...what am I supposed to do?|じゃあ、どうすりゃいいんだよ……。
+171|Ali|The fact that you're even _asking_ that question is insane!|そういうことを平然と聞いちゃう時点でおかしいのよ！
+172|Ali|How stupid are you...?|一体どんだけ図太い神経してんのよ、あんたたち……。
+175|Phi|Alice, why did you choose "ally"?|アリス、おまえはどうして【協力】を選んだんだ？
+176|Ali|Can you even hear yourself?|なによ、その言い方！
+177|Ali|It's almost like you're saying _I'm_ the idiot for choosing "ally"!|まるで私が【協力】を選んだのがいけないみたいじゃない！
+178|Phi|We didn't say that...|そうは言ってないが……。
+179|Ali|Haven't you ever heard of the prisoner's dilemma?!|あなたたち――【囚人のジレンマ】って知らないの！？
+182|Sig|We have.|知ってる。
+183|Ali|Then why, for fuck's sake, did you choose "betray"?!|だったらなんで【裏切り】を選んだりしたのよ！
+184|Ali|We all get out of here quickest if everyone chooses "ally."|このゲームにおいては、全員で一致団結して【協力】を選ぶのが得策。
+185|Ali|Any idiot can see that!|わかりきってることじゃない！
+186|Ali|So...why did you...?|なのに……どうして……。
+189|Sig|I'm sorry...|すまん……。
+190|Sig|Really, I feel terrible.|本当に……悪かったと思ってるよ。
+191|Sig|So—|だから―――
+193|Ali|I'm never going to trust you or Phi again.|今後一切あなたたちのことは信用しないから。
+194|Ali|You'll pay for this.|よく覚えておきなさい。
+195|nov|Alice stormed off.|そう言い残し、アリスは俺たちのもとを去って行った。
+196|nov|She threw one last hurt, scornful look over her shoulder as she left, and it stabbed me right through the heart.|最後に見せた侮蔑のまなざしが、胸に突き刺さるようだった。
+199|nov|One of the other teams seemed to be dealing with a similar issue.|一方、少し離れたところでも、俺たちと同じようにいさかいを起こしているチームがあった。
+201|K|I really don't know what I can say...|本当に、なんと言ってお詫びしていいのやら……。
+202|K|We had no idea you would choose "ally"...|まさか天明寺さんが【協力】を選ぶとは思いもよらなかったもので……。
+203|Ten|No way I'd choose "betray."|わしが【裏切り】を選ぶはずがなかろう。
+204|Ten|Not with Clover on the other side...|相手に四葉がいるというのに……。
+205|Clo|What...?|……え？
+206|Clo|What do you mean?|どういうこと？
+207|K|Do you have an...interest in Clover?|もしかして天明寺さん、四葉さんに気があるのですか？
+208|Ten|Wh-What?! No!|お、おまえ……ふざけてるのか？
+209|Ten|That's not—no!|そういう問題ではないわ。
+210|K|What is it then?|では、どういう問題なのです？
+211|Ten|Well...um...|それは……。
+212|Clo|You'd have to be crazy to pick "ally."|だいたい、このゲームで【協力】を選ぶほうがどうかしてるんだよ。
+213|Clo|The only way it'd make any sense to do that is if you really, really trusted the other person.|よっぽどの信頼関係がない限り、そんなの選ぶはずがないじゃん。
+214|Ten|So you're saying you don't trust me, then?|つまり、わしと四葉には、その信頼関係がないと……？
+215|Clo|Duh!|当たり前でしょ！
+216|Clo|Are you senile?!|バカじゃないの！？
+217|Clo|Why the hell would I trust some old geezer I just met a few hours ago?!|たかだか数時間前に会ったばかりの老人と、どうやって信頼関係を築けっていうのよ！
+220|Ten|Ah.|わかった……。
+221|Ten|I see. Say no more.|もうなにも言うな……。
+222|Ten|Didn't think it'd hurt this much...|胸が切り刻まれるようじゃ……。
+223|Clo|Huh?|は？
+224|Clo|What's that supposed to mean?|なによ、それ……。
+225|Clo|You're starting to get kinda creepy.|なんかさっきからいちいち発言内容がキモイんですけど。
+226|Ten|Heh. Creepy, huh...|ふっ、キモイか……。
+228|Ten|I guess I just haven't had enough time to earn your trust?|わしが短時間のあいだに信頼関係を結べなかったのが敗因ということじゃな？
+231|Ten|Well, it looks like those guys managed to get through this all right.|あっちに成功例があるからな。
+232|Ten|Figure that means the fault here's gotta be mine.|あれを見せつけられては、わしが悪かったのだと思わざるをえんのじゃよ。
+233|Clo|Huh...?|成功例……？
+240|nov|Dio, Quark, and Luna, on the other hand, seemed to have resolved things amicably, by all choosing "ally."|ディオ、クォークのペアと、それからルナ……。
+241|nov|No doubt we were all wishing we'd done the same.|このチームは【協力】で一致か。
+243|nov|But why had Dio sounded so awkward?|とはいえ、今のディオの言葉、どこか空々しいような感じがしないこともなかった。
+244|nov|What had happened in the AB Room?|一体ＡＢルームの中でなにがあったのだろう？
+245|nov|Only Dio and Quark knew for sure...|知っているのは、クォークだけということになるが……。

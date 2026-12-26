@@ -1,0 +1,330 @@
+0|Então são estas... as portas brancas de que o K e a Clover falaram...
+1|É, do lado tem mesmo um aparelho que mostra se tão trancadas.
+2|Pelo visto, não tem erro. Com certeza são as próximas portas cromáticas a abrir.
+4|Sim, é o que parece.
+6|Ei, espera aí!
+7|Desde quando você tá aqui?!
+8|Estou do seu lado há um tempão.
+9|S-Sério...?
+10|Eu nem percebi!
+11|Ah, é?
+12|Os seus sentidos estão se deteriorando.
+13|Coitado...
+14|(Que raiva...)
+17|E aí, o que foi?
+18|Por que você tava me seguindo?
+19|Eu não estava seguindo você.
+20|Só vim atrás.
+21|Isso é quase a mesma coisa...
+22|Mas, pra não fazer nem um barulhinho com os pés...
+23|Já sei: a senhorita é uma ninja, não é?
+24|Isso eu já neguei.
+25|Logo no começo, dentro da Sala AB...
+26|Ah, falando nisso, naquela hora também...
+27|Naquela hora você também saltou pela escotilha do teto da Sala AB como se não fosse nada.
+30|Deixe isso para lá. Sigma, aquela pichação... não deixa você intrigado?
+31|Pichação...?
+32|Ah, é mesmo...
+33|"MEMENTO MORI, IF THE NINETH LION ATE THE SUN", é...?
+34|Quem escreveu isso, uma criança do primário?
+35|Por quê?
+36|"NINETH" tá escrito errado.
+37|O "E" antes do "TH" tá sobrando.
+38|Ah, é verdade.
+39|Ou será que tem alguma intenção escondida nisso?
+40|Hum, não sei...
+43|Aliás, você sabe o que a frase quer dizer?
+44|A primeira metade é latim...
+45|Ei, ei, não me subestima.
+46|Eu não entendo nada de latim, mas "MEMENTO MORI" até eu sei o que é.
+47|É uma frase famosa.
+48|Se não me engano... quer dizer "lembre-se da morte", "lembre-se de que vai morrer".
+49|"Um dia, todos nós vamos morrer. Leve sempre isso no coração."
+51|Parece que é uma espécie de advertência...
+52|E a segunda metade?
+53|Essa é ao pé da letra, né?
+54|"Se o nono leão comesse o Sol"...
+55|Hum...
+58|Isso faz você pensar em alguma coisa?
+59|Não.
+60|Em nada.
+61|E você, Sigma?
+62|Eu...?
+63|Eu, é...?
+64|Hum... deixa eu ver...
+65|MEMENTO MORI, IF THE NINETH LION ATE THE SUN...
+66|MEMENTO MORI, IF THE NINETH LION ATE THE SUN...
+67|Repeti a frase na cabeça, como quem reza... mas foi inútil.
+68|Não fazia o menor sentido. Não me vinha nenhuma pista de como decifrá-la.
+70|Só que...
+71|Latim...
+72|...Hã?
+73|Você entende bastante de latim, né?
+74|Não dá pra tirar alguma coisa daí?
+75|Não é que eu entenda bastante.
+76|Só sei um pouco mais do que os outros.
+77|Então como é que você conhecia aquela frase...?
+78|Elapsam semel occasionem non ipse potest Juppiter reprehendere.
+80|Ah, aquela...
+81|Aquela... bom... é por causa disto.
+82|A Phi disse isso, tirou o broche do peito e o estendeu para mim.
+83|Eu o peguei.
+84|Olhe o verso.
+85|Virei o broche, como ela pediu. E ali...
+88|É igual. É aquela frase, tá gravada aqui.
+90|É...
+91|O que é isto, afinal...?
+92|É uma lembrança... da minha falecida mãe.
+93|Não, para ser exata, eu devia dizer "o que parece ser" uma lembrança.
+94|"O que parece ser"...?
+95|A minha mãe morreu logo depois que eu nasci.
+96|Eu acabei sendo criada por pais adotivos, e foram os dois que me contaram.
+97|"Esse broche é a única lembrança que a sua mãe deixou"...
+100|E o seu pai...?
+101|Não tenho.
+102|Nasci fora do casamento.
+103|Não conheço o rosto dele, nem sei o nome.
+104|Não sei nem se está vivo...
+105|A-Ah, é...?
+106|Não consegui dizer mais nada. Em silêncio, devolvi o broche à Phi.
+108|Para mim, aquela frase era uma espécie de feitiço.
+109|Desde pequena, sempre que eu tinha que tomar uma decisão, dizia essas palavras.
+110|Eu repetia, várias e várias vezes...
+111|Até que acabei decorando...
+112|Aí comecei a me interessar por latim também, e por isso estudei...
+116|"Uma oportunidade que já passou, nem Júpiter consegue recuperar."
+117|É uma bela frase, não é?
+118|Só que...
+121|Pelo visto, nós superamos esse Júpiter.
+122|Pense bem, não é?
+123|Afinal, nós conseguimos recuperar "uma oportunidade que já passou"...
+128|É por isso que eu vim atrás de você.
+129|Achei que era melhor nós dois conversarmos com calma sobre isso.
+130|É...
+131|É mesmo... tem razão...
+132|Mas também temos outra coisa para fazer.
+133|Achar a bomba 02, né...?
+134|Isso.
+135|Portanto, Sigma, vamos para outro lugar.
+136|Neste armazém não parece haver bomba nenhuma.
+137|Não vejo nenhum canto onde desse para escondê-la.
+138|Então...
+139|Pra outro lugar...?
+140|Sim.
+143|Vamos, o que está fazendo aí parado feito bobo?
+144|Ande logo.
+145|A Phi disse isso e foi andando para a saída.
+146|Sem dizer nada, fui atrás dela.
+147|A sala de arquivos, é...?
+148|É o lugar perfeito pra esconder uma bomba.
+149|Nem sei por onde começar...
+150|Só nos resta ir olhando tudo o que aparecer pela frente.
+151|E a conversa sobre Júpiter...?
+152|Dá para conversar enquanto procuramos.
+153|Ouça sem parar as mãos.
+154|Foi assim que começou a busca pela bomba 02. A Phi se abaixou e disse, espiando o fundo de uma prateleira:
+156|Vou começar pela conclusão.
+157|Pelo visto, a nossa consciência consegue saltar no tempo.
+158|Não, "no tempo" não é a expressão exata.
+159|O certo é... de um mundo para outro.
+160|"De um mundo para outro"...?
+161|Isso.
+162|E, com "mundo", eu não quero dizer um lugar geográfico, é claro.
+163|Falo de mundos feitos de uma história diferente desta... Os mundos paralelos.
+164|C-Como assim...?
+165|Já ouviu falar na "interpretação de muitos mundos"?
+166|A-Ah... mais ou menos...
+167|Só o nome...
+168|Mais ou menos, é...?
+169|Bom, tudo bem.
+170|Vou explicar, por via das dúvidas.
+171|Por exemplo... hum... deixe eu ver...
+174|Sigma, faça algum gesto. Pode ser qualquer um.
+175|Gesto...?
+176|Coçar a cabeça, cruzar os braços, pôr as mãos na cintura...
+177|Eu não entendi nada, mas resolvi fazer o seguinte gesto:
+178|Coça, coça, coça...
+179|Hum...
+180|Agora você coçou a cabeça, não foi?
+181|Mas, se tivesse decidido outra coisa, também podia ter cruzado os braços ou posto as mãos na cintura.
+182|Hummm...
+183|Entendi...
+184|Agora você cruzou os braços, não foi?
+185|Mas, se tivesse decidido outra coisa, também podia ter posto as mãos na cintura ou batido palmas.
+186|Hum, que tal?
+187|Assim...
+188|Muito bem.
+189|Agora você pôs as mãos na cintura, não foi?
+190|Mas, se tivesse decidido outra coisa, também podia ter batido palmas ou gritado três vivas.
+191|Ah, então foi isso que você escolheu...
+192|Agora você bateu palmas, não foi?
+193|Mas, se tivesse decidido outra coisa, também podia ter gritado três vivas ou jogado um beijo.
+194|J-Jogado um beijo...?
+195|Eu nunca ia...
+196|Viva!
+197|Viva!
+198|Viva!
+199|Aconteceu alguma coisa boa?
+200|Não, nada...
+201|Foi você que me mandou fazer alguma coisa...
+204|Bom, tudo bem.
+205|Enfim, agora você gritou três vivas, não foi?
+206|Mas, se tivesse decidido outra coisa, também podia ter jogado um beijo ou sapateado.
+207|J-Jogado um beijo...?
+208|Sapateado...?
+209|Muaaaack!
+210|Muaaaack!
+211|(Que o meu amor chegue até você!)
+212|Desvia...!
+213|Desvia, desvia...!
+214|(Ah, ela desviou! Desviou como quem não quer nada, droga!)
+215|Agora você fez uma coisa nojenta, não foi?
+216|Mas, se tivesse decidido outra coisa, também podia ter sapateado ou feito um moonwalk.
+217|S-Sapateado...?
+218|Moonwalk...?
+219|Taplec, taplec, tap, tap, plec...
+220|O... O que é isso...?
+221|Não tá vendo?
+222|É sapateado.
+223|A-Ah, é...?
+224|Achei que era uma barata agonizando...
+225|Hã...?
+226|Não, não é nada.
+227|Enfim, agora você me mostrou uns passos magníficos, não foi?
+228|É... É, foi.
+229|Mas, se tivesse decidido outra coisa, também podia ter feito um moonwalk ou coçado a cabeça.
+230|Moonwalk e coçar a cabeça? Uma coisa não tem nada a ver com a outra, tem?
+231|Desliiiza, desliiiza, desliiiza...
+232|P-Por acaso isso é... para ser um moonwalk?
+233|É.
+234|Eu sou bom, né?
+235|É... É, sim...
+236|Só que seria melhor ainda se você tivesse ido para trás, e não para a frente.
+237|Ei, ei, pra onde você tava olhando?
+238|Eu fui direitinho pra trás.
+239|Olha só...
+240|Desliiiza, desliiiza, desliiiza...
+243|Hum... vou fazer de conta que não vi...
+244|Enfim, agora você fez um moonwalk, não foi?
+245|Fiz.
+246|Mas, se tivesse decidido outra coisa, também podia ter coçado a cabeça ou cruzado os braços.
+247|Não se prenda a cada detalhe.
+248|Estou falando só de possibilidades.
+251|Talvez, em algum outro mundo, também exista um Sigma que fez um gesto diferente.
+252|Ou seja, a história, o mundo, se ramificou.
+253|No exato instante em que você fez aquele gesto...
+256|As decisões e os atos das pessoas, a cada instante... é por causa deles que a história se divide em incontáveis ramos.
+257|Em cada um desses ramos existe um mundo diferente...
+258|...e, em cada um desses mundos, existe um "eu" diferente.
+261|Por exemplo, você nunca pensou numa coisa assim?
+262|Se, em vez da escola A, eu tivesse estudado na escola B, como é que teria sido...?
+263|E se eu não tivesse entrado naquele clube?
+264|E se eu não tivesse me declarado para aquela pessoa de quem gostava tanto?
+265|E se, naquela hora...
+266|E se, naquela hora...
+267|Será que esse "e se" é mesmo só um "e se"?
+268|Ou será que esse "mundo do e se" existe em algum outro universo...?
+269|Essa é, por alto, a ideia da "interpretação de muitos mundos".
+270|Explicando de um jeito bem simples.
+273|Aliás, agora eu usei atos humanos como exemplo, para ficar mais fácil de entender...
+274|...mas não é só isso que faz os mundos se ramificarem.
+275|O que um animal faz, a vida de um inseto, o movimento de um micróbio, a oscilação do ar... tudo isso também muda a história.
+276|O movimento de um micróbio, a oscilação do ar...?
+277|Espera aí.
+278|Vá lá, o micróbio eu até entendo. Mas o ar não tem vontade própria, né?
+279|E você? Pode afirmar que tem vontade própria?
+280|...Hã?
+281|Todas as suas decisões e todos os seus atos são controlados pelo trabalho das células do cérebro.
+282|E, se formos dividindo essas células em pedaços cada vez menores, uma hora chegamos às partículas elementares.
+283|Não dá para afirmar que o comportamento de cada uma dessas partículas não influencia as suas decisões e os seus atos.
+284|Então... é tudo igual, não é?
+285|A oscilação do ar e a atividade vital de um ser humano chamado Sigma...
+288|Para começar, a existência humana é só mais um fenômeno da natureza.
+289|Você se apaixonar e uma tulipa florescer são a mesma coisa...
+290|...e uma tulipa florescer e um tornado se formar na América do Sul também são.
+291|Olhando de um jeito bem amplo...
+292|Tudo vai mudando de acordo com o comportamento das partículas elementares.
+293|Conforme cada uma delas se move, a história muda, e o mundo vai se ramificando.
+296|Ei, as suas mãos pararam...
+297|Já olhou dentro dessa caixa?
+298|A-Ah... ainda não.
+299|Continue procurando enquanto ouve.
+300|Sobre a "interpretação de muitos mundos"...
+301|Na verdade, essa hipótese surgiu das pesquisas da teoria quântica.
+302|Vou deixar de lado a parte difícil e explicar em poucas palavras.
+303|Hum... deixe eu ver...
+306|Ah, Sigma.
+307|Pode me emprestar essa caixa que está na sua mão?
+308|Esta aqui?
+309|Pode ser...
+310|Falei isso e estendi a caixa para a Phi.
+311|Ela a pegou, pôs em cima da mesa e abriu a tampa.
+312|O que mais...? Hum...
+313|Ora, ali tem um leão de pelúcia.
+314|Vem bem a calhar.
+315|Ele também é um felino, então vou usá-lo.
+316|A Phi disse isso, pegou o leão de pelúcia e o jogou dentro da caixa.
+317|Depois pegou um peso de balança e um frasco de tinta que estavam na mesa e os pôs na caixa também...
+318|Certo.
+319|Com isto, está tudo pronto.
+320|Pronto pra quê...?
+321|No alojamento havia um livro sobre o gato de Schrödinger, não havia?
+322|É sobre isso que eu vou falar agora.
+323|Primeiro, olhe dentro da caixa.
+324|E a busca pela bomba...?
+325|A conversa é rápida.
+326|Ande, por favor.
+327|Dei de ombros e espiei dentro da caixa.
+328|O que há aí?
+329|Primeiro, tem um leão de pelúcia.
+330|De agora em diante, isso é um gato.
+331|Um gato vivo.
+332|Vamos fazer de conta que é.
+333|Está bem?
+334|Tá, entendi, miau.
+335|Ai, ai...
+336|Essa mania outra vez...?
+337|Desculpa...
+338|Não liga pra isso, miau.
+339|Você diz para eu não ligar, mas é impossível.
+340|Bom, está bem...
+341|Vou me esforçar para ignorar.
+342|Foi mal, miau...
+345|E o que mais há aí?
+346|Tem um peso de balança e um frasco de tinta, miau.
+347|Hum.
+348|O peso é um material radioativo.
+349|Já o frasco de tinta está cheio de gás venenoso.
+350|S-Sério, miau?!
+351|Bobo.
+352|É só uma suposição.
+353|Não leve a sério.
+354|Use a imaginação e visualize.
+356|O peso é...?
+357|Material radioativo.
+358|E no frasco de tinta há...?
+359|Gás venenoso, até a boca.
+360|Isso.
+361|Pelo jeito, você conseguiu visualizar.
+362|Aliás, o frasco com o gás venenoso tem uma propriedade especial.
+363|Se o material radioativo emitir uma partícula alfa, na mesma hora ele se quebra em mil pedaços.
+364|Vamos dizer que a probabilidade de essa partícula ser emitida em até 1 hora seja de uma em duas... ou seja, 50%.
+365|Bom, então fechamos a tampa assim...
+366|...e vamos supor que tenha se passado 1 hora.
+367|Agora, a pergunta.
+368|O gato dentro da caixa está vivo ou morto?
+369|Por enquanto, pense sem abrir a tampa.
+370|É proibido bater na caixa.
+371|Sacudir também não vale.
+372|E a caixa tem isolamento acústico total. Não dá para ouvir nada, nem os miados do gato, nem os movimentos dele.
+373|Pense levando tudo isso em conta.
+374|Se a partícula alfa tiver sido emitida, o que acontece?
+375|O frasco quebra, o gás venenoso se espalha, e o gato dentro da caixa vai tá morto, miau.
+376|E, ao contrário, se ela não tiver sido emitida?
+377|Aí é claro que ele tá vivo, miau.
+378|E a probabilidade de cada caso...?
+379|Uma em duas, 50%. Foi o que você disse, miau.
+380|Hum...
+381|Então responda.
+382|O gato dentro da caixa está vivo ou está morto?
+383|E como é que eu vou saber...?

@@ -1,0 +1,320 @@
+0|Phi|A bunch of tiny Sidewinders, huh. ^You know, the ones they mount on the underside of fighter planes—|いわゆる『サイドワインダー』というやつだな。戦闘機の羽とかについている―――
+1|Sig|These aren't missiles!|短距離空対空ミサイルじゃねえよっ！
+2|Sig|They're darts.|こいつは【ダーツの矢】だ。
+3||Darts. ^I've got three of them.|【ダーツの矢】だ。３本ある。
+4|Ten|Listen, Sigma, you've got three darts.|よいか、シグマ。今ここに３本のダーツの矢がある。
+5|Ten|You could probably snap one of them easily, but all three of them...|これが１本だけなら簡単にポキッと折れてしまうが、３本まとまれば……。
+6|Sig|Uh, I don't think I can break even one of them very easily, actually...|いや、１本だけでも簡単には折れないと思うぞ？
+8|Ten|Hrrrrrgh! ^Grraaaaaah!|ぐぉぉぉっ！！ぬあぁぁぁっ！！
+9|Sig|Okay, using your feet has got to be cheating...|おいおい、靴で踏みしめるのは反則だろ……。
+10||These are some tough darts. ^I can't even break one of them, let alone three.|丈夫な【ダーツの矢】だ。１本でも折れないが、３本まとまればもっと折れない。
+11||A blue memory card.|【青いメモリーカード】だ。
+12||A red memory card.|【赤いメモリーカード】だ。
+13||A green memory card.|【緑のメモリーカード】だ。
+14||This key was in the safe. ^It should open the exit...|金庫に入っていた鍵。たぶんこれを使えば出口の扉を開くことが……。
+15||The floor. ^I can touch it, kick it, or jump on it, but nothing happens.|床だ。触っても、蹴飛ばしても、踏みしめても、なんの変化もない。
+16||The floor.|床だ。
+17||The floor. ^I can touch it, kick it, jump on it, lick it, or rub my cheek on it, but nothing happens.|床だ。触っても、蹴飛ばしても、踏みしめても、なめまわしても、ずりずりと頬ずりしてみてもなんの変化もない。
+18|Phi|S-Sigma... ^What the hell are you doing...?|シ、シグマ……おまえなにをやってるんだ？
+19|Sig|Uh...nothing...|いや、なんでもない……。
+20|Phi|Nothing? Are you serious...?|なんでもないって、おまえ……。
+22|Ann|All systems are now activated.|各種デバイスノ…設置ハ…スベテ完了シマシタ。
+23|Sig|Wh-What the hell was that?|な、なんだ今のアナウンス……？
+24|Ten|It probably means that all the things in the walls have been activated.|壁の中に収められた仕掛けは、ひと通り全部そろったということじゃろう。
+25|Phi|That means you probably don't need to mess with the cube or the wall panels any more.|もうこのキューブや壁面のパネルには、触る必要はないということだな。
+26||It looks like I've activated everything. ^I think I can leave the cube alone now.|壁の仕掛けは全部そろったらしい。もうこのキューブを調べる必要はなさそうだ。
+27|Ten|I think this cube is just floating here.|白いキューブが宙に浮いておるな。
+28|Sig|How the hell's it doing that?|一体どういう仕組みなんだ……？
+29|Phi|Who knows. ^Can't tell just by looking at it.|さあな。浮かんでる原理はわからん。
+30|Phi|Why don't you touch it and see if anything happens?|とにかく、触ってみたらどうだ？
+31|Sig|Hmm... ^I don't understand what's going on here.|うーん……なにがなんだかさっぱりわからん。
+32|Phi|Have another look at it.|もう一度調べてみたらどうだ？
+33|Sig|Huh?|もう一度……？
+34|Phi|The cube. Look at it again.|ああ、このキューブをな。
+35||A table.|テーブルだ。
+36||The dice are all lined up. ^I think I can probably leave them alone now.|テーブルの窪みの中にサイコロが並んでいる。もう触る必要はないだろう。
+37|Phi|Sigma, there's a blue memory card over there. ^Aren't you gonna take it?|シグマ、右のほうに【青いメモリーカード】があるぞ。取らないのか？
+38||The dice are all lined up. ^There's a blue memory card to the right of them.|テーブルの窪みの中にサイコロが並んでいる。その右上のほうには【青いメモリーカード】が……。
+39||There's a sort of depression in part of this table. ^It's empty now.|テーブルの一部に窪みがある。中にはもうなにもない。
+40|Sig|There's a small depression with a transparent cover on it. It seems to be part of the table.|テーブルの一部に、透明なカバーに覆われた小さな窪みがあるな。
+41|Phi|I think there's a blue memory card in there.|中に入っているのは【メモリーカード】のようだな。【青いメモリーカード】だ。
+42||There's a small depression in part of the table with a blue memory card in it.|テーブルの一部に窪みがあり、その中に【青いメモリーカード】が収められている。
+43||The lid covering it is tough, though. I can't break it.|だが頑丈なカバーに覆われていて取れない。
+44||It looks like a bookshelf.|本棚のようだ。
+45|Phi|Looks like a bookshelf.|本棚のようだな。
+48|Phi|Look!|見ろ、シグマ！
+49|Phi|The back of the bookshelf is full of electronic centipedes!|本棚の奥に巨大な電子ムカデが！
+50|Sig|That's...just the design...|そういうデザインなだけだろう……？
+51|Sig|What the hell is an electronic centipede...?|つーか電子ムカデってなんだよ……。
+53||There are four books here.|４冊の本が並んでいる。
+54||There are four books here, but there's nothing written in them.|紫色の本が４冊並んでいる。だがページにはなにも記されていない。
+55|Ten|Looks like...four purple books.|紫色の本が４冊並んでおるのぉ。
+56|Phi|Let's go through each one of them.|１冊ずつ調べていくか。
+57|Phi|What the... ^There's nothing written here.|なんだ、これは……。なにも書いてないじゃないか。
+59|Phi|I mean all the pages are blank.|だから、すべてのページが白紙なんだよ。
+60|Ten|Are the other books the same?|他の本も同じか？
+61|Phi|Let's have a look.|見てみよう。
+62|Phi|Yeah, there's nothing here...|この本にもなにも書いてない……。
+63|Phi|This one's blank too...|こいつも同じく白紙だ……。
+64|Phi|...Huh?|……ん？
+65|Ten|Something wrong? ^Is there something in that one?|どうした？その本だけ、なにか書いてあったのか？
+66|Phi|No, the pages are all blank. ^It's just...|いや、中身が白紙であることに変わりはない。ただ……。
+67|Sig|Just what?|ただ……？
+68|Phi|Well, there are...some pictures put in between the pages back here.|最後のページに……写真が挟まってるんだ。
+69|Phi|Three of them, it looks like.|３枚の写真が……。
+70||Something just slid out from the wall.|壁の中から出現した装置だ。
+71||The monitor is glowing.|モニターが白く光っている。
+72|Sig|I knew it!|やっぱりだ……！
+73|Ten|That looks like a password to the safe!|おお、金庫のパスワードのようじゃな！
+74|Phi|We did it! ^This should get us into that safe!|やったな！これを入力すれば、金庫を開くことができるはずだ！
+75|Ten|Oh?|ん？さっきとは表示が変わっておるのぉ。
+76|Ten|There are different symbols now, in different places.|違う記号、違う配置になっておるようじゃ。
+77|Sig|What the heck is this ridiculously huge thing?|なんだ、このバカデカい装置は……。
+78|Ten|There's a screen down here. ^It looks like this is the only part you can actually interact with...|一部にモニターがついておるのぉ。見たところ、操作できるのはこのモニターだけのようじゃが……。
+79|Sig|But it's dark. There's nothing on it.|だが、画面は真っ黒でなにも表示されてないな。
+80|Phi|There are some card slots underneath the screen.|モニターの右下のところ、カードスロットがついてるぞ。
+81|Phi|They look just like the ones on the polling machines in the AB Rooms.|ＡＢルームの投票装置にあったものと同じだ。
+82|Ten|So that means...|ということは……。
+83|Sig|We need to put some memory cards in here, right?|ここに【メモリーカード】を挿せばいいんだな？
+84|Phi|Yeah, like the one you've got in your hand right now.|ああ、おまえが今握りしめている、そいつをな。
+85||This green card, huh?|俺は今【緑のメモリーカード】を握りしめている。
+86||Well, let's see if anything happens when I put it into the green slot...|それをモニターの右下にある【緑のスロット】に挿し込んでみた。
+87||This red card, huh?|俺は今【赤いメモリーカード】を握りしめている。
+88||Well, let's see if anything happens when I put it into the red slot...|それをモニターの右下にある【赤いスロット】に挿し込んでみた。
+89||This blue card, huh?|俺は今【青いメモリーカード】を握りしめている。
+90||Well, let's see if anything happens when I put it into the blue slot...|それをモニターの右下にある【青いスロット】に挿し込んでみた。
+91|Ten|Would you look at that.|おお、モニターが点いたぞ。
+92|Phi|Looks like you turned it on.|装置が起動したようだな。
+93|Sig|Nothing, huh...|相変わらず反応はなし、か……。
+94|Phi|Well, there's still one empty slot...|空のスロットはもうひとつ残っている。だから……。
+95|Sig|I guess that means I gotta put in one more, huh?|わかってる。もう１枚挿さなきゃいけないんだろう？
+96||The screen remains silent and dark. ^I'll need more cards to activate it.|モニターは沈黙を続けている。右下のスロットに、もう１枚カードを挿さなければならないようだ。
+97|Sig|Let's see what happens if I put this in... ^Nope. Nothing.|スロットにカードを挿してみたが……特に変化はないな。
+98|Ten|You've still got two empty slots. ^I'd reckon you need two more cards.|スロットはあと２つ余っておる。そこにもカードを挿入しなければならんのじゃろう。
+100||The screen remains silent and dark. ^I'll need more cards to activate it.|モニターは沈黙を続けている。右下のスロットに、あと２枚カードを挿さなければならないようだ。
+101||There's nothing on the screen.|モニターにはなにも表示されていない。
+102||It looks like I need to put three memory cards into the slots on the bottom right.|どうやら右下にあるスロットに【３枚のメモリーカード】を挿し込む必要があるみたいだ。
+105|Phi|Sigma, look! They're—|シグマ、見ろ！モニターから――！
+106|Sig|No, you already did that one.|サバ子は出て来ないから安心しろ。
+107|Phi|Urgh...|くっ……。
+110||A display case made up of hexagonal and triangular shapes.|六角形と三角形で構成された飾り棚だ。
+111|Ten|Not every day you see a...I'm not even sure what to call this... A cabinet? Not every day you see a cabinet like this.|変わった形をした飾り棚じゃな。
+112|Sig|It looks like each of these cubbies has something in it.|中央のところ、２つの六角形の部分になにかあるな。
+113|Phi|The one on the left looks like a binder.|左側にあるのは【バインダー】のようだな。
+114|Ten|And on the right it looks like you've got a red memory card...|右にあるのは【赤いメモリーカード】か……。
+115|Sig|We can't get to them, though. They've got glass doors.|ガラスのカバーに覆われてて取れないな。
+116|Phi|Punch through them!|シグマ、パンチだパンチ！
+117|Sig|All right, here goes—!|よーし、いくぞぉーっ！
+118|Ten|Don't. ^This is reinforced glass. ^The only thing you're going to break is your hand.|やめておけ……。こいつは強化ガラスじゃ。拳を傷めるだけじゃぞ。
+120||There are two shelves. One has a binder, and the other has a red memory card. They're covered with reinforced glass, though, so I can't get to them.|中段の２箇所に【バインダー】と【赤いメモリーカード】があるが、強化ガラスに覆われていて取れない。
+121|Sig|You know, I feel like I've seen this thing somewhere before...|ところでこの棚、どこかで見たことがあるような気がするんだが……。
+122|Phi|Me too.|私もだ。
+123|Ten|You were in the antimatter reactor control room before this, weren't you?|ふたりが前に探索したのは『対消滅機関制御室』とかいう部屋じゃったな？
+124|Ten|Maybe you saw one in there.|そこに、これと同じ棚があったということか。
+125|Sig|No, I don't think so...|いや、あの部屋には……
+126|Phi|There wasn't anything like this there.|なかったな。
+127|Ten|Then where did you see it?|では一体どこで見かけたと……？
+134|Sig|Wh-What?! ^Why'd it go back in!?|あ、あれ！？戻っちまったぞ！
+135|Ten|Hmm... That is odd...|どういうことじゃ……？
+136|Phi|Maybe you're doing it in the wrong order.|ふむ。もしかしたら順番があるのかもしれないな。
+137|Phi|There might be another device you need to activate first before this one will stay out.|先に別のところにある壁の仕掛けを作動させる必要があるのではないか？
+138||...Nope, still doesn't work.|何度やっても同じだ。
+139||It comes out, but then it goes right back in.|この壁に隠された物体は、現われたと思ったとたん、たちまちもとの場所に戻ってしまう。
+140||Maybe Phi was right. I should try activating another area of the wall.|ファイが言ったように、まずは別のところにある壁の仕掛けを作動させる必要があるのかもしれない。
+141||A door made of reinforced glass.|強化ガラスで出来たカバーだ。
+142||There's a binder behind the glass.|ガラスの向こうに【バインダー】がある。
+143||There's a red memory card behind the glass.|ガラスの向こうに【赤いメモリーカード】がある。
+144|Phi|It's a binder.|バインダーだな。
+145|Ten|Let's have a look...|どれ……。
+146|Ten|There's only a single piece of paper in here.|中には紙が１枚だけ挟まっておる。
+147|Ten|It says "Q Chamber Special AB Game."|頭のところには――【Qの部屋専用ABゲーム】と記されておるな。
+148||Apparently it's a large computer.|大型のコンピュータのようだ。
+149|Ten|This thing is pretty big.|大きな機械じゃな。
+150|Phi|There's something behind this cover that looks like a motherboard.|透明なカバーの向こうに基盤らしきものが見えるな。
+151|Phi|It must be a computer.|大型のコンピュータなのかもしれん。
+153|Ten|If this really is a computer, it's way too big for any kind of practical home use.|周囲に突起のついた越後産の砂糖菓子じゃ。
+154|Sig|So you could say it's an impersonal computer?|それは新潟のコンペイトウだな。
+156||There's a panel in the middle of it. ^I don't need to mess with it anymore.|大きな機械の中央にパネルが設置されている。もう触る必要はないだろう。
+157|Ten|It's got some kind of weird patterns on it.|中央に奇妙な模様の描かれたパネルがついておるな。
+158|Sig|Nothing happens if I touch them, though.|だが、触っても反応がないな……。
+159|Phi|Maybe something's missing.|まだなにかが足りていないということではないか？
+160|Sig|Like what...?|足りてない、か……。
+161||This machine has a panel on the side of it with weird patterns.|大きな機械の中央に、不思議な模様の描かれたパネルが設置されている。
+162||I think it's some kind of input device, but it doesn't do anything when I touch it.|おそらくなんらかの入力デバイスと思われるが、触れても反応はない。
+163|Phi|This pattern is bugging me...|それにしてもこの模様、気になるな……。
+164|Phi|I feel like I've seen it somewhere before...|なんとなく見覚えがあるような気がするんだが……。
+167||A dartboard.|ダーツボードだ。
+168|Ten|That's a dartboard.|ダーツボードじゃな。
+169|Sig|I...I remember seeing this before.|これ……見覚えがあるな……。
+170|Ten|Come on, who _hasn't_ seen a dartboard before?|ダーツボードに見覚えがない者などおらんじゃろ。
+171|Sig|No, that's not what I mean. I feel like I've seen it somewhere in this building before.|いや、そうじゃなくて、この施設のどこかで見たことがあるような気がするんだよ。
+172|Sig|It's just...this board is...different from a normal dartboard, you know?|そもそもこのボード、なんていうか……普通のやつとはデザインが違うし……。
+173|Ten|Hmm...|ふむ……。
+174|Phi|Let's try it out.|まあとにかく……やってみようじゃないか。
+175|Sig|What do you mean try it out?|やるってなにを？
+176|Phi|Isn't that obvious? ^There's only two ways to use a dartboard.|決まってるだろう？ダーツボードの使い道と言ったら２つしかない。
+177|Phi|Either you use it to hold pizza, or you throw darts at it.|ピザの下に敷くか、ダーツの的にするかだ。
+178|Ten|You've got some darts, don't you Sigma?|シグマ、おまえさんが今握りしめておるのは【ダーツの矢】じゃな。
+179|Ten|Maybe you could try throwing 'em.|さっそくじゃが、そいつを使ってみてくれんか。
+180|Phi|Try tossing those darts you just got at this board.|さあシグマ、さっき手に入れた【ダーツの矢】……このボードに使ってみてくれ。
+181||A dartboard. ^I should probably use these darts.|ダーツボードだ。さっき手に入れた【ダーツの矢】を使ってみよう。
+182||A dartboard. ^If only I had some darts...|ダーツボードだ。【ダーツの矢】があれば、すぐにでもゲームを始めることができそうだが……。
+183||The scoreboard for the dartboard.|ダーツゲームのスコア表だ。
+184||Looks like this is the scoreboard for the dartboard.|ダーツゲームのスコア表のようだ。
+185||This looks like a display case. ^There are a bunch of darts on the left side.|ショウケースのようだ。左側に【ダーツの矢】が収められている。
+186||This looks like a display case. ^There are a number of darts on the left, and on the right is a green memory card.|ショウケースのようだ。左側には【ダーツの矢】が、右側には【緑色のメモリーカード】が収められている。
+187||There's a cover over the memory card. I can't get at it.|【メモリーカード】はガラスのカバーに覆われていて取れない。
+190|Phi|You know, if we turned out the lights it'd get pretty dart.|それでは皆さん、ご唱和ください。
+191|Phi|This worksmanship is amazing. You could say it's a real objet dart. ^When my clothes are covered in—|１！２！３！ダーツ！
+192|Sig|Okay, okay! ^We get it...|どうしても言いたかったのか、それ……？
+193|Phi|He he he...|えへへ……。
+197|Sig|Well, I'm happy to have these darts and all, but what the heck am I supposed to do with them?|ところで【ダーツの矢】を手に入れたのはいいが、一体こいつはどうすればいいんだろうな？
+198|Phi|How about you throw them as hard as you can at that glass that's covering the memory card?|右側のメモリーカードを覆っているガラスに、思い切り投げつけてみたらどうだ？
+199|Ten|Waste of time. ^That's reinforced glass. ^Darts aren't going to break it.|無駄じゃよ。こいつは強化ガラスじゃ。その程度のことで割れるわけがない。
+201|Ten|If there are darts, then that means there's probably a dartboard around here somewhere.|【ダーツの矢】があったということは、どこかに【的】も隠されておるということじゃろう。
+202|Ten|Let's see if we can find it.|それを探してみよう。
+204|Phi|Are those...missiles?|左側にずらりと並んでるのは……ミサイル？
+205|Sig|They're darts!|【ダーツの矢】だろ！
+206|Ten|Look over here...|右側にあるのは……。
+207|Ten|I think that's a green memory card.|【緑色のメモリーカード】のようじゃな。
+208|Sig|We can't get it out, though. That glass is covering it.|ガラスのカバーに覆われてて取れないな。
+209|Ten|I think we can get some darts out, though.|左側にある【ダーツの矢】なら取れそうじゃが。
+210|Sig|Okay. ^I'll grab a couple.|よし。何本か持って行こう。
+211|Ten|Hmm... ^We're gonna have to pull out all the stops on this job.|ふむ……。それではこのエメラルドグリーンのお宝、頂戴させていただくとしよう。
+212|Sig|You sound like you're in a heist movie.|まるで怪盗だな。
+213|Ten|Should I have worn a catsuit?|レオタードを着てくるべきじゃったかな？
+214|Sig|Ugh... ^I think I just threw up a little.|ううっ……想像しちまったじゃねえか……。
+215|Sig|Besides, everybody in a heist movie wears a sweet suit...|つーか普通、怪盗といったらレオタードじゃなくてマントだろう。
+216|Sig|I...^I think I've seen something like this before.|これ……どこかで見たことがあるな……。
+217|Phi|Oh, you mean one of those exercise machines where you twist your hips around?|あれだろう？円盤の上のところに立って、腰をくねくねとひねるやつ。
+218|Sig|No, no I don't think so. ^This doesn't look like a fitness machine to me.|いや、たぶん違う。そういった類の健康器具とかではないと思う。
+219|Phi|Kinda ruins it when you take it so seriously...|そ、そんな真面目に答えられても……。
+220|Sig|This is... ^Is... ^Uh...|こいつは確か……。確か……。えーと……。
+222|Sig|Damnit. ^I can't remember.|ダメだ……。思い出せない。
+223||A strange, disk-shaped device.|円盤のような形をした謎の装置がある。
+224||I feel like I remember it, but I can't remember where or when I saw it before.|なんとなく見覚えがあるのだが、どこで見かけたのかまったく思い出すことができない。
+225|Sig|A screen, huh...|モニターか……。
+226|Ten|There's nothing on it.|なにも映っておらんな……。
+227|Phi|And it doesn't do anything when I touch it.|触っても一切反応なしだ。
+228|Sig|How do we turn it on?|どうやったら起動できる……？
+229|Ten|Hell if I know.|さあ……。
+230|Phi|I don't see a button or a card slot or anything...|ボタンも、なにかの挿し込み口も見当たらないし……。
+231|Sig|Not a lot we can do if we can't turn it on.|どうすることもできないってことか……。
+232|Ten|Mm-hm. ^Might as well leave it alone for now.|ふむ。ひとまず、このモニターについては放っておくしかなかろう。
+233||A screen. ^It's blank.|モニターだ。画面にはなにも表示されていない。
+234||I don't see any buttons or anything, so we might as well leave it alone for now.|ボタンや挿し込み口のようなものが一切見当たらないので、とりあえずこのまま放っておくしかないだろう。
+235|Sig|Whoa! What the hell!?|うおっ！なんか出て来たぞ！
+236|Ten|Hmm, interesting. ^So that's how this one works...|ふむ、なるほど。こういう仕掛けになっておったのか。
+237|Phi|It looks like there's more of them.|他にもまだまだ隠されてそうだな。
+238|Phi|We should keep looking.|引き続き、壁を調べていこう。
+239||That's the door we came in through.|俺たちが入って来た扉だ。
+240|Phi|What're you doing?!|シグマ、なにをしている！
+241|Phi|Hurry up and open the door!|早くここを開いてくれ！
+242||Presumably the exit.|出口と思しき扉。ここを開くには……。
+243||This door is probably the exit. ^If we can just get it open...|出口と思しき扉。ロックがかかっていて開かない。
+244||The door's lock. ^It says "LOCK."|扉の開錠装置だ。【LOCK】と表示されている。
+245|Sig|You guys ready?|天明寺、ファイ、準備はいいか？
+246|Ten|All set here.|ああ、問題ない。
+247|Phi|Go for it.|よろしく頼む。
+248|Sig|All right!|それじゃあ行こう！
+250|Ten|Two... ^Three...!|２……３……！
+251|Sig|Stop that!|増やすな！
+252|Sig|Jeez... ^One more time...|ったく……もう一回いくぞ！
+254|Phi|Sigma, wait!|シグマ、ちょっと待て！
+255|Ten|The room, it...|部屋の様子が……。
+257|Ten|What are you waiting for?!|シグマ、なにをぐずぐずしておる！
+258|Ten|You've got the key!|鍵はもう手に入れたじゃろうが！
+259||The lock. ^I have the key.|鍵穴のついた開錠装置。これに合いそうな鍵を、俺はすでに持っている。
+260||The door lock. ^It has a keyhole.|扉の開錠装置だ。鍵穴がついている。
+263|Ten|The same safe we've seen in the other rooms.|毎度おなじみの金庫じゃな。
+264|Phi|That means we probably open it the same way too.|開け方はいつもと同じだろう。
+265|Sig|We just need to plug in the password, right?|扉のパネルにパスワードを入力すればいいんだな？
+266|Phi|Yeah. ^Why don't you give it a shot?|ああ。とりあえず触ってみたらどうだ？
+267|Phi|Good job! ^You opened it!|やったな、シグマ！開いたぞ！
+268|Ten|Hmm. ^Well done.|ふむ。でかしたぞ、シグマ。
+269|Sig|Yes! ^It's open!|よし！開いたぜ！
+271|Sig|No good... ^I can't get at it.|ダメだ……。わからん。
+274||I don't think I'm going to have much luck if I just guess. ^I need more information.|デタラメに入力しても無駄だろう。手がかりを探そう。
+275|Sig|Okay, then... ^Let's see what's in here.|さてと……なにが入ってるんだ？
+276|Sig|First off...|まずこれは……。
+277|Sig|Two star key cards!|【星のカードキー】――２枚あるぞ！
+278|Phi|We can use these to play the AB Game as many times as we want.|これで何度でもＡＢゲームを行なうことができるな。
+279|Ten|Hold on. ^Those keys are important but...|待て。カードキーも確かに大事じゃが……。
+280|Ten|Look at this...|それよりも、この２本のビンは……。
+281|Sig|A-Axelavir!|ア……アクセラビル！
+282|Phi|The Radical-6 cure!|ラジカル６の抗ウイルス薬か！
+284|Ten|Oh... ^Oh thank goodness...|ああ……。ああ、なんということじゃ……。
+285|Ten|I...I don't know what to say...|嬉しさのあまり……言葉も出んわい……。
+286|Ten|Quark is...|これでクォークは……。
+287|Ten|Quark is going to be okay...|クォークは……助かるんじゃな……。
+288||Is he...crying?|天明寺の目にはあふれんばかりの涙が浮かんでいた。
+290|Sig|All right, let's get out of here!|よし、それじゃあとっととここを出よう！
+291|Sig|We need to get this stuff to Quark and Alice!|薬を持って、クォークとアリスのところへ向かうんだ！
+292|Phi|Yeah, you're right.|ああ、そうだな。
+293|Phi|This key should do the trick...|最後に残った……この【鍵】を使って……。
+294|Phi|Let's get moving!|よし、行こう！
+295|Sig|Okay, let's give it a shot!|よし、やってみよう！
+296|Sig|Ha! ^Got it!|よっしゃー！解けたぜ！
+297|Ten|I had a feeling you could do it. ^Good job.|さすがじゃな、シグマ。お見事じゃ。
+298|Phi|Have a look at this...|それよりも見ろ。右上のカバーが……。
+299|Sig|Hey, it opened.|ああ、開いたみたいだな。
+300|Sig|Huh. ^I can't figure it out.|うーむ……わからん。
+301|Sig|What am I supposed to do here?|弱ったな……。一体どうすりゃいいんだ？
+302|Phi|You don't know where the dice go?|どうするもなにも、そもそもどのサイコロをどこに配置すればいいのか、わからないんじゃないのか？
+303|Sig|Well...yeah.|うむ、確かに……。
+304|Ten|Then there's nothing we can do here.|それでは手の打ちようがないな。
+305|Phi|There have to be more clues around here somewhere. ^We should find those first.|どこかにきっと手がかりがあるはずだ。まずはそいつを探そう。
+306||I don't know where to put each die. ^I need more information.|どのサイコロをどこに配置すればいいのかわからない。とりあえず手がかりを探そう。
+307||Damnit... ^I can't figure this out.|ダメだ……。解けん……。
+308|Phi|You remember those pictures we found? ^The three pictures of the dice?|シグマ、手に入れた例の写真……ちゃんと見ながら解いてるよな？
+309|Phi|You're using them, right?|あのサイコロが写っていた３枚の写真のことだ。
+310|Phi|They should be the clues you need.|あれが、ここの仕掛けを解くための手がかりになっているのは間違いない。
+311|Phi|...No, not even clues, that should be the answer right there.|いや、手がかりというか、答えそのものだろう。
+312|Phi|Basically, you need to arrange the dice so that they look the way they do in the pictures.|要するに、あの写真に写っていた通りに、６つのサイコロの位置と面を合わせればいいってことだよ。
+313|Phi|Now, try it again.|さあ、もう一度やってみてくれ。
+314|Phi|All right, you can break down the steps for this puzzle like so:|シグマ、このパズルを解く手順は、大きく分けて次の３つに絞られる。
+315|Phi|1: Arrange the colored dice so that they are on the target tiles, with the correct side facing up.|１：目的の地点に、目的の色のサイコロを、目的の面を上に向けて、配置する。
+316|Phi|2: If a die ends up with the its sides 90 degrees to the left or right of where they should be, that's the wrong die for that spot.|２：このときそのサイコロが、90度右、または左を向いていたとしたら、そのサイコロはハズレと見なしてもよい。
+317|Phi|That means you'll need to use another die of that color to fill that spot.|ハズレのサイコロはひとまず脇にでも寄せておいて、同色の別のサイコロを使うんだ。
+319|Phi|3: If a die ends up with its sides 180 degrees to the left or right of where they should be, then it's in the right spot.|３：もしもそのサイコロが正反対のほうを向いていたとしたら、そのサイコロは当たりだ。
+320|Phi|You just need to rotate it 180 degrees and you're good.|180度回転させればＯＫということになる。
+321|Phi|Make sense?|わかったか？
+322|Phi|What, you don't get 1 and 3?|なに？（１）と（３）の方法がわからないって？
+323|Phi|I can explain those some other time.|それはまた次の機会に教えてやることにしよう。
+324|Phi|How about you just give it another shot?|とにかくもう一度やってみてくれ。
+325|Phi|Huh... ^I guess you really don't get it.|ふむ……。やはり（１）と（３）の方法がわからないというわけか。
+326|Phi|Guess I don't have much choice, then.|仕方がない。教えてやろう。
+327|Phi|Let's go over 1 first...|まず（１）についてだが……。
+328||Hope this helps...|そう言ってファイは次の手順を教えてくれた。
+329|Phi|All right, give it another shot.|さあ、もう一度やってみるんだ。
+330|Phi|Huh. ^So, you need me to go over 3 too, huh?|なるほど。（３）の方法も教えてほしいと……。
+331|Phi|Right. ^Pay attention...|わかった。よく聞けよ。
+333|Phi|Okay, one more time!|さあ、もう一度だ！
+334||Let's go over what Phi told me.|ファイが教えてくれた手順は次の通りだ。
+335||1: Get the right dice on the correct tiles with the correct side facing up.|１：目的の地点に、目的の色のサイコロを、目的の面を上に向けて、配置する。
+336||2: If you get a die to the target tile but its sides are rotated 90 degrees to the left or right of where they should be, that's the wrong die.|２：このときそのサイコロが、90度右、または左を向いていたとしたら、そのサイコロはハズレ。
+337||Just go back to step one and try it with a different die.|同色の別のサイコロを使って（１）を行なう。
+338||3: If a die is facing the opposite direction it should be, it's the correct die, you just need to rotate it 180 degrees.|３：もしもそのサイコロが正反対のほうを向いていたとしたら180度回転する。
+339|Sig|All right, here goes!|よし、もう一度やってみよう！
+340|Phi|You still don't get it?!|おいシグマ、まだわからないのか！？
+341|Phi|God you're hopeless...|ったくしょうがいないな……。
+342|Phi|Fine. I'll just tell you what to do.|それじゃあズバリ、正解への道筋を教えてやろう。
+343|Phi|First, move the blue 6 die like this:|まず初期状態で【６の面を上にした青いサイコロ】は、次のように動かすんだ。
+344|Phi|Left, down, down, down, left.|左・下・下・下・左。
+345|Phi|Then move the red 6 die like this:|次。初期状態で【６の面を上にした赤いサイコロ】は、次のように……。
+346|Phi|Right, down, down, down, down.|右・下・下・下・下。
+347|Phi|Third, move the green 1 die like this:|３つめ。初期状態で【１の面を上にした緑のサイコロ】は、こんな感じで……。
+348|Phi|Down, right, right, right, down.|下・右・右・右・下。
+349|Phi|Fourth, move the blue 2 dies like this:|４つめ。初期状態で【２の面を上にした青いサイコロ】は、こんなふうに動かしてみろ。
+350|Phi|Up, right, right, right, up.|上・右・右・右・上。
+351|Phi|Fifth, move the red 5 die like this:|５つめ。初期状態で【５の面を上にした赤いサイコロ】は、次のように移動させてみるといい。
+352|Phi|Left, left, down, right, right.|左・左・下・右・右。
+353|Phi|And finally, move the green 3 die like this:|というわけで最後。初期状態で【３の面を上にした緑のサイコロ】は、次のように……。
+354|Phi|Up, right, up, up, right.|上・右・上・上・右。
+355|Sig|Good work, Phi. ^I was just...checking to see if you knew how to do it.|だよなぁー。知ってたし。
+356|Phi|Bastard...|キ……キサマ……。
+357||Phi explained it to me like this:|ファイから教えてもらった攻略法は次の通り。
+358||The blue 6 die—^¶Left, down, down, down, left.|【６の面を上にした青いサイコロ】は――/【左・下・下・下・左】
+359||The red 6 die—^¶Right, down, down, down, down.|【６の面を上にした赤いサイコロ】は――/【右・下・下・下・下】
+360||The green 1 die—^¶Down, right, right, right, down.|【１の面を上にした緑のサイコロ】は――/【下・右・右・右・下】
+361||The blue 2 die—^¶Up, right, right, right, up.|【２の面を上にした青いサイコロ】は――/【上・右・右・右・上】

@@ -1,0 +1,52 @@
+285|淳平|Float... Yeah, it might...▼|水に浮く、か・・。▼
+490|HERO|The blue card. ^It might float in water.▼|青いカードだ。^もしかしたら水に浮くのかもしれない。▼
+361|紫|It looks like a card. Like a key card.▼|何かのカードみたいですね。▼
+342|紫|I wonder if we can get to it somehow...▼|どうにかして取れないでしょうか。▼
+276|淳平|Don't think so... ^It's too deep. I can't reach it.▼|ダメだ。^手が届かない。^かなり奥のほうにある。▼
+367|HERO|It looks like there's a key card in there, but I can't reach it.▼|何かのカードのようだが、手が届きそうで届かない。▼
+542|HERO|There must be water flowing through the pipe on the right...▼|右端の排水パイプに勢いよく水が流れ込んだのだろう。▼
+567|HERO|There's water pouring out of the drain.▼|排水口から水が溢れ出している。▼
+566|HERO|There's water pouring out of the drain. ^Nothing else interesting here.▼|排水口から水が溢れ出している。^他には何もない。▼
+387|紫|It's the drain.▼|排水口ですね。▼
+312|紫|Huh? ^I think there might be something in there...▼|あれ？　^奥のほうに何かあるみたいですけど・・。▼
+225|HERO|A drain. ^There's a blue card in it.▼|排水口だ・・。^奥のほうに青いカードがある。▼
+500|HERO|The card's sitting on some sort of fine metal grate down in the drain.▼|排水口だ・・。^金網の上に１枚のカードが・・。▼
+233|HERO|A thick pipe that stretches across the floor.▼|床から太いパイプがのびている。▼
+325|HERO|I feel like something happened here...▼|ここで何かが起きたような気がする・・▼
+264|HERO|Can't remember what, though. ^Whatever. Back to searching...▼|ただ、何が起きたのかは思い出せない。^探索を続けよう。▼
+231|HERO|A stack of toilet paper.▼|交換用のトイレットペーパーが積んである。▼
+234|HERO|A thick pipe that stretches down from the ceiling.▼|天井から太いパイプがのびている。▼
+228|HERO|A shelf. ^There's some toilet paper and a wooden box on it.▼|棚だ。^上にトイレットペーパーと木箱がのっている。▼
+236|HERO|A wooden box. ^Nothing else interesting in here.▼|木箱だ。^他に使えそうなものは入っていない。▼
+237|HERO|A wooden box. ^There's something in here...▼|木箱だ。^中に何か入っている。▼
+378|サンタ|It's a thermometer...▼|温度計か・・。▼
+262|紫|Can you get it off?▼|取れそうですか？▼
+424|淳平|No. ^It's ⑳f1.screwed⑳f0. on to the wall.▼|ダメだ。^『ネジ』で留められてる。▼
+232|HERO|A thermometer. ^It's been attached to the wall pretty good with ⑳f1.screws⑳f0..▼|温度計だ。^『ネジ』で壁に固定されている。▼
+533|HERO|The wall where the thermometer used to be. ^There's nothing on it now.▼|温度計がかかっていた壁だ。^もう何もない。▼
+550|HERO|There's a thermometer on the wall.▼|壁には温度計が掛けられている。▼
+582|セブン|Wait... ^You don't really think we're supposed to use the luminol here, do you?▼|ん？　^ここにルミノール試薬を噴きつけるのか？▼
+614|淳平|Yeah, it does seem kinda weird to use it here.▼|ああ、こんな場違いなところに用意された薬品だ。▼
+260|淳平|But maybe I should try it just in case.▼|意味がありそうな場所に使うのが一番だろ？▼
+326|セブン|I get it...▼|なるほど。▼
+568|セブン|These letters are positions for the water valves...▼|この血文字は排水バルブのハンドルの向きと関係してたのか。▼
+488|HERO|The blood letters were the clue we needed to solve the water valve puzzle.▼|血文字の正体は排水バルブの仕掛けのヒントだったようだ。▼
+397|セブン|Just like you thought, Junpei.▼|ふっ、おまえの狙い通りじゃねえか、淳平。▼
+544|セブン|There're some more letters showing up after the "LLR"... ^See?▼|最初の『ＬＬＲ』の後に続けて、文字が浮かび上がってきたぜ？▼
+374|淳平|It says..."LLR"..."LRL".▼|『ＬＬＲ・・ＬＲＬ』って書いてあるな。▼
+653|HERO|"LLRLRL".▼|『ＬＬＲＬＲＬ』▼
+605|HERO|What the hell does that mean?▼|何を意味しているのだろう・・？▼
+652|HERO|"LLRLRL"...▼|『ＬＬＲＬＲＬ』か・・。▼
+441|HERO|Okay, I've sprayed the luminol on the wall. ^What's next...▼|壁にルミノール試薬を噴きつけた。^あとは・・。▼
+409|HERO|Luminol glows when it reacts with blood.▼|ルミノールは光によって血液の痕跡を知らせてくれるらしい。▼
+433|HERO|Of course, you can't see that glow if it's too bright...▼|その光は、明るすぎると当然見えないわけで・・。▼
+573|HERO|Those letters written in blood...▼|血で書かれた文字のようだ。▼
+654|淳平|"LLR"... Do you think that might be some sort of dying message from Snake?▼|『ＬＬＲ』・・ニルスのダイイングメッセージか？▼
+422|セブン|No, that's impossible.▼|いや、いくらなんでもそいつは無理だ。▼
+626|セブン|You saw the body. You aren't doing anything after something like that happens to you.▼|あのあり様じゃあ、ダイイングメッセージは残せねえだろう。▼
+538|淳平|Then, this...▼|じゃあ、これは・・。▼
+534|セブン|The way the blood's dried tells you it's real old.▼|血の乾き方からして、そうとう古いもんだな。▼
+610|セブン|Whoever's blood this is, it ain't Snake's.▼|少なくともニルスの血じゃないことだけは確かだ。▼
+537|淳平|Then you're saying this blood was put here a long time ago?▼|かなり前からここに書かれていたもの・・ってことか？▼
+619|セブン|Yeah.▼|だと思うぜ？▼
+252|HERO|An old message, written in blood. ^It says "LLR".▼|古い血文字だ。^『ＬＬＲ』と書かれている。▼

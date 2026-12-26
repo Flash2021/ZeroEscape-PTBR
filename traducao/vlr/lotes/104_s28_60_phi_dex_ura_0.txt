@@ -1,0 +1,61 @@
+2|Lun|So...|シグマさん……。
+3|Lun|You chose "betray."|【裏切り】を……選んだんですね。
+5|Lun|Did you do it to protect yourself?|ファイさんが【裏切り】を選ぶかもしれない。
+6|Lun|Were you worried that Phi might choose "betray"?|そう思ったんですか？
+7|Sig|That's a good question...|さあ、どうだろう……。
+8|Lun|Huh?|……え？
+9|Sig|I'm honestly not sure myself why I did it.|自分でも、よくわからないんだ。
+15|Lun|Well, we should go see the results.|とにかく、結果を見に行きましょう。
+16|Lun|I want to see how K and Clover voted...|Ｋさんと四葉さんが、どちらに投票したのかも気になりますし……。
+18|Sig|Let's go, then.|行こう。
+23|Phi|Well played, Sigma.|やってくれたな、シグマ……。
+24|Phi|I guess a promise means a lot to you.|約束したのに……。
+25|nov|I had nothing to say.|俺はなにも言うことができなかった。
+26|nov|She was right: I'd broken a promise.|約束を破ってしまったのは事実で……。
+27|Phi|Why did you do it?|なぜ【裏切り】を……？
+30|Phi|Nothing to say?|なるほど、だんまりか……。
+31|Phi|I guess I misjudged you.|見損なったよ、シグマ。
+32|Phi|I thought you were better than this.|おまえがそんな奴だとは思わなかった。
+39|Sig|What's that?|なんだ、それは……。
+40|Phi|A Latin proverb.|ラテン語の、格言だ。
+41|Sig|What does it mean?|意味は……？
+42|Phi|Not even Jupiter can find a lost opportunity.|『一度過ぎ去ってしまった機会は、ユピテルでさえも取り戻すことはできない』
+45|Phi|Jupiter is a Roman god.|ユピテルはローマ神話の主神。
+46|Phi|Actually, he's kind of _the_ Roman god—he's in charge of all the others.|神々の頂点に君臨する全知全能の存在のことだ。
+47|Phi|Not even Jupiter, the ruler of the gods, can take back what's been done.|そのすべてを可能にするユピテルでさえも、失った機会を取り戻すことはできないと言っている。
+48|Phi|You did something bad.|おまえはあやまちを犯した。
+49|Phi|You're not going to get a chance to take it back.|それをやりなおすチャンスはもう二度と……訪れないだろう。
+52|nov|I turned away from Phi. I couldn't stand to look at her anymore.|俺はなにも告げずに、ひっそりとファイのもとを離れた。
+53|nov|In front of me were K and Clover.|振り返ると、俺の前にはＫと四葉の姿があった。
+54|nov|Their eyes bored into me with cold disapproval, and I looked away.|ふたりの冷たい視線が、俺の胸に突き刺さる。
+55|nov|They'd both chosen "ally," as promised.|ふたりは約束通り【協力】を選んだのだ。
+56|nov|The only person who'd betrayed anyone was me.|裏切ったのは俺だけ……。
+57|nov|The only person with 9 BP was me.|ＢＰが目標値に達したのも、もちろん俺だけ……。
+58|nov|Little wonder I wasn't very popular.|ふたりが蔑むようなまなざしを俺に向けるのも、無理はなかった。
+59|K|What do you intend to do?|どちらに行かれるおつもりで……？
+60|Clo|You aren't thinking about trying to open the number nine door, are you?|まさか【９】の扉を開くつもりじゃないよね……？
+61|nov|For a moment, I considered the unthinkable.|一瞬、不埒な思いが俺の脳裏をよぎった。
+62|nov|Could I break through them and reach the door?|このままふたりの防御線を突破して【９】の扉の前へと駆け寄ってみてはどうか……？
+63|nov|Once I was through, I'd be out of the game, and free from their judgment.|そして扉を開いて、この居心地の悪い空間から一刻も早く脱出するのだ。
+64|nov|But...|けれど……。
+67|nov|No, I couldn't do that.|そんなこと、できるわけがなかった。
+68|nov|How could I possibly justify leaving them all behind so I could escape on my own?|みんなを置き去りにして、ひとりで逃げ出すなんて、そんなこと……。
+69|nov|Why had I chosen "betray"?!|だったらどうして【裏切り】なんかに投票したんだと、俺は自分のことを激しく責めた。
+70|nov|In my memory it seemed like an almost flippant choice—as if I'd just been curious to see what would happen. If betrayal was what I wanted, I should have made that choice with commitment!|そもそも覚悟も勇気もないくせに、安易に【裏切り】なんて手を選ぶべきではなかったんだ。
+71|nov|But there I was, and I couldn't turn back.|ああ、どうしてこんなことになってしまったんだろう。
+72|nov|Even if I didn't try to open the number nine door, they would all be suspicious of anything I did.|もしも仮にこのまま【９】の扉を開かず、ここにとどまったとしても、みんなの俺に対する不信感を拭うことはできないだろう。
+73|nov|Trust is easy to break and hard to repair.|一度失ってしまった信頼は、そう簡単には取り戻すことはできない。
+74|nov|Unless I could somehow turn back the clock, I was stuck with the consequences of my actions.|それこそ、過去にでもさかのぼらない限り……。
+79|nov|How could I do something that was beyond the reach of a god?|全知全能の神でさえできないことを、どうしてこの俺ができようか！
+80|nov|Why hadn't I just chosen "ally"?! What would be happening to me right now?|ああ、もしもあのとき【協力】を選んでいたら、今頃俺はどうなっていただろう……？
+81|nov|What if...|もしもあのとき……。
+83|nov|What if...|もしもあのとき……。
+84|nov|Then Phi spoke, and I blinked.|と、そのとき――。
+85|Phi|Sigma.|シグマ。
+86|Phi|We're just doing this to be safe.|安全のためだ。
+87|Phi|We can't just let you run around with 9 BP.|このままＢＰが【９】であるおまえを野放しにしておくわけにはいかない。
+88|Phi|I'm afraid you're going to have to sleep for a little while.|悪いがしばらく……眠っててもらうぞ。
+89|Phi|Okay?|いいな？
+91|nov|I started to turn around, but it was already too late.|振り返ろうとしたときには、もう遅かった。
+92|nov|I felt a heavy hand slam into the back of my neck—|俺は首筋に強烈な手刀を食らい――
+93|nov|And then everything went dark.|次の瞬間には、深い眠りの底へと落ちていた。

@@ -1,0 +1,133 @@
+0|nov|Luna and I stepped out of the AB Room.|俺とルナはＡＢルームを出た。
+1|nov|I could see the others filing out of their rooms as we did.|他の３人も部屋から姿を現わし、ディスプレイの前に集まっていく。
+2|Lun|So you chose "ally" after all.|シグマさん、やっぱり【協力】を選んだんですね。
+4|nov|To be honest, the AB Game was the last thing on my mind.|ひとこと答えるのがやっとだった。
+5|nov|As chaotic as my thoughts were, they all centered on one thing:|依然として俺の胸中には、不穏な影がちらついている。
+6|nov|The mysterious white liquid.|頭の中は、あの白い液体のことでいっぱいだった。
+7|Lun|Do you want to go see the results?|結果、見に行きませんか……？
+8|Sig|...Sure.|そうだな……。
+9|nov|Luna nodded and walked off toward the projection, but I couldn't move.|ルナがディスプレイのほうに向かって歩いていく。
+11|nov|I glanced around to make sure no one was watching, and opened my hand.|左手をそっと開き、傷口を確かめてみる。
+12|nov|The liquid didn't seem to have clotted or run out, since it was still oozing thickly out of the slit in my hand.|いまだ液体の流出は止まらず、鋭利な切り口からじわじわと不気味な粘性を帯びてにじみ出していた。
+13|Sig|What in the hell _is_ this...|本当に……何なんだ、これは……。
+14|nov|It couldn't be blood...could it?|まさか……血……？
+15|nov|No...|バカな……。
+16|nov|That was impossible.|ありえない……。
+17|nov|No matter how many white blood cells clumped together, you'd never get anything that looked like that.|いくら白血球だの血小板だのが寄り集まろうと、こんなにも白い液体になるはずがなかった。
+18|nov|And I'd never seen my blood do this before.|もちろん『昔から俺の血は白かった』……などということもない。
+19|nov|In twenty-two years of life, I'd seen my body bleed many times.|生まれてから22年のあいだに、俺が出血を経験したことは数知れずある。
+20|nov|Scraped knees as a kid, accidental nicks with a knife as an adult...|子どもの頃、転んでひざをすりむいたり、誤ってナイフで指先を切ってしまったり……。
+21|nov|But every single time, I'd bled red, like any other human being.|だが、いつだって俺の血は（当たり前のことだが）――/赤かった。
+22|nov|So why was it that this time...it was white?|こんな純白の液状物質が体内からあふれ出してくるのを見たのは、これが初めてのことだ。
+23|Sig|What the hell is happening to me...?|一体、俺の体はどうなっちまったっていうんだ……。
+26|Dio|Hey! Sigma! What're you doing?!|おいシグマ、なにをしてる！
+27|Dio|Get the hell over here!|さっさとこっちに来いよ！
+28|Dio|They're gonna show the results!|結果発表、始まっちまうぞ！
+29|Sig|Y-Yeah, right...|あ、ああ、わかった……。
+30|Sig|On my way.|すぐ行く！
+31|nov|I did my best to compose myself, and headed over to join the others.|俺は努めて平静を装いながらみんなのもとへと向かった。
+36|Lun|This is incredible!|すごいです！
+37|Lun|Look! Everyone voted "ally"!|みんな【協力】で一致しましたよ！
+40|Lun|You did just like you promised, K!|Ｋさん、約束通り【協力】に投票してくれたんですね！
+41|K|How could I choose "betray" after what Phi said to me?|ファイさんにあそこまで言われては【裏切り】を選ぶわけにはいかないでしょう。
+42|Lun|Tenmyouji and Dio voted "ally" too...|天明寺さんとディオさんも【協力】に……。
+43|Ten|Of course.|当然じゃ。
+44|Ten|If we hadn't Alice would've died.|わしらが【裏切り】を選べば、アリスのＢＰは【０以下】になってしまうのじゃからな。
+45|Dio|Yeah, well, that's about it, I guess.|まっ、そういうこった。
+46|K|We should thank the both of you as well.|ルナさんたちにも、お礼を言わなければ……。
+47|K|I'm happy to see you also chose "ally."|よくぞ【協力】を選んでくださいました。
+48|Lun|Oh, I didn't have anything to do with it.|お礼なら、シグマさんに言ってください。
+49|Lun|That was all Sigma.|実際に投票したのは、シグマさんなんですから……。
+50|K|Then thank you very much, Sigma.|シグマさん、ありがとうございます。
+53|K|Sigma...?|シグマさん……？
+56|K|Sigma, are you all right?|シグマさん……？？？
+59|Ten|C'mon, what's wrong?|おい、どうしたんじゃ、シグマ。
+60|Ten|Just _say_ something.|返事ぐらいせんか。
+61|Sig|...Huh?|……え？
+62|Sig|O-Oh, yeah... Um...|あ、ああ……そうだな……。
+63|Sig|Looks like we all allied...|みんな……【協力】で一致か……。
+64|Sig|That's...great?|よかったじゃないか……。
+67|Ten|Sigma...|シグマ……。
+68|Ten|What the hell's wrong with you?|一体なにがあったと言うんじゃ……？
+69|Dio|Yeah, you've been acting a little out of it ever since we came out of the AB Rooms.|そういや、さっきからずっとうわの空って感じだよな。
+70|Dio|What happened, you make a pass at Luna and get shot down?|もしかして、ＡＢルームの中でルナにフラれたとか……。
+71|Sig|No, nothing like that...|そんなんじゃない……。
+72|Dio|Hey man, it was a joke.|おいおい、真に受けんなよ。
+73|Dio|You remember what that is? A joke?|冗談も通じなくなっちまったとは……。
+74|Dio|You're in pretty bad shape, huh...|こいつはよっぽど重症だな。
+75|nov|Before Dio could continue, the heavy metal rumble of doors shutting echoed through the warehouse.|重々しい金属音が響いたのは、その直後のことだった。
+77|Ann|Round three of the Ambidex Game will be the Star Round.|アンビデックスゲーム…第３ラウンドハ…【星ノ回】…/デス。
+81|Ten|We can open the gates as many times as we want to?|ゲートを無限に開放できる。
+82|Ten|Then...that means...|ということはつまり……。
+83|Lun|We can play the AB Game as many times as we like.|【星のカードキー】を使えば、何度でもＡＢゲームができる。
+84|Lun|Right?|どうやら、そういうことみたいですね。
+87|Dio|Hey, Zero Jr. said something about this, didn't he?|なあ、そういやゼロ兎がこんなことを言ってなかったか？
+90|Ten|Yeah...|確かに……。
+91|Ten|Right. Sorry to be a pain, but could you all show me your bracelets?|みんな、すまんがバングルを見せてくれんかの。
+92|Ten|I want to see what all your colors and assignments are.|色と種類を確かめておきたい。
+93|nov|Everyone nodded and held their arms out toward him.|天明寺の言葉にうながされ、みんながバングルを突き出して見せる。
+94|nov|I stared at them, terrified to follow suit, but certain that refusing would only draw more suspicion.|俺も……本当はそれどころではなかったのだが、従わないわけにはいかなかった。
+95|nov|So I held my arm out, hand tightened into a white-knuckled fist to hide the cut.|傷口がバレぬよう、しっかりと手の平を握りしめて前へのばす。
+96|nov|When their eyes landed on my hand, my heart skipped a beat.|みんなの視線が手首に注がれるたびに、心臓が躍るように飛び跳ねた。
+97|Ten|Huh...|なるほど……。
+98|Ten|So, Dio and K are a yellow pair...|ディオとＫは【黄色のペア】……。
+99|Ten|Luna and I are both pairs, but our colors are different.|わしとルナも同じく【ペア】じゃが、色は違うな。
+101|Lun|You're a cyan, and I'm magenta.|天明寺さんは【水色】……私は【紫色】ですね。
+102|Dio|That makes Sigma the only solo, huh...|シグマだけが【ソロバン】か……。
+103|Dio|A red solo...|【赤のソロ】……。
+104|Dio|So what are the four we left in the infirmary?|ってことは、医務室にいる４人は【何色】の【何バン】なんだ？
+105|Ten|Luna and I are pairs, so two of them are our partners.|わしとルナは【ペアバン】じゃから、それぞれ相方がいるはずじゃが……。
+106|Dio|That means the other two are solos.|すると、残りの２人が【ソロバン】ってことになるな。
+107|Dio|Although...I guess we don't know what colors they are.|表示色は……わからんが……。
+108|Lun|They're probably green and blue.|たぶん【緑】と【青】だと思います。
+109|Ten|Why's that?|なぜわかる……？
+110|Lun|Didn't you see them?|ご覧になりませんでしたか？
+111|Lun|There are a bunch of white doors in the floor B warehouse.|Ｂ階の倉庫で……白く輝いた扉を……。
+112|Lun|They have to be the next set of Chromatic Doors.|あれがきっと、次に開かれるＣＤで……。
+113|K|Ah, yes, Phi and I saw them as well.|ああ、それなら、私とファイさんも見ましたよ。
+114|K|On our way back from the garden with the unconscious Quark, there they were.|ビオトープの探索を終えたあと、倒れたクォークくんを運んでいる途中で……。
+115|K|Each one had a box just like the doors on floor A.|扉のわきには、例のロック状態を示すデバイスが設置されていました。
+116|K|Given that, I don't see how there can be any question.|ですから、おそらく間違いないと思います。
+117|K|Those white doors are our next set of Chromatic Doors.|あの【白い扉】が、次のＣＤなのでしょう。
+118|Lun|I think that our bracelet combinations will have to add up to white in order to open the secondary doors.|【白の第２扉】を開くには、バングルカラーの合成色を【白】にする必要があります。
+119|Lun|The pairs are cyan, magenta, and yellow...|ところで【ペアバン】の表示色はそれぞれ【水色・紫色・/黄色】の３色でしたよね？
+120|Lun|You see?|ですから……。
+121|Ten|Yeah... If we need to make white, then the other three colors would have to be red, green, and blue.|混ぜあわせたときに【白】になるのは【赤・緑・青】の３色になるというわけか……。
+122|Lun|Right.|ええ、そういうことです。
+125|Ten|Good.|さてと……。
+126|Ten|Now that we've got that figured out, I'm heading back to the infirmary for a bit.|わしは一度、医務室に戻るぞ。
+127|Ten|I want to check up on Quark and Alice.|クォークとアリスのことが気がかりじゃからな。
+128|K|I shall accompany you, then.|では、私も戻りましょう。
+129|Dio|Might as well go with you, I guess.|俺も行くとするかな。
+130|Dio|No real reason to hang out _here_...|こんなところに残っててもしょうがねえからな。
+131|K|What will you two do?|シグマさんとルナさんは、どうなさいますか？
+132|Lun|I...I need to talk to Sigma about something...|私は……シグマさんにお話が……。
+133|Sig|About what?|話……？
+134|Lun|...Something.|ええ……。
+135|nov|Her usual pleasant expression had been replaced with something much more sullen.|さっきまでの穏やかな表情とは裏腹に、ルナの顔つきは重く沈むようなそれに変わっていた。
+136|nov|She must have noticed that there was something..._wrong_...with me.|おそらくルナは気づいているのだろう。
+137|nov|That was what she wanted to talk about.|俺の体の……異変について……。
+138|nov|I was sure of it.|話というのもたぶんその件で……。
+139|Sig|Okay, fine...|ああ、わかった……。
+140|nov|I managed to make my voice sound almost relaxed.|俺は引きつった喉笛から、無理やり声を絞り出すようにして答えた。
+141|Dio|Whoa, hold on... A private talk?|おいおい、ふたりでこっそりと密談か？
+142|Dio|What're you guys plotting?|一体なにをたくらんでやがる……？
+143|Lun|We're not plotting anything.|なにもたくらんでなんかいませんよ。
+144|Lun|I promise. It's nothing.|本当に、たいしたことじゃないんです。
+147|Dio|Hmph.|チッ……。
+148|Dio|Fine. Whatever.|まあいい。
+149|Dio|See if I care.|勝手にしろ。
+150|nov|Dio tossed his head with a mixture of arrogance and feigned disinterest, and marched out the yellow door.|ディオは吐き捨てるようにそう言って【黄色の扉】のほうへと向かった。
+151|nov|Tenmyouji and K quickly followed.|天明寺とＫが、すぐにそのあとを追う。
+152|nov|In only moments all three had disappeared.|そしてほどなく……
+156|Sig|So, uh...|なんだ……？
+157|Sig|What was it that you wanted to talk about?|話っていうのは……。
+158|nov|I was almost certain I knew, but there was always hope...|薄々感づいてはいたが、やはり自分から切り出すには勇気がいる。
+159|nov|I did my best to act as if I was genuinely confused.|俺は素知らぬ態度を装いながら、小首をかしげてとぼけてみせた。
+160|Lun|Oh... Um...|えーと……そうですね……。
+161|Lun|I don't really like this room... Could we go somewhere else?|ここで話すのもなんですし……場所を変えませんか？
+162|Sig|Um...okay?|場所を……？
+163|Lun|Good...|ええ……。
+164|Lun|I found somewhere nice when I was looking for Alice earlier.|さっきアリスさんを捜索しているときに、いいところを見つけたんです。
+165|nov|As strange as her request was, I had no reason to object.|拒む理由が見当たらなかった。
+166|nov|I kept my mouth shut and followed Luna as she headed off.|俺は黙って、ルナのあとについて行くことにした。

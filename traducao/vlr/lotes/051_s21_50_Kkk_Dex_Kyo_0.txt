@@ -1,0 +1,45 @@
+4|Sig|What?!|ＫのＢＰが――【９】！？
+5|K|So you did indeed choose "ally."|やはりシグマさんは【協力】を選んだのですね。
+6|Sig|Y-You tricked me!|Ｋ――だましたのか！？
+7|K|I apologize.|すみません。
+8|Dio|Sigma!|おい！
+9|Dio|You fucking idiot!|ふざけんなよ、シグマ！
+10|Dio|Now K's got 9 points, thanks to your stupid ass!|おまえのせいでＫが【９点】になっちまったじゃねえか！
+11|Sig|B-But he's not going to just leave us...|だ、だが……Ｋがひとりで脱出するとは……。
+12|K|I apologize for taking further advantage of your trust, but...I _will_ be leaving.|信じていただいたところ申し訳ありませんが……私は先に脱出します。
+13|Sig|Wh-What...?|な、なんだと……？
+14|nov|Before we could react, K slipped past us with speed and agility that belied his size.|制止する間もなく、Ｋはその大きな図体に見合わぬ軽々とした動きで、俺たちのわきをすり抜けていった。
+15|nov|In the blink of an eye he was standing in front of the number nine door.|そしてまっすぐ【９】の扉へ――。
+16|Dio|K!|Ｋ！
+17|Dio|Goddamnit!|この野郎！
+18|Dio|Wait, you son of a bitch!|待ちやがれ！
+19|nov|He didn't give any sign that he'd heard Dio, just grabbed the lever and pulled it down.|Ｋは【９】の扉の横にある認証装置のレバーにつかみかかると、迷いなくそれを引き下げた。
+20|Clo|Oh no...|【９】の……扉が……。
+23|Sig|Why did you do it?!|なぜだ、Ｋ！
+24|Sig|I trusted you, K!|なぜ裏切った！？
+25|K|The answer is obvious.|当然のことですよ。
+26|K|Two—excuse me, three—people have already been murdered.|すでにこの建物の中では２人、いや３人もの人間が他殺体として発見されているのです。
+27|K|If I remain, I place myself in greater danger.|これ以上この場にとどまっていては、私の身が危険だ。
+28|K|A simple decision, really.|だからです。
+29|K|I'm sure you would have done—|だから私は……。
+30|Sig|Goddamnit K!|ふざけるな！
+32|K|I do intend to contact the police as soon as I have escaped.|でも外に出たら、真っ先に警察に連絡しますからご安心ください。
+33|K|Now then...|それでは――。
+34|Sig|K!|Ｋ！
+35|Sig|Wait!|待て！
+36|nov|He didn't even turn around.|制止の声もむなしく、Ｋは【９】の扉の先へと飛び込んでいった。
+47|Phi|He's gone...|行って……しまったな……。
+48|Dio|Damnit!|くそっ！
+49|Dio|This is all your fault, Sigma!|全部テメエのせいだぞ、シグマ！
+52|Ten|There's no point to blaming him now.|今さらシグマを責めても仕方がなかろう。
+53|Clo|Yeah...|うん、そうだよ……。
+54|Clo|It's not like we can open that door again...|そんなことをしても【９】の扉が開くわけじゃないんだし……。
+55|Dio|Rrrgh! Damnit!|チッ――くそっ！
+56|sem|(No...this isn't right...)|（まさか……こんなことになるなんて……）
+57|sem|(This can't be right...)|（こんなことに……なるなんて……）
+58|nov|We stood there in silence, staring at the door.|俺たちは、Ｋが消えていった【９】の扉を茫然と見つめ続けた。
+59|nov|The only exit to the outside world, now closed forever.|外の世界へとつながる唯一の扉――。
+61|nov|Our only chance of escape now was to hope K would keep his word and contact the police.|今、俺たちにできることと言えば『警察に連絡する』と言ったＫの言葉を、ただひたすら信じて待ち続けることぐらいしかなかった。
+62|nov|Alice, Luna, the old woman... Who had killed them?|老婆、アリス、ルナ……３人を殺したのは一体誰だったのだろう？
+63|nov|And where had Quark gone?|そしてクォークの行方は……？
+64|nov|There were questions we still hadn't answered, but we had plenty of time now. Perhaps we still would.|多くの謎を残したまま、時間だけがゆるやかに過ぎ去っていった。

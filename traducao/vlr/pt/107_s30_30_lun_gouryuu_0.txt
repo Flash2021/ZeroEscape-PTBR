@@ -1,0 +1,342 @@
+0|Não tem ninguém...
+1|Pois é...
+4|Primeiro, vamos procurar aqui no andar A.
+5|Começamos pelo alojamento e vamos na direção do elevador, na ordem.
+6|Está bem?
+7|Beleza.
+8|Sigma, você olha o quarto 1 e o quarto 2.
+9|Eu vejo o 3 e o 4.
+10|Tá bom.
+11|Alice...
+12|Luna...
+13|Ver as duas naquele estado...
+14|Cada vez que eu olhava, parecia que arrancavam um pedaço do meu peito.
+15|Senti um peso enorme no centro do corpo.
+16|Desviei os olhos e saí do quarto.
+19|Não adiantou.
+20|Não há ninguém nos quartos 3 e 4.
+21|E aí...?
+22|A mesma coisa...
+23|Não tem ninguém nos quartos.
+24|Só os corpos... da Alice e da Luna.
+27|No fundo do peito, aquele sentimento sombrio ainda rodopiava.
+28|Encostei as costas na parede, soltei um suspiro fundo e baixei a cabeça.
+29|Ei, o que foi, Sigma...?
+30|Coragem.
+31|O que é que nós precisamos fazer agora...?
+32|Procurar... os outros, né...?
+33|Isso.
+34|Eu entendo como você se sente, mas não adianta ficar se lamentando.
+35|Vamos.
+38|É...
+39|Tá bom...
+40|A Phi foi para a porta do fundo.
+41|Desgrudei as costas da parede, criei ânimo e fui atrás dela.
+42|Naquele instante, a massa escura que havia no meu peito estourou de uma vez.
+43|Partículas sinistras de escuridão se espalharam, rastejando, como se me devorassem por dentro.
+44|Era como ser atirado no fundo do desespero. Perdi as forças e caí de joelhos ali mesmo.
+46|O Tenmyouji e a Clover...
+47|Bastou um olhar para eu saber que os dois já tinham dado o último suspiro.
+48|Mesmo assim, eu não conseguia acreditar.
+49|Agarrado a um fio de esperança, apalpei o corpo deles.
+50|Mas... só senti o frio se infiltrando na palma das minhas mãos. Não havia neles nenhum sinal de vida.
+52|Apoiei a mão na beira da cama e me ergui, como quem escala uma parede.
+53|Sentei ali e fechei os olhos.
+54|O meu coração batia descontrolado. Até respirar doía.
+56|Levou muito tempo até eu me acalmar.
+57|Respirei fundo várias e várias vezes e só então consegui abrir os olhos.
+58|Era um ponto cego.
+59|...Hã?
+60|Estou falando das imagens das câmeras que vimos na sala de monitoramento.
+61|Na imagem ao vivo da enfermaria, os dois não apareciam, não é?
+62|É, não apareciam mesmo...
+63|A divisória atrapalhou, por isso a gente não viu...
+64|É o que parece.
+67|Eles tão algemados...
+68|Sim.
+69|Uma argola prende o pulso esquerdo da Clover, e a outra aperta o pulso direito do Tenmyouji.
+70|E a corrente que liga as duas argolas passa por trás do cano, embaixo da pia...
+71|Assim eles não podiam sair do lugar de jeito nenhum...
+73|Como é que isso foi acontecer...?
+74|Olhe.
+75|Os dois têm marcas vermelhas nos pulsos.
+76|São marcas de quem tentou se soltar das algemas.
+77|Então nenhum dos dois pôs as algemas por vontade própria, né? Outra pessoa prendeu eles à força.
+79|Sim, deve ser isso.
+80|O Tenmyouji tem um corte fundo na palma da mão esquerda.
+81|Será que foi com uma faca...?
+82|Ele perdeu muito sangue...
+83|O sangue que está nas roupas também parece ter saído desse corte.
+84|Não vejo nenhum outro ferimento grave.
+85|Mesmo assim, não acredito que isso o tenha matado.
+86|A causa da morte deve ter sido...
+87|...a tal penalidade, é...?
+88|Quando chegou a hora de as primeiras portas brancas fecharem, os dois não podiam sair daqui.
+89|Aí o injetor de dentro das pulseiras disparou...
+90|Sim, parece que não há dúvida.
+91|Os dois têm marca de injeção no pulso esquerdo.
+92|Devem ter morrido com a tubocurarina.
+93|Será que foi pra isso que o culpado prendeu os dois?
+94|Bom, não sei...
+95|Sem o Quark, eles nem conseguiriam passar pela porta branca...
+96|Se a ideia era matá-los deixando o tempo acabar, não era preciso prendê-los, era?
+97|É... tem razão...
+100|Hum...?
+101|O que foi...?
+102|Desculpe, eu mal acabei de falar, mas talvez tenha que retirar o que disse.
+103|Achou alguma coisa...?
+104|Isto.
+105|A Phi se abaixou, pegou alguma coisa e a estendeu para mim.
+106|Uma pulseira... com a cor... ciano...
+107|É a pulseira do Quark...!
+108|E marca 9 BP... Então não há dúvida.
+109|O que é que a pulseira do Quark... tá fazendo aqui...?
+110|Não... espera...
+111|Mais do que isso... Antes de tudo... Se a pulseira do Quark... ^tá aqui... ^Se ela tá aqui... ^quer dizer...
+114|Se o coração da pessoa parar, a pulseira dela sai, nhoc!
+115|É mentira...
+116|Por favor, não...
+117|Por favor, não... Eu não quero nem pensar nisso...
+119|Não me diga que... até o Quark...
+120|Espere!
+121|Calma, Sigma!
+122|Só porque a pulseira saiu, isso não quer dizer que o Quark esteja morto!
+123|Mas...
+124|Pense que isto é um raio de luz no fundo do desespero.
+125|Um raio de luz...?
+126|Isso.
+127|Se o Quark ainda estivesse com a pulseira, teria tido o mesmo destino do Tenmyouji e da Clover...
+128|Só que a pulseira dele está aqui.
+129|E, se ela está aqui, é possível que ele tenha escapado da tubocurarina.
+130|Tá dizendo que a pulseira saiu antes de as primeiras portas brancas fecharem...?
+131|Sim.
+132|Não tem como...
+133|O Coelho Zero falou que a pulseira só sai se a pessoa for lá pra fora ou se o coração dela parar...
+134|Então talvez ele tenha ido lá para fora.
+135|Porque ele tava com 9 BP?
+136|Quer dizer que ele saiu, tirou a pulseira e voltou pra cá com ela na mão?
+137|Não, isso também é impossível.
+138|O Coelho Zero disse que a porta de número 9 só abre uma vez.
+139|Mesmo que ele tivesse conseguido sair, não tinha como voltar...
+140|Por que você insiste em pensar no pior?!
+141|Você não viu o Quark morto, viu?!
+143|Pense de um jeito positivo, Sigma.
+144|A realidade vai se construindo do jeito que nós a imaginamos.
+145|Heh...
+146|Isto aqui...?
+147|Tá dizendo que esta cena horrível é a realidade que a gente imaginou?!
+148|Chega!
+151|O Quark está vivo! Com certeza!
+152|Com certeza...
+153|Com certeza...
+154|Acredite nisso com toda a força.
+155|Matarem uma criança sem culpa nenhuma como ele... Eu não aceito isso...
+158|"Então a Clover e o Tenmyouji tinham culpa...?" Quase disse isso, mas engoli as palavras.
+160|Não adiantava começar uma discussão sem sentido por causa daquilo.
+161|E... a Phi também tinha razão.
+162|Agora só nos restava acreditar... Que o Quark estava bem... Que tinha conseguido sobreviver...
+167|O que é que você tá fazendo...?
+168|Revistando os corpos.
+169|Primeiro, o do Tenmyouji.
+170|Pra quê...?
+171|Para achar uma pista.
+172|Pista de quê...?
+173|De quem é o culpado.
+175|A pulseira do Quark apareceu, e isso muda a situação.
+176|Se o culpado viu essa pulseira, então a intenção de matar era clara.
+177|Com a pulseira do Quark, a Clover e o Tenmyouji podiam ter entrado pela porta branca.
+178|E o culpado algemou os dois pra impedir isso.
+179|Isso.
+180|Provavelmente.
+183|Que estranho...
+184|O que foi...?
+185|Não encontro nada.
+186|...Hã?
+187|O estranho é justamente não encontrar nada.
+188|Por quê...?
+189|Você se lembra, não é?
+190|Na sala de jogos, o Tenmyouji borrifou luminol nos nossos pulsos.
+191|Eu vi que ele guardou no bolso o frasco que usou naquela hora.
+192|E o frasco sumiu...?
+193|Sim.
+194|Será que o culpado pegou?
+195|Não sei.
+196|Enfim, vou examinar também o corpo da Clover.
+197|Depois disso nós pensamos.
+198|A Phi disse isso, se agachou ao lado da Clover e começou a examinar o corpo dela, de cima a baixo.
+199|Até que... a mão dela parou.
+200|Ei, olhe aqui.
+201|Na coxa da Clover...
+202|Não parece que tem alguma coisa escrita?
+203|É, parece mesmo...
+204|É uma pena ter que fazer isso... mas vou mudar um pouco a perna dela de lugar.
+205|São letras escritas com sangue...
+206|Ela usou o sangue do Tenmyouji pra escrever...
+207|Dá para ler... "0 1 6".
+208|O que será que isso quer dizer...?
+209|Espere...
+210|Acho que estou quase me lembrando de alguma coisa.
+212|0 1 6...
+213|0 1 6...
+214|Tenho certeza... de que já ouvi isso em algum lugar...
+220|Não adianta...
+221|Não consigo me lembrar...
+222|Poxa...
+223|Seja como for, não há dúvida de que esses números apontam para o culpado.
+224|A Clover deve ter escrito isto depois de levar a injeção de Soporil, o anestésico.
+225|Com a consciência já turva, sabendo que tinha chegado a sua hora...
+226|Acho que ela quis, pelo menos, contar a quem ficasse quem era o culpado.
+227|0 1 6...
+228|Só que, pensando bem, o culpado só pode ser o K ou o Dio.
+229|Porque, tirando nós dois, eles são os únicos que ainda tão vivos...
+230|Não...
+231|Há também... o Quark, não há...?
+234|É claro que eu não estou dizendo que o culpado seja ele.
+235|Assim fica difícil...
+236|Eu me rendo, de verdade...
+237|A minha cabeça já não acompanha mais...
+238|Enfim, é mistério pra todo lado...
+239|A primeira foi aquela idosa, que a gente achou morta...
+240|Quem foi que matou ela...?
+241|Como uma Sala AB tinha mudado de lugar, a mais suspeita era a Luna.
+242|Só que ela não teve hora pra fazer isso. E também é estranho terem largado ali a arma, enrolada num lenço.
+243|Seja como for, a própria Luna também acabou aparecendo morta.
+244|E quem é que matou a Luna...?
+245|Pela gravação da câmera e pelo que o Dio falou, a mais provável parecia ser a Clover.
+246|Só que agora... a própria Clover também se foi, e não volta mais...
+250|Quem matou a Alice, também não se sabe...
+251|O que é esse 0 1 6, a gente não entende...
+252|E o Quark sumiu, sem deixar rastro...
+253|O que é que tá acontecendo aqui, afinal...?!
+254|Quem matou cinco pessoas...?!
+255|Foi o Zero...?!
+256|Foi o Chefe Zero...?!
+257|Quem é esse cara, afinal...?!
+258|O que é que ele quer...?!
+259|E pra que serve este jogo...?! Por que trancaram a gente aqui...?!
+261|E digo mais: a gente não sabe nem que lugar é este nem que dia é hoje! Não sabe nada!
+262|Mistério...
+263|Mistério...
+264|Mistério...
+265|É mistério pra todo lado! A minha cabeça vai explodir!
+266|Phi, me diz!
+267|Pode ser uma coisa só!
+268|Não tem nenhuma pista que tire a gente desta situação?!
+274|O luminol...
+275|...Hã?
+276|Acho bem provável que alguém tenha tirado aquele frasco do bolso do Tenmyouji.
+277|E... o que é que tem isso?
+278|Então eu é que pergunto.
+279|Por que você acha que essa pessoa levou o luminol?
+280|Pra procurar... vestígio de sangue?
+281|E como se faz isso?
+282|É só borrifar o spray no lugar que a gente quer examinar.
+283|É só isso?
+284|Não, não é só isso.
+285|O luminol brilha quando tem vestígio de sangue. É assim que a gente descobre.
+286|Então...
+287|Então...?
+288|Precisa apagar a luz.
+289|Pra ver se tá brilhando ou não.
+290|Quer dizer que...?
+291|Quer dizer que...
+295|A sala de jogos!
+296|Eu e a Phi corremos para a porta, cada um tentando chegar primeiro.
+297|Eu não sabia o que haveria lá.
+298|Mas tinha quase certeza de que haveria alguma coisa que nos tirasse daquela situação.
+303|Talvez por ter visto mortes demais, a minha razão estava completamente anestesiada.
+304|A ponto de eu quase cair na risada.
+305|Ou então aquilo era uma autodefesa, uma reação para proteger a mente acuada.
+306|Dizem que todo animal sente uma espécie de prazer quando está diante da morte.
+307|É porque o cérebro libera uma grande quantidade de endorfina, a droga que ele mesmo produz.
+308|A dor é um sinal de alerta para evitar a morte. Quando a morte é certa, ela já não serve para nada.
+309|Nessa hora, a chance de sobreviver é maior sem dor, porque assim o corpo tira forças de onde não tem.
+310|Vamos supor, por exemplo, duas espécies que foram atacadas por um predador e estão gravemente feridas.
+311|Uma é a espécie A, que sente dor. A outra é a espécie B, que não sente.
+312|Os animais da espécie A não conseguem se mexer, de tanta dor. Já uma parte dos da espécie B consegue fugir, arrastando o corpo ferido.
+313|O resultado é que a espécie A se extingue num instante, e só a espécie B vence a luta pela sobrevivência.
+314|Essa seleção vem se repetindo sem parar há dezenas de milhares de anos... Não, há centenas de milhões de anos.
+315|Todos os animais que hoje vivem neste mundo são descendentes da espécie B.
+316|É claro que eu não sou exceção.
+317|É por isso. É por isso que agora eu conseguia dar aquele sorriso atrevido.
+319|Os genes herdados há centenas de milhões de anos deviam estar transformando o meu medo em êxtase.
+322|Agora, os únicos sobreviventes somos nós dois, né, Phi?
+323|Quantas vezes eu vou ter que repetir?
+324|Já disse que ainda há o Quark.
+325|Ah, é.
+326|É mesmo.
+327|É, tem o Quark também.
+328|Então quem matou esses dois foi o Quark. É a única conclusão, não é?
+330|Quando a Alice foi morta, você disse que não havia um décimo visitante indesejado.
+331|E depois descartou também que o Chefe Zero fosse essa décima pessoa.
+332|A décima pessoa não existe.
+333|Os únicos sobreviventes são eu, você e o Quark...
+334|Se é assim...
+335|Impossível.
+336|Olhe bem os dois corpos, mais uma vez.
+337|O K tem um machado cravado nas costas, e o Dio, uma lança espetada na barriga.
+338|Você acha que uma criança fraquinha como ele seria capaz de fazer isso?
+339|Então...
+340|Então foi você que matou os dois, Phi?!
+341|Heh, que bobagem é essa...?
+342|Quando é que eu teria matado esses dois?
+343|Eu fiquei o tempo todo do seu lado, não fiquei?
+344|De fato... era como a Phi dizia.
+345|Desde o fim da segunda rodada do Jogo AB, ela esteve sempre comigo.
+346|Entramos juntos na porta branca, vasculhamos juntos a sala de monitoramento e, de quando saímos de lá até agora, a Phi não tinha se afastado de mim nem por um instante.
+349|Não, espere...
+350|Uma vez... houve uma vez, sim...
+351|Uma vez em que tirei os olhos dela...
+352|Isso... Quando eu descansava no sofá da sala de monitoramento.
+353|Naquela hora, será que a Phi não tinha aproveitado para sair da sala às escondidas...?
+354|Esta sala de jogos não fica tão longe da sala de monitoramento.
+355|Correndo, seria 1 minuto para ir e voltar. Mesmo que o crime levasse 4 minutos, dava para fazer tudo em 5.
+356|5 minutos...
+357|5 minutos, é...?
+358|Por quanto tempo eu tinha ficado desacordado naquela hora?
+359|Não, para ser exato... eu não estava desacordado.
+360|Acho que a velocidade do meu pensamento tinha caído, e por isso tudo à minha frente parecia acelerado.
+361|Se foi isso, quanto tempo tinha durado...?
+362|Para mim podiam ter sido só alguns segundos, mas, na verdade, devia ter passado muito mais tempo...
+363|Aliás, "a velocidade do meu pensamento tinha caído"... O que é isso? Por que eu tinha pensado, de repente, numa hipótese tão sem sentido?
+367|Ei, o que é que você tá fazendo, Phi?
+368|Uma revista, como sempre.
+369|Estou começando pelo Dio.
+370|Achou alguma coisa?
+371|Sim.
+372|Duas, aliás.
+373|O quê?
+374|Primeiro, veja isto.
+375|Uma faca...?!
+376|Sim.
+377|Tem alguma coisa gravada na lâmina.
+378|"Myrmidons"... Será que é a marca da faca?
+379|Não sei.
+380|Nunca ouvi esse nome.
+381|Mas olhe o cabo.
+382|Você já viu isto antes, não viu?
+383|É a faca que tava cravada no peito da Alice!
+384|Isso.
+385|Pelo que vejo, a lâmina tem uns 15 cm.
+386|Na base, ela deve ter uns 3 cm de largura e uns 3 mm de espessura.
+387|Hum...?
+388|Já ouvi esses números em algum lugar...
+389|Está falando de "profundidade: 150 mm, comprimento: 30 mm, largura do lado obtuso: 3 mm"?
+390|É, isso mesmo!
+391|Foi quando a Luna usou o scanner médico no corpo da idosa... Esses números tavam no resultado que saiu naquela hora.
+393|Hum.
+394|A "profundidade" é a profundidade da ferida.
+395|O "comprimento" é o tamanho do corte na pele.
+396|E a "largura do lado obtuso" é a espessura desse mesmo corte, do lado que não é pontudo.
+397|Resumindo, esses números...
+398|...mostram as medidas da arma que fez a ferida, né?
+399|Isso.
+400|Então, se bateu... quer dizer que esta faca também foi usada pra matar aquela idosa!
+402|Bom, eu não medi com precisão, então não posso afirmar.
+405|Mas por que é que o Dio tava com uma coisa destas...?
+406|Porque a tirou do peito da Alice.
+407|Isso eu sei.
+408|O que eu quero saber é por que ele tirou.
+409|Pra sumir com a prova?
+410|Ou seja, foi o Dio que matou a Alice...
+411|Se for assim, isso se liga também à tal culpa no cartório.

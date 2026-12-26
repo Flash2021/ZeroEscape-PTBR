@@ -1,0 +1,73 @@
+4|Escuta, Clover... Você pode... cooperar?
+7|Se nós dois trairmos, os dois continuam com 6 BP.
+8|Mas, se os dois cooperarem, 6 mais 2 são 8.
+9|Aí, no próximo Jogo AB, a gente pode chegar a 9 junto.
+12|Clover?
+13|O quê...?
+14|Eu queria que você cooperasse.
+15|Tá bom...
+16|Mas, em troca... você também vai cooperar...?
+17|É claro.
+20|Quando ouviu a minha resposta, a Clover cambaleou até a Sala AB mais próxima e sumiu lá dentro.
+21|Fiquei inseguro, sem saber se ela tinha entendido mesmo. Mas, pensando no choque de ter perdido a Alice, não era de se espantar.
+22|Então, quem se aproximou foi...
+23|Sigma, preciso falar com você.
+24|Ah, é você, Phi...
+25|O que foi?
+26|O que você pretende escolher na próxima votação?
+27|Acabei de combinar com a Clover que os dois vão cooperar.
+28|Eu sabia...
+29|O que foi?
+30|Escute bem, Sigma.
+31|Como a Luna está morta, o voto dela vai ser "cooperar".
+32|Os adversários dela somos eu e o Dio.
+33|Nós ganhamos sem jogar e, na próxima rodada, com certeza chegamos a 9 BP.
+34|Quer dizer que você e o Dio vão trair...?
+35|A Luna está com 1 BP...
+36|Mas a pulseira já não está no pulso dela.
+37|Ela saiu.
+38|Mesmo que os BP fiquem negativos, isso não faz mal nenhum.
+39|Se bem que, mesmo que não tivesse saído, a Luna já está morta...
+42|Por isso... traia a Clover você também.
+43|Se der certo, eu levo você comigo.
+45|Me levar...? Phi, você pretende escapar?
+46|É claro.
+47|Se perdermos esta chance, vamos ficar trancados aqui pelo resto da vida.
+48|Por quê?
+49|É só esperar até todo mundo chegar a 9...
+50|Não dá.
+51|Assim que o Dio chegar a 9, ele vai escapar na mesma hora.
+54|Escute, Sigma.
+55|Você deve saber que a porta de número 9 só abre uma vez, não sabe?
+56|Se você cooperar, mesmo que a Clover também coopere, 6 mais 2 são 8.
+57|Se o Dio escapar primeiro, você nunca mais vai poder sair daqui.
+58|A não ser que traia e chegue a 9.
+59|Não pode ser... E por isso você quer que eu vote em "trair"?
+62|Mas por que você tá me falando isso...?
+63|Não me diga que você falou a mesma coisa pra Clover...
+64|Isso não faria sentido nenhum.
+65|Eu quero de qualquer jeito que você venha comigo.
+66|Por quê?
+67|De algum modo, sinto que... vou precisar de você...
+68|"De algum modo"...?
+71|E pro K, você falou?
+72|Ele também tá com 6 BP.
+73|Para o K, não falei nada.
+74|O adversário dele é o Tenmyouji.
+75|O Tenmyouji está com 1 BP, então nem o K teria coragem de trair.
+76|Porque, se o Tenmyouji cooperasse, ficaria com 1 menos 2 e levaria a penalidade...
+79|Está na hora.
+80|Entendeu?
+81|Você tem que trair.
+82|A Phi insistiu uma última vez e se afastou de mim.
+85|(Será que a Clover vai mesmo cooperar...?)
+86|(Se ela cooperar e eu trair, posso escapar...)
+87|(Não, será que eu devia cooperar, como prometi...?)
+88|(Mas é quase certo que o Dio e a Phi vão chegar a 9 BP...)
+89|(E aí, eu, pelo resto da vida, aqui...)
+94|(Eu...)
+95|(O que é... que eu faço...?)
+98|1...
+44|Espera.
+61|Isso.
+77|Exatamente.

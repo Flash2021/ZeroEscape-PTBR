@@ -1,0 +1,627 @@
+0|Junpei terminou de olhar o mapa, dobrou-o bem pequeno e o guardou no bolso.
+1|June, que espiava ao lado dele, ergueu o rosto e murmurou:
+2|Este navio é bem maior do que eu imaginava.
+3|É, deve ter quase 300 metros de comprimento.
+4|Será que é um daqueles transatlânticos de luxo...?
+5|Se for, não parece ser um transatlântico comum.
+6|A decoração é retrô demais... Pra ser só nostalgia, já passou do ponto.
+7|Ah, falando nisso, o Zero disse uma coisa, lembra?
+8|Em 14 de abril de 1912... o famoso Titanic, 2h40 após colidir com um iceberg, afundou no Atlântico Norte.
+9|Será que este navio tem alguma relação com o Titanic?
+10|É mesmo, isso me deixa intrigado.
+11|Se não tivesse relação nenhuma, ele não ia citar logo o Titanic.
+12|Junpei correu os olhos pelo quarto e continuou:
+13|Hmm...
+14|Vai ver este navio é...
+15|Uma réplica do Titanic?
+16|Uma réplica do Titanic, não?
+17|Uma réplica...?
+18|É. Tipo um modelo em tamanho real.
+19|Mas quem faria uma coisa dessas...?
+20|Um fã. Um fã maluco do Titanic.
+21|Ah... Não pode ser! Você tem ideia de quanto isso custaria?!
+22|Sei lá, não faço a menor ideia...
+23|Mas é só recuperar o que gastou, né?
+24|Recuperar...?
+25|É. Usando o navio pra fazer cruzeiros, por exemplo.
+26|"O transatlântico que ressurgiu nos dias de hoje! Dê a volta ao mundo no novo Titanic!"
+27|Só com uma propaganda dessas já ia chover cliente.
+28|Será que alguém ia querer embarcar num navio tão agourento?
+29|É o navio do pior desastre marítimo da história, sabia?
+30|Foram mais de 1.500 vítimas... Parece até que a gente ia ser amaldiçoado.
+31|Maldição, é...?
+32|Você não acredita, Junpei-kun? Em maldição, praga, essas coisas?
+33|Acredito.
+34|É, acredito, sim. Mais ou menos.
+35|Disse Junpei, coçando a têmpora.
+36|Não acredito.
+37|Foi mal, mas não acredito nem um pouco.
+38|Respondeu Junpei, seco.
+39|E você...?
+40|Se bem que nem preciso perguntar.
+41|Eu acredito, sim.
+42|Acho até que foi por causa disso que o Titanic afundou.
+43|Por causa disso... do quê?
+44|De uma maldição.
+45|A maldição... da múmia... do Egito.
+46|O próprio Titanic?
+47|Não será o próprio Titanic?
+48|O próprio... Titanic???
+49|Você quer dizer que a gente voltou no tempo?
+50|Pra antes de o navio afundar... Antes de 14 de abril de 1912...
+51|...
+52|...
+53|...Hã? Do que é que você está falando...?
+54|U-Ué? Não era isso?
+55|Junpei deu um sorriso irônico e balançou a cabeça...
+56|Não. Nada a ver. Voltar no tempo? Isso não existe, né?
+57|Eu estava falando da teoria da conspiração sobre o naufrágio do Titanic.
+58|Teoria da conspiração? Que teoria é essa...?
+59|Não conhece? É bem famosa.
+60|O Titanic tinha um navio irmão, idêntico por fora e por dentro.
+61|Ele se chamava ⑳f1.Olympic⑳f0..
+62|Ah, essa eu conheço!
+63|O Olympic era um navio defeituoso, vivia sofrendo acidentes, e a empresa dona dele não sabia o que fazer, né?
+64|Aí a empresa pegou o Olympic, que tinha defeito,
+65|disfarçou de Titanic, que era novinho, e afundou de propósito, ou coisa assim.
+66|Isso. Depois de fazer um seguro altíssimo.
+67|Então o verdadeiro Titanic nunca teria afundado, né?
+68|É, os dois navios foram trocados.
+69|O verdadeiro Titanic mudou de nome, passou a se chamar ⑳f1.Olympic⑳f0.,
+70|e dizem que continuou levando passageiros por mais de 20 anos.
+71|Ué? Espera um pouco.
+72|Então quer dizer que ele se aposentou por volta de 1935?
+73|Hã...? É, acho que sim...
+74|E depois disso... o que aconteceu com ele?
+75|Parece que foi desmontado.
+76|Desmontado...? Então dá na mesma, ué.
+77|Seja qual for o verdadeiro Titanic, nenhum dos dois existe mais...
+78|Um se aposentou e foi desmontado, e o outro virou espuma do mar [por causa da maldição].
+79|Então este navio só pode ser...
+80|Espera! O que foi que você disse?!
+81|...Hein?
+82|O outro virou espuma do mar por causa ⑳f2.do quê⑳f0.?
+83|Da maldição...
+84|Que maldição é essa...?
+85|Maldição é maldição, ué.
+86|A maldição... da múmia... do Egito.
+87|June continuou, com o rosto muito sério.
+88|Dizem que o Titanic levava uma múmia roubada de dentro de uma pirâmide.
+89|A [múmia da princesa] do templo de Amon-Rá.
+90|E essa múmia tinha uma história...
+91|Dizem que todos que se envolviam com ela morriam, um atrás do outro, de forma misteriosa.
+92|Sabe aquela frase famosa...?
+93|"A desgraça cairá sobre aquele que violar a tumba", algo assim... É isso.
+94|Então foi por causa da múmia que o Titanic afundou...?
+95|Isso mesmo!
+96|Disse June, com os olhos brilhando feito os de uma criança.
+97|⑳C5│Acredito em maldições⑳C0
+98|⑳C5│Não acredito⑳C0
+99|⑳C5│Ir na onda dela⑳C0
+100|Aliás, sobre essa múmia da princesa...
+101|Parece que ela tinha uma característica muito misteriosa... Inacreditável mesmo.
+102|...Que característica?
+103|Que besteira... Isso não existe.
+104|Existe, sim!
+105|Como é que você pode ter tanta certeza...?
+106|É que a múmia da princesa não era uma múmia comum.
+107|Ela tinha uma característica muito misteriosa... Inacreditável mesmo...
+108|E que característica é essa...?
+109|Parece que ela era... incrivelmente bonita.
+110|Bonita?
+111|É.
+112|Uma múmia?
+113|Isso mesmo.
+114|Não estava ressecada nem podre. Parecia até que estava viva...
+115|Ah, já sei. É aquele negócio, como é mesmo...? Saponificação, né?
+116|Em certas condições, a gordura do corpo vira literalmente uma cera, tipo de vela, e--
+117|Não é isso.
+118|...Hã?
+119|Não é. Não foi saponificação nem nada assim...
+120|Então foi o quê?
+121|Dizem que ela... estava congelada.
+122|...Hã??? ...Congelada???
+123|Sim. O corpo inteirinho, duro feito pedra...
+124|Sabe que uns 60% do corpo humano são feitos de água?
+125|Então, toda essa água estava congelada.
+126|Desde quando ela foi encontrada até ser embarcada no Titanic, o tempo todo...
+127|Dizem que aquele corpo congelado nunca derreteu, nem quando foi carregado pelo deserto.
+128|Que história sem pé nem cabeça...
+129|Difícil de acreditar, né? Mas vai ver existe mesmo e só você não sabe, Junpei-kun.
+130|Só eu não sei?
+131|É. Vai ver até tomar raspadinha no deserto é a coisa mais normal do mundo.
+132|Hã? ...Não, aí já é demais.
+133|Será? Vai ver isso também é só mais uma coisa que você não sabe, Junpei-kun.
+134|H-Hmm...
+135|Depois de conversarem mais um pouco, Junpei e June voltaram à investigação.
+136|Mesmo trabalhando, Junpei não parava de pensar.
+137|Um gelo que não derrete nem no deserto... Será que isso existe?
+138|Não, mesmo que existisse, aí já não daria mais pra chamar de "gelo", né?
+139|H-Hmm...
+140|Quanto mais ele pensava, mais a têmpora latejava.
+141|Como se tivesse enchido a boca de raspadinha...
+142|Junpei olhou distraído para o que tinha nas mãos.
+144|Ei, falando nisso... E a sua febre, melhorou?
+145|Sim. Já passou.
+146|June parecia mesmo ótima.
+147|Hmm... Deixa eu ver a sua testa.
+148|Junpei pôs a palma da mão na testa dela.
+149|Ah!
+150|...É, parece que baixou mesmo.
+151|Você está... preocupado comigo?
+152|É, um pouco.
+153|É, um pouco.
+154|Hihi.
+155|June corou e deu uma risadinha.
+156|Boba, não é nada disso.
+157|Boba, não é nada disso.
+158|Respondeu Junpei, meio ríspido.
+159|Você não mudou nada desde aquela época, Junpei-kun.
+160|June disse isso e deu uma risadinha.
+161|Aliás, Junpei-kun...?
+162|Hm?
+163|Por que é que você está num lugar destes, Junpei-kun?
+164|Como assim, por quê...? Eu contei quando estava todo mundo lá, não contei?
+165|Chegou em casa de noite e tinha um homem de máscara de gás.
+166|Respirou uma fumaça branca e desmaiou.
+167|Quando acordou, estava numa cabine do Convés D...
+168|Isso.
+169|Mas é verdade mesmo?
+170|...Hã?
+171|Junpei-kun, você não está me escondendo nada?
+172|Não estou! Por que estaria?!
+173|É que, pensando bem, isso é muito estranho.
+174|Dois colegas da escola primária, justo num lugar destes...
+175|Eu é que digo!
+176|Não é ⑳f2.você⑳f0. que está escondendo alguma coisa?!
+177|Alguma coisa... tipo o quê?
+178|Alguma coisa, ué.
+179|Tipo quantos namorados eu já tive...?
+180|...!
+181|O coração de Junpei deu um pulinho.
+182|Quer saber?
+183|...
+184|Ele queria saber, um pouquinho.
+185|Fique tranquilo.
+186|Com um sorriso sereno, ela disse:
+187|Foram 18...
+188|!!!
+189|!?
+190|...vezes zero.
+191|É que eu nunca encontro ninguém...
+192|Disse June, coçando a cabeça, encabulada.
+193|A-Ah, tá...
+194|Junpei soltou um suspiro discreto, para que ela não percebesse.
+195|Enfim, eu não estou escondendo nada.
+196|Igual a você, Junpei-kun.
+197|Quando acordei, estava numa cabine do Convés D...
+198|Então, o que é que isso quer dizer?
+199|Por que é que o Zero ⑳f2.escolheu⑳f0. justo nós dois, que estudamos na mesma escola?
+200|Hmm... Boa pergunta.
+201|June deixou o olhar vagar, pensativa...
+202|"Seguindo a ligação entre as vítimas, a gente chega ao suspeito."
+203|O Seven-san disse algo assim, não disse?
+204|É, disse. ...E daí?
+205|Então, é isso.
+206|Acho que algum colega nosso da época deve ter a ver com essa história...
+207|Você desconfia de alguém?
+208|Não, de ninguém...
+209|Ah, puxa...
+210|De gente da escola, tinha também o professor da turma, o diretor...
+211|O zelador, a tia da merenda?
+212|Hmm... Nenhum deles me diz nada...
+213|Pois é...
+214|...
+215|...
+216|Com uma sensação turva no peito, Junpei voltou à investigação.
+217|Escola primária... ^Escola primária...
+218|Será que naquela época tinha acontecido alguma coisa fora do comum...?
+219|Pensando vagamente nisso, Junpei continuou trabalhando em silêncio.
+220|Ei, Junpei, tem um minuto?
+221|De repente, veio a voz de Santa.
+223|Hm?
+224|Toma, é pra você.
+225|Santa lhe estendeu alguma coisa.
+226|Um marcador...?
+227|Era um marcador de página, desses de livro.
+228|Nele havia um [trevo de quatro folhas] colado.
+229|O que é isto...? É pra eu ler um livro?
+230|Tava enfiado no vão do sofá.
+231|Não deve servir pra nada, mas também dá pena jogar fora, né?
+232|Então por que ⑳f2.você⑳f0. não fica com ele?
+233|Quando Junpei disse isso, Santa abriu um sorrisinho.
+234|Heh...
+235|Sabe quais são as palavras que eu mais odeio no mundo?
+236|São quatro.
+237|⑳f1.Hope⑳f0., ⑳f1.Faith⑳f0., ⑳f1.Love⑳f0., ⑳f1.Luck⑳f0..
+238|"Esperança", "Confiança", "Amor", "Sorte"...?
+239|Isso aí.
+240|São essas... as palavras que você odeia?
+241|São, algum problema?
+242|Problema não tem, mas...
+243|Junpei franziu a testa e perguntou:
+244|E aí? O que é que uma coisa tem a ver com a outra?
+245|Santa coçou atrás da orelha.
+246|Cada folha do trevo de quatro folhas tem um significado, sabe?
+247|São essas quatro palavras que eu falei.
+248|É tipo a linguagem das flores.
+249|Ah, mas não é flor, é folha... Linguagem das folhas, então? "Leaf words", sei lá.
+250|Linguagem das folhas...
+251|Junpei murmurou aquilo distraído e olhou outra vez para o marcador na mão de Santa.
+252|⑳f1.Hope⑳f0., ⑳f1.Faith⑳f0., ⑳f1.Love⑳f0., ⑳f1.Luck⑳f0....
+253|"Esperança, confiança, amor, sorte"...
+254|Bom, enfim, é por isso que eu tô dando pra você.
+255|Só de ficar com ele já me dá calafrio.
+256|Brrr, que frio, que frio!
+257|Fingindo que tremia de frio, Santa estendeu o marcador outra vez.
+258|Toma.
+259|《O que eu faço com o marcador?》
+260|Aceitar
+261|Junpei resolveu aceitar. ^Afinal, não tinha motivo para recusar...
+262|Então tá, eu fico com ele. Valeu.
+263|Ele pegou o marcador e o guardou no bolso interno do colete.
+264|Não aceitar
+265|Foi mal, eu também não quero.
+266|Sei lá, ganhar isso de outro homem é meio esquisito...
+267|Então Santa...
+268|É... Nisso você tem razão.
+269|Então não vou insistir...
+270|Não quer mesmo, né?
+271|Não quero.
+272|É, não quero.
+273|Por que você não dá pra Lotus?
+274|Ah, boa. Vou fazer isso.
+275|Santa deu meia-volta...
+276|Ô, coroaaa!
+277|Achei um negócio perfeito pra uma quarentona feito vocêêê!
+278|E, balançando o marcador, entrou no quarto ao lado.
+279|No instante seguinte...!
+280|Ouviu-se um barulho que lembrava o de ossos se quebrando.
+282|...
+283|Bom, vou fingir que não ouvi...
+284|Murmurou Junpei, voltando à investigação.
+285|Pensando bem, eu quero.
+286|Ouvindo aquilo, Junpei começou a achar que seria uma pena recusar.
+288|P-Pensando bem... acho que eu quero.
+289|Ah, qual é...
+290|Santa fez cara de quem estava sem paciência...
+291|Toma aí.
+292|E empurrou o marcador para ele.
+293|T-Tá...
+294|Junpei o pegou e o guardou no bolso interno do colete.
+295|Ufa, que alívio.
+296|Parece que me livrei de um peso.
+297|Você odeia tanto assim aquelas quatro palavras?
+298|É que todas elas traem a gente, né?
+299|A esperança, a confiança, o amor... e o destino também...
+300|O que será que tinha acontecido no passado dele?
+301|Junpei encarou Santa com uma expressão amarga.
+302|Bom, mas não é só por isso.
+303|Isso o quê...?
+304|Que eu não gosto do trevo de quatro folhas.
+305|Eu nunca fui com a cara do número (4).
+306|Não vai me dizer que é porque em japonês "quatro" soa como "morte", né?
+307|Tá doido? Claro que não.
+308|Hoje em dia nem criança, nem vovó do interior,
+309|nem ricaço metido a zen, desses que só comem orgânico,
+310|liga mais pra isso.
+311|Então por que é que você odeia o (4)...?
+312|Porque ele é meia-boca.
+313|Não é o mais forte nem o mais fraco. Por isso eu odeio.
+314|???
+315|Já o que eu gosto mesmo é do (9).
+316|Ou então, já que é pra perder, logo o (0), o "porco". Pelo menos perde com estilo, né?
+317|Do que é que você está falando?
+318|Aquilo não fazia sentido. ^Junpei inclinou a cabeça.
+319|Você não joga kabu?
+320|Kabu...? Aquele kabu...
+321|O jogo de cartas?
+322|O oicho-kabu, o jogo de cartas?
+323|É. Pela conversa, só podia ser esse, né?
+324|...
+325|No oicho-kabu, o (9) é o "kabu", o número mais forte.
+326|Já o (0) é o "porco"... o número mais fraco.
+327|Zero é o porco, então...
+328|Igualzinho ao mandachuva deste jogo.
+329|Ao ouvir isso, Santa piscou, confuso...
+330|Hã...?
+331|E logo caiu na gargalhada.
+332|Hahahahahaha! É verdade, é mesmo!
+333|O cara que prendeu a gente aqui, o [Zero], só pode ser um porco!
+334|Foi então que...
+335|Falando nisso, o Jogo Nonário lembra muito o oicho-kabu, não acham?
+336|Disse Lotus, chegando perto deles.
+338|Bom, o oicho-kabu não usa essa coisa chata de [raiz digital].
+339|Lá, se a soma das cartas der dois dígitos, é só jogar ⑳f2.fora⑳f0. a dezena...
+340|Mas os dois são iguais na ideia de transformar a soma em um único dígito para disputar, não são?
+341|Ah, tá... Agora que você falou, é verdade.
+342|E ⑳f1.quem consegue o (9) no final ganha⑳f0.. Nisso também são parecidos.
+343|Quem consegue o (9)... ganha?
+344|Já esqueceu? Foi o Zero que falou.
+345|"Embora escondida, há uma saída."
+346|"Procurem a saída... Procurem a porta com o [9]."
+347|Ou seja, pra escapar deste navio...
+348|...no fim, a gente precisa [formar uma equipe com raiz digital (9)].
+349|E só quem estiver nessa equipe vai sair vivo daqui...
+350|Exatamente.
+351|Por isso é que se chama [Jogo Nonário].
+352|...Hã?
+353|...Como é?
+354|Não sabem?
+355|[Nonário] quer dizer "composto de nove" ou "de base 9".
+356|Vem do latim "nona", o prefixo que indica 9.
+357|A propósito, o prefixo de 1 é "uni". ^O "uni" de unicórnio, o cavalo de um chifre só.
+358|O de 2 é "bi"... o "bi" de binário. ^Binário é o sistema de base 2.
+359|O "tri", de 3, vocês ouvem sempre, não? ^Trio, triplo, triângulo...
+360|Depois vêm "quart", "quint", "sext", "sept"...
+361|E, por fim, "octo", o prefixo de 8, que aparece em "octópode", o nome dos polvos.
+362|É que os polvos têm 8 patas, entenderam?
+363|Ah, entendi...
+364|Do mesmo jeito, "nona" indica o (9).
+365|Lotus assentiu e continuou:
+366|A propósito, quantas pessoas foram trancadas neste navio?
+367|Nove.
+368|E os números das pulseiras que cada um recebeu?
+369|De 1 a 9.
+370|E o limite de tempo? De quantas horas era mesmo?
+371|O Zero falou 9 horas...
+372|Então, por último... Como se escapa deste navio?
+373|Abrindo a porta [9], que está em algum lugar.
+374|Com uma equipe de raiz digital (9)...
+375|Lotus assentiu outra vez.
+376|Ou seja... é isso.
+377|O número (9) está espalhado por todo este jogo.
+378|Um jogo cujo tema é o (9)...
+379|Por isso é o [Jogo Nonário].
+380|...
+381|...
+382|De repente, de algum lugar distante, veio um rangido de metal.
+383|Parecia a gargalhada de Zero...
+384|...ou o guincho triste de um porco a caminho do matadouro.
+385|Kabu de ações da bolsa?
+386|Kabu de ações da bolsa?
+387|Nada a ver. Deixa de se fazer de besta.
+388|Se bem que com ações da bolsa eu até mexo também.
+389|Junpei arregalou os olhos.
+390|Você?! Com ações?!
+391|É. Algum problema?
+392|Não, é que eu não esperava.
+393|É que o Santa tem cara de burro... Mas isso, claro, ele não disse.
+394|Aquilo é só um jogo de azar.
+395|É só apostar no cavalo que vai ganhar.
+396|Não tem nada de difícil.
+397|Você fala com uma confiança, hein?
+398|E aí... tem ganhado?
+399|Claro.
+400|Lembra que uns anos atrás as ações da Farmacêutica Cradle dispararam feito loucas?
+401|Naquela época eu ganhei tanto que quase me sangrou o nariz.
+402|Ooh...
+403|"Ooh" era tudo o que dava para dizer.
+404|Ele nunca tinha ouvido falar dessa [Farmacêutica Cradle]...
+405|Foi bem nessa hora.
+406|Ei! Até quando vocês vão ficar aí de papo?!
+407|Não temos tempo para conversa fiada!
+408|A voz de Lotus veio do quarto ao lado.
+409|Junpei e Santa se entreolharam.
+410|...Ouviu, né?
+411|Soltou Santa, com um suspiro.
+412|Vamos trabalhar antes que a gente desperte a fúria daquela mulher.
+413|Senão meu nariz vai sangrar por outro motivo.
+414|E, com isso, Santa foi embora...
+415|Ei, espera aí! A conversa ainda não--!
+416|Junpei tentou detê-lo, mas...
+417|...
+418|Lotus surgiu na frente dele e bloqueou o caminho.
+419|De cara amarrada, ela estava plantada ali como uma estátua.
+420|Pelo jeito, só restava desistir.
+421|Tá bom. Já vou trabalhar, já vou.
+422|Lotus fez que sim, satisfeita.
+423|Junpei estalou a língua, baixinho para ela não ouvir, e voltou à investigação, a contragosto.
+424|Brincando distraído com a chave que tinha achado, Junpei olhou para o quadro que tinha deslizado para baixo.
+425|Mas, afinal... que quadro é esse?
+426|Murmurou Santa.
+427|Lotus falou em seguida, ^sem tirar os olhos do quadro completo...
+428|Eu... já vi um desenho parecido com este.
+429|Onde?
+430|Num livro.
+431|Um bioquímico inglês chamado [Sheldrake] tem uma teoria interessante.
+432|Eu vi no livro que falava dela.
+433|Que teoria interessante?
+434|É a [hipótese dos campos morfogenéticos], também chamada de [hipótese da causação formativa]...
+435|Aaah, não dá. Só de ouvir já me dói a cabeça...
+436|Santa apertou as têmporas com os dedos e balançou a cabeça.
+437|Ao ver aquilo, Lotus franziu a testa...
+438|Não é nada tão difícil assim.
+439|Resumindo: "A forma e os padrões de comportamento dos seres vivos
+440|talvez sejam transmitidos por um campo que não se pode ver." É isso...
+441|Ei, ei, e o que é que isso tem de fácil?
+442|Lotus pôs as mãos na cintura.
+443|Então... será que assim vocês entendem?
+444|⑳f1.Uma hipótese sobre o mecanismo da telepatia⑳f0..
+445|Telepatiaaa???
+446|Isso, telepatia.
+447|Não é bem isso, na verdade. Mas, a grosso modo, é por aí.
+448|Santa caiu na gargalhada...
+449|Hahahahaha! Telepatia? Que é isso!
+450|A gente não é criança dos anos 70, não.
+451|Me espanta que tenha cientista estudando isso a sério.
+452|É, tem razão. Eu também acho.
+453|A reação de Lotus foi surpreendentemente seca.
+455|Eu só li o livro. Não quer dizer que eu acredite na hipótese.
+456|Não tenho a menor intenção de defender aquilo.
+457|É só uma teoria maluca.
+458|Pseudociência que amontoa palavras pomposas para parecer verdade.
+459|Eu também acho isso. Acho, mas...
+460|...
+461|...
+462|Enfim, foi nesse livro que eu vi um desenho parecido com este.
+463|Lotus apontou para o tal quadro.
+464|Ela se aproximou dele e, de repente, perguntou:
+465|Isto aqui... parece o quê para vocês?
+466|Santa respondeu primeiro.
+467|Como assim...? É só uma pintura abstrata, né?
+468|Um desenho sem sentido feito só de preto e branco. Não tem mais o que dizer.
+469|E você, Junpei-kun? Não parece alguma coisa?
+470|Hmm... Deixa eu ver... Se eu tivesse que dizer...
+471|O perfil de um homem.
+472|O perfil de um homem, será?
+473|Aqui é a cabeça, aqui o nariz e a boca...
+474|Respondeu Junpei, com o dedo passeando no ar.
+476|Que pena. Errou.
+477|Lotus sorriu, convencida.
+478|A resposta é... ⑳f1.um cachorrinho⑳f0..
+479|Olhem, assim...
+480|Chow.
+481|O Chow, será?
+482|Parece o Chow Yusofa.
+483|Aqui é a cabeça, aqui o nariz e a boca...
+484|E-Espera um pouco!
+485|Chow Yusofa...? Quem é esse?
+486|Hã?! Não conhece?! É um astro famoso do cinema de Hong Kong!
+487|O filme "A Maleta dos Homens" é bom demais, puro estilo!
+488|O Yusofa fica abrindo e fechando a maleta, "nhac-nhac-nhac-nhaaac",
+489|e lá de dentro sai revólver, bilboquê, um monte de coisa.
+490|Aaah, fico arrepiado só de lembrar!
+491|Depois de uns três segundos de silêncio, Lotus falou:
+492|Junpei-kun, você está de brincadeira, não está?
+493|...
+494|Chega. Vou dizer a resposta.
+495|Isto aqui é... ⑳f1.um cachorrinho⑳f0..
+496|Olhem, assim...
+497|Uma carpa colorida.
+498|Uma carpa colorida, será?
+499|Aqui é a cabeça, e aqui, a cauda...
+500|E aqui são as mãos, e estes, os pés.
+501|Parece que tem asas nas costas também.
+502|Respondeu Junpei, com o dedo passeando no ar.
+503|Depois de uns três segundos de silêncio, Lotus falou:
+504|Acho que isso... não é uma carpa...
+505|...
+506|Junpei-kun, você está de brincadeira?
+507|...
+508|Chega. Vou dizer a resposta.
+509|Isto aqui é... ⑳f1.um cachorrinho⑳f0..
+510|Olhem, assim...
+511|Um cachorrinho.
+512|Um cachorrinho, será?
+513|Olha, aqui é a cabeça, e aqui, as patas da frente. Aqui devem ser as de trás.
+514|Um barquinho flutuando num lago.
+515|Um barquinho flutuando num lago, será?
+516|Aqui é a proa, e daqui saem os remos...
+517|Respondeu Junpei, com o dedo passeando no ar.
+519|Que pena. Errou.
+520|Lotus sorriu, convencida.
+521|A resposta é... ⑳f1.um cachorrinho⑳f0..
+522|Olhem, assim...
+523|Um funyarinpa.
+524|Um funyarinpa, será?
+525|Olha só esta parte, é a característica mais marcante do funyarinpa...
+526|Respondeu Junpei, com o dedo passeando no ar.
+527|Depois de uns três segundos de silêncio, Lotus falou:
+528|Que raio é um funyarinpa...?
+529|Funyarinpa é funyarinpa, ué. Não conhece?
+530|É claro que não conheço!
+531|Ora, ora, que espanto. Alguém que não conhece o funyarinpa nos dias de hoje.
+532|É uma falta de respeito com o funyarinpa, sabia?
+533|Peça desculpas!! Peça desculpas ao funyarinpa!! Sua mal-educada!!
+534|Passaram-se mais três segundos de silêncio.
+535|Lotus falou, com os ombros tremendo:
+536|Junpei-kun, você está de brincadeira?
+537|...
+538|Chega. Vou dizer a resposta.
+539|Isto aqui é... ⑳f1.um cachorrinho⑳f0..
+540|Olhem, assim...
+541|⑳C5│dog correct＝１⑳C0
+542|⑳C5│debug dog not correct⑳C0
+543|⑳C5│Ir na onda⑳C0
+544|Junpei explicou, seguindo com o dedo o contorno das partes pretas.
+545|Viu?
+546|Ah, saquei...
+547|Agora que você falou, parece mesmo...
+548|Santa soltou um murmúrio de admiração.
+549|Junpei se virou para Lotus...
+550|Ela estava com cara de espanto.
+551|Você descobriu mesmo. Acertou.
+552|Achei que ninguém fosse conseguir...
+553|Era uma bobagem, mas Junpei sentiu uma pontinha de orgulho.
+554|E aí?
+555|Já sabemos o que é o desenho, mas... e daí?
+556|Lotus explicou, seguindo com o dedo o contorno das partes pretas.
+557|É mesmo. ^Agora que ela tinha falado, parecia mesmo...⑳w15.
+558|⑳f1.Um cachorrinho⑳f0..
+559|Ao lado, Santa também balançava a cabeça, concordando.
+560|E aí?
+561|Já sabemos o que é o desenho, mas... e daí?
+562|Lotus assentiu e começou a contar:
+563|Uma emissora de TV inglesa fez o seguinte experimento.
+564|Primeiro, prepararam dois desenhos parecidos com este.
+565|Nos dois, à primeira vista, não dá para saber o que é...
+566|Mas, depois que alguém conta a resposta, não se consegue ver mais nada além daquilo...
+567|Prepararam dois desenhos desse tipo.
+568|Um era ⑳f1.uma dama de chapéu⑳f0..
+569|O outro... Bom, para facilitar,
+570|digamos que era ⑳f1.este desenho do cachorrinho⑳f0..
+571|Pois bem. E o que a emissora fez com os dois desenhos...?
+572|Primeiro, mandou os dois para lugares distantes, aonde o sinal dela não chegava.
+573|Para a Irlanda, os Estados Unidos, a África e vários cantos da Europa...
+574|E lá reuniram voluntários. Umas 1.000 pessoas no total.
+575|Mostraram os dois desenhos a essas 1.000 pessoas e perguntaram com o que se pareciam.
+576|O resultado foi este...
+577|Das pessoas que viram ⑳f1.a dama⑳f0., [9,2%] souberam dizer que era ⑳f1.uma dama⑳f0..
+578|Das que viram ⑳f1.o cachorrinho⑳f0., [3,9%] souberam dizer que era ⑳f1.um cachorrinho⑳f0..
+579|Dois dias depois...
+580|Num programa de 30 minutos, a emissora mostrou só ⑳f1.o desenho do cachorrinho⑳f0., junto com a resposta.
+581|A audiência foi de uns 2 milhões de espectadores.
+582|Assim, a partir daquela transmissão, o número de pessoas que sabiam a resposta ⑳f1.do cachorrinho⑳f0. saltou para 2 milhões.
+583|E, passados mais dois dias, reuniram voluntários outra vez em vários lugares do mundo.
+584|Agora foram umas 850 pessoas. Claro que nenhuma delas tinha participado da primeira vez.
+585|Mas o que fizeram foi exatamente igual: mostraram os dois desenhos e perguntaram com o que se pareciam.
+586|E o resultado foi espantoso.
+587|Das pessoas que viram ⑳f1.a dama⑳f0., [10%] souberam dizer que era ⑳f1.uma dama⑳f0..
+588|Antes tinha sido [9,2%]. Dá para considerar que está dentro da margem de erro.
+589|O problema é ⑳f1.o cachorrinho⑳f0..
+590|A proporção dos que souberam dizer que era ⑳f1.um cachorrinho⑳f0....
+591|Antes tinha sido de [3,9%] e, dessa vez, deu um grande salto para [6,8%].
+592|Entendem? Entendem o que isso significa...?
+593|Repito: aquelas pessoas não tinham como ter visto o programa.
+594|Elas moravam bem longe da Inglaterra, onde fica a emissora. É óbvio.
+595|Mesmo assim, só aumentou o acerto ⑳f1.do cachorrinho⑳f0., o desenho exibido com a resposta.
+596|Por quê? Como? O que é que isso quer dizer?
+597|Com um olhar sério, Lotus fitava ora Junpei, ora Santa.
+598|Havia nela algo de insano, como se estivesse possuída.
+599|Intimidado, talvez, por tanta intensidade, Santa recuou, de rosto tenso.
+600|Mas Junpei não se abalou e sustentou o olhar de Lotus...
+601|Será que... tem a ver com aquele tal "campo" que você falou?
+602|O "campo que não se pode ver"...
+603|Quanto mais gente souber a resposta,
+604|mais fácil fica a informação passar por esse campo, ou algo assim...
+605|...
+606|...
+607|...
+608|...
+609|Até parece, né?
+610|O rosto dela se abriu de repente num grande sorriso.
+612|Abanando a mão como uma tia que volta das compras, ela continuou:
+613|Brincadeira, é brincadeira. Não vão levar a sério, hein?
+614|Ah, mas o que eu contei é tudo verdade, viu? Pelo menos, é o que foi divulgado.
+615|Só que o resultado pode muito bem ter sido manipulado...
+616|Deve ter sido armação para dar audiência. Só pode.
+617|Santa pareceu voltar a respirar...
+618|P-Pois éééé! Que susto!
+619|Cheguei a pensar que você acreditava mesmo nisso.
+620|Hahaha, mas é claro que nããão!
+621|Eu falei logo no começo, não falei? É só uma teoria maluca, pseudociência.
+622|Ah, tá, ah, tá, hahahahaha!
+623|Os dois riam, dando tapinhas no ombro um do outro.
+624|...
+625|Mas Junpei não estava com vontade de rir.
+626|Alguma coisa naquilo não lhe descia bem...
+627|...
+628|Bom, chega de conversa fiada.
+629|Já temos a chave... Vamos logo?
+630|Bora.
+631|Lotus e Santa se afastaram do quadro.
+632|Junpei ficou ali, sozinho, olhando para o cachorro no desenho.
+633|O "campo que não se pode ver"...
+634|A [hipótese dos campos morfogenéticos]...
+635|Quanto mais ele pensava, mais sentia um formigamento no fundo da cabeça.

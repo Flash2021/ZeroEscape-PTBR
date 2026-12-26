@@ -1,0 +1,66 @@
+2||Press the Back button to open a menu bar along the bottom of the screen with several useful buttons.|『BACKボタン』で画面下部の【MENUバー】を開くと
+6||Pressing this button will, shockingly, take you to the Archive.|【ARCH：アーカイブボタン】
+11||Pressing this button will, if all goes well, take you to your Notes. Once there, feel free to use the A button and left stick to write down whatever you want. It'll stay until you erase it.|『メモ画面』を開くことができます。
+13||[Flowchart]|書き込みを行い覚えておきたい情報を
+14||This button will take you to the Flowchart if you press it!|自由に書き残すことができます。
+15||From here, you can click on any part of the story that you've read before and jump to that point. How convenient!|
+37||*Move the cursor over anything on the screen that you want to get a better look at and press the A button.|・カーソルを『左スティック』で操作し、
+39||What happens when I investigate something?|
+40||One of these things:|■調べた所に何かがあれば、以下のように反応します。
+41||*Some things are suspicious enough for you to zoom in on them.|・怪しそうなものに近づく＝『ZOOM状態』に移行する。
+42||*Other things will just provide you with hints.|・調べたものからヒントを見つける。
+43||*Certain objects are picked up and added to Item or File sections.|・調べたものを『アイテム』や『FILE』として入手する。
+46||Just press the LB or RB buttons|・『ＬＢボタン・ＲＢボタン』を押します。
+48||*If something's important, the camera will zoom in automatically.|・重要な物体を調べると自動的にカメラが近づきます。
+49||*This puts you in the "zoom" state.|・これを『ZOOM状態』と言います。
+50||Help! I don't like this! How do I un-zoom?!|■ZOOM状態からもとに戻るには……？
+51||*Don't panic!|・「Ａボタン」を押すと
+52||*Pressing the B, LB or RB buttons will also return you to the normal view.|ZOOM状態から戻ることができます。
+53||*Whew.|また「ＬＢボタン・ＲＢボタン」を押しても、
+59||*Just press the Y button.|『Ｙボタン』でアイテム画面を開くことができます。
+61||What's the Item icon?|・左上に表示されているアイコンの絵です。
+62||*It's the thing in the top left corner of the screen.|・『いま手に持っているアイテム』を表しており
+63||*It looks like a hand holding a little circle.|アイテム画面や、『右スティック左／右』などで
+64||*Whatever item you're holding will be shown in the circle.|アイテムを持ち替えることができます。
+65||*Use the Item Screen or right stick to change the item.|-
+68||*Select the item you want (it'll show up in the Item icon), then examine the area you want to use it on.|・そのアイテムを『選択状態＝手に持っている状態』にして
+71||*Head to the Item screen, and scroll through your items until you see the one you want.|■アイテム画面：アイテムを選択状態にするには……？
+72||*If you don't want to select an item, scroll until the screen is empty.|・アイテムを最前面に配置すると、そのアイテムが
+74||Item Screen: How do I scroll through items?|・解除するには『EMPTY』を最前面に配置してください。
+75||*The left and right directional buttons will scroll through your items.|
+78||*Move the item in question to the front and examine with the A button.|・アイテムを最前面に配置して『Ｂボタン』を押すと、
+80||*First, use the techniques we've already discussed to select one of the items you want to combine. Once you've done that, click the "Combine" button (or Y button).|■アイテム画面：アイテムを組み合わせるには……？
+82||*Then scroll through the rest of your items until you find the second half of your combination, and press the Y button again.|次に『Ｙボタン』で『組み合せ』を開始します。
+84||*If the two items you've selected can be combined, they'll disappear and a new item will show up! If they can't be combined, you'll see a message saying "Cannot Combine."|・続けて、組み合わせたいアイテムを『＋』記号の右側に
+91||*Press the right directional button to visit "Arch." This is your Archive. Use the LB and RB buttons to toggle between tabs. You can view files you've collected from the "File" tab.|・『方向キー右』で
+95||*No problem! Just use the Difficulty button to change the difficulty to "Easy."|『難易度切り替えボタン』を選んで
+105||*If you're having trouble with one of them, just select the Back button, located on the bottom right. This will end the minigame and return you to the room you're in.|・どうしてもそのミニゲームが解けないときは、
+106||*Keep trying the minigame to get hints. They'll get more detailed the more you try (and fail).|カーソルで画面右下の『BACK』ボタンを押して
+107||*You'll only get _detailed_ hints on Easy, though.|ミニゲームを抜けましょう。
+123||*Just press the A button, or hold down the A button to auto-scroll the text!|・『Ｂボタン』で物語を読み進めることができます。
+125||How can I make a choice?|できます。
+126||*Just use the directional buttons to select an answer and confirm it by pressing the A button.|
+129||*If you're in Auto (or Skip) mode, press the A button to switch to "Stop," and you'll be able to advance the story at your own pace.|・画面右下の表記がAUTO（またはSKIP）の状態で、
+132||*If you're in Stop mode, hold down the X button to switch to "Auto," and the story will begin to advance automatically.|■物語を自動で進行させるには……？
+138||*If you are in Auto mode, just press the X button to switch to "Skip." The game will begin fast-forwarding through text you've already read.|・そんなときは『SKIP』が有効です。
+139||§Note:§ You can also enable "Skip Text" from the Options menu to skip even unread text.|・画面右下の表記がAUTOの状態で『Ｘボタン』を押すと
+143||Select/Advance text\t: A button|決定／メッセージ送り：Ｂボタン
+144||Cancel/Return\t\t\t: B button|キャンセル／戻る：Ａボタン
+153||Examine/Advance text\t: A button|調べる／メッセージ送り：Ｂボタン
+154||Move cursor\t\t\t: Left stick|カーソル移動＋加速：左スティック＋Ｘボタン
+155||Move cursor quickly\t\t: Hold down X button and left stick|カメラ移動：ＬＢボタン・ＲＢボタン
+156||Move camera\t\t\t: LB and RB buttons|ＺＯＯＭ状態から戻る：Ａボタン
+157||Un-zoom\t\t\t\t: B button|アイテム画面：Ｙボタン
+158||Item screen\t\t\t\t: Y button|アイテム切り替え：右スティック左／右
+161||Button actions for the Item screen:|アイテム組み合わせ／実行：Ｙボタン
+162||Select items/Combine\t: Y button|アイテム選択：方向キー左／右
+167||Advance text/Select option\t\t\t\t: A button|メッセージ送り／選択肢決定：Ｂボタン
+169||Switch to automatic progression (Auto)\t: X button¶\t\t\t\t\t\t\t\t\t\t  (During Stop mode)|自動送りに切替：Ｘボタン（STOP時）
+170||Switch to fast-forward (Skip)\t\t\t: X button¶\t\t\t\t\t\t\t\t\t\t  (During Auto mode)|早送りに切替：Ｘボタン（AUTO時）
+171||Switch to manual progression (Stop)\t: X button¶\t\t\t\t\t\t\t\t\t\t  (During Skip mode)|手動送りに切替：Ｘボタン（SKIP時）
+174||Switch section\t\t\t: LB and RB buttons|ジャンルの切替：ＬＢボタン・ＲＢボタン
+177||Display selected\t\t: A button|選択したアーカイブを表示：Ｂボタン
+178||Display Notes screen\t: X button|メモ画面を表示：Ｘボタン
+180||Write/Erase\t\t\t\t: A button|ペンで書く／消しゴムで消す：Ｂボタンを押し続ける
+182||Switch between ¶Write and Erase modes\t: X button|ペン／消しゴムの切替：Ｘボタン
+183||Erase all notes\t\t\t: Y button|メモ内容の全削除：Ｙボタン

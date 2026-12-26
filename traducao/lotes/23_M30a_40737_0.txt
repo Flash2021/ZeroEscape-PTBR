@@ -1,0 +1,330 @@
+0|一宮|I see. I believe I understand what you're saying...|なるほど。話はわかった。
+1|一宮|The 6 of you split into 2 teams, and went through doors [7] and [8].|きみたち６人は２つのチームに分かれ[７]の扉と[８]の扉に入っていった。
+2|一宮|You solved the puzzles in the [operating room] and the [laboratory]...|そしてそれぞれ[手術室]と[実験室]の謎を解き、
+3|一宮|...And then met one another in the hallway after opening your respective locked doors.|出口を抜けた通路のところで合流することになったと……。
+4||He looked like anyone might, after only just waking up, but it seemed that his brain was working as well as ever.|一宮は寝起き特有の腫れぼったい顔をして言った。
+6||He had managed to grasp, summarize, and understand each team's report.|それぞれのチームからの報告を聞くと、それを瞬時に短い言葉でまとめてみせた。
+7|一宮|At any rate... I feel a bit silly for my little show of altruism.|それにしてもなんだかなぁ……。どうも肩すかしを食らった気分だよ。
+8|一宮|I know I said I was sure you'd come back for me...|『必ず戻ってきてくれると信じている』
+9|一宮|I didn't think it would happen so soon, though.|確かに私はそう言ったが……まさかこんなに早く実現するとはね。
+10||Ace shook his head with a rueful smile.|一宮は自嘲気味にくちもとをゆるめて首を振った。
+11|セブン|Well, we saw each other again, and we ain't dead, so I say that's good enough.|まあいずれにせよ、こうして無事に再会できたんだからよかったじゃねえか。
+12||Seven smiled.|セブンが豊かに笑って続ける。
+13|セブン|Anyway, I say we get outta this creepy old place.|とにかく、こんな陰気な場所はとっととおさらばすることにして、早く先に進もうぜ。
+14|セブン|We found the key we need.|そのための鍵は見つかったんだからな。
+15|*|⑳C5│Passed through A1 and A2⑳C0|⑳C5│Ａ１とＡ２を通ってきた⑳C0
+16|*|⑳C5│Passed through B1 and A2⑳C0|⑳C5│Ｂ１とＡ２を通ってきた⑳C0
+17|*|⑳C5│Passed through A1 and B2⑳C0|⑳C5│Ａ１とＢ２を通ってきた⑳C0
+18|*|⑳C5│Passed through B1 and B2⑳C0|⑳C5│Ｂ１とＢ２を通ってきた⑳C0
+19|*|⑳C5│Go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+20|八代|The key?|そのための鍵？　
+21|セブン|Ain't that what I just said? I'm talkin' about the [Jupiter key]. We found it in the operating room.|さっき言っただろ？　[木星の鍵]のことだ。手術室で見つけたんだよ。
+22|セブン|Right, Junpei?|なあ、淳平？　
+23|淳平|Yeah.|ああ。
+24||Junpei nodded.|淳平はうなずいた。
+25|八代|Ah, the solar system keys.|ああ、例の太陽系の鍵のことね。
+26|八代|Actually, we found one in the laboratory too.|だったら私たちも見つけたわ、実験室で……。
+27|八代|Here...the [Earth key].|はい、これ……[地球の鍵]
+28||Lotus dug out a still-warm ⑳f1.key with an Earth symbol on it⑳f0..|八代はそう言って『地球のマークが刻まれた鍵』を差し出してきた。
+29|八代|I might lose it. It's probably better if you hold on to it. That way it won't be my fault if it gets lost.|私が持ってるとなくしちゃいそうだから、あなたに預けておくわ。
+30|淳平|Yeah, on it.|ああ、わかった。
+31||And with that, she pressed it into Junpei's hand. ^He felt slightly less than honored.|淳平はそれを受け取った。
+32|セブン|Now we have 3 keys that we haven't used yet.|さて、これで未使用の鍵は３つになったわけか。
+33|淳平|Yeah.|だな。
+34|淳平|The [Jupiter key] that we found in the operating room.|手術室で見つけた[木星の鍵]――
+35|淳平|The [Saturn key card] we found in the kitchen.|厨房で見つけた[土星のカードキー]――
+36|淳平|And the [Earth key] Lotus just gave me.|そして今、八代から渡された[地球の鍵]……この３つだな。
+37|八代|The key?|そのための鍵？　
+38|セブン|Ain't that what I just said? I'm talkin' about the [Jupiter key]. We found it in the operating room.|さっき言っただろ？　[木星の鍵]のことだ。手術室で見つけたんだよ。
+39|セブン|Right, Junpei?|なあ、淳平？　
+40|淳平|Yeah.|ああ。
+41||Junpei nodded.|淳平はうなずいた。
+42|八代|Ah, the solar system keys.|ああ、例の太陽系の鍵のことね。
+43|八代|We found a couple more, in the laboratory and the kitchen...|だったら私たちも見つけたわ、実験室と厨房で……。
+44|八代|Here... The [Earth key] and the [Saturn key card].|はいこれ……[地球の鍵]と[土星のカードキー]
+45||And with that, she pressed them into Junpei's hand.|八代はそう言って、金属製の鍵とカードキーを差し出してきた。
+46||The metal key had the ⑳f1.Earth symbol⑳f0. on it, and the key card had the ⑳f1.Saturn symbol⑳f0. on it.|金属製の鍵のほうには『地球のマーク』が、カードキーのほうには『土星のマーク』が、それぞれ記されていた。
+47|八代|I might lose it. It's probably better if you hold on to it. That way it won't be my fault if it gets lost.|私が持ってるとなくしちゃいそうだから、あなたに預けておくわ。
+48|淳平|Yeah, on it.|ああ、わかった。
+49||Junpei felt slightly less than honored.|淳平はそれらを受け取った。
+50|セブン|Now we have 3 keys that we haven't used yet.|さて、これで未使用の鍵は３つになったわけか。
+51|淳平|Yeah.|ああ。
+52|淳平|The [Jupiter key] that we found in the operating room.|手術室で見つけた[木星の鍵]――
+53|淳平|The [Earth key] that Lotus just gave me.|今、八代から手渡された[地球の鍵]――
+54|淳平|And the [Saturn key card] that Lotus said was in the kitchen.|そして、同じく八代から渡された[土星のカードキー]……この３つだな。
+55|淳平|The key?|そのための鍵？　
+56|セブン|Ain't that what I just said? I'm talkin' about the [Jupiter key]. We found it in the operating room.|さっき言っただろ？　[木星の鍵]のことだ。手術室で見つけたんだよ。
+57|セブン|Here.|ほら、こいつだ。
+58||Seven tossed something small and metallic toward Junpei.|セブンが小さな物体を投げて寄こす。
+59|淳平|Whoa!|うぉっと！　
+60|セブン|Haha, nice catch.|ははっ、ナイスキャッチだ。
+61|淳平|Geez...|ったく……。
+62||He caught it, and found that the object was a key.|淳平はそれを受け取って、しげしげと眺めた。
+63|淳平|I see, so this is Jupiter...|なるほど、これが木星の……。
+64||On it, someone had engraved a symbol very similar to a (4).|そこには確かに数字の（４）に似たマークが刻まれていた。
+65||He looked over at June, who nodded back. ^It had to be the ⑳f1.Jupiter symbol⑳f0..|隣で紫がうなずいているところを見ると、間違いなく『木星のマーク』なのだろう。
+66|セブン|I'm gonna let you hold onto that, all right?|おまえに預けとくよ。持っててくれ。
+67|淳平|Yeah, on it.|ああ、わかった。
+68||Junpei tucked the new key into his pocket.|淳平はそれを受け取った。
+69|セブン|So how many unused keys do we have now?|それで結局、未使用の鍵はいくつになったんだ？　
+70|淳平|There's the [Earth key] we found in the laboratory.|実験室で見つけた[地球の鍵]――
+71|淳平|The [Saturn key card] we found in the kitchen.|厨房で見つけた[土星のカードキー]――
+72|淳平|And the [Jupiter key] you just gave me.|そして今、セブンから渡された[木星の鍵]……これで３つだな。
+73|淳平|The key?|そのための鍵？　
+74|セブン|Ain't that what I just said? I'm talkin' about the [Jupiter key]. We found it in the operating room.|さっき言っただろ？　[木星の鍵]のことだ。手術室で見つけたんだよ。
+75|セブン|Here.|ほら、こいつだ。
+76||Seven tossed something small and metallic toward Junpei.|セブンが小さな物体を投げて寄こす。
+77|淳平|Whoa!|うぉっと！　
+78|セブン|Haha, nice catch.|ははっ、ナイスキャッチだ。
+79|淳平|Geez...|ったく……。
+80||He caught it, and found that the object was a key.|淳平はそれを受け取って、しげしげと眺めた。
+81|淳平|I see, so this is Jupiter...|なるほど、これが木星の……。
+82||On it, someone had engraved a symbol very similar to a (4).|そこには確かに数字の（４）に似たマークが刻まれていた。
+83||He looked over at June, who nodded back. ^It had to be the ⑳f1.Jupiter symbol⑳f0..|隣で紫がうなずいているところを見ると、間違いなく『木星のマーク』なのだろう。
+84|セブン|I'm gonna let you hold onto that, all right?|おまえに預けとくよ。持っててくれ。
+85|淳平|Yeah, on it.|ああ、わかった。
+86|八代|Well, I've got something for you too, then.|それじゃあついでに私からも……。
+87|八代|Here. It's the [Saturn key card]. We found it in the kitchen.|はいこれ。厨房で見つけた[土星のカードキー]
+88|八代|I might lose it. It's probably better if you hold on to it. That way it won't be my fault if it gets lost.|私が持ってるとなくしちゃいそうだから、あなたに預けておくわ。
+89|淳平|Yeah, on it.|ああ、わかった。
+90||And with that, she pressed it into Junpei's hand. ^He felt slightly less than honored.|淳平はそれを受け取った。
+91|セブン|So how many unused keys do we have now?|それで結局、未使用の鍵はいくつになったんだ？　
+92|淳平|There's the [Earth key] we found in the laboratory.|実験室で見つけた[地球の鍵]――
+93|淳平|The [Jupiter key] you just gave me.|今、セブンから渡された[木星の鍵]――
+94|淳平|And the [Saturn key card] from Lotus.|そして、八代からもらった[土星のカードキー]……これで３つだな。
+95|淳平|I'll keep them safe.|それじゃ、責任をもって預からせてもらうよ。
+96||Junpei tucked the new keys into his pocket.|淳平はそれらの鍵をポケットにしまった。
+97||June spoke up.|すると紫が言った。
+98|紫|The [Jupiter key] is supposed to be for the door at the end of that long, straight hallway, right?|確か[木星の鍵]って、あの長い直線通路の突き当たりの鍵でしたよね？　
+99|セブン|Yeah.|そうだ。
+100|セブン|If the map's right, then it connects to the central staircase.|マップによると、その先は大階段につながってるらしい。
+101|セブン|Then next to the stairs--|で、大階段の周辺にはだな――
+102|四葉|Wait.|待ってよ。
+103||They were the first words anyone had heard out of Clover in quite some time.|ふいに四葉がくちを挟んだ。
+104||Her face suggested they weren't going to be very happy words.|彼女は険しい表情を浮かべてこう続けた。
+105|四葉|What about door [3]?|[３]の扉はどうするの……？　
+106|セブン|Look... You saw the map, right?|どうするって……。あの船内マップ、おまえだって見ただろ？　
+107|セブン|It's the same as [7] and [8]. It'd just lead us back to the big hospital room.|あの扉も[７]や[８]と同じだ。結局はこの大病室に戻って来ちまう。
+108|セブン|There's no point to seeing what's on the other side of that door.|意味がないんだよ、あの先を調べても。
+109|四葉|There is a point. ^At least there is for me...|意味はあるよ。^少なくとも私にとっては……。
+110||There were tears in her eyes, but she glared at Seven as hard as she could, just the same.|四葉は目に涙を浮かべて、セブンのことを睨みつけていた。
+111||She looked very much like a frightened puppy.|まるで非力な仔犬のように……。
+112||There wasn't a man alive who could have resisted those eyes.|そんな目で見つめられては、さすがの巨漢も折れざるをえなかったのだろう。
+113||Seven looked everywhere in the room except at Clover, and muttered and coughed apologies under his breath.|セブンは軽く頭を掻きながら、ボソボソと詫びの言葉を告げた。
+114|セブン|Yeah, you're right, I'm sorry...|ああ、そうだったな、悪かったよ……。
+115|セブン|Snake might be on the other side of door [3]...|もしかしたら[３]の扉の先に、ニルスがいるかもしれないもんな……。
+116||Clover nodded once.|こくり……四葉がうなずく。
+117||The next person to speak was Ace.|すると次に声をあげたのは一宮で……。
+118|一宮|Very well. I'll be coming with you, then.|わかった。それでは私がお供することにしよう。
+119|一宮|I've had a nice, long rest. I think it's time I was up and about again.|だいぶ休ませてもらったからね。今度は私が働く番だ。
+120|一宮|So, Seven... You'll help me, won't you?|というわけだからセブン……力を貸してくれるね？　
+121|セブン|Huh...? Me?|え……？　俺が……？　
+122||Junpei did the calculations, quickly, in his head.|淳平は頭の中で計算した。
+123||4 + 1 + 7 = 12 → 1 + 2 = 3|４＋１＋７＝１２　→　１＋２＝３
+124||It looked like Seven was doing them too. ^At last, he gave up.|セブンも暗算したらしい。^観念したように肩を落として言った。
+125|セブン|Damn. Well, I guess that's how it's gotta be...|チッ、そういうことか……。
+126|セブン|So I'm goin' with you, huh?|俺が行くのが一番手っ取り早いってことだな？　
+127|一宮|Yes, you are.|そのとおり。
+128|セブン|All right, let's get moving...|ったく、しょうがねえなぁ……。
+129||And so it was decided that Clover, Ace, and Seven would discover what lay beyond door [3].|かくして四葉、一宮、セブンの３人は[３]の扉の先を調べに行くことになった。
+130|セブン|Okay, we're headin' out.|んじゃあ、ちょっくら行ってくるわ。
+131|八代|Be careful.|気をつけてね。
+132|セブン|Whoa. Didn't think I'd be hearin' that from you, Lotus.|ほぅー、八代のくちからそんな言葉が聞けるとはな。
+133|八代|Don't let it go to your head. I'd be in trouble if the 3 of you bought it.|ふんっ、勘違いしないでくれる？　あんたたち３人に死なれると困るのよ。
+134|八代|The rest of us can't open the [9] door.|私と淳平くんとサンタと紫……この４人だけじゃ[９]の扉を開けないから。
+135|セブン|Aaaah. The truth comes out.|なるほど。そういうことな。
+136||Seven nodded, as if this answer made much more sense, and pulled the lever on the RED.|はいはい、といった感じでうなずきながら、セブンはＲＥ"のレバーを無造作に下げた。
+137|一宮|Okay! We're off!|よし！　行こう！　
+138||The door opened, and Ace, Clover, and Seven jumped through it.|開け放たれた扉――。^飛び込んでいく３人――。
+139||6... ⑳w60.7... ⑳w60.8... ⑳w60.⑳n|……６……⑳w60.７……⑳w60.８……⑳w60.⑳n
+140||After exactly 9 seconds, the door closed noisily.|きっかり９秒後に、扉は音を立てて閉まった。
+141|八代|All right. We should get moving too.|さてと、それじゃあ私たちも行きましょうか。
+142|淳平|...Huh?|……え？　
+143|紫|Get moving?|……行く？　
+144|サンタ|Where're we going?|……行くってどこに？　
+145||Everyone except Lotus seemed rather confused.|淳平、紫、サンタの３人がそろって首をかしげる。
+147|八代|Well, it would be a waste of time to just sit around, wouldn't it?|ただ待ってるだけじゃ、時間がもったいないでしょう？　
+148|八代|Let me explain...|だから…………。
+149||...|……………………。
+150||...|…………。
+151|紫|Oh, I get it. We're gonna see if we can get anywhere interesting with the [Jupiter key].|なるほど。[木星の鍵]を使って、この先を調べに行くってわけですね。
+152|八代|Yes. If we're lucky, we might find Snake.|そう。もしかしたらこの先に、ニルスがいるかもしれないし……。
+153||They were at the end of the hallway lined by individual hospital rooms.|そこは個室が並んだ直線通路の突き当たりに位置していた。
+154|淳平|And here's the ⑳f1.Jupiter symbol⑳f0. on the keyhole...|確かに、鍵穴のところに『木星のマーク』があるな……。
+155|八代|All right, Junpei. Open it, if you please.|というわけだから淳平くん、さっそくだけど、よろしく頼むわ。
+156|淳平|Yeah, on it.|ああ、わかった。
+157||Junpei pulled the [Jupiter key] out of his pocket and slid it into the keyhole.|淳平はポケットから[木星の鍵]を取り出し、鍵穴に挿し込んだ。
+158||He twisted.|ひねる。
+159||With a nice, sharp click, he felt the door unlock.|小気味のいい音とともに、開錠の手ごたえを覚えた。
+160||Junpei sucked in a breath, held it, and opened the door as quietly as he could.|淳平は小さく息を吸うと、静かにそのドアを開いた。
+161||Inside was exactly what he expected to see, from the map of the ship's interior.|船内マップにあったとおりだ。
+162||They were in a tremendous hall, almost like a ballroom, with a massive central staircase.|中に踏み込むと、果たしてそこは大階段のたたずむ広いホールだった。
+163|サンタ|Great, back to the beginning. You sure this is a good idea?|おいおい、ふりだしに戻っちまったじゃねえか……。いいのかよ？　
+164|淳平|What do you mean...?|……なにが？　
+165|サンタ|Well, we already searched every inch of this room, didn't we?|このあたりはもう隅々まで調べただろ？　
+166|サンタ|I'm asking you if there's any reason we came back here.|こんなところにきて意味があるのかって聞いてんだ。
+167|*|Of course there's a reason.|意味はある
+168|淳平|Of course there's a reason.|意味はある。あるに決まってるだろ？　
+169|淳平|Man, sometimes I can't tell if you're smart or just lucky...|ったくおまえは、鋭いのか、抜けてるのか、さっぱりわからないな。
+170|サンタ|...Huh?|……あ？　
+171|淳平|This.|これだよ、これ。
+172||Junpei pulled 2 things out of his pockets.|そう言ってふたつの所持品を取り出す。
+173|サンタ|The [Saturn key card]...|[土星のカードキー]と……
+174|サンタ|And the [Earth key]...?|[地球の鍵]……？　
+175|サンタ|I'm lost.|どういうことだ？　
+176||Santa cocked his head to one side, like an inquisitive bird, and looked at them.|それでもまだサンタは首をかしげている。
+177||After several long moments, during which it became apparent that Santa had no idea what the cards meant, June took pity on him.|その様子を見て、紫が優しく語りかけるように説明した。
+178|紫|Don't you remember, Santa?|サンタさん、覚えてないですか？　
+179|*|No idea.|わからない
+180|淳平|You know, that's a good question...|さあ～、どうなんだろうな……。
+181||Junpei looked off into the distance, thoughtfully.|淳平は首をひねった。
+182||Lotus sighed and shook her head.|それを見て、八代はあきれた様子で首を振り……
+183|八代|I can't believe this... You guys followed me here, but you don't even know why?|信じられない……。あんたたち、それもわからずにここにきたわけ？　
+184|淳平|...|…………。
+185|サンタ|...|…………。
+186|八代|Junpei, you've got the solar system keys, don't you?|淳平くん、太陽系の星の鍵、持ってるわよね？　見せてもらえる？　
+187|淳平|Y-Yeah...|あ、ああ……。
+188||He did. ^He pulled them out.|言われたとおり、淳平はそれらを取り出した。
+189|淳平|The [Saturn key card]...|[土星のカードキー]と……
+190|淳平|And the [Earth key]...?|[地球の鍵]……だよな。
+191|サンタ|What about 'em?|これがどうかしたのか？　
+192||Junpei didn't see what they had to do with anything, though.|それでもまだ、なんのことなのかよくわからない。
+193||Both he and Santa were completely lost.|淳平とサンタはぽっつりとした表情を浮かべた。
+194||Fortunately, June took pity on them.|すると紫が、優しく語りかけるように……
+195|紫|Don't you remember the elevator?|淳平くん、サンタさん、覚えてないんですか？　
+196|紫|On C Deck, where we are now, there was a big elevator behind the stairs, remember?|このＣデッキ――大階段の裏手にエレベータがあったでしょう？　
+197|紫|And next to the elevator, there was a card reader with the ⑳f1.Saturn symbol⑳f0. on it.|そのエレベータのわきには『土星のマーク』が刻まれたカードリーダーが……。
+198|紫|And on A Deck, on the door to the left...|あとはＡデッキの左側のドアにも……
+199|紫|There was a keyhole with the ⑳f1.Earth symbol⑳f0. on it. ...I think.|『地球のマーク』が記された鍵穴があったと思います。
+200|紫|So, the 2 keys that Jumpy has--|つまり、淳平くんが持っている２つの鍵を使えば――
+201|サンタ|Should let us use the elevator and the door on A Deck... Huh.|エレベータを動かしたり、Ａデッキのドアを開いたり……できるってことか。
+202|紫|Yes. That's right.|はい。そういうことです。
+203||June smiled, pleased with herself.|紫がニッコリと微笑んでうなずく。
+204||So did Santa.|こたえるようにサンタも頬をほころばせ……
+205|サンタ|All right, I got it. Let's get started, then.|よし、わかった。そうとわかればさっそく行動開始だ。
+206|サンタ|Wadda you say we split into 2 teams?|ふた手に分かれよう。
+207|サンタ|Lotus and I will search the [Earth] one, so you 2 can search [Saturn], all right?|俺と八代は[地球]のほうを調べるから、淳平と紫は[土星]のほうを頼む。
+208|淳平|Sounds good. Then you guys should take this key.|了解だ。ならこの鍵は渡しておいたほうがよさそうだな。
+209||Junpei handed the [Earth key] to Santa.|淳平はそう言って[地球の鍵]をサンタに手渡した。
+210||They decided that their initial search should be brief.|そんなわけで、ふた手に分かれての探索が始まることになった。
+211|淳平|We have no idea what's on the other side of these...|この先がどうなっているのかはわからないが……
+212|淳平|So don't go too far. Just search for 10 minutes and come back.|とにかくあまり深入りはせずに、ざっと十分程度調べたら、戻ってこよう。
+213||Plan decided, the 2 teams splitted up.|そんな約束を交わして、ふたつのチームは分かれていった。
+214||Junpei and June headed for the elevators.|淳平は紫とともにエレベータの前へ……。
+215|紫|There's a card reader next to the left elevator.|２基あるエレベータのうち、左側のほうにだけカードリーダーが取り付けられていますね。
+216|淳平|Then let's try out the [Saturn key card].|んじゃ、さっそくここに[土星のカードキー]をすべらせてみるか。
+217||A light on the upper left corner blinked to life.|左上のランプが目覚めたように灯った。
+218|淳平|Great. It looks like it's working now.|よし。起動したみたいだ。
+219|紫|All right, now how do I call the elevator...|それじゃあ次はボタンですね。エレベータを呼ぶボタン。
+220||There was a single button to the right of the elevator door.|そのボタンはドアの右側にあった。
+221|紫|Oh, it only has the ⑳f1.upside-down triangle⑳f0. on it.|下向きの『逆三角形のボタン』だけしか付いていないんですね。
+222|淳平|I guess there's no "up" button.|上階へ向かうための『上向きのボタン』はないのか……。
+223|淳平|Well, we may as well try pushing this one.|まあ、とりあえず押してみるか。
+224||The door slid shut, and they heard the grinding of the motor as the elevator car moved down.|すると……。
+225|紫|It...It opened! Look, Jumpy!|ひ……ひらきましたよ！　淳平くん！　
+226||June's voice was excited, but Junpei could hear a tinge of anxiety.|紫が緊張した様子で声をあげた。
+227|淳平|Sweet, it opened. Let's get going.|ああ、ひらいたな。行くぞ。
+228||He grinned at June, and stepped toward the open door.|ひと声かけてエレベータの中へ……
+229||As he was about to set foot in it, he felt a hand on his arm.|踏み込もうとしたところで、すぐに腕をつかまれた。
+230|紫|W-W-W-Wait...|ちょ、ちょ、ちょ、ちょっと待ってください。
+231|淳平|What...?|なんだよ……。
+232|紫|I-I-I-I'm not really...uh... I just... Oh gosh...|ま、ま、ま、まだ、心の準備が……。
+233||Junpei was at something of a loss. ^What could she possibly be so frightened of?|なにをそんなにおびえているのか、淳平にはなんとなく察しがついた。
+234|主観|《June was probably afraid of...》|《紫がなにを恐れているのかというと……》
+235|*|Being locked up alone with a boy.|密室で２人きりになってしまうこと
+236||After a little thought, Junpei decided that she had to be nervous about being locked up in such a small space alone with a boy.|たぶん紫は、狭い密室の中で２人きりになってしまうことを恐れているのだろう。
+237|淳平|Well, we will be all alone in here...|まあ、密室で二人きりだもんな……。
+238||In a way, it was kinda cute. ^Very...demure, you could say, he thought.|まったくかわいい奴だ。^昔の言葉でいうなら、ウブとかいうやつだろうか。
+239||Still, even though it wasn't exactly roomy in the elevator, they weren't going to be pressed up against one another. ^At least, they didn't ⑳f2.have⑳f0. to be--|確かにエレベータの中は狭そうだ。^だが肌が密着するほどのものではない。
+240||Still, it was making her nervous. ^Junpei couldn't help but think how innocent she was...|にもかかわらず、このうろたえよう……。^なんて純情な奴なんだと淳平は思った。
+241|淳平|He, hehe...|ふ、ふふ……。
+242|紫|Jumpy?|淳平くん？　
+243|淳平|H-Huh? Oh, nothing, It's not important.|あ、ああ。いや、ちょっと考え事してただけだ。
+244|淳平|C'mon, let's go.|いいから、とにかく行くぞ。
+245||Again, he stepped toward the elevator--|そう告げて１歩前に……
+246||And again, he felt himself restrained.|足をのばしたところで、ふたたび腕をつかまれた。
+247|紫|I said wait a minute!|だから――待ってくださいって！　
+248|淳平|Why?!|なんでだよ！　
+249|紫|Aren't you afraid, Jumpy?|淳平くんは……怖くないんですか？　
+250|淳平|Afraid of what?!|はあ～！？　
+251|紫|Well, I've never...^you know...|私は……怖いです……。^こういう経験……初めてなので……。
+252|淳平|It's your first time...?|初めて……だと……？　
+253||She'd never been in an elevator with a man alone before?|男と２人でエレベータに乗ったことがないのか？？？　
+254||Even so, she still seemed awfully alarmed...|どんだけ警戒心が強いんだよ、こいつは……。
+255|紫|I might...get wet.|もしかしたら……濡れちゃうかもしれません。
+256|淳平|Wh-⑳f2.What⑳f0.?!|ぬ、濡れっ――！！！？？？　
+257|紫|Down there... I'd get soaking wet...|下のほうから……ぐしょぐしょになっていって……。
+258|淳平|W-Well, I mean, of course you would, that's the way it works.|そ、そりゃあおまえ、当然だろう……。
+259|淳平|I mean, I've never heard of anyone getting soaking wet...somewhere...else...|上のほうからぐしょぐしょになるなんてことは、聞いたこともないし……。
+260|紫|That's...that's true...|確かに……そうですけど……。
+261|淳平|...|…………。
+262|紫|You...don't mind?|いいんですか？　
+263|淳平|Mind what?|なにが……？　
+264|紫|Getting...wet...|ぐしょぐしょになっても。
+265|淳平|W-Well, I dunno, ^I think I'd probably... You know...like it.|い、いや、どうなんだろうなぁ……。^俺はむしろ……ウェルカムというか……。
+266|紫|Gosh, Jumpy! You're so brave!|すごいですね、淳平くん！　すごい度胸です！　
+267|淳平|...Really? I mean, I kinda think any guy would do the same thing, you know?|そ、そうかな……？　男ならみんな、同じなんじゃないか？　
+268|淳平|What happens, happens, right? If you get the chance, you've just gotta go for it. That's what a man's supposed to do, I guess.|飛び込める所があれば、どこへでも飛び込んでいく。それが男ってもんだろう。
+269|紫|Y-You're so cool, Jumpy! I really admire you!|か、かっこいいです、淳平くん！　尊敬しちゃいます！　
+270|淳平|Uh, that...doesn't really seem like the sort of thing you oughta admire someone for...|いや、そんなことで尊敬されても……。
+271|紫|I'm...I'm really scared...|私は……怖いです……とっても……。
+272|淳平|Y-Yeah... I mean, like you said, you've never...done it...before...|そ、そうか……。初めてだって言ってたもんな。
+273|紫|Yes...|はい……。
+274|紫|So I don't think I'll be able to last very long, and then it'll be...over...|だからたぶん、あんまり我慢できなくて、すぐに逝っちゃうと思います。
+275|淳平|...O-Over...?|――逝く！！！？？？　
+276|紫|Yes. I'll go to heaven...|はい。昇天しちゃうって意味です。
+277|淳平|...Heaven...?|――昇天！！！？？？　
+278|紫|It feels kind of like you're floating in space, and your mind gets all fuzzy, like when you pass out...|ふわ～ってなって、意識が遠のいていって……。
+279|紫|At least, that's what I've heard from people who have experienced it...|そういうふうになるって、聞いたことがあるんです。経験した人から。
+280|淳平|A-Ah, yes, I've heard that too.|あ、ああ、それなら俺も、聞いたことがあるよ。
+281|淳平|Although I don't think the same thing happens to guys.|男にはわからない感覚らしいが……。
+282|紫|...What?|……は？　
+283|淳平|...Huh?|……え？　
+284|紫|But, it would happen to men too, wouldn't it? It would happen to anyone.|男の人だって同じでしょう？　誰だってみんな同じですよ。
+285|紫|Once it gets into your body, the same thing happens to everyone.|中に入ってきちゃったら、みんなそういうふうになると思います。
+286|淳平|...Well...I mean... Usually it doesn't...go inside...the man... I mean, generally...|……いや……男のほうには……入ってこないだろ……普通……。
+287|紫|Yes, it does.|入ってきますよ。
+288|紫|Well, eventually it will. It's not like you really have a choice... Your body will force you to swallow some of it, eventually...|男性のほうにだって、いつかは必ず入ってきます。ずっとそのままの状態なら。
+289|淳平|Wh-What are you trying to do to me...?|お、おまえは一体……俺になにをしようとしてるんだ？　
+290|紫|Nothing... I'm not going to do anything to you.|別に……私はなにもしませんよ。
+291|紫|I'm just saying that's what happens. It's a psychological reaction to what you're experiencing...|自然に、ごく普通の生理現象として、そうなるって言ってるんです。
+292|淳平|Is that...so...?|そういう……ものなのか……。
+293||Then it's only natural? Is that what's natural for living beings...?|それが自然な生物の営みなのだろうか……。
+294||Perhaps he'd been mistaken all these years. ^Had he misunderstood life so gravely?|もしかしたら自分は、今までそれを知らずに生きてきたのかもしれない。
+295||The thought terrified him.|淳平は慄然として、ぶるぶると打ち震えた。
+296||June seemed to be entirely oblivious to Junpei's mounting confusion and terror.|そんな淳平のことなど気にもとめずに、紫は平然とこう続けた。
+297|紫|I know most men probably have larger lungs, but...|いくら男性のほうが肺活量が多いとはいえ、
+298|紫|Even then, I don't think you could hold your breath for 20, or even 10, minutes.|十分も二十分も息を止めていられるわけないでしょう？　
+299|紫|Eventually, you'd have to breathe, and then the water would get into your lungs...|いつかは必ず、気道の中に水が入ってくるはずです。
+300|紫|Once that happens, your body won't be able to get oxygen anymore, and you'll start to feel that floaty feeling as you pass out...|そうなったら間違いなく、ふわ～ってなって、意識が遠のいていって……。
+301|淳平|...|…………。
+302|紫|...|…………。
+303|淳平|...|……………………。
+304|紫|...|……………………。
+305|淳平|Ha ha... Ha ha ha ha... Ahahahahahaha!|ははっ、ははっ、ははははははははっ……。
+306||Finally, Junpei understood.|ここでようやく淳平は悟った。
+307||He understood what June was trying to say, and why she was so scared.|紫がなにを言わんとしていたのか。^そもそも彼女はなににおびえていたのか。
+308|淳平|Yeah, you're right, you wouldn't last very long.|そりゃあ、確かに逝っちまうわな、ぽっくりと。
+309|紫|See?|でしょう？　
+310||She was afraid that the ⑳f1.only elevator button pointed down⑳f0..|たぶん紫は『エレベータに下向きのボタンだけしか付いていないこと』を恐れていたのだろう。
+311|*|They could only go down.|下向きのボタンしか存在しないこと
+312||She was afraid because the ⑳f1.only elevator button pointed down⑳f0..|たぶん紫は『エレベータに下向きのボタンだけしか付いていないこと』を恐れているのだろう。
+313||That meant, of course, that the elevator couldn't go any higher than the floor they were on.|それはすなわち（当たり前のことだが）このエレベータはこれよりも上の階には行かないことを意味している。
+314||As he thought about it, Junpei realized he hadn't seen elevators on the A or B decks near the central staircase.|考えてみれば、この大階段があるエリアには、ＡデッキにもＢデッキにもエレベータの乗り場はなかった。
+315||All of which meant that the elevator could only convey them to the lower decks.|つまりこのエレベータは、下にしか行かないということだ。
+316|淳平|Come to think of it, the lower floor... D Deck is completely under water.|考えてみればこの下の階……"デッキは完全に水没してるんだよな。
+317|淳平|An elevator heading to a submerged floor... That ⑳f2.is⑳f0. pretty scary.|水没したフロアに向かうエレベータか……そりゃあ怖いよな。
+318|淳平|Hey, wait a minute.|いや、ちょっと待てよ。
+319|淳平|This elevator came up from somewhere under us, right?|さっきこのエレベータ、下からのぼってきたよな？　
+320|紫|Um, well... Yes, I guess it did.|あ、えーと……はい、そうですね。
+321|紫|It didn't open right away, after you pressed the button.|ボタンを押しても、すぐに扉は開きませんでした。
+322|紫|There was a motor noise, like it was moving, and then it opened.|開いたのは、モーターかなにかの稼動音が聞こえてきてからで……。
+323|淳平|Yeah, exactly.|だよな？　
+324|紫|Yes...|ですです。
+325|淳平|So take a look inside.|だけど……見ろよ、エレベータの中。
+326||Junpei jerked his head toward the interior of the elevator.|淳平はあごをしゃくって示した。
+327|淳平|It's not wet at all, is it? The walls and even the floor are totally dry.|まったく濡れてないだろ？　壁も床も。
+328|紫|Oh... You're right, they are...|言われてみると……確かにそうですね。
+329||She looked around the elevator, slightly embarrassed.|紫は中をのぞき込むようにして言った。
+330|淳平|Well, let's test it.|調べてみよう。
+331|紫|Test it?|調べる……？　

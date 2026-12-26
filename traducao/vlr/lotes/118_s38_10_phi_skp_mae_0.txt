@@ -1,0 +1,53 @@
+0|nov|I ran into the warehouse to find everyone else already there.|Ｂ階の倉庫に飛び込むと、そこには全員の姿があった。
+1|nov|They'd done as Phi asked, and brought the three unconscious members of our party back to the doors.|ファイの指示に従って、眠っている３人もみんなで運んでくれたようだ。
+2|nov|Phi and I shared a quick glance, then headed over toward them.|俺とファイは顔を見あわせてうなずくと、素早く彼らのもとへと走っていった。
+3|K|Oh, thank goodness. I'm so glad you're safe.|ああ、シグマさん、ファイさん、よくぞご無事で……。
+4|Ten|So... Did you disable the bombs?|爆弾は……解除できたんじゃな？
+5|Sig|Yeah.|まあな。
+6|Sig|I could've done it in my sheep.|お茶漬けサラサラってやつよ。
+7|Phi|Don't you mean "in your _sleep_"?|それを言うなら、お茶の子さいさいだろ？
+8|Lun|Oh my... Thank you! Thank you so much!|シグマさん、ファイさん、本当に……ありがとうございます。
+9|Clo|Yeah.|私からもお礼を言うね。
+10|Clo|Good job, you guys.|ふたりとも、本当にありがとう。
+11|Sig|No need to thank me.|いやいや、礼なんていいんだよ。
+12|Sig|Although, I mean, if you insist, I, uh, wouldn't mind a little...swimsuit time...|その代わり、その……なんだ。
+14|Lun|...What?|……へ？
+15|Clo|...Huh?|……スク水？
+16|Phi|You're disgusting.|節操ないな、キサマ……。
+18|K|We need to hurry!|さあ、とにかく急ぎましょう！
+19|Ten|Everybody know who's in their group?|みんな、組み合わせはわかっておるな？
+20|Sig|Yeah, I'm set.|ああ、大丈夫だ。
+21|Ten|All right.|ふむ。
+22|Ten|Then let's move!|それでは参ろう！
+23|nov|At Tenmyouji's command we broke off into our teams.|天明寺の号令とともに、俺たちは３方向へと散った。
+24|nov|K carried Quark on his back, and dragged Dio along the floor and through the white door on the left.|Ｋはクォークを背負い、ディオを引きずるようにして、左側の【白の扉】へ――。
+25|nov|Clover and Luna carried Alice through the door on the right.|四葉とルナはアリスを抱えて、右側の扉へ――。
+26|nov|And Tenmyouji, Phi, and myself ran through the center door.|そして最後、天明寺、ファイ、俺の３人は、中央の扉に向かって駆け込んだ。
+39|Sig|Wh-What the hell?|な――なんだ……？
+40|Sig|There's nothing here...|なにも……ないじゃないか……。
+41|Ten|Well, there're doors.|扉だけはあるぞい。
+42|Ten|The one we came in...|入ってきた扉と……
+43|Ten|...And that one, which I'm assuming is the exit.|おそらく出口と思われる扉がな。
+44|Sig|...Yup, figures.|まあ、予想通りってところか……。
+45|Sig|Won't budge.|びくともしないぜ……。
+46|Phi|The plaque on the door just said "Q."|表のプレートには【Ｑ】とだけ記されていたな。
+47|Sig|Q...|【Ｑ】……。
+48|Sig|What the hell's that supposed to mean?|【Ｑ】ってなんだよ……。
+49|Ten|Hmph.|ふんっ。
+50|Ten|Really? Now someone's just being a smartass.|忌々しいひびきじゃな。
+51|Phi|Huh?|え？
+52|Ten|Nothing.|いや、なんでもない。
+53|Ten|Maybe the Q is for "question."|もしかしたら『Question』の【Ｑ】ではないか？
+55|Sig|Well, I guess it is a very questionable room.|文字通り、疑問だらけの部屋だしな。
+56|Phi|If there was a deck of cards here, maybe the Q would be for "queen"...|トランプだったら【Ｑ】は『Queen』のことだが……。
+57|Sig|That's a quality guess right there...|『女王』か……。
+61|Ten|Right, well, we need to get out of here.|とにかくこの部屋を抜けない限り後戻りはできんのじゃ。
+62|Ten|Let's find a way to get the door open.|出口を開く方法を探してみよう。
+63|Phi|We also need to find the star keys.|あとは【星のカードキー】も見つけないとな。
+64|Phi|I've got enough BP to open the door, but you guys need to play the AB Game some more.|私のＢＰはすでに目標値に達しているが、天明寺とシグマは……。
+66|Sig|We still need a few more points.|こいつを【９以上】にしないと……。
+67|Phi|If we can get those star keys, we _should_ be able to play the AB Game as many times as we need to.|【星のカードキー】を使えば、無限にＡＢゲームができるらしい。
+69|Ten|It's just a matter of time until we get the points we need.|繰り返し何度も行なえば、わしらのＢＰも【９以上】にできるというわけか。
+73|Sig|Well, let's get started, then!|よし、それじゃあ始めよう！
+75|Phi|Good.|ああ。
+76|Ten|Okay.|了解じゃ。

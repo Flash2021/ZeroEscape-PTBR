@@ -1,0 +1,153 @@
+0|Dio|Whatever...|仕方ねえな……。
+1|Dio|She can do what she wants.|好きにさせてやれ。
+4|Phi|Dio and Tenmyouji's opponent in the next AB Game is Clover.|ディオと天明寺、次のＡＢゲームでこのふたりの対戦相手になるのは四葉だ。
+5|Phi|If she doesn't vote, then she'll default to "ally."|その四葉が投票を棄権すれば、今のアナウンスにもあったとおり、彼女の選択は自動的に【協力】に設定される。
+6|Phi|Which, I don't think I need to mention, would be pretty favorable for Dio.|したがって、ディオにとっては好都合なわけだ。
+7|Phi|If she stays, he's got an easy round...|四葉がここにとどまってくれたほうが……。
+8|Dio|Wh-Whoa, what are you saying?|な、なにを言ってるんだ、おまえ……。
+9|Dio|You think I'm gonna choose "betray"?|俺が【裏切り】を選ぶとでも言うのか？
+10|Phi|Yeah, I do.|そうだ。
+11|Phi|Am I wrong?|違うのか？
+12|Dio|Yes!|違う！
+13|Dio|Of course I'm going to pick "ally"!|俺は絶対に【協力】を選ぶよ！
+14|Dio|For one, Tenmyouji's going to be in there with me!|だいいち、俺が入ることになるＡＢルームの中には天明寺もいるんだぜ！？
+15|Dio|I can't just ignore his opinion and make my own choice!|あいつを差し置いて、勝手に投票することなんてできないだろ！
+16|Dio|Right...?|なあ、天明寺……？
+17|Ten|No, I won't be going.|いや、わしはＡＢルームには入らん。
+18|Ten|I can't leave Quark here when he's like this.|四葉と同じじゃ。
+19|Ten|I'll be staying, just like Clover.|わしもクォークを置いていくことなど、できんからな。
+20|Dio|Hey, c'mon now, what is this...?|おいおい、なにを言い出すんだ、天明寺まで……。
+21|Phi|Knock it off, Dio.|ふっ、猿芝居はやめておけ、ディオ。
+22|Phi|He's too smart to let you make a scapegoat out of him.|そもそもさっきの発言は、それを見越した上でのものだったんだろう？
+23|Dio|What the hell?!|バカな！
+24|Dio|Why are you so suspicious of me?!|なんでそんなに俺のことを疑うんだ！
+26|Phi|Yes?|ん……？
+27|Lun|What if Dio stays behind too?|だったら、ディオさんも一緒に、ここに残ったらどうでしょうか……？
+28|Lun|If Clover, Tenmyouji, and Dio all don't vote then...everyone allies, right?|四葉さん、天明寺さん、ディオさん……３人全員が投票を棄権すれば、丸く収まると思うんですが……。
+30|K|You...don't know?|ルナさんはご存知ないのですか？
+31|Lun|K-Know what?|な、なにを……ですか？
+32|K|This.|これです。
+33|K|You didn't find a note like this one?|このメモのことです。
+35|Dio|Wait, what's this...|なんだよ、そいつは……。
+36|K|We found it in the archives.|私たち３人が訪れた場所【資料室】にあったものです。
+37|Dio|Well there sure as hell wasn't anything like that in the garden.|そんなもん【ビオトープ】にはなかったぞ？
+38|Lun|We didn't find one in the control room either.|私たちが探索した部屋【制御室】にもありませんでした。
+39|K|Hm. Interesting...|ふむ、そうですか……。
+40|K|Apparently only the archive had one...|するとこのメモは【資料室】にしか置いてなかったということになりますね。
+41|Sig|What does it say?|内容は？
+43|K|Why don't you read it for us, Sigma?|シグマさん、読んでみてください。
+44|nov|I took the note from him and, still slightly confused, began to read.|俺はＫからメモを受け取ると、言われたとおり、そこに書かれた文面を読み上げていった。
+51|K|You see?|わかりましたか？
+52|K|At least one member of each trio must vote. Otherwise...|要するに、先ほどチームを組んだメンバー、その３人全員が投票を棄権することはできないということです。
+53|Phi|That means K has to vote.|では、Ｋの参加は決まりということになるな。
+54|Phi|Quark and Alice certainly aren't in any condition to.|パートナーのクォーク、および対戦相手のアリスは……
+55|Phi|If he doesn't, all three of them are screwed.|あんな状態だしな……。
+56|Dio|Wait a second...|なあ、待ってくれ……。
+57|Dio|K's got 6 BP right now...|Ｋの現在のＢＰは【６】――。
+58|Dio|His opponent is going to have to default to "ally"...|一方、その対戦相手であるところのアリスは、未投票のために【協力】が確定してるわけだから……。
+59|Dio|That means if K chooses "betray," he's going to have 9 points!|おいおい、Ｋが次のラウンドで【裏切り】を選んだら、ＢＰが【９】になっちまうじゃねえか！
+61|K|I have every intention of choosing "ally."|私は必ず【協力】を選びます。
+62|Dio|Oh give me a break! You expect us to just swallow your bullshit!?|んなもん、信用できるわけねえだろうが！
+63|K|Oh dear...|やれやれ……。
+64|K|Dio, please, think for a moment.|ディオさん、よく考えてみてください。
+65|K|You _do_ realize that Alice currently only has 1 BP, don't you?|アリスさんの今のＢＰは【１】なんですよ？
+66|K|If I were to betray her, what would happen?|私が【裏切り】に投票したら、どうなります？
+68|K|I am not so desperate to escape that I would be willing to kill.|私は誰かを殺してまで脱出したいとは思いません。
+69|K|Therefore, I will definitely choose "ally."|絶対に【協力】を選びます。
+70|K|Indeed, I really have no choice.|というか選ばざるをえないのです。
+71|K|Unless, of course, I wish to become a murderer.|今のこの状況では。
+75|Ten|We don't have time to argue about this.|とにかく時間がない。
+76|Ten|There's only one solution.|こうしよう。
+77|Ten|Clover, you're going to have to go vote for us.|四葉、おまえがわしらのチームの代表として、投票してくるんじゃ。
+78|Clo|Huh...?|え……？
+79|Dio|What does _that_ mean?!|代表ってなんだよ！
+80|Ten|What, did I use big words?|教えてほしいか？
+82|Ten|It means _this_!|こういうことじゃよ！
+83|nov|I'd never seen someone move that fast before, let alone someone as old as Tenmyouji.|目にもとまらぬ速さだった。
+84|nov|In the blink of an eye he covered the few feet between himself and Dio, and slammed a closed fist into the other man's chest.|天明寺はふいにディオのもとへと駆け寄り、握りしめた拳を彼の懐へとたたき込んだ。
+85|Dio|Hnnk—!|ぐはっ……。
+86|Dio|Gaaaaah...hnnngg...|ああぁぁ……ぐゎっ……。
+87|nov|Dio fell to his knees, wheezing for air.|うめき声をもらして崩れ落ちるディオ……。
+88|nov|Tenmyouji waited a half second to make sure he was down, then turned to look at Clover.|その丸まった背中に一瞥をくれてから、天明寺は言った。
+89|Ten|He's not gonna stay down forever!|さあ、今のうちに――早く！
+90|Ten|Get out of here, Clover!|行くんじゃ、四葉！
+91|Clo|B-But...|で、でも……。
+92|Ten|You and K are in the same position now.|おまえさんは今、Ｋと同じ立場にある。
+93|Ten|I've only got 1 BP, just like Alice.|わしのＢＰも、アリスと同じように【１】じゃからな。
+94|Phi|Interesting...|なるほど……。
+95|Phi|So long as Tenmyouji doesn't vote, Clover's only choice is to choose "ally."|天明寺が棄権を表明している以上、四葉は【協力】を選ばざるをえないってわけか。
+96|Ten|Hmm.|ふむ……。
+97|Ten|Admittedly, there is a chance she might kill me...|あるいはわしを殺すという選択肢も、ないことはないが……。
+98|Clo|Are...|それって……。
+99|Clo|Are you saying you trust me with your life?|それって私に、命を預けたってこと……？
+100|Ten|That's about the size of it.|ああ、そういうことになるかのぉ。
+103|Ten|Well what the hell're you standing around for?!|ほら、なにをぐずぐずしておる！
+104|Ten|Get!|さっさと行かんか！
+105|Ten|You don't need to worry about Alice.|アリスのことなら心配は要らん。
+106|Ten|I'll keep a good eye on her, I promise.|わしがしっかりと見ておく。
+107|Ten|Now get moving!|じゃから……。
+110|Ten|You still don't trust me?|それとも、まだわしのことを、信頼できんかね？
+111|Clo|N-No...|う、ううん……。
+112|Clo|That's not it at all.|そんなこと、ないよ……。
+113|Clo|I trust you, I just...|今はもう、信じてる……。
+115|Phi|We need to go!|行こう、四葉！
+116|Lun|Come on!|四葉さん、早く！
+119|Clo|Okay...|わかったよ……。
+120|Clo|Take care of Alice.|それじゃあアリスのこと、頼んだからね。
+121|Ten|She'll be fine.|ああ、任せておけ。
+122|nov|That seemed to finally satisfy her, and we were off.|その言葉を聞くや否や、俺たち５人はいっせいに走り出した。
+123|nov|We ran as fast as we could, leaping through doors and tearing through rooms on our way back to the warehouse.|倉庫のＡＢルームを目指して、次々と部屋を飛び出していく。
+124|Sig|Everybody ready?|みんな、準備はいいか？
+126|Sig|You've all got a moon card, right?|【月のカードキー】も、持ってるよな？
+127|K|Yes, we do.|大丈夫です。
+128|Sig|Good!|よし！
+129|Sig|Then let's go!|それじゃあ行こう！
+130|nov|Four AB Gates yawned open as we swiped our cards.|４つのＡＢゲートがくちをあけた。
+131|nov|The fifth one, the one Dio had opened, stayed empty.|ディオが開いたものも含めると、合計で５つ――。
+132|nov|The sixth, which would have been Alice's, remained unopened.|残った１つは、医務室にいるアリスの分だ。
+133|nov|K and Clover quickly entered the second and third from the right, and Luna and I headed toward our own...|Ｋと四葉がそのうちの２つ、右から２番目と３番目の部屋へとそれぞれ駆け込んでいく。
+135|Phi|Hold on a minute.|なあ、ちょっと待ってくれ。
+136|Sig|What is it?|なんだ……？
+137|Phi|You're going to choose "ally," right?|おまえら……【協力】を選んでくれるんだろうな？
+138|Sig|Y-Yeah, why do you ask?|あ、当たり前だろう？
+139|Lun|Of course we are.|もちろんです。
+140|Phi|You promise?|約束……できるか？
+144|Sig|I promise.|約束しよう。
+145|Phi|Cross your heart?|絶対だぞ？
+146|Sig|Cross my heart.|絶対だ。
+147|Phi|You're gonna be in a world of hurt if you double-cross me.|裏切ったら、ただじゃおかないからな？
+148|Sig|Don't sweat it.|大丈夫だよ。
+149|Sig|I'm a man of my word.|安心しろ。
+150|nov|Phi frowned but said nothing, and disappeared into her own AB Room, the second from the left.|しつこいぐらいに念を押してから、ファイはＡＢルームの中へと姿を消した。
+152|nov|Luna and I nodded to one another, and headed for the last one: the leftmost room.|残ったのはひとつ、一番左端のＡＢルーム――。
+155|Lun|What are you going to do?|シグマさん、どうするんですか……？
+156|Sig|Well, I don't have a choice, do I?|どうするもなにも……。
+157|Sig|I promised.|約束しちまったしな。
+158|Sig|I said I'd choose "ally."|【協力】を選ぶって……。
+159|Lun|Yes, but... Phi has 6 BP.|ですが、ファイさんのＢＰは【６】ですよ？
+160|Lun|If she betrays us...|もしもファイさんが【裏切り】に投票したら……。
+161|Sig|Yeah, she'll have 9 points. I know.|あいつのＢＰは【９】になっちまうのか……。
+162|Lun|Right.|そういうことです。
+165|Sig|What do you think we should do, Luna?|ルナ、おまえはどっちを選ぶべきだと？
+166|Lun|I...|私は……。
+167|Lun|It's your decision, Sigma.|私はシグマさんに……お任せします。
+168|Lun|I'll be in the same position either way.|どっちにしろ、私にとっては同じですから。
+169|Sig|What?|同じ？
+170|Lun|You have 6 BP too, don't you?|シグマさんの現在のＢＰも、ファイさんと同じく【６】ですよね？
+171|Lun|That means that if we betray Phi and she chooses "ally"...|ですから、こちらが【裏切り】を選び、ファイさんが【協力】を選んだとしたら……。
+172|Sig|Then _I_ would have 9 points.|今度は逆に、俺のＢＰが【９】になるってわけか。
+174|Lun|You see?|なので、いずれにせよ……
+175|Lun|In either case, I could end up with someone in my group reaching their goal.|『どちらかのＢＰが目標値に達してしまう可能性がある』という意味で、私にとっては同じなのです。
+179|Lun|That's it...|さあ、シグマさん。
+180|Lun|We don't have any time left.|時間がありません。
+181|Lun|You have to make a choice.|選んでください。
+182|Sig|Are you sure this is okay with you?|本当に……いいのか？
+188|Sig|All right.|わかった。
+189|nov|I turned to face the machine.|俺はひと言だけそう告げて、例の装置の前へと向かった。
+191|sem|(What am I going to choose...?)|（さあ、どうする……？）
+195|sem|("Ally"...or "betray"...)|（【協力】か……【裏切り】か……）
+199|sem|(This is impossible!)|（俺が選ぶべきなのは――どっちだ？）
+203|Phi|That was not a smart move, Sigma.|いいか、シグマ、よく覚えておけ。
+204|Phi|I won't forget this.|私はこの屈辱を決して忘れない。
+205|Phi|I'll make sure you pay, even if it's the last thing I do.|いつか必ずおまえに制裁を下す。
+206|Phi|Elapsam semel occasionem non ipse potest Iuppiter reprehendere.|Elapsam semel occasionem non ipse potest Juppiter/reprehendere.

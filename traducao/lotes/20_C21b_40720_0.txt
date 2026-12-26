@@ -1,0 +1,275 @@
+0|淳平|Sorry, Santa, but I still want to go through door [3].|悪いな、サンタ。それでも俺は[３]の扉を選ばせてもらうよ。
+1|サンタ|What?! That's nuts! You've gotta be crazy!|な――バカな！　頭おかしいんじゃないのか、おまえ！　
+2|サンタ|Why the hell are you so obsessed with that door?|どうしてそこまでして[３]の扉にこだわるんだよ！　
+3|淳平|I'm just...|俺はただ……
+4||Junpei paused.|言いかけた言葉があった。
+5||He swallowed the words he'd been about to say.|けれど喉元まで出かかったそれを呑み込み、淳平は別の言葉をつないだ。
+6|淳平|I'm just curious about door [3]. That's all.|[３]の扉が気になるんだ。どうしても……。
+7|サンタ|That doesn't explain shit!|理由になってねえだろうが！　
+8|淳平|I've got a reason. ^I'd be happy to explain it to you if you'll just come with me.|理由ならある。^ちゃんと説明してやるよ。ついてきてくれ。
+9||With that, he began walking toward the door.|淳平はそう言って歩き出した。
+10||Their curiosity likely getting the better of them, the others followed.|他の者たちも彼のあとに従う。
+11||A few of them looked a little suspicious, but Junpei told himself that wouldn't matter.|中には首をかしげている者もいたが、まあ、どうにかなるだろう。
+12||He kept walking and kept silent.|淳平は黙々と足を運び続けた。
+13||Eventually, they arrived at the number [3] door.|やがて[３]の扉の前へ……。
+14||Junpei stopped.|淳平はそこでぴたりと足を止めて言った。
+15|淳平|I'm curious about the RED.|気になるのはこの――ＲＥ"なんだ。
+16|淳平|Seven, would you mind authenticating for me?|セブン、悪いがちょっと認証してもらえないかな？　
+17|セブン|Wha? Why?|あ？　なんでだよ。
+18|淳平|Please, just do it.|いいから頼むよ。
+19||He stared at Junpei for a moment, then grunted and laid his palm heavily on the scanner.|セブンは訝るようなまなざしを向けながらも、ＲＥ"のスキャナーパネルにどっしりと手の平をのせた。
+20|セブン|Happy?|これでいいか？　
+21|淳平|Yeah, thanks.|ああ、ありがとう。
+22|淳平|The number (7) has been entered into the RED.|これでＲＥ"には（７）の数値が入力されたことになる。
+23|淳平|Next is June. Please touch the RED just like Seven did.|次は紫だ。同じようにＲＥ"に触れてくれ。
+24|紫|Jumpy... What are you trying to figure out?|淳平くん……一体なにを確かめようとしてるんですか？　
+25|淳平|Ah, yup. I think...|ああ、実はな……
+26||Junpei thought about his answer for a moment.|淳平は十分もったいをつけてから答えた。
+27|淳平|I think I might have found another way out.|もしかしたら別の脱出方法が見つかるかもしれないんだ。
+28|セブン|Wha!?|あ～ん！？　
+29|サンタ|What!?|なんだって！？　
+30|八代|Really?!|ほんとに！？　
+31||That got them excited. ^...Just as Junpei had intended.|とたんに色めき立つ一同……。^すべては淳平の思惑通りだった。
+32|淳平|Now please, June...|さあ、だから紫、認証を……。
+33|紫|O-Okay...|わ、わかりました。
+34||7 + 6 = 13 → 1 + 3 = 4|７＋６＝１３　→　１＋３＝４
+35||With those 2 numbers in the RED, Junpei had what he wanted.|ここまで来れば、もはや勝ったも同然だった。
+36||He casually placed his own hand on the scanner, and the 3rd asterisk blinked on.|淳平は流れるように自然な動作で、３つ目のアスタリスクを灯した。
+37||4 + 5 = 9|４＋５＝９
+38|淳平|All right... The only people who haven't authenticated now are Santa, Clover, and Lotus.|さて……。あと認証を行なってないのはサンタと……それから四葉と八代だな。
+39|八代|So? What's your point?|だからなんなの……？　
+40|淳平|You don't get it? Think about it.|わからないのか？　この状況がなにを意味するのか……。
+41|八代|...?|……？　
+42|淳平|What's the sum of your number and Clover's?|四葉と八代のバングルナンバーを足すといくつになる？　
+43|八代|12...|１２……。
+44|淳平|And what's the digital root of that?|その数字根は？　
+45|八代|3...|３……。
+46|淳平|Which is Santa's number.|サンタと同じだな。
+47|淳平|By the way Lotus, what's the number that's currently in the RED?|ところで八代、今ＲＥ"に入力されている数値はいくつだと思う？　
+48|八代|7 + 6 + 5 = 18... It would be (9), right?|７＋６＋５＝１８　……（９）ね？　
+49|淳平|Yes. And what will the digital root be if you add (3) to that?|その通り。ではそれに（３）を足したときの数字根は？　
+50|八代|(3)... The door's number.|（３）だわ……。扉の数字と同じ……。
+51|淳平|There you go.|そういうことだ。
+52|サンタ|Hey! Wait a minute! What the hell are you up to?!|おい、ちょっと待て！　おまえは一体なにをたくらんでる！　
+53|淳平|I'm not up to anything. ^I'm just waiting.|別に。なにも。^俺はただ……時が満ちるのを待ってるだけだ。
+54|サンタ|Waiting for what?|時……？　
+55|淳平|I'm waiting for the balance to shift.|均衡が崩れる時だよ。
+56|淳平|⑳f1.Santa⑳f0.... Or ⑳f1.Lotus and Clover⑳f0....|『サンタ』か……。『八代と四葉のペア』か……。
+57|淳平|Once one of you moves, the others won't have a choice.|どちらかが動けば、もう片方も動かざるをえなくなる。
+58|淳平|So I'm waiting.|その時を……待ってるんだ。
+59||Junpei laid his hand almost casually on the lever.|淳平はそう言って、ＲＥ"のレバーに手をかけた。
+60|サンタ|Y-You son of a bitch! You tricked us!|テ、テメエ！　ペテンにかけやがったな！　
+61|サンタ|Then all that stuff you were going on about is all bullshit!|さっき言ってたことは全部デタラメだったってことか！　
+62|淳平|Bullshit? I don't think so. Didn't I tell you I'd figured out another way to get out of here? This is it.|デタラメじゃない。これが俺の考えた『別の脱出方法』だ。
+63|サンタ|Why the hell would you do something like this?!|一体なんのためにこんなことを……！　
+64||Junpei glanced at June.|淳平はちらりと紫のほうを見た。
+65|紫|Jumpy...|淳平くん……。
+66|サンタ|You did this just so you could go through the same door as June...?!|まさかおまえ、紫と同じ扉に入るために……！　
+67|サンタ|That's ⑳f2.it⑳f0.?!|ただそれだけのためにこんなことを……！　
+68||Santa was furious. His face was red, and flecks of spit flew from his lips as he spoke.|サンタが烈々と吠え立てる。
+69||Junpei closed his eyes calmly, and then opened them again.|淳平はまぶたを閉じてそれを聞き流した。
+70|淳平|So, who's it going to be?|さあ、動くのはどっちだ？　
+71|淳平|⑳f1.Santa⑳f0....? ^Or ⑳f1.Lotus and Clover⑳f0....?|『サンタ』か……。^それとも『八代と四葉のペア』か……。
+72|サンタ|Shit...!|くっ……！　
+73|八代|...|――――。
+74|四葉|...|――――。
+75|サンタ|...|――――。
+76|八代|Let's go Clover!|行くわよ！　四葉！　
+77|四葉|Huh?!|えっ？　
+78|四葉|Eek!|きゃっ！　
+79||Lotus leapt forward.|まず先に走り出したのは八代だった。
+80||She grabbed Clover by the sleeve, and ran for Junpei and the door.|八代は四葉の腕を引いて、猛然とこちらに向かって近づいてくる。
+81|サンタ|Fuck...!|ちっ……！　
+82||Caught by surprise, Santa froze for a moment, then shot forward like a bullet from a gun.|やや遅れてサンタが床を蹴った。
+84||Lotus had a headstart, but Santa had the advantage in size and speed.|身軽なぶん、サンタのほうが断然有利だった。
+85||Almost immediately, he passed Lotus and Clover--|サンタはあっという間に八代と四葉を追い越して――
+86|八代|No! Wait!|待って！！　ダメ！！　
+87||Santa did not hesitate.|引き止める八代の声も振り払い――
+88|サンタ|Rrrrrrgh!|どあぁぁぁ――っ！！　
+89||He slammed his hand down on the RED.|たたきつけるように、ＲＥ"のスキャナーパネルに手の平を押し当てた。
+90|サンタ|This is insane! This isn't right!|正気じゃねえ！　こんなのは絶対に間違ってる！　
+91||He glared at Junpei, his chest heaving.|息を切らしてサンタが叫ぶ。
+92|淳平|Yes, well... You may be right.|ああ、そうだな……。そうかもしれない……。
+93||Junpei's voice was cold, but not without effort.|淳平は込み上げてくる感情を懸命に押し殺しながら、冷たい声でそう言った。
+94|淳平|But...!|でもっ――！　
+95||He turned to the RED and pulled the lever.|そしてＲＥ"のレバーを下げる。^力強く……。
+96||With the sound of metal on metal, the door opened.|[３]の扉が音を立てて開いた。
+97||It would only remain so for 9 seconds--there was no time to think.|開放されている時間はわずか９秒――。^考えている時間はない。
+98|淳平|Go!|行くぞ！　
+99||Junpei and his 3 reluctant companions jumped into the door's gaping mouth, one after another.|淳平たち４人は次々とゲートの向こうに飛び込んでいった。
+100||No sooner did they enter than an all-too-familiar noise sounded from their left wrists.|踏み込んだとたん、左の手首から冷たい電子音が――。
+101||The detonators had activated.|バングルに仕込まれた起爆タイマーが作動を始めたのだ。
+102||Junpei looked back only once, and saw Lotus and Clover on the other side of the closing door.|振り返ると、閉まりゆく扉の向こうに八代と四葉の姿が見えた。
+103|八代|N-No...|そん、な……。
+104|四葉|...|…………っ。
+105||They stood still, stopped where they had been when Santa reached the RED. The defeat and desperation on their faces tore at Junpei's heart. ^Then the door closed, and they were gone.|ふたりはなす術もなくその場にたたずみ、顔にべっとりと絶望の色を張りつけていた。
+106|サンタ|You son of a bitch, Junpei! This isn't fair!|汚ねえぞ、淳平！　こんなやり方はフェアじゃねえ！　
+107||Santa rounded on Junpei, lightning crackling in his eyes and his knuckles white.|扉が閉まると同時に、サンタが凄い剣幕で詰め寄ってきた。
+108|サンタ|Do you realize what you just did?! You leave them out there, and they can't--|わかってんのか、おい！　おまえはあの２人を――！　
+109|セブン|Shut it! That's enough!|うるせえ！！！　ガタガタ言ってんじゃねえよ！！！　
+110||It hadn't been Junpei that spoke, but Seven.|怒鳴り声をあげたのは、淳平ではなくセブンだった。
+111|セブン|We gotta find the DEAD, or none of this is gonna matter!|そんなことよりも早く"ＥＡ"を探せ！！！　
+112||The clock was ticking.|左手のバングルは無情にも時を刻み続けていた。
+113||The DEAD was their only chance at survival.|"ＥＡ"で認証を行なわない限り、これを止めることはできない。
+114||Unless they could find it, and deactivate their detonators, the 4 of them would be--|止めることができなければ、当然、ここにいる４人は―――――。
+115|セブン|We got less than a minute left! No time for screwin' around! Get moving!|あと１分もねえぞ！！！　ぐずぐずすんな！！！　急げ！！！　
+116|サンタ|Dammit! You and I are not done yet, bastard!|くそっ！　覚えとけよこの野郎！！　
+117||They scattered, and began to scour the room.|せかされるようにあたりを見まわす。
+118||The Deactivation Device was nowhere to be found.|しかし"ＥＡ"はどこにも見当たらない。
+119|サンタ|Where... Where the hell is it?!|どこだ……どこにあんだよ！？　
+120||Corridors stretched out in 3 directions, but every one was blocked off by a wall of metal.|通路は３方向にのびていたが、いずれも鋼鉄の壁が行く手を阻んでいて、その先へは進めそうもなかった。
+121||There was only one way out.|だが八方塞がりというわけでもなさそうだった。
+122||One other door.|たった１枚だけ……扉があったのだ。
+123|セブン|Over there! It's gotta be behind the door!|あそこだ！　きっとあの扉の向こうだ！！　
+124||Seven ran for the door, a rusty iron thing.|そう叫んで、セブンがその扉に駆け寄る。
+125||His large hands grabbed hold of the handle and pulled.|錆びた鉄の扉――。^コの字型の取っ手をつかむと、セブンは勢いよくそれを開いた。
+126|淳平|Damn, it's pitch dark inside...|うおっ、真っ暗だ……。
+127|セブン|I can't see a thing...|なにもみえねぇな……。
+128||Junpei stuck his head through the door, and looked around the room.|淳平はセブンの脇から首だけを突っ込み、室内の様子をうかがった。
+129|淳平|No, wait...|いや、あれは……。
+130||Almost immediately, he spotted the blinking red light on the right wall.|右手の壁に、明滅を繰り返す赤いランプが見えた。
+131|淳平|I found it! The DEAD's right over here!|あったぞ！　"ＥＡ"だ！　
+133||He stepped into the room--|次の瞬間――
+134|淳平|Whoa...?|へっ……？　
+135|淳平|Wh-What...?|な、なんだ……？　
+136|淳平|The floor's slippery...|足の裏に、なんかぬるっとした感触が……。
+137||He stopped, and glanced down at his feet. ^What was--|つぶやいて足もとを眺める。^だがそれを確かめる前に――
+138|セブン|Hey! What the hell're you doing?!|おい！　なにやってんだ！　
+139|淳平|There's something--|いや、今なんか――
+140|セブン|Get over there!|いいからさっさと行け！！　
+141||Junpei felt Seven's heavy hand against his back, and stumbled across the room.|セブンに背中を突き飛ばされて、淳平は部屋の奥へと押し込まれた。
+142||The other 3 piled in behind him.|他の３人もなだれ込んでくる。
+143||They all felt immediately that something was wrong. ^Nothing that could be easily identified, only a sense that something terrible shared the room with them...|全員が異変を感じていた。^なにか恐ろしいものが存在することに気づき始めていた。
+144||But there was no time to say so.|だがそれを口に出す時間さえもなかった。
+145|セブン|Quick! Get to the DEAD!|急げ！　早く"ＥＡ"へ！　
+146||They all started running.|セブンの掛け声とともに、淳平たちはいっせいに床を蹴った。
+147||In the dark, it was hard to tell where the wall was...|壁の一点めがけて群がるように駆け寄る。
+148||All they could see was the tiny red light, blinking at them over, and over, and over...|そこには忙しなく明滅を繰り返す赤いランプが――。
+149|淳平|There it is...!|あれか……！　
+150||In quick succession, they all slammed their hands against the scanner panel.|確かめると同時に、淳平たちは次々とスキャナーパネルに手の平を叩きつけていった。
+151|セブン|*Pant* *Pant* *Pant*...|はぁはぁはぁ……。
+152|紫|*Pant*... *Pant*... *Pant*...|はぁ…はぁ…はぁ…。
+153|サンタ|*Pant*... *Pant*... *Pant*...|はぁ……はぁ……はぁ……。
+154||Seven leaned against the wall, gulping air. As his breathing began to return to normal, he glanced at his left wrist and grunted.|ごくり……セブンが喉を鳴らしてつぶやく。
+155|セブン|It...stopped... It stopped...|止まった……。止まったぜ……。
+156|セブン|Haha...Haha...HAHAHAHHAHAHA...|ははっ、ははっ、ははははははははっ……。
+157||Junpei could hear him laughing in the dark, but could barely make out the larger man's face.|闇の中、頬を引きつらせて笑うセブンの姿がぼんやりと見えた。
+158|淳平|I don't think I'll ever get used to doing this...|何度やっても慣れないな……こればっかりは。
+159|サンタ|What the--... Hurrk! Haarggh!|それにしても………………うっ……うぇっ……！　
+160||The sound of retching came from Santa's direction.|えづくような声をもらして、サンタが続ける。
+161|サンタ|Wh-What the hell is this smell?!|いったい何なんだ、この臭いはよ！　
+162|サンタ|This is vile! I'm gonna puke!|もう我慢できねえ！　吐きそうだぜ！　
+163||So desperate had they been in their race to the DEAD that no one had noticed the horrible smell that pervaded the room.|サンタの言ったとおりだった。
+164||It was a terrible, nauseating stench, like burnt and rotten meat.|あたりには異様な臭気が充満していた。
+165||Adrenaline had drowned it out, but now it rolled over Junpei in waves, forcing itself into his nose with every breath he took.|生ぐさい臭い、饐えた臭い、汚物の臭いと、なにかが焼け焦げるような臭い……。
+167|淳平|You're right, this is...|確かに、こいつはきついな……うぇっ。
+168||He felt his stomach clench, and bile rise up in his throat.|淳平は口元を手で押さえ、込み上げてくるものをぐっとこらえた。
+169|セブン|Let's get the lights on first.|とにかく、明かりを点けてみよう。
+170|セブン|There's a switch over...here...|スイッチは……えーと……あそこか。
+171||The light that spilled in from the door barely illuminated a small switch plate next to the door.|扉のすぐわきに、蛍光色の明かりがぼうっとにじむように浮かんでいた。
+172||Slowly, with the toll of the last few minutes apparent in his gait, Seven walked toward it.|セブンはそこに向かってゆっくりと歩いていった。
+173||He stopped as he got close, and extended his fingers toward the switch...|立ち止まるセブン……。^指先をスイッチのほうへとのばした。
+174|セブン|Okay guys, I'm flipping it on.|よし、点けるぞ。
+175||There was a soft click as the lights came on.|明かりが灯る。
+176|紫|*Gasp*|……え？　
+177||Just as the light turned on, June took in a short breath, and--|同時に、紫が息を飲む音が聞こえた。^その直後――
+178|紫|Eeeeeyaaaaaaaaaaaaa!|キャァァァァァァ――――ッ！！！！　
+179||A scream echoes through the room.|部屋に響き渡る悲鳴。
+180||Junpei's breath stopped in his throat.|息が止まった。
+181||His heart ceased to beat.|心臓が凍えた。
+182||Time froze.|時間さえも凍りついたように思えた。
+183||His mind scrambled to make sense of what he saw before him.|目の前に広がった光景を、うまく把握することができない。
+184|淳平|Wha...!|なっ……。
+185|サンタ|Hey...|おい……。
+186|セブン|This is...|こいつは……。
+187||What was left of the body sat in a sea of blood.|あたり一面は血の海と化していた。
+188||Chunks of flesh, torn from the body, sat in the blood like tiny islands in a great, red sea.|その血だまりの中、破裂した肉の塊が転がっている。
+189||A vast, ragged hole had been torn in the torso, and what remained of his intestines spilled out of it like fresh spaghetti.|胴の一部はごっそりとえぐられ、そこから桃色の臓物がデロデロとはみ出していた。
+190||Smaller chunks of meat had splattered against the wall, and become stuck there as they dried.|肉片は周囲の壁にも飛び散っていた。
+191||Globules of yellowish fat had left trails like tiny slugs as gravity pulled them down the wall, even as they dried to it.|黄色い脂肪分がべっとりとこびりつき、まるでナメクジが這うようにトロトロとしたたり落ちていた。
+192|セブン|Looks like an explosion...|爆死だな……。
+193||Seven's voice was low and strained.|声を押し殺すようにして、セブンがつぶやく。
+194|セブン|Just like the 9th Man...|あの[９番の男]と同じだ。
+195|セブン|The detonator in his bracelet set off the bomb in his gut.|バングルの起爆送信機が作動して、体内の小型爆弾が炸裂したんだろう。
+196|淳平|Oh God... The bone is coming out of his left arm...|ひどい……全身滅茶苦茶だ。左腕なんて、骨が飛び出て……。
+197|サンタ|It's...definitely an open fracture...|開放骨折を起こしてるな……。
+198||It looked as though the explosion had been quite powerful.|爆発の威力は相当なものがあったらしい。
+199||His legs were both bent in an odd, unnatural way, and his left arm had split open, exposing the painfully white bone of his ulna.|両足は不自然な方向へとねじ曲がり、左腕は開放骨折を起こして白い尺骨を露呈していた。
+200||His bracelet lay next to him.|そのかたわらには、はずれたバングルが転がっていた。
+201||It seemed to have hit the wall hard enough to have shattered the display, which lay on the ground in pieces.|壁に激しくたたきつけられたのか、文字盤の部分は粉々に砕け散っていた。
+202|セブン|The face is the worst...|それよりひどいのは顔だ……。
+203|サンタ|Yeah, you can't even tell who it is...|ああ、ひどい有様だ。もはや誰だか……。
+204||Half of his head had simply collapsed.|頭部はぐにゃりとひしゃげて原形をとどめていない。
+205||The blood coating almost made it look like raw pizza dough covered in tomato sauce.|血まみれになったその様は、さながらトマトソースを塗りたくられたピザ生地のようだった。
+206||His clothes, too, were covered in blood.|当然のごとく、服も真っ赤に染まっていた。
+207||The burgundy tie, the white shirt, the jacket with the yellow piping, and the gray slacks...|ワインレッドのネクタイ、切り裂かれたワイシャツ、黄色いラインの入った紺色のジャケットとグレイのスラックス……。
+208|淳平|But the clothes are...|だけどこの服は……。
+209||They were all familiar to Junpei.|見覚えがあった。
+210|サンタ|Is that...Snake...?|ニルス……か……。
+211||Santa's voice wavered as he spoke, his mouth dry.|サンタのくちびるから乾いた声がこぼれた。
+212|淳平|Oh my God...|なんてことだ……。
+213||Finally, Junpei spoke.|淳平はやっとの思いで言葉を吐いた。
+214|淳平|Why did this happen...|どうしてこんなことに……。
+216|紫|Noooooooooo!|いやぁぁあああぁああぁぁぁぁぁあああぁぁああぁぁああ！！！！！！　
+217||Suddenly June was screaming, her voice broken. It was an eerie scream, full of insanity, and not entirely human.|突如、紫が叫び声をあげた。^とても人のものとは思えぬほどの狂気に満ちた絶叫だった。
+218|紫|No! No!|いや！　いや！　
+219|紫|Noooooooooo!|いやぁぁああぁああぁあああぁああぁぁ！！！！！！　
+220||She shook her head violently, and grabbed fistfulls of her own hair. ^Junpei could hear the sound of hair tearing.|彼女は髪を振り乱して叫んだ。^その髪をぐしゃりとわしづかみにする。^ぐいぐいそれを引っぱって、デタラメに頭を振った。^ぶちぶちと髪の引き千切れる音が聞こえてきた。
+221|淳平|Stop! Calm down!|よせ！　落ち着け！　
+222||He grabbed for her wrist--|淳平はとっさに紫の手首をつかんだ。
+223|紫|Uraghhhhh!|うぁああああ！！　
+224|淳平|Ah, hey...!|あっ、おい……！　
+225||But as he did, June leapt up, and ran.|それを振りほどいて紫が走る。⑳N
+226||Toward the exit--|出口に向かって――。
+227|紫|Please! Get me out of here! You have to let me out of here!|お願い！！！　出して！！！　ここから出して！！！　
+228||She screamed at the door, and her fists slammed against it with a hollow sound. Junpei could see drops of blood on her knuckles.|紫は扉に喰らいついて叫んだ。^拳が砕けそうになるぐらいに強くそれを叩きながら……。
+229|紫|Why are you doing these horrible things to us?! What did we do to deserve this?!|どうしてこんな酷いことするの！！！　私たちが一体なにをしたっていうの！！！　
+230|淳平|June...|紫……。
+231||She screamed again, a desperate, mindless cry. Her fists flailed against the door.|喉から血を吐くような絶叫だった。^彼女は半狂乱になって扉を叩き続けた。
+232|紫|Get me out of here! Please! Please, just let me out!|出して！！！　出してよ！！！　お願い！！！　
+233|淳平|June!|紫っ！！　
+234||Junpei couldn't watch anymore. ^He ran to June and wrapped his arm around her, pulling the screaming girl away from the door.|見るに見かねて淳平が駆け寄る。^背後から腕をまわして、無理やり扉から引き剥がした。
+235|淳平|Calm down!|落ち着け、紫！　
+236|紫|No! Get off of me! Let me go! ⑳f2.Let me go⑳f0.!|放して！　放してよ！　放して！　
+237|淳平|Please! Calm down...|頼む、落ち着いてくれ……。
+238||She scrambled for a moment, her legs skittering across the floor, but her resistance didn't last long.|紫は手足を振ってもがいた。^だがその抵抗も長くは続かなかった。
+239||As suddenly as her outburst had begun, it was over. The manic energy disappeared, and her body went limp in Junpei's arms.|突如、紫の体から力が失せていった。
+240|紫|Ugn...|う、ううっ……。
+241||June collapsed toward the floor, and Junpei knelt down with her.|へなへなとひざからくずおれていく紫……。
+243||He felt drops of something warm and wet...|手の甲に熱いしずくの感触を覚える。
+244||Was she...crying?|泣いてるのか……？　
+245||A moment later, she began to sob.|そのうち嗚咽も聞こえてきた。
+246|紫|Ugh...ah...|ううっ……う、あぁ……。
+247||Her shoulders shook, and great, hot tears rolled down her face like rain.|紫は肩を震わせながら、ポロポロとポロポロと大粒の涙をこぼし続けた。
+248|淳平|We're gonna be fine... It's gonna be all right, June.|大丈夫だ……。大丈夫だ、紫……。
+249|淳平|It's going to be okay, Kanny.|いや、茜……。
+250||Her name was a whisper.|そっと耳元でささやく。
+251|淳平|I'll be here with you, okay?|俺がそばについてるから……な？　
+252||She nodded once.|紫の首がこくりと垂れた。
+253|紫|Thank you...|ありがとう……。
+254|紫|Thank you so much, Jumpy.|ありがとう……ございます……。淳平くん。
+255||Her trembling voice pulled at Junpei's heart.|うるんだ声が胸に沁みるようだった。
+256||He stroked her hair gently.|淳平は彼女の髪を優しく撫でた。
+257||His face was so close to her. ^The scent of her hair was...nostalgic...|鼻先を髪の中へと埋ずめる。^なんだか懐かしい匂いがした。
+258|淳平|Do you feel better?|落ち着いたか……？　
+259|紫|Yes...|はい……。
+260|紫|But I'd like to stay here...|だけどもうちょっと……。
+261|紫|For a little while, at least.|もうちょっとだけ……このままでいさせてください。
+262|紫|Jumpy's body is...so warm...|淳平くんの体……とっても……あったかいから……。
+263||...|……………………。
+264||...|…………。
+265||Several minutes passed before June's tears had dried.|紫の涙が乾くまでには、それからしばらくの時間を要した。
+266||Junpei stood up.|やがて……。
+267||He bent down, put his arms under June's and helped her to her feet.|紫が落ち着きを取り戻してから、淳平は静かに体を離した。
+269|紫|...|…………。
+270|淳平|...|…………。
+271||They didn't speak.|ふたりが言葉を交わすことはなかった。
+272|セブン|...|…………。
+273|サンタ|...|…………。
+274||Neither did Seven or Santa.|セブンもサンタも、なにも言わなかった。
+275||A person was dead.|人がひとり死んでいるのだ。
+276||They had died in that room, in a terrible way.|しかもこの部屋で……。^あんなにも惨たらしい死に方で……。
+277||Junpei knew there was no way he could make himself forget that.|気持ちを切り替えることなんて、とてもじゃないができそうもなかった。
+278||There was no way any of them could forget it, but mourning would do no good.|陰鬱な、よどむような空気を振り払うこともできず、室内の捜索は粛々と、無言のまま開始されることになった。
+279||They spread out to search the room, but each felt as if their heart was made of lead.|四方へと散らばった彼らの足取りは、鉛の塊を引きずるように重かった。
+280|淳平|We better get to it...|……俺も行くか。

@@ -1,0 +1,207 @@
+4|...Hum?
+5|Sigma-san!
+6|Sigma!
+7|Ah, finalmente acordou...
+8|Aqui é...
+9|Murmurei isso e, meio sem jeito, sentei e fiquei de pé ao lado da cama.
+11|Quer dizer, para ser exato, não era uma cama. Era uma maca.
+12|Ou seja, ali era...
+13|A enfermaria... né...
+14|Parece que todos ajudaram a trazer você para cá, desmaiado.
+15|Parece?
+16|É que eu não vi com os meus próprios olhos.
+17|Eu também estava desmaiada, como você.
+18|Dentro da Sala AB.
+19|Por quê?
+20|O K, de repente, me acertou a barriga. BUM!
+21|E aí eu...
+22|Ele é o pior dos homens.
+23|Tirar o direito de voto de alguém na base da violência...
+24|Entendi.
+25|Aí ele votou em "trair" e chegou aos 9 BP, é isso?
+27|Isso.
+28|E... cadê o K?
+29|Ele saiu pela porta de número 9.
+30|Junto com o Dio.
+31|Não foi você quem disse para eles irem?
+32|A-Ah, é, foi mesmo...
+33|Aliás, e o seu braço, está bem?
+34|O meu braço...?
+35|Já me contaram tudo o que aconteceu.
+36|Também já sei que o seu braço é um braço cibernético.
+37|Se bem que não me espantei tanto quando soube.
+38|No fundo, eu já desconfiava que fosse algo assim.
+39|Olhei para o meu pulso esquerdo.
+40|O que devia estar ali não estava.
+41|No lugar, havia uma faixa muito branca, enrolada em várias voltas.
+42|Bom, para pagar o antiviral... até que tinha saído barato.
+43|Ah, é mesmo...
+44|E o Quark?!
+45|Eu estou aqui!
+46|Quark...
+47|Que bom...
+48|Você sarou, né...?
+49|Sarei!
+50|Graças a você, Sigma-san!
+51|Foi você que pegou o antiviral de volta do Dio, né?!
+52|A Luna-san aplicou em mim!
+53|Obrigado!
+54|De verdade... obrigado!
+55|Sigma-san!
+56|Pela conversa que veio depois, entendi que, enquanto eu dormia, tinham contado a todos tudo o que eu sabia.
+57|O acordo com o Dio, por exemplo, e o diário escrito em latim...
+58|Pelo visto, a Clover e a Phi tinham explicado tudo aquilo aos outros.
+59|Mesmo assim, estou surpresa que fosse o contrário...
+60|Não éramos nós os infectados. Os infectados eram os que estão lá fora...
+61|Se isso for verdade, aqui não é um lugar de isolamento, e sim um abrigo...
+62|Não, isso ainda não está decidido.
+63|No começo eu também achei que fosse, mas o Sigma me apontou umas contradições.
+64|É, isso mesmo.
+65|Isto eu já falei pra Phi, mas...
+66|Comecei assim e fui listando as seguintes contradições.
+67|--1--
+68|Se aqui é um abrigo para quem não está infectado, não dá para entender por que o Quark pegou o vírus.
+69|Um lugar feito para isso normalmente teria várias camadas de proteção para não deixar o vírus entrar.
+70|É difícil acreditar que ele tenha passado por todas elas.
+71|--2--
+72|A ordem está estranha: quando começou a pandemia e quando nos sequestraram.
+73|Se tivesse sido "a pandemia começou, e depois nos protegeram porque não estávamos infectados", ainda faria sentido. Mas a ordem real não foi essa.
+74|Primeiro nos sequestraram, e só depois a pandemia começou.
+75|--3--
+76|Para começar, não se sabe que ligação isso teria com o Jogo Nonário e com o Zero.
+77|Por que o Zero faria as pessoas que ele protegeu, por não estarem infectadas, disputarem um jogo de vida ou morte?
+78|Se aqui fosse um abrigo, nós é que devíamos ser os protegidos...
+79|Hum, deixa eu ver... E se for assim?
+80|Primeiro, alguém já previa que ia ter uma pandemia.
+81|Quem é esse alguém, eu não sei.
+82|Deve ser o Zero, eu acho...
+83|Aí, antes de o vírus se espalhar, essa pessoa protegeu a gente...
+84|Botou a gente aqui neste abrigo.
+85|Só que, depois de um tempo, ela ficou entediada e, pra passar o tempo, fez um jogo...
+86|Quem é que faz os outros arriscarem a vida num jogo só pra passar o tempo?
+87|Mas a gente não sabe se tem mesmo veneno nas pulseiras, ué.
+88|O quê...?
+89|Até agora, o único que levou injeção foi você, Sigma.
+90|E mesmo assim foi só a primeira droga, o Soporil.
+91|Ei, então o que é que você tá querendo dizer?
+92|Que o que eu fiz na porta de número 9 não serviu pra nada?
+93|Eu não falei isso...
+94|Não, isso é impossível.
+95|Dentro das pulseiras há, sem dúvida nenhuma, tubocurarina, um relaxante muscular.
+96|A análise do ADAM deixou isso claro.
+97|E se o ADAM tiver mentido?
+98|Se formos pensar assim, não dá mais para deduzir coisa nenhuma.
+99|A notícia do jornal e o diário em latim também podem ter sido todos forjados.
+100|Ou então o diário é verdadeiro, mas a minha tradução era mentira, por exemplo.
+101|Era mentira?!
+102|Não, é verdade.
+103|Não há erro na tradução.
+104|Eu só quis dizer que, se formos listar cada possibilidade dessas, não vamos acabar nunca.
+107|Enfim, é difícil imaginar o Chefe Zero oferecendo um banquete às gueixas só para passar o tempero.
+108|...Hã?
+109|Errei.
+110|Enfim, é difícil imaginar o Chefe Zero fazendo um jogo só para passar o tempo.
+111|(Quem é que erra uma coisa dessas...?)
+112|Se bem que também não acho certo negar de cara tudo o que a Clover falou.
+113|Como assim...?
+114|"Alguém já não previa que haveria uma pandemia?"
+115|Essa possibilidade, por exemplo, não é de todo absurda.
+116|Se a pandemia tiver sido provocada por alguém, não é impossível mesmo.
+117|Né?
+118|Na arca de Noé também, ele não botou os bichos no barco depois que o dilúvio começou...
+119|Foi antes do dilúvio, não foi?
+120|Que o Noé fez isso...
+121|Ou seja, nós teríamos sido protegidos em nome da "preservação da espécie".
+122|"Por causa de uma pandemia que deve acontecer em breve, a espécie humana pode correr o risco de ser extinta."
+123|Alguém, em algum lugar, pensou isso e nos capturou...
+126|"Preservação da espécie"...
+127|"Preservação da espécie", né...
+128|Murmurei isso e olhei em volta.
+129|Quatro mulheres, um idoso e um menino...
+130|Homem jovem, só havia eu.
+131|"Preservação da espécie"... "Preservação da espécie"... Repeti uma vez, depois outra.
+134|Aquelas palavras tinham um som sedutor, o bastante para deixar bem reto o que havia de torto em mim.
+135|Se era assim...
+136|Se era assim, então não havia necessidade nenhuma de sair dali, havia?
+137|Se o que estava no jornal e no diário fosse verdade, o mundo lá fora estava infestado de um vírus mortal...
+138|Para que ir de propósito a um lugar perigoso daqueles?
+139|Talvez ali fosse o lugar mais seguro e mais feliz do mundo...
+142|De todo modo, o jogo já acabou.
+143|Não adianta ficar pensando nisso.
+144|Não é verdade.
+145|Mesmo com o jogo terminado, ainda há um monte de coisas que não entendemos.
+146|Aliás, o mistério só fica cada vez maior.
+147|Mas de que adianta pensar nisso?
+148|Se você achar a resposta, a porta de número 9 abre?
+151|Já acabou tudo...
+152|Seja qual for o motivo, nós vamos passar o resto da vida trancados aqui.
+153|Nós oito... nunca mais vamos poder sair deste lugar.
+154|Oito...?
+155|Contando com a idosa... que faleceu, não é?
+156|Isso mesmo...
+163|Escuta, eu pensei uma coisa.
+164|Não pode ser... que aquela idosa fosse o Chefe Zero?
+165|A-Ah... é mesmo...
+166|Nessa possibilidade eu nunca tinha pensado...
+167|Mas quem sequestrou a gente ser morto por alguém? Como é que pode?
+168|E se ela... não foi morta?
+169|...Hã?
+170|Ou seja, ela teria tirado a própria vida...
+171|Infectada... pelo Radical-6...
+172|Não, mas, na Sala AB onde acharam a idosa, não tinha nada parecido com uma faca.
+173|Não levaram ela pra lá...?
+174|Depois de ela se suicidar em outro lugar...
+175|Que absurdo... não pode ser...
+178|Enfim, vamos examinar o corpo da idosa mais uma vez.
+179|Talvez ela tenha alguma coisa que sirva de pista.
+180|T-Tá, beleza.
+181|Eu e a Phi paramos ao lado da idosa.
+182|Quem mexeu as mãos primeiro foi a Phi.
+183|Sem hesitar, ela começou a apalpar o corpo.
+184|Eu só fiquei ali, parado ao lado da Phi...
+185|Mesmo que ela estivesse morta, passar a mão no corpo de uma mulher me deixava sem jeito.
+186|Fiquei um tempo assim, olhando o que a Phi fazia... Até que, de repente, a mão dela parou.
+188|A Phi puxou alguma coisa da gola da idosa e estendeu para mim.
+189|Um cartão...?
+190|Parece ser um cartão de identificação deste lugar.
+191|Tem uma foto impressa, então podemos ter certeza de que é dela.
+192|Deixa eu ver... o nome é...
+193|K, U, R, A, S, H, I, K, I...
+194|"KURASHIKI"... Kurashiki, né...?
+195|Já ouviu esse nome?
+196|Não, eu não.
+197|E você?
+198|Também não...
+199|E o que é que tem atrás?
+200|Hum?
+201|Tem alguma coisa escrita...
+202|"JUMPYDOLL"...
+203|Antes disso está escrito "Pass =", então pode ser a senha de alguma coisa.
+204|Ou seja, essa senha é "JUMPYDOLL"...
+205|Sim.
+206|Parece escrito à mão. Ela deve ter anotado pra não esquecer...
+207|Acho que sim.
+208|E, nesse momento... de repente, ouvi quatro vozes cheias de tensão.
+210|A-Alice... o que foi...?!
+211|Alice-san...!
+212|Alice-san...!
+213|V-Você... o que pretende fazer com isso na mão?!
+214|Eu e a Phi nos entreolhamos, prendendo a respiração...
+215|Vamos!
+216|Ao som daquela palavra, disparamos os dois e saltamos para o outro lado da divisória. E lá estava...
+219|...a Alice, parada, com um bisturi apertado na mão.
+220|Só de olhar, dava para ver que ela não estava bem.
+221|Os olhos vagos, vazios...
+222|O rosto sem expressão...
+223|Não havia como acreditar que ela estivesse em seu juízo normal.
+224|Aquilo me lembrava alguma coisa. Eu já tinha visto aquele jeito. Sim...
+227|O Quark...
+228|Era igual ao Quark, antes de ele ter aquele acesso.
+229|Quer dizer que... Quer dizer que... ^ela...
+231|Adeus...
+232|Num instante... a mão da Alice se moveu. Ela ergueu bem alto o bisturi que apertava na mão e o desceu em direção ao próprio coração...!
+234|Alice-san!
+235|Alice-san!
+236|Não faça isso!
+237|Pare com isso!
+238|Nããããããããããããããããããããããão!!!!

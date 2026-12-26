@@ -1,0 +1,99 @@
+1070|Opa, isto aqui...
+1071|"AMBIDEX ROOM"... É igual ao que eu vi naquele elevador.
+1072|É claro que os símbolos e as posições são diferentes daquela vez...
+1073|Enfim, com isto, acho que consigo abrir o cofre. Mandei bem!
+1075|Hum...? ^Tá mostrando uma coisa diferente de antes.
+1076|As figuras e as posições mudaram.
+1077|Bom, de qualquer jeito, isto também só pode ser pra usar no cofre.
+1078|Vou guardar bem na memória.
+1079|Tem um monitor pequeno dentro do armário. ^A tela tá brilhando, toda branca.
+1080|Não tem mais nada aqui dentro.
+1082|É um cofre.
+1083|"AMBIDEX ROOM"... É igual ao que tinha naquele elevador.
+1084|Então será que abre do mesmo jeito...?
+1085|É só digitar a senha no painel, né?
+1086|Aê! ^Abriu!
+1088|...Mas ficar comemorando sozinho é meio triste.
+1089|Bom mesmo é ter alguém do lado pra dividir a alegria...
+1091|Bom, tanto faz... Enfim, vamos conferir o que tem dentro.
+1092|Beleza, deu certo! ^Destravou!
+1093|O que será que tem dentro desta vez?
+1094|A porta do cofre tá bem trancada.
+1095|Não dá... ^Não sei.
+1096|Hum...
+1097|A porta do cofre tá bem trancada.
+1098|Não adianta digitar qualquer coisa. ^Vamos procurar uma pista.
+1099|Ah, mas... espera aí.
+1100|Se eu mexer no cofre sem avisar as duas, depois elas podem desconfiar de mim à toa.
+1101|"Você pegou alguma coisa escondido enquanto nós não estávamos olhando, não foi?!"
+1102|Não quero nem pensar em ouvir uma coisa dessas.
+1103|É melhor chamar as duas antes de mexer aqui.
+1104|E foi assim que...
+1105|E-Ei, o que é isto...?!
+1106|Sigma, foi você que abriu?
+1107|E quem mais ia ser?
+1108|Por que não avisou antes?!
+1109|Como assim, antes...?
+1110|Bom, deixe isso para lá, Alice.
+1111|Enfim, vamos ver o que tem dentro.
+1112|Primeiro, o que é isto aqui...?
+1113|Um mapa.
+1114|Em cima, à esquerda, está escrito "FLOOR-A", andar A.
+1115|É...
+1116|Olhar com calma pode ficar para depois.
+1117|Ainda tem mais coisas no cofre. ^Que tal tirarmos tudo primeiro?
+1118|Certo.
+1119|Isto aqui... ^é um cartão.
+1120|Tem dois iguais...
+1121|E-Estes são os cartões-chave da Sala AB!
+1122|Olhem, está escrito "AMBIDEX ROOM" na frente!
+1123|É verdade, parece que são.
+1124|Então, com isto, dá pra abrir a porta da Sala AB...
+1125|Sim...
+1126|Mas... ^como é que a gente volta pro armazém onde ficam as Salas AB?
+1127|Mesmo que a gente volte pelo mesmo caminho, a porta do armazém tá trancada...
+1128|Parece que a resposta está dentro do cofre.
+1129|Tem um bilhete aqui. Leia.
+1130|"Aqui vão umas regrinhas extras, nhoc!"
+1131|"Uma porta que já foi aberta pode ser aberta à vontade, por dentro e por fora, nhoc!"
+1132|"Com as portas cromáticas é igualzinho! Depois de abertas, dá pra entrar e sair quantas vezes quiser."
+1133|"E aí também não tem mais limite de pessoas nem de cor de pulseira, nhoc!"
+1134|"Mas, porém, contudo: essa Regra do Passe Livre só vale depois que vocês saírem da sala que fica atrás da porta cromática, nhoc!"
+1135|"Antes de abrir a saída da sala, a porta é só de ida. Não adianta tentar voltar pelo caminho de onde vieram. Tomem cuidado... nhoc!"
+1136|Entendi...
+1137|Resumindo, se sairmos desta área do alojamento, também vai dar para voltar ao armazém.
+1138|É isso, não é...?
+1139|Sim, parece que é.
+1140|E a chave para isso é...
+1141|Isto aqui, né...?
+1142|Com ela, dá para abrir a porta de saída que fica no fim do corredor...
+1143|Beleza, então...!
+1144|Ah, espere um pouco! Só uma última coisa...
+1145|É sobre o livro que está em cima deste cofre...
+1146|É sobre o livro que está em cima desta mesa...
+1147|Ah, isso aí? ^É um livro de gato, miau.
+1148|Miau?
+1149|Ah, foi mal... ^É uma mania que eu tenho desde criança, miau.
+1150|Quando o assunto é gato, eu não consigo evitar, acabo falando em gatês, miau.
+1151|Bom, não quer dizer nada, miau, então não liguem.
+1152|"Não liguem"...?
+1153|Como se fosse fácil...
+1156|Enfim, isso aí é um livro de gato chamado "Scro-e-din-ger's Cat"...
+1157|O gato de Schrödinger... não é?
+1158|Você conhece...?
+1159|Acho que é mais difícil encontrar quem não conheça...
+1160|Então você também, Alice?
+1161|É claro que conheço. ^Só estava pensando em por que haveria um livro desses aqui...
+1162|O que é esse "gato de Schrödinger", miau?
+1163|É um experimento mental famoso da teoria quântica, criado pelo senhor Schrödinger.
+1164|Este livro deve falar disso.
+1165|Erwin Rudolf Josef Alexander Schrödinger...
+1166|...foi um físico teórico austríaco, nascido em 1887, que...
+1167|Aah, espera um pouco!
+1168|Essa história por acaso... é comprida?
+1169|Por acaso, não. Com certeza.
+1170|Ah, é? ^Imaginei. ^Então que tal deixar ela pra depois?
+1171|Afinal, a gente acabou de achar uma chave que parece ser a da saída...
+1172|É verdade... Tem razão.
+1173|É mesmo. ^Primeiro temos que sair daqui.
+1174|Beleza! ^Então vamos lá!

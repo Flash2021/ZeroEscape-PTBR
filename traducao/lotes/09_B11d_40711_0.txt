@@ -1,0 +1,72 @@
+0||It took Junpei by surprise.|そのときだった――。
+1||Snake, usually so calm and collected, suddenly began to move.|ふと、すぐそばに立っていたニルスが怪しげな挙動を始めた。
+2|ニルス|...|…………。
+3||He stared about the room almost frantically, clearly looking for something.|なにやらキョロキョロとあたりを見まわしている。
+4||No, Junpei thought, not "staring"...|いや『見まわす』というのは、正確な表現ではないな。
+5||...After all, he's blind.|なにしろ彼は目が見えないのだから……。
+6||Blind or not, Snake was clearly attempting to do something.|だが、とにかくいずれにせよ、ニルスは首を左右に振って、あたりの気配を探っているようだった。
+7||At last, Junpei could no longer contain his curiosity.|淳平はたずねた。
+8|淳平|What's wrong? You got...weird all of a sudden.|どうしたんだ？　急に、その……なんか挙動不審だぞ？　
+9||Snake waited a moment before answering.|ニルスが答える。
+10|ニルス|I heard something...strange.|ちょっとね、奇妙な音が聞こえたものだから……。
+11|淳平|...Something strange?|奇妙な音……？　
+12|ニルス|Ah well. Never mind. It doesn't seem to be anything suspicious.|いや、なんでもない。特に異状はなさそうだ。
+13|ニルス|I don't wish to toot my own horn, but my auditory senses are considerably more advanced than those of most humans.|ぼくは、自分で言うのもなんだけれど、人並みはずれた聴覚を持っていてね。
+14|ニルス|I notice even the slightest of noises.|だから、些細な物音でも気になってしまうんだよ。
+15|淳平|Right, are you gonna tell me you can hear a needle drop from a mile away?|もしかして、千里先に落ちた針の音まで、とか言い出すんじゃないだろうな。
+16|ニルス|Ha! No. Such a thing would be impossible.|はははっ、さすがにそれは無理だよ。
+17|ニルス|However, by listening to the sound of footsteps and breathing, as well as sound echoing off the environment, I can locate most objects.|でも、かすかな足音や息づかい……その他もろもろの反響音から物体の位置を把握することなら可能だ。
+18|淳平|Oh yeah, that's right. When Clover fell on the big staircase a little while ago, you were at her side immediately.|ああ、そういえばおまえ、さっき四葉が大階段で倒れたとき、すぐにその場に駆け寄ってたよな。
+19|淳平|So that was...hm.|あれも……？　
+20|ニルス|Yes. I could hear it happening.|そのとおり。音でわかったのさ。
+21|ニルス|In fact, I can run quite fast--certainly as fast as you.|だからぼくは、ある程度の速度でなら走ることだってできるし、
+22|ニルス|And should someone attempt to start a fight with me, I am quite confident that I could defeat them.|もしも誰かが殴りかかってきたら、返り討ちにすることだってできる。
+23|淳平|Really...?|本当にそんなことが……？　
+24||Junpei was somewhat taken aback by this revelation. ^He stared at Snake, skeptical.|淳平は眉をひそめてニルスを見つめた。
+25|ニルス|You don't believe me, do you? Care to give it a try?|もしかして、疑ってるのかい？　なんなら試してみたらどうだ？　
+26|ニルス|I must warn you, you'll no doubt regret it.|きっと後悔することになると思うけれど……。
+27|淳平|...|…………。
+28|ニルス|Well, I suppose that's enough playing around. Let's resume our search, shall we?|さあ、無駄話はこれで終わりだ。探索を再開しよう。
+29||With a small, self-satisfied smile, Snake turned, and walked away from Junpei.|ニルスはそう言って、淳平のもとを離れていった。
+30||As Junpei tucked the plate into his pocket--|と、そのとき――。
+31|セブン|Un... Oh...|ん……お……。
+32||Seven cried out, and stumbled--his balance lost.|突如、近くにいたセブンの体がふらりとよろめいた。
+33||He threw out a hand and caught the wall in time to steady himself and avoid the floor, but his face was flushed, and he looked startled.|とっさに壁に手をつき、体勢を立てなおすセブン……。
+34|淳平|Hey... Seven, what the hell was that? Are you all right?|お、おい、どうしたんだよ、セブン……。大丈夫か？　
+35|セブン|Yeah, yeah, I'm fine... I just felt a little dizzy, that's all.|ああ、大丈夫だ。ちょっとめまいがしてな。
+36||Seven rubbed a couple of fingers across his brow, and then shook his head, as if to clear it.|セブンはコメカミのあたりを指で押さえ、軽く頭を振って言った。
+37|セブン|What the hell's wrong with me...?|ったく、俺の頭は一体どうなっちまったんだ……？　
+38|セブン|First memory loss, now I'm gettin' dizzy for no reason...|突然めまいに襲われたり、記憶障害をわずらってたり……。
+39|淳平|...|…………。
+40|セブン|...|…………。
+41|淳平|Memory loss?!|―――記憶―――障害～！！？？　
+42||Junpei couldn't hide the surprise in his voice.|淳平は思わず頓狂な声を放った。
+43||Seven, for his part, seemed unconcerned.|セブンが平然と答える。
+44|セブン|Oh...yeah, I guess I didn't tell you, huh...|ああ、そうか、おまえにはまだ言ってなかったな。
+45|セブン|I told the rest of 'em before we ran into you on the stairs.|あの大階段のところへおまえがやってくる前に、他のみんなには教えたんだよ。
+46|セブン|I told 'em I couldn't remember a damn thing from before I woke up.|『目覚める前のことを、なにも思い出すことができねえ』ってな。
+47|セブン|Didn't realize I hadn't told you...|だから、おまえ以外の全員は、みんなこのことは知っていて……。
+48|淳平|Woah woah, wait a minute...|ちょ、ちょっと待ってくれ……。
+49|淳平|You're talking about amnesia, right?|それって、もっと一般的な言葉でいうと、記憶喪失ってことだよな？　
+50|セブン|Yeah, I guess so.|そうだな。
+51|淳平|Well, why're you an amnesiac? What happened to you?|どうして記憶喪失なんかに……？　
+52|セブン|If I knew that, I wouldn't really be one, would I?|それがわかりゃあ、記憶喪失じゃねえだろうが。
+53|淳平|Oh...yeah, I guess that's true.|まあ、そうだけど……。
+54||Junpei paused for a moment, and stared at Seven.|淳平は訝るように目を細めて言った。
+55|淳平|Are you telling the truth?|でも、それって本当なのか……？　
+56|セブン|Huh?|あ？　
+57|淳平|Well, you look pretty calm for somebody who doesn't remember anything.|記憶喪失にしては、やけに落ち着いてるっていうか……。
+58|淳平|If you've really got amnesia, shouldn't you be...like...upset, or confused, or something?|本当なら、もっとこう、うろたえたり、取り乱したり、するはずだろ？　
+59|セブン|Well, sure, I mean I was pretty confused when I woke up down on D Deck.|最初はもちろんうろたえたさ。"デッキの船室で目覚めたときはな。
+60|セブン|But that was a while ago.|だが、あれからもうだいぶ時間が経ってる。
+61|セブン|I've had some time to get used to it. After a while, I figured it wasn't worth the trouble of worryin' about it.|慣れちまったんだよ。あきらめることにしたんだ。
+62|セブン|After all, why worry about something I can't change?|悶々と思い悩んでたって仕方がねえ。
+63|セブン|Well, people usually don't stay amnesiacs forever.|記憶喪失ってやつは、たいていは一過性のもんだしな。
+64|セブン|I figure it'll work itself out eventually.|ほっときゃあ、そのうち治るだろ。
+65|淳平|That's... That's it?|そういう……もんか？　
+66|セブン|That's it.|そういう……もんだよ。
+67|淳平|...|…………。
+68|セブン|All right, that's enough talkin' for now. Let's get back to work.|さあ、余計な話はこれぐらいにして、探索を再開しよう。
+69||Seven gave Junpei a look the younger man wasn't sure how to interpret, and turned to walk away.|セブンはそう言って、淳平のもとを去っていった。
+70|淳平|How are you fine with something like that...|いいのか、それで……。
+71||Somehow, though, Junpei didn't find his reassurances very reassuring.|淳平の胸の中には、もやもやとした塊だけが残った。

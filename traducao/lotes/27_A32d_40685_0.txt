@@ -1,0 +1,330 @@
+0||A red file lay in the drawer.|引き出しの中には赤いファイルが入っていた。
+1||Junpei reached down and picked it up.|手に取って眺めてみる。
+2|淳平|Looks like something's on the cover.|……背表紙になにか書いてあるな。
+3|淳平|"ALLICE".|『ＡＬＬＩＣＥ』………。
+4|*|⑳C5│Heard the Alice story⑳C0|⑳C5│アリスの話聞いている⑳C0
+5|*|⑳C5│Didn't hear the Alice⑳C0|⑳C5│アリスの話聞いていない⑳C0
+6|*|⑳C5│Go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+7|淳平|"ALL-ICE"|『ＡＬＬ－ＩＣＥ』
+8|淳平|"Alice"...|『アリス』――。
+9|淳平|Does this mean...|ってことは、もしかして…………。
+10||Junpei couldn't hold back. He had to know what was in that file...|淳平ははやる気持ちを抑え切れずに、素早くページをめくってみた。
+12|淳平|But...isn't it supposed to say "ALL ICE"?|『オール・アイス』って読むのか……？　
+13|淳平|This doesn't have a space between the "L" and the "I".|でも、『Ｌ』と『Ｉ』のあいだにスペースは見当たらないな……。
+14|淳平|Are they saying that "ALLICE" is a single word?|ってことは『ＡＬＬＩＣＥ』でひとつの単語を示しているのか？　
+15||It was an interesting thought, but it left Junpei's mind quickly as he opened the file--what lay inside was far more interesting, and far more confusing.|淳平は首をかしげながらもペラペラとページをめくってみた。
+16||Each page was covered with strange characters.|そこに記されていたものは、意味不明な文字の羅列だった。
+17||They looked like tiny drawings of birds, snakes, insects, horned animals, wings, and even kneeling humans. ^There were many pages in the file, and each was full of these strange symbols.|象形文字というやつだろうか。^鳥や、蛇や、昆虫、角の生えた動物、羽のようなもの、ひざまずいた人間らしきもの……それらを模した無数の記号が、びっしりとページを埋め尽くしていた。
+18|淳平|What the hell is this...|なんだよ、これ……。
+19||He didn't realize he'd spoken out loud until Ace looked over at him.|思わずつぶやく。
+21|一宮|They are hieroglyphs. A form of writing used in ancient Egypt.|ヒエログリフだな。古代エジプトの文字だよ。
+22|淳平|...Ancient Egypt?|古代エジプトの……文字？　
+23|一宮|That's right.|そうだ。
+24|淳平|Can you read them?|読めるのか？　
+25|一宮|Of course...|ああ、もちろん――
+26|一宮|...I can't. What would make you think I could?|読めるわけないだろう？　そんなもの。
+27|淳平|What the hell...|なんだよ……。
+28||Junpei flipped through a few more pages.|淳平は軽く肩を落として、さらにページを進めていった。
+29||It wasn't just 1 or 2 pages that were covered in the strange symbols...|ヒエログリフが書かれていたのは１ページ２ページだけではなかった。
+30||Every single page was covered in them.|ファイルに綴じられたすべての紙に、それは印刷されていたのだ。
+31|淳平|Whoa, the whole thing's like that...|うへ、これ全部がそうなのかよ……。
+32||Trying to read them was pointless.|これではどうにもならない。
+33||Junpei wasn't going to waste any more time with them. ^He made to close the file--|あきらめてファイルを閉じようとしたとき……
+34||And something fell out.|ページのあいだから……なにかが落ちた。
+35|淳平|Huh? What's this...|ん、何か落ちたな……。
+36||He bent down and picked it up.|拾いあげてみると、それは……
+37|淳平|Oh, a key card...|カードキー……こいつに挟まってたのか。
+38||There was a symbol on it that reminded Junpei of the symbols for the Saturn and Mercury key cards.|表面には、土星や水星のカードキーと同じような簡単なマークが描かれている。
+39||This one, however, had a dot in the center of the male symbol...|オスの記号の円内に点を打ったようなマークだ。
+40|一宮|Uranus. ...That's the ⑳f1.Uranus symbol⑳f0..|ウラヌス――『天王星のマーク』だな。
+41||Junpei looked over to see Ace examining the card.|一宮はそう言った。
+42||In addition to the Uranus symbol, there were 3 words engraved on the card as well.|カードには他にも３つの英単語が刻まれていた。
+43|淳平|Something's written on the bottom...|右下のところになにか書いてあるな……。
+44|淳平|"BOTTOM DECK LIBRARY". This must be the key to the library then...|『BOTTOM－DECK LIBRARY』……ボトムデッキの、図書室の鍵ってことか。
+45|*|⑳C5│Heard the Alice story⑳C0|⑳C5│アリスの話聞いている⑳C0
+46|*|⑳C5│Didn't hear the Alice⑳C0|⑳C5│アリスの話聞いていない⑳C0
+47|*|⑳C5│Go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+48|一宮|So it would seem.|どうやらそのようだな。
+49|淳平|Bottom deck... Library...|ボトムデッキ……。図書室……。
+50|淳平|Ah!|…………あっ。
+51||Junpei remembered something he'd heard from Seven when they'd been in the chemical closet...|瞬間――淳平の脳裏にひとつの言葉がよみがえってきた。
+52|淳平|Seven said something like...|たしか、薬品庫でセブンが……
+53|セブン|"Alice sleeps in a small chamber past the forest of knowledge beneath the navel of the Gigantic."|『ギガントのへその下、知識の森を抜けた小部屋にアリスは眠っている』
+54|淳平|Could "beneath the navel" mean the ⑳f1.bottom deck⑳f0.? And the "forest of knowledge" is the ⑳f1.library⑳f0.?|もしかして『へその下』ってのは『ボトムデッキ』のことで『知識の森』ってのは『図書室』のことなのか……？　
+55|淳平|Then could Alice be in a room somewhere beyond the library?|だとすると、その図書室を通り抜けた先にアリスが……。
+56|一宮|What's wrong...? Something on your mind?|どうしたんだね……？　なにやら考え事をしているみたいだが……。
+57||Junpei blinked. Only then did he notice Ace looking at him, curiosity and concern written across his face in equal parts.|一宮がたずねてくる。
+58|淳平|Um, yeah. I just remembered something.|ああ、ちょっとな。気になることを思い出したんだ。
+59|一宮|Is that so? What about?|へえ。よかったら、話してみてくれないか？　
+60|淳平|Well, don't laugh okay?|まあ、いいけど……。笑うなよ？　
+61||There was no reason for Junpei to hide his thoughts. ^He began to explain his theory to Ace.|別に隠すようなことでもなんでもない。^淳平は今思いついた推測を一宮に伝えることにした。
+62||Then he stopped. It wouldn't make any sense if Ace didn't know who Alice was supposed to be. ^So he told Ace everything June had told him.|とはいえ……『アリスがうんぬん』と言ったところで、一宮にはなんのことなのかさっぱりわかるまい。^淳平は紫から聞いた情報も含めて、一から順番に説明していった。
+63|一宮|The ⑳f1.Egyptian Priestess⑳f0. and ⑳f1.ice-9⑳f0.... Interesting.|ふむ……『エジプトの王女のミイラ』に『Ｉｃｅ９』か……なかなか興味深い話だね。
+64|淳平|And "the woman who wouldn't melt," who was recovered from the Titanic disaster...|その、タイタニックの事故現場海域から回収された『常温でも溶けない凍りついたままの少女』は、
+65|淳平|They called her "All-ice," which eventually turned into "Alice."|『ＡＬＬ－ＩＣＥ』――『アリス』と呼ばれていたらしい。
+66|淳平|And she was purchased by an English millionaire who called himself "Lord Gordain"...|それを買い取ったのが『ゴルダイン卿』というイギリスの大富豪らしいんだが……
+67|淳平|According to Seven, this ship is where he hid Alice.|セブンいわく、その大金持ちがこの船のどこかにアリスを隠したって話だ。
+68|一宮|And you think that he hid her in a small room beyond the library on the bottom deck?|そしてその隠し場所が『ボトムデッキにある図書室の先の小部屋』じゃないか、と……。
+69|淳平|Yeah... Well, I mean it ⑳f2.is⑳f0. just a theory.|ああ。……まあ、ただの推測ではあるけどな。
+70|一宮|Hmm...|ふむ……。
+71||Ace stared off into the distance, his hand slowly and absent-mindedly stroking his beard.|一宮はどこか遠くのほうを見ながら、あごのひげを絞るように撫でつけていた。
+72||After a few moments, his hand stopped.|やがてその手が止まった。
+73||He turned slowly to look at Junpei, and his brows drew together.|彼はゆっくりと淳平のほうに目を向けると、眉間にしわを寄せて言った。
+74|一宮|Junpei... Have you ever heard of the term "CAS"?|なあ淳平くん……『キャス冷凍』という言葉、聞いたことがないかね？　
+75|淳平|CAS?|キャス冷凍……？　
+76|一宮|It stands for "Cells Alive System". It is an advanced technology for freezing and preserving organic matter.|Ｃ・Ａ・'――『Cells Alive System』の頭文字を取ったもので、
+77|一宮|Put simply, it is a technique that allows one to freeze things without the formation of ice crystals.|要するに、細胞を生かしたまま凍らせる技術のことだ。
+78|一宮|Normally, if you freeze something fresh, water within its cells expands as it crystallizes, damaging the cell membrane.|通常、生鮮食品を凍らせると、細胞内の水分が膨張して細胞膜を傷つけてしまう。
+79|一宮|CAS, however, works differently.|だがＣＡ'冷凍を使えば、そうはならない。
+80|一宮|The object to be frozen is supercooled using magnetic fields, and then frozen instantly and uniformly, giving ice crystals no time to form.|過冷却状態にしてから瞬時に凍らせるため、細胞膜を守ることができるんだ。
+81|一宮|It was originally developed for the preservation of food, as an alternative to the normal freezing process.|もともとは、冷凍保存によって食品の味が劣化してしまうのを防ぐために開発されたものだが、
+82|一宮|Now, however, there are rumors that it can be used for...other things.|今では、まったく異なった別の分野での応用も始まっている。
+83|淳平|What do you mean, "other things"?|別の……分野って？　
+84|一宮|Well, there are obvious medical uses, but perhaps also...space travel.|たとえば医療とか、あるいは……宇宙開発とか。
+85|淳平|Space travel? Are you serious?|宇宙開発？？？　
+86|一宮|Surely you've heard of suspended animation? Cryogenic freezing?|コールドスリープって、聞いたことがあるだろう？　
+87|一宮|It's a fairly common idea in science-fiction books and films.|'Ｆものの映画や小説なんかで、しばしばガジェットとして用いられるものだ。
+88|一宮|People are sometimes "frozen" for especially lengthy journeys through space.|長期間に及ぶ宇宙旅行を、凍ったままの状態で過ごすという例のあれだよ。
+89||That was when Junpei understood what Ace was suggesting.|ここにきて、淳平はようやく悟った。
+91|淳平|Whoa whoa whoa... Wait a minute there!|ちょ、ちょ、ちょ、ちょっと待ってくれ……！　
+92||Ace looked at him and raised an eyebrow.|あわてて話をさえぎり、続ける。
+93|淳平|Are you saying that Alice was frozen using that...CAS thing?|もしかしておまえ……アリスがその……ＣＡ'冷凍とかいうやつで……。
+94|一宮|Well, I'm sure the possibility is quite low, but it ⑳f2.is⑳f0. a possibility...|可能性は極めて低いが、考えられないこともないだろう。
+95|一宮|If this special ice you call "ice-9" does indeed exist...|Ｉｃｅ９という特殊な氷が本当に存在するとして、
+96|一宮|And if CAS were used to freeze her into that sort of ice instantaneously...|さらにその氷が、過冷却状態から一気に凍りついたものだったとしたら――
+97|淳平|You think she could be ⑳f2.alive⑳f0.?!|アリスが生きてるっていうのか！？　
+98|一宮|Well, I can't say for sure, of course.|断言はできない。できないし、するつもりもない。
+99|一宮|I'm only talking about possibilities.|私はただ、可能性のうちのひとつとして言っているだけだよ。
+100|一宮|The melting point for ice-9 is 96 degrees, right?|Ｉｃｅ９の融点は３６度なんだろう？　
+101|一宮|If she were put somewhere where she could reach that temperature...|だとしたら、その温度を超えるような所に、彼女が保管されていたとすれば――
+102|淳平|That's nuts! Are you really saying she could have defrosted and started walking about?!|そんなバカな……！　自然に溶けて動き出したとでもいうのか！　
+103|一宮|You're quite right, it does sound unbelievable.|バカなことを言っているというのは、十分承知しているさ。
+104|一宮|But if she had, then we would have an explanation for the man we found dead on the floor.|だがね、そう考えれば、隣の部屋に横たわっている男の件を説明できるんだよ。
+105|淳平|You mean the guy dressed like a captain?|あの船長服を着た男のことか……。
+106|一宮|Yes.|ああ、そうだ。
+107|一宮|He was dead when we found him. Clearly, he was murdered.|奴は死んでいた。殺されたことは明らかだ。
+108|一宮|But if he was murdered, then by whom?|では、奴を殺したのは一体誰なのか……？　
+109|一宮|It couldn't have been one of us. That would be impossible.|我々７人の中には存在しない。犯行が不可能だからだ。
+110|一宮|In order to enter the captain's quarters, one must first open door [1].|船長室へと入るには、まず[１]の扉を開かなければならない。
+111|一宮|That door that requires the Earth key prevented us from accessing door [1].|その[１]の扉へと至る通路は、地球の鍵穴があるドアによって塞がれていた。
+112|一宮|Who was it that opened that door?|その鍵をあけたのは……誰だったかな？　
+113|淳平|Santa and Lotus.|サンタと八代だ。
+114|一宮|Right.⑳n⑳N|ふむ、そのようだな。⑳n⑳N
+115|一宮|Clearly, the 2 of them could not have opened door [1], or any other door for that matter.|だがその２人だけでは[１]の扉は開けない。
+116|一宮|Who else, then, could have done so?|ならばその後はどうだろう？　誰か[１]の扉を開けた者は……？　
+117||Junpei thought for a second.|淳平は少しだけ考えてから答えた。
+118|淳平|Nobody.|いないな……。
+119|淳平|After Santa and Lotus used the Earth key, they turned back and met up with me and June.|サンタと八代は地球の鍵を使ってドアを開けた後、Ｅデッキから戻ってきた俺たちと合流した。
+120|淳平|Then we returned to the large hospital room and found Ace, Seven, and Clover...|そして大病室で、一宮、セブン、四葉と再会……。
+121|淳平|While we'd gone into the shower room, Ace, Seven, and Clover had stayed behind.|俺たち４人がシャワー室にいるあいだ、一宮、セブン、四葉の３人は大病室で待機していた。
+122|淳平|But it's impossible for those 3 to open door [1].|だが、その３人では[１]の扉を開くことはできない。
+123|淳平|Hmm, but what about when June and I took the elevator to door [2]?|それなら俺と紫がエレベータに乗り込み[２]の扉を調べに行ったときはどうだ？　
+124|淳平|...No, still won't work.|……やはり無理だ。
+125|淳平|We were gone only 5 minutes. No human being could've run to the captain's quarters, killed that guy in there, and run back that fast.|その時間はほんの５分程度で、とてもじゃないが、誰かが船長室に行って戻ってくるのは不可能だった。
+126|一宮|It would be impossible for any of us to be the murderer.|ということは、我々７人の中に、犯人はいないことになる。
+127|一宮|That being the case, who could have killed him?|だとしたら、あの男を殺したのは一体誰なんだ……？　
+128|一宮|Wouldn't it make sense if his killer was someone who had been in the ship for some time?|遥か昔からこの船に隠れ潜んでいた人物と考えれば、説明がつくんじゃないかね？　
+129|淳平|...|…………。
+130|一宮|A person like that would know the ship well.|そいつは船内の構造について熟知していた。
+131|一宮|They would know the locations of all the hidden passages and secret doors.|排気ダクトや、それと似たような隠し通路の存在もすべて知っていた。
+132|一宮|The numbered door would mean nothing to someone like that.|もしもそうだとすると、そいつにとってはナンバリングドアなんてものはなんの意味もなさないことになる。
+133|一宮|It would be a simple thing for them to enter the captain's quarters.|隣の船長室に入るのも、たやすいことだっただろう。
+134|淳平|Then you're saying...the killer was Alice?|それが……アリスだっていうのか……？　
+135||It was Junpei's turn to raise an eyebrow.|淳平は目を細めてたずねた。
+136||Ace drew his thumb across his lips thoughtfully.|一宮が答える。^親指の腹で、下くちびるをなぞるようにして……。
+137|一宮|Well, this is all only one possible theory.|まあ、あくまでも『可能性のうちのひとつとして』だがね。
+138||...|……………………。
+139||...|…………。
+140|淳平|ALL-ICE--Alice...|『ＡＬＬ－ＩＣＥ』――『アリス』……。
+141|淳平|Is she really somewhere on the ship?|アリスは本当に、この船のどこかにいるのか……？　
+142||Junpei had only one clue...|手がかりはひとつ――
+143||The key card in his hand.|淳平の手の平にのったカードキー。
+144|淳平|Maybe this card will give me access to the forest of knowledge.|おそらくこのカードキーを使えば、知識の森に踏み込むことができる。
+145|淳平|And the big mystery...|だが、その先は……？　
+146|淳平|What could be there ⑳f2.beyond⑳f0. the forest of knowledge?|知識の森を抜けた先には、一体なにがあるっていうんだ……？　
+147|淳平|Anyway... Whatever. It's gonna have to wait. I can't do anything right now.|まあ……いずれにせよ、この場でどうにかなるような問題じゃないな。
+148|淳平|I'll come back to this later...|……今考えるのはやめておこう。
+149||He gripped the key card tighter, and shoved it deep into his pocket.|淳平はカードキーを強く握りしめ、ポケットの奥へとねじ込んだ。
+150|淳平|Is the bottom deck a library...?|ボトムデッキには、図書室みたいなものでもあるんだろうか……？　
+151||...|……………………。
+152|淳平|Anyway... Whatever. It's gonna have to wait. I can't do anything right now.|まあ……いずれにせよ、この場でどうにかなるような問題じゃないな。
+153||He gripped the key card tighter, and shoved it deep into his pocket.|淳平はカードキーを強く握りしめ、ポケットの奥へとねじ込んだ。
+154|淳平|Heh...|ふっ……。
+155||Junpei snorted with grim humor for the 2nd time since he'd come into the room.|淳平がくちもとをゆるめたのは、この部屋を訪れてから２度目になる。
+156||The 4 screens along the bottom had a single letter each, spelling out--|下段に並んだ４つのモニター。^そこに示された４つの文字――
+157|淳平|"z e r o" huh.|『z・e・r・o』……か。
+158|淳平|It's like he's making fun of us.|なんだかバカにされているみたいだよな……。
+159|淳平|What do you think?|どう思う？　
+160||He turned to Clover, who was standing next to him.|かたわらの四葉に向かってたずねる。
+161||Clover nodded.|すると四葉は……
+162|四葉|Nothing...|別に……。
+163||It seemed that she cared about little.|つれない返事……。
+164||Of course, Junpei could hardly blame her.|まあ、無理もない。
+165||Given the strain she was surely under, Junpei was somewhat surprised she had responded at all.|今の彼女の心境を思えば、答えが返ってきただけでも上等だろう。
+166||Still, he had to ask.|それでも淳平は聞かずにはいられなかった。
+167||He gestured toward the corpse.|重ねて問いかける。^死体のほうを指差して……。
+168|淳平|What about him? Do you think that's really Zero?|じゃあ、この男のことは？　本物のゼロだと思うか？　
+169||Clover shook her head weakly.|四葉は力なく首を振り……
+170|四葉|There's no way that's him.|思うわけないでしょ？　
+171|四葉|Didn't I tell you already? Zero is one of us...|私、言ったはずだけど？　ゼロは私たちの中にいるって……。
+172|淳平|Yeah...right.|ああ、そうだったな。
+173|*|⑳C5│Heard about the experiment and Alice⑳C0|⑳C5│実験の話とアリスの話を聞いた⑳C0
+174|*|⑳C5│Didn't hear about the exp. and Alice⑳C0|⑳C5│実験の話とアリスの話を聞いてない⑳C0
+175|*|⑳C5│Go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+176|淳平|Well, even if he wasn't one of us, there's no way that man could be Zero.|だが、そのことを抜きにしても、この男がゼロじゃないことは明らかだ。
+177|四葉|...?|……？？？　
+178|淳平|Don't you get it?|わからないか？　
+179|淳平|The letters that spell "zero" on the tv screen... The captain's clothes he's got on...|モニターに表示された『zero』の文字……。船長服……。
+180|淳平|And, of course, the bracelet with a (0) on it...|そして手首のバングルには、数字の（０）……。
+181|淳平|It's too obvious.|どう考えたって、あからさまに主張してるとしか思えないだろうが。
+182|淳平|"Look look! This is Zero right here! This dead body is Zero!"|『見て見て、ここにゼロがいるよー！　この死体こそがゼロなんだよー！』
+183|淳平|...Isn't that kinda fishy?|……なんてな。笑えるだろ？　
+184|四葉|You're right. Only an idiot wouldn't see through something like that...|そうだね……。頭悪すぎだし……。
+185|淳平|No, that's not the point.|いや、違う。そうじゃないんだ。
+186|淳平|I'm not trying to make fun of them for thinking a trick like this would work.|これを仕組んだ人間のバカさ加減が笑えるってわけじゃなくて……。
+187|淳平|I'm sure they ⑳f2.didn't⑳f0. think it would work. Which makes me wonder...why did they do it?|なんて言えばいいんだろう……？　
+188|淳平|I think this is a challenge. A challenge from the person who's really behind all of this. He's making fun of us.|これは真犯人からの……挑発なんだよ。奴は俺たちのことをからかってるんだ。
+189|四葉|...?|……？　
+190|淳平|Don't you get it?|だってそうだろう？　
+191|淳平|If whoever killed this guy really wanted us to think this corpse was Zero, they'd never have put a bracelet on him.|もしも真犯人が、本気でこの男をゼロであるかのように見せかけたかったのなら、バングルなんて嵌めるわけがない。
+192|淳平|Walking about with a (0) bracelet would be like hanging a sign around your neck that said "I did it".|まるで『私は犯人です』って書かれた看板を首からぶら下げてるようなもんだ。
+193|淳平|Anyone with a brain would be able to see that this guy is supposed to look like everything Zero is supposed to be.|そんなことをしたら、一発で本物のゼロではないと見抜かれてしまう。
+194|淳平|Just like we did...|実際に、俺たちが見抜いてしまっているように……。
+195|四葉|...|…………。
+196|淳平|The killer must have known we wouldn't think he was Zero, and put the bracelet on him anyway.|ってことは、真犯人は、バレることを見越した上で、バングルを嵌めたことになる。
+197|淳平|Do you know why?|なぜか……？　
+198|四葉|Why?|なぜ……？　
+199|淳平|Like I said, he's mocking us.|さっきも言ったが、俺たちのことをからかってるからだよ。
+200|淳平|"Too bad, suckers! This isn't Zero!"|『残念でしたー！　その男はゼロではなかったのです！』
+201|淳平|"Where's the real me then? See if you can catch me!"|『さあ、本物のボクはどこでしょう？　悔しかったら捕まえてごらんよ！』
+202|淳平|...It's the same bad joke a lot of criminals like to play. They'll just sit back and watch people run in circles.|……ってな。劇場型の愉快犯がよくやるような悪ふざけだ。
+203|四葉|That's really...twisted... But it almost seems kind of...childish...|なんだかひねくれてるね……。ひねくれてて……子どもっぽい。
+204|淳平|Yeah, you're right. It's really childish. It's like it's just a game to whoever this person is... That's what seems funny to me.|そう、子どもっぽい。幼稚な戯れ事だ。だから……笑えるのさ。
+205||Junpei bent down next to the corpse.|淳平はそう言って、死体のわきにしゃがみ込んだ。
+206|淳平|All right, let's get back to the point.|さて、それじゃあ本題に入ろう。
+207|淳平|Who killed this man?|この男を殺したのは一体誰か……？　
+208|四葉|I don't know...|さあね……。
+209|淳平|And what's this guy's deal? Who is he?|だったらこの男自身は？　何者だ？　
+210|四葉|How would I know that? If I knew anything, I would've told you...|知らないよ。知ってたら教えてるし……。
+211|淳平|You have no idea who he is?|ってことは、心当たりも……？　
+212|四葉|Why would I?|あるわけないでしょ。
+213|淳平|Hmm...|ふむ……。
+214||Junpei sat back on his haunches and thought.|淳平は小さくつぶやいて、くちびるをさらりと舐めた。
+215|淳平|We should check and see if he's got anything on him that might tell us who he is.|いちおう所持品がないかどうか調べてみよう。
+216|淳平|Gimme a hand here, Clover.|四葉、手伝ってくれ。
+217|四葉|Huh?|……え？　
+218|淳平|We've gotta flip him over. How else are we gonna search his pockets?|仰向けにするんだよ。そうしないとポケットの中が探れないだろ？　
+219|四葉|...|…………。
+220||Clover didn't move.|四葉は立ち尽くしたまま、動こうとしない。
+221|淳平|...Okay, fine. Guess I'll do it.|……ったく、しょうがねえなあ。
+222||Junpei had no choice but to move the body on his own.|仕方なく、淳平はひとりで男の体を転がしてみることにした。
+223|淳平|Here we go.|よっと。
+224||He grabbed hold of an area not completely covered in blood, and shoved.|血に染まっていない背中の部分をつかむ。
+225||It took a moment, but eventually Junpei felt the man's bulk begin to shift.|そうして、こちら側から向こう側へとひっくり返すようにして……
+226||But just as it did--|と――そのときだった。
+227|淳平|Huh...?|ん……？　
+228||Something fell...|なにかが……落ちた……。
+229||From the man's left wrist...|男の……左手首から……。
+230|淳平|Hey, it's the...|これは…………。
+231||The bracelet with (0) on the face.|（０）と表示されたバングルだった。
+232||...|……………………。
+233|ゼロ|"Lastly let us discuss [how to remove the bracelets]. There are only 2 ways to do so."|『最後に[バングルをはずす方法]について教えよう。それはふたつしかない』
+234|ゼロ|"One: You escape from this ship."|『ひとつは――この船から脱出すること』
+235|ゼロ|"Two: Your heart rate reaches zero."|『もうひとつは――心拍数がゼロになること』
+236|ゼロ|"In other words once the bracelet is taken outside the confines of the ship or detects that its wearer's heartbeat has fallen to zero it will shut down automatically."|『外に出るか、嵌めている人間の心臓が停止すれば、バングルは自動的にはずれるようになっている』
+237|淳平|Oh god...|ああ……。
+238||Junpei stared at the bracelet.|淳平は床の上に転がったバングルを見つめ、何気なくつぶやいた。
+239|淳平|This man... He's dead, isn't he...|この男……死んでるんだな……。
+240|四葉|...Huh?|……えっ？　
+241|淳平|No, it's just... I guess I didn't really think about it until right now...|いや、なんとなく……あらためて思ったっていうか……。
+242|淳平|If his bracelet's off, that means he's dead.|バングルがはずれたってことは、この男が死んでることを示してるわけで……。
+243|四葉|Well, it's pretty obvious that he's dead... You don't really need to look at his bracelet to figure out that he's dead.|そんなの、バングルなんか見なくたって、一目瞭然じゃない……。
+244|淳平|Yeah... Yeah, I guess you're right. It is pretty obvious.|一目瞭然か……。まあ、確かにそうかもな……。
+245|淳平|He looks a lot better than the other bodies we've seen though, you know?|だけど、ほら、他の２体に比べれば、この男の状態はマシなほうだろ？　
+246|淳平|I mean, if there wasn't all this blood, he'd almost look like he was still alive...|だからそれで……なんと言うか……死んでるって実感がわかなくてな。
+247|四葉|...|……………………。
+248|淳平|I mean, I know it's kind of a messed-up thing to say, but... He kinda has it better, you know?|その意味で言えば、不謹慎かもしれないが、この男は幸せなほうかもしれない。
+249|淳平|Dying from a bomb going off inside you... I mean, that's just...|爆死なんて……。あまりにもひどすぎる……。
+250|淳平|Some of Snake's bones went right through his skin...|ニルスにいたっては、開放骨折まで起こしてたしな……。
+251|淳平|I think the explosion must have thrown him against a wall or something.|おそらく爆発の衝撃を受けて、壁かどこかに思い切り叩きつけられたんだろう。
+252|淳平|There was a broken bone just sticking out of his left arm.|左腕から白い尺骨が飛び出していて―――――。
+253|淳平|And--!|あっ……。
+254||Suddenly, Junpei realized what he was saying.|言ってしまってから気がついた。
+255||How could he have been so cruel? He clapped his hands over his mouth--|配慮に欠けた言い方だったと……。^無神経にもほどがあると……。
+256||But it was already too late.|しかし時すでに遅しだ。
+257||He turned to look at Clover. ^She was glaring at him furiously.|四葉は鬼神のごとき表情を浮かべて、淳平のことを鋭く睨みつけていた。
+258|四葉|What did you just say?|ねえ……。今なんて言った……？　
+259||Her words sounded cold.|氷のように冷たい言葉が四葉のくちびるからこぼれる。
+260||He knew an apology could hardly atone for what he'd done, but he tried anyway.|淳平は素直に非礼を詫びた。
+261|淳平|Oh man... I am...I am so sorry. I shouldn't have said that, I really don't know what I was thinking. I mean--|すまん……。悪かったよ……。ニルスのことは言うべきじゃ――
+262|四葉|No! That's not what I'm talking about! What did you say about his arm?!|違うの！　そうじゃなくて！　腕のことを聞いてるの！　
+263|淳平|A-Arm?|う……腕？　
+264|四葉|Yes! His left arm! You said it, didn't you?|そう！　お兄ちゃんの左腕！　見たんでしょ！？　
+265|淳平|W-Well, yeah, I did, but--|あ、ああ……確かに……見たが……。
+266|淳平|I mean, didn't you see it too...?|おまえだって……見たんじゃないのか？　
+267|四葉|Of course not! I could barely look at him!|見てないよ！　見れるわけないでしょう！？　
+268|四葉|There was no way I was going to see the details!|あのときは気が動転してて、そんなこと確かめる余裕なんてなかったもん！　
+269||Clover took a quick, deep breath.|四葉はさらにまくしたてるように続けた。
+270|四葉|Are you ⑳f2.sure⑳f0. it was his left arm?|ねえ、それって本当に、左腕だった！？　
+271||Junpei thought back...|淳平は記憶の糸をたどり……
+272|淳平|Y-Yeah, I'm pretty sure it was.|あ、ああ、間違いない……。確かに……左腕だったよ。
+273|四葉|And he had a broken bone, right?!|それが、開放骨折を起こしてたっていうの！？　
+274|淳平|What the hell are you getting at here?|お、おまえは一体……なにを――
+275|四葉|Just shut up and answer me!|いいから答えて！　早く！　
+276||She shoved her face closer to his. He could see the fire in her eyes.|四葉が激しく詰め寄ってくる。
+277||Junpei winced and swallowed.|淳平はたじろぎながらも、声を詰まらせて答えた。
+278|淳平|Yeah, he did.|ああ……そのとおりだよ……。
+279|淳平|It was pretty bad too. The bone was sticking out of the arm...|肉を突き破るようにして、白い骨が……。
+280|四葉|...!|…………っ！　
+281||No sooner were the words out of his mouth than Clover's expression changed.|なぜだろう……。^淳平がそう告げたとたん、四葉の表情はみるみるうちにしわくちゃになっていった。
+282|淳平|Clover...?|四葉……？　
+283|四葉|...|…………。
+284|淳平|What's wrong?|どうした？　
+285|四葉|...|…………。
+286|淳平|Look... I'm sorry if I said anything--|その……もしなにか気に障るようなことを言ってしまったなら――
+287||Suddenly, she was crying. ^Junpei wasn't sure what to do.|泣き顔……。^けれどそれは悲しみによるものではなさそうで……。
+288|四葉|Thank you...|ありがとう……。
+289||It was close to the last thing he had expected to hear.|彼女はぽつりとこぼした。
+291|淳平|Huh?|え？　
+292|淳平|Um... What are you...|えっと……あの……
+293||Junpei had no idea what had just happened.|淳平にはなにがなんだかさっぱりわからなかった。
+294||He didn't think he'd done anything worthy of thanks, and he couldn't understand why she would have chosen that moment to begin crying.|礼を言われる覚えはなかったし、彼女が泣き顔を見せている理由もわからず……。
+295||So he simply stood there, confused.|ただ茫然と、困惑の表情を浮かべて立ち尽くすばかりで……。
+296|四葉|Thank you so much, Junpei.|ありがとう、淳平……。
+297||She thanked him again, and then something even stranger happened.|ふたたび繰り返されたお礼の言葉……。
+300||Clover threw herself into Junpei's surprised arms.|淳平の胸に飛び込んできたのだ。
+301|淳平|H-Hey... What's going on with you?|お、おい……どうしたんだよ、いきなり……。
+302|四葉|I'm sorry, it's just... I'm so happy...|ごめん……嬉しくて……。
+303|淳平|...Why?|なにが……？　
+304|四葉|The body in the shower room. It...it isn't his. It isn't my brother.|あのシャワー室の死体……。お兄ちゃんじゃ……なかったんだ……。
+305|淳平|...Huh?|……えっ？　
+306|四葉|It's not Snake.|だから……お兄ちゃんじゃ……なかったんだよ……。
+307|淳平|Why on Earth would you think that?|どうして……そうだと？　
+308|四葉|Because his left arm is--|だって……だって……お兄ちゃんの……左腕は……。
+309||She stopped herself.|そこで言葉を切り、四葉はこう続けた。
+310|四葉|I'm sorry...|ごめん……。
+311|四葉|I...really shouldn't be talking about this...|こういうの……私のくちから言うようなことじゃ……ないから……。
+312|淳平|...|…………。
+313||Junpei decided it would be prudent not to press her for any more information.|そう言われてしまうと、それ以上深く追及することはできなかった。
+314||If she did not wish to tell him, she certainly had a reason for doing so.|なんとなく、言うにはばかられるような事情があるのだろうと察した。
+315||Perhaps more importantly, however, if Clover was so certain, then she was likely right.|とにかく、ここまでして四葉が言うのだから間違いないのだろう。
+316||That meant that the body in the shower room wasn't Snake.|シャワー室の死体は――ニルスではなかったのだ。
+317||It wasn't much, but that knowledge lifted some of the weight from Junpei's heart.|それは淳平の心にも、少なからず安らぎに近い感慨を与えた。
+318|四葉|But.|うん。
+319|四葉|He's still alive...|お兄ちゃんは……きっとどこかで生きてるんだ……。
+320|四葉|I'm...I'm so happy...|そのことが私……嬉しくて……嬉しくて……。
+321||Tears shone in her eyes.|いつしか彼女の瞳には涙……。
+322||Those tears melted Junpei's heart.|熱いしずくの感触が、淳平の胸に沁みた。
+323||As she cried, she had pushed herself up against his chest, like a child.|彼女は鼻先をこすりつけるようにしてあまえてきた。
+325||Junpei put his arms around her and held her tight.|淳平はそれに応えるように、彼女の体をしっかりと抱きしめた。
+326|四葉|I'm so glad...|よかった……本当によかった……
+327|淳平|...|…………。
+328|四葉|Junpei... You were right.|淳平の……言ったとおりだったよ……。
+329|淳平|...?|……？？？　
+330|四葉|"No matter what happens you can never lose ⑳f1.hope⑳f0.."|『いつでも、どんなときでも“希望”を捨てちゃいけない』
+331|四葉|"You have to remember what's most important and that's to have ⑳f1.faith⑳f0. and to have ⑳f1.love⑳f0.."|『大切なのは“信じること”……そして“愛すること”だ』
+332|四葉|"If you can remember all of those that'll bring you ⑳f1.good luck⑳f0.."|『この３つがそろったとき、初めて“幸運”が訪れる――』
+333||Clover reached into her pocket and pulled something out.|四葉はそう言って、ポケットからなにかを取り出した。
+334|淳平|That's...|それは……。
+335||It was a laminated bookmark with a 4-leaf clover.|しおりだった。^四つ葉のクローバーが貼りつけられたしおりだ。
+336|四葉|I...I only made it here because you gave me this.|私……これがあったから、がんばってこれたんだ。

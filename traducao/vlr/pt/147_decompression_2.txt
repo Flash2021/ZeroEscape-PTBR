@@ -1,0 +1,225 @@
+749|Por enquanto, a pressão voltou ao normal...
+750|Mas, se não destrancarmos a porta, não dá para sair.
+751|É mesmo...
+753|I-Isto é...
+754|O que foi...?!
+755|O ponteiro do barômetro está todo para a esquerda...
+756|Pelo visto, a pressão dentro desta sala agora é de 0 atmosfera.
+757|"0 atmosfera" quer dizer vácuo!
+758|É, quer dizer que não há ar nenhum.
+759|Não pode ser...
+760|Se tirarmos este traje, é o nosso fim...
+762|O ponteiro do barômetro tá em 0 atmosfera. ^Tenho que dar um jeito de fazer a pressão voltar ao normal...
+763|Parece um barômetro.
+764|O ponteiro está bem no meio, ^em 1,5 atmosfera.
+765|Provavelmente é a pressão normal dentro deste prédio.
+766|No manual que a Clover leu estava escrito...
+767|..."o ar deste local é mantido em alta pressão, acima da pressão externa".
+768|Parece um barômetro. ^O ponteiro tá em 1,5 atmosfera.
+769|Este é o botão da descompressão, né?
+770|Será que eu aperto?
+771|Sua doida! ^Não faz isso!
+772|Hi, hi, hi... ^É claro que eu não vou apertar.
+773|Haa... Não me dá um susto desses, por favor...
+774|O botão da descompressão. ^É claro que não preciso mexer nele.
+775|Ei, pare! ^Não toque nisso!
+776|Esse é o botão da descompressão!
+777|A pressão acabou de voltar ao normal, e você quer tirar o ar outra vez?!
+778|Parece que é o botão da descompressão. ^Melhor não mexer.
+779|Ei, o que está fazendo, Sigma?!
+780|Esse é o botão da descompressão! ^Não adianta apertar!
+781|Parece que é o botão da descompressão. ^Não adianta nada apertar.
+782|Hum...
+783|Pelo que vejo, parece ser o botão da descompressão...
+784|Aperto?
+785|Não se precipite. ^Ainda não examinamos bem a sala toda.
+786|A descompressão fica para depois disso.
+787|Poxa...
+788|Tem um botão azul no aparelho. ^Parece que é o botão da descompressão.
+789|Tem um botão vermelho no aparelho. ^É o botão da pressurização.
+791|Sigma, o que está fazendo?! ^Não adianta aumentar mais a pressão!
+792|Vamos sair logo daqui, antes que aconteça outra desgraça!
+793|O botão da pressurização. ^Acho que não preciso mais apertar isto.
+794|Isso! ^Aperte!
+795|Aperte esse botão da pressurização, Sigma!
+796|Tá bom! Lá vou eu!
+797|Preparação... para a pressurização... concluída.
+798|Iniciando... a pressurização.
+800|Veja! ^O ponteiro do barômetro voltou ao normal!
+801|Ufa... ^Parece que a pressurização deu certo...
+802|Esse deve ser o botão da pressurização!
+803|Sigma, tente apertar!
+804|Pode deixar!
+806|Energia insuficiente... Impossível... ^pressurizar. ¶Forneça... energia.
+809|...É o que ele diz.
+810|Argh...!
+811|Tem um botão da pressurização, mas parece que eu preciso fornecer energia.
+812|Este é o botão da pressurização, né?
+813|Será que, se eu apertar, a pressão me emagrece?
+814|Não adianta. ^Nós estamos de traje de proteção, esqueceu?
+815|O problema é esse...?
+816|Tem um botão vermelho no aparelho. ^Parece que é o botão da pressurização.
+817|Tem uma janela de vidro grosso na parede. ^Dá pra ver o outro lado por ela.
+819|Pelo vidro, dá pra ver a Clover com o traje de proteção. ^Ela tá sentada na frente do elevador, abraçando os joelhos.
+821|Pelo vidro, dá pra ver a Clover com o traje de proteção.
+822|Ei, Clover! ^Clover! ^Tá me ouvindo?!
+823|Não precisa gritar desse jeito, eu tô ouvindo!
+824|...Hã?
+825|É o comunicador. Este capacete tem um comunicador embutido.
+826|Aliás, desde que vestimos isto, é por ele que estamos conversando o tempo todo.
+827|Ah, é... É mesmo...
+828|É que, com esta emergência, eu acabei esquecendo...
+829|Parece que vocês dois ficaram trancados aí, né?
+830|Agora há pouco, depois daquele aviso, eu tentei abrir a porta.
+831|Mas ela nem se mexeu...
+834|E aí, o que é que eu faço?
+835|Pode procurar alguma coisa que pareça útil?
+836|Nesta sala aqui?
+837|Isso.
+840|A pressurização terminou. ^Agora o painel já deve funcionar.
+841|Parece que é pra fazer a mesma coisa que a gente fez pra entrar.
+842|Enfim, vamos tentar!
+843|Hum, muito bem, Sigma!
+844|O quê, o quê?! ^Vocês conseguiram destrancar a porta?!
+845|Conseguimos, parece que deu certo.
+846|Espera aí. Eu já vou abrir.
+847|Tá!
+848|Bem-vindos de volta! ^Que bom que vocês dois tão bem!
+849|Foi graças a você, Clover.
+850|Você salvou a gente, Clover. Obrigado.
+851|He, he, he, he... ^Não precisa agradecer.
+852|Droga...! ^É mais difícil do que parece...
+853|Concentre-se, Sigma!
+854|A minha vista está fraca, eu não consigo mexer nisso.
+855|Você é a nossa única esperança!
+856|Não dá... ^Não sei.
+857|Que cor eu tenho que ligar com que cor?!
+858|Parece que faltam pistas.
+859|Mas, nesta sala, não vejo nada que pareça uma...
+860|Se não tá nesta sala, então onde é que tá?!
+861|Bem...
+862|Pra resolver isto, eu preciso de uma pista.
+863|Nesta sala não tem nenhuma. Então...
+864|Ei, Sigma, lembra a figura que havia naquele pedaço de papel que a Clover nos mostrou pelo vidro?
+865|Aquela com umas bolinhas coloridas... ligadas por linhas.
+866|Provavelmente é só ligar as linhas conforme aquela combinação...
+867|Sigma, ouviu o que eu disse agora há pouco?
+868|Tente se lembrar bem, mais uma vez, daquela figura que a Clover nos mostrou.
+869|A bolinha branca estava ligada com a roxa, a amarela, com a vermelha, ¶e a azul-clara, com a verde, não estava?
+870|Aquilo provavelmente é a combinação das cores que temos que ligar.
+871|Em resumo, basta ligar branco com roxo, amarelo com vermelho e azul-claro com verde.
+872|É claro que tem que tomar cuidado para as linhas não se cruzarem.
+873|Vamos, tente mais uma vez!
+874|Se não me engano, era só ligar branco com roxo, amarelo com vermelho e azul-claro com verde, né?
+875|Beleza, vou tentar mais uma vez!
+876|Não dá! ^Nem se mexe!
+877|Mexa no painel, igual a quando entramos!
+878|Tá bom! Vou tentar!
+879|Descompressão... em andamento. ¶Não é possível... abrir... esta porta.
+880|Droga...!
+881|Que problema... ^Parece que, primeiro, temos que fazer a pressão da sala voltar ao normal.
+882|A porta tem um painel redondo, mas agora ele não funciona. Primeiro eu tenho que fazer a pressão da sala voltar ao normal...
+884|Sigma, aonde você pensa que vai?
+885|Essa é a porta por onde nós entramos. ^Não adianta voltar.
+886|Mesmo que você volte por onde viemos, lá adiante só tem a porta cromática fechada.
+887|Você sabe disso, não sabe?
+888|A porta por onde a gente entrou. ^Não adianta voltar.
+889|Ei, Sigma! ^O que você tá fazendo?!
+890|Destranca logo isso!
+891|Uma porta que parece ser a saída. ^Pra abrir isto...
+892|Uma porta que parece ser a saída. ^Tá trancada, não abre.
+896|Parece ser o aparelho que destranca a porta. ^Tá escrito "LOCK".
+897|Beleza, então lá vai!
+898|Pode ir!
+899|Hum. ^Conto com você.
+900|3... ^2... ^1!
+902|Sigma, por que está enrolando?!
+903|A chave nós já temos!
+904|Um aparelho com buraco de fechadura, que destranca a porta. ^Eu já tenho uma chave que parece servir aqui.
+905|Parece ser o aparelho que destranca a porta. ^Tem um buraco de fechadura.
+907|Não tem mais nada aqui dentro.
+911|Isto é... um cofre, né?
+912|É. ^É igual aos que havia na Sala AB e na enfermaria que exploramos antes.
+913|É só digitar a senha no painel que ele abre...
+914|Parece que funciona do mesmo jeito.
+915|Conseguiu, Sigma! ^Abriu!
+916|Hum. ^Grande feito, Sigma.
+917|Ufa... ^Abriu.
+918|A porta do cofre tá bem trancada.
+921|Não dá... ^Não sei.
+922|Hum...
+924|Não adianta digitar qualquer coisa. ^Vamos procurar uma pista.
+925|Parece que tem várias coisas aí dentro.
+926|Ei, o que é que tem aí?
+927|Espera aí. ^Vou tirar uma coisa de cada vez...
+928|Hum... ^Primeiro, isto aqui...
+929|É um mapa.
+931|No mapa que pegamos na enfermaria estava escrito ¶"FLOOR-A", andar A.
+932|Então quer dizer que o andar de cima é o A, e o de baixo é o B?
+933|Porque a gente desceu pra este andar de elevador...
+934|É, parece que é isso.
+935|Vamos continuar. ^Ainda tem mais coisas aí.
+936|Acho que isto é...
+937|São cartões-chave... né?
+938|Têm o desenho de uma lua. Então...
+939|São os tais cartões-chave da Lua, de que o aviso falou.
+940|São dois cartões, igual aos do Sol.
+941|Tenmyouji... leva um.
+942|Hum? ^Por quê...?
+943|Porque você é solo, né? ^Eu e a Clover ficamos com um, e você fica com o outro...
+944|Entendi. ^Então vou aceitar, sem cerimônia.
+945|Bom, faltam duas coisas... ^O que é isto?
+946|Parece um cartão de memória...
+947|Tenho a impressão de que já vi isso em algum lugar...
+948|Hum... Onde foi mesmo...?
+949|Ei, o que será que tem gravado nele?
+950|Mesmo que eu queira conferir, aqui não tem onde enfiar isto.
+951|Hum. O que vamos fazer...?
+955|Bom, isso a gente pensa depois.
+956|Por enquanto, eu levo isto comigo...
+957|E o último que sobrou é...
+958|Uma chave.
+959|Por acaso é a chave da saída?!
+960|É, não há dúvida.
+961|Com ela, deve dar para abrir aquela porta...
+962|Vamos, não temos tempo a perder! ^Vamos embora!
+963|Tem uma caixa presa na parede. Da parte de cima dela sai um cabo bem vermelho.
+966|Tem uma caixa presa na parede.
+967|Caixa de quê?
+968|De tesouro é que não é. ^Será que não é a caixa dos circuitos elétricos ou coisa assim?
+969|Mais importante do que isso: Sigma, Clover, olhem aquela porta à esquerda.
+970|Não repararam em uma coisa importante...?
+971|Uma coisa... importante?
+972|Tem uma caixa presa na parede. Deve ser a dos circuitos elétricos.
+973|Mais do que isso, o que me intriga é o que o Tenmyouji falou. ¶Se não me engano, foi "olhem aquela porta à esquerda"...
+974|Tem uma chapa de ferro presa na parede...
+975|Não dá. ^Não consigo arrancar.
+976|Tem uma chapa de ferro presa na parede. ^Parece que dá pra arrancar, mas não dá.
+977|Opa, esta chapa de ferro tá solta, balançando!
+978|Ela entortou com o impacto da explosão do Coelho Zero.
+979|Se a gente puxar junto, acho que dá pra arrancar!
+980|Tenmyouji, me ajuda!
+981|Está bem.
+982|A chapa de ferro que a gente tirou da parede.
+984|Tem alguma coisa caída aqui...
+985|Uma é amarela, e a outra é roxa.
+986|Parecem peças de máquina, de metal...
+987|Sigma, aqui também tem umas caídas.
+988|São peças iguais às que pegamos agora há pouco.
+989|Também uma amarela e uma roxa, né...?
+990|Ué? ^Esta peça não encaixa!
+991|Sigma, olhe bem a cor da junta.
+992|Peças de cor diferente não encaixam. ^Provavelmente é assim que funciona.
+993|Parece que só dá pra instalar peças da mesma cor que a junta.
+994|É a junta de um cabo. ^Está pintada de amarelo.
+995|Uma junta amarela.
+996|É uma junta roxa.
+997|Uma junta roxa.
+998|Um cabo grosso, bem comprido.
+999|O cabo ficou vermelho.
+1000|Um raio de luz bem forte atravessa a sala.
+1001|Acho que não preciso mais mexer nisto.
+1002|Q-Que barulho é esse?!
+1003|Talvez seja o aparelho de controle da pressão ligando.
+1004|Como a linha se completou, agora ele está recebendo energia.
+1005|Então quer dizer que...

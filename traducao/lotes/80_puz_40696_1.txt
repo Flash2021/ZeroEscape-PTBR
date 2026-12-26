@@ -1,0 +1,190 @@
+359|HERO|I think maybe I can make a star polygon with these...!▼|それが九芒星を描いた――^次の瞬間！！▼
+679|淳平|Ugh... ^I didn't think this would be so hard...▼|うーん・・。^意外と手こずるな・・。▼
+343|淳平|I don't know where each disc is supposed to go...▼|それぞれの円盤をどこに嵌めればいいのか・・▼
+369|淳平|If I could just figure that out the rest of this would be cake.▼|それさえわかれば、あとは楽そうなんだが・・。▼
+435|一宮|Junpei...▼|淳平くん、それら３枚の円盤は、▼
+284|一宮|Do you remember what positions these discs were in when you found them?▼|歯車の窪みの中の、どのあたりに埋め込まれていたか、覚えていないかね？▼
+375|一宮|If we know that, it might help us figure out where each disc is supposed to go.▼|もしかしたらそれがわかれば、嵌め込む位置を特定できるかもしれないぞ。▼
+729|淳平|Where each disc was when I found it...▼|円盤が埋め込まれていた位置、か・・。▼
+370|HERO|If I look at the 3 gears again, I might remember...▼|再度、金、銀、銅、３つの歯車の窪みを調べれば、思い出せそうな気がする。▼
+457|淳平|Man, this is tough...▼|うーん、難しいなぁ・・。▼
+315|サンタ|Hey, Junpei, why don't you go have another look at where you found the discs?▼|なあ淳平、もう一度、円盤が埋め込まれてた場所を調べてみたらどうだ？▼
+754|サンタ|You remember... The indentations on the gears...▼|金、銀、銅・・例の歯車にあった窪みのことだ。▼
+753|サンタ|You might find some clues you missed out on, you know?▼|もしかしたら、あそこを調べれば、何か手がかりが見つかるかもしれないぜ？▼
+473|淳平|No... ^I just don't get it at all...▼|ダメだ・・。^さっぱりわからん・・。▼
+508|HERO|Santa said I might find some clues on the gears, but...▼|サンタは『歯車の窪みに手がかりが・・』みたいなことを言っていたが・・。▼
+371|淳平|If I put the discs we found in there...▼|ここに、さっき手に入れた円盤を嵌めれば・・。▼
+319|サンタ|Hey, hold up there, Junpei.▼|おい、待てよ、淳平。▼
+749|サンタ|You even look at this thing? ^Any idiot could see you need 3 discs.▼|この窪みの形を見りゃあ一目瞭然だろ。^嵌め込む円盤は３つ必要だ。▼
+693|サンタ|We don't have enough of 'em...▼|数が足りねえだろーが・・。▼
+650|HERO|This indentation looks like 3 circles put together to make a triangle.▼|装置の頭のところに、円を３つ重ねたような窪みがある。▼
+327|HERO|How do the discs fit in there...▼|ここに隙間なく円盤を嵌めるには、どうすればいいだろう？▼
+714|淳平|What is this...▼|これは・・。▼
+305|一宮|Given its placement...▼|この場所に設置されている、ということは・・▼
+661|一宮|This must unlock the door to the left.▼|隣の扉のロックを解除するための装置、だろうね。▼
+629|サンタ|There's a weird indentation on the top of this thing.▼|頭んところに変な窪みがあるな。▼
+757|サンタ|You think that means you have to insert something here?▼|ここに何かを嵌めろってことか？▼
+743|一宮|Yes, I would imagine so.▼|ああ、おそらくそういうことだろう。▼
+313|サンタ|Hey, Junpei, what're you doing!?▼|おい淳平、何やってんだよ！！▼
+413|サンタ|It's hotter than Hell in there!▼|ボイラーの中は灼熱地獄だぞ！！▼
+283|サンタ|Did you already forget that we lit the furnace?▼|炉に火を入れたこと、忘れたのか！？▼
+244|淳平|Ah, yes... ^You're right...▼|あ、ああ、そっか・・。^そうだよな・・。▼
+335|HERO|I can hear the fire roaring away. ^It'd be pretty dangerous to open the door.▼|炉の中ではすでに燃焼が始まっている。^この扉を開くのは危険だ。▼
+489|HERO|One of the doors on the furnace. ^There's a [B] on it.▼|釜の側面に取り付けられた扉・・。^白いプレートに[Ｂ]と記されている。▼
+453|淳平|Looks like there's a few more doors over there...▼|あっちのほうにも扉があるな・・。▼
+642|一宮|These boxes are going to make things difficult. Perhaps we should use the scaffolding instead?▼|足場伝いに行くには、積み上げられた箱が邪魔だね。▼
+257|淳平|All right...▼|ってことは・・。▼
+603|HERO|There are several catwalks spidering across the walls of the room.▼|キャットウォークが、広い空間の壁を沿うように張りめぐらされている。▼
+548|淳平|The catwalk.▼|キャットウォークだ。▼
+312|サンタ|Hey Junpei, I think that catwalk there is like the ones you see up in the tops of theaters, you know?▼|なあ淳平、キャットウォークって、劇場の上とかにある、▼
+444|サンタ|Like, for adjusting the lighting and stuff.▼|照明だの何だのをいじったりする時に使う足場のことを言うんじゃねえのか？▼
+735|淳平|Yeah, I know.▼|知ってるよ。▼
+274|淳平|But...what do you call it?▼|知ってるけど・・それじゃあこの足場はなんて呼べばいいんだ？▼
+682|サンタ|Uh, well, how about a tigerwalk?▼|うーん、そうだな、タイガーウォークってえのはどうだ？▼
+417|サンタ|It's...uh...wider than a catwalk...▼|キャットウォークよりも太いし・・。▼
+215|HERO|A catwalk even a cat might fall off of... ^Okay, maybe I'm exaggerating a little.▼|猫でさえも足を踏み外しそうな足場・・^というわけでもないのだが・・▼
+265|HERO|Anyway, I think I'll still call it a catwalk, for now.▼|とりあえずキャットウォークと呼び続けることにしよう。▼
+614|HERO|There's a bunch of stuff in our way.▼|貨物が道を塞いでいる。▼
+692|サンタ|We aren't gonna get anywhere with the pile of boxes here.▼|積み上げられた箱が道を塞いでるな。▼
+718|サンタ|What the hell's in these things, anyway? ^They're way too heavy to move.▼|一体何が入ってんだ？　^重くて動かせないぜ。▼
+214|HERO|A big pile of boxes is blocking our way.▼|積み上げられた箱が行く手をはばんでいる。▼
+560|HERO|The furnace for the massive boiler.▼|巨大なボイラーの釜。▼
+348|HERO|I feel like I'm in a building built for another building.▼|まるで体育館の中に、もうひとつ体育館があるみたいだ。▼
+314|サンタ|Hey, Junpei, where're you goin'?▼|おい淳平、どこに行くつもりだ？▼
+577|一宮|The only thing in there is a closed numbered door.▼|その先にあるのは、閉ざされたナンバリングドアだけだよ。▼
+436|淳平|Kinda pointless to go back, huh.▼|戻っても意味がないってことか。▼
+737|サンタ|Yeah, it sure is.▼|まっ、そういうこった。▼
+554|HERO|The door we came in through. ^It's unlocked, but there's no reason to go back.▼|入ってきた扉だ。^鍵はかかっていないが、戻っても意味がない。▼
+675|HERO|Time to think about how we're gonna get through this.▼|先に進む方法を考えよう。▼
+490|HERO|One of the doors on the furnace. ^There's a [C] on it.▼|釜の側面に取り付けられた扉・・。^白いプレートに[Ｃ]と記されている。▼
+634|淳平|There's another door, too...▼|あそこにも扉があるな・・。▼
+740|サンタ|Yeah... ^It looks like it would be really hard to get there by walking on the scaffolding though, you know?▼|ああ・・。^だが足場を伝っていくのは、ちょっと厳しそうだぜ？▼
+354|サンタ|I mean, it's not impossible, but it'd be pretty risky.▼|まあ、不可能ってわけじゃねえが、かなりの危険をともなうのは間違いない。▼
+360|サンタ|I think maybe we oughta look for a safer route first.▼|もっと安全なルートがないか、探してみようぜ？▼
+615|一宮|There's a catwalk over there.▼|キャットウォークが向こう側まで続いてるな。▼
+736|淳平|Yeah, if by "catwalk" you mean, "narrow strip of metal"...▼|くり抜かれたところの右側に、細長い足場があるが・・。▼
+424|一宮|Junpei, are you brave enough to cross that?▼|淳平くん、あそこを渡る度胸があるのかね？▼
+377|一宮|If you were to fall, you do realize that broken bones would be the least of your problems...▼|この高さから落ちたら、骨折どころでは済まないぞ？▼
+654|HERO|This is the furnace for the enormous boiler.▼|巨大なボイラーの釜がある。▼
+361|サンタ|I think that's part of the ship's structure.▼|あれは肋材ってやつじゃねえかな。▼
+643|サンタ|They're like ribs that support the hull.▼|船のわき腹を支えるアバラ骨みたいなもんだ。▼
+666|HERO|This supports and braces the side of the ship. ^It's not a ladder.▼|船の肋材だ。^ハシゴではない。▼
+491|HERO|One of the doors on the furnace. ^There's an [A] on it.▼|釜の側面に取り付けられた扉・・。^白いプレートに[Ａ]と記されている。▼
+616|HERO|There's a circular wheel in the center of the door.▼|その扉の中央には円形のハンドルが・・。▼
+252|淳平|All right, let's give that sucker a twist...▼|よし、まわしてみよう。▼
+703|HERO|Well, it's noisy, but it opens.▼|すると・・・。▼
+102|HERO|...And it's totally pitch-black in there...▼|きしむような音を奏でて、扉が開いた。▼
+698|淳平|We should...um...go in here...▼|入ってみるか・・。▼
+258|サンタ|All right.▼|了解だ。▼
+438|一宮|Let's go.▼|行ってみよう。▼
+613|HERO|There's a box here. ^It's full of glowing embers.▼|箱が吊るされている。^中には燃えカスのようなものが詰め込まれている。▼
+492|HERO|One of the great metal ribs of the ship.▼|肋材が船のわき腹を支えている。▼
+416|淳平|It's the catwalk, meow.▼|キャットウォークだにゃー。▼
+760|サンタ|You want me to push you off her, Junpei?▼|淳平、おまえ、こっから突き落とされたいか？▼
+470|淳平|No way, meow.▼|嫌だにゃー。▼
+751|サンタ|You jackass...▼|テ、テメエ・・。▼
+702|サンタ|Well, anyway, looks like that's the pipe.▼|それにしてもぶっといパイプだな。▼
+452|サンタ|Looks like the bottom connects to the conveyor belt housing.▼|下のところは、ベルトコンベアの端っこのところにつながってるみてえだ。▼
+589|一宮|Then coal must come out of this pipe, onto the conveyor belt.▼|このパイプから、ベルトコンベアの一端に石炭を供給しているようだね。▼
+379|一宮|In other words, there must be a great deal of coal in that pipe.▼|中にはたっぷりと石炭が詰まっているはずだよ。▼
+229|HERO|A pipe the goes to the conveyor belt.▼|ベルトコンベアにつながっているパイプだ。▼
+594|一宮|There are a number of boxes on the catwalk.▼|キャットウォークの上に、大量の箱が積み上げられているね。▼
+347|淳平|I don't think we can go over there.▼|あそこは通れそうもないな。▼
+601|HERO|There are a whole bunch of boxes in the way.▼|積み上げられた箱が道を塞いでいる。▼
+558|HERO|The furnace for the enormous boiler. ^It says [B] on this door.▼|巨大なボイラーの釜。^扉のプレートには[Ｂ]と記されている。▼
+557|HERO|The furnace for the enormous boiler. ^It says [A] on this door.▼|巨大なボイラーの釜。^扉のプレートには[Ａ]と記されている。▼
+672|淳平|This...looks just like the door we went into...▼|ここは・・▼
+685|サンタ|Uh...where are we...?▼|さっきいた場所の・・▼
+695|一宮|We must be on the other side, yes?▼|反対側・・^のようだね。▼
+730|サンタ|Which would put us...directly above the conveyor belt.▼|つまりベルトコンベアの真上のあたりってことか・・。▼
+268|一宮|At any rate, we should keep moving. There's a great deal we've yet to investigate.▼|とにかく、まわりをいろいろと調べてみよう。▼
+339|HERO|I can see some scaffolding on the wall over there.▼|向こう側の壁にも、足場がのびているのがわかる。▼
+668|HERO|This supports and braces the side of the ship.▼|船のわき腹を支える肋材だ。▼
+694|HERO|We might be right above where June's resting.▼|あのあたりは、ちょうど紫が休んでいるところの真上に位置する。▼
+600|HERO|There are a whole bunch of boxes in my way. ^I can't get through.▼|積み上げられた箱が行く手をはばんでいる。^通れない。▼
+559|HERO|The furnace for the enormous boiler. ^It says [C] on this door.▼|巨大なボイラーの釜。^扉のプレートには[Ｃ]と記されている。▼
+599|HERO|There are a whole bunch of boxes blocking the way here.▼|積み上げられた箱が道を塞いでいる。▼
+667|HERO|This supports and braces the side of the ship. ^It's not the rail for the train.▼|船のわき腹を支える肋材だ。^電車のレールではない。▼
+665|HERO|This supports and braces the side of the ship. ^It's not a centipede.▼|船のわき腹を支える肋材だ。^大ムカデではない。▼
+472|HERO|No, it couldn't possibly be a centipede. ^That's just too ridiculous.▼|いや、大ムカデになんて見えない。^かなり無理がある。▼
+408|HERO|It's an iron beam the runs along the hull of the ship, supporting it.▼|鋼鉄の肋材が船のわき腹を支えている。▼
+586|淳平|The stairs back down should be on the other side of these boxes.▼|この箱の向こう側に、下へとおりる階段があるんだよな。▼
+750|一宮|You have an excellent memory. ^Use that to draw a map inside your head.▼|いい記憶力だ。^しっかりと頭の中に地図を描いておくといい。▼
+535|一宮|That way, you won't get lost.▼|道に迷わずにすむぞ。▼
+674|HERO|Those damn boxes are getting in my way. ^I can't get through here.▼|積み上げられた箱が行く手をはばんでいる。^通れない。▼
+224|HERO|A huge furnace for a bigger boiler. There are 3 doors in it.▼|巨大なボイラーの釜。^側面には３枚の扉が設置されている。▼
+223|HERO|A hand-operated winch. ^There's no wheel on it anymore.▼|手動式のウインチだ。^ハンドルはもう付いていない。▼
+222|HERO|A hand-operated winch. ^The wheel it once had is now in my hand.▼|手動式のウインチだ。^はずれたハンドルは手元にある。▼
+439|HERO|Let's see if I can get it back on...▼|もう一度付けてみるか。▼
+617|HERO|There's a couple of posts on the back of it that look like they fit into holes on the winch...▼|そう思って、ハンドルの突起を穴に挿し込んでみたのだが・・。▼
+281|淳平|Damn, no good. ^These little shafts are too small for this big hole...▼|ダメだ・・。^ガバガバのゆるゆるだ。▼
+414|淳平|It's like throwing a hot dog down a hallway, to be honest.▼|ハンドルの突起の大きさが、穴よりも小さすぎて・・。▼
+372|一宮|If that's the case, then...▼|だとすると、そのハンドルは・・▼
+536|サンタ|That wheel wasn't originally part of this winch...▼|そもそもこのウインチのものじゃなかったと・・。▼
+591|淳平|Then that means...▼|ってことは・・・。▼
+218|HERO|A hand-operated winch. ^I've got the wheel from it in my hand.▼|手動式のウインチだ。^はずれたハンドルは手元にある。▼
+221|HERO|A hand-operated winch. ^The wheel isn't attached anymore.▼|手動式のウインチだ。^ハンドルはもう付いていない。▼
+671|サンタ|This winch looks like the other one we saw earlier.▼|さっき見たのと同じ形のウインチだな。▼
+259|一宮|Although this one has a wheel on it...▼|こっちにはハンドルが付いているが・・。▼
+220|HERO|A hand-operated winch. ^The wheel is attached to it.▼|手動式のウインチだ。^ハンドルが付いている。▼
+537|一宮|That's a hand-operated winch.▼|手動式のウインチだな。▼
+404|一宮|It's a simple machine, used to lift things up and down.▼|ハンドルをまわしてロープを巻き取り、あるいはのばし、▼
+756|一宮|You simply turn the wheel to pull up the rope.▼|荷物を引き上げたり下ろしたりするための機械だ。▼
+434|サンタ|Junpei, why don't you...turn the wheel?▼|淳平、そこに付いてるハンドル・・まわしてみたらどうだ？▼
+588|淳平|The wheel...?▼|ハンドルを・・？▼
+219|HERO|A hand-operated winch. ^Maybe I should try turning the wheel...▼|手動式のウインチだ。^ハンドルをまわしてみるか・・。▼
+253|淳平|All right, let's give this wheel a spin!▼|よし、このハンドルをまわしてみよう。▼
+712|淳平|Wh-What? ^That's weird...▼|あ、あれ・・？　^変だな・・。▼
+342|淳平|I don't feel any resistance...▼|まったく手ごたえがないんだが・・。▼
+303|HERO|Gah! ^Ahhhh shit...▼|とつぶやいた直後――！！▼
+306|サンタ|Good job, genius. You broke it.▼|あーあ、ぶっ壊しやがって・・。▼
+340|淳平|I didn't break it! ^It broke all by itself!▼|壊したんじゃねえよっ！！　^勝手にはずれたんだ！！▼
+546|HERO|The catwalk here is shaped kind of like an M.▼|キャットウォークがＭの字を描くように続いている。▼
+607|HERO|There is a wooden box hanging beneath the catwalk.▼|キャットウォークの下に、木箱が吊るされているのが見える。▼
+647|HERO|This damn pile of boxes is blocking my way.▼|積み上げられた箱が道を塞いでいる。▼
+633|HERO|There's a wooden box on the end of the rope hanging from the winch.▼|ウインチから垂れ下がったロープの先端に、木箱が吊るされている。▼
+394|HERO|It looks like there's something in the box...▼|木箱の中に何か入っているようだが・・。▼
+357|HERO|I think June's resting right underneath it...▼|ちょうどあの下のあたりが、紫の休んでいる場所になる。▼
+572|HERO|The hand-operated winch. ^There's a wheel on it.▼|手動式のウインチだ。^ハンドルが付いている。▼
+568|HERO|The hand-operated winch. ^All right, we've got a wheel on there, let's see if I can turn it.▼|手動式のウインチだ。^取り付けたハンドルをまわしてみよう。▼
+573|HERO|The hand-operated winch. ^Um... There's no wheel to turn.▼|手動式のウインチだ。^だが操作するためのハンドルが見当たらない。▼
+482|HERO|Oh yeah... ▼|ところで今、手元には、▼
+423|HERO|I've got the wheel I pulled off the other winch, don't I?▼|もうひとつのウインチのところで手に入れた円形のハンドルがある。▼
+440|淳平|Let's see if it fits...▼|嵌めてみるか・・。▼
+529|淳平|Sweet, it's a perfect fit. Like they were made for each other.▼|おっ、ぴったり嵌まったぞ。▼
+474|淳平|Not shaky at all... Good, I should be able to turn this now.▼|グラついてる感じでもないから、これならちゃんとまわせそうだ。▼
+307|一宮|Good work, Junpei.▼|淳平くん、でかしたぞ。▼
+696|一宮|We should be able to haul up the wooden box now.▼|これで木箱をここまで巻き上げることができるな。▼
+755|一宮|You see? The wooden box... ^It's under the catwalk...Can you see it?▼|ほら・・あの木箱のことだよ。^キャットウォークの下をのぞいてごらん？▼
+412|一宮|It's hanging from the rope on the winch, isn't it?▼|ウインチのロープの先端に・・吊るされてるだろう？▼
+393|一宮|It looks like there's some sort of...device in the box.▼|木箱の中には、何やら四角い装置らしきものが入っているようだ。▼
+422|一宮|I'm...not sure what it is.▼|なんの装置なのかはわからないが・・。▼
+269|一宮|At any rate, you might as well turn that wheel now.▼|まあとにかく、ハンドルをまわしてみてくれ。▼
+419|一宮|I'm counting on you.▼|さあ、頼んだよ。▼
+570|HERO|The hand-operated winch. ^I...don't see a wheel, though.▼|手動式のウインチだ。^だが操作するためのハンドルが見当たらない。▼
+433|サンタ|Junpei, why don't you put that wheel you broke off the other winch on here?▼|淳平、さっきもぎ取ったハンドル、ここに嵌めてみたらどうだ？▼
+341|淳平|I didn't break it! ^It just fell off, all right!▼|もぎ取ったわけじゃない！　^勝手に取れたんだ！▼
+738|サンタ|Yeah, yeah, whatever. Just put it on.▼|いいから嵌めてみろって。▼
+571|HERO|The hand-operated winch. ^Let's see if this wheel fits on here...▼|手動式のウインチだ。^ハンドルを嵌めてみるか・・。▼
+390|サンタ|It looks like a hand-operated winch...▼|手動式のウインチみてえだが・・▼
+270|サンタ|But it doesn't look like there's any way to...uh...operate it.▼|ロープを巻いたり、のばしたりするためのもんが見当たらねえな。▼
+533|一宮|That means the wheel isn't attached.▼|つまりハンドルが付いていないということだね。▼
+569|HERO|The hand-operated winch. ^I don't see a wheel to operate it with, though.▼|手動式のウインチだ。^だが操作するためのハンドルが見当たらない。▼
+346|HERO|I don't think I need to turn the wheel any more.▼|もうこのハンドルをまわす必要はないだろう。▼
+249|淳平|All right, I'll turn the wheel.▼|よし、それじゃあハンドルをまわすぞ。▼
+329|淳平|Huh... What's this?▼|って・・あれ？▼
+713|一宮|What happened?▼|どうしたんだい？▼
+670|淳平|This wheel only turns to the left.▼|このハンドル、左にしかまわらないんだ。▼
+396|一宮|It only turns to the left?▼|左にしか・・？▼
+534|サンタ|That means we can't reel up that rope.▼|とすると、ロープを巻き上げることはできないってことになるな。▼
+741|淳平|Yeah... ^We can only let the rope down.▼|ああ、そうらしい・・。^下ろすことしかできないみたいだ。▼
+381|一宮|Interesting... ^I don't think that will be a problem.▼|なるほどな・・。^まあ、それでもかまわんだろう。▼
+699|一宮|We will simply need to go downstairs after letting the wooden box down.▼|木箱を下ろしてから、我々も下のフロアに向かえばいいだけのことだ。▼
+366|一宮|I will be counting on you, Junpei.▼|というわけだから淳平くん・・頼んだよ。▼
+527|淳平|Sure thing. No sweat.▼|ああ、任せとけ。▼
+349|HERO|I feel like something happened here...▼|・・・・。▼
+276|HERO|Can't remember what, though. ^Whatever. Back to searching...▼|ここで何かが起きたような気がする・・▼
+710|HERO|Well, to be exact, she's really kind of to the left, not straight below it...▼|紫が休んでいるのは、ちょうどこの真下のあたりになる。▼
+681|HERO|Uh, I guess that's not really an important detail right now.▼|正確に言うと、真下よりもやや左側だが・・。▼
+266|HERO|Anyway, we should be directly above the corner of the conveyor belt here.▼|まあ、細かいことはどうでもいい。▼
+555|HERO|The edge of the conveyor belt should be just below it.▼|肋材が船のわき腹を支えている。▼

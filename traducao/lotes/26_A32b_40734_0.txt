@@ -1,0 +1,79 @@
+0|淳平|A hallway...?|通路……？　
+1|一宮|It's far too narrow to be called one.|そう呼ぶには小さすぎるな。ほとんど小部屋だ。
+2||They found themselves in a small space outside of the wheelhouse.|操舵室を出ると、そこは長方形の狭い空間になっていた。
+3||On their left was a wooden door.|左手に木製のドアがある。
+4|一宮|This seems to be the only route...|そこの扉に進むしかなさそうだな……。
+5|淳平|Yeah, let's go.|ああ、行こう。
+6||Junpei pushed it open, and stepped into the room beyond.|それを開いて、淳平たち３人は新たな部屋へと踏み込んでいった。
+7|淳平|Wow...|へえ……。
+8||It was full of all manner of turn-of-the-century electronic equipment.|室内には古めかしい計器類やら装置やらが並んでいた。
+9|淳平|Well, these machines are...weird. I've never seen any of them before... Huh?|なにに使うかわかんない機械ばっかりだな……ん？　
+10|淳平|Wait, this one is...|これは……。
+11||One smaller machine had a metal bar that ended in a circular handle. ^Ace seemed to recognize it.|金属のフレームに丸い取っ手のついた機械……。^それを見ながら一宮が言った。
+12|一宮|Ah, yes. A telegraph key. These were used to transmit Morse code, a long time ago.|電鍵だな。モールス信号を打つときに使うものだ。
+13||He turned, and slowly took in the room.|彼は部屋の中をぐるりと見まわして続けた。
+14|一宮|This must be the [communication office].|どうやらここは[通信室]のようだ。
+15||Across the room from the door they'd entered through was another door.|入ってきたドアの右斜め前に、もう１枚別のドアがついていた。
+16|四葉|And that door...?|あっちの扉は……？　
+17||A metal plaque was nailed to it.|ドアには金属製のプレートが貼りつけられている。
+18||It read...⑳n|そこにはこうあった。⑳n
+19|淳平|[Captain's Quarters], huh...|[CAPTAIN’S CABIN]……[船長室]……か。
+20|四葉|That's what it says...|みたいだね……。
+21|一宮|Then... Do you think...|ということは……もしかするとこの先に……。
+22|ゼロ|I am Zero... The captain of this ship.|我が名はゼロ……この船の船長を務めている。
+23||Ace swallowed.|一宮の顔に緊張の色が走った。
+24||Junpei could feel his hands begin to sweat.|淳平の手にもじっとりと汗が……。
+25||Only Clover seemed unaffected.|だが四葉だけは平然とした様子で……。
+26|四葉|Well, we won't know if we don't open it.|とにかく、あけてみよ。
+27||She walked up to the door and put her hand on the knob.|彼女はそう言って、ドアノブに手をかけた。
+28||It opened easily, and without so much as a pause, she walked in.|ドアを開き、室内に入る。
+29||Junpei and Ace followed.|淳平と一宮もあとに続いた。
+30||The first thing they saw...|すると真っ先に目に飛び込んできたのは――――
+31||...Was a man on the floor, covered in blood.|血だまりの中に倒れ伏したひとりの男の姿だった。
+32|淳平|!|―――！！！　
+33|一宮|!|―――！！！　
+34|四葉|!|―――！！！　
+35||Junpei felt his body seize up. His mouth went dry, and he felt very, very cold.|淳平は足もとから干上がっていくような感覚をおぼえた。
+36||The blood in his veins slowed to a crawl, and his heart tightened like a fist.|全身に張りめぐらされた血管の中を、ざらざらと乾いた砂が流れていく……。
+38|淳平|Not...again...|また……かよ……。
+39||This was the 3rd time he'd seen the horror of death laid out before him.|もうこれで３度目になる。^凄惨な現場を目撃したのは……。
+40||He didn't think it was something he could stand to see much more of.|さすがに心が壊れてしまいそうだった。
+41||Still, he had begun to accept that whatever it was that he saw, whatever happened to him, was beyond his control, and whatever force controlled him was driven by a determination that he could not hope to match.|自分の力ではどうすることもできない、なにか圧倒的な意志の存在を、淳平ははっきりと認め始めていた。
+42|淳平|Damn...|くそっ……。
+43||A sense of helplessness, of desperation, washed over him.|無力感に包まれる……。^絶望感に打ちのめされる……。
+44||It left behind a feeling of utter emptiness that wormed its way through his body, like acid...|空虚な想いがじわじわと、浸蝕するように広がっていく……。
+45||...|……………………。
+46|淳平|No, wait...|……いや、まだだ。
+47|淳平|We didn't check his pulse yet.|まだ、確かめてもいないじゃないか。
+48|淳平|Maybe he's still alive...!|もしかしたら、まだ生きてるかもしれないのに……！　
+49||Fueled by that spark of hope, Junpei ran to the man's body...|一縷の望みを抱いて、淳平は男のもとへと駆け寄った。
+50||And his heart fell.|しかしその希望は、たちまちにして打ち砕かれることになった。
+51||When he touched his hand to his neck....|首筋に手を添えてみる。
+52|淳平|No pulse.|脈は…………ないな。
+53||His pupils had dilated, and he wasn't breathing.|瞳孔は散大し、当然のごとく息もしていなかった。
+54|淳平|...Well, he's dead.|……ダメか。
+55|淳平|Damn, if only we knew how it happened...|くそっ、それならせめて死因を……
+56||Junpei lifted the man's already-stiff body. ^There was a deep, red wound on his chest...|軽く体を持ち上げてみると、胸のあたりにはざっくりとえぐられたような深い傷が……。
+57|淳平|These wounds... I wonder what killed him?|この傷……そうだ、凶器は？　
+58||Junpei did not have to wonder long.|そう思って周囲に目を向けると、それはすぐに見つかった。
+59|淳平|...It must've been this.|……これか。
+60||...For lying next to the corpse was an ax.|死体のかたわらに、斧が転がっていたのだ。
+61||The entire blade of it was drenched in bright red blood.|刃の根元のあたりまで真っ赤な鮮血にまみれている。
+62||From the shape of the man's wound, there could be no doubt that it had been made by the ax.|さっきの傷の形状からみても、この斧が凶器に用いられたことは明らかだった。
+63||Junpei looked at the body again.|ふたたび死体のほうへと目を転じた。
+64||A lake of blood stretched out around it.|男は血の海の中で溺れていた。
+65||It was wearing the clothes of a ship's captain, although they were stained with blood...|船長が着るような制服を身にまとって……。
+66|淳平|These clothes...|この服……。
+67|淳平|A captain...|船長……。船長か……。
+68|淳平|Does that mean this guy...was Zero?|この男が[ゼロ]……なのか？　
+69||On his left hand was a bracelet.|男の左手首にはバングルが嵌められていた。
+70||The number on the bracelet was...⑳n⑳w15.|その文字盤に表示されていたのは――⑳n⑳w15.
+71||[0]|[０]
+72|淳平|Bracelet [0]...|[０]のバングル、か……。
+73||It was only then that Junpei noticed the stench of blood that filled the room.|ひとめ見るなり、あからさまな匂いを感じた。
+74|淳平|Heh...|ふっ……。
+75||He couldn't help but laugh. ^There was nothing else for him to say.|思わず乾いた笑みがこぼれる。
+76||It was too simple. Too obvious; too straightforward. If there hadn't been a dead man on the floor, Junpei might have thought it a joke.|それはあまりにも露骨で欺瞞に満ちた冗談まじりの顕示に見えた。
+77|四葉|Junpei...|淳平……。
+78|一宮|...It may be wise to find a way out of here first.|……まずは、ここから出る方法を探そう。
+79|淳平|Yeah, you're right...|ああ、わかってる……。

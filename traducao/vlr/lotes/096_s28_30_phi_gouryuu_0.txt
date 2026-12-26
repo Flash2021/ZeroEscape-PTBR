@@ -1,0 +1,7 @@
+0|nov|We leapt out of the magenta door and into the warehouse.|紫色の扉を開き、倉庫へと駆け込む。
+1|nov|There stood Tenmyouji, Dio, and Clover.|するとそこには、天明寺、ディオ、四葉……３人の姿があった。
+5|Ten|Clover and I haven't done anything.|わしと四葉はなにもしておらん。
+6|Clo|Dio didn't feel like waiting, I guess...|ディオが勝手に……。
+16|Lun|The others could still be stuck somewhere!|アリスさん、Ｋさん、クォークくんの３人は、まだどこかの部屋にいるかもしれないんですよ！？
+17|Lun|What if they can't get back in time?!|もしもあの３人が、投票時刻に間に合わなかったらどうするつもりですか！？
+30|K|His condition could change at any moment.|今はアリスさんが付き添って看ていますが、いつ容態が急変してもおかしくはありません！

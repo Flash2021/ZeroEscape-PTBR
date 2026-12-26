@@ -1,0 +1,134 @@
+683||It took me only a moment to get to, and scan all the bracelets. I left the ones Hongou had dropped on the scanner panel.|私は素早くそこに向かって飛びかかっていき、本郷が投げ捨てたふたつのバングルをスキャナーパネルにかざした。
+684||That was it...|そして――。
+685||"Ah..."|「ふーっ……」
+686||I took a deep breath and looked around again.|ひと息ついてから、あらためてあたりを見まわす。
+687||The huge detective who we'd call [Seven] in 9 years and [Snake], the blind boy, were looking at me.|そこには、９年後に[セブン]と呼ばれることになる巨漢の刑事と、同じく[ニルス]と呼ばれることになる盲目の少年もいた。
+688||They seemed to have been utterly stunned by my sudden appearance. ^Their eyes were wide and their mouths hung open.|彼らは、突如姿を現わした私の姿に驚きを禁じえない様子だった。^２人ともハニワのように目を見開き、ハニワのようにくちをぽかんと開け、ハニワのように固まっていた。
+689||"All right let's get out of here. ^If we don't book it we might run into Hongou again!"|「とにかく――行こう！　^本郷の奴が追ってくるかもしれない！」
+690||Aoi was right! It was time we got moving.|兄の葵が力強く言った。
+691||The mention of Hongou seemed to jar Seven and Snake out of their surprise, and they nodded.|とまどいの色を浮かべながらも、セブンとニルスが深くうなずく。
+692||We took off running, up the spiraling stairs, to freedom.|私たちは弾かれたように駆け出し、螺旋階段の聳え立つシャフトへと飛び込んでいった。
+693||...|……………………。
+694||...|…………。
+695|主観|Time for more running...|のぼる――。^のぼる――。^のぼっていく――。
+696|主観|But if they can get us outta here... No wonder we're running so hard.|螺旋階段をひたすら上に――。^つらぬくように駆けのぼる。
+697|主観|My heart's beating so hard I can barely hear... ^God I can't wait to breathe real air again...|足を振り上げ、手を掻き乱し、わきめも振らずに突き進む。
+698|主観|...Huh? Is Seven talking?|そのさなか……ふいに声が届いた。^セブンの声だった。
+699|セブン|Hey, Junpei, can I ask you something?|なあ淳平、ひとつ聞きたいことがあるんだが、いいか？　
+700|淳平|What's up?|なんだ……？　
+701|セブン|That door, the one with the [9] on it. Why'd it open?|さっきの[９]の扉の件についてだ。あれ……なんで開いたんだ？　
+702|八代|Yeah... All 5 of us verified our numbers on the RED.|そうよね。私たちは５人全員で、ＲＥ"の認証を行なった。
+703|八代|2 + 4 + 5 + 7 + 8 = 26. That makes our digital root (8).|２＋４＋５＋７＋８＝２６　だから数字根は（８）になるはず。
+704|八代|It shouldn't have opened...|なのに……どうして[９]の扉が開いたのかしら？　
+705|淳平|That's not like you, Lotus. I thought you would've figured it out already.|意外だな、八代……。おまえならとっくに気づいてると思ってたんだが……。
+706|八代|Huh? Why?|えっ……？　どうして……？　
+707|淳平|Because, you were the person who taught me about the idea of [bases].|だって[進数]について教えてくれたのは、おまえじゃないか。
+708|セブン|"Bases"?|進数……？　
+709|淳平|Yeah. What are the 2 numbers in base-2?|そうだ。２進数で使われる数字は何と何だ？　
+710|八代|(0) and (1).|（０）と（１）ね。
+711|淳平|How about base-10...?|１０進数では……？　
+712|セブン|That goes from (0)-(9), right?|（０）～（９）までだろ？　
+713|淳平|Then how about base-16?|じゃあ１６進数だとどうなる？　
+714|八代|(0)-(f).|（０）～（ｆ）までになるわ。
+715|八代|After (9), it starts at (a) and goes from there. (b), (c), (d), etc...|（９）の次は（ａ）になって、さらに（ｂｃｄｅｆ）と続いていく。
+716|淳平|You're right.|そうだな。
+717|淳平|In other words, (a) in base-16 is (10) in base-10.|つまり１６進数の（ａ）は１０進数の（１０）を表してることになる。
+718|淳平|(b) is (11)...(c) is (12)...(d) is (13)...and so on.|（ｂ）は（１１）…（ｃ）は（１２）…（ｄ）は（１３）
+719|セブン|So? What about it?|それが一体なんだってえんだ？　
+720|淳平|You don't get it? ^What if we keep going with that pattern.|だから……そういうことだよ。^これをずっと先まで続けていったらどうなる？　
+721|淳平|What if you go way past base-16 all the way to [base-27].|ただし１６進数ではなく――[２７進数]で考えてほしい。
+722|八代|Base-27?!|２７進数？？？　
+723|淳平|Yeah.|そうだ。
+724|八代|Well, the numerical digits are the same...|だったら１６になってもケタは上がらないから、
+725|八代|So I guess you'd add alphabetical digits...|そのまま順番に、ひとつずつ数を増やしていけばいいってことになるわ。
+726|八代|(e) is (14)...(f) is (15)...(g) is (16)...|（ｅ）は（１４）……（ｆ）は（１５）……（ｇ）は（１６）……。
+727|セブン|(h) is (17)...(i) is (18)...(j) is (19)...|（ｈ）は（１７）……（ｉ）は（１８）……（ｊ）は（１９）……。
+728|八代|(k) is (20)...(l) is (21)...(m) is (22)...|（ｋ）は（２０）……（ｌ）は（２１）……（ｍ）は（２２）……。
+729|セブン|(n) is (23)...(o) is (24)...(p) is (25)...|（ｎ）は（２３）……（ｏ）は（２４）……（ｐ）は（２５）……。
+730|淳平|Yeah, and...? What comes after that?|じゃあ……その次は？　
+731|八代|...|…………。
+732|セブン|...|…………。
+733|八代|!|――！！　
+734|セブン|!|――！！　
+735|八代|(q)!|（ｑ）は――！！　
+736|セブン|(26)!|――（２６）！！　
+737|淳平|And what does that mean?|ってことは……？　
+738|八代|That wasn't a [9] on the door!|あの扉に書かれていたのは、数字の[９]ではなく――！　
+739|セブン|It was a [q]! A fucking lower-case [⑳f2.q⑳f0.]!|アルファベットの――[ｑ]だったってことか……！　
+740|淳平|Yeah, that's pretty much it.|まあ……そういうことだ。
+741|淳平|I guess to put it another way...|別の言い方をすると……
+742|淳平|You could say that it was a [9] in base-10, but a [q] in base-27.|『１０進数の[９]ではなく２７進数の[ｑ]だった』とも言えるけどな。
+743|主観|Time for more running...|のぼる――。^のぼる――。^のぼっていく――。
+744|主観|God, my thighs are killing me... ^I swear, any moment now I'm gonna tear a muscle.|太ももが悲鳴をあげていた。^筋肉がぶち切れそうだった。
+745|主観|I feel like every single cell of my body is dying for air.|体中のすべてのミトコンドリアが、酸素を求めてあえいでいた。
+746|主観|Damn, every breath I take is a chore now.|忙しなく呼吸を繰り返す。
+747|主観|I feel like my lungs are gonna burst... Maybe just a short rest--|肺がはち切れそうだった。^胃がひっくり返ってしまいそうだった。
+748|主観|No, can't stop. Don't have time!|それでも足を止めるわけにはいかない。
+749|主観|C'mon legs, there can't be many more of these steps left!|鋼鉄のステップを踏みしめて走る。^逆巻くように走り続ける。
+750|主観|Let's run! Run! Like a bullet down a rifled barrel! ^Like a tornado cutting through a sea of clouds!|バレルをつらぬく弾丸のごとく――。^雲海を切り裂く昇竜のごとく――。
+751|主観|I feel like we're running along the back of a giant, coiled dragon--|とぐろを巻いた大蛇の背中を一心不乱に駆けのぼっていく。
+752|主観|Finally!|と――次の瞬間！　
+753|セブン|*Pant* *Pant* *Pant*...|はぁはぁはぁ……。
+754|八代|*Pant* *Pant* *Pant*...|はぁはぁはぁ……。
+755|四葉|*Pant* *Pant* *Pant*...|はぁはぁはぁ……。
+756|ニルス２|*Pant* *Pant* *Pant*...|はぁはぁはぁ……。
+757|淳平|Phew...|ふぅーっ……。
+758|主観|Jesus, I can barely breathe...|俺はひざに両手をついて身を屈めた。
+759|主観|No, Junpei, no time to rest!|だが息を整えている暇などない。
+760|主観|Pull yourself together! You're almost there!|すぐに身を起こし、ごくりと唾を呑んで言った。
+761|淳平|All right... I'm gonna open it...|よし……。開くぞ……？　
+762|セブン|Yeah...|ああ……。
+763|八代|Yes...|ええ……。
+764|四葉|We're finally here...|うん……。いよいよだね……。
+765|ニルス２|Please, do...|頼んだよ……。淳平くん……。
+766|主観|Sure, you look like a big, heavy door...|目の前には１枚のドア――。^重々しく立ちはだかった鋼鉄の扉――。
+767|主観|But you're the only thing standing between me and my freedom.|扉には円形のハンドルが付いている。
+768|主観|But even more important than that, you're the only thing standing between me and Akane.|俺はそこに向かって一歩近づくと、
+769|主観|You're gonna open, and you're gonna open now!|そのハンドルをガッシリとつかみ、そして――――
+770||I felt a hand on my shoulder. ^It was Aoi's. ^He gave it a small, reassuring squeeze.|ふわりと肩をつかまれた。^兄の葵に……。^お兄ちゃんに……。
+771||I was so happy I felt like I could melt.|優しい感触にうっとりとする。
+772||My heart was at peace.|私の心は満たされていた。^あまくとろけるような安らぎに……。
+773||And not only because my brother and I were back together again...|けれどその安らぎの理由は、兄がそばにいるから、だけではなかった。
+774||Thanks to the huge detective, all 9 of us who had been kidnapped...|私たち９人の子どもたちは、巨漢の刑事の導きにより、ついに、船を――^ギガントを――
+775||Were finally able to escape from the Gigantic.|脱出することができたのだった。
+776||On the distant horizon, we could see the faint outline of the ship as it sank.|はるか彼方の水平線、沈みゆく船の輪郭が見えた。
+777||It gave a thunderous roar as it finally slipped beneath the waves.|轟音を響かせながら、ゆっくりと、ゆっくりと、海原の中に呑み込まれていく。
+778||Its last cry echoed out across the ocean, and then it was gone.|あらがうこともなく、まるで自らの定めを受け入れるように……。
+780||"It's over..."|「終わったな……」
+781||Aoi whispered.|兄がひっそりとつぶやいた。
+782||"Yeah..."|「うん……」
+784||It was over... ^It was finally over.|終わった……。^終わった……。
+785||Or...was it? Was it really?|でも本当に……これで終わりなのだろうか？　
+786||No, that was wrong. ^That wasn't it at all.|ううん、違う……。^そうじゃない。^そうじゃないんだ。
+787||I was sure of it.|私はそのことを知っていた。
+788||This wasn't the end. ^It was only the beginning.|これは終わりなんかじゃなく――^始まりに過ぎないということを……。
+789||This was only a prologue...^to what would happen in 9 years...|今から９年後に起こる出来事の――^序章に過ぎないということを……。
+790|主観|Yes! Finally! Air!|扉が開いた。
+792|主観|Gah! ^...Damn that sun is bright...|瞬間――強烈な光が瞳を射抜いた。
+793|主観|I can barely see anything...|まぶしさに目を細め、ひたいに手をかざす。
+794|主観|Huh, I gotta admit, this doesn't look quite like--|徐々に色づき始める景色……。
+795|主観|Wait...|ぼやけた視界がゆるやかに像を結んでいく。
+796|淳平|No way...|嘘だろ……。
+797|主観|You have gotta be shitting me.|思わず声をもらした。
+798|八代|What...?|そんな……。
+799|セブン|It can't be...|まさか……。
+800|四葉|This is...|ここは……。
+801|セブン|This is the building in the Nevada desert.|――ネバダ砂漠に建造された――
+802|四葉|The mock experiment building...|――模擬実験棟――
+803|淳平|Oh my god... This whole time, we were in [Building Q]...|――[Ｑ棟]――だったんだ……。
+804|主観|Sure enough... That's a desert out there, with mountains all around it...|はるか彼方の地平線、連なる山の稜線が、空と大地を分けていた。
+805|主観|Hello there, sun. ^Boy am I ever glad to see you...|空には生まれたての太陽が輝き、まばゆい光を投げている。
+806|主観|I don't think I have ever been so happy to see a sunrise...|ゆっくりと、ゆっくりと、ゆるやかに昇っていく太陽……。
+807|主観|...Huh?|と、そのとき……。
+808|主観|Did I just hear something fall...?|５人の足もとに……なにかが落ちた。
+809|主観|Right... Our bracelets...|バングルだった。
+810|主観|I guess I've never really got a good look at the underside of one of these...|俺は静かに身を屈め、それを拾い上げた。
+811|主観|Let's see what's inside you...|裏ぶたをはずしてみる。
+812|主観|...Just a little electronic chip, like in an ATM card.|するとそこには一片のＩＣチップが……
+813|主観|...That's it. ^There's nothing else.|あったのはそれだけだった。^他にはなにもなかった。
+814|主観|Nothing that even ⑳f2.looks⑳f0. like a detonator.|起爆送信機と思しき機械はどこにも――
+815|主観|There was never a detonator to begin with...|どこにも組み込まれていなかったのだ。
+816|主観|Figures...|俺はバングルを握りしめてつぶやいた。
+817|淳平|Akane...|茜……。
+823||⑳X380."Jumpy..."⑳w50.⑳n|　　　　　　　　「淳平くん……」⑳w50.⑳n
+824|主観|Heh. ^Guess I must be pretty crazy about the girl if I think I'm hearing her voice in the wind...|彼女の小さなささやきが、ふと耳元をかすめたような気がした。

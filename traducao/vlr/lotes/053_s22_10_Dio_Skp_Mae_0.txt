@@ -1,0 +1,55 @@
+0|Sig|Huh...?|ん……？
+2|Clo|There are three doors...|右と左と真ん中……。
+3|Clo|...But it looks like they're all locked.|扉は３枚あるけど、全部ロックがかかってるみたいだね。
+4|Ali|I wonder what this thing does?|この装置はなにかしら……？
+5|Clo|Well, it's got a lever...|レバーがついてるけど……。
+6|Ali|Can you pull that, Sigma?|シグマ、下げてみてくれる？
+7|Sig|Sure thing.|ああ、了解。
+9|Sig|Well, that's interesting...|右側の扉が……。
+10|Clo|It opened the door on the right.|開いたね。
+11|Sig|Hmm.|うーん……。
+12|Sig|That seems kind of weird.|だがよくわからないな……。
+13|Sig|I mean, why just that one?|なんで右側の扉だけが開いたんだ……？
+14|Sig|What about the other two?|他の２枚はどうやって開く……？
+17|Ali|Detail, details. Hardly seems important to me.|ま、細かいことはいいじゃない。
+18|Ali|They gave us a way forward, I say we take it.|そこに道がある限り、私たちは先に進むだけよ。
+19|Ali|Come along now.|さあ、行きましょう。
+20|nov|Without waiting for a response, Alice strode off toward the open door.|アリスがそう言って、開放された扉の奥へと踏み込んでいく。
+21|nov|Clover and I hurried to follow.|俺と四葉も、すかさず彼女のあとに続いた。
+22|Clo|Whoa... This is amazing...|うわっ……すごいね……。
+23|Clo|Who'd ever need this much underwear...?|こんなにも大量の下着、一体誰がはくんだろう？
+25|Clo|Well, I mean, all these boxes and stuff are panties, right?|だって、この棚に保管されてるの、みんなパンティなんでしょ？
+26|Clo|And there are a lot of boxes...|だから……。
+27|Sig|Panties...?|パンティ？
+28|Clo|Isn't that what it said on the door?|ほら、部屋の扉にそう書いてあったじゃん。
+29|Ali|Clover, dear...it didn't say "Panty."|四葉……あれは【PANTY】じゃなくて……
+30|Sig|It said "Pantry."|【PANTRY（パントリー）】……だ。
+31|Clo|Pantry...?|パ……パントリー？
+32|Ali|It's where you keep food.|【食料庫】って意味よ。
+33|Clo|O-Oh! I guess that makes more sense...|え、そ、そうだったんだ……。
+34|Clo|He he he... Ha ha ha ha ha...|あは、あは、あはははははははは……。
+35|nov|Her face had turned an especially amusing shade of red.|四葉は顔を真っ赤に染めて笑った。
+36|Sig|What do you think that thing is?|ところで、あっちにあるのはなんだろう……？
+37|Ali|I'd say it's a water storage tank.|貯水タンクじゃない？
+38|Clo|It's totally full of water.|たっぷりと水が貯えられてるんだね。
+39|Ali|The stuff on the shelves looks like it's mostly bread, maybe a few pastries—but no panties.|一方、棚のほうに保管されてるのは、おそらくパンティじゃなくて、パン等のはず……。
+40|Sig|So just a whole bunch of food, huh.|パン等――要するに食料全般ってことだな。
+41|Ali|Clover was right that there's a lot, though...|だとすると、この施設は……。
+42|Sig|It looks like you could live here for quite a while.|長期間の滞在が可能なように出来てるってわけか。
+43|Ali|I'd have to agree.|だと思うわ……。
+44|Sig|Then what do you think this place is for?|一体、なんのために作られた施設なんだ、ここは……。
+45|Clo|Maybe it's where they quarantine sick people.|もしかしたら、感染者の……隔離施設なのかも……。
+46|Sig|What?|なに？
+47|Ali|Didn't we tell you?|教えたでしょう？
+48|Ali|About Radical-6?|【ラジカル６】の話……。
+49|Clo|I guess that story really _was_ true.|やっぱり、あのウイルスの話は本当だったんだよ。
+50|Sig|You're saying that the reason they've got all this food and water is so that they can keep infected people here?|つまり、こんなにも大量の水と食料が保管されてるのは、感染者を長期間監禁しておくためだっていうのか？
+53|Sig|That's ridiculous!|冗談じゃないぞ！
+54|Sig|I'm not infected with some weird-ass disease!|俺はウイルスになんか感染してない！
+55|Sig|I don't want to spend the rest of my life locked up in a metal box!|こんなところに閉じ込められたまま一生を終えるのなんてごめんだ！
+56|Ali|Me either!|私だって嫌よ！
+57|Ali|Giving us food is all well and good, but no spare underwear? That's unforgivable!|たとえ食料があっても、下着の替えがないなんて許せないもの！
+58|Clo|S-Seriously...?|そういう問題……？
+59|Clo|How long are you guys going to keep making fun of me for that?|っていうか、いい加減忘れてほしいんだけど、そのネタ……。
+60|Sig|Right, well, we need to search this room.|とにかく、部屋の中を調べてみよう。
+61|Sig|So let's get started!|さあ、捜索開始だ！

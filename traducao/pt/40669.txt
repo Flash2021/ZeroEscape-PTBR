@@ -1,0 +1,460 @@
+0|Uma faca enferrujada...
+1|Do jeito que está, não serve pra nada...
+2|Murmurou Junpei, distraído.
+4|É o que chamam de ⑳f1.futility⑳f0..
+5|⑳f1.Futility⑳f0....?
+6|É inglês. Quer dizer "coisa inútil, que não serve pra nada".
+7|Hmm...
+8|E daí? Por que essa palavra em inglês assim, do nada...?
+9|Ah, não é por nada, não...
+10|É que eu estava justamente pensando em ⑳f1.Futility⑳f0....
+11|Hã?
+12|Aquilo não fazia sentido...
+13|Junpei perguntou de novo:
+14|Por que é que você estava pensando em ⑳f1.Futility⑳f0.?
+15|June respondeu:
+16|Porque tem a ver com o Titanic.
+17|Com o Titanic?
+18|Isso.
+19|Você nunca ouviu dizer que o naufrágio do Titanic foi previsto?
+20|Já ouvi.
+21|Ah, é aquela história, né?
+22|De um livro escrito antes de o Titanic afundar, que era igualzinho ao que aconteceu no acidente...
+23|Sim.
+24|O título desse livro... era ⑳f1.Futility⑳f0..
+25|Ele foi escrito 14 anos antes de o Titanic afundar.
+26|E, mesmo assim...
+27|Eu falei que já sei.
+28|O título eu não sabia, mas, resumindo...
+29|Um monte de coisas do livro batia com o Titanic, não é isso?
+30|É...
+31|Só que... parece que aquilo foi inventado, sabia?
+32|...Inventado?
+33|Dizem que a descrição do navio foi acrescentada depois que o Titanic afundou.
+34|Desde o começo, só tinha a parte do ⑳f1.navio que bate num iceberg e afunda⑳f0..
+35|Mas... o livro saiu mesmo em 1898, 14 anos antes do acidente...
+36|Então, essa foi a primeira edição.
+37|Quatorze anos depois, o autor ficou sabendo do acidente do Titanic.
+38|E resolveu aproveitar a onda.
+39|Pegou o livro que tinha escrito 14 anos antes, mudou os detalhes
+40|pra ficar igual ao Titanic e lançou de novo.
+41|Ao ouvir aquilo, June soltou uma voz murcha.
+42|Ah... é...?
+43|É... ué...
+44|Previsão, premonição, nada disso existe, né?
+45|June deixou os ombros caírem e baixou a cabeça...
+46|Mas isso só durou um instante.
+47|Logo ela se recompôs e ergueu o rosto de repente.
+48|Mas! Mas, mas, mas!
+49|Esse não foi o único livro que previu o naufrágio do Titanic!
+50|Não foi o único...?
+51|Não!
+52|Nunca ouvi.
+53|Não, nunca ouvi falar... Que história é essa?
+54|Em 1898, 14 anos antes do acidente do Titanic,
+55|foi publicado um livro.
+56|O título era... ⑳f1.Futility⑳f0..
+57|Quem escreveu foi um autor americano chamado Morgan Robertson.
+58|A história era sobre um ⑳f1.grande transatlântico que bate num iceberg e afunda⑳f0..
+59|Se fosse só isso, claro, não teria nada de estranho.
+60|O problema é... a descrição do navio.
+61|O nome, a bandeira, a rota, a época da partida, as especificações...
+62|O comprimento, o deslocamento, a velocidade, o número de passageiros e tripulantes, o de botes salva-vidas...
+63|E ainda a região do acidente, a causa, a parte danificada...
+64|Tudo, tudo era quase igualzinho ao Titanic.
+65|O acidente estava descrito nos mínimos detalhes, como se ele tivesse visto tudo.
+66|E isso escrito 14 anos antes...
+67|...
+68|Tem mais. ⑳f1.Futility⑳f0. não foi o único livro que previu o naufrágio do Titanic.
+69|Um homem chamado William Thomas Stead também escreveu histórias parecidas.
+70|Antes do acidente, claro.
+71|Em 1886 e em 1892...
+72|O Stead escreveu duas vezes sobre um navio que bate e afunda.
+73|Nas duas histórias, faltavam botes salva-vidas e os passageiros entravam em pânico.
+74|Hmm... Só com isso, sei não...
+75|Acho que naquela época nem era tão raro um navio bater num iceberg...
+76|É, pois é. Eu sabia que você ia dizer isso.
+77|???
+78|Mas... e se o Stead tivesse poderes especiais?
+79|Mais exatamente, o poder da ⑳f1.escrita automática⑳f0....
+80|Escrita automáticaaa? É aquele negócio?
+81|A pessoa é possuída por um espírito, e a mão dela começa a escrever sozinha, sem ela querer...?
+82|Isso.
+83|Como assim, "isso"...? Isso aí é a maior enrolação!
+84|⑳C5│Answered yes I believe in curses in A11d⑳C0
+85|⑳C5│Answered No I don't believe in curses in A11d⑳C0
+86|⑳C5│Ir na onda dela⑳C0
+87|Mas, Junpei-kun, você disse que acreditava em maldição...
+88|Uma coisa não tem nada a ver com a outra.
+89|Aliás, mesmo que a tal escrita automática existisse, e olha que eu estou forçando muito a barra,
+90|nem por isso daria pra prever o acidente do Titanic, né?
+91|Quando esse tal de Stead escreveu as histórias, é claro que ainda não existia nenhum morto do acidente...
+92|Se é um espírito que faz a pessoa escrever, quem foi que fez ele escrever sobre o acidente?
+93|Não é isso.
+94|O que é que não é?
+95|O Stead não foi possuído por um espírito.
+96|Foi ele quem possuiu.
+97|...
+98|...
+99|Hãããã???
+100|William Thomas Stead era passageiro do Titanic.
+101|Ele só escreveu o que viu com os próprios olhos...
+102|...mais de 20 anos antes do acidente.
+103|...
+104|...
+105|Junpei achou que já não adiantava dizer mais nada.
+106|Aquilo não tinha pé nem cabeça. Se levasse a sério, quem ia acabar maluco era ele.
+107|Ah, é, bom, então...
+108|Junpei deu um sorriso amarelo.
+109|Bom... sei lá. Vamos deixar essa conversa pra outra hora, tá?
+110|Hã...? Mas...
+111|June fez cara de confusa...
+112|Vamos, vamos continuar.
+113|Junpei deu um tapinha no ombro dela e pegou a faca à sua frente.
+114|Junpei entrou no recinto.
+115|No mesmo instante, foi atingido por um frio cortante.
+117|Brrr... Que frio!
+118|Que lugar é este...?
+119|Como assim...? Não tá vendo, não?
+120|É uma câmara frigorífica.
+121|Santa, que veio logo atrás, também batia os dentes.
+122|Pudera...
+123|Sem mangas, ninguém ia aguentar aquela temperatura.
+124|Com Lotus, claro, era pior ainda...
+125|Aaaah, não dá! Isso eu não aguento de jeito nenhum!
+126|Em três segundos eu viro atum congelado...
+127|Me desculpem, mas eu passo. O resto é com vocês.
+128|E, dizendo isso, ela saiu dali às pressas.
+129|Logo em seguida, foi June quem entrou...
+130|Uaaau... Que frio...
+131|Junto com as palavras, o ar da respiração virava névoa branca e sumia.
+132|June se encolhia, tremendo dos pés à cabeça.
+134|Você não precisa ficar.
+135|Estava com febre agora há pouco. Espera lá fora.
+136|Não, eu estou bem.
+137|A febre já passou...
+138|Mas--
+139|Foi quando Junpei ia continuar...!
+140|Hã...?
+141|Um som veio de trás deles.
+142|Ao se virarem, a porta, que até agora há pouco estava aberta...
+143|...estava fechada.
+144|!
+145|!
+146|!
+147|Junpei correu até a porta, afobado.
+148|Por que é que ela fechou do nada?!
+149|Ele agarrou a maçaneta e tentou abrir.
+151|Ai!
+152|Ela estava mais do que gelada. Chegava a doer.
+153|A maçaneta...! Está congelada!!
+154|Ah, não! Por quê...?!
+155|Pelo jeito, o cano de água ao lado tinha estourado.
+156|Este cano aqui do lado estourou. Aí...
+157|A água jorrou da rachadura, caiu na porta e congelou na mesma hora.
+158|Santa empurrou Junpei para o lado e esmurrou a porta.
+159|Ei! Lotus! Você tá aí, não tá?! Abre aqui!
+160|A resposta veio logo.
+161|Ai, o que é que foiii? O que aconteceu?
+162|A porta não abre mais!
+163|Tenta abrir por aí! Por favor!
+164|Ai, ai, que remédio...
+165|Já entendi. Esperem um pouco.
+166|E logo...
+167|Hnnn! Hnnnn! Hnnnnn!
+168|Ouviram-se os gemidos de Lotus... e então...
+169|Não dá. Nem se mexe.
+170|Vocês estão em maior número aí, deem um jeito.
+171|...
+172|...
+173|...
+174|...Ouviram, né?
+175|As pernas de Santa tremiam como as de um filhote de cervo.
+176|June também tremia muito, abraçada aos próprios ombros.
+177|E Junpei não estava melhor.
+178|A cada respiração, o frio parecia penetrar mais fundo no corpo.
+179|E-E-E-Enfim, vamos p-procurar... algum jeito.
+180|Senão nós três vamos virar p-picolé...
+181|T-T-Três cabeças p-pensam melhor do que uma.
+182|C-Com certeza a gente dá um jeito...
+183|É-É-É, tem razão...
+184|V-Vamos vasculhar este lugar... de cabo a rabo.
+185|B-B-Beleza...!
+186|Bem juntinhos, os três começaram a busca pela câmara.
+187|Para não se queimar, Junpei segurava o gelo seco com as mangas da camisa esticadas sobre as mãos.
+189|O gelo seco é dióxido de carbono sólido, né?
+190|É, isso.
+191|A partir de que temperatura será que ele vira gás...?
+192|Sei lááá. Pra que é que você quer saber isso?
+193|Ah, é que talvez ajude a gente a sair daqui.
+194|Então June entrou na conversa.
+195|O ponto de sublimação do dióxido de carbono é de uns -79 graus.
+196|Acima disso, ele vira gás. Abaixo, vira sólido.
+197|Junpei arregalou os olhos...
+198|Como é que você sabe uma coisa dessas?
+199|Hihi! Não parece, mas eu sou a rainha do tri... do trivi... da cultura ⑳f2.inútil⑳f0.!
+200|Se enrolou toda, hein...
+201|Hamf fofô, é gue eftá fão frfio gue mia vofa...
+202|"Está tão frio que a minha boca não funciona", é?
+203|Ifo. Efatamenfe.
+204|Você... está fazendo de propósito, não está?
+205|Mesmo aguentando aquele frio, June fez uma gracinha.
+206|Mas é estranho, né...?
+207|Por que será que o dióxido de carbono não vira líquido?
+208|Perguntou Santa, tremendo sem parar.
+209|Junpei...
+210|Quer sair logo dali. Fica ⑳f2.irritado⑳f0..
+211|Respondeu, irritado:
+212|Sei lá! Não sei, e pra que é que ia servir saber isso?!
+213|Agora a gente tem mais o que--!
+214|Vira, sim.
+215|June interrompeu Junpei e continuou:
+216|Sob pressão alta, o dióxido de carbono também vira líquido.
+217|Ei, ei, isso não é hora de dar aula!
+218|É que... eu também achava estranho.
+219|Achava estranho o quê?!
+220|Que ele não vire líquido na pressão normal...
+221|Né? É estranho mesmo...
+222|A água fica líquida entre 0 e 100 graus.
+223|Então por que o dióxido de carbono não fica?
+224|H2O, CO2... É tudo parecido, pô.
+225|Não é nada parecido! São substâncias totalmente diferentes!
+226|Gente, desse jeito, a gente vai virar escultura de gelo de verdade!
+227|Vocês querem isso?! Claro que não, né?!
+228|Junpei lançou um olhar ameaçador para os dois...
+229|Então, se já entenderam, andem logo.
+230|A não ser que queiram enfeitar o próximo Festival de Neve de Sapporo.
+231|Dito isso, ele se virou.
+232|Mas, Junpei-kun...
+233|Então ouviu uma voz às suas costas. ^Era June.
+234|Parece que existe um gelo que não vira líquido nem acima de 0 grau, sabia?
+235|???
+236|Eu... já ouvi falar.
+237|Que existe uma água com ponto de fusão de 36 graus...
+238|Uma água com ponto de fusão... de 36 graus?
+239|Quer dizer, uma ⑳f1.água que congela até a 36 graus⑳f0.?
+240|É. Ou, olhando por outro lado, um ⑳f1.gelo que só derrete a 36 graus⑳f0....
+241|《Uma água que congela até a 36 graus???》
+242|《Um gelo que só derrete a 36 graus???》
+243|Fiquei curioso.
+244|Aquilo parecia importante demais para deixar passar.
+245|Junpei perguntou:
+246|Tanto faz.
+247|Bom... tanto faz...
+248|O mais importante agora é sair daqui.
+249|Fingindo que não tinha ouvido, Junpei voltou a vasculhar a câmara.
+250|É estranho mesmo. Inclina a cabeça.
+251|É mesmo, isso ⑳f2.é⑳f0. estranho...
+252|Quem respondeu foi June.
+253|Vira, sim.
+254|Sob pressão alta, o dióxido de carbono também vira líquido.
+255|Mas na pressão normal... a 1 atmosfera...
+256|Não vira líquido, né?
+257|Isso. Acontece a sublimação: ele passa direto de sólido pra gás.
+258|Viu? É estranho mesmo.
+259|A água fica líquida entre 0 e 100 graus.
+260|Então por que o dióxido de carbono não fica?
+261|Então June disse o seguinte:
+262|Parece que existe um gelo que não vira líquido nem acima de 0 grau, sabia?
+263|???
+264|???
+265|Eu... já ouvi falar.
+266|Que existe uma água com ponto de fusão de 36 graus...
+267|Uma água com ponto de fusão... de 36 graus?
+268|Quer dizer, uma ⑳f1.água que congela até a 36 graus⑳f0.?
+269|É. Ou, olhando por outro lado, um ⑳f1.gelo que só derrete a 36 graus⑳f0....
+270|⑳f1.Uma água que congela até a 36 graus⑳f0.???
+271|⑳f1.Um gelo que só derrete a 36 graus⑳f0.???
+272|O frio já tinha chegado ao limite, mas Junpei achou que não podia deixar aquilo passar.
+273|Batendo os pés para esquentar o corpo, ele perguntou:
+274|Que história é essa de ⑳f1.água com ponto de fusão de 36 graus⑳f0....?
+275|Parece que se chama [Ice-9].
+276|[Ice-9]...?
+277|No começo, era uma substância imaginária, inventada por um escritor americano de ficção científica.
+278|Mas parece que há pouco tempo descobriram que ela existe de verdade...
+279|Peraí. Calma lá.
+280|Esse tal de [Ice-9] é gelo ou é água?
+281|É uma água que fica líquida acima de 36 graus e sólida abaixo disso.
+282|É tipo um polimorfo da água comum que a gente conhece, o H2O.
+283|É como a relação entre o diamante e o grafite... Assim dá pra entender?
+284|O diamante e o grafite são feitos de carbono (C), né?
+285|Mas a estrutura do cristal é diferente, e por isso a dureza e as propriedades são totalmente diferentes...
+286|Ou seja, a água comum e o Ice-9 têm uma relação parecida com essa...
+287|Isso.
+288|June continuou:
+289|Conhecem a história da cristalização da glicerina?
+290|Durante quase 150 anos desde a descoberta da glicerina,
+291|podiam esfriar, esquentar ou contar piadas de tiozão das mais geladas,
+292|que ela não cristalizava de jeito nenhum.
+293|Só que, um dia, na década de 1920...
+294|uma glicerina que estava sendo levada pra Inglaterra cristalizou por acaso dentro de um cargueiro.
+295|Aí cientistas do mundo inteiro pediram sementes de cristal daquela glicerina pra pesquisar.
+296|Semente de cristal é o núcleo usado pra fazer cristais.
+297|Com esse núcleo, fica bem mais fácil formar um cristal.
+298|Só que aconteceu uma coisa espantosa.
+299|Não foi só a glicerina com a semente que cristalizou.
+300|Até a glicerina que estava fechada dentro de recipientes começou a cristalizar de repente.
+301|E a história não parou por aí.
+302|A partir daquela época, toda a glicerina que existe no mundo
+303|passou a cristalizar naturalmente, só de baixar a temperatura até 17,8 graus.
+304|Antes, podiam esfriar ou fazer o que fosse, que ela não cristalizava nunca...
+305|Assim que a cristalização aconteceu uma vez, foi como se...
+306|Como se... como é que eu vou dizer...?
+307|Como se as glicerinas cochichassem umas com as outras...
+308|Como se transmitissem a informação entre si por alguma coisa que não se pode ver...
+309|Num piscar de olhos, o fenômeno se espalhou pelo mundo inteiro.
+310|Junpei...
+311|Ficou admirado de verdade.
+312|...ficou admirado de verdade.
+313|Era uma história muito interessante.
+314|Entendi. É uma história interessante. Interessante, mas...
+315|Mas... o que é que ela tem a ver com o tal do Ice-9?
+316|Perguntou Junpei, de braços cruzados.
+318|Já estava de saco cheio.
+319|...já estava de saco cheio.
+320|"Lá vem ela com essas histórias de ocultismo..." ^Foi o que ele pensou.
+321|Cristalizar só de baixar a temperatura, sem semente de cristal nenhuma?
+322|Que besteira. ^Aquilo não existia.
+323|Não dava nem para discutir...
+324|Mesmo resmungando por dentro, Junpei perguntou:
+325|Mas... o que é que essa história tem a ver com o tal do Ice-9?
+326|Quem respondeu não foi June, mas, para surpresa dele, Santa.
+327|Ela quer dizer que o que aconteceu com a glicerina é igual ao Ice-9, né?
+328|Igual...? Se for igual, a gente está ferrado.
+329|Se a água começasse a congelar a 36 graus no mundo inteiro...
+330|Se isso acontecesse...
+331|Seria o fim do mundo.
+332|Disse Santa, com toda a naturalidade.
+334|Bom, antes disso, parece que é a nossa vida que tá chegando ao fim.
+335|Era verdade...
+336|Junpei estremeceu, como se tivesse tido um espasmo.
+337|Pronto, chega de papo furado. Não achei que fosse render tanto.
+338|Fui eu que puxei o assunto, mas já cheguei no meu limite.
+339|Falando sério... a coisa tá feia...
+340|Meu nome aqui pode ser ⑳f1.Santa⑳f0., mas eu não cresci na Finlândia.
+341|Eu não me dou bem com o frio.
+342|Então é isso, senhores... Vamos mexer esse corpo e achar logo um jeito de sair daqui.
+343|Talvez para esquecer o frio, Santa despejou tudo de uma vez e voltou sozinho à busca.
+344|Mas que cara folgado...
+345|Apesar da reclamação, Junpei também não podia ficar parado.
+346|[Ice-9], é...? Fiquei curioso, mas isso fica pra depois.
+347|Junpei olhou para June, assentiu com firmeza e começou a revirar o recinto congelado.
+348|Ao lado da porta estava o cano estourado. ^Um fio de água morna escorria dele.
+349|Eu ponho esta água na garrafa cheia de gelo seco...
+350|E fecho bem a tampa... Assim.
+351|Aí é só amarrar bem esta [bomba de garrafa PET] na maçaneta...
+352|Pronto... Tudo preparado!
+353|E agora... O que é que eu faço mesmo?
+354|Tem que dar uma pancada.
+355|A garrafa já tá inchada, prestes a estourar.
+356|Joga uma pedrinha nela que explode sozinha.
+357|Uma pedrinha... Uma pedrinha...
+358|Murmurando, Junpei olhou para o chão.
+359|Ali estavam espalhados restos do gelo seco que ele tinha quebrado antes.
+360|Boa, vai ser com isto.
+361|Junpei esticou a manga da camisa, cobriu a mão e pegou um pedaço de gelo seco.
+362|Ah, gelo seco. Acho que vai dar certo.
+363|Era um pedaço, mas não era pequeno. ^Tinha mais ou menos o tamanho de uma bola de bilhar.
+364|É perigoso, fiquem longe. Se escondam atrás de alguma coisa.
+365|Santa e June fizeram cara de quem não sabia o que fazer...
+366|Se esconder atrás do quê...?
+367|Não tem nenhum lugar onde dê pra se esconder...
+368|...
+369|...
+370|Tem, sim!
+371|Olha! Aqui! Aqui dentro!
+372|Junpei escancarou a portinhola do depósito no chão.
+373|⑳C5│Already obtained the frozen pork⑳C0
+374|⑳C5│If you forgot to take the[frozen pork]⑳C0
+375|Vamos! Entrem aqui, rápido!
+376|Santa e June assentiram e pularam no buraco.
+377|Junpei foi logo atrás.
+378|Na mão dele, um pedaço pesado de dióxido de carbono...
+379|Ele o apertou com força e armou o braço.
+380|Certo, lá vou eu!
+381|3!⑳w45.⑳n
+382|4!⑳w45.⑳n
+383|5!⑳w45.⑳n
+384|Está aumentando!
+385|Ih, errei!
+386|Que piada mais velha, cara...
+387|Foi mal, foi mal.
+388|Agora é pra valer. Prontos?
+389|Sim! Quando quiser!
+390|Joga logo essa droga...
+391|Certo, lá vou eu!
+392|3!⑳w45.⑳n
+393|2!⑳w45.⑳n
+394|1!⑳w45.⑳n
+395|Junpei arremessou o pedaço de gelo seco com toda a força.
+396|Ao mesmo tempo, ele se abaixou depressa. ^E então...!
+397|...
+398|...
+399|Os três saltaram para fora do buraco e correram até a porta.
+400|Junpei-kun! ^O gelo da porta--!
+401|É, sumiu!
+402|Se despedaçou com a explosão!
+403|Boa, vamos abrir!
+404|Junpei girou a maçaneta e empurrou a porta de uma vez.
+405|Os três saíram da câmara aos trambolhões, enroscados, um querendo passar na frente do outro.
+406|Ebaaaa! Saímooos!
+407|Com uma voz toda mole, June se agachou ali mesmo.
+408|Sai da frente!
+409|Santa empurrou Junpei, correu direto para a grelha e se agarrou a ela.
+410|Ai! Que quente!! Quente demais, porra!!
+411|Berrando como sempre, ele desandou a chutar a grelha.
+412|Bom, isso aí é pra assar comida... Não é pra se aquecer.
+413|Falando nisso... cadê a Lotus?
+414|Ele olhou de um lado para o outro. Ela estava sentada no balcão, coçando o decote.
+415|*Bocejo*... Bem-vindos de volta. Cansei de esperar.
+416|Com um grande bocejo, Lotus pulou do balcão.
+417|Junpei cerrou os punhos e foi até ela.
+418|Você... estava fazendo o quê...?
+419|O quê...? Esperando, ué.
+420|A gente quase morreu!
+421|Ah, é?
+422|Mas não morreram, não é? Que bom, que bom.
+423|S-Sua...
+424|Brincadeira. Não parece, mas eu estava preocupada, viuuu?
+425|Mentira!
+426|Não é mentiraaa! Se vocês morressem, eu ia ficar em apuros.
+427|Ia ficar presa aqui e, no fim, bateria as botas também. Não é?
+428|...
+429|Eu fiz tudo o que podia.
+430|Até procurei alguma coisa que servisse para arrombar a porta.
+431|Mas... não tinha. Não achei nada.
+432|Então só me restava esperar, não é?
+433|Ou o quê? Queriam que eu ligasse para os bombeiros?
+434|Disse Lotus, sem o menor remorso.
+435|Junpei engoliu a raiva que ia fervendo dentro dele...
+436|Tá bom, já entendi.
+437|Mas tem uma coisa que eu quero confirmar.
+438|O quê?
+439|Quem fechou a porta... não foi você, né?
+440|E-Ei, pode parar! Está desconfiando de mim?!
+441|Eu nunca faria uma coisa dessas! A porta fechou sozinha!
+442|Já falei: se vocês morrerem, eu também fico em apuros.
+443|...É, faz sentido.
+444|Afinal, a porta emperrar tinha sido praticamente um acidente...
+445|Se a Lotus quisesse matar a gente, era só passar a tranca pelo lado de fora.
+446|Mas ela não fez isso. ^Não ter feito ⑳f2.nada⑳f0. até pode ser um tipo de culpa, mas...
+447|Pelo menos não dá pra dizer que ela tinha intenção clara de matar...
+448|Junpei pediu desculpas com sinceridade.
+449|Foi mal por ter desconfiado de você...
+450|Hm? Bom... Se você entendeu, tudo bem...
+451|Lotus desviou o olhar e enrolou uma mecha de cabelo no dedo.
+452|Então Santa apareceu...
+453|Ei, até quando vocês vão ficar de papo?
+454|Acabou o recreio.
+455|Principalmente pra essa mulher aí, que tá de folga desde aquela hora.
+456|Que grosseria! Eu também fiz muita--!
+457|Tá, tá, mexe as mãos e os pés em vez da boca! Vamos voltar a procurar!
+458|⑳C5│Already obtained the frozen pork⑳C0
+459|⑳C5│If you forgot to take the[frozen pork]⑳C0
+460|Ah, é mesmo...
+461|Junpei, você esqueceu uma coisa.
+462|Dizendo isso, Santa jogou para ele algo do tamanho de uma bola de rúgbi.
+463|Junpei agarrou a coisa no ar e olhou para ela.
+464|O que é isto...?
+465|É a [carne de porco congelada]. Eu trouxe da câmara frigorífica.
+466|É que ela parece... muito suspeita.

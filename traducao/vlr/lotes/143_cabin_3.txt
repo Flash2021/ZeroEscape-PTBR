@@ -1,0 +1,97 @@
+1070|Sig|Oh...|お、こいつは……。
+1071|Sig|This is just like the code we saw in the Ambidex Room.|アンビデックスルーム――例のエレベータの中で見たものと同じじゃないか。
+1072|Sig|I mean, it's a different code of course, but it looks really similar.|もちろん、記号や配置はあのときとは違うが……。
+1073|Sig|I think this probably opens a safe!|とにかくこいつを使えば、金庫を開くことができそうだ。
+1075|Sig|Huh? ^This one's different...|ん……？さっきとは表示が変わってるな。
+1076|Sig|The shapes are different, and so is the placement...|違う図形、違う配置になってる。
+1077|Sig|Anyway, I'm pretty sure this is for the safe too.|まあとにかく、こいつも金庫で使うものであることに違いはあるまい。
+1078|Sig|I'd better make sure to remember them.|しっかりと覚えておこう。
+1079||There's a small device with a screen on it in the locker. ^The screen is flashing white.|ロッカーの中に小型のモニターがある。画面が白く光っている。
+1080||It's empty.|中にはもうなにもない。
+1082|Sig|A safe.|金庫だな。
+1083|Sig|It looks just like the one in the Ambidex Room.|アンビデックスルーム――例のエレベータの中にあったものと同じだ。
+1084|Sig|I wonder if I can open it the same way...|ってことは、開き方も同じか……？
+1085|Sig|Let's try entering the passcode...|パネルにパスワードを入力すればいいんだよな。
+1088|Sig|Man, what good is a victory dance when there's no one there to see it...?|って、ひとりでガッツポーズなんかしても虚しいだけだな。
+1089|Sig|I'm lonely...|やっぱり喜びを分かち合う奴がそばにいないと……。
+1091|Sig|Oh well. I'll just have a look inside...|まあいい……。とにかく中身をあらためさせてもらうとしよう。
+1092|Sig|Ha-ha! ^Unlocking successful!|よし、ＯＫだ！解除成功！
+1093|Sig|I wonder what's inside this time...|今度はなにが入ってるんだ？
+1094||The safe is locked up tight.|金庫の扉は固く閉ざされている。
+1095|Sig|Damn... ^What should I do?|ダメだ……。わからん。
+1097||The safe is locked up tight.|金庫の扉はかたく閉ざされている。
+1098||There's no point to just punching in random guesses. ^I need to look for a clue.|デタラメに入力しても無駄だろう。手がかりを探そう。
+1099|Sig|Wait a minute...|あ、でも……待てよ。
+1100|Sig|If I look through the stuff in here without telling Phi and Alice, they might be suspicious later.|あのふたりに知らせずに勝手に金庫の中をあさったら、後々あらぬ嫌疑をかけられそうだな。
+1101||"You took something when we weren't looking!"|『おまえ、私たちが見ていないところで、こっそりとなにか盗っただろう！』
+1102|Sig|Yeah, those are two bad sides I _really_ don't want to be on.|そんなふうに疑われてはたまらない。
+1103|Sig|I think I'll just go get them before I go through it.|やっぱりこいつに手をつける前に、あのふたりを呼んで来よう。
+1104||Well, that was easy enough.|というわけで……。
+1105|Ali|H-Hey, what's this?!|ちょ、ちょっと、なによ、これ……！
+1106|Phi|Did you open this, Sigma?|シグマ、おまえが開いたのか？
+1107|Sig|Yeah, who else could have?|俺以外に誰がいるって言うんだよ。
+1108|Ali|Why didn't you tell us sooner!?|なんでもっと早く知らせてくれなかったのよ！
+1109|Sig|What?!|早くって言ったって……。
+1110|Phi|Forget about it, Alice.|まあ、いいじゃないか、アリス。
+1111|Phi|Let's just see what's in there.|とにかく、中を調べてみよう。
+1112|Phi|...What's this thing?|まずこいつはなんだ……？
+1113|Ali|A map.|マップね。
+1114|Ali|It says "FLOOR A."|左上に【FLOOR-A】――【Ａ階】って書いてあるわ。
+1115|Sig|Hm...|うむ……。
+1116|Phi|We can look at it more later.|じっくりと眺めるのは後でいいだろう。
+1117|Phi|There's more stuff in the safe. ^Why don't we get all of it before we start going through it?|金庫の中身はまだある。ひとまず全部出してみないか？
+1118|Sig|Good idea.|了解だ。
+1119|Sig|Looks like we've got...^a card.|これは……カードだな。
+1120|Sig|Whoop, make that two cards.|同じものが２枚あるが……。
+1121|Ali|Th-This is one of those cards for the AB Rooms!|こ、これって【ＡＢルームのカードキー】じゃない！
+1122|Ali|See? It says "AMBIDEX ROOM" right there!|ほら、表面に【AMBIDEX ROOM】って書いてあるわ！
+1123|Phi|So it does.|確かに、そのようだな。
+1124|Sig|Then we can use these to open the AB Rooms...|ということは、こいつを使えば、ＡＢルームの扉を開くことが……。
+1125|Ali|Yes.|ええ……。
+1126|Sig|But... ^How are we supposed to get back there?|だが……どうやってＡＢルームがある倉庫まで戻ればいいんだ？
+1127|Sig|The door to the warehouse is still locked.|仮に引き返したとしても、倉庫の扉にはロックがかかってるわけで……。
+1128|Phi|I think the answer to that question is in the safe.|どうやらその答えは金庫の中にありそうだぞ。
+1129|Phi|Check out this note.|１枚のメモがある。読んでみてくれ。
+1130|Sig|Hare are a few more rules for you!|【ルールの補足】……なんだウサ。
+1131|Sig|Once you've opened a door, you can hop through it as much as you like.|一度開いた扉は、内側からでも外側からでも自由に開くことができるんだウサ。
+1132|Sig|The Chromatic Doors are like that too! Once you open them, even I carrot keep you from going in and out of them!|『ＣＤ＝カラードドア』も同様。一度開きさえすれば、何度でも出入りすることができる。
+1133|Sig|Any color of bracelet can go through them, and as many people as you like.|またこのときには、人数制限や色の制限も解除されるんだウサ。
+1134|Sig|But! But but but, you have to escape before you can take advantage of this Free Rein Rule!|ただしＣＤの先にある部屋を抜けた後じゃないと、この【自由開放ルール】は適用されないんだウサ。
+1135|Sig|Once you've activated a Chromatic Door and gone through it to the puzzle beyond, it warren't let you go back until you've solved the puzzle.|部屋の出口を開ける前に来た道を戻ろうと思っても、扉は一方通行になったままだから注意するように、なんだウサ。
+1136|Ali|I see...|なるほど……。
+1137|Ali|So once we can get out of the crew quarters, we can head back to the warehouse.|要するに、このキャビンのある区画を脱け出しさえすれば、倉庫へと引き返すことも可能になる。
+1138|Ali|Right?|そういうことね……？
+1139|Phi|Yeah, seems like it.|ああ、そのようだな。
+1140|Phi|And this key is how we're going to get out of here.|そしてそのための【鍵】は……。
+1141|Sig|Right.|こいつか……。
+1142|Ali|So this key will open the door at the end of the hallway?|これを使えば、通路の突き当たりにあった出口の扉を開くことが……。
+1143|Sig|Let's go!|よし、それじゃあ――！
+1144|Ali|Wait!|あ、ちょっと待って！最後にひとつだけ……。
+1145|Ali|What about this book on the top of the safe?|この金庫の上に置いてある本についてだけど……。
+1146|Ali|What about this book on top of the desk?|この机の上に置いてある本についてだけど……。
+1147|Sig|Hm? ^Oh, it's a book about cats, but do we have time for that right meow?|ああ、それか？そいつは猫の本にゃ。
+1148|Phi|"Meow"?|にゃ？
+1149|Sig|Sorry... ^It's this sort of...I guess you could call it a tic.|ああ、すまん……。小さい頃からの癖にゃんだ。
+1150|Sig|I've had it since I was young. ^I wish I was just kitten, but I can't control it.|俺、猫に関係のある話をすると、どうしても猫語になっちまうんだよにゃー。
+1151|Sig|It's not dangerous, though. You're purrrrfectly fine.|まあ、特に意味はにゃいから、気にしないでくれ。
+1152|Ali|Not...dangerous...?|気にするなって……
+1153|Phi|Um...|言われても……。
+1156|Sig|Anyway, the book's called "Shrodingers Cat"—|とにかくそいつは『スクロエディンジャーズ・キャット』ってタイトルの猫の本で……。
+1157|Phi|Don't you mean _Schrödinger's_ Cat?|【シュレディンガーの猫】……だろ？
+1158|Sig|Oh, you've heard of it?|知ってるのか、おまえ……？
+1159|Phi|I think it'd be harder to find someone who _hasn't_ heard of it.|知らない奴を探すほうが難しいと思うが……。
+1160|Sig|Fur real? ^Do you know what it is too, Alice?|ってことは、アリスも？
+1161|Ali|Of course I do. ^I was just wondering why this book was here.|もちろん知ってるわ。ただ、どうしてそんな本がここにあるのかと思って……。
+1162|Sig|So what _is_ Schrödinger's cat?|【シュレディンガーの猫】ってにゃんだよ？
+1163|Phi|It's a quantum physics thought experiment.|シュレディンガー氏が考えた、量子論に関する有名な思考実験のことだ。
+1164|Phi|The book probably discusses the principles the experiment talks about in more depth.|おそらくこの本はそれについて書かれたものなんだろう。
+1165|Phi|See, Erwin Rudolf Josef Alexander Schrödinger was a scholar of theoretical physics in Austria.|エルヴィーン・ルードルフ・ヨーゼフ・アレクサンダー・/シュレディンガーは、
+1166|Phi|He was born in 1887, and—|1887年に生まれたオーストリアの理論物理学者で―――
+1167|Sig|Wait!|ああーっ、ちょっと待った！
+1168|Sig|Is this going to be a...long story?|もしかしてその話って……長くなる？
+1169|Phi|Yes.|もしかしなくても。
+1170|Sig|Thought so. ^How about we talk about it later, then?|そうか。そうだよな。だったらその話はあとにしないか？
+1171|Sig|I mean, we _just_ found the key that'll get us out of here...|せっかくこうして、出口の鍵と思しきものが見つかったわけだし……。
+1172|Phi|You...do have a point there.|確かに……それもそうだな。
+1173|Ali|Yes he does. ^We should leave. Now.|そうね。まずはここを出ることのほうが先だわ。
+1174|Sig|All right! ^Let's go!|よし！それじゃあ行こう！

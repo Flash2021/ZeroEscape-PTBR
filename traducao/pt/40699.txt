@@ -1,0 +1,65 @@
+0|Os três saíram da sala de cirurgia...
+1|Dobraram o corredor algumas vezes e seguiram em frente.
+3|...Aqui também, é?
+4|De que adianta ter porta, se tá tudo trancado...?
+5|E a próxima...?
+6|Aquela porta ficava em uma curva do corredor.
+7|Vamos tentar?
+8|Junpei segurou o puxador e, com toda a força...
+9|...ia abrir a porta, quando de repente ouviu uma voz.
+10|Vinha de trás dele...
+12|Junpei-kun!!
+13|Hã...?
+14|Ele se virou como um furacão.
+15|Do outro lado do corredor, alguém vinha correndo.
+16|Eram três pessoas.
+17|June...?
+18|E o Santa e a Lotus também!
+19|Eles pararam diante do grupo de Junpei, ofegantes.
+20|Ei! Que história é essa?!
+21|O que vocês estão fazendo aqui?!
+22|O que a gente...? Bom, é que...
+23|Foi então que veio a voz de Clover...
+24|Ei, gente, podem vir aqui um pouquinho?
+25|Ela estava no fim da passagem que virava à direita.
+26|Todos correram até lá...
+27|Olha, isto aqui.
+28|Havia alguma coisa colada na parede do fundo.
+30|É um mapa do navio...
+31|Em cima, à esquerda, está escrito [C-Deck].
+32|Então é o mapa deste andar?
+33|A porta [7] e...⑳N
+34|a porta [8]... Seguindo os dois caminhos, dá pra ver que eles saem neste corredor.
+35|Resumindo...
+36|Resumindo: é como eu falei.
+37|Até acharmos a porta [9], a gente não se separa de vez.
+38|Mesmo que se separe por um tempo, sempre acaba se encontrando em algum lugar.
+39|Senão, ninguém ia conseguir abrir a porta [9].
+40|É assim que funciona esse tal de Jogo Nonário.
+41|Entendi...
+42|Junpei olhou mais uma vez para o mapa do navio.
+43|Ué?
+44|Ei, será que aqui na frente é...
+45|Foi quando ele percebeu uma coisa inacreditável... ou melhor, desanimadora.
+46|Ah...
+47|Tá de brincadeira, né...?
+48|Os outros também tinham percebido.
+49|...Enfim, vamos.
+50|É...
+51|Todos foram ao mesmo tempo para a frente da porta.
+52|Opa, ia esquecendo... Isto aqui a gente tem que levar.
+53|Junpei arrancou o [mapa do navio] da parede, enfiou no bolso e foi atrás deles.
+54|Os seis... formaram um arco em volta da porta.
+55|Santa deu um passo à frente.
+56|Com a mão no puxador, ele perguntou:
+57|Prontos...? Vou abrir, hein...?
+58|Cinco cabeças fizeram que sim, devagar.
+59|Depois de ver isso, Santa escancarou a porta com tanta força que parecia querer arrombá-la.
+60|E os seis... correram para dentro.
+61|Nem era preciso olhar ao redor para saber que lugar era aquele.
+62|Eu sabia...
+63|Era exatamente como estava no mapa.
+64|A gente voltou...
+65|...pra enfermaria.
+66|...
+67|...

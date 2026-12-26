@@ -1,0 +1,222 @@
+0|É aqui...?
+1|É...
+2|De fato... é uma daquelas bombas.
+3|O número é... 02.
+4|Então, com esta, a gente achou todas as três bombas, é isso?
+5|Não, não dá para ter certeza.
+6|Como o K disse, pode haver outras por aí, da 04 em diante...
+9|Clover, você já avisou os outros?
+10|Bom, avisar... hum... é que...
+11|Pra começar, não fui eu que achei isto primeiro.
+12|Então quem foi...?
+13|O K e a Luna.
+14|Os dois acharam a bomba e vieram avisar na enfermaria.
+15|E quem tava na enfermaria nessa hora?
+16|Todo mundo.
+17|O Tenmyouji-san e o Dio.
+18|E a Alice e o Quark também, é claro...
+19|Só que os dois continuavam dormindo, por causa do Soporil...
+20|Então, tirando esses dois, todos já estão sabendo.
+21|Da existência desta bomba...
+22|É.
+23|Mas eu não tô vendo ninguém.
+24|Pra onde os outros foram?
+25|Foram procurar você e a Phi.
+26|Depois de passar aqui uma vez, pra ver a bomba.
+27|E a Alice e o Quark, como é que eles tão?
+28|Estáveis, acho que é assim que se fala...
+29|Os dois tão dormindo tranquilos, respirando direitinho...
+30|Por precaução, a gente também conferiu os sinais vitais. Parece que não tem nada de anormal.
+31|Ah, é...?
+32|Eu e a Phi nos olhamos... e soltamos um suspiro de alívio.
+33|Ah, é mesmo...
+34|As pulseiras dos quatro que tavam na enfermaria...
+35|Eu olhei as cores, por via das dúvidas. Vou contar pra vocês.
+36|Segundo a Clover...
+37|Primeiro, a pulseira da Alice era solo, verde. Depois, a do Quark...
+39|...tinha mudado para solo, azul.
+40|Em seguida, a do Dio. A dele era de dupla, amarela...
+41|E a que restava, ciano, também de dupla, estava no pulso esquerdo do Tenmyouji.
+42|Então... como é que ficam as próximas combinações?
+43|As próximas portas cromáticas a abrir são as brancas.
+44|Portanto, é só pensar nas combinações em que a mistura das cores dá branco.
+45|A Phi disse isso e explicou como seriam as próximas combinações.
+46|--Opção A--
+47|A Phi e o Tenmyouji, a dupla ciano, vão comigo, o solo vermelho, e abrimos uma porta branca.
+48|O K e o Dio, a dupla amarela, vão com o Quark, o solo azul, e abrem uma porta branca.
+49|A Clover e a Luna, a dupla magenta, vão com a Alice, a solo verde, e abrem uma porta branca.
+50|Hã...?
+51|Da próxima vez, só tem a opção A?
+52|Isso.
+53|Para abrir as segundas portas brancas, não existe nenhuma outra combinação.
+54|E o que a gente faz com a Alice e o Quark?
+55|A Luna disse que eles vão demorar pra acordar...
+56|Não há o que fazer. Só nos resta carregá-los.
+57|Sem três pulseiras, a segunda porta não abre.
+58|E, se não conseguirmos abri-la...
+59|A tal da penalidade, é...?
+60|Exatamente.
+61|Com a Alice, não precisa se preocupar.
+62|Eu sou da mesma equipe que ela...
+63|Você vai carregar ela no colo?
+64|Vou.
+65|E peço pra Luna me ajudar...
+66|De fato, a Luna ajudaria de muito bom grado.
+67|E o Quark...?
+68|O K está na mesma equipe.
+69|Deixando com ele, não deve haver problema.
+72|Mas, falando sério, o que é que a gente faz com esta bomba...?
+73|A Alice disse que, enquanto ninguém apertar o botão do controle, ela é segura...
+74|Só que também não dá pra deixar ela assim pra sempre, né?
+75|No pior dos casos, o calor pode queimar tudo num raio de centenas de quilômetros...
+76|Espera...
+77|Num raio de... centenas de quilômetros?!
+78|Ei, que história é essa, Clover...?
+79|A bomba que plantaram aqui não era igual a 1 tonelada de TNT?
+80|É claro que isso já é um perigo, mas não tem força pra queimar tudo num raio de centenas de quilômetros...
+81|Pois é. Só que talvez tenha.
+82|Dependendo do caso...
+84|Ah, é isso... Então é isso...!
+85|Quer dizer que pode ter uma quantidade muito maior de anti-hidrogênio guardada neste prédio?!
+86|Ah, é isso...
+87|Então é isso...
+88|Quer dizer que pode haver uma quantidade muito maior de anti-hidrogênio guardada neste prédio?
+89|Para ser usada naquele reator...
+90|Pra ser usada naquele reator...
+91|...o reator de antimatéria, que dá para ver ali...
+92|Isso mesmo.
+93|Dizem que hoje existem, no mundo todo, 18 reatores de antimatéria...
+94|Se aquele ali for um deles...
+95|...a quantidade de anti-hidrogênio guardada aqui... deve ser...
+96|Deve ser...?
+97|3,5 kg.
+98|T-Três quilos e meio?!
+99|Isso é 10 mil vezes aqueles 350 mg que a Alice deu de exemplo!
+100|É, dá isso...
+101|Por isso, se tudo isso acabar explodindo junto...
+102|Vai liberar 10 mil vezes a energia da bomba atômica que caiu em Hiroshima.
+103|Não pode ser...
+104|10 mil vezes... a energia...
+107|Aliás, Clover, como é que você sabe de uma coisa dessas?
+108|D-De que coisa...?
+109|Dos reatores de antimatéria.
+110|Hum... é que... isso... foi num treinamento...
+111|Treinamento de quê...?
+112|Do trabalho...
+113|Saquei.
+114|Quer dizer que, hoje em dia, nos cafés-bar, o gerente ensina quantos reatores de antimatéria existem.
+115|E ainda faz a gentileza de contar quanto anti-hidrogênio fica guardado neles.
+118|Essa história de trabalhar num café-bar é mentira, né?
+119|Quem falou do café-bar foi a Alice...?
+120|Foi.
+121|Ah, é...?
+122|Bom... então é verdade.
+123|Como assim, "bom"?! Que "bom" é esse?!
+124|É metade de um bombom.
+125|V-Você... tá de brincadeira comigo?
+126|Enfim, eu trabalho num café-bar, sim! É verdade!
+127|Só que isso também é, digamos, o meu disfarce...
+128|Hã...?
+129|Então qual é o seu trabalho de verdade...?
+132|Desculpa...
+133|Mais do que isso, eu não posso contar.
+134|Por quê?
+135|Porque é segredo.
+136|Segredo de quê?
+137|De Estado...
+138|De Estado...?
+139|Ah, falando nisso, a Alice disse a mesma coisa.
+140|Que o trabalho dela é eliminar inimigos do Estado...
+141|Então vocês duas trabalham mesmo no mesmo lugar, né?
+145|Ah!
+146|Essa não!
+147|Olha quanto tempo falta na sua pulseira!
+148|Quanto tempo falta?
+149|Pra abrirem as primeiras portas cromáticas!
+150|Anda, rápido!
+151|Ugh...
+152|A hora que a gente combinou... já passou faz 5 minutos!
+153|Então é isso, eu vou indo na frente!
+154|Pra enfermaria, onde a gente combinou de se juntar!
+155|Vocês dois também, venham logo, hein?!
+156|Então tchau, até já!
+157|Ei!
+158|Espera aí, Clo... ver... Tsc...
+160|Foi embora...
+163|Não tem jeito.
+164|Vamos atrás dela também.
+165|Não, espere.
+166|Antes disso, tem uma coisa que eu quero verificar.
+167|Que você quer... verificar...?
+170|Ah, Sigma-san, Phi-san... Como vocês demoraram!
+171|O que estavam fazendo?
+172|Ah, uma coisinha.
+173|Todos já estavam reunidos na enfermaria. A Clover, o Tenmyouji... O K, o Dio... E também a Alice, é claro...
+177|...e o Quark.
+178|Os dois dormiam, respirando tranquilos. A expressão de loucura que tinham mostrado naquela mesma sala havia sumido por completo.
+180|A Clover-san nos contou.
+181|Vocês dois também viram a bomba 02 na sala de controle, não é?
+182|É, eu vi muito bem, com estes olhos.
+183|O que é que a gente faz, afinal...?
+184|Com essa, já são três bombas...
+185|É claro que não podemos deixá-las como estão.
+186|Se não tomarmos alguma providência...
+187|Se é isso, há um jeito bem rápido.
+188|Um jeito... bem rápido?
+189|Primeiro, lembrem-se do que a Alice disse.
+192|Viu o conector que há na lateral?
+195|Ou seja... se soubermos a senha, tudo se resolve...?
+196|Não, espera aí.
+197|Antes disso, pra digitar a senha, precisava do tal terminal próprio.
+198|Sem ele, não dá pra fazer nada, dá?
+199|Não se preocupe.
+200|Essa parte já está resolvida.
+201|...Hã?
+202|Sigma, mostre para eles.
+203|Fiz que sim com a cabeça, tirei um aparelho do bolso e o mostrei a todos.
+204|Ora, isto não é aquilo que estava no cofre da sala de controle?
+205|É, isso mesmo.
+206|Naquela hora eu não fazia ideia de pra que servia. Mas, agora há pouco... a Phi se tocou.
+207|Aí nós dois resolvemos testar, depois que a Clover saiu da sala de controle. E então...
+210|...o plugue do aparelho encaixou direitinho.
+211|No conector da bomba.
+212|A gente também já testou o funcionamento.
+213|Digitei umas letras quaisquer, e ele respondeu. É claro que deu "ERROR"...
+217|Portanto, não precisamos mais procurar o terminal próprio de que a Alice falou.
+218|Mas... por que uma coisa dessas estaria na sala de controle...?
+219|Foi o Chefe Zero que... deixou aí?
+220|Então quem plantou as bombas também seria o Chefe Zero...
+221|Mas... isso não é meio estranho?
+222|O objetivo do Chefe Zero é nos fazer jogar o Jogo Nonário, não é?
+223|Então, por que bombas...?
+224|Vai ver ele quer mandar tudo pelos ares, com prédio e tudo, se alguém quebrar feio as regras.
+225|Isso não faz sentido.
+226|As nossas pulseiras já têm um veneno, a tubocurarina, não têm?
+227|Se alguém quebrar as regras, é só injetar isso.
+228|É... tem razão...
+233|Seja como for, uma coisa é certa.
+234|O culpado que plantou as bombas está aqui, entre nós. Sem dúvida nenhuma.
+235|Se ele é ou não o Chefe Zero, isso é outra história...
+236|E é claro que ele deve saber a senha de emergência.
+237|Então, se descobrirmos quem é e o interrogarmos...
+238|...conseguimos fazer as bombas pararem...
+239|Exatamente.
+240|Esse é o jeito mais rápido, de que eu falei.
+243|Vamos, seja sincero e se apresente.
+244|Quem foi que plantou as bombas...?
+245|É claro que não adianta pedir. Ninguém vai confessar assim, "sim, fui eu".
+246|Por isso, agora vamos fazer uma revista.
+247|Uma... revista?
+248|Sim, isso mesmo.
+249|As bombas são acionadas por controle remoto.
+250|Portanto, o culpado deve ter consigo alguma coisa parecida com um controle, para detoná-las.
+251|E é isso que você quer... achar agora?
+252|Exato.
+253|Mas...
+254|Nada de "mas".
+255|Se alguém se recusar, na mesma hora eu vou considerar que é o culpado.
+256|Se não quiserem ficar sob suspeita, obedeçam sem reclamar.
+257|...Está bem?
+260|Bom, então vou começar agora mesmo.
+261|O primeiro a ser revistado vai ser...
+262|Hum... vejamos...

@@ -1,0 +1,181 @@
+0|Ten|Quark!|ク、クォーク――！
+1|Ten|C'mon, kid!|おい、クォーク！
+2|Ten|Get ahold of yourself!|しっかりしろ！
+3|nov|Tenmyouji grabbed Quark's shoulders and began to shake him desperately.|天明寺がクォークの肩をつかんで強く揺さぶる。
+4|nov|It was Clover who stopped him.|あわててそれを制したのは四葉だった。
+5|Clo|H-Hey, what're you doing?!|ちょ、ちょっとなにやってんのよ！
+6|Clo|He's sick, and we don't even know what's wrong with him!|クォークは病人なんだよ！？
+7|Clo|What if you make him worse?!|安静にしておかないと悪化しちゃうかもしれないじゃん！
+8|Ten|Then what am I supposed to _do_?!|では、どうすればいいんじゃ……！
+9|Ten|I have to save him!|どうすればクォークは助かる……！
+10|Dio|"Save"? That seems a little extreme...|『助かる』って……ちょっと大袈裟すぎやしねえか？
+11|Dio|Maybe he just has anemia or something.|単に貧血を起こしてぶっ倒れただけかもしれねえだろ。
+12|Ten|No, that's not it.|いいや、そんなことはない。
+13|Ten|I know him better than any of you.|この子のことは、わしが一番よく知っておる。
+14|Ten|He doesn't have anemia. He's never just...collapsed before.|この子が貧血を起こして倒れたことなど、今までに一度も……。
+15|Dio|Well then call an ambulance and stop freaking out about it.|じゃあ、救急車でも呼んだらどうだ？
+16|Ten|You son of a bitch! This is serious!|キ、キサマ……ふざけておるのか！？
+17|Phi|The infirmary seems pretty well-equipped.|ここは医務室。
+18|Phi|There're plenty of diagnostic tools, but...|ひととおり診療用の設備は整っているようだが……。
+19|Clo|Without a doctor, there's not going to be much we can do with them.|肝心のお医者さんがいないと、どうにもならないよね。
+20|Sig|Oh, right...|ああ、だったら……。
+21|Sig|Well, we've got Luna.|だったら――ルナがいる。
+22|Phi|Luna?|ルナ？
+23|Ten|That's right! I remember Dio saying something!|ああ、そういえば、ディオが言っておったな！
+24|Ten|You have a medical license, don't you?!|ルナは医療関係の国家資格を持っておると！
+25|Phi|Wait, really?|本当なのか？
+26|Phi|Is that true, Luna?|ルナ。
+27|Lun|Um, well, yes, but...|ええ、まあ、いちおう……。
+28|Ten|You have to take a look at him, then!|では頼む！
+29|Ten|Please! Quark needs your help!|クォークを診てやってくれ！
+31|Lun|I'll see what I can do.|わかりました。
+33|Lun|It's called an "ADAM."|正式名称は【ADAM】――。
+34|Lun|It uses nuclear magnetic resonance imaging to examine and diagnose people.|核磁気共鳴現象を利用した生体の自動診断解析装置で……。
+35|Sig|So that thing can tell us what's wrong with Quark?|そいつを使えば、クォークの病状がわかるってわけだな？
+37|Lun|I believe it can.|おそらく。
+38|Phi|I don't want to rush you, but the sooner the better.|それではさっそくだが、始めてもらうことにしよう。
+39|Phi|Just let us know if you need anything.|頼んだぞ、ルナ。
+40|Lun|Of course.|了解です。
+45|nov|Words too complicated for me to understand scrolled across it, and as she read them Luna's face grew dark.|装置のモニターを埋め尽くすように、難解な専門用語が流れていく。
+52|sem|(Oh no...)|（嫌な予感がした……）
+56|Sig|Have you heard of this virus?|みんなも、知ってるのか？
+57|Sig|Radical-6, I mean.|ラジカル６のこと……。
+59|Dio|I told Alice and Tenmyouji about it.|天明寺とアリスには、俺から話した。
+60|Clo|Phi and I heard about it from Luna...|私とファイは、ルナから話を……。
+61|nov|Dio and Luna were two of the first people to investigate the infirmary.|ディオとルナは、最初に医務室を探索したメンバーだ。
+62|nov|They must have seen the newspaper clipping that Quark found...|そのときにふたりも見たのだろう、クォークが持っていた例の新聞の切り抜きを……。
+63|nov|I'd stayed behind after the AB Game, and they'd all split up and gone into different rooms.|それからＡＢゲームを経て、俺を除く８人は３つの部屋に分かれていった。
+64|nov|It seemed like, one way or another, everyone had heard about Radical-6.|ラジカル６の件は、どうやらそのときに、他のみんなに伝えられたようだった。
+65|Ten|N-No...|そ、そんな……。
+66|Ten|He can't...|まさか……。
+67|Ten|How could he have gotten infected? That's not possible...|まさかクォークが……あのウイルスに感染してしまったとは……。
+68|nov|Something about the tone of his voice seemed...strange.|『あの』……？
+69|nov|Why wasn't it "possible"?|その言い方に妙な違和感を覚えた。
+70|nov|Had Tenmyouji known about Radical-6 before the rest of us?|もしかして天明寺は、ディオから聞く前にラジカル６のことを知っていたのか……？
+73|Lun|W-Well, ADAM says that there's an anti-viral serum called "Axelavir."|ADAMの解析結果によると、ラジカル６に効き目のある【抗ウイルス薬】――
+75|Ten|Where is it?!|そいつはどこにある！
+76|Ten|Shouldn't it be in the infirmary somewhere?!|この医務室にはないのか！
+77|Dio|We looked around, but we didn't see anything.|俺たちが調べたときには見当たらなかったな。
+78|Ten|I don't trust a damn thing you say!|おまえの話は信用できん……！
+79|Ten|I'm asking Luna!|わしはルナに聞いておるんじゃ！
+80|Lun|I-I'm sorry, but...|す、すみません……。
+81|Lun|Dio's telling the truth.|確かにディオさんの言ったとおりです。
+82|Lun|We didn't find anything.|この部屋に、抗ウイルス薬のようなものはありませんでした。
+83|Ten|Damnit...|くっ……。
+84|Ten|What about the other rooms?!|では、他の部屋はどうじゃ！？
+85|Ten|Sigma! What about you? Did you find anything?!|シグマ、さっきおまえたちが調べた部屋は……！
+86|Sig|No, nothing like medicine.|言っただろう？
+87|Sig|I mean, it was just, like, a park.|【ビオトープ】だよ。
+88|Sig|Lots of vegetation and stuff, but...|大量の草木が生い茂った温室みたいな空間だった。
+89|Sig|No medicine.|申し訳ないが、薬とは無縁の場所だったよ……。
+90|Sig|In the archives? No, that was just piles and piles of books and papers.|【資料室】――棚にぎっしりと大量のファイルや書物が詰め込まれた部屋だった。
+91|Sig|Nothing even remotely like medicine there.|申し訳ないが、薬とは無縁の部屋だったよ……。
+92|Sig|You mean in the control room? All that had was a bunch of stuff for controlling the generator.|【対消滅機関制御室】――巨大な発電機の出力を調整するための部屋だった。
+93|Sig|I don't think anybody would put medicine there...|申し訳ないが、薬とは無縁の部屋だったよ……。
+94|Ten|What about you, K?!|Ｋ、おまえたちは！
+95|Ten|Was there any medicine in your room?!|入った部屋に薬はなかったか！？
+96|K|We visited the laboratory.|私たちが訪れたのは【バイオラボ】――。
+97|K|There were a number of chemicals and concoctions there, some of which were medicine, but nothing like what we're searching for, I'm afraid.|確かに薬品の類はたくさん保管されていましたが、抗ウイルス薬と思しきものはどこにも……。
+98|K|I'm terribly sorry.|申し訳ありません。
+99|K|There was nothing of the sort in the garden.|そのようなものはどこにも……。
+100|K|Plenty of vegetation, but, unfortunately, no medicine.|私たちが訪れたのは【ビオトープ】――森のように草木が生い茂った空間で……。
+102|K|There was nothing of the sort in the archives.|そのようなものはどこにも……。
+103|K|Books and so on in abundance, but...no medicine.|私たちが訪れたのは【資料室】ですから……。
+107|Sig|Look, just to be sure...|なあ、念のため、聞かせてくれ……。
+108|Sig|The three of you went to the treatment center, right?|天明寺、ディオ、ファイの３人が入ったのは【治療室】だったよな？
+109|Sig|And you're _sure_ it wasn't there?|あの部屋にはなかったのか？
+111|Phi|No, there was nothing even remotely like it.|いいや、残念ながら、そんなものはなかったよ。
+112|Phi|You went there too, didn't you?|おまえも見ただろう？
+113|Phi|The only thing in the treatment center are those "treatment pods."|【治療室】とは言っても、主に治療用のポッドが置いてあるだけで……。
+114|Sig|Treatment...pods...|治療用の……ポッド……。
+115|Sig|That's it!|そうだ！
+116|Sig|If we put Quark in one of those pods—!|あの中にクォークを入れれば、きっと――！
+117|Sig|Where did the three of you go?|天明寺、ディオ、アリスの３人は……どこに？
+118|Dio|The pantry.|俺たちがたどりついたのは【食料庫】……。
+119|Dio|There was tons of food everywhere, but Axelavir...?|食いもんだったら腐るほどあったが、抗ウイルス薬――【アクセラビル】だっけ？
+120|Dio|Nothing.|そんなもんはどこにもなかったぜ。
+123|nov|Tenmyouji slumped to the ground.|天明寺は力を失い、がくりとその場にくずおれた。
+124|Sig|Where did the three of you go?|天明寺、ディオ、四葉の３人は……どこに？
+125|Clo|Some place called the "B. Garden."|私たちがたどりついたのは【ビオトープ】ってところ。
+126|Clo|It was kinda like a park, with trees and stuff.|植物がたくさん生い茂った公園みたいな空間で……。
+127|Sig|But...|じゃあ、やっぱり薬は……。
+129|Clo|No medicine.|なかったよ。
+130|Clo|Maybe some medicinal plants...?|あるとしたら、薬草ぐらいだろうね。
+134|nov|For a moment, there was silence...|と――次の瞬間――。
+135|Lun|Q-Quark...?|ク、クォークくん……。
+140|Ten|What...? Quark, what are you—?|な……なんの真似じゃ、クォーク……。
+142|Qua|I can't... I...have to...|ぼくには……どうしても……やらなきゃいけないことが……あるんだ……。
+153|Sig|Stop—!|やめろ――！！
+164|Qua|Stop it!|やめろ！
+165|Qua|Let go of me you jerks!|やめろって言ってんだろ、この野郎！
+182|Qua|Let me goooooo!|お願いだよ！
+183|Qua|I'm trapped here!|放してくれ！
+191|Qua|AAAAAAAAAAAAAAAAHHHHHHHHHHHHHHHHHHHHHHHH!|わぁぁあぁぁああぁぁぁああぁあああぁぁぁぁぁぁああぁぁ――――――――――――っ！！！！！
+195|Sig|Good!|ありがとう！
+196|Sig|Thanks, whoever that was!|誰だかわからんが助かったよ！
+199|Sig|What are we going to do?|一体どうすりゃいいんだ……？
+200|Sig|We've gotta calm him down somehow...|こいつをおとなしくさせるには……。
+238|Phi|What about the anesthetic?|麻酔が効いている時間は？
+246|Lun|Oh, well, um...|それは……その……。
+249|Lun|I probably know about as much as you do.|この医務室で発見したあの新聞記事。
+250|Lun|All I've seen about it is that newspaper article.|あそこに書かれていたこと以外はなにも知らないですよ。
+251|Sig|That the truth?|本当か？
+253|Lun|I've seen other viruses do the same thing. I was just making a guess...|さっきのは、他のウイルスの場合でも同じような症例が報告されているので、そう言っただけです。
+266|Ten|U-Uh...what are you doing...?|な……おまえ……なにをしておるんじゃ……。
+267|nov|I turned and followed Tenmyouji's gaze...|突如響いた天明寺の声……。
+269|nov|There stood Alice, her hand wrapped tightly around the scalpel.|メスを握りしめてたたずむアリスの姿があった。
+270|nov|Apparently she had been the one to take it away from Quark.|どうやら、さっきクォークの手からメスを奪い取ってくれたのはアリスだったらしい。
+271|nov|The longer I looked at her, however, the more I wondered if she'd taken it to protect him, or for some other, more sinister reason.|いや、今のこの状況を考えると『奪い取ってくれた』というよりは『奪われてしまった』といったほうが的確か。
+272|nov|She didn't seem...stable.|アリスの様子は見るからに危うげだった。
+273|nov|In fact, she looked far more like Quark had a moment ago than I was entirely comfortable with.|つい今しがた見たばかりのクォークの姿と同じ……。
+274|nov|Her eyes were flat and hollow.|ぼんやりと虚ろな瞳……。
+275|nov|Her face was an emotionless mask.|表情を失った顔……。
+276|nov|She was not well.|どう見ても、まともな精神状態にあるとは思えなかった。
+277|Sig|Alice...?|アリス……？
+279|Sig|Hey... Are you feeling okay?|なあ、アリス……大丈夫か……？
+282|Ali|We're all going to die...|みんな……死ぬんだわ……。
+283|Lun|...Huh?|……え？
+284|Ali|We're all dead already...|どうせ……みんな死ぬのよ……。
+285|Ali|Only terrorists would resort to biological warfare... But they will...soon...|まもなく起こる……バイオテロで……。
+286|Dio|H-Hey, what the hell are you talking about?|お、おい、なに言ってんだよ、おまえ……。
+287|Ali|You don't understand...?|わからないの……？
+290|Ali|All of humanity is going to _die_!|人類は――滅亡するって言ってるのよ！
+291|Ali|The virus will spread!|ウイルスがばらまかれて――！
+292|Ali|Adults!|大人も！
+293|Ali|Children!|子どもたちも！
+294|Ali|Everyone!|みんな！
+295|Ali|_Everyone!_|みんな！
+296|Ali|There won't be anyone left!|ひとり残らず死んでしまうの！
+297|Ali|I...|だったら……。
+298|Ali|I'd rather die here!|だったらいっそ……この場で……！
+299|Sig|Wait!|おい、待て！
+300|Sig|Alice!|アリス！
+301|nov|We were all too stunned to even try to restrain her.|引き止める間もなかった。
+302|nov|We just stood there as she spun around and leapt through the door.|アリスは素早く身をひるがえすと、開け放たれた扉の向こうへ飛び出していった。
+303|Sig|Damnit!|くっ……！
+304|nov|I shook myself and took off after her.|短く言葉を吐いて、アリスのあとを追う。
+305|nov|But those few moments of hesitation had put too much distance, and too many doors, between us.|しかし閉ざされた二重扉にはばまれ、そのときにはもう、彼女の姿は見えなくなっていた。
+306|Sig|Shit...|チッ……！
+307|Sig|Which way did she go?!|どっちに行ったんだ……！？
+308|Sig|Right?|右か……！？
+309|Sig|Left?|左か……！？
+310|nov|I was still trying to decide when everyone else poured out of the infirmary.|そうして逡巡しているあいだに、他の者たちも次から次へと医務室の外に飛び出してきた。
+311|Dio|You lost her?!|見失ったのか！？
+313|Sig|I don't know which way she went.|どっちに行ったのかわからん。
+314|Phi|Well, let's split up and look.|とにかく、手分けして探そう。
+315|Phi|Quickly! She can't have gotten too far.|遠くへ行ってしまう前に早く。
+316|K|Right.|わかりました。
+317|Phi|Look... If you find her, it's probably best not to shout or anything.|ただ、見つけたとしても、大声をあげたりはするなよ？
+318|Phi|Just do your best not to provoke her.|くれぐれも彼女を刺激しないように……。
+319|Phi|Understood?|わかったな？
+320|Sig|Gotcha.|了解だ。
+321|Phi|Tenmyouji, I think you should stay here with Quark.|それから念のため天明寺はクォークのことを看ててくれ。
+322|Phi|The rest of us can look for Alice.|アリスの捜索は他の６人で行なう。
+323|Phi|Sound good?|それでいいな？
+324|Ten|Yeah.|あ、ああ……。
+325|Ten|I stay here. Got it.|わかった……。
+326|Phi|All right, let's move, people!|よし、それでは捜索開始だ！
+327|Phi|Get going!|散開！
+328|nov|At Phi's command we scattered, filtering off into the different doors.|ファイの号令とともに、集まったメンバーは右へ左へと散っていった。
+330|nov|As I ran, I thought. Where should I look for Alice?|アリスの姿を探し求めて……。
+331|nov|Perhaps the lounge would be a good bet...|まずはラウンジへ――向かってみることにした。

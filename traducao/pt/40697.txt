@@ -1,0 +1,313 @@
+0|[SHELDRAKE-5]...?
+1|Junpei murmurou, olhando as letras que tinham surgido.
+2|Agora que você falou, tinha uma coleção inteira aqui em algum canto. De livros desse sujeito...
+3|É, acho que era por ali.
+4|Vou dar uma olhada.
+5|Eu também vou.
+6|Seven e Clover se afastaram, deixando Junpei e Snake a sós.
+7|Sheldrake, é...?
+8|Você conhece? O Sheldrake?
+9|Snake perguntou, e Junpei respondeu.
+10|Conheço. A Lotus me falou dele.
+11|Um bioquímico inglês chamado [Sheldrake] tem uma teoria interessante.
+12|É a [hipótese dos campos morfogenéticos], também chamada de [hipótese da causação formativa]...
+13|Ora... a Lotus, é?
+14|E também... a Clover.
+15|A Clover?
+16|É. Se não me engano, ela disse o seguinte...
+17|A capacidade de acessar o campo morfogenético aumenta com duas coisas...
+18|Um é o "lampejo"... E o outro é o "perigo"...
+19|Ai, ai, essa menina... E olha que eu pedi tanto para ela não contar a ninguém...
+20|Pediu? Por quê?
+21|Hmm...
+22|Quando Junpei perguntou, Snake levou a mão ao queixo, com uma expressão amarga.
+23|Olha, eu fiquei quieto porque a gente está sem tempo, mas já não está na hora de me contar?
+24|Contar o quê?
+25|Não se faça de bobo. O experimento, é claro.
+26|Snake deixou os ombros caírem e balançou a cabeça.
+27|...Haa.
+28|Com cara de quem tinha se rendido, ele falou.
+29|Está bem. Vou contar tudo.
+30|Mas não aqui. Vamos ao andar de cima.
+31|Junpei decidiu seguir Snake.
+32|E os dois subiram...
+33|Ele cruzou os braços e começou a falar.
+34|Primeiro, vou explicar por que não falei do experimento até agora, e por que pedi silêncio à Clover.
+35|O motivo é simples.
+36|O Zero me proibiu de falar. Por isso me calei.
+37|Não que eu o tenha encontrado pessoalmente, é claro.
+38|A mensagem estava gravada num cartão. Neste cartão.
+39|Dizendo isso, Snake tirou um cartão de dentro da manga.
+40|Isso aí é...
+41|...o cartão em braile.
+42|Parece aquele que você mostrou na frente da escadaria.
+44|Então eram dois cartões.
+45|Não, só existe este.
+46|Hã? Como assim?
+47|Não eram as regras do Jogo Nonário que estavam escritas no cartão?
+48|Sim, de fato estavam.
+49|Todas as regras que li naquela hora estavam mesmo gravadas no cartão em braile.
+50|Porém...
+51|Não era só isso que estava escrito.
+52|Havia uma parte que preferi não ler em voz alta...
+53|Ou melhor, uma parte que eu ⑳f2.não podia⑳f0. ler de jeito nenhum.
+54|E era...?
+55|"Não conte a ninguém o que aconteceu 9 anos atrás."
+56|"Se contar, acionarei o detonador da sua irmã."
+57|...Uma ameaça, como pode ver.
+58|Entendi...
+59|Então era isso...
+60|Snake assentiu devagar.
+61|E a Clover? O Zero não deixou nenhuma mensagem pra ela?
+62|Ao que parece, não.
+63|Mas não é estranho calar só a mim e deixar a Clover totalmente livre?
+64|É mesmo.
+65|Então, por precaução, eu disse a ela que também não contasse a ninguém.
+66|Mas... parece que ela contou a você. Que situação...
+67|Não tem nada de mais nisso.
+68|Só estou chegando perto da verdade graças ao que ela me contou...
+69|Hmm...
+70|E, pelo jeito, essa história de acionar o detonador era só blefe.
+71|A Clover está lá embaixo, vivinha da silva, não está?
+72|Naquele momento, Clover e Seven conversavam alguma coisa, olhando uma das estantes.
+73|Exatamente. Foi por saber que era seguro...
+74|...que resolvi contar a verdade a você.
+75|É muito provável que Zero seja o Santa.
+76|E creio que, neste momento, o Santa não está em condições de nos vigiar.
+77|Aliás, mesmo que estivesse, ele não nos mataria.
+78|Por quê...?
+79|A Clover me contou há pouco. Sobre as palavras das folhas do trevo.
+80|Foi aí que tive certeza. Ele era um dos nossos companheiros daquela vez.
+81|É impensável que ele queira nos matar.
+82|Quaisquer que sejam os motivos dele...
+83|Snake inclinou a cabeça, como se tentasse ouvir algo muito distante.
+84|...
+85|Uma sombra de tristeza pousou no seu rosto.
+86|Escuta, Snake...
+87|Junpei o chamou, hesitante.
+88|Então Snake se virou para ele...
+89|Sim, eu sei. Você quer saber do experimento, não é?
+90|É.
+91|Até onde você sabe?
+92|O que a Clover me contou foi...
+93|...Entendo.
+94|Os campos morfogenéticos, o experimento de 9 anos atrás... Que ele foi feito neste ⑳f1.navio⑳f0. e no ⑳f1.prédio de Nevada⑳f0....
+95|E a companheira que nós perdemos...
+96|Então a Clover contou tudo isso a você...
+97|Com o rosto cheio de angústia, Snake baixou a cabeça.
+98|Os seus ombros tremiam de leve.
+99|Parecia lutar para conter algo que subia do fundo do peito.
+100|...
+101|Para afastar aquilo, ergueu o rosto e jogou a franja para trás.
+102|Bem, já entendi até onde você sabe. O que falta é...
+103|Quem fez o experimento, por que, para quê e como.
+104|Exato.
+105|Pode me contar...?
+106|...Sim.
+107|Snake assentiu em silêncio e começou a falar.
+108|Quem tramou o experimento foi um grupo de uma empresa farmacêutica, a "Farmacêutica Cradle".
+109|Os líderes eram 4...
+110|[Hongou Gentarou]
+111|[Nijisaki Nagisa]
+112|[Kubota Teruaki]
+113|[Musashidou Kagechika]
+114|Hongou era o CEO da Farmacêutica Cradle, ou seja, o presidente.
+115|Nijisaki era o estrategista, o seu braço direito.
+116|Kubota era o chefe do departamento de pesquisa e desenvolvimento.
+117|E Musashidou era um dos maiores acionistas da empresa.
+118|Esses quatro foram os principais mentores do experimento.
+119|De forma simples... Hongou teve a ideia, e Nijisaki a pôs em prática.
+120|Kubota cuidou da parte técnica, e Musashidou forneceu o dinheiro.
+121|Hongou, Nijisaki, Kubota, Musashidou...
+122|Por algum motivo, Junpei teve a impressão de já ter ouvido aqueles quatro nomes.
+123|É claro que os quatro não fizeram tudo sozinhos.
+124|Para realizar o experimento, formaram uma equipe secreta de pesquisa.
+125|Reuniram pouco mais de dez pessoas...
+126|E, com a ajuda delas, o plano foi posto em prática.
+127|O nome desse plano era... [Projeto Nonário].
+128|O objetivo do experimento era pesquisar a capacidade de controlar livremente outras pessoas.
+129|E, para isso, usaram... a hipótese dos campos morfogenéticos.
+130|...
+131|Por que a glicerina, a partir de certo dia, passou de repente a cristalizar?
+132|Por que a estrutura cristalina do EDT, a partir de certo dia, mudou de repente?
+133|Por que, nos testes com ratos, a taxa de acerto aumentava a cada geração?
+134|Em experimentos com seres humanos foi igual...
+135|Quanto mais gente sabia a resposta de um problema, mais acertavam aqueles que não a conheciam.
+136|...Por que isso acontece?
+137|...
+138|Porque a "forma", o morfo, fica guardada num campo invisível aos olhos.
+139|E, por meio desse campo, o [morfo] se propaga para tudo o que tem relação com ele.
+140|Essa é... em linhas gerais, a hipótese dos campos morfogenéticos.
+141|Mas isso não passa de uma hipótese...
+142|Não consegue acreditar?
+143|É...
+144|Imagine alguém que matou uma pessoa porque ouviu o diabo sussurrar no seu ouvido.
+145|Para resolver o caso, ninguém precisa provar se o diabo existe ou não.
+146|O que importa é que essa pessoa ⑳f2.acreditava⑳f0. que o diabo existia...
+147|Ou seja, pelo menos o Hongou e os outros acreditavam nos campos morfogenéticos...
+148|Exatamente.
+149|Snake assentiu com firmeza.
+150|Mas ainda não entendi direito...
+151|"O objetivo era pesquisar a capacidade de controlar livremente outras pessoas."
+152|Foi o que você disse agora há pouco, não foi?
+153|Sim.
+154|Por que os campos morfogenéticos tornariam isso possível?
+155|Vou simplificar.
+156|Suponha que ensinem a resposta de um problema a um milhão de pessoas.
+157|Então, mesmo sem ninguém ensinar nada a você, a chance de você resolver esse problema amanhã aumenta.
+158|Vou dar outro exemplo.
+159|Suponha que um milhão de pessoas plantem bananeira ao mesmo tempo, agora.
+160|Então, mesmo sem saber de nada disso, a chance de você plantar bananeira amanhã aumenta.
+161|Porque o pensamento e o comportamento humanos também são um tipo de morfo.
+162|Esses morfos, gravados no campo, passam a se projetar em você com mais facilidade.
+163|Isso, claro, se você acreditar na hipótese... Até aqui, tudo bem?
+164|Tá...
+165|Agora, e se existisse alguém com um poder equivalente ao desse um milhão de pessoas?
+166|Bastaria essa pessoa plantar bananeira sozinha para os outros também sentirem vontade de fazer o mesmo.
+167|Se existisse alguém assim, tão misterioso...
+168|Alguém assim não--
+169|Espere. Ainda não terminei.
+170|Mais uma pessoa... Agora pense no caso contrário.
+171|Alguém comum, sem poder nenhum, planta bananeira ⑳f2.sozinho⑳f0..
+172|E se existisse uma pessoa estranha, capaz de captar esse morfo tão fraco e, sem querer, plantar bananeira também?
+173|O que aconteceria...?
+174|...
+175|A primeira tem o poder de escrever no campo morfogenético. A segunda, o poder de ler.
+176|Escritor e leitor. Ou, se preferir, transmissor e receptor.
+177|O que acha que aconteceria, se existisse uma dupla com essas capacidades?
+178|Junpei estreitou os olhos e respondeu.
+179|O morfo do transmissor, o que ele pensa e faz, chega ao receptor pelo campo.
+180|Ou seja, o transmissor passa a poder controlar o receptor como quiser...
+181|É isso que você quer dizer?
+182|Sim, isso mesmo.
+183|Mas que absurdo--
+184|Se é absurdo ou não, só testando para saber.
+185|...Ao menos, foi o que Hongou e os outros pensaram.
+186|E foi por isso que decidiram fazer o experimento.
+187|Assim começou o Projeto Nonário.
+188|A expressão de Snake ficou mais severa...
+190|...A propósito, Junpei-kun.
+191|Você conhece o experimento Ganzfeld?
+192|⑳C5│Cleared route C⑳C0
+193|⑳C5│didn't clear route C⑳C0
+194|⑳C5│go with the flow⑳C0
+195|Junpei respondeu.
+196|Conheço. É aquele experimento que usam muito pra testar telepatia, né?
+197|Colocam duas cobaias, a Q e a A, em duas salas isoladas.
+198|Aí mostram uma imagem pra Q, e a A tem que adivinhar que imagem é.
+199|Você é bem informado. Exatamente isso.
+200|Não... Nunca ouvi falar.
+201|Junpei balançou a cabeça.
+202|São colocadas duas cobaias, a Q e a A, em duas salas isoladas.
+203|Uma imagem é mostrada para Q, e A tem que adivinhar que imagem é.
+204|É um experimento muito usado para testar a telepatia.
+205|Entendi...
+206|E o que tem esse experimento Ganzfeld?
+207|Foi usado para fazer a seleção.
+208|Numa cidade do interior, havia um hospital geral ligado à Farmacêutica Cradle.
+209|Hongou e os outros fizeram o experimento, em segredo, com as crianças que iam a esse hospital.
+210|E as crianças que tinham o dom...
+211|...ou seja, com grande capacidade de acessar o campo, foram reunidas.
+212|É claro que elas não foram por vontade própria.
+213|Foram sequestradas... levadas à força.
+214|Snake continuou contando, sem alterar a voz.
+215|Foram 9 duplas de irmãos. Ao todo, 18 crianças sequestradas.
+216|Curiosamente, em cada dupla, um dos irmãos se destacava na transmissão e o outro, na recepção.
+217|As capacidades se dividiam perfeitamente em duas.
+218|Seguindo isso, as 18 crianças foram separadas em 2 grupos de 9.
+219|O [Grupo Q] era formado pelas que se destacavam na transmissão.
+220|Elas foram levadas para uma réplica construída no deserto de Nevada, nos Estados Unidos, o chamado Prédio Q.
+221|Já o grupo das que se destacavam na recepção era o [Grupo A].
+222|As crianças do Grupo A foram confinadas no navio-hospital Gigantic.
+223|Por pesquisas anteriores, Hongou e os outros já sabiam de um fato.
+224|A capacidade de acessar o campo aumenta com duas coisas.
+225|Uma é o ⑳f1.lampejo⑳f0.. A outra é o ⑳f1.perigo⑳f0..
+226|Quando você enfrenta um problema difícil e, depois de quebrar muito a cabeça, a solução surge de repente...
+227|Nem preciso dizer que é isso que chamamos de "lampejo".
+228|A informação obtida por um lampejo é fácil de gravar no campo, e também fácil de ler.
+229|E, quando o "perigo" se soma a isso, a capacidade de acesso ao campo aumenta ainda mais.
+230|...Foi nisso que Hongou e os outros se apoiaram.
+231|Eles armaram diversos mecanismos no Gigantic e espalharam enigmas pelo navio.
+232|Criaram uma situação em que só se podia avançar resolvendo esses enigmas.
+233|E, claro, não se esqueceram de acrescentar o "perigo".
+234|Explodiram a lateral do Gigantic e obrigaram o Grupo A a jogar o Jogo Nonário num navio que afundava.
+235|Levaram as crianças ao limite, para fazer despertar a capacidade delas...
+236|Enquanto isso, as crianças do Grupo Q estavam presas na réplica, o Prédio Q.
+237|O Prédio Q reproduzia com exatidão a estrutura do Gigantic.
+238|Até os mecanismos armados nas salas eram idênticos aos do navio.
+239|E Hongou e os outros disseram às crianças do Grupo Q:
+240|"Resolvam os enigmas espalhados pelas salas. E transmitam as respostas ao Grupo A."
+241|"Se conseguirem, o Grupo A poderá avançar. Mas, se não conseguirem transmitir..."
+242|"...o Gigantic vai afundar, e os irmãos de vocês, no Grupo A, virarão comida de peixe."
+243|...Foi o que disseram.
+244|Você sabe como a Apollo 13, depois do acidente, conseguiu voltar à Terra?
+245|A NASA tinha uma réplica exata do interior da Apollo 13.
+246|A estrutura, os aparelhos instalados e até os menores objetos...
+247|Tudo era igual ao que havia na Apollo 13.
+248|Com essa réplica, a equipe da NASA reproduziu exatamente o acidente que tinha acontecido na nave.
+249|E, de dentro dela, pensou no que usar, e como, para resolver o problema.
+250|Depois, transmitiu a solução aos astronautas da Apollo 13.
+251|Graças a isso, eles conseguiram voltar vivos à Terra...
+252|No Gigantic e no Prédio Q, fizeram algo parecido.
+253|As crianças do Grupo Q, as transmissoras, resolviam os enigmas das salas com o "lampejo"...
+254|...e gravavam as soluções no campo morfogenético.
+255|Já as do Grupo A, as receptoras, acessavam o campo e liam essas soluções.
+256|Assim, resolviam os enigmas e avançavam cada vez mais.
+257|Este é... o resumo do experimento de 9 anos atrás.
+258|Dito isso, Snake deu um sorriso sem forças.
+259|Parecia rir de si mesmo, com tristeza, para espantar o passado.
+260|...
+261|E foi nesse momento...
+262|Ei! Junpei! Snake! Até quando vocês vão ficar de papo aí em cima?!
+263|Venham logo ajudar, pô!
+264|Era a voz de Seven, berrando... ^lá do andar de baixo.
+265|Snake encolheu os ombros de leve...
+266|...Você ouviu.
+267|Vamos. Não temos tempo. Precisamos achar logo um jeito de escapar.
+268|Snake já ia pisar no primeiro degrau...
+270|Espera! ^Só me responde uma última coisa.
+271|...?
+272|Foram mesmo... 18 crianças sequestradas?
+273|Por quê...?
+274|Sei lá, eu tinha a impressão de que eram 16...
+275|Ah, entendi. Você se lembrava das notícias da época, não é?
+276|Mas foram 18 crianças, sem sombra de dúvida.
+277|Do contrário, não haveria como jogar o Jogo Nonário.
+278|É, faz sentido, mas...
+279|Então as notícias é que estavam erradas?
+280|Sim. Na verdade, havia mais 2.
+281|Ao que parece, essas duas não tinham parentes, e ninguém registrou o desaparecimento.
+282|Eram um irmão e uma irmã mais nova, como nós.
+283|O nome do irmão era [Aoi]...
+284|E o nome da irmã era...
+285|O nome dela era...
+286|...
+287|O rosto de Snake se fechou.
+288|Com uma careta, como se suportasse uma dor, ele falou.
+289|O nome da irmã era... [Akane].
+290|A menina que morreu... foi ela...
+291|...!
+292|Foi como se um abalo violento atravessasse a sua espinha.
+293|A vista tremeu... ^A cabeça foi ficando em branco...
+294|A Kurashiki Akane morreu...? ^Nove anos atrás...?
+295|Então quem é a June que está neste navio...?
+296|Não...! No que é que eu estou pensando...?
+297|Que absurdo, isso é impossível...
+298|"Akane" não é um nome tão raro assim.
+299|Se o sobrenome também fosse igual, ainda vá lá...
+300|É só o mesmo primeiro nome. Por que é que eu estou tão abalado?
+301|É outra pessoa. Só pode ser outra pessoa. É óbvio.
+302|Ha, haha...
+303|Junpei espantou aquela ideia absurda e voltou a si.
+304|O que houve...? A sua respiração está ofegante...
+305|Snake perguntou, preocupado.
+306|Junpei respondeu.
+307|Não, não é nada. Não esquenta.
+308|Vem, vamos voltar pra busca.
+309|Como se guiasse Snake, Junpei foi descendo a escada.
+310|...
+311|Não consegui perguntar...
+312|Não sei por quê... mas não consegui...
+313|"E o sobrenome dela...?"
+314|Era só isso, e mesmo assim...
+315|A cada degrau, o som duro do metal ecoava dolorido no seu peito.

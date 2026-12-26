@@ -1,0 +1,16 @@
+#include <winver.h>
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_DLL
+BEGIN
+ BLOCK "StringFileInfo" BEGIN BLOCK "040904b0" BEGIN
+  VALUE "CompanyName", "Flash21"
+  VALUE "FileDescription", "Zero Escape 999 - Traducao PT-BR (textos do executavel)"
+  VALUE "FileVersion", "1.0"
+  VALUE "ProductName", "Zero Escape 999 - Traducao PT-BR"
+  VALUE "OriginalFilename", "d3d9.dll"
+ END END
+ BLOCK "VarFileInfo" BEGIN VALUE "Translation", 0x409, 1200 END
+END

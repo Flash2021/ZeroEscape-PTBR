@@ -1,0 +1,320 @@
+0|Phi|Wait.|待ってくれ、シグマ。
+1|Phi|I just realized something.|ひとつ思いついたことがあるんだ。
+2|Sig|What's that?|思いついたこと？
+3|Phi|When we were looking at the security footage earlier, we were just looking for live feeds.|さっきモニターを確認したとき、私たちはリアルタイムの映像ばかりに気を取られていた。
+4|Phi|We were trying to figure out where the others are...|天明寺、四葉、クォーク……。
+5|Phi|What they were up to, if they were alive, and so on.|それからディオとＫの行方を探し求めていたからだ。
+6|Phi|But we totally forgot that security systems like this can do more than show you live footage.|だが、監視カメラの使い道はそれだけじゃない。
+7|Phi|Are you following me?|通常の場合、現在の映像を見るだけではなく―――
+8|Sig|Yeah!|そうか、わかったぞ……！
+9|Sig|You're talking about stuff that's been recorded, right?|過去だな！？
+10|Sig|Footage of the past!|過去に撮られた映像！
+11|Sig|If they store that, we might be able to see it!|どこかにそのデータが保存されていれば、それを見られるかもしれないんだ！
+13|Phi|I don't know how much luck we'll have, but it's worth a shot.|わからないが、試してみる価値はあるだろう。
+14|Sig|Definitely!|よし、調べてみよう！
+15|Sig|Um...what do we do?|って言っても……どうやって調べればいいんだ？
+16|Phi|Leave that to me.|私に任せておけ。
+17|Sig|You know how to use this thing?|使えるのか？
+18|Phi|Well, it was designed so that a human could operate it.|このコンソールのインターフェイスは、人間が操るようにデザインされている。
+19|Phi|That means there's a logic to how it's set up.|そして人間が操るようにデザインされたものは、
+20|Phi|A computer computes, a calculator calculates, and an automobile mobiles.|たいていの場合、さわっているあいだに使い方がわかってくるようになるものだ。
+21|Phi|Everything's designed to do something, and once you know _what_, you can start guessing <S:N>how<S:N>.|戦闘機も洗濯機も洗濯バサミも、基本的には変わらない。
+22|Phi|Once you start to figure out how to get it to do things, it's just a question of playing with it until it does the things you want it to.|なにをどうすればどうなるのかは、いじってるあいだに。
+23|Phi|See?|ほらな。
+24|Sig|"Monitoring Video Data."|『モニタリングビデオデータ』
+25|Sig|Looks like this is it.|なるほど、間違いなさそうだな。
+26|Sig|Good work!|でかしたぞ、ファイ！
+27|Phi|Knock it off.|褒めるなよ。
+28|Phi|Makes it sound like you're better than me or something.|おまえのほうが立場が上みたいじゃないか。
+31|Sig|Wait...|っておい！
+32|Sig|What the heck is this?!|どういうことだよ！
+33|Sig|Everything says "No Data"!|上から下まで、全部『記録ナシ』になってるぞ！
+35|Phi|Let's check the log.|ログを調べてみよう。
+36|Phi|Damnit...|くそっ……。
+37|Phi|This isn't good.|まいったな。
+38|Phi|Looks like all the video data was removed before we got here.|私たちが来る前に……すべての映像データが処分されたらしい。
+39|Sig|By Zero?|ゼロに消されたのか？
+40|Phi|That would be my guess.|おそらくそうだろう。
+41|Phi|All it says here is "Administrator."|実行者は『Administrator』管理者になってるからな。
+43|Sig|Well, that's a little frustrating.|期待させやがって……。
+44|Sig|That footage could've told us a lot...|監視カメラがとらえた映像。
+46|Phi|Yeah.|それだけじゃないぞ？
+47|Phi|It might have given us what we need to figure out who the killer is too.|３つの殺人事件の真犯人も突き止められた可能性があった。
+48|Phi|The camera in room 2 in the crew quarters would have recorded what happened to Alice and Luna.|キャビンの２号室の監視カメラは、アリスとルナが殺害されたときの経緯を記録していたはずだし、
+49|Phi|Same for the old woman in the warehouse.|Ａ階の倉庫の同じくそれは、老婆が殺されたときの光景を撮っていたはず。
+50|Phi|And if there was a recording of us being carried into the AB Rooms...|さらに付け加えるなら、ゼロボスの正体までがわかったかもしれない。
+51|Phi|We could have even figured out who Zero Sr. is.|私たちをＡＢルームの中へと運び込んだときの様子が、記録されていればな。
+54|Sig|Hey, what's this?|おい、これはなんだ？
+55|Phi|You want to open it?|開いてみるか？
+56|Sig|Yeah...|ああ……。
+57|Phi|It says "GAULEM Status."|タイトルは『GAULEM Running Data』となってるな。
+58|Sig|That should be the system logs of those robots.|あのロボットの活動記録か……。
+59|Sig|I told you about them in the pantry, remember?|ほら、食料庫で話しただろう？
+60|Phi|Yeah, you mean the room full of robots on the other side of the green door?|『緑の扉の先に、ずらりとロボットの立ち並んだ部屋があった』……あの話のことだな？
+64|Phi|Here we go.|きたぞ。
+65|Sig|Shoot.|ああ。
+66|Sig|Everything here's been erased too.|こっちも全滅か……。
+67|Phi|Looks like it.|そのようだな。
+68|Sig|I guess there isn't anything we can—|まあ、ゴーレムの活動記録なんか見たところで、おそらくなにも――。
+69|Sig|Wait a second...|いや、ちょっと待てよ……。
+70|Phi|What is it?|どうした？
+71|Sig|There's a scroll bar.|右側にスクロールバーが出てるな？
+72|Sig|Try scrolling.|下げてみてくれ。
+73|Sig|I knew it!|やっぱりだ……。
+74|Sig|That golem we met is still functional.|俺たちが会ったあのゴーレム――【ＫＭ５０６】は、まだ活きてるんだ。
+75|Phi|What do you mean?|どういうことだ？
+76|Phi|I thought you told me "G-OLM" or whatever his name was, started spitting smoke and keeled over.|おまえの話によると、その【５０６】とやらは、頭から煙を噴いて倒れたんじゃなかったのか？
+78|Sig|But he said that his...what passes for a GAULEM's brain, I guess, was in the main computer.|だが奴の思考中枢はメインコンピュータの中にあると言っていた。
+79|Sig|Only his body was disabled. His brain is probably still functioning.|たぶん停止させられたのは体のほうだけで、頭脳のほうは無事だったんだろう。
+81|Sig|Can we see his logs?|なあ、こいつの活動記録、見られないか？
+82|Phi|Already on it.|今やってるところだ。
+83|Phi|Here you are.|よし、開いたぞ。
+84|Sig|Then...hmmm...|そしたら……えーと……。
+85|Sig|Try the one that says "Cache"...|この『アクセスデータ』のところを……。
+86|Sig|Hmm...|うーん……。
+87|Sig|These filenames all just seem like random characters...|ファイルネームが意味不明だな。
+88|Sig|Whatever.|まあいい……。
+89|Sig|Just pick one and open it, I guess.|どれでもいいから、適当に開いてみてくれないか？
+90|Phi|Sure.|了解。
+91|Phi|This is...|これは……。
+92|Sig|Yeah, that's what I thought.|思ったとおりだ。
+93|Sig|This is probably from right after K decked us.|たぶん俺とファイがＫに殴られた直後の映像だろう。
+94|Sig|We'll be tossed into that white door on the left in a minute.|このあと俺たちは、Ｋの手によって左端の【白の扉】へと放り込まれることになる。
+95|Sig|Just watch...|見てろ？
+96|Sig|See?|な？
+97|Phi|Interesting.|なるほど……。
+98|Phi|This is footage that G-OLM pulled from the main server.|これは５０６がメインコンピュータから引っぱってきた映像。
+99|Phi|The original data was deleted, but it looks like the stuff he pulled is still here.|元データのほうは消されてしまったが、５０６のアクセス記録としては残ってたわけだ。
+101|Phi|So if we go back through these files...|すると、このデータをさかのぼっていけば……。
+103|Sig|We might be able to figure out who the killer is. Maybe even who Zero Sr. is.|全員の行方や、殺人事件の犯人、それからゼロボスの正体もわかるかもしれない。
+104|Phi|Nice!|やったな！
+105|Phi|Great work, Sigma!|お手柄だぞ、シグマ！
+106|Sig|C'mon, I told you I don't need you kissing my ass!|だから褒めんなって！
+107|Sig|Besides, it's not like I really did anything...|つーか、俺はほとんどなにもしてないし……。
+108|nov|We started going through the rest of the files.|この後、映像はさらに続いた。
+109|nov|The security footage showed K and Dio clearly passing through the white door on the far right.|監視カメラは、Ｋとディオが一番右端の【白の扉】に飛び込んでいくところをしっかりととらえていた。
+110|Phi|Good.|ふぅ……。
+111|Phi|Looks like they're both fine.|どうやらふたりは無事のようだな。
+112|Sig|That just leaves Tenmyouji, Clover, and Quark.|あとは、天明寺、四葉、クォークか……。
+113|nov|I opened my mouth to continue, and then it happened.|と――次の瞬間。
+114|nov|My vision suddenly blurred, and shaking my head did nothing to clear it.|なんの前ぶれもなく、突如視界がぐにゃりとゆがんだ。
+115|nov|I staggered, my balance gone—|平衡感覚を失い、ふらりとよろめく。
+116|Phi|heyareyouallrightwhatsgoingon|ｵｲﾄﾞｳｼﾀﾝﾀﾞｼｸﾞﾏ...ﾀﾞｲｼﾞｮｳﾌﾞｶ...?
+117|sem|(Wh-What...? Why is she talking like that?)|（な、なんだ、今の声は……）
+118|Phi|youreallydontlooksogoodyourskinsallpalemaybeyoushouldsitdownforaminute|ｶｵｲﾛｶﾞﾜﾙｲｿﾞｼﾆﾝﾐﾀｲﾆｱｵｼﾞﾛｸﾅｯﾃｲﾙｽｺｼﾔｽﾝﾀﾞﾗﾄﾞｳﾀﾞ?
+119|sem|(She sounds like someone's playing a tape of her voice all sped up...)|（まるで音声データの再生速度をマックスにして聞いているような感じだ）
+120|sem|(What is going on here?)|（どうしてそんなふうに早口でしゃべる？）
+121|sem|(I can't understand what she's saying...)|（聞き取れないじゃないか、そんな話し方をされても）
+122|Phi|comeonsaysomethingareyouthereyoureyeslookkindablank|ﾅﾆｦﾎﾞｹｯﾄﾂｯﾀｯﾃﾙﾄﾞｺﾐﾃﾝﾀﾞﾖｵﾏｴﾒﾉｼｮｳﾃﾝｶﾞｻﾀﾞﾏｯﾃｲﾅｲｼﾞｬﾅｲｶ.
+123|sem|(And why's she moving so fast?|（動作も不自然で気味が悪い。
+124|sem|It's like watching a video on fast-forward.)|これも映像データを早送りにして見ている感じに近かった）
+125|sem|(What the hell is...)|（一体なにがどうなっちまったんだ……？）
+126|sem|(Wait...|（いや……。
+127|sem|Could it be _me_?)|おかしいのは俺の……頭のほうなのか？）
+128|sem|(Maybe my brain is slowing down somehow...)|（もしかしたら、脳内の情報処理速度が低下しているのかもしれない）
+129|sem|(So it just _looks_ like everything is speeding up...)|（だからこんなふうに、目の前の現象を早送りのように感じるのかも……）
+130|Phi|heysigmawhattheheckisupwithyoulooktheresasofaovertherewhydontyouliedownforabit|ｵｲｺﾀｴﾛﾖｼｸﾞﾏﾅｱｲｯﾀｲﾄﾞｳｼﾃｼﾏｯﾀﾄｲｳﾝﾀﾞﾄﾆｶｸﾔｽﾒｿｺﾆﾅｶﾞｲｽｶﾞｱﾙｼﾊﾞﾗｸﾖｺﾆﾅﾃ......
+131|nov|I still couldn't make out what she was saying, so I just nodded weakly.|もはや後半のほうは、まったくなにを言っているのかわからなかった。
+132|nov|My eyes drifted shut as I tried to sort out what was happening to me.|混乱した俺は気持ちの整理をつけるべく、胸に手の平を添えてまぶたを閉ざした。
+135|nov|I woke up several minutes later.|それから、体感時間にして数秒後のことだった。
+136|nov|When I opened my eyes, the first thing I saw was the ceiling of the security office.|気がつくと俺はモニタールームのソファに横たわり、部屋の天井を見上げていた。
+137|nov|I sat up slowly, rubbing tenderly at my head.|ゆっくりと体を起こし、あたりを見まわす。
+138|nov|Phi, who had been sitting in front of one of the monitors, stood up and walked over as soon as she heard me move.|気配を察したのか、モニターの前に座っていたファイがくるりと振り返り、こちらに向かって近づいてきた。
+139|Phi|You okay?|大丈夫か……？
+140|nov|Her voice sounded...normal again.|ファイのくちびるからこぼれた声は、いつものそれに戻っていた。
+141|nov|And she wasn't moving strangely either...|動作も正常……。
+142|nov|Whatever had been happening seemed to have stopped.|違和感はない。
+143|nov|I let out a quiet sigh of relief.|俺はほっと胸を撫で下ろした。
+144|Sig|Yeah, I'm fine.|ああ、大丈夫だ。
+145|Sig|Don't worry about it.|心配ない。
+146|Phi|You sure?|本当に……？
+147|Sig|Yeah.|うむ。
+148|Phi|That's good.|それはよかった。
+149|Phi|You really looked like you'd lost it for a minute there.|廃人のようになってしまったから、一時はどうなるかと思ったが……。
+150|Sig|Well, I seem to have found it again.|大丈夫。
+151|Sig|This _is_ the security office... Maybe they've got a lost and found?|大丈夫ったら、大丈夫。
+152|Phi|Your sanity's pretty easy to miss. I'm surprised anyone found it, let alone turned it in.|５・７・５……それは俳句のほうの俳人な？
+153|sem|(Heh...)|（ニヤリ……）
+154|Phi|Well, looks like I don't have anything to worry about.|その調子だと、問題なさそうだな。
+156|Sig|I think I must just be getting tired.|きっと疲れが出たんだろう。
+157|Sig|Kinda surprised it didn't catch up to me sooner...|こんなことに巻き込まれて……。
+158|Phi|I hope that's all it is...|だといいんだが……。
+159|Phi|You haven't...caught a disease or something, have you?|妙な病気にかかってるとかじゃ……ないよな？
+160|nov|For just a moment I thought of Radical-6...|一瞬、アリスから聞いた【ラジカル６】のことが脳裏をよぎった。
+161|nov|But I didn't want to worry Phi if I didn't have to.|だが、ファイに余計な心配をかけたくない。
+162|nov|Better to stay quiet about it.|俺はそのことについては、黙っていることにした。
+163|Phi|Well, you're looking a lot better, so I can stop worrying...right?|とにかく、顔色のほうもよくなってるし……安心してもいいんだな？
+164|Sig|What are you, my mom?|しつこいぞ、ファイ。
+165|Phi|Fine.|わかったよ。
+166|Phi|No more check-ins.|信じてやろう。
+167|Phi|Anyway, I figured something out while you were resting.|ところでシグマ、おまえが休んでいるあいだに判明したことがある。
+168|Phi|Come have a look at this.|来てくれ。
+169|Sig|What is it?|これは……？
+170|Phi|Footage from room 2 in the crew quarters. The room where we found Alice and Luna.|キャビンの２号室――アリスとルナが死体となって発見された部屋の映像だ。
+171|Phi|I dug it out of G-OLM's cache.|５０６のアクセス記録の中から掘り出してきた。
+172|Sig|When was this recorded...?|いつの映像だよ……？
+173|Phi|You'll see in a minute.|じきにわかる。
+174|Sig|Up there on the right... That looks like some sort of timecode.|右上にタイムカウンターらしきものが表示されてるが？
+175|Phi|Can you figure it out?|解読できるのか？
+177|Sig|It's just a bunch of numbers. I can't make heads or tails of it.|意味不明な数字の羅列でさっぱりだ。
+179|Phi|The central server seems to be using its own time system.|この施設のメインコンピュータは、独自の時間単位を採用しているらしい。
+180|Phi|Files appear to be named based on that system.|ファイルネームもそれを基準にしてつけられているようだった。
+181|Phi|They might as well be random to you and me, which made it pretty hard to find _this_ gem.|そんなわけで……こいつを見つけ出すだけでも、ひと苦労でな。
+183|Sig|Oh, it's K.|Ｋが出てきたぞ？
+186|Sig|He looks at his bracelet here.|バングルを見てるな。
+187|Sig|Probably checking how much time is left.|時刻を確かめてるようだが……。
+188|Phi|I'll just pause that and magnify it...|一時停止して、拡大してみよう。
+189|Sig|Twenty-one minutes...|【21分】か……。
+190|Sig|So that means this footage is from 21 minutes before the primary doors opened, right?|要するにこれは『あと21分でＣＤの第１扉が開放されるときの映像』ってわけだな？
+192|Sig|And that would have been the white doors in this case, right?|第１扉は【白の】……だよな？
+193|Phi|Yes.|ああ、間違いない。
+194|Phi|After K leaves this room, it's about two minutes before he comes back with you and me.|このあとＫは部屋を出て行き、およそ２分後に私とシグマを連れて戻って来る。
+195|Sig|There were 20 minutes on the clock when we met up with him, right?|ＫがＡ階の倉庫に姿を見せたのは、残り時間が【20分】のときだったから、
+196|Sig|So that means what we're seeing here is K 1 minute before he saw us.|これはその１分前のＫの様子ってことか。
+197|Phi|Right.|ああ。
+198|Sig|That means this is right after he tried to resuscitate Luna.|だとすると、Ｋはこの直前まで、ルナの蘇生処置を行なってたことになるな。
+199|Phi|Yeah, if you believe him.|Ｋの証言を信じるとするなら、だがな。
+200|Phi|The footage here doesn't show any of that.|実際に蘇生処置を行なっていたのかどうかは、この映像からだけではわからん。
+201|Sig|Are there any other angles?|別のアングルのやつはないのかよ？
+202|Phi|I looked around, but I couldn't find one.|探しまわったが見つからなかった。
+203|Phi|The only stuff left is shot from this position.|映像はこの位置からとらえたものしか残っていない。
+204|Phi|Even so, I think we've gotten our hands on something important.|いずれにせよ、ここで大事なことは……。
+205|Sig|You mean that this is a record of what happened right around the time of Luna's death, right?|ルナが殺害された前後の記録がここにある。
+210|Phi|Are you ready?|心の準備はできたか？
+213|Phi|Let's keep going.|では続けるぞ。
+214|Phi|I'll move back to the start of this file so we can see it in chronological order.|この映像データの先頭に戻り、そこから時系列に沿って見ていくことにする。
+215|Phi|Let's say this is 0 hours, 0 minutes.|わかりやすいように、このスタート地点を【０時０分】と設定することにしよう。
+216|Phi|After all, it's not like we know what time it _actually_ is.|便宜的な、仮の時間としてな。
+218|Phi|So, this is the start of our footage.|で、これがその【０時０分】の映像だ。
+219|Sig|There's no one here...|誰も映ってないな……。
+220|Phi|Yeah.|うむ。
+221|Phi|About a minute goes by before anyone shows up.|ここからおよそ１分間は無人の映像が続く。
+223|Sig|How do you know it's been a minute?|どうして１分とわかる？
+224|Phi|This.|これだよ。
+225|Sig|Oh. That's the hourglass we used earlier.|ああ、さっき使った砂時計か……。
+226|Phi|Yeah.|そうだ……。
+227|Phi|If I play it back at normal speed, I can measure time using this hourglass.|通常の速度で再生しながら、この砂時計で時間を計った。
+228|Phi|Then I just add the time from the hourglass, and that's how far in we are.|だから【０時０分】を基準にして、その何分後になにが起こったのか、私はすでに知っていることになる。
+229|Sig|Huh.|なるほどな。
+230|Sig|Oh...|ん……？
+231|Sig|Someone's coming in...|誰か入って来たぞ……。
+232|Sig|Luna!|ルナ！
+233|Sig|Is that Clover behind her?!|その後ろにいるのは四葉か！？
+235|Phi|This is 0 hours, 1 minute.|【０時１分】の映像になる。
+236|Phi|Right now, you and I are talking to Dio in the floor B warehouse.|ちなみにこのとき私とシグマは、Ｂ階の倉庫でディオと話していた。
+237|Phi|With the timeframe we've established, calculating what we're doing is pretty easy.|あとで逆算すればわかるだろう。
+238|Sig|What's going on?|なんだ？
+239|Sig|Are they fighting?|ケンカを始めたのか？
+240|Sig|Hm, no, it's not really a fight, it looks like Clover's just going off on Luna...|いや、ケンカというよりは、四葉が一方的にまくし立ててる感じだな。
+241|Sig|Luna's just staying silent and listening to her...|ルナのほうは、それを黙って聞いている……。
+242|Phi|Yeah.|そうだな。
+243|Sig|Can we hear them?|声は？
+244|Sig|Is there an audio track?|音声データは記録されてないのか？
+245|Phi|Want to listen to it?|聞いてみるか？
+246|Sig|What the hell is this...?|なんだ、こりゃ……。
+247|Phi|Don't know.|わからん。
+248|Phi|The audio data must have been transcoded into something else.|波形データが別のなにかに変換されているようだが……。
+249|Sig|Well, we won't be able to understand anything in that.|これじゃあ、なんて言ってるのかさっぱりわからんな。
+252|Phi|Seen enough?|さてと……。
+253|Phi|I'm going to fast-forward a little bit...|それじゃあ早送りするぞ？
+255|Phi|Clover's interrogation goes on for a while, but it's all pretty much the same thing.|このあとしばらくは、特にこれといった変化もないまま、四葉の詰問が続くだけなんだ。
+256|Phi|Now, at 0 hours, 10 minutes, things suddenly change.|事態が急変するのは、ふたりが入室してから９分後――/【０時10分】のことになる。
+257|Phi|Here.|ここだ。
+259|Sig|They're gone!|ふたりの姿が画面から消えたぞ！
+260|nov|As I watched, Clover moved steadily closer to Luna, who backed away almost as if she were frightened.|四葉がじりじりとルナに向かって詰め寄っていき、ルナはそれに気圧されるような形で視界の外へ……。
+261|nov|Clover continued her advance until she disappeared below the bottom edge of the screen.|続けて四葉も、画面の下へとフレームアウトしていった。
+262|Sig|Is there another— Ah, no, you said this was it.|別のアングルの映像は――って、そういやさっきないって言ってたな……。
+264|Phi|This is the only one that I found.|見つかったのはこれだけだ。
+265|Phi|It shouldn't be too hard to guess what happened after you've seen the next part, though.|だがこのときなにが起こったのかは、後の映像を見ればある程度推測することができるだろう。
+268|Sig|Clover left...|四葉が……出ていった……。
+269|Sig|She looked like she was kind of panicking...|なんだかあわてた様子だったが……。
+271|Phi|This is about a minute and 40 seconds after they both left the frame, so 0 hours, 11 minutes, 40 seconds.|ふたりがフレームアウトしてから、およそ１分40秒後――【０時11分40秒】のシーンだ。
+272|Sig|Only Clover left.|出ていったのは四葉だけ。
+273|Sig|Luna's still in the room.|ルナはまだ部屋に残っている。
+274|Sig|That means...|ってことは……。
+275|Phi|Hold on.|まあ待て。
+276|Phi|Wait until you've seen the whole thing before you start deducing.|推理をするのは、最後まで見てからにしようじゃないか。
+277|Phi|At 0 hours, 12 minutes, another person comes in, just missing her.|【０時12分】――次に入れ違いになって、別の人物が入ってくる。
+281|Sig|He's disappeared too.|また視界から消えたぞ。
+282|Sig|Down below the bottom of the frame.|画面の下のほうへとフレームアウトしていった。
+283|Sig|What's he up to?|一体なにをしてるんだ……？
+284|Phi|I don't know.|正確なことはわからん。
+285|Phi|But I'm pretty sure that whatever it was, he doesn't want us to know about it.|だが、なにか我々に知られたくないことをしていたのは間違いないと思う。
+286|Sig|Why?|なぜ……？
+287|Phi|Remember what he said when you asked him about Quark?|【白の扉】の前で、シグマがクォークのことについて尋ねたとき、あいつはこう答えた。
+290|Sig|You're saying he was lying.|つまり、嘘をついてたってことか。
+291|Sig|He wasn't in the floor B warehouse the whole time. He went to the crew quarters after we left him.|あいつはずっとＢ階の倉庫にいたわけではなく、俺たちと別れてから、こうしてキャビンの２号室へ……。
+293|Phi|So what would have been important enough for him to lie about it?|嘘をつくからには理由があるはず。
+294|Phi|We should consider that it might have been something bad.|なにかやましいことでもあったのだろう。
+295|Sig|And whatever it was, it happened during this time?|その『やましいこと』っていうのを、このときに……？
+296|Phi|Yeah, I think so.|たぶん、そうだと思う。
+297|Sig|All right, now he's left.|出て行ったな。
+298|Sig|And it looks like he left in a hurry.|急いで飛び出していったように見えたが。
+299|Phi|Maybe he heard a noise.|もしかしたら物音を聞いたのかもしれん。
+300|Sig|Like what?|物音……？
+301|Phi|The cyan door opening?|【水色の扉】が開く音だ。
+302|Phi|Now, 10 seconds after Dio leaves, a fourth person shows up.|ディオが退室してから10秒後……４人目の人物がやって来るんだよ。
+303|Phi|That brings us to 0 hours, 13 minutes, 10 seconds.|仮の時間では【０時13分10秒】のことになる。
+304|Sig|It's K...|Ｋか……。
+305|Sig|Ahh...|なるほど。
+306|Sig|When he heard K open the cyan door, he panicked.|Ｋが【水色の扉】を開く音を聞いて、ディオはあわてて飛び出していったわけか。
+307|Sig|Whatever he was up to, he didn't want K to catch him at it.|さっきの『やましいこと』っていうのを、知られたくなかったのかもしれないな。
+310|Phi|And then K disappears too.|さて、Ｋが消えたな。
+311|Sig|Yeah, below the bottom of the frame, just like the others.|ああ、他の者たちと同じように、画面の下へとフレームアウトしていった。
+312|Phi|If K was telling the truth, this is where he begins to try and resuscitate Luna.|Ｋの証言が正しいとするなら、あいつはこのときからルナに対する蘇生処置を開始したことになるわけだが……。
+313|Phi|Anyway, nothing happens for the next 16 minutes.|実際にこれから16分間は、なにも起こらないんだ。
+314|Phi|It's just...this.|なんの変化もないまま、無人の映像が淡々と続いていく。
+315|Phi|So I'll fast-forward, all right?|というわけで……早送りするぞ？
+316|Sig|Sure.|了解。
+319|Phi|All right, should be around here.|よし、このへんだな。
+320|Phi|One sec...|通常の再生速度に戻そう。
+321|Phi|Okay. You should see something you recognize in a minute here.|まもなく見覚えのある映像が画面に現われることになる。
+322|Sig|There's K coming in from the bottom of the frame...|Ｋが下のほうからフレームイン――。
+323|Sig|And he's checking the time on his bracelet.|バングルの時刻を確かめている。
+325|Sig|So we've come full-circle, huh?|ここで最初に見た映像とつながるわけだな？
+327|Phi|We're back to 21 minutes before the primary doors open.|白の第１扉が開くまでの残り時間は【21分】――。
+328|Phi|For our arbitrary timecode, that's 0 hours, and 29 minutes.|『仮の時間』でいうと【０時29分】のことになる。
+329|Phi|One minute later, at 0 hours, 30 minutes, K heads to the floor A warehouse.|そしてこの１分後【０時30分】に、ＫはＡ階の倉庫へ。
+330|Sig|Once he gets there, he'll tell us about Luna's death.|そこで俺たちはルナの訃報について知らされることになる、と……。
+333|Phi|That's all the footage I wanted to show you.|見てもらいたかった映像は以上だ。
+334|Phi|I've looked at it carefully...|最初に言った『判明したこと』というのも、この中にすべて含まれている。
+335|Phi|And I think it has something to tell us.|具体的に言うと……。
+336|Sig|You mean who killed Luna, right?|誰がルナを殺したのか……だな？
+337|Phi|Well, I can't say for sure.|断言はできない。
+338|Phi|This footage makes for pretty shaky evidence.|今の映像だけでは証拠としては不十分だからな。
+339|Phi|But it does suggest a very likely culprit.|だが可能性の高い人物なら、挙げることができるだろう。
+340|Phi|Who do you think it is?|誰だと思う……？
+341|nov|I ran over the footage in my head.|俺は頭の中で、今の映像についてまとめた。
+342|nov|0 hours, 1 minute - Clover and Luna enter the room.|【０時１分】――四葉とルナが入室。
+343|nov|For 9 minutes, Clover aggressively questions Luna.|この直後から約９分間、四葉がルナを激しく問い詰める様子がとらえられている。
+344|nov|0 hours, 10 minutes - They both move out of frame.|【０時10分】――ふたりの姿が消える。
+346|nov|0 hours, 11 minutes, 40 seconds - Clover exits the room.|【０時11分40秒】――四葉、退室。
+347|nov|0 hours, 12 minutes - Dio enters the room.|【０時12分】――ディオ、入室。
+348|nov|Dio also immediately exits the frame.|すぐにディオの姿もフレームアウト。
+349|nov|It seems likely that Dio was up to no good during this period.|このかんにディオは、なにか『やましいこと』をしていたのではないかと推察される。
+350|nov|0 hours, 13 minutes - Dio exits the room.|【０時13分】――ディオ、退室。
+351|nov|0 hours, 13 minutes, 10 seconds - K enters the room.|【０時13分10秒】――Ｋ、入室。
+352|nov|K also disappears from the camera's field of view.|Ｋも同様に監視カメラの視界から消える。
+353|nov|At this point, there are 16 minutes where nothing happens.|ここからおよそ16分間、無人の映像が続く。
+354|nov|0 hours, 29 minutes - K enters the frame.|【０時29分】――Ｋがフレームイン。
+355|nov|He looks at his bracelet.|バングルを見る。
+356|nov|It says "00:21," the remaining time until the primary doors open.|その表示は【00：21】――白の第１扉が開くまでの残り時間を表わしている。
+359|nov|There seems to be only one conclusion.|俺は言った。
+360|Sig|The person who killed Luna is...|ルナを殺した犯人はおそらく……
+361|Sig|Clover.|四葉だ。
+362|Phi|What makes you think so?|どうしてそう思う？
+363|Phi|Luna could still have been alive after Clover left the room.|四葉が部屋を出たときには、ルナはまだ生きていたかもしれない。
+364|Phi|Dio and K both went into the room after Clover. Either of them could have killed Luna too.|すると、次にやって来たディオ、またはＫが殺したという可能性だって否定できないだろう。
+365|Sig|Dio.|ディオだ。
+366|Phi|What makes you so sure?|どうしてそう思う？
+367|Sig|He was up to something in there.|ディオがあの部屋で、なにか『やましいこと』をしていたのは間違いないからだよ。
+368|Phi|And you think that something was killing Luna?|その『やましいこと』というのが、ルナの殺害だったと？
+370|Phi|Hm...|うーん……。
+371|Phi|That's not a very strong argument.|根拠としては弱いな……。
+372|Sig|Who do you think it is?|じゃあ、おまえは誰が犯人だと思ってるんだよ？
+373|Phi|Right now the most likely suspect is Clover.|今のところ可能性が高いのは――四葉だ。
+374|Sig|Why?|どうして？
+375|Sig|Luna could have still been alive after Clover left the room.|四葉が部屋を出たときには、ルナはまだ生きてたかもしれない。
+376|Sig|Dio and K both went into the room after Clover. Either of them could have killed Luna too.|すると、次にやって来たディオ、またはＫが殺したという可能性だって否定できないだろ？
+377|Sig|K.|Ｋだ。
+378|Phi|What makes you say that?|どうしてそう思う？

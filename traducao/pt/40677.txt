@@ -1,0 +1,202 @@
+0|Pronto, temos as nove cartas com foto.
+1|Agora é só encaixar cada uma na fenda da frente das caixas...
+2|Junpei examinou bem as cartas em sua mão.
+3|Espiando por cima do ombro dele, Ace disse:
+4|Sabe qual carta vai em qual caixa?
+5|Junpei piscou, surpreso, e respondeu:
+6|Que pergunta é essa? É óbvio, né?
+7|É só pegar o número da pulseira de quem está na foto
+8|e pôr a carta na caixa com o mesmo número.
+9|Por exemplo, a carta com a [foto do Ace] vai na [caixa 1],
+10|a carta com a [foto do Snake] vai na [caixa 2]... e assim por diante.
+11|A-Ah, entendi...
+12|...? O que foi?
+13|Por algum motivo, o rosto de Ace pareceu um pouco tenso.
+14|⑳C5│Passed through both B1and B2⑳C0
+15|⑳C5│Didn't pass through⑳C0
+16|⑳C5│Go with the flow⑳C0
+17|Então... foi nesse momento.
+18|Ouviu-se um barulho atrás deles.
+19|Quando Junpei se virou, June tinha caído em frente à grade.
+20|June?!
+21|Ei, você está bem?!
+22|... ^Ela não respondeu.
+23|Junpei se virou de novo para Ace...
+24|Desculpa! A June caiu! Vou lá ver como ela está!!
+25|Cuida das caixas pra mim!
+26|...Hã?
+27|É só pôr estas nove cartas nas fendas das caixas!
+28|Conto com você!
+29|Junpei empurrou as cartas para Ace e correu até June.
+30|Você está bem?! O que foi?!
+31|Gritou ele, enquanto corria.
+32|Ah, ei, consegue levantar?
+33|Amparada por Santa, June se levantou...
+34|Ah, desculpa... Eu estou bem...
+35|É que eu só tropecei...
+36|Mentira!
+37|É sério... Eu tropecei naquela caixa ali...
+38|Deixa eu ver.
+39|Junpei pôs a mão na testa dela.
+40|Ah...
+41|...Você ainda está com febre.
+42|Não estava ardendo como antes, mas continuava um pouco febril.
+43|Eu vi quando ela caiu, e parece que foi mesmo só um tropeção.
+44|Disse Santa.
+45|Bom, se cai só com isso,
+46|é porque ainda não tá totalmente recuperada.
+47|June batia a poeira da saia.
+48|Tinha um sorriso envergonhado... ^De fato, não parecia estar mal.
+49|Junpei suspirou de alívio. ^Mesmo assim...
+50|De qualquer jeito, a gente tem que sair logo daqui e ir pra um hospital.
+51|Ah, não... Hospital é exagero.
+52|É só tomar um remédio e dormir bastante que eu fico boa rapidinho.
+53|Remédio... Remédio, é...?
+54|Se desse pra falar com alguém lá fora, o Ace arrumava isso na hora.
+55|O Ace...? Por quê...?
+56|Ué? Você não sabia? Ele é presidente de uma empresa farmacêutica.
+57|O nome é [Farmacêutica Cradle]...
+58|Parece que o carro-chefe deles é um anestésico chamado [Soporil].
+59|Soporil... Soporil...
+60|Acho que já ouvi isso em algum lugar...
+61|Murmurou Junpei, distraído... ^Enquanto puxava pela memória, os ouvidos seguiam a voz de Santa.
+62|Ele começou a explicar o tal anestésico.
+63|O Soporil é o seguinte...
+64|É um anestésico que é gás em temperatura ambiente, que nem o gás do riso.
+65|Faz efeito em poucos segundos, com uma quantidade mínima.
+66|É tão prático que polícias e exércitos do mundo todo adotaram como munição anestésica.
+67|Dá pra dominar criminoso entrincheirado, soldado inimigo, terrorista, tudo sem ferir ninguém.
+68|Do ponto de vista ético e humanitário, também é útil demais. Uma droga ideal.
+69|Foi desenvolvido uns seis, sete anos atrás, a partir de uma substância extraída da raiz de uma planta.
+70|Assim que foi anunciado, choveram pedidos de governos do mundo inteiro.
+71|Aí a procura pelo Soporil disparou, e as ações da Farmacêutica Cradle explodiram... É o que dizem.
+72|Como é que você sabe disso tudo...?
+73|Perguntou Junpei, estreitando os olhos.
+74|Santa respondeu, seco:
+75|Ouvi direto do coroa.
+76|Do Ace...? Quando...?
+77|Na porta [4], lá da escadaria principal... Quando a gente vasculhava a cabine de 2ª classe.
+78|Você, o Snake e o Seven tinham entrado na porta [5], lembra?
+79|Foi naquela hora.
+80|Perguntei como quem não quer nada no que ele trabalhava, e ele disse que tinha uma empresa...
+81|O resto... veio no embalo da conversa...
+82|...
+83|Tem alguma coisa te incomodando?
+84|Não... Nada...
+85|Respondeu Junpei, olhando para trás, na direção de Ace.
+86|Hm... Hmm...
+87|Diante das nove caixas, Ace parecia se atrapalhar com alguma coisa.
+88|O que é que ele está fazendo...?
+89|Murmurou Junpei, voltando-se outra vez para os dois.
+90|June, não se esforça demais, tá?
+91|Tá.
+92|Santa, foi mal, mas fica de olho nela.
+93|Eu vou lá ver o Ace. Parece que ele está enrolado.
+94|Beleza.
+95|Junpei viu os dois assentirem e voltou para perto de Ace.
+96|O que você está fazendo...?
+97|Perguntou às costas dele.
+98|Ace se virou, com o rosto coberto de suor.
+99|O que foi...?
+100|Nada, minha vista ficou embaçada, talvez pelo cansaço... Não enxergo bem.
+101|Não enxerga o quê...?
+102|As fotos.
+103|Dizendo isso, Ace abriu em leque as nove cartas que Junpei lhe dera.
+104|Não quero admitir, mas talvez seja a vista cansada da idade.
+105|Envelhecer não é nada bom.
+106|Ace deu um sorriso de quem ri de si mesmo.
+108|Em todo caso, deixo o resto com você.
+109|Estou cansado. Vou descansar um pouco.
+110|Ace entregou as cartas a Junpei e se afastou.
+111|Vendo-o ir embora, Junpei pensou:
+112|Cansado...? Só com isso...?
+113|...
+114|Olhou para as cartas em sua mão.
+115|As fotos eram nítidas. Nem com a vista meio embaçada seria difícil reconhecer alguém.
+116|Então o que foi que atrapalhou tanto o Ace...?
+117|Foi então que Junpei se lembrou de repente ^do que Lotus tinha dito...
+118|[Prosopagnosia]...
+119|Em poucas palavras, é não conseguir identificar rostos humanos.
+120|A pessoa não distingue o rosto de um do rosto de outro.
+121|E, é claro, também não consegue memorizá-los.
+122|Por isso, mesmo cruzando com um conhecido na rua, a pessoa não sabe quem é.
+123|Não pode ser... Será que ele tem prosopagnosia...?
+124|Murmurou Junpei, olhando para Ace.
+125|Sentado na escada, ele estava de cabeça baixa.
+126|...
+127|Bom... e daí, né...?
+128|Se ele tivesse mesmo essa condição, devia ser uma coisa muito dura, muito triste...
+129|Mas chegar, dar um tapinha no ombro dele e dizer umas palavras de consolo também não parecia certo...
+130|Junpei decidiu que, por enquanto, guardaria aquilo para si.
+131|Bom...
+132|Mudando de foco, ele se virou para as caixas.
+133|Agora eu tenho é que dar conta destas nove caixas...!
+134|Em todo caso, deixo com você.
+135|Ah, ei--
+136|Dizendo isso, Ace se afastou...
+137|O que deu nele...?
+138|Bom, deixa pra lá...
+139|Mudando de foco, Junpei se virou para as caixas.
+140|Agora eu tenho é que dar conta destas nove caixas...!
+141|Na mão, as nove cartas com fotos...
+142|Junpei as examinou bem e foi encaixando cada uma na fenda certa, em ordem.
+143|Deixa eu ver... A carta do Ace na caixa 1... A do Snake na 2...
+144|Aí é só fazer a mesma coisa com a 3, a 4, a 5...
+145|E, por último, a do homem do cabelo de ninho na caixa 9...
+146|As nove caixas se abriram ao mesmo tempo.
+147|Opa, abriram.
+148|Ele espiou lá dentro.
+149|O que é isto...?
+150|Nove... pinos?
+151|Em cada caixa havia um [pino].
+152|Pareciam alfinetes de costura, mas eram muito mais grossos.
+153|Bom, vou levar, por via das dúvidas.
+154|Junpei recolheu todos e os guardou no bolso.
+155|Os quatro passaram por cima das caixas enfileiradas e chegaram ao caixão...
+156|Pararam, assentiram uns para os outros, e Junpei pôs a mão na tampa...
+158|U-U-U-Uma múmiaaa!
+159|...
+160|...
+161|...
+162|Brincadeira.
+163|Disse Santa, fazendo graça.
+164|...Aah. Que é que você está fazendo...?
+165|Junpei balançou a cabeça, sem acreditar...
+166|Deixa disso e abre logo.
+167|...Tá bom.
+168|"Foi você que me parou!", ^quase disse Junpei. Mas engoliu as palavras e, de uma só vez, arrancou a tampa do caixão.⑳N
+169|E então...
+170|Ao contrário do que esperavam, estava quase vazio.
+171|Quase, mas não totalmente.
+172|No caixão, havia uma chavezinha enferrujada, sozinha.
+173|Uma chavezinha e...
+174|E, ao lado dela, estava caída...
+175|Uma pis... pistola... né?
+176|É... Um revólver. Daqueles com tambor giratório.
+177|Parece bem antigo...
+178|Será que é... de brinquedo...?
+179|Junpei estendeu a mão, receoso, e pegou o revólver.
+180|Era pesado...
+181|Isto aqui...
+182|Ele abriu o tambor. ^Havia seis balas carregadas.
+183|São balas... de verdade...?
+184|O cano tinha as ranhuras bem marcadas, e nada que pudesse barrar uma bala.
+185|Como Ace tinha dito, era uma arma de modelo antigo.
+186|Mas estava bem cuidada. Se fosse de verdade, parecia pronta para ser usada na hora.
+187|Se ⑳f2.fosse⑳f0. de verdade... ^De verdade...
+188|Se isto for de verdade...
+189|...
+190|Com um mau pressentimento, Junpei devolveu o revólver ao caixão.
+191|Não vai levar?
+192|É claro que não. Andar com um troço desses só vai dar briga.
+193|Uma arma poderosa, que dá toda a vantagem pra uma pessoa só...
+194|Ter uma coisa dessas por perto é perigoso, ainda mais numa situação extrema como esta...
+195|É, você tem razão.
+196|Vai ver foi por isso que o Zero deixou essa arma aqui. Esperando que isso acontecesse...
+197|Ou seja, pra fazer a gente brigar...
+198|Então, com mais razão ainda, ela fica. Não quero fazer o que ele espera.
+199|Nem eu.
+200|Todos assentiram com firmeza.
+201|Mas a chave do lado, essa a gente não pode deixar, né?
+202|Eu sei. A chave a gente leva.
+203|Junpei pegou a [chave enferrujada] e pôs a tampa do caixão de volta no lugar.

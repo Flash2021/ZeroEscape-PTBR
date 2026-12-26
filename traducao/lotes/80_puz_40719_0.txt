@@ -1,0 +1,330 @@
+494|HERO|The ⑳f1.2 of Spades⑳f0..▼|『スペードの２』のカードだ。▼
+495|HERO|The ⑳f1.3 of Spades⑳f0.. ▼|『スペードの３』のカードだ。▼
+496|HERO|The ⑳f1.4 of Spades⑳f0..▼|『スペードの４』のカードだ。▼
+497|HERO|The ⑳f1.5 of Spades⑳f0..▼|『スペードの５』のカードだ。▼
+498|HERO|The ⑳f1.6 of Spades⑳f0..▼|『スペードの６』のカードだ。▼
+499|HERO|The ⑳f1.7 of Spades⑳f0..▼|『スペードの７』のカードだ。▼
+500|HERO|The ⑳f1.8 of Spades⑳f0..▼|『スペードの８』のカードだ。▼
+549|HERO|This bag is filled with coins.▼|袋の中にコインがたっぷりと詰まっている。▼
+509|HERO|There are a whole bunch of coins stuffed into this velour bag.▼|大量のコインがベロア製の袋に詰め込まれている。▼
+384|セブン|Look at all these coins...▼|コインか・・。^たっぷり詰まってるな。▼
+411|ニルス|Perhaps these coins will allow us to convince the machines to move.▼|そのコインを使えば、あれを動かすことができそうだね。▼
+550|HERO|This bag's full of coins. ^...And I think I know just the place to use them...▼|コインの詰まった袋。^コインを使う場所と言えば・・。▼
+182|HERO|A square poker table. ^There's nothing on it.▼|正方形のポーカーテーブルだ。^上には何もない。▼
+350|セブン|It's a chair...▼|椅子だな・・。▼
+622|淳平|Yup, totally a chair.▼|椅子だ・・。▼
+332|ニルス|It feels like a chair--nothing more, nothing less.▼|触った感じからいって、椅子以外の何ものでもなさそうだね・・。▼
+556|HERO|This is just a chair. There's nothing else to say about it.▼|椅子としか言いようがない椅子だ。▼
+562|セブン|Those are some strange-looking chandeliers...▼|変わった形のシャンデリアだな。▼
+545|セブン|They look kinda like the UFOs from that movie... "Michelle's Farm Tools"...▼|『美知子の農具』・・って映画に出てくるＵＦＯみてえだ。▼
+598|淳平|What the hell kind of movie is that...▼|どんな映画だよ、それ・・。▼
+176|HERO|A number of luxurious chandeliers hang from the ceiling.▼|天井から豪華なシャンデリアが吊るされている。▼
+551|HERO|This chair goes to the poker table. ^Hmm... It feels really soft...▼|ポーカーテーブルの椅子だ。^座面に手の平をのせるとむにゅっと沈んだ。▼
+349|HERO|It's a chair. ^The seat is nice and soft.▼|椅子だ。^座面がむにゅっとしている。▼
+443|淳平|Squeeze...▼|むにゅっ・・。▼
+442|淳平|Squeeze... Squeeze...▼|むにゅっ・・むにゅっ・・。▼
+441|淳平|Squeeze... Squeeze... Squeeze...▼|むにゅっ・・むにゅっ・・むにゅっ・・。▼
+440|淳平|Squeeze... Squeeze... Squeeze... Squeeze...▼|むにゅっ・・むにゅっ・・むにゅっ・・むにゅっ・・。▼
+205|ニルス|Are you quite finished with the chair, Junpei?▼|淳平くん、いつまでその椅子で遊んでるつもりだい？▼
+322|ニルス|If you don't stop this behavior at once, I will be forced to teach you a lesson you will not soon forget.▼|いい加減にしないと――はったおすよ？▼
+276|HERO|His face is as calm as ever, but his voice...▼|その表情とは裏腹に、言葉には殺気がこもっていた。▼
+449|HERO|Terrifying...▼|怖い・・。▼
+304|HERO|I don't wanna get beat up, so maybe I'll just leave the chair alone for now.▼|はったおされたくないので、これ以上椅子をむにゅっとするのはやめておこう。▼
+552|HERO|This chair goes to the poker table.▼|ポーカーテーブルの椅子だ。▼
+252|HERO|Firewood. ^Nothing else.▼|薪だ。^他には何もない。▼
+527|HERO|There's firewood in the fireplace.▼|暖炉の中に薪がある。▼
+174|HERO|A fireplace. ^There's some firewood here, but nothing else.▼|暖炉だ。^中には薪しかない。▼
+536|HERO|There's something in the fireplace...▼|暖炉の中に何かある・・。▼
+578|セブン|Well, at least this one isn't lit, like the one in the 1st class cabin.▼|１等船室と違って、ここの暖炉は燃えてねえな。▼
+389|セブン|Maybe that's why it feels a little chilly in here.▼|そのせいか、室内の空気もちょっと肌寒い感じだぜ。▼
+356|HERO|It's really a very nice-looking fireplace.▼|豪華な暖炉がある。▼
+553|HERO|This door is shut tight.▼|扉は固く閉ざされている。▼
+347|HERO|It won't open...▼|開かない・・。▼
+458|HERO|That's the door we just came through. ^It's locked, and I can't get it to open.▼|入ってきた扉だ。^ロックがかかっていて開かない。▼
+577|ニルス|Well, at any rate, this gate is very impressive. ^It feels like...granite?▼|それにしても立派な門構えだね。^感触からすると・・御影石かな？▼
+344|ニルス|It seems to be elaborately decorated in several places.▼|ところどころに凝った装飾も施されているようだ。▼
+179|ニルス|A shame I cannot see it.▼|ぜひとも自分の目で確かめてみたかったよ。▼
+200|HERO|An elaborately decorated gate stands guard over the door we just came through.▼|入ってきた扉を取り囲むように豪華な門がそびえ立っている。▼
+274|セブン|Hey, can you touch that thing?▼|おまえ、よくそんなところ、触れるな？▼
+604|淳平|Yeah, I'm a pretty good jumper, if I may say so myself.▼|ああ、ジャンプ力には自信があるんだ。▼
+266|淳平|Here I go!▼|よっと！▼
+464|HERO|The chandeliers hang, chandelier-like, from the ceiling.▼|天井からシャンデリアが吊るされている。▼
+292|淳平|Huh...a light...▼|ライトか・・。▼
+1|ニルス|!▼|――！！！▼
+570|HERO|Wait... Did Snake just tense up?▼|ニルスの体がびくんと震えた。▼
+567|淳平|Uh...hey... What's up?▼|ど・・どうしたんだ？▼
+394|ニルス|No, never mind...^No need to worry...▼|いや、なんでもない・・。^気にしないでくれ・・。▼
+133|淳平|?▼|？？？▼
+475|HERO|The lights glow yellow, filling the room with their light.▼|ライトが黄色い光を放っている。▼
+454|セブン|That square table... ^It looks like a mahjong table.▼|正方形のテーブルか・・。^なんだか雀卓みてえだな。▼
+235|ニルス|Do you play mahjong, Seven?▼|セブンは麻雀・・やるのかい？▼
+568|セブン|Uh...maybe? ^I don't remember exactly, but...▼|ああ、たぶんな。^ハッキリとした記憶はねえが、▼
+298|セブン|I do remember a couple hands, and some of the rules, so I figure I must've played it at some point.▼|役やルールを覚えてるってことは、やるんだろう。▼
+246|ニルス|Excellent. Once we've vacated this vessel, I should like to play a game with you.▼|それじゃあ、この船を無事に脱出したら、お手合わせ願おうかな。▼
+215|セブン|Can you...uh, play?▼|おまえ・・打てんのか？▼
+435|ニルス|So long as you tell me which tiles I am eliminating, yes, I believe I have at least enough skill to defeat an amateur.▼|捨て牌さえ宣言してくれれば、そのへんの素人には負けないよ。▼
+288|ニルス|However, I must ask you to remove the red tiles when we play.▼|ただし、赤牌は無しで頼む。▼
+101|セブン|...▼|・・・・・・。▼
+331|HERO|It does look like a mahjong table, but I think this is probably for poker.▼|雀卓・・のように見えないこともないが、実際はポーカーテーブルだろう。▼
+533|HERO|There's nothing on it.▼|上には何もない。▼
+507|HERO|There are 4 chairs surrounding the square table.▼|正方形のテーブルを取り囲むように４脚の椅子が置いてある。▼
+511|HERO|There are some chairs. ^They seem perfectly normal and chairy.▼|椅子だ。^特に変わったところは見当たらない。▼
+219|セブン|Check out that stained glass...▼|壁にステンドグラスが嵌め込まれてるな。▼
+286|ニルス|How beautiful...▼|美しいね・・。▼
+99|セブン|...What?▼|・・え？▼
+96|淳平|...Huh?▼|・・ん？▼
+444|ニルス|Stained glass is colored pieces of glass, placed together in a frame.▼|ステンドグラスは、枠の中に色の着いたガラスを嵌め込んだものだ。▼
+207|ニルス|As I've said many times before... I need only touch it to know.▼|だから・・触れればわかるんだよ。▼
+295|ニルス|I can at least discern the... ^Basic structure.▼|ぼくにだって・・^繊細な作りぐらいは。▼
+489|HERO|The stained glass is recessed into the wall.▼|壁に嵌め込まれたステンドグラス・・。▼
+188|HERO|All I can see in there is lighting fixtures, though.▼|のぞき込んでみたが、奥には照明器具があるだけだった。▼
+420|HERO|Probably means the stained glass doesn't look outside.▼|つまりこのガラスは、外に面しているわけではないということだ。▼
+488|HERO|The stained glass is built into a recess in the wall. ^It's actually really beautiful.▼|壁にステンドグラスが嵌め込まれている。^きれいだ。▼
+534|HERO|There's nothing on the table any more.▼|テーブルの上にはもう何もない。▼
+270|セブン|Hey Junpei, isn't that a card sitting on the table there?▼|おい淳平、テーブルの上にカードが１枚、置いてあるぜ？▼
+554|ニルス|This feeling... ^It seems to be a playing card.▼|この感触・・。^どうやらトランプのようだね。▼
+523|HERO|There's a playing card on the table.▼|テーブルの上に１枚のトランプが・・。▼
+445|HERO|Standard, run-of-the-mill chairs.▼|なんの変哲もないただの椅子だ。▼
+279|淳平|Hm? ^A playing card...?▼|ん？　^トランプのカードか・・？▼
+539|淳平|There's something on the counter...▼|カウンターの上に何かあるな・・。▼
+386|淳平|Looks like a card. ^...A playing card...▼|カードみたいだ。^トランプの・・。▼
+455|セブン|That's a lot of expensive glasses.▼|高そうなグラスがわんさか並んでるな。▼
+243|セブン|Even cheap drinks'd taste great outta glasses like these.▼|こんなグラスで酒を飲んだら、安物でも美味いと思っちまいそうだぜ。▼
+510|HERO|There are a whole lot of glasses over there.▼|逆さ吊りになったグラスが大量に並んでいる。▼
+526|HERO|There's a whole lot of glasses on that shelf. ^Doesn't look like there's anything else back there, though.▼|棚に無数のグラスが並んでいる。^他には何もないようだ。▼
+269|セブン|Hey Junpei, I just found this on the shelf...▼|おい淳平、棚の上にこんなもんがあったぜ？▼
+469|HERO|The counter's pretty well polished.▼|よく磨き上げられたバーカウンターだ。▼
+368|ニルス|Junpei, I found this on the counter.▼|淳平くん、カウンターの上を手で探っていたら、こんなものを見つけたよ。▼
+333|ニルス|It feels like a playing card...▼|感触からすると、トランプのカードのようだけど・・。▼
+590|セブン|Well, will you look at that... Someone left a bottle of booze here.▼|おっ、こんなところに酒のボトルがあるじゃねえか。▼
+237|セブン|Don't mind if I do...▼|どれ、味見してやろう。▼
+262|セブン|Glug... ^Glug... ^Glug...▼|ぐびっ・・^ぐびっ・・^ぐびっ・・。▼
+187|セブン|Ahh! ^Oh, that hits the spot!▼|カァ―――ッ！！！　^たまらんな、こりゃ！！！▼
+249|セブン|Feel's like my throat's burning!▼|喉が焼けつくようだぜ！！！▼
+229|HERO|Damn, he really drank it... We don't even know how long it's been there...▼|うっ、ほんとに飲みやがった、このおっさん・・。▼
+521|HERO|There's a bottle with some booze in it sitting on the counter.▼|カウンターの上に酒の入ったボトルがある。▼
+408|セブン|One more sip...▼|もうひとくち・・。▼
+303|淳平|I don't think so. ^I'm cuttin' you off, pal.▼|ダメだ。^そのぐらいにしとけ。▼
+90|セブン|*Whimper*▼|しょぼーん・・。▼
+430|HERO|Seven looks like he'd very much like to get acquainted with that bottle.▼|セブンがひとさし指をくわえて、物欲しそうに見ている。▼
+451|淳平|That hat makes you look like you've got candle-ears.▼|熱いので、はふはふしてお食べ・・？▼
+395|淳平|No, take that back! You're a chandle-liar!▼|違う！！　^それはエビドリアだ！！▼
+375|ニルス|Junpei, why do you talk to yourself so frequently?▼|淳平くん、さっきからひとりで何を言ってるんだい？▼
+280|淳平|Hm? ^Didn't think I'd find a card here...▼|を？　^こんなところにカードが・・。▼
+506|HERO|There are 3 symbols being projected onto the canvas. ▼|無地のキャンバスに３つのマークが投影されている。▼
+446|HERO|Starting from the left, we've got ⑳f1.clubs⑳f0., ⑳f1.diamonds⑳f0., and ⑳f1.hearts⑳f0.. ▼|左から順に『クラブ』『ダイヤ』『ハート』の形をしている。▼
+456|HERO|That's right... I think the buttons on the slot machine had the same symbols...▼|『クラブ』『ダイヤ』『ハート』・・。▼
+642|HERO|⑳f1.Clubs⑳f0., ⑳f1.diamonds⑳f0., and ⑳f1.hearts⑳f0....▼|なんとなく、スロットマシンのボタンにも、▼
+463|HERO|The buttons on the slot machines had the same symbols, didn't they?▼|同じマークが刻まれていたような気がするが・・。▼
+641|淳平|⑳f1.Clubs⑳f0., ⑳f1.diamonds⑳f0., and ⑳f1.hearts⑳f0....?▼|『クラブ』『ダイヤ』『ハート』・・？▼
+278|ニルス|Hm...? ^What's that?▼|ん・・？　^なんだい、それは？▼
+588|淳平|Well, when I turn on these lights, they make these shadows on the canvas.▼|いや、２つのライトを点けたら、無地のキャンバスに影が映し出されて・・。▼
+202|ニルス|And the shadows look like the 3 symbols, right?▼|それが、今言った３つの形をしていたってことかな？▼
+610|淳平|Yeah.▼|そうだ。▼
+284|ニルス|Hmm... ^⑳f1.Clubs⑳f0., ⑳f1.diamonds⑳f0., ⑳f1.hearts⑳f0....▼|ふむ・・。^『クラブ』『ダイヤ』『ハート』か・・。▼
+486|HERO|The shadows on the canvas look weird and fragmented.▼|無地のキャンバスに断片的な影が浮かんでいる。▼
+180|HERO|A sheet of canvas, hung over the fireplace.▼|暖炉の上に無地のキャンバスが飾られている。▼
+640|淳平|⑳f1.Circle, Circle, V, V⑳f0....▼|『丸・丸・Ｖ・Ｖ』・・。▼
+597|淳平|What the hell does this mean?▼|なんだ、こりゃ・・？▼
+512|HERO|There are some weird-looking shadows on the canvas.▼|無地のキャンバスに不思議な影が映し出されている。▼
+639|淳平|⑳f1.A woman...something with a pointy tip...an upside-down butt⑳f0.... Hm...▼|『女性・先の尖ったもの・逆さまになったお尻』か・・。▼
+365|ニルス|Ju-Junpei! ^What on Earth are you talking about?▼|じゅ、淳平くん・・！　^突然なにを言い出すんだい・・！？▼
+405|淳平|Oh, uh, well...um...▼|あ、ああ、いや・・。▼
+589|淳平|Well, when I turned on these lights, I got these shadows on the canvas...▼|ライトを点けたら、奥のキャンバスに影が映し出されたんだよ。▼
+546|淳平|They look like...well, like what I just said.▼|その影の形が、今言ったような感じのやつで・・。▼
+638|ニルス|⑳f1.A woman, something with a pointy tip, and...an upside-down butt⑳f0....?▼|『女性・先の尖ったもの・逆さまになったお尻』・・？▼
+609|淳平|Yeah...▼|そうだ・・。▼
+346|ニルス|It sounds like a rather sensual shadow-play.▼|どうやら、とてつもなく淫らな影絵のようだね・・。▼
+393|淳平|N-Not really...▼|い、いや・・そうでもないぞ？▼
+367|ニルス|Junpei, I can feel a frame here... What sort of painting is it?▼|淳平くん、ここに額縁があるみたいだけど、なんの絵が飾られてるんだい？▼
+221|淳平|Clouds, maybe...?▼|雲かな・・？▼
+222|ニルス|Clouds?▼|雲・・？▼
+581|淳平|Well, maybe it's a rabbit...▼|もしくはウサギかな・・？▼
+178|ニルス|A rabbit?▼|ウサギ・・？▼
+579|淳平|Well, if it's not that, it might be a close-up of some teeth...▼|じゃなかったら歯の拡大図かもしれない。▼
+403|淳平|Oh, I guess there's actually nothing there.▼|いや、実は、何も描かれてないんだよ。▼
+379|淳平|Just a blank piece of a canvas in a frame...▼|額縁の中には、無地のキャンバスがあるだけで・・。▼
+313|ニルス|I see... ^How strange...▼|ふむ・・。^それは妙だね・・。▼
+175|HERO|A large piece of canvas is stretched across this frame.▼|大きな額縁の中にキャンバスが収められている。▼
+535|HERO|There's nothing painted on it.▼|キャンバスには何も描かれていない。▼
+352|HERO|It's lit up by the lights.▼|オブジェは光に照らされている。▼
+525|HERO|There's a weird-looking thing floating in there.▼|ガラス製のオブジェの中に、奇妙な形をした物体が浮かんでいる。▼
+501|HERO|Then maybe if I turn this light on as well...▼|もしかして、こっちのほうもライトを点けてやれば・・。▼
+474|HERO|The light on the right side is lit.▼|右のライトが点いている。▼
+357|HERO|It's shedding quite a bit of light.▼|ライトが強い光を放ち、オブジェを照らしている。▼
+571|HERO|Wait... When those 2 lights turned on, I heard something from the bottom of the fireplace.▼|２つのライトを点けた瞬間、暖炉の下から何やら音が・・。▼
+599|淳平|What was that? ^I heard something down there...▼|なんだ？　^下のほうから何か聞こえたけど・・。▼
+473|HERO|The light on the left side is lit.▼|左のライトが点いている。▼
+514|HERO|There is a pair of lights, each with a strange glass object in front of it, on top of the fireplace.▼|暖炉の上には、ライトとオブジェが２つずつ設置されている。▼
+541|淳平|There's something on top of the fireplace...▼|暖炉の上に何かあるな・・。▼
+374|ニルス|Junpei, where are you going? ^Isn't the exit unlocked now?▼|淳平くん、どこに行く気だい？　^出口のロックは開いたみたいだけど？▼
+477|セブン|The liquor! ^You're gonna drink that booze on the counter!▼|酒か！　^バーカウンターにあった酒が目当てか！▼
+576|セブン|Well, I'm not gonna let you beat me to it!▼|抜け駆けだけは許さねえぞ！▼
+259|セブン|For one, you're way too young to drink liquor--▼|そもそも未成年の飲酒は、法律によって固く禁じられていて――！▼
+97|淳平|...I turned 21 a while ago...▼|俺・・２１なんだけど・・。▼
+260|セブン|Gaaaaa! Just leave my medicine alone, all right?▼|と、と、と、とにかく俺の酒を盗るんじゃねえ！▼
+372|ニルス|Junpei, we must leave before Seven goes insane!▼|淳平くん、セブンがおかしくなる前に、早くここを出よう！▼
+314|淳平|I think it's a little late for that...▼|もう十分おかしくなってると思うんだが・・。▼
+366|セブン|Junpei! ^If you really want this, you're gonna hafta get through ME first!▼|淳平！　^酒を取りに行くんなら、俺を倒してからにしろ！▼
+612|セブン|You can't even ⑳f2.guess⑳f0. at my true strength! ^If you don't wanna die here, turn around!▼|俺の真の力はまだおまえには見せちゃいねえ！　^命が惜しけりゃ・・▼
+601|ニルス|Would you, ah, like me to leave you two alone together?▼|ふたりとも・・置いていくよ？▼
+618|セブン|You should know this, Junpei!▼|いいか、淳平！▼
+308|セブン|I got my nickname of Seven after I took 7 guys at once, and sent them all to the hospital. I'm a legend!▼|セブンって名前は、ひと振りで７人を病院送りにした伝説から・・▼
+572|淳平|Wait... ^Didn't you have amnesia?▼|あれ・・？　^おまえ、記憶喪失じゃなかったっけ・・？▼
+574|HERO|We oughta get outta here before Seven loses it completely.▼|これ以上セブンがおかしくなる前に、早くここを出よう。▼
+524|HERO|There's a thick, stone gate here.▼|石造りの重厚な門がそびえ立っている。▼
+478|HERO|The lock has been unlocked. ^I don't need to screw around with it any more.▼|ロックは解除されている。^もう触る必要はないだろう。▼
+189|淳平|All right! ^Let's go!▼|よし！！　^行こう！！▼
+228|淳平|Damn it! ^This isn't exactly working out the way I expected.▼|くそっ・・！　^やっぱりダメか・・。▼
+353|ニルス|It's locked, isn't it?▼|ロックがかかってるんだね？▼
+327|セブン|Is there a key hole?▼|鍵穴は・・？▼
+319|淳平|If there is, I can't find it.▼|見当たらないな・・。▼
+584|ニルス|Well, there must be some way to unlock it.▼|とにかくロックを解除する方法は必ずあるはずだ。▼
+382|ニルス|Let's look around a little more, shall we?▼|それを探そう。▼
+472|HERO|The exit is locked.▼|出口は固く閉ざされている。▼
+476|HERO|The lights shine with a bright yellow glow.▼|ライトが黄色の光を放っている。▼
+341|HERO|It says "OPEN".▼|ＯＰＥＮと表示されている。▼
+340|HERO|It says "LOCK".▼|ＬＯＣＫと表示されている。▼
+461|HERO|The ace of spades is stuck.▼|スペードの（Ａ）が貼り付けられている。▼
+355|HERO|It's on there really good. I don't think I can get it off.▼|ガッチリと固定されていて剥がせない。▼
+342|ニルス|It seems the card is attached to the panel.▼|何かカードが貼り付けられているようだね。▼
+92|ニルス|...And attached very well, it seems.▼|ガッチリと固定されていて剥がせそうもないが・・。▼
+321|ニルス|If you don't mind... What sort of card is this?▼|これ・・なんのカードなんだい？▼
+351|淳平|It's a playing card.▼|トランプのカードだよ。▼
+462|淳平|The ace of spades, in fact.▼|スペードの（Ａ）のカードだ。▼
+582|HERO|Well, the (8) is in the slot now.▼|（８）のカードが挿してある。▼
+214|淳平|Can I pull this card out?▼|このカード、引っこ抜いていいか？▼
+225|セブン|Course not.▼|いいわけねえだろ。▼
+491|セブン|The thing next to it'll close if you do.▼|隣のカバーが、また閉まっちまうだろうが。▼
+583|HERO|Well, the (8)'s in the slot now. ^I guess I shouldn't pull it out..▼|（８）のカードが挿し込まれている。^引っこ抜くのはやめておこう。▼
+268|HERO|Here's the card slot. Looks like we need to put a playing card in here.▼|カードスロットがある。どうやらここにトランプを挿し込むようだ。▼
+199|淳平|All right... Let's give it a shot!▼|とにかく・・やってみよう！▼
+201|HERO|And in you go--hey! All right, it opened up!▼|（８）のカードを挿し込むと、右側のカバーがスライドした。▼
+345|ニルス|It seems we have another device to contend with, yes?▼|どうやら、また新しい装置が出て来たようだね。▼
+505|セブン|There are 3 slots in this one...▼|今度はカードスロットが３つあるな・・。▼
+297|淳平|I can't get it right...▼|どうも上手くいかないな・・。▼
+593|HERO|We've already got (1), I just need to add cards to that to get (9).▼|（１）と組み合わせて（９）になるカードを挿せばいいらしいが・・。▼
+290|淳平|Huh... I don't get it...▼|うーん、わからないな・・。▼
+620|セブン|You're just gonna waste your time if you don't sit down an' try to think it out, Junpei. ^Let's try an' sort this out, all right?▼|淳平、適当にやっても無駄だ。^いったん状況を整理するぞ。▼
+542|セブン|There's the ace of spades on the left side of the card slot and a (9) on the right side.▼|カードスロットの左側にはスペードの（Ａ）が、右側には（９）の文字がある。▼
+450|セブン|That ace is a (1).▼|（Ａ）ってえのは（１）だ。▼
+436|セブン|So we gotta make (9) using (1), and the other cards we got.▼|つまり（１）と手持ちのカードで（９）にしろってことだろ。▼
+404|淳平|Oh, so that's it...huh.▼|なんだ、それだけのことか・・。▼
+580|淳平|Well, in that case, the card we need is...▼|ってことは、ここに挿し込むべきカードは・・。▼
+354|淳平|It's not working...▼|ダメか・・。▼
+98|ニルス|...So it would seem.▼|・・のようだね。▼
+293|ニルス|I am shocked and appalled that guessing at random has not yielded better results.▼|何か適当にカードを突き刺せばいいというものではなさそうだよ。▼
+100|淳平|...Yeah.▼|確かに・・。▼
+272|セブン|Hey, Junpei, you really think you got all the cards we need for this one?▼|なあ淳平、さっき手に入れたトランプ、ここに挿し込むんじゃねえか？▼
+186|セブン|Ah, hell, guess there's no harm in trying it anyway.▼|試しに、ちょっとやってみろよ。▼
+483|HERO|The playing cards and the slots are exactly the same size.▼|見つけたトランプとスロットの大きさはピッタリだ。▼
+335|セブン|It looks like a card's supposed to fit in here. ^Yeah, looks like one card per slot.▼|こいつは、カード状の物が挿せそうだな。^１枚だけ挿せってことらしい。▼
+217|淳平|Cards, huh... ^Interesting.▼|カードか・・。^ふむ。▼
+336|HERO|It looks like you can put some sort of cards in here.▼|ここにはカード状の物が挿せそうだ。▼
+471|HERO|The door is unlocked. ^Don't need to pull the cards out.▼|ロックは解除されている。^カードを引き抜く必要はないだろう。▼
+383|淳平|Let's see... ^3 slots for cards.▼|ふむ・・。^３つのカードスロットか・・。▼
+203|淳平|And there's a (9) right below them.▼|その下には（９）って書いてあるな。▼
+438|セブン|So, that probably means we gotta make (9) with the 3 cards we put in the slots, right?▼|３枚のカードを挿して（９）にしろってことだろ？▼
+380|セブン|Just like what we did over at the baccarat table...▼|バカラテーブルの仕掛けと同じだ。▼
+192|淳平|All right, let's give it a shot.▼|よし、やってみよう。▼
+197|淳平|All right, so I put all the cards we had left into the slots...▼|とりあえず、残ったカードを全部挿し込んでみたが・・。▼
+595|セブン|What happens now?▼|今度は何が起こるんだ・・？▼
+326|HERO|Is that...? Yes! I ⑳f2.did⑳f0. hear something from the exit!▼|すると・・・。▼
+244|ニルス|Excellent work, Junpei! ^Wonderful!▼|やったね、淳平くん！！　^すごいじゃないか！！▼
+343|ニルス|It seems the exit is unlocked!▼|出口のロックが解除されたようだよ！！▼
+381|ニルス|Let's go!▼|さあ――行こう！！▼
+238|セブン|Don't you think maybe we don't have enough cards?▼|なあ、そもそもカードが足りなくないか？▼
+608|淳平|Yeah, probably. ^That means there's gotta be some more lying around somewhere.▼|足りないな。^まだどこかにカードがあるってことか・・。▼
+301|HERO|I don't have enough cards.▼|カードが足りない。▼
+529|HERO|There's gotta be more cards around here somewhere. ^Guess we better go look for 'em.▼|この室内のどこかに残りのカードがあるはずだ。^探してみよう。▼
+513|淳平|There are three slots for cards.▼|カードを挿し込むところが３つあるが・・。▼
+592|ニルス|We're all out of cards.▼|手持ちのカードは使い切ってしまったようだね。▼
+528|淳平|There's gotta be 3 more cards around here somewhere.▼|この部屋のどこかに、あと３枚のカードがあるってことか。▼
+504|HERO|There are 3 slots for cards.▼|カードスロットが３つ並んでいる。▼
+470|HERO|The cover's still open.▼|カバーはスライドしたままだ。▼
+339|淳平|It says （9）.▼|（９）って書いてあるな。▼
+606|セブン|Yeah, it looks like that cover's hiding something.▼|ああ・・。何かを覆ってるカバーみてえだが・・。▼
+320|淳平|If this is the cover, then maybe it opens up...▼|カバーってことは、開くってことか・・。▼
+418|セブン|Probably does.▼|たぶんな。▼
+387|HERO|Looks like this is meant to cover something up. ^There's a (9) engraved in the middle of it.▼|何かを覆っているカバーのようだ。^中央に（９）と刻印されている。▼
+557|HERO|This is the coin slot.▼|コインの投入口だ。▼
+468|HERO|The coins are stuck. ^Don't think this machine's gonna work any more.▼|コインが詰まっている。^この台はもう動きそうもない。▼
+371|ニルス|Junpei, perhaps you should be more careful in the future.▼|淳平くん、くれぐれも気をつけてくれよ？▼
+615|ニルス|You got the coin stuck in the machine on the right.▼|一番右端の台で、きみはコインを詰まらせた。▼
+416|ニルス|Please don't make the same mistake again. That would be bad.▼|同じ轍は踏まないようにね。▼
+311|淳平|I know that! ^It'll be fine!▼|わかってるよ！　^大丈夫だって！▼
+364|HERO|Jerk. I'll put this coin in this slot, and that'll show him...▼|言いながら、コインを投入してみた。▼
+289|淳平|Hu-Huh...? ^ Ah...that's weird...▼|あ、あれ・・？　^えーと・・おかしいなぁ・・。▼
+234|ニルス|Do you mean to seal us up in here forever?▼|きみはぼくらをこの部屋に閉じ込めるつもりかい？▼
+317|淳平|I-It's not my fault! ^The coin just got stuck all on its own!▼|お、俺のせいじゃないって！　^コインが勝手に詰まったんだよ！▼
+265|ニルス|Ha... ^Oh boy...▼|はぁ・・。^まったく・・。▼
+194|淳平|All right, let's put a coin from that bag in here...▼|さっきの袋に詰め込まれたコイン・・ここに入れてみるか。▼
+594|ニルス|What happened? ^I heard an odd noise.▼|どうしたんだい？　^今、明らかに変な音がしたけど・・。▼
+566|淳平|Uh... ^Well, to be honest, I don't know...▼|えーと・・。^俺にも何がなんだか・・。▼
+312|HERO|I pressed some of the buttons and smacked the machine once or twice, but nothing happened--▼|適当にボタンを押したり、筐体を叩いてみたりしたが、何も反応がない。▼
+406|淳平|Oh. ^...Looks like the coin got stuck.▼|すまん・・。^どうやらコインが詰まったみたいだ。▼
+402|ニルス|Oh dear...▼|やれやれ・・。▼
+466|HERO|The coin slot.▼|コインの投入口だ。▼
+287|HERO|How convenient, seeing as we only just now discovered a blue bag full of coins.▼|そういえばさっき拾った青い袋。^中に大量のコインが詰め込まれていたが・・。▼
+493|HERO|The third reel doesn't match. ^Short version: I lose.▼|３つの目は揃っていない。^俗に言うハズレというやつだ。▼
+484|HERO|The reel won't move 'cause the coins are stuck.▼|コインが詰まってリールも動かない。▼
+434|HERO|So I've got the symbols for ⑳f1.heart⑳f0., ⑳f1.spade⑳f0., and ⑳f1.diamond⑳f0. here.▼|『ハート』『スペード』『ダイヤ』の絵柄が並んでいる。▼
+479|HERO|The main body of the slot machine. ^I don't need to use this for, uh, anything.▼|スロットマシンの筐体だ。^もう用はないだろう。▼
+467|HERO|The coins are stuck in there but good. ^This machine won't be working any more.▼|コインが詰まっている。^この台はもう動きそうもない。▼
+267|ニルス|Here we are at the slot machine.▼|スロットマシンの筐体だね。▼
+377|ニルス|Junpei... Please don't screw up.▼|淳平くん・・頼むよ？▼
+481|HERO|The main body of the slot machine. ^There's the coin slot on upper left.▼|スロットマシンの筐体だ。^左上にコインの投入口が付いている。▼
+586|ニルス|Well, this seems to be a slot machine.▼|言うまでもなく、スロットマシンの筐体だよ。▼
+515|ニルス|There is a slot for coins on the upper left side of the face.▼|左上のところにコインの投入口が付いているようだね。▼
+412|ニルス|Perhaps we should put the coins we have recently acquired in there?▼|さっき拾ったコイン・・そこに入れてみたらどうだい？▼
+480|HERO|The main body of the slot machine. ^There's the coin slot on the upper left.▼|スロットマシンの筐体だ。^左上にコインの投入口が付いている。▼
+560|HERO|This slot machine has a pretty old-fashioned design.▼|古めかしいデザインのスロットマシーンだ。▼
+337|HERO|It looks well-maintained and probably still works...▼|よく手入れされているらしく、まだ使えそうだが・・。▼
+559|HERO|This is the stand for the slot machine.▼|スロットマシーンを置くための台座だ。▼
+302|HERO|I don't see anything suspicious.▼|特に変わったところは見当たらない。▼
+361|HERO|It's the drawer they use to pick up money. ^It's locked tight. I can't get it open.▼|配当の受け取り口だ。^ロックがかかっていて開かない。▼
+338|HERO|It says (1) on the plate.▼|貼り付けられたプレートに（１）と記されている。▼
+596|ニルス|What is it? ^Is there something in there?▼|どうだい・・？　^中に何が入ってる・・？▼
+605|淳平|Yeah, a playing card. ^And this...▼|トランプのカードと・・^それからこれは・・・・▼
+91|淳平|...A key with the [Venus symbol] on it!▼|――[金星のマーク]が刻まれた鍵だ！！▼
+245|ニルス|Excellent, Junpei!▼|おお、素晴らしいじゃないか、淳平くん！！▼
+401|ニルス|Now we will be able to open the gate!▼|これで例の鉄格子を開くことができるぞ！！▼
+502|淳平|Then we just need to figure out how to get out of this room...▼|あとは、この部屋をどうやって出るか・・だな。▼
+224|ニルス|Correct. ^Come on, Junpei! Hurry up!▼|その通り。^――急ごう、淳平くん！！▼
+93|HERO|...And he's off.▼|そう言って、ニルスはどこへともなく去っていった。▼
+520|HERO|There was a playing card and a ⑳f1.Venus key⑳f0....▼|目の前には１枚のカードと、金星の鍵・・。▼
+211|HERO|Better put the key in my pocket for later.▼|鍵のほうは後で使うものだからポケットの奥にしまっておくことにして・・▼
+208|HERO|As for the card...▼|もうひとつのカードのほうは、と・・。▼
+465|HERO|The coin slot. ^I don't need to put coins in it any more.▼|コインの投入口だ。^もうコインを入れる必要はないだろう。▼
+230|淳平|Damnit! ^Time to try again...▼|くそっ・・！　^もう一度だ・・！▼
+105|HERO|7...7...7! Yes! ⑳f1.777⑳f0.! ▼|リールの目は『７７７』で止まった。▼
+183|HERO|Aaaand I think I hear something unlocking in there!▼|と同時に、マシンの内側から何かがはずれる音が・・。▼
+323|ニルス|Impressive, Junpei. ^It would appear to be unlocked now.▼|さすがだな、淳平くん。^どうやらロックが解除されたようだよ？▼
+518|ニルス|There is something akin to a drawer in the bottom part of this machine, yes?▼|このマシンの下のところに引き出しみたいなものが付いてるだろう？▼
+452|ニルス|That is a pick-up drawer for dividend. ^Probably the lock for the drawer got unlocked.▼|配当の受け取り口だ。^たぶんそこのロックが開いたんだと思う。▼
+417|ニルス|Please open it, if you would.▼|さあ、あけてみてくれ。▼
+282|淳平|Hmm, this's a tough one...▼|うーん、難しいなぁ・・。▼
+204|ニルス|And what is so "tough", if I might ask?▼|何が難しいんだい・・？▼
+277|淳平|Hitting these reels just right... ^The timing is...well, it's not easy.▼|目押しするのが、だよ。^なかなかタイミングが合わなくて・・。▼
+299|ニルス|I don't believe you need to "hit them just right".▼|目押しする必要なんて、ないんじゃないかな？▼
+370|ニルス|Junpei, are you trying to time your button presses to the reels?▼|淳平くん、もしかして、一生懸命リールの目をそろえようとしてないかい？▼
+206|ニルス|Are you quite sure you need to focus so much on the movement of the reels?▼|果たして、注目すべきはリールなのだろうか・・。▼
+385|ニルス|Look at the buttons on the machine. ^You see the symbols?▼|マシンのボタンをよく見てごらん？　^マークが刻まれてるだろう？▼
+621|ニルス|You've seen these symbols somewhere before, haven't you?▼|淳平くんはどこかで、そのマークを見たんじゃないかな・・？▼
+431|淳平|Shoot... ^It's no good, I just can't get it right...▼|ダメだ・・。^やっぱり上手くいかない・・。▼
+433|HERO|Snake was saying something about "focusing on the buttons of the machine"...▼|ニルスは『マシンのボタンに注目しろ』みたいなことを言っていたが・・。▼
+191|淳平|All right, let's drop this coin in the coin slot.▼|よし、この投入口にコインを入れてみよう。▼
+223|HERO|Come on you little bastards, I only need one of you...▼|つぶやいて、さっき手に入れた青い袋の中からコインを１枚つまみ取った。▼
+457|HERO|That's right... ^That blue bag we just found is full of coins...▼|コインの投入口だ。▼
+485|HERO|The reels shows ⑳f1.777⑳f0..▼|『ハート』『スペード』『ダイヤ』の絵柄が並んでいる。▼
+396|HERO|No, the reels aren't important...▼|『ハート』『スペード』『ダイヤ』の絵柄が並んでいる。▼
+432|HERO|Snake said the symbols might be somewhere other than on the reels.▼|マークの描かれたところがあるんじゃないかと言っていたが・・。▼
+643|淳平|⑳f1.Heart⑳f0., ⑳f1.spade⑳f0., and ⑳f1.diamond⑳f0....▼|『ハート』『スペード』『ダイヤ』か・・。▼
+281|ニルス|Hm? ^What do you mean?▼|ん？　^今のは・・？▼
+490|淳平|The symbols on the reels.▼|リールに描かれてるマークのことだ。▼
+548|淳平|They're the same as the playing card symbols that I saw over the fireplace.▼|暖炉の上にもトランプのマークが投影されてたが・・▼
+212|淳平|But this is different...▼|それとはちょっと違うみたいなんだよな・・。▼
+369|ニルス|Junpei, are the reels the only place where you see the symbols?▼|淳平くん、トランプのマークが記されてるのはリールだけかい？▼
+239|ニルス|Don't you think the symbols might be found in other places as well, apart from the reels?▼|もしかしたらリール以外にも、マークの描かれた所があるんじゃないかな？▼
+516|HERO|There is a slot machine.▼|スロットマシンの筐体だ。▼
+555|HERO|This is a slot machine.▼|スロットマシンの筐体だ。▼

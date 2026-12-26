@@ -1,0 +1,197 @@
+337||She did her best to smile.|頬をくしゃくしゃにしながら……けれど四葉は懸命に微笑みを浮かべていた。
+338||Junpei wiped an errant tear from her cheek with his thumb, and gave her the best smile he could manage.|淳平は彼女の頬を親指で拭い、ひっそりとささやくように言った。
+339|淳平|Now come on. Seven's waiting for us at the exit.|さあ行こう。出口の前でセブンが待ってる。
+340||But still, she didn't move.|しかし四葉は動こうとせず……
+341|四葉|Wait. Before we go, there's one thing I want to ask you.|待って。その前にひとつだけ聞きたいことがあるの。
+342|淳平|What's that...?|……なんだ？　
+343|四葉|What do you think when you hear the word "⑳f1.experiment⑳f0."?|『実験』って聞いて、なにか思い当たることは……？　
+344||For a moment, his mind froze.|一瞬――脳がフリーズした。
+345||Then he came back to his senses, and realized the word meant nothing to him, aside from the dictionary definition.|それがとけたあとに浮かんできたのは大きな疑問符だった。
+346|淳平|Uhh... What?|……は？　
+347|四葉|Oh... Huh...|そっか……。そうだよね……。
+348|四葉|I guess it was just a coincidence, then...|それじゃあやっぱり、ただの偶然だったんだ。
+349|四葉|I mean, that you knew about the 4-leaf clover...|淳平が四つ葉のクローバーのこと、知ってたのは……。
+350|淳平|Uh... Look, I'm sorry, I don't want to be a jerk, but... You are making less than no sense right now.|す、すまん……。意味がわからないんだが？　
+351|四葉|Oh no no no! It's nothing. Just forget about it.|ううん、なんでもないの、気にしないで。
+352|淳平|Oh don't give me that. You really think I could just drop this?|気にしないでって言われて、気にならない奴なんていないだろう。
+353|淳平|What is this "experiment" you were talking about?|なあ、教えてくれ。何なんだ、その『実験』って……。
+354||Clover looked away.|四葉は目を伏せた。
+355||The 4-leaf clover was still in her hand.|手の平には四つ葉のクローバー。
+356||She stared at it for a long moment and then, finally, spoke.|再びそれをじっと見つめ、四葉は言った。
+357|四葉|You...promise you won't tell anyone?|絶対、誰にも言わないって誓ってくれる？　
+358|淳平|Cross my heart.|ああ、誓うよ。
+359|四葉|Really?|本当に？　
+360|淳平|Really.|本当だ。
+361|四葉|I can...⑳f1.trust⑳f0. you, right?|『信頼』……してもいいんだよね？　
+362|淳平|Of course you can.|当たり前じゃないか。
+363||Clover slipped the 4-leaf clover into her pocket.|四葉はパーカーのポケットにクローバーをしまいこんだ。
+364||Her eyes still red from crying, she looked up at Junpei.|顔をあげ、うるんだ瞳で淳平のことを見つめる。
+365|四葉|Okay then. I'll tell you.|わかった、それじゃあ教えてあげる。
+366|四葉|I'll tell you what happened on this ship, 9 years ago...|今から９年前、この船でなにが行なわれたのか……。
+367|淳平|Wait wait wait! --On this ship!?|待て待て待て！　――この船で！？　
+368|四葉|Yeah. This ship.|そう、この船で……。
+369||He was entirely lost.|なにがなんだかさっぱりわけがわからない。
+370||He had 1000 questions, but... It was probably best, he thought, to save them until Clover had finished.|だがとにかく、話を最後まで聞いてみないことにはどうにもならないと思った。
+372|四葉|It was an experiment, to test some sort of psychic thing.|実験は、ある特殊な心理的作用を検証するために行なわれたの。
+373|四葉|Communicating through these fields that you can't see.|その心理的作用っていうのは、目には見えないフィールドを介した共鳴作用のことなんだけど……。
+374|淳平|...fields that you can't see...?|目には見えない……フィールド？？？　
+375||He'd heard something like this before...|どこかで聞いたことのある響き……。
+376||Clover nodded.|四葉はうなずいて続けた。
+377|四葉|Like, think about this...|たとえば、これを見て？　
+378||She pointed at the operating table.|指し示した先には手術台があった。
+379||On top of it was a somewhat mis-matched medical mannequin whose parts had been swapped with another mannequin.|その上にはパーツを組み替えられたグロテスクな人形が横たわっている。
+380|四葉|This is John, right?|ジョンくん……。
+381|四葉|But...is he really John?|これって本当にジョンくんなのかな？　
+382|淳平|Huh?|は？　
+383||All Junpei could think was "She has finally completely lost it."|意味がわからない。^淳平は顔をしかめた。
+384|四葉|Isn't this like ⑳f1.Locke's socks⑳f0.?|『ロックの靴下』みたいじゃない？　
+385|四葉|Or the ⑳f1.Ship of Theseus⑳f0....?|そうじゃなければ『テセウスの船』とか……。
+386|淳平|E-Erm...?|ええーっと……？　
+387||Junpei grew even more confused.|ますますわけがわからなくなった。
+388||He'd never heard of either of those things, although they...⑳f2.sounded⑳f0. smart...|淳平の顔はさらに苦悶にゆがんだ。
+389|四葉|You don't know? You haven't heard of those paradoxes?|知らない？　いま言ったパラドクスの話……。
+390|淳平|No...|知らないな……。
+391||Junpei shook his head.|首を振る淳平……。
+392|四葉|Really.|そっか。
+393||Clover laughed.|四葉は小さく微笑んで語り始めた。
+394|四葉|Okay, well pay attention then. This is how ⑳f1.Locke's socks⑳f0. works.|『ロックの靴下』っていうのはこんな話。
+395|四葉|Let's say I've got a pair of socks. They're my favorite socks.|今ここにお気に入りの靴下があるとするね？　
+396|四葉|One of them gets a hole in it.|その靴下に、大きな穴が開いちゃったの。
+397|四葉|What would you do if that was your sock, Junpei?|淳平だったらどうする？　
+398|*|Patch it up.|ツギアテをする
+399|淳平|Well, I guess I'd patch it up.|ツギアテをするしかないだろうな。
+400|淳平|Get some cloth and close up the hole.|どっからか別の布を持ってきて、穴のところに縫い付けるんだ。
+401|*|Throw it away.|まよわず捨てる
+402|淳平|Well...I'd pitch it, I guess.|俺だったら……まよわず捨てちまうな。
+403|四葉|But it's your favorite pair of socks.|大好きな、思い入れのある靴下なのに？　
+404|淳平|C'mon, who loves their socks that much?|靴下にそんな思い入れなんて……。
+405|四葉|It doesn't matter! Just suppose you do love them that much!|いいから！　もしそうだったとして！　
+406|淳平|Hmm...|うーん……。
+407|淳平|Well, I guess then I'd patch it.|そしたらまあ、ツギアテかなんかして、修繕するんじゃないかな。
+408|四葉|But what if another hole opens?|他のところにも穴が開いちゃったら……？　
+409|淳平|I'd add another patch, I suppose.|またツギアテをする。
+410|四葉|What if another hole opened after that?|さらに他のところにも穴が開いちゃったら……？　
+411|淳平|Um... Another patch, I guess?|またツギアテを……。
+412|四葉|Well, let's say you just keep adding new patches...|じゃあさ、そうして何度も何度もツギアテを繰り返していって、
+413|四葉|Until eventually, the original cloth of the sock is totally gone.|最初に使われてた布地がまったく無くなっちゃったとしたら……
+414|四葉|Once you get to that point...|そうしたら……
+415|四葉|Can you really say they're the same socks you started with?|それって、もとのお気に入りの靴下と、同じものって言えるのかな？　
+416|淳平|H-Hmmm... Well... Hmm. That's...uh...that's tough...|う、うーん……難しい問題だな……。
+417||Junpei crossed his arms.|淳平は腕組みをしてつぶやいた。
+418|淳平|So... That's the ⑳f1.Locke's socks⑳f0. thing?|もしかして、それが『ロックの靴下』の話か？　
+419|四葉|Yeah. The ⑳f1.Ship of Theseus⑳f0. is a lot like it.|そう。『テセウスの船』も似たようなもの。
+421|四葉|The ⑳f1.Ship of Theseus⑳f0....|[テセウスの船]――
+422|四葉|If you keep fixing the damaged parts of a ship...|その船の傷んだ箇所を少しずつ少しずつ補修していったら、
+423|四葉|Eventually it ends up with none of the parts it started with.|最終的に、もともと使われていた部品がひとつもない状態になっちゃったんだって。
+424|四葉|Can you really say that ship is the same one you started with?|それでもその船は『テセウスの船』と言えるのかな……？　
+425|四葉|And what if you took all the old parts from the first ship, and built another one, somewhere else?|あと、船から取り除かれた古い部品を、別の場所で組み立て直した場合はどうなるんだろう？　
+426|四葉|Then which ship is the real ⑳f1.Ship of Theseus⑳f0.?|そのときには、どちらか一方が本物の『テセウスの船』ってことになるのかな？　
+427|四葉|The one you repaired? Or the one you built with all the original parts?|補修したほうかな？　それとも古い部品で組み立て直したほう？　
+428|淳平|Hmm...|うーん……。
+429||It was an interesting question.|淳平は腕を組みながら、さらにうなった。
+430||Clover could see Junpei was intrigued.|それを見て、四葉が問いかけてくる。
+431|四葉|Hey. Do you think it's the same?|ね？　同じだと思わない？　
+432|淳平|What's the same?|なにが……？　
+433|四葉|These guys. ^Is this John? Or is it Lucy now?|この人形のこと。^これってジョンくんなのかな？　それともルーシー？　
+434||Junpei looked at the operating table again.|淳平はもう一度、手術台の上に目を向けた。
+435|淳平|...|……。
+436||A mannequin full of body parts from a different body...|そこに横たわったツギハギだらけの人形……。
+437||Clover had been right. It was just like ⑳f1.Locke's socks⑳f0. and the ⑳f1.Ship of Theseus⑳f0..|確かに『ロックの靴下』や『テセウスの船』と同じだった。
+438||The part of the body that holds a person's identity is the head. ^Of course, for many hundreds of years, conventional wisdom had held that a man's identity resided in his heart, or any of a number of internal organs.|人間のアイデンティティにとって最も重要と思われる部分は頭部だろう。^あるいは大昔の価値観で言うならば、それはハート＝心臓にあると言えるかもしれない。
+439||And here, they had both.|そして今、ここにその２つはある。
+440|淳平|John's head and heart are both his...|頭部と心臓は……ジョンのものだ。
+441|淳平|But apart from those and a single arm, the rest of his body was once Lucy's.|しかし、それらと片腕を除いた全身の大部分は、ルーシーのパーツによって構成されている、か……。
+442||Was that mannequin really John?|それでもなお、この人形はジョンと言えるのだろうか……？　
+443|四葉|We're just like these mannequins.|私たちも、この人形と同じなんだよ。
+444||She looked at Junpei again.|四葉が続ける。
+445|四葉|Think about it.|だってそうでしょう？　
+446|四葉|The cells in our body change every day. Old ones die, and new ones are born.|私たちの体の細胞だって、日々入れ替わってるわけで……。
+447|四葉|Maybe part of my arm is made of stuff from a fish I ate once.|私の左腕の一部は、サンマのタンパク質で出来てるのかもしれない。
+448|四葉|Or maybe part of your right side is made from a cow you ate.|淳平の右脚の一部は、牛のタンパク質で出来てるのかもしれない。
+449|四葉|If you take it a little further...|さらにさかのぼると、
+450|四葉|Those cows and fishes are made from something else too, right?|サンマや牛のタンパク質も、別のなにかで出来てることになるよね？　
+451|四葉|That's how we're all connected.|そんなふうにして、私たちは繋がりあってるんだよ。
+452|四葉|Through ⑳f1.fields that can't be seen with the naked eye⑳f0....|『目には見えないフィールド』を介して……。
+453||The silence was broken by Seven.|と、そのときだった――。
+454|セブン|Hey! What the hell is taking you 2 so long?!|遅せーよ！　なにやってんだ、おまえら！　
+455||Seven's head appeared in the doorway.|突如セブンが姿を現わした。
+456||He was not happy.|コメカミのあたりに青筋を浮かべて、いらだちをあらわにしている。
+457|セブン|How long are you gonna make me wait?!|いつまで待たせるつもりだ！　
+458|セブン|We don't have time to screw around!|時間がねえんだよ！　わかってんだろーが！　
+459|淳平|...|……。
+460|四葉|...|…………。
+461||Junpei and Clover looked at each other.|淳平と四葉は顔を見あわせた。
+462||Clover looked at Junpei as if to say there was more she wanted to tell him.|四葉はなにか訴えかけるようなまなざしで淳平のことを見ている。
+463||She shook her head.|その首が小さく横に振れた。
+464||Whatever she had to tell him, she didn't want to tell him in front of Seven.|『セブンの前では話せない』……そう言いたいらしい。
+465||Seven seemed to catch on...|それを目ざとく察したのか、セブンは訝るように目を細めて……
+466|セブン|Oh? What ⑳f2.were⑳f0. you 2 doing? Was this some sorta secret meeting?|お、なんだ？　俺に隠れて密談でもしてたのか？　
+467|四葉|No. It wasn't.|違うよ。そんなんじゃない。
+468|四葉|We were just...|私たちはただ……。
+469|セブン|Just...?|ただ……？　
+470|四葉|Playing... With the mannequins.|人形遊びを……してただけ。
+471|セブン|Huh?|は？　人形遊び？　
+472|四葉|Let's go, Junpei.|行こう、淳平。
+473||Moving a little bit too fast to be entirely innocent, Clover headed toward the exit.|言い残し、四葉はすたすたと出口に向かって歩き始めた。
+474||Seven stared after her, then turned to Junpei with an amused expression.|その背中を見送りながら、セブンがつぶやく。
+475|セブン|Playing with mannequins, huh...|人形遊びって……。
+476|セブン|Didn't know you were into that kinda thing, Junpei...|淳平、おまえそんな趣味あったのか？　
+477|淳平|...|…………。
+478|セブン|...|…………。
+479|淳平|You're a dick.|アホか。
+480||Junpei dashed past him, and traced Clover's path out the door.|淳平は素っ気なくそう言って、四葉のあとを追った。
+481||With a short laugh, Seven followed.|やや遅れて、追い駆けてくるセブンの足音が背中に届いた。
+482||They stood in front of the door.|扉の前に立った。
+483||Junpei took out the Jupiter key.|木星の鍵を取り出し、鍵穴に添える。
+484|淳平|Let's just get out of here.|とにかく……とにかくここを出よう。
+485|淳平|We've got the key, let's use it. That cool with you?|出口の鍵は見つかったんだし……。な？　
+486|四葉|...Yeah.|……うん。
+487||Clover nodded, almost imperceptibly.|四葉が小さくうなずく。
+488||Still, Junpei was glad to see she was at least somewhat responsive.|反応が返ってきたことで、淳平は少しだけほっとした。
+489|淳平|*Sigh*... Then it's time to go.|ふぅ……。さ、いこうか。
+490||He put his hand on her shoulder, and guided her to the preparation room.|四葉の肩に手を添えて、準備室のほうへといざなう。
+491||As they arrived at the door, she suddenly stopped.|扉の前に着くと、彼女はふいに足を止めて言った。
+492|四葉|I'm sorry...|ごめんね……。
+493||What was this? ^Why was she apologizing? ^Junpei wasn't sure what to make of her.|今度は唐突な謝罪。^一体どうしたというのだろう？　
+494||Was she emotionally unstable because her brother had gone missing?|兄が消えてしまったことで、情緒不安定になっているのだろうか。
+495|四葉|I'm really sorry...|ほんとにごめんなさい……。
+496|四葉|Just forget everything I told you, okay?|いま言ったことは、全部忘れてくれていいから。
+497|四葉|Don't worry about it... Really, I mean it...|気にしないで……。本当に……。
+498||How could anyone pretend not to hear something like that?|そんなことを言われても、気にならないわけがない。
+499||But something told him this wasn't the time to press the issue.|それでも今は、問い質すべきときではないと思った。
+500||Junpei gave her the warmest, kindest smile he could manage.|だから淳平は言った。^穏やかに微笑んで……。
+501|淳平|All right.|ああ、わかったよ。
+502|四葉|Thank you.|ありがとう。
+503||Her smile was weak. It was almost painful to watch.|力なく笑みを返した四葉の姿は、悲しくなるほど痛々しく見えた。
+504|セブン|Damn. What the hell took you guys so long?|ったく、遅せーよ。なにやってたんだ。
+505||Seven looked up as they walked into the room, clearly irritated.|部屋に入るなり、セブンがいらだちの声をあげた。
+506|セブン|You playin' doctor in there or something?|お医者さんゴッコでもしてたのか？　
+507|淳平|Maybe. Jealous?|まあな。羨ましいだろ？　
+508||Seven avoided answering the question.|適当にあしらいながら出口へと向かう。
+509||They stood in front of the door.|扉の前に立った。
+510||Junpei took out the Jupiter key.|木星の鍵を取り出し、鍵穴に添える。
+511|淳平|All right, I'm gonna open it now. Is that cool?|よし、それじゃあ開けるぞ？　
+512|セブン|You don't need to keep asking. Just do it, all right?|いちいち聞かなくてもいい。さっさと開けるか、その鍵をよこすかしろってんだ。
+513|淳平|Heh. Fine then.|チッ、わかったよ。
+514||He slid the key into the keyhole, and turned it.|鍵穴に鍵を挿し込み、それをひねった。
+515||He felt it unlock.|小気味のいい音とともに、微かな手ごたえを覚えた。
+516||The door opened with a soft, melancholy creak.|悲しげな音を奏でて扉が開いた。
+517|淳平|...|…………。
+518||Beyond it lay a simple, white hallway.|その先は、白い壁に覆われた殺風景な通路になっていた。
+519||There was no fanfare or confetti.|ファンファーレが鳴り響くわけでも、くす玉が割れるわけでもなかった。
+520||Obviously, there was no one there to applaud them.|当然のごとく、拍手で出迎えてくれる者もいない。
+521||They simply walked through the door. That was it.|長い脱出劇の果て……幕切れはやけにあっけないものだった。
+522|淳平|All right, let's get going.|さてと、行きますか……。
+523|セブン|Hey man, what's up with you?|おいおい、なんだよそれは。
+524|セブン|You're so serious, you know?|ジジイが散歩に出かけるみてえな言い方じゃねえか。
+525|セブン|Can't you sound more happy? You know? Get a little excited?|もっとこう、他にねえのかよ。喜びを分かち合うような掛け声がさ。
+526|淳平|...|…………。
+527|セブン|...|…………。
+528|淳平|Not really.|ねえよ。
+529||Junpei turned away from Seven, and took his first step down the simple, white hallway.|ひとことだけそう言って、淳平は次の一歩を踏み出した。
+530|淳平|...|………………。
+531|四葉|"My brother...might be dead..."|『お兄ちゃん……もしかしたら殺されたのかもしれない……』
+532|四葉|"...I'm going to be next."|『……次に狙われるのは……私だと思う……』
+533||Clover had told him only a few minutes before that her brother was probably dead, and she was likely to follow him.|ほんの数分前のことだ。^その言葉を耳にしたのは……。
+534|淳平|...Like hell I can.|……冗談じゃない。
+535|淳平|Not after hearing something like that.|喜びの声なんて、あげる気になるかよ。

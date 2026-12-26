@@ -1,0 +1,224 @@
+0|Droga!
+1|Não tem ninguém...
+2|Será que fugiu?
+3|Por que ele precisaria fugir?
+4|Sei lá, não pergunta pra mim.
+6|Mas como é que o Quark abriu os Portões AB, afinal?
+7|Sem um cartão-chave da Estrela... aquelas portas não abrem...
+8|Ele deve ter tirado o do Dio e do K antes de nós chegarmos à sala de jogos.
+9|Os dois seguiram em frente pela porta branca, isso é certo.
+10|Nós vimos nas imagens da sala de monitoramento.
+11|Então eles devem ter conseguido o cartão-chave da Estrela, como nós...
+12|Só que, quando você revistou os dois, não achou nada...
+13|Isso.
+14|Ei, então o Quark é mesmo suspeito!
+15|Não é porque é criança que dá pra subestimar, hein?
+16|Vai ver ele leva jeito com lança e machado.
+17|Que bobagem.
+18|Isso é impossível.
+19|Dava para pegar o cartão também depois que os dois já estivessem mortos, não dava?
+20|Bom, isso é verdade, mas...
+23|Enfim, vamos procurar o Quark.
+24|Você tem alguma ideia de onde ele está?
+25|Não.
+26|Como é que eu ia ter?
+27|Hum...
+28|Então há um lugar que eu quero examinar, por precaução.
+29|Venha comigo.
+30|Que você quer... examinar?
+31|Saquei.
+32|A sala onde o Dio e o K entraram.
+33|Isso.
+34|...Você também quer saber o que há lá, não quer?
+35|É claro.
+36|E pode ser que o Quark esteja lá.
+37|Sim.
+38|Vamos lá ver.
+39|Ei... tá escrito "DIRECTOR'S OFFICE"!
+40|Deve ser a sala do diretor.
+41|Isso pede arroz vermelho, de festa.
+42|...Hã?
+43|É da sala do diretor que vêm as regras, né? Agora sim, tô sentindo que vem aí o ponto final.
+44|E por isso... arroz vermelho?
+45|Isso.
+46|Quando as regras vêm pela primeira vez, é motivo de festa, né?
+47|Ainda não sabemos o que há lá dentro, então não dá para dizer...
+48|Vai ver é o Chefe Zero que tá lá, esperando a gente.
+49|Aí seria mais simples.
+50|Acertaríamos as contas de uma vez e sairíamos logo daqui.
+51|É mesmo.
+53|Beleza, vou abrir, tá?
+54|Já não cansei de dizer que não precisa pedir licença para tudo...?
+55|Não tem...
+56|...ninguém...
+59|O computador tá ligado...
+60|Sim.
+61|Talvez tenham sido o Dio e o K...
+62|O que é isso...?
+63|É um leão...
+64|...mordendo...
+65|...o Sol...
+68|E, embaixo, tem os campos pra digitar o usuário e a senha.
+69|Deve estar protegido por uma trava de segurança.
+70|Que tal digitar qualquer coisa, pra testar?
+71|Está bem.
+72|Vou tentar.
+73|Eu sabia.
+76|Por ora, acho melhor desistirmos deste computador.
+77|Sem saber a senha, não há o que fazer.
+78|Em vez disso, vamos procurar alguma outra pista.
+79|Afinal, esta é a sala do diretor. Se a virarmos do avesso, vamos achar pelo menos uma ou duas informações úteis.
+80|Vamos, mãos à obra.
+81|A Phi disse isso, saiu do meu lado e foi até a estante. Eu fiquei sozinho, parado em frente à mesa...
+83|Não sei por quê, não conseguia sair dali. Voltei a olhar para a tela.
+84|Um leão... mordendo... o Sol...
+85|Um leão... mordendo... o Sol...
+86|Um leão... mordendo... o S...
+87|"MEMENTO MORI, IF THE NINETH LION ATE THE SUN."
+88|"Lembre-se da morte.
+89|Se o nono leão comesse o Sol."
+90|Será que... este... é o nono... leão...?
+91|Se for...
+92|Se for... então, com certeza...
+93|MEMENTO MORI...
+94|Lembre-se da morte...
+96|Lembre-se da morte...
+98|Lembre-se da morte...
+100|Lembre-se da...
+101|Não dá...
+102|Eu não sei...
+103|O usuário e a senha que devia digitar ali... Não sei por quê... ^mas eu tinha a impressão... de já ter ouvido em algum lugar...
+110|Phi...
+111|Vem aqui... um pouco...
+112|O que foi?
+113|Eu... consegui... passar pela senha...
+114|Hãã?!
+115|Como é que você sabia?!
+116|S-Sei lá...
+117|Por que será...?
+118|É que... de algum modo...
+119|Como assim, "de algum modo"?!
+120|"De algum modo" é "de algum modo", ué!
+121|Quando eu perguntei por que você sabia o meu nome, você também respondeu assim!
+122|Por que isso veio parar na conversa agora?!
+123|Não tem nada a ver!
+124|Mas pode ser que tenha!
+127|Do que é que você está falando...?
+132|Enfim...
+133|Enfim, dá uma olhada nisto aqui.
+134|Ah, é?
+135|Está bem.
+136|Então vou dar uma olhada agora mesmo.
+137|Achou que eu ia falar isso e pronto, seu idiota?!
+138|Explique o que está acontecendo!
+139|Por que é que você sabe o usuário e a senha?!
+140|Eu já falei...!
+141|Aquela discussão inútil ainda durou um bom tempo.
+142|Mas, por mais que ela me interrogasse, eu não tinha como dar uma explicação decente...
+143|E, depois de um tempo, até a Phi acabou desistindo...
+144|Está bem.
+145|Não entendi nada do que você disse.
+146|Mas, pelo menos, entendi que você não parece estar mentindo.
+147|É.
+148|E o prazo do Jogo AB também está acabando.
+149|Não há outro jeito...
+150|Vamos examinar esta coisa.
+151|Mas... por onde eu começo?
+152|Pelo que vejo, há uma quantidade enorme de dados aqui.
+155|Ah, é. Sigma, que usuário foi que você digitou?
+156|Vou usá-lo como palavra-chave numa busca.
+157|Talvez apareça alguma coisa.
+158|Contei a ela o nome de usuário, como tinha pedido.
+159|"GTF-DM-L-016"...
+160|A Phi apertou Enter, e uma porção de arquivos relacionados foi aparecendo na tela. Ela passou os olhos por eles e abriu um rapidamente.
+162|"GAULEM PRODUCT SPECIFIC DATA"... Dados técnicos de um GAULEM?
+163|Sim, parece que é isso.
+164|Então GTF-DM-L-016 era o código de produto de um GAULEM...
+165|Não pergunte para mim.
+166|Quem devia saber disso é você, não é?
+169|Bom, tudo bem.
+170|Enfim, vendo o que há aqui, tudo deve ficar claro.
+171|Pronto, abriu.
+176|É a Luna...
+177|É...
+178|O que é que uma foto da Luna... tá fazendo aqui...?
+179|Há uma legenda embaixo.
+180|"Aparência após o revestimento de ABT"...
+181|ABT...
+182|ABT...
+189|Entendi...
+190|Resumindo, a Luna era uma máquina eletrônica autônoma de trabalho de uso geral... um GAULEM.
+191|"DM-L-016" era o código de produto dela...
+192|O G-OLM quis contar isso pra mim e pra Alice... e foi silenciado.
+193|Hum...
+194|Mas... pra quê...?
+195|Por que a Luna tava participando deste jogo, como jogadora...?
+196|Ela é um robô.
+197|Por mais autônoma que seja, não acredito que agisse por conta própria.
+198|Ou seja, tava cumprindo ordens do Chefe Zero.
+199|Sim.
+200|Olhe.
+201|No canto inferior direito da tela aparece o estado atual dela.
+202|"Em funcionamento"...
+203|"Executando missão especial"...?
+204|E essa missão especial era participar do jogo?
+205|Provavelmente.
+206|Então o que é que o Chefe Zero quer? Por que é que ele pôs um GAULEM no meio dos jogadores...?
+209|Pra vigiar a gente?
+210|Vai ver o papel dela era impedir, se alguma coisa fosse sair do controle...
+211|Ou talvez seja um teste.
+212|Um teste?
+213|"Se os outros oito não descobrirem o que a Luna é, ela está aprovada como GAULEM de primeira linha", por exemplo.
+214|Se for isso, até dá para entender por que nos fizeram jogar tudo isto.
+215|Resolver os enigmas das salas, jogar o Jogo AB, que exige estratégia...
+216|Talvez cada uma dessas coisas servisse para avaliar o quanto a Luna parece humana...
+217|Mas aí é igualzinho... é igualzinho... ^ao quarto chinês!
+219|É verdade.
+220|A Luna seria a moça trancada dentro do quarto...
+221|E dá para pensar que os outros oito, nós dois incluídos, eram como os juízes.
+222|Pra avaliar se a Luna parecia humana ou não...?
+223|É o que eu sempre digo, mas isso é só...
+224|...uma possibilidade, é...?
+229|Desde quando você sabia...?
+230|Que tinha um GAULEM infiltrado no meio da gente...
+231|Desde agora.
+232|Percebi agora, vendo estes dados...
+233|É mentira.
+234|Quando eu falei do G-OLM, na despensa, você disse uma coisa assim: ^¶"Talvez este jogo, em si, seja o quarto chinês".
+236|Naquela hora eu ainda não tinha certeza.
+237|Só pensei nisso, de algum modo...
+238|De algum modo...?
+239|Sim, de algum modo... foi isso.
+242|Escute, você não percebeu uma coisa mais importante?
+243|Olhe bem, de novo, o estado da Luna.
+244|Pode olhar quantas vezes quiser, não muda nada.
+245|"Em funcionamento", "Executando missão especial"... É isso que tá escrit...
+248|Ei!
+249|Como assim?!
+250|A Luna não tava morta...?
+251|Um robô... morre?
+253|Com uma injeção... de relaxante muscular?
+261|Ah, é!
+262|Quem abriu os Portões AB foi a Luna!
+263|Talvez não tenha sido só isso.
+264|O que ela fez...
+265|Como assim...?
+266|Quais eram os três últimos números do código de produto da Luna?
+267|0 1 6...
+268|E o que é que 0 1 6 lembra...?
+269|Não...
+270|É mentira...
+271|Quer dizer que quem algemou a Clover e o Tenmyouji também foi a Luna?!
+272|Enfim, vamos conferir o corpo dela.
+273|O lugar é, claro...
+274|...o quarto 2!
+277|Eu sabia...
+278|Sim...
+279|Por quê...?
+280|Por que a Luna...?
+285|Vamos, Sigma.
+286|O jogo ainda continua.
+287|Se nós não votarmos, vem a tal penalidade.
+290|Tá bom...
+291|Vamos...
+188|Quer dizer, na verdade...

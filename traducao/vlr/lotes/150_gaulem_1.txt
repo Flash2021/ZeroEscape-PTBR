@@ -1,0 +1,320 @@
+373|Sig|Let's just try pushing it one more time...|もう一度、押してみるか……。
+374|Lun|Um... ^Could...^could it be a button that activates all the robots?|あの……もしかして……これってあのロボットたちの起動ボタンなんじゃ……。
+375|Sig|Ugh... Just thinking about all of them suddenly waking up; turning to look at us with dead, inhuman eyes, then slowly beginning their inexorable march forward...|やめてくれ……。あいつらがいっせいに動き出したらと思うと身の毛がよだつ。
+376|Ali|We'd never survive if they all attacked us at once.|みんなで襲いかかって来られたら、とてもじゃないけど敵わないわね。
+377|Ali|Hey! ^Why the hell did you press it?! What if it turns all the robots on!?|ちょっと！ロボットの起動ボタンかもしれないって言ってるのに、なんでそのボタンを押すのよ！
+378|Sig|Uh... ^I just couldn't help myself...|だって……仕方がないだろう？
+379|Sig|We need more information to get out of this room. ^We have to try out everything in here if we want to escape.|この部屋を出るためには手がかりが必要だ。いろいろと試してみて、とにかく前に進まないと……。
+380||...Nope, not getting anything except that weird noise.|ボタンを押してみたが、正体不明の音が聞こえてくるばかりで変化はない。
+381||Is something missing?|なにかが足りないのか……？
+382|Ali|H-Hey! ^What are you doing?!|ちょ、ちょっとあんた！なにしてんのよ！
+383|Lun|It's okay. ^There's no way anything really dangerous would just be right out here.|大丈夫ですよ。そんな危険なボタン、ここにあるわけないじゃないですか。
+384|Lun|I'm pretty sure Zero Sr. wants us to play through this whole game.|ゼロボスの目的は、私たちに最後までゲームをさせることにあると思うんです。
+385|Lun|It wouldn't make much sense to just kill us in one of these rooms...|ですから、こんなところで私たちが、不慮の事故に巻き込まれて死ぬようなことは……。
+386|Ali|Maybe, but that's just your opinion! You could be wrong!|ないって言い切れるの！？
+387|Lun|Well, I guess so...|言い切れは……しないですけど……。
+388|Ali|Then why the hell did you—|だったらどうして勝手に――！
+389|Sig|Hey, hey, hey! ^Calm down. Nothing happened, so there's nothing to get mad about, all right?|まあまあまあ……。なにも起こらなかったんだから、いいじゃないか。
+390|Ali|Hmph.|ふんっ……！
+391|Lun|You heard that noise though, right?|でも、音は聞こえてきましたよね？
+392|Lun|Like...something trying to start up...|なにかが動き出そうとするような……音が……。
+393|Sig|There it is again. ^What is that?|まただ。また音が聞こえてきたぞ。
+394|Lun|I wonder what's making it...|一体なんの音なんでしょう……？
+395|Ali|Whatever it is doesn't sound like it's working right.|正常な作動音って感じではなかったわよね。
+396|Ali|It kind of sounded like it...didn't have enough juice or something...|なにかこう……足りないような……。
+399||A desk with an attached filing cabinet. There are drawers in the cabinet.|【引き出し】のついた棚だ。
+400||On top of the desk is a computer monitor and keyboard, as well as a radio with a power cable plugged into it.|PCのモニターとキーボード、それからケーブルに接続したラジオがのっている。
+401|Ali|A desk with some drawers. ^There's a PC monitor and keyboard on top of it.|引き出しのついた棚ね。PCのモニターとキーボードがのってるわ。
+402|Sig|Where's the computer?|本体はどこだ？
+403|Ali|I'd imagine it's built into the monitor.|モニターの中に内蔵されてるんじゃない？
+405|Lun|It's kind of hard to see in this light, but there's a single cable coming out from the back of it.|あとは、暗くて見えづらいですけど、奥のほうからケーブルが１本のびてますね。
+406|Ali|Is it a power cable?|電源ケーブルかしら？
+408|Ali|Then maybe we can connect it to something with an electrical socket.|だとしたら【電源の挿し込み口】がついたなにかと、接続できるかもしれないわ。
+409|Ali|Have you seen anything like that, Sigma?|シグマ、どこかで見かけなかった……？/【電源の挿し込み口】がついたもの。
+410|Ali|Wait, you're holding it right now!|って、すでに手に持ってるじゃない、シグマ！
+411|Ali|Hurry up and plug it in!|だったらさっさとつなぎなさいよ！
+412|Sig|I think we can plug this cable into the radio...|たぶんこのラジオ、奥からのびているケーブルに接続できると思うんだが……。
+413|Sig|Perfect!|よし、ばっちりだ！
+414||A desk with some drawers. ^There's a PC monitor and keyboard on top of it.|【引き出し】のついた棚だ。PCのモニターとキーボードがのっている。
+415||A single power cable is running out from the back...|奥のほうからは１本の【電源ケーブル】が……。
+416||A radio. ^I don't think we need it anymore.|ラジオだ。もう用はなさそうだ。
+417|Sig|I guess it's nice that we've plugged this radio in, but what do we do with it now?|ところでこのラジオ、電源ケーブルにつないだはいいが、この後どうすればいいんだろう？
+418|Lun|Why don't you try tuning it?|チューニングしてみてはどうでしょう？
+419|Sig|What?|チューニング？
+420|Lun|You need to adjust it so it's picking up a specific frequency. ^Maybe we'll hear something.|特定の周波数に合わせるんですよ。そうしたら、なにか聞こえてくるかもしれません。
+421|Ali|Exactly. ^If we get really lucky, maybe it can pick up transmissions from outside...|そうね。上手くいけば、外の電波を拾うことだって……。
+422|Sig|Right. ^I'll see what I can do.|わかった。とにかくやってみよう！
+423|Sig|Wha— ^What was that noise?|な――なんの音だ？
+424|Ali|Look! ^The monitor!|見て！モニターが……！
+425|Sig|...Okay, well, I gave it a shot. What frequency am I supposed to tune it too, though?|とりあえずやってみたはいいが、そもそもどの周波数に合わせればいいんだ？
+426|Ali|Hm. I guess it's not going to do us much good unless we know that, huh?|それがわからないことには、どうにもならないわね。
+427|Lun|You're probably right. ^Let's see if we can find any clues.|仕方がないですね。手がかりを探しましょう。
+428||I don't know what frequency this radio needs to be set to. ^Looks like it's time to find more clues.|どの周波数に合わせればいいのかわからない。どうやら手がかりが足りないようだ。
+429|Sig|No good... ^I'm not getting anything.|ダメだ……。わからん。
+430||Damnit...|うーん……まいったな……。
+431|Lun|I don't think this is just a radio. I think it's also a transmitter.|シグマさん、たぶんこれはただのラジオじゃなくて、通信機みたいな役割も持ってるんだと思います。
+432|Sig|So?|で……？
+433|Lun|Well, if that's the case then they've probably assigned specific frequencies to specific people.|もしもそうだとしたら、通信したい相手ごとに、特定の周波数が割り当てられているはずです。
+434|Sig|Who do we want to try and transmit to, then? ^Zero Sr.?|通信したい相手って誰だよ？ゼロボスか？
+435|Lun|Probably Mr. Harold.|たぶん……ハロルドさんですよ。
+436|Sig|Harold...?|ハロルド……？
+437|Ali|You know what Luna was just talking about?|ねえシグマ、さっきルナが言ったこと、覚えてる？
+438|Sig|About how we should be trying to transmit to Harold?|『通信すべき相手はハロルド』ってやつか？
+439|Ali|Yes.|ええ、そう。
+440|Ali|If she's right, then don't you just need to set the radio to Harold's frequency?|もしもそうだとしたら、ハロルドに割り当てられた周波数に合わせればいいんじゃないかしら？
+441|Sig|What's his frequency?|その周波数っていくつだよ……？
+442|Ali|Are you really that dense? ^It's on that sheet of paper you found.|なに言ってるのよ。手に入れた例の紙に書いてあったじゃない。
+443|Lun|What's Mr. Harold's ID number?|シグマさん、ハロルドさんのID番号はいくつですか？
+445|Ali|11010. ^It was on the back of his name tag.|【11010】よ。名札の裏に書いてあったわ。
+446|Lun|The rest is easy then.|だとしたら、あとはもう簡単ですね。
+447|Lun|Just look at the frequency list we found...|手に入れた【周波数リスト】を見て……。
+448|Ali|Find his ID on there and see which frequency matches up to it.|ID＝【11010】のところにある周波数を、調べればいいのね？
+449|Lun|Exactly.|そうです。
+450|Lun|Okay, why don't you give it another shot?|さあシグマさん、もう一度お願いします！
+451|Ali|You're starting to piss me off!|シグマ、いい加減にしないと怒るわよ！
+452|Ali|What's the frequency for ID 11010?!|ID＝【11010】に対応する周波数はいくつなのよ！
+453|Ali|This is kid stuff, Sigma! Just look at the frequency list!|【周波数リスト】を見れば、簡単にわかるはずじゃない！
+454|Sig|I know that, I just...|それは……わかるんだが……。
+455|Sig|I don't know how many times to press which button...|どのボタンを何回押せばいいのか……。
+456|Lun|Just one more step! ^I believe in you!|シグマさん、あと一歩です。がんばってください！
+457|Lun|What was Mr. Harold's frequency?|シグマさん、ハロルドさんに設定された周波数はいくつですか？
+458|Sig|400 Hz...|【400Hz】……。
+459|Lun|Then you just need to set it to that number.|じゃあ、あとはその数値に合わせるだけですね。
+460|Sig|I know, I know, it's just...|だから、それはわかってるんだって……。
+461|Sig|Damn... ^This is pretty hard.|うーん……意外と難しいな……。
+462|Sig|How do I get it to 400 Hz?|どうすれば【400Hz】になるんだ……？
+463|Sig|Shit, screwed up again...|また失敗か……。くそっ……。
+464|Ali|You're getting nowhere.|シグマ、もうこうなったら、どこかのボタンを連打してみるっていうのはどう？
+465|Ali|You might as well just hammer on the same button.|同じボタンを４回続けて押してみるの。
+466|Ali|It'll be at least as effective as what you're already doing...|そうしたら、たぶん……。
+470|Lun|Press the middle button four times, then press "CHECK"...|真ん中のボタンを４回押してCHECK……。
+472|Lun|Wh-What? ^I didn't say anything. ^I-I mean I'm just talking to myself...|い、いえ、なんでもありません。ただのひとり言です。
+473||How the heck am I supposed to get this to 400 Hz?|一体どうすれば【400Hz】になるんだ……。
+474||Luna was mumbling something about pressing the middle button 4 times and then "CHECK"...|確かルナは『真ん中のボタンを４回押してCHECK』とつぶやいていたような気がするが……。
+475|Lun|It looks like the monitor's turned off...|モニター、消えちゃいましたね……。
+476|Sig|That's okay. ^I've got that blueprint stored up here!|大丈夫だ。さっきの見取り図なら、しっかりと頭の中にたたき込んである。
+477|Lun|It reacted to the noise from the radio and turned on!|ラジオの音に反応して点いたみたいです！
+478|Sig|So it's some kind of voice recognition system, then...|音声認識みたいなもんか……。
+479|Lun|It looks that way, yes.|ええ、そうだと思います。
+480|Ali|There's something on the screen.|ところで、画面になにか表示されてるみたいよ？
+482|Lun|I think it's a blueprint of this room...|この部屋の……見取り図？
+483|Lun|There's nothing on the monitor.|モニターは相変わらず真っ暗ですね。
+485||I've connected the radio to the cable, but the monitor looks the same.|ケーブルにラジオをつないだが、モニターに変化はない。
+486|Ali|It's a computer monitor. ^Nothing's on it, though...|PCのモニターね。なにも映ってないけど……。
+487|Sig|I don't see a power button anywhere.|電源ボタンは見当たらないな……。
+488||It's a computer monitor. ^It refuses to respond to us.|PCのモニターだ。沈黙している。
+489|Lun|Sigma, look out!|シグマさん、見てください！
+490|Lun|They're here!|画面からサバ子が――！
+491|Sig|Who's here...?|サバ子って誰だよ……。
+492|Lun|Um, a couple of angry thirty-year-old corpses?|えーと、サバ子っていうのは、鯖に手足がついた38歳の女性のことです。
+493|Sig|Ew...|キモッ……。
+494|Lun|Well, actually they're not thirty years old...|でも38歳っていうのは実は嘘で……。
+495|Sig|So maybe somebody's gilding the lily a bit?|サバを読んでたのか！
+496|Lun|I'm guildy of nothing!|サバ子をさばこう！
+497|Sig|Stop it!|やかましいっ！
+498||A computer monitor. ^Nobody's here.|PCのモニターだ。サバ子は出て来ない。
+499||A computer monitor. ^The screen is blank.|棚に置かれたPCのモニター。画面は真っ暗だ。
+500|Ali|That's a pretty old keyboard. ^It looks like it's been used quite a bit.|昔懐かしのキーボードね。よく使い込まれてる感じだわ。
+501|Ali|...Nothing happens if we try typing on it.|打っても反応はなし、か……。
+502||A keyboard. ^We can type on it, but nothing happens.|キーボードだ。たたいても反応はない。
+503|Sig|No good... ^It won't open.|ダメだ……。開かん。
+504|Lun|Is it locked?|鍵がかかってるんですか？
+506|Ali|Well, there's a keyhole here, so we could probaby get it open if we can find a key that fits.|鍵穴がついてるから、ここに合う鍵を挿し込めば、開けるかもしれないわね。
+507|Lun|Wait! ^Sigma, don't you already have a key?|ってシグマさん！もうそれらしきものを持ってるじゃないですか！
+508|Lun|Hurry up and put it in!|さあ、早く挿してみてください！
+509|Sig|Yes! ^It worked!|よし！解錠成功！
+510|Lun|Now open it!|開けてみてください！
+511|Sig|Hold on, no need to rush me.|まあまあ、そう急かすなって。
+512||...Damn. ^Doesn't look like this is the right key.|ダメだ。この鍵じゃないみたいだ。
+513||I can't get this drawer open. ^It does have a keyhole, though...|開かない。この引き出しには鍵穴がついているが……。
+514||There's a star-shaped slot inside of the drawer with a similarly-shaped block in it.|引き出しの中の窪みに星型のブロックが嵌っている。
+515|Ali|What are you doing?!|ちょっと、なにしてるのよ！
+516|Ali|Close the drawer!|早くその引き出し、閉めてくれない？
+517|Ali|How are we supposed to look at the one underneath it?|そうしないと、下の引き出しが調べにくいじゃない。
+518||...Huh. ^I think I heard something from the drawer under this one when I put the block into the slot. ^I should check that out.|星型のブロックを嵌めたら、下の引き出しのほうから音が聞こえてきた。調べてみよう。
+519|Sig|Yes! ^It fits perfectly!|よし！ぴったり嵌ったぞ！
+520|Lun|Did...did you just hear a noise?|今……なにか聞こえませんでした？
+521|Ali|Yeah... ^From the middle drawer...|聞こえたわね……。下の引き出しのほうから……。
+522|Sig|The middle one, huh...|下の引き出し、か……。
+523|Ali|What the heck? ^There's nothing in here.|なんなのよ。なにも入ってないじゃない。
+524|Lun|Hm... ^Well, if there's nothing in there, then maybe we're supposed to _put_ something in there?|えーと……入ってないってことは、逆に入れるんじゃないでしょうか？
+525|Ali|Like what?|入れる？
+526|Lun|I don't know, but it would probably go in that star-shaped slot.|はい。この星型の窪みのところになにかを……。
+527||There's a star-shaped slot in the drawer. ^Am I supposed to put something into it?|引き出しの中に【星型の窪み】がある。ここになにかを嵌めるのか？
+528|Sig|So I need to find something that looks like a star to go in this slot?|要するに、この星型の窪みにぴったり合うなにかを嵌めればいいってわけだな？
+529|Lun|Yes.|そうなりますね。
+530|Lun|I guess you could say it'll have a starring role...|あ～。星がホシィ～。
+531|Lun|He he he...|なぁーんつって……。
+533||There's a star-shaped slot in this drawer. ^It looks like I'm supposed to put something in it...|引き出しの中に【星型の窪み】がある。ここに同じ形をしたなにかを嵌めるようだが……。
+534|Ali|Doesn't look like it's going to open.|開かないみたいね……。
+535|Sig|It's probably locked.|ああ、たぶんロックがかかってるんだと思うんだが……。
+536|Lun|I don't see a keyhole anywhere, though...|鍵穴は見当たりませんね……。
+537||I can't get it open, and it doesn't have a keyhole...|開かない。この引き出しに鍵穴はついていないが……。
+539|Lun|Look!|見てください、シグマさん！
+540|Lun|This drawer is a portal to a mystical world of magic!|引き出しの奥にタイムマシンが！
+541|Sig|It's a drawer, not a wardrobe...|ないない……。
+544|Ali|Sigma, look!|見て、シグマ！！！
+545|Ali|It's totally empty now!|もうなにもないわ！！！
+546|Sig|I know...|知ってる……。
+548||I can't turn it any further.|ハンドルはもうまわらない。
+549|Sig|Do you wear coats like this at work?|ルナも普段はこんな白衣を着て仕事してるのか？
+550|Lun|...Huh?|……え？
+551|Sig|You said you have a medical license, right?|ほら、医療関係の資格を持ってるって言ってただろ？
+552|Lun|Oh, um... ^Yes, yes I do.|あ、えーと……はい、そうですね……。
+554||There's a white jacket in here. ^Doesn't seem to be anything else.|ロッカーの中に白衣がかかっている。他にはなにもないようだ。
+555|Lun|There's a white jacket in here.|白衣がかかってますね。
+556|Lun|It looks like there's something on the lapel...|胸のところ、なにかついてるみたいですけど……。
+557|Sig|A name tag?|名札か……？
+559|Sig|A white jacket, huh...|白衣か……。
+560|Sig|Oh, look! There's something in this pocket!|お、ポケットになにか入ってるぞ！
+561|Ali|A doctor's coat, huh... ^Would you like me to put it on?|白衣ね。着てあげましょうか？
+562|Sig|Huh? ^Why?|は？なんでだよ？
+563|Ali|I just thought you might be...into that kind of thing.|だってあなた、そういうプレイとか好きそうだから。
+564|Sig|Wh-What?! I-I don't know what you're talking about!|な、なに言ってんだよ、おまえ！
+565|Ali|See? Bullseye.|ほぉ～ら、図星だ。
+566|Ali|Look at you, all bashful. ^You can be cute when you're embarrassed.|照れちゃって。意外とかわいいところもあるのね。
+568||There's a white jacket in here. ^It doesn't seem very suspicious to me.|ロッカーの中に白衣がかかっている。特に変わったところは見当たらない。
+569|Ali|Is this a binder?|これは……バインダーかしら？
+570|Ali|There's a single piece of paper in here.|中に１枚だけ紙が挟んであるわ。
+571|Ali|It looks like...a list.|周波数の……リストみたいだけど……。
+572||There's a white jacket hanging in the locker.|ロッカーの中に白衣がかかっている。
+573|Sig|A poster, huh...|ポスターか……。
+574|Ali|It's a little unsettling...|なんだか気味の悪いポスターね……。
+575|Lun|Maybe it's a clue.|なにかの手がかりかもしれませんよ……？
+576|Sig|Yeah. ^Let's take it.|そうだな。ひとまず剥がしておくか。
+577||There are a number of things scattered all across the workbench.|棚の上に様々な物が置いてある。
+578|Lun|It's kind of a mess here... ^There's stuff all over this thing.|なんだか雑然としてますね……。棚の上にごちゃごちゃといろいろなものがのってます。
+579|Ali|What's that...?|ねえ、あの黄色いのはなにかしら……？
+580|Lun|It looks like...a piece of something?|なにかの……カケラでしょうか？
+581||There's a yellow...thing on the table.|棚の上に【黄色いカケラ】のようなものがある。
+582|Sig|Wow, there's a lot of stuff here.|うーん、いろんなものが置いてあるな。
+583|Sig|Whoa... ^Anybody else feel dizzy all of a sudden?|ん？なんか今、軽くめまいを覚えたような……。
+584|Ali|No, that was just your imagination.|気のせいでしょ。
+585|Sig|Yeah... ^Right, whatever.|そうか、気のせいか……。まあいい。
+586|Sig|So what the heck is this?|ところでこいつは一体なんだ？
+587|Ali|I have no idea, which makes it pretty useless to us.|残念だけど、使い道はなさそうね。
+589|Sig|Maybe I could...|これならきっと……。
+590|Lun|What are you going to do with that?|なにに使うんです？
+591|Sig|How about _this_!?|こいつはどうだ！
+592|Ali|Nope. ^Are you serious?|ダメね。なにかの手がかりとも思えないし。
+593|Sig|Maybe I could try hitting something with it...|これで殴ってみるか？
+594|Lun|What would you hit?|なにを殴るんですか……。
+595|Sig|Maybe there's something in here...|おそらくこいつの内部には……。
+596|Ali|I don't think so.|なにもないわよ。
+597|Sig|Maybe if we roll it around a little bit...|これを転がしてみるっていうのは？
+598|Lun|I don't think that's going to do anything...|なにも起こらないと思いますけど……。
+599|Sig|Let's climb up on top of it!|こいつにのってみるか！
+600|Ali|What is _that_ going to accomplish?|のってどうするのよ。
+601|Sig|Yah! ^Yah!|えい！えい！
+602|Lun|Pushing down on it didn't seem to do anything.|押したところで変化はないです。
+603|Sig|Maybe we're just using it wrong...|これなら有効活用できるんじゃ……？
+604|Ali|And what _should_ we be doing?|どうやって？
+605|Sig|*Pet* *Pet* *Pet*|ナデナデ……。
+606|Lun|Petting it isn't having any effect.|撫でてもなにも出て来ません。
+607|Sig|Of course! ^I just need to throw it!|わかった！こいつを投げつけるんだ！
+608|Ali|All you're going to do is break it.|壊れるだけだと思うわ。
+609|Sig|Mmmmm... ^_Mmmmm_...|うーん……うーん……。
+610|Lun|Praying isn't going to help.|念じても無駄です。
+611|Sig|Wow, this looks delicious.|おお、こいつは美味そうだな……。
+612|Ali|How the hell is any of this _delicious_?!|この中のどこに美味しそうなものがあるっていうのよ！
+613|Sig|Snack time! ^*Munch* *Munch* *Munch*|食べちゃおーっと。むしゃむしゃむしゃ……。
+614|Lun|O-Oh no...! ^What's wrong with him?!|シ、シグマさんが！シグマさんが！
+615|Sig|This is good! ^Oh man, it's _soooo_ good...|美味しいよぉ～。これ、とっても美味しいよぉ～。
+616|Ali|Snap out of it!|目を覚ましなさい、シグマ！
+617||There's a toolbox on the workbench.|棚の上に工具箱が置いてある。
+618|Ali|This looks like an old workbench. ^Somebody left a loooot of junk here.|古ぼけた棚ね。下のほうにはガラクタみたいなものが詰め込まれてるわ。
+619|Lun|There's a toolbox on top of it.|一番上の段には工具箱が……。
+620|Ali|And something...blue.|あとは……なにか青いものがのってるわね。
+621||There's a toolbox and something blue on top of the workbench.|棚の上に【工具箱】と【青いなにか】がある。
+622||It's empty. ^There's nothing in here anymore.|空っぽだ。もうなにも入っていない。
+623|Sig|There's a bunch of stuff in here...|なんだかいろいろと入ってるな。
+624|Sig|Might as well have a look, then.|まあいい。全部いただくとしよう。
+625|Ali|I guess it worked.|どうやら上手くいったみたいね。
+626|Lun|The lock's open!|鍵、開いたんですね！
+628|Sig|Let's have a look inside then, shall we...|ではさっそく中を……。
+629|Lun|Okay, now that you've got it all lubed up, you should stick it in!|シグマさん、さっきぬるぬるにしたアレ、この穴に突き刺してください！
+630|Sig|S-Stick it...in...? Lubed up...?|ぬ……ぬるぬるにしたアレを……穴に……突き刺すのか……？
+631|Lun|Yes! ^Why do you think we put all that lubrication on it?! ^It wouldn't go in otherwise!|そうです！ぬるぬるにしたアレを！穴に！突き刺すんです！
+632|Sig|Uh, well...|いや、しかし……。
+633|Lun|Stop teasing me! ^Hurry up!|もうっ！じらさないでください！早く！
+634|Lun|Put it in!|早くぬるぬるになったアレを――！
+635|Sig|Argh! ^Okay, fine! ^I'm doing it just...^stop talking...okay?|あーっ、もういい！もう十分だ！わかった。わかったからそれ以上なにも言うな。……な？
+637||A locked toolbox. ^Maybe with some lubrication...|鍵がかかった工具箱。さっきぬるぬるにしたアレを使えば、きっと……。
+638|Sig|Damnit... ^I guess it's no good.|くそっ……。やっぱりダメだ。
+639|Lun|The key's too rusty to turn, huh?|鍵が錆びててまわらないんですね？
+640|Sig|Yeah, looks like it.|ああ、そうらしい……。
+641||It won't work, no matter how many times I try. ^The key fits, but it's apparently too rusty to turn.|何度試みようと無駄だ。鍵は合っているのだが、錆びついたままの状態では解錠できそうもない。
+642||This looks like a toolbox, but I can't get it open to find out for sure.|工具箱のようだが、鍵がかかっていて開かない。
+643|Sig|A toolbox...|工具箱か……。
+644|Lun|It's got a key in it.|鍵が刺さってますね。
+645|Sig|Huh? ^That's odd...|あれ？変だな……。
+646|Ali|What is it?|どうしたの？
+647|Sig|This key... ^It obviously goes to this keyhole, but it won't turn.|この鍵……鍵穴には刺さってるんだが、まったくまわらないんだ。
+648|Ali|Can you get it out?|一度抜いてみたらどう？
+649|Sig|Hmm, let me see...|ああ、そうだな。よっと……。
+650||The screen is glowing white. ^I can probably leave it alone now.|画面が白色に光っている。もうこいつを操作する必要はなさそうだ。
+651||I think I'm done with this thing.|もうこいつを操作する必要はなさそうだ。
+652||That last announcement seemed to be suggesting that I should push the power button on the console...|さっきのアナウンスは確か『コンソール上の電源ボタンを押せ』と言っていたような気がするが……。
+653|Sig|This came down with the robots, right?|このモニターって、あのロボットたちと一緒に下りて来たんだよな？
+654|Lun|Yes.|ええ、そうですね。
+655|Ali|It's got a pipe running out of it toward them.|太いパイプがロボットたちのほうに向かってのびてるわ。
+656|Sig|I have a feeling that means there's a connection there.|ってことは、あいつらとなにか関係する装置ってことか。
+657|Sig|Okay! ^Lemme just give this a try...|よし。とにかく触ってみよう！
+658|Ali|Good job, Sigma!|やったわね、シグマ！お手柄よ！
+659|Lun|Oh, you're amazing! ^I've fallen for you all over again!|すごいです、シグマさん！ほれなおしちゃいました！
+660|Sig|H-Hey, what...?|お、おいおい、ほれなおすってなんだよ……。
+661|Ann|Power distribution...complete. ^Pre-boot sequence...complete.^¶Please press the power button located on the console.|電力ノ…供給ヲ…確認。稼働準備…完了。/コンソール上ノ…電源ボタンヲ…押シテクダサイ。
+662|Sig|Wh-Whoa, what was that?|な、なんだ今のアナウンスは……。
+663|Lun|I'm not sure...|わからないですけど、とにかく……。
+664|Ali|Better do what it says, though.|従うしかなさそうね……。
+665|Sig|Damnit... ^This is hard.|くそっ……。難しいな……。
+666|Lun|You can do it!|がんばってください、シグマさん！
+667||I'm stumped. ^How am I supposed to connect this?|弱ったな。一体どんなふうに接続すればいいんだ……。
+668|Ali|You know what voltage you're supposed to set it to, don't you?|シグマ、電圧をいくつにすればいいのかは、わかってるわよね？
+669|Sig|Yeah. ^120, right? That's what it said on the table.|ああ。あの台に刻まれていた数字――【120V】だろう？
+670|Ali|That should be easy, then. ^It's just simple addition.|だったら……あとは簡単じゃない。単純な足し算で解けるはずよ。
+671|Ali|Why don't you give it another try?|さあもう一度、やってみて？
+672|Ali|There are eight points that have numbers attached to them. Which ones can you add together to get 120?|ねえシグマ、数字の書かれた経由地点は８つあったけど、その数字のどれを足せば【120】になる？
+674|Ali|Well, you can't use 100. ^There's no way you could make 20 with the remaining numbers.|まず【100】が使われることはありえないわよね？残りの数字で【20】を作ることはできないから。
+675|Ali|So how about 60?|じゃあ【60】はどうかしら？
+676|Ali|If you start there, then you'd have to make 60 with the remaining numbers.|合計を【120】にするには、残りの数字で【60】を作る必要があるわけだけど……。
+677|Sig|That won't work. ^No matter how you put them together, you can't get 60.|無理だな。残り６つの数字をどう組み合わせたって【60】にはならない。
+678|Ali|Exactly.|そうよね。
+679|Ali|So that means you can't start with 100, or with 60.|だとすると『【100】と【60】の地点は絶対に経由してはならない』ってことがわかるでしょう？
+680|Ali|That leaves you six other numbers: ^5, 10, 30, 35, 35, and 40.^¶What do you get if you add all those together?|残る数字は６つ――【5・10・30・35・35・40】/これらを全部足すといくつになる？
+681|Sig|Uh... ^155, I think?|えーと……【155】かな？
+682|Ali|And what's the number you need to make?|私たちが作らなければならないのは？
+683|Sig|120.|【120】
+684|Ali|So how far over is 155?|いくつオーバーしてる？
+686|Ali|You get it now, right?|さあ、もうわかったでしょう？
+687|Ali|Just take out what you don't need, and that should give you the numbers you're supposed to use.|その超過分を取り除いて、残り５つの数字がある地点を経由するように配線をつなげていけばいいのよ。
+688|Sig|Okay, I'll give that a shot.|わかった。やってみよう。
+689||Huh... ^This is turning out to be pretty hard.|うーむ……意外と手こずるな……。
+690||I need to use the 5, 10, 30, 35, and 40 connections points, but...|【5・10・30・35・40】――これら５つの地点を経由するように配線をつなげてやればいいみたいなんだが……。
+691|Sig|Argh... ^I can't figure it out.|うーん……ダメだ。わからん。
+692|Sig|I mean, what voltage am I supposed to set this thing to anyway?|というかそもそも、こいつは【何V（ボルト）】にすればいいんだ？
+693|Lun|We're not going to get very far unless we know that.|それが不明のままでは、どうやって配線をつなげばいいのかもわからないですよね。
+694|Ali|In other words, we need more information.|要するに手がかりが必要ってことね。
+695|Ali|Have either of you seen anything that mentions voltage anywhere?|どこかに【V（ボルト）】の書かれたものはないかしら？
+696||I can't get anywhere until I know what voltage this thing needs.|【何V（ボルト）】に合わせればいいのかがわからないと、どうにもならない。
+697||I should go look for more information.|とにかく手がかりを探そう。
+698|Lun|Wow! That's amazing! You can jump really high!|シ、シグマさん、そんなところに手が届くなんて、すごいジャンプ力ですね！
+699|Sig|Yeah, I guess...|ま、まあな……。
+700||The lighting for this room. ^It's really bright.|部屋の照明だ。まぶしい。
+701||We've plugged the wheel into the slot in the wall.|壁の窪みにハンドルが嵌っている。
+702|Ali|What's this thing?|壁に窪みがあるわね。
+703|Sig|It's shaped like a star...|星型の窪みだな。
+704|Ali|Maybe you need to put something into it?|ここになにかを嵌めるんじゃないかしら？
+705|Sig|Something that's shaped like a star, I'm assuming?|同じ形をしたなにかを、か……。
+706|Ali|Like maybe that wheel you found.|たとえばその……ハンドルとかね。
+708|Ali|Don't give me that. You're holding it right now.|ほら、手に握りしめてるでしょう？
+709|Ali|The other end of the shaft looks like it would fit in there perfectly.|それのお尻のところ、ぴったりと嵌りそうじゃない。
+710|Ali|Why don't you give it a try?|さあ、試してみて。
+711|Sig|Yes! Perfect!|よし、ぴったりだ！
+712|Lun|Do you think you can turn it?|まわせそうですか？
+713|Sig|Yeah, gimmie a sec.|ああ、待ってろ。
+714|Ali|Wh-What the hell?!|ちょ、ちょっと、なによ、あれ……！
+715|Ali|Something's coming down from the ceiling!|上からなにか下りて来るわ！
+716|Lun|Th-Those are...|あ、あれは……。
+717|Ali|Oh my God...|な……なんなのよ、これは……。
+718|Lun|They look just like the thing on the table...|台の上に横たわっているのと同じ……。

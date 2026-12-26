@@ -1,0 +1,184 @@
+3|Dio|I went ahead and cracked it open a bit early.|ひと足先に開かせてもらったよ。
+5|nov|In one of his hands was a moon key...|ディオの片手には【月のカードキー】……。
+6|nov|He twirled it around like a veteran gambler, grinned, and slid it back into his pocket.|それをくるくるとまわしてポケットにしまい、ディオは続けた。
+7|Dio|You don't mind, right?|別にかまわないだろう？
+8|Dio|I figured you and Clover would get up here right away.|おまえと四葉がすぐに来ることはわかってたし、それに……
+9|Dio|Besides, I thought it'd be best to get this done soon, before you lose your nerve.|気が変わらんうちに、さっさと済ませちまったほうがいいと思ってな。
+10|Dio|I dunno about you, but I'm really looking forward to the next round.|次のＡＢゲームを……。
+11|Sig|Urg...|くっ……。
+12|nov|I glanced around the warehouse.|倉庫にはディオの他に……
+13|nov|Alice and K were back...|【緑の扉】を開いたアリスとＫ……
+14|nov|As was Phi...|それから【青の扉】を開いたファイと……
+15|nov|And, of course, Clover.|俺のあとを追って来た四葉の姿があった。
+16|Sig|Where're Tenmyouji and the rest of them?|他の３人……天明寺、ルナ、クォークは……？
+17|Ali|They're in the infirmary.|医務室にいるわ。
+18|K|We carried Quark to one of the beds.|クォークくんをベッドの上に運んだのです。
+19|K|Tenmyouji and Luna are looking after him.|天明寺さんとルナさんは、その付き添いに……。
+20|Sig|I see.|そうか……。
+21|Clo|How's he doing?|容態のほうはどうなの……？
+22|Phi|Well, it's hard to say...|容態と言われてもな……。
+23|Phi|He seems to be sleeping soundly, but beyond that there's really no way to know.|ひとまずぐっすりと眠ってはいるが、体の中でなにが起こっているのかはわからん。
+24|Sig|No change then, huh?|変化なしってことか……。
+25|Phi|Right.|そうなるな。
+28|Ali|So what was your room, Sigma?|ところで、シグマたちが入ったのはどんな部屋だったの？
+29|Sig|A laboratory.|【バイオラボ】だ。
+30|K|Is that so...|バイオラボ……？
+31|Ali|Did it look like the kind of place where they'd be researching viruses and DNA and those kinds of things?|それって、細菌とかウイルスとかＤＮＡとかを研究する？
+32|Clo|Yeah, it did.|うん、そんな感じだったね。
+33|Phi|Was there any of that Axelavir?|そこに抗ウイルス薬――アクセラビルはなかったのか？
+36|nov|My eyes flicked to Dio for a moment.|俺はディオのほうをチラリと見てから言った。
+37|Sig|No, nothing.|いや、なにも……。
+40|nov|Beside me, Clover bit her lip.|隣の四葉もくちびるを噛んで苦い顔をしていた。
+41|Phi|I see...|そうか……。
+44|Sig|So how'd it go with you?|おまえらのほうはどうだったんだよ？
+45|Sig|Find anything interesting?|なにか見つからなかったのか？
+46|nov|Phi only shook her head.|ファイが黙って首を振る。
+47|nov|With a unison of movement that almost looked choreographed, Alice and K shrugged.|アリスとＫも、示し合わせたかのようにお手上げのポーズをして見せた。
+48|Ali|Hmmm. Where does that leave us?|えーと……それで、これからどうする？
+49|Ali|We've still got about 40 minutes left until voting ends...|投票の締め切りまで、あと40分近くあるけど……。
+50|Clo|What're you gonna do?|アリスはどうするつもり？
+51|Ali|I'm a little curious about that lab you found. I thought I might go take a peek at it.|私は、あなたたちが入ったっていうバイオラボが気になるから、そこをのぞいてみようかと……。
+52|Clo|I'll show you the way, then.|それじゃあ、私が案内する。
+53|Ali|That would be wonderful.|そうしてもらえると助かるわ。
+54|Dio|I think I'll go have a look at the room Alice, K, and Tenmyouji found.|俺は、アリス、Ｋ、天明寺の３人が入った部屋を調べてみるかな。
+55|Dio|Never know, maybe you missed something.|もしかしたら、おまえらが見落としてるところがあるかもしれないし……。
+56|Dio|Perhaps there's some Axelavir hidden somewhere in there...|そこにアクセラビルがある可能性だって……。
+57|sem|(Guh...|（くっ……。
+58|sem|What a bastard...)|しらじらしいこと言いやがって……）
+59|K|Then I shall take you there.|ではそちらのほうは、私が案内しましょう。
+60|Ali|What about you two?|シグマとファイは？
+61|Ali|Where are you going?|どうするの？
+62|Sig|I'll...|俺は……。
+63|Sig|I'll... Hmm...|俺は……そうだな……。
+64|Sig|Well I think I'll start by heading over to the infirmary to see how Quark's doing.|まずは医務室に行って、クォークの様子を見てくるよ。
+65|Phi|Then I will too.|ならば、私も付き合おう。
+66|Ali|Glad that's settled.|さあ、それじゃあ行きましょう。
+67|nov|She nodded to Clover, and they disappeared through the magenta door.|アリスがそう言って、四葉とともに【紫色の扉】から倉庫を出て行く。
+68|nov|Dio and K followed a few footsteps behind.|続けて、ディオとＫが同じ扉を開いて消えていった。
+71|Sig|Okay then.|さて……。
+72|Sig|Guess we should be going too.|俺たちも行くか。
+73|Phi|Hold on.|いや、待て。
+74|Phi|Show me that journal first.|その前に――【日記帳】を見せてくれ。
+75|Sig|Uh...|日記帳……？
+76|Phi|Dio told me about it.|ディオから聞いたんだよ。
+77|Phi|He wouldn't tell me anything about the lab except that you found a journal with—his words—"some sort of bullshit language."|部屋に関する詳細は教えてもらえなかったが、ただ『わけのわからない言語で書かれた日記帳を見つけた』ってな。
+78|Phi|He said you had it, so I was hoping I could take a look.|それをシグマが持ってるって言うから、見せてもらえないかと……。
+80|Sig|One sec...|わかった。
+81|nov|I dug the journal out of my pocket and handed it to Phi.|俺はポケットから日記帳を取り出しファイに手渡した。
+82|nov|She began to flip through the pages, her eyes quickly scanning each one.|ファイがページをペラペラとめくる。
+84|Phi|...This is Latin.|これは……ラテン語だな。
+85|Sig|Latin?|ラテン語……？
+86|Sig|You mean you can read it?!|読めるのか！？
+87|Phi|Yeah, with time and a dictionary.|時間と辞書があれば。
+88|Sig|So in other words, no.|なんだ、読めないのかよ……。
+89|Phi|Pardon me for not being able to translate a dead language on the fly.|仕方ないだろう？
+90|Phi|This looks like some kind of research log.|こいつはおそらく研究者の書いた研究日誌みたいなものだ。
+91|Phi|It's not going to be some sort of "I took the dog for a walk today.|『今日はボブとお散歩に行きました。
+92|Phi|It was nice." kind of stuff.|とっても楽しかったです』とか、
+93|Phi|I can understand a little of it, mostly conjunctions and things like that...|そんな感じの日常的な記録が記されてるわけじゃないんだよ。
+94|Phi|But most of these words I've never even seen before.|ほとんどが専門用語だらけで、なにが書いてあるのかさっぱり……。
+95|nov|Phi started to leaf through the book again as she spoke...|言いながら、ふたたびページをめくり始めるファイ。
+96|nov|Then suddenly she stopped.|その手が……ふいに止まった。
+99|Phi|I can read this one... Page...page 216.|このページ――216ページに書いてあることなら、なんとなくわかるぞ。
+100|Phi|This isn't research notes. It looks like a personal entry...|ここだけは研究記録じゃなくて、執筆者の独白のような内容が書かれてるんだ。
+101|Sig|What's it say?|なんて書いてある……？
+102|Phi|Don't rush me.|そう急かすなって。
+103|Phi|This is going to take a minute...|いま頭の中で訳してるんだから。
+104|Phi|Hmm...|えーと……。
+113|Phi|...Interesting... All right, I think I got it.|なるほど、わかったぞ。
+114|Phi|It looks like they're talking about Radical-6.|どうやらここには、ラジカル６に関する事柄が記載されてるみたいだ。
+115|Sig|What? Why are they talking about that?|ラジカル６に……関する？
+116|Phi|Not sure.|ああ。
+117|Phi|Let me read it to you. Keep in mind I'm paraphrasing...|上から読み上げていくぞ。
+118|nov|When the body is infected with Radical-6, the processing speed of the brain is reduced.|ラジカル６は、脳の情報処理速度を【ルート６分の１】に低下させるという特徴を持っている。
+119|nov|If we assume the brain currently operates on a 1:1 basis with regards to time, Radical-6 reduces this to 1:√(1/6), or approximately 1:0.408.|つまり、このウイルスに感染した者の思考速度は、通常時の【ルート６分の１】にまで落ちるということだ。
+120|nov|This means that for each second that passes "outside," the patient feels that only 0.408 seconds have passed "inside."|【ルート６分の１】は小数に変換すると、およそ/【0.408】――。
+121|nov|Therefore, when 1 second has passed "inside," approximately 2.45 seconds, or √6 seconds, have passed "outside."|したがって、通常の世界における絶対時間としては【１秒】が経過しているのに、感染者の内部における主観時間としては【0.408秒】しか経っていないように感じられることになる。
+122|nov|In other words, when 10 seconds pass in the real world, a patient infected with Radical-6 would feel as if only 4 seconds had passed.|同じように、世界の【10秒】は、感染者にとってはおよそ【４秒】のように感じられ、世界の【100秒】は、感染者にとっては【40秒】のように体感される。
+126|nov|This is why the virus has been termed "Radical-6".|このことからウイルスは【ラジカル６】と名付けられた。
+127|nov|"Radical" is another term for what is also known as the "root" operation—the function inverse to the taking of a power.|【RADICAL】とは累乗根――すなわち/【ROOT（ √ ）】のことに他ならない。
+128|nov|In a less mathematical sense, it can also be used to refer to something that is extreme or severe.|また、このウイルスのもうひとつの特性である【急進性・過激性】の意味も込められている。
+129|nov|Those infected by Radical-6 eventually develop a powerful urge to commit suicide.|ラジカル６は感染者の自殺衝動を喚起する。
+130|nov|The exact cause of this is unclear, and although there is as of yet no direct link between suicidal urges and the reduction in mental processing speed, many believe that they are not unrelated.|このことと思考速度が低下することとの因果関係についてはいまだ明らかにされていないが、おそらく無関係ではなかろうというのがおおかたの見方だ。
+132|nov|Those infected with Radical-6 perceive the world to be moving at a fever pitch, as if it were a videocassette being fast-forwarded.|ラジカル６の感染者は、目の前で巻き起こるありとあらゆる現象を【早送り】のように感じるのだ。
+133|nov|For instance: Although the patient believes that only 10 seconds have passed, in fact 24.5 seconds have passed.|感染者の中では【10秒】しか経っていないはずなのに、まわりの世界ではそのときすでに【24.5秒】が経過している。
+134|nov|Given this increased speed of input, maintaining the ability to observe and reason would become a herculean task.|このような現象を前にして、正常な理性を保ち続けるのは至難の業であろう。
+135|nov|One theory holds that the disparity in time perception causes the brain to be flooded with massive amounts of information. Unable to keep up, it begins to fail.|また一説によると、短時間のあいだに大量の情報が脳内へと注ぎ込まれるため、その処理が追いつかずに理性が混乱・麻痺するのではないかとも言われている。
+136|nov|Whatever the cause, the infected invariably attempt to take their own lives, which is arguably the most terrifying aspect of this virus.|いずれにせよ、ラジカル６に感染した者は、その後すみやかに自らの命を絶とうとする。
+138|nov|Research suggests that a targeted antiviral could kill or at least disable Radical-6, but we have been unable to develop one.|治療するためには抗ウイルス薬を投与する以外に手はないものと思われるが、いまだなお、その薬の開発には成功していない。
+139|nov|It seems our best hope now is to harvest antibodies from someone with a natural immunity to the virus.|もしもこの世界のどこかに、ラジカル６に感染しながらも、それを体内の免疫機能によって駆逐した人間がいるとするならば、その人物から【抗体】を採取・培養することによって抗体薬を精製することは可能かもしれない。
+140|nov|Thus far, however, we have been unable to locate a suitable subject, so I have continued my efforts to discover an alternative means of treatment.|しかし今のところ、そういった人物が見つかったという報告はなく、だから私はこうして、それ以外の方法でウイルスを殲滅する方法がないか、日々研究を続けているのだ。
+141|nov|Given my current rate of progress, I predict that I will have a workable treatment within a decade or two.|おそらくこのままいけば、抗ウイルス薬の開発にはあと10年、いや20年はかかるであろう。
+142|nov|It is my fervent hope that humanity will be able to survive that long.|そのときまで人類が持ちこたえてくれることを、切に願っている。
+143|nov|The bodies of those dead from suicide are piled up along the roads leading into and out of town.|今、市街地の路傍には、投身自殺をした者たちの屍が累々と積み重なっている。
+144|nov|The entire area reeks with the stench of decay, and the sky is filled with the constant buzzing of flies. At times, their swarms are so thick that when one passes it feels as if a cloud has gone over the sun.|街の方々からは腐敗臭が漂ってきて、空は一面黒々としたハエの影に覆われている。
+145|nov|Every day I see more crows, and rats are everywhere, feeding on the dead.|カラスの数も増えた。
+147|nov|Ironically, the only healthy-looking creatures are the stray cats, who have grown fat on a plentiful rodent diet.|それを狩る野良猫の姿だけが活き活きとして見えるのはなにかの皮肉だろうか。
+148|nov|The few humans who survived the outbreak have been locked away by the government in underground shelters.|かろうじて生き残った非感染者たちは、政府の用意した地下シェルターへと収容された。
+149|nov|I don't know how many were saved, but I fear only a handful.|私が知り得る限りでは、その数はごくわずか……。
+150|nov|Their survival is the only hope that remains for the human race.|だが今は、彼らの存在だけが唯一の希望だ。
+151|nov|Oh Lord, please...|ああ、神よ……。
+152|nov|Let their future be a bright one...|願わくば、彼らの未来に光のあらんことを……。
+153|Sig|Whoa... That's a lot of information.|おいおい、てんこ盛りの内容じゃないか……。
+154|Sig|Now we know what the virus does to you, though.|とにかく、ウイルスの特徴についてはわかったな。
+155|Sig|If you get infected, your brain slows down by the root of one sixth. That's...what, about 40%?|感染すると、思考速度が通常時の【ルート６分の１】――/およそ【40％】にまで低下すると……。
+156|Phi|That isn't the important part.|重要なのはそっちのほうじゃないだろう。
+157|Phi|"Those infected by Radical-6 eventually develop a powerful urge to commit suicide."|『ラジカル６は感染者の自殺衝動を喚起する』
+158|Sig|Yeah...you're right.|ああ、そうだな……。
+159|Sig|That would explain why Quark was...well, trying to kill himself.|だからクォークは……あんな真似を……。
+162|Phi|There are two other things in here that worry me.|他にも、気になる点はふたつある。
+163|Phi|First, the part about how they haven't managed to develop a treatment for it yet.|まずは『いまだ抗ウイルス薬の開発には成功していない』と記されている件についてだ。
+164|Phi|What do you make of that?|どう思う？
+165|Sig|What am I supposed to make of it?|どう思うって言われても……。
+166|Sig|Maybe they just hadn't found one when this journal was written?|『この日記が書かれたときにはまだ』ってことなんじゃないか？
+167|Sig|I mean, from what we know there's a drug called Axelavir that cures it.|今はアクセラビルという薬が存在するみたいだし……。
+168|Phi|Exactly.|だよな。
+169|Phi|But in the journal it says it might take twenty years to make something like that.|だが日記には『抗ウイルス薬の開発には、あと10年から20年はかかるだろう』とも書いてあるぞ？
+170|Sig|Hold on a second...|待て、待ってくれ……。
+171|Sig|I'm getting confused.|頭が混乱してきたぞ……？
+172|Sig|When was this thing even written?|そもそも、いま読み上げた日記が書かれたのはいつのことなんだ？
+173|Phi|December 29th.|12月29日……。
+174|Phi|No year.|年数は記されていない。
+175|Sig|Well... There's no way it was written _this_ year...|今年のってわけじゃ……ないよな……？
+176|Phi|Yeah, probably not.|まあ、そうだろうな。
+179|Phi|Anyway, moving on...|次……。
+180|Phi|The second concern I have is about the underground shelters it mentions.|ふたつめは、地下シェルターの件についてだ。
+181|Phi|The newspaper article said something about quarantining people too.|例の新聞記事は、感染者の隔離について言及していた。
+182|Phi|After we read it, we all thought the same thing...|そこで我々は……『もしかしたらここがその隔離施設なのでは？』
+183|Phi|What if _this_ was one of those quarantine facilities?|そんな疑念を抱いたわけだが……
+184|Phi|But this journal seems to suggest the opposite.|この日記の記述は、それとは真逆の可能性について示唆している。
+185|Phi|"The few humans who survived the outbreak have been locked away by the government in underground shelters."|『非感染者たちは、政府の用意した地下シェルターへと収容された』
+186|Sig|You're trying to say that this place might be one of those underground shelters.|つまりおまえが言いたいのは『ここがその地下シェルターなんじゃないか』って、そういうことか？
+187|Sig|Which would mean we're all supposed to be uninfected.|俺たちはウイルスには感染しなかった。
+188|Sig|We would have been thrown in here to keep us safe.|だから安全のために、保護する目的で、この施設の中へとぶち込まれたと……。
+190|Phi|I mean, there's no way to say for sure at this point, but it seems possible.|断言はできないが、可能性はないこともない。
+191|Sig|But Quark's been infected, right?|だが、クォークはすでに発症してるぞ？
+192|Phi|Then maybe the virus got in somehow.|ウイルスがどこかからもぐり込んできたのかもしれん。
+193|Sig|That would be...bad.|そんな……。
+194|Phi|Just think about it for a minute.|よく考えてみてくれ。
+195|Phi|If this _is_ one of those shelters, a lot of things start to make sense.|もしもそうだとしたら、いろいろと辻褄が合うだろう？
+196|Phi|Maybe we've been here for a long time...|我々はこのシェルターへと放り込まれてかなり長い間……
+197|Phi|Like, maybe they put us to sleep somehow. Made us sleep for years—maybe even decades.|そう、何年も何十年も、眠らされていたのかもしれない。
+198|Phi|While we were sleeping, the pandemic that newspaper article talked about happened, and whoever had this journal made this entry...|そのあいだにパンデミック――世界的なウイルスの感染拡大が発生し、あの新聞記事が書かれ、日記が書かれ……
+199|Sig|And then once the anti-viral treatment was finished, they woke us up?|その後、抗ウイルス薬が完成してから、俺たちは目覚めたっていうのか？
+200|Phi|Right.|そうだ。
+201|Phi|It's all just speculation, but...|あくまでも、可能性の話だがな。
+204|Sig|No, that doesn't make sense.|いや、それはおかしい。
+205|Sig|I mean, it seems like a pretty plausible scenario, but...|『パンデミックが発生してから俺たちが保護された』というのなら、話はまだわからないでもないが……。
+207|Sig|We were all captured _before_ the pandemic started, right?|俺たちがさらわれてきたのは、パンデミックが発生する前のことだ。
+208|Phi|Yeah...|ふむ……。
+209|Sig|And how would they have put us to sleep for that long? How would they have _known_ to do that?|それに、長期間眠らされていた理由もわからないし……。
+210|Sig|But most importantly, why the _hell_ are we playing the Nonary Game if the point of this place is to save us?|だいいち、もしもそうだとしたら、このノナリーゲームは/一体何なんだ！？
+211|Sig|Throwing a bunch of people into a game that might kill them is a pretty weird way to protect them from a pandemic.|政府が用意したという地下シェルターの中で、なんでこんな生死のかかったゲームをさせられなきゃならない！
+216|Phi|Yeah, you're right.|確かに、それもそうだな……。
+217|Sig|See?|だろう……？
+218|Phi|We don't have enough information to make any real conclusions.|とにかく、新聞と日記だけでは情報が足りないな。
+219|Phi|I think we should see if we can find anything else.|他にもなにか手がかりがないか、探してみよう。
+220|nov|Phi had barely finished speaking before she took off for the magenta door.|そう告げるなり、ファイは【紫色の扉】に向かって駆け寄った。
+221|Sig|Hey, weren't you coming to the infirmary with me?!|おい、おまえ、医務室に行くんじゃなかったのかよ！
+222|Phi|I changed my mind!|気が変わったんだ！
+223|Phi|You can tell me about Quark later!|クォークの様子については、あとで報告してくれ！
+224|nov|And with that...|そんな言葉とともに……
+225|nov|She was gone.|ファイは扉を開いて、その向こうへと飛び込んでいった。
+228|Sig|Man...|やれやれ……。
+229|nov|I let out a long, tired sigh, and started off toward the infirmary.|俺はひと言もらしてため息をつき、ひとり静かに医務室へと向かった。

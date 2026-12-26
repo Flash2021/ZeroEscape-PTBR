@@ -1,0 +1,31 @@
+366|Sig|Well, maybe both of them...|あるいは、ふたりとも、という可能性もあるが……。
+367|Sig|But I don't think they'd hurt Quark or Dio.|いずれにせよ、あのふたりがクォークやディオに危害を加えるとはとても思えん。
+368|Phi|Are you sure?|言い切れるか……？
+370|Phi|Dio admitted to killing the old woman, but he still insists that he didn't kill Alice or Luna.|ディオは老婆の殺害については犯行を認めたが、アリスとルナを殺ったのは自分ではないと言っていた。
+371|Phi|What if he's telling the truth?|もしもその言葉が本当だとしたら……。
+372|Sig|Are you serious?! You're gonna believe him?|おいおい、奴の言ったことを信じるのかよ！
+373|Phi|It doesn't matter. I just want to know if they're safe.|とにかく――無事なら無事でそれでいいんだ。
+374|Phi|No harm in being careful.|念のため、確かめておきたいだけなんだよ。
+377|Sig|All right, fine.|わかったよ。
+378|nov|We headed to the first pod.|ポッドの前に立つ。
+379|nov|I cracked open the top and lifted it back...|俺はまず、クォークが格納されているほうのカバーを開いた。
+380|nov|There was Quark, sound asleep.|純白に染まった繭の中、クォークは安らかな寝息を立てて眠っていた。
+381|Sig|See?|ほらな？
+382|Phi|Yeah, I guess you're right.|ああ、確かに……。
+383|Phi|I was probably getting worried for nothing.|杞憂だったのかもしれんな。
+384|Phi|How about Dio?|ディオのほうはどうだ？
+385|Sig|Let's open his.|開けてみよう。
+386|Sig|Wh-What the hell?!|お――おい、どういうことだ、これは！
+387|Phi|Check his pulse!|シグマ、脈を――！
+388|nov|It was pointless to check his pulse—he was obviously dead—but I did it anyway.|そんなものを取るまでもなく、目の前に横たわったそれが絶命していることは明らかだった。
+391|Sig|Yeah...|ダメだ……。
+392|Sig|He's dead.|死んでる……。
+396|Phi|The oxygen level for his pod says "0%."|ポッド内の酸素濃度が０％になっている。
+397|Sig|Then that means he...asphyxiated.|つまり死因は、窒息死ってことか……。
+398|Sig|But...why?|だが……どうして……。
+399|Phi|Someone must have tampered with the pod and lowered the oxygen levels.|誰かがこの装置を操って、酸素濃度を下げたんだろう。
+400|Sig|Who?|誰かって……誰だよ……。
+405|Phi|Look, we should go tell K about this.|とにかく、このことをＫに知らせに行こう。
+408|Phi|Come on! Let's _go_!|ほら、行くぞ！
+409|nov|Without waiting for me to follow, Phi turned and ran off.|急かすようにそう言って、ファイが駆けていく。
+410|nov|I took a deep breath and followed.|俺は胸に手を添えて呼吸を整えてから、やや遅れて彼女のあとを追った。

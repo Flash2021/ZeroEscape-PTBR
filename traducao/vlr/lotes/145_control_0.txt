@@ -1,0 +1,320 @@
+0||A portable scanner.|手の平サイズのUSBスキャナ。
+1||I can plug it into the laptop.|ノートパソコンに挿すことができる。
+5||Huh. That isn't what I expected.|取り込んだ画像をノートパソコンで確認してみたところ、思わぬ反応が……。
+7||Huh. That isn't what I expected.|取り込んだ画像をノートパソコンで確認してみたところ、思わぬ結果が……。
+8|Sig|All right, I put the paper on the clipboard...|とりあえず、クリップボードに挟んであった紙……
+9|Sig|Then I scanned the letters on it, but...|その上にスキャンをかけて、書き記されていた文字を取り込んでみたが……。
+10|Lun|Why don't you try plugging the scanner back into the laptop?|じゃあ、このスキャナ、もう一度パソコンに挿してみてはどうでしょう？
+11|Sig|Oh...|パソコンって、あのノートパソコンのことか？
+12|Lun|I think you might be able to see what you scanned that way.|そうです。そうすれば、取り込んだ画像を吸い出すことができると思います。
+13|Sig|What am I going to do then?|吸い出してどうする？
+14|Lun|Well... ^I don't really know...|さあ……。そこまではわかりませんが……。
+15||A portable scanner. ^It's holding the text I just scanned.|手の平サイズのUSBスキャナ。クリップボードの紙面上にあった文字が取り込まれている。
+16||We'll need to connect it to the laptop to get the information out.|吸い出すには、ノートパソコンに接続する必要があるみたいだ。
+21|Lun|I don't think this is a memory card.|シグマさん、これ、USBメモリじゃないみたいですよ？
+23|Lun|Unless I miss my guess, it's actually a portable scanner.|手の平サイズの【スキャナ】みたいです。
+24|Lun|See? There's a thin slit on the end.|ほら、裏側に細いスリットが入ってるでしょう？
+25|Lun|Just wave that part over any images or text you want to scan.|この部分を紙に押し当ててすべらせると、書いてある文字や絵を取り込むことができるんだと思います。
+26|Lun|Then you can just plug it back into the laptop...|で、これをパソコンのUSBポートに挿し込むと……。
+27|Sig|And look at whatever you scanned. ^Neat.|取り込んだ文字や絵を吸い出すことができるわけか。
+28||A portable scanner. ^Supposedly it can capture and store text and images.|手の平サイズのUSBスキャナ。紙に書いてある文字や絵を、取り込むことができるらしい。
+30||If I had a piece of paper, maybe I could combine them.|なにかが書き記されている紙があったら【組み合わせてみる】のも手かもしれない。
+33||A clipboard with a piece of paper that says "TEST" on it.|クリップボードに【TEST】と書かれた紙が挟んである。
+38|Phi|Look at this... ^"TEST" was written with a highlighter, wasn't it?|なあシグマ、この【TEST】って文字、蛍光ペンで書いてあるよな？
+39|Sig|Yeah. ^Each letter's a different color too.|ああ。１文字ずつ、違う色が使われてるが……。
+40|Phi|So do you think that letter "T" you're seeing on the laptop might be an image capture by a scanner or something?|すると、ノートパソコンの画面に表示されていた【Ｔ】という文字は、
+42|Sig|Huh? ^What do you mean?|え？どういうことだ？
+43|Phi|Sometimes scanners don't pick up stuff written with certain colors of highlighter.|蛍光ペンで書かれた文字は、スキャナに認識されない場合があるんだよ。
+44|Phi|Maybe this one didn't like the blue, yellow, or pink highlighters.|ひょっとするとそのスキャナと蛍光ペンとの相性の問題で、青・黄・ピンクで書かれた文字は消えてしまったのかも。
+45|Sig|And that's why we only got the green "T"?|それで、緑の【Ｔ】だけが残ったと……？
+46|Phi|Can't be sure, but it seems pretty likely to me.|わからんが、その可能性は十分考えられるだろう。
+47||Phi seems to think that stuff written with a highlighter might not always be picked up by the scanner.|『蛍光ペンで書かれた文字は、スキャナに認識されない場合がある』とファイは言っていた。
+48||That means that the "T" on the laptop might be from the sheet of paper on the clipboard.|もしかすると、ノートパソコンに表示されていた【Ｔ】という文字は、
+56|Lun|There's a piece of paper on that clipboard.|クリップボードに紙が挟んでありますね。
+57|Lun|It says..."TEST."|【TEST】って書いてあります。
+58|Sig|Each letter's written in a different color|１文字ずつ、色が違うな。
+59|Sig|The "T" is green, the "E" is blue...|１文字目の【Ｔ】は緑、２文字目の【Ｅ】は青……。
+60|Lun|The "S" is yellow, and the second "T" is pink.|３文字目の【Ｓ】は黄色で……最後の【Ｔ】はピンク色ですね。
+61|Lun|They all look like they've been written with a highlighter.|全部、蛍光ペンで書いてあるみたいですけど……。
+63||Each letter is written with a different pen.|【TEST】という文字は、１文字ずつ、異なった色の蛍光ペンで書き記されている。
+68|Sig|All right, this piece of paper has four rows of four-digit numbers...|クリップボードに紙が挟んであるな。４桁の数字が４行に渡って書き記されているが……。
+69|Lun|The color of each digit seems to be random...|数字の色、なんだかバラバラですね。
+70|Lun|Green, blue, yellow, pink...|緑、青、黄色、ピンク色……。
+71|Lun|They all look like highlighter colors.|『みんな蛍光ペンみたいなもので書かれている』という点では同じですけど……。
+72|Sig|Hm... ^Highlighters, you say...|うーん……蛍光ペン、か……。
+73||A piece of paper with four rows of four-digit numbers. ^The digits are random colors, apparently written with four different highlighters.|クリップボードに紙が挟んである。紙には４色の蛍光ペンで書かれたいくつもの数字が……。
+74||A piece of paper with four rows of four-digit numbers. ^The digits are random colors, apparently written with four different highlighters.|クリップボードに紙が挟んである。紙には４色の【蛍光ペン】で書かれたいくつもの数字が……。
+75||I think Phi said something about scanners not always picking up stuff written with highlighters...|そう言えば『蛍光ペンで書かれた文字は、スキャナに認識されない場合がある』とファイは言っていたが……。
+77|Sig|Wow, a protractor. ^Haven't seen one of these in a while.|懐かしいな。分度器か。
+78|Phi|You remember what they're for, right? You use them to figure out angles.|角度を調べる道具だな。
+79|Sig|There's a red line 30 degrees away from the 90 degree mark.|90度のところから30度ずれたところに赤い線が引いてあるな。
+80|Sig|What's it mean...?|なんだろう、この赤い線は……？
+81|Phi|Maybe it's telling you to set some angle to 30 degrees.|『なにかを、この角度に合わせろ』ということなんじゃないか？
+82||A protractor. ^There's a red line 30 degress away from the 90 degree point.|分度器だ。90度のところから30度ずれたところに赤い線が引いてある。
+83||Maybe it's suggesting I should set the angle of...something...to 30 degress.|『なにかを、この角度に合わせろ』ということなのかもしれない。
+85||Maybe it's suggesting I should set the angle of...something...to 30 degress.|『なにかを、この【角度】に合わせろ』ということなのかもしれない。
+88|Lun|A compass. ^One leg has a needle, the other leg has a pencil.|コンパスですね。片方の足には針が、もう片方の足には鉛筆の芯がついてます。
+89|Sig|Do you think we're supposed to use this for something?|これを使って、なにかをしろってことかな？
+90|Lun|Well, usually you use a compass to draw circles...|円を描くんでしょうか？
+91|Sig|Where should we draw a circle, though?|どこに？
+92|Lun|On a piece of paper, I would assume...|どこかに……。たぶん紙の上だと思いますけど……。
+93|Sig|How big of a circle?|どのぐらいの大きさの円を？
+94|Lun|Hmm... ^I don't know.|さあ……。半径まではわかりません。
+95|Lun|If we had an angle to set the compass to, that might help...|せめて『どのぐらいの角度で足を開けばいいか』さえわかるといいんですが……。
+96||A compass. ^Am I supposed to use this to draw a circle somewhere?^¶What angle should I set it to, though?|コンパスだ。これを使ってどこかに円を描くのだろうか？/だとしても、どのぐらいの角度で足を開けばいいんだ？
+97||A compass. ^Am I supposed to use this to draw a circle somewhere?^¶What angle should I set it to, though?|コンパスだ。これを使ってどこかに円を描くのだろうか？/だとしてもどのぐらいの【角度】で足を開けばいいんだ？
+98||If I have something that describes an angle, maybe I could combine it with this...|なにか【角度】の目安となるものがあったら【組み合わせてみる】のも手かもしれない。
+100||If I had something that described an angle, maybe I could combine it with this...|なにか【角度】の目安となるものがあったら【組み合わせてみる】のも手かもしれない。
+101||A compass that I set to 60 degrees using the protractor.|分度器を使って足を60度に開いたコンパスだ。
+102|Sig|All right... ^I guess now I just need to figure out where I'm supposed to draw a circle.|さてと……。問題は、こいつを使って、どこに円を描くかだが……。
+103|Lun|Maybe there's something with a mark that shows us where the center should be.|どこかに、中心を示す目印みたいなものがあるといいんですけどね。
+104|Sig|Hm...|中心を示す目印か……。
+105||A compass that I set to 60 degrees using the protractor. ^There's a needle on one of the legs.|分度器を使って足を60度に開いたコンパス。片方の足には針がついている。
+106||A compass that I set to 60 degrees using the protractor.|分度器を使って足を60度に開いたコンパス。
+107||Where's the mark to show us where to put the needle in?|【針】を刺すための目印のようなもの、どこかになかっただろうか？
+110||There's a lever here.^¶Phi seems to think maybe it would be useful...|【ON/OFF】と記された装置についていたレバーだ。/ファイは『なにかに使えそうだ』と言っていたが……。
+112|Phi|You think maybe you could put that lever you're holding on there?|シグマ、そのレバー、あそこに取りつけられるんじゃないか？
+113|Sig|Where?|あそこって、どこだよ……？
+114|Phi|Look where I'm pointing.|あそこはあそこだ。
+115||A lever. ^Maybe I can attach it to something...|レバーだ。このレバーを取りつけるとしたら……。
+116|Sig|What is this thing?|何なんだ、このリング状の物体は……。
+117|Sig|It's pretty big.|やけにデカイが……。
+118|Phi|Maybe you're supposed to wear it like a crown.|頭にかぶるんじゃないか？
+119|Sig|Why the hell would I need to do that?|かぶってどうするんだよ！
+120|Lun|Well, it could be part of a machine?|それ、なにかの機械部品じゃないでしょうか？
+121|Lun|If it is, you probably need to attach it to something...|もしかしたら、あそこに取りつけられるかも……。
+122||A huge...ring...thing... ^Apparently it's part of a machine.|巨大なリング状の物体――機械部品のようだ。
+123||A huge...ring...thing... ^Apparently it's part of a machine.^¶Can I attach it to something?|巨大なリング状の物体――【機械部品】のようだ。/どこかに取りつけることができるのか……？
+125|Sig|Wow, those are some intense colors...|それにしても凄まじい配色だな……。
+126|Sig|What is that thing?|何なんだ、この得体の知れない物体は……。
+127|Phi|I think it's a root system from a tree.|木の根っこじゃないか？
+128|Sig|What?! Come on, no tree has rainbow roots!|こんな不気味な色の木の根があるかよ！
+129|Phi|I don't think it looks like that _naturally_. ^They probably painted it.|ナチュラルな色ではないだろう。後からペイントしたんだと思う。
+130|Sig|It's pretty ugly...|悪趣味だな……。
+131|Phi|I agree.|同感だ……。
+132|Sig|So what am I supposed to do with it?|で、どうすりゃいいんだ、こいつは……。
+133|Sig|I'm sure it'd make a _delightful_ souvenir, but I don't think I'd make it past customs...|土産に持って帰りたいのは山々だが、間違いなく税関で捕まるだろうし……。
+134|Lun|Maybe you're supposed to...put it somewhere.|設置……するんじゃないでしょうか？
+135|Sig|Like?|設置……？
+136|Lun|Well, on that machine, perhaps.|そうです。あの機械に取りつけるんですよ。
+137||This looks like a root system, but it's been dyed with several different colors. ^It's encased in glass.|虹色に染まった木の根っ子。ガラスケースの中に収められている。
+138||Luna seems to think I should put in on the machine, but...|ルナは『あの機械に設置するのでは？』みたいな感じのことを言っていたが……。
+143||The key we found in the safe. ^This should open the exit...|金庫に入っていた鍵。たぶんこれを使えば出口の扉を開くことが……。
+147||This looks like it's the control panel. ^It's covered with screens and buttons and so on.|この設備の制御卓のようだ。いくつものモニターと入力装置が並んでいる。
+151|Lun|A cardboard box.|ダンボール箱ですね。
+152|Lun|Filled with...^complicated machinery.|中には……えーと……なにか複雑な機械類が詰め込まれてるみたいです。
+153|Sig|Do you think we can use it?|使えそうか？
+154|Lun|I don't even know what it _is_.|いえ、なんの機械なのか、よくわからないので……。
+155||Some cardboard boxes.|ダンボール箱がある。
+156||There's some machinery inside, but we don't know what it's for.|中にはいろいろと機械類が詰め込まれているようだが、なにに使うものなのかよくわからない。
+157||Some cardboard boxes. ^Doesn't look like there's anything useful here.|ダンボール箱だ。役に立ちそうなものは入っていない。
+160|Phi|Hmm... ^Maybe we can use one of these boxes to sneak past guards.|ダンボール箱か……。こいつをかぶれば、敵に見つからずに済むかもしれないな。
+161|Sig|What are you talking about...?|なんの話だ……？
+163|Phi|These are all wrapped in PP bands.|ダンボールだな。折りたたまれたものが、ＰＰバンドで束ねられているようだ。
+164|Sig|PP bands...?|ＰＰバンド？
+165|Phi|Rope made of polypropylene.|Polypropylene（ポリプロピレン）で作られた結束帯のことだよ。
+166||Some folded cardboard boxes. ^They're wrapped with something called a PP band.|折りたたまれたダンボール。ＰＰバンドとやらで束ねられている。
+168|Sig|PP...|ピーピーピー！
+169|Phi|But...there isn't a bathroom anywhere...|ううっ……お腹が……。
+170|Sig|So there _is_ a sense of humor behind that mask.|おまえって、意外とお茶目なんだな。
+171|Phi|Sh-Shut up!|う、うるさい！
+173|Sig|Hm... These look promising...|ファイルか……。
+174||Let's see here...|手に取って開いてみたが、
+175||...Damn. I can't understand any of this. ^Is it some kind of code?|いずれのページも難解な記号の羅列で埋め尽くされていて、内容を理解することはできなかった。
+176||...None of these have anything useful. ^So much for that.|他にもファイルはあったが、それらも同様……。特に手がかりにはなりそうもなかった。
+177||Some papers. ^They're filled with incomprehensible code.|ファイルがある。ページはびっしりと意味不明な記号の群れで埋め尽くされている。
+180|Sig|Looks like there's a few different books here.|本が何冊か置いてあるな。
+181|Sig|We've got some sort of dense, technical thing and a...novel?|専門書と、それからこれは……小説か？
+182|Phi|Hmm... ^Doesn't look like there are any clues here, though.|うーむ……。手がかりになりそうなことは、特に書かれていないようだな。
+183||There are a couple books here, but they don't seem to contain anything useful.|本が何冊か置いてある。これといって特に重要なことは書かれていないようだ。
+184||There are a couple books here, but they don't seem to contain anything useful.|本が何冊か置いてあるが、役に立ちそうな記述は見当たらない。
+185|Sig|Hey Luna, could you read me this book?|なあルナ、ここに置いてある本、ちょっと読んでみてくれないか？
+186|Lun|Sure.|わかりました。
+187|Lun|Ahem...|では……。コホン。
+188|Lun|"With no moon in the sky, the night was black as pitch, and neither of us could see the other's face. Only in that blessed darkness could I venture to bare myself to him, body and soul."|『月のない夜。相手の顔も見えない闇夜だからこそ、穢れたこの身をあの男の前にさらしてもよいのだと思った』
+189|Lun|"I slowly drew my silk nightgown upward, its soft folds caressing my—"|『私はネグリジェのすそを一気にたくしあげると……………………………………………………………………
+190|Lun|Aaah!|みょっ！』
+191|Phi|"Aah"?|みょ？
+192|Lun|O-Oh my goodness! Th-th-this is... ^This is depraved! ^How could this girl let—Oh goodness!^¶What did you make me read?!|こ、こ、こ……これってイヤらしい小説じゃないですか！/なんてもの読ませるんですか、シグマさん！
+193|Sig|Oh, uh... ^Gosh... ^I...had no idea...|あ、いや……その……。なんでそんなもんが……。
+194|Lun|I can see right through you! ^You knew _exactly_ what this was, didn't you!|しらじらしいっ！シグマさんは知ってて読ませたんでしょう！？
+195|Lun|You're a monster, Sigma! ^A base, corrupted _animal_!|男はオオカミです！コワイです！ヒワイです！私に近づかないでください！
+196|Sig|C'mon Phi, back me up here...|ファイ、お願いだからフォローしてくれ……。
+197|Phi|Oh no. ^You're on your own here, pal.|悪いが断る。自分でなんとかしろ。
+198|Sig|Come on...|そ、そんな……。
+199||There are a couple books here. ^They might come in handy eventually, but I don't think we need them right now.|本が何冊か置いてある。いずれ役に立つときが訪れるかもしれないが、今は必要なさそうだ。
+200||There are a couple books here, but they don't seem to contain anything useful.|本が何冊か置いてある。これといって特に重要なことは書かれていない。
+201|Sig|What is that thing?|それにしても、あれは一体何なんだろうな？
+202|Phi|An octopus?|タコじゃないか？
+203|Sig|That's a pretty big octopus!|やけにバカでかいタコだな！
+204|Phi|Yeah, it'd take us all our lives to eat something that big...|ああ、一生かけても食い切れそうもない。
+205|Sig|Don't...eat it...|食うなよ……。
+206|Lun|Um...^uh...|あの……えーと……。
+209|Lun|I think that maybe that's...an annihilation reactor...|あの装置……もしかしたら……【対消滅反応炉】かもしれません。
+210|Sig|A-Annihilation?! You mean...like that bomb?|つ、対消滅って、例の……爆弾の……？
+211|Lun|Yes. ^The core of the annihilation bomb would work on the same principles.|はい。【反物質爆弾】の作動原理となる現象のことです。
+212|Lun|I think Phi knows a lot more than me about these things, though.|このへんについては、たぶんファイさんのほうがお詳しいと思いますが……。
+213|Phi|Well, I wouldn't say that. ^I've just picked up a few tidbits of information here and there.|なにも詳しいというわけではない。私が知っているのは常識的なことだけだ。
+214|Sig|Tidbits, huh...|常識的、ねぇ……。
+215|Phi|If it is what Luna thinks, it should be pretty simple.|とにかくこいつが、ルナの言ったとおりのシロモノだとすると、あのグロテスクな装置の内部では、
+216|Phi|There's going to be a bunch of matter and antimatter in there—probably hydrogen and antihydrogen—bumping into one another.|物質と反物質――おそらく水素原子と反水素原子だと思うが――それらが衝突し、反応を起こしていることになる。
+217|Phi|When they do they annihilate one another—that's where you get the name—and release a bunch of energy. You can actually calculate how much energy by taking the mass defect and—|で、そのときに生じた質量欠損のぶんがエネルギーへと変換され―――
+218|Sig|Gah! Stop! ^Too complicated!|あー、ちょっと待った！小難しい話はどうでもいい！
+219|Sig|You're saying that octopus thing is a machine that runs off annihilation energy, right?|要するにあのタコの化けもんは、対消滅反応とやらを利用した機械ってことだな？
+220|Phi|Well, "machine" is a weird way to put it. ^It's more like an engine, like a steam engine or an internal-combustion engine. Just...better.|機械というよりは機関だな。蒸気機関、内燃機関と同じ意味での『機関』だ。
+221|Lun|All of the electricity in this facility is generated by Mr. Octopus.|もしかしたら、この施設内のすべての電力は、あの紫色のタコさんによってまかなわれているのかもしれませんね。
+222|Sig|So that would make this room...|すると、ガラスのこちら側――俺たちがいま立っているこの場所は……。
+223|Lun|Yes. ^This is Mr. Octopus's control room.|あのタコさんの働きを調節するための部屋――【対消滅機関制御室】ということになるのではないでしょうか。
+224||There's a big mechanical octopus behind the glass. ^Apparently it's some kind of power generator called an annihilation reactor.|ガラスの向こうにタコがいる。【対消滅反応炉】とかいう名前の電力供給機関らしい。
+225|Sig|You're _sure_ that thing's an annihilation reactor?|ところでルナ、あのタコの化けもんが【対消滅反応炉】だっていうのは本当なんだろうな？
+226|Lun|Pretty sure.|ええ、間違いないと思います。
+227|Phi|How do you know?|どうしてわかる？
+228|Lun|My father was a reactor technician. ^He's shown me pictures of them...|私の父が、対消滅反応炉の技師だからです。それで、前に写真を見せてもらったことがあって……。
+230|Sig|It's not going to...explode or something? Right?|爆発とか、しないよな？
+231|Lun|No, we're fine.|ええ、大丈夫だと思います。
+232|Lun|Unless something bad happens.|よほどのことがない限りは……。
+233|Sig|"Something bad"? Please, elaborate.|よほどのことってなんだよ……？
+234|Lun|Um...|それは……。
+238||Maybe it won't work anymore because the lever fell off.|レバーの１本が取れてしまったせいか、もう動かない。
+239||Trying to put it back on doesn't get me anywhere...|はずれてしまったレバー、再度取りつけてみようとしたのだが……無駄だった。
+240||The lever just won't go back.|もうこのレバーを取りつけることはできないようだ。
+241||The lever fell off. ^I can't get it to work anymore.|レバーははずれてしまった。もう操作のしようがない。
+242|Phi|Hey, I think you can move these.|おいシグマ、このレバー、動かせるみたいだぞ？
+243|Sig|Oh, you're right...|ああ、確かに……。
+244|Lun|It says "OFF" on the top and "ON" on the bottom.|上のほうには【OFF】と、下のほうには【ON】と書いてありますね。
+245|Sig|Hm...|【OFF】と【ON】か……。
+246|Lun|S-Sigma! ^What are you doing?! ^Don't break it!|シ、シ、シ、シグマさん！なにをしてるんですか！壊しちゃダメでしょう！
+247|Sig|Ah! No! It wasn't me! ^It just fell off!|いや、違う、壊したんじゃない！自然に取れたんだ！
+248|Lun|Are you sure...?|本当ですか……？
+249|Sig|Yeah I'm sure.|ああ……。
+250|Phi|Well, it's off now so no point crying over spilt levers. Maybe we can use it somewhere else?|なあ、そんなことよりも、落下したこのレバー、なにかに使えそうじゃないか？
+251|Sig|Like where...?|なにかに……使えそう？
+252|Sig|Oh, hey, the screen's blue now.|お、画面が青に変わったぞ。
+253|Phi|This is...|これは……。
+254|Lun|Look at the screen...|あ、画面の表示が……。
+255|Sig|Huh. It changed.|変わったな……。
+256|Sig|Let's try plugging this thing in again.|もう一度こいつを挿してみよう。
+257|Phi|Hm. ^Looks like a password.|ふむ。例のパスワードのようだな。
+258|Sig|You think this is for the panel on the safe?|金庫のパネルに入力するやつか。
+259|Phi|I assume so...|おそらく……。
+260|Lun|Huh? ^That's weird...|あれ？でも変ですね……。
+261|Lun|This is the paper with the numbers on it, right?|これって……『クリップボードの紙に書かれていた数字をスキャンしたもの』ですよね？
+262|Lun|It's only showing four digits, though...|なのに、画面には４つの数字しか……。
+263|Sig|Well, if we read them in the direction of the arrow, then we've got 7213.|矢印の流れで読むと【7213】になるが……。
+264||There are four green numbers on the screen: 7213.|画面には緑色の数字が４つ表示されている。【7213】と読める。
+265|Phi|Oh...I get it...|なるほど、やはりそういうことか……。
+266|Phi|The blue, yellow, and pink weren't seen by the scanner.|蛍光ペンの青・黄色・ピンクで書かれた文字は、スキャナーに認識されずに消えてしまった。
+267|Phi|But the green numbers...|だが、緑の文字だけは認識されたため……。
+268|Sig|What are you mumbling about?|おまえ、さっきからひとりでブツブツと、なにを言ってるんだ？
+269|Phi|Oh, nothing. ^Forget about it.|いや、なんでもない。気にするな。
+271|Phi|Anyway, you've got 7213.|とにかくここには、緑色の文字で【7213】と表示されている。
+272|Phi|You think maybe that's a passcode for something?|もしかしたらこれは、なにかの暗証番号なのかもしれん。
+273|Phi|Have you seen anything that wants a four-digit passcode?|４桁の暗証番号を入力するもの……なにか心当たりは？
+274|Sig|Hm... ^Let me think...|心当たり……。心当たりねぇ……。
+275|Phi|Maybe the color green is a hint too.|【緑色】というのが、その手がかりになっているのかもしれないぞ。
+276||It says "7213" on the screen in green. ^Is it a passcode?|画面には【緑色】の文字で【7213】と表示されている。なにかの暗証番号だろうか？
+277|Lun|Huh? ^That's strange...|あれ？変ですね……。
+278|Sig|What is it?|どうしたんだ？
+279|Lun|Look at this screen. ^The clipboard is still there.|この映像をよく見てください。私たちが入手したはずの【クリップボード】が、まだ映っています。
+280|Sig|Yeah, I can see that.|ああ、ほんとだ……。
+281|Sig|I guess this isn't a real-time image, then.|ってことは、こいつはリアルタイムの映像じゃないのか。
+282|Sig|I thought maybe it was showing pictures from that camera on top of the screen.|上部に取りつけられたカメラが、今の様子を映し出してるわけじゃないんだな。
+283|Phi|Are you kidding me?|お、おまえら……気は確かか？
+284|Phi|We're not on the screen. ^Of _course_ it's not a feed from that camera.|ここには我々の姿が映っていない。リアルタイムの映像じゃないことは一目瞭然だろうが。
+285|Sig|Oh...|ああ、言われてみれば……。
+286|Lun|You...^have a point...|確かに……そうですね……。
+287|Phi|You two are hopeless.|おいおい、しっかりしてくれよ、頼むから……。
+288||I can see two bundles of cardboard on the screen.|画面には折りたたまれたダンボールの束が２つ、映し出されている。
+289||This isn't a live feed.|現在のライブ映像ではなく、あらかじめ撮影されたもののようだ。
+290|Lun|Do you think this picture was taken with the laptop camera?|この映像、上に取りつけられたカメラで撮影しているものでしょうか？
+291|Phi|There are two bundles of folded carboard boxes...|折りたたまれたダンボールの束が……２つ……。
+292|Phi|Just like the ones behind us.|確かに、我々の背後にあるものと同じだな。
+293|Sig|Hm...|ふむ……。
+294|Lun|Um... ^Look at the space between the boxes on the left and the wall... Is there something there?|あの……左側のダンボールと壁の隙間、なにか立てかけられているように見えませんか？
+295|Sig|Yeah... ^There is.|確かに……。なにかあるな……。
+296|Phi|Let's go take a look.|よし、調べてみよう。
+298||It looks like there's something between the cardboard boxes and the wall...|ダンボールと壁の隙間に、なにかあるようだが……。
+299||There's a "T" on the screen.|画面に【Ｔ】と表示されている。
+300||There's a "T" on the screen. ^There's something plugged into the right side of the laptop. I wonder what it is...|画面に【Ｔ】と表示されている。本体の右側に挿してあるデバイスが気になる……。
+301|Sig|A laptop...|ノートパソコンか……。
+302|Lun|It's got something on the screen.|画面になにか表示されてますね。
+303|Phi|It's...the letter "T."|アルファベットの【Ｔ】……だな。
+304|Sig|Huh...|【Ｔ】……。【Ｔ】か……。
+305|Lun|Did you see that thing plugged into the side of the laptop?|ところでシグマさん、ノートパソコンの右側に、なにか挿し込んでありますよ？
+306|Sig|Yeah. ^It looks like a memory stick.|ああ。USBメモリみたいだな。
+307|Phi|Huh? ^The screen changed.|ん……？画面の表示が変わってるぞ。
+308|Sig|Do you think it's because you pulled that thing out?|接続されていたデバイスをひっこ抜いたからか？
+309||There's a camera on top of the laptop.|ノートパソコンの上にカメラがついている。
+311||There's a camera on top of the laptop.|ノートパソコンの上にカメラが……。
+312|Phi|Do you think it came from a pirate...?|オイ、ギダロウ！
+313|Sig|That's not an eyeball. It's a camera.|それは眼球に体のついた妖怪じゃない。カメラだ。
+314||There's a camera on top of the laptop.|ノートパソコンの上にカメラが取りつけられている。
+315||The power's already on. ^I can leave it alone now.|電力は供給された。もうこいつに触る必要はなさそうだ。
+316|Sig|What's this?|なんだ、こりゃ……。
+317|Lun|It's got all these pipes...|パイプが張りめぐらされてますね。
+318|Phi|Look at the black and yellow lever.|右上の赤枠に囲まれた部分、黄色と黒のシマ模様に塗られたレバーがついてるな。
+319|Phi|It says "Power" under it.|そのすぐ下のところには『Power』という文字が……。
+320|Sig|Do you think this tubing has electrical cables in it or something?|するとこいつは電気の配管かなにかか？
+321|Lun|Maybe flipping these levers will let us change the amount of electrical current.|ところどころに設置されたレバーをひねると、電気の流れを変えられるのかもしれませんね。
+322|Sig|What would that accomplish?|変えるとどうなる……？
+323|Lun|I don't know...|さあ、そこまでは……。
+324|Phi|Well, I'm guessing the "Power" lever is the source.|おそらく『Power』と記されていることから、なんらかの装置に対して電力が供給されるようになるのだろう。
+325|Sig|Hmm... ^Might as well give it a—|ふむ……。それじゃあさっそく―――
+326|Phi|Wait. ^Don't get ahead of yourself. ^Look at the 320.|待て。あわてるな。【320】と表示されている部分の下のところを見てみろ。
+327|Sig|Oh...|あ、レバーが……。
+328|Lun|The lever's missing.|はずれてますね……。
+329|Phi|Without a replacement lever, I don't think we'll be able to do anything.|たぶん、この状態ではどんな操作をしても無意味だ。まずは【320】の下のところにレバーを……。
+330|Phi|Oh, looks like you're already a step ahead.|っておまえ、すでに準備万端じゃないか。
+331|Sig|...Huh?|……え？
+332|Phi|You've got a lever right there. ^Should fit perfectly.|片手に握りしめてる物体のことだよ。そいつならぴったりとはまりそうだ。
+333|Phi|Why don't you see?|さあ、取りつけてくれ。
+334|Lun|A lever... ^Hm...|レバー……。レバーって、もしかして……。
+336|Sig|Okay... ^If I just put it here...|えーと……このレバーをここに……。
+337||Good. ^There we go.|よし。取りつけたぞ。
+338||A bunch of tubing. ^The lever under "320" seems to be missing.|電気の配管のようだ。【320】の下の部分のレバーがはずれている。
+339|Lun|Oh, this must be where it goes.|シグマさん、さっき手に入れたアレ、ここにぴったりとはまりそうじゃないですか？
+340|Sig|Where what goes?|さっきの……アレ？
+342||Luna seems to think I've got something that goes here...|ルナは『さっき手に入れたアレがぴったりとはまりそうだ』と言っていたが……。
+344||I wonder if there's a lever around somewhere that might fit...|ここに取りつけられそうなレバー、この部屋のどこかにないだろうか？
+347|Lun|Oh, that's right...|あ、そう言えば……。
+348|Sig|What?|そう言えば、なんだ？
+349|Lun|I think I saw some other levers around here somewhere...|ここに取りつけられてるのと同じようなレバー、あっちのほうで見かけたような気が……。
+350|Sig|Do you remember where?|あっちってどっちだよ？
+351|Lun|Over by the laptop, I think.|ノートパソコンが置いてあるところの近くですよ。
+352||Some kind of tubing. ^We're one lever short, here.|電気の配管のようだ。レバーが足りない。
+353||Luna might have seen some other levers over by the laptop...|ルナは『ここにあるのと同じようなレバーを、ノートパソコンの近くで見かけた』と言っていたが……。
+354|Sig|So what should I do with this thing?|で、どうすりゃいいんだ、この装置……？
+355|Lun|I found a manual on the floor over there.|すぐそこにマニュアルが落ちていました。
+356|Lun|It says that this machine doesn't really use electricity in a conventional way...|それによると、この装置、通常の電気とは異なったものによって機能しているみたいで……。
+357|Sig|...Huh?|……は？
+358|Lun|Those tubes use some kind of special liquid to transmit electricity.|どうやら特殊な液体を用いた通電システムを採用しているようなんです。
+359|Lun|Actually it's pretty complicated...|まあ、細かい話は置いておくとして……。
+360|Lun|The simple version is that you can adjust the voltage by adjusting the flow of the liquid.|とにかく、パイプに設置されたレバーを操作して、液体の流れを調節すればいいみたいです。
+361|Lun|So let's say you turn that right-most lever all the way to the left.|たとえば一番右上のレバーを左にひねったとしますよね？
+362|Lun|If you do that, then all the liquid coming from 240 will go to the left tube.|そうすると、上にある【240】という単位の液体は、すべて左のパイプに流れ込んでいくことになります。
+363|Lun|Turn it all the way to the right, and it all goes to the right tube.|右にひねった場合はもちろん逆……。
+365|Sig|What if you put it in the middle?|じゃあ、レバーを真ん中にしたら……？
+366|Lun|Then it gets halved—each pipe will end up with 120, instead of one getting 240.|【240】の半分――【120】の液体が、左右それぞれのパイプに分かれて流れ込んでいくことになります。
+367|Sig|So what's the deal with the question marks?|下のところにある【？】の表示はなんだ？
+368|Lun|Those represent unknowns in the target values.|パイプの末端に設定された【目標値】です。
+369|Lun|The one with three question marks means it's supposed to be a three-digit number, while the ones with only two mean those are two-digit numbers.|【？】が３つ並んでるものは【３桁の数字】であることを、２つ並んでるものは【２桁の数字】であることを、
+370|Lun|And of course the single question mark means that value is only a single digit.|１つしか表示されていないものは【１桁の数字】であることを……それぞれ表わしているようです。
+371|Phi|What about the one that starts with 3?|先頭が【３】で始まるものは……？
+372|Lun|Well, I would guess that means the hundreds digit has to be 3.|百の位が【３】ということだと思います。
+373|Phi|So ?4? means the tens digit has to be 4?^¶And ??5 means the ones digit has to be 5, right?|すると【?4?】は十の位が【４】……/【??5】は一の位が【５】……ということになるわけか。
+374|Lun|Yes, I think so.|そうです。
+375|Sig|So let me see if I've got this...|あー、えーと、要するにまとめると、こういうことだな？
+376|Sig|We need to adjust the levers so that the liquid gives us the right numbers on the bottom?|『各パイプの末端に表示されている数字を推測し、その数字の量の液体が注ぎ込まれるようにレバーを調節しろ』
+377|Lun|That's correct.|ええ、そうなりますね。
+378|Lun|Once you've got all the levers set...|で、その調節が完了したら……。
+379|Lun|Then I think you pull down on the power lever, like this.|こんなふうに【黄色と黒のシマ模様のレバー】を下ろせばいいみたいです。
+380|Sig|Ah. Makes sense.|なるほど。それで判定が行なわれるわけか。
+381|Lun|I think that about covers it.|というわけで、私からの説明は以上になります。
+382|Lun|Oh, wait, one more thing!|最後にひとつだけ注意点を……。
+383|Lun|The liquid will only flow from top to bottom.|この液体は、必ず『上から下に向かって』流れ落ちていくみたいです。
+384|Lun|The manual was very specific about that.|『下から上に向かって逆行することはないので、その点は注意するように』とマニュアルには記されていました。
+385|Sig|Okay. ^Let's do this thing!|わかった。とにかくやってみよう！
+386|Sig|Yes! I am a champion!|よし、完璧だ！
+387|Lun|Look!|シグマさん、ファイさん、見てください！
+389|Phi|It turned the power on...|電力が……供給されたようだな。
+390|Sig|Damn... ^I can't figure it out.|ダメだ……。わからん。

@@ -1,0 +1,320 @@
+0|Ali|Zero, when does the next round start?|ねえゼロ、次のラウンドはいつ行なわれるの？
+1|Zero|What makes you think we'll be having another round?|よくわかったね、次のラウンドがあるって……。
+2|Ali|Well, you said "round one."|だってあなた『第１ラウンド』って言ったじゃない。
+3|Ali|If there's a round one, then there's likely a round two.|第１があるなら第２があるのは当然でしょう？
+4|K|Besides, didn't you say the goal of the AB Game was to get 9 BP?|それに、そもそもＡＢゲームは、ＢＰを【９以上】にすることが目的だったはずです。
+5|K|That's impossible without a second round.|２回目がなければ……誰もその数値に達することはできません。
+6|Zero|Yeah, I guess you've got a point.|うん、まあ、そうだね。
+7|Zero|You're right, there will be a second round.|確かにきみたちが言ったとおり、第２ラウンドは開催されるよ。
+8|Clo|When?|いつ？
+9|Zero|I don't know.|いつかはわからない。
+10|Clo|Why not?|どうして？
+11|Zero|The voting hoppens when an AB Gate opens.|投票の受け付けは【ＡＢルームの扉＝ＡＢゲート】が開いたときから始まるからなんだウサ。
+14|Lun|Um...they're already open...|すでに……開いてますけど……。
+15|Zero|Right you are!|そうだね。
+16|Zero|So lemme just cloooooooose them.|じゃあ閉めちゃおーっと。
+17|Ann|The Ambidex Gates have closed.|アンビデックスゲートガ…閉鎖…サレマシタ。
+18|Ann|Round two of the Ambidex Game will be the Moon Round.|アンビデックスゲーム…第２ラウンド…ハ…【月ノ回】…デス。
+19|Ann|Moon cards will be required to open the gates.|ゲートハ…【月ノマーク】ガ…記サレタ…【カードキー】ニヨリ…開錠…サレマス。
+20|Sig|Moon cards...?|【月のマーク】……？
+21|Sig|Does that mean we can't use these cards anymore, since they've got suns on them?|それじゃあもう、この【太陽のマーク】が記されたカードキーは使えないのか。
+22|Zero|Yes indeedy.|そうなるね……。
+23|Zero|Now you'll have to look for cards with moons on them.|次は【月のマーク】がついたやつを探さないと。
+24|Dio|So... How many times do we play the AB Game?|で……結局トータルでは何回行なわれるんだよ、ＡＢゲームは。
+25|Zero|I dunno.|さあ～？
+26|Zero|As many times as you need to?|何回になるんだろうね～。
+27|Zero|It's anybunny's guess how long it'll go, but I plan on keeping this party going until somebunny opens the number nine door.|回数はわからないけど、とにかく誰かが【９】の扉を開くまでは続けるつもり。
+28|Ten|So it's over when someone gets 9 BP?|逆にいうと、誰かのＢＰが【９以上】になった時点で、ゲームは終了ということか。
+29|Zero|Nope! As long as that person doesn't open the number nine door, the game goes on!|ううん、その人が【９】の扉を開きさえしなければ、ゲームは継続されるよ。
+30|Zero|Of course, you could also get stuck just below 9 BP, where everybunny just keeps going back and forth and back and forth, winning and losing points...|もちろんシーソーゲームな感じで、全員のＢＰが１～８のあいだを行ったり来たりと繰り返された場合も同じ。
+31|Zero|After all, if there's nobunny with 9 BP, the door can't open...|ＢＰが【９】を超える人が現われない限りは、当然【９】の扉も開けないわけで……。
+32|Zero|If that happens, you'll just have to continue on to round three, and round four, and round five...|そうなると第３ラウンド、第４ラウンド、第５ラウンド、
+33|Zero|...Round 100, round 2000—you might even go all the way up to round 24,009,004,897!|第100ラウンド、第200ラウンド、第2449万4897ラウンドまで続いちゃう可能性だってあるんだウサ。
+34|Zero|Although I really really hope it doesn't come to that...|そうならないことを、心から祈ってるけど……。
+37|Sig|Hey, can I ask you something?|なあ、ひとつ聞いてもいいか？
+38|Zero|I dunno, _can_ you?|なーに？
+39|Sig|There's rules about who can go into the secondary doors, right?|確かＣＤの第２扉には人数制限があったよな？
+40|Sig|Like, you have to have three people, exactly.|３人でチームを組まないと入れなかったはず。
+41|Zero|Yeah. So?|それで？
+42|Sig|Well, what about the number nine door?|【９】の扉のほうはどうなんだ……？
+43|Sig|Are the rules the same...?|やっぱり３人じゃないと……。
+44|Zero|Nope.|ううん。
+45|Zero|There aren't any rules about how many people can go through that door.|【９】の扉については人数制限はないよ。
+46|Zero|It could be one person, or two people, or even all nine of you.|１人でもいいし、２人でもいいし、ルール上は９人全員で脱出することだってできちゃうんだウサ。
+47|Zero|Uh...there is one thing though, Siggy.|えっと……それからシグマくん。
+48|Zero|All that stuff about how you have to have three people to go through the secondary Chromatic Doors...|きみは『ＣＤの第２扉に入るには、必ず３人でチームを組まなければならない』って思ってるみたいだけど……
+49|Zero|Maybe it's not...100% true.|それ、ちょっと違うから。
+50|Sig|What?|え……？
+51|Sig|What do you mean?|どう違うんだ？
+52|Zero|Well, you can open the door with just one or two people, if you want.|実は１人や２人でも、あの扉を開けちゃう方法があるんだウサ。
+53|Ali|That's not what you told us!|そんな、最初に言ってたことと違うじゃない！
+54|Zero|Weeeeeeell I didn't want to make things complicated...|あのときは、わかりやすく説明するために、ああ言ったまでで……。
+55|K|Then explain it now.|それで、その方法というのは……？
+56|Zero|Just use the bracelets.|バングルを使うんだよ。
+57|Clo|What? How?|バングル……？
+58|Zero|There's a sort of scanner between the two doors.|ちゃんとルールに則った『組み合わせ』になってるかどうかは、
+59|Zero|It checks to see if the right people are going through.|第１扉と第２扉のあいだにあるスキャナーによって識別される。
+60|Zero|But that doesn't necessarily mean it's scanning the _people_...|とはいえ、あの装置はなにも人間の体をスキャンしてるわけじゃないんだウサ。
+61|Lun|So...it's scanning the bracelets, then?|バングルを……認識してるんですね？
+62|Zero|Ding ding ding!|そのとおり。
+63|Zero|As long as the scanner sees the right combination of bracelets...|だから正しい組み合わせのバングルさえあれば開くんだよ、第２扉は……。
+64|Zero|It doesn't matter how many people there are.|１人だろうと、２人だろうとね。
+65|Sig|But... Wait, hold on a minute...|だが……ちょっと待ってくれ。
+66|Sig|Do these things even come off?|そもそもこのバングルって、はずれるのか？
+67|Zero|Oh yes.|うん。
+68|Zero|They do indeed.|はずれるよ。
+69|Qua|Th-Then how do I take it off?!|ど、ど、ど、どうすればはずせるの！？
+70|Zero|Well, there's two ways.|方法はふたつある。
+71|Zero|The first is to get through the number nine door and escape.|ひとつめは――【９】の扉を開いて脱出すること。
+72|Zero|As soon as you're out, the bracelet unlocks aaaaaaaaaaall by itself.|この建物を出たら、バングルのロックは、自動的に解除される。
+73|Dio|What's the second way?|ふたつめは……？
+76|Dio|Hey! Zero! Wake up, will ya!|おい、答えろよゼロ！
+77|Dio|What's the second way?!|ふたつめの方法は何なんだ！
+78|Zero|Oh, B.O.|ディオくん。
+79|Zero|I think you already know.|きみはすでにその方法を知ってるんじゃないかな？
+80|Dio|Wh-What?!|な、なんだと……？
+81|Zero|Do you _really_ want to get rid of that bracelet?|そのバングル、本当に取りたいって思ってる？
+82|Dio|Of course I do!|当たり前だろ！
+83|Zero|Oh. Well. I see.|そう。
+84|Zero|It's easy.|だったら簡単だよ。
+85|Zero|Nothing to it, really.|教えてあげる。
+86|Zero|You die.|死ねばいいんだ。
+87|Zero|Here's an exciting fact: Your heart creates a bunch of faint electrical impulses.|心臓には、っていうか他の筋組織についても言えることなんだけど、わずかな電気が流れてるの、知ってるかな？
+88|Zero|You know what an electrocardiogram is, right?|ほら、心電図ってあるでしょ？
+89|Zero|Technically it's a machine that graphs the electric current flowing across the myocardium, but you probably know it as the thing in the hospital with the little light that goes "beep...beep...beep...beeeeeeeeeeee—" when someone dies on a TV show.|あれは心筋に生じた電流の推移をグラフ化したものなんだよね。
+90|Zero|_Anyway_, the point is that you can detect the electricity that your heart makes by pumping blood.|ところで電気が流れてるってことは、当然そこから微弱な電波も放たれてることになるわけで……。
+91|Zero|Your fancy little bracelets pick up on that. They're allllllways watching.|きみたちのバングルは、その電波を拾ってるんだよ、常にね。
+92|Zero|So when that signal goes away...|んで、その電波が途絶えると……。
+93|Phi|The lock on the bracelet releases, right?|バングルのロックが……解除されるんだな？
+94|Zero|Yup.|そういうこと。
+95|Zero|So there you go. The second way.|これがふたつめの方法。
+96|Zero|Your heart stops, your bracelet comes off.|心臓が止まれば、その人のバングルははずれるようになってるんだウサ。
+99|Zero|Apart from that, there's no other way to get the bracelets off.|これらふたつの方法以外では、決してバングルを取ることはできない。
+100|Zero|If you try something harebrained, like trying to break them or something, you'll be disobeying the rules.|もしも無理にはずそうとしたり、破壊を試みようとした場合には、即座にルール違反と見なされる。
+101|Zero|I don't think I need to remind you what happens when you do _that_.|ルール違反を犯した者がどうなるのかは、言うまでもないよね。
+102|Zero|But if you're lucky, you might get to see a few of them come off during the next round!|ああ、そうそう、運が良ければ次のラウンドで、実際にバングルがはずれるところを見られるかもしれないよ？
+103|Zero|...Oops.|あ、ごめん。
+104|Zero|I guess it's not going to be very lucky for some of you, huh?|当事者にとっては『運が悪ければ』だね。
+105|Zero|He he he he...|くくくくくっ……。
+106|Ten|Next round?|次のラウンド……？
+107|Zero|Uh-yup.|うん。
+108|Ali|What do you mean?|どういう意味よ……。
+109|Zero|Well, do I have to explain _everything_?|わからないかなぁ～。
+110|Zero|Somebunny might die during the next round of the AB Game!|次のＡＢゲームで、誰かが死ぬことになるかもしれない。
+111|Zero|...There, that's pretty clear, right?|そう言ってるんだよ。
+112|Zero|If I had to guess, I'd say it's going to be Tenmyoldy or Alas. One or the other.|まあ死ぬとしたら、天明爺さんか、アリスくんの、どっちかなんだけどね。
+113|Zero|Ooooooor...it might be both of them.|いや、両方って可能性もあるかな？
+114|Zero|He he he he he...|くくくくくっ……。
+115|Ten|Wh-What?|な――なぜじゃ……？
+116|Ali|Why am _I_ going to die?!|どうして私が死ななきゃならないのよ！
+117|Zero|If I had to guess, I'd say it's going to be Alas, or Siggy, or Phido, or maybe Moony...|まあ死ぬとしたら、アリスくんか、シグマくんか、ファイくんか、ルナくんのうちの、誰かなんだけどね。
+118|Zero|Or maybe everyone?|いや、全員って可能性もあるかな？
+119|Zero|Uwa ha ha ha ha...|くくくくくっ……。
+120|Sig|Wh-What?!|な――なんだと……？
+122|Lun|Wh-Why?|ど、どうしてですか？
+123|Ali|Yeah!|そうよ！
+124|Ali|Why am _I_ going to die?!|どうして私が死ななきゃならないのよ！
+125|Zero|If I had to guess, I'd say it's going to be Tenmyoldy, or Siggy, or maybe Phido...|まあ死ぬとしたら、天明爺さんか、ファイくんか、シグマくんのうちの、誰かなんだけどね。
+128|Ten|Wh-What?|な――なんじゃと……？
+130|Sig|Why...?|どうしてだ……？
+131|Zero|If I had to guess, I'd say it's going to be Tenmyoldy, or Alas, or Moony.|まあ死ぬとしたら、天明爺さんか、アリスくんか、ルナくんのうちの、誰かなんだけどね。
+134|Ten|Wh-What?!|な――なんじゃと……？
+138|Zero|Hm.|ふむ。
+139|Zero|I guess I can tell you why.|教えてしんぜよぉー。
+140|Zero|Anyone whose BP drops to 0 gets penalized, just like when you break the rules.|ＢＰが【０以下】になった人には、ルール違反を犯したときと同じように【ペナルティ】が科せられるんだウサ。
+141|Zero|I'm preeeeeetty sure I already told you what the penalty is.|その【ペナルティ】がなんなのかは、前にも言ったとおりだよ。
+142|Sig|You mean the needles in our bracelets are gonna activate...and we'll die?|つまりバングルに仕込まれた注射装置が作動して……死ぬってことだな？
+143|Zero|Correct, Siggy! Full marks!|シグマくん、正解！
+144|nov|So...|やっぱりか……。
+145|nov|Phi had been right.|ファイの言ってたとおりじゃないか。
+146|nov|But how had she known before Zero told us?|なんであいつはゼロから聞く前にこのことを知ってたんだ。
+147|Ten|I see...|なるほど……。
+148|Ten|Alice and I only have 1 BP.|わしとアリスのＢＰは【１】――。
+149|Ten|That means that we'd have less than 0 if we lost 2 points.|次のラウンドで【２点】引かれて【０以下】になるのは、このふたりしかおらんわけか。
+150|Ali|What...|そんな……。
+151|Lun|I get it...|なるほど……。
+152|Lun|Sigma, Phi, Alice and I only have 1 BP.|シグマさん、ファイさん、アリスさんと私……。
+153|Lun|If any of us chose "ally" and got betrayed...|この４人の現在のＢＰは【１】――。
+154|Lun|Our BP would drop below 0...|次のラウンドで【２点】引かれて【０点以下】になるのは、私たちだけってことですね……。
+156|Ten|I see...|なるほど。
+157|Ten|Phi, Sigma, and I only have 1 BP.|わしとファイとシグマのＢＰは【１】――。
+158|Ten|That means that we'd have less than 0 if we lost 2 points.|次のラウンドで【２点】引かれて【０以下】になるのは、この３人しかおらんわけか。
+164|Ten|Alice, Luna, and I only have 1 BP.|わしとアリスとルナのＢＰは【１】――。
+169|Ali|What the hell!|ふざけないでよ！
+170|Ali|This is important stuff! Why didn't you tell us about this earlier!?|どうしてそんな大事なことを最初に言わないわけ！？
+171|Zero|Sooooooorrrrryyyyy.|ごめんちょす。
+172|Ali|Sorry's not going to cut it!|ごめんで済む問題じゃないでしょう！？
+173|Ali|I thought you were supposed to tell us the rules, not hide them!|あんたそれでもこのゲームの進行役！？
+174|Zero|Well...|まあ、いちおう……。
+175|Ali|Is there anything _else_ you've conveniently left out?!|だったらルール説明ぐらいちゃんとしなさいよ！
+176|Ali|It's not fair to make people play a game without explaining all the rules!|正確なルールも知らされずにゲームをするなんてフェアじゃないわ！
+177|Zero|I think it's fair...|フェア、だと思うけど……。
+178|Zero|After all, it's not like anybody else knew...|だって他のみんなも知らなかったわけだし……。
+179|Zero|Right?|ね？
+180|Zero|Right, Phido?|ファイくん。
+181|Phi|Y-Yeah.|あ、ああ……。
+182|Phi|I guess so...|そうだな……。
+185|nov|I took a moment to go over everything in my head.|俺は今の話を頭の中でまとめた。
+186|nov|*The AB Game would continue until someone opened the number nine door.|・ＡＢゲームは、/誰かが【９】の扉を開くまで続けられる。
+187|nov|*There were no rules about how many people could or couldn't pass through the number nine door.|・【９】の扉に人数制限はない。
+188|nov|That meant it was possible for everyone to escape.|９人全員で脱出することも可能。
+189|nov|*The secondary Chromatic Doors could be opened by any number of people, so long as you had the right bracelets.|・ＣＤの第２扉は、/正しい組み合わせのバングルさえあれば開く。
+190|nov|*The bracelets would only unlock under two conditions: if you left the building, or if your heart stopped.|・バングルのロックは、建物を出るか、/または心臓が停止することによって解除される。
+191|nov|*If your BP hit 0, the needles in your bracelet would activate, killing you.|・ＢＰが【０以下】になると、/バングルに仕込まれた注射装置が作動して死ぬ。
+192|Zero|Oh, one last thing.|最後にひとつだけ言っておこう。
+193|Zero|The next set of Chromatic Doors you'll be going through are downstairs.|きみたちが次に開くべきＣＤは下のフロアにある。
+194|Zero|You already saw them, right?|もう見たよね？
+195|Zero|There should have been three: red, blue, and green.|例の【赤・青・緑】３枚の扉がそれだ。
+196|Zero|That means that to get through, you'll need bracelets in cyan, magenta, and yellow.|これらの先に進むには、表示色が【水色・紫色・黄色】になったバングルが必要なわけなんだけど……。
+197|Zero|But wait! You've already got those bracelets!|実はこれ……きみたちはもう持ってたりするんだよね。
+198|Zero|Have a look...|バングルを見てごらん？
+199|Zero|The color's changed, hasn't it?|文字の色が変わってるでしょ？
+200|Sig|Yeah, it did change...|ああ、確かに変わってるな……。
+201|Sig|Mine changed from red to cyan.|【赤】から【水色】になってる。
+202|Ali|Me too... Mine's cyan now.|私も同じ……【水色】になってるわ。
+203|Clo|Mine too...|私も……。
+204|Clo|Wait.|ってあれ？
+205|Clo|I guess the colors weren't the only thing that changed.|変わってるの、色だけじゃないみたいね。
+206|Clo|It switched from "PAIR" to "SOLO."|【ペア】と【ソロ】の区別もさっきと違う。
+207|Ali|You're right... Mine switched from "SOLO" to "PAIR."|私は【ソロ】から【ペア】に、四葉は【ペア】から【ソロ】になってるわね。
+208|K|Mine is now a solo as well.|私のバングルも【ペア】から【ソロ】に変化しています。
+209|Ten|Looks like mine's changed too...|わしはその逆じゃ。
+210|Ten|I've gone from "SOLO" to "PAIR."|【ソロ】から【ペア】になっておる。
+211|Qua|I'm still a pair.|ぼくは【ペア】のまんまだよ。
+212|K|The three of us seem to be magenta now as well.|色は３人とも【紫色】のようですね。
+213|Lun|I'm yellow...|私は【黄色】……。
+214|Lun|And it still says "SOLO."|区別は【ソロ】のまま変化なしです。
+215|Lun|Phi, you and Dio are yellow now too, right?|ファイさんとディオさんも【黄色】ですね？
+216|Phi|Yeah...|ああ……。
+217|Dio|Looks like I'm a pair.|【ペア】のな。
+218|Sig|Yeah, my color's changed...|ああ、確かに変わってるな……。
+219|Sig|It's magenta now.|【赤】から【紫色】になってる。
+220|Clo|Mine's magenta too...|私も同じ……【紫色】になってるよ。
+221|Qua|Me too.|ぼくも【紫色】……。
+222|Qua|Hey, wait...|って、あれ……？
+223|Qua|It wasn't just the color that changed.|変わってるの、色だけじゃないみたいだね。
+224|Qua|I'm a solo now...|【ペア】と【ソロ】の種類も、さっきとは違うみたい。
+225|Sig|Looks like Clover and I are still pairs, though.|俺と四葉は【ペア】のままだが、クォークは【ソロ】になってるのか。
+226|Ali|I'm a yellow pair now.|私は【黄色】で逆に【ソロ】から【ペア】に変わったわ。
+227|K|I am yellow as well, but it seems I'm still a pair.|私も【黄色】ですが……さっきと変わらず【ペア】のままです。
+228|Ali|Then who's the yellow solo?|じゃあ【黄色】の【ソロ】は？
+229|Dio|Me.|俺だ。
+230|Ten|Still a solo.|わしは相変わらず【ソロ】のままじゃ。
+231|Ten|Looks like I'm cyan.|色は……【水色】に変わったがな。
+232|Lun|I'm a cyan pair.|私は【水色】の【ペア】です。
+233|Lun|Aren't you one too?|ファイさんもそうですよね？
+234|Phi|Yeah.|ああ。
+235|Phi|Says "PAIR" and the color's cyan.|【水色】の【ペア】だ。
+236|Sig|It did change...|ああ、確かに変わってるな……。
+237|Sig|I'm yellow now.|【赤】から【黄色】になってる。
+238|Ali|So am I.|私も同じ……【黄色】になってるわ。
+239|Lun|Me too.|私もです。
+240|Lun|Hmm...|色は【黄色】に……。
+241|Lun|It looks like the color wasn't the only thing that changed...|ただ、変わったのは色だけじゃないみたいですけど……。
+242|Ali|What do you mean?|というと……？
+243|Lun|Well, it looks like our groups have changed too.|【ペア】と【ソロ】の区別も、さっきとは違うんです。
+244|Lun|I was a solo last round, but now it says "PAIR"...|今までは【ソロ】だったのに【ペア】に変わってて……。
+245|Ali|Wait...|え？
+246|Ali|Really?|そうなの？
+247|Ali|Mine still says "SOLO"...|私は【ソロ】のままで同じだけど……。
+248|Ten|Looks like Luna and I both changed.|わしもルナと同じじゃ……。
+249|Ten|...Although I've gone from "SOLO" to "PAIR."|【ソロ】から【ペア】になっておる。
+250|Phi|I'm the opposite.|私は逆だ。
+251|Phi|Mine went from "PAIR" to "SOLO."|【ペア】から【ソロ】に……。
+252|Dio|No change here. Still a pair.|俺は【ペア】のまんまで変化なし。
+253|Dio|I'm...I guess this must be magenta.|色は【紫色】になってるけどな。
+254|Dio|Are you two magenta too?|天明寺とファイも……【紫色】か？
+255|Ten|Uh huh.|ああ。
+256|Phi|Yeah.|そうだ。
+257|K|Quark, Clover, and I are cyan.|私とクォークくんと四葉さんは【水色】ですね。
+258|Qua|I think Mr. K and I are pairs, and Ms. Clover is a solo?|ぼくとＫさんが【ペアバン】で、四葉さんは【ソロバン】かな？
+259|Clo|Looks like it.|うん、そうみたい。
+260|Qua|When did they change?|いつのまに変わったんだろう……？
+261|Zero|Back when the AB Gates closed.|ＡＢゲートを閉鎖したとき、だよ。
+262|Zero|As soon as the gates close, your colors get all shuffled up automatically.|ＡＢゲートが閉まると同時に、バングルの表示色は自動的にシャッフルされるようになってるんだウサ。
+263|Zero|The pair and solo assignments hop around a bit too.|それから【ソロ】と【ペア】の区別もね。
+264|Zero|And of course it's tooooootally random.|シャッフルの仕方はあくまでもランダム。
+265|Zero|No rules or _anything_!|特に法則性みたいなものはないんだウサ。
+268|Zero|Now...|さてと……。
+269|Zero|With all of that explained, I must bid you adieu.|というわけで、これにてぼくは消えるのだ。
+270|Zero|Sadly, we may never meet again.|もしかしたらもう二度と、きみたちに会うことはないかもしれない。
+271|Clo|What...?|え……？
+272|Zero|Well, there's not really anything for me to facilitate anymore.|進行役としてのぼくの務めは、もうほとんど果たしたようなもんだからね。
+273|Zero|I mean, you guys are good from here, right?|あとはきみたちだけでも十分やっていけるでしょ？
+274|Zero|I'll...|だから……。
+275|Zero|never...|だからきみたちとは……。
+276|Zero|see you guys...|もうこれで……。
+277|Zero|again...|お別れってことに……。
+278|Zero|*Sniff*|うぅっ……。
+279|Zero|*Sniff* *Sniff*|うぅぅっ……。
+280|Zero|Waaa...|ひっく……。
+281|Zero|Waaaaaaah...|ひっく……。
+282|Zero|Did you really think I was gonna _cry_?!|って泣くと思った？
+283|Zero|Nya nya nya-nya nya! Suckers!|バーカバーカ！
+284|Zero|As if I'd cry over you dummies...|泣くわけないじゃん、あほー。
+285|Sig|What the...|くっ……。
+286|Sig|You fucking dick!|テメエ――！
+287|Zero|He he he he he he...|くくくくくくくっ……。
+288|Zero|You mad? _Anyway_, good luck.|まあとにかくがんばってよ。
+289|Zero|I may be gone, but I'm aaaaaaaaaaalways watching.|こっそりとウサ場の陰から見守ってるからさ。
+290|Zero|Maybe I'll see you again some day...|ほいじゃあまた、いつかどこかで……。
+291|Zero|Have a nice tragedy!|Have a nice tragedy～！
+294|Dio|That little piece of shit...|チッ、ゼロの野郎……。
+295|Dio|If I could just get my hands on that little fucker, I'd squeeze him till he popped.|実物が存在するならウサギ汁にして食ってやるんだが。
+296|Sig|That sounds...gross.|まずそうだな……。
+297|Sig|I don't really want to think about that.|あんまり想像したくないぜ。
+298|Qua|Um... So...|ねえ、そんなことよりもどうするの？
+299|Qua|What happens now...?|これから……。
+300|Qua|We've still got a while until the Chromatic Doors open.|ＣＤの第１扉が開くまで、まだだいぶあるけど……。
+301|Sig|Yeah, looks like about 42 minutes.|あと42分、か……。
+302|Ali|We should go and see if we can find any other exits.|とにかく、他に出口がないかどうか探してみましょう。
+303|Ali|Maybe there's a vent or a disposal chute or something.|通風口とか、ダストシュートとか……。
+304|Ali|If there's a chance Zero missed something...|もしかしたら、ゼロの見落としてる場所があるかもしれないし……。
+305|K|I concur.|賛成です。
+306|K|There's no point in standing around.|こんなところでじっとしていても仕方がありません。
+307|K|We lose nothing by looking, and if we find nothing we can always return and go through the Chromatic Doors.|やれるだけのことはやって、それでもどうにもならなければ例の扉へ……。
+308|Phi|Let's split up.|では、分かれて探索することにしよう。
+309|Phi|Five minutes would give us a good half-hour or so...|集合時間はＣＤの第１扉が開く５分前――。
+310|Phi|Let's meet in front of the Chromatic Doors 5 minutes before they open, then.|場所は同じくＣＤの第１扉前。
+311|Phi|Any objections?|ということで、いいな？
+312|nov|There were none.|異議を唱える者はなかった。
+313|nov|After some nods and mumbling, they split up and moved off to investigate.|８人は３つの扉に分かれて散っていった。
+314|nov|I was the only person who stayed behind.|ひとり取り残された俺……。
+316|Sig|Damn...|ああ……。
+317|Sig|How the hell did I end up here...?|なんでこんなことになっちまったんだろう……。
+318|Sig|Why?|なんでこんなことに……。
+319|Sig|Why me...?|なんでこんなことに……。
+321|nov|Try as I might, I couldn't think of anything I'd done that could have landed me in Zero's game.|思い当たることはなにもなかった。
+322|nov|I hadn't pissed anyone off, at least not _this_ bad, I didn't owe anybody money, and my family certainly wasn't rich—If anyone was hoping to get a fat ransom payout for me, they were going to be very disappointed.|誰かの恨みを買った覚えもなければ、多額の借金を背負っているわけでもなく、逆に数百万ドルの身代金をポンと支払えるぐらいの裕福な家庭に育ったわけでもなかった。
+323|nov|Obviously I wasn't some kind of genius, nor was I an Olympic athelete, and I certainly hadn't been chosen by God to fulfill some great purpose on His Earth.|当然、言うまでもなく、天才的なＩＱなんて持ちあわせてはいないし、類まれなる身体能力が備わっているわけでもないし、神に認められし特殊な遺伝子が細胞の奥深くに宿されているわけでもない。
+324|nov|Well...|はずだ。
+325|nov|At least if I was, I didn't know it yet.|たぶん……。
+326|nov|Had I started a fight with a frightening and mysterious new religion?|怪しげな新興宗教にケンカを売ったことは？
+327|nov|No...|――ない。
+328|nov|Had I hacked into some terrorist group's server?|テロリストのサーバーにハッキングを仕掛けたことは？
+330|nov|Had I witnessed an assassination?|どこぞの要人が暗殺されるところを偶然裏窓から目撃してしまったことは？
+331|nov|No...|――ない？
+332|nov|Had I gotten wasted and had a one night stand with the mistress of a prominent politician?|酔った勢いで大物政治家の愛人と寝てしまったことは？
+333|nov|Well, yes...|――ある。
+334|nov|But it was just the one time...|一度だけ。
+335|nov|And _she_ was the one who went after _me_...|だがあれは彼女のほうから誘ってきたのであって……。
+336|nov|Anyway, I was just an ordinary college student.|とにかく俺は、極普通の、平凡な、大学生だ。
+337|nov|If there was a reason I'd been abducted and put in the Nonary Game, I sure couldn't see it.|こんなことに巻き込まれる心当たりなど、なにひとつなかった。
+338|nov|Why was this happening to me?|本当に、どうしてこんなことになってしまったんだろう。
+339|nov|I thought back to what I'd been doing right before I was taken. The memories were still a little blurry, but they were there.|俺は意識を失う間際の記憶を、ぼんやりと思い浮かべた。
+342|nov|-December 25, 2028-¶-Early Morning-¶-California Desert-|【2028年12月25日未明カリフォルニア州郊外】
+343|nov|The moon was beautiful.|月のきれいな夜だった。
+344|nov|I'd just finished writing a paper due that day, and was heading to my car from the research building.|俺は翌日提出締め切りのレポートを書き上げ、大学の研究棟から駐車場へと向かっていた。
+345|nov|The parking lot was empty, and a bright moon cast sharp shadows across the chilly pavement.|あたりに人影はない。
+347|nov|The last time I'd looked at the clock, it had said it was 2 in the morning, which meant that today was Christmas Day.|時刻は午前２時過ぎ――。
+349|nov|So why was I at school, typing away feverishly on Christmas?|よりにもよってどうしてそんな日に、俺はＰＣのキーボードをパタパタとたたき続けなければならなかったのか。
+350|nov|There were three reasons.|理由は３つある。
+351|nov|First:|１つめ――。
+352|nov|My home computer had suddenly decided to eat shit.|突如、俺が所持しているＰＣが動かなくなってしまったから。
+353|nov|When I hit the power button, I just got...nothing.|原因は不明。
+355|nov|I didn't have the time to spend all night troubleshooting the stupid thing, so I headed back to campus to use one of the school machines.|いずれにせよ、俺はレポートを書き上げるべく大学へと向かい、セキュリティロックのかかっていないＰＣを倉庫の奥から引っ張り出してこなければならなかったのだ。
+356|nov|Second:|２つめ――。
+357|nov|The professor in charge of my research group was a Buddhist.|俺が所属している研究室の教授が仏教徒だったから。
+358|nov|Christmas didn't appear to have any sort of significance to him, and part of me couldn't shake the thought that he was trying to make some kind of point.|彼にとってはキリストの生誕などなんの意味もなさず、したがって彼はなんの迷いもためらいもなく、また気づかいも配慮も想像力もなく、ある意味、涅槃の境地に達したかのように、12月25日の午前10時にレポートの提出期限を設定したのだった。
+359|nov|Third:|３つめ――。
+360|nov|My girlfriend had broken up with me a week before.|俺が交際していた彼女と１週間ほど前に別れたから。

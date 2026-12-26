@@ -1,0 +1,31 @@
+0|Aqui é... um armazém?
+1|Foi construído do mesmo jeito que o lá de cima.
+2|Tem uma porta grande bem no lugar da porta de número 9.
+3|É, mas tá enferrujada, acho que não abre.
+4|E não vejo nenhuma alavanca para abri-la.
+5|Não dá mesmo...
+6|Com as mãos, é impossível.
+7|É claro, né?
+8|Quantas toneladas você acha que esta porta tem?
+9|Mesmo que não estivesse trancada, seria impossível abri-la à força.
+11|Aliás, o que será aquilo ali?
+12|Há portas brilhando em branco...
+13|São portas cromáticas?
+14|Hum... Parece que sim.
+15|Olha só.
+16|Do lado de cada uma tem um aparelho escrito "LOCK".
+17|É igual ao que havia ao lado das outras portas cromáticas.
+18|Ou seja, as próximas portas a abrir são brancas.
+19|Até agora, cada uma das três tinha uma cor...
+20|Desta vez, parece que as três são brancas.
+21|Nesse momento, aquela voz fria de sempre veio do alto...
+25|C-Como assim...?
+26|Outra equipe se adiantou e abriu os Portões AB!
+27|Que gente abusada...!
+28|Nós ainda nem voltamos...
+31|Enfim, vamos voltar lá para cima!
+32|Também estou preocupado com o Quark.
+33|Temos que nos juntar à Alice e ao K o quanto antes...
+34|Tá, beleza.
+35|Vamos!
+10|Hum...

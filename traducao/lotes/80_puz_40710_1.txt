@@ -1,0 +1,87 @@
+200|淳平|All right, let's give this a try.▼|よし、さっそくやってみるか。▼
+430|サンタ|Sure thing. ^Just keep in mind that there is a limit on the battery, all right?▼|ああ。^だがバッテリーには制限があるらしいぜ？▼
+435|サンタ|The battery dies after 50 moves. ^At least, that's what it says in the manual...▼|５０回分動かせば電池切れ。^マニュアルにそう書いてあった。▼
+93|淳平|50 moves, huh...▼|５０回か・・。▼
+211|サンタ|Also, keep in mind that the Pushmaster 5000 can't move the heavy metal crates, okay?▼|あと、押し出しくんの力では、▼
+249|淳平|Got it.▼|わかった。▼
+627|HERO|⑳C4Instructions for operation:▼|⑳C4操作方法の説明。▼
+570|HERO|When a square adjacent to the Pushmaster 5000 is clicked, the Pushmaster 5000 will move to that square.▼|押し出しくんに隣接するマスをクリックすると、押し出しくんが１マス進みます。▼
+299|HERO|If there is a crate in the way, the Pushmaster 5000 will push up to a single crate.▼|進ませた先に木箱があった場合、ひとつだけなら押して進むことができます。▼
+369|HERO|Move the crates appropriately and efficiently, and fill the yellow areas.⑳C0▼|木箱を上手く押して、黄色いエリアを木箱で埋めてください。⑳C0▼
+571|HERO|When a square adjacent to the Pushmaster 5000 is pressed, the Pushmaster 5000 will move to that square.▼|押し出しくんに隣接するマスを選ぶと、押し出しくんが１マス進みます。▼
+572|HERO|When a square adjacent to the Pushmaster 5000 is touched, the Pushmaster 5000 will move to that square.▼|押し出しくんに隣接するマスをタッチすると、押し出しくんが１マス進みます。▼
+419|淳平|So basically, what Santa's saying is...▼|サンタが言ってた情報をまとめると・・▼
+368|淳平|Move around the field and make a cross with the crates.▼|ぐるっとまわって、十字を作る。▼
+78|淳平|...And fill the 2nd spot from the top 1st... I think.▼|４つのゴールの内、上から２番目を最初に埋める・・だったな。▼
+201|淳平|All right, let's give this another shot!▼|よし、もう一度やってみよう！▼
+386|淳平|Okay, I'm done putting in the program!▼|うっしゃ！！　^移動経路は入力し終わったぞ！！▼
+559|淳平|What do I do next?▼|次は・・どうすりゃいい？▼
+349|サンタ|Just be quiet and watch. ^See? It's moving already.▼|黙って見てろよ。^ほら、動き出したぞ。▼
+219|HERO|Awesome! The Pushmaster 5000 did just what I told it to, and lined up all the crates.▼|押し出しくんは指定した経路の通りに動き、木箱を一直線に並べた。▼
+251|淳平|Great, now we can reach the coffin.▼|あとは、フェンスの手前にある木箱によじ登れば・・。▼
+539|淳平|We just need to climb those crates over by the fence...▼|押し出しくんって名前なだけあって、▼
+443|淳平|The name makes me think it can only push stuff...▼|さすがに押すことしかできないみたいだな。▼
+363|淳平|Maybe it can only push 1 box at a time because it just doesn't have enough power for more...?▼|箱をひとつまでしか押せないのは、単にパワー不足なだけか。▼
+257|サンタ|Hey, did you notice that the number of moves you can make just went up?▼|それより、さっきの操作のときに動かせる回数が増えてなかったか？▼
+403|淳平|Really?!▼|えっ・・！？▼
+364|HERO|Maybe it says something about this in the manual...▼|サンタの言葉に釣られてマニュアルを見直すと、そこにはこう書かれていた。▼
+626|HERO|"When beginning operation, it will take some time before the Pushmaster 5000 is fully charged."▼|装置起動時は電力が供給されにくく、フル充電までに時間がかかる――▼
+310|淳平|In other words, it doesn't start out with a fully charged battery.▼|要はゆっくりと電力がたまっていくってことか。▼
+600|サンタ|You got 51 moves last time, so you should get 52 this time.▼|つまりさっきは５１回、次は５２回操作できるってことだな。▼
+346|サンタ|Junpei, you gotta stop being so stingy with your moves.▼|淳平、セコイ動かし方だけはするなよ。▼
+252|淳平|H-Huh? What are you...?▼|な、何をいきなり。▼
+608|サンタ|You've got enough power to get around the whole field at least 3 times.▼|大外をぐるっとまわっても３周はできるだろ。▼
+297|サンタ|If it gives you that many moves, then you're probably going to have to use quite a few of them, you know?▼|逆に考えたら、ぐるっとまわらせる必要があるから回数が多いんじゃねえか。▼
+77|淳平|...?▼|・・？▼
+261|サンタ|Hey... If you go around the field once, you end up moving the crates into a sort of cross shape, right?▼|なあ・・ぐるっとまわらせると大抵、十字の形ができねえか？▼
+625|淳平|"Sort of" being the operative part of that sentence...▼|似た形にはなるけど、必ず十字になるわけでもないな。▼
+588|サンタ|Yeah, true... ^I was just thinking... Moving those crates into a cross might help us get them where we need to get them.▼|そうか。^十字にしてやれば、大分いい線まで行きそうな気がしてな。▼
+530|淳平|Uh, okay... What do we do after we've done that?▼|十字にしたらその後どうすりゃいいんだ？▼
+335|サンタ|I'm not sure what we should do after making a cross with 'em...▼|それが思い浮かばねえから、十字にするとしか言えねえんだよ。▼
+418|サンタ|So I was thinking about what we should do after we've got the crates into a cross.▼|十字の次の展開をずっと考えてたんだけどよ。▼
+599|淳平|You come up with something?▼|何かひらめいたのか？▼
+590|サンタ|Yeah, you know the 4 squares on the right that we're trying to get the crates into? I think we need to fill the 2nd one from the top 1st.▼|ああ、４マスのゴールのうち、上から２番目を最初に埋めるところまで。▼
+79|淳平|...And then?▼|そっから先は？▼
+256|サンタ|Hey, cut me some slack! ^I'm still tryin' to figure that part out, okay?▼|いい加減にしやがれ！　^こっちは頭の中だけで考えてんだ！▼
+426|HERO|Sombody's getting touchy... ^Whatever. I think I can get the rest on my own.▼|行ってしまった・・。^まあ、後は自分で試してみるか。▼
+196|HERO|All right, he said I need to get the 2nd one from the top filled 1st...▼|確か、ゴールの上から２番目を最初に埋めるとか言ってたな・・。▼
+347|サンタ|Junpei, you know what I mean by filling the 2nd square from the top, right?▼|淳平、上から２番目を埋めるって意味わかってるか？▼
+350|サンタ|Just put a crate on the yellow square next to the 2nd, and move it a bit.▼|どっか、適当な黄色い枠の中に押し込めたら、さらにそれを動かせ。▼
+433|サンタ|That's the only way you can get one into the 2nd square, you know?▼|そうじゃねえと、上から２番目を埋めるなんてできねえからな。▼
+575|淳平|Y-Yeah...▼|あ、ああ・・。▼
+269|淳平|Huh...? ^It looks like it won't let me make any more than 60 moves...▼|あれ・・？　^さっきから気になってたけど、６０回以上進めないぞ。▼
+294|淳平|I thought it was giving me 1 more move every trial...▼|確か電力がたまるたびに１回分多く動けるんじゃなかったっけ？▼
+544|サンタ|Well, it was just charging up the battery, so the battery's probably fully charged now.▼|バッテリーを使っているからには、限界ってものがあるんだろ。▼
+318|サンタ|It looks like the battery's limit is 60 moves.▼|たぶん、電力を貯蔵できる限界が６０回分なんだろうよ。▼
+606|サンタ|You'll just have to make do, I guess.▼|これ以上増える見込みはなさそうだし、今動かせる範囲で何とかするんだな。▼
+181|淳平|A green button, a red button, and a lever. ^I wonder what these do...▼|緑と赤いボタンにレバーがひとつ。^これで何を操作するんだろう？▼
+291|サンタ|I think this might help...▼|詳しくはこいつに書いてあるみたいだぜ？▼
+564|HERO|What...what the hell is this? Where did he find this?▼|どこから出したのか、サンタは一冊のファイルをひらつかせた。▼
+562|淳平|What is that? ^Where'd you find it?▼|なんだよ、それ・・。^いつの間にそんなものを・・。▼
+283|サンタ|I found it when you were messing around with the pin holes.▼|おまえがピンの穴とにらめっこしてたときに見つけたんだ。▼
+315|サンタ|It looks like instructions for this thing.▼|どうやらこの装置の説明書らしい。▼
+190|サンタ|According to what it says here...▼|記載されている内容によると、▼
+524|サンタ|This thing's a remote control for...⑳f2.that⑳f0..▼|この装置は遠隔操作によって、アレを動かすために取り付けられているようだ。▼
+628|淳平|⑳f2.That⑳f0.?▼|アレ・・？▼
+592|サンタ|Yeah, ⑳f2.that⑳f0..▼|そう、アレだ。▼
+567|HERO|What's he pointing--oh...▼|サンタの指差した先を目でたどると、そこには黄色い重機があった。▼
+431|サンタ|That machine over there. Apparently, it's called the ⑳f1.Pushmaster 5000⑳f0....▼|あの黄色い機械・・『押し出しくん』って名前らしいぜ。▼
+80|淳平|...Are you serious...?▼|腹が立つほど、チャーミングな名前だな。▼
+565|淳平|Whatever... So what are we supposed to do with the ⑳f1.Pushmaster 5000⑳f0.?▼|で、その『押し出しくん』とやらを操って、どうすりゃいいんだ？▼
+602|サンタ|You see the coffin over on top of the crates?▼|右上の隅、積み重ねられた木箱の上に、棺が置いてあるの、見えるだろう？▼
+233|サンタ|Don't you wanna know what the deal is with it?▼|あの棺・・気にならないか？▼
+274|淳平|I do.▼|なる。▼
+604|サンタ|You wanna check it out?▼|調べたいと・・？▼
+197|サンタ|All right, how do you think we're gonna get there.▼|じゃあ、あそこまで行くにはどうすりゃいい？▼
+552|淳平|Well...▼|えーと・・。▼
+546|淳平|Well, there were some crates on the right side of the fence that someone piled up like stairs...▼|確か、フェンスの手前の右側に、階段状になった木箱があったから・・▼
+362|淳平|Maybe if we make a path to the coffin from there...▼|そこから棺のところに向かって、道を作ってやれば・・。▼
+267|サンタ|How would we do that?▼|どうやって・・？▼
+353|淳平|Line up...^the crates...^I guess?▼|木箱を・・^並べて・・^かな？▼
+587|サンタ|Yeah, that sounds about right.▼|まっ、そういうことだ。▼
+284|サンタ|I guess this is just another of Zero's puzzles...▼|これもゼロの仕掛けてきたギミックのうちのひとつってことだろう。▼
+214|サンタ|Anyway, let's give it a shot.▼|まあ、とにかくやってみようぜ。▼
+383|サンタ|Oh... Looks like the Pushmaster 5000 runs off a battery.▼|ああ、そうそう、押し出しくんの動力源はバッテリーらしい。▼
+423|サンタ|So to keep it from using up its energy too fast...▼|だから、無駄に電力を消費しないよう、▼
+81|サンタ|...It's been programmed so that it'll only start moving once its path has been completely programmed in.▼|あらかじめ移動経路を確定させてから、動く仕組みになってるみたいだ。▼
+207|淳平|All right. ^I'll keep that in mind.▼|なるほど。^了解だ。▼

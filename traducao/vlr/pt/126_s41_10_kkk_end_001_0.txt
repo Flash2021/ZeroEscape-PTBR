@@ -1,0 +1,335 @@
+0|Ei, abre isto aqui!
+1|Abre logo, seu desgraçado!
+2|Fica quietinho aí por um tempo.
+3|Droga!
+4|Vocês vão ver só, seus desgraçados!
+5|Quando eu sair daqui, vocês me pagam!
+8|Bom...
+9|Por enquanto, com isso a busca pelo assassino tá resolvida.
+10|O Quark também apareceu... Agora...
+12|...só falta achar a Clover e o Tenmyouji.
+13|É...
+14|Que tal voltarmos primeiro ao armazém deste andar?
+15|Foi lá que combinamos de nos reunir. Talvez os dois já tenham chegado.
+16|É, tem razão.
+17|Vamos até lá.
+18|Ah, não...
+19|Ainda não chegaram...?
+20|Ou talvez tenham saído à nossa procura...
+21|Ei, ei, dá um tempo...
+22|Então agora a gente é que tem que ir procurar a Clover e o Tenmyouji?
+23|Quantos minutos faltam para as portas brancas abrirem...?
+24|50 minutos.
+25|Se temos todo esse tempo, ainda não precisamos nos afobar.
+26|Que tal esperarmos aqui mais um pouco?
+27|Para não nos desencontrarmos...
+28|Sem dizer nada, eu e o K fizemos que sim com a cabeça.
+29|Aliás, Sigma, K, enquanto esperamos, quero perguntar uma coisa a vocês...
+30|O que é...?
+31|É sobre... a pulseira do Quark.
+32|Quando o vimos dentro da cápsula, há pouco, ele estava sem a pulseira no pulso esquerdo.
+33|Por que... aquilo?
+34|Pois é... não sei...
+35|Quando nós o achamos, ela já tinha saído.
+36|Então vocês também não sabem onde ela está...?
+37|Não...
+38|Entendi...
+39|Isso complica as coisas...
+40|Sem a pulseira do Quark, não vamos poder continuar o jogo...
+41|...Hã?
+42|Para abrir a segunda porta de uma porta cromática, são necessárias três pulseiras.
+43|Se uma delas sumir...
+44|Ah, é!
+45|Aí não dá pra passar daquelas portas brancas!
+46|Sim...
+47|Quem é que vai fazer equipe com o Quark da próxima vez?!
+48|A pulseira do Quark-kun deve ser solo, vermelha...
+49|...então são as duas pessoas com as pulseiras da dupla ciano.
+50|A dupla ciano... se não me engano, é...
+51|A Clover e o Tenmyouji.
+52|Os dois que ainda não apareceram.
+53|A pulseira do Quark sumiu, e as duas pessoas da equipe dele também não aparecem...
+54|O-O que quer dizer isso...?
+55|Que a Clover e o Tenmyouji levaram a pulseira?
+56|Se eles acharam o Quark antes de vocês, é possível.
+57|Mas... então por que é que eles não voltaram pra junto da gente?
+58|Talvez já tenham... passado pela porta branca...
+59|Que absurdo...
+60|Não é possível!
+61|As primeiras portas ainda nem abriram!
+62|Alguém pode tê-las aberto...
+63|Mas como...?
+64|O modo, eu não sei.
+65|Mas já houve um caso assim.
+66|Depois da porta verde, não havia três portas?
+67|Uma delas, alguém já tinha deixado em "OPEN".
+68|É a mesma coisa.
+69|Mas...
+70|Mas isso é contra as regras!
+71|Sim, eu sei.
+72|Só que, se quem abriu a porta foi o Chefe Zero, de que adianta falar em regras?
+73|Afinal, neste jogo, o Chefe Zero é uma espécie de mestre do jogo.
+74|Ou seja, a Clover ou o Tenmyouji, um dos dois, seria o Chefe Zero?
+75|É possível.
+76|Pensando assim, também se explica por que os dois não aparecem...
+77|Os dois pegaram a pulseira do Quark e passaram pela porta branca...
+78|Se for isso, até aquelas portas abrirem, a gente não tem como saber onde eles tão.
+80|Imagino que não...
+81|Mas... isso ainda não é certeza...
+82|Que tal a gente procurar mesmo a Clover e o Tenmyouji?
+83|Só uma pessoa fica aqui, pra ninguém se desencontrar.
+84|Está bem.
+85|Então eu fico aqui.
+86|Nesse caso, eu e o Sigma-san vamos procurar os dois...
+87|Voltem 5 minutos antes de as portas cromáticas abrirem, ouviram?
+88|Ah, sim... E não se esqueçam de trazer o Dio.
+89|Entendido.
+90|Aqui é... a despensa?
+91|Parece que sim...
+92|Não tão aqui... Nem a Clover... ^nem o Tenmyouji...
+94|Quando procurávamos o Quark-kun, os dois ficaram com o que há depois da porta vermelha...
+95|...ou seja, devia ser esta sala...
+98|Não tem jeito.
+99|Vamos subir pro outro andar.
+100|Está bem.
+101|Aqui também não tem ninguém...
+102|Conhecendo o Tenmyouji, achei que ele ia tá aqui, tomando um uísque...
+105|De repente, notei que o K estava estranho.
+106|Ele olhava fixamente para a prateleira das garrafas de bebida.
+107|O que foi...?
+108|Tá com vontade de beber?
+109|Ah, não...
+110|Vontade não me falta, mas eu tenho esta máscara.
+111|Ah, é...
+112|Que coisa chata...
+113|Essa sua armadura acabou virando uma coisa tão normal que eu já nem reparava mais...
+114|Por que será que... puseram um negócio desses em você...?
+115|Não se lembrou de nada...?
+120|Na verdade... é que...
+121|Aos poucos...
+122|...Hã? Você lembrou?!
+124|Sim...
+125|O que foi que você lembrou?!
+126|Do meu pai.
+127|O do céu, aquele da reza...?
+128|Não brinque, por favor.
+129|Estou falando sério, sabia?
+130|D-Desculpa...
+131|O da terra... o seu pai mesmo, né?
+132|Sim...
+133|E da sua mãe...?
+134|Pelo visto... eu não tenho...
+135|Eu não tenho... mãe...
+136|A-Ah, é...?
+137|Então quem criou você foi o seu pai?
+138|Sim, bem...
+139|O K parou de falar. Então juntou as mãos devagar, como quem reza, e começou a contar, em voz serena.
+141|Eu fui criado dentro do centro de pesquisa onde o meu pai trabalhava.
+142|Ele era o único que trabalhava lá. Até eu crescer, nunca tinha visto nenhum ser humano além dele.
+143|Mas, como tinha sido assim desde que nasci, eu nem achava estranho.
+144|Enquanto trabalhava, o meu pai não me deixava chegar perto. E ele só não trabalhava quando estava dormindo.
+145|Os programas educativos que ele me deu eram a minha única companhia para conversar.
+146|Pensando bem, acho que naquela época eu era uma criança de rosto bem pouco expressivo.
+147|As expressões do rosto nascem do convívio com os outros, então não é de admirar.
+148|Mesmo assim, quando aprendi as letras e comecei a ler livros, fui percebendo que o ambiente à minha volta não era normal.
+149|Descobri que uma família tinha pai e mãe, e que eles comiam juntos e conversavam.
+150|Sem que eu percebesse, comecei a sonhar com aquelas mães que apareciam nos livros.
+151|Uma mãe que estivesse sempre comigo, que às vezes me desse bronca, mas que à noite lesse para mim com carinho... Como seria bom, eu pensava, ter alguém assim ao meu lado.
+152|Foi então que, pela primeira vez, pedi uma coisa ao meu pai.
+153|O trabalho tinha acabado, e ele ia para o quarto com a cara exausta de sempre. Eu o chamei e pedi: queria uma mãe.
+154|Ele ficou um pouco em silêncio e depois respondeu só: "Está bem".
+155|Até hoje me lembro bem da alegria daquele momento.
+156|Alguns meses depois, o meu pai mandou me chamar.
+157|Era a primeira vez que ele me chamava durante o trabalho.
+158|Nervoso, entrei no laboratório dele.
+159|Ao lado do meu pai havia uma mulher jovem. O meu peito se encheu de esperança.
+161|Mas, quando ele me disse o nome dela... o código de produto, senti aquela emoção murchar na mesma hora.
+162|O meu pai tinha me dado um robô no lugar de uma mãe.
+163|O que eu queria não era uma mãe robô, obediente aos seres humanos.
+164|Quando disse isso, o meu pai fez cara de surpresa. Era a primeira vez que eu via nele uma expressão daquelas.
+166|Depois o rosto dele se contraiu, constrangido, e ele me deu uma bronca: que eu não fosse mimado.
+167|Era a primeira vez que o meu pai brigava comigo. Primeiro levei um susto, depois senti uma raiva enorme e, por fim, só consegui chorar.
+168|Ele deu ordem ao robô para cuidar de mim e nos pôs para fora do laboratório.
+169|O robô era muito bem feito e sorria para mim como uma mulher qualquer, mas eu me tranquei no meu quarto sem lhe dizer uma palavra.
+170|Mesmo sendo um robô, se a gente fala com ele, ele responde normalmente.
+171|Só que, com o tempo, a gente acaba percebendo que há algo de vazio naquelas respostas.
+172|Para isso, já me bastavam os programas educativos.
+173|O robô tentava cuidar de mim de todo jeito. Quando eu o ignorava, fazia uma cara triste, mas aquilo era só mais uma expressão humana que tinham programado nele.
+174|O meu coração não doía.
+175|Desde aquele episódio... deixei de esperar qualquer coisa do meu pai.
+176|Como nós já não conversávamos mesmo, foi fácil também não olhar mais para a cara dele.
+177|Passei a viver como se o meu pai não existisse.
+178|Você deve achar estranho que, mesmo assim, eu tenha continuado morando com ele.
+179|Mas eu nunca nem pensei em sair daquele centro.
+180|Talvez, em algum lugar do coração, eu ainda buscasse um laço com o meu pai.
+181|A nossa relação só mudou quando eu fiz 18 anos.
+182|Um dia, havia uma mulher parada em frente ao meu quarto.
+183|Era a primeira vez que alguém além do meu pai entrava no centro de pesquisa. Levei um susto enorme.
+184|Pensei que o meu pai tivesse feito outro robô, mas ela riu quando ouviu isso e disse que tinha vindo ajudá-lo na pesquisa.
+185|Era uma pessoa misteriosa.
+186|Era muito mais velha do que eu e, mesmo assim, parecia uma menina. Num tom em que não dava para saber se era verdade ou mentira, ela me falava de um mundo que eu não conhecia.
+187|Fiquei fascinado pelas histórias dela.
+188|Como, na prática, ela nunca ajudava na pesquisa do meu pai, eu passava a maior parte do dia ao seu lado.
+189|Ela também conhecia o meu pai de quando ele era jovem.
+190|Ouvindo pela primeira vez histórias sobre a namorada dele, comecei a sonhar: e se aquela namorada fosse ela? E se ela fosse a minha mãe?
+191|Desde que ela apareceu, a nossa vida mudou muito.
+192|Primeiro, passamos a fazer as refeições todos juntos, todos os dias.
+193|Para mim, em 18 anos de vida, era a primeira vez.
+194|Se eu não tinha modos à mesa, ela brigava comigo: dizia que era preciso aprender, por respeito a quem comia comigo.
+195|Até então eu comia sozinho, por isso nunca tinha imaginado que aquilo fosse necessário.
+196|O meu pai também levava bronca quando ficava calado durante a refeição, lendo os papéis da pesquisa.
+197|Eu me lembro da cara sem graça que ele fez numa dessas vezes. Não aguentei e ri.
+198|Eu e o meu pai olhando um para o outro e rindo... Havia quantos anos aquilo não acontecia?
+199|Talvez também tenha sido a primeira vez na vida.
+200|A sala que usávamos como sala de estar ficou, de algum modo, mais aconchegante do que antes, só porque ela estava sempre lá.
+201|Eu gostava mais do que tudo das horas depois da refeição, quando me sentava no sofá daquela sala e descansava com ela e com o meu pai, nós três.
+202|Porque aquilo parecia o que eu tanto desejava desde pequeno: uma família normal.
+203|Depois, por sugestão dela, resolvi ajudar na pesquisa do meu pai.
+204|A especialidade dele era a engenharia genética. Comecei a estudar com a desculpa de ajudá-lo e me envolvi tanto que nem via o tempo passar.
+205|Quando o assunto era pesquisa e ciência, o meu pai ficava falante.
+206|Por meio da pesquisa, nós dois passamos a conversar como pai e filho comuns.
+207|Eu ficava feliz quando ele se admirava comigo e, por isso, mergulhei cada vez mais nos estudos.
+208|Os meus dias eram cheios, e eu era muito feliz.
+209|Quatro anos depois, um dia, ouvi o meu pai e ela conversando no laboratório.
+210|As vozes estavam mais sérias do que nunca. Curioso, perguntei o que era, e ela disse que ia dar a vida pela pesquisa.
+211|Não era força de expressão.
+212|Pela pesquisa, ela precisava morrer.
+213|Foi um choque para mim.
+214|Eu nunca tinha imaginado, nem em sonho, que a pesquisa em que eu trabalhava fosse levá-la à morte.
+215|Na mesma hora, implorei ao meu pai que parasse com tudo.
+216|Mas ele não me deu ouvidos.
+217|E ela mesma, mais do que ninguém, também foi contra parar.
+218|Disse que já estava preparada para aquilo desde o dia em que tinha chegado ao centro.
+219|É claro que o meu pai também sabia, desde o começo.
+220|Então comecei a investigar de novo a pesquisa em que eu tinha trabalhado.
+221|Eu procurava um jeito de ela não precisar morrer.
+222|Foi assim que fiquei sabendo que aquela pesquisa se sustentava sobre todo tipo de sacrifício.
+223|Até a minha própria existência não passava de uma parte dela.
+224|Eu tinha nascido para ser a peça de reserva do meu pai, o substituto dele.
+225|Se ele morresse antes de terminar a pesquisa, eu a levaria adiante no seu lugar...
+226|No instante em que soube disso, senti o chão ruir debaixo dos meus pés.
+227|Eu odiei o meu pai, odiei a ela e, mais do que tudo, odiei aquela pesquisa, que eu tinha ajudado a completar com as minhas próprias mãos.
+228|Já não havia outro jeito de deter a pesquisa, a não ser destruir o próprio centro.
+229|Pensei em explodir a central de energia dele.
+230|Mas, não sei como, ela descobriu o meu plano...
+231|O meu pai brigou feio comigo e me trancou no meu quarto até que a pesquisa ficasse pronta.
+232|Mesmo assim, eu só pensava em como fazer para detê-la.
+233|Ela tentava me convencer, com toda a paciência.
+234|Era inegável: tinha sido ela quem me levou a participar da pesquisa.
+235|Ainda assim, eu não conseguia odiá-la por completo.
+236|Para mim, ela era a única pessoa que tinha me ensinado o sentido de viver.
+237|Mesmo que o objetivo fosse me criar como peça de reserva do meu pai, o calor de lar que ela me deu era uma coisa que nada podia substituir.
+238|Implorei a ela que fosse embora do centro. Ela balançou a cabeça, em silêncio, e começou a contar uma história antiga.
+239|Disse que havia uma pessoa muito importante para ela, que essa pessoa já tinha salvado a sua vida e que, por isso, queria morrer por ela.
+240|Que queria ter se casado com essa pessoa e tido uma felicidade comum, mas não pôde. E que por isso queria realizar pelo menos aquele sonho...
+241|Para mim, a pessoa mais importante de todas era ela. Mas, para ela, a pessoa mais importante não era eu.
+242|Ao me ver transtornado, como que para me consolar, ela disse que, em algum lugar distante, havia um futuro em que ninguém morria.
+243|Só que, para mim, a única verdade era o agora, que estava diante dos meus olhos.
+244|A única realidade era que ela ia morrer por um homem que eu nem conhecia...
+245|Naquele momento, fechei o meu coração para tudo o que me cercava.
+246|Talvez tenha sido isso que me fez perder a memória.
+249|O K soltou um suspiro fundo, como se estivesse cansado de falar.
+250|Desculpe.
+251|Acabei me alongando demais.
+252|Que nada...
+253|A memória é uma coisa curiosa: não tê-la é um transtorno, mas, quando ela volta, também dá trabalho.
+254|Você já lembrou de quase tudo...?
+255|Não, os detalhes continuam obscuros.
+256|Principalmente as coisas mais recentes. Delas, não me lembro de nada...
+257|Ah, é...
+260|Hum... desculpe pedir isso, Sigma-san, mas...
+261|Posso... me deitar um pouco...?
+262|O que foi...?
+263|Não estou me sentindo bem...
+264|Deve ser porque me lembrei de muita coisa do passado, tudo de uma vez...
+265|A minha cabeça... dói como se fosse rachar...
+266|Você tá bem...?
+267|Sim...
+268|Se eu descansar um pouco, acho que logo melhoro.
+269|Tá bom.
+270|Então descansa, sem cerimônia.
+271|Eu continuo procurando a Clover e o Tenmyouji...
+272|Desculpe...
+273|Conto com você.
+274|O K disse isso e se deitou no sofá vermelho que ficava no canto da sala.
+275|Bom...
+276|Então eu vou indo.
+277|Quando saí da sala, a Phi estava ali.
+278|Phi, o que é que você tá fazendo aqui?
+279|Você não devia tá esperando no armazém do andar B?
+280|Eu sei.
+281|Só vim dar uma olhada.
+282|Porque eu esperava, esperava, e não havia sinal de ninguém.
+284|Pelo jeito, vocês ainda não os acharam, não é?
+285|A Clover e o Tenmyouji...
+286|É...
+287|E o K...?
+288|Tá no lounge.
+289|Vocês resolveram se separar?
+290|Não... na verdade...
+291|Antes que eu terminasse de falar, a Phi abriu a porta do lounge e entrou.
+292|Ei, o que há com o K...?
+293|Parece que ele não tá se sentindo bem.
+294|Pediu pra descansar um pouco...
+295|Ele está bem?
+296|Acho que sim...
+297|Vamos deixar ele quieto por um tempo.
+298|Ele tem esse visual, mas quem tá aí dentro é um ser humano de carne e osso.
+299|Deve ser o cansaço que bateu.
+300|Cansaço...
+301|E você, Sigma, como está?
+302|...Hã?
+303|O cansaço está estampado na sua cara.
+304|Você parece uma meia usada por três dias e três noites seguidas.
+305|É mesmo...?
+306|Bom, se eu dissesse que não tô cansado, ia ser mentira.
+307|Me trancaram num lugar destes de repente, e já vi um monte de cadáver...
+308|Pra mim, milagre é eu ainda não ter enlouquecido.
+309|E tem um monte de coisa que não dá pra entender.
+310|Quanto mais eu penso, mais parece que os meus neurônios vão se gastar e pegar fogo.
+311|É ou não é?
+312|A gente até conseguiu descobrir quem é o assassino, mas todo o resto continua um mistério...
+313|Que lugar é este, afinal...?
+314|Por que é que trancaram a gente num lugar destes...?
+315|Qual é o verdadeiro objetivo do Jogo Nonário...?
+316|O que é que o Chefe Zero tá tramando...?
+317|Aliás... pra começar, quem é o Chefe Zero...?
+318|O Coelho Zero disse que ele tá escondido no meio da gente, dos jogadores...
+321|Será que é mesmo... o Dio?
+322|Pois é, não sei...
+323|Aliás, a gente também não sabe por que o Dio matou as três.
+324|Ele vivia dizendo que só tava cumprindo ordens.
+327|E tem... mais mistério ainda.
+328|Aquela idosa que mataram.
+329|Quem era ela, afinal...?
+330|Quem era ela de verdade...?
+331|Não, falando nisso, com os outros é a mesma coisa.
+332|Eu não sei quase nada das oito pessoas que tão trancadas comigo.
+333|Nem de você, Phi, é claro...
+337|Ei, pare com isso...
+338|Está desconfiando de mim?
+339|Não é isso...
+340|Eu sou igual a você: fui sequestrada e trazida para este prédio sem entender nada.
+341|No dia... 25 de dezembro...
+342|E, nesse momento...
+345|Você não ouviu... alguma coisa agora?
+346|Sim, ouvi, sem dúvida.
+347|Veio do corredor.
+348|Vamos lá ver!
+349|Não há... ninguém...
+350|Será que pegou o elevador?
+351|Vou apertar o botão.
+352|Se a porta não abrir logo, é porque o elevador está no andar de baixo.
+353|Eu sabia.
+354|Vamos descer.
+355|Pra que lado?
+356|Pra que lado foi?
+357|Vamos primeiro para a porta verde.
+358|Por quê...?
+359|Depois dessa porta fica a sala de tratamento.
+360|E, nas cápsulas daquela sala, estão o Quark e o Dio.
+361|E... o que é que tem...?
+362|Isso não preocupa você?
+363|Quero ver se os dois estão bem.
+364|É claro que eles tão bem.
+365|Quem fez o barulho foi a Clover ou o Tenmyouji, um dos dois.

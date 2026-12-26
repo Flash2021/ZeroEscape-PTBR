@@ -1,0 +1,327 @@
+0|Hunf... ^Que coisa mais irritante.
+1|Irritante ou não, a gente não pode deixar de examinar, né?
+2|Se isto tava num lugar daqueles, com certeza é pista de alguma coisa...
+3|Não, esse boneco não serve para sair daqui.
+4|Deixe para examinar isso com calma depois.
+5|Um boneco do Coelho Zero. ^Acho que não serve pra sair daqui.
+6|Vou deixar pra examinar com calma depois.
+7|Aaah, que fofo! É um boneco do Coelho Zero!
+8|O que é que essa coisa tem de fofo?!
+9|É só grotesco!
+10|Hã? Você acha...?
+11|Aliás... ^tem um desenho colorido pintado na barriga dele, né?
+12|Que coisa medonha...
+13|Será que quer dizer alguma coisa?
+14|Um boneco do Coelho Zero. ^Tem um desenho colorido pintado na barriga dele.
+17|Sigma, o que pretende fazer com uma coisa dessas?
+18|Pode deixar para examinar isso com calma depois.
+19|Agora, mais importante do que isso é...!
+20|É sair daqui, né...?
+21|Um traje de proteção pequeno. ^Acho que não serve pra sair daqui.
+23|Mas que traje de proteção pequeno...
+24|É. ^Que fofo, né?
+25|Um traje de proteção pequeno.
+26|Aliás, este traje não parece ser do tamanho certinho?
+27|Pra você?
+28|Até parece... ^Eu sou baixinha e magrinha, mas nem eu consigo entrar nisso.
+29|Então você acha que é do tamanho certinho de quem?
+30|Daquilo, ué. Daquilo que a gente pegou na câmara de descompressão.
+31|Que tal vestir esta roupa nele?
+33|A Clover falou pra eu vestir este traje naquilo que a gente pegou na câmara de descompressão...
+35|Oh, coube direitinho. ^Serviu como uma luva.
+36|Ei, isto não é hora de ficar brincando de vestir boneca!
+37|Agora, mais importante do que isso é...!
+38|Eu sei, eu sei...
+39|O boneco do Coelho Zero com o traje de proteção. ^Acho que não serve pra sair daqui.
+41|Hum. ^Vestiu o traje de proteção no boneco do Coelho Zero, não foi?
+42|Então o tamanho era mesmo o certo.
+43|Ei, tem alguma coisa escrita na barriga dele, tão vendo?
+44|É o número 8...?
+45|É daquele tipo de letra dos mostradores digitais.
+46|O traje de proteção com o boneco do Coelho Zero dentro. ^Na barriga tem um 8, com letra de mostrador digital.
+47|E aí, o que será que a gente faz com isto?
+48|Não é para colocar ali?
+49|Ali...?
+50|O traje de proteção com o boneco do Coelho Zero dentro.
+51|O Tenmyouji falou que talvez fosse pra colocar "ali"...
+52|Ei, vocês não viram um buraco de fechadura em algum lugar desta sala?
+53|Não, não vi nada disso em lugar nenhum...
+55|Uma chave pequena. ^Acho que não serve pra sair daqui.
+57|É uma chave pequena, né? Será que não é pra enfiar em algum buraco de fechadura?
+58|Bom, chave só serve pra isso mesmo.
+59|Uma chave pequena. ^Deve destrancar alguma coisa.
+60|Ei, Sigma, vai ver isso aí... ^é a chave do armário, hein?
+61|A chave... do armário?
+62|É, não tinha um armário que não abria, bem trancado?
+63|Será que não é a chave dele?
+64|Uma chave pequena. ^A Clover falou que talvez fosse a chave do armário...
+65|Uma chave pequena. ^Deve destrancar alguma coisa.
+66|Hum. ^É a chave que estava no elevador, não é...?
+67|Mas acho que nesta sala não há onde usar isso.
+70|É uma chave pequena. De onde será...?
+72|E o que dá pra abrir com ela deve ser...
+77|Um monitor portátil. ^Tá desligado, então não dá pra usar.
+78|Um monitor portátil. ^Acho que não serve pra sair daqui.
+80|Hum... ^Um monitor portátil, é...?
+81|Não aparece nada na tela.
+82|Parece que tá desligado.
+83|E o botão de ligar?
+84|Não tô achando.
+85|Como assim...?
+86|Então como é que liga isso?
+87|Olhe bem, Clover.
+88|Botão realmente não há, mas, em vez disso, ele tem uma entrada USB.
+89|Então, se enfiarmos um cabo aqui, provavelmente...
+90|...ele liga sozinho...?
+91|Deve ligar.
+92|Um monitor portátil. ^Tem uma entrada USB.
+93|Um monitor portátil. ^Tem uma _entrada USB_.
+95|I-Isto é... ^um emissor de raios de energia!
+96|Q-Que nome é esse? Parece coisa pra agradar aluno do primário...
+97|O que é que eu posso fazer? ^Não há outro nome para dar a isto.
+98|E aí, o que esse negócio faz?
+99|É um terminal que emite um raio laser de alta potência.
+100|Quem diria que até uma coisa destas existe neste lugar...
+102|Bom, tanto faz. ^Enfim, vamos instalar esta peça.
+103|Instalar onde...?
+104|Na junta do cabo, ora.
+105|Um emissor de raios de energia roxo. ^Dá pra instalar na junta de um cabo...
+107|Um emissor de raios de energia amarelo. ^Dá pra instalar na junta de um cabo...
+109|A chave que tava no cofre. ^Com ela, deve dar pra abrir a porta de saída...
+113|São armários.
+114|Será que o Quark está bem...?
+115|Ei, o que foi, assim, de repente...?
+116|Nada... É que vi os armários e acabei me lembrando dele.
+117|Desde pequeno, ele gosta de se esconder dentro de armário...
+119|Tem uma fileira de armários aqui.
+120|Ué? ^Este também não abre...
+121|Como no outro, não vejo nenhum buraco de fechadura.
+122|Então quer dizer que não dá pra abrir...
+123|Não adianta... ^Não abre.
+124|Tá trancado?
+125|Parece que sim, mas não vejo nenhum buraco de fechadura.
+126|Se não tem buraco de fechadura, não tem como abrir, né?
+127|É, tem razão. ^Acho melhor desistirmos de abrir este.
+128|Não abre...
+129|Ué? ^Este também não abre...
+130|Como no outro, não vejo nenhum buraco de fechadura.
+138|Trajes de proteção contra vírus...
+139|Se a gente vestir isto e entrar na câmara de descompressão, no andar de baixo...
+141|Enfim, vamos vestir!
+142|Ei, e aí? Conseguiu vestir?
+143|Consegui. ^Tá meio largo, mas dá pro gasto...
+144|Eu também estou pronto.
+145|Então vamos lá? ^Pra câmara de descompressão.
+146|É, vamos.
+147|São trajes de proteção contra vírus. ^Parece que há vários.
+148|Mas não dá pra acreditar mesmo. ^O mundo lá fora, cheio de vírus...
+149|É... ^Isso não pode ser...
+150|De jeito nenhum...
+151|De jeito nenhum...
+154|Acho que o Chefe Zero deixou estes trajes aqui só pra zombar da gente.
+155|Seria bom... se fosse isso...
+158|São trajes de proteção contra vírus.
+160|Não adianta ficar imaginando como tá o mundo lá fora.
+161|Enfim, enquanto eu não conferir com os meus próprios olhos...
+162|Dentro do armário tem trajes de proteção contra vírus.
+163|Já dá pra tirar este traje, né?
+164|Dá, sim.
+165|A gente já destrancou a porta da câmara de descompressão...
+166|É, não há mais por que ficar com ele.
+167|Vamos tirar.
+168|Ufa... ^Que alívio!
+169|Clover, você tá toda suada.
+170|Ah, você pensou em besteira agora, né?
+171|Não pensei, não!
+172|Depois de tirar os trajes, guardem no armário onde estavam, ouviram?
+173|Tááá.
+174|Sigma, não vai cheirar o meu traje, hein?
+175|É claro que não, sua tonta!
+176|E-Este é... o traje que a Clover tava usando...!
+177|Será que eu dou... só uma cheiradinha...?
+178|Idiota! ^O que é que eu tô pensando?!
+179|Numa hora destas... Que falta de respeito!
+180|Mas... se for só um pouquinho...
+181|Snif, snif... ^Snif, snif...
+182|Ahhh, tem o cheirinho da Cloverzinha...
+183|Parece cheirinho de filhote de cachorro em dia de chuva...
+185|Ei! O que é que você tá fazendo, seu tarado?!
+186|Sigma... ^Esse aí... ^é o traje que eu estava usando.
+187|Mentiraaa...
+188|Trajes de proteção contra vírus. ^Acho que não preciso mais vestir isto.
+190|Este é o manual de agora há pouco.
+191|Lembra que eu li em voz alta quando a gente entrou aqui?
+192|Aquele que falava alguma coisa tipo "ao entrar na câmara, vista sempre o traje de proteção"?
+193|Isso.
+194|Ah, falando nisso, acho que tinha mais uma coisa no meio dele, um papel com uma espécie de figura...
+195|Um papel... com uma espécie de figura?
+196|Um banco.
+198|É um banco.
+199|Aquilo que o carro velho dá pra pegar?
+200|Isso é tranco.
+201|Socorro! ^Esqueci tudo que eu ia falar!
+202|Isso é branco.
+203|Tem um banco aqui.
+204|Isto é uma cadeira, né?
+205|Não é um banco?
+206|Dá no mesmo. ^Tudo serve pra gente sentar.
+207|Hum...
+208|Aliás, há uns símbolos estranhos desenhados no assento deste banco.
+209|É. ^Seis símbolos amarelos...
+210|Talvez sejam uma pista de alguma coisa.
+211|No banco tem seis símbolos amarelos desenhados.
+212|No banco tem uns símbolos estranhos desenhados.
+213|Um trapézio, dois triângulos, um junto do outro...
+214|E ainda uma seta, uma estrela e um cilindro...
+215|No último, os triângulos tão virados ao contrário dos outros dois.
+216|Ora, ora, o que será que isso quer dizer...?
+218|Uma parte do assento tá rasgada.
+220|O canto do assento tá rasgado, né?
+221|Sigma, por acaso você comeu?
+222|É claro que não!
+224|É uma tubulação. ^Parece que não há nada de suspeito nela.
+225|Uma tubulação.
+227|Tem uma tubulação aqui.
+228|Tu!
+229|Bu!
+230|Lação!
+231|Uma tubulação comum, sem nada de especial.
+232|Tem uma máquina grande aqui.
+233|No aparelho tem uma figura pintada de várias cores.
+234|Hum... ^Não dá pra entender esta figura.
+235|O que será que ela mostra?
+236|No aparelho tem uma figura misteriosa, pintada de várias cores.
+237|São sete quadrados, pintados de três cores.
+238|Na fileira de cima e na do meio, as cores são verde e roxo. ¶Na de baixo, da esquerda pra direita, são azul-claro, verde e roxo.
+239|Hum... Mas o que será isto, hein...?
+241|Na fileira de cima e na do meio tem quadrados verdes e roxos, ¶e na de baixo tem um azul-claro, um verde e um roxo.
+242|Em cima da cadeira... tá em pé o boneco do Coelho Zero com o traje de proteção.
+243|Será que é pra pôr este aqui...? O boneco do Coelho Zero com o traje de proteção...?
+244|Ei, Sigma, que tal pôr aquele de agora há pouco em cima desta cadeira?
+245|Tem uma cadeira aqui.
+246|O Tenmyouji falou pra eu pôr "aquele de agora há pouco" em cima desta cadeira...
+247|A "posição indicada", na mensagem do monitor, deve ser esta cadeira.
+248|Então é só pôr o traje de proteção pequeno aqui, em pé?
+249|Provavelmente.
+251|Parece que é só pôr o traje de proteção pequeno aqui, em pé...
+252|Hum... ^Ponho este boneco aqui, e...
+256|Não... acontece nada, né?
+257|É-É...
+258|Só com o boneco, não deve adiantar.
+259|Hum? Como assim?
+260|Enfim, pegue isso de volta.
+262|Tem uma cadeira aqui. ^Pus só o boneco nela, e não mudou nada. ^Então quer dizer que...
+263|Hum... ^Pôr o traje de proteção aqui... ^Tenho a impressão de que não é bem isso...
+264|Tem uma cadeira aqui. ^Tenho a impressão de que não adianta nada pôr só o traje de proteção nela.
+265|Tem uma cadeira aqui. ^Acho que é pra pôr alguma coisa em cima dela...
+266|Ei, Sigma, que tal pôr em cima desta cadeira aquilo que a gente pegou agora há pouco?
+268|A Clover falou pra eu pôr em cima desta cadeira aquilo que a gente pegou agora há pouco...
+269|Tem uma cadeira aqui. Será que é pra sentar nela?
+270|O que acontece se eu sentar?
+271|Ela roda, roda, roda, e você fica todo alegrinho.
+273|Falando sério... ^Tá vendo que tem uma espécie de cerca em volta desta cadeira?
+274|Eu acho que isto deve ser tipo um scanner.
+275|E aí, se for mesmo, vai ver, sentando aqui, dá pra descobrir onde o corpo da gente tá doente.
+276|Sério...?
+277|Se é sério, eu não sei.
+278|Só achei que podia ser isso e falei.
+279|Tem uma cadeira aqui. ^Eu sentei nela, mas não aconteceu nada.
+280|Tem uma cadeira aqui. ^Não parece ser pra sentar.
+281|Se for assim, será que é pra pôr alguma outra coisa em cima...?
+283|Hum. ^Agora dá para fazer a inspeção.
+284|Vamos, toque de novo no monitor.
+285|O boneco do Coelho Zero com o traje de proteção. ^Parece que, se eu tocar no monitor, dá pra fazer a tal inspeção...
+286|Hum. ^Agora dá para passar o scanner.
+287|Scanner?
+288|É que eu me lembrei.
+289|Esta máquina serve para ver se um traje de proteção está furado.
+290|No meu trabalho, uma vez consertei uma parecida com esta.
+291|Enfim, com ela dá para passar o scanner no traje que o boneco está vestindo.
+292|Agora só falta...
+293|O boneco do Coelho Zero com o traje de proteção. ^Agora só falta...
+294|A carcaça do aparelho. ^O monitor que eu liguei tá em cima dela.
+295|É a carcaça do aparelho...
+296|Não tô achando o botão de ligar...
+297|Não sei se é no lugar do botão, ^mas tem um cabo saindo lá do fundo.
+298|É, tem mesmo...
+299|É um cabo USB, né? ^Será que é pra ligar nele algum aparelho com entrada USB?
+300|Ei, Sigma... ^você já tem um aí!
+301|Liga logo isso!
+302|Beleza. ^Eu ligo isto aqui, e...
+303|É a carcaça do aparelho. Tem um cabo saindo lá do fundo.
+304|Vamos, Sigma, ligue aquilo nele.
+305|A carcaça do aparelho, com um cabo USB. Acho que dá pra ligar "aquilo" nele...
+306|A carcaça do aparelho. ^Tem um cabo USB saindo lá do fundo.
+308|É a carcaça do aparelho.
+309|Meus sentimentos pela sua perda, tralalá! * ¶Blé, blé, blé, blé! *
+310|I-Isso por acaso é... ^arruaça no velório?!
+311|Vou comer o incenso, nhac, nhac! ^Vou comer o incenso, nhac, nhac!
+314|Talvez dê pra ligar algum aparelho com entrada USB aqui.
+316|É a tal senha. É igual às que vi na Sala AB e na enfermaria que exploramos antes.
+317|Oba!
+318|Digitando isto, dá pra abrir a porta do cofre...!
+319|Hum? ^É uma senha diferente da outra.
+320|Será que esta também é pra abrir o cofre?
+321|Enfim, vamos guardar na memória.
+322|Beleza, enfim, vamos tentar!
+323|Parece que passei, mas os números que eu digitei foram os mesmos de antes.
+324|A tela não mudou.
+327|Conseguiu, Sigma! ^Vem cá ganhar um cafuné!
+328|Ei, para com isso!
+329|Aliás, a cor do monitor mudou.
+330|Ah, é verdade...
+331|Ué? ^Será que... ^eu resolvi?
+332|É, parece que sim...
+333|A cor do monitor mudou...
+334|Hum... ^Não sei.
+335|Que problema... ^O que é que eu faço...?
+336|Tudo bem, Sigma? ^Tá conseguindo resolver?
+337|Dissolver, tô. O meu cérebro...
+338|Ei, será que não falta alguma pista?
+339|Alguma pista...?
+340|Tipo alguma coisa com as cores em ordem...
+341|Se a gente tivesse isso, acho que dava pra saber que números digitar...
+342|Hum, uma pista... Uma pista, é...?
+343|Mas onde será que tá essa pista...?
+344|Tipo num armário do andar de baixo... Não parece um bom lugar pra ter uma?
+345|Um armário... do andar de baixo?
+346|Parece que falta alguma pista.
+347|A Clover falou que ela podia tá num armário do andar de baixo...
+348|Ei, Sigma, você olhou direito aquele _papel com a figura colorida_?
+350|Aquele que tava no armário do andar de baixo, lembra?
+351|Olhando ele, acho que dá pra resolver...
+352|Sigma, ainda não entendeu?
+353|Olhe bem aquele _papel com a figura colorida_.
+354|Em que ordem as cores estão?
+355|Hum... ^Na fileira de cima, a ordem é: ^¶azul-claro, vermelho, azul, amarelo, roxo e preto.
+357|Hum, muito bem... Então agora leia também as cores da fileira do meio e da de baixo.
+358|A do meio é azul-claro, verde, preto, azul e amarelo... ^¶E a de baixo é azul-claro, verde, preto, roxo e amarelo.
+359|Aliás, do lado direito da tela aparecem os sete segmentos de um número digital... ^os sete pedacinhos, não aparecem?
+360|Quando você tocou em cada um, que cor apareceu? ^A cor dos sete segmentos devia ser diferente...
+361|Compare essas cores com as cores do papel, e a resposta vai aparecer sozinha.
+362|Vamos, tente mais uma vez.
+363|Sigma, aquele _papel com a figura colorida_...
+364|Na fileira de cima, a ordem das cores era azul-claro, vermelho, azul, amarelo, roxo e preto, não era?
+365|Era...
+366|Então eu pergunto:
+367|dos sete segmentos do número digital, em qual você toca para aparecer o azul-claro?
+368|Era a barra... horizontal, lá em cima, eu acho.
+369|E o vermelho?
+370|A barra vertical da esquerda, na parte de cima...
+371|Agora me diga também do azul, do amarelo, do roxo e do preto. ^Em qual você toca para aparecer cada um?
+372|Barra vertical de baixo, à esquerda; horizontal, lá embaixo; vertical de baixo, à direita; e horizontal do meio.
+373|Hum. ^Então, dos sete segmentos, só a barra vertical de cima, à direita, fica de fora.
+374|É mesmo.
+375|Vamos, depois disso tudo, você já deve ter entendido.
+376|Tirando dos sete segmentos só a barra vertical de cima, à direita, que número aparece?
+377|O 6...?
+378|Isso, exatamente. ^Já temos o primeiro número.
+379|Faltam dois números. ^É só fazer com eles a mesma coisa que fizemos agora.
+380|Entendi... ^"Azul-claro, verde, preto, azul e amarelo" ¶e "azul-claro, verde, preto, roxo e amarelo"...
+381|É só achar, nos sete segmentos, as partes em que aparecem essas cores, né?
+382|Ei, Sigma, já chega, hein?!
+54|Hum...
+132|Não adianta... ^Não abre.
+133|Tá trancado?
+315|Isto é...
+356|Esse "azul-claro" é aquele da cor do céu, tá?

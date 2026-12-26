@@ -1,0 +1,12 @@
+0|Que lugar é este...?
+1|Deve ser a sala do diretor.
+2|Na porta estava escrito "Director's Office".
+3|Será que isso quer dizer "a sala do Chefe Zero"?
+4|Pode ser que sim.
+5|Ou pode ser que não.
+6|Afinal, é ou não é?
+7|Se perguntar para mim, eu não sei.
+8|Enfim, vamos examinar a sala.
+9|Se for mesmo a sala do Chefe Zero, talvez tenha alguma pista para resolver o mistério.
+10|É, isso mesmo.
+11|Então vamos começar já.

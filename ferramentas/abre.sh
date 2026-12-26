@@ -1,0 +1,1 @@
+powershell -NoProfile -Command "\$p=Start-Process -PassThru -WorkingDirectory 'C:/ZeroEscape_PTBR\teste' 'C:/ZeroEscape_PTBR\teste\ze1.exe'; Start-Sleep 9; Get-Process ze1 -EA SilentlyContinue | % { \$_.Id }" | tr -d '\r' | tail -1

@@ -1,0 +1,19 @@
+0|nov|We leapt out of the magenta door and into the warehouse.|【紫色の扉】を開き、倉庫へと駆け込む。
+1|nov|There stood Tenmyouji, Dio, and Alice.|するとそこには、天明寺、ディオ、アリス……３人の姿があった。
+3|Sig|What the hell is this!?|一体どういうつもりだ！
+4|Sig|Why'd you open one of the AB Rooms before the rest of us got back?!|なんでみんながそろう前にＡＢゲートを開けたんだ！
+5|Ten|Alice and I haven't done anything.|わしとアリスはなにもしておらん。
+6|Ali|Dio apparently felt he didn't need to wait.|ディオが勝手に……。
+8|Dio|You got a problem?|悪いか？
+9|Sig|Yes! Yes I do have a problem!|悪いに決まってるだろうが！
+11|Dio|I don't remember saying anything about waiting until everyone got back to open the AB Rooms.|『みんなが集まらないとゲートを開けちゃいけない』なんて約束、俺はした覚えはないぜ？
+12|Sig|Are you kidding me?!|約束うんぬんの問題じゃないだろう！
+13|Sig|We didn't talk about it because we thought it was common sense!|常識的に考えればわかることだ！
+14|Lun|Sigma's right.|ええ、シグマさんの言うとおりですよ。
+15|Lun|We were able to get back quickly, but...|私たちはすぐに駆けつけられたからいいものの、
+16|Lun|The others could still be stuck somewhere!|ファイさん、Ｋさん、クォークくんの３人は、まだどこかの部屋にいるかもしれないんですよ！？
+17|nov|No sooner were the words out of her mouth...|と、そのとき――。
+18|K|Oh, thank goodness!|ああ、よかった！
+19|K|You're all here!|みなさん、そろっていたのですね！
+27|Ten|Wh-What?!|な――なんじゃと！？
+29|K|His condition could change at any moment.|今はファイさんが付き添って看ていますが、いつ容態が急変してもおかしくはありません！

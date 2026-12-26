@@ -1,0 +1,320 @@
+341|Qua|Hey Sigma... Do you think this number is talking about the number of books?|ねえシグマさん、この数字ってもしかして『本の冊数』を表わしてるんじゃないかな？
+342|Sig|The number of books...?|本の……冊数？
+343|Qua|Yeah.|うん。
+344|Qua|The "334" would mean place the books in the order of 3, 3, 4.|要するに【BOOK 334】っていうのは【本を３冊・３冊・/４冊の順番で配置しろ】ってことなんじゃないかと……。
+345||It says "BOOK 334" on the back of the business cards.|名刺の裏側には【BOOK 334】と書かれていた。
+346||Quark thinks maybe I should put them in the order of 3, 3, 4.|これについてクォークは【本を３冊・３冊・４冊の順番で配置しろ】という意味なのではないかと言っていたが……。
+347|Sig|What's this...?|こいつはなんだ……？
+348|Qua|I checked it out earlier, but I think it's just a business card holder.|さっき中を調べてみたけど名刺ファイルみたいだったよ？
+349|Sig|A business card holder?|名刺ファイル……？
+350|Qua|Yeah. ^It's a file where you put business cards.|うん。文字通り、名刺がいっぱい挿し込まれたファイルのこと。
+351|Qua|They've all got these weird shapes on the back...|その名刺の裏側には、わけのわからない模様みたいなものが描いてあって……。
+352|Qua|I think maybe if you line them up in a particular way, then you'll get some sort of hint.|たぶん並べ替えると、なにかの手がかりが浮かび上がってくるようになってるんじゃないかな？
+353|Sig|Hm. ^Well, I guess we can give it a shot.|うむ。とにかくやってみるか……。
+354|Sig|I think this is right...|たぶん、これで合ってると思うんだが……。
+355|Qua|Then let's look at the other side!|じゃあ名刺の裏側を見てみようよ！
+356|Qua|Maybe the shapes look like something now!|模様が組み合わさって、なにか意味のあるものになってるかも……！
+358||Huh... ^I don't know what to do here.|うーむ……弱ったな……。
+359|Qua|That thing you found in the safe was a hint for this puzzle, right?|シグマさん、金庫に入ってた【名刺ファイルの資料】――/あれが手がかりになってるのは間違いないよね？
+360|Qua|If it is, then that means all the guy names are where they're supposed to be already.|だとすると、男性の名前が書かれた名刺の位置については、もう確定してるってことになるわけで……。
+361|Qua|So why don't you start with that?|まずはそこから始めてみたらどうかなぁ？
+362|Qua|You already know where the guys are supposed to go, right?|シグマさん、男性の名前が書かれた名刺の位置は、もうわかったよね？
+363|Qua|So let's look at the girls.|んじゃあ次は、女性のほうについて考えてみよう。
+364|Qua|How about Carol? What did the hint say she liked?|まずキャロルだけど、例の資料には『彼女はどこが好き』って書いてあったっけ？
+365|Sig|Um...on the far left, I think?|一番左……だったかな？
+366|Qua|Then that would mean she'd be under Bob or Tony, right?|ってことはキャロルの位置は、ボブの下か、トニーの下ってことになるよね？
+367|Qua|Now, where does Ann want to be?|ところでアンが望んでる場所は？
+368|Sig|Near Bob, I guess.|ボブの近くみたいだな。
+369|Qua|Okay, so if Carol is under Bob, then Ann will have to be to the right of him, right?|じゃあキャロルがボブの下に収まっちゃったら、アンはボブの右隣に入るしかないってことになるよね。
+370|Qua|Let's look at Ellen, now.|でもエレンは……？
+371|Sig|She wants to be above Ann.|アンよりも上のほうを望んでるらしい。
+372|Qua|That would make it impossible for Ann to be to the right of Bob, wouldn't it?|だとすると、アンがボブの右隣に来ることはありえないんじゃない？
+373|Qua|Cause being to the right of Bob would put you at the very top...|だって、ボブの右隣ってことは、一番上の行ってことになっちゃうわけで……。
+374|Sig|Since you can't go any higher than that, there's nowhere for Ellen to go.|そこよりも上の行は存在しないから、エレンは行き場を失うことになっちまうわけか。
+375|Qua|Then what does that mean?|ってことは……？
+376|Sig|That Ann should be under Bob.|アンはボブの下で決まりってことになる。
+377|Qua|Then...?|すると……？
+378|Sig|Carol would be under Tony.|キャロルはトニーの下で確定だ。
+379|Qua|Yup. ^There you go, we've figured out placement for two of the six people.|うん。これで６人中２人の位置が決まったことになるね。
+380|Qua|The rest should be easy!|あとはもう、簡単でしょ？
+381|Qua|So where was Carol?|シグマさん、キャロルの位置ってどこだったっけ？
+382|Sig|Under Tony.|トニーの下だ。
+383|Qua|So then who is she next to?|そこって誰の隣？
+384|Sig|Michael...|マイケルの……。
+385|Qua|And where did Kate want to be again?|ところでケイトが望んでる場所は？
+386|Sig|Also next to Michael.|同じくマイケルの隣だ。
+387|Qua|So where would Kate go?|じゃあケイトの位置は？
+388|Sig|To the right of him.|マイケルの右隣ってことになるな。
+389|Qua|So you remember where Sophie wanted to be?|シグマさん、ソフィーが望んでる場所、どこだったか覚えてる？
+390|Sig|I think she said on the far right...|確か一番右だったと思ったが……。
+391|Qua|Well, then she'd be able to go either above John or under Ian, right?|だとすると、ソフィーが入れる場所は、ジョンの上か、イアンの下ってことになるよね？
+392|Qua|But under Ian would also be to the right of Michael...|でもイアンの下は、マイケルの右隣でもあるわけで……。
+393|Sig|And Kate has that spot on lockdown.|先客がいるな。その場所はすでにケイトで確定している。
+394|Qua|So what would that mean?|ってことは……？
+395|Sig|Sophie has to be above John.|ソフィーはジョンの上で決まりか。
+396|Qua|Ellen said she wanted to be above Ann, right?|シグマさん、確かエレンは、アンよりも上のほうの位置を希望してるんだったよね？
+398|Qua|But Sophie's already on top of John, so...|だけど、ジョンの上にはもうソフィーが入っちゃってたりするから……。
+399|Sig|Ellen would go on top of Chris.|エレンはクリスの上ってことになるな。
+400|Qua|Then where would Lola go?|すると残ったローラはどこに？
+401|Sig|Either under Chris or above Michael...|クリスの下、マイケルの上か……。
+402||All right, so if Quark and I are right, the ladies should be placed like this...|クォークと話し合った結果、各女性の名前が書かれた名刺の位置は、次の場所しかありえないことがわかった。
+403||Ann is under Bob. ^Carol is under Tony.^¶Ellen is above Chris. ^Lola is above Michael.|アンはボブの下。キャロルはトニーの下。/エレンはクリスの上。ローラはマイケルの上。
+404||Sophie is above John. ^Kate is under Ian. ^¶Now all I have to do is align the cards right.|ソフィーはジョンの上。ケイトはイアンの下。/さあ、この配列の通りに並べ替えてみよう。
+405|Sig|Hmm... ^I don't get it.|うーん……わからん。
+406|Qua|Maybe you don't have enough information.|手がかりが足りないんじゃないかなぁ？
+407||I probably don't have enough information. ^I need to find some more clues.|どうやら手がかりが足りないようだ。もう少し室内を調べてみよう。
+408|Sig|Gah... ^It's not opening.|チッ……。開かないな。
+409|Qua|Is it locked?|鍵がかかってるの？
+410|Sig|Yeah, looks like it.|ああ、そうみたいだ。
+411|Qua|I don't see anything that looks like a keyhole, though. ^There's this diamond-shaped hole in the middle, though...|でも鍵穴みたいなものは見当たらないよ？真ん中にひし形の穴はあいてるけど……。
+412|Qua|Do you think we're supposed to stick something in there?|ここになにかを挿し込むのかなぁ？
+413|Qua|Also, could you...put that away? ^It's scaring me!|ってシグマさん、そんな物騒なもの握りしめたまま、たたずまないでくれる！？怖いじゃん！
+414|Sig|This spear thing?|ああ、この短い槍のことか？
+416|Qua|Hey... ^Wait a minute... ^The tip of that spear is...|あれ？ちょっと待って？その槍の先端って……。
+417|Sig|Ha! It opened!|よし、開いたぞ！
+418|Ten|That drawer's got a diamond-shaped hole.|シグマ、その引き出しにはひし形の穴があいておるな。
+419|Ten|Don't you think you've got something that oughta fit in there?|さっき手に入れたアレの先端……そこにちょうど突き刺さりそうではないか？
+420||A locked drawer. ^There's a hole in the front of it that's shaped like a diamond.|ロックのかかった引き出しだ。中央にひし形の穴があいている。
+421||I think Tenmyouji was right, this should fit in there perfectly...|天明寺の言った通り、さっき手に入れたアレの先端が、ちょうど突き刺さりそうだが……。
+423||Maybe I can fit something in there...|もしかして、ここになにかを挿し込めば……。
+424|Qua|There's something in here...|中になにか入ってるね……。
+425|Sig|Is it a key?|鍵か……？
+426|Ten|Well well, what do we have here? Haven't seen a computer this old in a while.|これはこれは、ずいぶんと古めかしいタイプのPCじゃな。
+427|Sig|There's something on the screen...|画面になにか表示されてるぞ。
+428|Qua|Is that a lion eating a hamburger?|ライオンが大きなハンバーガーをかじってるのかなぁ？
+429|Sig|I...really don't think so...|絶対に違うと思うが……。
+430|Ten|I think the lion's got two heads.|ライオンの頭、２つあるようじゃのぉ。
+431|Qua|Looks like a monster from Greek myth or something.|神話かなにかに出て来る怪獣みたい。
+432|Sig|It looks like it's asking for an ID and password underneath the lion.|その下にはIDとパスワードの入力欄があるな。
+433|Ten|Huh...|じゃが……。
+434|Ten|The keyboard doesn't seem to be working, though.|キーボードはまったくの無反応じゃ。
+435|Qua|I guess we can't enter anything, then.|それじゃあ入力のしようがないね。
+437||An old computer. ^The keyboard doesn't seem to work, so we can't really do anything with it.|旧式のPCだ。キーボードがまったく言うことを聞いてくれないため、どうすることもできない。
+438||Might as well leave it alone for now.|ひとまずこのマシンのことは放っておくしかないだろう。
+439||A large safe.|大きな金庫だ。
+440|Sig|Man, this safe is really big.|おそろしく巨大な金庫だな。
+441|Qua|There's gotta be, like, a hundred billion dollars in there!|これだけ大きいと100兆ドルとか詰まってそうだね。
+442|Sig|Heh. You're such a kid.|ふっ、子どもの発想だな……。
+443|Ten|Maybe they're just hiding something they really don't want people to see.|あるいは絶対に見られたくないものが収められておるのかもしれん。
+444|Ten|Like some...videos...|たとえば、すこッチなビデオとかな。
+445|Sig|I'm not sure I like the way you said that...|なんだよ、すこッチなビデオって……。
+446|Qua|Let's just open it up and find out.|とにかく、開けてみようよ。
+447|Sig|Ugh, I don't think...|いや、このままじゃおそらく……。
+448|Sig|See?|……な？
+449|Qua|Is it locked?|ロックがかかってるの？
+450|Sig|Yeah.|そのとおり。
+451|Ten|There's a circular input panel on top of the handle.|ハンドルの上部に円形の入力パネルがついておるのぉ。
+452|Ten|It looks like the one on the pressure exchange chamber's door.|どうやら、減圧室の扉に設置されておったものと同じ仕組みのようじゃ。
+453|Sig|So if we just do the same thing we did then...|ってことは、あのときと同じことをすれば……。
+454|Sig|All right, let's do it!|よし、やってみよう！
+455|Qua|Good job! ^You did it!|やったね、シグマさん！クリアできたみたいだよ！
+456|Ten|Hm. Nice work. ^Very impressive.|ふむ、でかしたぞ、シグマ。お手柄じゃ。
+457|Sig|Let's have a look inside.|それじゃあさっそくだが、中身を拝見といくか。
+458|Qua|A hundred billion dollars!|100兆ドル！
+459|Ten|Videos!|すこッチなビデオ！
+460|Sig|Yeah, yeah...|はいはい……。
+463|Sig|Sorry guys.|残念だったな。
+464|Sig|Looks like all we've got is a binder and...a deer.|入ってたのは１冊のバインダーと……鹿だけだ。
+465|Qua|So...a bine-deer.|略すと『バ鹿』になるね……。
+466|Ten|What the hell is this? Is Zero just making fun of us?|むぅ……どうもこけにされた気分じゃわい。
+467|Sig|Hm... ^What should we do with this stuff?|うーん……どうしたもんか……。
+468||Arg... ^Damnit.|くっ……。弱ったな……。
+469|Qua|You know how we took the paper off the globe and got that world map?|ねえシグマさん、地球儀に貼りつけられてた紙をひっぺがして、世界地図を手に入れたよね？
+470|Qua|I think the lines we saw on that map have something to do with this puzzle.|あの地図に描かれてたラインって、ここの仕掛けと、なにか関係があるんじゃないかなぁ？
+471|Qua|Mr. Sigma, were you even listening to me?|シグマさん、さっきのぼくの話、ちゃんと聞いてた？
+472|Qua|Look at the map again.|地球儀に貼りつけられてたあの世界地図、もう一度よく見てよ。
+473|Qua|The red and green dots are connected, and the magenta and yellow dots are connected. ^So are the white and cyan dots. See?|【赤い点と緑の点】【紫の点と黄色の点】/【白い点と水色の点】が、線で結んであったでしょ？
+474|Qua|I think that's pretty much what we're supposed to do here.|あれがきっと、つなぐべき色の組み合わせなんだよ。
+475|Qua|In other words, you need to connect the red and green, the magenta and yellow, and the white and cyan.|要するに【赤と緑】【紫と黄色】【白と水色】を、それぞれ接続してやればいいってこと。
+476|Qua|Without letting the lines cross, of course.|もちろんラインが交差しないように気をつけながらね。
+477|Qua|Now give it another try!|さあ、もう一度やってみて！
+478|Qua|You still don't get it? Well, try this...|シグマさん、もしわからないんだったら、こんなふうにやってみたらどうかなぁ？
+479|Qua|First, connect the white and cyan points by drawing a line that goes close to the purple point.|まず【白と水色】を紫に近いほうのルートで結ぶの。
+480|Qua|Then you need to connect the red and green points by drawing a line that goes close to the yellow one.|次に【赤と緑】を黄色に近いほうのルートで接続。
+481|Qua|Finally, connect the yellow and magenta points and avoid the two lines you already drew.|んで最後に【黄色と紫】を、それら２本のラインを避けるようにしてつないでみるんだ。
+482|Qua|So basically just draw an "S." ^I think that oughta work...|ちょうどＳの字を描くような感じでね。そうしたら、きっと上手くいくと思うんだけど……。
+483||So, here's what Quark told me to do...|確かクォークはこんなことを言っていた。
+484||First connect the white and cyan points by drawing a line that goes close to the purple point.^¶Then connect the red and green points by drawing a line that goes close to the yellow one.|まず【白と水色】を紫に近いほうのルートで結ぶ。/次に【赤と緑】を黄色に近いほうのルートで接続。
+485||Finally, connect the yellow and magenta points with a line that avoids the ones I already made.|そして最後に【黄色と紫】を、今引いた２本のラインを避けるようにしてつないでみる。
+486||Let's give it a shot...|こうすれば、上手くいくようなのだが……。
+488|Sig|How do I know which colors to connect?|一体何色と何色を線で結べばいいんだ？
+489|Ten|If you don't know that, you're probably missing some information.|それがわからんということは、手がかりが足りんということじゃろう。
+490|Qua|Hey...|あっ……。
+491|Sig|What's up?|どうしたんだ？
+492|Qua|What about that globe...|そう言えば、あの地球儀に……。
+493|Sig|Globe?|地球儀……？
+494||I don't have enough information to figure this one out.^¶Quark mentioned a globe, though...|どうやら手がかりが足りないようだ。/クォークは『あの地球儀に……』と言っていたが……。
+495||A mounted deer.|壁に掛けられた鹿の剥製。
+496||The paint on the deer and the paint on the wall fit together to make what looks like an "E."|鹿のペイント部分と壁のそれとが組み合わさって【E】と書いてあるように見える。
+497||E, huh...|【E】か……。
+498||The balloon is in the way. I can't see the deer...|風船に隠れて鹿の剥製が見えない……。
+500|Ten|It's a mounted deer.|鹿の剥製じゃな。
+501|Ten|The paint on the deer and the wall behind it looks like it fits together...|赤いペイント部分が壁のそれと組み合わさって、なにか意味のある模様を描いておるようじゃが……。
+502|Ten|Hard to tell what it is from here, though. ^Maybe if we look at it from another angle...|ここからではよくわからんな。角度を変えて見ないと。
+503||It looks like the paint on the wall matches up with the paint on the deer somehow, but...|鹿のペイント部分と壁のそれとが組み合わさって、なんらかの模様が構成されているように見える。
+504||It's hard to tell from here.|だが、なにが描かれているのか、この角度からではよくわからない。
+505|Qua|The deer's looking at me, Grandpa...|じっちゃん、鹿がこっちを見てるよぅ……。
+506|Ten|Buck up, it's just a fake.|シカトじゃ、シカト。
+507|Sig|All right, so there's a binder in the safe.|さっきも言ったが、金庫の中にバインダーが入ってるな。
+508|Qua|It's got two pieces of paper in it.|紙が２枚、挟まってるね。
+509||A bookshelf.|本棚だ。
+510||The paint on the bottle of brandy matches up with the paint on the back wall to make an "H."|ブランデーボトルのペイント部分と、奥の壁に塗られた赤い部分が組み合わさって【H】と書いてあるように見える。
+511||H...|【H】か……。
+512||A bookshelf. ^Something's off about it...|本棚だ。なにかこうしっくりこないものがある。
+513||A bookshelf. ^There's some paint inside it.|本棚だ。奥の壁に赤い塗料が……。
+514|Sig|I tried putting the good brandy on the coaster, but...|とりあえず高級なブランデーのボトルを、コースターの上に置いてみたが……。
+515|Sig|Hm... ^I tried putting it there before...|うーむ……さっきのボトルを置いてみたが……。
+516|Ten|You just put it back. ^Did you really expect something to happen?|もともとそこに置いてあったものを、もとに戻しただけじゃろ。特になんの変化も見当たらんぞぃ。
+517|Sig|No, not really...|だよな……。
+518|Qua|That coaster's green. ^It looks like there used to be a bottle on it.|緑色のコースターだよ。ボトルが置いてあった跡がくっきりとついてるね。
+519||A green coaster. ^It looks like a bottle used to sit on it.|緑色のコースターだ。ボトルが置かれていた跡がくっきりと残っている。
+520|Qua|W-Wait!|ちょ、ちょっと待って！
+521|Qua|I don't think you need to move the books around anymore.|シグマさん、その本、もう動かさなくてもいいんじゃないかな？
+522|Qua|Remember? The back of the business cards said "BOOK 334."|ほら、名刺の裏側に――【BOOK 334】って書いてあったでしょ？
+523|Qua|So if that meant to arrange the books in the order 3, 3, 4...|あれが【本を３冊・３冊・４冊の順番で配置しろ】って意味だったとしたら……。
+524|Sig|Oh... ^Yeah, I guess I already did that.|なるほど……。すでに目的は達成されてるってわけか。
+525||I've already put the books in the right order. ^I probably don't need to mess with them anymore.|すでに本は３冊・３冊・４冊の順番で並んでいる。もうこれを動かす必要はなさそうだ。
+526||The bottom left section of the bookshelf. ^There aren't any books on it now.|本棚下段の左側だ。今は本が置かれていない。
+527||The bottom center section of the bookshelf. ^There aren't any books on it now.|本棚下段の中央だ。今は本が置かれていない。
+528||The bottom right section of the bookshelf. ^There aren't any books on it now.|本棚下段の右側だ。今は本が置かれていない。
+529||A fake mounted deer.|壁に鹿の剥製が掛かっている。
+530||There's some red paint on this part of the wall.|壁の一部に赤い塗料が塗られている。
+531||There's some red paint on this part of the wall. ^It looks like I could put something on the wall right next to it, too.|壁の一部に赤い塗料が塗られている。そのすぐ隣には、なにかの挿し込み口がある。
+532|Sig|There's red paint on the wall.|壁に赤いペンキみたいなものが塗られてるな。
+533|Qua|It looks like there's an outlet right next to it.|そのすぐ隣にはコンセントみたいなものがあるよ。
+534|Sig|Why would somebody put an outlet this high up?|なんであんな高いところにコンセントが……。
+535|Ten|Well, it's...probably not an electrical outlet.|いや……あれはおそらく、電気のコンセントではないじゃろう。
+536|Qua|What is it then?|じゃあ、なんなの？
+537|Ten|I think you're supposed to insert something into it.|なにかを支えるための挿し込み口ではないか？
+538|Sig|Like what?|なにかを支えるって……。
+539|Qua|Maybe the deer...?|たとえば、今シグマさんが抱きかかえてる鹿の剥製とか？
+540|Ten|Yes! That's it!|おお、まさにそれじゃよ！
+541|Ten|Remember how there are two pegs on the back of the mount? ^I'll bet they fit perfectly.|その剥製、背面のところに２つの突起がついておる。たぶんあの挿し込み口にぴったりと嵌るじゃろう。
+542|Ten|Give it a try.|さあ、さっそく試してみてくれ。
+543|Sig|Well, looks like you were right.|よし、嵌ったぞ。
+544|Ten|What are you doing?|シグマ、なにをしておる？
+545|Ten|You've got the thing that goes in there, don't you?|さっき手に入れたアレ、そこの挿し込み口にぴったりと嵌りそうではないか。
+546|Ten|Stop screwing around.|さあ、早く取りつけてみるんじゃ。
+547||There's some red paint on the wall here. ^And some kind of...jack next to it.|壁の一部に赤い塗料が塗られている。そのすぐ隣には、なにかの挿し込み口のようなものが……。
+548||Tenmyouji seems to think that I need to mount something here, but...|天明寺はその挿し込み口に『アレを取りつけてみろ』と言っていたが……。
+549||There's paint on the wall here.|壁の一部に赤い塗料が塗られている。
+550||Next to the paint is some sort of...jack that looks kind of like an electrical outlet.|そのすぐ隣には、コンセントのような形をした、なにかの挿し込み口が……。
+551||There's some sort of round...thing on the floor here.|なにかの装置がある。
+552|Sig|What's this? ^Is it one of those vacuuming robots you see on TV?|なんだ、この円盤みたいな物体は……？通販で買ったお掃除ロボットか？
+553|Ten|You got me. Looks like a machine of some sort.|なにかの装置であることは間違いなさそうじゃが、こんな機械はわしもお目にかかったことがないのぉ。
+554|Qua|Well, is it turned on?|電源は？入ってないの？
+555|Sig|Don't think so.|ああ、うんともすんとも言わないな。
+556||Let's see if... ^Nope, no luck.|その後、俺たち３人はありとあらゆる手を尽くして、その装置の起動を試みたが……。
+557|Ten|Huh. ^Nothing.|ダメじゃな。まったく動き出す気配がない。
+558|Sig|Might as well give up.|あきらめるしかないか……。
+559|Qua|Yeah. ^Let's go look at something else. We can always come back to it later.|うん。この装置のことは放っておいて、探索を続けたほうがいいと思う。
+560|Sig|Right.|そうだな。
+561||No idea what this thing is. ^Might as well leave it alone for now.|正体不明の謎の装置だ。とりあえず放っておいても問題なかろう。
+562||A suit of armor, complete with helmet.|兜のついた西洋甲冑。
+563||With the helmet on, the paint on the armor and helmet looks like an "L."|兜のペイント部分と鎧のそれとが組み合わさって【L】と書いてあるように見える。
+564||L, huh...|【L】か……。
+565||A suit of armor. ^There's some paint on it.|西洋甲冑だ。一部にペンキのようなものが塗られている。
+566|Ten|The paint on the helmet and armor lines up...|兜のペイント部分と鎧のそれとが組み合わさって、なにやら文字を形成しておるように見えるな。
+567|Qua|But I can't really tell what it is from this angle. ^It looks kinda warped...|でも、この角度から見ても確信が持てないね。なんか微妙にゆがんじゃってて……。
+568||The paint on the helmet and armor look like they line up somehow...|兜のペイント部分と鎧のそれとが組み合わさって、なんらかの文字が形作られているように見える。
+569||But I can't really tell what they're supposed to look like from this angle.|だが、その文字がなんなのかは、このアングルから見ただけでは断言できない。
+570||It looks like there's something in the suit of armor's left hand...|ところでこの甲冑、左手に武器のようなものを握りしめているが……。
+571|Sig|A suit of armor...|西洋甲冑か……。
+572|Ten|Well, it's not really a full suit of armor, is it?|いや、正確に言うと『西洋カッ』じゃな。
+573|Ten|I mean, it's missing the helmet.|甲冑の甲は鎧のこと、冑は兜のことを指す。
+575|Sig|So what would we call it?|『西洋カッ』なわけか……。
+576|Ten|I'm not sure...|ふむ。
+577|Sig|Okay, well, I'm just gonna go ahead and call it a suit of armor, okay?|だが『西洋カッ』じゃあまりにも発音しづらいから、便宜的に『西洋甲冑』と呼ぶぞ？
+578|Ten|Suit yourself.|かまわんよ。ただの戯れ言じゃ。
+579|Sig|...Anyway, it's got some red paint on the neck and shoulder area.|ところでこいつ、首から肩にかけて赤いペイントが施されてるな。
+580|Ten|Are you sure it's paint? It could be blood.|血かもしれんぞ。
+581|Qua|H-Hey! ^Don't say stuff like that!|ちょ、ちょっとじっちゃん！怖いこと言わないでよ！
+582|Qua|Being in a room with a headless suit of armor is creepy enough!|ただでさえ首なしの騎士みたいで気味が悪いのに……。
+583|Ten|Well, why don't you give him his head back then, Sigma?|ではシグマ、こやつに頭を取りつけてやってくれんか？
+584|Ten|You've got it right there.|今おまえさんが抱えておるのは、こやつの首じゃろう。
+585|Ten|What are you waiting for?|さあ、頼む。
+586|Ten|Yes, that suits him.|ふむ。これで完璧な西洋『甲冑』になったな。
+587|Qua|C'mon Sigma! Hurry up and give him his head back!|ねえシグマさん、早く頭を取りつけてあげようよ！
+588||A headless suit of armor. ^I think I have its head.|頭部のない西洋甲冑だ。彼の頭を俺はすでに持っているような気がする。
+589||A headless suit of armor. ^There's red paint on the neck and shoulder.|頭部のない西洋甲冑だ。首から肩にかけて赤いペイントが施されている。
+590||A headless suit of armor. ^It looks like it's holding something in its left hand.|頭部のない西洋甲冑だ。左手に武器のようなものを握りしめている。
+591||A headless suit of armor. ^It looks like it's holding something in its right hand.|頭部のない西洋甲冑だ。右手に武器のようなものを握りしめている。
+592||A headless suit of armor. ^I think it's got something in each of its hands.|頭部のない西洋甲冑だ。両手に武器のようなものを握りしめている。
+593||I can't reach: It's too far away.|遠すぎて手が届かない。
+594|Sig|Huh? ^What's that?|お？なんだ、ありゃ……。
+595|Sig|You think maybe it's an...eye? Watching us?|鳩よけのマークか？
+596|Qua|Uh...I don't think so.|ち、違うと思うよ、シグマさん……。
+597|Ten|I think it's a target.|あれはおそらく的じゃろう。
+598|Sig|Like a bullseye?|的？
+599|Ten|Yeah. You're supposed to shoot it.|ここを射抜けということじゃ。
+600|Sig|Shoot it with _what_?|射抜くって、弓を使ってか？
+601|Ten|Don't be an idiot.|バカもん。自分の手を見てみろ。
+602|Ten|You've already got what you need.|すでに使えそうなものを握りしめておるじゃろうが。
+603|Sig|Okay, I'll just use this slingshot to—|よし、このスリングショットを使って、と……。
+604|Ten|Whoa, hold on there. ^Do you actually have something to fire?|待て、シグマ。そのスリングショットに弾はあるのか？
+605|Sig|Oh... ^No, I guess I don't.|弾？いや、そんなものないが……。
+606|Qua|What are you going to shoot it with, then?|だったらどうやってあの的を射抜くつもりだったの？
+607|Sig|With...mind bullets...|もちろん気功的なもので……。
+608|Ten|It's called "telekinesis," Sigma.|はぁ……やれやれ……。
+609|Ten|Anyway, I figured that'd slip your mind, like everything else. ^Here, I grabbed this off the floor earlier.|まあ、そんなことではないかと思ってな。さっきそこに転がっておったものを拾っておいたんじゃ。
+610|Ten|Take it.|さあ、受け取れ。
+611||Oh, this is the key we used to start the facial recognition device...|天明寺がくれたもの……それは顔認証装置を起動させたときに使った小さな鍵だった。
+612|Sig|Thanks, man. ^I guess I don't have to use my special psychic powers after all!|悪いな、助かるよ！これで気功的なものを使わずに済みそうだ！
+613|Sig|Here goes.|というわけで、さっそくだがいくぞ！
+614|Sig|Aiming...|狙いを定めて……。
+615|Sig|Three...^two...^one...^fire!|３……２……１……発射！
+616|Ten|Whoa, nice aim.|おお、見事に命中したな。
+617|Qua|You got it right in the center!|ど真ん中だったね！
+618|Qua|Don't you have something you can shoot it with?|シグマさん、さっき手に入れたアレ……使ってみたらどうかなぁ？
+619|Qua|I think it'd be perfect.|的を射抜くにはうってつけの道具だと思うんだけど……。
+620||There's a bullseye on the balloon. ^I think I have just the thing...|風船に的のような模様が描かれている。さっきのアレを使ってみるか……。
+621||There's a bullseye on the balloon.|風船に的のような模様が描かれている。
+622||I feel like I'm supposed to shoot it, but with _what_?|どうやら『ここを射抜け』ということのようだが、一体なにを使って……？
+623|Sig|A balloon.|風船が浮かんでるな。
+624|Sig|You want it, Quark?|クォーク、もらってったらどうだ？
+625|Qua|I don't need a balloon. ^I'm not a kid.|要らないよ……。子どもじゃないんだから。
+626|Sig|Really? How old are you?|おまえが子どもじゃないんなら、一体誰が子どもになるんだよ。
+627|Qua|I'm...twenty.|ぼく……20歳だもん。
+628|Sig|What?! No way!|う、嘘だろ！？
+629|Qua|Gotcha! ^Ha ha ha ha...|嘘に決まってるじゃん。ぷぷぷっ……。
+630||There's a balloon in the middle of the room.|部屋の真ん中に風船が浮かんでいる。
+631||Some limp pieces of destroyed balloon.|割れた風船の破片だ。
+632|Sig|You must be feeling pretty tired, Tenmyouji. All the excitement can't be easy for someone of your age. Why don't you sit down for a bit?|なあ、天明寺、あんたももう年なんだし、そこの椅子でちょっと休んだらどうだ？
+633|Ten|Hphm. ^I'm not so old I need the likes of _you_ worrying about me.|ふん。おまえさんに心配されるほど、わしは老いぼれてはおらんよ。
+634|Sig|That so? ^Well I think I'll just have a seat then.|そうか。それじゃあ遠慮なく俺が……。
+635|Sig|Aaaahh...|どっこいしょと。
+636|Ten|Look!|見ろ、シグマ！椅子の上に――！
+637|Sig|Oh, hey, there's the helmet for the suit of armor.|ああ、甲冑の頭部――兜がのっかってるな。
+638|Sig|There's a lever next to the chair.|椅子の隣にレバーが設置されてるな。
+639|Ten|Why don't you pull it?|引いてみたらどうじゃ？
+640|Sig|What's going to happen?|引くとどうなる？
+641|Ten|C'mon, is it really that hard to figure out?|なんとなく想像はつくじゃろう。
+642|Sig|You think it's going to go back into the wall?|もしかして、さっきのどんでん返しが、もう一度どんでん返るのか？
+643|Ten|Pull the damn thing and find out!|じゃから、それを確かめるためにレバーを引いてみろと言っておるんじゃ。
+646|Sig|All right, let's give it a try.|わかった。やってみよう。
+647|Sig|Here...I..._go_!|せーの……よっと！
+648|Sig|All right.|わかった。
+649|Sig|I guess I should start by sitting in the chair...|それじゃあまずは椅子に座ってと……。
+650|Sig|Then I pull the lever...|次にレバーを……。
+652|Sig|If I pull it again the chair should turn back around...right?|もう一度このレバーを引いたら、もとに……ちゃんと戻れるんだろうな？
+653|Sig|Ah, whatever. ^Not like I have a choice.|まあいい。とにかく試してみるしかない。
+654|Sig|Ha!|うりゃっ！
+655||There's a "P" painted on the wall in red paint.|壁に赤い塗料で【P】と書かれている。
+656||P, huh...|【P】か……。
+657||A circular table. ^There's nothing else on here.|丸テーブルだ。他にはなにもない。
+658|Sig|Looks like there's something on the table...|丸テーブルの上になにかあるな……。
+659|Sig|Is that a battery?|薄型の……バッテリーか？
+660||The door we came in through.|俺たちが入って来た扉だ。
+661|Ten|Where are you going, Sigma?|シグマ、どこに行くつもりじゃ？
+662|Ten|That's the door we came in through. No point going back out it.|それはわしらが入って来た扉じゃ……。引き返しても意味がない。
+663|Ten|Even if you go all the way back, all you'll find is a closed Chromatic Door.|来た道をたどっていっても、その先にあるのは閉ざされた/ＣＤだけじゃからな。
+664|Ten|You _do_ know that, right?|わかっておるじゃろう？
+665||The door we came in through. ^Not much point going back out it.|俺たちが入ってきた扉だ。引き返しても意味がない。
+666||The exit, presumably.|出口と思しき扉だ。
+667|Qua|What are you doing?|ねえシグマさん、なにしてるの？
+668|Qua|Hurry up and unlock the door!|早くロックを解除してよ。
+669||The exit, presumably. ^If I want to open this door...|出口と思しき扉。ここを開くには……。
+670||The exit, presumably. ^It's locked.|出口と思しき扉。ロックがかかっていて開かない。
+671||The door lock. ^It says "LOCK" right now.|扉の開錠装置のようだ。【LOCK】と表示されている。
+672|Sig|You guys ready?|天明寺、クォーク、準備はいいか？
+673|Qua|Yeah!|ＯＫだよ！

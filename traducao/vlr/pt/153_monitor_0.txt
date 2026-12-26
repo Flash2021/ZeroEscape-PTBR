@@ -1,0 +1,336 @@
+0|Uma ampulheta... ^A areia é vermelha.
+1|Sigma, esta ampulheta... parece que há alguma coisa gravada na parte de cima.
+2|Parece que é o número 4.
+3|4? ^Como assim, 4...?
+4|Pela velocidade com que a areia cai, não será que ela marca 4 segundos?
+5|Quer dizer que, depois de virada, a areia leva 4 segundos para cair toda.
+6|Uma ampulheta com areia vermelha. ^Parece que ela marca 4 segundos.
+7|Uma ampulheta com areia vermelha. ^Parece que ela marca 4 segundos.
+9|Uma ampulheta com areia amarela. ^Na parte de cima tá gravado o número 11.
+17|O leão da parede tá com o botão do Sol na boca.
+18|Vou acender a luz, tá?
+19|Sim, por favor.
+20|Isto é um leão...? ^O que será que ele tem na boca?
+21|Não é algum botão? ^Parece que dá para apertar.
+22|Tem alguma coisa gravada nele, bem de leve.¶Isto é...
+23|A marca... do Sol...
+24|Ei, então este leão tá "com o Sol na boca"...?
+25|Sim...
+28|Bom, deixe isso para lá. ^Agora, o que importa é sair daqui.
+29|Vou apertar este botão do Sol. ^Está bem?
+30|T-Tá, tudo bem...
+31|O-O que foi...? ^A luz apagou.
+32|Parece que era o interruptor da luz.
+33|Tem... ^nove chaves aqui.
+34|Em cima há uma marca que parece um raio. ^Deve ser um quadro de luz.
+35|Hum... ^Tão todas no vermelho, então agora tá tudo desligado, é...?
+36|Por enquanto, que tal levantar uma qualquer?
+37|Ei, você não ouviu alguma coisa agora...?
+38|É, ouvi mesmo... ^Um som de alguma coisa ligando...
+41|Sigma... Não temos tempo para ficar mexendo nos disjuntores.
+42|É só pra relaxar. ^Dá vontade de ver o que acontece, né?
+43|Chega. Olhe os nove monitores.
+44|O que está fazendo...?
+45|Tá bom. ^É pra olhar os nove monitores, né?
+46|Uma estante de desenho diferente.
+47|Uma estante de desenho diferente. ^A coisa que tá na prateleira do meio me deixa curioso...
+48|Deste lado também tem uma estante com o mesmo desenho da outra...
+49|É. ^Será que isso tem algum significado?
+50|Uma estante de desenho diferente. É feita de 8 hexágonos e 10 triângulos.
+51|Uma estante de desenho diferente. ^A coisa que tá na prateleira do meio me deixa curioso...
+52|O que será isto...? ^Algum aparelho?
+53|Não. O formato é diferente, mas deve ser só uma estante.
+54|Uma estante feita de 8 hexágonos, é...?
+55|E, entre um hexágono e outro, há triângulos encaixados.
+67|A estante de desenho diferente... ^Ela acendeu. Vai ver é ligada ao interruptor da luz.
+68|Ei, o formato desta estante, e as cores também... ^Você já não viu isto em algum lugar?
+69|A estante tá brilhando em vermelho e verde. Pensando bem, eu vi uma coisa parecida em algum lugar...
+70|Ah, lembrei.
+71|O quebra-cabeça que apareceu na tela daquele painel... O formato é igual.
+72|Hum. ^E as cores também. ^Vermelho e verde, iguais.
+73|Quer dizer que...
+74|Sim, esta deve ser a resposta.
+75|Acho que basta deixar os hexágonos e os triângulos do quebra-cabeça com as mesmas cores desta estante.
+77|A estante tá brilhando em vermelho e verde.
+78|Parece que as cores desta estante são a resposta do quebra-cabeça que apareceu no painel.
+80|Ei, olha. ^A estante acendeu.
+81|É, e os hexágonos e os triângulos têm cores diferentes.
+82|Será que é dica de alguma coisa...?
+83|Pode ser...
+84|A estante acendeu. ^Parece que a cor da luz dos hexágonos é diferente da dos triângulos.
+85|Uma estante... Parece que, quando a luz da sala apaga, ela brilha em vermelho e verde.
+87|Uma estante. Quando a luz da sala apaga, ela brilha em vermelho e verde.
+88|Parece que as cores que ela mostra nessa hora são a resposta do quebra-cabeça que apareceu no painel.
+89|Uma estante. Já descobri que ela brilha quando a luz da sala apaga.
+90|Mas, sei lá, acho melhor examinar ela acesa mais uma vez.
+91|Uma estante de desenho diferente... É feita de hexágonos e triângulos.
+93|Ei, olhando bem, estes hexágonos e triângulos não parecem coisas que acendem?
+94|Que acendem...?
+95|É. ^Parece que há uns painéis luminosos especiais embutidos neles...
+96|Uma estante feita de hexágonos e triângulos... ^Se isto acendesse...
+97|Uma estante feita de hexágonos e triângulos. ^Parece que ela brilha quando a luz da sala apaga.
+99|Uma estante feita de hexágonos e triângulos. ^Parece que, quando a luz da sala apaga, ela brilha em vermelho e verde.
+101|No escuro, dá pra ver de leve uma cadeira vermelha...
+102|Uma cadeira.
+103|Hum. Uma cadeira vermelha.
+104|Uma cadeira vermelha.
+105|Uma cadeira vermelha...
+106|Posso me sentar nesta cadeira?
+107|Tá de brincadeira?!
+108|Tem uma cadeira vermelha aqui.
+109|No escuro, dá pra ver de leve uma cadeira verde...
+110|Uma cadeira, é...?
+111|É, e é verde.
+112|Uma cadeira verde.
+113|Uma cadeira verde...
+114|Upa, com licença.
+115|Não senta!
+116|Tem uma cadeira verde aqui.
+117|No escuro, dá pra ver de leve uma cadeira amarela...
+118|Tem uma cadeira amarela aqui.
+119|Uma cadeira amarela.
+120|Uma cadeira amarela...
+121|Cadeira, beira, feira... Qual é a "eira" que dá para comer?
+122|Hum... Macaxeira? Ou então bananeira.
+123|Bééé! ^A resposta certa é: lavadeira, aquele passarinho.
+124|Não come o bicho!
+125|Tem uma cadeira amarela aqui.
+126|Um painel de controle. ^Tem um monitor no meio.
+127|Um painel de controle curvo. ^Tem um monitor no meio.
+133|Uma mesa comprida cheia de controles... ^Um painel. ^Tem um monitor no meio.
+134|Este deve ser o painel principal.
+135|O painel principal. ^Tem um monitor no meio.
+136|Tem dois ícones na tela.
+138|No alto da tela, à esquerda, tem um ícone com um desenho estranho.
+140|No meio da tela apareceu a janela pra digitar a senha.
+144|No alto da tela, à esquerda, tem um ícone com um desenho esquisito.
+150|No alto da tela, à esquerda, tem um ícone de ampulheta.
+154|Não dá... ^Não sei.
+155|A cadeira deste painel é vermelha, não é?
+156|E daí...?
+157|Nada, é só uma coisa que me chamou a atenção.
+158|Qual será a senha deste painel?
+159|Como a Phi falou, a cadeira vermelha até que me deixa curioso, mas...
+160|Ei, a cadeira que fica neste painel é vermelha, não é?
+161|É.
+162|Então não será que ela tem a ver com alguma coisa vermelha desta sala?
+163|Por exemplo, a senha pode ser alguma coisa escrita em um lugar vermelho...
+164|Alguma coisa escrita... em um lugar vermelho, é...?
+166|A Phi falou alguma coisa tipo "a senha não será alguma coisa escrita em um lugar vermelho?"...
+167|Droga... ^Qual é a senha, afinal?
+168|A cadeira verde...
+172|A Phi resmungou "a cadeira verde"...
+173|A cadeira que fica neste painel é verde...
+174|Verde... ^Verde...
+175|Será que a senha daqui tem a ver com alguma coisa verde...?
+176|Por exemplo, a senha pode ser alguma coisa escrita em um lugar verde...
+178|Tenho a impressão de que ela tem alguma coisa a ver com a cor verde...
+179|Hum, a senha, é...? ^Que problema.
+180|Vamos examinar mais um pouco por aí. ^Talvez encontremos alguma pista.
+182|Não dá... ^Não sei a senha.
+183|Eu me sentei na cadeira amarela e pus as mãos na cabeça.
+185|Eu me sentei na cadeira AMARELA e pus as mãos na cabeça.
+188|Será que é porque eu já resolvi? Toco nele e não acontece nada.
+189|Este ícone... eu já vi antes.
+190|É igual ao da máquina do outro lado, né...?
+192|De que será este ícone...?
+193|Não é só tocar nele para descobrir?
+194|É, tá certo.
+195|Aêêê! ^Resolvi!
+196|É cedo para comemorar. ^Lá vem um ícone novo.
+203|É, tá certo.
+204|Oh, resolveu? ^Nada mau.
+205|E o meu prêmio?
+206|Hunf... ^Infelizmente, de mim você não ganha nada.
+207|Em compensação, parece que o Zero tem um para você. Um presente...
+208|Você diz este ícone novo que apareceu na tela?
+209|Isso.
+210|Nenhuma reação.
+211|Nenhuma reação. ^O monitor em cima da minha cabeça me deixa curioso.
+213|Ei, Sigma, o que está fazendo?
+214|É igual a antes. ^Em cima. ^Olhe para cima.
+215|Ué? ^Que som foi esse...?
+216|Na tela não mudou nada de especial...
+217|Em cima. ^O monitor em cima da sua cabeça.
+218|Em cima da minha cabeça...?
+228|Que frase pela metade é essa...?
+229|"WILL BE ME."..., é?
+231|No monitor aparece "WILL BE ME."
+232|Não aparece nada nele.
+233|É, a tela está toda preta.
+234|Tem um monitor grande aqui. Não aparece nada nele.
+235|Tem uma frase curta na tela.
+236|Diz... "I WAS YOU".
+237|Hum...
+238|No monitor aparece "I WAS YOU".
+239|Que monitor grande.
+240|Mas não aparece nada nele...
+241|Parece que tá desligado.
+243|Toco nele e não acontece nada. Será que é porque eu já resolvi o quebra-cabeça das ampulhetas?
+244|Isto é... um ícone de ampulheta?
+245|Toque nele.
+246|Pode deixar.
+247|Aê! ^Consegui!
+248|Hum. ^Nada mau. ^Ótimo trabalho.
+249|Apareceu um ícone novo na tela...
+250|É, parece que sim.
+251|Droga... ^Não sei.
+252|Do que está falando? ^É um quebra-cabeça simples.
+253|É só descobrir quantos segundos marca cada uma das cinco ampulhetas da tela e digitar nos espaços de baixo.
+254|É só isso, não é?
+255|Isso eu sei. Eu sei, mas...
+256|Hum, que difícil...
+257|Não dá... ^Não consigo resolver.
+258|Ai, ai...
+259|Nós já temos duas ampulhetas. ^A vermelha e a amarela.
+260|Quantos segundos marca cada uma? ^Sabendo isso, o resto é simples: basta usar as duas para medir as outras três.
+263|Enfim, água mole em pedra dura, tanto bate até que apanha. Tente várias vezes, e a resposta vai aparecer sozinha.
+264|Não seria "tanto bate até que fura"...?
+265|Ei, ei, tenha a santa paciência. ^Ainda não entendeu?
+267|Quantos segundos marcava a ampulheta vermelha?
+268|4 segundos.
+269|E a amarela...?
+270|11 segundos...
+271|Então, usando as duas, para começar, já dá para medir 7 segundos e 15 segundos, não dá?
+272|11 - 4 = 7, e 11 + 4 = 15... É isso?
+273|Ah, que irritante! Desse jeito, você pode virar as ampulhetas um milhão de vezes que não vai resolver.
+275|Não tem jeito. ^Vou ensinar só uma parte: ^a ampulheta azul, a segunda da esquerda para a direita.
+276|Primeiro, vire a amarela e a azul e comece a medir as duas ao mesmo tempo.
+277|A azul tem claramente menos areia. Então a amarela vai parar com um pouco de areia ainda por cair.
+278|Depois, é só descobrir a quantos segundos corresponde essa areia que sobrou na amarela.
+279|Deixe essa areia cair junto com a da vermelha e compare.
+280|E, se nessa hora as duas acabarem de cair no mesmo instante...
+281|...segundos da amarela - segundos da vermelha = segundos da azul... É isso, né?
+282|Exatamente.
+283|Sigma, está brincando comigo? Tenha dó.
+285|A última da direita, a ampulheta rosa, se mede assim.
+286|Primeiro, vire a amarela e a rosa e comece a medir as duas ao mesmo tempo.
+287|A amarela tem claramente menos areia. Então a rosa vai parar com um pouco de areia ainda por cair.
+288|Depois, é só descobrir a quantos segundos corresponde essa areia que sobrou na rosa.
+289|Deixe essa areia cair junto com a da vermelha e compare.
+290|E, se nessa hora as duas acabarem de cair no mesmo instante...
+291|...segundos da amarela + segundos da vermelha = segundos da rosa... É isso, né?
+292|Vamos, tente mais uma vez.
+293|Ai, ai... ^Que problema. ^No fim das contas, ^vou ter que ensinar tudo, até a última...
+295|Escute bem. ^A ampulheta verde, a do meio, se mede assim.
+296|Mas, antes disso... vamos conferir, por via das dúvidas, quantos segundos marca a azul.
+297|Você sabe, é claro, não sabe?
+298|O tempo da azul é igual aos segundos da amarela¶menos os segundos da vermelha.
+299|Por isso, a ampulheta azul marca 7 segundos.
+300|Hum. ^Então, sabendo disso, escute. ^A ampulheta verde se mede da seguinte forma.
+301|Primeiro, vire a vermelha, a azul e a verde e comece a medir as três ao mesmo tempo.
+302|Quando a areia da vermelha acabar de cair, a da azul e a da verde também vão parar.
+303|Agora, uma pergunta... ^Quantos segundos se passaram até aqui?
+304|A vermelha marca 4 segundos, então 4 segundos.
+305|E quanta areia ainda resta na azul?
+306|7 - 4 = 3... O equivalente a 3 segundos.
+307|Muito bem. ^Então vire a vermelha de novo, e vamos continuar a medir.
+308|Só que, desta vez, não pode tocar na azul nem na verde. ^Deixe a azul e a verde como estão. ^Está bem?
+309|Pode deixar.
+310|Então daqui a quantos segundos a areia vai parar de novo?
+311|Quando a areia da azul acabar de cair, então... daqui a 3 segundos?
+312|E, somando com o tempo de antes...?
+313|4 + 3 = 7 segundos.
+314|Nessa hora, quantos segundos de areia restam na vermelha?
+315|4 - 3 = 1 segundo.
+316|Então vire a azul, que já acabou de cair, e vamos medir pela terceira vez.
+317|Quando é que a areia vai parar?
+318|Quando acabar de cair o que sobrou na vermelha... Daqui a 1 segundo.
+319|Quanto tempo se passou até aqui?
+320|7 + 1 = 8 segundos.
+321|Aliás, nessa hora, quantos segundos de areia vai haver na parte de baixo da azul?
+322|Eu virei ela, voltou pro começo, e passou 1 segundo. Então, é claro, 1 segundo de areia.
+323|E se esse 1 segundo de areia da azul e a areia que resta na verde acabarem de cair no mesmo instante...?
+324|8 + 1 = 9 segundos... Esse é o tempo da ampulheta verde...
+325|Parece que o tempo da azul é igual aos segundos da amarela¶menos os segundos da vermelha.
+326|Já o tempo da rosa parece ser igual aos segundos da amarela mais os segundos da vermelha.
+328|E, por último, o tempo da verde... Parece que é igual a duas vezes o tempo da vermelha, mais 1 segundo.
+330|Beleza, vou tentar mais uma vez.
+331|Já entendi, Sigma... ^Chega. ^Já basta. ^Você se esforçou ao máximo. ^Descanse um pouco. ^Você deve estar cansado.
+332|Não, eu tô bem. ^Eu ainda...
+333|Então leve a sério!
+334|Se não resolver na próxima, eu enfio areia no seu estômago e faço de você uma ampulheta humana!
+336|Preste atenção! Vou dar a resposta, então escute bem!
+337|A vermelha marca 4 segundos!
+338|A azul, 7 segundos! ^A verde, ^9 segundos!¶A amarela, 11 segundos! ^E a rosa, 15 segundos!
+339|Se a resposta que a Phi deu estiver certa...
+340|...os números dos espaços vazios, da esquerda pra direita, devem ser...¶04, 07, 09, 11 e 15...
+341|Quantos segundos será que marcavam a ampulheta vermelha e a amarela, que eu peguei?
+342|Talvez seja melhor examinar as duas mais uma vez, com atenção.
+343|Tenho a impressão de que seria bom ter mais uma ampulheta pra servir de base.
+344|Hum, não sei...
+345|Sem saber quantos segundos marca nenhuma delas, não há o que fazer.
+346|É. Sem uma ampulheta pra servir de base, não tem como medir quantos segundos marcam as outras...
+347|Por enquanto, vamos procurar uma pista.
+349|Pra resolver este quebra-cabeça, preciso de uma ampulheta que sirva de base. ^Vou procurar ela primeiro.
+350|Ei, antes de tocar nesse ícone... ^os nove monitores lá de cima não deixam você curioso?
+351|Os nove monitores... lá de cima?
+352|Os nove monitores lá de cima me deixam curioso...
+353|Acho melhor examinar eles antes de tocar neste ícone.
+354|Ei, você vai tocar nesse ícone de novo?
+355|Bom, não vou impedir, mas não é melhor examinar antes os nove monitores lá de cima?
+357|Ei, está aparecendo alguma coisa nos nove monitores lá de cima. ^Não é melhor conferir?
+359|Acho que não preciso mais tocar neste ícone.
+360|Ei, olhe!
+361|Apareceu alguma coisa nos nove monitores lá de cima!
+363|O que é isto...?
+364|Em cada uma das nove telas aparece uma palavra diferente.
+365|Parece que é para "trocar a ordem e formar uma frase".
+366|Trocar a ordem? Como...?
+367|Olhe de novo a tela de baixo, a do painel principal.
+368|Dá para ver as mesmas palavras nas nove casas, não dá?
+369|Quer dizer que é só mexer na tela de baixo e formar alguma frase específica?
+370|Provavelmente.
+371|Entendi. ^Então vou tentar.
+372|Parece que passei, mas a frase que eu formei foi a mesma de antes.
+373|Acho que não adiantou muita coisa.
+374|Oh, que incrível, Sigma!
+375|Olhe! ^Os nove monitores lá de cima...!
+376|É, parece que mudaram. Agora aparece uma senha diferente de antes.
+377|Eu sabia! Bem como eu pensei!
+378|Hum, parece que estava certo. ^Muito bem.
+379|Mas nesta tela não mudou nada...
+380|Quer dizer que...
+381|Isso, em cima. ^Os nove monitores lá de cima.
+382|Hum, não sei...
+383|Hã? ^O que é que você não sabe, afinal?
+384|A frase, você já conseguiu formar, não conseguiu?
+385|Consegui, sim. Mas, sei lá, tenho a impressão de que existe outra resposta...
+386|Hum, não dá...
+387|Sei lá, tenho a impressão de que existe outra resposta...
+388|Ei, agora há pouco você falou que tinha a impressão de que existia outra resposta, não falou?
+389|Falei...
+390|Então que tal tentar logo o contrário?
+391|O contrário...?
+392|Apague as palavras que você tinha deixado e deixe as que você tinha apagado.
+393|Quer dizer, formar uma frase com aquelas três palavras que eu apaguei antes?
+394|Isso.
+395|Vou formar uma frase com as três palavras que eu apaguei antes. Aí, talvez...
+397|Droga... ^Não sei...
+398|Ei, ei, acorde.
+399|Olhe que eu não estou contando nem um pouco com você, hein?
+400|Se não tá, então nem fala!
+401|Que estranho... ^Por que não dá certo?
+402|Não será porque há palavras a mais?
+403|Palavras... a mais?
+404|Não dá... ^Não tá dando certo.
+405|A Phi falou "não será porque há palavras a mais?"...
+406|Hum, que problema...
+407|Que frase é que eu tenho que formar, afinal?
+408|Talvez faltem pistas.
+409|Vamos examinar mais um pouco a sala.
+410|Hum, que problema...
+411|Por que problema? ^Você já sabe que frase tem que formar, não sabe?
+412|Bom, mais ou menos...
+76|Entendi...
+169|...Hã?
+181|É mesmo.
+191|Quer dizer que...
+200|Quer dizer que...
+224|Ué? ^Que som foi esse...?
+226|Em cima. ^O monitor em cima da sua cabeça.
+227|Em cima da minha cabeça...?
+230|Hum...
+274|D-Desculpa...
+348|É mesmo.
+362|...Hã?

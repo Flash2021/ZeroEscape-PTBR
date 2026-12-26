@@ -1,0 +1,6 @@
+0|主観|⑳C4You have reached one ending.|⑳C4ひとつめのエンディングを迎えました。
+1|主観|This game has multiple endings.|このゲームには複数のエンディングがあります。
+3|主観|In order to experience all the endings, you need to play through the game multiple times.|すべての結末を見るには、エンディングを迎えたデータから続けてプレイする必要があります。
+4|主観|Make sure to save your progess now to retain all information you've acquired.|ここで一度ゲームを終了する場合には、このあと必ずセーブを行ってください。
+9|主観|⑳C4Memory of Escape has been added to the title screen.|⑳C4タイトル画面に脱出の記憶が追加されました。
+10|主観|Memory of Escape enables you to replay the escape rooms you have completed.⑳C0|脱出の記憶では、これまでに通過したステージをプレイすることができます。⑳C0

@@ -1,0 +1,202 @@
+0|淳平|Now we finally have all 9 picture cards.|写真の付いたカードは９枚そろったな。
+1|淳平|We just need to insert these cards into the slots at the front of each box...|あとは、これを箱の正面にあるカードスロットに挿し込んでいけば……。
+2||Junpei stared at the cards in his hands.|淳平は手元のカードをじっくりと眺めた。
+3||Ace peered over his shoulder at them.|それをわきからのぞき込むようにして、一宮が言った。
+4|一宮|You know which card goes in which box, yes?|どのカードを、どの箱に挿せばいいのか、わかるのかね？　
+5||Junpei gave him a look.|淳平は目をぱちくりとしばたいて答えた。
+6|淳平|Uh...yeah. Of course I do. It's really obvious.|なに言ってんだよ。そんなの聞くまでもないじゃないか。
+7|淳平|You just match our numbers to the numbers...|写真の人物に割り振られたバングルナンバー、それと同じ番号の記された箱に、
+8|淳平|...Then you pop the corresponding card in the right box.|それぞれのカードを挿し込んでいけばいいだけだろ。
+9|淳平|So for instance, the card with the [picture of Ace] on it goes into [box 1]...|たとえば[一宮の写真]が付いたカードだったら[１番の箱]に、
+10|淳平|...The card with the [picture of Snake] on it goes into [box 2]...and so on.|[ニルスの写真]が付いたカードだったら[２番の箱]に……といった感じで。
+11|一宮|A-Ah, I see...|あ、ああ、なるほどな……。
+12|淳平|Huh? What is it?|……？　どうかしたのか？　
+13||Junpei thought he might have imagined it, but he could have sworn Ace stiffened.|一宮の表情は、なぜか少しだけこわばっているように見えた。
+14|*|⑳C5│Passed through both B1and B2⑳C0|⑳C5│B1とB2を通ってきた⑳C0
+15|*|⑳C5│Didn't pass through⑳C0|⑳C5│通ってきていない⑳C0
+16|*|⑳C5│Go with the flow⑳C0|⑳C5│流れにまかせる⑳C0
+17||Just then--|と、そのときだった――。
+18||Junpei heard a noise.|背後から音が響いた。
+19||He spun around, just in time to see June collapse in front of the fence.|振り向くと紫がフェンスの前にくずおれていた。
+20|淳平|Hey!|紫！？　
+21|淳平|June! Are you okay?!|おい、大丈夫か！　
+22||...^She did not respond.|…………。^返事がない。
+23||Junpei spun back around to face Ace.|淳平は一宮のほうに向きなおると――
+24|淳平|I'm sorry, I gotta go check on her!|すまん！　紫が倒れたみたいだ！　ちょっと様子を見てくる！！　
+25|淳平|You finish the box thing, all right?|箱のことは頼んだぞ！　
+26|一宮|...Hm?|……えっ？　
+27|淳平|Just put the cards in the boxes!|この９枚のカードを、箱のスロットに挿し込んでくれればそれでいい！　
+28|淳平|I'm counting on you!|じゃあ、頼んだぞ！　
+29||He shoved the cards into Ace's hands, and ran off toward June.|淳平は手元のカードを一宮に押し付け、素早く紫のもとへと向かった。
+30|淳平|Are you all right?! What happened?!|大丈夫か！　どうしたんだ！　
+31||Junpei called out to her as he ran.|声を放ちながら駆け寄る。
+32|サンタ|Can you stand?|あ、おい、起きられるのか？　
+33||As he arrived, June was climbing to her feet with Santa's help.|すると紫は、サンタに抱えられるようにして身を起こし……
+34|紫|Ah...I'm sorry. I'm fine...|あ、すみません……。大丈夫です……。
+35|紫|I just tripped--|ちょっと、つまずいただけですから……。
+36|淳平|Don't gimme that! Now's not the time--|嘘つけ！　
+37|紫|But it's true! I tripped over a box...|ほんとですって……。そこに転がってた箱に足を取られて……。
+38|淳平|Just let me see for a sec.|いいから、みせてみろ。
+39||Junpei put his palm on her forehead.|淳平は彼女のひたいに手を添えた。
+40|紫|Oh...|あっ……。
+41|淳平|...You're still warm.|……まだ熱があるじゃないか。
+42||Her temperature was much the same as it had been the last time he'd checked. ^She wasn't hot, like she'd been before, but she was still warm. Her fever wasn't completely gone.|燃えるような熱さはなかったが、いまだ微熱が続いているようだった。
+43|サンタ|I saw her fall. I think she really did just trip on something, you know?|俺も倒れたところを見てたが、確かにつまずいただけ、だったみたいだぜ？　
+44||Junpei would have been more willing to agree if June hadn't needed quite so much help standing up.|サンタが言った。
+45|サンタ|Still, to fall down like that...|まあ、その程度で倒れるようじゃ、
+46|サンタ|I think she's probably still a little messed up.|まだまだ完全に快復したとは言えないんだろうけどな。
+47||June was doing her best to busy herself brushing dust off of her dress.|紫はスカートについた埃をパタパタと払っている。
+48||Her smile looked a little embarrassed, and her face was a bit flushed... ^But she did look a great deal better than she had.|はにかんだその表情……。^確かに具合が悪そうには見えない。
+49||Still...|淳平はホッと胸を撫で下ろした。^とはいえ――
+50|淳平|All right, well, let's get out of here as fast as we can, so we can get you to a hospital.|とにかく一刻も早くここを出て、病院に行かないとな。
+51|紫|Oh... I don't think it's anything that serious.|そんな……。病院なんて大袈裟ですよ。
+52|紫|I just need a little medicine and some sleep, and I'll be fine.|薬を飲んで、たっぷり眠れば、あっという間にケロッと治っちゃうと思います。
+53|サンタ|Medicine... Medicine, huh...|薬……。薬か……。
+54|サンタ|Well, if we could get in touch with anyone outside, I'll bet Ace could swing that for you, easy.|外部への連絡手段さえありゃあ、一宮がすぐにでも手配してくれるんだろうが。
+55|淳平|Ace...? Why...?|一宮が……？　どうして……？　
+56|サンタ|Huh? Don't you know? He's the president of a pharmaceutical company.|お？　知らないのか？　あいつ、製薬会社の社長なんだぜ？　
+57|サンタ|[Cradle Pharmaceutical] is the name, I think.|会社の名前は[クレイドル製薬]――。
+58|サンタ|Their flagship product is an anesthetic drug called [Soporil].|[マンドレイン]とかいう麻酔薬を、主力商品にしてるらしい。
+59|淳平|Soporil... Soporil...|マンドレイン……。マンドレインって……。
+60|淳平|I've heard of that before somewhere...|どこかで聞いたような……。
+61||Junpei couldn't shake the feeling that he'd heard about Soporil before...|ぼんやりとつぶやく淳平……。^記憶の糸をたどりながらも、耳はサンタの声を追い続けていた。
+62||Santa continued.|彼はその薬について説明し始めた。
+63|サンタ|Soporil...|マンドレインってえのはな――
+64|サンタ|It's an anesthetic that's a gas at room temperature, a lot like how nitrous oxide is.|笑気ガスと同じく、常温で気体の麻酔薬だ。
+65|サンタ|It takes only a few seconds to spread, and even a small amount is very effective.|導入までの時間は数秒と短く、ごく微量で効果を発揮するらしい。
+66|サンタ|A bunch of countries quickly accepted it for widespread use within their police and military forces.|そんな便利なもんだから、世界各地の警察や軍で麻酔弾として採用されるようになったんだとか。
+67|サンタ|It was an effective crowd-suppressant and room-clearer.|篭城した犯人や敵兵、テロリスト等を無傷のまま制圧することができるからな。
+68|サンタ|It was practical, ethical, and the humane nature of it made it the ideal drug.|倫理的・人道的観点からみても極めて有用性の高い、理想的な薬品ってやつだ。
+69|サンタ|It's been around for about 6 years. They developed it from the extracts of several different roots.|開発されたのは今から６、７年前で、ある植物の根から抽出された成分をもとに精製されたらしい。
+70|サンタ|It became popular almost as soon as it was made public, with many governments placing large orders.|それが公表されてからまもなく、たちまち世界各地の政府機関からオファーが殺到したそうだ。
+71|サンタ|Demand for Soporil skyrocketed, and of course that meant Cradle Pharmaceuticals's stock did too.|かくしてマンドレインの需要は飛躍的に高まり、クレイドル製薬の株価は爆発的に高騰することになった……って話だ。
+72|淳平|Why do you know all this...?|おまえ、なんでそんなこと知ってるんだよ……？　
+73||Santa's information was interesting, but Junpei couldn't help but feel a little suspicious.|淳平は目を細めてたずねた。
+74||Santa's reply was blunt and simple.|サンタが素っ気なく答える。
+75|サンタ|I heard it from the old man himself.|あのおっさんから直接聞いたんだよ。
+76|淳平|From Ace? When...?|一宮から……？　いつ……？　
+77|サンタ|By the number [4] door, at the central stairway. When we were searching the 2nd class room.|大階段にあった[４]の扉――。その先の２等船室を探索してたときだ。
+78|サンタ|Remember how Snake, Seven, and you went to door [5]?|おまえとニルスとセブンの３人は[５]の扉のほうに入って行っただろ？　
+79|サンタ|It was back then.|あのときだよ。
+80|サンタ|I asked him what he did for a living, and he said he ran his own company.|何気なく職業を聞いてみたら、会社を経営してるって答えたから……。
+81|サンタ|After that, we just started talkin', and...I guess it just came up, you know?|あとは……その流れで今の話になって……。
+82|淳平|...|…………。
+83|紫|Are you worried about something?|なにか、気になることでもあるんですか？　
+84|淳平|No...nothing...|いや……別に……。
+85||As he spoke, Junpei looked over toward Ace.|淳平はそう答えて一宮のほうを返り見た。
+86|一宮|Hm...Hmm...|む……むぅ……。
+87||He seemed to be having difficulty with the 9 boxes.|一宮は９つの箱を前に、なにやらもたついている様子だった。
+88|淳平|What the hell is he doing...|なにやってんだ、あいつ……。
+89||He turned back to June and Santa.|つぶやいて、ふたりのほうへと向きなおる。
+90|淳平|June, don't push yourself, all right?|紫、とにかく無理するんじゃないぞ。
+91|紫|Yes.|はい。
+92|淳平|Santa, could you take care of her?|サンタ、悪いが彼女をみててやってくれ。
+93|淳平|I'll go check on Ace. Looks like he's having trouble.|俺はちょっと一宮の方に行ってくる。なんか手間取ってるみたいだからな。
+94|サンタ|Sure.|わかった。
+95||He gave them both a short nod, then turned and headed toward Ace.|淳平はふたりがうなずくのを見届けてから、一宮のもとへと戻った。
+96|淳平|What are you doing?|なにやってんだよ……？　
+97||Ace's back was to him as Junpei approached.|一宮の背中に向かって問いかける。
+98||The older man turned around to look at him. His face was pale and covered in sweat.|振り向いた彼の顔には、びっしょりと汗が浮かんでいた。
+99|淳平|What happened...?|どうしたんだ……？　
+100|一宮|Nothing. I...my vision has gotten rather blurry, I think perhaps because of fatigue. I can't see very well, at the moment.|いや、疲れのせいか、目がかすんでしまって……。よく見えないんだよ。
+101|淳平|What can't you see well...?|なにが……？　
+102|一宮|These pictures.|顔写真さ。
+103||Ace held the cards out to Junpei, splayed out in the shape of a fan.|一宮はそう言って、淳平が手渡した９枚のカードを扇状に広げて見せた。
+104|一宮|I don't care to admit it, but I may be developing presbyopia.|認めたくはないが、あるいは老眼のせいかもしれん。
+105|一宮|Growing old is a difficult thing.|年は取りたくないものだな。
+106||He made the best attempt he could at a self-deprecating smile, but his face was flushed and his lips were pale and drawn.|自嘲気味にくちもとをゆるめて見せる一宮。
+108|一宮|At any rate, I'll leave the rest to you.|とにかく、あとはきみに任せるよ。
+109|一宮|I'm feeling awfully tired, so if you don't mind I'd like to rest for a bit.|私は疲れたので、少し休ませてもらおう。
+110||He shoved the cards into Junpei's hands and walked quickly away.|カードを淳平に手渡し、一宮が去っていく。
+111||Junpei looked at him quizzically.|その後ろ姿を見送りながら、淳平は思った。
+112|淳平|How could simply looking at cards have tired him out?|疲れた……？　この程度のことでか……？　
+113|淳平|...|………………。
+114||Junpei looked down at the cards in his hands.|手元のカードを眺める。
+115||All of the pictures were quite clear, and each person easily recognizable. Was Ace's vision truly so bad...?|プリントされた写真は鮮明で、少々目がかすんでいたところで判別できぬものとは思えなかった。
+116|淳平|...But if it wasn't, what had made him so uncomfortable?|一宮は一体、何にとまどっていたんだ……？　
+117||That was when Junpei remembered what he'd heard from Lotus much earlier...|そのときふと、淳平は思い出した。^八代から聞いた言葉を……。
+118|八代|[Prosopagnosia]...|[相貌失認症]――。
+119|八代|Well, put simply, it means a condition where the mind can't distinguish between human faces.|簡単にいうと、人間の顔を識別することができない症状のこと。
+120|八代|In other words, my face would look the same as Clover's, or even yours.|あの人とこの人の顔を区別することができないの。
+121|八代|So they can't remember faces, which is how most people recognize each other.|当然、顔を覚えることもできない。
+122|八代|That means that people with Prosopagnosia have trouble recognizing even people they're close to.|だから道でばったり知り合いに出会っても、その人が誰なのかわからないのよ。
+123|淳平|Maybe... Maybe he's got prosopagnosia...?|まさか……。あいつは相貌失認症なのか……？　
+124||Junpei took another look at Ace.|淳平はつぶやいて、一宮のほうを見た。
+125||He sat at the base of the stairs, looking quite depressed.|彼は階段に腰を下ろし、深くうなだれていた。
+126|淳平|...|………………。
+127|淳平|Well, he looks depressed enough to have it...|まあ……だからなんだと言うわけでもないか……。
+128||If he really did have prosopagnosia, there was no doubt it was a depressing and painful experience.|もしも本当に彼がそんな障害を負っているのだとしたら、それはとてもつらく、悲しいことなのだろうとは思うけれど……。
+129||Still, Junpei didn't feel like patting him on the shoulder and telling him everything would be all right would help that much.|でも、だからと言って、彼の肩を軽くたたいて、慰めの言葉をかけてやったりするのも、なんだか少し違うような気がして……。
+130||Still... Junpei felt perhaps it was best he keep Ace's condition to himself, at least for the time being.|淳平はこの件については、ひとまず胸のうちに秘めておくことにした。
+131|淳平|Oh well...|さて……。
+132||Doing his best to clear his mind for the task at hand, he turned back toward the boxes.|気持ちを切り替えて、箱のほうへと向きなおる。
+133|淳平|Time to solve the 9 boxes puzzle...!|とにかく、今はこの９つの箱をやっつけてしまわないとな……！　
+134|一宮|I'll leave the rest to you.|とにかく、あとは任せたよ。
+135|淳平|Hey, wait--|あ、おい――
+136||He quickly turned, and walked away.|言い残し、去っていく一宮……。
+137|淳平|What's wrong with him...?|どうしたんだ？　あいつ……。
+138|淳平|Oh well. Whatever...|まあ、いいか……。
+139||Doing his best to clear his mind for the task at hand, he turned back toward the boxes.|気持ちを切り替えて、箱のほうへと向きなおる。
+140|淳平|Time to solve the 9 boxes puzzle...!|とにかく、今はこの９つの箱をやっつけてしまわないとな……！　
+141||9 cards with pictures...and 9 boxes.|手元には写真の貼り付けられた９枚のカード――。
+142||Junpei stared at them for a moment, and then began.|淳平はそれらをじっくりと眺め、各々に対応するカードスロットへと１枚ずつ順番に挿し込んでいった。
+143|淳平|Ace's card is in box 1... Snake's in number 2.|えーっと……。一宮のカードは１番の箱……。ニルスのカードは２番の箱に……。
+144|淳平|I just need to do the same for the rest.|そして３、４、５と同じ手順でカードを挿していけばいいだけだな。
+145|淳平|Aaaand finally, the 9th Man's card into box 9...|最後に鳥の巣頭の男のカードを９番のスロットへ挿し込めば……
+146||...All 9 box lids popped open at once.|９つの箱がいっせいにそのくちを開いた。
+147|淳平|Yeah! They opened!|おお、開いた。
+148||He peered inside.|中をのぞき込んでみる。
+149|淳平|What the...?|なんだ、これは……？　
+150|淳平|9...pins?|９本の……ピン？　
+151||In each box was a single [pin].|それぞれの箱には１本ずつ[ピン]のようなものが収められていた。
+152||They looked a little like sewing pins, but much thicker.|まち針のような形をした、しかしそれよりもはるかに太いピンだった。
+153|淳平|I guess I'll take 'em with me.|ま、とりあえずとっとくか。
+154||Junpei collected them all quickly, and shoved them into his pocket.|淳平はそれらを拾い集めて、ポケットの中にしまった。
+155||They walked slowly past the row of crates, until they came to the coffin.|淳平たち４人……整列した木箱の上を通って、棺の前へ……。
+156||They stopped and nodded to one another, and Junpei put his hand on the lid of the coffin...|足を止め、うなずきあい、淳平は棺のふたに手をかけた。
+158|サンタ|M-M-M-Mummy!|ミ、ミ、ミ、ミイラだぁーっ！　
+159|淳平|...|…………。
+160|紫|...|…………。
+161|一宮|...|…………。
+162|サンタ|Just kidding.|なんてな。
+163||He smirked heartily at his own joke.|サンタがそう言っておどけて見せた。
+164|淳平|*Sigh* Really...?|……はぁ。なにやってんだか。
+165||Junpei grumbled and shook his head.|あきれて首を振る淳平……。
+166|サンタ|Whatever. Just open it.|いいからさっさと開けよ。
+167|淳平|...Okay, okay.|…………わかったよ。
+168||Junpei resisted the urge to remind Santa that he would have had it open a long time ago if Santa hadn't interrupted, and quickly threw off the lid of the coffin.⑳N|『おまえが引き止めたんだろーが！』^と喉元まで出かかった言葉をぐっとこらえて、淳平は一気に棺のふたをこじ開けた。⑳N
+169||They peered inside.|すると―――
+170||Contrary to what they'd expected, the inside of the coffin was quite large.|予想に反して、中はスカスカの状態だった。
+171||It was mostly empty, but not completely so.|とはいえ、空っぽだったというわけでもない。
+172||Laying on the bottom was a rusty key...|棺の中には、錆び付いた小さな鍵がポツンと置いてあった。
+173|紫|A small key and...|小さな鍵と……
+174||And next to the key...|さらにそのわきに転がっていたのは――
+175|紫|A g-gun...|ピ……ピストル……ですね……。
+176|サンタ|Yeah... A revolver.|ああ……。リボルバーだな。弾倉が回転式になった拳銃だ。
+177|一宮|It looks pretty old...|ずいぶんと古いもののようだね……。
+178|紫|I wonder if this is a...replica...?|モデルガン……でしょうか……？　
+179||Junpei reached down slowly and cautiously picked up the revolver.|淳平は恐る恐る手をのばして、そのリボルバーを拾い上げた。
+180||In his hand, it felt...heavy.|ずっしりと重い手ごたえ……。
+181|淳平|This thing is...|こいつは……。
+182||He checked the cylinder. ^There were 6 bullets.|弾倉を開いてみると、そこには６発の弾がこめられていた。
+183|淳平|Are these...real bullets...?|実弾……なのか？　
+184||The barrel was rifled, and nothing seemed to be blocking it.|バレルの中にはきっちりとライフリングが施されていて、弾をさえぎるような障害物はどこにも見当たらなかった。
+185||As Ace had said, the gun was a very old one.|一宮が言ったように、古いタイプの銃だった。
+186||However, it appeared to have been well maintained. If it was a real gun, Junpei thought it would most likely function perfectly.|だが、きちんと手入れはされているようで、もしも本物だとしたら、すぐにでも使えてしまいそうだった。
+187||If it ⑳f2.was⑳f0. real...|もしも本物だとしたら……。^本物だとしたら……。
+188|淳平|If this is real...|もしもこれが本物だとしたら……。
+189|淳平|...|…………。
+190||Holding the gun made Junpei feel...unpleasant. Carefully, he placed it back in the coffin.|淳平は不吉な予感を覚え、リボルバーを棺に戻した。
+191|サンタ|You're not gonna take it?|持ってかねえのか？　
+192|淳平|Of course not. All something like this is gonna do is cause more trouble.|当たり前だろ。こんなもん持ってたって争いのもとになるだけだよ。
+193|淳平|It's a powerful weapon that gives one person a huge advantage...|誰かが一方的に有利になっちまうような強力な武器――
+194|淳平|Something like that would be way too dangerous to have around. We're in enough danger already.|そういう飛び道具があるのは危険なんだよ、こういう極限状態では……。
+195|サンタ|Yeah, I suppose you're right.|まあ、確かに正論だな。
+196|紫|Maybe Zero put this gun here, hoping that something like that might happen...|もしかしたら、ゼロはそうなることを期待して、この銃を置いておいたのかもしれませんね。
+197|紫|In other words, maybe he put it here to make us fight each other...|つまり、私たちに争いを起こさせるために……。
+198|一宮|In that case, we should most certainly leave it here. I, for one, have no desire to let Zero control me.|だったらなおさら放置で決まりだ。奴の思う壺にはなりたくないからね。
+199|淳平|Me neither.|だな。
+200||The others nodded. They had no desire to be under Zero's control either.|全員――力強くうなずいた。
+201|サンタ|Okay, we've got that figured out, but you aren't gonna leave that key in there, are you?|だが、隣にある鍵だけは、放置ってわけにはいかないぜ？　
+202|淳平|Of course not. We'll take that with us.|わかってるよ。これは持って行こう。
+203||Junpei picked up the [rusty key], and slid the top of the coffin back into place, the gun back where they had found it.|淳平は[錆び付いた鍵]をつかみ取り、棺のふたを元に戻した。

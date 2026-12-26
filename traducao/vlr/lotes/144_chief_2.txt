@@ -1,0 +1,50 @@
+674|Ten|Mm-hm. ^Go for it.|ふむ。よろしく頼む。
+675|Sig|All right.|それじゃあ行こう！
+676|Sig|Three...^two...^one!|３……２……１！
+678|Ten|What's the hold-up?|シグマ、なにをぐずぐずしておる！
+679|Ten|We've already got the key!|鍵はもう手に入れたじゃろうが！
+680||There's a keyhole in this thing, and I've got the key.|鍵穴のついた開錠装置。これに合いそうな鍵を、俺はすでに持っている。
+681||The door lock. ^It has a keyhole.|扉の開錠装置のようだ。鍵穴がついている。
+682||There's nothing left in here.|中にはもうなにもない。
+684|Ten|A safe, just like before. ^There's got to be a way to open it.|毎度おなじみの金庫じゃな……。開く方法はいつもと同じじゃろう。
+685|Sig|Should we just punch in the password?|扉のパネルにパスワードを入力すればいいんだな？
+686|Ten|Why don't you try it and find out?|ああ。とりあえず触ってみてはどうじゃ？
+687|Qua|Good job! ^It opened!|やったね、シグマさん！開いたよ！
+688|Ten|Hm. ^Good work.|ふむ。でかしたぞ、シグマ。
+689|Sig|Phew... ^It's open.|ふーっ……。開いたぜ。
+690||The safe is shut tight.|金庫の扉は固く閉ざされている。
+691||Arg... ^I don't get it.|ダメだ……。わからん。
+692||Hmm...|うーむ……。
+693||The safe is shut tight.|金庫の扉はかたく閉ざされている。
+694||I won't get anywhere just plugging stuff in randomly. ^I need to go look for clues.|デタラメに入力しても無駄だろう。手がかりを探そう。
+695|Qua|Hey, guys...|ねえシグマさん、じっちゃん。
+696|Qua|There's something I wanted to have a look at before we go through the safe.|金庫の中のものに手をつける前に、どうしても調べておきたものがあるんだ。
+697|Qua|Can you come here for a minute?|ちょっと付き合ってくれない？
+700||Why is he taking us to the facial recognition device...?|かくして俺と天明寺は、クォークに無理やり手を引かれるようにして、ひとつの装置の前に立った。
+702||Now he's turning it on...|続けてクォークは、手早く準備を整えて、装置の電源を入れた。
+704|Qua|Hey, um...|ねえシグマさん、じっちゃん。
+706|Qua|Come on...|ちょっと付き合ってくれない？
+711||It's already on. We already used it. So...?|俺が鍵穴に小さな鍵を挿し込んだため、装置はすでに起動していた。
+713||Time to see what's in this safe—|ひとことつぶやいて、金庫の中のものへと手をのばしかけたそのとき――。
+714|Qua|Hey, Mr. Sigma...|ねえ、シグマさん……。
+715||Why's he whispering...?|ふいにクォークが小声で話しかけてきた。そっと耳元でささやきかけるように……。
+716|Qua|I know that stuff's important, but aren't you, you know, curious...?|金庫の中のものも大事だけどさ、もうひとつ気になるものがない？
+717|Sig|About what?|……？
+718|Qua|Grandpa's picture. ^The one in front of the facial recognition thingie.|じっちゃんの……写真だよ。顔認証装置のレンズの前に立てかけてあるやつ。
+719|Qua|Don't you wanna take a look at it?|あれ、ちょっと見てみない？
+720|Sig|But...|いや、だが……。
+721|Qua|C'mon, hurry!|いいからいいから、早く早く！
+722||I want to look at this stuff in the safe, but I don't think Quark's gonna let me.|すぐにでも金庫の中を調べたいのだが、クォークが俺の手を引いて離さない。
+723||Might as well go with him, I guess...|仕方がない……。写真を確かめてみるか。
+724|Sig|Hm... ^It looks kind empty this time.|さてと……。なんだか今回はやけにガランとしてるな。
+725|Ten|There're only two things in here.|入っておるものは２種類しかないな。
+726|Sig|First we've got...|まずは……。
+727|Ten|The AB Room key cards.|【ＡＢルームのカードキー】……じゃな。
+728|Sig|Oh, these must be the star cards they were talking about.|アナウンスで言ってた【星のカードキー】ってやつか。
+729|Qua|There are two of them.|カードは２枚あるね。
+730|Sig|You guys take one, and I'll take the other.|１枚は天明寺とクォークが持って行ってくれ。もう１枚は俺があずかっておく。
+731|Ten|Right. ^We're a pair, so we only need one for the two of us.|よかろう。わしとクォークはペアバン。シグマはソロバンじゃからな。
+732|Sig|And the other thing is...^the key, as usual.|あとは……いつもの【鍵】か。
+733|Qua|Yes! ^Now we can get out of here!|やったね！これでこの部屋から脱出できるんだ！
+734|Ten|Great! No point in sitting around!|さあ、長居は無用じゃ！
+735|Ten|Let's go!|行くぞ、シグマ、クォーク！

@@ -1,0 +1,157 @@
+362||The red 5 die—^¶Left, left, down, right, right.|【５の面を上にした赤いサイコロ】は――/【左・左・下・右・右】
+363||The green 3 die—^¶Up, right, up, up, right.|【３の面を上にした緑のサイコロ】は――/【上・右・上・上・右】
+364||As long as I follow her instructions, I should be good.|以上の順番で動かせばいいようだ。
+365|Sig|All right, let's give this one more shot!|よし、もう一度やってみよう！
+366|Sig|Huh... ^I feel like I've done this puzzle somewhere before...|あれ……？このパズル、どこかで経験したことがあるような……。
+368|Sig|Ah well. ^Doesn't really matter, I guess.|まあいい。とにかくやってみよう！
+369|Sig|Did...did I solve it?|解けた……のか？
+370|Ten|Yeah, that must be the answer.|ああ、どうやら正解だったようじゃ。
+371|Ten|Look.|見ろ。
+372|Sig|The glass doors...|ガラスのカバーが……
+373|Phi|They're open...|開いたな……。
+374|Ten|Well done. ^That was some good work, Sigma.|よくやった。お手柄じゃ、シグマ。
+375|Sig|Urh... ^This is tough.|うーん……難しいな……。
+376||How the hell do I solve this?|弱ったな……。一体どうすれば解けるんだ？
+378|Phi|Do you even know what color we're supposed to make these?|なあ、そもそもおまえ、どんな色にすればいいのかわかってるのか？
+379|Sig|Yeah. ^They're supposed to look like the cabinet on the other side, right?|ああ。あの棚の配色と同じにすればいいんだろう？
+380|Phi|Oh, so you _do_ know.|なんだ、知ってたのか。
+381|Sig|Yeah. We've done this one before.|前にも経験したことがあるからな。
+382|Phi|Right. ^In the security room.|だよな。あのモニタールームで……。
+383|Sig|Uh-huh.|そうだ。
+384|Ten|Hey... ^What're you guys talking about?|お、おい……。おまえさんたち、一体なんの話をしておるんじゃ……？
+387|Sig|We'll tell you later.|詳しいことは、あとで教えてやるよ。
+388|Sig|Right now, I need to figure out this puzzle.|とにかく今は……
+390|Phi|Good luck.|シグマ、頼んだぞ。
+391|Phi|All you've got to do is make all the shapes look like the ones on the cabinet.|あの棚と同じように、すべての六角形と三角形を【赤一色】に染めてやればいいんだからな。
+393|Sig|Damnit! ^This is pissing me off...|くそっ！イライラするな……。
+394|Sig|Nobody could do this in five moves!|５回で強制終了って厳しすぎるだろ！
+395|Phi|Haven't you said something like that before?|おまえ、前にも同じようなこと言ってなかったか？
+396|Sig|Have I...?|そうだっけ……？
+397|Phi|Do you want me to tell you how to solve it?|解き方……教えてやろうか？
+398|Sig|Oh, thanks. So _you_ know how to solve it, huh?|おまえ、わかってんのかよ、答え……。
+399|Phi|I could do this puzzle with my eyes closed.|こんなもの目をつむってでも解けるさ。
+400|Sig|Wait... ^I feel like I've heard that before...|あれ……？そのセリフも、前に聞いたことがあるような気がするな……。
+401|Phi|I think I'll let you keep trying for a bit. ^If you get totally hopeless I'll step in.|まあ、しばらくは自力でがんばってみろ。どうにもならなくなったら助けてやる。
+402|Sig|Urgh... ^C'mon you stupid thing, work with me here!|チッ……。うまくいかないな……。
+403|Sig|Argh... ^I can't figure it out.|ああ……わからん……。
+404|Sig|No good. ^I'm stumped. ^I give up.|ダメだ。完敗だ。降参だよ。
+405|Sig|How the hell am I supposed to solve this?|一体どうすりゃ解けるんだ……？
+406|Phi|Ugh. I guess there's no helping it. ^Here's how it works.|仕方がない。教えてやろう。
+407||Here we go...|そう言ってファイは次の手順を教えてくれた。
+408||1: Touch the upside-down red triangle on the bottom left.|１：左下にある赤の下向き三角形をタッチ。
+409||2: Touch the upside-down red triangle on the bottom right.|２：右下にある赤の下向き三角形をタッチ。
+410||3: Touch the green hexagon on the left end of the middle row.|３：中段左にある緑の六角形をタッチ。
+411||4: Touch the green hexagon on the right end of the middle row.|４：中段右にある緑の六角形をタッチ。
+412|Phi|You don't really need me to tell you the last step, do you?|最後の一手は……言わなくてもわかるだろう？
+413||All right, let's go over what she told me...|ファイが教えてくれた手順は次の通りだ。
+418||That means the last step is...|すると最後の一手は、緑の……。
+419|Sig|Huh? ^That's weird...|あれ……？やっぱりだ……。
+420|Sig|I could have sworn I've seen these darts before somewhere...|このダーツ、前にもどこかで経験したことが……。
+422|Sig|Whatever. ^Time for some darts!|まあいい。とにかくやってみよう！
+423|Sig|Ha! Piece of cake! ^You see that? My dart skills are undeniable!|へへ～ん、どんなもんだい！見たか、俺様のダーツの腕前を！
+424|Phi|Yes, I saw it quite clearly. ^It was very nice.|ああ、しかと見届けさせてもらった。たいしたもんだよ。
+425|Phi|Do you really think you had to stand the whole 2 meters and 37 centimeters away from the dartboard, though?|だが、律儀に２ｍ37cmもダーツボードから離れる必要はなかったんじゃないか？
+426|Sig|I'm a fair man.|俺はフェアな男だからな。
+427|Sig|My high school voted me "Most Likely to be a Judge," you know.|小学校の卒業文集で、みんなが選ぶ『フェアで賞』をもらったぐらいだ。
+428|Phi|Okay, okay...|はいはい……。
+429|Ten|That's great and all, but look...|おい、そんなことよりも見ろ。
+430|Ten|See the display case?|ショウケースのふたが……
+431|Phi|It's open...|開いたな。
+432|Sig|Great. ^Now we can get that green memory card.|よし。これで【緑のメモリーカード】が取れるな。
+433|Sig|Huh... ^This is pretty hard...|うーむ……難しいな……。
+434||Damnit, what am I doing wrong?!|ダメだ……。上手くいかない。
+435|Sig|Ah ha! I remember!|ああ、思い出したぞ！
+436|Sig|There should be a multiplier that goes up by 1 the closer you get to the center.|こいつは確か、円の外側から内側に向かって、得点が１倍・２倍・３倍になっていくルールだったはず。
+437|Sig|For example, the fan-shaped area that has 11 on it is green, blue, and the red, if you go from the outside toward the center.|たとえば円周に【11】と記された扇形のエリアは外側から内側に向かって緑・青・赤の順で塗り分けられているが、
+438|Sig|That means that if you get a dart in the green, you'll get 11 x 1 for 11 points total.^¶If you get a dart in the blue area, though, you'll get 11 x 2 for 22 points...|その緑のエリアに矢が刺さったら11×１で【11点】……/青のところに矢が刺さったら11×２で【22点】……
+439|Sig|And if you hit the red area, you'll get 11 x 3 for 33 points.|赤のところに矢が刺さったら11×３で【33点】がもらえる仕組みになってるってことだ。
+440|Ten|Hmm, I see...|すると円周に【９】と記された扇形のエリアには、
+441|Ten|So for the 9 area, you'd get 9, 18, or 27 points, depending on which part you hit.|外側から内側に向かって【９点・18点・27点】が、それぞれ割り振られておることになるのぉ。
+442|Phi|In other words, the areas closer to the edge are worth fewer points...|要するに、円の外側に近いエリアのほうが得点は低く、
+443|Phi|As you get closer to the center, the multiplier goes up—first to 2, then to 3.|中央の【100】に近づくにつれて、得点は２倍・３倍と高くなっていくということか。
+444|Sig|Exactly.|そうだ。
+445|Ten|That's it? ^Well, that makes this easy.|なんじゃ。そこまでわかれば、あとは簡単ではないか。
+446|Ten|How about you give it another try?|さあ、もう一度やってみてくれ。
+447|Ten|Just skip the first shot. We should concentrate on the second and third ones.|シグマ、まずは１投目は飛ばして、２投目３投目について考えてみよう。
+448|Ten|The second shot has to go into a blue area.|２投目は【青】のエリアに刺さなければならないと決まっておるわけじゃが、
+449|Ten|Which of the blue areas will get you the highest score?|この【青】のエリアの中で、得られるスコアが最も高くなるのはどこじゃ？
+450|Sig|The second-level 14 spot. I'd get 14 x 2, which is 28 points.|14×２＝【28点】のところだな。
+451|Ten|Okay, so what's the highest number you can get for the third shot? ^Remember you've got to hit a red section.|では３投目で最も高い点が得られるのは？３投目は【赤】のエリアに当たる必要があるわけじゃが……。
+452|Sig|That would be the third-level 11 spot. I'd get 11 x 3, for 33 points.|11×３＝【33点】のところだ。
+453|Ten|And what's the total for those?|両者を足すといくつになる？
+454|Sig|Well, 28 + 33 = 61. So, 61 points.|28＋33＝【61点】
+455|Ten|And how many more points would you need to get to 100?|100点にするには、あと何点足りない？
+456|Sig|Uh... 100 - 61 = 39. 39 points.|100－61＝【39点】
+457|Ten|So which green section should you be shooting for?|すると１投目で狙うべき【緑】のエリアは？
+460|Sig|I've got it! ^The 13 x 3 section!|わかったぞ！【13×３】のところだな！
+461||Huh... ^I can't seem to hit them.|うーん……上手く当たらないな。
+462||I need to shoot for the green 13 first, the blue 14 second, and the red 11 third...|１投目は【13の緑】を、２投目は【14の青】を、３投目は【11の赤】を、狙えばいいとわかっているのだが……。
+463|Sig|Ha! Got it!|よし、クリアだ！
+464|Phi|Way to go!|でかしたぞ、シグマ！
+465|Ten|Good work.|ふむ、あっぱれじゃ！
+466|Sig|Hey, look, the screen changed color...|ところで、画面の色が変わったが……。
+467|Phi|So...would this be...?|ああ、これはもしかして……
+468|Ten|Could this be...?|もしかすると……
+469|Sig|Should this be...?|もしかするよな……。
+470|Phi|Nice one.|おお、やるじゃないか、シグマ。
+471|Ten|Looks like that was the answer.|正解だったようじゃな。
+472||Looks like beating it the same way doesn't get me anything.|いちおうクリアはしたようだが、満たした条件はさっきと同じだ。
+474|Sig|No good... ^I don't get it.|ダメだ……。わからん。
+475||What am I supposed to do here?|うーむ……一体どうすれば……。
+476|Sig|Damnit... ^This is tough.|くそっ……。意外と難しいな。
+477|Phi|Keep at it!|がんばってくれ、シグマ！
+478|Phi|We can barely rely on you!|おまえだけが頼りなぃんだからな。
+479|Sig|Hey! Was the "barely" really necessary?!|うるさい！『ぃ』が余計だ！
+480|Ten|Maybe you don't have enough information.|なあシグマ、もしや情報が足りておらんのではないか？
+481|Ten|How do you beat this game? ^Do you know the rules?|一体どうすれば、このゲームは解ける？クリア条件を、おまえさんは知っておるのか？
+482|Sig|N-No, not really...|い、いや、それは……。
+483|Phi|Then we should go find some clues.|どうやら手がかりを探したほうがよさそうだな。
+484||I'm never going to figure it out if I keep going like this. ^I need more information.|このままではいつまで経っても解けそうもない。手がかりを探そう。
+485|Phi|Those papers you just found... ^They said something about a "Q Chamber Special AB Game," right?|なあシグマ、さっき見つけたあの資料――【Qの部屋専用ABゲーム】とかいうタイトルがつけられてたよな？
+486|Phi|Is that this thing?|あれって、このゲームのことを指してるんじゃないか？
+487|Ten|Yeah, remember what it said? "First Answer: Reach 9 with five others."|中には確か『第１の解：６人の協力者たちとともに【９】を目指せ』と書いてあったな。
+488|Phi|That's probably how you win, then. ^See if you can meet those conditions.|だとすると、おそらくそれがクリア条件だろう。その条件を満たせばＯＫってことだ。
+489|Phi|Give it another shot.|さあ、もう一度やってみてくれ。
+490|Ten|There's something else written in here.|シグマ、例の資料にはこんなことも書いてあったぞ。
+491|Ten|"Three of these people will always choose 'ally.'"^¶"Three of them will always choose 'betray.'"|『３人は必ず【協力】を選ぶ』/『３人は必ず【裏切り】を選ぶ』
+492|Ten|"One of them is a mysterious mirror man. ^He will always do whatever his opponent does."|『１人は不思議なミラーマン。【相手が選んだのと同じ手】を必ず自分も選択する』
+493|Phi|A single mirror man, huh...|ミラーマンは１人。
+494|Phi|Well, that means that he's one of the solos—C, D, or E.|１人ということは、ソロバンである【Ｃ・Ｄ・Ｅ】のうちの誰かで確定ということになる。
+495|Ten|That means the pairs are A and B.|するとペアバンである【Ａ】と【Ｂ】は、
+496|Ten|So they'll either always choose "ally" or always choose "betray."|『必ず【協力】を選ぶ』か、もしくは『必ず【裏切り】を選ぶ』か、このうちのいずれかということになるのぉ。
+497|Phi|Easy enough to find out which is which. ^We just need to play the game again.|それを確かめる方法は簡単だ。もう一度ゲームをしてみればいい。
+498|Phi|That should tell us who A and B are.|で……【Ａ】と【Ｂ】の正体が判明したら……
+499|Ten|We can logic out who C, D, and E are too. ^Easy.|続けて【Ｃ・Ｄ・Ｅ】の設定について検証してみればいいというわけか。たやすいことじゃな。
+500|Phi|I've got it.|シグマ、わかったぞ。
+501|Phi|Here's what each person chooses...|【Ａ・Ｂ・Ｃ・Ｄ・Ｅ】――それぞれの設定はこうなってるみたいだ。
+502||Better make sure I remember this.|そう言ってファイは次のことを教えてくれた。
+503||A: Will always choose "betray." ^B: Will always choose "ally."|Ａ：必ず【裏切り】を選ぶ。Ｂ：必ず【協力】を選ぶ。
+504||C: Will always choose whatever their opponent chooses.^¶D: Will always choose "ally." ^E: Will always choose "betray."|Ｃ：必ず【対戦相手が選んだのと同じ手】を選ぶ。/Ｄ：必ず【協力】を選ぶ。Ｅ：必ず【裏切り】を選ぶ。
+505|Phi|The rest should be easy, right?|さあ、ここまでわかれば、あとは簡単だろう？
+506|Ten|You just need to get yourself and five others to 9 points.|クリア条件の『６人の協力者たちとともに【９】を目指せ』を満たせばいいわけじゃな。
+507|Sig|Yeah. I think I can handle that...|よし、もう一度やってみよう。
+508|Ten|Are you sure you understand what you're supposed to be doing here?|シグマ……『６人の協力者たちとともに【９】を目指せ』という意味、ちゃんと把握しておるか？
+509|Ten|Let's run through who's going to be in the group of six. ^You'll have the pair and solo who always ally...|これはつまり『必ず【協力】を選ぶとわかっておるペアバン・ソロバンの３名に加えて、
+510|Ten|Then the pair that includes you—the "US" group—and the mirror man, who will all ally.|自分たち＝【US：２名】も【協力】を選択しつつ、さらにミラーマンである１名にも【協力】を選ばせろ』
+511|Ten|You understand?|という意味じゃ。
+512|Phi|Since we know A and E will always betray, then they need to play against one another.|要するに『必ず【裏切り】を選ぶとわかっている【Ａ】と【Ｅ】を対戦させればいい』ってことだな。
+513|Phi|Then we just need to vote "ally" three times...|で、自分たち＝【US】は【協力】に投票し、これを３回繰り返せばいいと……。
+514|Ten|And you should get to 9 points, no sweat.|ああ、そうすれば確実に……条件を満たすことになるじゃろう。
+515|Ten|How about you give it another shot now?|さあシグマ、もう一度やってみるんじゃ。
+516||Okay, let's go over what Tenmyouji and Phi just told me...|天明寺とファイから教わった攻略法は次の通りだ。
+517||1: Set A and E to play against one another.^¶2: Choose "ally."|１：【Ａ】と【Ｅ】を対戦させる。/２：自分たちは【協力】を選ぶ。
+518||3: Repeat three times.|３：これを３回繰り返す。
+519|Sig|Okay, I think I've got it.|よし、もう一度やってみよう。
+520|Phi|What're you doing?|おいシグマ、おまえ一体なにをやってるんだ？
+521|Phi|You already solved this one.|このゲームはもう解いただろう？
+522|Sig|Yeah, but... ^I feel like there's another solution.|ああ……。だけどもうひとつ、別の答えがあるような気がして……。
+523|Ten|You mean "Reach 9 alone"?|『【９】を越えるは我らのみ』というやつか。
+524|Sig|Yeah. ^I'm kinda curious about what that means...|そうだ。それがちょっと気になってな。
+525||I've beaten this one already, but.... ^I feel like there's more here.|このゲームはもうクリアした。だが、もうひとつ別の答えもあるような気がする。
+526||I think "Reach 9 alone" was a clue of some kind...|例の資料に載っていた『【９】を越えるは我らのみ』というのが手がかりになっているのだろうか？
+527|Ten|Okay...|さてと……。
+528|Ten|What're we supposed to do here? The room's empty.|しかしこのなにもない部屋で、一体なにをどうすればいいと言うんじゃ？
+529|Phi|Wait...^Do you hear something?|待て……。なにか聞こえないか？
+531|Ten|Huh...|ふむ……。
+532|Ten|Well, how much you wanna bet it has something to do with that?|どうやら準備完了ということのようじゃな。
+533|Sig|Guess we should go, uh, have a look...|あ、ああ……。調べてみよう。

@@ -1,0 +1,69 @@
+0|Dio|What the...|なんだよ……。
+1|Dio|This is just like the other floor.|上の階とほとんど変わんねえじゃねえか。
+2|Lun|These doors have colors on them too.|でも、扉に色がついてますよ……？
+3|Lun|The one on the left is green...|エレベータを背にして、左手が【緑】……。
+4|Lun|The one in the middle is blue...|正面が【青】……。
+5|Lun|...And the one on the right is red.|右手が【赤】に塗られています。
+6|Qua|Are these Chromatic Doors?|これってもしかして……【ＣＤ＝カラードドア】ってやつかな？
+7|Qua|Look, there's a box here. It looks like the ones we saw earlier.|ほら、わきに見覚えのある装置もついてるし……。
+8|Sig|"LOCK"... Huh.|『LOCK』……か……。
+9|Sig|...Yeah. Won't budge.|案の定、びくともしないな。
+10|Ten|Just like the other doors.|他の２枚もダメじゃ。
+11|Ten|No good trying to force it open, I suppose.|力尽くでは開きそうもない。
+12|Clo|Is something wrong, Alice? You've been staring at your bracelet...|ねえアリス、バングルなんか眺めてどうしたの……？
+13|Ali|Oh...|うん、ちょっとね……。
+14|Ali|No, I'm fine. But it looks like my guess was right...|やっぱりそうだわ。
+15|Ali|The numbers have changed.|残り時間が変わってる。
+16|Sig|Numbers...?|残り時間って……。
+17|Sig|Oh, yeah, the time left.|ああ、そういうことか。
+18|Sig|Looks like...2 hours...^6 minutes!|２時間……６分……！？
+19|Dio|Oh for fuck's sake!|おいおい、冗談だろ！？
+20|Dio|You're telling me we're gonna have to just sit around here for another _2 hours?!_|こんなせま苦しいところで、あと２時間も待たなきゃいけないってえのか！？
+23|Ten|Looks like we don't have a choice, then.|やむをえんな。
+24|Ten|We gotta head back.|ここはひとまず引き返すしかあるまい。
+25|Ten|Quark, why don't you show 'em that note we found.|クォーク、さっき見つけたメモのこと、みんなに教えてやってくれんかの。
+26|Qua|Sure...|うん、いいよ。
+27|K|Oh?|ん？
+28|K|Did it say something like "Supplementary Rules"?|もしかしてそれは【ルールの補足】と書かれたメモのことではありませんか？
+29|K|Because if it did, we have one too.|だとしたら、私たちも持っています。
+30|K|We found ours in the infirmary.|医務室で見つけたのです。
+31|Sig|Yeah, we found one too.|俺たちもだ。
+32|Sig|It was in a safe in the lounge...|ラウンジの金庫に入ってて……。
+35|Ten|Sigma, where's that note you found?|シグマ、さっき見つけたメモのこと、みんなに教えてやったらどうじゃ。
+36|Sig|Right...|そうだな。
+40|K|We found ours in the crew quarters.|キャビンで見つけたのです。
+41|Dio|Yeah, we got one of those.|俺たちもだ。
+42|Dio|Found it in a safe in the lounge.|ラウンジの金庫に入ってた。
+45|Ten|Clover, how about you show 'em that note we found.|四葉、さっき見つけたメモのこと、みんなに教えてやってくれんかの。
+46|Clo|Oh...? Okay, hold on...|え……いいけど……。
+47|Qua|Huh?|ん？
+48|Qua|Was it something about "Supplementary Rules"?|もしかしてそれって【ルールの補足】って書かれたメモのことじゃない？
+49|Qua|Cause we found a note just like that.|だとしたら……ぼくたちも持ってるよ。
+50|Qua|It was in the infirmary.|医務室で見つけたんだ。
+52|Sig|It was in the safe in the crew quarters...|キャビンの金庫に入ってて……。
+53|nov|Hare are a few more rules for you!|【ルールの補足】……なんだウサ。
+54|nov|Once you've opened a door, you can hop through it as much as you like.|一度開いた扉は、内側からでも外側からでも自由に開くことができるんだウサ。
+55|nov|The Chromatic Doors are like that too!|『ＣＤ＝カラードドア』も同様。
+56|nov|Once you open them, even I carrot keep you from going in and out of them!|一度開きさえすれば、何度でも出入りすることができる。
+57|nov|Any color of bracelet can go through them, and as many people as you like.|またこのときには、人数制限や色の制限も解除されるんだウサ。
+58|nov|But! But but but, you have to escape before you can take advantage of this Free Rein Rule!|ただし、ＣＤの先にある部屋を抜けた後じゃないと、この【自由開放ルール】は適用されないんだウサ。
+59|nov|Once you've activated a Chromatic Door and gone through it to the puzzle beyond, it warren't let you go back until you've solved the puzzle.|部屋の出口を開ける前に来た道を戻ろうと思っても、扉は/一方通行になったままだから注意するように……/なんだウサ。
+60|Sig|If that's true, then we can all go back the way we came and get into the warehouse...|これが本当だとすると、全員同じルートを通って、最初にいた倉庫まで戻れることになるが……。
+61|Phi|I don't think Zero's saying we _can_... I think he's saying we _have_ to.|『戻れる』と言うよりも『戻って来い』と言ってるんだろう、ゼロは。
+62|Phi|Otherwise what's the point of that key card?|そうじゃなければ、例のカードキーの意味がなくなる。
+63|K|You mean this?|【アンビデックスルームのカードキー】……。
+64|K|The Ambidex Room key?|これのことですね？
+65|Qua|We found some too.|ぼくらが入った部屋にもあったよ、同じものが……。
+66|Sig|That makes six, then.|俺たちのも含めて、合計で６枚……。
+67|Sig|One for each AB Room.|アンビデックスルームの数と同じだな。
+68|Lun|Let's head back to the warehouse.|とにかく、倉庫に戻ってみましょう。
+69|Dio|So when Zero says, "Jump" we say, "How high," huh?|チッ、またゼロの言いなりになんのかよ。
+70|Ten|If ya don't like it, stay here.|なんならおまえさんだけ、残ってもらってくれてもかまわんがの。
+71|Ten|A stupid, angry mutt watching the door sounds about right.|玄関の前にやかましい犬が一匹とは、なんとも似つかわしいではないか。
+72|Dio|Asshole...|ジジイ……。
+73|Dio|Better hope I don't have rabies, you self-satisfied old turd.|噛み殺してやろうか……？
+74|Ali|Well, what's it going to be?|で、どうするのよ？
+75|Ali|Are you going to go back with us?|戻るの？
+76|Ali|Or are you staying here by yourself?|戻らないの？
+79|Dio|All right, fine.|わかったよ。
+80|Dio|I'm going.|行きゃあいいんだろ、行きゃあ。

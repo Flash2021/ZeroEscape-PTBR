@@ -1,0 +1,253 @@
+413|Phi|Then get to it.|だったら……。
+414||I don't think I have enough information. ^I should look around the room a little more.|どうやら手がかりが足りないようだ。もう少し室内を調べてみよう。
+415|Sig|Argh, this is pissing me off! ^Why can't I figure this out?!|あー、腹立つな！なんで正解にならないんだよ！
+416|Phi|Maybe you've got some words in there that you don't need.|もしかしたら、必要のない単語がまぎれているのかもしれないぞ？
+417|Phi|If you could, like...hide them somehow.|だとしたら、そいつを消してやれば……。
+418|Sig|Like erase them?|消す……？
+419|Phi|Yes. ^Completely and utterly.|そう、消すんだ。きれいさっぱりとな。
+420|Phi|Uh, maybe we should go over this. Just to be sure. ^What sentence are you trying to make?|なあシグマ、念のため聞かせてくれ。おまえは今どんな文章を作ろうとしている？
+421|Sig|"I was you ^will be me."|【I WAS YOU】【WILL BE ME.】
+422|Sig|That's what it said on the screens, remember?|左右のコンソールの上部に設置されたモニター。そこにそう表示されていた。
+423|Sig|I figured that's what I'm supposed to do.|だからその文章を……。
+424|Phi|Then that means you don't need "everything," "knows," or "she," right?|ということは【EVERYTHING.】と【KNOWS】と【SHE】は必要ないことになるよな？
+425|Sig|Yeah.|ああ、そうなるな。
+426|Phi|So how about you get rid of those words?|だったら、まずはそいつらを消してみないか？
+427|Phi|Take out what you don't need, _then_ start moving stuff around.|不要な３つの単語を消去してから、編集作業に取りかかるんだ。
+429|Phi|Oh, you don't know how to delete the words you don't need?|え……？３つの単語を消去するにはどうすればいいかって？
+430|Phi|C'mon, that's easy. ^Just switch off the screens they're on.|なーに、簡単なことだよ。そいつが表示されているモニターの電源を……切ればいいのさ。
+431||There's no doubt the sentence I need to make is "I was you will be me."|作成すべき文章は【I WAS YOU】【WILL BE ME.】で、おそらく間違いないだろう。
+432||It looks like I just need to turn off the screens that have the words I don't need on them.|あとは、不要な３つの単語が表示されているモニターの電源を落とせばいい。
+433||That ought to do the trick...|そうすれば、きっと……。
+437|Sig|Hm. Speakers.|スピーカーか。
+438|Phi|Yeah. ^They look pretty...normal.|そうだな。特に問題はなさそうだ。
+439||Huge speakers.|巨大なスピーカーだ。
+441|Phi|Good work, Sigma. ^I've been waiting for this.|やったな、シグマ。いつものあれが表示されている。
+442|Sig|A new safe password, huh...|金庫のパスワード、か……。
+443|Phi|Yeah. Let's go open it.|こいつを金庫のパネルに入力すれば、おそらく……。
+445||This password is different.|さっきとは別のパスワードが表示されている。
+446|Phi|You memorized it?|覚えたか？
+447|Sig|Yeah, I got this.|ああ、任せとけ。
+448||There were some words on those nine screens before I turned them off.|さっきまでモニターには複数の単語が表示されていた。
+449||I guess I'm supposed to make a specific sentence with them...|どうやらそれらを組み換えて、特定の文章を作ればいいようなのだが……。
+450||Looks like I can move them around with the screen on the console.|操作は下のコンソールの画面で行なうみたいだ。
+451||There are words on the nine screens above me.|モニターに単語が表示されている。
+452||I guess I'm supposed to make a specific sentence with them...|どうやらこれを組み換えて、特定の文章を作ればいいようなのだが……。
+454|Sig|Th-These are from security cameras...|こ、これは……監視カメラの……映像……。
+455|Phi|I thought so...|やっぱりか……。思ったとおりだ。
+456|Sig|Hey, what about Tenmyouji, Clover and Quark?! ^Can you see them anywhere?|なあ、天明寺と四葉とクォークは！どこかに映ってないか！？
+457|Phi|You can see just as well as I can. ^There's nobody there.|見ればわかるだろう？映像の中に人影はない。
+458|Phi|No Dio or K either...|むろんディオとＫの姿もな……。
+459||Might as well take a good look at it, though.|その後、俺とファイは時間をかけて、監視カメラの映像をじっくりと調べた。
+460||...Damn. Nothing.|だが、探し求めていた５人の姿はどこにも見当たらなかった。
+462||Each screen seems to be for a security camera. ^I can't see anybody, though.|モニターに監視カメラの映像が映し出されている。映像の中に人影はない。
+464|Sig|They're all dark.|モニターだな。画面は真っ黒だ。
+465|Phi|They were on earlier.|さっきは点いてたぞ。
+466|Sig|Wh-What?! ^When?|な、なんだって！？さっきっていつのことだよ！
+467|Phi|When you were flipping all those switches earlier.|おまえが分電盤のスイッチをいじってたときのことだ。
+468|Phi|Don't you remember hearing a noise? ^That was the screens turning on.|ほら、音が鳴っただろ？あれはどうやらモニターの起動音だったらしく……。
+469|Sig|Why didn't you say anything?!|どうしてそれを早く言わない！
+470|Phi|You seemed like you were really focused on flipping those switches.|なんだかおまえ、集中してるみたいだったから……。
+472||There are nine screens, but all of them are off.|モニターは９つあるが、いずれも沈黙している。
+473||If Phi's right, then they're connected to those switches...|ファイの話が確かなら、分電盤のスイッチと連動していることになるが……。
+475||It looks like flipping a switch causes the corresponding monitor to turn on or off.|分電盤のスイッチを入れると、対応するモニターが起動するようだ。
+476|Phi|This must be the main monitoring station.|メインモニターか……。９つのモニターが設置されてるな。
+477|Phi|All nine of the screens are dark, though.|いずれも真っ暗で、なにも映っていないが……。
+478|Sig|Probably aren't powered up.|電源が落ちてるのか。
+479|Phi|Looks like it.|そのようだな。
+480|Sig|So how do we turn them on?|どうすれば起動できる？
+481|Phi|What kind of a question is that? ^There's probably some switches or something around here somewhere.|どうすればって……どこかにスイッチでもあるんじゃないか？
+482|Sig|Hm...|スイッチ、か……。
+484||Maybe there's some power switches around...|どこかに電源を入れるためのスイッチがあるのかもしれない。探してみよう。
+485||The first step. ^There's a red line along the edge.|階段の１段目だ。ふちに赤いラインがついている。
+487||The first step. ^There's a red line along the edge.|階段の１段目だ。ふちに【赤い】ラインがついている。
+489||There are letters on the front of the step, underneath the red line...|赤いラインの下、階段の蹴込み部分に文字が……。
+490|Phi|"TMJYUVGJ"...|【TMJYUVGJ】か……。
+492||They say "TMJYUVGJ."|【TMJYUVGJ】と表示されている。
+493|Phi|Hey, these letters are under a red line, right?|なあシグマ、この文字は【赤い】ラインの下に表示されてるよな？
+494|Sig|Yeah...?|ああ……。
+495|Phi|Hmm... ^Red...|うーむ……。【赤】か……。
+496||There are letters on the front of the step, underneath the red line...|【赤い】ラインの下、階段の蹴込み部分に文字が……。
+498||The second step. ^It has a magenta line along the edge.|階段の２段目だ。ふちに紫色のラインがついている。
+502||There are letters on the front of the step, underneath the magenta line...|紫色のラインの下、階段の蹴込み部分に文字が……。
+503||They say "ZYKGLPE."|【ZYKGLPE】と表示されている。
+506|Phi|Hmm... ^"Zyke-gulp"...?|うーむ……【ジクグルペ】か……。
+507|Sig|Don't try and force it to say something!|無理矢理ローマ字読みすんなよ！
+508|Phi|Wait, maybe these are actually coordinates in 7-dimensional spacetime!|いや、これはもしかしたら『時空がループへ』の略かもしれんぞ。
+509|Sig|Maybe _you're_ coordinates in 7-dimensional spacetime...|そんなバカな……。
+512||The third step. ^It's pretty deep, though... I guess it's more of a landing than a simple step.|階段の３段目だ。いや、上面が広いので『踊り場の段』と言うべきかもしれない。
+513||There's a cyan line along the edge.|ふちには水色のラインがついている。
+514||The third step, which extends out into a small landing. ^There's a cyan line all along the edge.|階段の３段目、踊り場の段だ。ふちに水色のラインがついている。
+517||There are letters on the front of the step, underneath the cyan line...|水色のラインの下、階段の蹴込み部分に文字が……。
+518||They say "TISG."|【TISG】と表示されている。
+521|Phi|Huh. ^"TISG."|うーむ……【ティスグ】か……。
+522|Sig|What the hell does that mean...?|なんだよ、それは……！
+523|Phi|Maybe it's an abbreviation for "this is so good."|『起きティー！スグ起きティよぅ、お兄ちゃん！』の短縮形かもしれん。
+524|Sig|But it's just a step...|無理矢理感ありすぎだろ……。しかもお兄ちゃん要らねえし……。
+527||The fourth step. ^A yellow line runs the length of the edge.|階段の４段目だ。ふちに黄色のラインがついている。
+529||The fourth step. ^A yellow line runs the length of the edge.|階段の４段目だ。ふちに【黄色】のラインがついている。
+531||There are letters on the front of the step, underneath the yellow line...|黄色のラインの下、階段の蹴込み部分に文字が……。
+532|Sig|They say "SGDQNY."|【SGDQNY】って書いてあるな。
+534||They say "SGDQNY."|【SGDQNY】と表示されている。
+535|Phi|"SGDQNY," huh...|【SGDQNY】……。
+536|Phi|And there's a yellow line...|【黄色】のラインの下に表示されてるな。
+537|Phi|Hmm... ^Yellow...|うーむ……。【黄色】か……。
+538||There are letters on the front of the step, underneath the yellow line...|【黄色】のラインの下、階段の蹴込み部分に文字が……。
+540||The fifth step. ^It has a green line that runs along the edge.|階段の５段目だ。ふちに緑色のラインがついている。
+542||The fifth step. ^It has a green line that runs along the edge.|階段の５段目だ。ふちに【緑色】のラインがついている。
+544||There are letters on the front of the step, underneath the green line...|緑色のラインの下、階段の蹴込み部分に文字が……。
+545|Phi|"ADGB"?|【ADGB】……？
+546|Sig|Yeah, that's what it says.|ああ、そう書いてあるな。
+548||They say "ADGB."|【ADGB】と表示されている。
+549|Sig|"ADGB" and a green line...|【緑色】のラインの下に【ADGB】か……。
+550||There are letters on the front of the step, underneath the green line...|【緑色】のラインの下、階段の蹴込み部分に文字が……。
+551||"ADGB"?|【ADGB】と表示されている。
+552||The sixth and last step. ^The line running along its edge is blue.|階段の６段目、最上段だ。ふちに青いラインがついている。
+556||There are letters on the front of the step, underneath the blue line...|青いラインの下、階段の蹴込み部分に文字が……。
+557||They say "ESDMAS."|【ESDMAS】と表示されている。
+560|Phi|Hm... ^"ESDMAS"...|うーむ……【エスデマス】か……。
+561|Sig|What does it mean...?|なんだよ、エスデマスって……。
+562|Sig|Maybe...|もしかして……
+563|Sig|Maybe it stands for "§E§veryone's §s§a§d§o§mas§ochistic."|『私、Ｓもデきマス！（普段はＭなんですけど……）』の一部か？
+564|Phi|I'm gonna smack you so hard...|しばくぞ、キサマ……。
+565|Sig|You see? It's right!|お、エスデマスだな！
+569|Sig|A sofa...|ソファか……。
+570|Phi|Seems perfectly normal.|特に異状はないな。
+571||A sofa set against the far wall. ^It looks just like a sofa you might see in a living room or a frat house yard.|奥の壁際にソファがある。特に変わったところはない。
+572|Phi|A glass table.|ガラス製のテーブルだな。
+573||A table. The top is made of glass. ^There's a safe sitting on it.|ガラス製のテーブルだ。上に金庫がのっている。
+574|Sig|I wonder what this is?|こいつはなんだろう……？
+575|Phi|Dunno. ^Looks like a machine of some kind.|さあ……。なにかの装置のようだが……。
+576||A tall machine. ^No idea what it does. Hopefully nothing...bad.|縦長の装置がある。なんの装置なのかはよくわからない。
+577||Some binders...|ファイルがある。
+578||Damn, I can't understand a word of this. It looks like some kind of code...|開いてみたが、いずれのページも難解な記号の羅列で埋め尽くされていて、内容を理解することはできなかった。
+579||...All of these binders are like that. ^Shoot.|他にもファイルはあったが、それらも同様……。特に手がかりにはなりそうもなかった。
+580||Some binders. ^They're full of code that I can't read.|ファイルがある。ページはびっしりと意味不明な記号の群れで埋め尽くされている。
+581||That's the door we came in through. ^Even if we _did_ go back out, we can't get to the warehouse anymore.|俺たちが入ってきた扉だ。引き返してもＢ階の倉庫には戻れない。
+582||The Chromatic Door won't open.|通路の先には、ロックされたＣＤが立ちはだかっているからだ。
+583||The door that we came in through.|俺たちが入ってきた扉。引き返しても意味はない。
+584|Phi|What are you doing?|シグマ、なにをしてる！
+585|Phi|We can't open that door until you unlock it!|ロックを解除しなければ扉は開かない！
+586|Phi|You..._do_ understand the concept of a lock, right?|わかってるだろう……？
+588|Sig|The exit...|ここが出口か……。
+589|Phi|Just like usual.|そのようだが、例によって例のごとくだ。
+590|Sig|It's locked and we can't get out until we unlock it?|ロックがかかってて開かないんだな？
+591|Phi|Yeah.|ああ……。
+595||The lock for the door. ^It says "LOCK."|扉の開錠装置だ。【LOCK】と表示されている。
+596|Sig|I'm gonna open it, okay? ^You ready?|開くぞ？いいな？
+597|Phi|Yes, of course I am. Get on with it.|ああ、早くしろ。
+598|Sig|Right. ^Here we go, then.|わかった。それじゃあいこう。
+601|Phi|You've got the key, don't you?|シグマ、鍵はもう持ってるだろう？なにをぐずぐずしてるんだ。
+602||A lock with a keyhole. ^I think the key I've got should fit.|鍵穴のついた開錠装置。これに合いそうな鍵を、俺はすでに持っている。
+603|Phi|"LOCK." Hah. ^Just like the other ones.|【LOCK】か……。いつもの開錠装置だな。
+604|Phi|Well, at least we know how to get out.|解除の方法も、これまでのものと同じだろう。
+605|Sig|So we need to find the key for this, huh?|鍵を挿し込めばいいんだな？
+606|Phi|That'd be my guess.|ああ、たぶんな。
+612|Phi|Same safe as before. ^Probably open it the same way too.|毎度おなじみの金庫だな。開き方はいつもと同じだろう。
+613|Sig|We just need to plug in the right password?|扉のパネルにパスワードを入力すればいいんだな？
+614|Phi|Yeah. ^Give it a try.|ああ。とりあえず触ってみたらどうだ？
+615|Sig|Excellent. ^It opened.|ＯＫだ。開いたぜ。
+616|Phi|Yeah.|ああ。そのようだな。
+617|Sig|It opened.|開いたぞ。
+618|Phi|So it did...|うむ……。
+626|Sig|This card looks familiar.|見覚えのあるカードが入ってるな。
+627|Sig|Different image, though...|プリントされてるマークは違うが……。
+628|Phi|Yeah, it's one of the AB Room cards.|【ＡＢルームのカードキー】……だな。
+629|Phi|Well, I guess there are two of them, actually.|２枚ある。
+630|Phi|These are the star keys the announcer was talking about.|アナウンスで言っていた【星のカードキー】ってやつだろう。
+631|Sig|And then we've got...^the same key as usual.|あとは……いつもの鍵か。
+632|Phi|Okay, let's get going.|さあ、行こう、シグマ！
+633|Sig|Hey, I just rubbed it a little and it turned on...|お、触れただけで勝手に起動したぞ。
+634|Phi|I don't think the rest is going to be that easy, though.|だが、そう簡単に操作はさせてくれないようだ。
+635|Phi|Look at the screen...|見ろ、画面の中央に……。
+636|Sig|This one's the same. ^I barely touched it and it's ready to go.|こっちのコンソールも同じか……。触れただけで自動的に電源が……。
+637|Phi|Yeah, it's showing the same thing too.|ああ、表示内容も同じだな。
+638|Sig|This one switched on just like the other two.|他の２つと同じだ。モニターが点いたぞ。
+640|Sig|Hm. Looks like a login screen...|ログイン画面か……。
+641|Phi|I think we need to put in a password.|パスワードを入力するようだな。
+642|Sig|Okay, I'll give it a shot.|よし、やってみよう。
+643|Sig|This one needs a password too, huh?|こっちにもパスワードを入力するのか……。
+644|Sig|Right. ^Here goes...|まあいい。やってみよう。
+645|Sig|Another password? ^All right, fine...|パスワード……。ここにもか……。
+646|Phi|You better get this right, Sigma.|頼んだぞ、シグマ。
+648|Phi|Yeah, I guess so. ^Good job.|ああ、無事にクリアしたみたいだ。やったな。
+649|Sig|Ha. Cakewalk...|ふん、これしきのこと……。
+650|Phi|Sure. Did you see this icon? ^The one in the upper left corner.|ところで、画面の左上……アイコンが表示されたみたいだぞ。
+652|Sig|Ha! ^This one's done too.|ＯＫ！こいつもクリアだ。
+653|Phi|Hm. ^Same results as before.|ふむ。結果はさっきと同じだな。
+654|Phi|And another icon up in the corner...|画面の左上にアイコンが……。
+655|Sig|Done.|よし、こいつも突破だ。
+656|Phi|Good. ^That's all of them, then.|うむ。これで３台とも、すべての認証をクリアしたことになるな。
+657|Phi|Oh, well done.|ご苦労だった。
+658|Sig|Would it really kill you take that disdain down, like, ten percent?|その斜め上から見下ろすような感じ、いい加減なんとかならんのかね？
+659|Phi|Yes.|ならんね。
+661|Phi|Look at the corner of the screen.|ところで見ろ、画面の斜め上にも……。
+662|Sig|Yeah... ^An icon.|ああ。例によって例のごとく、アイコンが表示されたな。
+664|Phi|Don't give me that. ^You should know it already.|わからないことはないだろう。おまえはもう答えを知ってるはずじゃないか。
+665|Sig|Yeah, I know—get the colors to match the shelves.|ああ。あの棚の配色と同じにすればいいんだろう？
+666|Sig|The problem is that there's two shelves. ^Which one am I trying to match?|だが、棚はふたつあるぞ？どっちの柄にそろえればいい？
+667|Phi|I dunno... ^The closer one?|わからないが……近いほうじゃないか？
+668|Sig|Oh. Hmm...|近いほう、か……。
+669|Sig|Damnit! ^This is pissing me off!|くそっ！イライラするな……。
+670|Sig|Four moves isn't even close to enough!|４回で強制終了って厳しすぎるだろ！
+671|Phi|Having some trouble? ^Do you want me to tell you how to solve it?|どうやら苦戦しているようだな。解き方……教えてやろうか？
+672|Sig|Y-You know how?|お、おまえ……わかってるのか？
+674|Sig|Urgh...|くっ……。
+675|Phi|I think I'll let you keep trying for a bit. ^If you get totally hopeless I'll step in.|まあ、しばらく自力でがんばってみろ。どうにもならなくなったら助けてやる。
+677|Sig|Damn... ^I still can't get it.|チッ……。うまくいかないな……。
+678|Sig|This is hopeless...|また失敗か……。
+679|Sig|Arg! Damnit! ^Fine. That's it. ^I give up.|あー、くそっ！完敗だ。降参だよ。
+680|Sig|What the hell am I supposed to do?!|一体どうすりゃ解けるんだ……。
+681|Phi|All right, fine. ^I'll tell you.|仕方ない。教えてやろう。
+682||The steps seem pretty straightfoward, actually...|そう言ってファイは次の手順を教えてくれた。
+683||1: Touch the red triangle that points upward.|１：中央にある赤の上向き三角形をタッチ。
+684||2: Touch the center red triangle that points downward.|２：中央にある赤の下向き三角形をタッチ。
+685||3: Touch the left- or right-most green hexagon in the center row.|３：中段左または右にある緑の六角形をタッチ。
+686|Phi|Do I really neeed to tell you the last step?|最後の一手は……言わなくてもわかるだろう？
+687||Okay, here's what Phi told me...|ファイが教えてくれた手順は次の通りだ。
+691||The last one should be green too...|すると最後の一手は、緑の……。
+692|Sig|Damnit! ^Why?!|くそっ……。なんでだよ！
+693|Sig|It didn't work...|これでもダメか……。
+694|Sig|Shit... This is hopeless.|まいったな……。完全にお手上げだよ。
+695|Phi|*Sigh* ^I can't believe this...|はぁ……。やれやれ……。
+696|Phi|Pay attention.|しょうがない。教えてやろう。
+697||At least her instructions are pretty clear...|そう言ってファイは次の手順を教えてくれた。
+698||1: Touch the leftmost red hexagon in the middle row.|１：中段左にある赤の六角形をタッチ。
+699||2: Touch the center red hexagon in the top row.|２：上段中央にある赤の六角形をタッチ。
+700||3: Touch the rightmost hexagon in the middle row.|３：中段右にある赤の六角形をタッチ。
+701|Phi|You know the rest, right?|あとは……言わなくてもわかるよな？
+706||The last one should be red too...|すると最後の一手も、赤の……。
+707|Sig|Damn... I only get four moves.|チッ……。４回しかタッチできないのか。
+708|Phi|I guess whoever made this figured that was enough.|４回目で目的の柄にすることができなければ、強制終了というわけだな。
+709|Sig|This is hard...|厳しいな……。
+710|Phi|Hm...|うむ……。
+711|Phi|You don't know where the colors are supposed to go?|ところでシグマ、どこを何色にすればいいのかは、わかってるよな？
+714|Phi|What're you screwing around for?|なにを手こずってるんだ。
+715|Phi|You need to make it match, right?|さっき見た【あの配色】と同じにすればいいだけだろう？
+716|Phi|So get on with it.|しっかりしてくれ。
+718|Phi|If you still can't figure it out, why don't you check the clue again?|どうしても解けないというなら【あの配色】をもう一度確認してみるのも手かもしれないぞ？
+719||This is hopeless... ^I can't figure it out.|ダメだ……。解けん……。
+720||Phi seems to think I should check the clue again...|ファイは『【あの配色】をもう一度確かめてみては？』というようなことを言っていたが……。
+721|Sig|Huh... How is this supposed to work?|うーん、どうすりゃ解けるんだ、一体……。
+722|Sig|I mean, I don't even know which thing is supposed to be which color...|というかそもそも、どこを何色にすれば正解になるのかがわからん。
+723|Phi|I don't think you're supposed to make them all green or all red or something.|緑一色、あるいは赤一色にそろえればいいというわけでもなさそうだしな。
+724|Phi|We need some sort of clue to tell us what the colors should look like.|どこかに『答えの見本』となるようなものでもあればいいんだが……。
+725||It looks like I'll have to solve this one in four moves.|このパズルは４回しかタッチできないようだ。
+726||When I screw up, it just resets after the 4th move.|４回目で目的の柄にすることができなければ、強制終了になるらしい。
+727||I have no idea what shapes are supposed to be what colors.|ところで、その目的の柄がなんなのか、どこを何色にすれば正解になるのかがわからない。
+728||I wonder if there's something around here that might help clue me in...|どこかに答えの見本となるようなものはないだろうか？
+729||This is pointless... ^It's too dark for me to see anything.|ダメだ……。暗くてよくわからない。
+730||I can barely see my hand in front of my face.|暗すぎて、ほとんどなにも見えない……。
+731||This whole room is dark...|あたりは闇に呑まれている。
+732|Sig|Can't really do much if I can't see anything...|うーむ……。これだけ暗いとどうにも……。
+733||Damn, looks like this is as adjusted as my eyes are going to get, and all I can see is vague shapes.|暗い……。目を凝らしてみても、輪郭がおぼろげに見えるばかりだ。
+734||I think there's some sort of...weird...green...pattern. ^Can't make it out, though... Too dark.|あまりにも暗いので、普段は見えるはずのない緑色の変な模様が見えてきた。
+735||They mostly come at night... ^Mostly.|明度不足のため視界不良。
+736||It's really dark in here.|とにかく暗い……。
+737||This place is hella dark.|ひたすら暗い……。
+738||The darkness is thick and almost tangible, like dust or an old shower curtain.|室内には暗黒の粒子が降り積もっている。
+739||It's dark in here, like, double-night dark. ^That's like two nights on top of each other.|暗黒は言い過ぎか。だが暗いことに変わりはない。
+740||I can't see anything... ^I think I'm starting to lose it. ^Am I real? ^Do I exist? ^Does this room exist? ^Does _anything_ exist?! ^Am I even thinking these thoughts?!|暗すぎて、気が変になりそうだ。
+741||Light! I need light!|もっと光を――！
+742|Sig|Man, it sure is dark.|それにしても暗いな……。
+743||This darkness is starting to piss me off.|暗くてイライラしてきた。
+744||Can darkness itself be _dark_?|暗くて泣きたくなってきた。CRY……。

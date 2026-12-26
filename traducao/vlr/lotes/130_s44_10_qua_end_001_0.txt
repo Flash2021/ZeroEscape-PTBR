@@ -1,0 +1,201 @@
+4|Sig|Mm...?|……ん？
+5|Lun|Sigma!|シグマさん！
+6|Clo|Sigma!|シグマ！
+7|Phi|Finally awake, huh...|ああ、ようやく目を覚ましたか……。
+8|Sig|Where am I...?|ここは……。
+9|nov|I rubbed my eyes and slid my legs off the bed to stand up.|つぶやいてもぞもぞと身を起こす。
+11|nov|...Well, to be honest, it was an examination table, not a bed.|いや、それは正確に言うとベッドではなく診療台だった。
+12|nov|Which meant...|つまりここは……。
+13|Sig|The infirmary, huh...|医務室……か……。
+14|Ali|I guess they carried you out here after you passed out.|気を失ったあなたを、みんなで運んでくれたみたいよ？
+15|Sig|You guess?|みたい？
+16|Ali|Well, I wasn't there to see it.|私は直接見たわけじゃないから。
+17|Ali|I was out, just like you.|あなたと同じように気絶しちゃってたの。
+18|Ali|But I was in the AB room.|ＡＢルームの中で。
+19|Sig|Why?|どうして？
+20|Ali|That bastard K!|Ｋに突然、お腹をドンッ！
+21|Ali|He punched me in the stomach!|ってされて……。
+22|Ali|I can't believe him.|最低よね、あいつ。
+23|Ali|He didn't want me voting, so...|暴力で投票権を奪い取るなんて……。
+24|Sig|Whoa...|なるほど。
+25|Sig|And after he knocked you out, he voted "betray," which brought his BP up to 9.|それであいつは【裏切り】に投票。
+28|Sig|So...where is he now?|で……そのＫはどこにいる？
+29|Lun|On the other side of the number nine door.|【９】の扉から出て行きました。
+30|Clo|With Dio.|ディオと一緒にね。
+31|Phi|You told him to go. Remember?|行けと言ったのはおまえだろう？
+32|Sig|Oh... Yeah...|あ、ああ、そうだったな……。
+33|Ten|Is your arm okay?|ところで、腕のほうは大丈夫か？
+34|Sig|Arm...?|腕……？
+35|Ten|I heard what happened.|事の顛末はすべて聞いた。
+36|Ten|Cybernetic arms, huh?|おまえさんの腕がサイバネティック・アームだということも知っておる。
+37|Ten|Can't say I'm surprised.|もっとも、その事実を知っても、さして驚くことはなかったがな。
+38|Ten|I was starting to get a feeling something was up with you.|なんとなくそうではないかと、薄々察しておったから。
+39|nov|I looked down at my left hand.|俺は左の手首に目を向けた。
+40|nov|Or rather, I looked down at where my left hand should have been.|そこにはあるべきはずのものがなかった。
+41|nov|Instead, there was a stub, wrapped in white gauze.|代わりにぐるぐると真っ白い包帯が巻きつけられている。
+42|nov|I'd told myself I'd do anything to get the cure, even if it meant letting Dio betray me, but I had a feeling I might come to miss my hand.|まあ、抗ウイルス薬の代償としては……安いもんだと思った。
+43|Sig|Oh yeah...|あ、そうだ……。
+44|Sig|How's Quark?|クォークは！？
+45|Qua|I'm right here!|ぼくならここにいるよ！
+46|Sig|Quark...|クォーク……。
+47|Sig|Man, I'm glad you're all right.|よかった……。
+48|Sig|Feeling better?|治ったんだな……？
+50|Qua|Thanks to you!|シグマさんのおかげでね！
+51|Qua|You got the medicine from that jerk Dio, right?|シグマさん、ディオの奴から抗ウイルス薬、奪い返してくれたんでしょ！？
+52|Qua|Luna gave it to me and now I'm better!|それをルナさんに打ってもらったんだ！
+53|Qua|Thanks!|ありがとう！
+54|Qua|You're the best, Mr. Sigma!|ほんとに――ありがとう！
+55|Qua|You saved my life!|シグマさん！
+56|nov|It seemed they'd shared stories while I was asleep.|その後の話から、俺の知っている情報についてはなにもかも俺が眠っている間にみんなに伝えられたことがわかった。
+57|nov|Everyone knew now how I'd made a deal with Dio, and about the journal we'd found with the Latin in it.|たとえばディオと取り引きしたことや、ラテン語で書かれた日記のこと……。
+58|nov|Clover and Phi seemed to have done most of the talking.|どうやらそれらのすべてについて、四葉やファイが、他のみんなに話してくれたようだった。
+59|Lun|It was completely the opposite of what we guessed...|それにしても、逆だったとは驚きです……。
+60|Lun|We're not infected, the rest of the world is!|私たちが感染者だったわけじゃなくて、外にいる人たちのほうが感染者だったなんて……。
+61|Lun|That means this place isn't a quarantine facility... It's more like a shelter...|もしもそれが本当なら、ここは『隔離施設』じゃなくて『保護施設』ってことになりますけど……。
+62|Phi|Well, we don't know anything for sure yet.|いや、まだそうと決まったわけではない。
+63|Phi|I thought the same thing you did, but then Sigma pointed out a couple discrepancies.|私も最初はそう思ったんだが、シグマに矛盾点を指摘されてな。
+65|Sig|Phi and I have already gone over it, but...|これはファイには言ったことなんだが……。
+66|nov|I explained what I'd noticed.|そんな前置きに続けて、俺は次のような矛盾点を列挙していった。
+67|nov|--1--|――１――
+68|nov|If we were in a shelter for uninfected people, why had Quark been infected?|ここが非感染者の保護施設だとしたら、クォークがウイルスに感染した理由がわからない。
+69|nov|Any place designed to keep a virus like that out would have a lot of safeguards to keep anything from getting in.|通常それを目的とした施設なら、ウイルスの侵入を防御するためのプロテクトが幾重にも渡って施されているはず。
+70|nov|Had the virus really bypassed all those measures? It didn't seem likely.|それらをかいくぐってウイルスが潜り込んできたとは思えない。
+71|nov|--2--|――２――
+72|nov|The timing of our abductions and the pandemic's outbreak was strange.|パンデミックの発生時期と、俺たちがさらわれてきたタイミング、両者の順番がおかしい。
+73|nov|It would make sense if we'd been "rescued" after the disease had become widespread, but that wasn't what had happened.|『パンデミックが発生してから、非感染者であるところの俺たちが保護された』というのなら、話はまだわかるが、実際の順番はそうではない。
+74|nov|_First_ we'd been abducted, _then_ the pandemic had broken out.|まず最初に俺たちが拉致され、そのあとでパンデミックが発生したのだ。
+75|nov|--3--|――３――
+76|nov|We didn't know why Zero had put us in the Nonary Game.|そもそもノナリーゲームやゼロとの関連性が不明。
+77|nov|If we were survivors he wanted to protect, then why try and kill us?|どうしてゼロは、非感染者として保護したはずの俺たちに、生死をかけたゲームなんてものをさせたのか。
+78|nov|If we were in a shelter, why wasn't it...safe?|もしもここが保護施設なら、俺たちは本来護られるべき対象のはずだが……？
+79|Clo|Um, well...what about this?|えーと、うんと……こういう可能性はどうかな？
+80|Clo|Maybe someone anticipated the pandemic.|まず、何者かがあらかじめ、パンデミックの発生について予想してたの。
+81|Clo|I dunno who.|この何者かが誰なのかはわからない。
+82|Clo|Probably Zero.|たぶんゼロだとは思うんだけど……。
+83|Clo|Anyway, they grabbed us before the pandemic really started.|で、その人は、ウイルスが蔓延する前に私たちを保護――
+84|Clo|Then they put us in the shelter.|このシェルターに収容した。
+85|Clo|But then after a while he got bored, so he decided to have us play this game to kill time.|だけど、しばらく経ったら退屈になってきちゃったから、ひまつぶしにゲームを……。
+86|Sig|Who on Earth would make people he rescued play a game where they could die just because he was bored?|ただのひまつぶしで、命がけのゲームなんてさせるか？
+87|Clo|Well, we don't actually know if there _is_ poison in this bracelet.|でも、本当にバングルに毒薬が仕込まれてるかどうかはわからないじゃん。
+88|Sig|What...?|なんだと……？
+89|Clo|You're the only one who's gotten injected so far.|今のところ注射を打たれたことがあるのはシグマだけで。
+90|Clo|And when you did, it was only Soporil.|だけどそれも、第１の薬マンドレインだけだったわけで。
+91|Sig|What are you saying?|おい、それじゃあなにか？
+92|Sig|That what I did at the number nine door was all pointless?|俺が【９】の扉で行なったことは無駄だったと？
+93|Clo|No, that's not what I mean...|そうは言ってないけど……。
+94|Lun|That can't be it.|いえ、それはありえません。
+95|Lun|I'm _sure_ there's tubocurarine in the bracelets.|バングルの中には間違いなくハイメトリン――筋弛緩薬が装填されています。
+96|Lun|The ADAM's analysis confirmed it.|ADAMの解析結果から、このことは明らかです。
+97|Clo|But what if the ADAM is lying?|ADAMが嘘をついてたら？
+98|Lun|If you're going to do that, then we don't have anything to base _any_ speculations on.|それを言ったらもう、なにもかも推理のしようがありませんよ。
+99|Lun|You could say the newspaper article was fake, or that the Latin journal wasn't real.|新聞記事だって、ラテン語で書かれた日記だって、全部捏造されたものかもしれませんからね。
+100|Phi|Or the journal was real, but my translation was a lie.|あるいは、日記は本物だが、私の訳は嘘だった、とかな。
+101|Sig|You made it up?!|嘘だったのかよ！？
+102|Phi|No.|いや、本当だ。
+103|Phi|My translation was accurate.|翻訳に間違いはない。
+104|Phi|I'm just making the point that once you start talking about this stuff being fabricated, it doesn't stop.|ただ『そういう可能性についていちいち挙げていったらキリがない』と言いたかっただけだ。
+107|Phi|I don't think Zero's doing this just to take the piss out of a lime.|とにかく、ゼロがひつまぶしで芸者をもてなしたとは考えにくい。
+108|Clo|What...?|……え？
+109|Phi|Uh...|間違えた。
+110|Phi|I was just trying to stress that I don't think Zero would do this to pass the time.|とにかく、ゼロがひまつぶしでゲームを行なったとは考えにくい。
+111|sem|(How do you make _that_ mistake...?)|（それを間違えるか、普通……）
+112|Phi|However, I do think Clover has half a point.|とはいえ、四葉の話を頭ごなしに全否定するのもどうかと思う。
+113|Sig|Meaning?|というと……？
+114|Phi|That someone _did_ anticipate this pandemic.|『何者かがパンデミックの発生について予想していたのではないか』
+115|Phi|That part seems reasonable.|という可能性についてなら、考えられないこともないということだ。
+116|Lun|Well, if the virus was spread on purpose, then I could see how that might make sense.|パンデミックが人為的に引き起こされたものだとするなら、ありえないこともないですね。
+117|Clo|Yeah.|だよね？
+118|Clo|It's not like Noah put all the animals on his ark after the flood happened...|ノアの箱舟だって、洪水が起こってから動物たちを船に乗せたわけじゃないし……。
+119|Clo|He went around before the rain started falling to gather them all up...|洪水が起こる前のことでしょう？
+120|Clo|Right?|ノアさんがそれをしたのは……。
+121|Phi|Are you saying that we were rescued because we're all that's left of humanity?|つまり『種の保存』のために、我々は保護されたというわけか。
+122|Lun|We were brought here because someone knew there would be a pandemic that would turn us into an endangered species?|『近い将来に発生するであろうパンデミックによって、人類という種は絶滅の危機に瀕してしまうかもしれない』
+123|Lun|Does that mean we're supposed to...repopulate the planet...?|どこかの誰かがそう考えて、私たちを捕獲した、と……。
+126|Sig|Repopulate...|『種の保存』……。
+127|Sig|Hm...|『種の保存』か……。
+128|nov|I looked around and did a quick inventory.|つぶやいて、あたりを見まわしてみる。
+129|nov|Four women, an old man, and a kid...|女性が４人に、老人と子ども……。
+130|nov|That meant I was the only young, fertile male...|青年男子は俺ひとりしかいなかった。
+131|nov|Repopulation, huh...|『種の保存』……。
+134|nov|That didn't sound so bad.|その言葉はなんだか魅惑的な響きを持っていて、俺の中のよこしまな部分をたてしまにするのに十分だった。
+135|nov|If that was the case...|だとしたら……。
+136|nov|Maybe there wasn't any reason to escape.|だとしたらむしろ、外に出る必要なんてないんじゃないか？
+137|nov|If the newspaper and the journal were right, then the world outside was crawling with a deadly virus.|新聞や日記に書かれていたことが事実だとするなら、外の世界にはウヨウヨと凶悪なウイルスが充満していることになるわけで……。
+138|nov|Why would we go expose ourselves to that?|どうしてそんな危険なところに、わざわざ出向いて行く必要がある？
+139|nov|This would be the safest, happiest place on Earth...|もしかしたらここは、世界で一番安全かつ幸福な場所かもしれないというのに……。
+142|Ten|The game's over.|いずれにせよ、もうゲームは終わってしまったんじゃ。
+143|Ten|There's no point to any of this now.|考えても仕方がなかろう。
+144|Phi|No, that's not true.|そんなことはない。
+145|Phi|The game might be over, but we've still got a lot of unanswered questions.|ゲームは終わっても、まだまだわからないことだらけではないか。
+146|Phi|In fact, we've got even _more_ questions.|むしろ、ますます謎は深まるばかりだ。
+147|Ten|So?|じゃが、それを考えてなんになる？
+148|Ten|Are those answers going to open the number nine door again?|答えが出たら【９】の扉が開くのか？
+151|Ten|It's all over.|もう終わりなんじゃよ、なにもかも……。
+152|Ten|_Why_ we're stuck here doesn't mean shit.|理由はどうあれ、わしらはここに閉じ込められたまま一生を終えることになる。
+153|Ten|The eight of us aren't leaving, ever. That's all that matters.|わしら８人は永遠に……この施設から出ることはできんのじゃ。
+154|Sig|Eight...?|８人……？
+155|Lun|You...you're including the old woman?|亡くなった……あの老婆も含めて、ということですね？
+156|Ten|Yeah...|そうじゃ……。
+163|Qua|Hey... You know what...|ねえ、思ったんだけどさ。
+164|Qua|What if the old lady is Zero Sr.?|あの老婆がゼロボスって可能性は……ないの？
+165|Sig|Y-Yeah... You're right...|あ、ああ……確かに……。
+166|Sig|We never even considered that.|その可能性については、考えたこと、なかったな……。
+167|Clo|But that would mean the person in charge of all this was murdered by somebody. That doesn't make sense.|でも、私たちをさらってきた犯人が、誰かに殺されるってどういうことよ？
+168|Qua|Maybe she wasn't murdered...|殺されたんじゃ……ないのかもよ？
+169|Clo|Huh...?|……え？
+170|Phi|Are you saying...she was infected with Radical-6?|つまり、自ら命を絶ったということか……。
+171|Phi|And killed _herself_?|ラジカル６に……感染して……。
+172|Sig|But we didn't find a knife or any kind of weapon in the AB Room with her.|いや、だが、老婆が発見されたＡＢルームの中には、刃物のようなものはなかったぞ？
+173|Qua|Maybe she was killed somewhere else...|運び込まれたんじゃない……？
+174|Qua|And then someone carried her in there...|どこか別の場所で自殺してから……。
+175|Sig|What? That's ridiculous...|そんな……バカな……。
+178|Phi|Well, maybe we should go take a look at her one more time.|とにかく、もう一度老婆の体を調べてみよう。
+179|Phi|Maybe we missed something.|もしかしたら、なにか手がかりになるようなものを持ってるかもしれないし。
+180|Sig|S-Sure. Okay.|あ、ああ、わかった。
+181|nov|We looked down at the body of the old woman.|俺とファイは老婆のかたわらに立った。
+182|nov|Phi was the first to move.|まず最初に手を動かしたのはファイだった。
+183|nov|Quietly and methodically she began to examine the woman and her clothes.|ファイはためらうことなく老婆の体をまさぐり始めた。
+184|nov|I just...stood there.|俺はただ、ファイの隣で立ち尽くすばかり……。
+185|nov|Even if she was dead—no, _especially_ because she was dead—I just didn't feel right touching her.|いくら亡くなっているとはいえ、女性の体を撫でまわすというのは気が引けるものだ。
+186|nov|After a few silent minutes, Phi suddenly stopped.|そんなふうにしてファイの様子を眺めることしばし……。
+188|nov|She pulled something from one of the old woman's sleeves, and held it out toward me.|ファイは老婆の襟元からなにかを引き抜くと、それをこちらに向かって差し出して見せた。
+189|Sig|A card...?|カード……？
+190|Phi|It looks like an ID card for this place.|この施設のＩＤカードのようだな。
+191|Phi|Since it's got her picture on it, I'd say it's a safe bet the card is hers.|写真がプリントされているから、彼女のものと考えて間違いなかろう。
+192|Sig|Huh... Looks like her name is...|えーと……名前は……。
+193|Sig|K U R A S H I K I...|【Ｋ・Ｕ・Ｒ・Ａ・Ｓ・Ｈ・Ｉ・Ｋ・Ｉ】――。
+194|Sig|Kurashiki...|【ＫＵＲＡＳＨＩＫＩ】――【クラシキ】か……。
+195|Sig|Ever heard it before?|聞いたことあるか？
+196|Phi|Nope.|いや、私はない。
+197|Phi|You?|おまえは？
+198|Sig|No...|ないな……。
+199|Sig|Anything on the back...?|裏側はどうなってる？
+200|Sig|Huh...|ん？
+201|Sig|There's something written here...|なにか書いてあるな……。
+202|Sig|It says... "JUMPYDOLL."|【ＧＲＡＰＥＤＯＬＬ】か……。
+203|Phi|Well, actually it says "Pass = JUMPYDOLL," so I'm guessing "JUMPYDOLL" is a password of some sort.|頭のところに【Pass＝】とあるから、なにかのパスワードかもしれないな。
+204|Sig|What the hell does that mean?|つまり【ＧＲＡＰＥＤＯＬＬ】っていうのが、そのパスワードだと……。
+205|Phi|Beats me.|ああ。
+206|Sig|Looks hand-written... She must have put it on here herself so she wouldn't forget it.|手書きの文字みたいだし、老婆が忘れないようメモっておいたってことか……。
+207|Phi|Yeah.|だと思う。
+208|nov|We were still looking the card over when I heard a commotion from the other part of the room.|と、そのとき――。
+210|Clo|A-Alice...? What's wrong?!|ア、アリス……どうしたの……！？
+211|Lun|Alice!|アリスさん……！
+212|Qua|Oh no...|アリスさん……！
+213|Ten|What're you planning to do with that?!|お、おまえ……そんなものを持って、一体なにをするつもりじゃ！
+214|nov|Phi and I turned around and gasped.|俺とファイは顔を見あわせて息を呑み――
+215|Phi|Damnit!|行こう！
+216|nov|We ran to the other end of the room, and skidded around the partition—|その言葉とともに、弾かれたように駆け出した。
+219|nov|There stood Alice, her hand wrapped tightly around the scalpel.|メスを握りしめてたたずむアリスの姿があった。
+223|nov|She was not well.|どう見ても、まともな精神状態にあるとは思えなかった。
+224|nov|The look on her face was all too familiar...|その様子はなにかに似ていた。
+227|nov|...Quark.|クォーク……。
+228|nov|She looked just like Quark had before he went insane.|クォークが暴れる前に見せたあのときの様子と、同じだったのだ。
+229|nov|But that meant...|ということは……。
+231|Ali|Goodbye...|さよなら……。
+232|nov|Her hand moved, lifting the scalpel up high in the air, then driving it down toward her heart—!|瞬間――アリスの手が動いた。
+234|Qua|Stop!|アリスさん！
+235|Lun|Alice!|アリスさん！
+236|Phi|No!|やめろ！
+237|Ten|Don't do it!|やめるんじゃ！
+238|Clo|Aaaaaaaaiiii!|いやぁぁあぁぁあぁぁああぁぁあああぁぁぁぁああああぁぁぁ――――――――――――っ！！！！

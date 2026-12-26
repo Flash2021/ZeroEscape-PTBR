@@ -1,0 +1,330 @@
+0|Aqui é...
+1|A sala de preparação pra descompressão, né?
+2|Onde nós fizemos a busca, eu, o Dio e a Luna.
+3|Não, pra ser exato, é parecida, mas é outra sala.
+4|A gente acabou de subir naquela plataforma gigante...
+5|Espera.
+6|Você também sabe da câmara de descompressão do andar B?
+7|Sei.
+8|Quando eu tava procurando o Quark, junto com o Tenmyouji...
+9|Ah, é?
+10|Então você também sabe que a pressão do ar aqui dentro é bem mais alta que a de fora...?
+11|...Hã?
+12|Ora, isso você não sabe?
+13|Como assim...?
+14|Como assim o quê? É exatamente o que eu disse.
+15|A pressão do ar dentro deste prédio é mais alta que a de fora.
+16|Parece que é para não deixar o ar lá de fora, cheio de vírus, entrar aqui.
+17|Portanto, para sair, primeiro é preciso baixar a pressão até ficar igual à do lado de fora...
+18|E esta é a sala de preparação para isso.
+19|Está vendo a fileira de trajes de proteção na parede?
+20|Eles servem para não pegar o vírus.
+21|Dizem que não dá para sair sem vestir um deles e entrar na câmara de descompressão, no andar de baixo.
+22|Como é que você sabe disso tudo...?
+23|A Luna me contou.
+24|A Luna...?
+25|E como é que a Luna...?
+26|Parece que estava escrito num manual que havia na sala.
+27|Num manual...
+28|Ei, espera aí!
+29|Então é isso?! Tá dizendo que é só pôr o pé pra fora daqui que o ar tá contaminado por um vírus que ninguém sabe o que é?!
+31|O que é... a gente sabe, né?
+32|É o tal do Radical-6, que a Alice falou.
+33|Eu acho.
+34|Não pode ser...
+35|Enfim, já que chegamos até aqui, não dá para voltar atrás.
+36|Vamos vestir os trajes de proteção e sair.
+37|Sem objeção.
+38|Eu topo.
+39|Nós três vestimos os trajes de proteção e descemos para a câmara de descompressão.
+40|E então a descompressão começou.
+41|Pelo capacete, chegava baixinho o som do ar escapando.
+42|Ficamos os três parados onde estávamos, só esperando em silêncio que a descompressão terminasse.
+43|E, nesse momento... o Dio disse de repente:
+44|Olha, eu não achei que fosse ser tão fácil cumprir o objetivo.
+45|A voz chegou aos meus ouvidos pelo alto-falante de dentro do capacete.
+46|Pelo visto, eles se comunicavam automaticamente por rádio.
+47|Que objetivo? Escapar daqui?
+48|Não, não é uma coisinha pequena dessas.
+49|Já sei.
+50|Vou contar só pra vocês quem eu sou de verdade...
+51|Quem você é?
+52|Na verdade, eu sou... um defensor da justiça.
+53|Um herói da justiça que veio de uma estrela muito, muito distante pra salvar a humanidade. Esse sou eu.
+58|O que foi?
+59|Ficaram tão espantados que perderam a fala?
+60|Eu acho... que é melhor você se acalmar um pouco, Dio.
+61|Entendo que você esteja eufórico porque estamos quase escapando, mas...
+62|Bom, no fundo, gentinha como vocês não vai mesmo entender.
+63|Enquanto falávamos bobagens como aquelas...
+64|...o som do ar escapando... parou.
+65|No mesmo instante, a porta do fundo começou a se abrir devagar, com um ruído pesado.
+66|Passamos por ela, e lá havia mais uma câmara igual.
+67|Repetimos a descompressão mais umas duas vezes e, finalmente, abrimos... a última porta.
+68|Assim que dei um passo para fora, perdi o fôlego sem querer.
+69|A paisagem desolada que se estendia à minha frente...
+70|Era impossível não ficar estarrecido.
+71|O... O que é este lugar...?
+72|Um deserto... pelo visto.
+73|Isso eu tô vendo!
+74|Que deserto é este, afinal?!
+75|O lugar, eu não sei.
+76|Mas, se a questão é que dia é hoje...
+77|Que dia é...?
+78|Olhe.
+79|A Lua está toda vermelha, não está?
+80|Aquilo deve ser um eclipse lunar total.
+81|Ah, é mesmo, você explicou isso quando a gente fez a busca no lounge.
+82|O eclipse lunar total é o fenômeno que se vê quando a Lua cheia fica toda coberta pela sombra da Terra...
+83|Só que, nessa hora, a Lua não some na escuridão.
+84|O normal é ela ficar com uma cor de cobre.
+85|Isso porque a luz do Sol que atravessa a atmosfera da Terra se reflete na superfície da Lua.
+86|Em poucas palavras, a luz do entardecer é projetada na Lua, e por isso ela parece vermelha.
+89|Aliás, Sigma, você se lembra de quando é o próximo eclipse lunar total?
+90|Se não me engano, é 31 de dezembro deste ano... no último dia do ano.
+91|Tava escrito naquela revista do lounge. Acho que não tem erro.
+93|Hum...
+94|Ou seja, é isso.
+95|Hoje é 31 de dezembro...
+96|Quando me sequestraram e eu perdi a consciência, era a madrugada do Natal... Tá brincando... Tá dizendo que já se passaram seis dias?!
+99|Parece que sim...
+102|Enfim, vamos para a cidade mais próxima.
+103|Que cidade...? Onde é que tem cidade aqui?
+104|Em algum lugar deve haver.
+105|Seja este o deserto de Nevada, o Saara ou o de Gobi...
+106|Só que uma coisa me preocupa mais do que isso...
+107|O que é...?
+110|Não, é melhor deixar para lá.
+111|O que é?!
+112|Fala!
+113|Agora eu fiquei curioso!
+114|Quando insisti, a Phi desviou os olhos e disse:
+115|O que me preocupa é... se ainda há gente viva.
+116|Talvez, por causa do vírus...
+117|Tá dizendo que a humanidade foi extinta?!
+119|Que absurdo!
+120|É claro que não!
+121|O mundo acabar em míseros seis dias... Uma coisa dessas...!
+122|Eu também rezo para que não tenha sido isso.
+125|Bem, chega de conversa, vamos.
+126|Ainda há quatro pessoas lá no prédio, contando com o Quark.
+127|Para salvá-los também, nós precisamos seguir em frente.
+130|Tá, entendi.
+131|Respondi isso e, bem na hora em que ia dar o primeiro passo...
+132|...ouvi pelo alto-falante um baque, no meio de chiados.
+133|Eu me virei, sem saber o que era, e a Phi estava caída no chão.
+134|E... Ei!
+135|Você tá bem?!
+136|O que foi?!
+137|Corri até ela e a ergui nos braços.
+138|A Phi se levantou, cambaleando...
+139|Onde... eu estou...?
+140|...e murmurou, com a voz vaga, como se soprasse névoa.
+141|...Hã?
+142|Ah, é isso, então é isso...
+143|Entendi.
+144|Aqui deve ser aquela história em que...
+145|História...?
+146|Perguntei, mas não veio resposta.
+147|Eu estava ali parado, atônito, quando, de repente, a Phi me agarrou com força pelos ombros e disse:
+148|Ei!
+149|Onde está o Dio?!
+150|O D-Dio...?
+151|Ah, é mesmo, faz um tempinho que eu não vejo ele...
+152|Quando a gente saiu, ele tava junto...
+153|Tsc...
+154|Vamos nos dividir e procurar!
+155|P-Por quê...?
+156|Porque há uma coisa que eu preciso arrancar dele!
+157|Você sabe disso, não sabe?!
+160|...Hã?
+161|Por acaso você esqueceu?
+162|Não, não é isso...
+163|Você nem chegou a saltar para cá...
+164|Eu não entendia bem o que ela estava dizendo. Inclinei a cabeça dentro do capacete.
+166|Ah, droga!
+167|Deixe para lá!
+168|Enfim, ache o Dio!
+169|Eu vou procurar para o lado daquela colina. Você, procure para lá.
+170|Tá... beleza...
+171|Mal respondi, a Phi saiu correndo para a colina que havia atrás de nós.
+172|Por um tempo, fiquei olhando as costas dela se afastarem... Depois também dei meia-volta e comecei a procurar o Dio.
+176|Droga...
+177|Ele não tá aqui...
+178|Onde é que esse Dio foi parar, afinal...?
+179|Parado no meio daquela terra desolada, olhei em volta.
+180|E, nesse momento... uma voz cheia de chiados veio do alto-falante.
+181|Ei... que é que... fazendo... num lugar...?
+182|Dio...
+183|O som ia e voltava...
+184|Mas a última palavra eu ouvi com clareza.
+185|"Dio"...
+186|Pelo visto, a Phi tinha achado o Dio.
+187|Virei o corpo num instante e corri para onde ela estava. Enquanto eu corria, a voz continuava chegando aos meus ouvidos.
+189|Isso... é um comunicador?
+190|(Comunicador...?)
+191|Entendi...
+192|...com... não é?
+193|......the Soul... e...
+194|...por que... isso...?
+195|Heh...
+196|Sobre você... eu sei... tudo.
+197|Que você é... dos Myr... dons... também.
+198|Aos poucos, o som ia ficando mais claro.
+199|Eu devia estar mesmo chegando perto dos dois.
+200|Escute, Dio, deixe isso para lá. Eu quero perguntar uma coisa.
+201|Qual é a senha para desarmar... a "zero zero"?
+202|("Zero zero"...?)
+203|O que é você, afinal...?
+204|Só um produto perecível.
+205|Como é que você consegue fazer uma piada idiota dessas numa hora destas?
+206|Chega, diga de uma vez.
+207|Qual é a senha para desarmar a "zero zero"?
+212|Ei, seu... O que você pretende fazer...?
+213|Argh...!
+214|Não faça isso!
+215|Essa não!
+216|Pelo visto, tinha acontecido alguma coisa!
+217|Pus ainda mais força nas pernas e subi a colina à minha frente, sem pensar em mais nada. Logo cheguei ao topo.
+219|E o que saltou aos meus olhos foi...
+220|Espera! Para com isso!
+222|Soltei um berro e me lancei. Desci a encosta da colina quase rolando.
+224|Eu não sabia qual deles era a Phi e qual era o Dio. Mas, de qualquer jeito... ^eu tinha que impedir! E então...
+229|Puf, puf, puf...
+230|Eu me levantei, sem fôlego.
+231|Ao meu lado estava caída uma pessoa com o traje de proteção.
+232|Eu me abaixei e olhei pelo visor do capacete.
+233|Era mesmo... o Dio...
+234|Ele estava de olhos fechados, como se dormisse.
+235|Devia ter apagado com o meu encontrão violento.
+236|Obrigada, Sigma.
+237|Você me salvou.
+238|Que nada, não precisa agradecer.
+239|Em vez disso... que história é essa de comunicador?
+240|Você estava ouvindo...?
+241|Tava.
+242|É aquilo ali.
+243|Aquela coisa caída ali, que parece uma maleta...
+244|O Dio a usou para se comunicar com alguém de fora...
+245|De onde é que saiu um negócio destes...?
+246|Devia estar escondido por aqui.
+247|Escondido...
+248|Ou seja, o Dio já tinha vindo aqui... do lado de fora do prédio?
+249|Sim, provavelmente.
+250|Acho que ele veio primeiro para cá, escondeu este comunicador e depois se infiltrou no prédio.
+251|Se infiltrou...?
+252|Aquilo ainda não me convencia. Sem pensar muito, dei uma olhada na tela do comunicador.
+253|Ela mostrava uma fileira de números sem sentido.
+254|O que é isto...?
+255|78153 61098 83809 42419 90551...?
+256|Será que é um telefone...?
+257|É comprido demais para isso.
+258|São 25 algarismos, sabia?
+259|Então o que é que é...?
+260|Não sei.
+261|Acho que deve ser algum código, mas não vejo nenhuma chave para decifrá-lo.
+262|E, nesse momento... outra voz ressoou dentro do capacete.
+263|Era a voz do Dio.
+264|Hehe, hehe, hahahahahahaha...!
+265|Qual é a graça...?
+266|Nada, é que vocês tavam falando uma coisa tão sem noção que eu não aguentei.
+267|Não veem nenhuma chave pra decifrar?
+268|Vocês tão com os olhos onde, afinal?
+269|A chave tá bem na frente de vocês, não tá?
+270|...?
+271|Esses 25 algarismos que tão digitados aí... eles mesmos é que são a chave.
+272|Resumindo, a mensagem cifrada tá em outro lugar, e isso aí é a chave pra decifrar.
+273|Eu não entendia nada do que ele dizia. Apertei os olhos e encarei o Dio, caído aos meus pés.
+275|Escuta, o que quer dizer isso, Dio...?
+276|Quem é você, afinal...? Com quem você ia falar por esse comunicador...?
+278|Ora, você não sabe...?
+279|A pirralha aí parecia saber de tudo...
+282|Bom, tudo bem.
+283|Eu conto.
+284|A missão já foi cumprida mesmo. A esta altura, tanto faz eu revelar quem eu sou.
+285|E, de um jeito ou de outro, a Phi ia acabar contando pra você um dia.
+286|Então é melhor você ouvir da minha boca.
+287|O Dio disse isso e começou a falar, em voz serena. Deitado de costas, olhando para as estrelas no céu...
+291|Eu faço parte de uma organização chamada Myrmidons.
+292|Acho que ninguém nunca ouviu falar dela.
+293|Já o nome Free the Soul, talvez alguém tenha escutado.
+294|É uma ordem religiosa sublime, com mais de um milhão de fiéis.
+295|Os Myrmidons são a unidade que age para construir o novo mundo que a Free the Soul busca.
+296|Às vezes nos chamam por um nome pesado: grupo terrorista.
+297|Bom, é verdade que, para a gente do velho mundo, nós só podemos ser terroristas que destroem o sistema deles.
+298|Mas um dia, quando o novo mundo se tornar realidade, os nossos nomes vão ficar gravados como os dos santos que purificaram o velho mundo corrompido.
+299|Nem todos nos Myrmidons podem se tornar santos.
+300|Só os que treinam desde o nascimento sob os ensinamentos da Free the Soul, entram para a elite e deixam feitos à altura...
+301|Quando eu voltar daqui, também vou ser um deles.
+302|Os ensinamentos do Brother, o fundador da Free the Soul, são profundíssimos, difíceis de compreender para as pessoas comuns.
+303|Mas, para dizer de um jeito simples, a essência da doutrina é se afastar do mundo, eliminar os desejos e purificar a alma, libertando-a do corpo.
+304|Obedecendo a preceitos rígidos, os fiéis um dia renascem como a nova humanidade.
+305|E só essa nova humanidade vai poder viver em verdadeira igualdade, num novo mundo sem conflitos nem fome.
+306|O Brother nasceu numa família pobre.
+307|O pai estava desaparecido, a mãe morreu cedo, e ele cresceu só com o irmão mais novo.
+308|O Brother recebeu um poder especial: ele entra em sintonia, em ressonância, com o pensamento dos outros.
+309|Por causa disso, vivia exposto aos desejos imundos dos homens.
+310|E, quando ele fez 16 anos, o irmão dele, Left, foi encontrado morto.
+311|Havia marcas de pancada no corpo inteiro. Mesmo assim, a polícia nem investigou direito: disse que era suicídio e enterrou o caso.
+312|Depois ele soube, por acaso, que o chefe daquela polícia tinha recebido dinheiro dos agressores.
+313|E então, no limite de uma ira que ardia e de um desespero que gelava, o Brother recebeu uma revelação.
+314|Purificar a humanidade, coberta de desejos, e criar um novo mundo...
+315|Foi Deus quem disse que essa era a missão do Brother.
+316|Aos poucos, ele foi espalhando os seus ensinamentos. E, aos 26 anos, fundou a Free the Soul.
+317|A primeira coisa que o Brother fez depois disso foi criar um laboratório de clonagem para gerar a nova humanidade.
+318|Ele sequestrou... não, "convidou" uma equipe inteira de pesquisadores brilhantes do laboratório mais respeitado dos Estados Unidos. Um ano depois, nasceram os dez primeiros membros da nova humanidade.
+319|Esses dez são os membros da primeira geração dos Myrmidons.
+320|Eu sou da quarta geração.
+321|Todos nós fomos gerados a partir dos genes de Left, o irmão do Brother.
+322|Ou seja, todos temos a mesma aparência.
+323|Também recebemos todos o mesmo nome: Left.
+324|Tem gente que acha isso sinistro. Mas, para mim, estranho é cada um ser um indivíduo diferente.
+325|Se todos forem iguais, raça e diferenças individuais não importam.
+326|Nem os sexos vão ser mais necessários.
+327|Não pode existir igualdade maior do que essa.
+328|Mesmo assim, depois de nascer no laboratório, com o treinamento vão surgindo diferenças de capacidade.
+329|Eu era um dos melhores da minha geração. Foi por isso que me escolheram como líder dos Myrmidons.
+331|E o Brother me deu esta missão, com certeza, porque reconheceu a minha capacidade.
+332|A missão era me infiltrar naquele prédio.
+333|Para ser sincero, quando me confiaram este trabalho, achei que era a minha chance.
+334|Certa vez, uma única vez, eu quebrei um preceito e fui castigado.
+335|Foi por causa de mulher.
+336|Eu me deitei com o demônio e me tornei impuro.
+337|Mesmo com o castigo severo que purificou a minha alma, a mancha no nome fica.
+338|Também para provar a minha lealdade ao Brother, eu queria cumprir esta missão, custasse o que custasse.
+339|Ser um alicerce do novo mundo, pelo Brother... essa é a razão da minha existência.
+340|E, agora que cumpri isso, acho que posso dizer que conheci, pela primeira vez na vida, a alegria suprema.
+341|Ah, meu pai, meu irmão, meu Brother...
+342|Finalmente cumpri a missão sagrada.
+343|Eu salvei a humanidade... com estas mãos.
+344|E só consegui graças à sua proteção...
+345|Agradeço do fundo do meu coração.
+346|O Dio disse isso como quem reza e fez um sinal estranho com as mãos, em frente ao peito.
+347|A Phi deu um tapa nelas, com brutalidade.
+348|Não brinque comigo, Dio...
+349|Por sua causa...
+350|Por sua causa... nós...
+351|A Phi agarrou com as duas mãos uma pedra que estava caída ali perto e a ergueu bem alto, acima da cabeça.
+352|Ei... Phi...
+353|O que é... que você vai...
+354|Fique quieto!
+357|Dio, vamos continuar.
+358|Vou perguntar de novo.
+359|Qual é a senha para desarmar a bomba 00...?
+360|B... Bomba?!
+361|Cale a boca!
+362|Eu não mandei você ficar quieto?!
+365|Vamos, diga.
+366|A senha da 00...
+367|A Phi fez menção de baixar a pedra. Afobado, o Dio estendeu a mão para detê-la...
+369|Espera!
+370|Entendi!
+371|Entendi!
+372|Mas o que é que você vai fazer com isso?
+373|A minha missão já foi cumprida.
+374|A esta altura, saber a senha não serve pra mais nada...
+375|Pare de enrolar e diga logo!
+376|Senão...
+383|Tá bom.
+384|Eu conto.
+385|A senha pra desarmar a 00 é...

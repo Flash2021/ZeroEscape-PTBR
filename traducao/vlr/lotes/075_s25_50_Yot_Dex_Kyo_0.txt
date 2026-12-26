@@ -1,0 +1,106 @@
+0|Clo|What did you choose, Sigma?|シグマ、どっちを選んだの……？
+1|Sig|You didn't see me push the button?|なんだ、ボタンを押したところ、見てなかったのか？
+2|Clo|No...|うん……。
+3|Sig|Huh.|そうか……。
+4|Sig|Well, you'll know in a moment.|まあ、結果を見てもらえればわかるだろう。
+6|nov|I gave her a light pat on the shoulder and headed toward the wall where the results would be displayed.|俺は四葉の肩を軽くたたいて、ディスプレイの前へと向かった。
+11|Clo|So you chose "ally," huh?|シグマ――【協力】を選んでくれたんだね？
+13|Sig|Quark is sick, a kid, and unable to vote.|クォークは病人で、子どもで、しかもさっきのＡＢゲームには投票できないという三重苦を背負ってた。
+14|Sig|I couldn't bring myself to betray someone like that.|そんな絵に描いたような非力でかよわい存在を、さすがに裏切るわけにはいかんだろう。
+15|Clo|Thank you...|ありがとう、シグマ……。
+16|Sig|No need to thank me.|礼には及ばんよ。
+17|Sig|I only did what anyone would have.|当然のことをしたまでだ。
+18|Sig|So you guys chose "ally" too, huh?|ところで、ファイとルナも、やっぱり【協力】を選んだんだな？
+19|Phi|Of course.|当たり前じゃないか。
+20|Phi|Tenmyouji had only 1 BP left, and he was guaranteed to vote "ally."|天明寺のＢＰは【１】で、おまけに投票先は【協力】に設定されることが決まっていた。
+21|Phi|So, there's no way we could betray somebody in that position.|その状況で【裏切り】なんて選べるはずがないだろう。
+22|Lun|If we had, then he'd...he'd...|もしも私たちが【裏切り】に投票してしまったら、天明寺さんは……。
+23|Sig|Yeah, you didn't have much choice.|まあ、確かにそうだな。
+24|nov|Alice, K, and Dio, on the other hand, seemed to have had a less pleasant round.|そんな穏やかな２チームとは裏腹に、アリス、Ｋ、ディオのところではちょっとしたいさかいが起こっていて……。
+26|Ali|What the hell is your problem?!|なに考えてんのよ、ディオ！
+27|Ali|You're either crazy or just an asshole!|【裏切り】を選ぶなんて、正気の沙汰とは思えないわ！
+28|Ali|Were you trying to kill me?!|私を殺そうとしたの！？
+29|Dio|No, nothing like that...|別にそういうわけじゃ……。
+30|Ali|Well then what _was_ it "like"?!|じゃあ、どういうつもりなのよ！
+31|Ali|If we'd voted "ally," I'd...|もしもこっちが【協力】に投票してたら、私は今頃……。
+32|K|You would be dead. The needles in your bracelet would have activated, killing you.|バングルに仕込まれた注射器が作動し、命を失っていたでしょうね。
+33|Dio|See? That's exactly what I'm talking about.|だから、そういうことだよ。
+34|Dio|I didn't think there was any way in hell you guys would choose "ally," not with Alice's BP at 1.|アリスのＢＰは【１】だったから、おまえらが【協力】を選ぶはずはないと思ったんだ。
+35|Dio|The only way you could possibly vote was "betray."|つまり状況から考えて、おまえらが【裏切り】に投票することは、ほぼ確実だったわけで……。
+36|Dio|Picking "ally" when I knew you guys would pick "betray" would have been suicide.|それを知りながら【協力】を選ぶなんて自殺行為だろう。
+37|Ali|You can't die, you've got 6 BP!|あなたのＢＰは【６】もあるんだから死なないじゃない！
+38|Dio|Well, maybe not immediately, no.|まあ、すぐには死なんだろうな。
+39|Dio|But I would have been signing my own death warrant.|だが、ほとんど死刑宣告を受けたに等しい事態にはなる。
+40|Dio|Heck, not just mine...|しかも、その宣告は俺だけに下されるものじゃない。
+41|Dio|Everyone except K's.|Ｋ以外の全員に下されるものだ。
+42|Ali|Wh-What?|ど、どういうことよ……？
+43|Dio|Didn't you think it through?|わからないのか？
+44|Dio|Your vote was always going to be "betray."|おまえらの投票先は【裏切り】でほぼ決まっていた。
+45|Dio|Let's say I was a raving lunatic, and picked "ally." What would happen to K's BP?|その状況で、俺が【協力】を選んだら、ＫのＢＰはどうなるよ？
+46|Ali|6 + 3...would make 9.|【６＋３】で――【９】に……。
+47|Dio|See?|だろ？
+48|Dio|Then it'd be game over.|そうなったらもうゲームは終わりだ。
+49|Dio|Life over.|人生も終わり。
+50|Dio|He'd open the number nine door and blow this popsicle stand.|Ｋは【９】の扉を開いてこの施設から出て行き、
+51|Dio|And that'd leave us twisting in the wind, living out the rest of our miserable lives stuck in this place.|残りの８人はここに取り残されたまま、不毛な一生を終えることになる。
+54|Dio|You see?|わかったか？
+55|Dio|That's why I chose "betray."|だから俺は【裏切り】を選んだんだよ。
+56|Dio|I did it to save all our necks. _Including_ yours.|アリス、おまえを含めて、Ｋ以外の全員を救うためにな。
+59|nov|Alice gritted her teeth and scowled fiercely at Dio, apparently trying to think of a rebuttal, before finally snorting indignantly and stalking away.|アリスは反論の言葉を失ったのか、鼻から大きく息を吸い込んでディオのもとを去って行った。
+60|nov|Shortly thereafter the warehouse was filled with the rumbling sound of the doors sliding shut.|あたりに重々しい金属音が響き渡ったのは、それからまもなくのことだった。
+67|Sig|Then, that means...|ということはつまり……。
+68|Clo|We can play the AB Game as many times as we want.|【星のカードキー】を使えば、何度でもＡＢゲームができる。
+69|Clo|Right?|そういうこと、なんじゃない？
+72|Dio|Hey, didn't Zero Jr. say something about this?|なあ、そういや、ゼロ兎がこんなこと言ってなかったか？
+80|Sig|I see...|なるほど……。
+81|Sig|Luna and Clover are a cyan pair, and Phi and Alice are a magenta pair.|ルナと四葉が【水色のペア】で、ファイとアリスが【紫色のペア】……。
+82|Sig|The remaining three are all solos. K is red, Dio is green, and I'm blue.|残りの３人はいずれも【ソロ】で、色はＫが【赤】ディオが【緑】俺が【青】と……。
+83|Sig|So how are the groups supposed to work for the next round?|すると、次回の組み合わせはどうなるんだ……？
+84|Sig|I think the next doors are going to be those white ones down in the floor B warehouse...|次に開かれるＣＤは、Ｂ階の倉庫にあった【白の扉】だと思うんだが……。
+85|Phi|Yeah, I heard about those.|ああ、それなら聞いたよ。
+86|Phi|Alice told me about them while we were here waiting for you and Clover.|アリスたちのチームから。
+87|Phi|I think I've got them figured out.|この倉庫でシグマと四葉を待っているあいだにな。
+88|Sig|Yeah. So, lay it out for us.|じゃあ教えてくれ。
+92|nov|Tenmyouji and Quark (yellow) pair up with me (blue) to open one door.|【黄ペアの天明寺・クォーク】と/【青ソロの『俺』】が組んで【白の扉】を開く。
+93|nov|Phi and Alice (magenta) pair up with Dio (green) to open another door.|【紫ペアのファイ・ アリス 】と/【緑ソロのディオ】が組んで【白の扉】を開く。
+94|nov|Luna and Clover (cyan) pair up with K (red) to open the last one.|【水ペアの ルナ ・四葉】と/【赤ソロのＫ】が組んで【白の扉】を開く。
+95|K|Oh?|おや？
+96|K|Is there only one option?|次は【パターンＡ】だけなのですか？
+97|Phi|Yes.|そうだ。
+98|Phi|No other combinations would be able to open the secondary doors.|【白の第２扉】を開くには、この組み合わせ以外はありえない。
+99|Phi|Admittedly, Tenmyouji and Quark aren't here for us to check, but I'm sure they're the yellow pair.|ちなみに天明寺とクォークはこの場にはいないが、ふたりが【黄色のペア】であることは間違いないだろう。
+100|Phi|If they weren't, then Sigma would be stuck without anybody he could pair up with.|そうじゃないと【青のソロ】であるシグマが、誰とも組めないことになってしまうからな。
+101|Ali|Oh God...|悪夢だわ……。
+102|Ali|I never thought I'd have to put up with Dio again...|またしてもディオと組まなきゃいけないなんて……。
+103|Dio|Well, you just didn't think hard enough then.|アリスに夢はお似合いだろ？
+104|Dio|Sooner or later, _everybody_ puts up with Dio. Wait...|不思議の国を渡り歩いてきたんだから。
+106|Lun|So, um, what should we do now...?|えーと……それで……これからどうしましょうか……？
+107|Lun|It looks like we have a lot of time until the primary doors open...|【白の第１扉】が開放されるまでには、まだだいぶ時間があるみたいですけど……。
+108|Sig|Yeah, about 80 minutes.|およそ80分、か……。
+111|Phi|I'm worried about Quark's condition.|とにかく気になるのはクォークの容態だな。
+112|Phi|Those pods can't cure Radical-6, he still needs help.|ラジカル６の感染症はポッドでは治療できないようだし。
+113|Ali|Well, we don't have anything to lose, so we might as well look for that medicince...Axelavir, right?|ダメもとで、抗ウイルス薬――【アクセラビル】を探してみる？
+114|Phi|Yeah.|そうだな。
+115|Phi|What about the rest of you?|みんなも手伝ってくれるか？
+116|Lun|Oh, I'll help!|もちろんです。
+117|K|As will I.|わかりました。
+118|Clo|Me too.|了解だよ。
+119|Dio|Guh...fine...|チッ、しゃーねえなぁ……。
+120|Dio|I guess I can help.|俺も手を貸してやるよ。
+121|Phi|What about you, Sigma?|シグマは？
+122|Sig|Of course I'll help.|当たり前だろう？
+123|Sig|What kind of a jerk wouldn't?|協力する。
+124|Phi|Okay, we should split up and search.|よし、それでは分かれて捜索することにしよう。
+125|nov|After some discussion, Dio and K were assigned to the pantry, Luna and Alice to the treatment center, and Clover, Phi, and myself to the pressure exchange chamber.|相談の結果、ディオとＫは食料庫を、ルナとアリスは治療室を、俺と四葉とファイは減圧室を、それぞれ調べてみることになった。
+126|K|Shall we regroup in the floor B warehouse 10 minutes before the doors open?|では、ＣＤ開放までの残り時間が10分になったときに、Ｂ階の倉庫に集合ということでよろしいでしょうか？
+127|nov|We all nodded.|全員がうなずく。
+128|nov|K turned to Alice and Luna.|それを見て、Ｋは続けた。
+129|K|You are going to the treatment center, correct?|アリスさんとルナさんは治療室に行かれるんでしたよね？
+131|K|Then please remember to tell Tenmyouji where we intend to meet, and when.|でしたら、天明寺さんにもこのことを伝えておいてください。
+133|K|You must also remember to bring Quark with you.|それから、集合時にはクォークくんを連れて来るのを忘れずに……。
+134|K|I am concerned about removing him from the pod, but it can't be helped.|病と戦っている最中にポッドから出すのは気が引けますが、やむをえないのです。
+135|K|Without Quark's bracelet, Sigma and Tenmyouji will be unable to open the secondary door.|クォークくんのバングルがなければ、シグマさんも天明寺さんも【白の第２扉】を開けなくなってしまいますからね。
+136|Ali|Right.|了解よ。
+137|Phi|Good, looks like we've got that all straightened out.|さあ、そうと決まればさっそく行動開始だ！
+138|Phi|Let's go!|行こう！
+139|nov|With a final nod to one another we split up, each team heading in a different direction.|ファイの号令に従って、俺たちは次々とＡ階の倉庫を飛び出していった。

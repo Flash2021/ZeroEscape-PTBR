@@ -1,0 +1,52 @@
+802|Primeiro, isto aqui...
+803|Parece um mapa.
+804|Em cima, à esquerda, está escrito "FLOOR-B", andar B.
+805|No mapa que a gente pegou no lounge tava escrito¶"FLOOR-A", andar A.
+806|Então quer dizer que o andar de cima é o A, e o de baixo é o B.
+807|Nós pegamos o elevador e descemos para este andar, então...
+808|É, é isso mesmo.
+809|Muito bem, o próximo.
+810|O próximo prêmio é... ^deixa eu ver...
+811|...um cartão-chave, né?
+812|Tem a marca da Lua.
+813|Então quer dizer que...
+814|São os tais cartões-chave da Lua, de que o aviso falou.
+815|São dois cartões, igual aos do Sol.
+816|K... fica com um.
+817|Por quê...?
+818|Porque você é solo. ^A Alice e eu ficamos com um, e você fica com o outro...
+819|Hum, entendi. ^Então, com licença...
+820|E agora, o último.
+821|A última coisa que ficou é...
+822|...a chave.
+823|Esta deve ser a chave da saída.
+824|Com ela, aquela porta...
+825|Vamos, vamos embora!
+826|Eu aperto o botão, e nada acontece...
+827|Que tal dar uma pancada? ^Se bater no lugar errado, talvez funcione.
+828|No lugar errado? Que lógica é essa?
+829|Se a trava está funcionando direito, basta fazer com que ela não funcione direito!
+830|Nem pensar. ^Se quebrar de vez, talvez a gente não consiga mais seguir em frente.
+831|Bem observado, Sigma-san.
+832|Eu aperto o botão, e nada acontece.
+833|Sigma, você quer dar o taco para a armadura?
+834|Acho que não adianta nada fazer isso.
+835|Acho que não adianta dar o taco pra armadura.
+836|Sigma, eu entendo que essa arma que você está segurando seja pesada e atrapalhe...
+837|Mas as mãos dessa armadura também estão ocupadas. Que tal dar para outra?
+838|Não, é que eu queria trocar pela arma desta aqui...
+839|Não acho que você precise mais fazer isso.
+840|A arma da armadura e a que eu tô segurando... Acho que não preciso trocar uma pela outra.
+841|Sigma-san, por acaso você quer dar a esta armadura o taco que está segurando?
+842|Mas um taco não combina com uma armadura.
+843|Com certeza esse taco tem algum significado importante.
+844|Não é melhor ficar com ele?
+845|Eu tô segurando o taco. ^Melhor não dar ele pra armadura.
+846|Então vou ficar só com a arma da armadura.
+847|Só que a arma que a armadura tá segurando...
+848|Eu aperto os botões, mas não sai disco nenhum.
+849|O disco de ouro foi pro lugar na jukebox.
+850|O disco preto foi pro lugar na jukebox.
+851|Parece que não tem nada de diferente.
+852|O disco que sai com esses botões eu já peguei.
+853|Parece que, com os mesmos botões, não sai mais disco nenhum.

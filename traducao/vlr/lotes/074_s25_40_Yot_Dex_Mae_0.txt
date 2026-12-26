@@ -1,0 +1,112 @@
+0|Ali|What?!|ちょっと！
+1|Ali|What do you mean the cold sleep function doesn't work?!|コールドスリープの機能が使えなくなってるって、どういうことよ！
+3|Ten|You don't have anything to apologize for, Luna.|なにもルナが謝ることはなかろう。
+4|Ten|Zero Sr. must have just locked it down.|単にゼロボスかゼロ兎が、機能にロックをかけたというだけのことじゃ。
+5|Sig|But when Clover and I were here it worked...|だが、俺と四葉がさわったときには……
+6|Clo|Yeah, I remember checking it.|コールドスリープの機能、使えたよね？
+7|Dio|Then that bastard set this up.|だから、そのあとでゼロの野郎が細工したってことだろ。
+8|Dio|That's low...|ったく、浮かれて損したぜ……。
+9|K|It is not pleasant, but consider this:|確かに、よくよく考えてみれば、
+10|K|We have seen how thorough Zero is. Would he really have left such an obvious loophole?|『コールドスリープを使ってバングルをはずす』などという抜け道を、ゼロが見逃すはずはないですよね。
+11|Phi|Maybe I shouldn't have said anything.|あるいは、私がくちに出してしまったのがマズかったのかもしれん。
+12|Phi|If Zero Jr. heard me, he could have shut it off...|それをゼロ兎に聞かれてしまって……。
+13|K|Whatever the case, it is an unfortunate outcome...|いずれにせよ、残念な結果になってしまいましたね……。
+14|Dio|Unfortunate?|残念？
+15|Dio|Really? You sure?|ほんとにそう思ってんのかよ？
+16|Dio|Aren't you just a _little_ bit relieved?|内心はホッとしてんじゃねえのか？
+17|Dio|After all, we were going to get our bracelets off while you were stuck with yours.|おまえのその体じゃあ、コールドスリープにはかけられないかもしれねえからな。
+18|K|How could you say that?|なんてことを言うんですか。
+19|K|I would never be so petty as—|私は本当に―――
+20|nov|Before K could finish, the announcer's voice echoed through the facility.|と、Ｋが先を続けようとしたそのとき――。
+24|Clo|Time's running out...|ねえ、時間が迫ってるよ……。
+25|Clo|We should get back, guys.|そろそろ戻らないと……。
+26|Ten|I'm staying here.|わしはここに残るぞぃ。
+27|Ten|I can't leave Quark.|クォークを置いて行くわけにはいかんからな。
+28|Dio|Are you nuts, old man?!|おい、なにを寝ぼけたこと言ってんだ、ジジイ！
+29|Dio|You're a solo!|ソロバンであるあんたの対戦相手はファイとルナのペア。
+30|Dio|Luna and Phi could kill you!|もしかしたらふたりに殺されちまうかもしれないんだぞ！
+31|Ten|Yeah, I know I've only got 1 BP.|わしのＢＰが【１】じゃからか……？
+32|Dio|Exactly.|そうだ。
+33|Dio|If you don't vote, you'll default to "ally."|あんたが次のラウンドを棄権したら、投票先は自動的に【協力】に設定される。
+34|Dio|All they have to do is pick "betray"...|だから、ファイとルナが【裏切り】を選んだら……。
+35|Phi|We won't.|我々は【裏切り】など選ばん。
+36|Phi|You staying here won't change our vote.|【協力】に投票するつもりだ。
+37|Lun|Right.|ええ。
+38|Lun|We always intended to choose "ally." Tenmyouji staying here is just another reason for us to stick to that plan.|初めからそのつもりでしたし、天明寺さんが棄権するのであればなおさらです。
+39|K|Luna has the same number of BP as you, Tenmyouji.|ルナさんのＢＰも、天明寺さんと同じく【１】――。
+40|K|Normally the safe plan would be to choose "betray."|ですから本来であれば、安全策を取って【裏切り】に……となるところですが、
+41|K|Since you will be unable to betray them, then Phi and Luna can choose to ally without worrying about their own points.|天明寺さんは【協力】で確定しているのですから、ルナさんたちも安心して【協力】を選べると……。
+43|Ten|Well, there you go.|まあ、そういうことじゃ。
+44|Ten|I trust Phi and Luna.|わしはファイとルナを信じておる。
+45|Ten|I'm sure they'll choose "ally."|必ず【協力】に投票してくれるとな。
+48|Sig|Sounds good.|わかった……。
+49|Sig|Okay then Tenmyouji, you take care of Quark.|それじゃあ天明寺、クォークのこと、頼んだぞ。
+50|Ten|You think I need _you_ to tell me that?|おまえさんに言われるまでもない。
+51|Ten|I won't take my eyes off of him for a minute.|片時も目を離さずに見守っておるよ。
+52|Ali|Come on!|さあ、みんな！
+53|Ali|We don't have much time left!|時間がないわ！
+54|Ali|We need to go!|行きましょう！
+55|nov|Back at the floor A warehouse, we opened the AB Rooms.|Ａ階の倉庫に戻った俺たちは【月のカードキー】を使ってＡＢルームの扉を開いた。
+57|Ann|Four minutes remain until Ambidex Game polling closes.|投票ノ…締メ切リマデ…残リ…４分…デス。
+58|Sig|All right Clover.|さあ、四葉。
+59|Sig|We should probably head in too.|俺たちも入ろう。
+60|Clo|O-Okay...|う、うん……。
+61|Clo|Um, Sigma... Do you remember what I said back in the other warehouse?|ねえシグマ、Ｂ階の倉庫で言ったこと、覚えてる……？
+63|Sig|You told me we should betray Quark since we might not get another chance like this.|『クォークの投票先は【協力】で確定してる』
+64|Sig|Right?|『こんなチャンスは二度とないかもしれないから【裏切り】を選ぶべきだ』ってやつだろう？
+65|Clo|Yeah...|うん……。
+66|Clo|Can I, um, take that back...?|あれ……撤回してもいい？
+68|Clo|I changed my mind a little bit after talking to Tenmyouji.|治療室で天明寺さんと話して、ちょっとだけ考えが変わったの。
+69|Clo|I think we should choose "ally."|やっぱり私たちは【協力】を選んだほうがいいと思う。
+70|Sig|Hey, that's more than just a little bit.|おいおい、それって『ちょっとだけ』じゃないだろう。
+71|Sig|That's like someone trading in a Shih Tzu for a German Shepherd!|今までトイプードルが好きだった奴が、突然土佐犬を飼い始めましたぐらいの心変わりじゃないか。
+74|Sig|What the hell happened with you two?|一体なにがあったって言うんだ……？
+75|Sig|Did he say something to you?|治療室で天明寺となにを話した……？
+76|Clo|He...|それは……。
+80|Sig|What?! Why!?|どうして！
+81|Clo|I just can't.|どうしても。
+82|Clo|You'd laugh if I did anyway.|たぶん話しても笑われるだけだと思うし。
+83|Sig|I won't laugh.|笑わないって。
+84|Clo|Really?|ほんとに？
+85|Sig|Promise.|ああ。
+88|Clo|Well I still can't tell you.|でも、やっぱり言えない。
+89|Sig|Hey, come on...|おいおい……。
+90|Clo|I promised.|それに、約束もしちゃったし……。
+91|Clo|I told Tenmyouji I wouldn't tell anybody.|絶対に誰にも言わないって、天明寺さんと……。
+92|Sig|All right, fine.|わかった。
+93|Sig|I won't ask about it again.|それじゃあ天明寺となにを話したのかについては、もう聞かないよ。
+94|Sig|But Tenmyouji doesn't really have anything to do with this, right?|だが、今は天明寺のことは関係ないだろう？
+95|Sig|Our opponent is Quark.|俺たちの対戦相手はクォークなんだ。
+96|Clo|No, he does matter.|関係あるよ。
+97|Clo|Quark is really important to Tenmyouji.|だって、天明寺さんにとってクォークは大切な存在だし。
+98|Clo|If we betray Quark, we're betraying Tenmyouji...|クォークを裏切るってことは、要するに天明寺さんを裏切るのと同じで……。
+101|Clo|Come on, don't you remember?|ほら、覚えてない？
+102|Clo|When we were going into the red, blue, and green doors, Tenmyouji said something.|【赤・青・緑】のＣＤに分かれて進むとき、天明寺さんはこんなことを言ってたでしょう？
+106|Clo|I can't betray somebody who'd say that about me.|私、そんなふうに言ってくれた人のこと、裏切るなんてできないよ。
+107|Sig|You seemed pretty ready to betray him back on floor B.|Ｂ階の倉庫で話したときは、思いっきり裏切ろうとしてたじゃないか。
+108|Clo|That's because I didn't know who he was...|だからあれは――天明寺さんが何者なのか知らなかったからで……。
+109|Sig|Oh ho... So you're saying you know who Tenmyouji really is?|今は……知ってるって言うのか？
+110|Clo|Well, if what he told me was true...yeah.|天明寺さんが話してくれたことが……本当だとしたらね。
+114|Clo|Please.|シグマ、お願い……。
+115|Clo|Choose "ally."|【協力】を選んで。
+116|Sig|You aren't going to try and vote yourself?|どうして自分で投票しようとしない？
+117|Clo|If I try, you'll just throw me off, right?|だって、どうせ装置の前に駆け寄っても、首根っこをつかまれて引きずり戻されるだけでしょう？
+118|Clo|I don't think I'm strong enough to fight you.|力ではシグマにはかなわないもん。
+119|Clo|So...|だから……。
+125|nov|With that, I turned to face the voting machine.|俺はひと言だけそう告げて、装置の前に向かった。
+126|nov|The question was...what would I do?|さて……どうする？
+127|nov|"Ally"?|【協力】か……。
+128|nov|Or "betray"?|【裏切り】か……。
+129|nov|Just as Clover had said, betraying Quark was like betraying Tenmyouji.|四葉が言っていたように、クォークを裏切るということは、すなわち天明寺を裏切るに等しい。
+130|nov|That wasn't even taking into consideration that Quark was just a kid...|いや、そもそもそんなこと以前の問題として、クォークは――子どもなのだ。
+131|nov|...And he was infected with a deadly disease that would almost certainly kill him if we didn't do something.|しかも今、あいつは病に倒れて苦しんでいる。
+132|nov|How could I betray someone like that?|そんな奴のことを裏切れるのか……？
+133|nov|Only a monster would take advantage of a helpless child for their own gain.|人として、男としてそんな卑劣な行為は許されないだろう。
+134|nov|On the other hand, what Clover had said in the warehouse on floor B was true...|しかしその一方で、四葉がＢ倉庫で言っていたことも事実であり……。
+135|nov|It was unlikely that I'd get a chance like this again.|こんなチャンス、二度と訪れないかもしれない。
+136|nov|If I chose "betray," then I'd have 9 BP.|今【裏切り】を選べば、確実にＢＰを【９】にすることができる。
+137|nov|I would be able to escape this Godforsaken hellhole.|そうすれば、この忌まわしい施設から脱出することができるのだ。
+139|nov|So what would my choice be?|さあ、どうする？
+140|nov|What would I do?|どうするんだ、シグマ……。
+142|nov|Or "betray"?|【裏切り】か……。
+143|nov|I chose—|俺が選んだのは―――

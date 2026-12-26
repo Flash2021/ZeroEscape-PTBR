@@ -1,0 +1,30 @@
+0|Sig|Is this...another warehouse?|ここは……倉庫か？
+1|Ten|Looks just like the one on the last floor.|上の階にあった倉庫と同じような作りをしておるな。
+2|Clo|There's even a big old door in the same spot where the number nine door is in the other warehouse.|【９】の扉と同じ位置に、大きな扉があるね。
+3|Sig|True, but it's rusted over. I don't think it's opening any time soon.|ああ、だが錆びついてて開きそうもないな。
+4|Ten|No lever to open it anyway, that I can see...|扉を開くためのレバーも見当たらんしな。
+5|Sig|Well shoot.|やっぱりダメか……。
+6|Sig|We couldn't possibly open that with our bare hands.|素手で開くのは無理だな。
+7|Clo|Duh.|当たり前でしょ？
+8|Clo|How much do you think that thing weighs?|この扉何トンあると思ってるの？
+9|Ten|You'd have about as much luck trying to lift a pickup truck, even if it _was_ unlocked.|仮にロックがかかっていなかったとしても、力づくでこじ開けるのは不可能じゃろう。
+11|Clo|I want to know what _those_ are...|ところで、あれはなにかなぁ？
+12|Ten|Those white doors?|扉が白く光っておるのぉ……。
+13|Sig|Are they Chromatic Doors?|カラードドア――【ＣＤ】か？
+14|Clo|Hmmm... Yeah, seems like it.|えーと……そうみたいだね。
+15|Clo|I mean, look at this.|ほら、見て？
+16|Clo|It's one of those things that says "LOCK."|扉のわきに【LOCK】って表示された装置がある。
+17|Ten|Yeah. Just like the ones next to the other Chromatic Doors.|他のＣＤのわきにあったものと同じじゃな。
+18|Sig|So you're saying all the Chromatic Doors for the next round are...white?|つまり、次に開放されるＣＤの色は【白】ってことか。
+19|Clo|Yeah... They were different colors before, but...|今までは３枚別々の色をしてたけど……。
+20|Ten|Guess things have changed for this round.|今回は３枚とも【白】一色のようじゃな。
+21|nov|Before we could discuss the doors any further, a familiar robotic voice crackled over the speakers.|と、そのとき……。
+25|Sig|Wh-What?!|ど、どういうことだ……？
+26|Clo|One of the other teams opened the gate early!|他のチームが先走って開けちゃったんだよ――ＡＢゲートを！
+27|Ten|What in the hell'd they do that for?!|なんと勝手なことを……！
+28|Ten|We haven't even started back yet...|我々はまだ戻っておらんというのに……。
+31|Ten|Bah, never mind why! We just need to get back up there, pronto.|とにかく、上の階に戻るぞ！
+32|Ten|I'm worried about Quark.|クォークのことも気がかりじゃからな。
+33|Ten|We need to hook up with Alice and K, the sooner the better.|一刻も早くアリスやＫと合流せんと……。
+34|Sig|Right. Got it.|ああ、わかった。
+35|Clo|Let's go!|行こう！

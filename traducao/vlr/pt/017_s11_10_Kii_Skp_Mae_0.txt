@@ -1,0 +1,48 @@
+0|Acho que eu vou com o Tenmyouji, pela porta amarela.
+1|Phi, Tenmyouji, tudo bem assim?
+3|Por mim, tudo bem.
+4|Então eu e o Dio-san vamos com a Alice-san.
+5|Pela porta magenta, não é?
+6|Entendi.
+7|Bom, é melhor do que ir com um marmanjo.
+8|Então a Clover-san e eu vamos com a Luna-san pela porta ciano...
+9|Não vou com a Alice...
+10|Desculpe, Clover-san.
+11|Tudo bem se for comigo?
+12|Com você tudo bem, Luna...
+13|Mas ter que ir logo com esse cara suspeito...
+14|Todos aqui acabaram de se conhecer.
+15|Não somos todos igualmente suspeitos?
+16|Dá pra não comparar com o tanto que você é suspeito?!
+21|Vamos, as portas vão fechar!
+22|Bora!
+23|Pessoal!
+29|Isto aqui é... uma enfermaria?
+30|Parece que sim.
+31|Na porta estava escrito "DISPENSARY".
+32|Que lugar é este, afinal...?!
+33|Por que tem uma enfermaria do lado de um armazém?!
+34|Deve ser para atender os funcionários que se machucam ou passam mal.
+35|Que funcionários?
+36|Um armazém daquele tamanho...
+37|É claro que não é de uma pessoa só.
+38|Quer dizer que tem gente que trabalha aqui...?
+39|"Tem"... ou "tinha".
+40|Pela pouca poeira, parece que usavam este lugar até pouco tempo atrás...
+43|Tem outra porta no fundo...
+44|Será que abre?
+45|É inútil.
+46|Como você sabe?
+47|Veja.
+48|O que está aparecendo no aparelho ao lado da porta...?
+49|"LOCK"...
+50|Tsc...
+51|Não dá.
+52|Nem se mexe.
+53|Por isso estou dizendo que está trancada, ora.
+54|Eu sei, mas achei que na força talvez desse.
+55|Enfim, vamos examinar a sala.
+56|Vamos.
+57|Talvez o cartão-chave da tal Sala AB esteja em algum lugar desta sala...
+58|Beleza, hora da busca!
+2|Tudo bem.

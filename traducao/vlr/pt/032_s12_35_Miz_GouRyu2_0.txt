@@ -1,0 +1,224 @@
+2|Na verdade, eu tinha que falar só mais um pouquinho...
+3|Mas, se eu ficar explicando demais, vocês vão ficar entediados, né...?
+4|Ei!
+5|Como assim?!
+6|Tudo bem, tudo bem.
+7|Tudo bem nada!
+8|Votação... encerrará... em... 30 minutos.
+9|Então é isso, eu já vou indo.
+10|Ainda tem tempo de sobra. Por que vocês não quebram bastante a cabeça até o fim, antes de decidir?
+11|Então, até mais tarde!
+12|Boa camaradagem!
+15|Que enrascada...
+16|O que é que a gente faz...?
+17|Sobre o Jogo AB?
+19|Será que é melhor "cooperar"... ou "trair"...?
+20|Realmente... é uma questão difícil.
+23|Este jogo é muito interessante.
+24|Deve ser baseado no dilema do prisioneiro...
+25|O que é isso...?
+26|Você não conhece?
+27|O dilema do prisioneiro é um problema famoso, muito citado na teoria dos jogos.
+28|Imagine que a Maçã-chan e o Banana-kun foram presos por um crime grave.
+29|Maçã-chan... e Banana-kun?
+30|Escolhi os nomes ao acaso.
+31|Não ligue para isso.
+33|Enfim, a Maçã-chan e o Banana-kun são cúmplices e estão presos em celas separadas, longe uma da outra.
+34|Por isso, um não consegue falar com o outro.
+35|Nem por telepatia.
+36|A situação é essa.
+37|Até aqui... tudo bem?
+38|Tá, continua.
+39|Então chega um detetive.
+40|Ele vai à cela de cada um e fala exatamente a mesma coisa para os dois.
+41|É o seguinte...
+42|Se vocês dois não confessarem o crime e continuarem calados...
+43|...cada um pega dois anos de cadeia.
+44|Mas, se o seu cúmplice não abrir a boca e você confessar tudo...
+45|...eu reduzo a sua pena para um ano.
+46|Só que, nesse caso, o seu cúmplice pega quinze anos.
+47|Por outro lado, se você ficar calado e o seu cúmplice confessar...
+48|...ele volta para a rua em um ano...
+49|...e você vai comer a gororoba da prisão por quinze longos anos.
+50|E se os dois confessarem?
+51|Nesse caso, a pena é igual para os dois: dez anos.
+52|E então, o que vai ser?
+53|Vai contar tudo direitinho ou vai continuar calado...?
+54|É claro que o seu cúmplice também está sabendo disso.
+55|O que será que ele vai fazer?
+56|Pense bem e decida.
+57|Esse é... o dilema do prisioneiro?
+59|Sigma, o que você faria?
+60|Se você fosse a Maçã-chan...
+61|Hum... deixa eu ver...
+62|Primeiro, vamos supor que o Banana-kun, o cúmplice, continue calado.
+63|Nesse caso, pra mim, que sou a Maçã-chan, é melhor confessar do que ficar calado.
+64|Porque assim eu passo um ano a menos na cadeia.
+65|E se eu supuser que o Banana-kun confessa?
+66|Aí também é melhor pra Maçã-chan confessar o crime.
+67|Se ela ficar calada, vai ter que morar quinze anos no xadrez.
+68|Mas, se botar tudo pra fora, encurta isso em cinco anos.
+69|Ou seja, de um jeito ou de outro, pra Maçã-chan é melhor confessar...
+70|Entendi.
+71|Mas você está esquecendo uma coisa importante.
+72|Uma coisa importante...?
+73|O Banana-kun, o cúmplice, com certeza vai pensar do mesmo jeito.
+74|E o resultado é que os dois confessam e pegam dez anos de prisão.
+75|Você entende o que isso quer dizer?
+78|Se cada um quisesse o bem do outro, os dois ficariam só dois anos presos...
+79|Mas, como cada um buscou o próprio interesse...
+80|...tiveram que cumprir oito anos a mais.
+81|Ou seja, a decisão racional de cada um não só prejudica o grupo...
+82|...como também acaba mal para quem tomou essa decisão.
+83|Viu?
+84|Não é parecido?
+85|Com o Jogo AB...
+87|É praticamente igual...
+88|Se a gente e a Alice quisermos o bem um do outro, todo mundo ganha 2 BP por igual.
+89|Mas, se os dois lados decidirem de forma egoísta...
+90|...no final isso não vai ser bom nem pra Alice nem pra gente...
+91|Hum...
+92|E o ponto a seguir é ainda mais interessante.
+93|Vamos supor que nós nove, que estamos presos aqui, somos todos companheiros, uma equipe só.
+94|Nesse caso, quem é o inimigo dos nove?
+95|O Zero, é claro.
+96|Isso.
+97|Dá para dizer, então, que nós nove estamos lutando contra o Zero neste Jogo AB.
+98|E, se pensarmos assim...
+99|...o que essa equipe de nove pessoas precisa fazer para vencer o Zero?
+101|Fica mais fácil de entender pelo total de pontos.
+102|Por exemplo, se os nove escolherem "cooperar", quantos pontos a equipe ganha no total?
+103|(2 vezes 9 são 18)...
+104|18 pontos.
+105|E se só uma das duplas escolher "trair"?
+106|Os dois da dupla que traiu ganham 3 pontos cada, 6 no total...
+107|Mas o solo que foi traído perde 2 pontos.
+108|Então essa disputa rende 4 pontos.
+109|Nas outras duas, todo mundo coopera, né?
+111|Então, somando àqueles 4 pontos mais 12, que é 2 vezes 6...
+112|...a equipe toda faz 16 pontos no total.
+113|E o que esse resultado mostra?
+114|Se nós nove formos uma equipe só...
+115|...pra ganhar o máximo possível, todo mundo tem que se unir e escolher "cooperar", é isso?
+116|Se tiver uma única traição no meio, o total de pontos diminui...
+117|Exatamente.
+118|Neste jogo, a melhor estratégia é cada um agir pensando no bem do grupo.
+119|Se cada um for atrás do próprio interesse, além de ser ruim para o grupo...
+120|...a corda pode acabar apertando no próprio pescoço.
+121|Se os nove escolherem "trair", o total da equipe, nem preciso dizer, é zero.
+122|Ninguém ganha nada.
+123|Nem mesmo quem fez essa escolha...
+124|Ou seja, a decisão racional de cada um prejudica tanto o grupo quanto o indivíduo.
+129|Saquei.
+130|Resumindo, você tá dizendo que a gente deve cooperar... é isso?
+132|É o contrário.
+133|...Hã?
+134|Se formos fazer a escolha mais racional agora, só há um voto possível: "trair".
+135|P-Por quê?!
+136|É totalmente diferente do que você acabou de falar!
+137|Não, não é diferente.
+138|O dilema do prisioneiro é um dilema justamente por isto:
+139|Existe uma opção que deixa todo mundo feliz, mas a razão não permite escolhê-la.
+140|Você quer escolher, mas não pode.
+141|Por isso se chama "dilema".
+144|Se nós escolhermos "cooperar" e a Alice também, é claro que vai ser a maior felicidade.
+145|Nós três ganhamos 2 pontos cada um.
+146|Esse é o ideal...
+147|É aí que deveríamos chegar.
+148|Mas o que acontece se a Alice votar em "trair"?
+149|Os nossos BP... caem pra 1...
+150|Pois é.
+151|Aí não temos mais para onde correr.
+153|Votação... encerrará... em... 20 minutos.
+154|Enfim, sem uma garantia de que a Alice vai cooperar, não temos outra saída a não ser trair.
+155|Se todos cooperarem, o grupo ganha o máximo possível.
+156|Isso eu sei.
+157|Sei, mas... não dá para escolher isso, de jeito nenhum.
+158|Escuta...
+159|Você acabou de dizer que "não temos mais para onde correr", né?
+161|O que isso quer dizer?
+162|"Não temos mais para onde correr"...
+164|Acontece alguma coisa ruim se os BP chegarem a 0 ou menos?
+166|Pelo rumo da conversa, é isso, né?
+168|Você sabe de alguma coisa?
+170|Tá escondendo alguma coisa de mim, né?
+175|Pensando bem, você tá estranha desde o começo.
+176|Pra começar, por que você sabia o meu nome?
+177|Chega disso...
+178|Já estou cheia dessa conversa.
+179|Tanto faz se você tá cheia ou se tá na privada cheia!
+180|Isso é importante!
+181|Eu não conheço você!
+182|E, mesmo assim, você me conhecia!
+183|Pensando normalmente, você só pode ser cúmplice do Zero!
+184|E você... hein?
+185|...Quê?
+186|O cúmplice do Zero não seria você?
+187|Eu?
+188|Por quê?
+189|Porque você está calmo demais.
+190|Jogaram você do nada num lugar sem pé nem cabeça. Como consegue ficar tão tranquilo?
+191|Ei, ei, quem devia dizer isso sou eu!
+192|Não mude de assunto.
+193|Agora estamos falando de você.
+194|Por acaso você também... não me conhece?
+195|D-De onde você tirou isso, assim de repente...?
+196|Como eu já falei, eu não sei nem um bit sobre você...
+197|Nem... um... bit...
+201|Sigma...
+204|Vamos desistir...
+207|É uma pena, mas parece que chegou a hora...
+210|No fim de tudo, só quero dizer uma coisa.
+211|Sigma, eu sou grata a você.
+212|Mesmo preparado para morrer, você ficou aqui comigo.
+213|Obrigada, Sigma...
+214|Sigma...
+217|O-O que foi isso agora...?
+218|O que foi?
+219|Eu vi...
+220|O quê?
+221|O momento... da explosão...
+222|Explosão?
+223|Acho que era em algum lugar deste prédio.
+224|Tinha tipo uma bomba-relógio num certo lugar.
+225|Eu e você tentamos impedir, mas não conseguimos fazer nada...
+226|E aí...
+227|E aí...
+228|E-Espere um pouco, Sigma!
+229|Fique calmo!
+230|Do que... você está falando?
+231|Ai... Aaai...
+232|Ei, o que foi agora...?
+233|A minha cabeça...
+234|Está doendo...?
+235|Tá...
+236|Falando nisso, você também reclamou quando acordamos na Sala AB, no começo.
+237|É, naquela hora também... doía como se fosse rachar...
+238|Você está bem...?
+239|Acho que sim...
+240|Que tal descansar um pouco...?
+241|Se você... me deixar deitar no seu colo...
+246|Ai... que ridículo.
+247|Eu me preocupei à toa...
+250|Depois disso, por algum tempo, eu e a Phi ficamos sem falar nada.
+251|Esqueci completamente o Jogo AB e fiquei pensando, em silêncio, na explosão que tinha visto.
+252|O que será que foi aquilo...?
+253|Uma alucinação...?
+254|Um devaneio...?
+255|Era real demais para isso...
+256|Não me diga que... foi uma premonição...
+257|Pensei nisso e ri de mim mesmo, de tão ridículo que era.
+258|Uma coisa dessas não existe. Isto não é um livro barato de ficção científica...
+260|Devia ser cansaço.
+261|Fiquei preso do nada num lugar destes, e a minha mente estava esgotada.
+262|Por isso tive aquela alucinação...
+263|Mas... será que foi isso mesmo...?
+264|Aquilo... foi uma ilusão...?
+267|Eu só andava em círculos, sem sair do lugar... E, sem que eu chegasse a uma resposta, o tempo foi passando devagar.
+0|Bom...
+18|É...
+58|Isso.
+86|É...
+110|Sim.
+131|Não.
+152|Por isso...

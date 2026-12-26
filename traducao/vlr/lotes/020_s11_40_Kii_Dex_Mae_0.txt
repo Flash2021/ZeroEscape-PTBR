@@ -1,0 +1,24 @@
+3|Phi|What, are you worried there's a ghost or something?|あの老婆の地縛霊がいるとでも……？
+4|Sig|No! No, of course not...|まさか……。
+5|Sig|It's just...|そういうわけじゃないが……。
+6|Sig|Doesn't it bother you?|おまえは平気なのかよ？
+7|Phi|Nope.|ああ、まったくなんとも思わん。
+8|Phi|I don't believe in ghosts.|霊なんてものは信じてないし……。
+9|Phi|I feel bad that she died, of course...|もちろん、老婆が亡くなったことについては哀れだと思うがな。
+10|Phi|But there's not really anything I can do about that, is there?|それとこれとは別だ。
+11|Sig|Damn... You're pretty cold, you know that?|ドライなんだな……？
+12|Phi|I prefer bold, but whatever.|ドライというよりは無頼だ。
+13|Phi|I just don't let emotions get in the way.|私はおのれが信じるもののみを信じる。
+14|Sig|That's...pretty much the definition of "cold."|そういうのがドライだって言ってんだろうが……。
+17|Phi|Anyway, let's go.|さあ、とにかく中に入ろう。
+18|Phi|Looks like the others have already gone in.|他のみんなはすでに入室を済ませたようだし……。
+19|Sig|Fine.|わかったよ。
+20|Phi|Hm?|ん？
+21|Sig|What is it?|なんだ？
+22|Sig|You find a ghost or something?|地縛霊でも見つけたか？
+23|Phi|No.|違う。
+24|Phi|Look at the screen.|奥のモニターを見てみろ。
+25|Phi|There's something there...|なにか表示されている。
+26|Sig|The screen?|モニター、を……？
+27|Sig|...And there goes the door.|扉が……。
+28|Phi|Yep.|閉まったな。

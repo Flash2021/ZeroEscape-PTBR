@@ -1,0 +1,326 @@
+0|Junpei olhava para o relógio em sua mão quando, de repente, ouviu uma voz.
+1|Um relógio de bolso... Posso dar uma olhada?
+2|Era Ace.
+3|Junpei lhe entregou o relógio e disse:
+4|Ei, ei, por que é que você veio pra esta sala?
+5|Só vim ver como vocês estavam. Não posso?
+6|Não, não pode!
+7|Não, não pode!
+8|Junpei respondeu na hora. ^E não parou por aí.
+9|Sai logo daqui, vai. A gente dividiu o trabalho, não dividiu?
+10|⑳C5│Clover mentioned experiment.⑳C0
+11|⑳C5│Clover didn't mention experiment.⑳C0
+12|⑳C5│Go with the flow⑳C0
+13|...Era mentira. Eu não ligava pra isso.
+14|Eu só queria conversar a sós com a Clover.
+15|Foi por isso que mandei o Ace pra casa do leme quando a gente começou.
+16|Porque tinha uma coisa que eu queria muito perguntar pra ela.
+17|E seria ruim se alguém ouvisse...
+18|Aliás, com mais alguém por perto, a Clover não ia me contar nada.
+19|Por isso, eu queria que o Ace fosse embora logo.
+20|Nem eu sei por que fui tão frio com ele.
+21|É como se tivesse uma engrenagem faltando na minha cabeça... É essa a sensação.
+22|Não é que não possa, mas...
+23|Não é que não possa, mas...
+24|⑳C5│Clover mentioned experiment.⑳C0
+25|⑳C5│Clover didn't mention experiment.⑳C0
+26|⑳C5│Go with the flow⑳C0
+27|...Era mentira. Na verdade, o Ace ali me atrapalhava.
+28|Foi pelo mesmo motivo que eu mandei ele pra casa do leme quando a gente começou.
+29|Eu queria conversar a sós com a Clover.
+30|Tinha uma coisa que eu queria muito perguntar pra ela.
+31|E seria ruim se alguém ouvisse...
+32|Aliás, com mais alguém por perto, a Clover não ia me contar nada.
+33|Por isso, na verdade, eu queria que o Ace fosse embora logo.
+34|Junpei disse aquilo fazendo bico.
+35|Então Ace falou...⑳N⑳n⑳w30.
+36|...com um olhar malicioso:
+37|Ahááá, entendi. Então é isso.
+38|Um olhar pegajoso percorreu Junpei de cima a baixo.
+39|E depois se voltou para Clover, que continuava procurando mais atrás...
+40|Perdão por ter atrapalhado.
+41|Bem... Boa sorte.
+42|Ace lhe deu um tapinha no ombro e saiu da sala.
+43|⑳C5│Clover mentioned experiment.⑳C0
+44|⑳C5│Clover didn't mention experiment.⑳C0
+45|⑳C5│Go with the flow⑳C0
+46|Ufa...
+47|Junpei soltou um longo suspiro e enxugou o suor da testa.
+48|Foi então que... seus olhos encontraram ^os de Clover.
+49|Pelo jeito, ela tinha ouvido o que Ace dissera.
+50|Clover o encarava com 99% de desconfiança nos olhos.
+51|O que foi isso...?
+52|Murmurou ela, desconfiada.
+53|Você fica me olhando toda hora...
+54|Junpei agitou as mãos para desfazer o mal-entendido...
+55|Ah, não, nada disso. Não é o que você está pensando...
+56|Se não é isso, é o quê, então...?
+57|Eu só queria ouvir o resto daquela história.
+58|Até agora, não tinha surgido uma chance de perguntar...
+59|Que história...?
+60|A do ⑳f1.experimento⑳f0.. Você me contou na sala de cirurgia, lembra?
+61|Você disse que, nove anos atrás, fizeram um experimento neste navio...
+62|Ao ouvir aquilo, Clover mordeu o lábio.
+63|Olhando fixo para um ponto do chão, ela disse baixinho:
+64|Desculpa, mas eu não quero falar disso agora...
+65|Não tô com cabeça...
+66|...
+67|Você entende, né...?
+68|Agora eu só... consigo pensar no meu irmão...
+69|Quem... fez aquilo com o meu irmão... Quem foi que...
+70|...
+71|Eu não perdoo... Não vou perdoar nunca...
+72|Eu vou me vingar, custe o que custar... Eu jurei...
+73|Por isso... Por isso...
+74|Os ombros de Clover tremiam.
+75|Dos lábios mordidos escorria sangue.
+76|Limpando-o com as costas da mão, Clover cravou os olhos em Junpei.
+77|Junpei... Quem você acha que foi...?
+78|A voz não tinha emoção nenhuma... ^Era quase um sussurro.
+79|Junpei engoliu em seco e respondeu:
+80|Se o que o Seven falou estiver certo, os culpados são no mínimo dois.
+81|Porque, sem três ou mais pessoas, contando o Snake, não dá pra abrir uma porta numerada.
+82|É. ...E aí?
+83|Aí, pensando no número das pulseiras, a resposta aparece sozinha.
+84|Quais são as duas pessoas que conseguiriam abrir a porta [3] com o Snake...?
+85|Ou então ⑳f1.as três⑳f0. pessoas... ou ⑳f1.as quatro⑳f0. pessoas...
+86|Podem ser até quatro culpados...?
+87|É uma possibilidade... Não dá pra descartar.
+88|Hmm... Não sei...
+89|Eu... acho isso pouco provável...
+90|Por quê...?
+91|Depois eu te explico...
+92|Por enquanto, vamos supor que foram dois?
+93|A-Ah, tá... Pode ser.
+94|Então quem você acha que foram os dois...?
+95|Junpei cruzou os braços e pensou.
+96|O número da pulseira de Snake era (2)...
+97|Somando o de quais duas pessoas a raiz digital daria [3]...?
+98|《Somando a (2) o número de quais duas pessoas a raiz digital dá [3]?》
+99|Seriam ⑳f1.Ace⑳f0. e ⑳f1.Santa⑳f0.?
+100|Seriam o ⑳f1.Ace⑳f0. e o ⑳f1.Santa⑳f0.?
+101|2 + (1 + 3) = 6
+102|Snake, Ace e Santa... A raiz digital é 6.
+103|...Não, não dá. O Snake e esses dois não abrem a porta [3].
+104|Então...?
+105|Seriam ⑳f1.Ace⑳f0. e ⑳f1.June⑳f0.?
+106|O ⑳f1.Ace⑳f0. e a ⑳f1.June⑳f0.?
+107|2 + (1 + 6) = 9
+108|Snake, Ace e June... A raiz digital é 9.
+109|...Não é. O Snake e esses dois não abrem a porta [3].
+110|Aliás, a June, culpada? Isso é impossível!
+111|...Pô. Vou pensar de novo.
+112|Seriam ⑳f1.Ace⑳f0. e ⑳f1.Seven⑳f0.?
+113|Seriam o ⑳f1.Ace⑳f0. e o ⑳f1.Seven⑳f0.?
+114|2 + (1 + 7) = 10 → 1 + 0 = 1
+115|Snake, Ace e Seven... A raiz digital dá 1.
+116|...A conta não bate. O Snake e esses dois não abrem a porta [3].
+117|Quer dizer que...?
+118|Seriam ⑳f1.Ace⑳f0. e ⑳f1.Lotus⑳f0.?
+119|Seriam o ⑳f1.Ace⑳f0. e a ⑳f1.Lotus⑳f0.?
+120|2 + (1 + 8) = 11 → 1 + 1 = 2
+121|Snake, Ace e Lotus... A raiz digital é 2.
+122|Não dá [3]. Então o Snake e esses dois não abrem a porta [3]...
+123|Então quem são os dois...?
+124|Seriam ⑳f1.Santa⑳f0. e ⑳f1.June⑳f0.?
+125|Seriam o ⑳f1.Santa⑳f0. e a ⑳f1.June⑳f0.?
+126|2 + (3 + 6) = 11 → 1 + 1 = 2
+127|Snake, Santa e June... A raiz digital é 2.
+128|Não dá. O Snake e esses dois não abrem a porta [3].
+129|Aliás, é claro que a June não é culpada!
+130|O que é que eu estou fazendo...? Pô. Vou pensar de novo...
+131|Seriam ⑳f1.Santa⑳f0. e ⑳f1.Seven⑳f0.?
+132|Seriam o ⑳f1.Santa⑳f0. e o ⑳f1.Seven⑳f0.?
+133|2 + (3 + 7) = 12 → 1 + 2 = 3
+134|Snake, Santa e Seven... A raiz digital é...
+135|...[3]!
+136|Não pode ser...
+137|O Santa e o Seven... São eles os culpados...?
+138|Seriam ⑳f1.Santa⑳f0. e ⑳f1.Lotus⑳f0.?
+139|Seriam o ⑳f1.Santa⑳f0. e a ⑳f1.Lotus⑳f0.?
+140|2 + (3 + 8) = 13 → 1 + 3 = 4
+141|Snake, Santa e Lotus... A raiz digital é 4.
+142|Não é. O Snake e esses dois não abrem a porta [3].
+143|Quer dizer que...?
+144|Seriam ⑳f1.June⑳f0. e ⑳f1.Seven⑳f0.?
+145|Seriam a ⑳f1.June⑳f0. e o ⑳f1.Seven⑳f0.?
+146|É claro que a June não é culpada, mas... só por via das dúvidas.
+147|2 + (6 + 7) = 15 → 1 + 5 = 6
+148|Snake, June e Seven... A raiz digital é 6.
+149|Eu sabia. O Snake e esses dois não abrem a porta [3].
+150|Então...?
+151|Seriam ⑳f1.June⑳f0. e ⑳f1.Lotus⑳f0.?
+152|Seriam a ⑳f1.June⑳f0. e a ⑳f1.Lotus⑳f0.?
+153|A June, culpada...? Que absurdo. Não tem como.
+154|Mas, por via das dúvidas, vou fazer pelo menos a conta...
+155|2 + (6 + 8) = 16 → 1 + 6 = 7
+156|Snake, June e Lotus... A raiz digital é 7.
+157|Eu sabia. O Snake e as duas não abrem a porta [3].
+158|Então quem são os dois, afinal...?
+159|Seriam ⑳f1.Seven⑳f0. e ⑳f1.Lotus⑳f0.?
+160|Seriam o ⑳f1.Seven⑳f0. e a ⑳f1.Lotus⑳f0.?
+161|2 + (7 + 8) = 17 → 1 + 7 = 8
+162|Snake, Seven e Lotus... A raiz digital dá 8.
+163|Parece que não. O Snake e esses dois não abrem a porta [3].
+164|Então quem são os dois...?
+165|...
+166|O que foi...?
+167|Perguntou Clover, olhando para o rosto de Junpei.
+168|Não adiantava esconder.
+169|É que... eu pensei um pouco e...
+170|Junpei contou a ela, com sinceridade, o que tinha descoberto.
+172|Eu sabia...
+173|Sem parecer muito surpresa, Clover disse aquilo como se fosse óbvio.
+174|O Santa e o Seven...
+175|Se os culpados forem dois, não dá pra pensar em outra combinação...
+176|Ei, espera um pouco.
+177|Não é cedo demais pra ter certeza?
+178|Eu só disse que esses dois conseguiriam abrir a porta [3]...
+179|Pode ter outra possibilidade...
+180|Qual? Que outra possibilidade...?
+181|É que...
+182|Junpei hesitou...
+183|Enquanto ele pensava, Clover disse:
+184|Você tá achando que os culpados podem ser três ou quatro?
+185|Se for isso, eu já falei: acho pouco provável.
+186|Por quê...?
+187|Me empresta... a caderneta e a caneta?
+188|Dizendo isso, Clover estendeu a mão.
+189|A-Ah, tá... Toma.
+190|Junpei tirou as duas do bolso e as pôs na mão dela.
+191|Clover abriu a caderneta e...⑳N
+192|...começou a escrever umas contas simples de somar.
+193|Eram oito, e a raiz digital de todas dava [3].
+194|a. 2 + (1 + 3 + 6) = 12
+195|b. 2 + (1 + 4 + 5) = 12
+196|c. 2 + (4 + 7 + 8) = 21
+197|d. 2 + (5 + 6 + 8) = 21
+198|e. 2 + (1 + 3 + 7 + 8) = 21
+199|f. 2 + (1 + 4 + 6 + 8) = 21
+200|g. 2 + (1 + 5 + 6 + 7) = 21
+201|h. 2 + (3 + 4 + 5 + 7) = 21
+202|O que é isto...?
+203|As combinações, se os culpados forem três ou quatro...
+204|Só existem... essas oito...
+205|Ah, entendi...
+206|Mas, Junpei...
+207|Hm...?
+208|Eu... posso confiar... em você, né...?
+209|C-Claro que pode... Que pergunta é essa...?
+210|De verdade...?
+211|De verdade...
+212|Então, dessas contas, eu posso riscar a (b), a (d), a (g) e a (h)...?
+213|É claro que pode. Risca.
+214|E também, lógico, as que têm o seu número... o (4).
+215|Aí... quais sobram...?
+216|A (a) e a (e).
+217|a. 2 + (1 + 3 + 6) = 12
+218|e. 2 + (1 + 3 + 7 + 8) = 21
+219|Não, espera... A (a) é impossível.
+220|Por quê...?
+221|Porque tem a June. ^Ela, culpada? Isso não existe. De jeito... nenhum!
+222|Dá pra confiar nela...?
+223|Dá. Eu garanto com a minha vida.
+224|Tá bom. Então a (a) também sai, né...?
+225|Sai.
+226|E aí...? Como fica...?
+227|Só sobra a (e)...
+228|e. 2 + (1 + 3 + 7 + 8) = 21
+229|Você entende o que isso significa...?
+230|Que todo mundo, menos eu, você e a June, estaria junto nessa...
+231|Você acha isso possível...?
+232|Hmm...
+233|Se os quatro estivessem juntos, podiam agir com muito mais ousadia, não podiam?
+234|Só pra nós três, eles nem precisariam esconder o crime... Não acha?
+235|É, pode ser mesmo...
+236|E tem mais: se o Ace e o Seven estivessem juntos nessa,
+237|quando foram comigo pra sala do chuveiro, tinham mil jeitos de dar um fim em mim...
+238|Mas eles não fizeram nada. Nem pareceu que iam fazer.
+239|Por quê...?
+240|Clover falava com calma.
+242|Mas os olhos dela estavam cheios de lágrimas.
+244|Talvez, analisando os culpados de forma objetiva, ela quisesse se afastar, nem que fosse um pouco, da dura realidade da morte do irmão.
+245|Quanto mais ela agia com naturalidade, mais o peito de Junpei doía, como se o rasgassem.
+246|...
+247|Entendi...
+248|Bom, com isso, eu já entendi.
+249|É mesmo pouco provável que tenham sido três ou quatro.
+250|Uhum...
+251|Então o mais provável é mesmo o Santa e o Seven...
+252|Eu acho que sim...
+253|Mas qual seria o motivo...?
+254|Depois de um breve silêncio, Clover disse:
+255|O motivo... acho que é...
+256|Junpei ia pedir que ela continuasse quando... foi nesse momento.
+257|Na pior hora possível, Ace apareceu de novo.
+258|Com um gesto exagerado, ele ergueu as sobrancelhas, enrugou a testa e disse:
+259|Será que... eu atrapalhei?
+260|...
+261|...
+262|O que foi...?
+263|Não, é que preciso falar com você, Junpei-kun. Pode vir comigo?
+264|Ace deu meia-volta e retornou à casa do leme.
+265|...Vai lá.
+266|Tá.
+267|Junpei fez um leve aceno para Clover e foi atrás dele.
+268|E aí, o que foi...?
+269|Com um sorriso cheio de segundas intenções, Ace respondeu:
+270|Na verdade, há uma coisa que eu gostaria de confirmar.
+271|Confirmar...?
+272|Sim. Com licença...
+273|Mal disse isso, Ace enfiou a mão no bolso do colete de Junpei.
+274|E-Ei! O que é que você está fazendo?!
+275|É só uma pequena revista.
+276|P-Para com isso!
+277|Junpei arrancou a mão dele dali, às pressas.
+278|Mas já era tarde.
+279|Ah...
+280|Na mão de Ace estavam os papéis, todos amassados.
+281|Então era isso mesmo...
+282|Dois papéis que saíram do seu bolso. O que são?
+283|...
+284|Você trocou, não foi? Na hora da contagem...
+285|...
+286|Bem, eu não me importo.
+287|Afinal, consegui entrar na porta que queria.
+288|Então... por quê...?
+289|Ora, mera curiosidade. Não me leve a mal.
+290|Com um sorriso sereno, Ace lhe deu outro tapinha no ombro, como antes, e foi embora.
+291|...
+292|Era como se tivessem descoberto um ponto fraco dele. Junpei sentiu uma pontada no fundo do estômago.
+293|Droga...
+294|...
+295|...
+296|Ai...
+297|Não sabia por quê, mas, de repente, veio uma dor de cabeça.
+298|O que é isto...?
+299|Dentro da minha cabeça... arde... e dói...
+300|Dentro da minha cabeça... arde... e dói...
+301|...
+302|...
+303|Quanto tempo teria passado depois daquilo?
+304|Junpei continuava procurando quando Ace apareceu de novo.
+305|Com um sorriso cheio de segundas intenções, ele disse:
+306|Ah, sim. Há uma coisa que eu gostaria de confirmar.
+307|O que foi...?
+308|Com licença... um instante?
+309|Mal disse isso, Ace enfiou a mão no bolso do colete de Junpei.
+310|E-Ei! O que é que você está fazendo?!
+311|Enfiando a mão no bolso dos outros?! Ei, para com isso!!
+312|Junpei arrancou a mão dele dali, às pressas.
+313|Mas já era tarde.
+314|Ah...
+315|Na mão de Ace estavam os papéis, todos amassados.
+316|Então era isso mesmo...
+317|Você trocou, não foi? Na hora da contagem...
+318|...
+319|Bem, eu não me importo.
+320|Afinal, consegui entrar na porta que queria.
+321|Então... por quê...?
+322|Ora, mera curiosidade. Não me leve a mal.
+323|Com um sorriso sereno, Ace lhe deu outro tapinha no ombro e foi embora.
+324|...
+325|Era como se tivessem descoberto um ponto fraco dele. Junpei sentiu uma pontada no fundo do estômago.
+326|Droga...
+327|...
+328|...

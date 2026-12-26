@@ -1,0 +1,320 @@
+390|Lun|This is the fifth row of bookshelf D. ^That would make it shelf D-05.|Ｄの本棚の５段目。【D-05】の棚ですね。
+391||Shelf D-05.|【D-05】の棚だ。
+392||The sixth row of the rightmost column of shelves on the management chart.|管理表の右端にあたる本棚の６段目だ。
+394|Lun|This is the sixth row of bookshelf D. ^That would make it shelf D-06.|Ｄの本棚の６段目。【D-06】の棚ですね。
+395||Shelf D-06.|【D-06】の棚だ。
+396||The seventh row of the rightmost column of shelves on the management chart.|管理表の右端にあたる本棚の７段目だ。
+398|Lun|This is the seventh row of bookshelf D. ^That would make it shelf D-07.|Ｄの本棚の７段目。【D-07】の棚ですね。
+399||Shelf D-07.|【D-07】の棚だ。
+400||The eighth row of the rightmost column of shelves on the management chart.|管理表の右端にあたる本棚の８段目だ。
+402|Lun|This is the eighth row of bookshelf D. ^That would make it shelf D-08.|Ｄの本棚の８段目。【D-08】の棚ですね。
+403||Shelf D-08.|【D-08】の棚だ。
+404|Sig|Well, we've taken everything off of the desk.|机の上にあったものはすべて取ったな。
+405|Lun|All that's left is the desk itself. ^I checked it out, but I didn't find anything suspicious...|残りはこの机だけですね。まわりを調べても怪しいところはないようですが……。
+406|Clo|...And I'm not seeing anything underneath it either.|机の下も……特に怪しいところはないみたいだけど……。
+407|Sig|O-Oh my God! ^Clover, don't move!|こ、これは！四葉、そのまま動くな！
+408|Clo|Huh? ^Is there something wrong?|え？なにかあるの？
+409|Sig|I thought girls only did this pose in magazines! To see it in real life, and from _behind_, no less—!|まさか女豹のポーズを後ろから拝めるとは……ゴクリ。
+410|Clo|What's going on? ^I'm coming back out.|シグマ、なにがあったの？もう机の下から出るよ？
+411|Sig|Okay. ^Man that was good...|ああ、かなりいい眺めだった。
+412|Clo|What are you talking about?|は？なんの話？
+413|Sig|Oh, nothing. Just thinking out loud.|い、いや、こっちの話だ。
+414||A sturdy desk made of metal. ^Nothing else going on here.|金属製の書斎机だ。なにも仕掛けられてはいないようだ。
+415|Lun|It's a metal desk.|金属製の書斎机ですね。
+416|Clo|There's some stuff on it.|机の上になにか置いてあるね。
+417||A sturdy desk made of metal. ^There's some stuff on it.|金属製の書斎机だ。机の上になにかある。
+418|Clo|There's a bike lock on this box.|鉄製の箱みたいだね……。鎖付きのダイヤル錠がかかってるよ。
+419|Sig|I don't think we'll be able to force it open, but... ^No harm in trying.|力づくで開けられるとは思ってないが……ものは試しというからな。
+420|Sig|...Nope. Well, I didn't think that'd work.|やっぱり無理か。
+421|Clo|I guess we'll have to open the lock if we want to open the box.|鎖付きのダイヤル錠をはずさないと、箱を開けることはできないみたいね。
+422|Lun|Uh, well... Did you see this die on top?|あの……えーと……箱の上にサイコロが置かれてるみたいなのですが……。
+423|Sig|Oh. ^Yeah, that is...totally a die.|箱の上にサイコロ？これのことか。
+424|Sig|There's nothing else in here.|他にはなにも入ってないな。
+425||The box is empty.|箱の中にはなにも入っていない。
+426|Clo|Oooh, I wonder if this is someone's diary.|本だね。誰かの日記だったりして。
+427|Sig|Heh heh. Sounds like fun.|しめしめ、それは楽しみだな。
+428|Clo|We need to get that lock off so we can open the box.|箱を開くには、まずダイヤル錠をはずさないとね。
+429|Lun|As puzzles go, it's pretty straightforward. We just need the right five-digit number.|５桁の番号を正しい値にすれば、するりとはずれるはずですよ。
+430|Sig|There we go! Unlocked!|よし、解除成功だ。
+431|Clo|Good job! ^Let's open it!|やったねシグマ！さあ、箱の中身を見てみよっ！
+432|Sig|Urgh... ^No luck.|チッ……ダメか。
+433|Clo|Come on, you can do it.|がんばってよ、シグマ。
+434||Hmm... ^What should I do?|うーむ……弱ったな……。
+435|Lun|What do you think the dice here mean?|この箱の側面に描かれたサイコロのマーク。これはなんなのでしょうか？
+436|Clo|Well, there's a plus sign and a multiplication sign... ^Maybe we're supposed to do math with them?|サイコロのあいだに演算子が書かれてるね。なんだか計算式みたい。
+437|Lun|But what math? Are we supposed to multiply and add the pips?|サイコロの目を計算するのでしょうか？
+438|Clo|They're all showing the same side, though. ^The only difference between them is the color.|でもサイコロは全部同じ角度で、同じ目だよ。違うところっていったら色ぐらいかな。
+439|Lun|Oh... ^Sigma, didn't you pick up a green die like the one in this picture?|色といえば、箱の側面にも描かれている緑色のサイコロ。さっきシグマさんが拾ってましたよね？
+440|Sig|Yeah, I've got it right here.|ああ、持ってるぞ。
+441|Clo|Well, if this drawing is telling us to use dice, then we need blue, green, and red dice.|この絵がそのサイコロを指してるなら、青・緑・赤の実物のサイコロがヒントってことになりそうだね。
+442|Sig|What are we supposed to do with them?|そのヒントっていうのは……？
+443|Lun|Maybe...weigh them?|重さ……とか。
+444|Sig|Ah. Interesting. I see.|なるほど、サイコロの重さか。
+445|Clo|We'll need the actual dice if we're gonna get that 5-digit number, then.|やっぱり実物のサイコロを調べないと、５桁の番号はわからないんじゃない？
+446|Clo|Even if Luna's right about the weight stuff, how are we supposed to weigh them?|ルナは重さが関係ありそうとか言ってたけど、どうやって量ればいいんだろ？
+447||We need to weigh the dice.|とりあえずサイコロの重さを量らないと……。
+448|Clo|You weighed them, right?|シグマ、サイコロの重さ、量ってきたんでしょ？
+449|Sig|Yeah.|ああ、いちおう……。
+450|Clo|Well then plug the numbers you got into the equation from the box.|ならその数字を使って、箱に描かれた計算式を解けばいいんじゃない？
+451|Sig|So if I put a number in for each die...|えーと、サイコロのマークは、それぞれのサイコロの重さだとして……。
+452|Sig|I would...add the weight of the blue and green dice, and then multiply that by the weight of the red die?|『青の重さと緑の重さを足してから、赤の重さと掛け算をする』……でいいのか？
+453|Clo|Are you kidding me? ^Multiplication first, then addition!|ちょ、ちょっとなに言ってるの？足し算より掛け算のほうが先でしょ？
+454|Clo|So you'd multiply the green and red dice together, and then add the blue die to that.|【緑のサイコロの重さ】に【赤のサイコロの重さ】を掛けてから【青のサイコロの重さ】を足すの。
+455|Clo|Got it?|わかった？
+456||So first I need to multiply the weights of the red and green dice, and then add the weight of the blue die to the result.|先に【緑のサイコロの重さ×赤のサイコロの重さ】を計算してから【青のサイコロの重さ】を足してみよう。
+457|Lun|You just weighed them and you've already forgotten...?|シグマさん、サイコロの重さを量ったのにもう忘れてしまったんですか？
+459|Lun|Very well. The red die weighs 50 g,^¶the green die weighs 100 g,|【赤いサイコロ】は【50ｇ】/【緑のサイコロ】は【100ｇ】
+460|Lun|and the blue die weighs 150 g.|【青いサイコロ】は【150ｇ】……ですよ。
+461|Clo|Then you plug those numbers into the equation and start by multiplying the green and red dice...|それを計算式に当てはめて、緑のサイコロ×赤いサイコロを計算してあげると……
+462|Sig|So... 50 x 100 = 5000.|50×100＝5000――。
+463|Sig|The green and red dice give you 5000.|緑のサイコロ×赤のサイコロは5000になるのか。
+464|Clo|Now just add the blue die's 150 to that!|その5000に青いサイコロの150を足してあげればいいんだよ！
+465|Clo|Did you forget?|シグマ、忘れちゃったの？
+466|Clo|The green die times the red die gives you 5000. ^Just add the blue die's 150 to that!|【緑のサイコロ×赤いサイコロ】は5000――。そこに青いサイコロの150を足すんだよ！
+467|Lun|5000 + 150 = 5150. ^That's only four digits, though.|5000＋150＝5150。でもこれだと４桁ですよね？
+468|Clo|Yeah, and we need five for the lock. ^If you start from the left, you'd get 51500, which is a totally different number.|ダイヤル錠は５桁。だからといって左詰めにしたら51500になって違う答えになっちゃうじゃん。
+469|Lun|True, but if you move it over by one, you'd just be prepending a 0 to it, which means it technically remains the same number.|そうなると数字は右詰め……つまり一番左は０にしておくことになりますね。
+470|Clo|Right. ^You'd get 05150.|うん。だから答えは【05150】になるはずだよ。
+471||Clover seems to think the code for the lock is 05150.|四葉はダイヤル錠を解くための５桁の数字は【05150】だと言ってたな。
+472|Clo|Hey, maybe this scale is for us to weigh the dice with?|この天秤、もしかしてサイコロを量るのに使うものだったんじゃない？
+473|Sig|Maybe, but we don't need it.|だとしたら、もうなにかを量る必要はなさそうだな。
+474|Sig|We've already opened the lock. Why would we need to weigh anything?|シリンダーロックは開いたし、もうなにも量る必要はなさそうだな。
+475||A scale. ^We don't need to weigh anything, though.|天秤だ。もうなにも量る必要はないだろう。
+476|Lun|If we put things on either side of it, we can compare their weights.|この吊り天秤は左右にものをのせれば、重さを比べることができます。
+477|Lun|It looks like it might operate a little weird, so you should probably try experimenting with it a little first.|少し変わった操作をするようなので、まずは触ってみてください。
+478|Sig|On it!|よし、まかせろ！
+479|Lun|If you put things on both sides then you could compare them, but...|この吊り天秤は左右にものをのせれば、重さを比べることができますが……。
+480|Lun|Do we actually have anything to weigh?|重さを比べるようなものってありましたっけ？
+481|Sig|Well, the scale had a die and a weight on it when we found it.|この天秤には最初、サイコロと分銅がのってたんだよな。
+482|Lun|We've got three dice. ^I think we should be able to figure out what they weigh using this weight.|サイコロはいま手元に３つありますね。重さなら分銅を使って量れそうですが……。
+483|Sig|I don't think this scale is going to unlock a box when we fulfill a certain condition or something.|この天秤には『こうしたら正解！』っていうのはないみたいだな。
+484|Lun|It certainly doesn't look that way.|そういった仕掛けではないようですね。
+485|Lun|I think all we're supposed to do with it is weigh things.|単純に重さを量るためのものなのではないでしょうか。
+486||The scale doesn't seem to be part of a puzzle.|この天秤には特に正解のようなものはないみたいだ。
+487||I think it's just there to weigh things.|単純に重さを量るための道具でしかないのだろう。
+488|Lun|You're weighing the dice, right?|シグマさん、サイコロの重さを量ってるんですよね？
+489|Lun|I can help, if you're having trouble...|重さの量り方がわからなくて悩んでいるのでしたら、少しお手伝いしますけど……。
+490|Sig|Oh, please do.|ああ、ぜひお願いしたい。
+491|Lun|Well, first we should check the weight of each dice by itself.|では、ひとつずつサイコロの重さを調べていきましょう。
+492|Lun|The weight should help us do that. ^Start by putting the weight on one side by itself.|重さを量るには【分銅】を使います。片方に分銅だけをのせるんです。
+493|Lun|Then put the die you want to weigh on the other side.|そして、もう片方のお皿には、重さを量りたい【サイコロ】を……。
+494|Sig|Okay. Let's start with the red one.|じゃあまずは赤いサイコロでいいか？
+495|Lun|Then put the red die on the other plate and see whether it weighs more or less than the weight.|はい。それでは赤いサイコロと分銅をお皿にのせて、どちらが重いかを調べてみましょう。
+496|Lun|Oh wow, they're even. ^I guess the weight and the die weigh the same.|すると見事に釣り合います。つまり【分銅と赤いサイコロの重さは同じ】ということです。
+497|Sig|So that means the die weighs 50 g?|分銅には【50ｇ】と書いてあった。要するに【赤いサイコロ】の重さも【50ｇ】ってことか。
+498|Lun|Let's weigh the other dice, shall we?|シグマさん……残りのサイコロの重さも量ってしまいましょう。
+499|Lun|First we put the weight on one plate, and the green die on another.|まず片方に【分銅】をのせ、もう片方に【緑のサイコロ】をのせます。
+500|Lun|All right, the scale is leaning toward the green die.|すると天秤は緑のサイコロのほうに傾いてしまいます。
+501|Sig|That means it's heavier than the weight.|分銅より緑のサイコロのほうが重いんだな。
+502|Lun|Now we'll put the weight and the red die on the same plate, and put the green die on the other plate...|今度は【分銅と赤いサイコロ】を同じお皿にのせ、もう片方のお皿に【緑のサイコロ】を……。
+503|Lun|...And the scale is balanced.|すると天秤が見事に釣り合います。
+504|Sig|So that means the weight and the red die together weigh as much as the green die.|【分銅＋赤いサイコロ】と【緑のサイコロ】は同じ重さなのか。
+505|Lun|We already know the red die weighs 50 g, right?|前に量ったとき、赤いサイコロは50ｇだとわかりましたよね。
+506|Lun|If that's the case, how much would the green die weigh?|では緑のサイコロの重さは？
+507|Sig|Well, 50 + 50 is 100, so...100 g.|50＋50で【100ｇ】か。
+508|Lun|We know how much the red and green dice weigh, right?|シグマさん【赤いサイコロ】と【緑のサイコロ】の重さはもうわかりましたよね？
+509|Sig|Yeah. All we have left is the blue die.|ああ、あとは【青いサイコロ】だけだ。
+510|Lun|It seemed heavier than the other dice...|【青いサイコロ】は、分銅、赤いサイコロ、緑のサイコロのいずれよりも重いみたいです。
+511|Lun|So I tried putting the red and green dice on one plate, and the blue one on the other...|そこで片方のお皿に【赤いサイコロ】と【緑のサイコロ】をのせてみたところ……
+512|Lun|And it balanced out.|【青いサイコロ】と釣り合いました。
+513|Lun|What does that tell you about the weight of the blue die?|では【青いサイコロ】の重さは？
+514|Sig|Well, it'd be 100 g + 50 g, so...150 g!|100＋50で【150ｇ】だ！
+515|Lun|Right. ^Now we know how much all the dice weigh.|はい、そういうことです。これで３つのサイコロの重さがわかりましたね。
+516||The red die is 50 g,^¶the green die is 100 g,|【赤いサイコロ】は【50ｇ】/【緑のサイコロ】は【100ｇ】
+517||and the blue die is 150 g.|【青いサイコロ】は【150ｇ】だ。
+518|Lun|From what I remember, there were three dice on the front of the metal box.|確か、鉄製の箱に描かれていたのは３色のサイコロでしたよね。
+519|Lun|We've got the three dice, we just need something to weigh them with...|３色のサイコロは集め終わっているので、あとは重さを量るものがあれば……
+520|Lun|Oh! It looks like it was right in front of us all long!|って、目の前にあるじゃないですか。
+521|Lun|You should probably take the weight.|シグマさん、天秤のお皿にのっている分銅を取っちゃってください。
+522||A balance scale. ^I should probably take the weight that's on the left plate.|吊り天秤だ。左の皿にのっている分銅を取ってしまおう。
+523|Sig|Hm... ^Luna was talking about weighing the dice, and here's a scale...|吊り天秤か。ルナがサイコロの重さを気にしていたが、これを使えば……。
+524|Clo|But there were three different colors of dice on the box.|でもシグマ、箱に描かれてたのは３色のサイコロだよ。
+525|Clo|Seems kinda silly to weigh them before you've got all of them, don't you think?|重さを量るにしても、３色のサイコロを集めて量らないと意味がないんじゃないの？
+526|Sig|Yeah, you're right. We should find the rest of the dice.|そうだな。３色のサイコロをまずは集めるべきか。
+527||I can use this scale to weigh the dice, but I should probably find all three of them first.|この天秤を使えばサイコロの重さを量ることができる。だが先に３色のサイコロを集めたほうがよさそうだ。
+529|Lun|You can weigh things against each other with it.|左右のお皿になにかのせれば、どちらが重いかを量ることができそうです。
+531|Lun|There's nothing inside anymore.|もうなにも入ってないみたいですね。
+532||There's nothing left in the drawer.|引き出しの中にはなにも入っていない。
+533|Clo|Oh, hey, a scale.|天秤が置かれてるね。
+534||A round table. It has a scale on it.|丸テーブルだ。天秤が置かれている。
+535||A screen. ^I'm all done here.|モニターだ。もう触る必要はないだろう。
+537|Clo|Wait... ^Is this...|ん？これって……。
+538|Sig|Yeah. It's the password to the safe.|金庫のパスワードだな。
+539||A password. ^It's similar to the one we saw earlier.|パスワードが表示されている。さっき見たものと同じだ。
+540|Clo|Um, I think this is a different password.|あれ？さっきのパスワードと変わってるみたいだね。
+541||I've seen this before.|見覚えのあるパスワードが表示されている。
+542|Sig|What's going on here?|なんだ、この画面は……。
+543|Lun|It's showing...the dice.|映ってるのは……サイコロですね。
+544|Clo|I wonder what the puzzle is...|どういう仕掛けなんだろう？
+545|Sig|Well, there's only one way to find out!|とりあえず触らないことには進まないか……。
+546|Sig|Yes! Did it!|よし、クリアだ！
+547|Clo|Good work, Sigma!|やったね、シグマ！
+548|Lun|That was amazing!|シグマさん、さすがです！
+549|Sig|The color's changed.|さて、画面の色が変わったってことは……。
+550|Lun|Do you think...?|やはり、あれでしょうか？
+551|Clo|Let's take a look!|さあ、早く見ようよ。
+552|Clo|Good job!|シグマ、やるじゃん！
+553|Lun|Excellent work!|素晴らしいです！
+554||Putting in the same answer as before doesn't seem to do anything.|いちおうクリアはしたようだが、満たした条件はさっきと同じだ。
+555||The screen still looks the same.|画面に変化はない。
+558|Sig|Damn... ^I don't get it.|ダメだ……。わからない。
+559|Sig|Shoot. ^What should I do?|まいったな……。一体どうすれば……。
+560|Clo|What's wrong? Do you not know where to put the dice?|どうするもなにも、まずそれぞれのサイコロをどこに配置するのかがわからないんじゃないの？
+561|Lun|It looks like we need more information.|どうやら手がかりが必要みたいですね。
+562||I don't even know where to put the dice. ^I think I need to look around some more.|どのサイコロをどこに配置すればいいのかわからない。とりあえず手がかりを探そう。
+563||Hm... ^This is hard...|うーむ……難しいな……。
+564|Clo|Did you even look at the hints we found?|ねえ、さっき集めた２つの手がかりはちゃんと見た？
+565|Clo|Well, we've got the bookmark, and it has a bunch of squares in three different colors.|ひとつは３色の四角形が並んだ【しおり】
+566|Clo|Then we've got the sheet of paper that we used the music box cylinder on.|もうひとつはオルゴールのシリンダーから作った【レポート用紙】
+567|Clo|I think they work together.|あの２枚ってさ、ふたつでひとつなんだと思うよ？
+568|Lun|What do you mean?|ふたつでひとつ……ですか？
+569|Clo|I mean you're supposed to line up the dots on the paper with the squares on the bookmark.|レポート用紙に描かれた点をしおりの四角形に重ねてみるってこと。
+570|Lun|Oh... ^So if we combine the bookmark and the paper, then the dots will go in the squares...|なるほど。【しおり】と【レポート用紙】を重ねると、四角形の中に点が埋め込まれて……。
+571|Clo|Now it looks like six dice, right?|まるでサイコロが６つ、並んでるように見えるでしょ？
+572|Clo|Did you do what I told you to do?|さっき言った、しおりとメモを重ねるのはやってみた？
+573|Clo|You've gotta combine them in your mind.|重ねるって言っても、頭の中でするんだよ？
+574|Clo|If you match them up, it should look like you've got six dice.|向きをそろえてあげれば、６つのサイコロを上から見たような感じになるはずで……。
+575|Lun|So if we do that...|四葉さんの言うとおりにやってみると……
+576|Lun|Then the red squares have 2 and 5,^¶the green squares have 3 and 4,|【赤の四角】が【２】と【５】/【緑の四角】が【３】と【４】
+577|Lun|and the blue squares have 1 and 6.|【青の四角】が【１】と【６】の目になりますね。
+578|Clo|You need to line the colored squares up with the dots.|そのサイコロが並んだような図形と、盤面に描かれたラインを照らし合わせるんだよ。
+579|Lun|It should fit perfectly if you rotate it 90 degrees.|時計まわりに90度回転させるとぴったり合いますね。
+580|Clo|Did you try combining the bookmark and paper?|シグマ……【しおり】と【レポート用紙】を重ねた図は作ってみた？
+581|Clo|If you rotate it 90 degrees, it should match up.|その図を時計まわりに90度回転させたら、盤面の模様とほぼ同じ向きになるでしょ。
+582|Clo|Then you just have to match up the colors and the pips on the die.|あとは図が示す場所に、サイコロの色と、上にくる目を合わせてあげればいいんだ。
+583|Lun|You can only move the die in a specific way though, right?|でも１マスだけ隣にずれたりすることもありますよね？
+584|Clo|Yeah. Lemme show you!|それならこうすればいいんだよ！
+585||...Oh! I see...|そう言って四葉は次の手順を教えてくれた。
+586|Sig|All right, let's give it a try!|よし、もう一度やってみよう！
+587|Clo|You still don't get it...?|シグマ……まだわからないの？
+588|Clo|Fine. ^Let me explain it to you _again_.|しょうがない。さっきの応用編を教えてあげるね。
+589||...Okay, I think I've got it.|四葉が教えてくれたことは確か……
+590||First I need to combine the bookmark and the notebook paper to get something that looks like six dice.|【しおり】と【レポート用紙】を重ねて、６つのサイコロを上から見た図を作る。
+591||Then I need to rotate it 90 degrees so that it matches up with the game board.|その図を時計まわりに90度回転させれば、盤面の模様とほぼ同じ向きになるはず。
+592||Next I move the dice until the pips and colors match.|あとは図の通りに、サイコロの色と、上にくる目を合わせてあげればいい。
+593||Clover showed me how to move the dice.|それからいくつかテクニックも教えてもらったな。
+594|Clo|You still can't figure it out?|シグマ、まだ解けないんだ……？
+595|Clo|Well, I've been watching you mess with it long enough that I think I've got the answer.|私……なんかぼーっと眺めてたら正解手順をひらめいちゃったよ。
+596|Clo|The perspective's a little messed up, so we'll say the right top part is the top, okay?|ちょっと傾いてるから、右上を【上】として説明するね。
+597|Clo|Now start by moving the green die with 6 pips like this...|まず初期状態で【上面が６の緑のサイコロ】を、こう動かしてみて？
+598|Clo|Down, right, down, right, up.|下・右・下・右・上。
+599|Clo|Once you've done that, move the green die with 4 pips:|次は【上面が４の緑のサイコロ】をこう動かすの。
+600|Clo|Right, right, right, up, up, right.|右・右・右・上・上・右。
+601|Clo|The third one is going to be the blue die with 3 pips... ^Well, the one on the top, I guess.|３つめは【上面が３の青いサイコロ】……。あ、上のほうにあるやつね。
+602|Clo|Down, left, down, right, down.|下・左・下・右・下。
+603|Clo|Fourth is the blue die with 2 pips.|４つめは【上面が２の青いサイコロ】……。
+604|Clo|Up, left, up, right, right, up.|上・左・上・右・右・上。
+605|Clo|That just leaves us with two red dice. ^We'll start with the one with 5 pips, okay?|残りは赤２つ。【上面が５の赤いサイコロ】を動かすよ。
+606|Clo|Left, left, up, up.|左・左・上・上。
+607|Clo|And finally the last die...|最後は【上面が１の赤いサイコロ】だね。
+608|Clo|Down, left, left, up, left, down.|下・左・左・上・左・下。
+609|Clo|That's it!|これで全部だよ……。
+610||Okay, maybe I should go over what she just told me...|四葉から教えてもらった攻略法は次の通り。
+611||The green die with 6 pips:^¶Down, right, down, right, up.|【６の面を上にした緑のサイコロ】は――/【下・右・下・右・上】
+612||The green die with 4 pips:^¶Right, right, right, up, up, right.|【４の面を上にした緑のサイコロ】は――/【下・左・下・右・下】
+613||The blue die with 3 pips:^¶Down, left, down, right, down.|【３の面を上にした青いサイコロ】は――/【下・左・下・右・下】
+614||The blue die with 2 pips:^¶Up, left, up, right, right, up.|【２の面を上にした青いサイコロ】は――/【上・左・上・右・右・上】
+615||The red die with 5 pips:^¶Left, left, up, up.|【５の面を上にした赤いサイコロ】は――/【左・左・上・上】
+616||The red die with 1 pip:^¶Down, left, left, up, left, down.|【１の面を上にした赤いサイコロ】は――/【下・左・左・上・左・下】
+617||Simple enough...|以上の順番で動かせばいいようだ。
+618|Sig|I'll get it this time!|よし、次こそは！
+619|Clo|Are you still messing around with that thing?|ねえ、シグマ。まだこの装置をいじるの？
+620|Sig|Yeah, it looks like I can still do stuff with it.|ああ、なぜかまだ動くみたいだからな。
+621|Lun|Well, if the two of you have unfinished business I won't stand in your way...|まあ、まだやることが残っているというのなら止めはしませんが……。
+622||I already got a password from this thing, but it hasn't locked itself down.|この装置からパスワードを入手したのに、なぜかまだ動くようだ。
+623||Hmm... I wonder what would happen if I just matched up the dice with the colors on the bookmark without worrying about the numbers...|今度はサイコロの目の数を無視して、色だけを【しおり】の通りに合わせてみるか。
+624|Lun|That's the management chart for the bookshelves.|モニターの正面にあった本棚の管理表ですね。
+625|Lun|I don't think we really need it anymore, though.|今は本棚が沈んでしまったので、もう見る意味はなさそうです。
+626||The management chart for the bookshelves.|モニターの正面にあった本棚の管理表だ。
+627|Sig|There's something on the screen... ^It looks like a chart of some sort.|モニターになにか映ってるな。表のようだが……。
+628|Lun|It says "Management Number."^¶Maybe it's a management chart for the bookshelves?|『MANAGEMENT NUMBER』って表示されてますね。/本棚の管理表ではないでしょうか？
+629|Lun|Wait a minute...|あれ？確かこの形は……。
+630|Lun|It looks just like the bookshelves did before they turned into stairs.|棚は階段状に沈んでしまいましたが、あの図はこの本棚が沈む前の形にそっくりですね。
+631|Lun|Maybe this was supposed to be a hint about how to organize them...|もしかしたら、本棚の本を整理するヒントだったんじゃないでしょうか？
+632|Sig|I guess we don't really need it for anything now, then.|じゃあ、もうこの図に意味はないのか。
+633||A management chart for the bookshelves.|本棚の管理表だ。
+634||It relates to the placement of books on the shelves, or something.|あの表は、正面に並んだこの本棚を指しているらしい。
+635|Clo|That chart is for the bookshelves in front, right?|この管理表って、正面の本棚を指してるんだよね？
+636|Clo|If the four shelves there match up to the chart...|あの４つの本棚が、管理表に対応してるってことは……
+637|Clo|Then the bookshelves from the left would be A, B, C, and D, right?|管理表のアルファベットは、棚を左から列ごとにＡ・Ｂ・Ｃ・Ｄって名前で指してるんだよね？
+638|Sig|That would make the thin one on the left A, and then B, C, and D as you go to the right.|左の細い列がＡで……以降は右へＢ・Ｃ・Ｄと続くってことか。
+639|Clo|Yeah, and I think the numbers are the rows, counting from the top.|同じく管理表の数字は、上から数えたら何段目っていうのを示してると思うんだ。
+640|Sig|So the top left shelf would be column A, row 1.|それじゃあ一番左上は【Ａ列】の上から数えて【01段目】になるのか。
+641|Clo|I think it'd be easier if you just call it A-01.|そうだけど、ハイフンを使って【A-01】って言ったほうが短くていいよね。
+643||From the left, the bookshelves are labeled A, B, C, and D, and the individual shelves from the top down are numbered from 1 to 8.|この正面の棚は左からＡ・Ｂ・Ｃ・Ｄの棚と呼び、上から番号が01段目・02段目……と振られているらしい。
+644||That means the top left shelf would be column A, shelf 1, or A-01.|すると一番左上は【A列】の【01段目】……。/つまり【A-01】ということになりそうだ。
+645|Clo|So this chart divides the shelves up using number and letters, right?|ねえシグマ、この管理表って、本棚を【アルファベットと数字】で表わしてるよね？
+646|Clo|Didn't the books we found have something like that on them?|正面の本棚から取った本にも、そんな感じの記述があったような気がするんだけど……。
+647|Sig|Oh yeah... You're right, they did.|ああ、そういえば確か……
+648|Sig|Each one had a letter and then two sets of numbers...|【アルファベット－数字－数字】みたいな表記が……。
+649|Clo|Do you think that might have something to do with this chart?|それと、この管理表の表記ってすごく似てるよね。
+650|Sig|Maybe, but what would the second set of numbers mean, then?|だが、本の裏に書かれた３つめの数字はなにを表わしてるんだ？
+651|Clo|Well, if the letter and the first number are which shelf, then...^maybe the last number is the position of the book on the shelf?|本棚の位置が【アルファベット－数字】だから……最後の数字は本の並び順かな？
+652|Clo|So, like, if it was "02," then it'd be the second book from the left.|棚の左端から01冊目・02冊目って数えていくんだよ。
+653|Sig|Hm...|それじゃあ……
+654|Sig|So if we're talking about the first book from the left on the top, left-most bookshelf...|左端の本棚の上から１段目、一番左にある本なら……
+655|Clo|That would be column A, row 1, first book... ^¶Or A-01-01.|【A列】【01段目】の【１冊目】だから、/【A-01-01】ってことになるね。
+656||A management chart for the bookshelves.|正面の本棚の管理表だ。
+657||The columns of shelves are labeled with the letters A through D, and the shelves themselves with numbers 1 through 8.|アルファベットと数字を使い、４つの棚を【Ａ～Ｄ列】/【01～08段目】の形式で表示している。
+658||So the first row in the first column would be A-01.|たとえば左端の本棚の１段目なら【A-01】という表記で表わされるようだ。
+659|Sig|What is this? ^It looks like some kind of chart.|モニターに映ってるのは……表みたいだな。
+660|Lun|It says "Management Number." ^What do you think it means?|『MANAGEMENT NUMBER』って書いてありますね。なにかの管理番号でしょうか。
+661|Sig|Well, pretty much the only thing anyone's gonna manage in this room is books...|この部屋で管理するものといったら本ぐらいか。
+662|Sig|It's got the letters A, B, C, and D, and then the numbers 1 through 8 running vertically.|Ａ・Ｂ・Ｃ・Ｄと４つのアルファベットが横に、/01から08までの数字が縦に振られてるな。
+663|Lun|Maybe it's referring to the bookshelves in front of us?|これってもしかして正面の棚のことじゃないですか？
+664|Sig|Hm...|正面の……棚？
+665|Lun|Well, the bookshelf has 8 rows, and so does this chart.|この本棚は８段ありますよね。これと同じくモニターの管理表も８段になってるんですよ。
+666|Sig|There's a narrow bookshelf on either side, and wider ones in the middle.|両端には幅の狭い本棚、中央には幅の広い本棚か。
+667|Lun|Yes, they're shaped just like the diagrams on the chart.|形もあの表にそっくりですよね。
+668||There's a blue memory card in here.|青いメモリーカードが挿し込まれている。
+670|Sig|All right, I've got this blue memory card...|俺がいま握りしめているのは青いメモリーカード。
+671|Lun|And there's a blue slot in the stand...|そして台の手前につけられた青い色の挿し込み口……。
+672|Sig|Let's see what happens when I put it in, then.|よし、挿し込んでみるぞ。
+673|Clo|A blue slot. ^Isn't there something you could put in here?|青い色の挿し込み口。ここに挿し込めそうなものが確かあったよね？
+674|Sig|Oh yeah, you're right, I think I do...|この青い色の挿し込み口に挿せそうなものか。そう言えばなにか持ってたような……。
+675||A blue slot. ^I know what goes in here.|青い色の挿し込み口がついている。この穴に挿せそうなものをすでに持っていたはずだ。
+676|Clo|Hey, there's a blue slot here.|ねえ、ここに青い色の挿し込み口がついてるよ？
+677|Sig|You think we're supposed to put something in it?|なにかを挿し込めってことか？
+678|Lun|It's an awfully small hole... ^What would we be putting in it?|とても小さい穴ですね……。この大きさに近いものを挿すんでしょうか？
+679||There's a blue slot on the pedestal.|台の手前に青い色をした挿し込み口がついている。
+680|Sig|Isn't there something up there?|なあ、あそこになにかないか？
+681|Lun|What is it? ^I can't see from down here.|なんでしょう？高くてよくわかりませんね。
+682||There's something on top of the bookshelf, but it's too high up for us to be able to tell what it is.|本棚の上になにかあるようだが、高くてよくわからない。
+683|Clo|Where are you going?|シグマ、どこに行くの？
+684|Sig|All these books are making me dizzy.|大量の本を見てたら、めまいがしてきた……。
+685|Lun|Are you okay?|大丈夫ですか？
+686|Sig|If you two young ladies will help me replicate, I think I'll be fine...|ルナと四葉が介錯してくれたら元気になる気がする。
+687|Clo|Um...|介錯じゃなくて……
+688|Lun|Are you sure you don't mean "recuperate"...?|介抱……じゃないでしょうか？
+689||The door we came in through. ^No point going back out.|俺たちが入ってきた扉だ。引き返しても意味がない。
+690|Lun|Um... ^Sigma?|あ、あの……シグマさん……。
+691|Lun|Could you please unlock the door?|早くロックのほうを……。
+692||Probably the exit. ^I need to get it open...|出口と思しき扉。ここを開くには……。
+693||Probably the exit. ^It's locked.|出口と思しき扉。ロックがかかっていて開かない。
+694||Presumably the lock for the door. ^Right now it says "LOCK."|扉の開錠装置のようだ。【LOCK】と表示されている。
+696|Lun|Go ahead!|お願いします！
+697|Clo|I'm all set.|うん。準備万端だよ！
+698|Sig|Then here we go.|それじゃあいこう。
+700||The door lock. ^It says "LOCK."|扉の開錠装置のようだ。【LOCK】と表示されている。
+701|Clo|What are you waiting for?!|シグマ、なにぐずぐずしてるの！
+702|Clo|You've already got the key!|鍵はもう手に入れたでしょう！？
+703||A lock with a keyhole. ^Fortunately I've got the key.|鍵穴のついた開錠装置。これに合いそうな鍵を、俺はすでに持っている。
+705||There's nothing in here anymore.|中にはもうなにもない。
+707|Clo|This is the safe, right?|これ……金庫だよね？
+708|Sig|Yeah. ^It's just like the ones I saw in the AB Room and the crew quarters.|そうだな。ＡＢルームや、前に探索したキャビンにあったものと同じだ。
+709|Sig|If we enter the right password, it should open up. ^I think.|パネルにパスワードを入力すれば開く。おそらく仕組みも同じだろう。
+710|Sig|Awesome! It's open!|よし、開いたぞ！
+711|Clo|Good job, Sigma!|やったね、シグマ！
+712|Sig|Ha! ^It opened!|ＯＫだ！開いたぜ！
+713|Clo|Good good. Well done.|よしよし、褒めてあげる！
+714||The door on the safe is locked tight.|金庫の扉はかたく閉ざされている。
+715|Sig|Damnit... ^What did I do wrong?|ダメだ……。わからん。
+718||I won't get anywhere just guessing. ^I need more information.|デタラメに入力しても無駄だろう。手がかりを探そう。
+719|Sig|So, what've we got this time?|さてと、なにが入ってるんだ？
+720|Sig|First...|えーと……まずこれは……。
+721|Lun|A map.|マップですね。
+722|Clo|It says "FLOOR B."|左上に【FLOOR-B】――【Ｂ階】って書いてあるよ？
+723|Sig|The one we found in the cabin said "FLOOR A."|キャビンで手に入れたマップには【FLOOR-A】――/【Ａ階】って書いてあったな。
+724|Lun|So did the map in the infirmary.|医務室にあったマップも同じです。
+725|Clo|Then that means floor A must be the top floor, right?|ってことは、上の階のほうが【Ａ階】で、下の階のほうが【Ｂ階】ってことになるのかな？
+726|Clo|We did come down here on the elevator, after all...|だって私たち、エレベータに乗ってこのフロアに下りてきたわけで……。

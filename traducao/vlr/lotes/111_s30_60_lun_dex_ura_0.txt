@@ -1,0 +1,131 @@
+0|Sig|Luna!|ルナ――！
+1|Sig|Where's Luna?!|ルナはどこだ！
+2|nov|I leapt out of the door and ran toward the AB Room I thought she'd entered.|俺は表に飛び出すと同時に、ルナが入ったであろうＡＢルームの前へと向かった。
+14|Sig|She didn't take it?!|ルナはバングルを拾わなかったのか！？
+15|Phi|That doesn't make sense...|バカな……。
+16|Phi|Why would she show up just when we're about to vote?!|だったらどうして締め切り時刻直前に、姿を見せたりしたんだ……！
+17|Phi|There was no reason for her to come here if she was just going to default...|投票を棄権するなら、ここにやって来る必要などなかったはずで……。
+24|Sig|R-Right! The results!|と、とにかく結果を……！
+25|Phi|Yeah, let's go have a look.|ああ、見てみよう！
+28|Phi|Since Luna didn't vote, she got set to "ally" automatically...|ルナは自動的に【協力】……。
+29|Phi|And the other six got...penalized.|他の６人は、例の【ペナルティ】か。
+33|Phi|Five of them are dead already, and Quark's bracelet is off...|とはいえ、そのうち５人はすでに死亡しているし、クォークのバングルははずれているから……。
+34|Sig|That means all those penalties are meaningless.|ペナルティの意味は……ないことになるな。
+35|Phi|...Yeah.|ああ……。
+38|Sig|We still don't know why Luna showed up, though.|ところで、さっきの繰り返しになるが、どうしてルナは俺たちの前に姿を現わしたりしたんだろう？
+39|Sig|There's no reason to come here just to abstain...|投票を棄権するなら、わざわざこんなところにやって来る必要なんてなかったのに……。
+40|Phi|I can only guess at her reasons.|理由はわからん。
+41|Phi|But I'm sure it was part of some plan.|だが、なにか魂胆があったのは確かだろう。
+42|Sig|A plan for _what_?|魂胆って……？
+43|Phi|Who knows.|さあな。
+46|Phi|So what do we do now?|で、どうする、シグマ……？
+47|Phi|Whatever Luna's scheming, we still managed to get 9 BP.|ルナの魂胆がどうであれ、我々はこうしてＢＰを【９以上】にすることができたんだ。
+48|Phi|Do you want to leave...?|【９】の扉から……脱出するか？
+49|Sig|No, we can't!|いや、ダメだ！
+50|Sig|We still don't know if Quark is safe. No way am I leaving before we find him!|クォークの安否がわからない以上、ふたりで脱出するわけにはいかない！
+54|Phi|I agree.|だよな。
+55|Phi|I hoped you'd say that.|そう言うと思ったよ。
+56|Sig|So...are you going to stay?|付き合って……くれるか？
+57|Phi|Heh. Of course.|ふっ、もちろんだ。
+58|Phi|Let's get moving!|さあ、行こう！
+62|Sig|He's not here either.|やっぱりどこにもいないな、クォーク。
+63|Phi|This is the last room... Well, the last room we can get into.|これで入れる部屋は全部まわったことになるが……。
+64|Sig|And we haven't see Luna either.|おまけにルナの姿も見当たらない。
+66|Sig|Where the hell did she go?|一体どこに行っちまったって言うんだ……。
+67|nov|We were standing there, trying to decide what to do next, when we heard a familiar voice echo through the facility.|途方に暮れていたそのとき――。
+71|Sig|Wh-What?!|な――なんだと！？
+72|Phi|No...that's not possible...|まさか……。
+73|Sig|What's not possible?!|まさか……なんだよ！
+74|nov|But she only bit her lip and said nothing.|俺は激しく詰め寄ったが、ファイはくちびるを噛んだまま、なにも答えてはくれなかった。
+75|nov|Then all too soon, it was over.|そうこうしているうちに、とどめを刺すような一撃が！
+82|Sig|What...|なんてことだ……。
+83|Sig|What just happened...?|なにが起こったのかはわからないが……。
+84|Sig|...It's all over now, isn't it?|いずれにせよ、もう終わりじゃないか……。
+85|Sig|We're stuck here, forever...|なにもかも……。
+88|Phi|We should go back to the floor A warehouse.|とにかく、事実かどうか確認したい。
+89|Phi|I need to know if the door actually opened or not.|Ａ階の倉庫に戻ってみよう。
+90|nov|With that she was off.|そう言って、ファイが部屋の出口に向かって駆けていく。
+91|Sig|Yeah...|ああ、そうだな……。
+92|nov|With a sigh I turned to follow.|俺は力なくつぶやいて、ファイのあとを追った。
+93|Sig|We can't just look at the door and tell if it was opened or not...|扉を見ただけじゃ、わからないな……。
+95|Phi|True.|ああ……。
+96|Phi|But the projection should tell us.|だが、ディスプレイを見ればわかる。
+97|Sig|What...?|ディスプレイ？
+98|Sig|Luna and Quark escaped?!|ルナとクォークが――脱出した！？
+99|Phi|So it would seem.|そういうことらしい……。
+100|Sig|Why?|なんでだよ！
+101|Sig|How?!|一体どうやって！
+102|nov|Almost as if on cue, the screen flickered...|その切り裂くような叫び声が届いたのか、ディスプレイには突如――
+103|nov|And Zero Jr. appeared.|ゼロ兎が現われた。
+104|Zero|Well well well! Long time no see-ro! Remember your old pal Zero?|やあやあ、お久しぶりぶりブリトニー。
+105|Sig|Y-You!|お、おまえ――！
+106|Zero|I'm guessing _somebody's_ hoping for an explanation about what the diddly-o just happened!|どういうことなのか事情を説明してほしかったんでしょ？
+107|Zero|Because we're such great friends, I've decided to make an exception and descend from on high to give you the four-one-one.|だから例外的に、降臨してあげたんだウサ。
+108|Zero|Aren't you hoppy?|感謝するんだウサー。
+111|Phi|So what's this explanation you've got?|で、その説明っていうのは……？
+112|Zero|Well, let's start with little Quark. He was given an anesthetic that put him to sleep!|まず、クォークくんについてだけど、彼は麻酔薬を投与されて眠ってたんだウサ。
+113|Zero|While he was out, Luna carried him through to the other side of the number nine door.|つまり意識を失ったまま、ルナくんの手によって【９】の扉の向こう側へと運び込まれたってこと。
+114|Sig|But...how did she open the door...?|【９】の扉はどうやって……？
+115|Zero|With Quark's bracelet, you silly bunny.|クォークくんのバングルを使って、ルナくんが開いたんだウサ。
+116|Zero|It was still in the infirmary, remember?|ほら、クォークくんのバングル、医務室に転がったままだったでしょ？
+117|Zero|Luna just hopped over there and picked it up.|ルナくんはあれをゲットして【９】の扉の前へ……。
+118|Phi|So I was right...|やっぱりそういうことか……。
+119|Phi|Quark had 9 BP when the second round ended.|クォークのＢＰは、第２ラウンドが終わった時点で【９】に達してたからな。
+120|Zero|Yup.|うん。
+121|Sig|But didn't he get penalized after the third round...?|だがあのバングルは、第３ラウンドで【ペナルティ】扱いになったはずじゃ……。
+122|Zero|Yes he did!|確かにそうだね。
+123|Zero|But a penalty carrot take away your points. Just your life.|でも、ＢＰは消えたわけじゃなかったんだウサ。
+124|Zero|The needles popped out and so on, but the points stayed the same.|ペナルティによって注射針は飛び出したけど、設定されたポイント自体は生きてたってこと。
+125|Phi|So Luna took Quark to the door...|そしてルナはクォークを連れて【９】の扉の先へ……。
+126|Sig|And since her bracelet was already off, she wouldn't have suffered the penalty.|ルナのバングルははずれてたから、当然ペナルティはなしってわけか……。
+127|Phi|No, but it wouldn't have mattered anyway.|いや、そもそもその前に……。
+128|Sig|Oh, right...|ああ、そうか……。
+129|Sig|She's a GAULEM...|ルナは……
+133|Zero|All right, I think my tail is through.|さて、これにて説明は終了なんだウサ。
+134|Sig|Okay, well, I've got some questions for you, buddy.|それじゃあ次は質疑応答か？
+135|Zero|Baaaaaa.|メェ～。
+136|Phi|Not "ewe."|それは羊応答だ。
+137|Zero|Well, good thing you don't have questions for V, that guy's a jerk.|かしこまりました、お嬢様。
+138|Sig|This isn't the alphabet.|それは執事応答。
+140|Zero|You must be feeling pretty good if you're able to joke around like that.|そんなふうに切り返せるなんて、きみたちまだまだ余裕があるね。
+141|Zero|I mean, six people just _died_ here.|この施設の中で、６人もの人間が命を失ったっていうのにさ。
+144|Zero|Eh, it's not really a big deal...|まっ、いいけど……。
+145|Zero|That's just how you humans are, after all.|所詮人間なんてそんなもんだよ。
+146|Zero|So long as _you_ make it, nothing else matters.|自分さえ助かればそれでいいんだ。
+147|Zero|Am I right?|……でしょ？
+148|Sig|No! You're wrong!|違う！
+149|Phi|Don't screw with us!|ふざけるな！
+150|Zero|It's cool, it's cool, I know you've gotta act tough.|いいっていいって、無理にかっこつけなくても。
+151|Zero|I mean, you chose "betray."|だってきみたち――【裏切り】を選んだじゃん。
+152|Zero|That means you don't trust Luna, right?|それってルナを信じてなかったってことでしょ？
+153|Zero|Figures. She's a GAULEM, she might even be a murderer...|どうせあいつはゴーレムだし、もしかしたら殺人鬼かもしれないし……。
+154|Zero|That's why you were planning to leave her here and bone out, wasn't it?|だからあいつのことはほっといて、ふたりだけで脱出しようって、そう思ったんでしょ？
+159|Zero|You see?|ほらね。
+160|Zero|It's all about _you._|やっぱりきみたちは自分のことしか考えてないんだよ。
+161|Zero|Haven't you thought about how sad you've made Luna?|ルナの悲しみも……少しはわかってあげたら？
+162|Sig|...What?|悲しみ……？
+165|Zero|Well, looks like my time here's just about all used hop.|というわけで、そろそろ時間が来てしまったようなんだウサ。
+166|Sig|Wait!|おい、待てよ！
+167|Sig|I still have questions for—|まだ聞きたいことが――！
+168|Zero|No, I won't wait.|待たない。
+169|Zero|I don't like waiting.|ぼくは待つのは嫌いなんだ。
+170|Zero|I waited once, and some half-witted reptile got the better of me because of it.|一度ウスノロの爬虫類を待ってるあいだに、追い抜かれたことがあるからね。
+171|Zero|After that I learned to make sure to value my time.|それ以来、時間は大切にするようにしてるんだよ。
+172|Phi|The tortoise and the hare...|兎と亀、か……。
+173|Zero|All righty then, I'll see you when I see you!|ほいじゃあまた、会えたら会おうね。
+174|Zero|Have a nice traitor!|Have a nice traitor～！
+175|nov|For a few long moments Phi and I just stared at the spot on the wall where Zero had disappeared.|その後、俺とファイはゼロが消えていったディスプレイをいつまでも眺め続けた。
+177|nov|Where had Quark been?|クォークは一体どこにいたのだろう……？
+178|nov|Who had given him an anesthetic? And why?|なぜ、誰の手によって、麻酔薬が投与されたのだろうか？
+179|nov|We had no idea who'd killed everyone...|数々の殺人事件の真相も不明……。
+180|nov|And Zero Sr.'s identity, as well as the purpose of the Nonary Game, remained a mystery.|ゼロボスの正体も、ノナリーゲームの真の目的も、なにもかもが闇の中に包まれたままだった。
+181|nov|As for our futures...|それからもちろん、俺たちの未来についても……。
+182|Sig|What are we supposed to do now...?|これから俺たち、どうすりゃいいんだろうな……。
+183|nov|I hadn't meant to say the words out loud, but there they were.|俺は何気なくボソリとつぶやいた。
+185|Phi|The tortoise won because he kept going even when it looked hopeless.|亀は地道に歩み続けたからこそ、戦いに勝利したんだ。
+186|Phi|I think we should do the same.|気長にいこう。
+187|Phi|We've got plenty of time, after all.|時間はまだたっぷりとある。
+188|Phi|We'll give the dead the closest thing to a funeral we can manage...|まずは死者の弔いを済ませてから、その後で……捜査の開始だ。
+189|Phi|And when that's done, we'll start looking.|私は絶対に真相を突き止めてみせる。
+190|Phi|Even if I never leave this place, I'll figure out why we were here. I swear it.|たとえこの施設から一生、出られなかったとしても……。
+191|nov|I looked at the fire in her eyes, and nodded. If nothing else, at least we had a purpose.|ファイの燃えるような瞳の色を見て、俺は少しだけ救われたような気がした。

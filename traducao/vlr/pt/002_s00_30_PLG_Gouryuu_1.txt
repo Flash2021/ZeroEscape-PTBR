@@ -1,0 +1,115 @@
+400|Eu organizei a conversa toda na cabeça.
+401|▼O que eu faço para escapar daqui?
+402|Tenho que abrir a porta de número 9.
+403|▼Como eu abro a porta de número 9?
+404|Tenho que ter 9 ou mais BP (os pontos da pulseira).
+405|▼Como eu chego a 9 BP?
+406|Ainda não sei direito, mas parece que é preciso entrar na Sala AB, a Sala Ambidex.
+407|▼Como eu entro na Sala AB?
+408|Tenho que achar um cartão-chave...
+409|▼Onde está o cartão-chave?
+410|O Zero disse que está depois das portas cromáticas.
+411|▼Como eu abro a primeira porta cromática?
+412|Ela abre sozinha na hora marcada.
+413|(Apertando ao mesmo tempo os botões dos dois lados da pulseira, dá para ver quanto tempo falta.)
+414|▼Como eu abro a segunda porta?
+415|Primeiro, tem um limite de pessoas.
+416|São três.
+417|Se a soma das cores das pulseiras dessas três pessoas der a cor da porta, dá para abrir a porta.
+418|§Regra básica:§¶Vermelho + azul = magenta¶Verde + vermelho = amarelo¶Azul + verde = ciano
+419|§Exceção:§¶Vermelho + vermelho = ciano¶Azul + azul = amarelo¶Verde + verde = magenta
+420|Muito bem.
+421|Pelo jeito, ninguém tem perguntas.
+422|Hã?!
+423|Ei, espera aí!
+424|Tem, sim!
+425|É claro que tem!
+426|Qual é o objetivo deste jogo?!
+427|Por que escolheram a gente?!
+428|Que lugar é este, afinal?!
+429|E mais uma coisa: quem diabos é o Zero verdadeiro?!
+430|Portas cromáticas... abertas.
+431|Portas cromáticas... fecharão... em... 5 minutos.
+432|Foi mal, mas parece que o tempo acabou, nhoc!
+433|Então vocês vão rapidinho abrir a segunda porta cromática e...
+434|Vai se ferrar!
+435|Quero que isso se dane!
+436|Jogo Nonário, Jogo Otário, não quero nem saber!
+437|Se você acha que a gente vai seguir as suas regras de bico calado, tá muito enganado, seu porco!
+438|Coelho... Eu sou um coelho...
+439|Cala a boca!
+440|Ai, ai...
+441|Bom, eu já imaginava que vocês iam dizer isso.
+442|Mas, infelizmente, vocês não têm outra saída a não ser seguir as regras...
+443|Por quê...?
+444|Quando chegar a hora, aquelas três portas ali vão fechar sozinhas.
+445|E, se alguém ainda estiver neste armazém nessa hora...
+446|...o que acontece...?
+447|Vai levar uma penalidade, nhoc!
+448|Mas que raio de penalidade é essa?!
+449|Resumindo...
+450|A pessoa morre.
+451|É que tem duas drogas dentro das pulseiras de vocês.
+452|Uma é um anestésico chamado Soporil β, e a outra é um relaxante muscular chamado tubocurarina.
+453|Se alguém quebrar as regras, umas agulhas saltam de dentro da pulseira...
+454|...e injetam essas duas drogas, uma depois da outra, nhoc!
+455|Primeiro vem o Soporil, pra pessoa apagar. Nove minutos depois, vem a tubocurarina, que paralisa os músculos da respiração.
+456|É de tirar o fôlego, literalmente!
+457|O anestésico vir primeiro é uma gentileza do Zero.
+458|Ah, esse Zero de quem eu tô falando é o verdadeiro, tá?
+459|Diz que não quer ver ninguém sofrer.
+460|Mas que alma bondosa é o Zero verdadeiro!
+461|Então, fiquem tranquilos, porque dá pra morrer até que beeeem numa boa.
+462|Quer dizer, na verdade, é só não quebrar as regras...
+463|Portas cromáticas... fecharão... em... 3 minutos.
+464|Bom, agora eu tenho que ir mesmo.
+465|Caprichem aí, hein!
+466|Até mais tarde!
+467|Boa sabotagem!
+470|Tinha veneno nesta pulseira...?
+471|Era difícil de acreditar, mas eu também não tinha como garantir que fosse mentira.
+472|O que é que eu faço...?
+473|O que é que eu...
+474|Enquanto eu pensava, o tempo ia passando, segundo a segundo.
+477|Gente, o que vocês estão esperando?!
+478|Vamos nos mexer!
+479|Temos que passar pela segunda porta!
+480|Mas... quem é que tem que entrar em qual porta...?
+481|Não temos tempo.
+482|Eu explico rápido.
+483|A explicação do Zero deve ter sido confusa...
+484|...mas, na verdade, só existem três combinações possíveis.
+485|Opção A.
+486|Eu e o Sigma, a dupla vermelha, vamos com a Luna, a solo azul, e abrimos a porta magenta.
+487|Nesse caso, o K e a Clover, a dupla verde, são obrigados a ir com a Alice, a solo vermelha, e abrir a porta amarela.
+488|Sobram o Dio e o Quark, a dupla azul, que vão com o Tenmyouji, o solo verde, e abrem a porta ciano.
+489|Próxima.
+490|Opção B.
+491|Eu e o Sigma, a dupla vermelha, vamos com o Tenmyouji, o solo verde, e abrimos a porta amarela.
+492|Nesse caso, o K e a Clover, a dupla verde, também são obrigados a ir com a Luna, a solo azul, e abrir a porta ciano.
+493|Sobram o Dio e o Quark, a dupla azul, que vão com a Alice, a solo vermelha, e abrem a porta magenta.
+494|E a última...
+495|A opção C é a combinação que usa as cores complementares.
+496|Eu e o Sigma, a dupla vermelha, vamos com a Alice, a solo vermelha, pela porta ciano...
+497|O K e a Clover, a dupla verde, vão com o Tenmyouji, o solo verde, pela porta magenta...
+498|E o Dio e o Quark, a dupla azul, vão com a Luna, a solo azul, pela porta amarela. É essa a opção C.
+499|A questão é... qual dessas três combinações escolher...
+500|Sigma-san, decida, por favor!
+501|Hã...?
+502|Hããã?!
+503|Por que eu...?
+504|Se não quiser, pode ser a Alice-san, ou a Clover-san.
+505|O Tenmyouji-san, o Dio-san ou o Quark-kun também servem.
+506|Se uma pessoa escolher, o caminho de todos fica decidido.
+507|Então, vamos!
+508|Rápido!
+509|Portas cromáticas... fecharão... em... 1 minuto.
+510|Tá bom, tá bom!
+511|Eu decido, então!
+512|Talvez porque o tempo estava acabando, ninguém reclamou.
+513|Respirei fundo, só uma vez, e falei.
+514|Eu...
+515|Eu e a Phi vamos...
+516|Entrar na porta magenta com a Luna
+517|Entrar na porta amarela com o Tenmyouji
+518|Entrar na porta ciano com a Alice

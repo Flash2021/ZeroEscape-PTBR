@@ -1,0 +1,207 @@
+358|Sig|Tenmyouji!|天明寺！
+359|Sig|What the hell were you thinking?!|おまえなにを考えてるんだ！
+360|Sig|You can't let Quark back here!|クォークをこんなところに入れちゃダメだろう！
+361|Ten|H-Huh? Oh, yeah, right.|あ、ああ、そうじゃな……。
+362|Ten|Quark, get over here.|クォーク、こっちへ来い。
+365|Sig|Um, anyway...|ああ、えーと……。
+366|Sig|You're really sure you're okay now?|とにかく、本当に大丈夫なんだな？
+367|Qua|Yeah...|うん……。
+368|Ten|Maybe Luna should have a look at you.|一度、ルナに診てもらったほうがよいのではないか？
+369|Ten|Supposedly she's some sort of doctor...|あいつは医者のようじゃから……。
+370|Qua|I said I was fine.|だから大丈夫だって言ってるじゃないか。
+371|Qua|Gosh Grandpa, you're such worrier.|まったくもう、じっちゃんは心配性だなぁ～。
+372|Qua|You always freak out over nothing. I'm fine.|ぼくがひざこぞうを擦りむいただけで、すぐに大騒ぎするんだから。
+375|Sig|Well, it looks to me like you're doing fine. I guess we don't have anything to worry about.|ま、その様子だと、心配する必要はなさそうだな。
+376|Qua|Yup!|うん！
+377|Qua|Come on, let's get back to work.|それよりも早く探索に戻ろうよ。
+378|Qua|I'm guessing you didn't find a secret passage somewhere, huh?|秘密の抜け道みたいなもの、まだ見つかってないんでしょう？
+379|Sig|Nope.|ああ。
+380|Qua|I see.|だったら――。
+381|Sig|Yeah...|わかったよ。
+382|Sig|I'll go check up on the others, then.|それじゃあ俺は、他の連中の様子を見てくる。
+383|Sig|Tenmyouji...|天明寺……。
+384|Sig|Keep an eye on him, all right?|クォークのこと、くれぐれも頼んだぞ。
+385|Ten|You think I need _you_ to tell me that?|おまえさんに言われるまでもないわ。
+386|nov|I grinned, and turned toward the exit.|俺は軽くくちもとをゆるめると、ふたりに背中を向けて部屋の出口へと向かった。
+387|nov|Where to go next...|さて、次はどこに行ってみよう……。
+388|nov|There was only one place I hadn't visited.|といっても、他に訪れていないところは１ヶ所しか残っていないが……。
+389|Clo|Oh, Sigma...|ああ、シグマ……。
+390|Ali|Well?|どう？
+391|Ali|Have you found anything?|なにか見つかった？
+392|Sig|No...|いや……。
+393|Sig|What about you?|ここはどうだ？
+394|Ali|Nothing...|ダメね……。
+395|Ali|I looked through three of the four rooms in here.|このキャビン区画にある４部屋――
+396|Ali|No secret passages so far.|そのうちの３部屋を調べてみたけど、抜け道なんてものはどこにも……。
+397|Clo|I don't think we're going to find any.|そもそもそんなもの、あるわけないんだよ。
+398|Clo|Do you really think Zero Sr. is that stupid?|ゼロボスがそんなマヌケな奴だと思う？
+399|Ali|You're probably right.|確かにそうね。
+400|Ali|A secret passageway would be a pretty serious oversight.|自分で言い出しておいて、こんなことを言うのもなんだけど、
+401|Ali|I have a lot of choice adjectives for Zero, but I admit "stupid" isn't one of them.|仮にこの建物に隠し通路みたいなものが存在するとしても、ゼロボスがそれを放置しておくなんて考えられないわ。
+402|Clo|Right?|でしょう？
+403|Sig|Hey... There's something I've been wondering about.|なあ、ところで……ひとつ気になってることがあるんだが、聞いてもいいか？
+404|Ali|What?|なに？
+405|Sig|Uh...so... ^ What exactly is the deal with the two of you?|ふたりは、えーと、その……どういう関係なんだ？
+406|Clo|What do you mean?|どういう関係って……？
+407|Sig|Well, you obviously know each other pretty well.|ただの友達ってわけじゃないんだろう？
+408|Ali|Yeah, we do.|ええ、そうね。
+409|Ali|We're half sisters.|私たち――実は腹違いの姉妹なの。
+412|Ali|Any chance you'd buy that one?|って言ったら、信じる？
+413|Sig|Sorry.|いや、悪いが説得力ゼロだな。
+414|Clo|Then what do _you_ think we are?|じゃあ、どんな関係だと思う？
+415|nov|I didn't feel like playing games.|俺は質問には答えずに、こう切り返した。
+416|Sig|What's "headquarters" supposed to mean?|『本部』ってなんだ……？
+417|Ali|...What?|……え？
+418|Sig|I heard you two talking in the infirmary.|倉庫へと戻る途中、医務室で言ってただろう？
+419|Sig|You said something about "getting in touch with headquarters."|『本部と連絡を取る方法を探さないと』ってさ。
+424|Clo|Alice... What should we do?|アリス……どうする？
+426|nov|Alice laid her hands on her hips and sighed.|アリスは腰に手を当てると、深くため息をついて言った。
+427|Ali|Clover and I are...co-workers.|私と四葉は、ある組織に所属する仲間なの。
+428|Sig|Okaaay... Where do you co-work?|組織って……なんの組織だ？
+429|Ali|We can't tell you that.|そこまでは言えないわ。
+430|Sig|Why not?|なんでだよ？
+431|Sig|Is it some sort of secret government project that you can't talk about?|言えないような組織なのか？
+432|Ali|You can tell yourself that, if it makes you feel better.|そう考えてもらって結構よ。
+433|Sig|Does it have something to do with Zero?|ゼロとはどんなつながりがある？
+434|Clo|Wh-Why would you think that?|な、なんで突然ゼロの話が出てくるのよ……？
+435|Sig|Because you seem to know more about Zero than you're letting on, Clover.|四葉、おまえはゼロのことを知ってるみたいじゃないか。
+436|Sig|The way you were talking in the infirmary...|さっきと同じ、医務室でも言ってただろう？
+437|Sig|"There's even a Zero..."|『ゼロの名前も気になるよね』って……。
+438|Sig|Sure sounds like you've heard of Zero before to me. And Alice, from what you two were saying, I'd bet you know something about Zero, too.|ちなみに同意を求めるこの言い方から、アリス、おまえも同じくゼロのことを知っているものと推測される。
+441|Sig|C'mon, you can't hide it forever.|さあ、答えてくれ。
+442|Sig|Just tell me what's going on here.|どういうことなんだ？
+445|Clo|Well...|前にもあったんだ……。
+446|Clo|This isn't the first time something like this has happened...|今回とよく似た事件が……。
+447|Ali|Clover!|四葉！
+448|Clo|It's okay!|大丈夫だよ！
+449|Clo|I think we can tell him a little.|このぐらいなら言っても平気だって。
+450|Sig|What do you mean this isn't the first time?|今回とよく似た事件って、なんだよ……？
+451|Clo|About a year ago...|１年前の……事件のこと……。
+452|Clo|Nine people were kidnapped and forced to play a game.|ある場所に９人の人間が閉じ込められて、ゲームをさせられたの。
+453|Clo|The rules were different, but it was called the Nonary Game too.|今回のとはルールが違うけど『ノナリーゲーム』っていう同じ名前のゲームをね。
+454|Clo|Oh, wait, I guess only seven of them were really kidnapped...|ああ、正確に言うと、閉じ込められたのは７人ってことになるかな？
+455|Clo|I mean, two of them were actually the ones behind it.|９人のうちの２人は犯人だったから……。
+456|Clo|...No, I guess if I count the _other_ two, then there were nine...|あ、だけどやっぱり、あいつとあいつを含めたら９人になるのか……。
+457|Clo|Anyway, the people behind that Nonary Game also called themselves "Zero."|とにかく、そのときの犯人が、今回と同じように『ゼロ』と名乗ってて……。
+458|Sig|Whoa, hold on there Clover.|おい、ちょっと待ってくれ、四葉。
+459|Sig|Can you give me more details?|もう少し詳しく説明してくれないか？
+460|Sig|Besides, how do you even know about this in the first place?|そもそもおまえ、どうしてその事件のことを知ってる？
+461|Clo|Because I was part of it. I was one of the people who got kidnapped.|私は閉じ込められた被害者のうちの、ひとりだったから。
+462|Sig|Wh-_What_?!|な――なんだって！？
+463|Sig|You mean this is your second Nonary Game?!|するとおまえがノナリーゲームをするのは、これで２度目ってことになるのか！？
+464|Clo|No...|ううん。
+465|Clo|It's my third.|２度目じゃなくて３度目……。
+466|Sig|Third?!|３度目――！？
+467|Clo|The same thing happened ten years ago.|10年前にも、同じようなことがあって……。
+468|Sig|Wait wait wait... What are you...|おいおいおいおい、何なんだよ、それは……。
+469|Sig|Then that means you _have_ to have something to do with this!|だったらどう考えたって、今回の一件にも、おまえの存在が深くかかわってることになるじゃないか！
+470|Clo|I...I guess you could say that.|そう……なるのかな……。
+471|Sig|What do you mean you _guess_?|『かな』って……。
+472|Sig|How could you _not_?|間違いなくそうだろう！
+473|Sig|Whoever keeps doing these Nonary Games must have decided they wanted you to play a third one!|犯人は３度目のノナリーゲームをさせるためにおまえを！
+474|Clo|No, I...I don't think so.|それは……違うと思う……。
+475|Sig|Why not?|どうして？
+476|Clo|Because the game was run by a different person both times.|１回目の犯人と、２回目の犯人は、別人なんだよ。
+477|Clo|And the guy behind the first Nonary Game has already been arrested...|で、１回目のほうは、すでに捕まってて……。
+478|Sig|What about the second one?|２回目のほうは？
+479|Sig|You said there were two people for that one.|そういやさっき２人って言ってたが。
+480|Clo|They...|あの２人は……。
+481|Clo|They're still on the run, but...|あの２人はまだ、逃亡を続けてる……けど……。
+482|Sig|Then it has to be them!|だったら、今回の犯人もその２人で決まりじゃないか！
+483|Clo|No.|ううん。
+484|Clo|I really don't think so.|その可能性は低いと思う。
+485|Sig|Why?!|なんでだよ！
+486|Clo|Because they already did what they were trying to do...|２人はすでに目的を達成してるから……。
+487|Clo|There's no way they'd have another Nonary Game!|彼らがもう一度ノナリーゲームをするなんて考えられないんだよ！
+492|Sig|Uh... Okay, well, that makes no sense.|ああ、えーと、相変わらずなにがなんだかさっぱりわからないが……。
+493|Sig|So let me see if I have this straight...|要するに今回のノナリーゲームは、
+494|Sig|The Nonary Game has already been done twice, by different people, and for different reasons?|過去２回のものとはまったく別の犯人が、まったく別の目的のために、行なってると……？
+495|Clo|Yes...|うん……。
+496|Clo|Well, I can't be totally sure, but...I think so.|断言はできないけど……たぶんね……。
+497|Sig|Then why is whoever's doing this calling it the Nonary Game?|それじゃあ、どうしてこのゲームには『ノナリーゲーム』なんて名前がついてるんだよ？
+498|Sig|Is it just a coincidence that they're calling themselves Zero?|犯人が『ゼロ』と名乗ったのも偶然だって言うのか？
+501|Clo|I don't know!|わからない……。
+502|Sig|That's not good enough!|わからないで済ませるな！
+503|Sig|You've got to think!|ちゃんと考えてくれ！
+504|Sig|Clover, you're the key to figuring all this out, but you've got to _think_!|今回の件を解明するための手がかりは、四葉――おまえが握ってるんだぞ！
+505|Clo|But I...I don't know...|そんなこと言ったって、わからないものは……。
+508|Clo|Oh.|あっ……。
+509|Sig|What?|どうしたんだ？
+510|Clo|The gas mask...|ガスマスク――。
+511|Sig|The gas mask?|ガスマスク？
+512|Sig|Oh, yeah. I saw it too.|ああ、俺たちをさらってきた犯人、ゼロボスのことだな？
+513|Sig|But...what about it?|それが……どうしたんだ？
+514|Clo|Well...|１年前の事件のときも、同じだったの。
+515|Clo|Somebody in a gas mask showed up and used that white smoke stuff on me.|突然ガスマスクをかぶった人物が現われて、白い煙を吸わされて……。
+516|Clo|That's what happened a year ago...|今回もそう。
+517|Clo|And that's what happened on the 22nd. Someone with a gas mask attacked Alice and me while we were—|12月22日の深夜――アリスとふたりでいたところを、ガスマスクをかぶった何者かに襲われて……。
+518|Sig|Whoa!|おい、なんだよ。
+519|Sig|Then it's got to be the same person!|だったらやっぱり前回の犯人が――！
+520|Clo|But I don't know why they'd do that...|でも、理由がわからないんだよ。
+521|Clo|I mean, they already did what they needed to do.|さっきも言ったけど、前回の犯人はもう、やるべきことをやったはずなの。
+522|Clo|And if it was them, then I don't know why all these other people are here...|それに……今回他のみんなが拉致されてきた理由もわからないし……。
+523|Clo|Except for me and Alice, none of you guys have anything to do with what happened a year ago...|私とアリス以外は１年前の事件とは無関係のはずで……。
+524|Clo|Right?|そうでしょう？
+525|Sig|Y-Yeah. Well, I mean, I know _I_ didn't have anything to do with it.|あ、ああ、少なくとも俺については、確かにそうだな。
+529|Sig|Are you _sure_ you've never met any of the other people here?|他のみんなとおまえらには、面識はないんだよな？
+530|Clo|Yeah, I'm sure.|うん、知らない……。
+531|Clo|I know I've never met Luna, or Dio, or Tenmyouji, or Quark, or Phi...|ルナ、ディオ、天明寺さん、クォーク、ファイ……みんな初対面だよ。
+532|Clo|But...K...|ただ……Ｋだけは……。
+533|Ali|Right.|ええ、そうね。
+534|Ali|There's no way to know who he is under that armor. And if his memory loss is real, he wouldn't know even if he _had_ met any of us.|Ｋはあの格好をしてるし、本人は記憶喪失だって言ってるから……。
+535|Clo|Unless we can get that mask off him, I can't say for sure if I've met him before or not.|身ぐるみを引っぺがしてみないことには、なんとも……。
+539|nov|Then, before one of us could break the silence—|と、そこに血相を変えて姿を現わしたのは――。
+544|Ten|Where's Luna?!|ルナはどこじゃ！
+545|Ali|She's not here...|ルナなんて、ここにはいないけど……。
+546|Clo|What's wrong?|どうしたの……？
+547|Ten|It's Quark!|クォークが……！
+548|Ten|Something bad's happened!|クォークが……大変なんじゃ！
+549|Sig|Hey, calm down.|なあ天明寺、少し落ち着いてくれ。
+550|Sig|What happened to Quark?|クォークが一体、どうしたっていうんだ……？
+551|Ten|I don't... He just collapsed!|突然――倒れてしもうたんじゃ……！
+552|Ten|I have to find Luna!|とにかく、ルナを探さなければ……！
+553|Ten|She said she was some kind of a doctor, right?|あいつは確か、医者だと言っておったから……。
+554|Sig|Luna's over in the lounge.|ルナならラウンジにいる！
+555|Sig|Where's Quark?|クォークはどこに！？
+556|Ten|He's in the infirmary!|医務室じゃ！
+557|Sig|Got it!|わかった！
+558|Sig|I'll go get Luna! You head back to the infirmary!|それじゃあ大至急ルナを連れて医務室に向かおう！
+559|Sig|Clover, Alice, you're with me!|四葉とアリスも一緒に来てくれ！
+560|Clo|Okay!|わかった！
+561|Ali|Right!|了解よ！
+562|nov|We bolted out of the crew quarters and headed toward the lounge, and Luna.|俺たちは部屋を飛び出し、まずはルナがいるラウンジへと向かった。
+563|Sig|Okay, keep going.|とにかく、もっと詳しい話を聞かせてくれ。
+564|Sig|What happened with the first and second Nonary Games?|１回目と２回目のノナリーゲームのこと……。
+565|Sig|Maybe they can tell us something.|そうすれば、もしかしたらなにかわかるかもしれない。
+566|Clo|Um...|えーと……。
+567|nov|Before she could respond, Alice spoke up.|くちを開きかけた四葉をさえぎるようにアリスが言った。
+568|Ali|Sorry, but I think that's all you're going to get.|残念だけど、話はここまでよ。
+569|Sig|What?!|あ～！？
+570|Sig|Why!?|なんでだよ！
+571|Ali|We don't have any proof that you're not Zero Sr.|あなたがゼロボスじゃないという保証はないから。
+572|Ali|If you are, then she'd be telling our enemy all our secrets. I can't let that happen.|もしもあなたがそうだとしたら、敵にベラベラと情報を伝えるわけにはいかないわ。
+573|Sig|Are you an _idiot_?|おまえ……バカだろ？
+574|Sig|For one, _I'm not Zero_.|まず第１に――俺はゼロボスなんかじゃない。
+575|Sig|Second...|そして第２に――
+576|Sig|Even if I _was_, I'd already know everything you're refusing to tell me.|もしも仮に俺がゼロボスだったとしたら、おまえが隠そうとしてることなんてとっくに知ってるはずだ。
+577|Sig|There's no reason for you to do this!|つまりいずれにせよ、話したところで、おまえらにとって不利に働くようなことはなにひとつないってことになる。
+578|Ali|I wouldn't say that...|必ずしもそうとは限らないと思うけど……。
+579|Ali|Maybe there's something we know that Zero Sr. doesn't.|ゼロボスが知らないようなことだって、きっとあるはずよ。
+580|Sig|And that would be...?|なんだよ、ゼロボスが知らないことって……？
+581|Ali|Are you deaf? I said we're not telling you.|だから『それを教えるわけにはいかない』って言ってるのよ。
+584|Ali|Let's go, Clover.|さあ、四葉、行きましょう。
+585|Ali|There's one more room we haven't visited.|まだ調べてない部屋がひとつだけ、残ってるから……。
+586|Clo|O-Okay.|う、うん。
+587|Clo|Coming...|わかった。
+588|Sig|Hey!|おい！
+589|Sig|Hold on a minute!|ちょっと待てよ！
+590|Ali|Goodbye.|それじゃあ、またね。
+591|nov|The only word that appropriately describes how they left the room would be "stalked."|言い残し、アリスは四葉を連れて部屋を出て行った。
+592|nov|I could have followed them, sure, but it was clear I wouldn't be getting any more information out of Alice _or_ Clover.|あの雰囲気……追い駆けて問い詰めたところで、答えてくれるような感じではなかった。
+593|Sig|Damnit...|くそっ……。
+594|nov|I kicked one of the lockers angrily, but it only rattled back at me.|俺は吐き捨てるようにつぶやいて、近くのロッカーを蹴飛ばした。
+597|nov|There wasn't anything more I could do.|仕方がない。
+598|nov|It was time to move on to a different room.|別の場所に行ってみよう。
+599|nov|Where did I want to go?|俺が次に向かうことにしたのは……。
+600|nov|There was only one place left to go.|まあ、あそこしかないか……。
+601|nov|I dug my hands into my pockets and headed off.|俺が次に向かうことにしたのは……。

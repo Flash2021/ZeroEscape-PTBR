@@ -1,0 +1,134 @@
+0||Outside of the shower room was a hallway that extended off to the left and right.|シャワー室を出ると、通路が左右にのびていた。
+1|紫|There is a large iron door at the end.|右手の突き当たりに大きな鉄の扉が見えますね。
+2|淳平|Let's take a look.|行ってみるか。
+3||They'd moved a few steps toward the door when Junpei heard the sound of metal on metal.|そこに向かって何歩か足を進めると、背後から硬い金属音が聞こえてきた。
+4|淳平|Huh...?|ん……？　
+5||They turned around. ^Seven was doing something to the door of the shower room.|振り返る。^セブンがなにやらシャワー室の扉に細工をしているのが見えた。
+6|淳平|What're you doing, Seven?|なにやってんだよ、セブン……。
+7|セブン|Well, I figure maybe we might wanna come back here sometime.|もしかしたら、シャワー室に戻ってくることになるかもしれねえだろ？　
+8|セブン|So I stuck the broom in there to keep the door from shutting. All right, let's go.|だから扉にホウキの柄を挟んでおいたんだ。さあ、行こう。
+9||With that, he stood up and began walking down the hallway. ^He brushed past Junpei and kept going.|セブンはそう告げるなり、淳平のわきをすり抜けて通路の先へと進んでいった。
+10||After a moment, the rest of them followed him.|淳平はすぐにそのあとを追った。^紫とサンタも続く……。
+11||Before long, they found themselves at the large iron door.|ほどなく、突き当たりの扉の前に達した。
+12||They had only been there for a moment when June spoke up.|そこに手をかけたとき、紫が言った。
+13|紫|Jumpy, look...|淳平くん、あれ……。
+14|淳平|What's up?|どうした？　
+15|紫|What's that on the wall there?|壁になにか貼られてませんか？　
+16||He turned.|指の先を目でたどる。
+17||There, on the right side of the hallway, was a piece of paper attached to the wall.|右側の通路……。^奥の壁になにかが貼り付けられていた。
+18|淳平|Oh, I think it's...|あれは……
+19||Junpei ran over and peeled it off.|淳平はそこに向かって駆け寄り、貼り付けられたそれを引き剥がした。
+20|淳平|It's a map of the ship's interior...|船内マップだ……。
+21|紫|It says [C Deck].|左上のところに、[Ｃ－ｄｅｃｋ]とありますね。
+22|淳平|So it's the map for this floor then?|このフロアのマップだってことか……。
+23|淳平|We'll have time to study it later. Let's keep going for now.|っと、じっくり見るのはあとにしよう。今は進まないと。
+24||Junpei folded the map and stuffed it into his pocket.|淳平はそれを折りたたんで、ポケットにねじ込んだ。
+25||Back at the door, the 4 of them lined up in front of it.|そしてふたたび扉の前へ……。
+27||Santa stepped forward.|サンタが一歩前に出る。
+28||He grabbed hold of the door, and then turned to look back at the rest of them.|扉の窪みに手をかけて、彼は言った。
+29|サンタ|Ready...? I'm gonna open it.|いいか……？　開くぞ……？　
+30||They nodded.|３人の首がゆっくりと縦に振れる。
+31||Santa nodded back, and threw the door open.|それを確かめてから、サンタは切り裂くような勢いで、その扉を強く開け放った。
+32||All 4 of them leapt through...|淳平たち４人……開かれた扉の先へと駆け込んでいく。
+33|セブン|What the...|こいつは……。
+34|サンタ|You're shitting me...|おいおい、マジかよ……
+35||It took only a moment for them to realize where they were.|あたりを見まわすまでもなく、そこがどこなのかはすぐにわかった。
+36|サンタ|We're back...|もどってきちまったってのか……。
+37||They had been there only a short time ago...|そこは………淳平たちがさっきまでいた場所―――
+38||It was the large hospital room, filled with countless beds.|無数のベッドが敷き詰められた大病室だった。
+39||...|……………………。
+40||...|…………。
+41||Lotus and Clover looked up as they entered.|部屋に入ると、そこには八代と四葉の姿があった。
+42||Ace was there as well, although he looked as though he had only just woken up.|一宮も体を起こしている。
+44|紫|Clover, Lotus...and Ace! I'm glad you're all okay!|四葉ちゃんに、八代さん……一宮さんも！　無事だったんですね！　
+45|紫|Ah, Lotus? What are you...|あれ？　八代さんがすごい形相でこっちに……
+46||The moment they spotted Junpei, Lotus and Clover headed straight for him.|淳平たちの姿を見つけ、八代と四葉が駆け寄ってくる。
+47||As she neared him, Lotus drew back her hand--|八代は淳平の前で足を止めると――
+48||And slapped him, open-palmed, across the face.|突如、強烈な平手打ちを繰り出してきた。
+49|八代|How could you ⑳f2.do⑳f0. this to us?!|どのツラ下げて戻ってきたのよ！　え！　
+50||Her face was furious.|八代が吠える。
+51|淳平|...|……っ。
+52||She grabbed Junpei by the collar and shook him violently.|淳平の胸ぐらをつかんで激しく前後に揺さぶった。
+53||Clover didn't touch him, but the hate in her eyes was no less potent.|かたわらの四葉も、憎悪のこもったまなざしを淳平のほうに向けていた。
+54||It was Seven who stopped them.|割って入ったのはセブンだった。
+55|セブン|Knock it off! We've got bigger shit to worry about right now!|よせよ。それどころじゃねえんだ。
+56||His deep voice echoed across the massive room.|ドスの利いた声を響かせる。
+57||Lotus glared at Seven, but let Junpei go after one last, vicious shake.|八代はセブンのことをギロリと睨みつけ、淳平の胸元から手を放した。
+58|八代|What?|なによ……。
+59|セブン|Go have a look.|いいから見てこい。
+60|八代|Um...?|え……？　
+61|セブン|I stuck the screwdriver in the door.|ドアのあいだにドライバーを噛ませておいた。
+62|セブン|That door over there. The one without a number.|すぐそこの数字の書かれてないドアだ。
+63|セブン|So long as the screwdriver's there, it can't shut, so you can get in there.|ロックはかかってねえから、そこから入れ。
+64|セブン|There's a shower room past there. I stuck a broom at the door there too... Anyway, go take a look.|進んでいくとシャワー室がある。そこのドアにも同じようにホウキの柄が挟み込んであるから……とにかく、見てこい。
+65|八代|Then you're saying we can go in there without passing through the numbered door?|つまりナンバリングドアを通らなくても、その部屋に入れるってこと？　
+66|セブン|Yeah, that's about the size of it.|ああ、そうだ。
+67|八代|What the hell is in there?|一体なにがあるのよ……。
+68|セブン|You'll know when you see it.|行けばわかる。
+69|四葉|Um...|ねえ……。
+70|八代|Fine. Let's go.|そうね。行きましょ。
+71||Lotus and Clover looked at one another for a moment, then nodded and stepped through the door.|八代と四葉は目をあわせ、静かにうなずきあってから、扉の先へと踏み込んでいった。
+72||By then, Ace had made his way to them, moving with the stiff, shuffling steps of someone who has only just awoken from a lengthy slumber.|そこに一宮がやってくる。
+74|一宮|My goodness...|やれやれ……。
+75|一宮|I know I said I was sure you'd come back for me...|『必ず戻ってきてくれると信じている』
+76|一宮|I didn't think it would happen so soon, though.|確かに私はそう言ったが……まさかこんなに早く実現するとはね。
+77||Ace shook his head weakly.|一宮は力なく首を振った。
+78|一宮|Should I go as well?|で……？　私も行くべきなのかな……？　
+79|セブン|Yeah.|ああ。
+80||Seven nodded.|うなずくセブン。
+81|一宮|Very well.|わかったよ。
+82||Ace followed Lotus and Clover, with his stiff, tired gait.|一宮はひとことだけそう言って、八代と四葉のあとを追った。
+83||...|……………………。
+84||...|…………。
+85|淳平|Here we go.|ここだな。
+86||They stood in front of the elevators next to the stairs that led to the casino and the kitchen.|そこはカジノバーや厨房へと続く階段の正面――２基のエレベータの前だった。
+87|淳平|...|…………。
+88||Between the 2 elevators was a card reader with the ⑳f1.Mercury symbol⑳f0. engraved on it.|エレベータのあいだには『水星のマーク』が刻まれたカードリーダーがある。
+89||Junpei stood in front of it with the [Mercury key card]...|そして今、淳平の手元には[水星のカードキー]が……。
+90|紫|Oh, that's the...|それって……。
+91|淳平|Yeah. I found it in the shower room.|ああ。シャワー室を捜索しているときに見つけたものだ。
+92|八代|I see, it's got the Mercury symbol.|水星のマーク……。なるほどね。
+93||He took a deep breath and slid the card through the reader.|さっそくそれをカードリーダーに滑らせてみる。
+94||It made a small beep, and the lights on the reader blinked to life.|すると小さな電子音を奏でて、装置のランプがふっと灯った。
+95|淳平|Now we can go.|さて……これで準備は整ったな。みんな、行こう。
+96||7 people, including Junpei, climbed onto the elevator.|淳平たち７人はエレベータに乗り込んでいった。
+97|セブン|Looks like there're only 2 floor buttons working.|入力できる階数ボタンは２つしかないようだな。
+98|サンタ|"C" and "Bottom"...|『Ｃ』と『Ｂｏｔｔｏｍ』……か。
+99||The rest were destroyed or did nothing when pushed.|それ以外のボタンはすべてつぶされていて、押すことができないようになっていた。
+100|淳平|Time to head down then.|押すのは『Bottom』……下に向かうぞ。
+101||Junpei hit the "Bottom" button.|淳平はボタンをたたいた。
+102||The door closed. ⑳N|ドアが閉まる。⑳N
+103||Slowly, they began to move downward.|……エレベータはゆるやかに下降を始めた。
+104||Some time later, all 7 of them stepped off the elevator and onto the [Bottom Deck].|やがて[ボトムデッキ]と思しきフロアに到着――。
+105||They stepped off, and saw that the hallway to their right ended somewhere between 20 and 25 feet from them.|降りると、すぐ右手にほんの７、８ｍほどの通路がのびていた。
+106||The hallway in front of them was a dead end...|その先は行き止まりになっている。
+107||But not a regular dead end.|しかしただの行き止まりではなかった。
+109|紫|This is a numbered door...|ナンバリングドア……ですね。
+110|淳平|Yeah... It's door [2].|ああ……。[２]の扉だ。
+111||Immediately they began to discuss who would go through it.|すぐに即席の作戦会議が開かれることになった。
+112|サンタ|So who should go through the door this time...|決めるべきは、誰と誰が組んで[２]の扉に入るべきか……だな。
+113|セブン|We don't need to be discussing who we're leavin' behind this time, right?|さっきみたいに、置き去りになるだの、取り残されるだの、そんな話はもうしなくてもいいよな？　
+114|八代|Right... It's set up so we'll be able to meet up again once we get through the numbered doors.|そうね……。ナンバリングドアの先に進んでも、どこか別の場所で合流するようになっているんでしょうし。
+115|一宮|Then there's no need for arguments at this point.|これ以上無駄に争うこともないだろう。
+116|淳平|...|…………。
+117|四葉|We should figure out who's going in first.|ということは、調査隊として中の様子を見てくるのは誰か、ってところだね。
+118|一宮|Very well, would anyone like to volunteer?|では、まずは立候補を募ろうか。
+120|セブン|I'll do it.|俺が行こう。
+121||The first to speak up was Seven.|まず名乗りを上げたのはセブンだった。
+122|淳平|...I'll go too.|……俺も、行かせてくれ。
+123|八代|Then I suppose I need to go too then.|それなら、私も行くことになるわね。
+124||Junpei followed suit, which meant Lotus was, by default, the 3rd member.|次に淳平も手を挙げ……。^その結果、八代も加わることとなった。
+125||5 + 7 + 8 = 20 → 2 + 0 = 2|５＋７＋８＝２０　２＋０＝２
+126|淳平|All right, we're taking off.|それじゃあ、行ってくるよ。
+127|紫|Okay. Please be careful.|はい。気をつけてくださいね。
+128|セブン|Jesus, you 2 are acting like you're married, you know that?|ったく、夫婦かよ、おまえらは……。
+129|紫|Oh... Umm...|いえ……その……。
+130||June blushed. ^So did Junpei.|紫の頬が赤く染まる。^淳平もなんだかどぎまぎとした。
+131|淳平|Ha ha. Don't be silly. Cut it out.|馬鹿なこと言ってんじゃねーよ。
+132||Perhaps in an attempt to hide his emotions, he quickly turned away to pull the lever on the RED.|それを隠すように素早くＲＥ"のレバーを下げる。
+133||The door opened. ^As they'd come to expect, there appeared to be a short hallway on the other side.|扉が開いた。^その奥もやはり短い通路になっていた。
+134|八代|All right, let's go!|さあ、行きましょう！　
+135||Lotus was the first through the door.|八代がそこに向かって飛び込んでいく。
+136|セブン|Yeah.|おう。
+137|淳平|Let's do this...!|行くか……！　
+138||Seven was next, and Junpei brought up the rear.|次にセブンが続き、最後に淳平が２人のあとを追った。

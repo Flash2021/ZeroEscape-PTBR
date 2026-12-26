@@ -1,0 +1,320 @@
+0|Sig|Hey, looks like somebody's gone gold!|おお、金のレコード――ゴールドディスクか。結構高そうだな。
+1|Ali|I don't think it's actually gold.|その金色はただのメッキよ。見た目どおりの価値があるとは思わないほうがいいわ。
+2||A gold-colored record.|金色のレコード――ゴールドディスクだ。
+3|Sig|I wonder if you can play this?|ゴールドディスクって、再生できるもんなのかな？
+4|Ali|I don't really think the point of having a gold record is to play it.|再生できるかどうかはともかくとして、普通はなにかの記念品として贈られるものよね？
+5|Ali|They're usually just put up on a wall or something.|こういうものは飾っておくほうがいいんじゃないかしら。
+6||A gold record. ^We should display it somewhere!|ゴールドディスクだ。どこかに飾りたい。
+7|Ali|Now that we've taken the dart shafts out of here, we don't really need this case anymore, do we?|これ、ダーツの矢を入れておくケースよね。中の羽を取ったらもう不要なんじゃないの？
+8|Sig|Not for holding darts, no, but it's got some markings on it...|そうなんだが、なにか模様が……。
+9|Ali|You're right. ^Look here...|本当ね。なにか書いてあるわ。
+10|Ali|It's got three images of darts in targets. One's red, one's blue, and one's green.|【赤い的・青い的・緑の的】に、それぞれ矢が刺さってるわね。
+11|Ali|It says "SCORE 91."|あとは【SCORE 91】という文字が……。
+12|Ali|I wonder what it means...|なんなのかしら、これ……？
+13||A case for keeping darts in.|ダーツの矢を入れておくケースだ。
+14||There are three pictures of a target with a single dart in it. The three pictures are different colors: red, green, and blue. ^It also says "SCORE 91."|【赤い的・青い的・緑の的】に矢が突き刺さった絵が描かれている。あとは【SCORE 91】という文字も……。
+15|Ali|Don't you think these pictures are a little strange?|ねえ、このケースの中の模様、なにか変じゃない？
+16|Ali|You see? They're all different sizes.|ほら見て、赤い矢、青い矢、緑の矢で大きさが違うのよ。
+17|Sig|The red one is the smallest, and the green one is the largest.|赤が一番小さくて、青が赤より大きい。緑のは青よりさらに大きいのか。
+18|Ali|So ordered by size, they'd go red, blue, green.|【赤＜青＜緑】の順に大きくなっていくのね。
+19|Ali|Oh... ^Wait...|ん？でも待って……。
+20|Ali|Look at these marks...|このふたの記号は……。
+21|Sig|If you go by them, then the order changes to green, blue, red.|的の模様と重ねてみると【赤＞青＞緑】になるな。
+22|Sig|It's exactly the opposite of their sizes.|大きさの順とは真逆だ。
+23|Ali|I wonder what it's supposed to mean?|どういうことかしら？
+24|K|Perhaps that there are two answers?|『答えが２つある』ということではないでしょうか？
+25|Sig|Oh...|答えが……
+26|Ali|Hm...|２つ……？
+27||The case we found the darts in.|ダーツの矢が入っていたケースだ。
+28||Ordered by size for small to large, the pictures on it would go red, blue, green. It also says "SCORE 91."|中には的の模様が【赤＜青＜緑】の順で描かれていて、その下のところには【SCORE 91】と記されている。
+29||The lid has a pair of inequality signs, though, and they swap the order to green, blue, red.|だがケースのふたを閉じて、的の模様と不等号を重ねると/【赤＞青＞緑】となる。
+30||Could K be right? Are there two different answers?|Ｋが言っていたように『答えが２つある』ということなのだろうか？
+31|Ali|A case for darts. ^There are three things in it that look like darts.|ダーツケースね。中に矢のようなものが３本入ってるわ。
+32|Sig|They don't have tips, though... ^Just the shaft and fletching.|だが、針がついてないな……。羽とシャフトの部分だけしかない。
+33|K|It looks like there's some kind of picture inside of the case.|ケースの中に的の模様のようなものが描かれていますね。
+34|K|And have you noticed these markings on the lid?|あとは、ふたのところに記号が……。
+35|Ali|We can worry about that later.|まあ、模様や記号のことについて考えるのは、あとでもいいでしょう。
+36|Ali|Right now I think we should focus on making complete darts.|それよりもまずは、ダーツの矢を完成させたほうがいいと思うわ。
+37||The case contains several tipless darts.|ダーツケースの中に【針のついていない矢】が３本収められている。
+38|K|There appear to be three proto-darts in this case.|見てのとおり、ケースの中には【針のついていない矢】が３本入っています。
+39|K|As Alice suggested, I believe our next course of action should be to complete them.|アリスさんが言ったように、まずはこれを完全な矢として完成させる必要があるのではないでしょうか。
+41||If I had some tips for them...|【ダーツの針】と組み合わせれば、きっと……。
+42|Ali|An Allen wrench.|六角レンチね。
+43|Ali|You know what that is, right? ^It's like a screwdriver, kind of. It just uses special hexagonal holes.|六角形の穴に挿してぐるぐるとまわす工具よ。
+44||An Allen wrench. ^It's kind of like a specialized screwdriver.|六角レンチ。【六角形の穴】に挿してぐるぐるとまわす工具だ。
+47|K|Ah, a pool cue.|これはビリヤードのキューですね。
+48|Sig|Why was a suit of armor holding a pool cue?|なんでこんなもんを鎧がつかんでたんだろうな？
+49|K|Perhaps it is not an ordinary cue.|なにかおかしなところでもあるのでしょうか？
+50|Ali|The butt end is a little weird...|お尻のところに、なにかのパーツみたいなものがついてるわよ？
+51|Ali|It's got a hexagonal hole on the tip.|その底のところには六角形の穴が……。
+52||A pool cue with a hexagonal hole on the butt end.|ビリヤードのキューだ。お尻のところになにかのパーツがついている。
+54|K|Yes, there appears to be something with a hexagon hole on the butt end of this cue stick.|確かに、キューのお尻のところに【六角形の穴があいたパーツ】がついていますね。
+55|K|If we had an Allen wrench, then perhaps we would be able to remove it.|【六角レンチ】でもあれば、ぐるぐるとまわして取りはずすことができそうですが……。
+56||A pool cue. ^There's something with a hexagonal socket on the butt end.|ビリヤードのキューだ。末端に【六角形の穴があいたパーツ】が取りつけられている。
+57||K seems to think I could take it off with an Allen wrench.|【六角レンチ】を使えば、取りはずすことができそうだ。
+58|K|Ah, a labrys— ^Hm. Perhaps I should just call it an axe.|ラブリュス……というよりは、両刃斧と呼んだほうがわかりやすいでしょうか。
+59|K|In any event, it is a European weapon with a bilaterally symmetrical blade.|左右対称の刃がついた西洋の武器です。
+60||A double-bladed axe.|甲冑が持っていた両刃斧だ。
+61|K|This axe was in the hands of the kneeling suit of armor second from the right, correct?|この斧、右から２番目の、ひざまずいた甲冑が持っていたものですよね？
+62|Sig|Yeah. Why?|そうだが……？
+63|K|Don't you find that a bit odd?|なんだか不自然だと思いませんか？
+64|K|Given their poses, would the axe not fit more naturally in the hand of the suit second from the left?|ポーズを見ると、この斧、左から２番目の甲冑が持っていたほうが自然だと思うのですが……。
+65||The double-bladed axe I got from the suit of armor second from the right.|右から２番目の甲冑が手に持っていた両刃斧。
+66||Should I give it to the one second from the left...?|【左から２番目】の甲冑に持たせると……？
+67|K|This is a spear. More specifically, it is a charging spear, for use from horseback. ^Even more specifically, it is a lance.|槍は槍でも馬上で扱う突撃槍。つまりランスですね。
+68|K|You see how the tip is pointed? ^As you may have surmised, it was used primarily as a piercing weapon.|先端が尖っているでしょう？見た目どおり突き刺すという一点に特化した槍です。
+69||A lance. ^Apparently people sat on horses and used them to pierce things. ^The lances pierced things, I mean. Not the horses.|ランスだ。突き刺すことに特化した馬上槍の一種だ。
+70|K|"Primary" may have been a bit to kind. The truth is that a lance is useless for anything other than piercing.|ランスは突き刺すことに特化しているといいましたが、当然それ以外には向かないんですよ。
+71|K|It cannot cut, for instance.|斬ったりするのは苦手なのです。
+72|Sig|Good at piercing, bad at cutting...|突くのは得意だが、斬るのは苦手、か……。
+73||A lance. ^Good for poking, bad for cutting.|ランスだ。突き刺すことは得意だが、斬ったりするのは苦手らしい。
+74|Sig|This is for catching fish, right?|これ、魚を獲るためのモリだろ？
+75|K|Originally, yes.|もともとは、そうですね。
+76|K|I believe this is a slightly modified version, though.|けれどこれは、それをもとにして作られた武器だと思いますよ？
+77|K|It is known as a trident.|トライデントという武器です。
+78||A trident. ^It's a spearlike weapon with a three-pronged tip.|トライデント。先が３つに分かれたモリのような武器だ。
+81|Sig|This says "Luminol."|『ルミノール』って書いてあるな。
+82|K|Then it must be luminol spray.|ルミノール試薬スプレーですね。
+83|K|It reacts with certain things, such as blood, and glows with a very faint bluish-white light.|血痕のある場所に噴きかけると、青白く発光する……。
+84|K|It's often used in forensic investigations.|ほら、科学捜査などで使われるものですよ。
+85|Sig|Huh. ^What're we supposed to do with it?|なるほど。だが、こいつをどうすりゃいいんだ？
+86|Ali|Maybe you could spray it on the pool table?|ビリヤード台にでも噴きかけてみたら？
+87|K|The pool table?|ビリヤード台に？
+89|Ali|When I was examining it earlier, I noticed a few areas where it looked like something had been wiped off.|さっき調べてみたとき、台の上にうっすらと、なにかが拭き取られたような跡があったから。
+90|Ali|If it was blood...|あれが血痕だとすると……。
+91||A bottle of luminol.|ルミノール試薬スプレーだ。
+92||Alice seems to think something was wiped off of the pool table.|アリスの話によると【ビリヤード台】の上に、なにかが拭き取られたような跡があったらしい。
+93||I guess I could spray some of it on there...|そこに噴きかけてみるか……。
+100|Sig|Are those pool balls?|ビリヤードのボールか……？
+101|K|They look rather odd, though. ^Aren't pool balls usually painted a variety of colors?|それにしては妙ですね。ビリヤードのボールには、普通は色がついているものでしょう？
+102|K|These appear to all be white. Although they are numbered...|しかしこれは全部白です。数字が記されているだけで。
+104|Sig|Well, might as well try using them with the table.|とにかくビリヤード台に使ってみるか。
+105||They look like pool balls. ^Perhaps they can be used with the pool table.|ビリヤードのボールのようだ。【ビリヤード台】に使ってみよう。
+108|Sig|There's something on here...|この布切れ、文字が浮かんでるぞ。
+109|K|So it was designed to only be visible in the dark...|暗闇の中で発光するようになっていたのですね。
+110|Sig|Is that a three?|書いてあるのは数字の【３】か……？
+111|K|Perhaps you have it upside down. It could also be the letter "E."|逆さまにすると、アルファベットの【Ｅ】のようにも見えますが……。
+112||The writing on the cloth is glowing faintly with a bluish-white light.|闇の中、布に記された文字が青白く発光して見える。
+113||It appears to be a number three, or possibly an "E."|【３】または【Ｅ】と書かれているようだが……。
+114|Ali|Doesn't that piece of cloth look like it was torn from somewhere else?|ところでこの布切れ、どこかから切り取られたものみたいに見えるんだけど……。
+115|Ali|Maybe you should see if you can find out where it came from.|だとしたら、もともとこの布切れがあった場所に戻してみたらどうかしら？
+116||This piece of cloth looks like it was taken from a larger piece.|この布はどこかから切り取られたもののようだ。
+117||Alice has suggested I look for where it came from.|アリスは『もとの場所に戻してみてはどうか』と言っていたが……。
+118|Sig|Huh... ^I wonder why this felt is damp.|これは布の切れ端だな。なぜか湿ってるけど。
+119|K|Presumably because it has been soaked in something.|湿っている、ということはなにかで濡らしたものなのでしょう。
+120||A piece of cloth. ^Damp. Not sure why.|布の切れ端だ。なぜか湿っている。
+121|Sig|I wonder what this is, anyway?|ところで、この布切れは何なんだろうな？
+122|K|It looks as though it was torn from a larger piece.|どこかから切り取られたもののようですが……。
+123|K|Perhaps you should see if you can find where it came from?|もともとこの布切れがあった場所に戻してみてはどうでしょう？
+124||A damp piece of cloth that appears to have come from a large piece.|この湿った布は、どこかから切り取られたもののようだ。
+125||K thinks I should try and figure out where it came from.|Ｋは『もとの場所に戻してみては？』と言っていたが。
+126|K|These are the coins we, ah, borrowed from the ride.|遊具から拝借したコインですね。
+127|K|I don't know if they have any actual value, but they may be useful elsewhere in the room.|通貨としての価値があるかはわかりませんが、この部屋で使うことならできそうですね。
+128||Coins we got from the ride. ^Maybe we can use them somewhere else.|遊具から拝借したコイン。この部屋でなら使えそうだ。
+129|K|Have we seen any devices that appear to accept coins?|この部屋でコインが使えそうな場所と言えば……。
+130|Ali|Just the ride and the jukebox.|【遊具】と【ジュークボックス】ね。
+131||Some special coins. ^It looks like we can use them in the ride and the jukebox.|特殊なコインだ。【遊具】と【ジュークボックス】に使えそうだ。
+132|K|Well well! ^That's a handsome fellow there, isn't it?|ほらほら見てください！なかなかイケメンに映ってるでしょう？
+133|K|I would have very much liked to give these out to the others, but it seems I can't print any more.|本当ならみなさんにお配りしたいところですが、焼き増しはできなさそうですね。
+134|K|Terribly disappointing...|残念無念……。
+135|K|...Oh? ^Wait... ^There's something written on the back.|ん？おや？裏側になにか書いてありますね。
+136|K|"Z9" ^"D1." ^...I wonder what that means?|【Ｚ９】【Ｄ１】……どういう意味でしょう？
+137||It says "Z9" and "D1" on the back of the photo.|写真の裏に【Ｚ９】【Ｄ１】と書かれている。
+138|Ali|It says "Z9" and "D1" on the back.|写真の裏に【Ｚ９】【Ｄ１】と書いてあるわね。
+139|Sig|Hm... Letters and numbers...|うーむ、アルファベットと数字か……。
+140|Ali|Hey, do you think these could be song numbers?|ねえ、これってもしかして【曲の番号】を表わしてるんじゃないかしら？
+141|Sig|Songs...?|【曲】……？
+142|Ali|Yes. Music. Rhythm. I assume you've heard of them?|音楽の【曲】のこと。
+144||Alice says they might be "song numbers"....|アリスは『楽曲の番号ではないか』と言っていたが……。
+145|Ali|This was connected to the Zero Jr. ride.|ゼロ兎の遊具につながっていたコードリールね。
+146|Ali|It's got a pretty long cable on it.|電源ケーブルが何重にも巻かれて収納されてるわ。
+147||An extension cable. ^It's pretty long.|コードリールだ。電源ケーブルが何重にも巻かれて収納されている。
+148|Ali|This might come in handy if we find a power plug that can't reach an outlet.|コードリールって、電源プラグがコンセントまで届かないときに役立つのよね。
+149||An extension cable. ^This might some in handy if we find a plug that can't reach an outlet.|コードリールだ。【電源プラグがコンセントまで届かないとき】に役立つ。
+150|K|Are these chili peppers? ^Yes, I believe these are the variety known as the Hawk's Claw.|３つの赤唐辛子でしょうか？鷹の爪とも言いますね。
+151|K|Alice, please, try some.|アリスさん、ご賞味ください。
+152|Ali|I'm not eating that!|食べないわよ！
+153|Ali|I don't care _what_ kind of claw it is!|仮に本当の鷹の爪だったとしてもね！
+154|Ali|Are you even looking at them? These are obviously dart tips!|これはどこからどう見ても【ダーツの針】でしょう？
+155|Sig|I dunno, I'm just not seeing it. ^They look like peppers to me.|どこからどう見ても【ダーツの針】には見えないが？
+156|Ali|Do you know what soft darts are?|あなた、ソフトダーツって知らないの？
+157|Ali|They use plastic tips instead of metal ones.|ソフトダーツの矢は、先端が金属製じゃなくて、プラスチックの針になってるのよ。
+158||Plastic dart tips.|プラスチック製のダーツの針だ。
+159||Plastic dart tips. ^Do I need to attach them to dart shafts?|プラスチック製の【ダーツの針】だ。ダーツの矢のシャフトの部分に取りつけるのか？
+161|K|Excellent. You've completed the darts.|見事、ダーツの矢が完成しましたね。
+162|Ali|Well, now that we have darts, there's only two things we can do with them.|ダーツの矢と言えば、使い道は２つしかないわ。
+163|Ali|Either we throw them at a dartboard, or we throw them at a picture of a boss we don't like.|ダーツボードに向かって投げつけるか、ムカつく上司の顔写真に向かって投げつけるか、どちらかよ。
+164|K|Well, I haven't found any pictures of undesirable bosses, or indeed bosses of any kind.|しかし残念ながらここには、ムカつく上司の顔写真はないようですから……。
+165|Ali|Then it looks like we can narrow things down a bit.|そうね。用途は前者に絞られることになるわ。
+166||Darts. ^Probably intended for use with a dartboard.|ダーツの矢だ。ダーツボードに使ってみよう。
+169|K|This is the part of the cue stick that we removed with the Allen wrench.|キューについていたパーツを、六角レンチではずしたのですね。
+170|Sig|Yeah. ^I can't get the wrench back out, though...|ああ。だがパーツからレンチが抜けなくて……。
+171|K|Perhaps the wrench is part of it now?|パーツとレンチが合体したものになったと……。
+172|Ali|If it is, that makes things easier for us.|でも、ちょうどいいんじゃない？
+173|Sig|How so?|なにがちょうどいいんだ？
+174|Ali|Well, look at it. ^Doesn't it looks like a tubular key?|これ……先端のところが【円形の鍵】みたいになってるから。
+175|Ali|I think we can use this to open the lock.|たぶんこれを使えば、あそこの鍵を開けることができると思うのよね。
+176||I made this by combining the end of the pool cue with the Allen wrench.|キューの末端についていたパーツと六角レンチが組み合わさったもの。
+177||The end looks like a tubular key.|先端が【円形の鍵】のようになっている。
+186||An outlet.|コンセントだ。
+187||The coin slot. ^I can probably leave it alone now.|ジュークボックスのコイン投入口だ。もう触る必要はなさそうだ。
+189||The coin slot.|ジュークボックスのコイン投入口だ。
+191|K|This jukebox is clearly here as part of a puzzle, but...|このジュークボックス、金色のディスクが出てきましたよね？
+192|K|I wonder if it can play normal records?|ところで普通のレコードは聞けないのでしょうか？
+193|Sig|Doesn't look like it.|ああ、無理みたいだな……。
+194||A jukebox. ^Can't listen to any of the records, unfortunately.|ジュークボックスだ。残念ながらレコードを聞くことはできないらしい。
+197|K|Oh, how nostalgic. ^This is a jukebox.|おお、なんとノスタルジー。これはジュークボックスですね。
+198|K|It plays an old form of music media known as a "record." With the push of a few buttons, you can listen to your favorite songs.|ボタンを押すと好きな音楽が聞ける、懐かしのレコードディスクを使った機械です。
+199|Sig|Looks like it's not plugged in.|だが足もとの電源ケーブルはどこにもつながってないみたいだな。
+200|Ali|There's an outlet over there, but I don't think the cable is long enough.|少し離れたところにコンセントはあるけど、ケーブルの長さが足りないわね。
+201|K|It won't reach?|コンセントのところまで、ケーブルが届かないということですか。
+202|Sig|Doesn't look like it. Guess we can't use the jukebox right now.|いずれにせよ、このままだとジュークボックスは動かせそうもないな。
+203|Ali|Wait! Sigma, I think you've got the solution right there.|ってシグマ、あなたが今抱えてるもの、それを使えばいいじゃない！
+204|K|Indeed. You could, you might say, extend the reach of the jukebox's cable.|確かに、それを使えば、電源ケーブルをコンセントのところまで延長できそうですね。
+205|Ali|Now get to it.|さあ、よろしく頼むわ。
+207|Sig|If I connect this extension cord to the power cable, then plug it into the outlet...|このコードリールを電源ケーブルに接続し、もう一端をコンセントに挿し込めば……。
+208||I already put a coin in. ^We should be able to use the jukebox now.|コインはすでに投入済みだ。ジュークボックスを動かすことができる。
+210|Sig|Okay... ^Now to put a coin in here...|えーと……このコインをジュークボックスのコイン投入口に入れて、と……。
+211|K|The buttons lit up.|なにやらボタンが光りましたね。
+212|Sig|Guess it's on now.|動くようになったみたいだな。
+213|K|Did you put a coin in?|シグマさん、今コインを入れたんですか？
+214|Sig|Yeah, but nothing happened...|ああ、だが反応してくれない……。
+215|Ali|Of course not. ^Are you really that thick?|そりゃそうよ。電源が入ってないんだから当然でしょ？
+216||A jukebox. ^The power cable isn't long enough to reach the outlet, though.|ジュークボックスだ。電源ケーブルの長さが足りず、コンセントのところまで届かない。
+217||I should probably plug it in before I try putting coins in.|コインを入れる前に、電源のほうをなんとかしなければ。
+222|Ali|All right, now it's got some juice.|さてと、コードリールを接続したことによって、電力は供給されるようになったわけだけど……。
+223|Ali|How about you try putting in one of those coins we found?|シグマ、さっき手に入れたコイン、ここに使ってみたらどう？
+224|Ali|I think that should start it up.|コインを投入すれば、このジュークボックスを動かすことができると思うのよね。
+225||Maybe I should pop in one of those coins I found.|手に入れたコインを使ってみよう。
+228|K|The extension cord is connected and plugged in...|さて、コードリールを接続したことによって、電力は供給されるようになったわけですが……。
+229|K|Unfortunately, it seems that isn't quite enough.|しかしこれだけではまだ足りないようです。
+230|K|I believe we'll need to insert a coin before the machine will operate.|ジュークボックスを動かすには、コインを入れないと。
+231||I guess I need to put in a coin for the jukebox to work. ^I should see if I can find some coins.|ジュークボックスを動かすにはコインを入れる必要があるらしい。コインを探そう。
+235|K|Sigma, I believe you have the solution to this dilemma.|シグマさん、さっき手に入れたアレを、使ってみてはどうでしょう？
+236|K|I think the power cable just needs a little...extension?|アレを使えば、電源ケーブルをコンセントのところまで延長できると思うのですが……。
+238||K seems to think I have the means to extend it somehow...|Ｋは『さっき手に入れたアレを使えば、ケーブルを延長できるのではないか』と言っていたが……。
+246||Sure would be nice if we had an extension cord...|なにか延長コードのようなものがあるといいのだが……。
+249|Sig|It's full of records.|レコードがたくさん収められてるな。
+250|K|Yes, but it doesn't seem to be opening.|しかしケースのふたが開きませんね。
+251|K|That being the case, perhaps you should take what you've got...|とりあえず、出て来た金色のレコードを……。
+252||It's full of records.|レコードがたくさん収められている。
+253||I should pick up the gold record that came out.|とりあえず、出て来た金色のレコードを持って行こう。
+254||There's a gold record in this frame.|額縁の中にゴールドディスクが飾られている。
+258||...There we go. Looks good.|ゴールドディスクを額縁の窪みに嵌め込んだ。
+259|Sig|There's a round indentation inside this frame.|額縁の中に丸い窪みがあるな。
+260|K|Perhaps something round goes in it?|なにか丸いものを嵌めるのかもしれませんね。
+261||There's a round indentation inside this frame. ^I wonder if I'm supposed to put something round in it...|額縁の中に丸い窪みがある。なにか円形のものを嵌めるのだろうか？
+262|Ali|Do you think this might be for displaying a record?|ねえ、もしかしてこの額縁って、レコードを飾るためのものなんじゃない？
+263|Ali|It looks like it's just the right size...|サイズ的にはぴったりだと思うんだけど……。
+264||There's a round indentation inside this frame. ^Perhaps a record would fit here...|額縁の中に丸い窪みがある。ここにレコードを嵌めるのだろうか？
+265|Sig|There's some kind of indentation in this frame. ^Was there something here...?|額縁の中央にくぼみが……。これはなんだ？
+266|Ali|Yes, you took it out. The dart case. ^Are you feeling all right?|シグマ、そこにあったダーツケースはあなたが取ったんじゃない。
+267|Sig|Whoa, yeah, you're right!|うおっ、そういえばそうだった！
+268||There's an indentation inside this frame where the dart case was earlier.|額縁の中央にダーツケースが嵌っていた窪みがある。
+269|Ali|You put the gold record in the frame on the side, right?|ねえシグマ、さっき隣の額縁の中にゴールドディスクをセットしたでしょう？
+270|Ali|Aren't there two frames, though?|でも、セットしたのは１枚だけ……。
+271|Ali|I think maybe you need to put another one in the other frame.|もうひとつのほうにも、同じようにディスクをセットしてみたらどうかしら？
+272||Looks like my work here isn't done yet. ^I need to put another gold record in the other frame.|ここのロックは左右にある額縁と関係がありそうだ。もう一方の額縁にもゴールドディスクをセットしてみよう。
+273|Sig|Huh? ^Why won't it open...|あれ？カバーが開かないな……。
+274|Ali|There's something in there, but we can't take it out if it won't open.|額縁の中になにかあるみたいだけど、カバーが開かないんじゃ取れないわね。
+275||The frame cover is locked. I can't get it open.|額縁のカバーにロックがかかっている。開かない。
+276|Sig|Huh? ^Did you hear something?|ん？今なんか音がしたな。
+277|Ali|Look. ^The light on the frame in the middle is green now.|見て、シグマ。中央の額縁のランプが……。
+278|Sig|Oh yeah, so it is...|緑色に変わってる。ってことは……。
+279|Ali|I'm guessing that means it might have unlocked.|ロックが解除されたのかもしれないわね。
+280|Sig|What's this thing...?|これはなんだ？
+281|Ali|It's a box with darts in it, isn't it?|ダーツの矢が収められた箱……ダーツケースじゃない？
+282|K|This suit of armor is holding a pool cue.|鎧の手に握られているのはキューですね。
+283|K|I think we should take it.|とにかく、これは回収しておきましょう。
+284||A suit of armor. ^I don't think I need to mess with it anymore.|鎧だ。もう触る必要はなさそうだ。
+286|Ali|This guy's holding something...|鎧がなにか握ってるわね……。
+287||Guess I'll give him the weapon I've got in exchange for whatever he's holding.|手に持っている武器と、鎧が持っているものを交換した。
+288|Ali|Armor, huh...|鎧ね……。
+289||A suit of armor.|鎧だ。
+290||The kneeling suit still has his shield stoically raised, even though the glass on the front is broken now.|かたひざ立ちの鎧は、ガラスが砕かれた盾を構え続けている。
+292|Ali|We can get at that thing on his shield now, right?|この盾についてる金属の棒、取っていいのよね？
+293|Sig|Yeah, let's grab it.|ああ、はずしてみよう。
+294|Ali|Is this guy holding a shield with glass on it?|この鎧が構えているの、ガラス張りの盾かしら。
+295|Sig|Hey...doesn't it look like there's something under the glass?|なあ、ガラスの奥になにかあるように見えないか？
+296|Ali|Yeah... Hard to tell what it is from here, though. ^And we can't get to it as long as it's covered in glass.|なにかの工具のようだけど……。このままじゃ、ガラスに覆われてて取れそうもないわね。
+297||The suit of armor with the shield. ^The shield itself has a thick bubble of glass on the front.|鎧が盾を構えている。盾の表面は分厚いガラスで覆われている。
+298||There's some kind of tool underneath the glass.|そのガラスの内側には工具のようなものが……。
+303|Sig|Aaaand now there's glass everywhere.|斧に砕かれたガラスが散らばってるな。
+304|Ali|Better be careful. ^You don't want to get hurt.|触らないほうがいいわ。ケガするわよ。
+305||When the glass broke it kind of went everywhere.|斧に砕かれたガラスが散らばっている。
+306||A spotlight. It's on.|スポットライトが点灯している。
+308||There are two spotlights on the floor near the center of the stage.|舞台の中央に２基のスポットライトが設置されている。
+310|Sig|This looks like some sort of control panel.|なにかの操作盤みたいだな。
+311|Ali|There's something on the screen...|モニターになにか書いてあるわね。
+312|Ali|"Rectangular button: Turns stage lights ON/OFF^¶Circular button: Activates armor." ^Huh.|【四角ボタン：舞台照明のON・OFFを切り替えます】/【丸いボタン：舞台の鎧が動きます】ですって……。
+313||A control panel. ^Looks like it says something on the screen.|操作盤だ。モニターにメッセージが表示されている。
+314||"Rectangular button: Turns stage lights ON/OFF^¶Circular button: Activates armor."|【四角ボタン：舞台照明のON・OFFを切り替えます】/【丸いボタン：舞台の鎧が動きます】
+319||This button makes the suits of armor move.|展示されている鎧を動かすボタンだ。
+320||I can leave it alone now.|もう触る必要はないだろう。
+323|Ali|There's a triangle in the middle of the circular button...|丸いボタンの中央に三角形が描かれてるわね。
+324|Sig|I'm gonna push it.|押してみるぞ。
+325||Aaaand push!|丸いボタンを押した。
+326|Ali|Oh! ^The shield!|シグマ！盾が……。
+327|Sig|The glass is broken...|ガラスが……割れてる。
+328||The suit of armor swung the weapon it was holding at the other suit's shield.|鎧の振り下ろした武器が、しゃがんだ鎧の構えている盾に弾かれた。
+332||I didn't give it anything to hold, so it just moved its arm.|鎧は手になにも持っていない。ただ腕が振り下ろされただけだった。
+334||There are two circles of light, like you'd get from a spotlight, on the back wall of the stage.|舞台にはスポットライトのような、丸い光がふたつ浮かんでいる。
+335|K|It seems the lights are actually coming from the other side of the wall.|どうやらこの光は、壁の向こう側から照らされているようですね。
+336|Sig|What?|壁の……向こう側から？
+337|K|As you can see, the light isn't hitting the armor, which means the spotlights in front of the stage are fakes.|はい。見ての通り鎧には光が当たっていませんから、手前の照明はフェイクなのです。
+338|K|There must be some sort of lighting apparatus on the other side of the wall.|壁の向こう側になにか仕掛けがあるのでしょう。
+339||The shadows on the wall behind the suits of armor are fake.|鎧の後ろの壁にフェイクの影が映っている。
+343|Ali|The light doesn't seem to be hitting the suits of armor... ^How's it casting shadows, then?|鎧には光が当たってないわ。なのにどうして影が出てるのかしら？
+345|K|Well, I suggest we turn the lights back on and push the circular button on the control panel.|とにかく部屋の照明をつけて、操作盤の丸いほうのボタンを押してみましょう。
+346|K|Perhaps that will illuminate our situation.|そうすれば、なにかわかるかもしれません。
+347||There are a couple lights on the wall at the back of the stage, but they don't seem quite like real spotlights.|舞台にはスポットライトのようで、スポットライトではなさそうな、丸い光がふたつ浮かんでいる。
+348||I should turn the lights back on and press the circle button on the control panel. ^Maybe that'll help...|部屋の照明を点けてから、操作盤の丸いほうのボタンを押してみよう。そうすれば謎が解けるかも……。
+354|Ali|Why does the shadow of the suit on the left have an axe?|これ、どういうこと？なんで左の鎧の影は斧を持ってるの？
+355|Sig|Hell if I know. ^Maybe it's a ghost...?|なんでと聞かれても、俺にもさっぱり……。心霊現象じゃないか？
+356|Ali|I don't think so.|そんなわけないでしょ。
+357|K|Perhaps we shouldn't concentrate on where the shadows came from...|今は、どうやってこの影が出たのかというカラクリを考えるより、
+358|K|But rather, what the shadows mean.|この影に込められた意味を考えてはいかがでしょう？
+359|Sig|What they mean, huh...|この影に込められた意味、か……。
+361||For some reason, the shadow behind the suit of armor on the left seems to be holding an axe.|左の鎧の背後には、なぜか【斧】を持った鎧の影が映し出されている。
+364||What if I made the suit of armor on the left hold the axe like it's doing in the shadow...?|この影と同じように、左の鎧に【斧】を持たせたらどうなるのだろう？
+368||There are lights hitting the stage.|舞台にライトが当たっている。
+370|Ali|So the lights turn on when you press the rectangular button.|四角いスイッチを押すと、ライトがこう当たるのね。
+371|Ali|I wouldn't think we'd be able to see any distinct shadows with the room lights on, but...|部屋の照明がついてると、影っていうのはほとんど映らなくなるけど……。
+372|Ali|It seems a little odd that we can't see _any_ shadows.|ここまで見事に影が出てないのも変ね。
+373|K|Should we turn off the room lights?|部屋の照明を消してみてはいかがですか？
+374|K|I believe the switch is near the exit.|確か室内の照明のスイッチは、出口扉の近くにあったはずです。
+375||There are lights shining on the stage, but something seems...off about them.|舞台にライトが当たっているが、どことなく不自然だ。
+376||I should turn off the lights. ^The switch should be near the exit...|室内の照明を落としてみよう。そのスイッチは出口扉の近くにあるらしい。
+381||The screen's white.|上部のモニターが白く光っている。
+385|Sig|Is this a password?|これは……パスワードか？
+386|K|Oh, well done!|おお、お見事です、シグマさん！
+387|K|This must be for the safe.|これはおそらく金庫を開くためのものでしょう。
+388|Ali|You did it!|やったわね、シグマ！
+389|Sig|This one's different...|さっき見たのとは違うパスワードか。
+390|K|A new password?|もうひとつの、別のパスワードでしょうか……？
+391|Sig|An automatic scoreboard, huh? Nice.|ダーツマシンか……。
+392|Ali|If we had some darts, we could play a game or two...|【ダーツの矢】があれば、ゲームができるかもしれないわね。
+393||A dartboard. ^If we had some darts, we could get a game going...|ダーツボードだ。【ダーツの矢】があれば、すぐにでもゲームを始めることができそうだが……。
+396|Ali|Good work!|すごいじゃない、シグマ！
+397|Ali|Looks like you got it!|正解だったみたいよ！
+398|K|Well done, Sigma.|やりましたね、シグマさん。
+399|K|Look, the screen has changed.|見てください。上部のモニターに変化が……。
+400|Ali|You tried a different solution this time, I see.|さっきとは違う答えを試したのね。
+401|Sig|Yeah, I did. Looks like it worked out.|ああ、成功だったみたいだ。
+402|Sig|See? The screen changed.|見ろ。モニターの表示が変わってる。
+403||Well, I tried using the same solution as before, but...|クリアしたようだが、矢を突き刺した位置はさっきと同じだ。
+404||The screen hasn't changed.|上部のモニターに変化はない。
+405||I've already solved the dart puzzle.|このダーツマシンの仕掛けはすでに解いた。
+406||...But I can't shake the feeling that there might be another solution...|だがもうひとつ、別の答えがあるような気も……。
+407|Sig|Looks like I won't be getting very far just tossing them randomly.|適当に３ヶ所刺してもダメそうだな。
+408|K|We may have to use our heads a bit for this one.|少し頭を使う必要がありそうですね。
+410|K|Have you noticed how the scoreboard is set up?|シグマさん、スコア表の仕組みにはお気づきですか？
+411|Sig|What do you mean?|どういうことだ？
+412|K|Well, the dartboard is rather colorful, isn't it?|このダーツの的は実にカラフルでしょう？
+413|Sig|Yeah. ^It's got target areas in red, blue, and green.|そうだな。赤・青・緑の３色に分かれてる。
+414|K|And the scoreboard seems to recognize that.|その的に矢を当てるとスコア表に数字が出るわけですが、
+415|K|If you hit a red area, the number appears in the red section, blue in the blue section, et cetera.|赤い的に当てれば赤い数字、青い的に当てれば青い数字と
+417|Sig|So you're saying it's not just the score that's important, but the color too?|つまりスコアの数字だけではなく、どの色の的に刺したのかも重要ってことか。
+418|K|Yes, I believe so.|ええ、そうだと思います。
+419|K|Do you know how the score is being calculated?|ところでシグマさん、スコア計算の仕方はわかりますか？
+420|Sig|Uh...addition? ^Beyond that...not really, I guess.|足し算だろ？それ以外はさっぱりだ。

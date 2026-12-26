@@ -1,0 +1,189 @@
+3|Eu já fui na frente e abri.
+5|O Dio tinha na mão um cartão-chave da Lua...
+6|Ele o girou entre os dedos, guardou no bolso e continuou:
+7|Não tem problema, né?
+8|Eu sabia que você e a Clover iam chegar logo, e além disso...
+9|...achei melhor resolver isso rápido, antes que vocês mudassem de ideia.
+10|O próximo Jogo AB...
+11|Argh...
+12|No armazém, além do Dio...
+13|...estavam a Alice e o K, que tinham aberto a porta verde...
+14|...a Phi, que tinha aberto a porta azul...
+15|...e a Clover, que tinha vindo atrás de mim.
+16|E os outros três... o Tenmyouji, a Luna e o Quark...?
+17|Estão na enfermaria.
+18|Nós pusemos o Quark-kun numa maca.
+19|O Tenmyouji-san e a Luna-san estão lá, cuidando dele...
+20|Ah, é...
+21|E como é que ele tá...?
+22|É difícil dizer...
+23|Por enquanto ele dorme profundamente, mas não sei o que está acontecendo dentro do corpo dele.
+24|Então não mudou nada...
+25|É o que parece.
+28|Aliás, em que tipo de sala vocês entraram, Sigma?
+29|Num laboratório de pesquisa biológica.
+30|Pesquisa biológica...?
+31|Quer dizer, onde estudam bactérias, vírus, DNA e coisas assim?
+32|É, parecia isso.
+33|Não havia antiviral lá, o Axelavir?
+36|Dei uma olhada rápida para o Dio e respondi:
+37|Não, nada...
+40|Ao meu lado, a Clover também mordia o lábio, de cara amarrada.
+41|Entendi...
+44|E vocês?
+45|Não acharam nada?
+46|Em silêncio, a Phi balançou a cabeça.
+47|A Alice e o K também abriram os braços, como se tivessem combinado.
+48|Hum... Então, o que fazemos agora?
+49|Ainda faltam uns 40 minutos para o fim da votação...
+50|E você, Alice, o que vai fazer?
+51|Fiquei curiosa com esse laboratório em que vocês entraram. Pensei em dar uma olhada lá...
+52|Então eu levo você.
+53|Eu agradeço.
+54|Acho que eu vou examinar a sala da Alice, do K e do Tenmyouji.
+55|Vocês podem ter deixado passar alguma coisa...
+56|Vai que o Axelavir tá lá...
+57|(Argh...
+58|Que cara de pau...)
+59|Então eu mesmo o levo até lá.
+60|E vocês, Sigma, Phi?
+61|O que vão fazer?
+62|Eu...
+63|Eu... deixa eu ver...
+64|Primeiro vou na enfermaria, ver como o Quark tá.
+65|Então eu vou com você.
+66|Bom, então vamos.
+67|Dizendo isso, a Alice saiu do armazém com a Clover pela porta magenta.
+68|Em seguida, o Dio e o K abriram a mesma porta e sumiram por ela.
+71|Bom...
+72|Vamos também?
+73|Não, espere.
+74|Antes disso, me mostre o diário.
+75|O diário...?
+76|O Dio me contou.
+77|Ele não me deu detalhes sobre a sala, só disse que vocês tinham achado um diário escrito numa língua incompreensível.
+78|E que estava com você. Então eu queria ver...
+80|Tá.
+81|Tirei o diário do bolso e o entreguei à Phi.
+82|Ela folheou as páginas. Depois de dar uma olhada geral, disse:
+84|Isto... é latim.
+85|Latim...?
+86|Você sabe ler?!
+87|Com tempo e um dicionário.
+88|Ah, então não sabe...
+89|O que você queria?
+90|Isto deve ser uma espécie de diário de pesquisa, escrito por um pesquisador.
+91|"Hoje fui passear com o Bob.
+92|Foi muito divertido"...
+93|Não é esse tipo de registro do dia a dia.
+94|É quase tudo termo técnico, não faço ideia do que está escrito...
+95|Dizendo isso, a Phi voltou a virar as páginas.
+96|De repente... a mão dela parou.
+99|Esta página, a 216, eu consigo entender mais ou menos.
+100|Só aqui não é um registro de pesquisa. Parece um desabafo de quem escreveu.
+101|O que tá escrito...?
+102|Não me apresse.
+103|Estou traduzindo na cabeça.
+104|Hum...
+113|Certo, entendi.
+114|Pelo visto, aqui fala sobre o Radical-6.
+115|Sobre... o Radical-6?
+116|Sim.
+117|Vou ler do começo.
+118|O Radical-6 tem a característica de reduzir a velocidade de processamento do cérebro a 1/√6.
+119|Ou seja, a velocidade do pensamento de quem se infecta com este vírus cai a 1/√6 do normal.
+120|Em números decimais, 1/√6 dá mais ou menos 0,408...
+121|Portanto, enquanto passa 1 segundo de tempo real no mundo, o infectado sente que só se passou 0,408 segundo.
+122|Da mesma forma, 10 segundos do mundo parecem uns 4 segundos para o infectado, e 100 segundos parecem 40. E se a referência for o infectado? Para ele, passou só 1 segundo, mas no mundo em volta já se passaram √6 segundos, ou seja, mais ou menos 2,45. Assim, 10 segundos do infectado são 24,5 segundos de tempo real, e 100 segundos são 245.
+126|Foi por isso que o vírus recebeu o nome de Radical-6.
+127|"RADICAL" não é outra coisa senão a raiz, o símbolo √.
+128|O nome também carrega outro sentido: o de radical, extremo, que é mais uma característica deste vírus.
+129|O Radical-6 desperta no infectado o impulso de tirar a própria vida.
+130|A relação de causa e efeito entre isso e a queda na velocidade do pensamento ainda não foi esclarecida, mas a maioria acredita que as duas coisas estejam ligadas. Pense bem.
+132|O infectado pelo Radical-6 sente como se todos os acontecimentos diante dele estivessem acelerados.
+133|Para ele, só se passaram 10 segundos, mas no mundo em volta já se passaram 24,5.
+134|Diante de um fenômeno desses, deve ser dificílimo manter a razão.
+135|Há também quem diga que, como uma enorme quantidade de informação entra no cérebro em pouco tempo, ele não dá conta de processar tudo, e a razão se confunde e fica paralisada.
+136|Seja como for, quem se infecta com o Radical-6 logo tenta tirar a própria vida. É a característica mais assustadora deste vírus.
+138|Acredita-se que o único tratamento seria um antiviral, mas até agora não conseguiram desenvolvê-lo.
+139|Se existir, em algum lugar deste mundo, alguém que tenha se infectado com o Radical-6 e cujo sistema imunológico tenha eliminado o vírus, talvez seja possível colher e cultivar os anticorpos dessa pessoa e produzir um remédio.
+140|Mas, por enquanto, não há notícia de ninguém assim. Por isso eu continuo pesquisando, dia após dia, em busca de outro jeito de exterminar o vírus.
+141|Se continuar assim, o antiviral provavelmente ainda vai levar uns 10 anos. Não, 20.
+142|Torço de coração para que a humanidade resista até lá.
+143|Agora, nas ruas da cidade, amontoam-se os corpos de quem se jogou para a morte.
+144|De todos os lados vem um cheiro de podridão, e o céu está coberto por uma nuvem negra de moscas.
+145|Os corvos também aumentaram. E os ratos andam pelas ruas como se fossem os donos delas.
+147|Só os gatos de rua que caçam esses ratos parecem cheios de vida. Que ironia.
+148|Os poucos não infectados que sobreviveram foram levados para os abrigos subterrâneos do governo.
+149|Até onde sei, são pouquíssimos...
+150|Mas, agora, a existência deles é a única esperança.
+151|Ah, Deus...
+152|Que haja luz no futuro deles...
+153|Ei, ei, tem coisa demais aí...
+154|Enfim, já entendi como é esse vírus.
+155|Quem se infecta tem a velocidade do pensamento reduzida a 1/√6 do normal, uns 40%...
+156|O importante não é essa parte.
+157|"O Radical-6 desperta no infectado o impulso de tirar a própria vida."
+158|É, tem razão...
+159|Então foi por isso que o Quark... fez aquilo...
+162|Há mais duas coisas que me intrigam.
+163|A primeira é a parte que diz que ainda não conseguiram desenvolver o antiviral.
+164|O que você acha?
+165|O que eu acho...?
+166|Não quer dizer que "ainda não" tinham conseguido quando escreveram este diário?
+167|Hoje já existe um remédio, o Axelavir...
+168|É, não é?
+169|Mas o diário também diz que o antiviral ainda ia levar de 10 a 20 anos.
+170|Espera, espera aí...
+171|A minha cabeça tá dando um nó...
+172|Pra começar, quando foi que escreveram isso que você acabou de ler?
+173|29 de dezembro...
+174|O ano não está escrito.
+175|Não é... deste ano, né...?
+176|É, imagino que não.
+179|Bom, a segunda...
+180|A segunda é a parte dos abrigos subterrâneos.
+181|Aquele artigo do jornal falava em isolar os infectados.
+182|Por isso, nós pensamos: "Será que aqui não é um desses lugares de isolamento?"
+183|Foi essa a nossa suspeita...
+184|Mas este diário sugere uma possibilidade totalmente oposta.
+185|"Os não infectados foram levados para os abrigos subterrâneos do governo."
+186|Ou seja, você quer dizer que aqui pode ser um desses abrigos?
+187|Que a gente não tava infectado com o vírus...
+188|E que, pra nossa segurança, pra proteger a gente, botaram todo mundo aqui...
+190|Não posso afirmar, mas é uma possibilidade.
+191|Mas o Quark já tá doente.
+192|Talvez o vírus tenha entrado por algum lugar.
+193|Não pode ser...
+194|Pense bem.
+195|Se for isso, muita coisa se encaixa.
+196|Fomos postos neste abrigo e, por muito tempo...
+197|Isso, por anos, por décadas, talvez tenham nos mantido dormindo.
+198|Nesse meio-tempo, veio a pandemia, escreveram aquele artigo do jornal, escreveram o diário...
+199|E, depois que o antiviral ficou pronto, a gente acordou?
+200|Isso.
+201|É só uma possibilidade, claro.
+204|Não, isso não faz sentido.
+205|Se tivessem protegido a gente depois de a pandemia começar, até dava pra entender... Mas não foi assim que aconteceu.
+207|Sequestraram a gente antes de a pandemia começar.
+208|Hum...
+209|E também não dá pra entender por que iam deixar a gente dormindo tanto tempo...
+210|Aliás, se for isso, o que é este Jogo Nonário?!
+211|Por que é que a gente tem que jogar um jogo destes, valendo a vida, dentro de um abrigo que o governo preparou?!
+216|É, isso é verdade...
+217|Não é...?
+218|Enfim, só com o jornal e o diário, falta informação.
+219|Vamos ver se há mais alguma pista.
+220|Mal acabou de dizer isso, a Phi correu para a porta magenta.
+221|Ei, você não ia pra enfermaria comigo?!
+222|Mudei de ideia!
+223|Depois me conte como o Quark está!
+224|Com essas palavras...
+225|...a Phi abriu a porta e saltou para o outro lado.
+228|Ai, ai...
+229|Murmurei, soltei um suspiro e fui sozinho para a enfermaria, em silêncio.
+2|Foi mal.
+4|Dio...
+79|A-Ah...
+97|Espere...
+189|Sim.

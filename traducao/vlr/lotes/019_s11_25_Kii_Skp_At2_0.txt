@@ -1,0 +1,25 @@
+0|K|This is the infirmary, then...|ここが医務室ですか……。
+1|K|We were able to walk right in, just like the note said.|本当にメモのとおり、入れましたね。
+2|Qua|That means you can come visit the lounge, too.|ってことは、ぼくたちが探索したラウンジにも行けるってことだね。
+3|Qua|You'd like it, Grandpa.|ああ、そうそうじっちゃん。
+4|Qua|There's lots of alcohol. They've even got some of your favorite.|ラウンジには、じっちゃんの大好きなお酒がたくさんあったよ。
+5|Ten|Oh ho! Well, that sounds great.|ほぅ～、そいつはありがたい。
+6|Ten|Maybe I'll go have a drink later.|あとで１杯、引っかけに行くとするかのぉ。
+7|Dio|The hell, man? How are you so damn calm?|なにのん気なこと言ってんだよ。
+8|nov|Wait...|ん？
+9|nov|"Grandpa?"|じっちゃん……？
+10|nov|Did Tenmyouji and Quark know each other?|天明寺とクォークは知り合い？
+11|nov|Were they actually related?|というか血縁関係にあるのか？
+12|nov|I was about to ask when something else caught my attention...|たずねようとしたそのとき――/ふと、背後から声が聞こえてきた。
+13|nov|Someone behind the divider was talking to someone else.|ついたての向こう側、誰かが小声でささやきあっている。
+14|nov|I snuck a look around...|のぞき込んでみると……/そこにいたのはアリスと四葉だった。
+15|Clo|Do you think there's a connection...?|ねえ、これってやっぱり関係あるのかな……？
+16|Ali|I can't be sure yet, but there's no way this is all just coincidence.|まだわからないけど……偶然なんてことはありえないし……。
+17|Clo|Yeah. There's even a Zero...|うん、ゼロの名前も気になるよね……。
+18|Ali|Whatever it is that's going on, we need to get in touch with headquarters, and fast.|とにかく、まずは本部と連絡を取る方法を探さないと……。
+19|Clo|Yeah, I agree.|そうだね……。
+20|Clo|They've probably figured out we're gone by now...|私たちがいなくなったことには気づいてると思うけど……。
+21|Ali|Yeah...|ええ……。
+22|Clo|Do you think they'll find us?|みんな、見つけてくれるかな、私たちのこと……。
+23|Ali|Let's hope so.|彼らを信じましょう。
+24|sem|(How are these two connected...?)|（一体……どういう関係なんだ、このふたりは……）

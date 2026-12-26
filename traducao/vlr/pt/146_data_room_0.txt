@@ -1,0 +1,324 @@
+0|Rolei o cilindro com tinta em cima do papel.
+1|Aí o desenho do cilindro passou pra folha pautada...
+2|Ué? Tem alguma coisa escrita na contracapa deste livro!
+3|Sigma, parece que na contracapa deste livro também tem alguma coisa escrita.
+4|Neste aqui também. Tem alguma coisa escrita na contracapa.
+5|E neste também. ^Tem alguma coisa escrita na contracapa...
+6|Um livro de capa dura azul. ^¶O título é "THE STAIRWAY".
+7|Na contracapa deste livro está escrito "GO UP" e "A-05-02".
+8|Um livro chamado "THE STAIRWAY". ^¶Atrás tá escrito "GO UP" e "A-05-02".
+10|O título deste livro é "THE STAIRWAY", não é?
+11|É, sim.
+12|Atrás está escrito "GO UP"... Não havia um livro com esse mesmo nome?
+14|Existe um outro livro chamado "GO UP". O que será que isso quer dizer?
+15|Será que este "GO UP" e este "A-05-02" da contracapa foram trocados com os daquele livro?
+16|Quer dizer que era pra isso tá escrito no livro "GO UP"...?
+17|Sim.
+18|Acho que, na verdade, o "A-05-02" deveria estar escrito no livro "GO UP"...
+19|Um livro chamado "THE STAIRWAY".
+20|Será que confundiram com o livro "GO UP"?
+21|Na contracapa dele tá escrito "GO UP" e "A-05-02".
+23|Sigma-san, sobre o "GO UP" e o "A-05-02" que estão na contracapa...
+24|Na verdade, era para eles estarem escritos no livro "GO UP", não era?
+25|Se for assim, isso não quer dizer que o livro "GO UP" tem a ver com a prateleira "A-05-02"?
+26|Ou seja, é pra guardar o livro "GO UP" na prateleira "A-05".
+28|O que escreveram por engano na contracapa parece querer dizer: "guarde o livro GO UP na prateleira A-05".
+29|Um livro de capa dura vermelha. ^¶O título é "GO UP".
+30|Na contracapa deste livro está escrito "THE STAIRWAY" e "B-06-30".
+31|Um livro chamado "GO UP".
+32|Atrás tá escrito "THE STAIRWAY" e "B-06-30".
+35|O título deste livro é "GO UP", não é?
+36|É, na capa tá escrito "GO UP".
+37|Atrás está escrito "THE STAIRWAY"... Não havia um livro com esse mesmo nome?
+40|Existe um outro livro chamado "THE STAIRWAY". O que será que isso quer dizer?
+41|Será que este "THE STAIRWAY" e este "B-06-30" da contracapa foram trocados com os daquele livro?
+42|Quer dizer que era pra isso tá escrito no livro "THE STAIRWAY"?
+43|Sim.
+44|Acho que, na verdade, o "B-06-30" deveria estar escrito no livro "THE STAIRWAY"...
+46|Será que confundiram com o livro "THE STAIRWAY"?
+47|Na contracapa dele tá escrito "THE STAIRWAY" e "B-06-30".
+49|Sigma-san, sobre o "THE STAIRWAY" e o "B-06-30" que estão na contracapa...
+50|Na verdade, era para eles estarem escritos no livro "THE STAIRWAY", não era?
+51|Se for assim, isso não quer dizer que o livro "THE STAIRWAY" tem a ver com a prateleira "B-06-30"?
+52|Ou seja, é pra guardar o livro "THE STAIRWAY" na prateleira "B-06".
+54|O que escreveram por engano na contracapa parece querer dizer: "guarde o livro THE STAIRWAY na prateleira B-06".
+55|Um livro de capa dura laranja. ^¶O título é "AND LION".
+56|Na contracapa deste livro está escrito "TO THE SUN" e "C-05-18".
+57|Um livro chamado "AND LION". ^¶Atrás tá escrito "TO THE SUN" e "C-05-18".
+59|O título deste livro é "AND LION", não é?
+60|É, na capa tá escrito "AND LION".
+61|Atrás está escrito "TO THE SUN"... Não havia um livro com esse mesmo nome?
+63|Existe um outro livro chamado "TO THE SUN". O que será que isso quer dizer?
+64|Será que este "TO THE SUN" e este "C-05-18" da contracapa foram trocados com os daquele livro?
+65|Quer dizer que era pra isso tá escrito no livro "TO THE SUN"...?
+66|Sim.
+67|Acho que, na verdade, o "C-05-18" deveria estar escrito no livro "TO THE SUN"...
+68|Um livro chamado "AND LION".
+69|Será que confundiram com o livro "TO THE SUN"?
+70|Na contracapa dele tá escrito "TO THE SUN" e "C-05-18".
+72|Sigma-san, sobre o "TO THE SUN" e o "C-05-18" que estão na contracapa...
+73|Na verdade, era para eles estarem escritos no livro "TO THE SUN", não era?
+74|Se for assim, isso não quer dizer que o livro "TO THE SUN" tem a ver com a prateleira "C-05-18"?
+75|Ou seja, é pra guardar o livro "TO THE SUN" na prateleira "C-05".
+77|O que escreveram por engano na contracapa parece querer dizer: "guarde o livro TO THE SUN na prateleira C-05".
+78|Um livro de capa dura verde. ^¶O título é "TO THE SUN".
+79|Na contracapa deste livro está escrito "AND LION" e "D-07-03".
+80|Um livro chamado "TO THE SUN". ^¶Atrás tá escrito "AND LION" e "D-07-03".
+82|O título deste livro é "TO THE SUN", não é?
+83|É, na capa tá escrito "TO THE SUN".
+84|Atrás está escrito "AND LION"... Não havia um livro com esse mesmo nome?
+86|Existe um outro livro chamado "AND LION". O que será que isso quer dizer?
+87|Será que este "AND LION" e este "D-07-03" da contracapa foram trocados com os daquele livro?
+88|Quer dizer que era pra isso tá escrito no livro "AND LION"?
+89|Sim.
+90|Acho que, na verdade, o "D-07-03" deveria estar escrito no livro "AND LION"...
+91|Um livro chamado "TO THE SUN".
+92|Será que confundiram com o livro "AND LION"?
+93|Na contracapa dele tá escrito "AND LION" e "D-07-03".
+95|Sigma-san, sobre o "AND LION" e o "D-07-03" que estão na contracapa...
+96|Na verdade, era para eles estarem escritos no livro "AND LION", não era?
+97|Se for assim, isso não quer dizer que o livro "AND LION" tem a ver com a prateleira "D-07-03"?
+98|Ou seja, é pra guardar o livro "AND LION" na prateleira "D-07".
+100|O que escreveram por engano na contracapa parece querer dizer: "guarde o livro AND LION na prateleira D-07".
+101|Ha, ha, ha, que boneco de cachorro esquisito.
+102|Cachorro...?
+103|Eu acho que é um leão...
+104|Isto é um leão? ^Mas, olhando assim, só pode ser...
+105|É um leão, pô.
+106|Ah, esperem um pouco. ^Esse leão não tem um zíper nas costas?
+107|Vamos abrir!
+108|É o cartão de memória que tava dentro do bicho de pelúcia.
+109|O cartão de memória que tava dentro do bicho de pelúcia.
+111|Se é um cartão de memória, será que é pra enfiar em algum lugar?
+112|Se eu enfiar este cartão de memória em algum lugar...
+113|É uma caixinha de música, daquelas de cilindro. ^Mas ela não toca, viu?
+114|Não vejo onde se dá corda. ^Vamos examinar o movimento que há dentro dela?
+115|Movimento?
+116|É a parte mecânica da caixinha de música, que inclui o cilindro.
+117|Mas ele está preso na caixa com parafusos Phillips. Assim, não dá para tirar.
+118|Uma caixinha de música de cilindro que não toca. ^O movimento tá preso com parafusos Phillips.
+119|O movimento desta caixinha de música tá preso com parafusos Phillips, né?
+120|Está, sim... ^Será que não há um jeito de tirar esses parafusos?
+121|Acho que dá para tirar se nós os _combinarmos_ com uma ferramenta que sirva neles...
+122|Uma caixinha de música de cilindro que não toca.
+123|Parece que dá pra desmontar se eu _combinar_ ela com uma ferramenta que sirva nos parafusos Phillips.
+124|É uma chave Phillips.
+125|Numa sala cheia de livros, pra que serve uma chave de fenda?
+126|Será que não é pra quando você tá lendo um livro difícil, fica tipo "aaaah!", e aí quer fazer "aaaah!" nele?
+127|Não entendi nada do que você falou...
+128|Uma chave Phillips.
+129|Uma chave de fenda, normalmente, serve pra girar parafusos, né?
+130|É.
+131|E as coisas que têm parafuso são poucas, tipo máquinas e brinquedos, não são?
+132|Saquei. ^Não serve só pra máquina grande. Serve também pra um brinquedo que caiba na mão.
+133|Por isso, se tiver alguma coisa assim, é só _combinar_ ela com a chave Phillips.
+134|Uma chave Phillips. ^É só _combinar_ ela com alguma coisa em que ela sirva.
+135|A gente tirou os parafusos, mas a única coisa que deu pra pegar foi o cilindro.
+136|Então quer dizer que este cilindro deve ter algum significado.
+137|O cilindro que eu tirei da caixinha de música.
+138|Mas este cilindro... ^como será que se usa?
+139|Hum... ^Sozinho ele não serve pra nada. Será que não é pra usar junto com alguma outra coisa?
+140|O cilindro que eu tirei da caixinha de música. ^Preciso achar alguma coisa que dê pra usar com ele.
+141|Bom, como você acha que se usa este cilindro?
+142|Que tal passar tinta nele?
+143|Passar... tinta?
+144|Vai, vai, experimenta.
+145|Você tem alguma ideia?
+146|Tenho. ^Por isso, pode pôr bastante tinta nele.
+147|O cilindro que eu tirei da caixinha de música. ^A Clover falou pra eu pôr tinta nele...
+148|É o cilindro com a tinta que eu passei.
+149|O que você vai fazer com ele?
+150|Hum...
+151|O cilindro da caixinha de música, todo coberto de tinta.
+152|Ei, Clover, o que eu faço com isto?
+153|Na verdade, só esse cilindro não adianta nada. ^Precisa de alguma coisa tipo papel.
+154|Papel? ^Eu não tenho papel nenhum.
+155|Então vamos procurar. ^Não um livro, mas um papel em que dê pra escrever...
+156|O cilindro com tinta. ^Pelo que a Clover falou, além dele, precisa de papel.
+157|E aí, Clover... ^o que eu faço com este cilindro todo coberto de tinta?
+158|É só rolar ele em cima do papel. ^Assim, ó, rola, rola...
+159|E o que é que isso vai dar?
+160|Ele tá com tinta, então o desenho das partes salientes deve passar pro papel, não acha?
+161|O desenho... das partes salientes?
+162|Para de perguntar e experimenta logo!
+163|O cilindro da caixinha de música, todo coberto de tinta azul.
+164|Vou fazer o que a Clover falou e rolar ele em cima da _folha pautada_, pra ver no que dá.
+165|"INK"... ^Este líquido azul-escuro no vidro é tinta, né?
+166|Tinta lembra caneta-tinteiro, mas... ^não me lembro de ter visto nenhuma nesta sala.
+167|Bom, acho que tinta não serve só para pôr em caneta-tinteiro...
+168|O vidro de tinta que tava em cima da mesa.
+171|É um papel. Tem umas linhas bem clarinhas.
+172|É uma folha pautada.
+173|Hum, não tem nada escrito nela.
+174|Uma folha pautada, sem nada escrito.
+177|Você rolou o cilindro com tinta em cima do papel, não foi?
+178|O desenho azul é a tinta que tava nas pontas salientes do cilindro e passou pro papel.
+179|Tem um desenho azul na folha pautada...
+182|É um dado vermelho. Parece um dado bem comum.
+183|Um dado vermelho.
+186|É um dado verde. ^Parece que não tem truque nenhum.
+187|Quando alguém fala isso, aí é que parece suspeito, né?
+188|Mas não tem nada mesmo. É um dado normal.
+189|Um dado verde.
+192|É um dado azul bem comum.
+193|Um dado azul.
+196|É um peso de balança. Tá escrito "50 g".
+197|Usa-se para pesar coisas na balança. Não sei se tem alguma outra utilidade...
+198|Numa guerra de bola de neve, pondo um destes no meio da bola, vira uma arma mortal.
+199|Só você mesmo para usar isso assim, Sigma-san!
+200|Um peso de balança com "50 g" escrito. ^Dá pra usar pra pesar coisas na balança.
+203|Não tem nada escrito na capa. ^Que livro será?
+204|Vamos ver dentro.
+205|N-Não consigo ler...
+206|Parece latim...
+207|É...
+208|Agora só falta examinar o marcador, né?
+209|O marcador... ^Vou puxar pra ver.
+210|É o marcador que tava no meio do livro.
+211|Tem um desenho estranho nele. ^Vermelho, azul e verde... ^Parece um monte de quadrados de três cores, um do lado do outro.
+212|No marcador tem um desenho que parece um monte de quadrados vermelhos, azuis e verdes, um do lado do outro.
+215|A chave que tava no cofre. ^Com ela, deve dar pra abrir a porta de saída...
+216|O que será? Tem um livro aqui que destoa...
+217|Ele é diferente dos outros.
+218|Vamos examinar um pouco este livro.
+219|Este também não combina com os livros em volta.
+220|Vamos levar.
+221|Mais um livro diferente dos outros...
+222|Já é o terceiro...
+223|Será que este é o último livro que chama atenção?
+224|Olhei tudo em volta, e parece que não há mais nenhum livro suspeito.
+225|Q-Que barulho foi esse...?
+226|Esse barulho veio do outro lado da parede, né?
+227|Da parede, não. Veio da estante da frente.
+228|O-O que vai acontecer...?
+229|A estante... afundou no chão?
+230|Era um mecanismo. Pondo os livros no lugar certo, a estante se move.
+231|Ficou em degraus. Parece uma escada...
+232|Se é uma escada, então dá pra subir nela...
+233|A estante está abaixada.
+234|Não tem mais nada lá em cima... ^Acho que não preciso mais subir.
+235|A estante tá abaixada. ^Acho que não preciso mais subir nela.
+236|O topo da estante é mais estreito do que eu pensava.
+237|Quer que eu vá?
+238|Com essa roupa cheia de babado, você não vai conseguir se mexer. Não é perigoso?
+239|Mas, se eu levantar a saia, acho que consigo...
+240|E, além disso, tem um certo sujeitinho... de quatro no chão, olhando pra cima...
+241|S-Sigma-san...?
+242|O que você tá fazendo?
+243|A-A minha lente de contato caiu.
+244|Você não usa lente de contato!
+245|Ai!
+246|Sigma, sobe você.
+247|Tá...
+248|Isto é... ^um bicho de pelúcia?
+249|Não vejo mais nada de suspeito...
+250|O jeito é levar isto aqui.
+251|Bom...
+252|Daqui pra frente não tem mais saída...
+253|Ei, Sigma, ainda não acabou?
+254|Encontrou alguma coisa suspeita?
+255|Já tô descendo.
+256|E aí? ^Tinha alguma coisa em cima da estante?
+257|Não vi nenhum botão nem mecanismo.
+258|Então a única coisa que você achou foi esse bicho de pelúcia debaixo do braço, Sigma-san?
+259|É, foi só isto.
+260|Tem um monte de livros em latim na estante.
+262|Parece que todos os livros da estante estão em latim.
+263|Luna, você consegue ler?
+264|Não... ^Desculpe...
+265|Não precisa pedir desculpa...
+266|E você, Clover?
+267|É claro que não.
+268|Tem um monte de livros em latim. ^Não faço a menor ideia do que tá escrito neles.
+269|Livros, livros, livros... ^Em cima, embaixo, é livro por todo lado.
+270|Mas tem só um livro nesta estante que chama atenção, né?
+271|Que tal a gente dar uma olhada nele?
+272|Nesta estante aqui também tem um livro que chama muita atenção.
+273|Nesta também tem. Um livro que chama atenção...
+274|De novo. ^Nesta estante também tem um só que chama atenção...
+275|Passando o olho pelas estantes, reparei que tem uns livros que chamam muita atenção.
+276|A prateleira 1 da estante que, na tabela, fica na ponta esquerda.
+278|Prateleira 1 da estante A. ^É a "A-01".
+279|A prateleira "A-01".
+280|A prateleira 2 da estante que, na tabela, fica na ponta esquerda.
+282|Prateleira 2 da estante A. ^É a "A-02".
+283|A prateleira "A-02".
+284|A prateleira 3 da estante que, na tabela, fica na ponta esquerda.
+286|Prateleira 3 da estante A. ^É a "A-03".
+287|A prateleira "A-03".
+288|A prateleira 4 da estante que, na tabela, fica na ponta esquerda.
+290|Prateleira 4 da estante A. ^É a "A-04".
+291|A prateleira "A-04".
+292|A prateleira 5 da estante que, na tabela, fica na ponta esquerda.
+294|Prateleira 5 da estante A. ^É a "A-05".
+295|A prateleira "A-05".
+296|A prateleira 6 da estante que, na tabela, fica na ponta esquerda.
+298|Prateleira 6 da estante A. ^É a "A-06".
+299|A prateleira "A-06".
+300|A prateleira 7 da estante que, na tabela, fica na ponta esquerda.
+302|Prateleira 7 da estante A. ^É a "A-07".
+303|A prateleira "A-07".
+304|A prateleira 8 da estante que, na tabela, fica na ponta esquerda.
+306|Prateleira 8 da estante A. ^É a "A-08".
+307|A prateleira "A-08".
+308|A prateleira 1 da estante que, na tabela, é a segunda da esquerda pra direita.
+310|Prateleira 1 da estante B. ^É a "B-01".
+311|A prateleira "B-01".
+312|A prateleira 2 da estante que, na tabela, é a segunda da esquerda pra direita.
+314|Prateleira 2 da estante B. ^É a "B-02".
+315|A prateleira "B-02".
+316|A prateleira 3 da estante que, na tabela, é a segunda da esquerda pra direita.
+318|Prateleira 3 da estante B. ^É a "B-03".
+319|A prateleira "B-03".
+320|A prateleira 4 da estante que, na tabela, é a segunda da esquerda pra direita.
+322|Prateleira 4 da estante B. ^É a "B-04".
+323|A prateleira "B-04".
+324|A prateleira 5 da estante que, na tabela, é a segunda da esquerda pra direita.
+326|Prateleira 5 da estante B. ^É a "B-05".
+327|A prateleira "B-05".
+328|A prateleira 6 da estante que, na tabela, é a segunda da esquerda pra direita.
+330|Prateleira 6 da estante B. ^É a "B-06".
+331|A prateleira "B-06".
+332|A prateleira 7 da estante que, na tabela, é a segunda da esquerda pra direita.
+334|Prateleira 7 da estante B. ^É a "B-07".
+335|A prateleira "B-07".
+336|A prateleira 8 da estante que, na tabela, é a segunda da esquerda pra direita.
+338|Prateleira 8 da estante B. ^É a "B-08".
+339|A prateleira "B-08".
+340|A prateleira 1 da estante que, na tabela, é a terceira da esquerda pra direita.
+342|Prateleira 1 da estante C. ^É a "C-01".
+343|A prateleira "C-01".
+344|A prateleira 2 da estante que, na tabela, é a terceira da esquerda pra direita.
+346|Prateleira 2 da estante C. ^É a "C-02".
+347|A prateleira "C-02".
+348|A prateleira 3 da estante que, na tabela, é a terceira da esquerda pra direita.
+350|Prateleira 3 da estante C. ^É a "C-03".
+351|A prateleira "C-03".
+352|A prateleira 4 da estante que, na tabela, é a terceira da esquerda pra direita.
+354|Prateleira 4 da estante C. ^É a "C-04".
+355|A prateleira "C-04".
+356|A prateleira 5 da estante que, na tabela, é a terceira da esquerda pra direita.
+358|Prateleira 5 da estante C. ^É a "C-05".
+359|A prateleira "C-05".
+360|A prateleira 6 da estante que, na tabela, é a terceira da esquerda pra direita.
+362|Prateleira 6 da estante C. ^É a "C-06".
+363|A prateleira "C-06".
+364|A prateleira 7 da estante que, na tabela, é a terceira da esquerda pra direita.
+366|Prateleira 7 da estante C. ^É a "C-07".
+367|A prateleira "C-07".
+368|A prateleira 8 da estante que, na tabela, é a terceira da esquerda pra direita.
+370|Prateleira 8 da estante C. ^É a "C-08".
+371|A prateleira "C-08".
+372|A prateleira 1 da estante que, na tabela, fica na ponta direita.
+374|Prateleira 1 da estante D. ^É a "D-01".
+375|A prateleira "D-01".
+376|A prateleira 2 da estante que, na tabela, fica na ponta direita.
+378|Prateleira 2 da estante D. ^É a "D-02".
+379|A prateleira "D-02".
+380|A prateleira 3 da estante que, na tabela, fica na ponta direita.
+382|Prateleira 3 da estante D. ^É a "D-03".
+383|A prateleira "D-03".
+384|A prateleira 4 da estante que, na tabela, fica na ponta direita.
+386|Prateleira 4 da estante D. ^É a "D-04".
+387|A prateleira "D-04".
+388|A prateleira 5 da estante que, na tabela, fica na ponta direita.

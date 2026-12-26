@@ -1,0 +1,128 @@
+337|四葉|I was suspicious of everybody, and I was angry and miserable...|本当は、絶望と、不信と、憎しみでいっぱいだったけど……。
+338|四葉|But because I had this 4-leaf clover...|でも……この四つ葉のクローバーがあったから……。
+339|四葉|Because of what you said to me, I...|淳平の言葉を……聞いてたから……。だから私…………。
+340|淳平|Y-Yeah...|お、おう……。
+341||Junpei hadn't thought his words would have had such an effect on her.|さすがにそこまでの効果があるとは思いもよらなかった。
+342||⑳f2.Her⑳f0. words were making him feel a little awkward.|淳平はなんとなく気恥ずかしい想いを抱いた。
+343|四葉|Thank you so much, Junpei.|ありがとう、淳平……。
+344||She looked up at him.|うわめづかいにこちらを見上げてくる四葉……。
+345||He scratched his nose and pretended to notice something interesting somewhere else in the room.|淳平は鼻の頭をぽりぽりと掻いて視線をそらした。
+347|淳平|If you really wanna thank somebody, you should be thanking Santa.|礼だったら、サンタに言ってくれよ。
+348|四葉|Santa? Why?|サンタに……？　どうして……？　
+349|淳平|Well, he was the one who gave me that thing.|その四つ葉のクローバー、実はサンタからもらったものなんだ。
+350|淳平|And the words for each leaf? I got that from him too.|４つのリーフワードも、サンタから教えてもらったもので……。
+351|四葉|...|…………。
+352|淳平|...|…………。
+353|四葉|...|……………………。
+354|淳平|...?|………………？？？　
+355||Then suddenly--|次の瞬間だった――。
+356||Clover broke away from Junpei.|突如、四葉が飛びのくように淳平の胸元から離れた。
+357|淳平|Huh?|……え？　
+358||He looked confused. He hadn't thought she'd react ⑳f2.that⑳f0. poorly...|キツネにつままれたように立ち尽くす淳平……。
+359||Clover began to pace across the room.|そんな淳平のことなどかまいもせずに、四葉はうろうろと室内を歩き始めた。
+360||6 steps to the left... ^6 steps to the right... ^Another 6 to the left... ^And then she stopped.|左に６歩……。^右に６歩……。^ふたたび左に６歩進んで、四葉はぴたりと足を止めた。
+361|四葉|Did...did Santa really tell you those things?|ねえ？　それって本当に……サンタから聞いたの？　
+362||Her eyes were serious, but not angry.|糸のように目を細めて、四葉がたずねてくる。
+364|淳平|Y-Yeah, he did...|あ、ああ……。そうだけど……。
+365|淳平|Did I, uh, say something wrong?|なんか俺、まずいこと、言ったかな……？　
+366|四葉|Oh, no. Not at all.|ううん、まずくない。全然まずくなんかない。
+367|四葉|In fact... This could be really good news. ...I think.|むしろ、私とお兄ちゃんにとっては朗報……だと思う。たぶんね。
+368|淳平|You think?|たぶん？　
+369|四葉|Santa knew about the words and the clover...|サンタは四つ葉のクローバーのリーフワードを知ってた。
+370|四葉|The only people who should know about that are the other subjects...|知ってたってことはたぶん……仲間だと思うの。
+371|淳平|Subjects?|仲間……って？　
+372|四葉|The other people who were in the experiment 9 years ago, with my brother and me.|私やお兄ちゃんと同じで、９年前の、実験の、被験者だったってこと。
+373|淳平|...|――――――――
+374|四葉|But, he's blind...|だけど、お兄ちゃんは目が見えないでしょ？　
+375|四葉|And I was part of the Nevada test group...|それに私は、ネバダの実験棟のほうのメンバーだったし……。
+376|四葉|So neither of us would be able to recognize the faces of the people who were on this boat.|だから、私もお兄ちゃんも、船のほうのメンバーの顔は、知らなくて……。
+377|淳平|Whoa whoa whoa whoa! Time out!|ちょ、ちょ、ちょ、ちょ――ちょっとタイムだ！　
+378||Junpei held up his hands.|淳平はあわてて話をさえぎった。
+379||He took a deep breath, and let it out.|大きく息を吸い、ごくりと唾を呑み、気功師のように両手をのばして告げる。
+380|淳平|Let's just...calm down for a second, okay?|とにかく……とにかく落ち着こう、な？　
+381|淳平|Start from the top.|１から順番に聞かせてくれ。
+382|淳平|Don't start with the end, and then jump to the middle.|１００から始めるな。突然５０に飛んだりしないでくれ。
+383|淳平|You gotta start with 1, and then move to 2, and 3, and 4, and so on.|１からだ。１から順番に、２、３、４、５と積み上げていこう。
+384|淳平|If you don't tell me stuff in the right order, I'm never gonna be able to figure it out.|そうしないと、なにがなんだかさっぱりわからないから……。
+385|四葉|Okay...|うん……。
+386||Clover nodded.|こくり……四葉はうなずいた。
+387|淳平|All right. Let's start with this experiment.|それじゃあまずは、実験のことについて聞こう。
+388|淳平|What happened on this boat 9 years ago?|９年前、この船で、なにが行なわれたんだ……？　
+389|四葉|Do you know about morphogenetic fields?|形態形成場仮説って……知ってる？　
+390|淳平|Morphogenetic fields...|形態形成場……仮説……。
+391||He did, and the realization sent chills down Junpei's spine.|知っていた……。^淳平は背筋にひやりとしたものを覚えた。
+392|八代|All right, how about this...|じゃあ……こう言ったらわかってもらえるかしら？　
+393|八代|"Theory of the Telepathic Mechanism".|『テレパシーのメカニズムに関する仮説』
+394|淳平|I think Lotus mentioned something like that...|たしか、八代がそんなことを言っていた……。
+395||Junpei recounted what Lotus had told him earlier.|淳平は今思い出した八代の言葉をそっくりそのまま伝えた。
+396||Clover nodded.|すると四葉は……
+397|四葉|Hmm... Telepathy, huh...|うーん……テレパシーか……。
+398|四葉|Well, that's not really it, but I suppose it's similar.|ちょっと違うんだけど、まあ、似たようなもんかな……。
+399|淳平|So they were testing telepathy on this ship?|そのテレパシーの実験が、この船で、行なわれたのか？　
+400|四葉|Yeah, I guess so.|そう。
+401|淳平|So... What exactly did they have you guys do?|具体的には、どんなふうに……？　
+402|四葉|The same thing that we're doing now. Exactly the same thing.|今と同じだよ。今とまったく同じことが行なわれたの。
+403|淳平|What?|同じって？　
+404|四葉|The Nonary Game.|ノナリーゲームのこと。
+405|四葉|9 people were put on this boat, and 9 others were put in the building in Nevada, and the game started.|この船と、ネバダの実験棟で、それぞれ９人ずつに分かれてゲームが……。
+406||Junpei grabbed the sides of his head.|淳平は頭を抱えた。^顔をしかめてたずねる。
+407|淳平|Look, I'm sorry, but I don't get it...|すまん……。まったく意味がわからないんだが……。
+408|淳平|What do the Nonary Game and some telepathy experiment have to do with each other?|ノナリーゲームとテレパシーの実験――
+409|淳平|Am I missing something here?|このふたつにどんな関係があるっていうんだ……？　
+410||Clover bit her lip.|四葉はくちびるを噛んで苦悶の表情を浮かべた。
+411||She blinked back sudden tears. ^What had happened to her in Nevada...?|悲しくうるんだ瞳をふらふらとさまよわせながら答える。
+412|四葉|The ability to access a morphogenetic field is affected by a couple of things...|形態形成場にアクセスする能力は、ふたつの要素によって増強されるの……。
+413|四葉|The first is "epiphany"... And the other is "danger"...|ひとつは『ひらめき』……もうひとつは『危機』……。
+414|四葉|You know how sometimes when you're up against a really tough problem and then the answer just kind of pops in your head?|なにか難問にぶつかったとき、悩んで悩んで悩み抜いた末にふっと何気なく解法が見つかる瞬間ってあるでしょう……？　
+415|四葉|That's an "epiphany".|要するに――『ひらめき』
+416|四葉|And what you learn from the epiphany can be transmitted with telepathy.|そのひらめきによって得られた情報が、テレパシーとしては一番伝わりやすいんだ。
+417|四葉|When you add danger to that equation, then it gets easier to transmit that information over telepathy.|それに『危機』が加わると、さらに情報は伝わりやすくなるの。
+418|淳平|So you're saying the Nonary Game was supposed to introduce that element of danger...|もしかして、その『危機』を与えるために、ノナリーゲームが使われたと……？　
+419|四葉|Yeah, but... It couldn't be just any old danger...|うん……。それも、ちょっとやそっとの『危機』じゃなくて……。
+420|四葉|It had to be life and death.|本当に、死ぬか生きるかの瀬戸際のところまで追い詰められて……。
+421|四葉|And... And...|それで……。それで……。
+422|四葉|Someone did...actually die... A girl...|実際に……ひとり亡くなっちゃったの……。女の子が……。
+423|淳平|...|…………。
+424||Junpei felt the sudden grip of despair on his heart.|胸の底に、悲しげな声色がずしりと響いた。
+425||Something deep and distant and powerful squeezed, and for a moment he felt very, very empty and alone.|心臓をぐしゃりとわしづかみにされたような衝撃を覚えた。
+426|四葉|She was on the boat, with my brother...|その子は……お兄ちゃんと同じで、船のほうのチームにいて……。
+427|四葉|I was in Nevada...|でも私は、さっきも言ったけど、ネバダのほうにいたから……。
+428|四葉|I never met her, but...|だから私は、その子に会ったことは、ないんだけど……。
+429|四葉|I did hear her name...|ただ……名前だけは……わかってて……。
+430|淳平|...|……………………。
+431|四葉|Her name was... Um...|その子の名前は……。名前は……確か………………
+432||The sound of the door opening was like a gunshot.|ドアの開く音が聞こえてきた。
+433||Junpei spun around.|淳平は弾かれたように振り向いた。
+434|一宮|Oh, my apologies. I seem to have disturbed you.|おっと……。どうやらまたしても取り込み中だったようだね。
+435|淳平|Ace...|一宮……。
+436|一宮|You 2 must have strong stomachs.|それにしても、きみたちの心臓はたいしたものだな。
+437|一宮|I can't imagine how you could stay in this room for so long...|よくこんな部屋に長時間とどまっていられるね。
+438||Ace glanced down at the floor...|一宮の視線が床の上へと向かう。
+439||At the corpse, covered in blood...|そこには血まみれになった男の死体が横たわっていた。
+440|一宮|At any rate... Junpei, would you be so kind as to come and help me with something?|とにかく……淳平くん、そろそろこっちのほうも手伝ってもらえないかな？　
+441|一宮|I'm having a little trouble, and I could really use your assistance.|捜索に行き詰まっててね。力を貸してほしいんだ。
+442|淳平|...|…………。
+443|一宮|Come on, it'll only take a moment.|さあ、来てくれ。
+444||With that, he turned and walked back toward the communications office.|一宮はそう言って、通信室の中へと戻っていった。
+445||Clover waited until he was out of sight, then spoke in a small, quiet voice.|それを見届けてから、四葉が小さな声でささやいた。
+446|四葉|I don't want Ace to hear us... We can talk about this later...|一宮に聞かれたくないの……。話の続きはまた後で……。
+447|淳平|Huh? Hey, wait!|えっ……？　おい、ちょっと待てよ――！　
+448||Clover ignored him.|引き止める声も聞かずに、四葉が淳平のもとを離れる。
+449||From outside, Junpei could hear Ace calling.|続けて、隣の部屋から催促の声が届いた。
+450|一宮|Junpei! What are you doing in there? Hurry up!|おい、淳平くん、なにをしてるんだ、早くしてくれ！　
+451|淳平|...|…………。
+452|淳平|Arg!|チッ……！　
+453||Grumbling to himself, Junpei stomped off toward the communications office.|淳平は舌打ちをして首を振り、通信室の中へと飛び込んでいった。
+454||...|……………………。
+455||...|…………。
+456|四葉|I know it's important to figure out who this guy is, but...|ねえ、この男について考えるのも大事かもしれないけど……
+457|四葉|Don't you think we should figure out how to get out of here first?|今はそれよりも、この部屋から脱出することを優先しない……？　
+458|淳平|But...|いや、だが――
+459|四葉|Please... I don't want to waste any more time...|お願い……。時間を無駄にしたくないの……。
+460|淳平|...|…………。
+461||Clover looked miserable, as if she could start crying at any moment.|四葉が嘆くようなまなざしを向けてくる。
+463||Junpei just didn't have the heart to tell her no.|そんな目で見つめられては、うなずかざるをえなかった。
+465|淳平|All right. Sure thing.|ああ、わかったよ……。
+466||Was his mind playing tricks on him, Junpei wondered. ^For a moment, he could have sworn he'd seen Clover smile.|心なしか、四葉のくちもとがニヤリとゆるんだような気がした。
+467||...|……………………。
+468||...|…………。

@@ -1,0 +1,330 @@
+224|淳平|All right, this screwdriver oughta make short work of this music box...▼|よし、このドライバーでオルゴールを分解してみよう。▼
+563|淳平|Um...▼|えーと・・。▼
+310|淳平|I guess I'll put the ink on the cylinder...▼|このシリンダーにインクをつけて、と・・。▼
+425|淳平|Now I just gotta roll the cylinder across a piece of paper...▼|たぶん俺の推測が正しければ、▼
+231|淳平|And if I'm right, the ink should...▼|このインクのついたシリンダーを紙の上に転がすことによって・・。▼
+185|四葉|A bottle of ink.▼|インクのビンだね。▼
+576|四葉|Well, this would be great if we had an old-school pen, but otherwise it's pretty useless.▼|万年筆でもあれば使えるけど、これだけじゃ意味ないよ。▼
+463|HERO|Some black ink.▼|黒いインクだ。▼
+373|一宮|It's filled with ink...▼|中にはたっぷりとインクが詰まっているようだが・・。▼
+428|淳平|Oh, it's one of those old music boxes... ^How about we wind it up?▼|手動式のオルゴールだな。^ハンドルをまわしてみよう。▼
+597|四葉|Why's it sound like that? ^Is it broken?▼|なに、この音・・。^壊れてるの？▼
+492|淳平|The pins on the cylinder are shaped all weird...▼|シリンダーに植えつけられたピンが、変な形をしてるな。▼
+306|四葉|I don't think those are the pins... It looks like someone put something else on top of it...▼|ピンっていうよりも、板みたいな形をしたやつがいくつかあるね。▼
+328|四葉|I think we're gonna have to take it apart to figure out what's going on, don't you?▼|もっと詳しく調べるには、分解する必要がありそうだけど・・。▼
+201|HERO|A music box. ^The pins on the cylinder look odd.▼|オルゴールだ。^シリンダーに植えつけられたピンの様子が怪しい。▼
+578|HERO|We'll have to take it apart if we want to get a good look at it.▼|もっと詳しく調べるには、分解する必要がありそうだ。▼
+202|一宮|A music box...▼|手動式のオルゴールか・・。▼
+599|一宮|Would you wind it for us, Junpei?▼|淳平くん、ハンドルをまわしてみてくれないかね？▼
+357|一宮|It sounds rather odd...▼|不思議な音色だな・・。▼
+288|一宮|Hm? What's this...? ^The pins on the cylinder look rather strange...▼|ん？　^シリンダーに植えつけられたピンが、奇妙な形をしてるな。▼
+344|一宮|In fact, these don't look like pins at all. It looks to be some sort of board...▼|ピンというよりも、板のような形をしたものがいくつかある。▼
+579|一宮|We'll need to dismantle it to get a better look.▼|もっと詳しく調べるには、分解する必要がありそうだが・・。▼
+365|HERO|It's a piece of paper with some Morse code.▼|モールス信号の符号が記された紙だ。▼
+588|四葉|What is this? ^It's just a bunch of lines and dots...▼|何これ・・？　^紙の上に点と線が描いてあるけど・・。▼
+321|淳平|I put ink on the cylinder from the music box.▼|オルゴールのシリンダーにインクをつけて、紙の上に転がしてみたんだ。▼
+497|淳平|Then I rolled it across the paper, and it left this.▼|そしたら、こんな軌跡が・・。▼
+345|四葉|Is it some kinda code?▼|何かの暗号・・？▼
+323|淳平|I think it's probably Morse code.▼|いや、単にモールス信号の符号を表わしたものだと思う。▼
+429|四葉|Oh...^Morse code...▼|ふーん・・。^モールス信号か・・。▼
+396|一宮|Just as you suspected, right? ^Now you have a pattern of ⑳f1.dots⑳f0. and ⑳f1.lines⑳f0. on the paper.▼|狙い通りというわけか。^紙の上に『点』と『線』が描かれてるな。▼
+313|一宮|I imagine it's Morse code.▼|おそらくこれは、モールス信号の符号だろう。▼
+543|一宮|These dots and lines are the dots and dashes of Morse code.▼|点のほうは短点を、線のほうは長点を表わしている。▼
+388|一宮|Junpei, what are you doing?▼|いわゆる『トンツー』というやつだ。▼
+568|一宮|We have the Morse code message.▼|淳平くん、何をしてる？▼
+242|一宮|Certainly you know what to do next?▼|モールス信号の記された紙が手に入った。▼
+194|HERO|A cylinder.▼|シリンダーだ。▼
+550|四葉|This is a cylinder for a music box, right?▼|普通オルゴールって、シリンダーに植えつけられたピンが、▼
+571|四葉|Well, doesn't a music box have a little metal comb thingy that runs over the pins on the cylinder, and then that makes a song?▼|コームの歯を弾いて音を奏でるものだけど・・▼
+354|四葉|It looks like there's something besides the pins on this cylinder, though...▼|なんでだろう、ピンじゃないやつも、いくつか混ざってるみたい。▼
+605|淳平|Yeah, there's these things that look kind of like little metal...fans, I guess.▼|扇形の板が、回転軸に対して垂直に固定されてるな。▼
+193|HERO|A cylinder for the music box.▼|オルゴールのシリンダー。▼
+349|HERO|It has some pins and a weird metal fan glued onto it.▼|ピンと、扇形の板のようなものが植えつけられている。▼
+309|HERO|I get the feeling it's important, but... I don't know what it means...▼|何か意味があるようだが・・。▼
+356|一宮|It looks to be a cylinder for a music box.▼|オルゴールのシリンダーだな。▼
+502|一宮|There are a number of pins and some pieces of metal that look rather like fans attached to it.▼|ピンと、扇形の板のようなものが付いてるが・・。▼
+389|一宮|Junpei... I was thinking.▼|淳平くん、ふと思ったんだが・・▼
+544|一宮|These pins, and this metal thing... If you look at them in 2 dimensions, don't they remind you of something?▼|このピンと板・・２次元的に見ると、何かに似てると思わないかね？▼
+583|淳平|What do you mean, "in 2 dimensions"?▼|２次元的に・・？▼
+590|一宮|What would the cross-section of 1 of these pins look like?▼|ピンの断面は何になる？▼
+217|淳平|A...⑳f1.dot⑳f0....?▼|『点』か・・？▼
+235|一宮|And what about the fans?▼|では板の断面は？▼
+549|淳平|They'd just look like ⑳f1.lines⑳f0..▼|『線』みたいになるな。▼
+258|一宮|Exactly. ^Now...▼|そのとおり・・。^ところで淳平くん・・。▼
+248|一宮|Do you know a code that makes use of ⑳f1.dots⑳f0. and ⑳f1.lines⑳f0.?▼|きみは『点』と『線』によって構成された符号を知らないかね？▼
+191|淳平|A code with...⑳f1.dots⑳f0. and ⑳f1.lines⑳f0....?▼|『点』と『線』によって構成された・・符号？▼
+632|HERO|⑳f1.Dots⑳f0. and ⑳f1.lines⑳f0....▼|『点』と『線』か・・。▼
+408|HERO|Maybe I could transfer them onto another surface by rolling the cylinder across it...▼|もしかして、このシリンダーに色をつけて、何かの上に転がしたら・・。▼
+192|HERO|A cylinder covered with ink.▼|インクまみれになったシリンダーだ。▼
+298|四葉|Huh? ^You put the ink on the cylinder from the music box?▼|ん？　^オルゴールのシリンダーにインクをつけたの？▼
+607|淳平|Yeah.▼|ああ。▼
+596|四葉|Why would you do that...?▼|どうしてそんなことを・・。▼
+383|淳平|I've got a theory...▼|いや、ちょっとな・・。▼
+409|HERO|Maybe if I roll this over a piece of paper...▼|これを紙の上に転がせば、きっと・・。▼
+220|一宮|Ah, yes, I see. You put ink on the cylinder.▼|なるほど、シリンダーにインクをつけたのか。▼
+606|淳平|Yeah...▼|ああ・・。▼
+339|淳平|If I roll it across a piece of paper, the pins and the fans will leave marks on it, right?▼|こいつを、紙か何かの上に転がしたら、ピンと板の軌跡が残るだろ？▼
+493|淳平|The pins'll make ⑳f1.dots⑳f0., and the ⑳f1.fans⑳f0. will leave lines.▼|ピンの方は『点』として、板の方は『線』として、紙の上に現れるはずだ。▼
+221|一宮|All right then, show us.▼|では、さっそく試してみてはどうかね？▼
+367|HERO|It's a white piece of paper.▼|白い紙だ。▼
+216|HERO|A white piece of paper. ^It's blank.▼|白い紙だ。^表にも裏にも何も書いてない。▼
+521|四葉|There's a whole bunch of these little screwdrivers.▼|小さいドライバーがいっぱい入ってるね。▼
+326|四葉|I think we could probably use them to take apart, like...small things.▼|何か小型の器械なら分解できるかもよ？▼
+207|HERO|A set of small screwdrivers. ^Perfect for screwing and unscrewing small screws.▼|精密ドライバーのセット。^小さなネジをはずすのに使えそうだ。▼
+289|一宮|Hmm... ^A set of small screwdrivers.▼|ふむ・・。^精密ドライバーのセットか。▼
+443|一宮|Perhaps we can use them to dismantle small devices?▼|何か小型の器械なら分解できるかもしれんな。▼
+587|四葉|What is this? ^A key?▼|何これ・・？　^鍵・・？▼
+452|淳平|Seems that way.▼|みたいだな・・。▼
+495|四葉|The tip is square...▼|先端のところが四角いね・・。▼
+250|四葉|Do you think maybe you're supposed to use it over there?▼|ひょっとして、あそこで使うものじゃないかな？▼
+206|HERO|A rather unique key. ^The tip is square.▼|特殊な形状の鍵だ。^先のところが四角い形をしている。▼
+197|一宮|A key with a leather case...▼|革のケースが付いた鍵か・・。▼
+351|一宮|It isn't metal... ^My guess would be ceramic.▼|材質は金属ではないな。^どうやらセラミックのようだ。▼
+386|一宮|Junpei, have you found a keyhole that might fit it?▼|淳平くん、どこかで、これに当てはまるような鍵穴は見かけなかったかね？▼
+184|四葉|A bed...▼|ベッドだね・・。▼
+533|四葉|There's nothing in it.▼|布団の中には・・^何もないみたい。▼
+183|HERO|A bed. ^Nothing suspicious here.▼|ベッドだ。^特に怪しいものは見当たらない。▼
+546|HERO|They look like batteries. ^There's a cable running from them to the monitor.▼|どうやらバッテリーのようだ。^ケーブルはモニターに接続している。▼
+188|四葉|A chair...▼|椅子だね・・。▼
+187|HERO|A chair. ^It looks a little lonely...▼|椅子だ。^ポツンと寂しげに置いてある。▼
+483|HERO|The door to the communications office. ^I don't need to go back in there.▼|通信室の扉。^もう戻る必要はないだろう。▼
+392|四葉|Junpei...? Where are you going?▼|淳平・・どこ行くの・・？▼
+332|淳平|I was gonna pop over to the communications office and talk to Ace.▼|いや、一宮がいる通信室のほうに、ちょっと・・。▼
+615|四葉|You're...gonna leave me alone in here...?▼|こんな部屋に、私ひとりを置き去りにして・・？▼
+116|淳平|...▼|・・・・。▼
+609|四葉|You could, um, stay here with me a little longer...▼|もう少しくらい一緒にいてくれたっていいじゃん・・。▼
+504|四葉|There are still lots of places we haven't looked...▼|まだ調べてないところだって残ってるし・・。▼
+393|四葉|Junpei? Are you good with machines?▼|ねえ、淳平って・・機械とか詳しい？▼
+542|四葉|There's this weird thing on the desk... Could you come take a look at it?▼|机の上に変な装置があるんだけど、ちょっと見てみてよ。▼
+484|HERO|The door to the communications office.▼|通信室の扉。▼
+407|HERO|Man, the moment I look like I'm gonna leave, Clover looks like she's gonna cry...▼|ノブに手をかけると、四葉が悲しげに瞳をうるませて言った。▼
+391|四葉|Junpei... ^Please...▼|淳平・・。^お願い・・。▼
+482|HERO|The door to the communications office. ^Before I go...▼|通信室の扉。^移動する前に・・。▼
+325|淳平|I think this probably used to be a door...▼|ここ・・もともとはドアだったみたいだな。▼
+422|淳平|Nobody's going through it as long as this metal plate's here, though.▼|鉄板が打ち付けられてて開かないが・・。▼
+572|四葉|Well, even without the metal plate, the desk's in the way...▼|鉄板がなくても、机が邪魔になって通れないよ。▼
+520|HERO|There's a thick metal plate over the door.▼|ドアが分厚い鉄の板で塞がれている。▼
+369|HERO|It's an old telegraph machine. ^...I'll be honest. I have no idea how it works.▼|電信に使う装置のようだ。^詳しい機能まではわからない。▼
+370|HERO|It's an old telegraph machine. ^Nothing suspicious here.▼|電信に使う装置のようだ。^怪しいところは特にない。▼
+402|一宮|Look, a hook.▼|服をかけるためのフックだな。▼
+467|一宮|Th-That wasn't a joke!▼|ダ、ダジャレじゃないぞ！！▼
+316|淳平|I know man...▼|わかってるって・・。▼
+361|HERO|It's a hook. For hanging clothes, I think.▼|服をかけるためのフックだ。▼
+199|一宮|A light. ^It looks like a pretty flower.▼|ライトか。^８月下旬のひまわりのようだな。▼
+200|HERO|A light.▼|ライトだ。▼
+189|一宮|A chair.▼|椅子だな。▼
+360|一宮|It's a chair...▼|椅子だ・・。▼
+340|一宮|If I sit in it, will you let me be chairman?▼|椅子に座ってもイイッスか！？▼
+421|淳平|No.▼|ダメ。▼
+237|一宮|Aww...▼|ショボーン・・。▼
+359|HERO|It's a chair. ^Nothing exciting going on there.▼|椅子だ。^特に変わったところは見当たらない。▼
+190|一宮|A clock mounted on the wall.▼|壁掛け時計だな。▼
+490|一宮|The hands aren't moving. ^Little surprise that the time is wrong then, I suppose.▼|針は止まっている。^時刻もデタラメだ。▼
+233|一宮|And there's...nothing on the back.▼|裏側にも・・^何もないようだ。▼
+395|HERO|Just an ordinary wall clock. ^The hands aren't moving.▼|ただの壁掛け時計。^針は止まったまま沈黙している。▼
+390|一宮|Junpei... What are you doing?▼|淳平くん、何をしてる・・？▼
+580|一宮|We've searched the wheelhouse from top to bottom. ^There's no reason to go back.▼|操舵室は隅々まで調べた。^戻っても意味がないだろう。▼
+343|一宮|In fact, don't you think it would be wise to investigate the captain's quarters?▼|それよりも、この通信室と、隣の船長室・・▼
+327|一宮|I think we ought to check both rooms, don't you?▼|ふた部屋を調べたほうが得策だと思わないかね？▼
+471|HERO|That's the door we came in through.▼|入って来たドアだ。▼
+508|HERO|There's a hallway on the other side of it that goes to the wheelhouse.▼|この向こうには短い通路があり、その先にはさっきの操舵室がある。▼
+468|HERO|That door goes back to the wheelhouse.▼|操舵室方面につながったドア。▼
+567|HERO|We don't have time for backtracking right now.▼|とりあえず、戻るよりも、先に進むことを考えよう。▼
+208|HERO|A side table. ^There's nothing on it anymore.▼|サイドテーブルだ。^上にはもう何もない。▼
+541|HERO|There's something metallic on top of that table...▼|小さなサイドテーブルの上に、金属の物体が置いてある。▼
+285|四葉|Hey... Is that a music box?▼|あれ・・オルゴールだよね？▼
+573|淳平|Well, let's have a look...▼|近づいて見てみるか・・。▼
+514|HERO|There's a little music box on this table.▼|サイドテーブルの上に、小さなオルゴールが置いてある。▼
+319|淳平|I moved the sheets and took a look under the bed. There's a lot of space...▼|ベッドの下、カバーをめくってみると、結構スペースがあるな。▼
+464|淳平|Somebody could hide down there.▼|人が身をひそめることもできそうだ。▼
+498|四葉|Then you could hide...other stuff too...▼|ってことは、隠すこともできるってことだね・・。▼
+297|淳平|Huh? ^You mean...like this body?▼|隠す・・？　^足もとに横たわってる・・^この死体のことか？▼
+601|四葉|Yeah, but... Whoever killed him didn't do that. ^Why not?▼|そう・・。^でも犯人はそれをしなかった。^・・なぜ？▼
+577|淳平|Well... Let's see...^I guess I can think of 4 possibilities.▼|えーと・・そうだな・・。^可能性は４つ考えられる。▼
+547|淳平|They might have just not noticed the space under the bed...▼|ベッドの下のスペースに気づかなかったか、▼
+438|淳平|Or they didn't think of hiding the body...▼|隠そうなどとは思いもよらなかったか、▼
+437|淳平|Or they didn't have the time to hide it, or...▼|隠すひまがないほどあわてていたか・・^それから・・▼
+440|四葉|Or...what?▼|最後の４つめは・・？▼
+412|淳平|Maybe they didn't ⑳f2.want⑳f0. to hide it.▼|そもそも隠す必要なんてなかったのかもしれない。▼
+413|淳平|Maybe they wanted us to find it, to prove a point or something.▼|見せしめのために、あえてそのままにしておいた、とも考えられる。▼
+291|四葉|Hmm...▼|うーん・・。▼
+538|HERO|There's plenty of space under the bed.▼|ベッドの下には、たっぷりとしたスペースがある。▼
+528|四葉|There's blood on the chair...▼|椅子に血がついてるね・・。▼
+251|四葉|Do you think this was the...dead guy's...▼|これって・・足もとに転がってるこの男の・・▼
+602|淳平|Yeah, probably.▼|ああ、おそらくな。▼
+527|HERO|There's blood on the chair. ^Kinda creeping me out...▼|血痕の付着した椅子。^見ていて気分のいいものではない。▼
+209|HERO|A small table.▼|小さなサイドテーブルだ。▼
+513|HERO|There's a lamp with a shade on it on the table.▼|サイドテーブルの上に、シェードランプと何かがある。▼
+232|HERO|And something else...something metal...▼|金属で出来た小さな器械・・。▼
+404|四葉|Looks like... ^A music box...▼|オルゴール・・^みたいだね・・。▼
+512|HERO|There's a lamp and a music box on the table.▼|サイドテーブルの上に、シェードランプとオルゴールがある。▼
+358|HERO|It's a bed. ^There's nothing under the sheets.▼|ベッドだ。^布団の中には何もない。▼
+363|四葉|It's a lamp...▼|シェードランプだね・・。▼
+110|四葉|...But it doesn't turn on.▼|明かりは・・^点かないか。▼
+305|四葉|I don't think there's anything special about it.▼|特に変わったところは見当たらないけど・・。▼
+198|HERO|A lamp. ^Nothing to see here.▼|シェードランプ。^特におかしなところはない。▼
+398|HERO|Let's see if shaking you gets us anywhere...▼|取っ手をつかんで前後に揺さぶる。▼
+113|HERO|...No dice.▼|ダメだ。^びくともしない。▼
+518|HERO|There's a plaque on the door, but it doesn't say anything.▼|ドアにプレートが貼り付けられている。^だが何も書かれていない。▼
+215|HERO|A video camera on a tripod.▼|三脚の上にビデオカメラが据えられている。▼
+475|HERO|The camera's pointing at the exit.▼|ビデオカメラが出口のドアを映している。▼
+334|四葉|I wonder why this camera is pointed at the door...▼|それにしてもこのカメラ、なんでドアなんか撮ってるんだろう？▼
+574|HERO|Well, the feed from it is being piped to the screens behind us...▼|撮られた映像は、背後のモニターに表示されている。▼
+374|HERO|It's gotta mean something...▼|何か意味があるのだろうか・・？▼
+355|HERO|It looks like whatever the camera sees...▼|どうやら、このカメラで撮られた映像が、▼
+114|HERO|...Shows up on the screens behind us.▼|背後のモニターに映し出されてるようだが・・。▼
+603|HERO|Yeah, so if I put my hand here, in front of it...▼|試しに、レンズの前に手の平をかざしてみた。▼
+112|HERO|...It shows up on the middle top screen back there...▼|振り返ると、上段中央のモニターに自分の手相が映っていた。▼
+616|四葉|You've got a short life line, Junpei...▼|淳平、生命線短いね・・。▼
+278|淳平|Hey! Mind your own business!▼|余計なお世話だっ！！▼
+186|四葉|A camcorder...▼|ビデオカメラだね・・。▼
+353|淳平|It looks like it's pointed at the door.▼|レンズはドアのほうを向いてるな。▼
+575|四葉|Well, the power's on...▼|電源が入ってるよ、これ・・。▼
+595|淳平|Why would someone want to videotape a door?▼|ドアなんか映して、一体どうしようっていうんだ。▼
+324|淳平|I think this kind of camera records to a hard drive...▼|記録媒体はハードディスクか。▼
+238|淳平|But it doesn't look like this one's recording anything.▼|だが、撮影されたデータが存在しないな。▼
+584|四葉|What do you mean?▼|どういうこと・・？▼
+375|淳平|It's just sending whatever it sees to...something...▼|ただ・・映してるだけってことだ。▼
+585|四葉|What does it see?▼|何を？▼
+485|淳平|The door...▼|ドアを・・。▼
+460|淳平|So this is the exit, huh...▼|ここが出口か・・。▼
+253|淳平|Don't even really have to try this door to know that it's locked.▼|もう見るからにロックがかかってますって感じだが・・。▼
+315|淳平|I knew it.▼|やっぱりか・・。▼
+488|HERO|The exit. ^It's locked.▼|出口のドア。^ロックがかかっていて開かない。▼
+378|HERO|It's unlocked.▼|ロックは解除されている。▼
+121|淳平|8 digits, huh...▼|番号は８桁か・・。▼
+433|HERO|Once I've put in the 8-digit number, I just press [E] to enter it.▼|８桁の数字を入力したら[Ｅ]のボタンを、▼
+230|HERO|And if I mess up, I guess I just press [C].▼|間違ったら[Ｃ]のボタンを押せばいいみたいだ。▼
+225|淳平|All right. Let's give it a shot.▼|よし、やってみよう。▼
+434|淳平|One more time!▼|よし、もう一度だ！▼
+608|淳平|Yes! ^It worked!▼|よし！！　^成功だ！！▼
+273|四葉|Good job, Junpei!▼|やるじゃん、淳平！！▼
+260|一宮|Excellent! You seem to have unlocked it!▼|聞こえたよ。^どうやらロックが解除されたようだね。▼
+274|一宮|Good work, Junpei.▼|でかしたぞ、淳平くん！！▼
+227|淳平|All right... ^Let's go!▼|さあ――^行こう！！▼
+292|淳平|Hmmm... What's the passcode...▼|うーん・・暗証番号はいくつなんだ・・？▼
+300|淳平|I don't have any idea what it might be...▼|まったく見当もつかないな・・。▼
+529|四葉|There's gotta be a hint or a clue in here somewhere...▼|この部屋のどこかに必ず手がかりが隠されてるはず・・。▼
+318|四葉|I mean, that's what all the other rooms have been like, you know?▼|今までだって、そうだったでしょ・・？▼
+397|四葉|Let's look for it.▼|まずはそれを探そうよ・・。▼
+196|淳平|A hint, huh...▼|手がかり・・。^手がかりか・・。▼
+491|HERO|The passcode is 8 digits long. I'll be here forever if I just keep plugging in random numbers.▼|暗証番号は８桁・・やみくもに入力しても仕方がない。▼
+384|HERO|I've gotta find a hint...▼|まずは手がかりを探そう。▼
+296|淳平|Huh... What's the passcode...?▼|うーん・・暗証番号はいくつなんだろう？▼
+382|淳平|I'm pretty sure I've searched every part of this room by now...▼|この部屋はもう、十分調べ尽くしたと思うんだが・・。▼
+455|淳平|Shit! ^Wrong again!▼|くそっ・・！　^また失敗か！▼
+282|四葉|Hey, Junpei...▼|ねえ淳平・・。▼
+247|四葉|Didn't you find a list of ⑳f1.numbers and letters⑳f0.?▼|さっき『数字とアルファベットが書かれた表みたいなやつ』見つけたよね？▼
+254|四葉|Don't you think that might be a clue?▼|もしかしたら、あれがヒントになってるんじゃないかな・・？▼
+111|淳平|...Huh?▼|表・・？▼
+245|淳平|Damnit! ^Why isn't this working?!▼|チッ・・！　^なんでダメなんだよ！▼
+401|四葉|Look at the letters on the monitor... Don't you think that's weird?▼|後ろのモニターに表示されてるアルファベット、気にならない・・？▼
+613|四葉|You think maybe the letters and the list have something to do with each other?▼|もしかしたら、あの文字と、さっきの表が、何か関係あるのかも・・。▼
+218|淳平|ARRRRRRRRRRRRRRRRRGGGGGGGGGGH! ^I don't get this!▼|ウオォォォ――――ッ！！！　^わかんねぇぇぇ――――っ！！！▼
+589|淳平|What the hell am I supposed to do?!▼|一体どうすりゃいいんだ！！！▼
+469|四葉|That list had something to do with, like, number bases and stuff, right?▼|さっきの表は、進数と関係があるんだよね？▼
+600|淳平|Y-Yeah... I think so.▼|あ、ああ・・そうみたいだが・・。▼
+591|四葉|What would the hexadecimal number "a" be in base-10?▼|十六進数の『ａ』って、十進数だといくつになるんだっけ？▼
+118|淳平|10...▼|１０だ・・。▼
+582|四葉|What about "b"?▼|じゃあ『ｂ』は？▼
+119|淳平|11...▼|１１・・。▼
+236|四葉|And "c"?▼|『ｃ』は？▼
+120|淳平|12...▼|１２・・。▼
+459|四葉|So that means you can make letters into 2-digit numbers, right?▼|つまり、アルファベットは２桁の数字に変換できるってことだよね？▼
+312|淳平|I guess so...▼|そうなるな・・。▼
+569|四葉|Well don't you think you could apply the same idea?▼|もしかしたらその法則と、アレが関係あるんじゃないかな？▼
+107|淳平|*Sigh* ^Screw this... ^I'm so lost...▼|ああ・・。^もうダメだ・・。^無理だ・・。▼
+531|淳平|There's no way in hell I'm gonna figure this one out...▼|こんなのわかるわけがない・・。▼
+610|四葉|You know the letters on the screens?▼|もしかしたら、後ろのモニターに表示されてるアルファベット――▼
+410|四葉|Maybe if you convert them into numbers, that'll give us the passcode.▼|あれを数字に変換したものが、暗証番号になってるんじゃないかな？▼
+432|四葉|Okay, well, let's say we've got a number system called base-36.▼|仮に三十六進数ってものがあったとしよっか？▼
+592|四葉|What would the number "a" in base-36 be in base-10?▼|その三十六進数の『ａ』は、十進数だといくつになる？▼
+439|四葉|Or "c"?▼|『ｃ』は？▼
+293|四葉|How about "z"? ^Or "e"? ^Or "r" or "o"?▼|じゃあ『ｚ』は？　^『ｅ』は？　^『ｒ』は？　^『ｏ』は？▼
+427|淳平|Oh! ^I get it!▼|なるほど・・！　^そういうことか！▼
+456|HERO|So if a=10 and b=11 and c=12, I can just go on from there...▼|『ａ＝１０』『ｂ＝１１』『ｃ＝１２』と続いていくとすると・・▼
+593|HERO|What would "zero" be?▼|『　ｚ　ｅ　ｒ　ｏ　』はいくつになるだろう？▼
+337|HERO|If I can get 8 digits out of that...▼|その８桁の数字を入力すれば、おそらく・・。▼
+419|淳平|No dice... ^It doesn't matter what I push on here, it's not working...▼|ダメだな・・。^どのボタンを押しても反応しない。▼
+304|四葉|I don't think the power's on...▼|電源が入ってないみたいだね・・。▼
+507|HERO|There's a button on it. ^Nothing happens when I push it.▼|装置のボタンだ。^押しても反応がない。▼
+362|HERO|It's a keyhole. ^I don't need to put any more keys in it.▼|鍵穴だ。^もう鍵を挿す必要はない。▼
+478|HERO|The control panel for the electronic lock. ^Looks like it's got a keyhole on the bottom right...▼|電子ロックの制御装置だ。^右下に鍵穴らしきものがついている。▼
+411|淳平|Maybe the key I got earlier...▼|さっき手に入れた鍵を使えば、きっと・・・。▼
+115|HERO|...Sweet! Just had to put that key in, and now it's on!▼|不思議な形状の鍵を挿し込むと、電子ロックの制御装置に電源が入った。▼
+387|四葉|Junpei, look! ^There's a minus sign on the screen!▼|見て、淳平・・！　^表示板にマイナス記号が・・！▼
+505|淳平|There're 8 of them. ^That probably means we've got to put in 8 digits.▼|８つあるな。^入力する数字は８桁ってことか。▼
+252|四葉|Do you think you can figure it out...?▼|わかりそう・・？▼
+564|淳平|Ummmmm...▼|うーん・・・・。▼
+364|HERO|It's a little rectangular hole. I think it's a keyhole of some sort. ^With the right key, I should be able to unlock it...▼|長方形の鍵穴らしきもの。^ここに鍵を挿し込めば、きっと・・。▼
+477|HERO|The control panel for the electronic lock. ^It's on.▼|電子ロックの制御装置だ。^起動している。▼
+476|淳平|The control panel for the electronic lock. ^I guess I've gotta put in a passcode...▼|電子ロックの制御装置か・・。^暗証番号を入力するタイプみたいだな。▼
+303|四葉|I don't think it's just about numbers.▼|でも、ただ番号を入力するだけじゃダメなんじゃない？▼
+510|四葉|There's a hole in the bottom of it, right there.▼|装置の右下に、長方形の挿し込み口がついてるよ・・？▼
+329|四葉|I think you need to put a key in it first.▼|たぶん、ここに鍵か何かを挿し込むんじゃないかな？▼
+509|HERO|There's a hole in it that looks like it might be a keyhole.▼|装置の右下に、鍵穴らしきものがついている。▼
+481|HERO|The display says "LOCK-OPEN".▼|表示板に『ＬＯＣＫ－ＯＰＥＮ』と表示されている。▼
+500|HERO|There are 8 dashes on the screen. ^I guess I need to put in 8 numbers.▼|表示板に８つの『－』が並んでいる。^入力すべき番号は８桁のようだ。▼
+480|HERO|The display is dark. ^I guess the power isn't on.▼|表示板は真っ黒だ。^電源が入っていないらしい。▼
+552|HERO|This is one of those things that switches what's on the screen.▼|モニターの映像を切り替えるための装置だ。▼
+399|HERO|Let's see what happens if I flip one of these switches...▼|適当にスイッチを押してみる。▼
+423|HERO|Nothing.▼|しかし反応はない。▼
+403|HERO|Looks like it doesn't work anymore.▼|これ以上、映像は切り替わらないようだ。▼
+435|HERO|One of those things that switches what's on the screen. ^It doesn't work anymore.▼|映像を切り替えるための入力装置。^どのボタンを押しても反応はない。▼
+506|淳平|There's a bunch of weird buttons on here...▼|わけのわからないスイッチがたくさん付いてるな。▼
+548|淳平|They probably switch what you see on the screens...▼|おそらくモニターの映像を切り替えるための装置だと思うが・・。▼
+249|四葉|Do you know how to work this thing...?▼|操作の仕方、わかる・・？▼
+562|淳平|Um... ^Why don't we just press one of these...▼|えーと・・。^とりあえず適当にスイッチを押してみるか。▼
+400|淳平|Like...this one!▼|ポチッとな。▼
+570|HERO|Well, I guess it does change the--!▼|すると・・・。▼
+581|淳平|Wh-What the hell is this...▼|な、なんだ、これは・・。▼
+371|HERO|It's an old-school CRT screen. ^There's nothing on it but static.▼|古めかしいブラウン管のモニターだ。^砂嵐が吹き荒れている。▼
+536|HERO|There's nothing on the monitor. ^Just static.▼|このモニターには何も映っていない。^砂嵐が吹き荒れている。▼
+559|HERO|This screen's showing what's happening at the central staircase on B Deck.▼|このモニターにはＢデッキの大階段の様子が映し出されている。▼
+556|HERO|This screen is showing the exit. ^Pretty exciting stuff.▼|モニターに出口のドアが映っている。▼
+335|淳平|I wonder why this screen just shows the exit... I mean, it's just a door...▼|どうしてこのモニターには、出口のドアが映ってるんだろうな。▼
+317|四葉|I know, right? ^The 4 on the bottom just say "zero"...▼|下の４つのモニターには、アルファベットが表示されてるのにね。▼
+489|淳平|The exit...▼|出口のドア・・。▼
+234|四葉|And those 4 letters...▼|４つのアルファベット・・。▼
+415|淳平|Maybe...▼|もしかして・・・・。▼
+555|HERO|This screen is showing the exit. ▼|このモニターには出口のドアが映し出されている。▼
+322|HERO|I think it might have something to do with the bottom monitors.▼|下の４つのアルファベットと何か関係がありそうだが・・。▼
+283|淳平|Hey, isn't the door on that screen the one right behind us?▼|このモニターに映ってるの・・俺たちの後ろにあるドアじゃないか？▼
+614|四葉|You're right...▼|ほんとだ・・。そうだね・・。▼
+461|淳平|So whatever that camera sees is sent to this screen in real time...▼|リアルタイムでこのモニターに送られてきてるってことか。▼
+333|四葉|I wonder if that means something, you know?▼|何か意味があるのかな・・？▼
+554|HERO|This screen is showing the door behind us.▼|このモニターには、背後にある赤いドアが映し出されている。▼
+558|HERO|This screen shows what's going on in a small room somewhere that I don't recognize.▼|このモニターには小部屋の様子が映し出されている。▼
+494|HERO|The room on this screen looks really fancy.▼|このモニターには豪華な部屋の様子が映し出されている。▼
+523|HERO|There's a "z" on this screen.▼|モニターには『ｚ』と表示されている。▼
+631|HERO|"z, e, r, o"...▼|『ｚ・ｅ・ｒ・ｏ』か・・。▼
+284|四葉|Hey, there's a "z" on this one...▼|モニターに『ｚ』って表示されてるね。▼
+598|四葉|With the other screens, it spells "zero".▼|右の３つを合わせると『ｚｅｒｏ』ってことに・・。▼
+336|淳平|I wonder... Why's there only 1 letter per monitor?▼|だけど、なんでモニター１台につき、１文字ずつ表示されてるんだろうな？▼
+341|淳平|If they wanted to say "zero", they really only needed one monitor for that, you know?▼|単に『ｚｅｒｏ』って単語を示したいだけなら、モニターは１台で十分なはず。▼
+239|淳平|But why...▼|なのに、どうして・・。▼
+290|四葉|Hmm.... Maybe...▼|うーん・・。もしかしたら・・。▼
+519|四葉|There's a reason why the letters are displayed individually?▼|４つのアルファベットが分かれてることに、意味があるんじゃないかな？▼
+458|淳平|So it's not really "zero", it's "z", "e", "r", "o"?▼|つまりこれは『ｚｅｒｏ』ではなく――『ｚ・ｅ・ｒ・ｏ』ってことか・・？▼
+308|HERO|I feel like something happened here...▼|ここで何かが起きたような気がする・・▼
+241|HERO|Can't remember what, though. ^Whatever. Back to searching...▼|ただ、何が起きたのかは思い出せない。^探索を続けよう。▼
+530|HERO|There's just some random hallway on this one.▼|このモニターにはどこかの通路の様子が映し出されている。▼
+524|HERO|There's an "e" on this screen.▼|モニターには『ｅ』と表示されている。▼
+457|四葉|So if you combine it with the 3 other letters, it says "zero"...▼|他の３つを合わせると『ｚｅｒｏ』ってことに・・。▼
+557|HERO|This screen shows the big hospital room.▼|このモニターには大病室の様子が映し出されている。▼
+526|HERO|There's an "r" on this screen.▼|モニターには『ｒ』と表示されている。▼
+553|HERO|This one shows the central staircase on C Deck.▼|このモニターにはＣデッキの大階段の様子が映し出されている。▼
+525|HERO|There's an "o" on this screen.▼|モニターには『ｏ』と表示されている。▼
+301|HERO|I don't recognize the room on this one...▼|このモニターには見覚えのない部屋の様子が映し出されている。▼
+195|HERO|A drawer. ^There's nothing inside.▼|引き出しだ。^中には何もない。▼
+205|HERO|A paper with some numbers and letters on it.▼|数字やアルファベットが書かれた紙だ。▼
+496|HERO|The way they're written out makes me think it's trying to tell me something about a particular ⑳f1.number bases⑳f0....▼|見たところ[進数]と関係がありそうだが・・。▼
+417|淳平|Might as well take it, I guess.▼|いちおう持ってくか・・。▼
+594|淳平|What's the deal with this? ^Is it some kind of code?▼|なんだ、この紙は・・。^何かの暗号か？▼
+499|HERO|There are 4 rows of numbers and letters.▼|数字とアルファベットによって構成された文字列が４行並んでいる。▼
+545|HERO|They all start with a "0", and end with "8", "f", "n", or "v", respectively.▼|それぞれ『０』から始まり『８』『ｆ』『ｎ』『ｖ』で終わっている。▼
+414|HERO|Maybe this has something to do with ⑳f1.number bases⑳f0..▼|もしかして・・[進数]と関係があったりとか？？？▼
+210|HERO|A sturdy desk.▼|ガッシリとした重厚感のあるデスクだ。▼
+516|HERO|There's a piece of paper in here with some letters on it.▼|引き出しの中には文字を羅列した用紙がある。▼
+109|HERO|...And that's it.▼|あの紙以外は、もう何も入っていないようだ。▼
+534|HERO|There's nothing in the drawer anymore.▼|引き出しの中にはもう何もない。▼
